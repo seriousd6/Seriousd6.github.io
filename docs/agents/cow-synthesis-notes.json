@@ -112609,6 +112609,87 @@
         "1"
       ],
       "note": "Method, and the one judgement call in this chapter that a reviewer should check. Matthew Henry is named in span 1-4 and NOT declared among its excluded voices, although about 430 of his 534 words at key 1 are his exposition of 2 Chronicles 28. The reason is that the block's closing Concise paragraph is genuinely about this chapter ('Jotham's reign in Judah... Perhaps Jotham was wanting towards the reformation of the land. Men may be very good, and yet not have courage and zeal to do what they might. It certainly casts blame upon the people'), and that sentence is the only Henry on Jotham anywhere in the catena. Declaring him excluded would have discarded it; declaring the exclusion while still using it would have been false. He IS declared excluded in span 5-9, where his block is wholly foreign. Nothing in the prose attributes any Ahaz material to him."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "5",
+        "13"
+      ],
+      "note": "HARVEST CAP IS CORPUS-WIDE, NOT K&D-SPECIFIC — corrects my own earlier notes. Measured across all 1,189 cow chapters and 141,039 attributed blocks: 13,842 blocks (10%) end at exactly 202 or 203 visible words, nearly all cut mid-sentence. By voice: Keil and Delitzsch 9,730 of 10,472 (93%), Cyril of Jerusalem 790 of 1,273 (62%), Basil the Great 8 of 9 (89%), John Lightfoot 137 of 1,056 (13%), Theodoret of Cyrrhus 42 of 379 (11%), John Gill 2,894 of 29,682 (10%). Every other voice is under 1%. So the cap is a property of the harvester, not of K&D: it bites whichever voice's blocks routinely run past ~203 words. Gill loses 2,894 blocks in absolute terms, more than a quarter of K&D's total, and the eastern fathers are the worst affected proportionally (Cyril, Basil), which means the eastern-antiochene and eastern-alexandrian schools are being synthesised from systematically truncated text. In this chapter: K&D key 13 and Gill key 1 both stop at 202-203 mid-clause. Recommend raising or removing the cap at harvest and re-harvesting at least K&D, Cyril, Basil and Gill; until then, a tile whose only voice for a school is one of these is working from a fragment."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "12"
+      ],
+      "note": "JFB global-misalignment invariant holds again: this chapter's sole Jamieson, Fausset and Brown block sits at key 12 and contains Joshua 24 material (put away the strange gods, Zabaism, the Chaldean ancestors) with nothing on David at Gath. Sixteenth book in which every JFB slot holds some EARLIER chapter's text, with the donor advancing monotonically and always preceding the target in canonical order. Declared excluded_voices on the key-10 tile, where the block falls in span."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "14"
+      ],
+      "note": "CHROME, refined: the StudyLight footer plus embedded CSS/JS page payload attaches to Ellicott's LAST block in the chapter, which here is key 14, NOT the chapter's last key (15, where Ellicott has no block). Earlier notes describe it as chapter-final chrome; that is wrong as a locator. A stripper keyed on the chapter's final verse will miss it whenever the voice's coverage stops short of the chapter end. At the other end, Clarke's key-1 block again opens with the chapter's own argument list before any commentary — sixth consecutive chapter. Correct rule: strip the trailing payload from each voice's last block and the leading argument list from each voice's first block, by voice, not by chapter position."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "10",
+        "12",
+        "15"
+      ],
+      "note": "DUPLICATION: Wesley abridges Henry three times in this one chapter — instances 22, 23 and 24 in the running count, and the first chapter where three separate Wesley blocks all draw on a SINGLE Henry block (Henry's key 10, which covers vv.10-15). Wesley key 10 reproduces Henry's king-elect-exile paragraph almost phrase for phrase (anointed to the crown and yet forced to run his country; providences running counter to promises for the trial of faith). Wesley key 12 reproduces Henry on the sword being well known at Gath and on the Psalm 118:9 lesson about trusting princes. Wesley key 15 reproduces Henry on Achish seeing through the counterfeit but speaking as though he believed it. Consequence for tiling: wesleyan-arminian and puritan-evangelical look like two independent schools agreeing, when it is one voice repeated. I attributed each item to Henry and gave Wesley only his own matter (the desperate-disease remedy, revenge-or-policy, the wish to preserve David). Any de-duplicator must compare a Wesley block against the WHOLE chapter's Henry material, not the block at the same key."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "5",
+        "10",
+        "13"
+      ],
+      "note": "DRAFTING RULE confirmed by a controlled comparison inside one chapter. Tile 1 was written content-first and came in at 803 words, 24% over the 650 ceiling; per the rule in note 10659 I re-planned it from scratch rather than trimming, and the rewrite landed at 591 with better prose. Tiles 2, 3 and 4 were then budgeted item-first (paragraphs x attributions x ~40 words, decided before writing) and their FIRST drafts came in at 668, 587 and 588 — one at 3% over, two under. So the item budget is what produces a first draft inside the window; trimming an over-long draft costs more and reads worse. Recommend docs/agents/cow-synthesis-loop.md state the budget as the drafting step and keep the 8%-over re-plan threshold."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "1"
+      ],
+      "note": "CONVENTION: prose should NOT carry the school slug after a voice's name. Measured on visible text across all 1,189 synthesis chapters: only 54 (4.5%) print a school label in parentheses after the voice, e.g. 'Charles Ellicott (grammatical-historical)'; the other 1,135 give the bold voice name alone. No repo validator or lint requires the label. I had drafted tile 1 with the labels (carried over from job 11, one of the 54) and stripped them, which also freed six words. The scratchpad verifier I chain from chapter to chapter wrongly ASSERTED the label must appear in prose for every tagged school; that check was my own invention and I removed it when deriving this chapter's verifier. Anyone chaining a verifier off a job-11-descended copy should remove the same check."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "fidelity",
+      "book": "1samuel",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "5",
+        "10",
+        "13"
+      ],
+      "note": "Regenerated from the catena as four pericope tiles (1-4, 5-9, 10-12, 13-15) replacing 15 per-verse legacy entries; the old prose was not re-tiled. 592/644/649/646 words, six voices bold-declared in every tile (Keil and Delitzsch, Ellicott, Clarke, Gill, Henry, Wesley), four schools per tile (grammatical-historical several, wesleyan-arminian several, reformed single, puritan-evangelical single). Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit reports 0 defects, 0% ungroundable attributions, mean TTR 0.663 and zip 0.459. Henry is declared on all four tiles from his two wide blocks (key 1 covering vv.1-9, key 10 covering vv.10-15)."
     }
   ]
 }
