@@ -112271,6 +112271,74 @@
         "1"
       ],
       "note": "Calibration datum. Four spans, nominal source words 2,083 / 4,640 / 1,388 / 3,623, first drafts 595 / 856 / 712 / 904 against a 650 ceiling. The two spans that overshot worst were not the two with most source words: 11-14 at 3,623 words overshot by 254 while 5-7 at 4,640 overshot by 206. What predicted the overshoot was the number of distinct positions needing separate statement - the crooked serpent alone carries five readings at vv.13-14 - which is the same predictor recorded at job 4. Every cut was made by dropping whole sub-threads: Clarke's Atlas fable and his Silius Italicus quotation, his Tartarus excursus with the Virgil, Gill's catalogue of sea plants and minerals, Henry's ante-chamber inference, the ecliptic reading of the crooked serpent."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "2",
+        "6",
+        "8",
+        "9",
+        "11",
+        "12",
+        "14",
+        "17"
+      ],
+      "note": "Measurement, and the Keil and Delitzsch 203-word cap now holds in a POETRY book, which rules out any explanation tied to narrative prose. Seven of the eight K&D blocks in this chapter are EXACTLY 203 visible words and every one is cut off mid-sentence (key 8 ends 'relativus from its regens by'; key 11 ends 'manus supinas. The conditional antecedent'; key 12 ends mid-citation 'The explanation which regards Job 11:12'). The single exception is key 17, the chapter's LAST K&D block, at 96 words and ending cleanly on a full stop - the block that ran out of source. Ninth chapter and seventh book with the identical figure, and the third consecutive chapter in which the only sub-cap block is the chapter-final one. This is a hard per-block truncation at harvest time, independent of genre."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "9"
+      ],
+      "note": "JFB residue, fourteenth book. The single JFB block in this chapter (key 9, 21 words) carries commentary on 2 SAMUEL 24: 'To the three evils these correspond in beautiful agreement: three years, three months, three days', with an explicit cross-reference to 2 Samuel 24:13 - David's choice of punishments. The donor is again EARLIER in canonical order than the target, the invariant now holding in fourteen books without exception. The span containing key 9 was handled with excluded_voices."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "1",
+        "20"
+      ],
+      "note": "Chrome at both ends for the fourth consecutive chapter. The chapter-final Ellicott block at key 20 carries the StudyLight footer plus the embedded CSS and JavaScript page payload - 44th instance - leaving roughly 30 real words against a thousand of chrome. At the other end Clarke's key-1 block opens with the chapter's own argument list ('Zophar answers Job, and reproves him severely... Job 11:1-6... Job 11:7-11... Job 11:12-20') before any commentary begins. Four chapters running with the first-key variant now, so a stripper written only for the chapter-final footer leaves half the problem standing."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "A NEGATIVE result that usefully bounds the Henry Concise overrun. At 2 Chronicles 14 and again at 2 Kings 12 the Concise tail attached to the chapter's first Henry block ran PAST its own verses into material belonging to later keys. Here it does not: Henry's key-1 block covers vv.1-6 and its Concise tail ('Zophar attacked Job with great vehemence... He desired God would show Job that less punishment was exacted than he deserved') stays inside vv.2-6, with no mention of the counsel at v.13 or the promises after it. So the overrun is a real variant but not a universal property, and a paraphrase-tolerant de-duplicator must detect the overrun case rather than assume it."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "Voice coverage: Gregory the Great appears at exactly ONE key in this chapter (key 1, 303 words) and nowhere else, so the entire latin-fathers school for job 11 rests on that single block. Any tiling that did not give key 1 its own tile would have dropped a whole school from the chapter. Worth a general rule for the loop: before tiling, check which voices are single-key, and let those keys anchor tile boundaries the same way Henry's blocks already do."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "11",
+      "verses": [
+        "20"
+      ],
+      "note": "Method, measured. Drafting to an explicit ITEM budget before writing - about four attributions per paragraph, four paragraphs, with the weakest VOICE dropped rather than every attribution compressed - produced first drafts of 652, 679, 664 and 671 words against the 650 ceiling, between 0.3 and 4.5 per cent over, each cleared in a single trim pass. The same worker drafting without that budget on 2 Kings 12 produced a first tile at 796 words, 22 per cent over, which one pass that deleted six whole attributions brought only to 693. The budget is the difference, not the chapter: job 11 is the larger and denser source (14,811 usable words, 20 keys, eight voices including a single-key patristic one). Recommend the loop document the item budget as the drafting rule and treat a first draft more than about 8 per cent over the ceiling as the signal to stop and re-plan the tile rather than trim it."
     }
   ]
 }
