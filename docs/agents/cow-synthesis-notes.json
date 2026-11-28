@@ -112479,6 +112479,136 @@
         "1"
       ],
       "note": "Calibration datum. Three spans, post-exclusion source words 2,592 / 2,543 / 2,359, first drafts 714 / 652 / 652 against a 650 ceiling - the closest to target of any chapter in this sequence, and the first in which no span overshot by more than 65 words. The reason is structural: this chapter is narrative with a single thread, so each span carried four or five voices saying compatible things about one event, rather than four or five positions needing separate statement. That confirms the predictor from job 4 and job 26 from the other direction - distinct positions per span, not source words, set the overshoot. Cuts were small and verbal rather than whole sub-threads."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "1"
+      ],
+      "note": "MAJOR, and the worst source defect found in this sequence: the ENTIRE Matthew Henry stream for 2 Chronicles 27 is Henry on 2 Chronicles 28. Key 1 holds 534 words, of which about 430 are his exposition of Ahaz (molten images for Baalim, burning his children in the fire to Moloch at 28:3, the Syrians and the king of Israel at 28:5) and only the closing Concise paragraph is genuinely on Jotham. Key 6 holds 1,324 words, all of it Ahaz (the 120,000 slain, the king's son, the prophet meeting the returning army). Key 16 holds 1,106 words, again all Ahaz (sending to the kings of Assyria at 28:16, pillaging the house of God at 28:21). That is 2,964 words, about 47 per cent of this chapter's measured usable source, of which roughly 100 words belong to the chapter. The foreign verse numbers are preserved - key 16 is 2 Chronicles 28:16 - exactly as in the JFB defect, which suggests one mis-seeking mechanism behind both streams rather than two. Henry was excluded from span 5-9 entirely and retained in span 1-4 only so that his one genuine sentence could be used; the exclusion mechanism cannot take part of a block."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "16"
+      ],
+      "note": "The out-of-range key 16 is already named in a comment in scripts/validate-synthesis.py as a documented case ('the documented 2 Chronicles 27 key 16 holds Matthew Henry on chapter 28'), and the coverage check legitimately permits omitting it, which is what this repair does. But that comment records only the symptom. The finding here is that keys 1 and 6 carry the same misalignment, so the defect is not one stray key but the whole Henry stream for the chapter. The comment is worth updating, because a reader of it would reasonably assume keys 1-9 are sound."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "3"
+      ],
+      "note": "JFB defect, 34th consecutive chapter, clean six-key lattice. Key 3 carries 97 words on 2 Kings 10:6-11 (the concourse gazing on the heads at Jezreel, Jehu's speech framed to impress the divine judgment on the house of Ahab); key 9 carries 135 words on 2 Kings 10:15-17 (Jehonadab, his influence, the joining of hands as the mode of striking a covenant, taken up into the chariot). Successive portions of the same foreign chapter, exactly six keys apart. Both excluded."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott page chrome, tenth occurrence at exactly 984 words, and the most extreme ratio recorded anywhere in this corpus. Key 8 declares 1,074 words; the genuine commentary is about 72 words (the word-for-word repetition from Kings, the dropped queen-mother clause, the two-source suggestion) and the remaining 984 are the navigation and footnote template. The chrome is roughly fourteen times the commentary at that key. Any per-key richness measure that counts it will treat this key as the second-richest in the chapter when it is nearly the thinnest."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "8"
+      ],
+      "note": "Third consecutive chapter with inline navigation crumbs inside Ellicott's genuine text, before the Footnotes marker: here '2 Chronicles 2Ch 26 2 Chronicles 2Ch 2 Chronicles 2Ch 28'. Recorded at job 26:14 and esther 7:9 as well. The pattern is a trailing run of book-name and chapter tokens pointing at the previous and next chapters, and it needs its own strip rule, since anchoring only on 'Footnotes:' leaves it in the commentary."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "9"
+      ],
+      "note": "A new and small defect variety: Gill's entry at key 9 is the literal string '1-4.' - two tokens, a cross-reference stub with nothing to reference. It is counted as source content by the word measures but carries no commentary at all. Worth a rule that treats an entry of fewer than, say, five tokens as absent rather than present, since a voice listed as present at a key but holding a bare stub misleads both the richness measure and the writer."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "1"
+      ],
+      "note": "Tiling decision and a warning about the size meter. The picker reports 6,304 usable source words for this chapter, but after removing the foreign Henry stream (2,964 words on chapter 28), the Ellicott page chrome (984 words at key 8) and the foreign JFB blocks (about 240 words on 2 Kings 10), roughly 2,100 words of genuine commentary remain - a third of the figure. The chapter was therefore tiled as TWO spans rather than the three or four its verse count would suggest, because a third or fourth span would have had 400 words of real source behind a 350-word minimum entry, which is paraphrase and not synthesis. Recorded as a calibration warning: for any chapter whose Henry or Ellicott keys look disproportionately large, measure the genuine content before choosing the number of spans, since 'size' can overstate by threefold."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "5"
+      ],
+      "note": "Two reconstructions of the Ammonite episode, since the text reports only a result. Ellicott reads the tribute as RESTORED rather than newly imposed: Ammon had refused what Uzziah laid on them, Jotham quelled the resistance, and the wording means they rendered it again in the year of the revolt and then in the second and third years, the lapse after three years being explained by their taking advantage of the Syro-Ephraite war. Clarke will not tie the tribute to the victory so neatly, observing that whether the three years of heavy tribute were the effect of his prevailing is not so evident, and reporting the alternative that they paid for three years, revolted, and were utterly subdued only when he attacked them afterwards. Gill supplies neither reconstruction but the long background, Ammon subdued by David and restive ever since. All three carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "6"
+      ],
+      "note": "Keil and Delitzsch dissent from a named consensus. Reading 'all his wars' as evidence of campaigns beyond the Ammonite one, they report that the older commentators reckon among these the war against Rezin and Pekah, and reply that this is hardly just: the position of that notice at the very end of the account in Kings appears to hint that the war broke out only towards the end of Jotham's reign, so that he could not undertake anything important against this foe. Ellicott takes the opposite tack and thinks the chronicler varied the phrase precisely in order to hint at that war. Both carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "4"
+      ],
+      "note": "Ellicott sets the chronicler against his own contemporaries, which is the sharpest thing said in this chapter. On the forest castles he notes that the prophets of that period denounced the popular confidence in fenced cities as a kind of treason against Jehovah, who was himself the shield and fortress of his people, and quotes the oracle against Israel forgetting his Maker and building palaces while Judah multiplied fenced cities, with fire promised on those cities. The chapter records the fortifying as a mark of a good reign; the prophets of the same years treated it as faithlessness. Carried in brief at the close of the first span."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "7"
+      ],
+      "note": "Clarke's two closing remarks are carried because they are judgments rather than exegesis and would otherwise be lost. First, that there is less in the books of Kings as we have them than in this place, both being abridged accounts whose larger histories have long since disappeared - a plain statement that the sources behind both books are gone. Second, the verdict that the reign of Jotham was properly the last politically prosperous reign among the Jews, since though Hezekiah and Josiah did much to preserve the divine worship, Judah continued to be cut short until at last it was wholly ruined."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "8"
+      ],
+      "note": "Keil and Delitzsch and Ellicott reach the same conclusion independently about the repeated notice of the king's age and length of reign. Keil and Delitzsch explain it by supposing two authorities were used, each of which contained the remark. Ellicott, noting that the repetition is word for word from Kings except that the clause about the queen-mother is dropped, suggests the notice stood at the beginning of one of the chronicler's sources and at the end of another. Both also agree that vv.3-6 are absent from the parallel account and come from what Ellicott calls a good ancient source. Carried as agreement rather than as debate."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "fidelity",
+      "book": "2chronicles",
+      "chapter": "27",
+      "verses": [
+        "1"
+      ],
+      "note": "Method, and the one judgement call in this chapter that a reviewer should check. Matthew Henry is named in span 1-4 and NOT declared among its excluded voices, although about 430 of his 534 words at key 1 are his exposition of 2 Chronicles 28. The reason is that the block's closing Concise paragraph is genuinely about this chapter ('Jotham's reign in Judah... Perhaps Jotham was wanting towards the reformation of the land. Men may be very good, and yet not have courage and zeal to do what they might. It certainly casts blame upon the people'), and that sentence is the only Henry on Jotham anywhere in the catena. Declaring him excluded would have discarded it; declaring the exclusion while still using it would have been false. He IS declared excluded in span 5-9, where his block is wholly foreign. Nothing in the prose attributes any Ahaz material to him."
     }
   ]
 }
