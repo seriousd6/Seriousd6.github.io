@@ -112111,6 +112111,166 @@
         "11"
       ],
       "note": "Two voices close the chapter on the same note and are carried together. Ellicott: the company rejoiced at escaping a terrible alternative while little thinking in how sore a danger their wives and children stood, their release not coming a moment too soon. Wesley puts it as a question - David did not then know how necessary this was for the relief of his own city, but God knew it well, and on how many occasions may he say that what he does we know not now but shall know hereafter. Wesley is the only voice to look forward to the Ziklag raid from the chapter's opening as well as its close."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "1"
+      ],
+      "note": "JFB defect, 32nd consecutive chapter, progressive variety, and the first instance that shows the lattice can skip a point. Key 1 carries 193 words on the cherubim, veil and pillars of Solomon's temple (1 Kings 6 / 2 Chronicles 3); key 13 carries 31 words on the knops of the molten sea (1 Kings 7:23). These are successive portions of the same foreign material, but the keys are twelve apart, not six, and the intervening lattice point at key 7 holds no JFB at all. So the mis-seeking indexer advances through the foreign chapter as it walks a six-key lattice, and can emit nothing at a point it passes. JFB excluded from both affected spans."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "14"
+      ],
+      "note": "Ellicott page chrome, and the FIRST measured variant of the payload. Key 14 declares 2,353 words; 1,321 are genuine and 1,032 are the navigation/footnote template after the first 'Footnotes:'. Eight prior occurrences across eleven chapters measured exactly 984 words, which had made the template look fixed-length. It is not: the length varies, so a strip rule must key on the 'Footnotes:' marker rather than on a known word count."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "14"
+      ],
+      "note": "Second chrome variety at the same key, which the Footnotes rule would NOT catch. Ellicott's genuine text ends with inline navigation crumbs - 'Job Job 25 Job Job Job Job 27' - sitting BEFORE the Footnotes marker, inside what any extractor would treat as commentary. A strip rule anchored only on 'Footnotes:' leaves these in. Worth a second rule for trailing book-and-chapter crumb runs."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "5"
+      ],
+      "note": "Henry block-keying, the worst case recorded so far. Of the chapter's words Henry holds 3,072 at just two keys, 833 at key 1 and 2,239 at key 5, and the key-5 block comments on verses 5 through 14 entire, discussing vv.7, 8, 9, 10, 11, 12, 13 and 14 under explicit verse citations. Two of this chapter's four spans therefore carry Henry material whose key sits outside the span. The attributions were checked by hand against his own verse citations and are sound, but span-aware source resolution would remove the need for that check."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "13"
+      ],
+      "note": "Clarke forward-reference, proving the excursus-at-last-key pattern with an explicit pointer. At key 13 Clarke's entire entry reads 'By his Spirit he hath garnished the heavens - See the observations below', and the 1,088-word discussion it points to lands at key 14. A commentator's verse-13 material therefore lives at the chapter's final key. Any extractor that keys by verse will mis-file it; this is the same accounting problem noted for commentator excursuses at a chapter's last key, now with a pointer that makes it unambiguous."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "6"
+      ],
+      "note": "The 200-word sliding window truncates two voices across most of this chapter. Gill sits at exactly 200 words at keys 2, 5, 6 and 12; Keil and Delitzsch at exactly 200 at keys 6, 7, 8, 9, 10 and 12 - every key at which they appear except none. Ten of the chapter's voice-keys are therefore cut mid-sentence at the window boundary, and in several the comment proper begins only after the quoted verse text has consumed the allowance. Same mechanism recorded at job 4, where it reached totality."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "1"
+      ],
+      "note": "The chapter's largest interpretive fork, and it governs how everything after verse 4 should be read. Clarke reports and fully concurs in a reading (he credits Dr. Stock, against a Dr. Chandler who had tried to harmonise) that takes the whole hymn of vv.5-14 as a sample ironically exhibited by Job of the harangues on divine power his friends had taken out of other men's mouths to deck their speeches with borrowed lustre - except that Job, going over the same ground, shows how far he can outdo them. Every other voice treats vv.5-14 as sincere doxology: Henry explicitly welcomes the turn to a subject on which all the speakers agree. Both readings are carried, the irony named where Clarke raises it at v.4 and the doxology allowed to stand in the later spans."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "5"
+      ],
+      "note": "Four-way division on the Rephaim of v.5, the hardest word in the chapter. Gill: lifeless things - corn, sea plants, corals, then metals and minerals. Clarke: the word certainly cannot mean dead things, since lifeless things are formed everywhere; the ancient versions all read giants, and he settles for either the antediluvians (equating the term with the nephilim of Genesis 6:4, all drowned in the flood) or the larger sea-monsters. Ellicott: the Rephaim were aboriginal inhabitants of southern Palestine near the Dead Sea whose name came to stand for the dead and the nether world generally, the verb meaning they are pierced with terror or tremble. Keil and Delitzsch: the marrowless, bloodless shades below writhe like a woman in travail whenever this majesty is felt, as by the raging of the sea or the quaking of the earth. All four carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "7"
+      ],
+      "note": "Keil and Delitzsch argue in detail against the modern consensus they name (Hirzel, Ewald, Hahn, Welte, Schlottmann) that the 'north' of v.7 is the northern part of the earth where the highest mountains rise. Three grounds: the poet would hardly name the part first and the whole second; the verb is never used of the earth but is the standing word for the expansion of the heavens, with eight parallels cited; and one expects some mention of the sky alongside the mention of the earth. Clarke takes the other side, reading it of the north pole on a flat earth with the heavens poised upon it. Carried as a genuine division of method, not of piety."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "7"
+      ],
+      "note": "Ellicott makes a claim no other voice in the catena makes anywhere: that if 'he hangeth the earth upon nothing' means what it seems to - and he cannot see how it could mean anything else - then here is Job describing the condition of the globe in language of scientific accuracy more than three thousand years ago, and holding it forth as a proof of divine power. He rules out the attempt to explain the second clause of the destitution caused by famine. Recorded as the clearest instance in this corpus of a Victorian commentator reading anticipated science out of Hebrew poetry."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "12"
+      ],
+      "note": "The one place in this chapter where exegesis turns into a dating argument. Ellicott notes that Rahab is at times a name for Egypt and that if it is so used here it can only refer to the judgments at the Exodus, concluding that our view of the matter decides what we draw from it about the date of Job. Clarke takes the allusion as manifest, quotes Calmet's remark that but for the prepossession that Job died before Moses everyone at first view would read it of the Red Sea, and then declares that he is not so prepossessed: whenever Job lived, he is satisfied the book was written long after the death of Moses and not earlier than the days of Solomon, a conviction deepened the further he goes in the work. Gill avoids the question by preferring the parting of the waves by a stormy wind. Carried, with the dating claim named."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "13"
+      ],
+      "note": "Clarke draws a general hermeneutical rule out of this one obscure phrase, and it is worth recording as the commentator's own method rather than as exegesis. Having canvassed the crooked serpent as the ecliptic, as zigzag lightning, as the great sea-creatures, as Satan, and as the apostate dragon the Septuagint has God destroy by decree, he concludes that the reader will feel cautious what interpretation to adopt and sees the absolute necessity of admitting no text of doubtful interpretation as a voucher for any article of Christian doctrine - neither metaphor, allegory, simile nor figurative expression should ever be adduced as proof. Carried in brief."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "11"
+      ],
+      "note": "Wesley asks a question at v.11 that none of the others think to ask: who is being reproved. His answer is that God reproves not the mountains but men by them, manifesting his displeasure through thunders or earthquakes. Carried because it converts a piece of cosmology into the chapter's only note of moral address."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "9"
+      ],
+      "note": "Henry turns the veiled throne of v.9 into an argument about the conditions of faith, which is his own and not in the catena elsewhere: the dazzling lustre of the upper world is more than mortals could bear, God will have us live by faith and not by sense since this is agreeable to a state of probation, and it would be no fair trial if the face of his throne were visible now as it will be in the great day."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "fidelity",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "8"
+      ],
+      "note": "Method, and a false positive worth recording so the next worker does not chase it. The local voice cross-check flags Matthew Henry as UNSUPPORTED in spans 8-10 and 11-14, because it matches a named voice against the source keys inside the span and Henry's only keys are 1 and 5. Every Henry attribution in those two spans was verified by hand against his own verse citations inside the key-5 block: the rain distilled drop by drop is his note on v.8, the probation argument his note on v.9, the unworn bounds his note on v.10, the garnished heavens and the undecided crooked serpent his notes on v.13, and the awful et cetera his note on v.14. The check needs to resolve a voice's source by the verses its block cites, not by the key it is filed under."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "26",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Four spans, nominal source words 2,083 / 4,640 / 1,388 / 3,623, first drafts 595 / 856 / 712 / 904 against a 650 ceiling. The two spans that overshot worst were not the two with most source words: 11-14 at 3,623 words overshot by 254 while 5-7 at 4,640 overshot by 206. What predicted the overshoot was the number of distinct positions needing separate statement - the crooked serpent alone carries five readings at vv.13-14 - which is the same predictor recorded at job 4. Every cut was made by dropping whole sub-threads: Clarke's Atlas fable and his Silius Italicus quotation, his Tartarus excursus with the Virgil, Gill's catalogue of sea plants and minerals, Henry's ante-chamber inference, the ecliptic reading of the crooked serpent."
     }
   ]
 }
