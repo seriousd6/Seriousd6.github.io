@@ -112339,6 +112339,146 @@
         "20"
       ],
       "note": "Method, measured. Drafting to an explicit ITEM budget before writing - about four attributions per paragraph, four paragraphs, with the weakest VOICE dropped rather than every attribution compressed - produced first drafts of 652, 679, 664 and 671 words against the 650 ceiling, between 0.3 and 4.5 per cent over, each cleared in a single trim pass. The same worker drafting without that budget on 2 Kings 12 produced a first tile at 796 words, 22 per cent over, which one pass that deleted six whole attributions brought only to 693. The budget is the difference, not the chapter: job 11 is the larger and denser source (14,811 usable words, 20 keys, eight voices including a single-key patristic one). Recommend the loop document the item budget as the drafting rule and treat a first draft more than about 8 per cent over the ceiling as the signal to stop and re-plan the tile rather than trim it."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "1"
+      ],
+      "note": "JFB defect, 33rd consecutive chapter, progressive variety, clean six-key lattice. Key 1 carries 97 words on 1 Chronicles 11:11-12 (Jashobeam son of Hachmoni, the three hundred against the eight hundred of 2 Samuel 23:8, with Lightfoot cited); key 7 carries 148 words on 1 Chronicles 11:15-20 (the well of Bethlehem, the valley of Rephaim, the Philistine outpost). Successive portions of the same foreign chapter, exactly six keys apart. Both excluded. Taken with job 26 (where the two points were twelve apart with the middle one empty) and 1samuel 29 (six apart), the lattice is confirmed as a fixed stride of six with an advancing read-head that sometimes emits nothing at a point it passes."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "9"
+      ],
+      "note": "Ellicott page chrome: key 9 declares 1,539 words, of which 555 are genuine and 984 are the navigation/footnote template after the first 'Footnotes:'. That is the NINTH occurrence at exactly 984 words. It settles the question raised at job 26:14, where the payload measured 1,032: the 984 figure is the rule and job 26 the single exception, so the strip rule should still anchor on the 'Footnotes:' marker but 984 is a reliable expected value for a sanity check."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "9"
+      ],
+      "note": "Second confirmation of the inline-crumb chrome variety first recorded at job 26:14. Ellicott's genuine text at key 9 ends with navigation crumbs - 'Esther Est 6 Esther Est Esther Est 8' - sitting BEFORE the Footnotes marker, inside what any extractor treats as commentary. Two chapters running, so this is a systematic trailing artefact of the Ellicott source and not a one-off. It needs its own rule: strip a trailing run of book-abbreviation-and-chapter tokens."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry block-keying again, immediately after job 26. Henry holds 2,654 words at two keys only, 1,076 at key 1 and 1,578 at key 7, and nothing elsewhere. The key-1 block comments on verses 2 through 6 under explicit verse citations; the key-7 block covers verses 7 through 10. Both blocks happen to fall at span heads here, but span 8-10 has no Henry key at all even though his key-7 block treats vv.8, 9 and 10 in sequence. Second consecutive chapter where the voice cross-check needs span-aware source resolution to avoid a false positive."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "2"
+      ],
+      "note": "Keil and Delitzsch are cut at exactly 200 words at keys 1, 2, 3, 6, 7 and 8 - six of the eight keys where they appear - by the sliding-window cap. At key 1 the 200 words are spent almost entirely on a precis of the whole chapter before the comment on verse 1 begins, so the window yields a summary rather than exegesis. Same mechanism recorded at job 4, job 26 and here."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "3"
+      ],
+      "note": "Wesley reproduces Henry twice in this one chapter, near-verbatim, which is the strongest case yet for the lint recommended earlier. At verse 3 Wesley has 'Even a stranger, a criminal, shall be permitted to petition for his life. But that a friend, a wife, a queen, should have occasion to make such a petition, was very affecting' against Henry's 'Even a stranger, a criminal, shall be permitted to petition for his life; but that a friend, a wife, should have occasion to present such a petition was very affecting.' At verse 5 Wesley has 'We sometimes startle at that evil, which we ourselves are chargeable with. Ahasuerus is amazed at that wickedness, which he himself was guilty of. For he consented to the bloody edict' against Henry's near-identical sentences. This is now the seventh chapter in which Wesley abridges Henry, and the first with two instances in a single chapter. A lint that flags high overlap between a Wesley segment and a Henry block in the same chapter would catch it cheaply and spare the writer from presenting one voice twice as two."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "4"
+      ],
+      "note": "The clause 'although the enemy could not countervail the king's damage' is the chapter's crux and Ellicott says plainly that its meaning is not clear. Literally the enemy is not equal to, does not make up for, the king's hurt. He sets out two senses: (a) Haman, though willing to pay a large sum into the treasury, cannot thereby make up the loss the king must incur by wholesale massacre in his realm; (b) were we merely to be sold into slavery I should have said nothing, because the enemy was not one worth the king's while to trouble himself about. Ellicott prefers (a). Henry argues (a) as policy, that the loss of so many industrious hands would cost the treasury more than any price could countervail, and draws the maxim that to persecute good people is as impolitic as it is impious. Clarke states the arithmetic: ten thousand talents could not compensate for the loss of a whole nation throughout all their generations. Wesley specifies the loss as the customs and tributes the king received from the Jews within his dominions. All four carried, with the ambiguity named."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "3"
+      ],
+      "note": "A small disagreement about staging that Gill preserves and no one else mentions. Gill rejects a writer who has Esther rolling herself at the king's knees as she begins, and prefers the older Jewish paraphrase, which has her lift up her eyes to heaven and put up a secret ejaculation for direction and success before she speaks. Recorded because the two postures carry different pictures of the scene - the suppliant at the knees, or the silent prayer - and because the rejected posture is the one Haman will shortly adopt at the queen's own feet."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "7"
+      ],
+      "note": "Three readings of why the king left the banquet for the garden. Gill: policy, that his wrath might subside and he become composed and sedate, able to deliberate coolly what was fitting. Wesley: disdain, as refusing the company and sight of so audacious a person, and to cool his inflamed spirits while he considered what punishment was fit. Henry: shame, and he is the only voice to ask what the king did NOT do - he sent not for the seven wise counsellors who knew the times, being ashamed to consult them about undoing what he had rashly done without their knowledge or advice. All three carried, Henry's as the distinctive one."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott refuses to let the king off, at length and in his own voice. He observes that the attempted massacre had been authorised with the full knowledge and consent of the king, who now ignores utterly his own share of the responsibility, and that though he was for the time God's instrument in averting Haman's design, his base and worthless character is none the less conspicuous. He then generalises, that great and noble ends are at times brought about by the instrumentality of unholy men, blind instruments in a purpose whose end they understand not, and offers as an instance the Reformation in England under a king he calls bloody and unholy. The theological point is carried; the contemporary illustration is not, since it is editorial comment rather than exegesis of the verse."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "9"
+      ],
+      "note": "Clarke twice reaches for a classical parallel at the chapter's close, and both are carried in brief. On the covered face he gives the Roman formula by which a condemned man was handed to the officer - go, cover his head, and hang him on the accursed tree - as evidence that the covering was itself the sentence. On the gallows he gives the proverb 'harm watch, harm catch' and the case of the artificer who was the first person burnt alive in the brazen bull he had made for the punishment of others, with the verse that no law can be juster than that the contrivers of death should perish by their own invention."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "10"
+      ],
+      "note": "Gill cites the Greek additions to Esther as a factual witness, which is worth noting in a Protestant commentary. Against his own first suggestion that the hanging was in Haman's courtyard, he reports that the addition has him hanged at the gates of Susa with all his family, God who ruleth all things speedily rendering vengeance according to his deserts, and lets it stand as evidence that the execution was outside the city. Ellicott takes the opposite view and keeps it at the house, in the sight of Haman's own children and servants and of the wife who had given him such cold comfort. Both carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "fidelity",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "8"
+      ],
+      "note": "Method, second chapter running. The local voice cross-check flags Matthew Henry as UNSUPPORTED in span 8-10 because his only keys are 1 and 7 while the span covers 8 to 10. Every Henry attribution in that span was verified by hand against his own verse citations inside the key-7 block: the king construing an innocent posture against Haman is his note on v.8, the courtiers covering the face and crying down with him his note on v.8-9, the gallows that would not have occurred to the king his note on v.9, and the morning-and-evening reversal of robes and gallows his note on v.10. Nothing is attributed to him that his block does not say about that verse."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "7",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Three spans, post-exclusion source words 2,592 / 2,543 / 2,359, first drafts 714 / 652 / 652 against a 650 ceiling - the closest to target of any chapter in this sequence, and the first in which no span overshot by more than 65 words. The reason is structural: this chapter is narrative with a single thread, so each span carried four or five voices saying compatible things about one event, rather than four or five positions needing separate statement. That confirms the predictor from job 4 and job 26 from the other direction - distinct positions per span, not source words, set the overshoot. Cuts were small and verbal rather than whole sub-threads."
     }
   ]
 }
