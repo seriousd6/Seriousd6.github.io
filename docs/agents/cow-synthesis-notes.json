@@ -112690,6 +112690,136 @@
         "13"
       ],
       "note": "Regenerated from the catena as four pericope tiles (1-4, 5-9, 10-12, 13-15) replacing 15 per-verse legacy entries; the old prose was not re-tiled. 592/644/649/646 words, six voices bold-declared in every tile (Keil and Delitzsch, Ellicott, Clarke, Gill, Henry, Wesley), four schools per tile (grammatical-historical several, wesleyan-arminian several, reformed single, puritan-evangelical single). Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit reports 0 defects, 0% ungroundable attributions, mean TTR 0.663 and zip 0.459. Henry is declared on all four tiles from his two wide blocks (key 1 covering vv.1-9, key 10 covering vv.10-15)."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "3"
+      ],
+      "note": "JFB defect, 35th consecutive chapter, but a SINGLE lattice point this time rather than two. Key 3 carries 64 words on Judges 9 (Abimelech's reign not extending beyond Shechem at first, and the original using a word signifying despotism rather than the mild divinely authorised rule of a judge). The six-key lattice would put the next point at key 9, where Matthew Henry has a large block but JFB is absent altogether. So the stride is confirmed again while the emission is intermittent, which matches the job 26 case (points twelve apart with the middle one empty). Excluded from span 1-4."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "12"
+      ],
+      "note": "Ellicott page chrome, and the SECOND measured variant of the payload. Key 12 declares 1,275 words; about 192 are genuine commentary across all voices and 1,083 are the navigation and footnote template after the first 'Footnotes:'. The tally is now 984 words ten times, 1,032 once (job 26:14) and 1,083 once (here). So the 984 figure is modal rather than invariant, and my earlier note at esther 7:9 overstated the case in calling job 26 the lone exception. A strip rule must anchor on the 'Footnotes:' marker; a word count cannot be used even as a sanity check."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "12"
+      ],
+      "note": "FOURTH consecutive chapter with inline navigation crumbs inside Ellicott's genuine text, before the Footnotes marker: here '2 Samuel 2Sa 3 2 Samuel 2Sa 2 Samuel 2Sa 5'. Also recorded at job 26:14, esther 7:9 and 2chronicles 27:8. The shape is constant - the book name and abbreviation, then the previous chapter number, the bare name and abbreviation again, then the next chapter number - so a rule stripping a trailing run of book-name and chapter tokens would catch all four."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "1"
+      ],
+      "note": "The Henry chapter-alignment check, added after the 2 Chronicles 27 finding, came back clean here and is worth keeping as routine. Henry holds three blocks in this chapter, 1,210 words at key 1, 119 at key 8 and 966 at key 9, and all three are genuinely on 2 Samuel 4 - Ishbosheth's feeble hands, the murderers' presentation of the head, and the justice done upon them. The cost of the check is one grep per chapter for the first few words of each Henry block; the 2 Chronicles 27 case shows what it catches."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry block-keying again. His key-1 block comments on verses 1 through 8 under explicit verse citations - the feeble hands at v.1, the lame heir at v.4, the murderers at vv.2-3, the slothfulness and the entry at vv.5-7, the presentation at v.8 - so material belonging to two of this chapter's three spans sits at a single key. Span 5-7 therefore carries no Henry key at all, and his observation about the king sleeping at noon ('Ishbosheth was a sluggish man, loved his ease and hated business') was left in the first span where his key sits rather than moved to the span that treats the verse. The entry is honest but the reader loses the remark from the place it belongs."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "5"
+      ],
+      "note": "Keil and Delitzsch are cut at exactly 200 words at keys 2, 3, 4, 5, 6, 7 and 8 - seven keys - by the sliding-window cap, and at keys 5 and 6 the window is spent twice on the same material, because their comment on v.6 is repeated verbatim under both keys. The duplication means span 5-7 measures 1,163 usable source words while carrying rather less distinct content, which is why the entry was written at 583 words rather than the usual 640 and still reads at a compression of 0.50, the highest in this sequence."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "3"
+      ],
+      "note": "Four voices on Gittaim and none of them certain, which makes this the chapter's real crux. Gill: the Beerothites forsook a city lying near the Philistines when many Israelites deserted their towns at Saul's death, and went to Gittaim, a city in the same tribe a little further off. Clarke: Gittaim is probably Gath under a longer form, as Ramathaim stands beside Ramah. Ellicott: neither the cause of the flight nor the place can be certainly determined, though they probably fled from Philistine incursions and Gittaim is likely the town the returning Benjaminites occupied after the captivity, the phrase 'until this day' suggesting the writer stood near the events. Keil and Delitzsch allow the same identification but refuse the inference, since a place where Benjaminites lived after the captivity need not have belonged to Benjamin before it; they add that the town is never mentioned again and has not been discovered, and guess only that the Philistines may have conquered it. All four carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "4"
+      ],
+      "note": "Two readings of why the parenthesis about the lame heir stands where it does. Keil and Delitzsch: the historian inserts it before describing the murder to show at the outset that with Ishbosheth's death the rule of Saul's family necessarily became extinct, the only remaining descendant being a perfectly helpless cripple. Wesley: it is inserted as the thing that ENCOURAGED the murder, since the family was at so low an ebb that with Ishbosheth gone none would be left but a child unfit to reign, so that the crown must come to David by the murderers' act and deed, for which they promised themselves no small recompense. The first makes it the narrator's note on dynastic fact, the second the assassins' calculation. Both carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "7"
+      ],
+      "note": "Whether the men entered once or twice. Gill reports a Jewish commentator who reads the repetition literally: they went in, struck the king under the fifth rib and escaped, then, fearing they had not left him dead, returned to finish and behead him. Ellicott sees no difficulty requiring any such account, since it is common in the scripture narratives to repeat a statement when some additional fact is to be added, and he cites two instances from the neighbouring chapters. Keil and Delitzsch make it a matter of composition, that the thread had been broken by the explanatory remark about the wheat and is resumed by repeating the words. Carried as a genuine three-way division over one verse."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "6"
+      ],
+      "note": "Both Ellicott and Keil and Delitzsch report that the Greek translators found the murderers' entry so hard to credit that they rewrote the verse, supplying a portress of the house who was cleansing wheat, nodded, fell asleep, and let the brothers slip past her. Recorded because it is a rare case where the catena preserves an ancient translator's harmonising addition and both modern commentators treat it as evidence of the difficulty rather than of the text."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "11"
+      ],
+      "note": "Two senses of 'take you away from the earth', and the narrower one is better supported. Ellicott, citing Kirkpatrick, prefers 'put you away out of the land', the word being one specially used of removing evil or the guilt of evil from the land, since the guilt of murder defiled the land until it was expiated by the execution of the murderer. The plain English reading takes it simply as destruction. The legal sense is carried, because it makes David's act an expiation required of the magistrate rather than a personal vengeance - which is also how Henry reads the office, as the avenger of blood acting because blood called for blood from his hand."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "11"
+      ],
+      "note": "Gill alone qualifies the chapter's own word. On 'a righteous person' he grants that Ishbosheth was righteous in comparison with the men who slew him, but not with respect to David if he knew of the divine designation to the throne, nor with respect to Mephibosheth his elder brother's son whose right was prior to his own and which he must have known; his assuming the throne of Israel may nevertheless have sprung not from malice and injustice but from ignorance of David's right and the advice of his friends. Ellicott reaches a similar limit more briefly, that righteous means not at fault so far as the matter in hand and his relation to the assassins is concerned. Carried because the chapter elsewhere lets the word stand unqualified."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "4",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Three spans, source words 2,653 / 1,163 / 3,495, first drafts 791 / 584 / 943 against a 650 ceiling. The two narrative-heavy spans overshot by 141 and 293 words while the middle span came in under target on the first attempt - and the middle span is the one with the fewest distinct positions, three voices explaining one pretext. The overshoot predictor holds for the fourth chapter running. Cuts in span 8-12 were made by dropping whole sub-threads: Clarke's biography of David's escapes, Clarke's closing political verdict, Henry's charitable rule about judging enemies, and Henry's aggravation of the house as a castle."
     }
   ]
 }
