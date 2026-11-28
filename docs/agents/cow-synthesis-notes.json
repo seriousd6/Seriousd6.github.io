@@ -111961,6 +111961,156 @@
         "15"
       ],
       "note": "Method, and a near-miss worth recording. The scratchpad prefix c14_ had been used by an EARLIER, already-landed 1 Chronicles 14 run, and two of that run's tile files (its pericopes 7-12 and 13-17, on David and the Philistines at Baal-perazim) were still sitting beside this chapter's tile 1 on Asa. The source-splitter cleanup removed only the .txt files, so the stale .html tiles survived and would have been assembled into 2 Chronicles 14 as tiles 2 and 3 had they not been read first. That is the same failure class as the assembler that once wrote 1 Samuel 25's prose into 1 Samuel 22. Two cheap guards: make the scratchpad prefix carry the book as well as the chapter number, and have the cleanup step remove the prefix's .html files along with its .txt files."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "1"
+      ],
+      "note": "JFB defect, 31st consecutive chapter, and the clearest instance yet of the progressive variety. Key 1 carries a JFB block headed 19-22 that comments on Judges 5:19-22 (Taanach, the waters of Megiddo, the river Kishon); key 7 carries a 16-word block on Judges 5:24-27 (Jael). The two are successive portions of the same foreign chapter, exactly six keys apart. This matches the pattern recorded at job 4 (1 Chronicles 15:1-24 at key 2, 15:17-21 at key 20) and tells against the fixed-offset model: the mis-seeking indexer appears to advance through the foreign chapter as it walks the lattice, rather than re-emitting one stuck block. JFB was excluded from both spans."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "7"
+      ],
+      "note": "Second lattice point of the same JFB intrusion: 16 words on Judges 5:24-27 at key 7, six keys after the key-1 block on Judges 5:19-22. Excluded."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "11"
+      ],
+      "note": "Ellicott page chrome, eighth mechanically identical occurrence across eleven chapters. Key 11 declares 1,085 words; 101 are genuine commentary and the remaining 984 are the fixed navigation/footnote template, strippable from the first occurrence of 'Footnotes:'. The payload has now measured exactly 984 words eight times (job 15 k34, psalms 16 k11, job 4 k20, here k11, and four earlier). A single strip rule at extraction time would recover it."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "1"
+      ],
+      "note": "Gill is present at nearly every key in this chapter (11 of 11) but holds only about 400 words in total, 5 to 83 per key - far below his usual share. The chapter's bulk sits with Clarke, Ellicott and Keil and Delitzsch. Where Gill normally supplies the connective reading of a narrative, here he supplies little more than paraphrase, which shifted the weight of all three spans toward the grammatical-historical voices."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry is block-keyed again: 1,114 words at key 1 and 784 at key 6, nothing elsewhere. The two blocks happen to fall at the heads of the first two spans, so his material was usable; span 8-11 has no Henry key at all and his voice is absent from the third span's prose."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "8"
+      ],
+      "note": "Four voices against one on David's protest. Gill ('heartily glad' behind a show of concern), Wesley ('deep dissimulation and flattery, no way to be justified'), Ellicott ('a ring of falseness', with the chivalrous Achish in painful contrast) and Clarke (who names a defender, Dr. Chandler, and rejects him) all read the words as deliberate deceit. Keil and Delitzsch at the same place read 'my lord the king' as a studied ambiguity - Achish or Saul - which lets the words deceive without strictly lying. Both readings are carried; the prose names the convergence and keeps the ambiguity reading at the span where Keil and Delitzsch raise it."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott floats a reading no other voice entertains: that the suspicions of the Philistine chieftains had been aroused by David deliberately, in order to procure his own dismissal. Recorded because it inverts the chapter's providence reading - what Henry and Wesley take as God making a way of escape, Ellicott allows may have been David engineering one."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "9"
+      ],
+      "note": "Clarke sets out what the dismissal spared David as a choice of two sins: fighting for the Philistines would have been fighting against God and his country, and going over to Israel in the battle would have made him a traitor to a host who had sheltered him. The argument carries the chapter's theological weight and is the one place Clarke and Henry converge."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "9"
+      ],
+      "note": "Three readings of the 'angel of God' simile and what it implies about Achish. Clarke: some reason to think he had embraced the religion of Israel or was favourably disposed to it, since he speaks of angels as a Jew might and swears by Jehovah, which perhaps no Philistine ever did. Ellicott: pure diplomacy - the figure was borrowed from Hebrew thought and used in graceful courtesy because it would be acceptable to the man addressed. Wesley: a pagan foundation with borrowed vocabulary - the heathen did acknowledge good spirits as inferior deities and messengers to the supreme God, so Achish had the idea already and got the word from his Israelite neighbours and especially from David's conversation. All three are carried."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "10"
+      ],
+      "note": "Three-way reading of 'thy master's servants', the hardest phrase in the chapter. Gill: the six hundred, reckoned subjects of Saul although they followed David. Clarke: either those six hundred or the servants of Achish, but he prefers Saul as the master meant and hears a delicate intimation that David was no vassal but still at liberty. Ellicott: the term is hardly what one expects from Achish, being the sort of thing a man hostile to David would say, and he reports a suggestion lately made that the reference is to the Manassites of 1 Chronicles 12:19-21 who had only recently come over - asking whether those very deserters, known to some Philistines as Saul's soldiers, were not what first awakened suspicion when they appeared under the standard of Gath. The last is the most interesting hypothesis in the chapter because it ties the phrase back to the opening crisis."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "6"
+      ],
+      "note": "Henry decides against the king he is narrating. Whatever reasons Achish had to trust David, Henry does not see that in policy they were stronger than the reasons the princes gave: the princes were certainly in the right. He then makes the political point that Achish, one of five and the only one titled king, was outvoted in council and obliged to send away a man he was extremely fond of, since kings cannot always do as they would nor keep about them whom they would. Carried, because the chapter's other voices treat the dismissal only as providence and Henry alone treats it as a lost argument."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "6"
+      ],
+      "note": "Clarke's qualification of the testimonial, kept because it undercuts it: Achish's good opinion of David rests on ignorance. He had not heard that David had deceived him about his willingness to fight Israel, and Clarke elsewhere notes that news of the raid on the Geshurites and Amalekites had not reached the Philistines either - had it done so they would have seen far more cause for suspicion than the chieftains alleged."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "1"
+      ],
+      "note": "Ellicott supplies the one piece of legal background that explains why David was in the Philistine muster at all: in return for the lands round Ziklag he owed his suzerain military service, so his presence was obligation rather than choice, and Israelite arms under the standard of Gath would naturally have raised questions. No other voice accounts for the obligation."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "1"
+      ],
+      "note": "Keil and Delitzsch are keyed at 1, 2, 3, 5, 6, 7, 9 and 11 but the sliding-window loss bites again: at keys 2, 3 and 5 the whole usable window is consumed by quoted verse text, leaving the comment itself outside it. Usable material survived only at keys 1, 6, 7 and 9. Same mechanism recorded at job 4, where the loss reached totality."
+    },
+    {
+      "at": "2026-11-28",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "29",
+      "verses": [
+        "11"
+      ],
+      "note": "Two voices close the chapter on the same note and are carried together. Ellicott: the company rejoiced at escaping a terrible alternative while little thinking in how sore a danger their wives and children stood, their release not coming a moment too soon. Wesley puts it as a question - David did not then know how necessary this was for the relief of his own city, but God knew it well, and on how many occasions may he say that what he does we know not now but shall know hereafter. Wesley is the only voice to look forward to the Ziklag raid from the chapter's opening as well as its close."
     }
   ]
 }
