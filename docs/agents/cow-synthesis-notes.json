@@ -114573,6 +114573,199 @@
         "3"
       ],
       "note": "Two voices report the same textual fact about the interpolation after verse 3, and only one explains it. Clarke: 'The Vulgate, the Roman copy of the Septuagint, the Athtopic, and the Arabic, add those six verses here which are quoted by St. Paul, Rom 3:13-18' — a bare report, with the OCR corruption 'Athtopic' for Ethiopic. Ellicott gives the cause: it is the Alexandrian manuscript of the LXX, followed by the Vulgate, the English Prayer-book version and the Arabic, and the inserted verses 'are really a cento from various psalms and Isaiah', the copyist having been led to the insertion by the fact that they follow immediately on Paul's quotation of verses 2 and 3. I carried Ellicott's account in the key-1 tags since it subsumes Clarke's. Note also the OCR substitution in Clarke ('Athtopic'), which is the same class of defect as the 'Bcersheba' in psalms 3 and would be caught by a pass over the corpus for non-word capitalised tokens."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "22",
+        "28"
+      ],
+      "note": "JFB intruder, and the six-key stride holds exactly in a 39-key chapter. Keys 22 and 28 each carry 148 identical words of Jamieson, Fausset and Brown on MATTHEW 13 — the tares burned before the wheat is housed, then the heading 'Third and Fourth Parables or Second Pair: The Mustang Seed and The Leaven'. The two blocks are byte-identical to each other, which is new: previous instances advanced through the foreign chapter between lattice points (1chronicles 5 keys 14/20/26 read 1 Chronicles 21 progressively). Here the read head did not advance at all between 22 and 28. So the stride is a property of WHERE the intruder lands, and the content at each landing is independent of it: sometimes advancing, sometimes repeating, once (esther 5) running backwards. Also worth noting: only 2 lattice points in 39 keys, where the stride would allow 6, so emission is sparse even where the stream exists."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "39"
+      ],
+      "note": "Ellicott nav crumbs inside the genuine text before the 'Footnotes:' marker — ELEVENTH consecutive chapter, and the first observed in Matthew, so the shape now reproduces across three books (Chronicles, Psalms, Matthew). Literal tail here: 'Matthew Mat 14 Matthew Mat Matthew Mat 16'. Same five-element pattern every time, with the bare book name and abbreviation unnumbered in the middle slot."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "4",
+        "17",
+        "19",
+        "36"
+      ],
+      "note": "NEW defect class, and a clean one: CYRIL OF JERUSALEM'S CATECHETICAL LECTURES ARE MATCHED BY PHRASE, NOT BY VERSE, and are carried inside John Wesley's blocks. Four instances in this chapter. At key 4 the Cyril material is on honouring parents and genuinely fits. At key 17 it is on the Lord's Prayer — 'Give us this day our substantial bread... For this Bread goeth not into the belly and is cast out into the draught' — matched on the draught phrase, not on Matthew 15:17. At key 19 it is on Adam in Paradise and the members not being the cause of sin, matched on 'out of the heart proceed evil thoughts'. At key 36 it is the Eucharistic lecture, 'This is My Body', matched on 'when He had given thanks He brake it'. This is distinct from the JFB defect: JFB lands on the wrong CHAPTER at a fixed stride, whereas Cyril lands wherever a catchphrase occurs. A phrase-matched extractor will do this with any quotation-rich patristic corpus, and the result reads as commentary on the verse when it is not."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "4",
+        "17",
+        "19",
+        "36"
+      ],
+      "note": "The Cyril intrusions are also an in-body attribution problem, with a measurable cost. Cyril's text is carried INSIDE Wesley's declared block, introduced only by the plain string 'Cyril of Jerusalem:', so the survey reports Wesley at 217 words (key 4), 105 (key 17), 172 (key 19) and 171 (key 36) when his own contribution at each is roughly 10 to 30 words. Wesley's apparent weight in this chapter is inflated roughly fivefold. Same mechanism already recorded for Augustine and Spurgeon in the Psalms, so this is now observed with three different voices."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "1",
+        "10",
+        "21",
+        "29"
+      ],
+      "note": "Matthew's catena stream (Catena Aurea material: Jerome, Chrysostom, Augustine, Bede, Remigius, Hilary, Raban, Gloss, Origen) is BLOCK-KEYED to the first verse of each pericope and runs ahead over the whole section. At key 1 the Augustine and Bede/Gloss blocks are on the Corban verses (vv.5-6), and Bede's segment visibly absorbs the following 'Gloss:' heading and ends on the word 'John', which is the start of 'John Chrysostom'. At key 7 Augustine and Chrysostom are already commenting on v.11. Matthew Henry is block-keyed the same way at exactly four points (keys 1, 10, 21, 29) with 3,354 / 4,261 / 5,119 / 3,230 words. The practical effect on tiling is severe: a span boundary inside a catena block silently discards everything the block says about the later verses, because per-key source resolution makes it unsupported. Span-aware resolution would recover several thousand words of genuine commentary in this chapter alone."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "1",
+        "2"
+      ],
+      "note": "Voice-label truncation at the Ellicott-to-Robertson boundary, in EVERY key where both appear. Ellicott's segment consistently ends with the stray string 'A.T.' and the next voice is then labelled only 'Robertson', because the splitter cuts the label 'A.T. Robertson' at the period. This corrupts the tail of Ellicott's text and loses the voice's initials, and it is systematic rather than occasional — it occurs at keys 1, 2, 3, 5, 6, 22, 24, 27, 28, 30, 33, 34 and 39. A fix in the label table alone will not do it; the split pattern needs to allow periods inside a voice name."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "1",
+        "2"
+      ],
+      "note": "Calvin's stream damaged again — SIXTH chapter running (psalms 11, 13, 23, 1, 6, matthew 15), and now outside the Psalms, which rules out any theory tied to one book's scrape. Same signature, with several instances in this chapter: at key 2 'the on which the Pharisees insisted' and 'the practice of was first introduced' and 'in the Law preserved some moderation' and 'hence arose of which' (nouns stripped); at key 9 'when the will of men is substituted in the room of doctrine' preceded by 'The words of the prophet run literally thus:' with nothing following it; at key 19 'he gives a larger catalogue of sins, such as or'; at key 32 'Christ satisfied with , while, on the present occasion, are fed with'. Untranslated French footnote fragments appear inline at keys 2, 9, 14, 21, 23 and 32. The stripped items are consistently the words that carried the Greek, Hebrew or Latin term, which suggests the loss happens when a non-Latin span is removed and takes its English gloss with it."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "39"
+      ],
+      "note": "Chapter-end excursus at the last key, now in two voices at once and at unusual length. Key 39 carries 1,192 words of Albert Barnes headed 'REMARKS ON MATTHEW CHAPTER 15' and 749 words of Adam Clarke's own numbered reflections on the whole chapter, both filed as commentary on 'he sent away the multitude, and came into the coasts of Magdala'. Together they are 60 per cent of that key's 3,206 words. The pattern was already recorded for Clarke at psalms 1 key 6 and 1chronicles 5; having two voices do it in the same key, and one of them under an explicit 'REMARKS ON' heading, makes it cheap to detect: a heading of that form is never verse commentary."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "12",
+        "13"
+      ],
+      "note": "A four-way disagreement about the referent of 'every plant which my heavenly Father hath not planted'. Barnes and Wesley take it for a DOCTRINE ('every plant, that is, every doctrine'). Clarke reads the noun as a plantation and the verse as a prophecy about an INSTITUTION, with the Roman armies as the fellers and the Christian church planted in its place. Ellicott takes the PARTY or sect, and makes the words intentionally general so that the doom falls on every system originating in man's zeal, narrowness or self-will. Calvin rejects all three and insists on PERSONS, explicitly calling it 'a mistaken view of this passage which some have adopted, that all the inventions of men... must perish', and reading the verse as explaining why the gospel proves deadly to the reprobate. Four positions from four schools on one clause is the widest spread I have recorded in a single verse."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "23"
+      ],
+      "note": "Ellicott breaks with the entire tradition on why Christ answered the Canaanite woman not a word, and says so explicitly. He names the standard reading — that Christ purposed to grant the request from the first and spoke harshly only to test her — as the view of 'nearly all ancient and most modern interpreters', and then rejects it with a charge of unconscious heresy: 'Men have been unwilling to recognise the possibility of a change of purpose in the human nature of our Lord which they, unconsciously heretical, confused with the divine, and have preferred to fall back on the supposition of a simulated harshness.' His own reading is that the silence was a genuine equilibrium of conflicting motives and that her answer changed the purpose that depended on the conditions. Gill, Barnes and Clarke all hold the reading he rejects. He carries the thesis through to v.28, where 'the answer of the woman changed the conditions of the problem, and therefore, we may reverently add, changed the purpose which depended on them.' This is the sharpest christological disagreement in the corpus so far, and it is between a nineteenth-century grammarian and everyone else."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "39"
+      ],
+      "note": "A three-way geographical disagreement about the coasts of Magdala, all in the same key. Ellicott prefers the reading Magadan and places it on the WESTERN shore, identifying it with El Mejdel about three miles above Tiberias. Robertson places it on the EASTERN side of the Sea of Galilee, 'and so in Galilee again'. Clarke, citing Whitby, has it BEYOND JORDAN on the banks of Gadara, a territory containing Dalmanutha within its precincts. Three voices, three shores, one verse — and none of them mentions the others."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "15"
+      ],
+      "note": "Whether Peter deserved the rebuke for asking the parable to be explained. Remigius excuses him, since the Lord habitually spoke in parables and he asked on behalf of them all, and Gill makes him simply the group's usual spokesman. Jerome blames him outright — 'He is reproved by the Lord, because He supposed that to be spoken parabolically, which was indeed spoken plainly' — and draws a general rule about hearers who take clear sayings as obscure. Chrysostom goes further and makes the question insincere, asked 'not from any uncertainty... but from offence which he had taken'."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "32"
+      ],
+      "note": "Two voices give the same methodological rule for harmonising the Gospels, three centuries and a confession apart, and both use the two feedings as the test case. Augustine: 'if any of the Evangelists who had not given the miracle of the five loaves had related this of the seven loaves, he would have been supposed to have contradicted the rest. But because those who have related the one, have also related the other, no one is puzzled... that wherever any thing is found done by the Lord, wherein the accounts of any two Evangelists seem irreconcilable, we may understand them as two distinct occurrences.' Ellicott reaches the same conclusion on textual grounds, noting that the Greek words for basket differ between the two narratives and that Christ's own later words attach the proper word to each. Robertson adds only that there is no reason in itself why a nature miracle should not be repeated."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "32"
+      ],
+      "note": "Ellicott is the only voice who defends the disciples' forgetfulness at the second feeding, and his three reasons are worth keeping because they are historical rather than devotional: that we think of such power as inherent and permanent while to them it may have seemed intermittent, a gift that came and went; that their daily wants had been met before and after the first miracle by ordinary gift or purchase, and the gathering of the fragments implied they were not to count on a repetition; and that Christ's own question seemed to exclude the thought that he meant to use that reserve again. Calvin, Robertson and Gill all simply call it stupidity or forgetfulness."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "29"
+      ],
+      "note": "Clarke builds an argument for the divinity of Christ out of one word in a list of diseases. Having established from Wetstein, Hippocrates and Wakefield that the term rendered 'maimed' means one who has LOST a limb, he concludes that restoring it is an act of creation like multiplying the loaves, that creation 'can belong only to God, because it is an effect of an unlimited power', and that to say such power could be delegated is to say the delegate becomes for the time being the omnipotent God. He ends: 'I confess, then, that this is to me an unanswerable argument for the Divinity of our blessed Lord. Others may doubt; I can't help believing.' Barnes independently reaches the same first step, that restoring a hand or foot 'was a direct act of creative power'."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "29"
+      ],
+      "note": "Chrysostom draws an explicit comparison across the chapter's two healing episodes, which is unusual in this corpus: 'The woman's daughter He healed with great slackness, that He might shew her virtue; but to these He administers healing immediately, not because they were better than that woman, but that He might stop the mouths of the unbelieving Jews.' He also reads the crowd's faith as having advanced within Matthew itself, since they no longer touch the hem of the garment, as at Gennesaret, but think it enough to be laid at Christ's feet."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum, and the most informative one yet because the chapter is the largest I have tiled. matthew 15: 39 keys, 60,944 usable source words, 14 substantive voices plus a catena of seven more. Tiled as TWELVE spans (1-2 / 3-6 / 7-9 / 10-11 / 12-14 / 15-20 / 21-22 / 23-25 / 26-28 / 29-31 / 32-35 / 36-39) rather than the five that the pericope structure would suggest, precisely because the 350-650 band is per entry: five spans would have capped the chapter at about 3,200 prose words against 61,000 of source, while twelve yields about 7,700. Finer tiling is the only lever available for fidelity on a large chapter. Every one of the twelve needed trimming, several by 150-300 words, and the governing rule held again: draft length tracked distinct POSITIONS per span, not source words. Span 23-25 (2,415 source words) and span 21-22 (9,948) both drafted long and both finished at the same length. Also: the validator's word count ran up to 3 HIGHER than my local vw.py reproduction of it on one span (651 vs 649), which failed the band; leave at least 10 words of headroom rather than trusting the local count at the ceiling."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "matthew",
+      "chapter": "15",
+      "verses": [
+        "22"
+      ],
+      "note": "Typo correction to my note on the JFB intruder at keys 22 and 28: the heading I quoted is 'Third and Fourth Parables or Second Pair: The Mustard Seed and The Leaven', not 'Mustang Seed'. The rest of that note stands, including the new finding that the two 148-word blocks are byte-identical to each other rather than advancing through Matthew 13 between the two lattice points."
     }
   ]
 }
