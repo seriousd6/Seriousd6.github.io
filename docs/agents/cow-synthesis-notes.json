@@ -113082,6 +113082,61 @@
         "1"
       ],
       "note": "Calibration datum, and an unusual shape. Key 1 alone holds 4,251 of the chapter's 9,944 usable source words - 43 per cent at one of seven keys - because eight voices all comment at length on the first verse. Spans were therefore cut 1-3 / 4-5 / 6-7 rather than evenly by verse count, giving source words of 5,006 / 2,461 / 2,477 and compressions of 0.13 / 0.26 / 0.26. First drafts were 837 / 673 / 690 against a 650 ceiling. The overshoot predictor holds for the fifth chapter running: span 1-3 overshot worst and carries the most distinct positions, eight voices on three verses. Cuts there were whole sub-threads - Clarke's urgency in advising flight, Calvin's refusal to identify the mountain, Gill's Aramaic paraphrase and his report of the priests of Nob, Ellicott's note on the flap of wings."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "13"
+      ],
+      "note": "JFB invariant, NINETEENTH book, and it needs a correction I should state plainly: WITHIN a chapter the donors are NOT ordered. This chapter has two Jamieson, Fausset and Brown blocks and they come from two different donors. Key 1 holds 1 Chronicles 12 material (the three hundred thousand armed warriors assembled in Hebron, the provisions furnished from distant parts for David's coronation festivities). Key 13 holds 2 Samuel 6 material ('See on 2Sa 6:1-11', 'who is worshipped there'). Both donors precede Job canonically, so the across-chapter half of the invariant stands. But 2 Samuel precedes 1 Chronicles, so from key 1 to key 13 the donor moves BACKWARD. Earlier notes of mine describe the donor as 'advancing monotonically' without saying across what; that holds for the sequence of TARGET chapters, not for the keys inside one chapter. Anyone building a corpus-wide JFB sweep should expect several donors per chapter in arbitrary order, and should not use key order to predict the donor. Declared excluded_voices on both the key-1 and key-11 tiles, where the two blocks fall in span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "OCR CORRUPTION in the Gregory the Great text, a defect class not yet recorded. This chapter's only Gregory block (303 words, the sole latin-fathers witness) contains 'tempta tion' broken across a line, 'muUiphed' for multiplied, 'fi-esh' for fresh, 'Ljord' for Lord, and 'toithout' for without — the signature of uncorrected optical character recognition from a printed edition, with u/ll, r/i and w/to confusions. The block also ends mid-sentence ('Job smitten toithout') at 303 words, which is NOT the 202-203 harvest cap documented elsewhere, so Gregory is truncated at some other point or by some other mechanism. Two consequences for a writer: the voice cannot be quoted verbatim without reproducing nonsense words, so its matter has to be paraphrased into clean English (which I did), and the corruption is invisible to the entity checker, since the mangled forms are lowercase. Recommend a pass over the patristic voices for these substitution patterns, and that any quote-fidelity checking tolerate normalised spelling where the source is corrupt. Separately, Clarke's key-1 block again opens with the chapter's own argument list before any commentary — seventh consecutive chapter for that variant."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "2",
+      "verses": [
+        "11"
+      ],
+      "note": "DUPLICATION, instance 30: Wesley's key-11 block closes with Henry's sentence. Wesley: 'The preserving of so much wisdom and piety among those who were not children of the promise, was an happy presage of God's grace to the Gentiles, when the partition wall should be taken down.' Henry: 'The preserving of so much wisdom and piety among those that were strangers to the covenants of promise was a happy presage of God's grace to the Gentiles, when the partition-wall should in the latter days be taken down.' Wesley's genealogical matter in the same block (Eliphaz from Teman, Bildad from Shuah, Zophar identified with Zepho) is also Henry's, almost clause for clause. His key-13 block, by contrast, is entirely his own and is the best account in the chapter of WHY the friends kept silence. So I attributed the partition-wall presage and the genealogy to Henry and declared Wesley on the key-11 tile from his key-13 matter instead. Pattern across this run: ezra 1 had four of five Wesley blocks derivative, esther 1 one of eight, job 2 one of nine. The rate is chapter-specific and the derivative blocks cluster where Henry has a wide block in the same span, which is a usable heuristic for a de-duplicator."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "job",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "7",
+        "11"
+      ],
+      "note": "Regenerated from the catena as three pericope tiles (1-6, 7-10, 11-13) replacing 13 per-verse legacy entries; the old prose was not re-tiled. 637/646/641 words. Boundaries follow Henry's three blocks, at keys 1, 7 and 11, which coincide exactly with the chapter's three movements (the second council, the smiting and the wife, the friends' arrival); the key-1 boundary also isolates Gregory the Great, whose single block at key 1 is the chapter's only latin-fathers witness, so the key-1 tile carries seven voices and five schools. Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.644 and zip 0.462, no corpus boilerplate flagged. Three genuine disagreements are preserved rather than smoothed: the interval between the two councils (Clarke a year, Gill a fortnight), the disease (Keil and Delitzsch and Ellicott elephantiasis, Clarke arguing for smallpox from the itching and the detached pustules), and the seven days' silence (Clarke prescribed mourning custom, Keil and Delitzsch expressly denying custom and calling it dismay plus a tactical mistake)."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "7",
+        "11"
+      ],
+      "note": "DRAFTING RULE, fourth datum, and a negative result I should record honestly. After writing the esther 1 note that the cure for overrun is to budget words per item and hold it while writing, I drafted all three job 2 tiles and every one overran: 757 (16.5% over), 762 (17.2%) and 788 (21%). In each case I had written out an explicit item plan AND an explicit per-item allowance of 38 words, and in each case the items came out at 45 to 50. So the allowance is not reliably self-enforcing at drafting time, at least not for me across consecutive tiles. All three were brought into window by DELETING whole items (three per tile, plus a few phrase trims) with no loss I could detect in the result, which suggests the real lesson is simpler and more robust than the one I wrote before: plan about 20 per cent FEWER items than the budget seems to allow, because the written item will come out longer than the planned item. Deleting an item also costs more than it looks: twice in this run, and once in esther 1, the deleted sentence carried a voice's first bold mention, so the declaration had to be moved or the voice silently lost its tag. The scratchpad verifier catches that, but only because the check is still in the chain; it is worth keeping."
     }
   ]
 }
