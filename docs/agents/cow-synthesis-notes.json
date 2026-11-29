@@ -112820,6 +112820,61 @@
         "1"
       ],
       "note": "Calibration datum. Three spans, source words 2,653 / 1,163 / 3,495, first drafts 791 / 584 / 943 against a 650 ceiling. The two narrative-heavy spans overshot by 141 and 293 words while the middle span came in under target on the first attempt - and the middle span is the one with the fewest distinct positions, three voices explaining one pretext. The overshoot predictor holds for the fourth chapter running. Cuts in span 8-12 were made by dropping whole sub-threads: Clarke's biography of David's escapes, Clarke's closing political verdict, Henry's charitable rule about judging enemies, and Henry's aggravation of the house as a castle."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "ezra",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "usable_source_words BADLY OVERSTATES this chapter, and the cause is a chrome variant worth naming. ezra 1 is reported as 17,651 usable source words, but 10,419 of them are a single Clarke block at key 1 that is his BOOK PREFACE to Ezra plus a biographical dissertation on Cyrus (Usher's chronology, the Medo-Persian succession, a Herodotus excursus) with no bearing on verse 1; Clarke's actual commentary on the verse is the last ~470 words of that block. Keil and Delitzsch's key-1 block is the same kind of thing: 'Introduction 1. Name and Contents, Object and Plan of the Book of Ezra', a bibliographic preface on the Hebrew, Septuagint and Vulgate titles and the Jewish canon count, truncated by the 203-word harvest cap before it reaches the verse at all — so K&D contribute NOTHING to verse 1 and had to be grounded from keys 2 and 3 instead. Real usable volume for this chapter is about 7,200 words, not 17,651. Two consequences: the picker's size command cannot be trusted to rank chapters by actual work, and the recorded expansion ratio for the key-1 tile is 0.047 where the true figure against usable text is nearer 0.19. Recommend usable_source_words discount a first-key block that carries a book introduction, and that the picker's own size estimate do the same."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "ezra",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "5",
+        "6",
+        "8"
+      ],
+      "note": "DUPLICATION, worst case yet: in this chapter John Wesley has almost NO independent content — four of his five blocks are Matthew Henry abridged, and the fifth is his only own matter. Instances 25 to 28 in the running count. Key 1: Wesley's seventy-year computation (Nebuchadnezzar forty-five, Evil-merodach twenty-three, Belshazzar three) is Henry's, which Henry himself credits to Dr. Lightfoot. Key 5: 'These being a new generation, went out like their father Abraham, from this land of the Chaldees, not knowing whither they went' against Henry's 'they, being a new generation, went out like their father Abraham from this land of the Chaldees, not knowing whither they went' — verbatim but for the pronoun. Key 6: 'God can, when he pleases, incline the hearts of strangers to be kind to his people; yea, make those strengthen their hands, who formerly weakened them' against Henry's 'God can, where he pleases, incline the hearts of strangers to be kind to his people, and make those to strengthen their hands that have weakened them'. Key 8: Sheshbazzar as joy in tribulation and Zerubbabel as a stranger in Babylon, with the Josephus detail about the life-guard, is Henry's sentence compressed. Only key 2 (how Cyrus came to ascribe the gift to the great God — Isaiah's prophecy shown him, or a special illumination as to Nebuchadnezzar and Darius) is Wesley's own. I therefore declared Wesley on the key-1 tile only, on that one item, and left him off the key-5 tile entirely rather than report a two-witness wesleyan-arminian agreement that is one witness twice. A chapter where a voice is 90% derivative should not be counted toward prevalence at all; the de-duplicator needs to run per chapter, not per block."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "ezra",
+      "chapter": "1",
+      "verses": [
+        "7"
+      ],
+      "note": "JFB global-misalignment invariant, seventeenth book: this chapter's sole Jamieson, Fausset and Brown block sits at key 7 and contains 2 Kings 18 material (Hezekiah's good reign, the arithmetic of Ahaz's age at Hezekiah's birth, Patrick on co-regency), with nothing on Cyrus or the temple vessels. 2 Kings precedes Ezra in canonical order, as the invariant requires. Declared excluded_voices on the key-5 tile, where the block falls in span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "ezra",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "5"
+      ],
+      "note": "Regenerated from the catena as two pericope tiles (1-4, 5-11) replacing 11 per-verse legacy entries; the old prose was not re-tiled. 649/647 words. Tiled on two verses rather than three or four deliberately: Henry's two blocks fall at keys 1 and 5 and the second covers vv.5-11 entire, so the pericope boundary at v.5 is the one the sources themselves mark, and a third tile at vv.9-11 would have had only 819 source words of vessel-inventory behind it and forced an expansion near 0.6. Tile 1 carries five voices (Henry, Clarke, Keil and Delitzsch, Gill, Wesley), tile 2 four (Wesley dropped as derivative — see the duplication note). Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.659, zip 0.456."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "ezra",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "5"
+      ],
+      "note": "DRAFTING RULE, second controlled datum (see the 1samuel 21 note). Tile 1 here was drafted with an item plan but without holding each item to its word allowance, and came in at 858 — 32% over the 650 ceiling. Re-planned rather than trimmed, per the 8% rule, and the rewrite landed at 649. Tile 2 came in at 713, 9.7% over, just past the threshold; rather than re-plan I removed two whole items (a thirteen-word Gill aside and a forty-seven-word lexical note from Keil and Delitzsch) and reached 647 with three small phrase trims. That is the useful refinement: between about 8 and 12 per cent over, DELETING whole items works and reads cleanly; past roughly 20 per cent the draft has too many items for its budget and only re-planning fixes it. An item plan is not enough on its own — the per-item word allowance has to be held while writing, or the plan produces the same overrun."
     }
   ]
 }
