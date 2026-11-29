@@ -114078,6 +114078,152 @@
         "4"
       ],
       "note": "The plan-fewer-items rule recorded on job 2 worked on the first try here. For tile 2 I listed 21 candidate items from the sources, then planned 13 — about 20 per cent fewer than a 650-word budget at my measured ~50 words per written item would appear to allow — and the first draft came out at 609 words, in window with no cut pass. That is the first tile in this session to need no trimming at all; every previous first draft ran 4 to 32 per cent over. Tile 1 drafted at 746 under the old habit and needed four cut passes. The rule belongs in docs/agents/cow-synthesis-loop.md: count the items, not the words, and plan a fifth fewer than the budget seems to allow."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "2",
+        "14",
+        "20",
+        "26"
+      ],
+      "note": "JFB intruder, 42nd consecutive chapter — and a NEW MAXIMUM of four lattice points in one chapter, at exact six-key stride (keys 2, 14, 20, 26), with key 8 silent. Key 2 carries 112 words on David's mighty men (Jashobeam, Eleazar, Shammah, the thirty) — 1 Chronicles 11. Keys 14, 20 and 26 then read 1 Chronicles 21 / 2 Samuel 24 STRAIGHT THROUGH in order: key 14 the census begun in the eastern parts with Joab's military escort, key 20 the argument that numbering was not sinful in itself but David's motives were, key 26 the morning Gad came and the humbling of the vainglorious monarch. Three progressive points on one source chapter at perfect stride is the clearest confirmation yet of the advancing-read-head model (cf. 2chronicles 10, keys 2/8/14 on 1 Kings 22) — but note key 2 reads a DIFFERENT source chapter, so the head is not simply continuous across the whole lattice."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "26"
+      ],
+      "note": "Ellicott chrome at key 26 measures 984 words — the modal length, now observed roughly fourteen times out of about nineteen measurements. Genuine Ellicott at that key is 572 words. Confirms again that the strip rule must anchor on the 'Footnotes:' marker, since length is modal and not canonical."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "26"
+      ],
+      "note": "Inline nav crumbs inside Ellicott's genuine text, BEFORE the 'Footnotes:' marker — NINTH consecutive chapter, identical shape. Here the literal tail is '1 Chronicles 1Ch 4 1 Chronicles 1Ch 1 Chronicles 1Ch 6' (book name, abbreviation, previous chapter, bare name and abbreviation, next chapter). Nine for nine and still the cheapest available fix in the corpus."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "25"
+      ],
+      "note": "NEW defect: Ellicott's cross-references REWRITTEN to the host book. At key 25 his note on 'went a whoring after the gods of the people' reads '(See 1 Chronicles 1:2; 1 Chronicles 1:2, especially 2:16, and 1 Chronicles 3:0)' — these are plainly Hosea 1:2, 2:16 and 3, the standard prophetic parallel for the whoredom metaphor, with the book name overwritten by the chapter being scraped. The same key also carries the mangled token 'According to Kings 50100'. So the scrape does not merely misplace foreign material (the JFB defect) but can silently relabel genuine references to the current book, which makes a citation look supported when it is not. Any lint that validates refs against the host book will pass these."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "5",
+        "8",
+        "10",
+        "12",
+        "13",
+        "16",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "note": "The Keil and Delitzsch 200-word extraction window produces heavy DUPLICATION across adjacent keys in a long chapter. Because the window is taken forward from each key, consecutive keys serve overlapping text: keys 8 and 10 repeat the same paragraph on the Hagarite war verbatim, 12 and 13 the same note on the unnamed sons of Gad, 21 and 22 the same booty and 'the war was of God' passage, and 23, 24 and 25 the same Baal Hermon / Senir material. With K&D hitting the 200-word cap at 17 of this chapter's 26 keys, a large share of the chapter's measured 10,460 usable source words is the same text counted several times. This inflates the size meter and the fidelity compression ratios for every span it touches; the fix is to window by span rather than by key, which is the same remedy already recorded for block-keyed voices."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "1",
+        "18"
+      ],
+      "note": "Henry is block-keyed at exactly two points (keys 1 and 18) and each block overruns its key by the whole remainder of the chapter. Key 1 holds 790 words covering Reuben, Gad and a summary of the captivity; key 18 holds 784 words covering the war AND the apostasy and deportation of vv.25-26. Unlike the 2 Chronicles 27 case, the material is all genuinely about THIS chapter, so it is block-keying and not misalignment. The cost is still real: Henry's treatment of the apostasy — the husband-and-jealousy reading, and his point that these tribes were first placed and first displaced because they would have the best land without considering that it lay most exposed — belongs to span 23-26 but is keyed at 18, so it cannot be carried there without an unsupported-voice violation. Recorded as a deliberate fidelity omission; span-aware source resolution would recover it."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "11",
+        "16"
+      ],
+      "note": "Clarke and Keil and Delitzsch disagree outright about which Sharon the register means. K&D insist it cannot be the Perea one but is the great coastal plain from Carmel to near Joppa, citing Jerome that all the visible land from Caesarea to Joppa bore the name. Clarke counts three places so called — a district in Bashan beyond Jordan, one between Caesarea and Joppa, and one between Mount Tabor and the Sea of Tiberias — and takes the trans-Jordanic one, which is the only reading the context allows if Gad is to dwell in it. A rare case where the stricter grammarian takes the geographically harder option."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "6"
+      ],
+      "note": "Gill and Clarke cite the SAME Targum for two different identifications of Beerah. Gill reports that according to the Targum and other Jewish writers he was a prophet and the father of Hosea, and then rejects it outright because neither the name, the title, the time, nor the tribe agrees. Clarke reports that according to the Targum Beerah was the same as Baruch the prophet. Neither mentions the other reading. Worth flagging because it is a disagreement about what a source says, not about what a text means."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "19",
+        "22"
+      ],
+      "note": "Whether the Hagarite war of vv.18-22 is the same as the one in the days of Saul (v.10): Clarke says 'this is probably the same war'; Keil and Delitzsch say it was 'certainly at a later time, and has no further connection with that except that both arose from similar causes'. Both face the same two notices and reach opposite verdicts on their identity."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "26"
+      ],
+      "note": "Whether Pul and Tilgath-pilneser are one king or two. K&D keep them distinct, taking Pul as the first Assyrian to attack Israel while the deportation began only with Tiglath-pileser. Ellicott argues from the contemporary monuments that no separate Pul exists, that Pul was his name before his accession in 745, that the Syriac omits it, and that the chronicler may have meant to assert the identity — 'the spirit of Pul and (that is) the spirit of Tiglath'. An unusually clean case of archaeology against received harmonisation."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "2"
+      ],
+      "note": "Clarke's report of the Chaldee at v.2 extends the birthright transfer to the priesthood as well as the kingship: because Levi was godly and did not transgress in the matter of the golden calf, the high priesthood was taken from the children of Reuben — and on their account from all the firstborn — and given to Aaron and his sons. The chapter thus carries a three-way division of Reuben's forfeited privilege (dominion to Judah, double portion to Joseph, priesthood to Levi) that Henry's two-way division does not mention."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "24"
+      ],
+      "note": "Ellicott turns the chapter's most barren verse into an argument about canon. Of the seven heads of Manasseh's houses, of whom nothing whatever is recorded elsewhere, he writes that 'the meagre memorial of their names has at least this value: it proves that abundant materials for the history of Israel once existed, of which our canonical books have preserved authentic fragments.' Worth keeping as a model of what to do with a genealogical span that has no exegetical content."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "5",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Five spans tiling 26 keys (1-2 / 3-10 / 11-17 / 18-22 / 23-26) came in at 603 / 605 / 564 / 638 / 641 words, with only two needing a trim (18-22 by 12, 23-26 by 57) and none needing to be written up. Compression ran 0.22x to 0.44x. The 3-10 span covers eight keys and cost no more words than the two-key opening span, because six of those keys carry under 250 words each and several are pure name-lists: span word budget tracks distinct POSITIONS, and a long genealogical run contains almost none."
     }
   ]
 }
