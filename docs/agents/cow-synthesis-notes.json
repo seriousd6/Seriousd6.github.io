@@ -112875,6 +112875,73 @@
         "5"
       ],
       "note": "DRAFTING RULE, second controlled datum (see the 1samuel 21 note). Tile 1 here was drafted with an item plan but without holding each item to its word allowance, and came in at 858 — 32% over the 650 ceiling. Re-planned rather than trimmed, per the 8% rule, and the rewrite landed at 649. Tile 2 came in at 713, 9.7% over, just past the threshold; rather than re-plan I removed two whole items (a thirteen-word Gill aside and a forty-seven-word lexical note from Keil and Delitzsch) and reached 647 with three small phrase trims. That is the useful refinement: between about 8 and 12 per cent over, DELETING whole items works and reads cleanly; past roughly 20 per cent the draft has too many items for its budget and only re-planning fixes it. An item plan is not enough on its own — the per-item word allowance has to be held while writing, or the plan produces the same overrun."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "BOOK-PREFACE CHROME is systematic, not a one-off — second chapter in a row and second different book. Clarke's key-1 block here is 5,041 words of which the first 4,897 are his introduction to the book of Esther and a dissertation on Persian history (Artaxerxes Longimanus, the defeat of Artabanus's children and Hystaspes, the chronology down to 462 BC); his actual commentary on verse 1 is the last ~144 words. In ezra 1 the same voice's key-1 block was 10,886 words of which 10,419 were book preface. Keil and Delitzsch do the same thing in both chapters: their key-1 block here is 'Introduction 1. Name, Contents, Object, and Unity of the Book of Esther', a bibliographic preface plus a plot summary of the whole book, truncated by the 203-word harvest cap before reaching verse 1 — exactly as in ezra 1. So BOTH voices' first block in a book is a preface rather than commentary, and for K&D the cap means the block contributes nothing at all. Consequences: usable_source_words overstates esther 1 by about 4,900 words (real volume ~11,600 of a reported 16,468), the recorded expansion for the key-1 tile reads 0.076 where the true figure is nearer 0.18, and a worker who trusts the block header will find no verse commentary where the voice is declared. Recommend the harvester split a book's first block at the first verse-lemma marker, and that usable_source_words discount what precedes it."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "1",
+      "verses": [
+        "16",
+        "22"
+      ],
+      "note": "JFB global-misalignment invariant, EIGHTEENTH book, and a new wrinkle: this chapter's sole Jamieson, Fausset and Brown block is the entire phrase 'that is, Mephibosheth.' — seven words, residue from 2 Samuel, with nothing on Esther, Vashti or Memucan. Every previous instance held a substantial paragraph of the donor chapter; this one holds a fragment, which shows the misalignment can land mid-sentence in the donor as well as mid-chapter. 2 Samuel precedes Esther canonically, as the invariant requires. Declared excluded_voices on the key-13 tile, where the block falls in span. Separately, Ellicott's chapter-final block at key 22 again carries the StudyLight footer plus an embedded CSS/JS page payload after about 250 words of real commentary — consistent with the refined locator in the 1samuel 21 note (it attaches to each voice's LAST block, which here happens to coincide with the chapter's last key)."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "1",
+      "verses": [
+        "8"
+      ],
+      "note": "DUPLICATION, instance 29: Wesley's key-8 block is Henry abridged. Wesley: 'How does this Heathen prince shame many, that are called Christians, who think they do not make their friends welcome, unless they make them drunk, and under pretence of sending the health round, send the sin round, and death with it!' Henry: 'This caution of a heathen prince, even when he would show his generosity, may shame many who are called Christians, who think they do not sufficiently show their good housekeeping, nor bid their friends welcome, unless they make them drunk, and, under pretence of sending the health round, send the sin round, and death with it.' Running total across the corpus is now 29 instances in sixteen chapters. In this chapter Wesley's other blocks (keys 1, 2, 6, 9, 13, 14, 18) are his own, unlike ezra 1 where four of five were derivative — so the rate varies by chapter and a de-duplicator cannot assume a fixed ratio. I attributed the sobriety argument to Henry and gave Wesley his own matter (the couches, the Persian custom of separate feasts, the times as histories, the rarity of seeing the king, and contempt-wrath-strife)."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "esther",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "5",
+        "10",
+        "13"
+      ],
+      "note": "Regenerated from the catena as four pericope tiles (1-4, 5-9, 10-12, 13-22) replacing 22 per-verse legacy entries; the old prose was not re-tiled. 643/647/631/647 words, six voices bold-declared in every tile (Henry, Clarke, Keil and Delitzsch, Gill, Wesley, Ellicott), four schools per tile (grammatical-historical several, wesleyan-arminian several, reformed single, puritan-evangelical single). Boundaries follow Henry's two blocks, at keys 1 and 10, the second of which covers vv.10-22 entire. Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.650 and zip 0.455, no corpus boilerplate flagged. Note for later readers: the chapter carries two genuine disagreements worth preserving — whether the chamberlains' names are Persian (Clarke yes, Ellicott no) and whether Vashti was right to refuse, where Clarke defends her outright, Keil and Delitzsch and Gill excuse her on dignity and Persian law, Wesley on the law alone, and Henry alone demurs that perhaps it was not her wisdom."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "5",
+        "10",
+        "13"
+      ],
+      "note": "DRAFTING RULE, third datum, and the cleanest test yet of what the per-item allowance is worth. Four tiles drafted in one sitting under the same item plan discipline: tile 1 came in at 692 (6.5% over), tile 2 at 771 (18.6% over), tile 3 at 631 (IN WINDOW first try), tile 4 at 684 (5.2% over). The difference was not the material. Tile 3 was the one where I wrote out the per-item word allowance before drafting and held each item to about 38 words; the other three had an item plan but no held allowance, and each ran 45 to 50 words an item. That is the whole overrun. Tiles 1 and 4, at 5 to 7 per cent over, were fixed by deleting two or three whole items. Tile 2 at 18.6 per cent needed a restructure: I dropped seven items and had to move two bold voice declarations, because deleting the sentences that carried a voice's first mention silently strips its declaration — the verifier catches it, but only if the check is still in the derived copy. So: budget items, then budget WORDS PER ITEM, and write to it. Confirms and sharpens notes 10659 and the ezra 1 datum."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "Sized but not picked: john 2 is 25 source keys and 55,839 usable source words, far past the ~40,000 single-batch ceiling. Recorded as a FOURTH oversized John chapter alongside the three already documented (john 3 at 90,022, john 4 at 94,523, john 18 at 68,600). That is four of the Gospel's chapters now measured over the ceiling, three of them more than double it, and all four sit high in the worst-first legacy queue where they will keep being drawn. The picker handed me john 4 first this run; I cited the existing decline note rather than duplicating it, then drew again and took ezra 1 and esther 1. Repeating the recommendation already in the john 4 note, now with a fourth measurement behind it: either blocklist the oversized John chapters pending a deliberate multi-run plan with pre-tiled pericopes, or give the picker a --max-source-words flag so a single run is handed something it can finish. Until one of those lands, every run spends at least one pick refusing a John chapter."
     }
   ]
 }
