@@ -113737,6 +113737,40 @@
         "1"
       ],
       "note": "Calibration datum. Three spans, source words 2,951 / 1,536 / 4,444, first drafts 745 / 480 / 799 against a 650 ceiling. The middle span came in under target on the first attempt and needed no trimming at all - the first such case in this sequence - and the reason is structural: Henry's two blocks sit at keys 1 and 9, leaving verses 4 to 8 with five voices instead of six and with no large block among them. The two spans that overshot are the two that carry Henry. That is the overshoot predictor from the other side: it is not the chapter's word count but the number of distinct positions needing separate statement, and a missing major voice removes several at once."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "BOOK-PREFACE CHROME, fourth first-chapter in this run, and this time PREDICTED before the source was read: because 2chronicles 1 is the first chapter of a book, the rule recorded at 2kings 1 says Clarke's and K&D's key-1 blocks will be book prefaces rather than verse commentary. Both were. Clarke's key-1 block is 2,484 words of which 2,466 are his preface to the books of Chronicles (Jerome and the Masoretes on their ancient unity, the Hebrew title, the character of the books); his actual commentary on verse 1 is EIGHTEEN words, the Targum's gloss that the Word of the Lord was his support. K&D's key-1 block is the Introduction to Chronicles (the prophetico-historic writings and the five historical books of the hagiography), truncated by the 203-word cap before it reaches the verse. The rule is now predictive, not just descriptive, across four books (ezra, esther, 2kings, 2chronicles). NEW CONSEQUENCE worth recording separately: the chrome does not merely inflate usable_source_words, it SILENCES a voice for a whole pericope. K&D's only other block in vv.1-6 is key 2, which is the bare KJV text of vv.2-7 with no exposition before the cap cuts it, so Keil and Delitzsch contribute nothing at all to the opening pericope and could not honestly be declared on that tile. A chapter's first tile therefore loses both its grammatical-historical witnesses to the same defect — one to the preface, one to the cap — and the tag shows grammatical-historical as single on Ellicott where the corpus would otherwise show several. Real usable volume for the chapter is about 7,480 words, not the 9,948 reported."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "1",
+      "verses": [
+        "2",
+        "8",
+        "14"
+      ],
+      "note": "JFB global-misalignment invariant, TWENTY-THIRD book. All three Jamieson, Fausset and Brown blocks here hold 1 Kings 17 material — Zarephath or Sarepta, now Surafend, nine miles south of Sidon within the dominions of Jezebel's father; the widow preparing her last meal; and the raising of her son — with nothing on Solomon, Gibeon or the horse trade. 1 Kings precedes 2 Chronicles canonically, as the invariant requires. Two details: the blocks at keys 8 and 14 are BYTE-IDENTICAL, making this the third chapter where a residue block is duplicated verbatim at two different keys (after 1samuel 16 and 2kings 1), so a corpus sweep must deduplicate before counting donors; and all three blocks draw on the same donor chapter, advancing within it rather than across books, unlike job 2. Declared excluded_voices on all three tiles, the blocks falling at keys 2, 8 and 14 and so landing in every span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "2chronicles",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "7",
+        "13"
+      ],
+      "note": "Regenerated from the catena as three pericope tiles (1-6, 7-12, 13-17) replacing 17 per-verse legacy entries; the old prose was not re-tiled. 644 / 491 / 643 words, boundaries following Henry's two blocks at keys 1 and 13 plus a third at v.7 where the night vision begins. Voice counts differ by tile and the reasons are in the chrome note: tile 1 has five voices but no Keil and Delitzsch, whose key-1 block is the book preface and key-2 block bare verse text; tile 2 has four, Gill's only block there being a bare cross-reference stub; tile 3 has four, Gill and Wesley having no block in vv.13-17. Jamieson, Fausset and Brown excluded on all three. FLAG on the middle tile: its recorded expansion is 0.377, the highest I have produced, and the cause is thin SOURCE rather than inflated prose — after excluding the residue the six verses carry only 1,302 usable words, because K&D's two blocks in the span are verse text without exposition and Gill's is a cross-reference. I trimmed the tile from 543 to 491 to bring the ratio down and stopped there rather than cut real attributions from a six-verse span; the audit reports 0% ungroundable attributions and no padding flag, so the figure reflects the source's thinness, not invention. Anyone reviewing expansion outliers should check the source volume before assuming the prose is stretched. Other checks: zero 8-gram overlap between tiles; entity sweep clean (it caught 'Egyptian', which is not in the chapter's pool, and I rephrased); no voice named without a bold declaration; validate-synthesis and validate-data pass; mean TTR 0.615 and zip 0.449."
     }
   ]
 }
