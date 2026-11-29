@@ -113345,6 +113345,116 @@
         "9"
       ],
       "note": "Regenerated from the catena as two pericope tiles (1-8, 9-13) replacing 13 per-verse legacy entries; the old prose was not re-tiled. 647 and 486 words. Tile 2 was written deliberately short: its span carries only 1,518 usable source words behind it, and a full 650-word tile there would have put the expansion near 0.43, well above the corpus norm, where 486 words gives 0.32. Tile 1 carries five voices (Henry, Clarke, Keil and Delitzsch, Gill, Wesley) and four schools; tile 2 four voices and four schools, all single, since Wesley has no block in vv.9-13 and the chapter has no Ellicott at all. Checks run: zero 8-gram overlap between tiles; entity sweep clean; no voice named without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.636 and zip 0.460. Clarke's key-1 block again opens with the chapter's own argument list, as the non-first-chapter variant of the chrome rule predicts."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "5"
+      ],
+      "note": "CORRECTION to a note I filed at 1samuel 31:4, and a refinement of the chrome rule. I said there that 'only the last key of a chapter has carried it in every instance so far'. That is wrong. Here the chrome sits at key 5 of a six-key chapter, not at key 6. The true rule is that the chrome attaches to ELLICOTT'S LAST KEY in the chapter, which is usually but not always the chapter's final key. Checking the cases: psalms 11 Ellicott last at 7, chrome at 7; esther 7 last at 9, chrome at 9; 2samuel 4 last at 12, chrome at 12; 1samuel 31 last at 13, chrome at 13; 2chronicles 27 last at 8, chrome at 8 although the chapter has keys 9 and 16 after it; and here last at 5, chrome at 5. The 2chronicles 27 case already pointed this way and I misread it. An extractor should therefore expect the artefact wherever Ellicott's commentary for a chapter ends, not at a fixed position."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "5"
+      ],
+      "note": "Ellicott page chrome, FOURTH distinct variant of the payload: 1,272 words here. Key 5 declares 1,533 words of which only 261 are genuine. The tally is now 984 words eleven times, 1,032 once (job 26:14), 1,083 once (2samuel 4:12), 1,106 once (1samuel 31:13) and 1,272 once (here). Five distinct lengths in fifteen measurements, and this one is the largest and the most lopsided - the chrome is nearly five times the genuine commentary at that key."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "5"
+      ],
+      "note": "SIXTH consecutive chapter with inline navigation crumbs inside Ellicott's genuine text, before the Footnotes marker: here 'Psalms Psa 12 Psalms Psa Psalms Psa 14'. Recorded also at job 26:14, esther 7:9, 2chronicles 27:8, 2samuel 4:12 and psalms 11:7. Six for six wherever Ellicott's commentary ends, with the same shape every time."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "1"
+      ],
+      "note": "Calvin's text is damaged in the same way as at psalms 11, which makes the defect systematic in that stream rather than a one-off. Three holes in this block. 'It was the opinion of that this psalm was composed by David, not during his persecution by Saul, but when Absalom conspired against him' - the name of whoever held the opinion has been stripped, leaving a sentence that cannot be read. 'The words, are a defective form of expression' - the words being discussed have been removed, so the subject of the sentence is missing. 'than if he had put the question according to the usual mode of speaking, By speaking thus, he gives us to understand' - a quoted phrase has been deleted and two sentences run together. Calvin's argument survives and was carried; his textual discussion cannot be recovered from what the catena holds."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "1"
+      ],
+      "note": "In-body voice attribution, fourth occurrence after psalms 16, psalms 11 and this chapter's key 1 again carrying EIGHT voices: Augustine of Hippo, Gill, Keil and Delitzsch, Henry, Clarke, Ellicott, Calvin and Spurgeon. Augustine's 303 words are counted as unattributed by the splitter because the label sits in the body rather than in a voice head, exactly as at psalms 11. The two psalms chapters repaired in this sequence have had identical structure in this respect, which suggests the pattern is general to the Psalms catena rather than incidental."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "6"
+      ],
+      "note": "JFB defect, 37th consecutive chapter. Key 6 carries 108 words on 2 Chronicles 26 (Uzziah's presumption with the censer, the high priest and eighty inferior priests opposing him, the leprosy, and the earthquake Josephus places at the same moment). A six-verse chapter leaves room for only one point of the six-key lattice, so a single intrusion is all the pattern predicts here. Excluded from span 5-6."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "2"
+      ],
+      "note": "Ellicott advances a reading no other voice in the catena entertains, and it is startling enough to flag. On 'how long shall I take counsel in my soul' he argues that the words mean literally to put plans unto the soul, that it is doubtful whether the Hebrew word can stand for the mind, and that it is therefore better to render it 'how long shall I form plans AGAINST my soul' - adding that the next verse, with its fear of sleeping the sleep of death, 'confirms the suspicion that suicide had been in the psalmist's mind'. Gill, Clarke and Wesley all read the clause as perplexity, a man at his wits' end framing schemes of deliverance. Carried, with Ellicott named, because a reader who met only the other three would never know the reading existed."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "1"
+      ],
+      "note": "Three datings and no way to choose. Clarke supposes the psalm written during the captivity, containing the prayers of distressed Israelites worn out with a long and oppressive bondage. Keil and Delitzsch report and half accept an assignment to the time when Saul posted watchers to hunt David from place to place. Calvin reports a third, that it belongs not to the persecution by Saul but to the conspiracy of Absalom, on the reasoning that Saul's troubles came before the king's great sin, when he was still full of confidence, while Absalom's came after it, which is what made him cry out so dolefully. All three are carried without adjudication."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "1"
+      ],
+      "note": "What the complaint that God has forgotten actually amounts to, in three answers that are not quite compatible. Gill denies the premise and locates the error in the sufferer: God never does nor can forget his people, so the complaint is true only in their own apprehension and in their enemies' opinion. Henry allows the feeling, calls it a peevish expression of prevailing fear, grants it is indecent and culpable, and then pardons it on the ground that it springs from a high esteem and earnest desire of God's favour and that the second thought will retract it. Calvin turns the complaint into evidence for the faith it seems to deny: the man could not have directed his groanings and prayers to a God he really believed had abandoned him, so the very act of complaining shows that faith had risen higher than the judgment of the flesh. All three carried."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "6"
+      ],
+      "note": "Clarke prints a second long extract from his old manuscript Psalter here, as he did at psalms 11:7, and this time says more about it: the manuscript is at least four hundred years old, written probably in Scotland since it is in the Scottish dialect, and its author was in his judgment not merely a commentator but a truly religious man acquainted with the travail of the soul. The extract reads the opening 'how long' as the voice of holy men who covet and yearn for the coming of Christ and complain of the delay, takes the hidden face as the question when God will give perfect knowing of himself, and holds that none can say these words truly but a perfect man or woman who has gathered all the desires of the soul together and fastened them in Christ with the nail of love, to whom one hour away seems too long. Two chapters running, so this Psalter is a recurring content type in the Psalms catena - a primary source the prose can describe but not quote, since the original spelling would read as corruption."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "13",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum, and the most lopsided chapter in this sequence. Key 1 holds 3,911 of the chapter's 7,717 usable source words - half the chapter at one of six keys, with eight voices commenting on the first verse - while keys 3 and 4 together hold 1,038. The tiling therefore could not be balanced: spans 1-2 / 3-4 / 5-6 carry 4,454 / 1,038 / 2,225 nominal source words, and after the 1,272 words of chrome are removed from key 5 the last span has under a thousand words of real content. Entries were written at 617 / 575 / 578 rather than the usual 645, deliberately short of the ceiling, because at 650 the middle span would have run at a compression of 0.63 against its source and the last at 0.68 against its real content. This is the same problem as 2chronicles 27 from the other direction: there the fix was fewer spans, here it is shorter entries, since the psalm's three movements are worth keeping as three pericopes."
     }
   ]
 }
