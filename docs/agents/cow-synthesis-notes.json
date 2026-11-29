@@ -112942,6 +112942,146 @@
         "1"
       ],
       "note": "Sized but not picked: john 2 is 25 source keys and 55,839 usable source words, far past the ~40,000 single-batch ceiling. Recorded as a FOURTH oversized John chapter alongside the three already documented (john 3 at 90,022, john 4 at 94,523, john 18 at 68,600). That is four of the Gospel's chapters now measured over the ceiling, three of them more than double it, and all four sit high in the worst-first legacy queue where they will keep being drawn. The picker handed me john 4 first this run; I cited the existing decline note rather than duplicating it, then drew again and took ezra 1 and esther 1. Repeating the recommendation already in the john 4 note, now with a fourth measurement behind it: either blocklist the oversized John chapters pending a deliberate multi-run plan with pre-tiled pericopes, or give the picker a --max-source-words flag so a single run is handed something it can finish. Until one of those lands, every run spends at least one pick refusing a John chapter."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "In-body voice attribution, third occurrence after psalms 16, and the richest key yet. Key 1 carries EIGHT voices: Augustine of Hippo, John Gill, Keil and Delitzsch, Matthew Henry, Adam Clarke, Charles Ellicott, John Calvin and C.H. Spurgeon. Augustine's 303-word block and Spurgeon's block both open with in-body labels that the splitter returns unattributed, so the local survey counts Augustine's words as UNATTRIB and Spurgeon's are folded into a neighbour. Both names already exist in VOICE_LABELS in scripts/synthesis_qa.py, so nothing needs adding to the registry - the fix belongs in extraction, which should treat a leading 'Name:' inside a block as a voice head."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "NEW DEFECT CLASS, and a serious one for this chapter: Calvin's 1,773-word block at key 1 is textually damaged by citation-stripping that leaves holes mid-sentence. Four examples. 'The word [Hebrew], which we have rendered is written in the plural number' - the English rendering has been removed, so the sentence has no object. ', in his commentary on this passage, observes' - the commentator's name is gone, leaving a sentence that begins with a comma. 'those who spoke to him must have said, OurBut this is harsh and strained' - a quoted word was removed and the following sentence run together with it. And untranslated French footnote fragments appear inline in the body ('Je response que combien qu'il n'ait non plus este arreste qu'un poure oiselet craintif qui saute de branche en branche'). The effect is that a reader cannot recover what Calvin rendered or whom he cites. Calvin's substantive argument survives and was used, but anything resting on his textual discussion had to be left out."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "7"
+      ],
+      "note": "Ellicott page chrome, eleventh occurrence at exactly 984 words. Key 7 declares 1,772 words; 788 are genuine (including a long medieval English paraphrase printed by Clarke) and 984 are the navigation and footnote template. With job 26:14 at 1,032 and 2samuel 4:12 at 1,083, the tally stands at 984 eleven times and two variants."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "7"
+      ],
+      "note": "FIFTH consecutive chapter with inline navigation crumbs inside Ellicott's genuine text, before the Footnotes marker: here 'Psalms Psa 10 Psalms Psa Psalms Psa 12'. Also at job 26:14, esther 7:9, 2chronicles 27:8 and 2samuel 4:12. Five chapters running with an identical shape - book name, abbreviation, previous chapter, bare name and abbreviation, next chapter - makes this the most reliably reproducible defect in the corpus and the cheapest to fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry block-keying: 1,388 words at key 1 and 1,410 at key 4, nothing at the other five keys, so 2,798 words sit at two of seven keys. Both blocks happen to fall at span heads here. Note also that Henry's key-1 block ends with the Concise commentary's tail, which summarises the WHOLE psalm including vv.4-7 (the refiner's eye, the portion of the cup, the call to the cross); that tail therefore duplicates in miniature what his key-4 block says at length, and a writer working only from key 1 could easily attribute v.5 material to the wrong span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "A negative control for the JFB lattice: this chapter has no Jamieson, Fausset and Brown keys at all, and accordingly no intruder anywhere. The same held at job 15. The defect requires the voice to be present to misfire, so chapters without JFB are clean by construction - which is worth knowing when counting how much of the corpus the lattice actually touches."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "THE FINDING OF THIS CHAPTER, and it spans a thousand years. Augustine, at v.1, reads the psalm allegorically against the heretics of his own day: the mountains are proud men who offer rival Christs, and though he would need to be a sparrow winged with God's commandments, those very commandments keep him from flying to such mountains, since the sparrow has found her a house already. At v.7, Clarke prints a medieval English manuscript paraphrase which independently reaches the same reading - it takes 'flee as a bird' for the voice of heresy inviting the true Church away into error, and the mountain for the eminent virtues the separatists appeared to possess. Clarke's own comment on it is the dry observation that on this showing those called heretics lived a holier life than those called saints. Two voices nearly a millennium apart, with no visible dependence, turn the same verse into the same polemic. Both are carried, Augustine in the first span and the paraphrase in the last, so the convergence is visible to a reader who reads the chapter through."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry alone gives both readings of 'How say ye to my soul, Flee as a bird to your mountain?' and the rest of the catena takes only one. Henry: either the serious advice of timorous friends who, seeing how bitterly Saul was exasperated, thought the anointing more likely to lose David his head than save it - in which case what grieved him was not that flight would savour of cowardice but of unbelief; or else a taunt from enemies upbraiding him with his professions and bidding him see what stead they would stand him in. Clarke, Spurgeon and Keil and Delitzsch all take the friendly reading, Spurgeon comparing the trap laid for Nehemiah. Both carried, with Henry named for the double reading."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "A grammatical crux resolved two ways. Ellicott states it: the verb is plural while the noun is singular, and reading the verb as singular does not fix it, since the word for 'your mountain' carries a plural suffix; so either the sign of comparison must be supplied, as it sometimes is elsewhere, or the noun must be taken as a collective, a flock of birds. Calvin resolves it by sense instead of grammar: those who gave the counsel did not mean that David alone should flee but that he should go with all the attendants who stood in the same danger, so that while they addressed him they included his companions. Carried as a genuine division of method - emendation and collective noun against context."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "3"
+      ],
+      "note": "Four senses of 'the foundations', plus an emendation that would change the question. Gill: the laws, which are the foundations of government, now despised while judgment is perverted. Clarke: the political order, so that if the king who is God's vicegerent regards neither truth nor justice a righteous man has no security for his life. Ellicott: the principles of morality which are the foundation of society, rendered simply 'laws' by two ancient translators, with the image of a house shattered by an earthquake. Henry: the principles of religion on which the faith and hope of the righteous are built, so that to persuade good people their religion is a cheat is to break their hearts. Ellicott then reports the Greek and Latin reading, that since they have destroyed what God established the righteous has done nothing, and offers an emendation of a letter or two that he thinks gives a far better sense: if the foundations be destroyed, what will become of the tower? All four senses and the emendation are carried."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "4"
+      ],
+      "note": "Where the holy temple stands, in three answers. Gill rules out the Jerusalem temple as not yet built and the temple of Christ's human nature, weighs the church, and settles for heaven itself, the true sanctuary of which the holy places made with hands were a figure. Ellicott argues from the parallelism that it must be the heavenly palace of the divine King and not any earthly building, and Wesley agrees. Clarke keeps the earthly sanctuary in view and gets the sharpest line in the chapter out of it: though the priests be destroyed, the God in whose worship they were employed still lives and is to be found in his temple by his upright worshippers - 'I may expect his presence in the temple; he has not promised to meet me in the mountain.' That last is a direct answer to the counsel of vv.1-3 and is carried for that reason."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "6"
+      ],
+      "note": "Whether the text of 'he shall rain snares' can stand. Ellicott says the figure of raining nooses is certainly extraordinary, reports that various emendations have been suggested, and prefers one changing a letter to give coals of fire, rearranging the clauses to read that God causes to rain upon wicked men coals of fire with brimstone, a glowing blast being the portion of their cup. Clarke, Wesley and Gill all keep the text: Clarke takes the snares as judgments falling suddenly and unawares in a verse that plainly alludes to Sodom, and Wesley names them snares because wicked men are surprised by them and cannot escape. Keil and Delitzsch, in the part of their comment the window preserves, also argue against the emendation to coals on the ground that the Hebrew word for coal means black rather than burning coals. The text and the emendation are both carried."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "7"
+      ],
+      "note": "Clarke prints about 400 words of a Middle English manuscript paraphrase of vv.6-7 at key 7, in the original spelling ('He sal rayne on synful, snares, fyre, brimstane, and gost of stormis'), together with its allegorical exposition of the snares as false prophets in the clothing of meekness, the fire as lechery and covetousness, the brimstone as the stink of ill works and the storm as the final parting of the sinful from the righteous. It is a primary source embedded in the catena rather than a defect, but it is a content type the prose can only describe and not quote, since reproducing the spelling would read as corruption. Recorded so a later worker knows the material is there and why it appears only in summary."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "11",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum, and an unusual shape. Key 1 alone holds 4,251 of the chapter's 9,944 usable source words - 43 per cent at one of seven keys - because eight voices all comment at length on the first verse. Spans were therefore cut 1-3 / 4-5 / 6-7 rather than evenly by verse count, giving source words of 5,006 / 2,461 / 2,477 and compressions of 0.13 / 0.26 / 0.26. First drafts were 837 / 673 / 690 against a 650 ceiling. The overshoot predictor holds for the fifth chapter running: span 1-3 overshot worst and carries the most distinct positions, eight voices on three verses. Cuts there were whole sub-threads - Clarke's urgency in advising flight, Calvin's refusal to identify the mountain, Gill's Aramaic paraphrase and his report of the priests of Nob, Ellicott's note on the flap of wings."
     }
   ]
 }
