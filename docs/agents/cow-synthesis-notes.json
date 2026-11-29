@@ -114475,6 +114475,104 @@
         "5"
       ],
       "note": "Wesley's key-5 gloss reproduces Henry's formula on the same verse almost verbatim: Henry has 'our knowledge of divine things as far exceeds what we had before as that by ocular demonstration exceeds that by report and common fame', and Wesley has 'our knowledge of Divine things as far exceeds what we had before, as knowledge by ocular demonstration, exceeds, that by common fame'. I declared Wesley in tile 1 on the strength of his distinct items at keys 2 and 4 (the challenge returned in way of submission) and deliberately did not carry this one, since reporting it alongside Henry's would present one witness as two. This is a further instance of the Wesley-on-Henry dependence already recorded in several books; a paraphrase-tolerant de-duplicator running per chapter would catch it mechanically instead of relying on my noticing."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1",
+        "4"
+      ],
+      "note": "Legacy rewrite. The 7 per-verse legacy-unversioned entries were discarded and the chapter regenerated from the catena as two pericope tiles on Matthew Henry's two block boundaries (keys 1 and 4), which fall exactly at the psalm's own break between the indictment (vv.1-3) and the address to the persecutors with its closing wish (vv.4-7). Augustine and Calvin are both single-key voices at key 1, so Henry's boundary isolates them without any extra subdivision; no JFB blocks anywhere in the chapter, so excluded_voices is empty on both tiles. Nine voices on tile 1 is the joint-richest set I have handled."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "7"
+      ],
+      "note": "Ellicott's key-7 block is 1,073 words of which about 130 are commentary; the remainder is site chrome, and this time it includes several hundred words of raw CSS (a .sub-menu stylesheet dumped inline) as well as the usual navigation, footnotes, copyright and contact-form text. This is the THIRD consecutive chapter in which Ellicott's chrome has appeared (psalms 3 key 8: 980 of 1,034 words; job 42 key 17: ~880 of 1,213; here ~940 of 1,073), and in all three cases it was attached to Ellicott's LAST block in the chapter and to no other. With three independent instances the pattern is no longer a guess: the harvester is capturing the page footer whenever it takes Ellicott's final verse. That makes it cheap to fix — strip from the first occurrence of the chapter-navigation run or the copyright statement in an Ellicott block, or simply discard the tail of his last block in every chapter and re-measure. Until then usable_source_words over-counts: this chapter's reported 12,863 is nearer 11,900 on commentary alone, and tile 2's expansion reads 0.093 but is nearer 0.107."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "note": "All seven Keil and Delitzsch blocks in this chapter sit at the harvester's cap (193 to 203 words), and most break mid-sentence: key 1 stops inside the argument about the psalm's position in the primary collection, key 4 inside the discussion of how the question is to be translated, key 5 inside the sentence about the judgment of wrath, key 6 inside the refusal of 'ye put to shame'. This is the second chapter in a row in which EVERY K&D block is truncated (job 42 had twelve of twelve). As with job 42, K&D supply this chapter's whole lexical and structural argument, so the cap costs more here than it would in a chapter where they are a supporting voice. Raising or removing the cap and re-harvesting K&D remains the open fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1"
+      ],
+      "note": "Three irreconcilable datings, each argued from different evidence. Clarke rejects the title outright: 'it is probable that the word ledavid, of David, is improperly prefixed, as it is sufficiently evident, from the construction of the Psalm, that it speaks of the Babylonish captivity', the author being perhaps Haggai or Daniel and living beyond the Euphrates, describing the iniquity of the Chaldeans. Calvin insists the oppressors are domestic, not foreign: the Jews who refer the psalm to Gentile tyranny 'wrest and apply to the Gentiles, without any just ground, what is said concerning the perverse children of Abraham', and Paul, 'a better qualified interpreter', applies it to those under the law; Calvin reads it of the state of Judea which Saul introduced. Keil and Delitzsch confirm the Davidic title from the content, deny that the closing verse requires the Exile, and argue from the psalm's position in the primary collection that it is earlier and more original than its Elohimic twin — while conceding that the last tristich 'sounds like a liturgical addition belonging to the time of the Exile'. All three are carried in tile 1."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1"
+      ],
+      "note": "Five definitions of the fool, no two the same, all in one span. Ellicott: from a root meaning to wither, hence flat and insipid, so 'not therefore speculative atheism, but practical - a denial of the moral government of God', fool and wicked becoming almost synonymous. Clarke: 'an empty fellow, a contemptible person, a villain. One who has a muddy head and an unclean heart', and expressly not an atheist in the strict sense, with three classes distinguished (the few who deny God's existence, those who allow it but deny providence, and the very numerous who profess both and deny them in their heart). Henry: one who 'cannot doubt of the being of God, but will question his dominion', saying it in his heart because 'it is not his judgment, but his imagination'. Gill: not an individual at all but 'a body, a set of men', and not idiots but 'fools in their morals'. Spurgeon: the atheist as fool pre-eminently, the denial being 'obstinacy... stupidity... madness' against evidence, consent and consciousness, with Ainsworth's etymology of a withered leaf that has 'lost the juice and sap of wisdom, reason, honesty, and godliness'."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1"
+      ],
+      "note": "Augustine alone finds an exception in 'there is none that doeth goodness, no not up to one'. He reads 'up to one' two ways — either with that one, so that no man be understood, or besides one, so that 'the Lord Christ may be excepted' — and illustrates with 'This field is up to the sea; we do not of course reckon the sea together with the field'. He prefers the second: 'so that none be understood to have done goodness up to Christ; for that no man can do goodness, except He shall have shown it'. Every other voice in the chapter, including Keil and Delitzsch on the same clause ('not a single one who might form an exception') and Clarke ('even God himself, who cannot be deceived, cannot find a single exception to this'), reads the clause as absolute. The disagreement is carried in tile 1 and recorded in the key-1 debates."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "7"
+      ],
+      "note": "Clarke's key-7 block prints a Middle English paraphrase from what he calls 'my old MS Psalter' at length, in its original orthography: 'Qwa sal gyf of Syon hele til Israel? qwen Lord has turned a way the captyfte of his folk, glad sal Jacob, and fayne be Israel', with the gloss that 'Jacob es als mikil at say als, Wrestler, or suplanter of Syn. Israel es, man seand God.' This is the only Middle English material I have met in the corpus. It is genuine source text, not chrome, but it is unusable in prose at this register, so I carried only its substance (that many of the fathers and his own Psalter read the verse of Christ) in the tags and left the paraphrase itself out of the tile. Worth knowing that Clarke's blocks can contain non-modern-English quotations that no entity or quality check will flag."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "1",
+        "4"
+      ],
+      "note": "The two-step item rule from job 42 is sound but I failed to apply it as written. The rule says: draft ONE item, measure it, then divide the 620-word target by that figure. I skipped the measurement and planned from the previous chapter's figure, so tile 1 was planned at 10 items and drafted at 848 (37 per cent over) and tile 2 planned at 8 and drafted at 770 (24 per cent over). Measured after the fact, this chapter's written items ran 85 to 96 words — higher than job 42's 70 to 75 and far above psalms 3's 50 — because the voice set is nine deep and each voice's contribution needed its own attributive clause. The corrected figure for a nine-voice chapter is therefore about 7 items per tile, not 10. The procedural lesson is the one I did not follow: the measurement must happen before the plan, every chapter, because the per-item length tracks the number of voices and the discursiveness of the sources, both of which change from chapter to chapter."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "14",
+      "verses": [
+        "3"
+      ],
+      "note": "Two voices report the same textual fact about the interpolation after verse 3, and only one explains it. Clarke: 'The Vulgate, the Roman copy of the Septuagint, the Athtopic, and the Arabic, add those six verses here which are quoted by St. Paul, Rom 3:13-18' — a bare report, with the OCR corruption 'Athtopic' for Ethiopic. Ellicott gives the cause: it is the Alexandrian manuscript of the LXX, followed by the Vulgate, the English Prayer-book version and the Arabic, and the inserted verses 'are really a cento from various psalms and Isaiah', the copyist having been led to the insertion by the fact that they follow immediately on Paul's quotation of verses 2 and 3. I carried Ellicott's account in the key-1 tags since it subsumes Clarke's. Note also the OCR substitution in Clarke ('Athtopic'), which is the same class of defect as the 'Bcersheba' in psalms 3 and would be caught by a pass over the corpus for non-word capitalised tokens."
     }
   ]
 }
