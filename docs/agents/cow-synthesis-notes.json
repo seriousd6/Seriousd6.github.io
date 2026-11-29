@@ -113323,6 +113323,28 @@
         "1"
       ],
       "note": "Regenerated from the catena as a single pericope tile (1-3) replacing 3 per-verse legacy entries; the old prose was not re-tiled. 644 words, four voices bold-declared (Henry, Clarke, Ellicott, Gill), four schools each single. One tile is right here: the chapter is three verses and 3,104 source words, Henry's only block covers it entire, and the three verses form one movement (the tribute, the appeal to the chronicles, Mordecai's character). Checks run: entity sweep clean against the chapter source pool plus KJV; no voice named without a bold declaration; validate-synthesis passes; quality audit 0 defects, 0% ungroundable attributions, TTR 0.658, zip 0.454. Also confirms the chrome rule from the 2kings 1 note: esther 10 is NOT the first chapter of its book, and accordingly Clarke's key-1 block opens with the chapter's own ARGUMENT LIST (a verse-range summary) rather than a book preface, while Ellicott's key-3 block, his last in the chapter, carries the StudyLight footer payload. Both variants fell exactly where the rule predicts."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "9",
+      "verses": [
+        "5",
+        "11"
+      ],
+      "note": "JFB global-misalignment invariant, TWENTY-FIRST book. Both Jamieson, Fausset and Brown blocks in this chapter hold Judges material and nothing on David or Mephibosheth: key 5 carries Judges 11 (the victors hailed by a female band, Jephthah's vow and the shriek, the two months' interval, the conclusion that he was impelled to the fulfilment by a pious but unenlightened conscience), and key 11 carries Judges 12 (the Gileadites chastising the Ephraimites' sneer, the fords of the Jordan, and the Shibboleth and Sibboleth test). Judges precedes 2 Samuel canonically, as the invariant requires. Note on the within-chapter ordering, which refines the job 2 correction: here the two donors are consecutive chapters of ONE donor book and they ADVANCE with the key order (Judges 11 at key 5, Judges 12 at key 11), whereas in job 2 the donors ran backward across books. So within-chapter donor order is sometimes ascending and sometimes not, confirming that key order cannot be used to predict the donor and that a sweep must identify each block's donor independently. Declared excluded_voices on both tiles, the blocks falling at keys 5 and 11."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "2samuel",
+      "chapter": "9",
+      "verses": [
+        "1",
+        "9"
+      ],
+      "note": "Regenerated from the catena as two pericope tiles (1-8, 9-13) replacing 13 per-verse legacy entries; the old prose was not re-tiled. 647 and 486 words. Tile 2 was written deliberately short: its span carries only 1,518 usable source words behind it, and a full 650-word tile there would have put the expansion near 0.43, well above the corpus norm, where 486 words gives 0.32. Tile 1 carries five voices (Henry, Clarke, Keil and Delitzsch, Gill, Wesley) and four schools; tile 2 four voices and four schools, all single, since Wesley has no block in vv.9-13 and the chapter has no Ellicott at all. Checks run: zero 8-gram overlap between tiles; entity sweep clean; no voice named without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.636 and zip 0.460. Clarke's key-1 block again opens with the chapter's own argument list, as the non-first-chapter variant of the chrome rule predicts."
     }
   ]
 }
