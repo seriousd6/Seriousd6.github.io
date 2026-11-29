@@ -113871,6 +113871,106 @@
         "1"
       ],
       "note": "Calibration datum, and an unusual case. Three spans, source words 2,105 / 1,041 / 1,291, entries 644 / 502 / 357. Only the first overshot and needed trimming; the second came in at 503 on the first attempt and the third had to be WRITTEN UP to clear the 350 floor, which has not happened before in this sequence. The reason in both later spans is the same: the chapter's genuine content is thin once Gill's absence and the 984 words of chrome are accounted for, so the limiting factor was material rather than discipline. Compression against nominal source is 0.31 / 0.48 / 0.28, but against real content the last span runs above 1.0, which is the honest figure to judge it by."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "3"
+      ],
+      "note": "JFB intruder, 41st consecutive chapter. Key 3 carries 93 words of Jamieson, Fausset and Brown on 2 Chronicles 21 (Jehoram, and Athaliah as the source of the mischief) under Psalm 1:3. Single lattice point this time — no second emission six keys on, the chapter being only six keys long. Foreign verse numbers preserved exactly, as in every prior instance."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "6"
+      ],
+      "note": "Ellicott chrome at key 6 measures 1,278 words — a SEVENTH distinct payload length across roughly 18 measurements (984 x13, 1018, 1032, 1083, 1106, 1272, 1278). It sits at key 6, which is both the chapter's last key and Ellicott's last key, so it is consistent with the corrected rule (the chrome attaches to Ellicott's LAST KEY, not to the chapter's) without discriminating between the two. Strip rules must still anchor on the 'Footnotes:' marker alone; length is modal, never canonical."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "6"
+      ],
+      "note": "Inline nav crumbs inside Ellicott's genuine text, BEFORE the 'Footnotes:' marker — eighth consecutive chapter, identical shape (book name, abbreviation, previous chapter, bare name and abbreviation, next chapter). Reproducible 8/8 and still the cheapest available fix in the corpus."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "NEW defect class: book-level introductions mis-filed as verse-1 commentary. Clarke's key-1 block opens with 'Section I - On the Names Given to this Book' and K&D's with 'Introduction to the Psalter' — both are prefaces to the whole Psalter, not comment on Psalm 1:1. K&D's 200-word extraction window is consumed ENTIRELY by its introduction, leaving no usable verse commentary at key 1; Clarke's survives only because genuine verse comment follows the section. This both inflates the chapter's measured source size and silently removes a voice. Expect it at the first chapter of other books."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "Calvin's stream damaged again — fourth chapter running (psalms 11, 13, 23, 1). Same signature: citation names stripped leaving sentences that open on a comma, quoted words deleted leaving clauses without a subject, sentences run together, and untranslated French footnote fragments left inline. The block also carries an inline translator's footnote as if it were Calvin's own prose."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "In-body voice attribution, fifth-plus occurrence: Augustine's 303 words and Spurgeon's block at key 1 are not carried under '<strong>Name:</strong>' heads but inside another voice's run. Key 1 holds NINE voices — a new maximum for this corpus (Augustine, Gill, K&D, Henry, Clarke, Ellicott, Calvin, Wesley, Spurgeon). Both names are already in VOICE_LABELS, so the fix belongs in extraction, not in the label table."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "6"
+      ],
+      "note": "Clarke's key-6 block closes with an analytical outline of the entire psalm ('The question in this Psalm is, Who is the happy man?' and the division that follows) — a chapter summary filed at the last verse. Same excursus-at-last-key shape already recorded elsewhere; worth a rule, since such outlines read as verse commentary to the extractor and distort the final span's apparent weight."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "Ellicott dissents from the reading the rest of the chapter assumes. Augustine, Henry, Wesley and Spurgeon all take walked / stood / sat as a deliberate gradation in the progress of sin; Ellicott holds that 'the apparent gradation was a necessity of the rhythm' — i.e. a formal, not a moral, sequence. Recorded as another instance of Ellicott as the corpus's recurring dissenter (cf. esther 5, psalms 13)."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "4"
+      ],
+      "note": "Henry and Clarke independently report that the Greek and Latin copies double the negative at v.4 — 'Not so the ungodly, not so' — where the Hebrew says it once, Clarke adding from his copies the further clause about dust the wind scatters from the face of the earth. Two voices converging on the same versional reading without citing each other is unusual and is the kind of agreement the synthesis can carry safely."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Key 1 holds 7,940 of the chapter's 15,296 usable source words (52%) across nine voices, keys 3-6 sharing the rest. Span 1-2 drafted at 911 words against the 650 ceiling and was cut by 274 purely by dropping whole sub-threads (Clarke's Psalter section, Calvin's preface argument at length, Henry's third-character expansion) — never by trimming clauses. Confirms again that overshoot tracks distinct positions per span, not source words: the 3,702-word span 3-4 overshot by only 102, and span 5-6 came in at 464 unforced."
     }
   ]
 }

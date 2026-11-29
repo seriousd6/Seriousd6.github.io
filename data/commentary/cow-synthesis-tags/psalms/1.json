@@ -74,70 +74,31 @@
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "2": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs which 'law' — not the law of nature nor the law of Moses as a fiery law that works wrath, save as it lies in Christ's hands, but the Scriptures, particularly the five books of Moses, the Law and the Testimony."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads 'delight' from chephtso (will, desire, affection) — a doer, not a forgetful hearer, feeding on the word as sincere milk, the work perpetual; Wesley: 'day and night' means diligently and constantly, not seldom and slightly."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the 'but' is an elliptical strong contrast ('nay but'); 'inclination' is a bending toward the law; and 'meditate' is literally to murmur — of a dove, a lamenting man, a growling lion, a muttered charm (cf. Joshua 1:8)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry defines meditation as discoursing with ourselves on the great things of the word with fixed thought till we feel their savour and power, day and night, interwoven with the business of every day and the repose of every night."
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
    }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "his delight is in the law",
-   "meditate day and night",
-   "meditation as murmuring",
-   "the positive portrait",
-   "the law as delight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
+  },
+  "range": "1-2",
+  "pericope_label": "Blessed is the man that walketh not in the counsel of the ungodly"
  },
  "3": {
   "voices": [
@@ -185,71 +146,34 @@
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "C.H. Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the ungodly the reverse at every point; if they are like trees at all, they are dry trees without sap, wild olives on a parched heath, fit only for the fire."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry hears the Septuagint's 'Not so the ungodly' and reads the chaff as the very lightest, the dust the owner drives off, of no worth and blown by every wind, the fan already in Christ's hand (Matt. 3:12); Spurgeon marks the 'ungodly' as the beginners in evil, the least offensive of sinners, yet chaff — worthless and easily carried away."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke notes the Vulgate/Septuagint double negation and added clause and describes the eastern winnowing (grain falls straight, chaff is blown off); Wesley reads the chaff as the restless and unquiet, whose felicity has no firm foundation."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott confirms 'Not so the ungodly' and the winnowing of the wicked from the true Israel by the fan of God's judgment, an image so frequent as almost to be a poetical commonplace."
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
    }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the ungodly are not so",
-   "like the chaff",
-   "the wind driveth away",
-   "the fan and the threshing-floor",
-   "no root and no weight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
+  },
+  "range": "3-4",
+  "pericope_label": "He shall be like a tree planted by the rivers of water",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
  },
  "5": {
   "voices": [
@@ -319,69 +243,30 @@
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "C.H. Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill insists 'knoweth' is more than omniscience (God knows the wicked's way too) — it is to approve, love, and delight in the righteous man's way of faith and holiness, his walk in Christ and his accepted sacrifices of praise."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads 'knoweth' as approveth (Coverdale's 'aloweth') and tsaddikim from a root 'to give even weight,' the opposite of the reshaim who withhold right — men kept under God's providence; Wesley: God approves, loves, delights, and recompenses, while the wicked's designs come to nothing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott glosses 'knoweth' as recognising with discriminative discernment (Ps. 31:7; John 10:14), and the perishing 'way' by the parallel that the desire of the wicked shall perish (Ps. 112:10), likened to a stream that dries up and vanishes (Job 6:18)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon renders the Hebrew continuously, 'the LORD is knowing the way,' watching it through mist and darkness ('when he hath tried me, I shall come forth as gold,' Job 23:10), while the wicked but ploughs the sea, and the place that knew him shall know him no more."
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
    }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the LORD knoweth the way",
-   "to know as to approve and love",
-   "the way of the ungodly shall perish",
-   "the two ways summed",
-   "God guards the righteous path"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
+  },
+  "range": "5-6",
+  "pericope_label": "The ungodly shall not stand in the judgment"
  }
 }
