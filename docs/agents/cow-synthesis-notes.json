@@ -114224,6 +114224,159 @@
         "1"
       ],
       "note": "Calibration datum. Five spans tiling 26 keys (1-2 / 3-10 / 11-17 / 18-22 / 23-26) came in at 603 / 605 / 564 / 638 / 641 words, with only two needing a trim (18-22 by 12, 23-26 by 57) and none needing to be written up. Compression ran 0.22x to 0.44x. The 3-10 span covers eight keys and cost no more words than the two-key opening span, because six of those keys carry under 250 words each and several are pure name-lists: span word budget tracks distinct POSITIONS, and a long genealogical run contains almost none."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "THE JFB INTRUDER STREAK ENDS. psalms 6 has NO Jamieson, Fausset and Brown material at any of its ten keys — not a stub, not a foreign-chapter block, nothing. The defect had appeared in 42 consecutive chapters up to and including 1chronicles 5 (which set the record with four lattice points at keys 2, 14, 20, 26). Two readings are possible and this chapter cannot settle them: either JFB is simply absent from the underlying scrape for this psalm, in which case the lattice is a property of chapters that HAVE a JFB stream, or the emission genuinely stopped. Whoever investigates the extractor should check whether a JFB file exists for psalms 6 at source before concluding the bug is intermittent rather than universal."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "10"
+      ],
+      "note": "Ellicott chrome at key 10 measures 984 words — the modal length again (now roughly fifteen of about twenty measurements). Genuine Ellicott at that key is only 76 words, so the chrome is thirteen times the real content and dominates the key's 1,218-word total. Key 10 is both the chapter's last key and Ellicott's last key, so this instance does not discriminate between the two rules."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "10"
+      ],
+      "note": "Inline nav crumbs inside Ellicott's genuine text, BEFORE the 'Footnotes:' marker — TENTH consecutive chapter, identical shape. Literal tail here: 'Psalms Psa 5 Psalms Psa Psalms Psa 7'. Ten for ten across two books (Chronicles and Psalms) with the same five-element pattern; the middle element is the bare book name and abbreviation with no number, which is what makes the shape recognisable. Still the cheapest fix in the corpus."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "Psalm-level prefaces mis-filed as verse-1 commentary, now in FOUR voices at one key — the strongest instance of the defect recorded at psalms 1. At key 1 of this chapter: Augustine's whole 303-word block is on the TITLE ('Of the eighth') and the day of judgment, with no comment on v.1 at all; Keil and Delitzsch's entire 200-word window is a structural introduction (three strophes, the penitential seven) and is truncated mid-list; Clarke opens with a verse-by-verse analytical outline of the whole psalm plus a discussion of the inscription; and Calvin opens with his Argument and a discussion of neginoth and the eighth. Together these account for well over 2,000 of the key's 4,769 words. The consequence is measurable: span 1-3 shows a 0.12x compression ratio, the lowest I have recorded, purely because the denominator is mostly pre-verse material."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "Calvin's stream damaged again — FIFTH chapter running (psalms 11, 13, 23, 1, 6). Same signature, with four distinct instances in this one block: a citation name stripped leaving 'The name of shows that David composed this psalm'; a quoted word deleted leaving 'With respect to the word as we have before said that' followed by bare Hebrew script; subjects stripped from a pair of clauses leaving 'or is thought to be the shrillest or loftiest note, the lowest'; a closing quotation mark with no opening; and an untranslated French footnote fragment left inline in the body ('En faisant vengence des forfaits des hommes'). The French fragment is the clearest fingerprint — it is a translator's note, not Calvin, and it appears mid-sentence."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1",
+        "8"
+      ],
+      "note": "In-body voice attribution again, and in both directions within one chapter. At key 1 Augustine's 303 words are UNATTRIBUTED by the splitter, the name appearing only as plain text 'Augustine of Hippo:' at the head of the run. At key 8 Spurgeon's roughly 300 words are carried INSIDE John Wesley's block, introduced by plain text 'C.H. Spurgeon: Psalm 6:8', so that Wesley's declared 344 words are really about 46 of Wesley and 300 of Spurgeon. Both names are in VOICE_LABELS already. Note the practical effect on the meters: Wesley's apparent weight at key 8 is inflated roughly sevenfold, which would mislead any calibration built on per-voice word counts."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "6",
+        "8"
+      ],
+      "note": "Wesley abridging Henry — ELEVENTH chapter, and twice in this one. At key 6 Wesley's note ('It well becomes the greatest spirits to be tender, and to relent under the tokens of God's displeasure. David who could face Goliath himself, melts into tears...') is Henry's key-1 sentence almost verbatim. At key 8 Wesley's own words ('His tears had a voice, in the ears of the God of mercy. Silent tears are no speechless ones') abridge Henry's key-8 sentence ('His tears had a loud voice in the ears of the God of mercy: The Lord has heard the voice of my weeping. Silent tears are not spe...'). The second case is notable because the two land in DIFFERENT spans (Henry at key 1 and key 8, Wesley at key 6), so a per-span duplicate check would not catch it. A chapter-scope lint is what this needs."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1",
+        "8"
+      ],
+      "note": "Henry block-keyed at exactly two points again (keys 1 and 8), as in 1chronicles 5. Key 1 holds 2,234 words covering vv.1-7 and the petitions; key 8 holds 1,012 covering vv.8-10. Here the block boundaries happen to align almost exactly with my span boundaries (1-3 / 4-7 / 8-10), so the only loss is Henry's treatment of vv.4-7 — the weeping, the type of Christ, the five petitions — which is keyed at 1 and therefore unusable in span 4-7. Recorded as a deliberate fidelity omission; the Henry material actually used in span 4-7 came from Wesley's abridgement of it instead, which is an accidental and unsatisfactory substitute."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "9"
+      ],
+      "note": "Keil and Delitzsch at key 9 is 32 words of bare verse text and nothing else — the whole 'window' is the two verses quoted, with no commentary. This is the sub-five-token-entry problem in a slightly different form: a voice that is formally present and substantively absent. Any lint treating presence as coverage will count K&D as commenting on vv.9-10 when it does not."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "Whether the psalm deprecates the chastisement or only the anger in it. Henry (as many as God loves he rebukes and chastens, as a father the son in whom he delights — the prayer is only against wrath) and Calvin (David does not altogether refuse punishment, which would be unreasonable; to be without it he judged would be more hurtful than beneficial) agree that the correction is accepted and the anger refused. Ellicott flatly denies it: 'The sublime thought that pain and sorrow are a discipline of love might be found in these words... did not the context show that the sufferer in this case is praying for the chastisement to be altogether removed.' This is the third chapter running in which Ellicott dissents from the devotional consensus (cf. psalms 1 on the gradation, psalms 13 on the plans against the soul)."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "10"
+      ],
+      "note": "Whether v.10 prays for the enemies' conversion or their rout. Clarke takes 'return' as repentance and says so deliberately — 'May they return; may they be suddenly converted! The original will bear this meaning, and it is the most congenial to Christian principles' — and Wesley follows him. Ellicott glosses the same verb as retiring 'discomfited and in failure' and quotes Milton's version, in which the enemies grow red with shame and return in haste the way they came. A clean case of a translator's choice carrying the whole theology of the verse."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "3"
+      ],
+      "note": "Ellicott records that the Latin of 'But thou, O Lord, how long?' was Calvin's own motto, and that the most intense grief was said never to have extracted another word from him. Calvin is a voice in this same chapter, at key 1, and says nothing of it. Worth keeping as a cross-century item: the grammarian supplies the biographical fact about the reformer whose own comment sits a few hundred words away."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "5"
+      ],
+      "note": "Ellicott's habit of classical parallel is unusually dense in this chapter — Virgil on the chill tremor in the bones at key 2, Homer's Hades as a foil for sheol at key 5 (with the striking judgement that 'the Biblical representation is even less tolerable than the Greek', since Homer's heroes at least retain their interests in the living world), the Odyssey on the couch for ever watered with tears at key 6, the Odyssey again at key 7 on how quickly mortals grow old from trouble, and Milton's verse translation at key 10. Five classical or English-poetic citations in a ten-key psalm. His sheol note at key 5 also runs to 487 words and functions as a doctrinal excursus with a dating argument attached, which is a different genre from verse commentary and may be worth isolating."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum, and the clearest case yet that source words are the wrong denominator. Three spans (1-3 / 4-7 / 8-10) over 10 keys came in at 640 / 646 / 646 words against nominal source of 5,332 / 1,538 / 3,034 — compression 0.12x, 0.42x, 0.21x for entries of near-identical length. The 1-3 span needed THREE rounds of trimming from a 1,006-word draft (cut 366, or 36%) despite its source being mostly psalm-level preface, because the number of distinct POSITIONS there is high: three voices on the title, three on the nature of the affliction, four on the first petition. Span 4-7, with less than a third of the source words, needed only one 63-word trim. Draft length tracked positions and voices per span, not source size, exactly as recorded at psalms 1."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "6",
+      "verses": [
+        "1"
+      ],
+      "note": "CORRECTION to the note I filed a few minutes ago, and to the 'N consecutive chapters' counts in my earlier JFB notes. I claimed the JFB intruder had appeared in 42 CONSECUTIVE chapters up to 1chronicles 5 and that psalms 6 ends the streak. The consecutive claim is wrong. A direct count over the source files shows psalms 11, which I synthesised earlier in this same window, has NO Jamieson, Fausset and Brown stream either (its only 'Brown' token is Ellicott quoting Browning's Pippa Passes), and neither does psalms 14. So the streak was already broken before psalms 6, and my earlier '41st/42nd consecutive chapter' labels should be read as 'Nth chapter in which I observed it', not as an unbroken run. What the count across psalms 1-24 does show is cleaner and more useful: a chapter either has a JFB stream (one or two 'Jamieson, Fausset and Brown' heads — psalms 1, 3, 5, 8, 12, 13, 15, 23, 24) or has none at all (psalms 6, 11, 14). There is no chapter with a JFB head that lacks the foreign-chapter defect. The right conclusion is therefore that the defect is UNIVERSAL wherever a JFB stream exists, and that its apparent intermittency is really the intermittency of the stream itself. That makes the six-key stride a property of how a present stream is mis-sought, and it means the extractor investigation should start by asking why some chapters get no JFB stream at all, which is a separate bug from the mis-seeking."
     }
   ]
 }

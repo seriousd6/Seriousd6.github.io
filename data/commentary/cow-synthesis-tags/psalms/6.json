@@ -3,600 +3,266 @@
   "voices": [
    "Augustine of Hippo",
    "John Gill",
-   "John Calvin",
    "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "C.H. Spurgeon"
+   "John Calvin"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the title's reference to the eighth as the day of judgment only to refuse the computation: since no one may claim knowledge of the times, a day reachable by counting seven thousand years could not be hidden from anyone."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: God rebukes his own only in love, never in wrath, though they fear otherwise; Calvin: David owns the stroke as the just recompense of sin, doubts a bodily disease is in view, and asks only not to be dealt with in strict justice."
+    "summary": "Calvin holds that those who restrict the chastisement to bodily disease adduce no argument of sufficient weight, reads the word for weak as a figure, and has David decline not punishment but wrath, tacitly opposing a fatherly correction to anger; Gill insists God's rebukes of his own people are always in love, so that what is deprecated is the manner and not the rebuke."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch trace three strophes from distress to confidence and, finding no confession of sin, question the psalm's place among the penitential seven; Ellicott says the discipline-of-love thought is checked by the sufferer's praying for the chastisement to be altogether removed (cf. Ps. 38:1)."
+    "summary": "Keil and Delitzsch read the psalm as looking back on a sleepless, tearful night in three strophes, and note that it contains no confession of sin at all; Ellicott glosses weak as withering and vexed as affrighted, calls the unfinished question of v.3 belief in unbelief, and denies that the chastisement is being accepted as a discipline of love."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the prayer is not 'rebuke me not' but 'not in thine anger,' the body's ache tolerable if the heart be spared; Spurgeon: folly to pray against the golden hand, only that the rod not become a sword."
+    "prevalence": "single",
+    "summary": "Henry observes that the prayer asks not to be spared rebuke but to be spared anger, since as many as God loves he rebukes as a father does a favoured son, and divides the complaint into the bodily and the inward, reckoning the second far worse."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the inscription (Neginoth, Sheminith = eight strings) is uncertain; the psalm is the first of the seven Penitential Psalms, written under a grievous disease after the sin with Bathsheba."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the title's 'eighth' as the day of judgment, the world's seven millennia as seven days and the eighth the age to come, yet warns that no man may compute that day."
+    "summary": "Clarke takes the psalm for the first of the seven penitential psalms, written in a grievous disease after the transgression with Bath-sheba, and reports the Chaldee on the inscription while conceding that nothing is really known about it."
    }
   ],
   "debates": [
    {
-    "question": "What is the affliction behind the psalm?",
-    "sides": [
+    "question": "Does the psalm deprecate the chastisement itself, or only the anger in it?",
+    "positions": [
      {
-      "position": "a bodily disease, sent after the sin with Bathsheba",
-      "holders": [
-       "Clarke"
-      ]
+      "voices": [
+       "Matthew Henry",
+       "John Calvin"
+      ],
+      "summary": "Only the anger: punishment is not declined, and to be without it would be more hurtful than beneficial; what is dreaded is wrath."
      },
      {
-      "position": "not necessarily a disease but some severe calamity; 'weak' used metaphorically",
-      "holders": [
-       "Calvin"
-      ]
+      "voices": [
+       "Charles Ellicott"
+      ],
+      "summary": "The context shows the sufferer praying for the chastisement to be removed altogether, so the thought of sorrow as a discipline of love cannot be found here."
      }
     ]
    },
    {
-    "question": "Does the deprecation ask only that the anger be removed, or the chastening itself?",
-    "sides": [
+    "question": "Was the affliction a bodily disease?",
+    "positions": [
      {
-      "position": "only the anger and hot displeasure are deprecated; the chastening itself is accepted",
-      "holders": [
-       "Gill",
-       "Henry",
-       "Calvin",
-       "Spurgeon"
-      ]
+      "voices": [
+       "Adam Clarke"
+      ],
+      "summary": "A grievous disease following the sin with Bath-sheba."
      },
      {
-      "position": "the context shows the sufferer praying for the chastisement to be altogether removed",
-      "holders": [
-       "Ellicott"
-      ]
+      "voices": [
+       "John Calvin"
+      ],
+      "summary": "More probably a figure: some severe calamity presenting the shadow of death on every side."
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Augustine of Hippo",
-    "note": "Reads the obscure title 'of the eighth' eschatologically, of the day of judgment after the world's seven thousand years, while cautioning that the day cannot be reckoned by any computation of years."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "note": "Because the psalm contains no confession of sin, doubts whether the church rightly numbered it the first of the seven penitential psalms."
-   }
-  ],
-  "themes": [
-   "the title (Neginoth, Sheminith)",
-   "the first of the seven Penitential Psalms",
-   "rebuke not in anger",
-   "chastening in love not wrath",
-   "the discipline of affliction"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "2": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: David pleads no merit and no former righteousness, but flings himself wholly on the mercy of God in Christ."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry on a stricken king: great men are men, and neither strength nor goodness keeps the saints from sickness ('he whom thou lovest is sick')."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: 'I have no merit'; no earthly physician can cure a malady of body and soul together; 'weak' an utter exhaustion, the disease entered into the bones."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: 'weak' properly to wither or languish (Hos. 4:3; Isa. 16:8), 'vexed' literally 'affrighted' (LXX, Vulgate); Keil and Delitzsch: the plea founded on the yearning to praise God, God to rescue the soul on the ground of his mercy to sinners."
-   }
-  ],
-  "debates": [],
   "outliers": [],
   "themes": [
-   "have mercy for I am weak",
-   "heal me, my bones are vexed",
-   "no merit but mercy in Christ",
-   "the sickness of a saint",
-   "to wither or to be affrighted"
+   "rebuke me not in thine anger",
+   "the eighth, and the day of judgment",
+   "the first of the penitential psalms",
+   "my bones are vexed",
+   "thou, O LORD, how long?"
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the soul sore vexed by indwelling sin and transgression, the hidings of God's face, the temptations of Satan, and the fear of death."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the unfinished cry as the impatience of pain: 'how long before thou speak peace to my troubled heart?'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the broken 'how long?' (cf. Ps. 90:13) is 'belief in unbelief' (Domine quousque, Calvin's motto), the church's faith amid despair also heard in Zech. 1:12 and Rev. 6:10."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the trouble was long as well as sharp; at such a time we must turn to the living God, the only physician of body and mind, not to the Assyrians or the god of Ekron."
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
    }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "my soul is sore vexed",
-   "how long, O LORD",
-   "belief in unbelief",
-   "faith amid despair"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
+  },
+  "range": "1-3",
+  "pericope_label": "O LORD, rebuke me not in thine anger"
  },
  "4": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
    "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: God being omnipresent, 'return' is not properly ascribed to him; he departs as to sensible communion and hides his face, returning when he manifests his favour again."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the word confesses a backslider; awful to be forced to say 'Return,' yet mercy that a backslider may return and expect God to return to him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch: the accent of the Hebrew 'return' thrown onto the last syllable; God has turned away, and the whole prayer is that he turn back and save on the ground of his mercy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the sum of the psalmist's desires, that God receive him into favour and preserve the inward man, delivering the soul from sinning, sinking, and perishing, all 'for thy mercies' sake.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "return, O LORD",
-   "the hidden face",
-   "the returning backslider",
-   "saved for thy mercies' sake"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "John Calvin",
-   "Matthew Henry"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill denies that departing and returning can properly be ascribed to an omnipresent God, referring both to sensible communion, and reads the silence of the grave as a dead man's uselessness to those on earth."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Gill: a dead man can make no mention of God's works and is useless to the living; Calvin: David regrets that being taken from the world would rob him of the chance to praise God."
+    "summary": "Keil and Delitzsch have the prayer addressed to a God who has turned away, asking him to rescue a soul in which affliction has taken deep root, and note that the plea rests on the sufferer's longing to go on praising; Ellicott grounds the dread of death in the covenant, treats the grave as long only a magnified grave holding good and bad alike, and argues from that undeveloped doctrine against a late date."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: man is made to glorify God on earth, an end the grave cannot serve; Wesley: 'remembrance' is the public celebration of grace in the land of the living, not the work of the other life."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the plea from the loss God's praise would suffer (Ps. 30:9; Isa. 38:18); sheol a magnified grave where the rephaim 'know not anything,' the undeveloped picture arguing against a late date."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: two senses (the second death's blaspheming, and the body's ended service); soldiers in the field more useful than courtiers, to abide in the flesh more profitable for the church."
+    "summary": "Clarke hears in 'Return' the admission of a backsliding, and finds the mercy in the fact that a backslider may return at all; Wesley confines the remembrance to the celebration of grace in the land of the living, and makes the tears a credit to the greatest spirits rather than a weakness."
    }
   ],
   "debates": [],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Builds a long excursus on sheol as a magnified grave, the rephaim weak shadowy existences less alive even than Homer's shades, and makes the psalm's undeveloped doctrine of the dead an argument against a late date."
+    "voices": [
+     "Charles Ellicott"
+    ],
+    "summary": "Ellicott alone turns the verse into an argument about the history of doctrine and the dating of the psalm, rather than a devotional plea."
    }
   ],
   "themes": [
-   "no remembrance in death",
-   "who shall give thee thanks",
-   "sheol the magnified grave",
-   "praising God in the land of the living"
+   "Return, O LORD, deliver my soul",
+   "in death there is no remembrance of thee",
+   "the grave and the covenant",
+   "I make my bed to swim",
+   "mine eye is consumed"
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: weary of his very groaning, whose many springs are sin, wrath, Satan, and the fear of death; inward groaning wastes the spirits and consumes the flesh."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the drenched couch echoes Homer's Odyssey; Easterns vent freely a grief the colder West is trained to hide."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: it becomes the greatest spirits to relent under God's displeasure; David who could face Goliath melts into tears, with no diminution to his character."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: true penitents weep in secret, unlike the Pharisees who mourned to be seen; sorrow for sin ought to be great sorrow."
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
    }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "weary with my groaning",
-   "my bed made to swim",
-   "tears in the night",
-   "the honesty of penitent grief"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the word carries anger and the sorrow that rises from it; grief, whether indignation at foes or the sense of wrath, vents in tears that weaken and dim the eye."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke renders the eye 'blasted, withered, sunk in my head.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: 'consumed' is sunken, fallen away, the same word as 'vexed' in v.2; grief brings the marks of premature age (Job 17:7; Ps. 31:9)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the eye waxed old 'because of enemies' who rejoiced and misread his tears; the triumphs of the wicked add much to the grief of saints."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "mine eye consumed with grief",
-   "waxed old before its time",
-   "premature age from sorrow",
-   "the scorn of enemies"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
+  },
+  "range": "4-7",
+  "pericope_label": "Return, O LORD, deliver my soul"
  },
  "8": {
   "voices": [
    "John Gill",
    "Matthew Henry",
-   "C.H. Spurgeon",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: a quick passage from a gloomy frame to a comfortable one; the 'workers of iniquity' are open foes or secret courtiers, among whom God's people must dwell (Lot, David in Meshech, the lily among thorns)."
+    "summary": "Gill explains the sudden joy as a frame that can change as quickly for the better as for the worse, identifies the workers of iniquity as open enemies or hypocritical courtiers, and allows the closing verse to be read as a simple future."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry: the man newly sure his lot is among the chosen dismisses the taunting enemies (words the Lord borrows, Luke 13:27), for 'silent tears are not speechless ones'; Spurgeon: joy comes in the morning, the pardoned soul sweeps out the wicked, weeping the eloquence of sorrow understood in heaven."
+    "summary": "Henry marks the abrupt change for the better and reads the dismissal as a recovered assurance that the psalmist's lot is among the chosen rather than with the workers of iniquity, noting that the answer is claimed while the prayer is still being made; Spurgeon turns the relief into exhortation — the harps come down from the willows, and repentance is practical."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the enemies upbraided him to drive him to despair, but the Lord forgave his sins; Wesley: by the workings of grace on his heart he knew his prayer accepted, his tears cries to God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: the morning of revived faith after the night of sorrow; Keil and Delitzsch: even before the plaint ends the light breaks in, confidence flashing thrice, 'hath heard' the fact and acceptance its consequence."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "depart from me, ye workers of iniquity",
-   "the Lord hath heard the voice of my weeping",
-   "the sudden turn to confidence",
-   "the voice in weeping"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the 'supplication' sums all the psalmist had poured out; petitions for grace and mercy offered under the Spirit of grace and supplication, now heard."
+    "summary": "Clarke notes that the enemies had upbraided him with his transgressions to drive him to despair, and prefers to read the last verse as a prayer for their sudden conversion; Wesley reads it the same way and adds that silent tears are no speechless ones."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch: the two tenses set side by side, 'hath heard' stating the accomplished fact and 'will receive' drawing out its consequence."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: 'he has heard... and therefore he will receive my prayer; for he gives, and does not upbraid'; from this one hearing he infers the audience of all his prayers."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the LORD hath heard my supplication",
-   "he will receive my prayer",
-   "the perfect and the future",
-   "from asking to assurance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid"
-   ],
-   "lint": "audit-synthesis-quality/1"
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: 'may they be suddenly converted,' the sense most congenial to Christian principles; Wesley: ashamed of their vain confidence, and 'returning' in repentance to their obedience."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the clause a prophecy, or a wish that no real ill befall them but that the unashamed be brought to repentance, or shamed hereafter before the Judge of quick and dead."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: not conversion but rout; 'return' means to retire discomfited and in failure, as Milton rendered it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: either a prayer for their penitence or a prediction of their ruin, the evil they wished returning on their own heads (cf. v.3)."
+    "summary": "Ellicott figures the turn as morning after a night of sorrow, and glosses the enemies' returning as retiring discomfited in failure rather than repenting."
    }
   ],
   "debates": [
    {
-    "question": "Are the psalm's closing words a sentence of ruin on the enemies or a prayer for their conversion?",
-    "sides": [
+    "question": "Is the last verse a prayer for the enemies’ conversion or for their defeat?",
+    "positions": [
      {
-      "position": "a prayer for their repentance and conversion",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
+      "voices": [
+       "Adam Clarke",
+       "John Wesley"
+      ],
+      "summary": "For their conversion: may they deplore their sins as deeply, may they be suddenly converted — which the original will bear and which is most congenial to Christian principles."
      },
      {
-      "position": "a prediction of their discomfiture and rout",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "left open — either their conversion or, failing that, their ruin",
-      "holders": [
-       "Gill",
-       "Henry"
-      ]
+      "voices": [
+       "Charles Ellicott"
+      ],
+      "summary": "For their defeat: the returning is a retiring discomfited and in failure, seen by the eye of faith as already answered."
      }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "let mine enemies be ashamed",
-   "return and be ashamed suddenly",
-   "conversion or ruin",
-   "the evil returning on itself"
+   "depart from me, all ye workers of iniquity",
+   "the LORD hath heard the voice of my weeping",
+   "a voice in weeping",
+   "let all mine enemies be ashamed",
+   "shame, or sudden conversion"
   ],
   "qa": {
    "v": 1,
-   "standard": "legacy-unversioned",
-   "generated": "2026-08-02",
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-11-29",
    "grade": "A",
    "checks": [
     "length",
     "refs-linked",
     "tags-match",
-    "schools-valid"
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
    ],
-   "lint": "audit-synthesis-quality/1"
-  }
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
+  },
+  "range": "8-10",
+  "pericope_label": "The LORD hath heard the voice of my weeping"
  }
 }
