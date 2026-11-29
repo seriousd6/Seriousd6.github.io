@@ -114005,6 +114005,79 @@
         "20"
       ],
       "note": "Regenerated from the catena as four pericope tiles (1-5, 6-12, 13-19, 20-22) replacing 22 per-verse legacy entries; the old prose was not re-tiled. 645 / 648 / 649 / 644 words. The tiling needed no judgment: Henry's five blocks fall at keys 1, 4, 6, 13 and 20, and the boundaries at 1, 6, 13 and 20 coincide exactly with the chapter's four movements (Job's character and household; the first council and the grant; the four messengers; Job's response). Gregory the Great has blocks at keys 1 and 6, so the latin-fathers witness falls inside the first two tiles and both carry five schools. Voice counts per tile: 7, 6, 5, 6. Keil and Delitzsch are declared on tiles 1 and 4 but NOT on 2 and 3, where their blocks are the quoted verse text plus untranslated grammatical notes with no groundable exposition; the same judgment as at esther 10 and 2chronicles 1. NEGATIVE DATUM worth recording for the JFB sweep: this chapter has NO Jamieson, Fausset and Brown block at all, so excluded_voices is empty on every tile. That is the first chapter in this run's twenty-odd where the residue is simply absent, which means the misalignment does not touch every chapter and a sweep should not assume one donor block per chapter. Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.625 and zip 0.455, no corpus boilerplate; expansions 0.064 to 0.143, all comfortably within the corpus range."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "7"
+      ],
+      "note": "Both Jamieson, Fausset and Brown blocks in this chapter are 2 Chronicles 22 material, not Psalms: key 1 opens 'Ahaziah Succeeding Jehoram, Reigns Wickedly' with the Arab marauders' slaughter of his older brothers, and key 7 has Ahaziah going from Ramoth-gilead to visit the wounded king of Israel at Jezreel on the alarm of Jehu's rebellion. The identification is beyond doubt because I synthesised 2chronicles 22 myself earlier in this same session. Both keys were put on excluded_voices. This is the 24th distinct book in which the JFB donor residue has appeared, and the donor again did not advance monotonically (key 1 and key 7 draw from the same donor chapter rather than consecutive ones). A corpus-wide JFB sweep with deduplication remains the open fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "Ellicott's key-1 block quotes Hushai's counsel as 'from Dan even to Bcersheba' — an OCR substitution of c for e in Beersheba. ent.py flagged 'Beersheba' as absent from the source pool, and because the orthographic gap gives no way to tell a true miss from a typo, I rephrased the item to 'from Dan even to the south' and lost the place name. This is the fourth chapter in this session where ent.py's lack of normalisation cost a true reading (after Judaean/Judaean in 2kings 1, Israelite/Israelitish in 2samuel 9, and Egyptian in 2chronicles 1). Fixing ent.py to NFKD-normalise, map the ae/oe ligatures, and tolerate single-character substitutions in capitalised words would recover these."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "4",
+        "6"
+      ],
+      "note": "Keil and Delitzsch are truncated at 202 and 199 words at keys 4 and 6, both mid-sentence inside a bracketed '(Note:' excursus, so the chapter loses the end of the grammatical argument in both places. This is the 203-word harvester cap, which is corpus-wide and not K&D-specific (13,842 of 141,039 blocks sit at it). Enough survived to ground the ah-of-direction and the Numbers 10:35 items, but the accentuation argument at key 6 had to be reconstructed from a fragment."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott's key-8 block is 1,034 words of which roughly 55 are commentary; the remaining ~980 are site chrome — psalm navigation links, footnotes, a copyright statement, terms of use and privacy links, and a 'report dead links' notice. usable_source_words counts all of it, so this chapter's reported source total is inflated by about 8 per cent and the expansion ratio correspondingly understated. Making usable_source_words discount chrome remains the open fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "Four irreconcilable answers to whose experience the psalm records, all in the keys 1-3 span. Augustine argues from the sleeping-and-rising clause that it is to be understood in the Person of Christ, the undutiful son being the undutiful disciple, and the flight being Christ's departure from the mind of Judas. Calvin accepts the inscription's reference to Absalom's conspiracy as proved by the whole tenor of the psalm, while holding that the titles generally are 'destitute of authority... poor guides to the interpretation of Scripture'. Gill refuses to choose and reads every clause on three levels at once — David, Christ, the saints. Keil and Delitzsch bypass the question by classifying it as a morning hymn of a man cleansed by penitence, and dismiss the evening-hymn opinion as resting 'on grammatical misconception'. All four were carried in the tile."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "2"
+      ],
+      "note": "A clean three-way on Selah, all in one span. Clarke: 'we have nothing but conjecture to guide us', offering an elevation of the performers' voices or a direction to spread the subject out and meditate on it, really a nota bene. Ellicott: it 'must apparently remain for ever what it has been ever since the first translation of the Bible was made — the puzzle of ordinary readers, and the despair of scholars', certainly a musical term, most probably a direction to play loud, with the next most favoured reading its exact opposite. Wesley: 'probably it was a musical note', directing the singer to lift the voice, pause, or lengthen the tune, and placed at remarkable passages to quicken attention."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "4"
+      ],
+      "note": "The plan-fewer-items rule recorded on job 2 worked on the first try here. For tile 2 I listed 21 candidate items from the sources, then planned 13 — about 20 per cent fewer than a 650-word budget at my measured ~50 words per written item would appear to allow — and the first draft came out at 609 words, in window with no cut pass. That is the first tile in this session to need no trimming at all; every previous first draft ran 4 to 32 per cent over. Tile 1 drafted at 746 under the old habit and needed four cut passes. The rule belongs in docs/agents/cow-synthesis-loop.md: count the items, not the words, and plan a fifth fewer than the budget seems to allow."
     }
   ]
 }
