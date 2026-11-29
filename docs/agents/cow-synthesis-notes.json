@@ -113771,6 +113771,106 @@
         "13"
       ],
       "note": "Regenerated from the catena as three pericope tiles (1-6, 7-12, 13-17) replacing 17 per-verse legacy entries; the old prose was not re-tiled. 644 / 491 / 643 words, boundaries following Henry's two blocks at keys 1 and 13 plus a third at v.7 where the night vision begins. Voice counts differ by tile and the reasons are in the chrome note: tile 1 has five voices but no Keil and Delitzsch, whose key-1 block is the book preface and key-2 block bare verse text; tile 2 has four, Gill's only block there being a bare cross-reference stub; tile 3 has four, Gill and Wesley having no block in vv.13-17. Jamieson, Fausset and Brown excluded on all three. FLAG on the middle tile: its recorded expansion is 0.377, the highest I have produced, and the cause is thin SOURCE rather than inflated prose — after excluding the residue the six verses carry only 1,302 usable words, because K&D's two blocks in the span are verse text without exposition and Gill's is a cross-reference. I trimmed the tile from 543 to 491 to bring the ratio down and stopped there rather than cut real attributions from a six-verse span; the audit reports 0% ungroundable attributions and no padding flag, so the figure reflects the source's thinness, not invention. Anyone reviewing expansion outliers should check the source volume before assuming the prose is stretched. Other checks: zero 8-gram overlap between tiles; entity sweep clean (it caught 'Egyptian', which is not in the chapter's pool, and I rephrased); no voice named without a bold declaration; validate-synthesis and validate-data pass; mean TTR 0.615 and zip 0.449."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "2"
+      ],
+      "note": "JFB defect, 40th consecutive chapter, and the CLEAREST instance of the progressive lattice found anywhere: THREE points, at keys 2, 8 and 14, at a perfect six-key stride, carrying successive portions of the same foreign narrative. Key 2 has Micaiah before Ahab, tracing the unwelcome truth to personal enmity and the vision of God consulting his counsellors. Key 8 has Zedekiah, leader of the false prophets, provoked by jealousy at Micaiah's assumed monopoly of inspiration, striking him in the ignominious manner usually done with a shoe. Key 14 has the king of Israel marching to the siege of Ramoth-gilead in a subaltern's uniform, wounded by a random arrow, dying at sunset, and the dogs licking the blood from the washed chariot. That is 1 Kings 22 read straight through in three instalments, six keys apart. All three excluded. The stride and the forward direction both hold here, against the backwards case recorded at esther 5."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "11"
+      ],
+      "note": "GILL IS ABSENT FROM THIS ENTIRE CHAPTER except for a five-word stub at key 11 which reads 'See Introduction to Chapter 9' - a bare cross-reference with nothing behind it, the same defect class as his '1-4.' at 2chronicles 27:9 and the JFB pointer at esther 5:3. Gill normally comments at every key of every chapter in this corpus; here he has effectively nothing. The consequence for the repair is direct: span 12-16 carries three voices and span 18-19 only two, and the chapter as a whole rests on Ellicott's collation with Henry's two blocks. Whether the Gill text for 2 Chronicles 10 was never scraped or was lost is not something the data tree can tell, but it should be checked at source."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "17"
+      ],
+      "note": "THE CATENA HAS NO KEY 17, and this constrains the tiling in a way worth recording. 2 Chronicles 10 has nineteen verses; the source keys run 1 to 16, then 18 and 19. Verse 17 ('But as for the children of Israel that dwelt in the cities of Judah, Rehoboam reigned over them') is simply missing. Because QA.coverage_problems rejects an entry covering a verse the source lacks, a span 12-19 is not available, and the chapter had to be tiled 1-11 / 12-16 / 18-19. That forced the last span to be a two-verse pericope whose genuine content is about 300 words once the 984 words of Ellicott chrome at key 19 are set aside, so the entry sits at 357 words, just above the floor, and runs at a compression above 1.0 against real content. The 'thin' flag was not available either, since it requires 200 or fewer usable source words and the chrome counts toward that measure. Recorded so the short last entry is understood as a consequence of two source defects rather than of haste."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "19"
+      ],
+      "note": "Ellicott page chrome, thirteenth occurrence at exactly 984 words, at Ellicott's last key as the corrected rule predicts. Key 19 declares 1,229 words of which 245 are genuine. Note the compound effect here: this is the chapter's last key, the key that also carries Clarke's closing excursus, and the only key in the span 18-19 with substantial content - so the chrome is doing real damage to the material available for the final pericope, not merely inflating a measurement."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "19"
+      ],
+      "note": "EIGHTH consecutive chapter with inline navigation crumbs inside Ellicott's genuine text, before the Footnotes marker: here '2 Chronicles 2Ch 9 2 Chronicles 2Ch 2 Chronicles 2Ch 11'. Eight for eight since job 26, every time at the key where his commentary for the chapter ends."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "16"
+      ],
+      "note": "Wesley reproduces Henry again, the tenth chapter in which it has been recorded, and for the first time BOTH SENTENCES FALL INSIDE A SINGLE SPAN, which made the duplication a writing problem rather than a curiosity. At key 12 Henry writes 'when public affairs are in a ferment violent proceedings do but make bad worse... Many have been driven to the mischief they did not intend by being too severely dealt with for what they did intend'; at key 16 Wesley writes 'When public affairs are in a ferment, violent proceedings do but make ill worse. Many have been driven to the mischief they did not intend, by being too severely dealt with.' Both keys sit in span 12-16. The sentence is carried once and attributed to Henry, where it originates and where it is fuller; Wesley is therefore not named in that span at all. A reader comparing the entry with the catena will find Wesley apparently dropped, and this note is the explanation. It is also the strongest argument yet for the lint recommended earlier: without it, a writer working quickly would present one thought twice as two independent voices."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "1"
+      ],
+      "note": "A chapter where one voice carries almost everything, which is worth recording as a shape the loop will meet again. Ellicott comments at seventeen of the eighteen keys, and almost all of it is collation against the parallel in Kings - a parenthesis the chronicler left unexplained, an assonance avoided at the expense of the emphasis, singulars for plurals, a redundant expression omitted, a word probably spurious through dittography, the Greek and Syriac and Vulgate weighed against the Hebrew. Against that, Henry has two blocks of reflection, Clarke four short notes and a closing excursus, Keil and Delitzsch a framing paragraph, Wesley three lines, and Gill nothing. The prose therefore had to carry a running textual commentary alongside the theology without letting the collation swamp it, and the method adopted was to gather Ellicott's notes into one sentence per paragraph rather than to take them verse by verse."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "19"
+      ],
+      "note": "Clarke ends the chapter with a political comparison from his own century, and it is carried with that provenance made explicit. After the sound judgment that a few soft words and some remission of the taxes would have secured the people and prevented the shedding of a sea of human blood, and that Rehoboam was a fool who lost his kingdom through folly, he adds that the Stuarts lost the realm of England much in the same way, that by a different mode of treatment the House of Brunswick continues to fill the British throne, and a wish that the thread of its fortune never be undone - closing with two tags from the Latin poets in his own English and an Amen. The judgment on Rehoboam is exegesis; the comparison is Clarke's contemporary politics. Both are in the entry, with the second marked as belonging to his own century rather than to the chronicler's."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "15"
+      ],
+      "note": "A small but real division over how the divine cause is to be stated. Henry puts both halves in one breath and refuses to resolve them: whatever the devices and designs of men, God is by all of them doing his own work and fulfilling what he spoke by Ahijah, and the cause of the king's obstinacy was of God - yet this does not at all excuse Rehoboam's folly nor lessen the guilt of his haughtiness and passion, that God was pleased to serve his own ends by them. Ellicott declines the theology and works the word, rendering it literally as a turn or turning-point of events from with God and noting that it stands isolated in the Old Testament, as does its counterpart in Kings. Clarke takes the middle course and reports the Aramaic, that there was an occasion divinely given. All three carried."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "10",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum, and an unusual case. Three spans, source words 2,105 / 1,041 / 1,291, entries 644 / 502 / 357. Only the first overshot and needed trimming; the second came in at 503 on the first attempt and the third had to be WRITTEN UP to clear the 350 floor, which has not happened before in this sequence. The reason in both later spans is the same: the chapter's genuine content is thin once Gill's absence and the 984 words of chrome are accounted for, so the limiting factor was material rather than discipline. Compression against nominal source is 0.31 / 0.48 / 0.28, but against real content the last span runs above 1.0, which is the honest figure to judge it by."
     }
   ]
 }
