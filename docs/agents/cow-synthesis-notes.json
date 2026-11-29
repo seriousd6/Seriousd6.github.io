@@ -114377,6 +114377,104 @@
         "1"
       ],
       "note": "CORRECTION to the note I filed a few minutes ago, and to the 'N consecutive chapters' counts in my earlier JFB notes. I claimed the JFB intruder had appeared in 42 CONSECUTIVE chapters up to 1chronicles 5 and that psalms 6 ends the streak. The consecutive claim is wrong. A direct count over the source files shows psalms 11, which I synthesised earlier in this same window, has NO Jamieson, Fausset and Brown stream either (its only 'Brown' token is Ellicott quoting Browning's Pippa Passes), and neither does psalms 14. So the streak was already broken before psalms 6, and my earlier '41st/42nd consecutive chapter' labels should be read as 'Nth chapter in which I observed it', not as an unbroken run. What the count across psalms 1-24 does show is cleaner and more useful: a chapter either has a JFB stream (one or two 'Jamieson, Fausset and Brown' heads — psalms 1, 3, 5, 8, 12, 13, 15, 23, 24) or has none at all (psalms 6, 11, 14). There is no chapter with a JFB head that lacks the foreign-chapter defect. The right conclusion is therefore that the defect is UNIVERSAL wherever a JFB stream exists, and that its apparent intermittency is really the intermittency of the stream itself. That makes the six-key stride a property of how a present stream is mis-sought, and it means the extractor investigation should start by asking why some chapters get no JFB stream at all, which is a separate bug from the mis-seeking."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "1",
+        "7",
+        "10",
+        "13"
+      ],
+      "note": "First legacy rewrite of this session. The 17 per-verse legacy-unversioned entries were discarded and the chapter regenerated from the catena as four pericope tiles, keyed on Matthew Henry's three block boundaries (keys 1, 7, 10) with his last block subdivided at 13. The subdivision was deliberate: the span 10-17 carries 9,893 usable source words, and tiling it whole would have compressed the entire epilogue (restoration, the returning kinsfolk, the doubling, the three daughters, the inheritance, the years and the death) into one 650-word tile at an expansion of 0.066. Split at 13 the two tiles run 0.111 and 0.164, both comfortably inside the corpus range."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "10",
+        "16"
+      ],
+      "note": "Both Jamieson, Fausset and Brown blocks in this chapter are 2 Chronicles material: key 10 is 2 Chronicles 20 (Jehoshaphat's fleet wrecked at Ezion-geber, Eliezer's prophecy, the declined partnership with Ahaziah), and key 16 is 2 Chronicles 21 (Jehoram succeeding Jehoshaphat and murdering his brothers). Both keys were put on excluded_voices. This is the 25th distinct book in which the JFB donor residue appears, and here the donor DOES advance monotonically across the two keys (2 Chronicles 20, then 21) within the same book — which is the second clear instance of forward movement, after 2samuel 9, against the backward and cross-book jumps seen in job 2 and psalms 3. So key order sometimes predicts the donor and sometimes does not; no single rule covers the corpus. The corpus-wide JFB sweep with deduplication remains the open fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "2",
+        "5",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "note": "Every one of the twelve Keil and Delitzsch blocks in this chapter sits at the harvester's 203-word cap (195 to 203 words), and most are cut mid-sentence or mid-note: key 5 stops at 'the violence with which he has roughly handled and shaken', key 12 inside a bracketed husbandman's note on she-asses, key 16 inside the Keri discussion. This is the densest instance of the cap I have met — a commentary that supplies the chapter's whole grammatical and lexical argument is truncated at every single verse. Gregory the Great's sole block, at key 1, is likewise cut mid-sentence at 303 words ('we entreat thee, O blessed Job, not to conceal from'), which suggests the cap is not a single fixed number but varies by source. Raising or removing the cap and re-harvesting K&D, Gregory, Cyril, Basil and Gill remains the open fix."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "8"
+      ],
+      "note": "Keil and Delitzsch's key-8 block names its opponents only in abbreviation — 'Schlottm., like Ew., translates' — so the full names Schlottmann and Ewald are absent from the chapter's source pool. ent.py flagged both when I expanded them, and because the abbreviation gap gives no way to distinguish an expansion from an invention, I rewrote the item to carry the dispute without the names ('refusing the rendering sincere, which would make it speak of Job's inward truthfulness'). Ewald is attested in full elsewhere in the corpus (Ellicott quotes him by name in psalms 3), so the loss here is purely an artefact of this chapter's pool. ent.py should expand common commentator abbreviations, or at least not flag a capitalised word whose first four letters match an abbreviation in the pool."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "17"
+      ],
+      "note": "Ellicott's key-17 block is 1,213 words of which roughly 330 are commentary; the remainder is site chrome — chapter navigation, footnotes, a copyright statement, terms-of-use and privacy links. This is the second instance in two chapters (after Ellicott's key-8 block in psalms 3, where 980 of 1,034 words were chrome), which suggests the chrome is appended systematically to Ellicott's LAST block in a chapter rather than appearing at random. That makes it cheap to detect and strip. Until it is, usable_source_words over-counts and the expansion ratio under-reports: this chapter's tile 4 reads 0.164 but is nearer 0.19 on commentary alone."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "7"
+      ],
+      "note": "Four distinct accounts of WHY the three friends were condemned, no two reducible to each other. Ellicott: the verdict rests on the tone and spirit of what they said rather than on their actual words, many of which are 'conspicuous for their wisdom, truth, and beauty' — they thought 'the cause of God had need to be upheld at all risks, and that it might even be required to tell lies for God'. Clarke, citing Peters at length: the whole difference turns on the doctrine of a future state, the friends misrepresenting providence by confining reward and punishment to this life, while Job's view that good and evil are 'dealt out here promiscuously' is 'the best moral argument that mankind have ever had to believe in a life to come'. Wesley: the sentence is comparative, not absolute — Job was merely less to be blamed. Keil and Delitzsch: the dispute is lexical, the word meaning what is correct (straight, stable) and not what is sincere, so the verdict concerns objective truth rather than the friends' honesty. All four are carried in tile 2."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "1",
+        "7",
+        "10",
+        "13"
+      ],
+      "note": "The item-budget rule needs restating in per-chapter terms. On psalms 3 my written items averaged about 50 words and a planned 13 items landed at 609 on the first draft. On job 42 the same count of planned items produced 824, 897 and 893-word drafts, because these sources are discursive (Henry at 2,010 and 3,778 and 4,295 words per block, Clarke quoting Peters for 300 words at a stretch) and the written item averaged 70 to 75 words. The usable rule is therefore not a fixed item count but a two-step measurement: draft one item, measure it, then divide the 620-word target by that figure and plan that many. At 50 words per item that is 12 items; at 75 it is 8. Planning 13 at 75 words guarantees a 30 per cent overrun and three or four cut passes, which is exactly what happened on all four tiles here."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "job",
+      "chapter": "42",
+      "verses": [
+        "5"
+      ],
+      "note": "Wesley's key-5 gloss reproduces Henry's formula on the same verse almost verbatim: Henry has 'our knowledge of divine things as far exceeds what we had before as that by ocular demonstration exceeds that by report and common fame', and Wesley has 'our knowledge of Divine things as far exceeds what we had before, as knowledge by ocular demonstration, exceeds, that by common fame'. I declared Wesley in tile 1 on the strength of his distinct items at keys 2 and 4 (the challenge returned in way of submission) and deliberately did not carry this one, since reporting it alongside Henry's would present one witness as two. This is a further instance of the Wesley-on-Henry dependence already recorded in several books; a paraphrase-tolerant de-duplicator running per chapter would catch it mechanically instead of relying on my noticing."
     }
   ]
 }
