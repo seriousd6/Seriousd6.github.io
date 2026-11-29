@@ -113137,6 +113137,50 @@
         "11"
       ],
       "note": "DRAFTING RULE, fourth datum, and a negative result I should record honestly. After writing the esther 1 note that the cure for overrun is to budget words per item and hold it while writing, I drafted all three job 2 tiles and every one overran: 757 (16.5% over), 762 (17.2%) and 788 (21%). In each case I had written out an explicit item plan AND an explicit per-item allowance of 38 words, and in each case the items came out at 45 to 50. So the allowance is not reliably self-enforcing at drafting time, at least not for me across consecutive tiles. All three were brought into window by DELETING whole items (three per tile, plus a few phrase trims) with no loss I could detect in the result, which suggests the real lesson is simpler and more robust than the one I wrote before: plan about 20 per cent FEWER items than the budget seems to allow, because the written item will come out longer than the planned item. Deleting an item also costs more than it looks: twice in this run, and once in esther 1, the deleted sentence carried a voice's first bold mention, so the declaration had to be moved or the voice silently lost its tag. The scratchpad verifier catches that, but only because the check is still in the chain; it is worth keeping."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "BOOK-PREFACE CHROME: the rule is FIRST CHAPTER OF A BOOK, not key 1 generally, and it affects BOTH Clarke and Keil and Delitzsch. Third consecutive first-chapter in this run. Here Clarke's key-1 block opens 'In the preface to the First Book of Kings, I have spoken at large concerning both these books...' and runs on through the span of years covered, the character of the two kingdoms and the place of Elijah and Elisha, before any word on verse 1; K&D's key-1 block is 'Introduction Contents- and Character- Origin and Sources- of the Books of the Kings', a discussion of the division of the book by the Alexandrian translators and the 455 years it covers, truncated by the 203-word harvest cap before reaching the verse. The same pair did the same thing at ezra 1 and esther 1. The contrast that fixes the rule: job 2 is NOT a first chapter, and there Clarke's key-1 block is the chapter's own ARGUMENT LIST (a verse-range summary of the chapter) while K&D have no key-1 block at all. So there are two distinct first-key chrome variants and they are predictable from position in the book: book preface at chapter 1, chapter argument list thereafter. A harvester fix can therefore be targeted: for the first chapter of each book, split Clarke's and K&D's opening block at the first verse-lemma marker and discard what precedes it; for later chapters, strip Clarke's leading argument list. Until then usable_source_words overstates every book's first chapter."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "1",
+      "verses": [
+        "3",
+        "9",
+        "15"
+      ],
+      "note": "JFB global-misalignment invariant, TWENTIETH book. All three Jamieson, Fausset and Brown blocks in this chapter hold 1 Samuel 28 material (Saul finding the legitimate channels of communication with Heaven shut against him, the search for a woman with the forbidden powers, 'the fountain of the circle' on the far side of the Gilboa range opposite Tabor) with nothing on Ahaziah, Baal-zebub or Elijah. 1 Samuel precedes 2 Kings canonically, as the invariant requires. Two further details worth recording: the blocks at keys 9 and 15 are BYTE-IDENTICAL to each other, which is the second chapter where a residue block is duplicated verbatim at two different keys (the first was 1samuel 16, keys 14 and 20) — so a sweep should deduplicate before counting donors; and the three blocks here all share one donor chapter, unlike job 2 where one chapter drew on two different donors out of canonical order. Declared excluded_voices on all three tiles, since the blocks fall at keys 3, 9 and 15 and so land in every span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "1",
+      "verses": [
+        "13"
+      ],
+      "note": "DUPLICATION, instance 31: Wesley's key-13 block is Henry's sentence. Wesley: 'There is nothing to be got by contending with God: if we would prevail with him, it must be by supplication. And those are wise who learn submission from the fatal consequences of obstinacy in others.' Henry: 'There is nothing to be got by contending with God: if we would prevail with him, it must be by supplication; if we would not fall before God, we must bow before him; and those are wise for themselves who learn submission from the fatal consequences of the obstinacy of others.' Wesley's other blocks here are his own, including the best thing he says in the chapter (the co-regency solution to the chronological crux at verse 17, and the observation that the king durst not lay hands on the prophet). I attributed the supplication thought to Henry and declared Wesley from his own matter. This is consistent with the heuristic in the job 2 note: the derivative Wesley block sits inside the span of a wide Henry block (Henry's key 9 covers vv.9-18), which is where a de-duplicator should look first."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "2kings",
+      "chapter": "1",
+      "verses": [
+        "1",
+        "9",
+        "13"
+      ],
+      "note": "Regenerated from the catena as three pericope tiles (1-8, 9-12, 13-18) replacing 18 per-verse legacy entries; the old prose was not re-tiled. 648/646/642 words, six voices bold-declared in every tile, four schools per tile (grammatical-historical several, wesleyan-arminian several, reformed single, puritan-evangelical single), with Jamieson, Fausset and Brown excluded on all three. Boundaries follow Henry's two blocks at keys 1 and 9 plus a third at v.13 where the narrative turns on the surviving captain. Checks run: zero 8-gram overlap between tiles; entity sweep clean; no voice named without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.627 and zip 0.452, no corpus boilerplate. Three disagreements preserved: the meaning of Baal-zebub (Clarke and Wesley the averter of flies, Keil and Delitzsch the god represented AS a fly, Ellicott divination by flies), whether the destruction of the two companies can be defended (Clarke on the declarative force of Elijah's words, Wesley on motive, Ellicott setting the moral question aside as irrelevant, Henry on inflexible justice), and the accession date at v.17 (four different reconciliations). One note for the tooling: ent.py again flagged a word I had taken from the source, 'Judaean', because Ellicott prints it with the ae ligature; I rephrased rather than carry a form the checker cannot verify, but this is the third chapter where the ligature gap has cost a true reading."
     }
   ]
 }
