@@ -113181,6 +113181,126 @@
         "13"
       ],
       "note": "Regenerated from the catena as three pericope tiles (1-8, 9-12, 13-18) replacing 18 per-verse legacy entries; the old prose was not re-tiled. 648/646/642 words, six voices bold-declared in every tile, four schools per tile (grammatical-historical several, wesleyan-arminian several, reformed single, puritan-evangelical single), with Jamieson, Fausset and Brown excluded on all three. Boundaries follow Henry's two blocks at keys 1 and 9 plus a third at v.13 where the narrative turns on the surviving captain. Checks run: zero 8-gram overlap between tiles; entity sweep clean; no voice named without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.627 and zip 0.452, no corpus boilerplate. Three disagreements preserved: the meaning of Baal-zebub (Clarke and Wesley the averter of flies, Keil and Delitzsch the god represented AS a fly, Ellicott divination by flies), whether the destruction of the two companies can be defended (Clarke on the declarative force of Elijah's words, Wesley on motive, Ellicott setting the moral question aside as irrelevant, Henry on inflexible justice), and the accession date at v.17 (four different reconciliations). One note for the tooling: ent.py again flagged a word I had taken from the source, 'Judaean', because Ellicott prints it with the ae ligature; I rephrased rather than carry a form the checker cannot verify, but this is the third chapter where the ligature gap has cost a true reading."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "4"
+      ],
+      "note": "THE CHAPTER'S LARGEST DISAGREEMENT, and it runs across three spans, so a reader meeting only one of them would never see it. Was Saul a suicide? Keil and Delitzsch, at verse 1, say he put an end to his life without either repentance or remorse, to escape the disgrace of being wounded and abused by the foe. Ellicott, at verse 6, treats the death as one of the very rare instances of self-destruction among the chosen people, almost unknown in Israel, and spends a long note on how the king should be judged for it. Clarke, at verse 13, asks the question outright - 'Was not Saul a self-murderer?' - and answers, 'I scruple not to answer, No', on the ground that he was to all appearance already mortally wounded when he begged his armourbearer to extinguish the remaining spark of life. Clarke's position depends on his reading of verse 3, where he alone takes the archers to have wounded the king mortally while the others read only terror. All three positions are carried, with Clarke's verdict placed in the last span where he states it."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "3"
+      ],
+      "note": "The same piece of evidence used in opposite directions, which is rare enough to record on its own. The question is whether the verb at the end of verse 3 means that Saul was sore WOUNDED or sore AFRAID. Keil and Delitzsch argue for alarm, note that the ancient versions which make the archers wound him in the abdomen derive the word from another root and render the rest freely, and add that a man too severely wounded to kill himself would not have needed to ask his armourbearer to do it. Clarke argues for a mortal wound and reaches it from the same request: had Saul not been grievously wounded and beyond hope of recovery, he would never have wished to be dispatched, since he might have fought on or escaped. Ellicott sides with alarm and names Gesenius, Keil and Lange as agreeing. Both inferences from the armourbearer are carried, side by side, because the evidence genuinely cuts both ways."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "disagreement",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "12"
+      ],
+      "note": "Whether the men of Jabesh burned the bodies at all. Ellicott states the difficulty at its sharpest: burning a corpse was never the custom in Israel and was restricted to criminals convicted of crimes of the deepest dye, the Jews in all cases burying their dead, which is why the Aramaic paraphrase takes the words of a solemn burning of spices - a ceremony performed later at the funerals of some kings of Judah. He rejects that escape, because the language used in those other cases is different and here it is expressly said that they burnt them; the flesh only was burned and the bones reverently kept. Clarke reaches the same conclusion from practicality: they could not have buried the bodies near Beth-shan without discovery and embalming was impossible in that condition, so burning was the only honourable disposal left. Both the paraphrase's reading and its rejection are carried."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "5"
+      ],
+      "note": "JFB defect, 36th consecutive chapter, single lattice point. Key 5 carries 20 words on Judges 6 (Gideon, whose transaction was not entered on till the night after the vision). The six-key lattice would put the next point at key 11, where JFB is absent. Excluded from span 4-6. The emission remains intermittent while the stride holds: 1samuel 29 and esther 7 fired two points six apart, job 26 two points twelve apart with the middle empty, 2samuel 4 and this chapter one point only."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "13"
+      ],
+      "note": "Ellicott page chrome, and the THIRD distinct variant of the payload. Key 13 declares 2,567 words, of which 1,461 are genuine (including Clarke's 741-word closing verdict on the reign) and 1,106 are the navigation and footnote template. The tally now stands at 984 words eleven times, 1,032 once (job 26:14), 1,083 once (2samuel 4:12) and 1,106 once (here). Four distinct lengths in fourteen measurements: the 984 figure is modal, not canonical, and any strip rule must anchor on the 'Footnotes:' marker alone."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "4"
+      ],
+      "note": "Key 4 is worth noting as a counter-example to the chrome pattern: it declares 1,443 words with NO 'Footnotes:' marker at all, and Ellicott's 1,205 words there are entirely genuine commentary - the Doeg tradition, the description of the war sword, three motives for the armourbearer's refusal, the Amalekite's rival account with both ways of taking it, the rarity of suicide in Israel, and the divided judgments of theologians on Saul. A large Ellicott block mid-chapter is therefore not evidence of chrome; only the last key of a chapter has carried it in every instance so far."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "1"
+      ],
+      "note": "Henry block-keying: 1,654 words at key 1 and 1,419 at key 8, nothing at the other eleven keys. The key-1 block runs through verse 8 and the key-8 block through verse 13, so each covers roughly half the chapter. Both happen to fall at span heads under the tiling used here. The chapter-alignment check added after 2chronicles 27 was run and came back clean: both blocks are genuinely on 1 Samuel 31."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "8"
+      ],
+      "note": "Wesley cites Henry BY NAME here, which is new and bears directly on the Wesley-abridging-Henry pattern recorded across seven chapters. At key 8 Wesley's whole entry reads: 'The scripture, as Mr. Henry well observes, makes no mention of the souls of Saul and his sons, what became of them after they were dead: secret things belong not to us.' Elsewhere - esther 7 twice, and five earlier chapters - he reproduces Henry's sentences without attribution. So the dependence is not concealed as a rule, which makes the unattributed cases look like compression of a known source rather than anything worse, and strengthens the case for a lint that flags the overlap rather than treating it as a fidelity problem."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "11"
+      ],
+      "note": "A plain factual disagreement about distance, carried because it cannot be resolved from the catena. Gill puts Jabesh-gilead about eight miles from Beth-shan, citing Fuller; Ellicott puts it perhaps fourteen, on the road from Pella to Gerasa, and identifies the site with ruins near a wadi running down to the east bank of Jordan. Both figures are given in the prose without adjudication."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "13"
+      ],
+      "note": "Clarke's closing verdict on Saul's reign, 741 words at the chapter's last key, is the only sustained assessment of the kingship anywhere in this chapter and is worth flagging for its own sake. He calls it a troublesome and almost a useless reign, begun when a king was chosen in opposition to the will of the Most High; grants that Saul was at first humble and conducted himself with propriety; traces the souring of a temper that was peevish and often outrageous into something at times wholly carried away; names the murder of the priests at Nob as the worst act of his life; allows that he was chosen as a general rather than a civil governor and as a general was courageous, prompt and decisive; and concludes that he was on the whole a good man in private life but a bad king, because he tried to reign independently of the constitution and assumed an office belonging to the priests alone. Carried in compressed form in the last span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "1"
+      ],
+      "note": "Ellicott quotes three poets in this one chapter - Dante on the barrenness called down on Gilboa, Aytoun twice (on the followers of a Scottish king falling round him at Flodden, and on good deeds that cannot die), and Stanley's prose description of the field - besides Herodotus on the temple at Askelon. None of it is exegesis and none was carried except where it restates a point he also argues plainly. Recorded because his literary citations are a consistent feature of this source and a writer who tried to carry them would blow the word band without adding a position."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "1samuel",
+      "chapter": "31",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum. Four spans, source words 3,760 / 1,789 / 3,202 / 3,292, first drafts 792 / 773 / 892 / 829 against a 650 ceiling - every span overshot, and by more than in any previous chapter of this sequence. The reason is that this chapter has no thin voice: Clarke and Ellicott both comment substantially at eleven or twelve of the thirteen keys, Henry supplies 3,000 words, and Keil and Delitzsch six keys. Cuts were made by dropping whole sub-threads throughout: Clarke's Brutus and Cassius parallel, Ellicott's field description and his Askelon weighing and his Beth-shan topography, Gill's oak-and-resurrection parallel and his note on heathens hanging up their own arms, Clarke's Goliath comparison where it duplicated Gill's. Note also that 'brief' tripped the local THINTALK lint in the phrase 'rallied for a brief space' - a false positive, fixed by writing 'a short space'."
     }
   ]
 }
