@@ -113455,6 +113455,38 @@
         "1"
       ],
       "note": "Calibration datum, and the most lopsided chapter in this sequence. Key 1 holds 3,911 of the chapter's 7,717 usable source words - half the chapter at one of six keys, with eight voices commenting on the first verse - while keys 3 and 4 together hold 1,038. The tiling therefore could not be balanced: spans 1-2 / 3-4 / 5-6 carry 4,454 / 1,038 / 2,225 nominal source words, and after the 1,272 words of chrome are removed from key 5 the last span has under a thousand words of real content. Entries were written at 617 / 575 / 578 rather than the usual 645, deliberately short of the ceiling, because at 650 the middle span would have run at a compression of 0.63 against its source and the last at 0.68 against its real content. This is the same problem as 2chronicles 27 from the other direction: there the fix was fewer spans, here it is shorter entries, since the psalm's three movements are worth keeping as three pericopes."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "22",
+      "verses": [
+        "11"
+      ],
+      "note": "JFB global-misalignment invariant, TWENTY-SECOND book. This chapter's sole Jamieson, Fausset and Brown block sits at key 11 and holds 2 Kings 7 material — the lepers at the deserted Syrian camp, who after appeasing their hunger and secreting what valuables they could carry were smitten in conscience and hastened to publish the discovery in the city — with nothing on Athaliah, Jehoshabeath or the hiding of Joash. 2 Kings precedes 2 Chronicles canonically, as the invariant requires. At 36 words this is among the shortest residue blocks recorded, after the seven-word fragment at esther 1 key 16. Declared excluded_voices on the key-10 tile, where the block falls in span."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "22",
+      "verses": [
+        "2",
+        "9"
+      ],
+      "note": "A chapter with TWO textual cruxes on which the voices divide usefully, and with one voice taking opposite methodological positions on them — worth preserving rather than smoothing. (1) The age at accession, where the Hebrew gives forty-two: Clarke says Ahaziah might have been twenty-two but could not have been forty-two without being two years older than his own father, traces the error to the confusion of the letters for forty and twenty (easier still in the ancient characters now called Samaritan), and refuses to harmonise — 'both readings cannot be true, and any attempt to reconcile this in Chronicles with that is equally futile and absurd'. Keil and Delitzsch agree it is an orthographical error and prove it by arithmetic from Joram's reign. Ellicott calls it a plain error of transcription. Gill surveys and rejects three proposed reconciliations. Henry records the solution that the forty-two is the MOTHER'S age, the original reading 'he was the son of forty-two years', and thinks her age justly put for his in reproach, since she managed him and in effect reigned. Wesley adds the manuscript evidence, including the ancient Syriac copy kept at Antioch. (2) The death of Ahaziah, where Chronicles has him hid in Samaria, caught and brought to Jehu, while Kings has him flee by the garden palace, be smitten beside Ibleam and die at Megiddo. Here Ellicott declines to harmonise on principle — 'such divergences are valuable, because they help to establish the independence of the two accounts' — whereas CLARKE, who refused all reconciliation on the number, now refers the reader to his own note in Kings 'where the accounts are reconciled'. That inconsistency within one voice is itself the interesting datum, and I kept both positions in the prose rather than choosing between them."
+    },
+    {
+      "at": "2026-11-29",
+      "kind": "fidelity",
+      "book": "2chronicles",
+      "chapter": "22",
+      "verses": [
+        "1",
+        "10"
+      ],
+      "note": "Regenerated from the catena as two pericope tiles (1-9, 10-12) replacing 12 per-verse legacy entries; the old prose was not re-tiled. 645 and 578 words, boundaries following Henry's two blocks at keys 1 and 10, which coincide with the chapter's two movements (Ahaziah's reign and death; Athaliah's massacre and the hiding of Joash). Tile 1 carries five voices and four schools; tile 2 four voices and three schools, since Gill has no block in vv.10-12. John Wesley is NOT declared on either tile: his three blocks total 161 words, and what is in them on the age crux duplicates the manuscript argument Clarke and Keil and Delitzsch make more fully, while his key-4 and key-9 notes are single clauses. Rather than declare a voice on a clause I left him out and let wesleyan-arminian stand as single on Clarke — the same judgment as at esther 10 and ezra 1, where Wesley's blocks were derivative. Checks run: zero 8-gram overlap between tiles; entity sweep clean against the chapter source pool plus KJV; no voice named in prose without a bold declaration; validate-synthesis and validate-data pass; quality audit 0 defects, 0% ungroundable attributions, mean TTR 0.635 and zip 0.448. Clarke's key-1 block again opens with the chapter's own argument list, as the non-first-chapter chrome variant predicts, and Ellicott's key-12 block carries the chapter-final footer payload."
     }
   ]
 }
