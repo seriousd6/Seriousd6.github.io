@@ -115693,6 +115693,90 @@
         "1"
       ],
       "note": "Calibration datum for a GENEALOGY chapter, which behaves unlike anything else I have tiled. 1chronicles 8: 40 verses, 34 source keys, 8,628 usable source words, six interior gaps and six keys holding nothing but connective stubs. The commentary is concentrated at three keys — 1 (1,152 words), 33 (771) and 40 (1,586) — while twelve keys carry under 100 each. Only THREE spans were available (1-4 / 6-20 / 28-40), not because finer tiling would be worse but because the gaps forbid it, and they came in at 638 / 602 / 633 words for about 1,873 against 8,628 of source, 0.14x to 0.37x. The lesson is the reverse of matthew 15's: there, fine tiling was the lever and I could choose it; here the source's own damage fixes the tiling, and the only choice left is which stubs to omit. A genealogy chapter should therefore be sized by its CONTIGUOUS RUNS, not by its key count, before deciding how much work it is."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott's last block in the chapter (key 8, 1,031 words) is harvester chrome: about 42 words of real comment ('And whatsoever passeth' is more poetical than 'the fish of the sea who pass'; paths of the seas compared with Homer's wet ways; the repetition binding the poem as in a wreath is its one touch of art), followed by chapter navigation, Footnotes, Copyright Statement, StudyLight boilerplate, raw inline CSS and several kilobytes of inline JavaScript. This is the NINTH consecutive chapter with the identical defect (psalms 3, job 42, psalms 14, 2kings 4, 2chronicles 21, psalms 12, psalms 24, esther 3, psalms 8) and the worst ratio seen so far: 42 usable words of 1,031. It is always his LAST block in the chapter and never any other, and the chrome run is stable at 980-995 words. Patch: truncate an Ellicott block at the first chapter-navigation run, 'Footnotes', 'Copyright Statement', or inline CSS rule. A tenth instance adds nothing to the case."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "1",
+        "2",
+        "4",
+        "7"
+      ],
+      "note": "The harvester cap is NOT a Keil and Delitzsch problem: it is a 203-word truncation that applies to four sources corpus-wide. A scan of every block in data/commentary/cow (regex-split on <h3>/<h4>/<strong> headers, counting visible words) gives: Keil and Delitzsch 9,732 blocks landing at 200-204 words and ZERO above 204; John Gill 2,952 at the cap and ZERO above; Cyril of Jerusalem 807 at the cap and ZERO above; Theodoret of Cyrrhus 42 at the cap and ZERO above. Every other source has plenty of longer blocks (Calvin 9,035 over 204, Ellicott 5,238, Clarke 4,678, Henry 4,153, Barnes 3,825), so their handful of ~203-word blocks is coincidence. In this chapter all four K&D blocks (keys 1, 2, 4, 7) stop at exactly 203 words mid-sentence, and Gill's two longest blocks (keys 4 and 5) stop at 202; Clarke's 752- and 1,539-word blocks and Henry's 2,102-word block come through whole. Gill is one of the corpus's most-used voices, so this is roughly 13,500 truncated blocks, not the K&D-only defect recorded for the last six chapters. What it costs here: K&D key 2 breaks off inside the syntax of verse 3, K&D key 7 breaks off mid-sentence in 'shows us how the New Testament application to', and Gill keys 4 and 5 break off at 'marvellous thing that God should be mindful of' and 'which might be made against what had been'. Raising or removing the cap and re-harvesting these four sources is the single highest-value repair available to the queue."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "1",
+        "7"
+      ],
+      "note": "JFB residue, 30th distinct book affected. Keys 1 and 7 carry Jamieson, Fausset and Brown prose belonging to 2 Chronicles 24: key 1 is Jehoiada's burial among the kings ('Among the Hebrews, intramural interment was prohibited in every city but Jerusalem...as in the case of Jehoiada. 2Ch 24:17-22. Joash Falls into Idolatry.'), and key 7 is Joash's decline after Jehoiada's death and the princes' petition to worship in high places. Both are displaced prose, not cross-reference stubs, and both come from the same donor chapter, so the donor here is uniform within the chapter even though it is not uniform across the corpus. Handled by declaring excluded_voices ['Jamieson, Fausset and Brown'] on tiles 1 and 3."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "6"
+      ],
+      "note": "Ellicott and Keil and Delitzsch independently reach the same image for the psalm's form: Ellicott calls the repetition of the first thought, 'binding the contents together as in a wreath', the one touch of art the poem displays, and K&D say the psalmist can repeat his opening thought in a wider meaning and 'weave his Psalm together, as it were, into a wreath'. Neither cites the other. Recorded as a convergence rather than a borrowing; the prose says they reach the image independently."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "3"
+      ],
+      "note": "Clarke and K&D argue the same conclusion from the same silence by different routes, and the two arguments land in different tiles because they sit in different source keys. K&D (key 1, so tile 1) infer from the absence of the sun in verse 3 that Psalm 8 is a hymn of the night, following Psalm 6 and its pendant Psalm 7. Clarke (key 3, so tile 2) argues the omission is deliberate art: the moon and stars could not have appeared had the sun been present, and the sun would have afforded 'but one object and one idea'. Clarke also records the dissent, Bishop Horsley calling the omission certainly strange and he and Dr. Kennicott showing how the text might be mended. Henry gives the plainest version, a night-walk by moonlight. No verbal overlap between the tiles (8-gram shingle check: 0)."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "9"
+      ],
+      "note": "Clarke's key-9 block (1,539 words) prints the whole psalm in Latin, Middle English translation and Middle English paraphrase from the 'ancient Latino-Scotico-English Psalter', the same feature met at psalms 12 keys 1, 2, 4 and 8 and 2kings 4 key 7. It is genuine source text but unusable at this register, so it is carried in substance only: the paraphrase has the prophet 'in louing bygynnes', calls the name 'the ioy and the fame of thi name Ihesu', says God is more worthy of worship 'than any Aungel or haly Saule may thynk', and reads the sucklings as those who 'gladdely resayves the lare of haly Kyrk theare moder'. It appears to be a Psalms-specific feature of the Clarke harvest."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "1"
+      ],
+      "note": "Tiling follows Henry's blocks, which here sit at keys 1 and 3, giving the cut after verse 2; the second cut, after verse 5, is the psalm's own turn from the question 'what is man' to the dominion that answers it, and it coincides with the end of Ellicott's and Gill's verse-by-verse runs. Source words per tile: 1-2 = 5,570 usable, 3-5 = 4,895, 6-9 = 3,404. Wesley has 61 words in the whole chapter, all at key 1, so wesleyan-arminian is Clarke alone in tiles 2 and 3; Augustine has 303 words at key 1 only, so latin-fathers appears in tile 1 only. Per-item length was planned at the density rule recorded on esther 3: tile 1 runs nine items because it must introduce nine voices, tiles 2 and 3 run nine and ten; one cut pass each, then a second pass of one to three words per tile after ref-linking, which adds a word wherever a linked reference is followed by punctuation."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "8",
+      "verses": [
+        "5"
+      ],
+      "note": "Gill's reading of verses 4-5 is wholly Christological and is recorded as such: he denies the man can be mankind in general, or Adam innocent (who could not be called Enosh, a frail, weak, sickly mortal man, nor the son of man), or Adam's posterity (since all things are not put in subjection to them), and takes it of the man Christ Jesus. His 'than Elohim, than God, as this word usually signifies' is the same philological judgment Ellicott reaches from the other side, and the prose sets the two positions in the same debate rather than merging them."
     }
   ]
 }
