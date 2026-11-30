@@ -115474,6 +115474,102 @@
         "7"
       ],
       "note": "Best length control of the session, and the first chapter where every tile needed only ONE cut pass. First drafts: 743 for 13 items, 743 for 12, 753 for 11 — about 57, 62 and 68 words per item, against a target of 45 to 55. Overruns of 20, 20 and 21 per cent, the most consistent figures I have produced, down from 25 to 40 per cent on 2chronicles 21 and 30 per cent on 2kings 4. What changed is that I applied the one-proposition constraint to the STANDALONE items, which the psalms 12 note identified as the place it was still being broken, while keeping the half-length budget for dispute clusters (the five readings of the earth founded on the seas, the three readings of everlasting doors, the two emendations of O Jacob) — those came in at 35 to 45 as intended. The residual 20 per cent is now evenly spread rather than concentrated, which suggests it is the register itself rather than a specific habit: an attribution plus two clauses in this prose style simply runs nearer 60 words than 50. A successor should therefore plan ten items per tile, not twelve."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "7",
+        "12"
+      ],
+      "note": "Legacy rewrite. Henry's two blocks (keys 1 and 7) gave a 1-6 / 7-15 split, but I subdivided the second at key 12 because 7,953 usable source words in one tile would have compressed to an expansion of 0.082. The cut at 12 follows the chapter's own break, between the bargain struck with the king and the drafting and dispatch of the decree, and it gave three tiles at 0.179, 0.129 and 0.216. Worth noting as the second case this session (after 2kings 4) where a Henry block had to be subdivided on word count rather than on structure, and in both cases the chapter's internal break supplied the cut."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "FIRST chapter in this session with no Jamieson, Fausset and Brown blocks at all: excluded_voices is empty on all three tiles. Across the sixteen chapters I have tiled this window the residue appeared in every single one, in 29 distinct books, so its absence here is a genuine data point rather than an oversight — I checked the survey and the split output both. The voice bench is also unusually narrow: six voices and no patristic or reformed-confessional presence (no Augustine, no Calvin, no Spurgeon), so three of the four schools are carried by one or two voices each and the chapter's disagreements run between Clarke, Ellicott, K&D and Wesley rather than across centuries."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "15"
+      ],
+      "note": "Ellicott's key-15 block is 1,029 words of which 37 are commentary — under four per cent, the worst ratio yet recorded, beating psalms 24's 45-of-1,022. EIGHTH consecutive chapter with the defect, and in all eight it attaches to Ellicott's LAST block in the chapter and to no other block anywhere. The signature has not varied once in eight chapters: roughly 990 words of footer every time. There is nothing further I can usefully add by recording a ninth instance; the patch is specified in the psalms 12 and 2kings 4 notes and needs implementing rather than re-evidencing."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6",
+        "7",
+        "8",
+        "9",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "note": "ALL THIRTEEN Keil and Delitzsch blocks in this chapter sit at the harvester's cap (197 to 203 words). This is the sixth chapter in a row with the same finding, and the running count across those six is 65 of 67 K&D blocks truncated. Here the cost is concentrated at key 15, where their argument breaks off in the middle of the question they raise about why the decree was published a year early — the question survives in the fragment but their answer does not, so the tile could carry the puzzle and not the solution. That is the clearest single example I have of the cap destroying an argument rather than merely clipping it."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "8"
+      ],
+      "note": "A BETTER FIX for the ent.py orthography gap, found by accident and worth recording because the old workaround cost real readings. Ellicott's key-8 block has 'knew no king but Cæsar' with the ae ligature, so when I wrote 'Caesar' in the prose ent.py flagged it as absent from the source pool — the same class of false positive as Judaean/Judæan in 2kings 1, Israelitish in 2samuel 9, and Bcersheba in psalms 3, each of which I handled by rephrasing and losing the reading. This time I wrote the ligature itself as an HTML entity (C&aelig;sar), which matches the pool exactly, satisfies the entity sweep, and renders correctly on the page. That is strictly better than rephrasing: it keeps the author's word. The rule for a successor: when ent.py flags a capitalised word, check the source for a ligature or archaic spelling first and reproduce it as an entity, and only rephrase if the source form is a genuine OCR corruption such as Bcersheba."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "Two disagreements run the length of the first pericope. On the title Agagite: Clarke supposes Haman 'some descendant of that Agag, king of the Amalekites, spared by Saul, but destroyed by Samuel', and finds in it a motive for his antipathy; Wesley states it without hesitation as 'an Amalekite of the royal seed of that nation, whose kings were successively called Agag'; Henry agrees, citing Josephus. Ellicott doubts the whole identification: 'his name, as well as that of his father and his sons, is Persian', and 'it is hard to see how, after the wholesale destruction of Amalek... any members should have been left of the kingly family, maintaining a distinct tribal name for so many centuries' — noting that one Greek apocryphal addition calls Haman a Macedonian instead. On the reverence demanded, four voices give four different arguments for the same conclusion: Clarke from the two Hebrew verbs, the first a civil bow no Jewish law forbade and the second a prostration 'flat on the earth, with the hands and feet extended, and the mouth in the dust'; Wesley from the superfluity of commanding a civil respect 'which of course they used', with the Greeks' refusal to the Persian kings and Timocrates put to death by the Athenians for paying it to Darius; Ellicott from the fact that the objection 'elicits from him the fact that he was a Jew'; and K&D by elimination, since prostration before a king was itself customary among Israelites, so 'the reason of such refusal must be sought in the notions which the Persians were wont to combine with the action'. All four are carried in tile 1."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "9"
+      ],
+      "note": "Clarke defends the plausibility of the ten thousand talents at length and against named sceptics, which is unusual enough to record as a feature of his method. He computes the sum at 2,119,000 pounds by the Babylonish talent and more than double by the Jewish, then writes that 'those who cavil at the Scriptures would doubtless call this one of the many absurdities which, they say, are so plenteously found in them', and answers that 'though they do not believe the Bible, they do not scruple to credit Herodotus', who reports Pythius the Lydian holding two thousand talents of silver and four millions of gold darics, nor Plutarch, who has Crassus entertaining the Roman people at ten thousand tables. At key 10 he adds that a signet ring 'once the property of the late Tippoo Sultan, lies before me', describing the inscription cut in silver set in gold. Both are genuine source material and both were compressed hard: the Herodotus defence went into the key-7 tags and one clause of the tile, the Tippoo ring into the tags only."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "esther",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "7",
+        "12"
+      ],
+      "note": "The ten-item plan from psalms 24 under-predicted again, and the reason is identifiable. First drafts here were 784, 813 and 802 for ten items each, that is 78 to 81 words per item against the 62 the psalms 24 figures implied, and overruns of 21 to 25 per cent. What differs is the content, not the habit: this chapter's items carry unavoidable specifics — two Persian etymologies, a transliteration chain, a sum computed two ways in pounds sterling, a population figure of 42,360, four parasangs, 474 B.C. — and a proper noun or a figure cannot be compressed the way a clause of reasoning can. So the per-item length tracks the DENSITY of hard particulars, not just the voice count or the register. The practical rule to add: before planning, scan the blocks for numbers, etymologies and proper nouns; where they are thick, plan eight items per tile rather than ten or twelve. All three tiles still landed inside the window after one cut pass each, which is the second chapter running with that result."
     }
   ]
 }
