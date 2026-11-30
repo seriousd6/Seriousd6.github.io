@@ -114988,6 +114988,96 @@
         "1"
       ],
       "note": "Calibration datum from the other end of the scale: this is the smallest chapter I have tiled (3,631 usable source words over 7 keys, against matthew 15's 60,944 over 39). Compression ran 0.48x and 0.53x on the two normal spans, the highest normal-entry ratios I have recorded, where matthew 15 ran 0.07x to 0.27x and psalms 6 as low as 0.12x. Both chapters were written under the same 350-650 band and the same discipline, so compression is almost entirely a function of how much source a span covers and not of how the prose is written. The practical consequence for the loop: the ratio printed by the fidelity read-back is not a quality signal and should not be read as one. What varies with care is whether the band was reached by selection or by padding, and only the entry itself shows that."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "12"
+      ],
+      "note": "Legacy rewrite: 20 per-verse legacy-unversioned entries discarded and regenerated from the catena as two pericope tiles on Matthew Henry's two block boundaries (keys 1 and 12). The boundary falls exactly where the chapter itself turns, from the reign's crimes and losses to the writing from Elijah and the judgments it announces, and it also isolates the chapter's one real crux (the letter from a translated prophet) in a single tile where all six voices could be set against each other."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "2",
+        "8"
+      ],
+      "note": "Both Jamieson, Fausset and Brown blocks in this chapter are 2 Kings 6 material — Elisha and the blinded Syrians at Dothan: key 2 explains that the blindness was 'not a total and material blindness, for then they could not have followed him, but a mental hallucination', and key 8 discusses the ambiguity of the prophet's language to the Syrian troops. Both keys were put on excluded_voices. 27th distinct book in which the donor residue appears. Here the two blocks are consecutive excerpts from one donor passage and the donor advances forward between them, consistent with the forward cases in 2samuel 9, job 42 and 2kings 4."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "20"
+      ],
+      "note": "Ellicott's key-20 block is 1,189 words of which 194 are commentary — 995 words of site chrome. This is the FIFTH consecutive chapter with the defect (psalms 3 key 8, job 42 key 17, psalms 14 key 7, 2kings 4 key 44, and now this), and in every one of the five it attaches to Ellicott's LAST block in the chapter and to no other block anywhere. The chrome word count is also strikingly stable: roughly 980 to 995 words each time, which is what one expects of a fixed page footer. The fix is a four-line change at harvest time: in an Ellicott block, truncate at the first occurrence of the chapter-navigation run, the 'Footnotes' or 'Copyright Statement' line, or an inline CSS rule. Five instances, one rule, no false positives observed in any of them."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "11",
+        "13",
+        "19",
+        "20"
+      ],
+      "note": "All eight Keil and Delitzsch blocks in this chapter sit at the harvester's cap (194 to 203 words). This is the fourth chapter in a row with the same result (job 42: 12 of 12; psalms 14: 7 of 7; 2kings 4: 21 of 22; here 8 of 8), so across four consecutive chapters 48 of 49 K&D blocks have been truncated. In this chapter the cost is visible in the key-19 block, which breaks off in the middle of the argument against reading the date formula as a periphrasis — the very point the tile had to carry — leaving the positive alternative unstated. I have now recorded this four times; it is the single source fix with the widest reach, and it is a harvester parameter rather than a parsing problem."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "12"
+      ],
+      "note": "Four positions on how a writing could come to Jehoram from a prophet already translated, and the chapter is the best place in the corpus to see the voices' methods contrasted. Clarke lists five conjectures (an angel from heaven; a prophecy foreseen and left with Elisha; Elijah put for Elisha; a different prophet of the same name; a letter sent from the secret place where he was hidden), weighs Kennicott's thirteen-year calculation for Elisha's authorship, refuses it because 'every Hebrew MS., and all the Oriental versions' are against it and because the chronicler never once mentions Elisha, and settles on a sixth of his own: a prediction delivered in the prophet's own time and now produced for the first time, 'and by it the prophet, though not among mortals, still continued to speak'. Ellicott offers two solutions and argues that 2 Kings 3:11 does not settle the matter, since Elisha's ministry probably began before the ascension and 'who poured water on the hands of Elijah' need mean no more than that he was his servant. Gill rejects three Jewish opinions and follows Kimchi: written before the ascension and left with a prophet, most probably Elisha, to deliver at the proper time. Henry and Wesley both solve it by chronology, holding that the history of the translation is simply out of its proper place since Jehoram's accession is recorded before it. All four are carried in tile 2."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "2"
+      ],
+      "note": "Clarke emends the text here on manuscript evidence, which is rare enough in his notes to be worth recording. Where the Hebrew has 'the sons of Jehoshaphat, king of Israel', he observes that 'Jehoshaphat certainly was not king of Israel, but king of Judah', that Israel must be a corruption for Judah, which is the reading of the Syriac, Arabic, Septuagint and Vulgate with only the Chaldee agreeing with the Hebrew, and that the versions' reading is 'supported by thirty-eight of Kennicott's and De Rossi's MSS', so that 'the word Judah should therefore be restored to the text'. Wesley, on the same words, declines to emend and offers two explanations instead — that Jehoshaphat was king of Israel by right, or that he ruled a great number of Israelites who had settled in his kingdom. The pair is a clean example of the two schools' instincts on the same three words, and both are carried in tile 1."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "1",
+        "12"
+      ],
+      "note": "Measured improvement on the drafting fault, but not a cure. Writing each item as one attribution plus at most two clauses brought the per-item length from the 85 to 96 words of psalms 14 and the 107 of 2kings 4 down to about 61 words in tile 1 and 70 in tile 2, against a target of 45 to 55. The drafts were 790 for 13 planned items and 905 for 13, so the overrun fell from 30 per cent to about 25 and 40. The specific failure in tile 2 is diagnosable and new: four of the thirteen items were on a single crux (the letter from Elijah), and items that answer the same question grow by argument — each voice's position had to be stated against the others, which added a clause per item that a standalone item does not need. The practical rule to add: where three or more voices answer one question, budget those items at HALF the normal length and let the tags carry the full argument, since the tile only needs to show that the dispute exists and who stands where."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2chronicles",
+      "chapter": "21",
+      "verses": [
+        "20"
+      ],
+      "note": "Declined john 3 at the head of the worst-first queue by citing the existing decline note rather than duplicating it (90,022 usable source words, more than twice the single-batch ceiling), drew again, and took this chapter at 10,057. The queue problem recorded earlier still stands unchanged: declining does not dequeue, --worst-first is longest-first, and the five oversized chapters keep returning to the head of the draw. Of the drawn alternatives this run, ezra 4 (13,330) and psalms 8 (14,279) are both workable and unnoted, so a successor can take either without re-measuring."
     }
   ]
 }
