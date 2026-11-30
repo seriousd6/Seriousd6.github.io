@@ -115379,6 +115379,101 @@
         "1"
       ],
       "note": "Calibration datum on tiling a mid-sized chapter. 2samuel 8: 18 keys, 13,115 usable source words, five substantive voices and no patristics. Tiled as EIGHT spans (1-2 / 3-5 / 6-8 / 9-10 / 11-12 / 13-14 / 15-16 / 17-18) rather than the five its pericope structure suggests, on the matthew 15 principle that finer tiling is the only fidelity lever available, and the eight came in at 644 / 649 / 524 / 540 / 419 / 487 / 453 / 649 words for about 4,365 against 13,115 of source. Compression ran 0.22x to 0.84x. The 0.84x span (vv.11-12, 499 usable source words after excluding the JFB block) is the highest NORMAL-entry ratio I have recorded and sits close to the point where selection stops and padding would begin; it stayed honest only because those two verses carry three genuinely distinct cruxes (why Toi's gifts are singled out, Syria against Edom, and Amalek after Saul). The lesson for the next worker is that a span of two short verses is near the floor of what the 350-word minimum can be met from without inflation, and that if such a span had only one point to make it should be merged or flagged thin instead."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "1",
+        "3",
+        "7"
+      ],
+      "note": "Legacy rewrite, and the cleanest tiling alignment I have met: Henry's three blocks fall at keys 1, 3 and 7, which are exactly the psalm's three movements — the earth is the Lord's, who shall ascend into the hill of the Lord, and lift up your heads O ye gates. No judgement was needed about where to cut. The three single-key voices (Augustine and Calvin, both only at key 1) sit inside the first tile as a result. This is the strongest case yet for the rule that Henry's block boundaries track pericope boundaries: where he has blocks at all, they have matched the chapter's own structure in every chapter I have tiled this session."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "2",
+        "8"
+      ],
+      "note": "A NEW Jamieson, Fausset and Brown defect mode. Both JFB blocks in this chapter are not displaced prose but bare cross-reference stubs with no content whatever: key 2 reads in full '9-20. (See on 2Ki 18:17-35; also 2Ki 19:8-34)' and key 8 is byte-identical to it. Fourteen words each, no commentary, and the pointer is to 2 Kings 18-19 (Sennacherib's invasion), which has nothing to do with this psalm. Every earlier instance I have recorded was displaced PROSE from a donor chapter; this is a displaced POINTER. The practical consequence is that a deduplication sweep keyed on prose similarity would miss these, and that excluded_voices must still name them because they do head a block in span. 29th distinct book. It also means the JFB corruption has at least two mechanisms, and a fix built only for the prose case will leave stubs behind."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "10"
+      ],
+      "note": "Ellicott's key-10 block is 1,022 words of which about 45 are commentary — roughly four per cent, the worst ratio recorded. This is the SEVENTH consecutive chapter with the defect, and in all seven it attaches to Ellicott's LAST block in the chapter and to no other. I have nothing new to add about the signature; it is stable, it is cheap to detect, and the patch is specified in the psalms 12 and 2kings 4 notes."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "7"
+      ],
+      "note": "Keil and Delitzsch have nothing usable in the third pericope: their only block in vv.7-10 is at key 8 and consists of 64 words of bare verse text with no comment attached. I therefore declared six voices in that tile rather than seven, and recorded grammatical-historical as single (Ellicott alone) rather than inventing a second member. Worth noting because the survey tool lists K&D as present at key 8 and a worker trusting the voice list without reading the block would declare a voice that says nothing — the same trap as the bare-lemma blocks recorded earlier for Gill and Wesley."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "7"
+      ],
+      "note": "Ellicott names and rejects another commentator's whole method here, which is rare enough to record. Clarke reads the everlasting doors as 'something like our portcullis, which hangs by pullies above the gate and can be let down... to prevent the gate from being forced', and stages the scene with the portcullis raised before the folding doors are addressed; Wesley follows him, bidding the gates lift up their heads 'by allusion to those gates which have a portcullis'. Ellicott answers that 'the sacrifice of the poetry to antiquarianism, by introducing the idea of a portcullis, is little less excusable' than the Septuagint's rendering of 'princes' for 'heads', because 'the poet deems the ancient gateways of the conquered castle far too low for the dignity of the approaching Monarch'. Two readings of the same image, one mechanical and one poetic, with the second explicitly repudiating the first. Carried in tile 3 and in the key-7 debates."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "7"
+      ],
+      "note": "A clean three-way on why the doors are called everlasting, with the middle position expressly denying the first. Henry: 'because much more durable than the door of the tabernacle, which was but a curtain.' Wesley: 'not so much because they were made of strong and durable materials, as in opposition to those of the tabernacle, which were removed from place to place' — that is, permanence of place, not of material. Ellicott: the word should be rendered ancient, 'gates of old', 'an appropriate description of the gates of the grim old Jebusite fortress, so venerable with unconquered age'. All three are carried in tile 3."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "6"
+      ],
+      "note": "Clarke and Ellicott independently agree that the Hebrew of the closing address is corrupt, and the agreement is worth recording because they rarely converge on emendation. Clarke: 'It is most certain that Elohey, O God, has been lost out of the Hebrew text in most MSS., but it is preserved in two of Kennicott's MSS., and also in the Syriac, Vulgate, Septuagint, Ethiopic, Arabic, and Anglo-Saxon' — so the line should read, who seek thy face, O God of Jacob. Ellicott: 'The address to Jacob is certainly wrong, and therefore many critics, following the LXX. and Syriac, rightly insert... the words O God of.' Where Clarke usually emends alone and Ellicott usually defends the received text, here both move the same way."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "1"
+      ],
+      "note": "Spurgeon's key-1 block uses a racial term of its period in the course of an argument AGAINST racial exclusion — his point being that the psalm's universal claim rebukes those who write off despised peoples as outside God's care, and that 'if a man be but a man the Lord claims him'. I carried the substance and the quoted clause but not the term, rendering it 'those who speak of despised races as though they were not cared for by the God of heaven'. Recording the decision so a successor meeting the same block does not have to re-reason it: the argument is the opposite of the term's modern force, so dropping the word preserves the author's meaning rather than softening it."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "24",
+      "verses": [
+        "1",
+        "3",
+        "7"
+      ],
+      "note": "Best length control of the session, and the first chapter where every tile needed only ONE cut pass. First drafts: 743 for 13 items, 743 for 12, 753 for 11 — about 57, 62 and 68 words per item, against a target of 45 to 55. Overruns of 20, 20 and 21 per cent, the most consistent figures I have produced, down from 25 to 40 per cent on 2chronicles 21 and 30 per cent on 2kings 4. What changed is that I applied the one-proposition constraint to the STANDALONE items, which the psalms 12 note identified as the place it was still being broken, while keeping the half-length budget for dispute clusters (the five readings of the earth founded on the seas, the three readings of everlasting doors, the two emendations of O Jacob) — those came in at 35 to 45 as intended. The residual 20 per cent is now evenly spread rather than concentrated, which suggests it is the register itself rather than a specific habit: an attribution plus two clauses in this prose style simply runs nearer 60 words than 50. A successor should therefore plan ten items per tile, not twelve."
     }
   ]
 }
