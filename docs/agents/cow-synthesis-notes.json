@@ -114766,6 +114766,117 @@
         "22"
       ],
       "note": "Typo correction to my note on the JFB intruder at keys 22 and 28: the heading I quoted is 'Third and Fourth Parables or Second Pair: The Mustard Seed and The Leaven', not 'Mustang Seed'. The rest of that note stands, including the new finding that the two 148-word blocks are byte-identical to each other rather than advancing through Matthew 13 between the two lattice points."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "1",
+        "8",
+        "18",
+        "38"
+      ],
+      "note": "Legacy rewrite of the largest chapter I have handled: 44 per-verse legacy-unversioned entries discarded and regenerated from the catena as four pericope tiles on Matthew Henry's four block boundaries (keys 1, 8, 18, 38), which match the chapter's four narratives exactly — the widow's oil, the Shunammite and the promised son, the child's death and raising, and the poisoned pottage with the twenty loaves. I considered subdividing the third tile at key 26, since vv.18-37 carry 8,390 usable source words and tile whole at an expansion of 0.077, the lowest I have produced. I did not, on two grounds: 0.077 is still inside the observed corpus range, and the death-and-raising is a single narrative whose force depends on being read whole. A successor who wants a denser treatment of that span should split at 26 (the meeting on Carmel), where JFB's residue also falls."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "14",
+        "20",
+        "26",
+        "32",
+        "38",
+        "44"
+      ],
+      "note": "SIX Jamieson, Fausset and Brown blocks in this chapter, the most I have met, and all of them 1 Samuel 31 / 2 Samuel 1 material: key 14 is Saul falling on his sword and the armour-bearer following him; key 20 the enemy's indignities to the corpses of the slaughtered princes; key 26 the men of Jabesh resolving to recover the royal remains; keys 32 and 38 the Amalekite's story judged a fiction invented to ingratiate himself with David; key 44 the judicial question put to him and David's reverence for the Lord's anointed. All six keys were put on excluded_voices. Two findings here are new. First, keys 32 and 38 are BYTE-IDENTICAL: the donor residue can repeat the same block twice within one chapter, which means a deduplication pass would shrink the problem measurably and not only relabel it. Second, the donor advances monotonically across the whole chapter (1 Samuel 31 at keys 14, 20, 26, then 2 Samuel 1 at keys 32, 38, 44), which is the third clear forward case after 2samuel 9 and job 42. 26th distinct book. The corpus-wide JFB sweep with deduplication is now the most valuable open fix in my list: it is mechanical, it is measurable, and this chapter alone would lose six spurious blocks."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "44"
+      ],
+      "note": "Ellicott's key-44 block is 1,108 words of which 113 are commentary — 995 words of site chrome. This is the FOURTH consecutive chapter showing the defect (psalms 3 key 8, job 42 key 17, psalms 14 key 7, and now this), and in all four it is attached to Ellicott's LAST block in the chapter and to no other block anywhere. The signature is stable enough to code against: in an Ellicott block, truncate at the first occurrence of the chapter-navigation run (here '2 Kings 2Ki'), the copyright statement, or an inline CSS rule. Four instances, one rule, no false positives observed. Until it is fixed, usable_source_words over-counts by roughly a thousand words per chapter wherever Ellicott is the last voice harvested."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "1",
+        "2",
+        "9",
+        "10",
+        "12",
+        "15",
+        "18",
+        "19",
+        "22",
+        "25",
+        "26",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "37",
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "note": "Twenty-one of the twenty-two Keil and Delitzsch blocks in this chapter sit at the harvester's cap (193 to 203 words); only the key-43 block, at 66 words, is a genuine short entry. This is the third chapter in a row with the same finding (job 42: 12 of 12; psalms 14: 7 of 7), which makes it clear the cap is not an occasional nuisance but the normal condition of the K&D corpus. In this chapter it cost real material: the key-29 block breaks before the explanation of the staff that Ellicott has to supply at second hand, and the key-39 block breaks in the middle of the reasoning about colocynths versus wild cucumbers. Raising or removing the cap and re-harvesting K&D would improve more chapters than any other single source fix."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "38"
+      ],
+      "note": "The pottage yields two clean disagreements in one pericope. On the plant: Clarke takes the wild gourds for the coloquintida, the bitter apple brought from the Levant, 'intensely bitter and violently purgative... among vegetable poisons, as all intense bitters do, but, judiciously employed, of considerable use in medicine'; Keil and Delitzsch reject the ancient versions' colocynths in favour of wild cucumbers, following Celsius, Gesenius and Winer, 'a green fleshy fruit of almost a finger's length... which crack with a loud noise when quite ripe'; Ellicott finds that bursting in the Hebrew name itself and adds that they were mistaken for the edible gourds that were a favourite food of the people. On the cure: Keil and Delitzsch refuse any natural explanation — the meal 'might somewhat modify the bitterness... but could not take them entirely away', and the author of the Exegetical Handbook 'endeavours to get rid of the miracle' — while Ellicott sets three views side by side (Keil's material basis, Thenius's softening of the bitterness, and Reuss's antidote 'whose natural properties could never have had that effect') and prefers Reuss, making the meal correspond to the salt of 2 Kings 2."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "18"
+      ],
+      "note": "Ellicott functions in this chapter less as a commentator than as a reviewer of German criticism, and the pattern is worth knowing for tiling. In the third pericope alone he reports and adjudicates Thenius on the anachronism of resorting to the Scribes, Keil on the staff, the Rabbis on Gehazi's loitering, Bähr on Elisha's over-haste, Cornelius à Lapide on walking to raise heat, Böttcher on the revolving year, and Keil again on Elisha's supposed inferiority to Elijah — accepting one, doubting one and rejecting five. Where a voice is mostly a review of others, the tile can carry a great deal of scholarship under a single attribution, which is why two Ellicott items covered four verses' worth of dispute here. It also means his material is the most compressible in the chapter and the first place to cut when a tile runs long."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "1",
+        "8",
+        "18",
+        "38"
+      ],
+      "note": "I applied the measure-before-planning rule for the first time and it half worked. I drafted a probe item before planning, measured it at 175 words, and recalibrated to roughly 90-word units with 7 to 8 per tile. The drafts still came in at 752, 770, 802 and 799 — 20 to 30 per cent over — because the probe I measured was a bundled paragraph carrying four propositions, not a single item, so the figure I derived described a voice's whole contribution rather than the unit I was actually planning in. The refinement: the probe must be ONE proposition with one attribution. On this chapter's register that unit runs about 45 to 55 words, so a 620-word tile holds about twelve of them — which is close to the psalms 3 figure and means my planning number has been roughly right all along while my drafting has been bundling two or three propositions into each planned item. The fault is in the drafting, not the plan. The practical instruction for a successor: write each item as one sentence of attribution plus at most two clauses of content, and stop; do not let a voice's second and third points attach themselves to the first."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "4",
+      "verses": [
+        "1"
+      ],
+      "note": "Clarke's digressions in this chapter are the widest I have met in the corpus and are worth knowing about in advance, since they dominate his word count without dominating his exegesis. On the creditor's claim he traces debt-slavery of children through Hebrew law, Roman law (Romulus's absolute power, Numa's moderation, Diocletian's prohibition), Athens before Solon, Asia under Lucullus, Georgia in Tavernier's account, and the British isles, before arriving at a protest against imprisonment for debt in his own country; and at key 38 he records that the father of Dr Young, author of the Night Thoughts, preached a charity sermon for the sons of the clergy on this text. Both are genuine source material, not chrome, and both had to be compressed hard or dropped: the comparative-law survey went into the key-1 tags in full and into the tile in one sentence, and the Dr Young anecdote went into the tags and the outliers but not the tile."
     }
   ]
 }
