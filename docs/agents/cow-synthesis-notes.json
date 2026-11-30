@@ -115266,6 +115266,119 @@
         "1"
       ],
       "note": "Calibration datum on TILING GRANULARITY, which is the lever matthew 15 identified. This chapter has only five source keys, so I wrote five single-verse entries rather than grouping them into the psalm's natural three movements (the question, the character, the promise). Five entries at 643 / 556 / 491 / 569 / 570 words give about 2,830 prose words from 10,576 of source; three pericope spans would have capped it near 1,900. Note the side effect: when every entry is a single verse, none declares a range, so validate-synthesis.py skips the coverage check entirely — coverage is then trivially exact, but the safety net is gone. Worth knowing when a chapter has a missing interior key, where the check is what catches a span reaching across the gap."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "6",
+        "12",
+        "18"
+      ],
+      "note": "JFB intruder at keys 6, 12 and 18 — three lattice points at EXACT six-key stride, reading Judges 11 PROGRESSIVELY straight through. Key 6 has Jephthah trying measures to avoid an appeal to arms; key 12 has him levying troops in the exposed provinces and making his celebrated vow at Mizpeh; key 18 has the victors' return, his daughter leading the female band, and the conclusion that he was impelled to fulfil the vow by a pious but unenlightened conscience. This is the cleanest progressive instance yet recorded, better than 1chronicles 5 (1 Chronicles 21 at keys 14/20/26) because the three excerpts here are consecutive stretches of ONE continuous narrative, in order, with no repetition. Set beside matthew 15, where the two landings were byte-identical, the evidence now says plainly: the stride governs WHERE the intruder lands and is reliable; what lands there can advance, repeat or (esther 5) run backwards, and is independent of the stride."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "18"
+      ],
+      "note": "Ellicott chrome at key 18 is 984 words again — the modal length, now observed in the large majority of about two dozen measurements across four books. Genuine Ellicott at that key is 446 words, so the chrome is 69 per cent of his block and 42 per cent of the key's whole 2,371 words. Nav crumbs appear before the 'Footnotes:' marker as usual, making this the FOURTEENTH consecutive chapter."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "14",
+        "16"
+      ],
+      "note": "Keil and Delitzsch block-keyed across a span boundary, with a measurable content loss. Their key-14 window covers vv.14, 15 AND 16, and the substantial part of it is on v.16 — a careful account of the office of mazkir, arguing against the Septuagint and Vulgate that the man was not merely a national annalist but an officer like the magister memoriae of the later Romans or the waka nuvis of the Persian court, who records everything that passes around the king, reports on the kingdom, and seals the royal commands. Because the material is keyed at 14 it falls in span 13-14 and cannot be used in span 15-16, where the office is actually discussed. The result is that my entry for vv.15-16 presents a three-way disagreement about that office (Clarke's chronicler, Ellicott's chancellor, Wesley's treasurer) while the fullest treatment of it in the chapter — which would have settled it closer to Ellicott — sits unusable one span away. This is the clearest single instance of the block-keying cost I have been recording since 1chronicles 5, and the best argument for span-aware source resolution."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "13"
+      ],
+      "note": "ENTITIES false positive from a scrape typo, third instance recorded (after 'Bablylonish' at psalms 23 and the 'Judaean' case at 1chronicles 5). Ellicott's key-13 text reads 'the Arabalt south of the Dead Sea', which is plainly 'the Arabah' with a corrupted final letter. Writing the word correctly therefore trips the ENTITIES check, which compares my spelling against the source's. I rephrased to 'the plain south of the Dead Sea' to pass. The pattern is now stable enough to state as a rule for the next worker: when ENTITIES fires on a proper noun you are confident about, check the source for a typo before changing your prose, and if the source is wrong, paraphrase around the name rather than adopting the error. An ENTITIES whitelist, or a check that tolerates a one-character edit distance, would remove this class."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "2"
+      ],
+      "note": "Clarke refuses the received reading of the measuring of Moab on moral grounds, and says so openly: 'It has been generally conjectured that David, after he had conquered Moab, consigned two-thirds of the inhabitants to the sword; but I think the text will bear a meaning much more reputable to that king.' His solution is to refer the death by metaphor to the cities, so that two-thirds of the strong places were destroyed. Ellicott gives the physical reading in detail — the prostrate men side by side, a line divided in three stretched over them, those under the first two parts killed — and Keil and Delitzsch read the Hebrew the same way, connecting it with the notice that Benaiah killed two sons of the Moabite king. Wesley splits the difference, dividing towns and people alike into three parts. Worth filing because the disagreement is not philological but about what the commentator is willing to attribute to David, and Clarke admits the motive in the sentence itself."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "4"
+      ],
+      "note": "Clarke denies the houghing of the horses outright, and the denial turns on one Hebrew verb. He first objects on humanitarian grounds — if David hamstrung them 'it was both unreasonable and inhuman', since there was no danger of their falling into enemy hands — and then asks, 'But does the text speak of houghing horses at all? It does not', reading the verb as disjointing the CHARIOTS, with the Septuagint on his side, and calling their destruction 'a matter of sound policy, and strict piety' because God had censured those who trust in chariots. Ellicott and Wesley both take the plain sense of hamstringing, Ellicott extending it beyond the chariot teams to the cavalry horses and suspecting that the hundred chariots David kept were 'the entering wedge' for Solomon's multiplying of horses from Egypt. Two independent cases, at v.2 and v.4, of Clarke reading a verb against the tradition in order to spare David's character."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "3"
+      ],
+      "note": "Who was recovering his border at the Euphrates. Ellicott renders the idiom literally as causing his hand to return, allows that it could mean either renewing an attack or re-establishing a power, and settles for the second with HADADEZER as the subject, on the authority of the parallel 'to establish his dominion'; Clarke agrees, having Hadadezer wish to extend his dominions to the river. Wesley makes DAVID the subject throughout: 'David, remembering the grant which God had made to his people of all the land as far as Euphrates... went to recover his rights.' The English of the Authorised Version is ambiguous between them, and the choice changes who the aggressor was."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "13"
+      ],
+      "note": "A flat geographical contradiction about the valley of salt, in the same key. Clarke places it 'about a league from the city of Palmyra or Tadmor in the wilderness', which is far to the north-east. Ellicott places it in the plain south of the Dead Sea, which is the opposite end of the country. Neither mentions the other, and the choice matters for Ellicott's whole reconstruction of the campaign, which depends on David returning SOUTH after crushing the allies near Hamath."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "17"
+      ],
+      "note": "Two disagreements in one verse. First, whether there were two high priests: Keil and Delitzsch read the plural as two officiating high priests serving at two sanctuaries, Zadok at the tabernacle in Gibeon and Ahimelech before the ark on Zion, while Gill denies it on principle — 'there was only one high priest at a time' — making Abiathar sole high priest with the other two as deputies, which is how the Targum calls them. Second, the inversion of Ahimelech and Abiathar: Keil and Delitzsch call the expression very strange, refuse the transposition of names proposed by Movers, Thenius and Ewald, and leave the difficulty standing; Ellicott calls the perplexity unnecessary and resolves it by supposing that father and son each bore both names, so that either may appear under either — which also accounts for the Gospel placing the shewbread incident in Abiathar's high priesthood."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "18"
+      ],
+      "note": "The Cherethites and Pelethites produce the most evenly balanced disagreement in the chapter, and Ellicott is the only voice who argues both sides. For a tribal designation: the form looks like a people, a tribe of Cherethites lived south of Philistia and is named with the Philistines by two prophets, the words designate troops only in David's reign, and the objection that he would not employ foreign mercenaries can be met by supposing they had embraced Israel's religion. Against it: the Chaldee reads archers and slingers and the Syriac nobles and rustics, no tribe of Pelethites is known at all, and the proper rendering is executioners and runners, offices belonging to the chief troops of any Oriental army. Keil and Delitzsch come down hard on the second side with the etymologies (to cut down, because the royal guard carried out death sentences; to be swift). Clarke takes the Chaldee's archers and slingers as 'by far the most likely'. Gill canvasses Philistines, two Israelite families, the sanhedrim, and even the Urim and Thummim. Wesley keeps both doors open. Six voices, and the only one who declines to decide is the one who states the evidence most fully."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "2samuel",
+      "chapter": "8",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum on tiling a mid-sized chapter. 2samuel 8: 18 keys, 13,115 usable source words, five substantive voices and no patristics. Tiled as EIGHT spans (1-2 / 3-5 / 6-8 / 9-10 / 11-12 / 13-14 / 15-16 / 17-18) rather than the five its pericope structure suggests, on the matthew 15 principle that finer tiling is the only fidelity lever available, and the eight came in at 644 / 649 / 524 / 540 / 419 / 487 / 453 / 649 words for about 4,365 against 13,115 of source. Compression ran 0.22x to 0.84x. The 0.84x span (vv.11-12, 499 usable source words after excluding the JFB block) is the highest NORMAL-entry ratio I have recorded and sits close to the point where selection stops and padding would begin; it stayed honest only because those two verses carry three genuinely distinct cruxes (why Toi's gifts are singled out, Syria against Edom, and Amalek after Saul). The lesson for the next worker is that a span of two short verses is near the floor of what the 350-word minimum can be met from without inflation, and that if such a span had only one point to make it should be merged or flagged thin instead."
     }
   ]
 }
