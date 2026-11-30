@@ -115078,6 +115078,91 @@
         "20"
       ],
       "note": "Declined john 3 at the head of the worst-first queue by citing the existing decline note rather than duplicating it (90,022 usable source words, more than twice the single-batch ceiling), drew again, and took this chapter at 10,057. The queue problem recorded earlier still stands unchanged: declining does not dequeue, --worst-first is longest-first, and the five oversized chapters keep returning to the head of the draw. Of the drawn alternatives this run, ezra 4 (13,330) and psalms 8 (14,279) are both workable and unnoted, so a successor can take either without re-measuring."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "1",
+        "5"
+      ],
+      "note": "Legacy rewrite, and the first chapter in this run where Henry's blocks gave NO usable tiling boundary: he has a single block, at key 1, so there was nothing to tile on. I used the psalm's own structure instead, splitting at verse 5 where the complaint about flattering lips gives way to the quoted divine oracle and the answer. That boundary does the same work Henry's usually does, since it leaves all three single-key voices (Augustine, Calvin and Henry, each with one block at key 1) inside tile 1, where their material could be set against each other. Worth recording as a method: where the puritan-evangelical voice has only one block, the psalm's own turn from complaint to answer is a reliable substitute, and in the Psalms it will usually fall where the divine speech begins."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "3"
+      ],
+      "note": "The single Jamieson, Fausset and Brown block in this chapter is 2 Chronicles 26 material — Uzziah's fortifications, naming the tower sites at the corner gate, the valley gate where the Joppa gate now is, and the turning in the city wall on the eastern side of Zion, with a citation of Bertheau. Key 3 was put on excluded_voices. 28th distinct book in which the donor residue appears."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "8"
+      ],
+      "note": "Ellicott's key-8 block is 1,078 words of which 86 are commentary — the worst ratio I have recorded, about eight per cent. This is the SIXTH consecutive chapter with the defect (psalms 3 key 8, job 42 key 17, psalms 14 key 7, 2kings 4 key 44, 2chronicles 21 key 20, and now this), and in all six it attaches to Ellicott's LAST block in the chapter and to no other. Six instances, one signature, chrome of 980 to 995 words every time: truncate an Ellicott block at the first chapter-navigation run, 'Footnotes', 'Copyright Statement', or inline CSS rule. I have now recorded this often enough that the useful thing a successor can add is not another instance but the patch."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "note": "Four of the five Keil and Delitzsch blocks in this chapter sit at the harvester's cap (195 to 202 words); only the key-8 block, at 17 words, is short, and that is because it carries nothing but the verse text. This is the fifth chapter in a row with the same finding, bringing the running count across those five chapters to 52 of 54 K&D blocks truncated. In this chapter the cost is in the key-6 block, which breaks off in the middle of the description of the depraved generation, so the tile could carry the opening of that description but not its substance."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "2"
+      ],
+      "note": "Ellicott's key-2 block cites its authority in abbreviation — 'Thos. Adams, A.D. 1614' — so the full name Thomas is absent from the chapter's source pool and ent.py flagged it when I expanded it. I rewrote the attribution as 'a divine of 1614', which is grounded in what the source prints, rather than expanding a name I could not verify from the pool. This is the second instance of the abbreviation gap (after 'Schlottm., like Ew.' in job 42 key 8) and the fix is the same one already recorded: ent.py should not flag a capitalised word whose first four letters match an abbreviation present in the pool."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "5"
+      ],
+      "note": "A four-way disagreement over a single pronoun, and an unusually clean one because each voice argues from a different kind of evidence. Wesley takes the object of 'thou shalt keep them' to be the words: 'Thy words or promises: these thou wilt observe and keep.' Gill rules that out on grammar — 'the affix is masculine and not feminine', so Aben Ezra's reading cannot stand — and holds with Kimchi that it is the poor and needy, while granting freely that God has in fact preserved the sacred writings. Keil and Delitzsch divide the two suffixes between the two parties, the plural to the miserable and poor and the singular back to the man who yearns for deliverance in the oracle, and note that it cannot be 'us' since that would be pointed differently. Clarke reports exactly that variant as textual: several manuscripts with the Septuagint, Vulgate and Arabic read us for them in both clauses, 'the sense is equally good in both readings'. So the same reading K&D exclude on vocalisation, Clarke admits on manuscript authority. All four are carried in tile 2 and in the key-5 debates."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "1"
+      ],
+      "note": "Clarke's 'old MS Psalter' in Middle English appears at four separate keys in this chapter (1, 2, 4 and 8), where in 2kings 4 it appeared once. The pattern suggests it is a Psalms-specific feature of his commentary rather than an occasional flourish, so a successor working Psalms chapters should expect it at most keys and plan for it: it is genuine source text, it inflates his word counts considerably, and it cannot be quoted at this register. At key 8 it also carries a long etymological digression deriving righteousness from 'right wiseness' and wrong from a root meaning to twist, which is usable in substance. I carried his material from the plain-English parts and left the paraphrases out of both tiles, noting one of them in the key-1 outliers."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "psalms",
+      "chapter": "12",
+      "verses": [
+        "1",
+        "5"
+      ],
+      "note": "The half-length rule for dispute items worked, and the measurement now isolates the remaining fault precisely. Tile 1 drafted at 835 for 13 items and tile 2 at 726 for 11, averaging 64 and 66 words. But the averages hide the split: the dispute clusters I deliberately wrote short (the three readings of 'the faithful', the three accounts of the occasion, the four readings of 'keep them') came in at about 45 words each as intended, while the standalone items ran 75 to 85. So the rule is sound and the residual overrun is entirely in the non-dispute items, which I am still writing as a voice's whole contribution rather than as one proposition. Tile 2's 17 per cent overrun is the best first-draft result since psalms 3. The instruction that follows for a successor: apply the one-proposition constraint to the STANDALONE items, which is where it is still being broken, and keep the half-length budget for anything that answers a question another voice also answers."
     }
   ]
 }
