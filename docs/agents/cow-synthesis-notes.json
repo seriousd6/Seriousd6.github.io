@@ -114877,6 +114877,117 @@
         "1"
       ],
       "note": "Clarke's digressions in this chapter are the widest I have met in the corpus and are worth knowing about in advance, since they dominate his word count without dominating his exegesis. On the creditor's claim he traces debt-slavery of children through Hebrew law, Roman law (Romulus's absolute power, Numa's moderation, Diocletian's prohibition), Athens before Solon, Asia under Lucullus, Georgia in Tavernier's account, and the British isles, before arriving at a protest against imprisonment for debt in his own country; and at key 38 he records that the father of Dr Young, author of the Night Thoughts, preached a charity sermon for the sons of the clergy on this text. Both are genuine source material, not chrome, and both had to be compressed hard or dropped: the comparative-law survey went into the key-1 tags in full and into the tile in one sentence, and the Dr Young anecdote went into the tags and the outliers but not the tile."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "8"
+      ],
+      "note": "THE ELLICOTT CHROME NOW HAS A MEASURABLE, MECHANICAL COST, not just noise. At key 8 the chrome is 984 words (the modal length again) against 68 words of genuine Ellicott — a ratio of about 14 to 1, the worst I have measured. The harm is concrete: validate-synthesis.py's thin-verse exemption requires source_words <= 200, and source_words counts the chrome. For key 8 it returns 1,183 with no exclusions and 127 with Ellicott excluded. Key 8 holds only about 195 genuine words of catena (Clarke 127 + Ellicott 68), so a normal 350-650 word entry would be 1.8x EXPANSION, not synthesis; the thin exemption exists for exactly this case and the chrome alone blocks it. I therefore had to declare Ellicott excluded at key 8 to obtain a true measure, which cost his 68 genuine words (the rare-word note on 'these', Samuel's 'these four', and the Rephaite clan point — the last two duplicated at keys 4 and 6, so the real loss is small). THE FIX IS CHEAP AND NOW LOAD-BEARING: strip at the 'Footnotes:' marker inside source_words(). That one change would have made the exclusion unnecessary and would stop the chrome from distorting every fidelity ratio in the corpus."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "7"
+      ],
+      "note": "Key 7 is ABSENT from the catena in a chapter whose verses run 1-8, the same shape as the documented 2 Chronicles 27 key 16 and the 2chronicles 10 missing key 17. Because coverage_problems measures 'extra' against the full source key set, no span may cover verse 7, so key 8 is forced into a span of its own — which is what created the thin-entry problem above. Worth recording as a pattern: an interior missing key does not merely leave a hole, it constrains the tiling of everything after it, and in a short chapter that can force a span onto a single sparse key."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "8"
+      ],
+      "note": "Inline Ellicott nav crumbs before the 'Footnotes:' marker — TWELFTH consecutive chapter. Literal tail here: '1 Chronicles 1Ch 19 1 Chronicles 1Ch 1 Chronicles 1Ch 21'. Twelve for twelve across three books with the identical five-element shape."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "1"
+      ],
+      "note": "Voice coverage in this chapter is unusually thin and is worth recording as a corpus fact rather than a defect in itself: only FOUR voices appear at all — Henry (keys 1 and 4 only), Clarke, Ellicott, and Wesley (key 2 only). No Gill, no Keil and Delitzsch, no Calvin, no Barnes, no Robertson, and no Jamieson, Fausset and Brown. The JFB absence is consistent with the corrected finding filed at psalms 6, that the defect is universal wherever a JFB stream exists and that the apparent intermittency is the stream's own. Ellicott carries 2,423 of the chapter's 3,631 words, so the chapter is effectively one voice with three others in support."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "1",
+        "4"
+      ],
+      "note": "Matthew Henry block-keyed at exactly two points again (keys 1 and 4, 352 and 361 words), as at 1chronicles 5, psalms 6 and matthew 15 — where the count was two, two and four respectively. The pattern is now stable enough to predict: Henry's blocks attach to the first verse of each pericope the editor recognised, and their number equals the number of sections he divided the chapter into. Here the two blocks align exactly with my two prose spans (1-3 and 4-6), so nothing was lost; that is luck, not design."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "1"
+      ],
+      "note": "Clarke and Henry agree that the Bath-sheba narrative belongs at this point and is absent, and disagree about why. Clarke: 'the compiler of these books passes over as he designedly does almost every thing prejudicial to the character of David' — a policy of protection. Henry takes the same silence as instruction: 'though there may be sometimes a just occasion to speak of the faults and miscarriages of others, yet we should not take delight in the repetition of them... The persons, or actions, we can say no good of, we had best say nothing of.' One reads it as the chronicler shielding his subject, the other as the chronicler modelling a virtue. Clarke repeats the point at key 8 about Amnon and Absalom, where he softens it into something closer to Henry's reading, offering that the facts were already in accepted books and were of a kind no friend to piety could delight to repeat."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "5"
+      ],
+      "note": "Three positions on who killed Goliath, in one verse. The parallel text says Elhanan killed Goliath; this text says he killed Lahmi the brother of Goliath. Ellicott reports two schools without endorsing either: that popular tradition fluctuated between David and the less famous Elhanan, the two accounts preserving the uncertainty; or that Samuel should be corrected from Chronicles, which he grants is plausible at least for the name 'Jaare-oregim', meaning 'forests of weavers', which he calls an absurdity. His own test is procedural — whether the chronicler altered arbitrarily or on the evidence of another document — and he answers that no sign of arbitrary alteration has appeared and that there is abundant proof of other sources. Clarke supplies the third position from the Targum, which cuts the knot by making David the slayer of BOTH, killing Lahmi on the same day he killed Goliath. Ellicott also floats, and does not press, the possibility that Elhanan was David's original name."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "3"
+      ],
+      "note": "Ellicott on the sawing of the Ammonites is the most direct refusal to apologise for a text that I have met in this corpus: 'There needs no attempt to palliate such revolting savagery; but according to the ideas of that age it was only a glorious revenge. As David treated Ammon, so would the Ammonites have treated Israel, had the victory been theirs.' He states the historical excuse and withholds assent from it in the same breath, and then documents the practice from the Assyrians and the Babylonians. He also reads the closing clause as iterative — 'literally, And so David used to do... these cruelties were enacted again at the taking of every Ammonite city' — which makes the verse worse, not better, than the Authorised rendering. Clarke, by contrast, declines to treat the matter here and refers the reader elsewhere."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "2"
+      ],
+      "note": "Ellicott argues from weight to translation at the crown: a talent of gold being about a hundred and thirty-one pounds troy, 'the crown was obviously more suited for the head of a big idol than of a man', which supports reading the word as Milcom, the Ammonite god, rather than 'their king'. He adds that the Greek, Latin and Arabic versions all point the same way. Where that leaves 'it was set upon David's head' he answers two ways, either with the Latin that David had a crown made out of it, or that the mass was held above his head by attendants at the capture. Wesley meanwhile reads the talent as a valuation and puts it at five thousand four hundred and seventy-five pounds, and Clarke reports the Targum's magnetic stone 'that supported the woven gold in the air' and simply asks, 'What does he mean?'"
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "fidelity",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "8"
+      ],
+      "note": "First use of the thin-verse exemption in my runs; recording the mechanics so the next worker does not have to rediscover them. The flag goes in the TAGS entry as \"thin\": true (build.py takes it as the fifth element of the SPANS tuple). validate-synthesis.py then requires TWO things: that source_words for the span, after declared exclusions, is <= 200, and that the prose is between 120 and 349 words. Both are hard checks. The entry here came in at 188 words from 127 words of usable source, which is still 1.48x expansion — the thin band tolerates that, and the right instinct is to sit near its floor rather than its ceiling. Note also that the fidelity read-back prints the UNEXCLUDED source figure (1,183 for this key, giving a reassuring 0.16x) and therefore understates how tight a thin entry really is; read the excluded figure instead."
+    },
+    {
+      "at": "2026-11-30",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "20",
+      "verses": [
+        "1"
+      ],
+      "note": "Calibration datum from the other end of the scale: this is the smallest chapter I have tiled (3,631 usable source words over 7 keys, against matthew 15's 60,944 over 39). Compression ran 0.48x and 0.53x on the two normal spans, the highest normal-entry ratios I have recorded, where matthew 15 ran 0.07x to 0.27x and psalms 6 as low as 0.12x. Both chapters were written under the same 350-650 band and the same discipline, so compression is almost entirely a function of how much source a span covers and not of how the prose is written. The practical consequence for the loop: the ratio printed by the fidelity read-back is not a quality signal and should not be read as one. What varies with care is whether the band was reached by selection or by padding, and only the entry itself shows that."
     }
   ]
 }
