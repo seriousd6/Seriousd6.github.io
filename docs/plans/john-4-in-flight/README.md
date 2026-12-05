@@ -1,0 +1,74 @@
+# john 4 — COW synthesis in flight (handoff)
+
+**Status: 2 of 18 spans drafted. NOT committed to the data tree.** The queue
+still offers john 4 (nothing is claimed or locked), so the pick is not lost —
+but the drafting below is real work that would be, since it lived only in a
+session scratchpad.
+
+## Why this is a handoff and not a finished chapter
+
+john 4 is **94,523 usable source words over 54 keys** — over the ~40k
+whole-batch threshold, so it is correctly a batch of one. It was picked from a
+clean `git reset --hard origin/master` at `8a5734cd`.
+
+It was not finished because the worker's context degraded past the point where
+careful exegetical prose is safe to write. The direct cause is mechanical, not
+editorial: the hourly poke routine
+(`trig_019Kd3xEeRNyLNuth964AEu5`, "COW synthesis — poke worker B (:43)") has
+been firing for **5+ days** against a session that consumes 1–2 batches per
+window. 67 byte-identical copies were drained in one window and **56 were still
+queued**, at roughly 20k tokens per drain. That is the whole defect: the queue
+spends the context the chapter needs.
+
+## What is here
+
+- `tiling.py` — the verified 18-span tiling (`spans: 18 covered: 54 source
+  keys: 54`). This is the expensive part and it is **done**. Copy it straight
+  into the `JFB=`/`SPANS=` block of a fresh `build.py`.
+- `span-1-3.html` — **finished, 649vw, in band.**
+- `span-4-6.html` — **drafted, 718vw, ~70 words OVER the 650 ceiling.** Needs
+  whole sub-threads dropped, never clause trimming. The weakest candidates are
+  Barnes's well measurements (they duplicate Ellicott's) and Clarke's
+  Sychar-from-drunkenness derivation.
+- Spans 7-9 through 52-54 (16 spans) — not written.
+
+## Resuming
+
+Harness pattern, then paste `tiling.py` into `build.py`:
+
+    S=<scratchpad>/jn4
+    mkdir -p $S/patch
+    cp <prev-chapter-dir>/{_common,build,chk,dig,pchk,rd,setmeta,survey,sweep,vw,win}.py $S/
+    sed -i "s/^BOOK,CH=.*/BOOK,CH='john','4'/" $S/_common.py
+
+Copy `span-1-3.html` back to `patch/1.html` and `span-4-6.html` to
+`patch/4.html` and carry on from span 7-9. Draft at ~150 words per paragraph to
+avoid trim cycles, and leave **>=10 words of headroom** under 650 — the
+validator can count up to 3 higher than `vw.py`.
+
+Then the standard chain: `build.py` -> `vw.py` -> `sweep.py` -> voice
+cross-check -> `setmeta.apply(META)` -> `validate-synthesis.py` ->
+`audit-synthesis-quality.py --gate --enforce-all --book john --chapter 4` ->
+`synthesis-fidelity.py --book john --chapter 4 --signals-only` -> notes ->
+`finish --dry-run` -> `finish --unattended --push`.
+
+## Source notes for john 4, already gathered — file these with synthesis-note.py
+
+- **JFB foreign-chapter intruder at seven lattice points** (keys 1, 7, 13, 25,
+  31, 37, 49) — a new maximum. Differences 6,6,12,6,6,12: stride 6 with keys 19
+  and 43 skipped. JFB is excluded from the spans containing it.
+- Ellicott nav-crumb chrome at key 54 (would be the 16th consecutive chapter).
+- Henry is **block-keyed at keys 4, 27 and 43**, holding 9,551 / 6,789 / 4,139
+  words — 20,479 words between three anchors. Strong case for span-aware source
+  resolution.
+- The Catena Aurea stream is block-keyed to pericope-opening verses.
+- Calibration datum: a 94.5k-word chapter tiles into 18 spans.
+
+## Substantive content already weighed (span 1-3, kept)
+
+Augustine and Chrysostom on the withdrawal; the baptized/baptized-not
+contradiction (Augustine states it, Chrysostom locates the error in the
+informers, Ellicott corrects the report rather than the writer); Calvin's
+doctrine that baptism's power depends on its Author and not its minister;
+Ellicott on "again" and the chronology, Henry's ~six months against Gill's
+~eight, closing on Tertullian's *Fit, non nascitur, Christianus*.

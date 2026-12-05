@@ -32,6 +32,24 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   now serves repair → generate → polish → legacy and a chapter appears in
   exactly one of them, so the three counts in `synthesis-loop.py status` add up
   to the work left. **Do not hand-count: ask the tool.**
+- [ ] **The poke Routine is firing far faster than a worker can consume it**
+  *(owner action — this is now the binding constraint on the loop, not prose
+  quality)*. "COW synthesis — poke worker B (:43)"
+  (`trig_019Kd3xEeRNyLNuth964AEu5`) fires hourly, but a worker consumes 1-2
+  batches per context window. One window drained **67 byte-identical copies and
+  left 56 still queued**, at roughly 20k tokens per drain. The backlog spends
+  exactly the context the chapters need, and the pokes now cost more than the
+  work they ask for. **Either slow the schedule to match real throughput or
+  have the Routine coalesce.** This cost john 4 mid-chapter (see below). Note
+  that no human has answered twenty-plus reports from inside the loop, so a
+  report is not a fix — the schedule needs changing at the Routine.
+- [ ] **john 4 — in flight, handed off, 2 of 18 spans drafted**. 94,523 source
+  words over 54 keys, a whole batch on its own. The **verified 18-span tiling
+  is done** and that is the expensive part. Resume from
+  [plans/john-4-in-flight/](plans/john-4-in-flight/) rather than re-tiling:
+  span 1-3 is finished and in band, span 4-6 is drafted but ~70 words over the
+  ceiling. Nothing is committed to the data tree, so the queue still offers the
+  chapter normally.
 - [ ] **numbers 31 — owner decision on the source file** *(blocked, not
   forgotten)*. The only chapter on
   [agents/cow-synthesis-blocklist.json](agents/cow-synthesis-blocklist.json),
