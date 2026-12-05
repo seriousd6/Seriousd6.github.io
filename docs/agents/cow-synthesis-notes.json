@@ -115864,6 +115864,94 @@
         "11"
       ],
       "note": "All three tiles self-graded A; expansion 0.291, 0.189 and 0.218. The first tile's 0.291 is near the top of the observed corpus range and is a function of the source, not of padding: verses 1-6 are mostly textual and chronological notes, so after the chronology dispute, the chronicler-versus-Kings comparisons and Henry's five counts there is little left to carry. Wesley is declared in tiles 1 and 2 only; he has sixteen words at key 14 (the burning was of precious spices, testifying respect notwithstanding Asa's miscarriages) which is enough to declare him in tile 3 as well, and he is. Clarke's notes at keys 3 and 6 are bare cross-references to Kings with no comment of their own, as is Gill at keys 11 and 13; those are recorded in the fidelity summaries as deferrals rather than treated as witness."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "21"
+      ],
+      "note": "Ellicott chrome, 11th consecutive instance: the chapter's LAST Ellicott block (key 21) runs ~90 words of commentary on the assassins' names and the burial, then kilobytes of StudyLight chapter navigation, Footnotes, Copyright Statement, inline CSS and inline JavaScript including a Stripe publishable key. Never any other Ellicott block in the chapter. Patch: truncate the harvested block at the first chapter-navigation run, 'Footnotes', 'Copyright Statement', or inline CSS rule. Belongs on a harvester fix, not the blocklist."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "17"
+      ],
+      "note": "JFB residue, 32nd distinct book: the only Jamieson, Fausset and Brown block in the chapter (key 17, 50 words) is foreign material from 2 Samuel 8 / 1 Chronicles 18 — Coele-Syria reaching to Hamath on the Orontes, and the Syrian prince sending his son to David after Hadadezer's defeat. Excluded from tile 3 via excluded_voices; the voice contributes nothing to 2 Kings 12."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "source-defect",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "11",
+        "12",
+        "16",
+        "17",
+        "18",
+        "20"
+      ],
+      "note": "Keil and Delitzsch blocks hit the harvester's 203-word cap and stop mid-sentence at keys 1, 2, 5, 7, 11, 16, 17 (key 1 breaks at 'His age on ascending the throne,'; key 5 at 'The reason for the failure'; key 7 at 'bound up and'; key 11 at 'and still less would'; key 16 at 'which is quite at variance with the'; key 17 at 'the opinion, still repeated by Thenius, that the two passages'). The cap is corpus-wide and affects K&D, Gill, Cyril of Jerusalem and Theodoret of Cyrrhus (~13,500 blocks, none above 204 words); the truncated clauses here were reconstructable from context, but the reasoning K&D gives against Michaelis and De Wette on embezzlement is cut off at its hinge."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "fidelity",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "6"
+      ],
+      "note": "Clarke's Reformation comparison at key 6 carried in substance in tile 2: Jehoiada's want of active zeal is Melancthon's — orthodox, pious and learned but comparatively inactive — against Luther as 'a flaming and consuming fire', with 'ten thousand Jehoiadas and Melancthons might have wished it in vain; Luther worked, and God worked by him, in him, and for him.' Recorded as an outlier on key 4."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "disagreement",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "17",
+        "18"
+      ],
+      "note": "Genuine split on whether Hazael's threat here is the invasion of 2 Chronicles 24:23-24. Keil and Delitzsch and Ellicott both say one campaign, the Chronicles defeat explaining the sacrifice of the treasures and the bribe explaining the withdrawal; Ellicott adds that the text never says Hazael came in person. Clarke, Henry and Gill all read a SECOND, later expedition — Clarke's 'the next year Hazael returned', Henry's 'the next year the host of Syria came up against Jerusalem', Gill's 'a second expedition of the king of Syria, who came to Jerusalem, and spoiled it, and left Jehoash diseased'. Both positions recorded on key 17."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "2",
+        "7",
+        "15",
+        "20",
+        "21"
+      ],
+      "note": "Ellicott names Thenius in full five times in this chapter and rejects him four of those times (on rendering v.2 'all his life long'; on Joash wishing to humble the priests' pride; on 'they dealt faithfully' as a covert thrust at the priests; on this expedition being distinct from the Chronicles invasion), passing on only the coincidence of the assassins' names with Zechariah's dying words. Because the name is spelled out here rather than abbreviated 'Then.', it is usable in prose — contrast 2chronicles 16, where the source gave only 'Then.', 'Berth.', 'Dietr.' and the positions had to be attributed to the reporting commentator."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "observation",
+      "book": "2kings",
+      "chapter": "12",
+      "verses": [
+        "1",
+        "4",
+        "17"
+      ],
+      "note": "Henry heads only three blocks in the chapter (keys 1, 4, 17), one per pericope, and the pericope boundaries fall exactly where he breaks — the third time this chapter type has confirmed that tiling on Henry's blocks tracks the pericopes. The key-1 block also carries Concise material that spills forward into the temple-repair narrative (king zealous, public distributions, not starving the temple's servants), which belongs to tile 2's span; carried there."
     }
   ]
 }
