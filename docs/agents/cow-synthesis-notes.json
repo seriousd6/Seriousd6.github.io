@@ -115952,6 +115952,101 @@
         "17"
       ],
       "note": "Henry heads only three blocks in the chapter (keys 1, 4, 17), one per pericope, and the pericope boundaries fall exactly where he breaks — the third time this chapter type has confirmed that tiling on Henry's blocks tracks the pericopes. The key-1 block also carries Concise material that spills forward into the temple-repair narrative (king zealous, public distributions, not starving the temple's servants), which belongs to tile 2's span; carried there."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "2",
+        "8",
+        "14",
+        "20",
+        "32"
+      ],
+      "note": "JFB residue, worst instance seen so far: FIVE of the chapter's Jamieson, Fausset and Brown blocks are foreign, and together they track consecutive passages of 2 Samuel 19-20. Keys 2, 8 and 14 carry the SAME 84-word block verbatim (Barzillai the Gileadite declining to go to court, his convoy across the Jordan, Chimham and David's patrimony in Beth-lehem); key 20 carries the quarrel between Judah and the other tribes after the crossing of the Jordan; key 32 carries Joab's influence over the army after the murder of Amasa and the pursuit of Sheba, ending with its own '2Sa 20:14, 15. Joab Pursues Sheba unto Abel' heading. So the defect has two self-identifying signatures here: a block repeated at several keys, and a block ending in a foreign chapter-and-verse heading. JFB is excluded from every tile of this chapter and contributes nothing to it. 33rd and 34th distinct books affected."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "source-defect",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "54"
+      ],
+      "note": "Ellicott chrome, 12th consecutive instance and again the chapter's LAST Ellicott block: key 54 measures 1,124 usable source words of which about 50 are commentary (eleven names of dukes given where Genesis has twelve or thirteen, a name having perhaps fallen out of the ancient text the chronicler used). The rest is StudyLight chapter navigation, Footnotes, Copyright Statement, inline CSS and kilobytes of inline JavaScript including a Stripe publishable key. The inflation is material here, not cosmetic: it makes the 17-54 runs look tileable when they are not, and it is the single largest contributor to this chapter's 11,928-word size figure."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "24",
+        "25",
+        "41",
+        "54"
+      ],
+      "note": "COVERAGE GAP, and a structural problem worth a tool fix. 1 Chronicles 1 has 42 source keys in nine runs broken by gaps at 3, 15-16, 21-23, 26-27, 40, 42, 45 and 53, and coverage_problems() forbids a tile from covering a verse that is not a source key, so a tile may never span a gap. Five tiles were written on the runs that carry enough commentary (1-2, 4-14, 28-39, 43-44, 46-52 = 34 keys). Eight keys are left uncovered because their whole run is too thin to tile honestly: 17-20 has 255 usable source words and 24-25 has 246, both ABOVE the 200-word THIN_SOURCE_MAX that would allow a 120-349 word thin entry, yet far below what a 350-word floor needs without invention; 41 has 52 words; 54 is almost all chrome. That dead band -- a run of roughly 200 to 1,000 usable source words -- cannot be covered under the present rules at all. Either THIN_SOURCE_MAX should rise to about 350, or thin entries should be allowed a lower floor, or gapped chapters should be allowed one tile that spans a gap. Precedent for dropping keys: 1chronicles 8 (landed earlier) leaves keys 22 and 26 uncovered the same way."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "disagreement",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "35",
+        "36"
+      ],
+      "note": "Three-way split on whether Timna in v.36 is a man. Gill: not the name of a man but the concubine of Eliphaz and the mother of Amalek, citing the Arabic version and the Alexandrian copy of the Septuagint. Keil and Delitzsch: the two names ranged after Eliphaz's five sons are merely an abbreviation the author might allow himself, and Timna's feminine formation must have guarded against the idea of some modern exegetes that Timna was also a son -- they call that change a misinterpretation to be rejected. Wesley holds exactly what they reject: there is another Timna, the concubine, but this was one of Eliphaz's sons bearing the same name, some names being common to men and women in Hebrew as in other languages. All three positions recorded on key 28."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "fidelity",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "1"
+      ],
+      "note": "Clarke's key-1 block is a full introduction to Chronicles (2,562 words) and is the single richest block in the chapter; Henry's key-1 block (1,132 words) is a whole-chapter overview plus Concise material. Both were carried as the backbone of tile 1, and Henry's Japheth/Ham/Shem plan and Wesley's near-identical key-5 restatement of it were deliberately NOT both used: Wesley carries that material in tile 2 and Henry is left undeclared there, since declaring him would have duplicated the same Bishop Patrick substance under two names. Clarke's full Jerome Latin, his list of prophet-historians by reign, his lexical evidence for Ezra's authorship (kipporey zahab, darkemon, raphsodoth) and the Polyglot history of the Targum manuscript are in the fidelity record but only summarised in the prose."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "5",
+        "6",
+        "7",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "32",
+        "48",
+        "50",
+        "51"
+      ],
+      "note": "Clarke's contribution to this chapter is overwhelmingly the Chaldee paraphrase of Rabbi Joseph, which he announces at key 1 he will designate by the letter T and then quotes at a dozen keys -- the Japhethite and Hamite countries, Javan's sons, Seba and Havilah, Ludim, Caphthorim, Canaan and Sidon, Nimrod's boldness in sin, Bela as Balaam and Laban, Phineas killing Bela, Shaul of Plathiutha, Mehetabel's conversion, and Hadad's kingdom passing to the dukes in Gebala. It is a genuine second register rather than commentary, and the prose attributes it to the paraphrase throughout rather than to Clarke's own judgment. Where the source gives only the bare letter T, the attribution in prose is to the paraphrase Clarke reports."
+    },
+    {
+      "at": "2026-12-05",
+      "kind": "observation",
+      "book": "1chronicles",
+      "chapter": "1",
+      "verses": [
+        "4",
+        "43",
+        "46"
+      ],
+      "note": "Three tiles in this chapter record expansion ratios far above the corpus range of 0.05-0.32: keys 4 (0.73), 43 (0.69) and 46 (0.75). The cause is the 350-word prose floor meeting thin runs, not padding -- tile 2's own span holds 599 usable source words after JFB and K&D are excluded, tile 4's 578, tile 5's 713. Tile 2 first recomputed to grade B on TTR 0.579 and was rewritten for lexical variety (TTR 0.680) rather than padded; the other two graded A on the first pass. Where a chapter's runs are this thin, expansion is the wrong meter and the grade is the right one."
     }
   ]
 }
