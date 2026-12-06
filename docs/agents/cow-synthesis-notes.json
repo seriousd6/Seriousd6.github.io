@@ -116774,6 +116774,26 @@
         "2"
       ],
       "note": "Calibration, and a warning. 55,839 usable source words over 25 keys tiled into 9 spans on the chapter's natural pericopes. FIVE of the nine spans overshot the 650 ceiling on first draft (710, 728, 683, 645, 635) and needed whole sub-threads cut, not clause trimming. At this source density (2,200 words per key) the CEILING is the binding constraint and the floor is never in sight - the reverse of the genealogy chapters, where 350 was hard to reach. Draft at ~140 words per paragraph rather than 150 for chapters above ~2,000 words per key. Final spans: 624, 628, 537, 622, 635, 602, 628, 518, 635, all grade A, sweep clean, 0 fidelity signals after one ENTITIES fix."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "4"
+      ],
+      "note": "Span 4-6 of the tracked john 4 handoff brought into band, 718vw to 635vw, by the method the handoff itself prescribed: whole sub-threads dropped, never clause trimming. Dropped were the two it nominated (Barnes's well measurements, duplicating Ellicott's, and Clarke's Sychar-from-drunkenness derivation, which Ellicott's better-attributed contempt-etymology already carries) plus three more of the same kind — Lightfoot's Josephus citation on the Galilean route to the feasts, Gill's reconciliation of the journey with Christ's prohibition on his apostles entering a Samaritan city, and Calvin's report that Jerome thought Sichem the true reading. All eight voices survive the cuts (Clarke 2, Robertson 6, Lightfoot 1, Gill 2, Ellicott 6, Henry 2, Barnes 2, Calvin 1) and the span grades A at zip 0.480, TTR 0.649. Sub-thread dropping is markedly cheaper than the clause-trimming cycles the Old Testament chapters needed: one pass of four drops plus one more took 718 to 635, where trimming typically takes three or four passes."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "1"
+      ],
+      "note": "CONVENTION DIFFERENCE between the Johannine and Old Testament chapters, worth knowing before drafting either. The landed john chapters do NOT introduce declared voices with <strong> tags — john 2 at 25a3c1d1 carries none in any entry — whereas every Old Testament chapter the recent batches produced (2kings 12, 1chronicles 1, 1samuel 27 and their predecessors) gives each declared voice a bold first mention, and the per-tile verifiers those batches used enforce it. validate-synthesis.py requires neither. A worker carrying an Old Testament verifier into a John chapter will therefore get spurious 'declared voice never introduced by full name in bold' failures on perfectly good prose, and a worker adding bold intros to the john 4 spans would make them inconsistent with the landed john 2. Recorded against the handoff at docs/plans/john-4-in-flight/."
     }
   ]
 }

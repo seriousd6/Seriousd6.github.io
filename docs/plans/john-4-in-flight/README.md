@@ -26,11 +26,23 @@ spends the context the chapter needs.
   keys: 54`). This is the expensive part and it is **done**. Copy it straight
   into the `JFB=`/`SPANS=` block of a fresh `build.py`.
 - `span-1-3.html` — **finished, 649vw, in band.**
-- `span-4-6.html` — **drafted, 718vw, ~70 words OVER the 650 ceiling.** Needs
-  whole sub-threads dropped, never clause trimming. The weakest candidates are
-  Barnes's well measurements (they duplicate Ellicott's) and Clarke's
-  Sychar-from-drunkenness derivation.
+- `span-4-6.html` — **finished, 635vw, in band** (was 718vw). Brought down by
+  dropping whole sub-threads, as this file asked, not by clause trimming: the
+  two it named (Barnes's well measurements, which duplicate Ellicott's, and
+  Clarke's Sychar-from-drunkenness derivation, which Ellicott's better-attributed
+  contempt-etymology already carries), plus Lightfoot's Josephus citation on the
+  Galilean route, Gill's reconciliation of the apostolic prohibition, and
+  Calvin's report of Jerome on Sichem. All eight voices are still named —
+  Clarke 2, Robertson 6, Lightfoot 1, Gill 2, Ellicott 6, Henry 2, Barnes 2,
+  Calvin 1 — and the span grades A (zip 0.480, TTR 0.649).
 - Spans 7-9 through 52-54 (16 spans) — not written.
+
+**Convention note:** the landed Johannine chapters do **not** introduce voices
+with `<strong>` tags — check john 2 at `25a3c1d1`, where no entry carries one.
+That differs from the Old Testament chapters the recent batches have been doing,
+where every declared voice gets a bold first mention, and `validate-synthesis.py`
+does not require either. Do not add bold introductions to these spans; the two
+drafted here are already consistent with the landed john 2.
 
 ## Resuming
 
