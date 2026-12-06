@@ -116360,6 +116360,152 @@
         "5"
       ],
       "note": "Calibration: 13,330 usable source words over 24 keys tiled into 5 spans on the chapter's natural units (offer and refusal / the accusation and its senders / the letter / the royal reply / the stoppage). Spans came in at 579, 573, 578, 558 and 423 words, all grade A, sweep clean, 0 fidelity signals after one ENTITIES fix. Four paragraphs for each span above ~1,800 nominal source words, three for the last."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "In-body voice attribution, concrete instance: a 303w stream is labelled UNATTRIBUTED but is plainly Augustine, whose name survives as the first words of the body text ('Augustine of Hippo: 1. \"Why do the heathen rage...\"'). The extractor dropped the voice label and left the attribution inside the prose. Attributed to Augustine of Hippo in the synthesis on that evidence. His block runs vv.1-4, so it also crosses into the next span."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "4",
+        "5",
+        "10"
+      ],
+      "note": "Spurgeon carried inside Wesley at FOUR keys. Each Wesley block opens with ~20 words of Wesley's own and then runs a long Treasury of David passage introduced by 'C.H. Spurgeon:' in the body text. Wesley's apparent weight is inflated several-fold (key 1: 320w of which ~20 are Wesley; key 10: 305w likewise). Same defect class as the Cyril-inside-Wesley case in matthew 15, now with a second host author and four instances in one chapter."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "2",
+        "8"
+      ],
+      "note": "JFB intruder at keys 2 and 8, stride 6 again, and here BYTE-IDENTICAL: both carry the same 35w on Elijah being put for Elisha by a transcriber's error, foreign to this psalm entirely. This refines the taxonomy usefully against ezra 4: the stride-6 landing positions are constant across chapters, but the cursor ADVANCES in some (2samuel 8 through Judges 11, 2chronicles 12 through 2 Kings 1, ezra 4 through 2 Kings 20) and STALLS in others (matthew 15, psalms 2), repeating one fragment at every landing."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "12"
+      ],
+      "note": "Ellicott nav-crumb chrome at the last key: of 1409w only ~425 are genuine, the rest 'Psalms Psa 1 Psalms Psa Psalms Psa 3' crumbs. 18th consecutive chapter. Note the genuine 425w here are among the most valuable in the chapter (the whole 'Kiss the Son' apparatus), so the chrome is burying real content, not padding an empty key."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "Calvin appears at key 1 only, with 1487w, and it is a psalm-level preface ('PSALM 2 David boasts that his kingdom...') rather than verse commentary. Consistent with the Calvin apparatus pattern noted in earlier psalms: where Calvin is present at all he is present once, at the head, as a whole-psalm argument."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "9",
+        "10",
+        "11"
+      ],
+      "note": "Span-aware source resolution, a clean case. Ellicott's commentary on vv.10-11 is keyed at 9: his key-9 block says outright 'Psalms 2:10 begins the fourth section of the poem', then comments on 'Rejoice with trembling' (v.11) and records the Charles I medal legend (v.10). There is NO Ellicott at keys 10 or 11. With spans 7-9 and 10-12 the material lands in the wrong entry by key and in the right one by content; I carried it in 10-12. Windowing by span rather than by key would resolve this automatically."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "5"
+      ],
+      "note": "Scrape artifact inside a proper name: K&D's authority for rejecting the rendering 'I have anointed' appears as 'Bttcher', the umlaut having been dropped. Unusable as a name, so the synthesis attributes the argument to Keil and Delitzsch and paraphrases around it. Same class as the Absolomic/Arabalt/Ahiram cases, but in a cited modern scholar rather than a biblical name."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "7"
+      ],
+      "note": "The chapter's dogmatic crux, and the division runs INSIDE one school. Clarke denies flatly that 'this day have I begotten thee' can support eternal generation: 'The word haiyom, Today, Is in no part of the sacred writings used to express eternity... To-day is an absolute designation of the present, and equally excludes time past and time future; and never can, by any figure, or allowable latitude of construction, be applied to express eternity.' He rests on Acts 13:33 and the resurrection, adding that 'the man must indeed be a bold interpreter' who glosses it otherwise, and refuses to 'recede one hair's breadth'. Wesley defends the very reading Clarke forbids: 'This day, from all eternity, which is well described by this day, because in eternity there is no succession, no yesterday, no tomorrow, but it is all as one continued day' - then grants the resurrection 'seems to be here mainly intended'. Both are wesleyan-arminian, so the schools metadata cannot express this split."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "12"
+      ],
+      "note": "Two voices surrender 'Kiss the Son' and two keep it. Clarke: the word is Chaldee (bar not ben), found in no version but the Syriac, the Chaldee, Latin, Greek, Arabic and Ethiopic all reading doctrine or discipline; he finds a Chaldee word remarkable 'in so pure a piece of Hebrew as this poem'. Ellicott: 'This familiar translation must be surrendered', with a five-part grammatical case (the psalmist used ben in v.7; article or suffix expected; 'Kiss son' too abrupt and bald even for Hebrew poetry; the change of subject in the next clause awkward; no proof the phrase was proverbial), settling on 'proffer pure homage'. He adds a roll of alternatives - R. Solomon 'Arm yourselves with discipline', Reuss 'with loyalty', another Rabbi 'Kiss the covenant', another 'Adore the corn', Hupfeld 'yield sincerely', Ewald 'receive wholesome warning', Hitzig 'submit to duty'. Gill and Wesley keep the Son and read the kiss as love, subjection and adoration."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "12"
+      ],
+      "note": "One catena voice contradicts another by name: Ellicott writes that 'the remark of Delitzsch, that it means \"to kiss, and nothing else,\" is wide of the mark, since it must in any case be taken figuratively'. Keil and Delitzsch are themselves a voice in this chapter's catena. The schools metadata has no way to express a direct inter-voice rebuttal, and both sit in grammatical-historical, so the disagreement is invisible at school level."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "6"
+      ],
+      "note": "The verb of 'yet have I set my king' divides the grammarians, with a consequence. Ellicott explains it from pouring melted metal into a mould (hence establish) but reports that Gesenius and Ewald take the pouring differently and follow Symmachus in rendering 'anointed', which suits the Messiah. K&D rule that out: the verb means to pour out but not to pour upon, so the sense passes from fundere into fundare, constituere, as the Greek, Syriac, Jerome and Luther took it, and the noun for prince is therefore not to be compared with the word for anointed. The consequence is where the Anointed's speech begins: the Greek and Latin make him start here, K&D only at the next verse, noting no introductory word marks the transition."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "12"
+      ],
+      "note": "Two voices reach the same structural insight from opposite ends of the chapter, independently. At key 1 Keil and Delitzsch read the psalm as drama rather than lyric, the poet's framing discourse working 'like the chorus of the Greek drama', with the Anointed who speaks in the middle distinct from the poet. At key 12 Clarke borrows from Bayly a scheme of 'the elegant change of person' - prophet, adversaries, prophet, Jehovah, Messiah, Jehovah, prophet - which is the same reading of the poem's form arrived at by enumeration rather than by genre."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "10"
+      ],
+      "note": "Ellicott records a reception-history detail worth preserving: the Latin of the exhortation to the kings, 'et nunc reges intelligite', formed the legend of the medal struck in England after the execution of Charles I. Keyed at 9 rather than 10 (see the span-resolution note)."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "psalms",
+      "chapter": "2",
+      "verses": [
+        "3"
+      ],
+      "note": "Calibration: 18,592 usable source words over only 12 keys (~1,550 per key, the densest ratio in this run) tiled into 4 spans on the psalm's four movements. Spans came in at 613, 616, 586 and 618 words, all grade A, sweep clean, 0 fidelity signals. Two spans first drafted above 630 and needed trimming for the >=10-word validator headroom; at this source density the ceiling rather than the floor is the binding constraint, the reverse of the genealogy chapters."
     }
   ]
 }
