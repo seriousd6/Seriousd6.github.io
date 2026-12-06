@@ -116506,6 +116506,50 @@
         "3"
       ],
       "note": "Calibration: 18,592 usable source words over only 12 keys (~1,550 per key, the densest ratio in this run) tiled into 4 spans on the psalm's four movements. Spans came in at 613, 616, 586 and 618 words, all grade A, sweep clean, 0 fidelity signals. Two spans first drafted above 630 and needed trimming for the >=10-word validator headroom; at this source density the ceiling rather than the floor is the binding constraint, the reverse of the genealogy chapters."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "4",
+        "16",
+        "10"
+      ],
+      "note": "JFB residue with a NEW signature: within one chapter the voice is foreign at some keys and sound at another. Keys 4 and 16 both carry parable-of-the-prodigal-son material from Luke 15 — key 4 the conversion passage ('Though no more worthy to be called his son, the prodigal sinner is taught to claim the defiled, but still existing relationship, asking not to be made a servant, but remaining a son to be made as a servant'), key 16 the elder brother with 'Like as a father pitieth his children, so the Lord pitieth them that fear Him'. But key 10 is a genuine three-word gloss on the good wine, 'kept for festive occasions'. Every earlier instance of this defect (31 books and counting) was uniform per chapter, so a blanket per-chapter JFB exclusion was safe; here it would discard real commentary. Exclude JFB only on the spans holding keys 4 and 16. 36th distinct book affected (Luke)."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "25"
+      ],
+      "note": "Ellicott chrome, 13th consecutive instance and again the chapter's LAST Ellicott block. Key 25 holds about 60 words of commentary ('And needed not. — Better, and because He needed not... The verse is a wider statement of the general truth of which John 2:24 is a particular instance... He then, as always, read what was in man') followed by chapter nav crumbs, Footnotes, Copyright Statement, inline CSS and kilobytes of inline JavaScript. It inflates the 23-25 span's apparent source by roughly 1,600 words, which matters because span budgets are set from usable_source_words."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "12",
+        "23"
+      ],
+      "note": "Tiling calibration for john 2, verified and tracked at docs/plans/john-2-in-flight/tiling.py: 11 spans over 25 keys — 1 | 2-4 | 5-6 | 7-10 | 11 | 12 | 13-14 | 15-17 | 18-19 | 20-22 | 23-25. The chapter's four narrative movements (Cana 1-11, Capernaum 12, temple 13-22, close 23-25) are the WRONG unit: four spans of 650 words against 55,839 source words give expansion as low as 0.026, far under the corpus floor of 0.05. Eleven spans at ~5,000 source words each keep every ratio between 0.07 and 0.20. Against john 4's 18 spans for 94,523 words, ~5,000 source words per span is the house rate for the Johannine catena. Henry anchors at keys 1, 12 and 23 and the boundaries respect all three; the Catena voices are block-keyed to pericope openings at keys 1, 4, 5, 11, 12, 13, 14, 16, 18, 20, 21, 22, 23."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "Voice-school mapping for the Johannine catena, derived mechanically from the corpus and tracked at docs/plans/john-2-in-flight/voice-schools.md. john 2 carries nineteen voices, most absent from the Old Testament chapters recent batches have worked, and nothing in docs/agents/ recorded their school assignments. Two traps worth the note: 'Chrysostom' and 'John Chrysostom' are TWO separate harvested voices with different key sets in the same chapter (keys 1,5,12,14 / keys 4,11,23 here), both mapping to eastern-antiochene and both needing declaration, while sharing the short form 'Chrysostom' so a prose-name check cannot distinguish them; and Cyril of Jerusalem splits 38/17 between eastern-antiochene and eastern-alexandrian, the only voice in the table without a clear winner."
     }
   ]
 }
