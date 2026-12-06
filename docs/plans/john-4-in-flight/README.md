@@ -50,7 +50,29 @@ spends the context the chapter needs.
   her tone change to respect and "Thou, being a Jew" pass into the reverential
   "Sir", while Lightfoot has her speaking "with all the scorn that could be" and
   Calvin has her mocking outright — both recorded.
-- Spans 13-15 through 52-54 (14 spans) — not written.
+- `span-13-15.html` — **finished, 647vw, in band, grades A** (zip 0.482, TTR
+  0.625). Nine voices: Chrysostom, John Chrysostom, Calvin, Barnes, Wesley,
+  Cyril of Jerusalem, Clarke, Ellicott, Robertson. Zero 8-gram overlap with the
+  four earlier spans. JFB's key-13 block is a ten-word stub, "probably on the
+  confines of both" — a bare cross-reference residue rather than displaced
+  prose, so this stride point is the *other* shape of the defect; the exclusion
+  the tiling sets for the span is right either way.
+- Spans 16-18 through 52-54 (13 spans) — not written.
+
+**Weighed and dropped from span 13-15**: Ellicott's apparatus note on "come
+hither" (the Sinaitic and Vatican reading "come through hither", Alford's "come
+all the way hither" against Godet's "pass by here" and his supposition that the
+woman was returning from work at meal-time, with Ellicott's own judgment that
+the reading is uncertain and probably arose from dittography of the previous
+word's last syllable) and the Catena's Augustine figure of the well-water as the
+pleasure of the world, drawn with the waterpot of the lusts. The first draft ran
+807vw. The apparatus note is the more losable of the two; Augustine's figure
+would be worth restoring if a later pass finds room.
+
+**This session is drafting john 4 only** (spans 7-9, 10-12, 13-15 so far) and is
+not touching any other chapter. A worker picking up john 4 should start at span
+16-18 and check the newest commit touching this directory first — see the claim
+gap filed in the notes: the picker reads the data tree, not these files.
 
 **Weighed and dropped from span 10-12**: the four-way account of what "the gift
 of God" is (Clarke's free gift given without asking or entreaty, Robertson's
