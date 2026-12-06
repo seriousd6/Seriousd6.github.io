@@ -117357,6 +117357,187 @@
         "16"
       ],
       "note": "john 4 is now the LAST chapter in any queue — john 3 landed as 743b1d6b from its tracked handoff, and the status meters read 1 chapter / 54 legacy verses to rewrite. Five of eighteen spans are drafted and in band (1-3, 4-6, 7-9, 10-12, 13-15), all grade A, with the verified tiling, the corpus-derived voice-school mapping, the Catena attribution rule and the dropped sub-threads all tracked under docs/plans/john-4-in-flight/. A worker resuming should start at span 16-18. Two sessions are now both free of other work and both can see this chapter, so the claim gap filed earlier matters more than it did: the picker reads the data tree and cannot see these files, so check the newest commit touching the plan directory before starting a span."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "1",
+        "7",
+        "13",
+        "19",
+        "25",
+        "31",
+        "37",
+        "49"
+      ],
+      "note": "The JFB residue in john 4 is PROGRESSIVE and crosses a Luke chapter boundary while keeping its order. The foreign blocks sit at keys 1, 7, 13, 19, 25, 31, 37 and 49 — stride 6 with a gap at 43 — and they track Luke 17 in strict sequence: the increased faith and the unprofitable servant (key 7), the confines of Samaria and Galilee (13), were not the ten cleansed (19), the kingdom not coming with observation (25), the days of Noah and Lot (31), and remembering Lot's wife (37). Key 49 then moves on to Luke 18, the importunate widow with 'night and day'. Same shape as the lattice recorded for john 18, where the foreign passage was John 4 in order. The order is the detector's best handle: a sweep that checks whether successive foreign blocks advance through one passage will catch these, where a per-key check will not."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "19"
+      ],
+      "note": "The handed-off tiling for john 4 excluded JFB on spans 1-3, 7-9, 13-15, 25-27, 31-33, 37-39 and 49-51 but NOT on 19-21, and key 19 does carry a foreign JFB block — Luke 17's ten lepers with Bengel's note on Christ's omniscience, ending in the same stranded 'A.T.' as the others. Corrected in the tracked tiling before building. Worth noting as a hazard of handing a verified tiling between workers: the tiling asserted coverage and totals, which both held, but nothing in it checked the exclusion list against the voice labels actually present. One line of verification — list the keys where the JFB label occurs and compare against the spans marked for exclusion — would have caught it, and now does."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "7",
+        "13",
+        "19",
+        "25",
+        "31",
+        "37",
+        "49"
+      ],
+      "note": "Extends the two-signature finding filed for key 13. Across the chapter the foreign JFB blocks run 7, 12, 16, 42, 45, 45 and 67 words, so BOTH shapes recur rather than one being the exception: key 7 is a full foreign passage, key 13 is a ten-word stranded cross-reference ('probably on the confines of both'), and keys 19 and 49 are twelve- and sixteen-word fragments that read as sentence ends with no sentence. A detector tuned to foreign prose misses the fragments; one tuned to short blocks misses the full passages. Length is therefore not a usable discriminator anywhere in this chapter, which strengthens the case for the order-based detector described in the lattice note."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "7",
+        "13",
+        "19",
+        "27",
+        "28",
+        "31",
+        "46"
+      ],
+      "note": "CORRECTS the handoff README's statement that john 4's Catena Aurea stream is harvested as a block headed Theophylact. That holds for span 7-9 only. The header varies key by key — Chrysostom at keys 13, 19 and 28, Origen at the second block of key 27, Augustine at key 31 — and it varies WITHIN a key: key 46 carries three Catena blocks headed Chrysostom, Gregory and Origen, each with the others' abbreviations (AUG., CHRYS., ORIGEN., BEDE., THEOPHYL.) inside it. A span must therefore check the headers on its own keys and declare the voices it actually finds, rather than assume a chapter-wide shape. Same lesson as john 3, where the stream was headed Augustine throughout and unlabelled at three keys."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53"
+      ],
+      "note": "Span-aware resolution case, and a large one. The Gregory and Origen Catena blocks filed at key 46 run on through verses 47 to 53 — the nobleman's request, the servants meeting him on the road, the inquiry about the hour, and the household believing. So the patristic material for spans 49-51 and 52-54 is physically filed under key 46, and a writer working span by span will either miss it or quote it twice. I used the verse-46-to-48 material in span 46-48 and left the rest, but only because I had read the whole block. A resolver that offered each span the blocks whose CONTENT falls in its verse range, rather than those keyed to it, would remove the need for that judgement."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "16",
+        "19"
+      ],
+      "note": "A defect shape not previously recorded: a voice's block truncated mid-clause and then continued with text copied verbatim from the SAME voice at a different key. Barnes at key 19 ends '...but many are too well-bred to refuse altogether to talk to consider her own state and sinfulness — a delicate and yet pungent way of making her see that she was a sinner. By showing her, also, that he knew her life...' The clause breaks after 'to talk', and everything from 'to consider her own state' is Barnes's key-16 text repeated word for word. So the scrape both lost the end of one block and spliced in the body of another. A duplicate-substring check across the keys of one voice within a chapter would find this class cheaply."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "25"
+      ],
+      "note": "Origen's 200-word window at key 25 yields the PREFACE to his commentary on John — the discussion of what the designation 'Gospel' means and why the books bear that title — filed under the verse about the Messiah's coming. Not stranded lemma, as the window has produced before, and not foreign commentary on another verse: it is front matter. Noted in john 3 that the window cut off a live argument mid-sentence at key 23; the window is therefore damaging in three distinct ways across two chapters, and the fix is the same in all three: window Origen by the span's verse range rather than by a fixed word count."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "27",
+        "43"
+      ],
+      "note": "Henry is block-keyed in john 4 as severely as in john 3: 6,789 words at key 27 and 4,139 at key 43, in both cases his exposition of a whole section rather than of the verse. The sizer therefore reports key 27 at 8,546 usable words and key 43 at 5,077, of which the verse's own share is a small fraction. Two chapters running, Henry's block-keying is the single largest source of misleading size figures, and the budgeting advice that follows from it is the same: for any key where Henry exceeds about 3,000 words, budget the span by the other voices and treat his block as a section commentary to be sampled."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "fidelity",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "46"
+      ],
+      "note": "The UNSOURCED check's verdict on a Catena father depends on whether he happens to HEAD a block in that chapter. 'Gregory' was rejected as a declared voice in john 3, where he appears only as the in-body abbreviation GREG., and is accepted in john 4, where he heads a Catena block at key 46 — the same father, the same kind of content, opposite verdicts one chapter apart. This is the strongest argument yet for the abbreviation map proposed in the john 3 note: GREG., CHRYS., AUG., THEOPHYL., ALCUIN., HAYMO and ORIGEN. all appear as in-body sub-attributions, and whether a given one is also a block header in a given chapter is an accident of the harvest, not a fact about the source."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "note": "The chapter's own tooling counts LOWER than validate-synthesis.py, and three spans sat within three words of the hard 650 ceiling because of it. Span 1-3 measured 645 words by the harness counter and 649 by the validator — a four-word gap, where the john 3 harness and validator agreed exactly. Spans 13-15 and 52-54 measured 647 and 646 locally against 647 and 649 at the validator. All three passed, but with one to three words of margin, and any later edit would have failed the chapter. Trimmed all three to 642-645 at the validator's count. The practical rule, which the handoff README already gave and which this confirms with numbers: leave at least ten words of headroom, and measure the margin with the validator rather than the harness, since the two counters do not always agree and the disagreement is not in the safe direction."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "note": "Calibration from the fourteen spans drafted in this session. First drafts ran over the 650 ceiling on six of the fourteen, worst at 716, 714 and 711, and every overshoot was corrected by dropping whole sub-threads rather than trimming clauses — two or three drops of 25 to 45 words each, no span needing a second pass. The Johannine house rate held exactly: 18 spans for 94,523 source words, about 5,250 per span, against john 3's 18 for 90,022 and john 2's 9 for 55,839. Final spread 597-645 words by the validator's count, every span grade A, lowest TTR 0.611 and lowest compression 0.430 on span 43-45, where the material is dense in place-names and citations — the same metric and the same cause as john 3's weakest span."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "13",
+        "14",
+        "15"
+      ],
+      "note": "Two sessions drafted span 13-15 independently within the same hour, and neither could have known. Session_013xkvPJq515yFmCAvqphtBx picked john 4 from its handoff after confirming that the other COW worker was idle and blocked, with its own post-turn summary asking to be rotated; session_01BdCRyGizjgvGFkFJur2Sos then resumed on its own poke and drafted the same next span, pushing it as 35539270. The committed copy is that one's and the duplicate was discarded. Nothing was lost but an hour of drafting, and the cause is exactly the gap filed in TODO: the picker reads the data tree, so a chapter whose spans live only in plan directories looks untouched. Two mitigations worked and should be kept: push each finished span on its own rather than batching, since a span in a scratchpad is invisible; and write the division of remaining work into the handoff README, which is the only artefact both sessions read."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "20",
+        "27",
+        "43",
+        "46",
+        "49"
+      ],
+      "note": "The five sharpest collisions in john 4, all invisible at school level. (1) Key 20, the text of Deuteronomy 27:4: Lightfoot holds the Samaritan version notoriously falsified Moses by reading Gerizim for Ebal, while Clarke reports Kennicott strongly contending Gerizim is genuine. (2) Key 24, 'God is a Spirit': Gill reports a rendering making the Spirit God, Robertson denies the sentence can be reversed at all, and Calvin holds the Fathers improperly strained it against the Arians. (3) Keys 43-44, 'his own country': Capernaum for Chrysostom, Judaea for Origen, Nazareth for Clarke and Wesley with Pearce supplying lost words, Galilee for Augustine, Theophylact and Robertson — and Ellicott refuses the geographical question outright as brought to the text rather than drawn from it. (4) Key 49, the nobleman's bearing: Clarke hears a proud man hurt that Christ did not come at once and likens him to Naaman; Calvin says the opposite in as many words, that this courtier passed the reproof by in modest silence. (5) Keys 50-53, his faith: Robertson calls it instantaneous and Ellicott marks four stages of growth, while Clarke alone suspends it on a condition."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "15",
+        "16",
+        "19"
+      ],
+      "note": "The chapter's long-running dispute is about the woman's tone, and it is settled inside the text rather than between the commentators. Spans 10-12 and 13-15 record it at its sharpest: Ellicott hears her tone pass into the reverential, Lightfoot has her speaking with all the scorn that could be, Calvin has her mocking outright and taunting Christ indirectly — thou boastest much, but I see nothing — and Gill has Christ bearing her scoffs and flouts. Barnes, Clarke and Ellicott find only incomprehension where Calvin and Gill find contempt. Then at key 19 the same voices mark the turn: Gill notes another countenance, a different air and gesture, another accent and tone, her scoffs and jeers dropped; Ellicott hears the reverence return; Wesley says her heart was soon touched; Calvin calls it the fruit of the reproof and makes repentance the commencement of true docility. The commentators who read her most harshly are the ones who record her change most precisely."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "rejected",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "27",
+        "42"
+      ],
+      "note": "Two passages left uncarried as period attitude rather than exegesis, on the same ground as the Lightfoot and Chrysostom cases recorded for john 3. (1) Key 27, Clarke: after the rabbinic material explaining why the disciples marvelled, he appends his own counsel — 'A great man has said, Converse sparingly, if at all, with women; and never alone. Every minister of the Gospel will do well to attend to this advice.' The rabbinic precepts themselves ARE carried in full, in Robertson's, Ellicott's and Lightfoot's forms, since they are what explains the astonishment the verse reports. (2) Key 42, Calvin: his exegetical point is that the Samaritans now claim a stronger foundation than the woman's report, and he makes it by way of a generalisation about a woman's tongue being for the most part light and trivial. The point is carried in full and the generalisation is not, since it is the vehicle and not the argument."
     }
   ]
 }
