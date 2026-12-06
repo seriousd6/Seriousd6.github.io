@@ -91,3 +91,60 @@ introductions: the landed Johannine chapters carry none.
 Then the standard chain: `validate-synthesis.py`, `validate-data.py`,
 `audit-synthesis-quality.py --gate --book john --chapter 3`, notes, and
 `finish john 3 --unattended --push`.
+
+## Drafting in progress — spans 1 through 11 written
+
+`spans.py` holds the verified span table in the form `build.py` wants (the
+18 spans with their labels and the JFB exclusions). `spans/*.html` holds the
+spans drafted so far, named by first key, each measured in band and graded A:
+
+    1   630w  A      7   629w  A
+    2   620w  A      9   633w  A
+    3   614w  A     11   637w  A
+    5   629w  A
+
+Seven of eighteen. Remaining: `14-15`, `16-18`, `19-21`, `22`, `23-24`,
+`25-26`, `27-28`, `29-30`, `31-32`, `33-34`, `35-36`.
+
+### Source findings added while drafting
+
+- **The JFB lattice is confirmed independently.** The voice label is
+  `Jamieson, Fausset and Brown` and it appears at keys 2, 8, 14, 20, 26, 32 and
+  **nowhere else** in the chapter — the stride-6 lattice exactly as recorded.
+  Keys 2 and 8 carry Luke 16 in order (the steward's deductions, then the maxim
+  drawn from his prudence), so the passage advances across landings.
+- **Ellicott's John 3:8 note is split and wrapped to the chapter's start.** His
+  block at key 8 is genuine and ends by promising to "state briefly the grounds
+  on which it rests" for rendering the verse *the Spirit breatheth*. Those
+  grounds are the blocks filed at keys **1, 2, 3, 4, 5 and 6**, in argument
+  order: the count of πνεῦμα in the New Testament (key 1), the cognate verb
+  (key 2), the objection to personifying "wind" (key 3), σound versus voice for
+  φωνή (key 4), the conclusion that the rendering suits the context (key 5), and
+  the authorities — Origen, Augustine, Bengel, Maurice (key 6). Six fragments of
+  one footnote, distributed over the six keys preceding its home. Ellicott at
+  keys 7 and 8 is genuine, so the wrap is bounded: **budget spans `1`, `2`,
+  `3-4` and `5-6` with no Ellicott content at all.**
+- **Every one of those fragments ends with a bare `A.T.`** — and so does the
+  foreign JFB block at keys 2, 8 and 26. The truncation is therefore not
+  Ellicott's data: whatever block precedes the Robertson block loses
+  Robertson's label and keeps its initials.
+- **The Catena Aurea stream is labelled `Augustine` in john 3**, not
+  `Chrysostom` as in john 2. Keys 1 and 13 carry it with Bede, Chrysostom,
+  Augustine, Haymo, Gregory and Theophylact as in-body sub-attributions. At
+  **key 9 the stream has no label at all** — 603 words parsed as UNATTRIB,
+  opening on a bare `Haymo:`.
+- **The Cyril of Jerusalem intrusion in Wesley is mostly correct here.** The
+  same block appears at keys 3, 5 and 8. At key 5 Cyril quotes John 3:5 and at
+  key 8 he quotes John 3:8 and names Nicodemus, so both landings are apt; only
+  **key 3 is spurious**. This supports the trigger identified in john 18: the
+  matcher keys on scripture quoted inside the father's own text.
+- **Chrysostom's blocks at keys 5 and 6 open with homily chrome** (the preamble
+  about children going daily to their teachers, and "two days only in the week
+  do we exhort you"), and key 6 ends with an **Augustine block that is chrome
+  throughout** — "the intimation with which we yesterday excited your attention",
+  the debt of a discourse, what was effected concerning the peace of the Church.
+  No exegesis of the verse in it.
+- **Calvin's apparatus damage runs through the chapter**, as in john 2: the
+  French translator's glosses appear inline at keys 2, 5 and 12, and the
+  editorial footnote on the 1553 and 1555 publication dates is dumped into the
+  middle of his key-1 block.
