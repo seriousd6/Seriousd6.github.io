@@ -1,2166 +1,1460 @@
 {
-  "1": {
-    "voices": [
-      "Augustine of Hippo",
-      "Bede",
-      "Haymo",
-      "John Chrysostom",
-      "John Gill",
-      "John Lightfoot",
-      "Matthew Henry",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Nicodemus a real Sanhedrin ruler; John flags one later friendly to Jesus; Robertson sees an instance of Christ's knowledge of men."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "'By night' reads as the darkness of ignorance and timid half-faith — he owns Jesus a Master sent from God, but not yet God."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "A specimen of the fleeting faith kindled by miracles; his rank and reputation dazzled him."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: withheld by Jewish infirmity, he comes by night and holds only a low, human view of Christ."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "minority",
-        "summary": "Matthew Henry: not many noble are called, yet some are; grace can subdue the proudest opposition."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Why does Nicodemus come 'by night'?",
-        "sides": [
-          {
-            "position": "fear, shame, and the darkness of ignorance",
-            "holders": [
-              "Augustine",
-              "Haymo",
-              "Chrysostom",
-              "Calvin"
-            ]
-          },
-          {
-            "position": "also prudence and zeal — stealing time to seek Christ",
-            "holders": [
-              "Matthew Henry"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "John Lightfoot",
-        "note": "Adds the Talmudic legend of Nicodemus Ben Gorion and the miraculously filled wells."
-      }
-    ],
-    "themes": [
-      "secret discipleship",
-      "faith from miracles",
-      "the Sanhedrin",
-      "ignorance and night"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+ "1": {
+  "voices": [
+   "Lightfoot",
+   "Adam Clarke",
+   "Robertson",
+   "John Gill",
+   "Matthew Henry",
+   "Bede",
+   "Chrysostom",
+   "Augustine",
+   "Haymo",
+   "Albert Barnes",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Lightfoot reports the Talmudic Nicodemus ben Gorion and the twelve wells, inferring that he was a priest and a digger of wells; Gill defends the Pharisees as the strictest and also the soundest sect; Henry finds the wonder in a grace able to subdue the greatest opposition."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke knows the same namesake, dates him to Vespasian's time, and dismisses the report that he could keep all Jerusalem for ten years as the usual extravagant mode of talking."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson goes to Josephus for the name, grants the party a salt of true patriotism on Dods's authority, and refuses to identify him with the young ruler of Luke; Barnes notes that John adduces a ruler convinced early who held the belief until the death of Jesus."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees in Nicodemus how vain and fleeting was the faith of those whom miracles excited, nothing being farther from his design than a wish to learn the first principles of religion."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede takes the hour for method, a secret interview by which to learn more of the mysteries; Augustine makes it a condition rather than a motive, since he believed but was not yet born again; Haymo reads the night allegorically for the darkness of ignorance."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the night as fear, Nicodemus withheld by Jewish infirmity and set among the rulers who believed but would not confess lest they be put out of the synagogue."
+   }
+  ],
+  "debates": [
+   "Why Nicodemus came by night, Bede making it method, Chrysostom fear, Augustine an unregenerate condition, Haymo an allegory of ignorance, and Henry adding prudence and zeal as alternatives.",
+   "How the Pharisee party should be valued, Gill calling it the soundest sect for all its corruption, Henry holding its principles directly contrary to the spirit of Christianity, and Robertson granting it a patriotism that could rear Gamaliel and Paul."
+  ],
+  "outliers": [
+   "Lightfoot alone builds an identification on the rabbinic story, inferring from the twelve wells that Nicodemus held the priestly office whose title was a digger of wells."
+  ],
+  "themes": [
+   "a man of the Pharisees",
+   "a ruler of the Jews",
+   "coming by night",
+   "the faith raised by miracles"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
   },
-  "2": {
-    "voices": [
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "The 'we know' may speak for sympathetic colleagues; miracles are treated as the credentials that authenticate a teacher from God."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin: his approach is overcautious and self-satisfied; the title 'teacher' falls far short of who Christ is."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "He came through desire but by night through shame; Clarke sees a sincere wish for private, unhurried instruction."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Who is included in Nicodemus's 'we know'?",
-        "sides": [
-          {
-            "position": "himself with like-minded rulers who would not openly confess it",
-            "holders": [
-              "Lightfoot",
-              "Wesley",
-              "Barnes"
-            ]
-          },
-          {
-            "position": "a conventional 'it is commonly acknowledged'",
-            "holders": [
-              "Lightfoot"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "miracles as credentials",
-      "inadequate Christology",
-      "teacher come from God"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "pericope_label": "There was a man of the Pharisees, named Nicodemus, a ruler of the Jews"
+ },
+ "2": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Robertson",
+   "John Calvin",
+   "Lightfoot",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin calls the timidity excessive, his eyes dazzled by the splendour of his own greatness, and the shame that of an ambitious man descending from the dignity of teacher to the rank of scholar; yet he grants a seed of piety that bore fruit after the death of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke prefers a desire for privacy to fear, and argues from the rule that no man baptized by night was acknowledged a proselyte that Nicodemus had no design yet to become a disciple; Wesley gives desire and shame in nine words."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes declines to choose among four possible motives and lays down a rule of charity instead, that we should not blame men where Jesus did not; Robertson finds the visit remarkable for his own prominence rather than for any danger."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gill lists fear, shame and the fear of offending the sanhedrim, then argues against all three; Lightfoot asks whether the plural owns that the whole Sanhedrim acknowledged the same thing, and hears behind the words four hundred years without prophecy."
+   }
+  ],
+  "debates": [
+   "What the plural means, Lightfoot offering the Sanhedrim, the ordinary first person, and a simple impersonal, Clarke the rulers who were convinced but not candid enough to own it, and Barnes the Pharisees of his acquaintance.",
+   "Whether miracles can ground faith, Barnes making it a rule that God works none to attest a falsehood, and Calvin raising the counter-case of lying wonders before answering that the opened eye sees the power of God."
+  ],
+  "outliers": [
+   "Clarke alone argues from ritual practice, that baptism and circumcision were never administered at night, to the conclusion that this visit was not an application for discipleship."
+  ],
+  "themes": [
+   "we know that thou art a teacher",
+   "no man can do these miracles",
+   "the plural that speaks for others",
+   "coming by night"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
   },
-  "3": {
-    "voices": [
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "The crux is anothen — 'again' or 'from above'; Nicodemus's blunder shows he heard 'again'; the proselyte-baptism background sharpens the shock."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "The doubled 'Verily' arrests a careless hearer; regeneration is laid down as absolutely necessary to see the kingdom."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "No knowledge, birth, or ceremony avails; an entire inward change wrought by God's power alone admits to the kingdom."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Cyril: man being soul and body, the new birth is twofold — Spirit for the soul, water for the body."
-      }
-    ],
-    "debates": [
-      {
-        "question": "The force of anothen in 'born anothen'.",
-        "sides": [
-          {
-            "position": "'from above' (born of God/heaven), which includes a true second birth",
-            "holders": [
-              "Robertson",
-              "Lightfoot",
-              "Wesley"
-            ]
-          },
-          {
-            "position": "'again' — which is how Nicodemus misheard it",
-            "holders": [
-              "Nicodemus (per Robertson)"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "new birth",
-      "kingdom of God",
-      "regeneration",
-      "anothen / from above"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "pericope_label": "Rabbi, we know that thou art a teacher come from God",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Lightfoot",
+   "Adam Clarke",
+   "John Calvin",
+   "Robertson",
+   "Albert Barnes",
+   "Bede",
+   "Chrysostom",
+   "Augustine",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin accounts for the abruptness by a ploughing, Christ seeing a mind so full of thorns that there was scarcely room for spiritual doctrine, and names Erasmus and Cyril as having improperly translated the adverb from above."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gill suspects an unrecorded question about the kingdom and thinks our Lord opposes the notion that all Israel had a part in it; Lightfoot writes out the implied sense and insists the subject is capacity for the kingdom rather than regeneration in the abstract."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke keeps the rendering from above and makes it the whole point of contrast with the proselyte's birth of water from below; Wesley takes the doctrine as reformation of no mere outward kind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson traces the adverb through from above, from heaven, from the first and again, allows that Nicodemus took the last, and refuses to let the blunder settle the meaning; Barnes argues from the ancient versions that again is intended, and finds the proselyte usage the obstacle."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede observes that the words sound as though a boy might re-enter the womb, but that Nicodemus was an old man taking his instance from himself; Augustine answers that the Spirit speaks while he hears carnally, and draws the rule that baptism can no more be repeated than the womb re-entered."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom has Nicodemus reeling like one about to fall from the faith, warns that this manner of asking has overthrown many, and yet allows that he asks from anxiety."
+   }
+  ],
+  "debates": [
+   "Whether the adverb means again or from above, Robertson arguing from Johannine usage for the latter, Barnes from the ancient versions for the former, and Calvin from a Hebrew original against Erasmus and Cyril.",
+   "Why so abrupt an answer met so courteous an approach, Gill and Lightfoot supplying an unrecorded question, Clarke denying any language of compliment, and Calvin making the severity a preparation of the ground."
+  ],
+  "outliers": [
+   "Calvin alone rests the case on the language of the conversation, holding that Christ spoke with Nicodemus in Hebrew, where the ambiguity that occasioned the mistake could not have arisen."
+  ],
+  "themes": [
+   "except a man be born again",
+   "the second time into the womb",
+   "the kingdom of God",
+   "an old man taking his instance from himself"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
   },
-  "4": {
-    "voices": [
-      "John Chrysostom",
-      "Bede",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "A 'stupid misunderstanding': Nicodemus knew rebirth for proselytes but never for a Jew, and so hears the words carnally."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: startled by things too lofty, he reels and objects that it is impossible, so as to draw out a fuller explanation."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: the Scribes' ignorance of regeneration exposes how poorly they read a Scripture full of renewal."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: like many, he rested in the letter without the thing signified; Wesley notes he was himself an old man."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "carnal misunderstanding",
-      "spiritual obtuseness",
-      "the second birth"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "3-4",
+  "pericope_label": "Except a man be born again: can he enter the second time into his mother’s womb?"
+ },
+ "5": {
+  "voices": [
+   "Chrysostom",
+   "Lightfoot",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "Robertson",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom turns the objection round, the thing being so possible as to be necessary, and presses the figure until the immersion buries the old man as in a sepulchre and the Jordan changes what the waters bring forth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot makes no doubt the water means baptism, and reads the demand as telling a Jew that he must strip himself of his Judaism before entering the Messiah's kingdom; Gill denies that flesh can mean the body, since that could be said of brutes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes finds baptism evidently signified and made the sign and seal of the renewing Spirit, yet will not say that none unbaptized can be saved; Robertson asks why water is named only once in three demands, reports Bernard's view that the words are a later gloss, and suggests the symbol was named to help Nicodemus without making baptism the means of salvation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes the water for an emblem and the phrase for an ellipsis, water and Spirit meaning one thing as the Holy Ghost and fire do."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reviews four readings of the water and rejects them all, refusing even the reference to baptism as inappropriate to a discourse meant to exhort Nicodemus to newness of life, and arguing from the next verse, where the Spirit is named without the water."
+   }
+  ],
+  "debates": [
+   "What the water is, Lightfoot and Barnes taking it for baptism, Clarke for an emblem in an elliptical phrase, Calvin refusing the reference to baptism altogether, and Robertson laying out the theories without settling among them.",
+   "What flesh comprehends, Gill arguing from the brutes that it cannot mean the body, and Calvin charging the Popish divines with restricting it to the sensual part in utter ignorance of the argument."
+  ],
+  "outliers": [
+   "Robertson records Bernard's opinion that the words about water are no part of Christ's saying but a gloss added to bring it into harmony with a later generation's practice."
+  ],
+  "themes": [
+   "born of water and of the Spirit",
+   "that which is born of the flesh is flesh",
+   "the womb and the water",
+   "the whole nature condemned"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
   },
-  "5": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes and Lightfoot take 'water' as baptism, the sign and seal of the Spirit's renewing; Robertson surveys the many theories of why 'of water' is added."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Water = baptism as the outward sign and means; the proselyte's washing was an emblem of inward cleansing by the Spirit."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "several",
-        "summary": "Cyril and Chrysostom read sacramentally: the water cleanses the body and the Spirit seals the soul; baptism enlightens the mind."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin resists a double rite, reading 'water and Spirit' as one thing — the Spirit who cleanses like water."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What is meant by being born 'of water'?",
-        "sides": [
-          {
-            "position": "baptism — the outward sign and seal of the Spirit's work",
-            "holders": [
-              "Barnes",
-              "Clarke",
-              "Lightfoot",
-              "Wesley",
-              "Cyril of Jerusalem"
-            ]
-          },
-          {
-            "position": "a figure of the Spirit himself, cleansing like water (one birth, not two)",
-            "holders": [
-              "Calvin"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "baptism",
-      "water and the Spirit",
-      "regeneration",
-      "cleansing"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "5-6",
+  "pericope_label": "Born of water and of the Spirit; that which is born of the flesh is flesh"
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Robertson",
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
+   "Albert Barnes",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott hears two emphases in the warning, on the teacher and on the children of Abraham, and commits himself to rendering it that the Spirit breatheth where He willeth; Robertson gives the evidence both ways and concludes that either sense may be taken as one wills, recording Tholuck's night wind in the narrow street; Barnes lists the changes by which the unseen agent is known."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the passage has been tortured in various ways, rejects the exposition of Augustine by name, prefers the comparison from the wind taken by Chrysostom and Cyril, and warns against the kind of admiration that hinders faith."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke argues that we must not call the new birth impossible because it is incomprehensible, since we know the air only by its effects; Wesley holds the fact plain and the manner of the operation inexplicable."
+   }
+  ],
+  "debates": [
+   "Whether the word means wind or Spirit, Ellicott rendering it of the Spirit and hearing the breath of life behind it, Robertson weighing the statistics on both sides and leaving it open, and Calvin keeping the comparison from the wind.",
+   "What marvel not forbids, Calvin distinguishing the admiration that hinders faith from the admiration a work of God deserves, and Barnes allowing great variety in the modes from tempest to evening zephyr."
+  ],
+  "outliers": [
+   "Calvin names Augustine's exposition, that the Spirit exerts his power according to his own pleasure, as equally removed from Christ's meaning."
+  ],
+  "themes": [
+   "ye must be born again",
+   "the wind bloweth where it listeth",
+   "the sound thereof",
+   "knowing neither whence nor whither"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
   },
-  "6": {
-    "voices": [
-      "John Chrysostom",
-      "Augustine of Hippo",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Reasoning from contraries: we bring only carnal nature from the womb, so we are naturally shut out of the kingdom until born of the Spirit."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The flesh/Spirit contrast (echoing John 1:13) exposes man's native condition; like produces like."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Flesh is mere flesh, void of the Spirit and at enmity with it; what is born of the Spirit is spiritual, like its Author."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: the Son makes us a new creature; Augustine: the Spirit works the new birth invisibly through Word and sacrament."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "native corruption",
-      "flesh and Spirit",
-      "two births",
-      "like begets like"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "7-8",
+  "pericope_label": "Marvel not that I said unto thee: the wind bloweth where it listeth",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "9": {
+  "voices": [
+   "Haymo",
+   "Chrysostom",
+   "Augustine",
+   "Theophylact",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Robertson",
+   "John Calvin",
+   "Charles Ellicott",
+   "Lightfoot"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Haymo reads the question generously, as denying no fact and meaning no censure but wishing to be informed; Augustine asks whether our Lord meant to insult a master in Israel and answers that the pride is cast down so that he may be born of the Spirit."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom answers the objection that this birth has no place in Jewish doctrine with a catalogue of types, from the woman made out of the rib to Naaman in the Jordan, and charges Nicodemus with want of wisdom rather than wickedness; Theophylact refers the refusal of the testimony to the nation and not to the man."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes argues the doctrine was no novelty but plainly taught in the Old Testament, and concludes that worldly men who seek offices of religion for ease or reputation are strangers to its plainest truths; Ellicott would render it the teacher of Israel and hears just indignation; Robertson judges a Pharisaic theology had made him proof against spiritual apprehension."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke turns the rebuke forward onto teachers who command the baptism of proselytes while remaining unacquainted with the new birth, and quotes his own church's catechism to distinguish the outward sign from the inward grace."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin finds the obstacle in pride, everything appearing monstrous because its manner is not understood, as though it were proper to limit the infinite power of God to our poor capacity; yet he allows inquiry made with sobriety and reverence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot shows the rebuke was a known formula by quoting the boy who sent Rabbi Joshua down the short road that was the long one."
+   }
+  ],
+  "debates": [
+   "With what temper the question was asked and answered, Haymo finding an honest request for information, Chrysostom a hardening of tone against a carnal hearer, and Augustine a humbling meant to make the new birth possible.",
+   "Why a teacher of Israel should have known this already, Chrysostom listing the types and the prophetic texts, Barnes naming the Old Testament passages, and Ellicott asking how teachers can be ignorant of what lies beneath every page."
+  ],
+  "outliers": [
+   "Clarke alone makes the verse an argument against baptismal regeneration, pressing the catechism's own distinction to ask by which of the two a man is made a child of grace."
+  ],
+  "themes": [
+   "how can these things be?",
+   "art thou a master of Israel?",
+   "the types of the new birth",
+   "pride as the obstacle"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.22
+   }
   },
-  "7": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The shift to plural 'ye' presses the law of new birth on all alike — even children of Abraham, even the teacher of Israel."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: a passage much tortured by commentators; Christ reproves Nicodemus's wonder and reasserts the necessity."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "To be born again is to be inwardly changed from all sinfulness to all holiness — as great a change to the soul as birth is to the body."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "necessity of new birth",
-      "universality",
-      "marvel not"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "9-10",
+  "pericope_label": "How can these things be? Art thou a master of Israel, and knowest not these things?"
+ },
+ "11": {
+  "voices": [
+   "John Gill",
+   "John Calvin",
+   "Charles Ellicott",
+   "Robertson",
+   "Chrysostom",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Theophylact",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin has no doubt the plural takes in all the prophets of God, Christ speaking in the person of all, and draws from it a law of modesty binding every minister to go no further than what the Lord has revealed to him; he also turns the verse against a taste for an ingenious and witty style."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott argues that the immediate passage to the singular forbids a plural of majesty and ventures that the conversation took place in a disciple's house; Robertson records Bernard's charge that the Evangelist read a later age's convictions into Christ's words and calls it serious; Barnes makes the two orders of things the visible and the removed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom lays down a principle of accommodation, that Christ checks himself for the infirmity of his hearers so that more of his sayings are lowly than sublime; Theophylact warns against supposing the flesh came down from heaven, which was the heretics' doctrine."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the earthly things two ways, that angelic language admits no earthly images, or that a teacher who cannot grasp the daily baptism of proselytes will make nothing of the baptism of the Spirit; Wesley divides earthly from heavenly as the new birth from the eternity of the Son."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine makes the ascent possible only to those who become members of Christ, so that he who ascends becomes one with him who descended, our Lord accounting his body, which is his Church, as himself."
+   }
+  ],
+  "debates": [
+   "How the clause about being in heaven is to be resolved, Barnes, Wesley and Calvin all appealing to the two natures while Ellicott refuses that solution as explaining a misunderstanding rather than the text, and Robertson judges the clause probably a gloss against Ellicott's retaining it.",
+   "What the plural covers, Gill canvassing five answers, Calvin extending it to all the prophets, and Ellicott restricting it to the Baptist and the little school of disciples."
+  ],
+  "outliers": [
+   "Robertson reports that Godet and Westcott find the earthly and heavenly teaching answering broadly to the difference between the first three Gospels and the fourth, a difference marked here by Christ himself."
+  ],
+  "themes": [
+   "we speak that we do know",
+   "earthly things and heavenly",
+   "no man hath ascended up to heaven",
+   "the Son of man which is in heaven"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
   },
-  "8": {
-    "voices": [
-      "Bede",
-      "Alcuin",
-      "Augustine of Hippo",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "A genuine debate over translation: Ellicott argues 'the Spirit breatheth where He willeth'; Robertson defends 'wind,' since pneuma never means wind elsewhere save an OT quote."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "The Spirit's motion is free, sovereign, and irresistible; its effects are felt though its manner is hidden."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "The fact of the new birth is plain from its effects, but the manner of the Spirit's working is inexplicable."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "minority",
-        "summary": "The Holy Spirit blows where He lists, visiting whose heart He will; the 'sound' is the Word in which He is present."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Should pneuma here be rendered 'wind' or 'the Spirit'?",
-        "sides": [
-          {
-            "position": "'wind' — an analogy, since pneuma never means wind elsewhere in the NT except an OT citation",
-            "holders": [
-              "Robertson",
-              "Gill",
-              "Wesley",
-              "Clarke"
-            ]
-          },
-          {
-            "position": "'the Spirit breatheth where He willeth' — the same word as in the rest of the verse",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "sovereignty of the Spirit",
-      "mystery of regeneration",
-      "wind / breath",
-      "effects not manner"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "11-13",
+  "pericope_label": "Ye receive not our witness: earthly things and heavenly; none hath ascended up to heaven"
+ },
+ "14": {
+  "voices": [
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Theophylact",
+   "John Calvin",
+   "Robertson",
+   "Chrysostom",
+   "John Gill",
+   "Lightfoot",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke denies the brazen serpent was ever intended as a type, warns that likenesses can be drawn out of anything, and lists the analogies he thinks legitimate before declaring them to be all."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes finds no evidence of a type but an illustration strikingly used; Robertson contradicts Calvin on the usage, the verb always referring in this Gospel to the cross and never being used of the brazen serpent; Ellicott argues that the current Jewish reading already located the healing power in the trust it directed to God, citing the Targums and the Wisdom of Solomon."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the lifting up of the serpent for the death of Christ, the cause put for the effect, and draws the line that our Lord took the death into his flesh and not the poison."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom notes that Christ says lifted up rather than suspended, the more honourable term; Theophylact presses the distinction that the figure had the beast's appearance without its venom, and makes the height itself the glory."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin denies that the lifting up refers to the cross at all, holding that the explanation neither agrees with the context nor suits the subject, and makes it the raising of Christ like a standard by the preaching of the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gill finds brass the meaner metal and an unlikely remedy, answering the meanness of Christ's parentage and the seeming improbability of his death; Lightfoot reports that the rabbis hold the serpent was thrown into the air and hung unsupported, a miracle within a miracle."
+   }
+  ],
+  "debates": [
+   "Whether the brazen serpent was a type of Christ, Clarke and Barnes denying it outright and limiting themselves to the analogies Scripture states, while the catena treats it as a figure throughout.",
+   "What the lifting up refers to, Calvin making it the raising of Christ by the preaching of the Gospel and refusing the cross, and Robertson answering that in this Gospel the word always means the cross."
+  ],
+  "outliers": [
+   "Clarke reports that the Jews themselves held the brazen serpent a type of the resurrection, through which the dying lived."
+  ],
+  "themes": [
+   "as Moses lifted up the serpent",
+   "the likeness of sinful flesh",
+   "whosoever believeth in him",
+   "eternal life in him"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
   },
-  "9": {
-    "voices": [
-      "Haymo",
-      "John Chrysostom",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "He admits facts elsewhere but stumbles here; the Rabbinic schools mastered externals but knew nothing of spirit, life, and the soul reborn."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: pride is the chief obstacle — he rejects what cannot be squared with his reason."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: still carnal, he is now addressed more severely, yet Christ checks himself in pity for his weakness."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "minority",
-        "summary": "Haymo: he asks not in denial but desiring to be informed, unable to take in the mysteries of the divine majesty."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "unbelief from rationalism",
-      "pride",
-      "spiritual incapacity"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "14-15",
+  "pericope_label": "As Moses lifted up the serpent, even so must the Son of man be lifted up",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "16": {
+  "voices": [
+   "Lightfoot",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "John Wesley",
+   "Chrysostom",
+   "Hilary",
+   "Robertson",
+   "Albert Barnes",
+   "John Calvin",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot shows from the Jewish schools how elastic the word world was, and that they divided the whole world into Israel and the nations of the world; Gill rules out in turn every man in the world, all the individuals of human nature, and human nature as against the angelic."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke finds an eternity of meaning in the particle and takes the verse as an express denial of the expectation that the Messiah would destroy the Gentiles; Wesley answers Gill's restriction head on, that if Christ was not given for those who perish their unbelief would be no sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the verse against the division of Israel from the nations and finds the Old Testament behind the only begotten Son, in the forefather willing to give his own; Robertson calls it the Little Gospel and argues from the tenses that it is the Evangelist's summary and no quotation from Jesus; Barnes distinguishes the love of complacency from the love of benevolence."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin ascribes the whole to an unmerited love that sets aside all merits, and refuses to let any man ascend higher than the love of God in seeking the first cause of his salvation."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom measures the gift by the distance between the parties and by the thing given, since God gave not a servant nor an angel nor an archangel but the only begotten Son."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hilary presses that a creature given for a creature would be a loss too poor to evidence love, so that here is proper sonship with no creation and no adoption."
+   }
+  ],
+  "debates": [
+   "What the world means, Gill narrowing it clause by clause against Wesley's argument from the guilt of unbelief, with Barnes and Robertson taking the whole race and Lightfoot and Ellicott hearing a denial of the national expectation.",
+   "Whether these verses are Christ's words or the Evangelist's, Robertson arguing from the constant past tenses and from only begotten occurring nowhere else in Christ's speech that they are John's recapitulation."
+  ],
+  "outliers": [
+   "Chrysostom turns the verse against those who use the lovingkindness of God to argue that there is no hell and no future punishment, answering from Ecclesiasticus that as his mercy is great so is his correction."
+  ],
+  "themes": [
+   "God so loved the world",
+   "his only begotten Son",
+   "not to condemn but to save",
+   "condemned already"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
   },
-  "10": {
-    "voices": [
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "'The teacher of Israel' (article emphatic) ought to have known the new birth from the Old Testament; his traditionalism blinds him."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: Christ reproves the pride in which Nicodemus plumed himself, censuring his ignorance at the point of his supposed strength."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: masters in Israel may be deplorably ignorant of the very new birth they administer in proselyte baptism."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "reproof of the learned",
-      "Old Testament taught regeneration",
-      "traditionalism"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "16-18",
+  "pericope_label": "God so loved the world: sent not his Son to condemn, but that the world might be saved"
+ },
+ "19": {
+  "voices": [
+   "Adam Clarke",
+   "John Wesley",
+   "John Calvin",
+   "Alcuin",
+   "Chrysostom",
+   "Augustine",
+   "Charles Ellicott",
+   "Robertson",
+   "John Gill",
+   "Albert Barnes"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke rules out the corrupt nature and the years of sin before naming the refusal of salvation as the ground, and asks whence the damnation proceeds, answering from themselves; Wesley puts the same in four words, that God is clear."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin frames the verse against the murmurs of men who think God's severity excessive, makes unbelief the testimony of a bad conscience, and holds that men may appear holier than the angels and still be hypocrites who love their lurking-places; on doing truth he refuses the solution offered and finds instead what unbelievers would do had they not a bad conscience."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Alcuin gives the reason why men believed not and are justly condemned; Augustine turns the paradox into an epigram, that men love the light for discovering herself and hate her for discovering them, and will be manifested by her against their will."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reasons toward the preference for darkness by observing that criminals are glad to meet one who brings a pardon, so that men conscious of their sins might have been expected to come, and concludes that the greater part were too cowardly for the toils of virtue."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott notices two changes of word the English flattens and concludes that the condemnation falls on an aimless as well as a vicious life; Robertson confirms the word's double sense from the papyri and calls such men spiritual heliotropes when they come; Barnes lists the lessons and makes the evidence of conversion the effect on the life."
+   }
+  ],
+  "debates": [
+   "What exactly grounds the condemnation, Clarke excluding the corrupt nature and the habit of sin in favour of the refusal, Calvin answering the charge of excessive rigour, and Augustine locating it in the will that loves to deceive.",
+   "What the words for doing and for evil require, Ellicott pressing the change of both to reach the trivial and worthless life, and Calvin facing the apparent absurdity of men doing truth before the Spirit has renewed them."
+  ],
+  "outliers": [
+   "Ellicott turns the general words on the hearer, who had avoided the light of day and come in the darkness of the night, and Clarke answers from the later chapters that he afterwards defended Christ and helped to bury him."
+  ],
+  "themes": [
+   "light is come into the world",
+   "men loved darkness",
+   "lest his deeds should be reproved",
+   "wrought in God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
   },
-  "11": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Christ, with all God's prophets and servants, delivers only certain doctrine received from the Father — not invented speculation."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The plural 'we' joins others to himself — forerunner, disciples, witnesses — whose attested testimony the Jews still reject."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: the minister who recommends to others a salvation he has not himself felt is wretched."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Whom does Christ include in 'We speak that we do know'?",
-        "sides": [
-          {
-            "position": "Christ together with all the prophets and servants of God",
-            "holders": [
-              "Calvin"
-            ]
-          },
-          {
-            "position": "Christ with the Baptist, his disciples, and other witnesses already rejected",
-            "holders": [
-              "Ellicott",
-              "Barnes",
-              "Gill"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "certainty of Christ's testimony",
-      "aggravated unbelief",
-      "eyewitness witness"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "19-21",
+  "pericope_label": "Men loved darkness rather than light: he that doeth truth cometh to the light",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "22": {
+  "voices": [
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Bede",
+   "Albert Barnes",
+   "John Wesley",
+   "Adam Clarke",
+   "Robertson",
+   "John Calvin",
+   "Augustine",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the move as policy rather than retreat, the preaching making most noise at Jerusalem and doing least good there, and remarks that if the ark removes it is better to go after it than to sit still without it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott observes that the verse points to a work in Judaea of which nothing further is known, and that it was the action of the Pharisees that drove him to Samaria; Robertson notes the phrase occurs nowhere else in the New Testament; Barnes refers the baptizing to the disciples."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom makes the movement a demonstration about truth, which seeks no concealment and dreads no danger, and argues that Christ chose the most crowded places from no love of show but to help the greatest number."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede settles the order, placing this after some time in Galilee and before the Baptist's imprisonment, a stretch the other Evangelists pass over, and explains that the forerunner kept on because the shadow remains while the truth is not yet manifested; Augustine distinguishes the baptism our Lord received from a servant from the baptism he gave as Lord."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke distinguishes the city from the province, records the harmony by which Christ baptized before calling the twelve, and holds that what the disciples did by his authority is attributed to him; Wesley says plainly that he baptized not himself."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin places the towns near the confluence of the Jordan and the brook Jabbok, and infers from the phrase that both John and Christ baptized by plunging the whole body beneath the water, adding that we ought not to be greatly uneasy about the outward rite."
+   }
+  ],
+  "debates": [
+   "Whether Christ baptized at all, every commentator qualifying it from the later statement, with Clarke recording the harmony that he did so before the twelve were called.",
+   "How the phrase about much water bears on the manner of baptizing, Calvin inferring the plunging of the whole body while declining to make much of the outward rite."
+  ],
+  "outliers": [
+   "Chrysostom supports the reading from the saying to Pilate, that he had ever taught openly and in secret had said nothing, making the open ministry an argument about the nature of truth."
+  ],
+  "themes": [
+   "into the land of Judaea",
+   "there he tarried with them",
+   "and baptized",
+   "the forerunner still baptizing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
   },
-  "12": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'Earthly things' = things that take place on earth (the new birth), not sensual things; 'heavenly things' = things whose sphere is heaven."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: Christ condescends to the hearer's infirmity, dwelling on humble truths rather than the sublime."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: the blame falls on hearers who despise the Gospel's plain style and crave lofty speculation."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley names the heavenly things — the eternity of the Son and the unity of Father, Son, and Spirit."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "condescension of revelation",
-      "earthly and heavenly things",
-      "unbelief"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "pericope_label": "He came into the land of Judaea, and there he tarried with them, and baptized"
+ },
+ "23": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "Robertson",
+   "Charles Ellicott",
+   "John Gill",
+   "John Wesley",
+   "Origen"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says outright that nothing certain has been determined about the place and denies that the much water settles the manner, since such a spot must be chosen wherever numbers gather; Ellicott objects to the received site that the narrative holds us to Judaea and that no one would choose a valley place for its water, preferring Barclay's identification at Wady Farah; Robertson quotes Dods that the water was for baptizing and not for drinking."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke grants that the multitudes needed water whether the rite was by dipping or sprinkling, then argues to immersion from the Jewish custom of standing in the water and plunging after the covenant was made; Wesley makes it a point of temper, that John did not repel those who offered but referred them the more willingly to Jesus."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": ""
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen makes the note about the imprisonment part of a crisis, holding that unless the discrepancy between the Gospels is solved we must give up trusting them, and that those who will not solve it mystically must still find room for the forty days of the temptation."
+   }
+  ],
+  "debates": [
+   "Where Aenon stood, Clarke and Robertson reporting the site of Eusebius and Jerome in the Jordan valley while Ellicott objects that it lies thirty miles outside Judaea and that the reason given for the choice tells against it.",
+   "Whether much water settles the mode of baptism, Barnes denying that it proves anything and Clarke and Robertson both drawing the inference to immersion."
+  ],
+  "outliers": [
+   "Origen alone treats the clause as a chronological crisis for the credit of the four Gospels rather than as a note of time."
+  ],
+  "themes": [
+   "Aenon near to Salim",
+   "because there was much water there",
+   "not yet cast into prison",
+   "the Judaean ministry before Galilee"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
   },
-  "13": {
-    "voices": [
-      "Augustine of Hippo",
-      "John Chrysostom",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "None is qualified to reveal heavenly things but the Son who came down; Robertson reads the pre-existence and Incarnation, not the Ascension."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Christ alone has been in heaven and so is the sole teacher of heavenly things; entry comes only under his guidance."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley: 'who is in heaven' shows his omnipresence — a plain instance of the communication of properties between the two natures."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "minority",
-        "summary": "Augustine: men become heavenly by being made members of Christ, who alone ascends because he alone descended."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What does 'who is in heaven' assert?",
-        "sides": [
-          {
-            "position": "the timeless, omnipresent divine nature of the Son while he speaks on earth",
-            "holders": [
-              "Wesley",
-              "Robertson",
-              "Gill"
-            ]
-          },
-          {
-            "position": "a clause some manuscripts omit, at most emphasizing his heavenly existence",
-            "holders": [
-              "Robertson"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "pre-existence",
-      "Incarnation",
-      "Son of Man",
-      "communication of properties"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "23-24",
+  "pericope_label": "John also was baptizing in Aenon near to Salim: he was not yet cast into prison"
+ },
+ "25": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Robertson",
+   "Lightfoot",
+   "John Wesley",
+   "John Calvin",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes reports the manuscripts and versions for a Jew and infers the subject was the comparative efficacy of the two baptisms; Ellicott says there are no means of judging and calls it one of those questions about external rites that arise in every age; Robertson keeps the harder sense of the word, recalls the Sanhedrin's challenge, and dates the episode as the first known baptismal controversy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke counts nearly a hundred manuscripts for the singular and notes that Griesbach admitted it; Wesley alone divides the parties geographically, the Jews being men of Judaea and the disciples mostly Galileans."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot offers two reconstructions and prefers the gentler, reading the word in its scholastic sense so that the parties inquire jointly what sort of purifying Christ's baptism effected; Gill records a Persic reading that makes a single disciple come for a ruling."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin convicts John's disciples of taking up a matter beyond their knowledge, ignorance being always bold and presumptuous, and of meaning to defend their master's cause rather than the lawfulness of baptism, so undertaking to defend him against Christ."
+   }
+  ],
+  "debates": [
+   "What the dispute was about, Barnes and Clarke inferring the comparative efficacy of the baptisms, Ellicott denying any means of judging, and Lightfoot reading it as a joint inquiry rather than a quarrel.",
+   "Whether the text reads the Jews or a Jew, four of the commentators preferring the singular and Robertson supplying the motive that a Jew resented being baptized as a proselyte would be."
+  ],
+  "outliers": [
+   "Wesley alone makes the quarrel regional, between men of Judaea who went to Jesus and Galilean disciples of John, over which of the two they should be baptized by."
+  ],
+  "themes": [
+   "a question about purifying",
+   "all men come to him",
+   "the jealousy of the disciples",
+   "he that was with thee beyond Jordan"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
   },
-  "14": {
-    "voices": [
-      "John Chrysostom",
-      "Bede",
-      "Augustine of Hippo",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The brazen serpent of Numbers 21 is the type; Robertson notes 'lifted up' (hypsoo) always means the Cross in John."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill draws many points of likeness between serpent and Christ; Calvin reads 'lifted up' as Christ exalted and openly manifested to all classes by preaching."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom and the Catena fathers: the serpent prefigures the Passion and man's salvation."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke doubts the serpent was ever meant as a type, though the look of faith heals as the look at the serpent did."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What does 'must be lifted up' chiefly denote?",
-        "sides": [
-          {
-            "position": "the crucifixion — the death on the cross",
-            "holders": [
-              "Robertson",
-              "Gill",
-              "Chrysostom",
-              "Barnes"
-            ]
-          },
-          {
-            "position": "Christ's public exaltation and manifestation to all by the preaching of the Gospel",
-            "holders": [
-              "Calvin"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Adam Clarke",
-        "note": "Doubts the brazen serpent was ever intended to be a type of Christ, warning against forced resemblances."
-      }
-    ],
-    "themes": [
-      "typology",
-      "the brazen serpent",
-      "the Cross",
-      "must (dei)"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "25-26",
+  "pericope_label": "A question about purifying: the same baptizeth, and all men come to him",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "27": {
+  "voices": [
+   "Charles Ellicott",
+   "Chrysostom",
+   "Augustine",
+   "Adam Clarke",
+   "John Calvin",
+   "Lightfoot",
+   "John Wesley",
+   "Robertson",
+   "John Gill",
+   "Bede"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott states the alternatives, decides for Christ on the connection with the complaint, and notes that Alford argues the other side; Robertson gives the grammar and the parallel in Paul; Barnes makes all success come from heaven and denies that John sympathised with their love of party."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads it of Christ, human effort being feeble and short-lived where these works are not, and explains the mildness of the reply pastorally, that the whole truth was not fit to be told to minds prepossessed by envy."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine has John speak of himself, a mere man who received all from heaven, and notices that the argument meant to overthrow Christ is turned back on the men who brought it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes the words of John, who received his commission and the power to execute it from above and stands ready to lay it down when God pleases; Wesley takes both and marks the difference of temper, their jealousy against his sweet composure of spirit."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin canvasses three readings and applies the words to John, since the measure of us all is to be what God intended, and if even the Son took not this honour upon himself no ordinary man should desire more than he has been given."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot queries the verb and would translate it perceive rather than receive, turning the saying into a rebuke of the disciples' own blindness, since they were his witnesses that he had preferred Jesus before himself."
+   }
+  ],
+  "debates": [
+   "Of whom the saying is spoken, Chrysostom and Ellicott referring it to Christ, Augustine, Clarke and Calvin to John himself, and Lightfoot to the disciples whose blindness it rebukes.",
+   "What the appeal to their own memory establishes, Augustine making it an argument from their own admission and Ellicott asking whether they remembered what the witness actually said."
+  ],
+  "outliers": [
+   "Lightfoot alone changes the verb, reading that no man can perceive or apprehend unless it be given him from heaven, and connects it with the later complaint that no man receives the testimony."
+  ],
+  "themes": [
+   "a man can receive nothing",
+   "except it be given him from heaven",
+   "I am not the Christ",
+   "sent before him"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
   },
-  "15": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Textual care: 'not perish but' is carried in from v16; the true reading is 'may have in him eternal life'; the life is a present, ageless sharing in God's life."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "As all who looked at the serpent recovered bodily health, so all who look to Christ by faith recover spiritual health."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Gill: the faith that saves is not historical or temporary but a real venturing upon and resting in Christ."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Cyril of Jerusalem: believe on the Son, the Only-begotten, that you may have everlasting life."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "faith",
-      "eternal life",
-      "the look of faith",
-      "freeness of salvation"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "27-28",
+  "pericope_label": "A man can receive nothing, except it be given him from heaven"
+ },
+ "29": {
+  "voices": [
+   "Augustine",
+   "Lightfoot",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Albert Barnes",
+   "John Calvin",
+   "Robertson",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine grounds the comparison in the difference between an enlightened and an enlightening light, our eyes being called lights and yet seeing nothing when opened in the dark."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot gives the Hebrew name for the office and quotes a gloss that the friend of the bridegroom may not serve as judge or witness in his friend's cause through the days of the nuptials; Gill traces the betrothal from the Father's purpose to the marriage of the Lamb."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke counts two attendants at every wedding with duties down to reconciling the couple afterwards, and takes the standing by to mean standing ready to serve; Wesley reads the increase and decrease as a lesson in knowing how to set as well as how to rise."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott describes the office as arranging the contract and presiding at the festivities, notes that this is the only use of the marriage imagery in the Gospel, and makes the decrease the text of the Forerunner's life; Barnes likens the fading to the morning star lost in the rising sun; Robertson marks these as the last words from John before the message from the dungeon."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin presses the figure for a different purpose, that as a man does not invite his friends in order to share the bride, so Christ does not call ministers that they may claim dominion over the Church; and he bids all pastors imitate John's willingness to be reduced to nothing if only Christ fill the world with his rays."
+   }
+  ],
+  "debates": [
+   "Who the bride is, Clarke and Barnes answering the church, Ellicott the kingdom of God, and Gill beginning with the particular converts before widening it to all the elect.",
+   "What the friend's office implies about the decrease, Ellicott holding that it ceases when the marriage is accomplished and Calvin that the true honour God gave must not obscure the glory of the head."
+  ],
+  "outliers": [
+   "Lightfoot's gloss turns the honour into a disqualification, the friend of the bridegroom being barred from acting as judge or witness for him during the wedding days."
+  ],
+  "themes": [
+   "he that hath the bride is the bridegroom",
+   "the friend of the bridegroom",
+   "this my joy is fulfilled",
+   "he must increase, but I must decrease"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.22
+   }
   },
-  "16": {
-    "voices": [
-      "John Chrysostom",
-      "Alcuin",
-      "Augustine of Hippo",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "God's free love is the fountain of salvation; Gill restricts 'the world' to the elect of Jews and Gentiles, not every individual."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley: 'the world' is all men under heaven, even those who finally perish — else their unbelief would be no sin."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes distinguishes the love of benevolence from complacency; Robertson calls it John's own inspired summary, the 'Little Gospel.'"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: marvel not that the Son must be lifted up, for his death is the source of eternal life and proof of the Father's love."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What is the extent of the love and of 'the world'?",
-        "sides": [
-          {
-            "position": "all mankind without exception, including those who perish",
-            "holders": [
-              "Wesley",
-              "Clarke",
-              "Barnes",
-              "Calvin (on the offer)"
-            ]
-          },
-          {
-            "position": "the world of the elect — Jews and Gentiles alike, not every individual",
-            "holders": [
-              "Gill"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "the love of God",
-      "only-begotten Son",
-      "the world",
-      "faith and eternal life"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "29-30",
+  "pericope_label": "The friend of the bridegroom rejoiceth: he must increase, but I must decrease"
+ },
+ "31": {
+  "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Robertson",
+   "Chrysostom",
+   "Charles Ellicott",
+   "John Calvin",
+   "Lightfoot",
+   "Alcuin",
+   "Theophylact",
+   "Augustine",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott complains that the English loses a threefold repetition and makes it mark the origin, the nature and the teaching in turn, the treasure being held in earthen vessels; Robertson treats the passage as the Evangelist's comment and reports Bernard's view that it belongs after the Nicodemus interview; Barnes raises the question of the speaker and judges it of very little consequence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke construes the clause differently, that none takes the testimony up, no man being found to tread in his steps and publish to the Jews that this is the Christ; Wesley thinks it not improbable that the rest of the chapter is the Evangelist's."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom describes the love of glory as an untamable many-headed beast that arms itself against those who feed it, and guards the phrase from proving too much, since John was not altogether of the earth; Theophylact makes Christ above all as elected in preference to all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin notices that the old Latin has the phrase once where the Greek copies double it, and suspects that ignorant men thought the repetition superfluous and erased it; he also insists that ministers considered by themselves speak with the highest authority and are nothing only when set against Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot defends the repetition by setting out the antitheses, of the earth against from heaven, earthly degree against above all degree, and what was learned on earth against what was seen and heard from God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Alcuin refers the coming from above to the height of that human nature which stood before the first man's sin, which the Word assumed with man's punishment and without his sin; Augustine divides mankind by the thoughts of their heart before they are divided in place."
+   }
+  ],
+  "debates": [
+   "Whether the rest of the chapter is the Baptist's or the Evangelist's, Barnes preferring the first while calling the question of little consequence, and Wesley and Robertson taking it for John's own comment.",
+   "How the absolute statement that no man receives the testimony should be taken, Chrysostom, Barnes and Robertson reducing it to few or to rhetoric while Ellicott refuses to measure words of such feeling by a formal exactness."
+  ],
+  "outliers": [
+   "Clarke reads the clause as a complaint that none takes up the testimony, making it about successors to the Baptist's work rather than about hearers of Christ's."
+  ],
+  "themes": [
+   "he that cometh from above is above all",
+   "of the earth, and speaketh of the earth",
+   "what he hath seen and heard",
+   "no man receiveth his testimony"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
   },
-  "17": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "krino means to separate/judge; Lightfoot and Clarke note the Jews expected the Messiah to destroy 'the world' (the Gentiles), which Christ corrects."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: it is the Son's peculiar office to save; the word 'world' is repeated so no one thinks himself excluded."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: against those who abuse God's kindness to excuse sin, the mission of mercy does not abolish the coming judgment."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "God sent his Son not to condemn but to save the world, even the Gentiles many supposed marked for destruction."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "saving purpose of the mission",
-      "judgment deferred",
-      "the world / the Gentiles"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "31-32",
+  "pericope_label": "He that cometh from above is above all: no man receiveth his testimony",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ]
+ },
+ "33": {
+  "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Charles Ellicott",
+   "Robertson",
+   "Adam Clarke",
+   "John Calvin",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes compares the seal to a bond, a deed or a will and presses it until becoming a Christian is as solemn as executing a conveyance; Ellicott thinks of the Eastern stamp that affixes a name, finds the sealing already done by Andrew and John, and states the textual difficulty in the last clause before keeping the received sense; Robertson calls sealing a common metaphor for attestation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke makes the sealer the Baptist rather than the believer, holding that by proclaiming the testimony to the Jews he confirmed it, and reports the rabbinic measure reckoned by how many books a prophet wrote; Wesley notes the Jewish custom of a witness sealing his testimony."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes the verse as encouragement against the discouragement of small numbers, since God is the author of their faith, and defines believing the Gospel as assenting to the truths God has revealed, which distinguishes faith from wavering opinion because God cannot lie; on the last clause he weighs a general reading before following Augustine in referring it to Christ."
+   }
+  ],
+  "debates": [
+   "Who sets the seal, Barnes, Ellicott and Robertson making it the believer who attests God's truth while Clarke makes it the Baptist confirming the testimony he had taken up.",
+   "How the clause about measure should be read, Ellicott noting that the recipient is supplied by the English and Calvin weighing a general sense before referring it to Christ with Augustine."
+  ],
+  "outliers": [
+   "Clarke reports the rabbinic tradition in a sharper form than Ellicott, the measure of the Spirit given to a prophet being reckoned by the number of books he wrote."
+  ],
+  "themes": [
+   "hath set to his seal that God is true",
+   "he whom God hath sent",
+   "the words of God",
+   "not the Spirit by measure"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.22
+   }
   },
-  "18": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The tenses matter: the believer 'is not judged'; the unbeliever 'hath been judged already' — the sentence stands the moment faith is refused."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "For the believer there is no condemnation; Calvin presses the assured confidence this gives the conscience."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "To believe is to be acquitted and justified; to slight the Son's name is the grossest insult to the divine majesty."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Cyril: he that believes is not judged but has passed out of death into life."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "present justification",
-      "condemnation of unbelief",
-      "faith and the Son's name"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
+  "range": "33-34",
+  "pericope_label": "He hath set to his seal that God is true: God giveth not the Spirit by measure"
+ },
+ "35": {
+  "voices": [
+   "John Gill",
+   "John Calvin",
+   "Chrysostom",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Robertson",
+   "John Wesley",
+   "Albert Barnes"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin asks whether God then regards all others with hatred and answers that the love meant is a peculiar love beginning with the Son and flowing from him to every creature, so that embracing the Son he embraces us in him."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom closes the chapter by reading its method, finding the gain of humility everywhere and tracing how John introduces high matter darkly, and ends with a threat because most men are moved less by the promise of good things than by the fear of terrible ones."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott would render it that he who obeyeth not shall not see life, the word occurring only here in the Gospels, and makes much of the wrath standing in the Gospel of fullest love, defining it as the necessary aspect of love and holiness toward those who reject love; Robertson notes the verb never appears again in this Gospel; Barnes grants no difference of kind between the life now and hereafter."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke would soften the last words to displeasure, since fury and rage are not properly applicable, and takes the Greek for punishment, the effect of an irritated justice that abides while the unbelief remains; Wesley makes the disobedience a consequence of the unbelief."
+   }
+  ],
+  "debates": [
+   "Whether the verb means believeth not or obeyeth not, Ellicott, Clarke and Robertson all preferring obedience and differing only on the order in which unbelief and disobedience follow one another.",
+   "What the wrath of God means here, Clarke preferring displeasure and reading it as punishment, and Ellicott defining it as neither passion nor fixed hatred but the aspect love and holiness must wear toward those who reject them."
+  ],
+  "outliers": [
+   "Chrysostom alone reads the chapter's rhetorical shape rather than its doctrine, arguing from the arts and the building of cities that men are taught by being led on gently and little by little."
+  ],
+  "themes": [
+   "the Father loveth the Son",
+   "all things into his hand",
+   "he that believeth on the Son hath everlasting life",
+   "the wrath of God abideth on him"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-06",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
   },
-  "19": {
-    "voices": [
-      "Alcuin",
-      "Bede",
-      "John Chrysostom",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The light is Christ; it makes the darkness visible, and the will's choice of darkness is determined by the evil of the deeds."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin: every man must impute the blame to himself; unbelief is the testimony of a bad conscience, not God's harshness."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: the light came unasked, and they refused it; a Christian living in wickedness is worse than the consistent pagan."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: men perish not for their corrupt nature as such but for refusing the salvation God brought."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "judgment by response to light",
-      "the moral root of unbelief",
-      "Christ the light"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "20": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "The evildoer hates the light lest his deeds be reproved; crimes seek darkness, and so the sinner shuns the gospel that would expose him."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: the light is hateful only because they are wicked and wish to hide their sins, and so they cherish the ground of their own condemnation."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke weighs the word for 'evil/worthless' and the humiliation it implies, but holds the same moral cause."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "love of darkness",
-      "the moral cause of unbelief",
-      "exposure and shame"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "21": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'He that doeth truth' is drawn to the light like a heliotrope; his deeds are not perfect but have been wrought in the sphere and power of God."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin: none is upright before regeneration; 'doing truth' begins with owning our misery — a preparation for faith, which is the root of good works."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley and Clarke: even Nicodemus afterward came to the light; deeds 'wrought in God' are done in his light, power, and love."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Does 'he that doeth truth' imply goodness before regeneration?",
-        "sides": [
-          {
-            "position": "no — it presupposes grace; works flow from faith, which is their root",
-            "holders": [
-              "Calvin"
-            ]
-          },
-          {
-            "position": "it describes the upright who, owning the truth, are drawn to the light and found wrought in God",
-            "holders": [
-              "Barnes",
-              "Ellicott",
-              "Robertson"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "doing the truth",
-      "coming to the light",
-      "works wrought in God",
-      "grace"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "22": {
-    "voices": [
-      "John Chrysostom",
-      "Bede",
-      "Augustine of Hippo",
-      "John Gill",
-      "Matthew Henry",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'Land of Judea' = the country districts as distinct from Jerusalem; Jesus baptized through his disciples, not himself (John 4:2)."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "The Catena asks why John and Jesus baptized: that none might despise baptism, since the Lord himself was baptized."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin infers baptism by immersion from the setting near the Jordan, while cautioning against making the mode essential."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "minority",
-        "summary": "Matthew Henry: Christ travelled much and laboured tirelessly in the work for which he came."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Jesus' Judean ministry",
-      "baptism through the disciples",
-      "diligence"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "23": {
-    "voices": [
-      "Origen",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Aenon ('springs') near Salim is located by Eusebius south of Scythopolis; 'much water' is read by several as pointing to baptism by immersion."
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen: the apparent discrepancies among the Gospels must be solved by spiritual (anagogical) interpretation, the truth lying in what the mind sees."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley: John did not repel those who came, but the more willingly referred them to Jesus."
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Alexandrian: turns the geographical note into a meditation on harmonizing the Gospels by mystical, not merely literal, reading."
-      }
-    ],
-    "themes": [
-      "John's continuing baptism",
-      "geography of Aenon",
-      "mode of baptism"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "24": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Charles Ellicott",
-      "A.T. Robertson"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "A chronological note: this Judean ministry preceded the Galilean ministry of the other Gospels, since John was not yet imprisoned (Matthew 4:12; Luke 3:20)."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Gill: John was afterward imprisoned by Herod for the sake of Herodias, fixing the events before that journey into Galilee."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "gospel chronology",
-      "John's ongoing ministry",
-      "harmony of the Gospels"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "25": {
-    "voices": [
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The better text reads 'a Jew'; the dispute concerned the comparative purifying efficacy of John's and Jesus' baptism, a question about external rites."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: ignorance is bold; John's disciples rashly provoked a debate they were unfit to maintain."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley: the question was about baptism — by whom the people should be baptized."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "dispute over purifying",
-      "baptism and external rites",
-      "rivalry"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "26": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "John's disciples, jealous for their master, complain that the One he had witnessed to now draws all men; they avoid even naming Jesus."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: their argument would make Christ inferior to John, as if the Baptist's witness had laid Jesus under obligation — utterly unreasonable."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "jealousy of John's disciples",
-      "witness to Christ",
-      "'all men come to him'"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "27": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The maxim is read two ways: of Christ, whose divine mission proves itself, or of John, whose commission and success are gifts from heaven."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: John gently does not rebuke his disciples lest they leave, but answers that Christ's excellent works are of divine origin."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin surveys the readings — whether John commends Christ's God-given honour or laments his disciples' slow progress."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley and Clarke: neither John nor any man can receive office or honour but from God; John answers with sweet composure."
-      }
-    ],
-    "debates": [
-      {
-        "question": "To whom does 'a man can receive nothing except given from heaven' apply?",
-        "sides": [
-          {
-            "position": "to Christ — his God-given success proves his mission divine",
-            "holders": [
-              "Ellicott",
-              "Chrysostom"
-            ]
-          },
-          {
-            "position": "to John — his own commission and limits are heaven's gift, so he claims nothing",
-            "holders": [
-              "Clarke",
-              "Wesley"
-            ]
-          },
-          {
-            "position": "to the hearers — none can perceive or believe unless it be given them",
-            "holders": [
-              "Lightfoot"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "divine sovereignty in gifts",
-      "humility",
-      "the forerunner's office"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "28": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "John appeals to his own consistent witness: he had said plainly he was not the Christ but sent before him as forerunner."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: by owning himself sent before Christ, John reserves nothing for himself but to be subject to the Head and serve like the rest."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the forerunner",
-      "subordination to Christ",
-      "consistent testimony"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "29": {
-    "voices": [
-      "Augustine of Hippo",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The 'friend of the bridegroom' is the paranymph (Hebrew shoshbin) whose joy is to hear the bridegroom's voice; the only marriage imagery in this Gospel."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "The bride is the Church/the elect; ministers do not claim dominion over her but rejoice to honour the marriage of Christ."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "minority",
-        "summary": "Augustine: the verse shows the divinity of Christ the Bridegroom and the humility of the man who earned the title of the Bridegroom's friend."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "The bride is the congregation of believers; the friend (paranymph) rejoices, far from envying, at the Bridegroom's voice."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Christ the Bridegroom",
-      "the Church the bride",
-      "John the friend of the bridegroom",
-      "joy"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "30": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The 'must' (dei) is divine necessity; the forerunner's office, like the paranymph's, ceases when the marriage is accomplished — the morning star fading in the sun."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Calvin: John was raised high only for a time; now the Sun of righteousness has arisen, he gladly gives way that Christ's glory may not be obscured."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Burning, shining lights must gradually decrease as others rise; let us learn how to set as well as how to rise."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "humility",
-      "self-effacement",
-      "Christ's ascendancy",
-      "divine necessity"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "31": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "John Lightfoot",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'He that cometh from above is above all'; the threefold 'of the earth' marks the Baptist's (and all men's) earthly origin against Christ's heavenly one."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Christ came from heaven in his divine person by assuming our nature; he speaks, as it were, from a lofty throne, John only from the footstool."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: vainglory destroys the soul; He who comes from heaven cannot be accredited by an earthly witness, being above all comparison."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: Christ is above Moses, the prophets, and John; the merely earthly man speaks of earthly things."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Are vv.31-36 the Baptist's words or the evangelist's comment?",
-        "sides": [
-          {
-            "position": "the Baptist continues speaking",
-            "holders": [
-              "Barnes (more probable)"
-            ]
-          },
-          {
-            "position": "the evangelist now adds his own reflection",
-            "holders": [
-              "Wesley",
-              "Robertson"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "Christ's heavenly origin",
-      "supremacy above all",
-      "earthly versus heavenly"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "32": {
-    "voices": [
-      "John Chrysostom",
-      "Augustine of Hippo",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'No man' is the rhetorical 'few': crowds came, but few truly received the testimony of things Christ had seen and heard from the Father."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Christ teaches nothing but what he received from the Father; his witness is certain, set against doubtful opinions and rumours."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: 'no man' means only a few; it alludes to the unbelief of his own, who received him not."
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "minority",
-        "summary": "Augustine: there is a people reserved for wrath who do not receive him, set against those given to the Son."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Christ's witness of what he has seen",
-      "'no man' as 'few'",
-      "unbelief"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "33": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "To receive Christ's witness is to 'set one's seal' — to attest, as with a signet, that God is true; earlier disciples had already done so."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin: the godly may boldly embrace the Gospel despite their small number, for God himself is the Author of their faith."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley and Clarke: as a witness sets his seal to his testimony, so the believer confirms and vouches that God is true."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "faith as sealing",
-      "the truthfulness of God",
-      "attestation"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "34": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Christ speaks God's words because God gives him the Spirit without measure, unlike the prophets who received partial, occasional inspiration."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin canvasses two readings of 'not by measure' — the fullness given to Christ, or God's rich ordinary giving — and the certainty that Christ proceeds from the Father."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley and Clarke: the Spirit is given to Christ immeasurably, making him the most perfect of all teachers."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Who receives the Spirit 'not by measure'?",
-        "sides": [
-          {
-            "position": "Christ himself, in whom the Spirit dwells in fullness",
-            "holders": [
-              "Barnes",
-              "Robertson",
-              "Wesley",
-              "Clarke"
-            ]
-          },
-          {
-            "position": "believers generally, on one reading of God's ordinary dispensation",
-            "holders": [
-              "Calvin (canvassed)"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "Christ's fullness of the Spirit",
-      "divine speech",
-      "prophets versus the Son"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "35": {
-    "voices": [
-      "John Chrysostom",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "The Father-Son relation is natural and eternal; the Father's peculiar love, beginning with the Son, flows through his hand to us."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'Hath given all things into his hand' = all authority and rule; a distinctly Johannine thought paralleled in Matthew 11:27 and 28:18."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Chrysostom: great is the gain of humility — by it the things of God are learned little by little, as John's disciples are being led on."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the Father's love for the Son",
-      "all things given",
-      "mediation"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  },
-  "36": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin",
-      "John Wesley",
-      "Cyril of Jerusalem"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "The opposite of 'believeth' is 'obeyeth not' (apeithon): saving faith is the subjection of the will to the Son; the wrath 'abideth,' a present and continuing state."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "The faith meant is the faith of God's elect; eternal life is enjoyed in Christ alone, and only through faith do we become partakers of it."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Wesley: the believer hath everlasting life already, for he loves God; disobedience is the consequence of not believing."
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "minority",
-        "summary": "Cyril of Jerusalem: he that believes on the Son hath everlasting life; he that believes not shall not see life, but the wrath of God abideth on him."
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "present eternal life",
-      "faith versus disobedience",
-      "abiding wrath"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "legacy-unversioned",
-      "generated": "2026-07-22",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid"
-      ],
-      "lint": "audit-synthesis-quality/1"
-    }
-  }
+  "range": "35-36",
+  "pericope_label": "The Father hath given all things into his hand: he that believeth on the Son hath life"
+ }
 }

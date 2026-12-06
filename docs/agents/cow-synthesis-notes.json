@@ -117080,6 +117080,253 @@
         "10"
       ],
       "note": "Coordination note. john 3 and john 4 are the last two chapters in the queue and BOTH are being worked from tracked handoffs by two different sessions. At the time of this note session_013xkvPJq515yFmCAvqphtBx had just pushed john 3 spans 1, 2, 3, 5, 7, 9 and 11 (920c0dd9) and is in flight on that chapter; this session is working john 4 only, and took span 10-12 after confirming nothing newer than its own 7fbf7f4b had touched docs/plans/john-4-in-flight/. The picker cannot see this: it reads the data tree, so it offered john 3 with exit 0 even while another worker was mid-chapter on it, and two workers drafting the same span would be waste at best. Until the loop can claim a chapter, the handoff directories are the only coordination point — check the newest commit touching the chapter's plan directory before starting a span, and prefer the chapter nobody else has touched."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "note": "Ellicott's note on John 3:8 is split into six fragments and wrapped to the keys BEFORE its own home. His key-8 block is genuine and ends by promising to state briefly the grounds for rendering the verse 'the Spirit breatheth'; those grounds are the blocks filed at keys 1-6, in argument order: the count of pneuma in the NT (key 1), the cognate verb (2), the objection to personifying 'wind' (3), sound versus voice for phone (4), the conclusion that the rendering suits the context (5), the authorities Origen, Augustine, Bengel and Maurice (6). Ellicott at keys 7 and 8 is genuine, so the wrap is bounded: spans 1, 2, 3-4 and 5-6 carry no usable Ellicott at all."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "14",
+        "20",
+        "26"
+      ],
+      "note": "The voice-label truncation is a property of the block BOUNDARY, not of any voice's data. Every one of the six wrapped Ellicott fragments ends with a bare 'A.T.', and so does every foreign Jamieson/Fausset/Brown block in this chapter. Whatever block precedes the Robertson block loses Robertson's label and keeps his initials. Earlier chapters recorded this as an Ellicott-specific defect; it fires at JFB->Robertson here just as readily."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "2",
+        "8",
+        "14",
+        "20",
+        "26",
+        "32"
+      ],
+      "note": "JFB stride-6 lattice confirmed independently of the earlier handoff, from the voice labels alone: 'Jamieson, Fausset and Brown' appears at keys 2, 8, 14, 20, 26, 32 and NOWHERE else in john 3. All six are foreign and all six track one continuous passage of Luke 16 in order (the steward's deductions, the maxim from his prudence, the Pharisees sneering, Lazarus's sores, the stinging acknowledgment of the claimed relationship, the rich man abandoning hope). Advance-or-stall is a property of each landing, and here every landing advances. Excluded from all six spans; JFB contributes nothing to this chapter."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "9",
+        "13",
+        "19",
+        "29"
+      ],
+      "note": "The Catena Aurea stream is labelled 'Augustine' in john 3, not 'Chrysostom' as in john 2 — so the Catena label is per-chapter and must be checked before drafting. At keys 9, 19 and 29 the stream has NO label at all and parses as UNATTRIB (603w, 359w, 220w). Those three keys form a stride-10 lattice, and each of the three opens on a bare sub-attribution of the form 'Name:' — 'Haymo:', 'Alcuin:', 'Augustine of Hippo: 1.'. Keys 1 and 13, which open on narrative instead, keep the Augustine label. Testable rule: a leading 'Name:' consumes the block's voice header."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "3",
+        "5",
+        "8",
+        "14",
+        "15",
+        "16",
+        "18",
+        "34",
+        "35"
+      ],
+      "note": "Corrects the 'Cyril-inside-Wesley' characterisation from john 18. The Cyril of Jerusalem intrusion attaches to the LAST voice block in the key, not to Wesley: at key 35 there is no Wesley and the block lands inside CALVIN. Wesley is simply last wherever he appears. On the landings themselves, john 3 is mostly correct — at keys 5, 8, 16, 18 and 34 Cyril quotes the very verse he is filed under. Key 3 is spurious, and key 14 shows the mechanism: Cyril there quotes Matthew 12:40, which matches John 3:14 only on the generic phrase 'so shall the Son of man be'. The matcher phrase-matches scripture quoted inside the father's text, so it misfires exactly where the phrase is common."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "22",
+        "31"
+      ],
+      "note": "The same Chrysostom passage appears TWICE in one key, in two translations: at key 22 (475w and 457w) and at key 31 (761w and 481w). One copy is the Catena Aurea's abridgement and the other the Homilies on John; both carry the same material (the openness of truth at 22, the worm-and-rust image for vainglory at 31). The Catena copy is the truncated one and begins mid-sentence ('it neither seeks concealment, or avoids danger'), so a reader meeting it first sees a fragment with no antecedent."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "5",
+        "6",
+        "22"
+      ],
+      "note": "Homiletic chrome with no exegesis in it. Chrysostom's blocks at keys 5 and 6 open with sermon preamble (children going daily to their teachers and repeating their lessons; 'two days only in the week do we exhort you'). Worse, key 6 ends with and key 22 contains an Augustine block that is chrome THROUGHOUT: 'the intimation with which we yesterday excited your attention', the debt of a discourse, 'what we have already effected concerning the peace of the Church', the course of reading proceeding in regular order. Not one clause bears on the verse."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "29",
+        "36"
+      ],
+      "note": "Two defects at the chapter's last key. (1) Ellicott's key-36 block ends in nav crumbs — 'John Jhn 2 John Jhn John Jhn 4' — the FIFTEENTH consecutive chapter with Ellicott chrome at the last key. (2) Clarke's 1,685-word block at key 36 carries his end-of-chapter excursus on the shoshabin and the paranymph, which belongs to verse 29 and which his key-29 block explicitly defers to ('see the observations at the end of the chapter'). A span-aware resolver would hand that material to span 29-30, where it was in fact needed."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "22"
+      ],
+      "note": "Henry is block-keyed again, and severely: 12,003 words at key 1 (his whole-chapter overview) and 6,648 at key 22 (his exposition of the entire vv.22-36 section). Together that is 18,651 of the chapter's 90,022 usable words — a fifth of the chapter — attached to two keys where only a fraction of it bears on the verse. The sizer therefore reports key 1 at 14,349 words and key 22 at 8,882, and both figures are useless for budgeting."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "2",
+        "5",
+        "12"
+      ],
+      "note": "Calvin apparatus damage, as in john 2. The French translator's parenthetical glosses are dumped inline at keys 2 ('De sa grandeur et reputation'), 5 ('Qui imaginoit que les ames apres la mort...') and 12 ('Pour l'amour de nous'), and the editorial footnote on the 1553 and 1555 publication dates sits in the middle of his key-1 block, between two clauses of his own argument. Several of his sentences also lose their object entirely to the scrape ('The meaning of these words is \",.\"')."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "23"
+      ],
+      "note": "Origen's 200-word window cuts off a live argument mid-sentence. At key 23 the block is a chronological objection of real weight — that unless the discrepancy between the Gospels is solved we must give up trusting them, and that whoever will not solve it mystically must still find room for the forty days of the temptation — and it stops at 'and He went up'. The window is doing damage here rather than yielding pure lemma as it usually does."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "fidelity",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "11",
+        "12",
+        "13"
+      ],
+      "note": "The UNSOURCED gate rejected the declared voice 'Gregory' on span 11-13 because the source carries him only as the in-body Catena abbreviation 'GREG.'. The content is genuinely his (that he who is ever in heaven daily ascends to heaven in us, since we are made one with him), but there is no groundable spelling, so the voice was dropped from the span's declared list and the point reassigned to Augustine's adjacent material, which makes the same argument about the members. Recommend the check accept the Catena's abbreviated sub-attributions, or carry an abbreviation map: GREG., CHRYS., AUG., THEOPHYL. and HAYMO all appear this way, and only Gregory happens to lack a full-form occurrence elsewhere in the corpus."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "Span 1 records an expansion of 0.04, under the corpus floor of about 0.05, and it cannot be fixed. Key 1 holds 14,349 source words of which 12,003 are Henry's whole-chapter overview; the span covers verse 1 alone and so cannot be split. Written at the top of the band (630 words) as the handoff advised. The ratio is an artefact of the block-keying, not of thin prose."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "3",
+      "note": "Calibration from eighteen spans. First drafts ran over the 650 ceiling on twelve of them, by 1 to 11 percent (worst: 716, 714, 711, 700, 688). Every overshoot was corrected by dropping whole sub-threads rather than trimming clauses, usually two or three drops of 25-45 words each, and no span needed a second pass. The chapter's house rate held at the Johannine figure: eighteen spans for 90,022 source words, about 5,000 words per span, matching john 4 at 94,523 taking 18. Final spread 614-637 words, every span grade A, lowest ttr 0.598 and lowest compress 0.440 (both on span 31-32, where the material is most technical)."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "25",
+        "29"
+      ],
+      "note": "The local sweep's ROLLCALL rule fired twice where the CI gate does not look — span 25-26 (four commentators and three semicolons in one sentence, listing the manuscript evidence for 'a Jew') and span 29-30 (four commentators and three semicolons answering who the bride is). Both are the same failure mode: a paragraph that catalogues agreement among many voices naturally reaches for semicolons. Fixed by breaking each into two sentences at no cost in content. Worth promoting to the gate, since a reader meets these as a wall of names."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "7",
+        "13",
+        "14",
+        "11"
+      ],
+      "note": "Four refusals by name in john 3, all invisible at school level. (1) Key 7: Calvin names Augustine's exposition — that the Spirit exerts his power according to his own pleasure — as 'equally removed from Christ's meaning', preferring Chrysostom and Cyril. (2) Key 13: Ellicott refuses the two-natures solution that Barnes, Wesley and Calvin all adopt, holding that to bring in the hypostatic union 'is to give an explanation, not of the text, but of a misunderstanding of it'. (3) Key 14: Robertson contradicts Calvin on the verb for lifting up, which Calvin denies refers to the cross and Robertson says always refers to it in this Gospel. (4) Keys 5, 11 and 31: Robertson reports Bernard three times and rejects him each time — the gloss theory, the later-age charge ('a serious charge to make'), and the dislocation of 31-36."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "16"
+      ],
+      "note": "The sharpest same-text collision in the chapter, and it is flat. On 'God so loved the world' Gill rules out, clause by clause, every man in the world, all the individuals of human nature, and human nature as against the angelic, on the ground that Christ is not God's gift to every man. Wesley answers the argument directly rather than asserting the contrary: if Christ was not given for those who finally perish, their unbelief 'would be no sin to them. For what should they believe? Ought they to believe that Christ was given for them? Then he was given for them.' Barnes and Robertson take the whole race without arguing for it; Calvin anchors the love in election via Ephesians while not restricting the word here."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "20",
+        "21"
+      ],
+      "note": "Ellicott gets a result from the lexicon that nobody else in the catena reaches. The verb for 'doeth' differs between verses 20 and 21, and the adjective for 'evil' in verse 20 differs from the one in verse 19: it is not what is positively evil but what is negatively so — trivial, poor, worthless. On that reading the man condemned is one who 'misses the aim of life', doing many things while forgetting the one thing needful and spending a lifetime in trifles. His own gloss is the point: we know that immorality shuns the light, but 'we remember too seldom the deadening effect of an unreal and aimless existence which is not truly a life.' Robertson confirms the word's double sense from the papyri; Clarke derives it instead from a Hebrew root for rolling in dust and ashes."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "5",
+        "23",
+        "22"
+      ],
+      "note": "The mode of baptism is argued three times in john 3 and the voices do not line up by school. At key 5 Calvin refuses to find baptism in 'water and the Spirit' at all, calling the reference inappropriate to the discourse, while Lightfoot and Barnes find it evidently signified. At key 22 Calvin, having refused baptism there, infers from 'much water' that both John and Christ baptized 'by plunging the whole body beneath the water' — then adds that we should not be greatly uneasy about the outward rite. At key 23 Barnes denies that 'much water' proves anything about the mode, since any gathering of numbers needs a watered site ('in every camp-meeting that I have ever seen'), while Clarke and Robertson both draw the immersion inference, Robertson through Dods."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "rejected",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "14",
+        "19"
+      ],
+      "note": "Two passages left uncarried as prejudicial generalisation rather than exegesis, on the same ground as Clarke's Barabbas remark at john 18:40 and his usury remark at psalms 15. (1) Key 14, Lightfoot: after reporting the Bemidbar Rabba traditions about the brazen serpent he closes 'But it is not for a Jew to understand the mystery; this is the Christian's attainment only.' His rabbinic reports ARE carried — the serpent thrown into the air and hanging unsupported, the rod stuck up where the child may see it — so nothing exegetical is lost. (2) Key 19, Chrysostom: 'If there are any Gentiles whose life is good, I know them not', with the claim that pagans who produce anything creditable do it for vainglory. His actual argument IS carried, that a Christian living in wickedness is worse placed than a pagan whose life accords with his gods, and so is his point that the slave of vainglory is no less a sinner than a fornicator."
     }
   ]
 }
