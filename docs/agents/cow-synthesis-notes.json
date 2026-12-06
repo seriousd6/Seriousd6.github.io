@@ -116550,6 +116550,230 @@
         "1"
       ],
       "note": "Voice-school mapping for the Johannine catena, derived mechanically from the corpus and tracked at docs/plans/john-2-in-flight/voice-schools.md. john 2 carries nineteen voices, most absent from the Old Testament chapters recent batches have worked, and nothing in docs/agents/ recorded their school assignments. Two traps worth the note: 'Chrysostom' and 'John Chrysostom' are TWO separate harvested voices with different key sets in the same chapter (keys 1,5,12,14 / keys 4,11,23 here), both mapping to eastern-antiochene and both needing declaration, while sharing the short form 'Chrysostom' so a prose-name check cannot distinguish them; and Cyril of Jerusalem splits 38/17 between eastern-antiochene and eastern-alexandrian, the only voice in the table without a clear winner."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "4",
+        "10",
+        "16"
+      ],
+      "note": "JFB intruder at keys 4, 10 and 16, stride 6 again, and PROGRESSIVE within Luke 15: key 4 carries 208w on the prodigal's return ('no more worthy to be called his son', 15:19-21) and key 16 carries 53w on the elder brother with Psalm 103:13 (15:28-31). Key 10 holds only a 4-word fragment, 'kept for festive occasions', which may actually be genuine to v.10. Excluded from all three spans. Tally across the run: advancing in 2samuel 8 (Judges 11), 2chronicles 12 (2 Kings 1), ezra 4 (2 Kings 20) and here (Luke 15); stalling in matthew 15 and psalms 2."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "11",
+        "16"
+      ],
+      "note": "Voice-label truncation at EVERY Ellicott block examined: each ends with a stray 'A.T.' - the first half of 'A.T. Robertson' bleeding into the tail of Ellicott's text, with Robertson's own header lost. Confirmed at keys 1, 2, 5, 6, 11 and 16. In matthew 15 this appeared at 13 keys; here it looks universal wherever Ellicott is followed by Robertson, which makes the boundary rule rather than the data the bug."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "4",
+        "11",
+        "18"
+      ],
+      "note": "In-body voice attribution in THREE distinct forms in one chapter. (1) The stream labelled 'Chrysostom' is actually the Catena Aurea, carrying ALCUIN, CHRYS., AUG. and BEDE as sub-attributions inside the body text, so one label hides four fathers. (2) The 1619w UNATTRIBUTED block at key 18 is Theophylact, whose name survives as the first word of the body ('Theophylact: The Jews seeing Jesus...'), with Chrysostom inside it. (3) UNATTRIBUTED 1-word blocks at keys 4 and 11 containing just 'John' - a pure artifact. Attributions in the synthesis were recovered from the body text."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "25"
+      ],
+      "note": "Ellicott nav-crumb chrome at the last key: 68 genuine words inside 1053, the remainder 'John Jhn 1 John Jhn John Jhn 3' crumbs. 19th consecutive chapter. As at psalms 2, the buried 68 words are substantive (the whole statement that v.25 generalises v.24)."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "6",
+        "11",
+        "19",
+        "20",
+        "25"
+      ],
+      "note": "Calvin apparatus damage at six keys, worse than in any chapter so far, with clauses dropped mid-sentence: 'the marriage was celebrated - the Evangelist tells us - in' (key 1), 'for is mentioned as having accompanied' (key 1), 'as the metreta The exact size of the cannot be easily ascertained' and '( metretes ) contains twenty , each contained, at least, a of this country' (key 6), 'when the appeared to , ( Matthew 2:2 ,) when , ( Matthew 3:16' (key 11). The argument is usually recoverable but quantities and proper names are not, which is what makes it unusable for figures."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "Robertson scrape damage at key 1 drops the place names from his own topographical note: 'It is usually located at (3 1/2 miles from Nazareth), though and are also possible.' Three site names lost, leaving only the parenthetical distance. The same note is the one that would have adjudicated between Barnes's and Ellicott's rival Canas, so the loss is load-bearing."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "12",
+        "13",
+        "18",
+        "20",
+        "21",
+        "22"
+      ],
+      "note": "Origen's 200-word windows routinely open with a long biblical lemma - at key 12 the window is ENTIRELY the quoted text of vv.12-22 with no commentary at all. Where the cap is 200 words and the lemma runs longer, the window yields quotation rather than exegesis. Windowing should skip or strip the lemma before counting."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1",
+        "12",
+        "23"
+      ],
+      "note": "Henry block-keyed at three anchors: key 1 (5132w), key 12 (4666w) and key 23 (1042w), covering the chapter in three whole-section expositions. Same pattern as john 4 (keys 4/27/43) and ezra 4 (keys 1/6/17). With 9 spans his material has to be drawn across span boundaries from three points, which only span-aware resolution would handle cleanly."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "1"
+      ],
+      "note": "Cana's site, with the relics migrating between the rival claimants. Barnes settles on Kefr Kenna, where 'the natives still pretend to show the place where the water was turned into wine, and even one of the large stone water-pots'. Ellicott rejects it: the tradition 'has not been traced earlier than the seventeenth century, and the best modern authorities do not accept it', preferring a ruined uninhabited village whose Arabic name matches the original exactly, described as the miracle site by Saewulf in A.D. 1103 - and he notes the house and water-pots 'were formerly shown' at his site 'and are now shown at the rival'. Calvin leaves it undetermined, allowing even a third Cana; Robertson's adjudicating note is scrape-damaged."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "3"
+      ],
+      "note": "Five readings of 'They have no wine'. Ellicott: the expectation of supernatural power, nursed through years of keeping her son's words and quickened that day by the disciples' report. Barnes: a belief he could supply it, reason unknown. Clarke: she looked for something extraordinary from acquaintance with him. Calvin: she may have expected no miracle at all but wanted 'some pious exhortations' to keep the guests from feeling slighted, her words being 'earnest compassion'. Wesley leaves two open: 'Either she might mean, supply them by miracle; or, Go away, that others may go also, before the want appears.' Chrysostom's suspicion that she sought favour for herself and her Son is reported and rejected by Calvin."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "8"
+      ],
+      "note": "Four offices proposed for the architriklinos. Clarke: a guest appointed to take charge of the three couches, crowned by the company at the end if he managed well, with a Hindoo parallel. Lightfoot: effectively a chaplain, who pronounced the blessings over the cup through the seven days and drank first, which is why the wine was brought to him. Ellicott: the office is simply uncertain, the word occurring nowhere else in the Bible and rarely in the classics - and he sets himself against Alford, Wordsworth and Trench, who make him a guest chosen by guests, preferring a 'head-waiter'. Robertson: superintendent of the dining-room, explicitly 'not the toast-master'."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "9"
+      ],
+      "note": "How much water became wine, with a cross-span consequence. Ellicott presses the moment and the quantity: the text calls it water when the servants draw and 'water become wine' only when the ruler tastes, so 'the change took place during or after the drawing from the pitchers, and that portion only was changed which was carried to the ruler and actually needed'. Robertson reaches the same independently: 'the water was still water when it came out of the jars... The water in the jars remained water.' This cuts directly against Calvin at key 6, who reckons 'wine, as much as would be sufficient for a banquet to a hundred and fifty men' and argues the quantity itself proves the miracle."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "10"
+      ],
+      "note": "The temperance question, three against one. Barnes gives five numbered arguments that 'when they had well drunk' need not mean intoxication and would not endorse it if it did, and adds that 'good wine' in Pliny, Plutarch and Horace means the harmless and useful sort. Clarke calls what Christ made 'perfectly pure, and highly nutritive'. Wesley allows no more than 'toward the close of the entertainment'. Ellicott refuses all of it: the word's 'invariable use in the New Testament... is to express the state of drunkenness', 'our translators have shrunk from that rendering here, though it was before them in the \"When men be dronke\" of Tyndall and Cranmer', and the sentence is 'a coarse jest of the ruler's, the sort of remark that forms part of the stock in trade of a hired manager of banquets'."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "14"
+      ],
+      "note": "One cleansing or two, with Clarke supplying the roll-call by name: for a single cleansing at the last passover, Mann, Priestley and Pearce; for two, Calvin, Mede, L'Enfant and Beausobre, Lardner, Hurd and Newcome, whose ordering of events Clarke reproduces. Calvin: 'the diversity of the time shows that it was a similar event, but not the same.' Barnes agrees. Two independent arguments for repetition: Chrysostom from the language, since Matthew's harsher 'den of thieves' suits words before the Passion where a milder answer suits a beginning; and Ellicott from the custom, that on the eve of the passover every householder collected the leaven for a general cleansing, so Christ 'was doing in His Father's house... what was then being done in every house in Jerusalem'. Robertson alone leaves it open."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "20"
+      ],
+      "note": "The forty-six years divides the commentators by METHOD rather than by conclusion. Origen adheres to the history, computes from Solomon's temple in 1 Kings, gets 'less than eleven years', and confesses 'How, then, do the Jews come to say that the temple was forty-six years in building?' - he is working on the wrong building entirely. Calvin reaches for Daniel's seventy weeks and the shorter Ezra account with Haggai's reproach, and ends unsure. Lightfoot argues it must be Herod's and not Zerubbabel's. Clarke does the arithmetic from Josephus to 'exactly forty-six'. Ellicott converges two independent datings (Josephus on Herod's eighteenth year, and Luke's fifteenth of Tiberius) on the Passover of A.D. 28. Robertson notes the work was still unfinished 'so distrustful had the Jews been of Herod'."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "24"
+      ],
+      "note": "Origen alone resolves the paradox of v.24 by a precise distinction: 'it was not those who believed in Him that Jesus did not trust, but those who believed in His name; for believing in His name is a different thing from believing in Him' - pressed from the Lord's own words, which exempt from judgment him who believes in Him, not him who believes in His name. Barnes, Ellicott and Robertson instead rest on the single Greek word doing both duties, so that they believed in him and he did not believe in them. Robertson illustrates from Simon Magus, who 'believed and was baptized, but was unsaved'."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "3",
+        "24"
+      ],
+      "note": "TWO intra-catena refusals by name in one chapter, both by Calvin, and both invisible at school level. At key 3 he names Chrysostom's suspicion about the mother and dismisses it as 'not supported by any argument'. At key 24 he writes 'Still less do I agree with what Augustine says about recent converts.' Chrysostom and Augustine are both voices in this chapter's own catena. With psalms 2 (Ellicott dismissing Delitzsch) this is now the third such case in the run, and the schools metadata cannot express any of them."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "22"
+      ],
+      "note": "Robertson defends the Evangelist against modern critics by name: 'There are those who bluntly say that John was mistaken. I prefer to say that these scholars are mistaken. Even Bernard considers it \"hardly possible\" that John interprets Jesus rightly... \"Had he meant that, He would have spoken with less ambiguity.\" But how do we know that Jesus wished to be understood clearly at this time? Certainly no one understood Christ when he spoke the words.' A rare instance of a catena voice arguing against named contemporary scholarship rather than against the tradition."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "15",
+        "17"
+      ],
+      "note": "Two fine points worth preserving. (1) Ellicott settles the long question whether the scourge fell on people by ONE word: read 'both the sheep and the oxen', so the 'all' driven out refers to the animals, not the men - 'The change is of only one word, but it gives an entirely different sense.' Barnes and Robertson reach the same conclusion on independent grounds. (2) At v.17 Ellicott allows candidly that the psalm quoted 'could not have been in its historic meaning Messianic', and makes the disciples' use of it a window onto their method, 'Every human life is typical' - unusually frank for a voice defending apostolic citation."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "2",
+      "verses": [
+        "2"
+      ],
+      "note": "Calibration, and a warning. 55,839 usable source words over 25 keys tiled into 9 spans on the chapter's natural pericopes. FIVE of the nine spans overshot the 650 ceiling on first draft (710, 728, 683, 645, 635) and needed whole sub-threads cut, not clause trimming. At this source density (2,200 words per key) the CEILING is the binding constraint and the floor is never in sight - the reverse of the genealogy chapters, where 350 was hard to reach. Draft at ~140 words per paragraph rather than 150 for chapters above ~2,000 words per key. Final spans: 624, 628, 537, 622, 635, 602, 628, 518, 635, all grade A, sweep clean, 0 fidelity signals after one ENTITIES fix."
     }
   ]
 }
