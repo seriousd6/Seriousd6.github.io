@@ -43,13 +43,25 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   have the Routine coalesce.** This cost john 4 mid-chapter (see below). Note
   that no human has answered twenty-plus reports from inside the loop, so a
   report is not a fix — the schedule needs changing at the Routine.
-- [ ] **john 4 — in flight, handed off, 2 of 18 spans drafted**. 94,523 source
-  words over 54 keys, a whole batch on its own. The **verified 18-span tiling
-  is done** and that is the expensive part. Resume from
-  [plans/john-4-in-flight/](plans/john-4-in-flight/) rather than re-tiling:
-  span 1-3 is finished and in band, span 4-6 is drafted but ~70 words over the
-  ceiling. Nothing is committed to the data tree, so the queue still offers the
-  chapter normally.
+- [ ] **john 4 — the last chapter in the whole queue, in flight, 4 of 18 spans
+  drafted**. 94,523 source words over 54 keys, a whole batch on its own. The
+  **verified 18-span tiling is done** and that is the expensive part. Resume
+  from [plans/john-4-in-flight/](plans/john-4-in-flight/) rather than
+  re-tiling: spans 1-3, 4-6, 7-9 and 10-12 are finished and in band at 649,
+  635, 642 and 641 words. Nothing is committed to the data tree, so the queue
+  still offers the chapter normally. With john 3 landed (`743b1d6b`) this is
+  the only chapter left in any queue — `status` reads 1189/1189 synthesized,
+  0 to repair, 0 to polish, 1 to rewrite, 1 blocked.
+- [ ] **Nothing claims a chapter off the queue, and that now matters**
+  *(the loop runs two workers against one queue)*. The picker reads the data
+  tree, not the plan directories, so it offered **john 3 with exit 0 while
+  another session was already mid-chapter on it** — the handoff directories
+  under [plans/](plans/) are currently the only coordination point, and they
+  are invisible to `synthesis-loop.py next`. It worked out this time only
+  because the two sessions happened to be on different chapters and each read
+  the other's handoff before starting. Exit 5 already exists for "the other
+  worker got there first", so the missing piece is a claim written at pick
+  time and cleared at finish or on expiry.
 - [ ] **numbers 31 — owner decision on the source file** *(blocked, not
   forgotten)*. The only chapter on
   [agents/cow-synthesis-blocklist.json](agents/cow-synthesis-blocklist.json),

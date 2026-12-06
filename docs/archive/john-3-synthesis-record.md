@@ -1,11 +1,19 @@
-# john 3 — COW synthesis prepared, not drafted (handoff)
+# john 3 — COW synthesis record (LANDED)
 
-**Status: tiling verified and the chapter's two source defects located. No prose
-written. Nothing committed to the data tree.** The queue still offers john 3, so
-the pick is not lost; what is here is the preparation that would otherwise be
-repeated.
+**Status: landed as `743b1d6b`, 18 spans over 36 verses, every span grade A, 0
+gate violations, 0 fidelity signals.** Final spread 614-637 words; lowest TTR
+0.598 and lowest compress 0.440, both on span 31-32. This file is kept for the
+source-defect analysis below, which the drafting confirmed and extended; the
+drafted spans themselves are superseded by the live data under
+`data/commentary/cow-synthesis/john/3.json`, and the per-span findings are in
+`docs/agents/cow-synthesis-notes.json`.
 
-## Why this is a handoff
+The chapter was prepared as a handoff by one worker and drafted by another. The
+preparation — the verified 18-span tiling and the located defects — was the
+expensive part, and it survived the handoff intact: no span had to be retiled,
+and the two expansion anomalies called out below behaved exactly as predicted.
+
+## Why this was a handoff
 
 john 3 is **90,022 usable source words over 36 keys** — far over the ~40k
 whole-batch threshold, so it is correctly a batch of one. It was picked from a
