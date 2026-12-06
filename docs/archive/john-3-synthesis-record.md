@@ -37,7 +37,7 @@ have tracked preparation; john 4 has 3 of 18 spans drafted under
 - No prose. All eighteen spans are unwritten.
 
 For the voice → school mapping of the Johannine catena, which john 3 shares,
-see `docs/plans/john-2-in-flight/voice-schools.md` — derived from the corpus
+see `docs/agents/johannine-voice-schools.md` — derived from the corpus
 itself, with the `Chrysostom` / `John Chrysostom` and Cyril-of-Jerusalem traps
 written out. For how the Catena Aurea stream is harvested in John and what that
 forces on a span's declared voices, see the Catena attribution note in

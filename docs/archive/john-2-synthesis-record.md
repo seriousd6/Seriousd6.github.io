@@ -1,8 +1,9 @@
-# john 2 — COW synthesis prepared, not drafted (handoff)
+# john 2 — COW synthesis record (LANDED)
 
-**Status: tiling verified and mapping derived. No prose written. Nothing
-committed to the data tree.** The queue still offers john 2, so the pick is not
-lost; what is here is the preparation that would otherwise be repeated.
+**Status: LANDED as `25a3c1d1`, 9 spans over 25 verses.** Kept for the source
+analysis below. The voice-to-school mapping that lived beside this file, derived
+from the corpus itself and used by every Johannine chapter since, is now at
+[../agents/johannine-voice-schools.md](../agents/johannine-voice-schools.md).
 
 ## Why this is a handoff
 

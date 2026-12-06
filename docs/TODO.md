@@ -45,7 +45,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   left 56 still queued**, at roughly 20k tokens per drain. The backlog spends
   exactly the context the chapters need, and the pokes now cost more than the
   work they ask for. **Either slow the schedule to match real throughput or
-  have the Routine coalesce.** This cost john 4 mid-chapter (see below). Note
+  have the Routine coalesce.** This cost john 4 mid-chapter, before that chapter was finished from a handoff. Note
   that no human has answered twenty-plus reports from inside the loop, so a
   report is not a fix — the schedule needs changing at the Routine.
 - [ ] **Nothing claims a chapter off the queue** *(it cost an hour of duplicated drafting before the queue emptied, and will again if one is refilled)*
