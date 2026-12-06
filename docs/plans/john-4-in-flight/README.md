@@ -42,7 +42,25 @@ spends the context the chapter needs.
   unprofitable-servant material from Luke 17, which confirms the JFB exclusion
   this file's tiling already sets for the span. Zero 8-gram overlap with spans
   1-3 and 4-6.
-- Spans 10-12 through 52-54 (15 spans) — not written.
+- `span-10-12.html` — **finished, 641vw, in band, grades A** (zip 0.491, TTR
+  0.636). Eight voices named: Calvin 5, Ellicott 3, Clarke 2, Wesley 2,
+  Lightfoot 2, Barnes, Robertson, Gill. No JFB in keys 10-12, consistent with
+  the stride. Zero 8-gram overlap with spans 1-3, 4-6 and 7-9. The span's real
+  dispute is whether the woman's reply is reverence or mockery: Ellicott hears
+  her tone change to respect and "Thou, being a Jew" pass into the reverential
+  "Sir", while Lightfoot has her speaking "with all the scorn that could be" and
+  Calvin has her mocking outright — both recorded.
+- Spans 13-15 through 52-54 (14 spans) — not written.
+
+**Weighed and dropped from span 10-12**: the four-way account of what "the gift
+of God" is (Clarke's free gift given without asking or entreaty, Robertson's
+identification with the gift of John 3:16, Barnes's either-or, Ellicott's note
+that expositors differ very widely with the summaries in Meyer and Godet) and
+Barnes's reading that she supposed Jesus meant to direct her to a better well,
+finding water being a matter of signal success in that region. The first draft
+ran 980vw. The gift-of-God thread is the stronger of the two if a later pass
+finds room; it was cut because the span already carries Ellicott's reversal of
+the scene, which is the same material put to better use.
 
 **Weighed and dropped from span 7-9**, so a successor need not re-reason it: the
 Catena's humility excursus on the disciples' errand (Chrysostom on the Lord's

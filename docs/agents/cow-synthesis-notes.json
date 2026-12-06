@@ -117050,6 +117050,36 @@
         "1"
       ],
       "note": "Tiling calibration for john 3, verified and tracked: 18 spans over 36 keys — 1 | 2 | 3-4 | 5-6 | 7-8 | 9-10 | 11-13 | 14-15 | 16-18 | 19-21 | 22 | 23-24 | 25-26 | 27-28 | 29-30 | 31-32 | 33-34 | 35-36 — snapped to the chapter's pericopes (Nicodemus's coming; born again; the wind and the Spirit; how can these things be; the serpent lifted up; God so loved; light and darkness; Aenon near to Salim; the question about purifying; he must increase; he that cometh from above; the Father loveth the Son). Three data points now fix the house rate for the Johannine catena at roughly 5,000 usable source words per span: john 4 at 94,523 words takes 18 spans, john 3 at 90,022 takes 18, and john 2 at 55,839 was tiled at 11 and landed at 9."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "disagreement",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "11"
+      ],
+      "note": "Genuine split on the woman's tone at verse 11, and it changes how the whole exchange reads. Ellicott hears reverence: her tone changes to one of respect, something in his voice and manner having touched her, so that the 'Thou, being a Jew' of verse 9 passes into the reverential 'Sir', and though she does not understand his words she is conscious of their latent force. Lightfoot hears the opposite — she 'laughs in her sleeve' and speaks 'with all the scorn that could be', her words being 'rather by way of scoff, not supplication' — and Calvin agrees she not only disdains Christ but mocks him, understanding quite well that he speaks figuratively and throwing out a jibe by a different figure, that he promises more than he can accomplish. Gill reads the 'Sir' as merely the usual address to a stranger, expressing no uncommon respect, and her words as scoffing. Robertson settles only the lexical half, that the word can carry no more than 'Sir' in her mouth, not 'Lord'. Both positions recorded on span 10-12."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "fidelity",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "10"
+      ],
+      "note": "Span 10-12 of john 4 drafted and tracked (641vw, grade A, zip 0.491, TTR 0.636, eight voices, zero 8-gram overlap with spans 1-3, 4-6 and 7-9). Two sub-threads were weighed and dropped from a 980vw first draft, recorded so a successor need not re-reason them: the four-way account of what 'the gift of God' is (Clarke that the word signifies a free gift, something given for which no equivalent is to be returned and given without asking or entreaty, since Christ was not an object of desire to the world and no man asked for him; Robertson identifying it with the gift of John 3:16, the inexpressible gift, against those who refer it to the living water; Barnes allowing either the Son given to save men from death or the opportunity then afforded her; Ellicott noting expositors differ very widely and pointing to the summaries in Meyer and Godet) and Barnes's reading that she supposed Jesus meant to direct her to a better well, the finding of water being a matter of signal success in that region. The gift-of-God thread is the stronger if a later pass finds room; it was cut because the span already carries Ellicott's reversal of the scene, which puts the same material to better use."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "4",
+      "verses": [
+        "10"
+      ],
+      "note": "Coordination note. john 3 and john 4 are the last two chapters in the queue and BOTH are being worked from tracked handoffs by two different sessions. At the time of this note session_013xkvPJq515yFmCAvqphtBx had just pushed john 3 spans 1, 2, 3, 5, 7, 9 and 11 (920c0dd9) and is in flight on that chapter; this session is working john 4 only, and took span 10-12 after confirming nothing newer than its own 7fbf7f4b had touched docs/plans/john-4-in-flight/. The picker cannot see this: it reads the data tree, so it offered john 3 with exit 0 even while another worker was mid-chapter on it, and two workers drafting the same span would be waste at best. Until the loop can claim a chapter, the handoff directories are the only coordination point — check the newest commit touching the chapter's plan directory before starting a span, and prefer the chapter nobody else has touched."
     }
   ]
 }
