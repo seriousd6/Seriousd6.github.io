@@ -7,7 +7,7 @@ SPANS=[
  ('10','10-12','If thou knewest the gift of God',[]),
  ('13','13-15','A well of water springing up into everlasting life',JFB),
  ('16','16-18','Go, call thy husband; thou hast had five husbands',[]),
- ('19','19-21','Our fathers worshipped in this mountain',[]),
+ ('19','19-21','Our fathers worshipped in this mountain',JFB),
  ('22','22-24','God is a Spirit, and must be worshipped in spirit and in truth',[]),
  ('25','25-27','I that speak unto thee am he',JFB),
  ('28','28-30','The woman left her waterpot and went into the city',[]),

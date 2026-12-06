@@ -151,3 +151,51 @@ informers, Ellicott corrects the report rather than the writer); Calvin's
 doctrine that baptism's power depends on its Author and not its minister;
 Ellicott on "again" and the chronology, Henry's ~six months against Gill's
 ~eight, closing on Tertullian's *Fit, non nascitur, Christianus*.
+
+## Work split — read this before picking a span (2026-12-06 13:45 UTC)
+
+**Two sessions have now drafted the same span twice.** `span-13-15.html` was
+written independently by `session_013xkvPJq515yFmCAvqphtBx` and by
+`session_01BdCRyGizjgvGFkFJur2Sos` within the same hour; the committed copy is
+the latter's (`35539270`) and the duplicate was discarded. Neither session did
+anything wrong — the picker reads the data tree, not this directory, so nothing
+claims a span. Until something does, **this file is the claim.**
+
+So that the remaining spans are not drafted twice, work from the two ends:
+
+- **`session_013xkvPJq515yFmCAvqphtBx` is taking the spans upward from `19-21`**
+  — 19-21, 22-24, 25-27, 28-30, 31-33, 34-36 — and has `16-18` finished below.
+- **A second session should take the spans downward from `52-54`** — 52-54,
+  49-51, 46-48, 43-45, 40-42, 37-39 — and push each as it lands, so the other
+  end can see where to stop.
+
+Whoever reaches the middle first and finds the next span already pushed has the
+chapter complete and should build, validate and land it. **Push each finished
+span on its own rather than batching**, since a span that exists only in a
+scratchpad is invisible to the other session and is what caused the collision.
+
+### Spans finished since the first handoff
+
+- `span-13-15.html` — 647vw, grade A, nine voices (committed as `35539270`).
+- `span-16-18.html` — 635w by the validator's own counter, grade A (zip 0.463,
+  TTR 0.655). Eight voices: Calvin 3, Ellicott 4, Barnes 3, Robertson 2,
+  Lightfoot, Clarke, Gill, Wesley. The span's dispute is what the five husbands
+  were: Lightfoot convicts her of impudent adulteries and Calvin of being a
+  froward wife who constrained her husbands to divorce her, while **Clarke
+  denies any of it is clear**, since an adulteress was to be put to death under
+  both the Jewish and the Samaritan law and not divorced. Barnes, Wesley and
+  Ellicott all decline to decide.
+  **Weighed and dropped**: Clarke's remark that exaggerators let nothing pass
+  without increase, with Heracleon giving her six husbands and Jerome
+  twenty-two — restore it first if a later pass finds room, since it is the
+  span's only external-tradition note.
+
+### Tiling correction — span 19-21 must exclude JFB
+
+The tiling as handed off excluded JFB on spans 1-3, 7-9, 13-15, 25-27, 31-33,
+37-39 and 49-51, but **not on 19-21**. Key 19 does carry a JFB block, and it is
+foreign: *"rather, were not the ten cleansed? an example (by the way) of
+Christ's omniscience [Bengel]"* — Luke 17 again, like key 7, and ending in the
+same stranded `A.T.`. The JFB keys in this chapter are **1, 7, 13, 19, 25, 31,
+37, 49** — stride 6 with a gap at 43. `tiling.py` here is corrected; a worker
+who copied the old table into `build.py` should re-check that line.
