@@ -117003,6 +117003,53 @@
         "7"
       ],
       "note": "Span 7-9 of john 4 drafted and tracked (642vw, grade A, zip 0.480, TTR 0.656, ten voices, zero 8-gram overlap with spans 1-3 and 4-6). Two whole sub-threads were weighed and dropped, recorded so a successor need not re-reason them: the Catena's humility excursus on the disciples' errand (Chrysostom on the Lord's carelessness about food, that it lay in his power not to send them all away or to leave others in their place, and that men of humble origin raised suddenly to dignity are for that reason the more liable to be lifted up, the honour being so new) and Augustine's figure of the woman as the type of the Church, not yet justified but just about to be, her coming from a foreign people belonging to the resemblance as the Church was to come from the Gentiles. The first draft ran 1,015vw; both are genuine and good, and Augustine's figure is the stronger if a later pass finds room. Also dropped: Clarke's well-custom thread (men wanting wives went to the wells where young women came to draw) and Clarke's Galilean-dialect alternative to Ellicott's Ephraimite-pronunciation argument."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "2",
+        "8",
+        "14",
+        "20",
+        "26",
+        "32"
+      ],
+      "note": "JFB residue, the CLEANEST instance in the corpus so far: six blocks on a perfect stride-6 lattice (keys 2, 8, 14, 20, 26, 32 — every difference exactly 6), all six foreign, and all six tracking ONE continuous passage of Luke 16 in order. Key 2 has the unjust steward deducting a half from one debt and a fifth from the other; key 8 the maxim drawn from his prudence, 'rising from the prudence which the steward had to the fidelity which he had not'; key 14 the Pharisees who 'sneered at Him, their master sin being too plainly struck at for them to relish'; key 20 Lazarus's sores, 'not closed, nor bound up, nor mollified with ointment'; key 26 the 'stinging acknowledgment of the claimed relationship'; key 32 the rich man 'now abandoning all hope for himself'. Earlier chapters showed strides of 6 and 12 with keys skipped (john 4), a single block repeated at several keys (1chronicles 1), or foreign and genuine keys mixed in one chapter (john 2). This one is uniform: a clean arithmetic lattice over a single displaced source passage. JFB contributes nothing to john 3 and is excluded on spans 2, 7-8, 14-15, 19-21, 25-26 and 31-32."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "source-defect",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "36"
+      ],
+      "note": "Ellicott chrome at key 36, the chapter's last Ellicott block and the 14th consecutive instance of the defect. The block measures 1,330 words of which roughly 200 are commentary: it runs from 'Here too we have, in the words of John, thoughts which we have found already' through the argument that 'he that believeth not the Son' is better rendered 'he that obeyeth not the Son', the word occurring only here in the Gospels and showing that the faith intended is the subjection of the will. Everything after that is StudyLight nav crumbs, Footnotes, Copyright Statement, inline CSS and inline JavaScript. It inflates span 35-36 by about 1,100 words, so that span must be budgeted by real content rather than by the 5,483 the sizer reports. Fourteen consecutive chapters is now enough evidence to fix the harvester rather than keep recording it: truncate each block at the first chapter-navigation run, 'Footnotes', 'Copyright Statement', or inline CSS rule."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1",
+        "23",
+        "24"
+      ],
+      "note": "Two spans of john 3 sit outside the corpus expansion range of 0.05-0.32 and cannot be fixed by retiling, so the tracked tiling at docs/plans/john-3-in-flight/tiling.py accepts them deliberately. Span 1 is verse 1 ALONE holding 14,349 source words, giving expansion 0.045 at 650 prose words, just under the floor; it cannot be split because it is one verse, and the figure is partly an artefact of the key-1 block carrying Henry's whole-chapter overview plus the Catena stream. Span 23-24 holds only 1,483 words against span 22's 8,882, because verse 24 carries just 264: splitting 22-24 three ways is worse, since verse 24 alone is above the 200-word THIN_SOURCE_MAX that would license a short thin entry and far below what the 350-word floor needs without invention. This is the same dead band recorded on 1chronicles 1, met from the opposite direction — there a whole run was too thin to tile, here a single verse is."
+    },
+    {
+      "at": "2026-12-06",
+      "kind": "observation",
+      "book": "john",
+      "chapter": "3",
+      "verses": [
+        "1"
+      ],
+      "note": "Tiling calibration for john 3, verified and tracked: 18 spans over 36 keys — 1 | 2 | 3-4 | 5-6 | 7-8 | 9-10 | 11-13 | 14-15 | 16-18 | 19-21 | 22 | 23-24 | 25-26 | 27-28 | 29-30 | 31-32 | 33-34 | 35-36 — snapped to the chapter's pericopes (Nicodemus's coming; born again; the wind and the Spirit; how can these things be; the serpent lifted up; God so loved; light and darkness; Aenon near to Salim; the question about purifying; he must increase; he that cometh from above; the Father loveth the Son). Three data points now fix the house rate for the Johannine catena at roughly 5,000 usable source words per span: john 4 at 94,523 words takes 18 spans, john 3 at 90,022 takes 18, and john 2 at 55,839 was tiled at 11 and landed at 9."
     }
   ]
 }
