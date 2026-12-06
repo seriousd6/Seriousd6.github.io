@@ -116,13 +116,17 @@
   verses in one chapter (numbers 31, blocklisted on a source defect). Every book
   is now treatment-eligible, **Psalms included**, which unblocks the
   long-pending Psalms treatment in the Studies tool.
-  **The loop's live work is now the two follow-on queues (2026-09-13)**:
-  **polish** — 239 chapters holding the 1,063 grade-**B** verses — then
-  **legacy** — the 132 chapters still on the 2026-07-22 per-verse prose (3,133
-  verses; another 5,525 sit inside the polish chapters and are re-stamped when
-  those are rewritten). `--queue auto` serves repair → generate → polish →
-  legacy, a chapter appears in exactly one queue, and
-  `docs/agents/cow-synthesis-blocklist.json` is filtered out of all of them.
+  **Both follow-on queues are now closed too (2026-12-06).** Polish and the
+  legacy rewrite are complete: `synthesis-loop.py status` reads 1,189/1,189
+  synthesized with **0 to generate, 0 to repair, 0 to polish and 0 to
+  rewrite**, 10,078 verses stamped `cow-prose-rules-2026-08-09` and every one
+  of them graded **A**. The last two chapters were john 3 (`743b1d6b`, 18
+  spans) and john 4 (`da72748b`, 18 spans), each landed from a tracked handoff
+  after being prepared by one session and drafted by another. **The only COW
+  work left anywhere is numbers 31**, whose 42 verses are the entire remaining
+  `legacy-unversioned` count and the entire remaining C/D debt, and which stays
+  out of every queue through `docs/agents/cow-synthesis-blocklist.json` pending
+  an owner decision on its source file.
   The full corpus validates clean and the quality gate passes at 0 violations;
   OL Phase 4b pending the owner review
   ([REVIEW-CHECKLIST.md](REVIEW-CHECKLIST.md)).

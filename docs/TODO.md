@@ -20,21 +20,26 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   now treatment-eligible, **Psalms included** — that unblocks the long-pending
   Psalms treatment in the Book Treatment loop below.
   Procedure: [agents/cow-synthesis-loop.md](agents/cow-synthesis-loop.md).
-- [ ] **COW synthesis — polish, then rewrite the legacy prose** *(active focus —
-  2026-09-13; this is what the two Routines now run)*. Generation and repair are
-  done, so the loop drains two follow-on queues, in this order:
-  **polish** — 239 chapters holding the 1,063 verses that graded **B** (faithful
-  but stretched, or thin enough for the lint to mark down); then
-  **legacy** — the 132 remaining chapters still on the 2026-07-22 per-verse
-  prose (3,133 verses stamped `legacy-unversioned`; another 5,525 sit inside the
-  polish chapters and are re-stamped when those are rewritten).
-  Same unit, same pipeline, same commit discipline as repair — `--queue auto`
-  now serves repair → generate → polish → legacy and a chapter appears in
-  exactly one of them, so the three counts in `synthesis-loop.py status` add up
-  to the work left. **Do not hand-count: ask the tool.**
-- [ ] **The poke Routine is firing far faster than a worker can consume it**
-  *(owner action — this is now the binding constraint on the loop, not prose
-  quality)*. "COW synthesis — poke worker B (:43)"
+- [x] **COW synthesis — polish and legacy rewrite COMPLETE** *(2026-12-06)*.
+  Generation, repair, polish and the legacy rewrite are all done: `status` reads
+  **1189/1189 synthesized, 0 to generate, 0 to repair, 0 to polish, 0 to
+  rewrite**, with 10,078 verses stamped `cow-prose-rules-2026-08-09` and every
+  one of them graded **A**. The last two chapters were john 3 (`743b1d6b`) and
+  john 4 (`da72748b`), both landed from tracked handoffs under `docs/plans/`;
+  their records are in [archive/john-3-synthesis-record.md](archive/john-3-synthesis-record.md)
+  and [archive/john-4-synthesis-record.md](archive/john-4-synthesis-record.md).
+  **The only work left in any queue is numbers 31, which is blocked** — see the
+  entry below; its 42 verses are the whole of the remaining
+  `legacy-unversioned` count and the whole of the remaining C/D debt.
+  Procedure, still current if a queue is ever refilled:
+  [agents/cow-synthesis-loop.md](agents/cow-synthesis-loop.md).
+- [ ] **The poke Routine should now be turned off, not merely slowed**
+  *(owner action — the queues it feeds are empty)*. With polish and the legacy
+  rewrite complete, every firing of this Routine now asks a worker to run a
+  batch for which no chapter exists; the only chapter left is blocklisted. The
+  backlog problem below is therefore moot for throughput and live only as
+  wasted context: a worker still has to drain the queued copies before it can
+  report that there is nothing to do. "COW synthesis — poke worker B (:43)"
   (`trig_019Kd3xEeRNyLNuth964AEu5`) fires hourly, but a worker consumes 1-2
   batches per context window. One window drained **67 byte-identical copies and
   left 56 still queued**, at roughly 20k tokens per drain. The backlog spends
@@ -43,16 +48,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   have the Routine coalesce.** This cost john 4 mid-chapter (see below). Note
   that no human has answered twenty-plus reports from inside the loop, so a
   report is not a fix — the schedule needs changing at the Routine.
-- [ ] **john 4 — the last chapter in the whole queue, in flight, 4 of 18 spans
-  drafted**. 94,523 source words over 54 keys, a whole batch on its own. The
-  **verified 18-span tiling is done** and that is the expensive part. Resume
-  from [plans/john-4-in-flight/](plans/john-4-in-flight/) rather than
-  re-tiling: spans 1-3, 4-6, 7-9 and 10-12 are finished and in band at 649,
-  635, 642 and 641 words. Nothing is committed to the data tree, so the queue
-  still offers the chapter normally. With john 3 landed (`743b1d6b`) this is
-  the only chapter left in any queue — `status` reads 1189/1189 synthesized,
-  0 to repair, 0 to polish, 1 to rewrite, 1 blocked.
-- [ ] **Nothing claims a chapter off the queue, and that now matters**
+- [ ] **Nothing claims a chapter off the queue** *(it cost an hour of duplicated drafting before the queue emptied, and will again if one is refilled)*
   *(the loop runs two workers against one queue)*. The picker reads the data
   tree, not the plan directories, so it offered **john 3 with exit 0 while
   another session was already mid-chapter on it** — the handoff directories

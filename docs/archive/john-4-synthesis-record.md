@@ -1,6 +1,10 @@
-# john 4 — COW synthesis in flight (handoff)
+# john 4 — COW synthesis record (LANDED)
 
-**Status: 2 of 18 spans drafted. NOT committed to the data tree.** The queue
+**Status: LANDED as `da72748b`, 18 spans over 54 verses, every span grade A, 0 gate violations, 0 fidelity signals.** Final spread 597-645 words by the validator's count; lowest TTR 0.611 and lowest compression 0.430, both on span 43-45. With this chapter the COW synthesis corpus is complete but for the one blocked chapter: all four queues read empty. This file is kept for the source analysis below; the drafted spans are superseded by `data/commentary/cow-synthesis/john/4.json`, and the per-span findings are in `docs/agents/cow-synthesis-notes.json`.
+
+**Drafted by three sessions in turn** — spans 1-3 and 4-6, then 7-9, 10-12 and 13-15, then 16-18 through 52-54 — which is why the file reads as a running handover. Superseded claims are corrected in the notes, in particular the statement below that the Catena stream is headed Theophylact: that holds for span 7-9 only.
+
+~~Status: 2 of 18 spans drafted. NOT committed to the data tree.~~ The queue
 still offers john 4 (nothing is claimed or locked), so the pick is not lost —
 but the drafting below is real work that would be, since it lived only in a
 session scratchpad.
