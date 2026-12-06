@@ -35,7 +35,34 @@ spends the context the chapter needs.
   Calvin's report of Jerome on Sichem. All eight voices are still named —
   Clarke 2, Robertson 6, Lightfoot 1, Gill 2, Ellicott 6, Henry 2, Barnes 2,
   Calvin 1 — and the span grades A (zip 0.480, TTR 0.649).
-- Spans 7-9 through 52-54 (16 spans) — not written.
+- `span-7-9.html` — **finished, 642vw, in band, grades A** (zip 0.480, TTR
+  0.656). Ten voices named: Ellicott 3, Calvin 2, Gill 2, Barnes, Chrysostom,
+  Robertson, Wesley, Clarke, Lightfoot, Theophylact. JFB is correctly excluded
+  here — its key-7 block is foreign, carrying the increased-faith and
+  unprofitable-servant material from Luke 17, which confirms the JFB exclusion
+  this file's tiling already sets for the span. Zero 8-gram overlap with spans
+  1-3 and 4-6.
+- Spans 10-12 through 52-54 (15 spans) — not written.
+
+**Weighed and dropped from span 7-9**, so a successor need not re-reason it: the
+Catena's humility excursus on the disciples' errand (Chrysostom on the Lord's
+carelessness about food, that it lay in his power not to send them all away, and
+that men of humble origin raised suddenly to dignity are the more liable to be
+lifted up) and Augustine's figure of the woman as the type of the Church, not
+yet justified but just about to be, coming from a foreign people as the Church
+was to come from the Gentiles. Both are genuine and both are good; they were cut
+as whole sub-threads because the span was 1,015vw on the first pass and the
+remaining material carries the pericope's actual dispute. If a later pass finds
+room, Augustine's figure is the stronger of the two.
+
+**Catena attribution, important.** In john 4 the Catena Aurea stream is
+harvested as a block *headed* `Theophylact` with the fathers' own abbreviations
+inside it (`AUG.`, `CHRYS.`, `ORIGEN.`, `BEDE.`, `THEOPHYL.`) — unlike john 2,
+where the splitter finds separate blocks for each father. So a span that uses
+this material must either declare Theophylact and attribute the content to his
+stream, as span 7-9 does, or declare the individual fathers and accept that the
+attribution is groundable only inside a Theophylact-headed block. The first is
+safer for the fidelity checker; pick one and be consistent across the chapter.
 
 **Convention note:** the landed Johannine chapters do **not** introduce voices
 with `<strong>` tags — check john 2 at `25a3c1d1`, where no entry carries one.
