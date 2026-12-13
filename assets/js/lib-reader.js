@@ -183,6 +183,91 @@ function _volHtml(doc, entry) {
 }
 
 
+// ── What you are reading: edition, source, extent, reading level, spelling ──────────────────
+// INTENT: show the catalog's `edition`/`source`, label site-written summaries and selections,
+//   give the reading-level badge (scripts/update-library-reading-levels.py) and link a work to
+//   its modern-spelling copy and back (scripts/make-modern-spelling.py).
+// VERIFY: /library/read/tyndale-obedience/ shows "16th-century spelling" and "Read in modern
+//   spelling"; /library/read/tozer-overview/ (textType overview) shows the summary label.
+var _LIB_READ_BASE = _resolve('../../library/read/');
+var _TEXT_TYPE_NOTE = {
+  overview:  'A study overview written for this site, with quotations — not the work itself.',
+  selections: 'Selections — not the complete work.',
+  'modern-spelling': 'Modern-spelling copy: the spelling is regularised by script; the words are the original’s.'
+};
+function _aboutHtml(entry) {
+  if (!entry) return '';
+  var html = '';
+  var note = _TEXT_TYPE_NOTE[entry.textType];
+  if (note) html += '<p class="lr-texttype lr-texttype--' + escHtml(entry.textType) + '">' + escHtml(note) + '</p>';
+  var links = '';
+  if (entry.modernVersion) links += '<a class="lr-spelling-link" href="' + _LIB_READ_BASE + encodeURIComponent(entry.modernVersion) + '/">Read in modern spelling</a>';
+  if (entry.modernOf)      links += '<a class="lr-spelling-link" href="' + _LIB_READ_BASE + encodeURIComponent(entry.modernOf) + '/">Read the original spelling</a>';
+  var level = '';
+  if (entry.readingLevel) {
+    level = '<span class="lr-level lr-level--' + escHtml(entry.readingLevel.toLowerCase()) + '" ' +
+            'title="Flesch–Kincaid grade ' + escHtml(String(entry.readingGrade)) + '; old prose reads harder than its grade">' +
+            escHtml(entry.readingLevel) + ' · grade ' + escHtml(String(entry.readingGrade)) + '</span>';
+  }
+  if (entry.language) level += '<span class="lr-lang-note">' + escHtml(entry.language) + '</span>';
+  if (level || links) html += '<div class="lr-about-row">' + level + links + '</div>';
+  if (entry.edition || entry.source) {
+    html += '<p class="lr-edition">' +
+      (entry.edition ? '<span class="lr-edition__label">Edition</span> ' + escHtml(entry.edition) : '') +
+      (entry.edition && entry.source ? '<br>' : '') +
+      (entry.source  ? '<span class="lr-edition__label">Source</span> ' + escHtml(entry.source) : '') +
+      '</p>';
+  }
+  return html;
+}
+
+// ── Text size and line spacing ───────────────────────────────────────────────────────────
+// INTENT: the same text-size setting as the Bible reader (`bsw_fontsize`, body class
+//   bsw-font-*), plus line spacing for the library (`bsw_lib_lineheight`, body class bsw-lh-*).
+// VERIFY: choose A+ here, open the Bible reader — it is A+ there too; reload — both persist.
+var _FONT_KEY = 'bsw_fontsize', _FONT_SIZES = ['sm', 'md', 'lg', 'xl'];
+var _FONT_LABELS = { sm: 'A−', md: 'A', lg: 'A+', xl: 'A++' };
+var _LH_KEY = 'bsw_lib_lineheight', _LH_STEPS = ['normal', 'relaxed', 'loose'];
+var _LH_LABELS = { normal: 'Line spacing: normal', relaxed: 'Line spacing: relaxed', loose: 'Line spacing: loose' };
+function _applyTextPrefs() {
+  var f = localStorage.getItem(_FONT_KEY) || 'md';
+  var l = localStorage.getItem(_LH_KEY) || 'normal';
+  _FONT_SIZES.forEach(function(s) { document.body.classList.toggle('bsw-font-' + s, s === f); });
+  _LH_STEPS.forEach(function(s) { document.body.classList.toggle('bsw-lh-' + s, s === l); });
+  return { font: f, lh: l };
+}
+function _textControlsHtml() {
+  var p = _applyTextPrefs();
+  var html = '<div class="lr-text-controls" role="group" aria-label="Text size and spacing">';
+  _FONT_SIZES.forEach(function(s) {
+    html += '<button class="lr-text-btn" data-font="' + s + '" aria-pressed="' + (s === p.font) + '" ' +
+            'aria-label="Text size ' + _FONT_LABELS[s] + '">' + _FONT_LABELS[s] + '</button>';
+  });
+  html += '<button class="lr-text-btn lr-lh-btn" data-lh="next" aria-label="' + _LH_LABELS[p.lh] +
+          ' (change)" title="' + _LH_LABELS[p.lh] + '">&#8801;</button></div>';
+  return html;
+}
+function _wireTextControls(header) {
+  header.querySelectorAll('.lr-text-btn[data-font]').forEach(function(b) {
+    b.addEventListener('click', function() {
+      try { localStorage.setItem(_FONT_KEY, b.dataset.font); } catch (e) {}
+      _applyTextPrefs();
+      header.querySelectorAll('.lr-text-btn[data-font]').forEach(function(o) {
+        o.setAttribute('aria-pressed', String(o === b));
+      });
+    });
+  });
+  var lh = header.querySelector('.lr-lh-btn');
+  if (lh) lh.addEventListener('click', function() {
+    var cur = localStorage.getItem(_LH_KEY) || 'normal';
+    var next = _LH_STEPS[(_LH_STEPS.indexOf(cur) + 1) % _LH_STEPS.length];
+    try { localStorage.setItem(_LH_KEY, next); } catch (e) {}
+    _applyTextPrefs();
+    lh.setAttribute('aria-label', _LH_LABELS[next] + ' (change)');
+    lh.title = _LH_LABELS[next];
+  });
+}
+
 function _render(doc, docId, content, entry) {
   document.title = doc.title + ' — Library — Kingdom Bible Study';
 
@@ -214,6 +299,8 @@ function _render(doc, docId, content, entry) {
           : '') +
         '<span class="lr-section-counter" id="lr-section-counter"></span>' +
       '</div>' +
+      _aboutHtml(entry) +
+      _textControlsHtml() +
       _volHtml(doc, entry) +
       '<div class="lr-find-bar" id="lr-find-bar" hidden>' +
         '<input class="lr-find-input" id="lr-find-input" type="search" placeholder="Find in document…" autocomplete="off" aria-label="Find text">' +
@@ -223,6 +310,7 @@ function _render(doc, docId, content, entry) {
         '<span class="lr-find-result" id="lr-find-result"></span>' +
         '<button class="lr-find-close" id="lr-find-close" aria-label="Close find bar">&#x2715;</button>' +
       '</div>';
+    _wireTextControls(header);
   }
 
   if (paginated) {
@@ -524,9 +612,9 @@ function _renderPaged(doc, docId, sections, idx, content, entry) {
     }).join('');
     navHtml =
       '<nav class="lr-pager" aria-label="Section navigation">' +
-        '<button class="lr-pager-btn lr-pager-prev"' + (idx === 0 ? ' disabled' : '') + '>&#8592;</button>' +
+        '<button class="lr-pager-btn lr-pager-prev" aria-label="Previous section"' + (idx === 0 ? ' disabled' : '') + '>&#8592;</button>' +
         '<select class="lr-pager-select" aria-label="Jump to section">' + options + '</select>' +
-        '<button class="lr-pager-btn lr-pager-next"' + (isLast ? ' disabled' : '') + '>&#8594;</button>' +
+        '<button class="lr-pager-btn lr-pager-next" aria-label="Next section"' + (isLast ? ' disabled' : '') + '>&#8594;</button>' +
         '<span class="lr-pager-of">' + (idx + 1) + ' / ' + total + '</span>' +
       '</nav>';
   }
@@ -542,7 +630,8 @@ function _renderPaged(doc, docId, sections, idx, content, entry) {
   content.innerHTML =
     navHtml +
     progressHtml +
-    '<section class="lr-section" id="lrs-0">' + sectionBody + '</section>' +
+    '<section class="lr-section" id="lrs-0"' + (useTabBar ? ' role="tabpanel"' : '') +
+      ' aria-label="' + escHtml(s.heading || ('Section ' + (idx + 1))) + '">' + sectionBody + '</section>' +
     (isLast ? _buildMarkRow(docId, doc, entry) : '');
 
   window.scrollTo(0, 0);
@@ -613,7 +702,9 @@ function _renderPaged(doc, docId, sections, idx, content, entry) {
 
 /* ── Sub-pagination for very long sections ──────────────────────────────────── */
 
-var _BLOCK_TAGS = { P:1, BLOCKQUOTE:1, H3:1, H4:1, UL:1, OL:1, TABLE:1, H2:1 };
+// ASIDE: footnotes (<aside class="lib-fn">) follow the paragraph that cites them and must page
+// with it; without ASIDE here they were dropped from sub-paged sections (2026-12-13).
+var _BLOCK_TAGS = { P:1, BLOCKQUOTE:1, H3:1, H4:1, UL:1, OL:1, TABLE:1, H2:1, ASIDE:1 };
 
 // Collect groups of elements split at h3 boundaries.
 // Each group = [h3, ...following siblings up to next h3].
@@ -634,14 +725,28 @@ function _splitAtH3(wrap) {
   return groups;
 }
 
-function _buildSubPagerHtml(secIdx, subPage, numPages, label) {
-  var pos = label
-    ? escHtml(label) + ' <span class="lr-subpager-count">(' + (subPage + 1) + '/' + numPages + ')</span>'
-    : 'Page ' + (subPage + 1) + ' of ' + numPages;
+// INTENT: chapters within a long section (City of God, Book XIX …) get a "jump to chapter" list
+//   as well as the arrows; plain 50-block pages keep "Page n of m".
+// VERIFY: /library/read/augustine-city-of-god/?section=18 — the list names each chapter of
+//   Book XIX and choosing one shows it.
+function _buildSubPagerHtml(secIdx, subPage, numPages, label, labels) {
+  var unit = labels ? 'chapter' : 'page';
+  var pos;
+  if (labels) {
+    pos = '<select class="lr-subpager-select" aria-label="Jump to chapter">' +
+      labels.map(function(l, i) {
+        var t = l || 'Opening';
+        if (t.length > 70) t = t.slice(0, 67) + '…';
+        return '<option value="' + i + '"' + (i === subPage ? ' selected' : '') + '>' + escHtml(t) + '</option>';
+      }).join('') + '</select>' +
+      ' <span class="lr-subpager-count">(' + (subPage + 1) + '/' + numPages + ')</span>';
+  } else {
+    pos = 'Page ' + (subPage + 1) + ' of ' + numPages;
+  }
   return '<div class="lr-subpager" data-sec="' + secIdx + '" data-pages="' + numPages + '" data-current="' + subPage + '">' +
-    '<button class="lr-subpager-btn lr-subpager-prev"' + (subPage === 0 ? ' disabled' : '') + '>&#8592;</button>' +
+    '<button class="lr-subpager-btn lr-subpager-prev" aria-label="Previous ' + unit + '"' + (subPage === 0 ? ' disabled' : '') + '>&#8592;</button>' +
     '<span class="lr-subpager-pos">' + pos + '</span>' +
-    '<button class="lr-subpager-btn lr-subpager-next"' + (subPage >= numPages - 1 ? ' disabled' : '') + '>&#8594;</button>' +
+    '<button class="lr-subpager-btn lr-subpager-next" aria-label="Next ' + unit + '"' + (subPage >= numPages - 1 ? ' disabled' : '') + '>&#8594;</button>' +
   '</div>';
 }
 
@@ -668,7 +773,8 @@ function _buildSectionBody(section, secIdx, subPage) {
     subPage = Math.max(0, Math.min(subPage, numPages - 1));
     var group    = groups[subPage];
     var fragHtml = group.els.map(function(el) { return el.outerHTML; }).join('');
-    var pager    = _buildSubPagerHtml(secIdx, subPage, numPages, group.label);
+    var labels   = groups.map(function(g) { return g.label; });
+    var pager    = _buildSubPagerHtml(secIdx, subPage, numPages, group.label, labels);
     return pager + fragHtml + pager;
   }
 
@@ -722,6 +828,8 @@ function _wireSubPager(container, section, secIdx) {
     var next = el.querySelector('.lr-subpager-next');
     if (prev) prev.addEventListener('click', function() { goSubPage(current - 1); });
     if (next) next.addEventListener('click', function() { goSubPage(current + 1); });
+    var pick = el.querySelector('.lr-subpager-select');
+    if (pick) pick.addEventListener('change', function() { goSubPage(parseInt(pick.value, 10)); });
   });
 }
 

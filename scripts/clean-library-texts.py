@@ -523,6 +523,79 @@ def fix_imitation():
     save(wid, s, before)
 
 
+# ── 7. Notes beside the paragraph that cites them ───────────────────────────────────────────
+# The reader shows a long section a chapter (h3) or 50 blocks at a time. Notes gathered at the end
+# of a section therefore showed only on its last page, or not at all. Each note now follows the
+# block that cites it. The k-th note of a section belongs to its k-th marker (the importers write
+# them in citation order); a section whose counts disagree is left as it is and reported.
+BLOCK = re.compile(r"<(p|blockquote|ul|ol|h3|h4|table)\b.*?</\1>", re.S)
+ASIDE = re.compile(r'\s*<aside class="lib-fn">.*?</aside>', re.S)
+MARK = 'class="lib-fn__marker"'
+
+
+def place_notes(wid):
+    s = load(wid); before = s
+    if '<aside class="lib-fn">' not in s:
+        return
+    pre, secs = sections(s)
+    out, moved, skipped = [], 0, 0
+    for sec in secs:
+        asides = [a.strip() for a in ASIDE.findall(sec)]
+        if not asides:
+            out.append(sec); continue
+        body = ASIDE.sub("", sec)
+        if body.count(MARK) != len(asides):
+            skipped += 1; out.append(sec); continue
+        queue = list(asides)
+
+        def after(m):
+            k = m.group(0).count(MARK)
+            if not k:
+                return m.group(0)
+            taken, queue[:k] = queue[:k], []
+            return m.group(0) + "".join("\n  " + a for a in taken)
+        new = BLOCK.sub(after, body)
+        if new != sec:
+            moved += 1
+        out.append(new)
+    s = pre + "".join(out)
+    if s != before:
+        note(f"{wid}: notes placed after their citing paragraph in {moved} sections"
+             + (f" ({skipped} left: counts disagree)" if skipped else ""))
+    save(wid, s, before)
+
+
+# ── 8. Greek and Hebrew marked with their language (screen readers, fonts) ─────────────────────
+GREEK = "Ͱ-Ͽἀ-῿"
+GREEK_RUN = re.compile(f"[{GREEK}](?:[{GREEK}̀-ͯ\\s.,;:·’'()\\-]*[{GREEK}])?")
+HEBREW_RUN = re.compile("[֐-׿](?:[֐-׿\\s]*[֐-׿])?")
+
+
+def tag_lang(wid):
+    s = load(wid); before = s
+    parts = re.split(r"(<[^>]+>)", s)
+    n = 0
+    for i in range(0, len(parts), 2):
+        if i and parts[i - 1].startswith('<span class="wst-lang"'):
+            continue                                  # already marked
+        if i and re.match(r"<(section|h2|h3)\b", parts[i - 1]) and "data-heading" in parts[i - 1]:
+            continue
+
+        def gr(m):
+            nonlocal n; n += 1
+            return f'<span class="wst-lang" lang="grc">{m.group(0)}</span>'
+
+        def he(m):
+            nonlocal n; n += 1
+            return f'<span class="wst-lang" lang="he" dir="rtl">{m.group(0)}</span>'
+        t = GREEK_RUN.sub(gr, parts[i])
+        parts[i] = HEBREW_RUN.sub(he, t)
+    s = "".join(parts)
+    if n:
+        note(f"{wid}: {n} Greek/Hebrew passages marked with their language")
+    save(wid, s, before)
+
+
 # ── 6. The catalog: serve the fuller Bonaventure ────────────────────────────────────────────
 def fix_index():
     p = os.path.join(LIB, "index.json")
@@ -555,6 +628,9 @@ def main():
         fix_stray(wid, r"(?<!\w)[\^■•*]+(?!\w)|(?<=\w)[\^■•*]+|[\^■•*]+(?=\w)", "stray scan symbols")
     fix_imitation()
     fix_index()
+    for f in sorted(os.listdir(HTML)):     # last: after every importer and the steps above
+        place_notes(f[:-5])
+        tag_lang(f[:-5])
     print(f"{len(LOG)} changes" + (" (check only)" if CHECK else ""))
 
 

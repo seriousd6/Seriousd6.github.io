@@ -15,6 +15,20 @@ const TRAD = { ecumenical: 'Ecumenical', patristic: 'Patristic', reformed: 'Refo
 const TYPE = { creed: 'Creed', confession: 'Confession', catechism: 'Catechism',
                father: 'Church Father', council: 'Council', treatise: 'Treatise' };
 const yearStr = (y) => !y ? '' : (y < 500 ? `c. ${y} AD` : String(y));
+
+// "Start here": a short path for a new reader — readable, complete works across the traditions,
+// each with a reason and its reading level (index.json readingLevel, from
+// scripts/update-library-reading-levels.py). Edit the list here.
+const START = [
+  ['augustine-confessions', 'A life turned to God, told as a prayer.'],
+  ['pilgrims-progress', 'The Christian life as a journey, in plain and vivid English.'],
+  ['westminster-shorter-catechism', 'The faith in 107 short questions and answers.'],
+  ['heidelberg-catechism', 'Teaching built on one question: what is your only comfort?'],
+  ['athanasius-on-incarnation', 'Why God became man — the classic short treatise.'],
+  ['brother-lawrence-practice', 'Practising the presence of God in ordinary work.'],
+  ['eusebius-church-history', 'The first history of the Church, from the apostles to Constantine.'],
+  ['chesterton-orthodoxy', 'A lively modern case for the faith.'],
+].map(([id, why]) => ({ entry: index.find(e => e.id === id), why })).filter(s => s.entry);
 ---
 
 <Base entry="lib-browser" title={"Library — Kingdom Bible Study"} description={"Christian library — browse creeds, confessions, catechisms, and church fathers with filtering and an inline reader."} bodyAttrs={{"class":"lb-browser-page"}}>
@@ -31,6 +45,20 @@ const yearStr = (y) => !y ? '' : (y < 500 ? `c. ${y} AD` : String(y));
         </div>
         <p class="lb-sub">Creeds · Confessions · Catechisms · Church Fathers</p>
       </div>
+
+      <details class="lb-start" open>
+        <summary class="lb-start__title">Start here</summary>
+        <p class="lb-start__intro">New to these books? Eight complete works to begin with — each readable without background.</p>
+        <ol class="lb-start__list">
+          {START.map(({ entry, why }) => (
+            <li class="lb-start__item">
+              <a href={`/library/read/${entry.id}/`}>{entry.title}</a>
+              <span class="lb-start__meta">{[entry.author, yearStr(entry.year)].filter(Boolean).join(' · ')}{entry.readingLevel && <span class="lb-start__level"> · {entry.readingLevel}</span>}</span>
+              <span class="lb-start__why">{why}</span>
+            </li>
+          ))}
+        </ol>
+      </details>
 
       <div class="lb-layout" id="lb-container">
 

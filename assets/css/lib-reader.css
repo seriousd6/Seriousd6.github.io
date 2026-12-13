@@ -550,3 +550,110 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
   color: var(--color-muted, #888);
   max-width: 36rem;
 }
+
+/* ── Footnotes (aside.lib-fn) — follow the paragraph that cites them (2026-12-13) ─────────── */
+.lr-main aside.lib-fn,
+.lr-section aside.lib-fn {
+  margin: -.35rem 0 .9rem 1rem;
+  padding: .15rem 0 .15rem .7rem;
+  border-left: 2px solid var(--color-border, #ddd);
+  font-family: var(--font-ui);
+  font-size: .82em;
+  line-height: 1.5;
+  color: var(--color-muted, #777);
+}
+.lr-main aside.lib-fn p { margin: .15rem 0; }
+.lr-main aside.lib-fn sup:first-child { font-weight: 600; margin-right: .25em; }
+.lib-fn__marker {
+  font-family: var(--font-ui);
+  font-size: .72em;
+  color: var(--color-primary);
+  padding: 0 .1em;
+}
+
+/* ── What you are reading: edition, source, extent, level ──────────────────────────────── */
+.lr-texttype {
+  margin: .5rem 0;
+  padding: .4rem .65rem;
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-surface-subtle, var(--color-surface));
+  font-family: var(--font-ui);
+  font-size: .85rem;
+  color: var(--color-text);
+}
+.lr-about-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .7rem;
+  margin: .45rem 0;
+  font-family: var(--font-ui);
+  font-size: .8rem;
+}
+.lr-level {
+  padding: .1rem .5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text);
+}
+.lr-level--easier    { border-color: var(--color-primary); }
+.lr-level--demanding { border-color: var(--color-ember, var(--color-accent)); }
+.lr-lang-note { color: var(--color-muted); }
+.lr-spelling-link { color: var(--color-primary); font-weight: 600; }
+.lr-edition {
+  margin: .35rem 0 .6rem;
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+.lr-edition__label {
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  font-size: .68rem;
+  margin-right: .3em;
+  color: var(--color-text-soft, var(--color-muted));
+}
+
+/* ── Text size and line spacing (shared bsw_fontsize with the Bible reader) ─────────────── */
+.lr-text-controls { display: inline-flex; gap: .25rem; margin: .3rem 0 .5rem; }
+.lr-text-btn {
+  min-width: 2.1rem;
+  padding: .15rem .45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: .8rem;
+  cursor: pointer;
+}
+.lr-text-btn[aria-pressed="true"] { border-color: var(--color-primary); color: var(--color-primary); font-weight: 600; }
+body.bsw-font-sm .lr-main { --lr-scale: .9; }
+body.bsw-font-md .lr-main { --lr-scale: 1; }
+body.bsw-font-lg .lr-main { --lr-scale: 1.15; }
+body.bsw-font-xl .lr-main { --lr-scale: 1.32; }
+.lr-main { font-size: calc(1rem * var(--lr-scale, 1)); }
+.lr-main .lib-article__text,
+.lr-main .lib-qa__q,
+.lr-main .lib-qa__a,
+.lr-main .lr-section p { font-size: 1em; }
+body.bsw-lh-normal  .lr-main .lr-section { line-height: 1.7; }
+body.bsw-lh-relaxed .lr-main .lr-section { line-height: 1.95; }
+body.bsw-lh-loose   .lr-main .lr-section { line-height: 2.25; }
+
+/* ── Chapter list in the sub-pager ─────────────────────────────────────────────────────── */
+.lr-subpager-select {
+  max-width: min(32rem, 70vw);
+  font-family: var(--font-ui);
+  font-size: .82rem;
+  padding: .15rem .3rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+@media (max-width: 600px) {
+  .lr-text-btn { min-height: 44px; min-width: 44px; }
+  .lr-subpager-select { min-height: 44px; }
+}

@@ -49,7 +49,13 @@ for (const s of sections) {
 }
 const truncated = shown.length < sections.length;
 const meta = [entry.author, entry.year ? String(entry.year) : null].filter(Boolean).join(' · ');
-const description = (entry.desc || `${entry.title} — full text in the Kingdom Bible Study library.`).slice(0, 158);
+const TYPE_NOTES = {
+  overview: 'A study overview written for this site, with quotations — not the work itself.',
+  selections: 'Selections — not the complete work.',
+  'modern-spelling': 'Modern-spelling copy: the spelling is regularised by script; the words are the original’s.',
+};
+const typeNote = TYPE_NOTES[entry.textType] || '';
+const description = (entry.desc ||`${entry.title} — full text in the Kingdom Bible Study library.`).slice(0, 158);
 ---
 
 <Base entry="lib-reader" title={`${entry.title} — Library — Kingdom Bible Study`} description={description}>
@@ -64,6 +70,22 @@ const description = (entry.desc || `${entry.title} — full text in the Kingdom 
         <h1 class="lr-title">{entry.title}</h1>
         {meta && <p class="lr-meta">{meta}</p>}
         {entry.desc && <p class="lr-desc">{entry.desc}</p>}
+        {typeNote && <p class={`lr-texttype lr-texttype--${entry.textType}`}>{typeNote}</p>}
+        {(entry.readingLevel || entry.modernVersion || entry.modernOf) && (
+          <div class="lr-about-row">
+            {entry.readingLevel && <span class={`lr-level lr-level--${entry.readingLevel.toLowerCase()}`}>{entry.readingLevel} · grade {entry.readingGrade}</span>}
+            {entry.language && <span class="lr-lang-note">{entry.language}</span>}
+            {entry.modernVersion && <a class="lr-spelling-link" href={`/library/read/${entry.modernVersion}/`}>Read in modern spelling</a>}
+            {entry.modernOf && <a class="lr-spelling-link" href={`/library/read/${entry.modernOf}/`}>Read the original spelling</a>}
+          </div>
+        )}
+        {(entry.edition || entry.source) && (
+          <p class="lr-edition">
+            {entry.edition && <><span class="lr-edition__label">Edition</span> {entry.edition}</>}
+            {entry.edition && entry.source && <br />}
+            {entry.source && <><span class="lr-edition__label">Source</span> {entry.source}</>}
+          </p>
+        )}
       </div>
 
       <div class="lr-layout">

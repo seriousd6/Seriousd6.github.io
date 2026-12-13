@@ -53,7 +53,17 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   headings into the text). Gregory's *Morals* (selections; no clean full text yet).
   `watson-body-of-divinity-vol1` now duplicates part of the full Watson. Maximus, Palamas and
   Symeon have no pre-1931 English translation, so they stay as selections.
-- [ ] **The reader** (§3.8) and **waves 1–5** (§5).
+- [x] **Notes beside their text** *(2026-12-13)*: the reader dropped `<aside>` notes from sub-paged
+  sections and showed the rest only on a section's last chapter page (10,185 of 13,280). Each
+  note now follows the paragraph that cites it (`clean-library-texts.py` place_notes), the reader
+  pages ASIDE with its paragraph, and notes and markers are styled.
+- [x] **Reader** *(2026-12-13)*: edition, source, summary/selection/modern-spelling labels and a
+  reading-level badge in the header (live and static page); text size shared with the Bible
+  reader (`bsw_fontsize`) and line spacing (`bsw_lib_lineheight`); a "jump to chapter" list in
+  long sections; ARIA labels on section and chapter navigation; Greek and Hebrew marked with
+  `lang`; "Start here" on the library page; modern-spelling copies of Tyndale, Cranmer, Bullinger
+  and the 1662 BCP (`scripts/make-modern-spelling.py`), linked both ways.
+- [ ] **Waves 1–5** (§5). Non-Christian scriptures go to the NOMAD box only, never this repo.
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

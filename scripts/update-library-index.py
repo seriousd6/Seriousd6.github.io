@@ -145,6 +145,9 @@ NEW.append(dict(id="chrysostom-commentary-galatians", abbrev="ChrGa", title="Com
 TRADITION_FIX = {"boethius-consolation": "patristic", "benedict-rule": "patristic",
                  "chesterton-orthodoxy": "anglican", "chesterton-heretics": "anglican",
                  "fox-book-of-martyrs": "anglican"}
+# Entries that are not the complete work (shown as a label in the reader).
+TEXT_TYPE = {"kuyper-calvinism": "overview", "calvin-institutes-book1": "selections",
+             "watson-body-of-divinity-vol1": "selections"}
 KEY_ORDER = ["id", "abbrev", "title", "year", "type", "tradition", "era", "author", "series",
              "series_title", "volume", "volume_label", "totalSections", "desc", "textType",
              "edition", "source", "html_url"]
@@ -187,6 +190,9 @@ def main(check):
         if e["id"] in TRADITION_FIX and e.get("tradition") != TRADITION_FIX[e["id"]]:
             changes.append(f"{e['id']}: tradition {e.get('tradition')} -> {TRADITION_FIX[e['id']]}")
             e["tradition"] = TRADITION_FIX[e["id"]]
+        if e["id"] in TEXT_TYPE and e.get("textType") != TEXT_TYPE[e["id"]]:
+            changes.append(f"{e['id']}: textType -> {TEXT_TYPE[e['id']]}")
+            e["textType"] = TEXT_TYPE[e["id"]]
         if e["id"] in eds:
             e["edition"], e["source"] = eds[e["id"]]
         n = sections_on_disk(e)

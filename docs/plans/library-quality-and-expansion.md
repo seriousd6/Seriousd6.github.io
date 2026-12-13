@@ -445,6 +445,21 @@ The seven ecumenical councils followed from NPNF II.14 (Nicaea I 4,290 words; Co
 4,237; Ephesus 14,829; Chalcedon 17,013; Constantinople II 11,521; Constantinople III 16,322;
 Nicaea II 20,195): the councils' own documents, Percival's essays and canon notes left out.
 
+**2026-12-13 — notes fix and reader (§3.8 done)**
+- Found while answering "what are the reader improvements": the reader showed footnotes only on a
+  section's last chapter page, or dropped them in 50-block pages (10,185 of 13,280 notes). Each
+  note now follows its citing paragraph; the reader pages `<aside>` with it; notes are styled.
+- Header: edition and source; labels for site-written overviews, selections and modern-spelling
+  copies; reading-level badge (`scripts/update-library-reading-levels.py`: 67 Easier, 112
+  Moderate, 36 Demanding) — in the live reader and the static page.
+- Text size (shared `bsw_fontsize` with the Bible reader) and line spacing; "jump to chapter"
+  list in long sections; ARIA labels; Greek and Hebrew marked `lang="grc"`/`lang="he"`.
+- "Start here" on the library page (eight complete, readable works).
+- Modern-spelling copies of the four 16th-century texts (`scripts/make-modern-spelling.py`): a
+  word changes only when period spelling rules turn it into a KJV word or a common modern one;
+  KJV words, archaic forms and numerals stay; a reviewed list covers Middle English forms
+  ("herde" → "heard"). About 10–21% of words respelled; the originals are untouched.
+
 Not done, for want of a clean text: Kuyper (CCEL has page images only; the 1899 scan mixes long
 foreign-language notes into the lectures), Francis (Wikisource has 2 of 27 parts; the scan garbles
 the side headings), Gregory's *Morals*. Maximus, Palamas and Symeon have no pre-1931 English
