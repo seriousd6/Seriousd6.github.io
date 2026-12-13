@@ -949,6 +949,6 @@ function _wireMarkBtn(container, docId, doc, entry) {
 
 function _sectionLabel(type, n) {
   if (type === 'catechism') return n === 1 ? 'Question' : 'Questions';
-  if (type === 'father')    return n === 1 ? 'Selection' : 'Selections';
-  return n === 1 ? 'Section' : 'Chapters';
+  // "Selections" now means "not the complete work" (textType label), so whole works say "Parts".
+  return n === 1 ? 'Part' : 'Parts';
 }
