@@ -20,7 +20,7 @@
 |---|---:|---:|
 | Listed in `index.json` (what the library shows) | 143 | 7.7 million |
 | On disk, **dropped** from the index on 2026-06-14 (commit 9a58cce) | 41 | 1.5 million |
-| On disk, **never** indexed | 34 | 3.7 million |
+| On disk, **never** indexed (31 unreachable; 3 served through another entry's `html_url`) | 34 | 3.7 million |
 | **All files** | **218** | **12.9 million** |
 
 Five findings matter most:
@@ -35,8 +35,8 @@ Five findings matter most:
    words of about 430,000; Eusebius' *Church History* 8,386 of about 150,000 (§2.2).
 3. **One file is the wrong book.** `html/butler-analogy.html` holds W. D. Howells' 1897 farce
    *The Garroters*, not Butler's *Analogy of Religion*.
-4. **75 works (5.1 million words) are on the site but unreachable**, because `index.json` is
-   the only catalog the library pages read.
+4. **72 works (about 5 million words) are on the site but unreachable**, because `index.json`
+   is the only catalog the library pages read.
 5. **Nothing tells a reader what they are reading.** The index has no translator, edition,
    source or "complete/abridged" field, and six site-written essays without sources sit
    beside the primary texts under titles like "A.W. Tozer — Overview".
@@ -367,11 +367,32 @@ to treat them in depth.
 - Waves 1–4 are about 150 works. Roughly: wave 1 about 10 million words (Schaff and the NPNF
   histories dominate), waves 2–4 about 6–8 million together.
 
-## 7. Decisions for the owner
+## 7. Decisions (owner, 2026-12-12)
 
-1. The 11 post-1930 Vatican documents: re-index publicly, keep them for the box only, or leave
-   them out? (Was the 2026-06-14 drop deliberate?)
-2. Non-Christian scriptures (Qur'an, Avesta, Sacred Books of the East) on the public site, or
-   only in the NOMAD box's library?
-3. The reference encyclopedias: in the site's dictionary layer, or as box packs?
-4. The order of work: fixes (§3) first, then waves 1–5 as listed, is the recommendation.
+1. **Re-add the works to the catalog** — all of them, the Vatican documents included.
+2. **Non-Christian scriptures** (Qur'an, Avesta, Sacred Books of the East) go **only into the
+   NOMAD box's library for now**, not onto the public site. Wave 2 and 3 rows for them become box
+   packs; the Christian, historical and scholarly rows stay site library candidates.
+3. **Reference encyclopedias: both** — the site's dictionary layer and box packs.
+4. **Fixes first**, Butler and the confessions before anything else.
+5. **Commit and push after every piece of work** (2026-12-13).
+
+## 8. Progress
+
+**2026-12-13 — Butler, the confessions, the catalog** (commit 21a4f8cd4)
+- Butler's *Analogy* and twelve confessions rebuilt whole (`scripts/import-library-texts.py`):
+  Westminster Confession and Larger Catechism (1647 with proof texts), 1689, Belgic, Dort,
+  Thirty-Nine Articles, Augsburg, Smalcald, Dordrecht, Schleitheim, Methodist Articles, New
+  Hampshire. Each audits clean. Where the old text appears to have been a modern translation
+  still in copyright (Dort: the 1986 CRC text; Augsburg: Kolb–Wengert; Schleitheim: Yoder 1973),
+  it is now a pre-1931 public-domain one.
+- Catalog 143 → 215 entries (`scripts/update-library-index.py`): every `totalSections` matches
+  its file; tradition tags corrected; `edition`/`source` for rebuilt works; `textType:
+  "selections"` for Augustine's Tractates on John and Gregory's *Morals*.
+- Verse index rebuilt for these works (848 → 5,226 entries; 16 books gained a file); every
+  confessional entry has `section`/`heading`/`idx`, and `library.js` links the Confessions tab
+  into the library reader. Offline manifest and `sw.js` updated.
+- The eight hand-built `/library/<slug>/` pages that held the abridged confessions redirect to
+  `/library/read/<slug>/`.
+- Left: the Savoy Declaration (no full 1658 text yet); mechanical cleanup; excerpts; the reader;
+  waves 1–5 (docs/TODO.md, "Library").
