@@ -26,10 +26,16 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   `edition`/`source` recorded for rebuilt works.
 - [ ] **Savoy Declaration** is still the 802-word abridgment: Schaff gives the Confession only as its
   differences from Westminster; a full 1658 text is needed (Walker 1893 is one source).
-- [ ] **Mechanical cleanup** (plan §3.5): broken quotes in Calvin *Institutes* I–II, Brainerd,
-  *Everlasting Man*, Newman; Zwingli's split words; orphan `[n]` markers; Pascal's front matter and
-  "Transcriber's Notes" section; page numbers glued to Chrysostom headings ("314Homily XII.");
-  "anf09.xvi.i.html" in an Origen heading; OCR noise in Bede and Gregory's *Morals*.
+- [x] **Mechanical cleanup** *(2026-12-13, `scripts/clean-library-texts.py`)*: punctuation
+  re-decoded in Calvin I–II, Brainerd, *Everlasting Man*; 2,000+ notes placed beside their
+  citations (Calvin II, Pascal, Newman, Ryle, Spe Salvi, Deus Caritas Est); Pascal's title page,
+  contents, index and transcriber's notes removed; Chrysostom and Origen headings repaired;
+  Zwingli's split words rejoined; Catherine's accents; stray scan symbols in Bede and Gregory;
+  113 of the *Imitation*'s 114 lost chapter initials restored; Bonaventure serves its fuller text.
+- [ ] **Re-import *Divino Afflante Spiritu* and *Rerum Novarum* with their notes** — the files never
+  had them; their markers were removed in the cleanup.
+- [ ] **Remaining OCR** in Bede, Gregory's *Morals* and Zwingli (garbled Greek, "voL", "lOs") needs
+  a cleaner source rather than more regexes.
 - [ ] **Replace the excerpts with full texts** (plan §2.2: *City of God*, Eusebius, *On the
   Trinity*, John of Damascus, …), then **the reader** (§3.8) and **waves 1–5** (§5).
 

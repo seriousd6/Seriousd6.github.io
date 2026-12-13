@@ -396,3 +396,21 @@ to treat them in depth.
   `/library/read/<slug>/`.
 - Left: the Savoy Declaration (no full 1658 text yet); mechanical cleanup; excerpts; the reader;
   waves 1–5 (docs/TODO.md, "Library").
+
+**2026-12-13 — mechanical cleanup** (`scripts/clean-library-texts.py`; audit before → after)
+- Broken punctuation: 103 → 0 (Calvin I–II, Brainerd, *Everlasting Man* re-decoded exactly;
+  Newman's "Vitâ Suâ" is his own spelling and was left).
+- Notes: 303 → 2,323 placed as `<aside class="lib-fn">` beside the paragraph that cites them —
+  Calvin II (1,490, with its Roman-numeral references written as chapter:verse), Pascal (382),
+  Ryle (48, matched per chapter), Spe Salvi, Deus Caritas Est, Newman. *Divino Afflante Spiritu*
+  and *Rerum Novarum* never had their notes; the empty markers were removed.
+- Words split at line ends: 1,902 → 92 (Zwingli rejoined, using the library's own vocabulary to
+  keep real compounds hyphenated); leftover page markers 2,874 → 288.
+- Pascal: the 1958 paperback's title page, contents, page index and transcriber's notes removed.
+- Headings: page numbers stripped from 63 Chrysostom headings; 77 Origen headings repaired (CCEL
+  file names replaced by the section's opening words).
+- *The Imitation of Christ*: 113 of 114 chapter openings that had lost their drop-capital image
+  restored from a table reviewed by reading each one ("He that followeth Me", "O Lord", "My son").
+- Catherine's *Dialogue* accents; stray scan symbols in Bede (1,236) and Gregory (726); Bonaventure
+  now serves its 5,511-word chapter text instead of the 2,294-word overview.
+- Not fixed by script: garbled Greek and letter confusions in Bede, Gregory and Zwingli.
