@@ -1,0 +1,334 @@
+"""Replace excerpted library works with complete texts from CCEL (ThML XML), as v2 HTML.
+
+    python -I scripts/import-ccel-works.py fetch
+    python -I scripts/import-ccel-works.py build [ID ...]
+    python -I scripts/import-ccel-works.py list
+
+Sources (all pre-1931 editions, US public domain) are cached in scratchpad/library-sources/ccel/.
+Each work's parts are taken from the source's own divisions; translators' and editors' prefaces,
+prolegomena and indexes are left out, the editors' notes are kept as <aside class="lib-fn">.
+The catalog entry gets `html_url`, `edition`, `source` and `totalSections`; a `textType` of
+"selections" or "overview" is removed, since the work is now whole.
+
+Why: the plan's §2.2 (docs/plans/library-quality-and-expansion.md) — The City of God was 2,214
+words of about 430,000, Eusebius 8,386 of about 150,000, and so on.
+"""
+import html
+import importlib.util
+import json
+import os
+import re
+import sys
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIB = os.path.join(ROOT, "data", "library")
+CACHE = os.path.join(ROOT, "scratchpad", "library-sources", "ccel")
+UA = "library-import/1.0 (offline Bible study site)"
+
+_spec = importlib.util.spec_from_file_location(
+    "imp", os.path.join(ROOT, "scripts", "import-library-texts.py"))
+imp = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(imp)
+inline_html, esc, plain, roman = imp.inline_html, imp.esc, imp.plain, imp.roman
+
+SOURCES = {f: f"https://ccel.org/ccel/{p}.xml" for f, p in {
+    "schaff_npnf102.xml": "s/schaff/npnf102", "schaff_npnf103.xml": "s/schaff/npnf103",
+    "schaff_npnf107.xml": "s/schaff/npnf107", "schaff_npnf201.xml": "s/schaff/npnf201",
+    "schaff_npnf204.xml": "s/schaff/npnf204", "schaff_npnf207.xml": "s/schaff/npnf207",
+    "schaff_npnf209.xml": "s/schaff/npnf209", "schaff_npnf214.xml": "s/schaff/npnf214",
+    "luther_bondage.xml": "l/luther/bondage", "catherine_dialog.xml": "c/catherine/dialog",
+    "dionysius_works.xml": "d/dionysius/works", "john_cross_dark_night.xml": "j/john_cross/dark_night",
+    "teresa_castle2.xml": "t/teresa/castle2", "owen_mort.xml": "o/owen/mort",
+    "bonaventure_mindsroad.xml": "b/bonaventure/mindsroad", "watson_divinity.xml": "w/watson/divinity",
+    "bunyan_pilgrim.xml": "b/bunyan/pilgrim", "eckhart_sermons.xml": "e/eckhart/sermons",
+}.items()}
+
+
+def book(prefix="Book"):
+    return lambda i, a: f"{prefix} {roman(i)}"
+
+
+def titled(i, a):
+    return a["title"].strip().rstrip(".")
+
+
+def john_ref(title):
+    """NPNF's 'Chapter II. 23–25; III. 1–5.' → 'John 2:23–25; 3:1–5'."""
+    t = re.sub(r"^Chapter\s+", "", title.strip().rstrip("."))
+    t = re.sub(r"\b([IVXL]+)\.\s*(\d)", lambda m: f"{imp.unroman(m.group(1))}:{m.group(2)}", t)
+    return "John " + t
+
+
+def clean_head(h):
+    h = re.sub(r"\s+", " ", h.replace("\xa0", " ")).strip()
+    if h.upper() == h and re.search(r"[A-Z]{3}", h):
+        h = imp.title_case(h)
+    return h
+
+
+TITLE_LINE = re.compile(r"^(book|chapter|part|section|oration)\s+[ivxlc\d]+\b|^[ivxlc\d]+$"
+                        r"|^the (first|second|third|fourth|"
+                        r"fifth|sixth|seventh|eighth|ninth|tenth) (book|part)\b")
+
+
+# id → configuration. `parts`: (parent div id, child level) to take every child of, or a list
+# of div ids. `skip`: child ids or title words to leave out. `head`: section heading.
+WORKS = {
+    "augustine-city-of-god": dict(
+        src="schaff_npnf102.xml", parts=("iv", 2), skip=["Translator"], head=book(),
+        edition="Tr. Marcus Dods (NPNF I.2, 1887), all twenty-two books",
+        source="CCEL, Schaff, Nicene and Post-Nicene Fathers I.2"),
+    "augustine-on-christian-doctrine": dict(
+        src="schaff_npnf102.xml", parts=("v", 2), skip=["Introductory Note", "Contents"],
+        head=lambda i, a: "Preface" if a["title"].startswith("Preface") else f"Book {roman(i - 1)}",
+        edition="Tr. J. F. Shaw (NPNF I.2, 1887), complete", source="CCEL, NPNF I.2"),
+    "augustine-on-trinity": dict(
+        src="schaff_npnf103.xml", parts=("iv.i", 3), skip=["Introductory Essay", "Translator"],
+        head=book(), drop=["fifteen books of aurelius augustinus"], edition="Tr. A. W. Haddan, rev. W. G. T. Shedd (NPNF I.3, 1887), all fifteen books",
+        source="CCEL, NPNF I.3"),
+    "augustine-tractates-john": dict(
+        src="schaff_npnf107.xml", parts=("iii", 2), skip=["Title Page"],
+        head=lambda i, a: f"Tractate {roman(i)} — {john_ref(a['title'])}",
+        edition="Tr. John Gibb and James Innes (NPNF I.7, 1888), all 124 tractates",
+        source="CCEL, NPNF I.7"),
+    "eusebius-church-history": dict(
+        src="schaff_npnf201.xml",
+        parts=["iii.vi", "iii.vii", "iii.viii", "iii.ix", "iii.x", "iii.xi", "iii.xii", "iii.xiii",
+               "iii.xiv", "iii.xv", "iii.xvi"],
+        head=titled, drop=["The Church History of Eusebius"], edition="Tr. A. C. McGiffert (NPNF II.1, 1890), Books I–X and the Martyrs of "
+        "Palestine", source="CCEL, NPNF II.1"),
+    "athanasius-on-incarnation": dict(
+        src="schaff_npnf204.xml", parts=("vii.ii", 3), head=lambda i, a: f"§ {i} — " + titled(i, a),
+        group=8, edition="Tr. Archibald Robertson (NPNF II.4, 1892), complete",
+        source="CCEL, NPNF II.4"),
+    "gregory-theological-orations": dict(
+        src="schaff_npnf207.xml", parts=["iii.xiii", "iii.xiv", "iii.xv", "iii.xvi", "iii.xvii"],
+        head=titled, edition="Tr. C. G. Browne and J. E. Swallow (NPNF II.7, 1894), Orations 27–31",
+        source="CCEL, NPNF II.7"),
+    "john-of-damascus-exposition": dict(
+        src="schaff_npnf209.xml", parts=("iii.iv", 3), head=book(),
+        edition="Tr. S. D. F. Salmond (NPNF II.9, 1899), all four books", source="CCEL, NPNF II.9"),
+    "luther-bondage-of-will": dict(
+        src="luther_bondage.xml", parts=("", 1),
+        skip=["Title Page", "Preface by Henry Atherton", "Preface by the Translator", "Indexes"],
+        head=titled, edition="Tr. Henry Cole (1823), complete, with Luther's two letters on Erasmus",
+        source="CCEL, Luther, The Bondage of the Will"),
+    "catherine-dialogue": dict(
+        src="catherine_dialog.xml", parts=("iv", 2), skip=["INTRODUCTION"], head=titled,
+        edition="Tr. Algar Thorold (1896), complete", source="CCEL, The Dialogue of St. Catherine"),
+    "pseudo-dionysius-works": dict(
+        src="dionysius_works.xml", parts=["i.ii", "i.iii", "i.iv", "iii.ii", "iii.iii"], head=titled,
+        edition="Tr. John Parker (1897–99): Divine Names, Mystic Theology, Letters, Celestial and "
+        "Ecclesiastical Hierarchy", source="CCEL, Dionysius the Areopagite, Works"),
+    "john-of-cross-dark-night": dict(
+        src="john_cross_dark_night.xml", parts=["vi", ("vii", 2), ("viii", 2)],
+        head=lambda i, a: titled(i, a).split(". ")[0] if a["title"].startswith("Chapter") else titled(i, a),
+        prefix_parent=True,
+        edition="Tr. David Lewis, rev. Benedict Zimmerman (1916), complete",
+        source="CCEL, John of the Cross, Dark Night of the Soul"),
+    "teresa-interior-castle": dict(
+        src="teresa_castle2.xml", parts=["iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"],
+        head=titled, edition="Tr. the Benedictines of Stanbrook, rev. Benedict Zimmerman (1921), "
+        "complete", source="CCEL, Teresa of Avila, The Interior Castle"),
+    "owen-mortification": dict(
+        src="owen_mort.xml", parts=("i", 2), skip=["Title page", "Prefatory note"], head=titled,
+        edition="Owen's text (1656) as in his Works, ed. W. H. Goold", source="CCEL, Owen, "
+        "Of the Mortification of Sin in Believers"),
+    "bonaventure-itinerarium": dict(
+        src="bonaventure_mindsroad.xml", parts=["v", "vi", "vii", "viii", "ix", "x", "xi", "xii"],
+        head=titled, edition="Tr. George Boas (1953; public domain per CCEL), Prologue and seven "
+        "chapters", source="CCEL, Bonaventure, The Mind's Road to God"),
+    "watson-body-of-divinity": dict(
+        src="watson_divinity.xml", parts=["iv", "v", "vi", "vii", "viii", "ix", "x"],
+        head=lambda i, a: re.sub(r"^\d+\.\s*", "", titled(i, a)).capitalize(),
+        edition="Watson's text (1692), complete", source="CCEL, Watson, A Body of Divinity"),
+    "pilgrims-progress": dict(
+        src="bunyan_pilgrim.xml", parts=["iii", ("iv", 2), ("v", 2)], head=titled,
+        prefix_parent=True, edition="Bunyan's text, Parts I (1678) and II (1684), complete",
+        source="CCEL, Bunyan, The Pilgrim's Progress"),
+    "meister-eckhart-sermons": dict(
+        src="eckhart_sermons.xml", parts=("", 1), skip=["Title Page", "Preface", "Indexes"],
+        head=titled, edition="Tr. Claud Field (1909), all the sermons in the collection",
+        source="CCEL, Meister Eckhart's Sermons"),
+}
+
+
+# ── ThML helpers ─────────────────────────────────────────────────────────────────────────────
+def attrs(tag):
+    return {k: html.unescape(v) for k, v in re.findall(r'(\w+)="([^"]*)"', tag)}
+
+
+def get_div(xml, did):
+    m = re.search(r'<div(\d)\b[^>]*\bid="' + re.escape(did) + '"[^>]*>', xml)
+    lvl = int(m.group(1))
+    end = xml.find(f"</div{lvl}>", m.end())
+    return lvl, attrs(m.group(0)), xml[m.end():end]
+
+
+def children(xml, parent, level):
+    body = xml if not parent else get_div(xml, parent)[2]
+    return [attrs(m.group(0)) for m in re.finditer(rf"<div{level}\b[^>]*>", body)]
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]+", " ", plain(s).lower()).strip()
+
+
+def convert(inner, sec_level, drop_titles, extra_drop=()):
+    """ThML fragment → (list of v2 blocks, list of asides)."""
+    notes = []
+
+    def nt(m):
+        a = attrs(m.group(1))
+        body = " ".join(inline_html(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", m.group(2), re.S)) \
+            or inline_html(m.group(2))
+        notes.append((a.get("n") or str(len(notes) + 1), body))
+        return f"\x03{len(notes) - 1}\x04"
+    inner = re.sub(r"<(\w+)\b[^>]*/>", lambda m: "" if m.group(1) != "pb" else m.group(0), inner)  # <p … />
+    s = re.sub(r"<note\b([^>]*)>(.*?)</note>", nt, inner, flags=re.S)
+    s = re.sub(r"<pb\b[^>]*/?>|<img\b[^>]*>|<hr\b[^>]*>|<a\b[^>]*>|</a>|<br\s*/?>", " ", s)
+    s = re.sub(r"<div(\d)\b([^>]*)>",
+               lambda m: f"\x05{int(m.group(1)) - sec_level}\x07{attrs(m.group(2)).get('title', '')}\x06", s)
+    s = re.sub(r"</div\d>", "", s)
+    tok = re.compile(r"\x05(\d+)\x07(.*?)\x06|<h(\d)\b[^>]*>(.*?)</h\3>|<(p|li|l|td)\b[^>]*>(.*?)</\5>"
+                     r"|<(/?)blockquote\b[^>]*>", re.S)
+    blocks, used, pending, inq = [], [], set(drop_titles), False
+
+    def marks(h):
+        def rep(m):
+            used.append(int(m.group(1)))
+            return f'<sup><span class="lib-fn__marker">{esc(notes[int(m.group(1))][0])}</span></sup>'
+        return re.sub(r"\x03(\d+)\x04", rep, h)
+    for m in tok.finditer(s):
+        if m.group(1) is not None:                                   # a sub-division heading
+            depth, title = int(m.group(1)), m.group(2).strip()
+            if title:
+                blocks.append(f"<h{min(3 + depth - 1, 4)}>{esc(title.rstrip('.'))}</h{min(3 + depth - 1, 4)}>")
+                pending = set(drop_titles) | {norm(title)}
+            continue
+        if m.group(7) is not None:
+            inq = m.group(7) == ""
+            continue
+        raw = m.group(4) if m.group(3) else m.group(6)
+        txt = norm(re.sub(r"\x03\d+\x04", "", raw))
+        if not txt or re.fullmatch(r"[\W_]*", plain(raw)):
+            continue
+        # a heading or short paragraph that only repeats a title already shown
+        if pending and len(txt) < 220 and any(txt == t or (len(t) > 8 and (txt in t or t in txt))
+                                              for t in pending):
+            continue
+        # running titles at the head of a part ("The Church History of Eusebius." "Book I.")
+        if pending and len(txt) < 80 and (TITLE_LINE.match(txt) or any(
+                d in txt for d in extra_drop)):
+            continue
+        pending = set()
+        h = marks(inline_html(raw))
+        if m.group(3):
+            blocks.append(f"<h4>{h}</h4>")
+        elif m.group(5) == "l":
+            blocks.append(f'<p class="lib-verse">{h}</p>')
+        elif inq:
+            blocks.append(f'<blockquote class="lib-quote"><p>{h}</p></blockquote>')
+        else:
+            blocks.append(f"<p>{h}</p>")
+    asides = [f'<aside class="lib-fn"><p><sup>{esc(notes[i][0])}</sup> {notes[i][1]}</p></aside>'
+              for i in used]
+    return blocks, asides
+
+
+def part_list(xml, cfg):
+    """[(attrs, inner, level, parent_title)] in reading order."""
+    out = []
+    specs = cfg["parts"] if isinstance(cfg["parts"], list) else [cfg["parts"]]
+    for spec in specs:
+        if isinstance(spec, tuple):
+            parent, level = spec
+            ptitle = get_div(xml, parent)[1].get("title", "") if parent else ""
+            for a in children(xml, parent, level):
+                if any(a.get("id") == k or a.get("title", "").strip().startswith(k)
+                       for k in cfg.get("skip", [])):
+                    continue
+                lvl, aa, inner = get_div(xml, a["id"])
+                out.append((aa, inner, lvl, ptitle))
+        else:
+            lvl, aa, inner = get_div(xml, spec)
+            out.append((aa, inner, lvl, ""))
+    return out
+
+
+def build(wid):
+    cfg = WORKS[wid]
+    xml = open(os.path.join(CACHE, cfg["src"]), encoding="utf-8").read()
+    parts = part_list(xml, cfg)
+    sections = []
+    for i, (a, inner, lvl, ptitle) in enumerate(parts, 1):
+        head = clean_head(cfg["head"](i, a))
+        if cfg.get("prefix_parent") and ptitle:
+            head = f"{clean_head(ptitle)}, {head}"
+        drop = {norm(head), norm(a.get("title", "")), norm(a.get("shorttitle", "")),
+                norm(ptitle)} - {""}
+        blocks, asides = convert(inner, lvl, drop, [norm(d) for d in cfg.get("drop", [])])
+        sections.append([head, blocks, asides])
+    if cfg.get("group"):              # many short parts: join every N into one section
+        g, joined = cfg["group"], []
+        for k in range(0, len(sections), g):
+            chunk = sections[k:k + g]
+            first, last = k + 1, k + len(chunk)
+            blocks = []
+            for h, b, _ in chunk:
+                blocks += [f"<h3>{esc(h)}</h3>"] + b
+            joined.append([f"§§ {first}–{last}", blocks, [x for _, _, a in chunk for x in a]])
+        sections = joined
+    out = []
+    for head, blocks, asides in sections:
+        if not any(b.startswith("<p") or b.startswith("<blockquote") for b in blocks):
+            continue
+        h = esc(head)
+        body = "\n".join("  " + b for b in blocks + asides)
+        out.append(f'<section data-heading="{esc(head).replace(chr(34), "&quot;")}">\n'
+                   f'  <h2 class="lib-section__title">{h}</h2>\n{body}\n</section>')
+    text = "\n\n".join(out) + "\n"
+    open(os.path.join(LIB, "html", f"{wid}.html"), "w", encoding="utf-8", newline="\n").write(text)
+    words = len(plain(re.sub(r'<aside class="lib-fn">.*?</aside>', "", text, flags=re.S)).split())
+    print(f"{wid}: {len(out)} sections, {words:,} words of text, "
+          f"{text.count('<aside class=\"lib-fn\">')} notes")
+    return len(out)
+
+
+def update_index(built):
+    p = os.path.join(LIB, "index.json")
+    idx = json.loads(open(p, encoding="utf-8").read())
+    for e in idx:
+        if e["id"] in built:
+            cfg = WORKS[e["id"]]
+            e["html_url"] = f"{e['id']}.html"
+            e["edition"], e["source"] = cfg["edition"], cfg["source"]
+            e["totalSections"] = built[e["id"]]
+            if e.get("textType") in ("selections", "overview"):
+                del e["textType"]
+            e["title"] = re.sub(r"\s*\(Selections\)$", "", e["title"])
+    open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
+
+
+def fetch():
+    os.makedirs(CACHE, exist_ok=True)
+    for f, url in SOURCES.items():
+        path = os.path.join(CACHE, f)
+        if os.path.exists(path) and os.path.getsize(path) > 50_000:
+            continue
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=180) as r, open(path, "wb") as fh:
+            fh.write(r.read())
+        print("fetched", f)
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
+    if cmd == "fetch":
+        fetch()
+    elif cmd == "build":
+        ids = sys.argv[2:] or list(WORKS)
+        update_index({w: build(w) for w in ids})
+    else:
+        for k, c in WORKS.items():
+            print(f"{k}: {c['edition']} — {c['source']}")

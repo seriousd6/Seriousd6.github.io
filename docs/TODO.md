@@ -36,8 +36,18 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   had them; their markers were removed in the cleanup.
 - [ ] **Remaining OCR** in Bede, Gregory's *Morals* and Zwingli (garbled Greek, "voL", "lOs") needs
   a cleaner source rather than more regexes.
-- [ ] **Replace the excerpts with full texts** (plan §2.2: *City of God*, Eusebius, *On the
-  Trinity*, John of Damascus, …), then **the reader** (§3.8) and **waves 1–5** (§5).
+- [x] **Excerpts replaced with full texts** *(2026-12-13, `scripts/import-ccel-works.py`)*: City of
+  God, On Christian Doctrine, On the Trinity, Tractates on John, Eusebius, On the Incarnation,
+  Five Theological Orations, John of Damascus, Bondage of the Will, Catherine's Dialogue,
+  Pseudo-Dionysius, Dark Night, Interior Castle, Owen's Mortification, Bonaventure, Watson's Body
+  of Divinity, Pilgrim's Progress (both parts), Eckhart's Sermons — from CCEL, with the editors'
+  notes as footnotes.
+- [ ] **Still excerpted:** the councils (Nicaea I, Constantinople I, Ephesus, Chalcedon — NPNF II.14
+  has the full acts); Kuyper's *Lectures on Calvinism* and Francis' *Writings* (not on CCEL; find
+  another pre-1931 source); Gregory's *Morals* (selections; no clean full text yet);
+  `watson-body-of-divinity-vol1` now duplicates part of the full Watson. Maximus, Palamas and
+  Symeon have no pre-1931 English translation, so they stay as selections.
+- [ ] **The reader** (§3.8) and **waves 1–5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

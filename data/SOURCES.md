@@ -336,6 +336,18 @@ each work's `edition` and `source` are also in `data/library/index.json`.
 - **Copyright rule:** in the US, works published in 1930 or earlier are public domain as of
   2026 (1931 works on 1 January 2027); earlier notes here say "pre-1928".
 
+### Full texts replacing excerpts — CCEL ThML (2026-12-13)
+
+Built by `scripts/import-ccel-works.py` from CCEL's ThML XML (cached in
+`scratchpad/library-sources/ccel/`); each work's `edition` and `source` are in `index.json`.
+NPNF I.2 (City of God, Dods; On Christian Doctrine, Shaw), I.3 (On the Trinity), I.7 (Tractates
+on John), II.1 (Eusebius, McGiffert), II.4 (On the Incarnation), II.7 (Theological Orations),
+II.9 (John of Damascus); Luther, Bondage of the Will (Cole 1823); Catherine, Dialogue (Thorold
+1896); Dionysius, Works (Parker 1897–99); John of the Cross, Dark Night (Zimmerman 1916); Teresa,
+Interior Castle (Stanbrook 1921); Owen, Mortification; Bonaventure, Mind's Road to God (Boas;
+public domain per CCEL); Watson, Body of Divinity; Bunyan, Pilgrim's Progress; Eckhart, Sermons
+(Field 1909). License: public domain (all pre-1931 editions, Boas as noted).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

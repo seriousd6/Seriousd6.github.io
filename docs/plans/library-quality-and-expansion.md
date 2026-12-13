@@ -414,3 +414,30 @@ to treat them in depth.
 - Catherine's *Dialogue* accents; stray scan symbols in Bede (1,236) and Gregory (726); Bonaventure
   now serves its 5,511-word chapter text instead of the 2,294-word overview.
 - Not fixed by script: garbled Greek and letter confusions in Bede, Gregory and Zwingli.
+
+**2026-12-13 — excerpts replaced with full texts** (`scripts/import-ccel-works.py`, CCEL ThML)
+
+| Work | Words before | Words now (text, notes apart) | Edition |
+|---|---:|---:|---|
+| *The City of God* | 2,214 | 440,619 | Dods, NPNF I.2 |
+| Tractates on John | 43,032 (selections) | 399,825 | Gibb & Innes, NPNF I.7 |
+| *On the Trinity* | 1,963 | 186,715 | Haddan/Shedd, NPNF I.3 |
+| Watson, *Body of Divinity* | 2,044 (overview) | 157,140 | Watson 1692 |
+| Eusebius, *Church History* | 8,386 | 143,574 | McGiffert, NPNF II.1 |
+| Luther, *Bondage of the Will* | 14,113 | 121,692 | Cole 1823 |
+| *Pilgrim's Progress* | 37,065 | 110,117 | Parts I and II |
+| Catherine, *Dialogue* | 23,181 | 84,833 | Thorold 1896 |
+| Pseudo-Dionysius | 5,417 | 82,013 | Parker 1897–99 |
+| John of Damascus, *Exact Exposition* | 2,645 | 81,611 | Salmond, NPNF II.9 |
+| Teresa, *Interior Castle* | 2,406 | 68,063 | Stanbrook/Zimmerman 1921 |
+| *On Christian Doctrine* | 1,299 | 67,869 | Shaw, NPNF I.2 |
+| *Dark Night* | 2,173 | 49,899 | Lewis/Zimmerman 1916 |
+| Owen, *Mortification* | 2,071 | 41,606 | Goold ed. |
+| Five Theological Orations | 2,112 | 37,902 | Browne & Swallow, NPNF II.7 |
+| *On the Incarnation* | 2,801 | 30,520 | Robertson, NPNF II.4 |
+| Bonaventure, *Soul's Journey* | 5,511 | 14,337 | Boas |
+| Eckhart, *Sermons* | 7,917 | 11,631 | Field 1909 |
+
+Translators' prefaces, prolegomena and indexes are left out; the NPNF editors' notes (about
+13,000) are kept as footnotes. Still excerpted: the councils, Kuyper, Francis, Gregory's
+*Morals*; Maximus, Palamas and Symeon have no pre-1931 English translation.
