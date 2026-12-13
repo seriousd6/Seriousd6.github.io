@@ -146,6 +146,20 @@ WORKS = {
         src="bunyan_pilgrim.xml", parts=["iii", ("iv", 2), ("v", 2)], head=titled,
         prefix_parent=True, edition="Bunyan's text, Parts I (1678) and II (1684), complete",
         source="CCEL, Bunyan, The Pilgrim's Progress"),
+    # The ecumenical councils from NPNF II.14: creeds, definitions, letters, canons and the
+    # extracts from the Acts; Percival's introductions, excursus and canon notes are left out.
+    **{wid: dict(src="schaff_npnf214.xml", parts=(div, 2), skip=skip, head=titled, council=True,
+                 edition=f"{name}: the council's documents as translated in NPNF II.14 (ed. H. R. "
+                 "Percival, 1900); the editor's introductions, excursus and canon notes are left out",
+                 source="CCEL, Schaff, Nicene and Post-Nicene Fathers II.14")
+       for wid, div, name, skip in [
+           ("nicaea-i", "vii", "Nicaea I (325)", []),
+           ("constantinople-i", "ix", "Constantinople I (381)", []),
+           ("ephesus-431", "x", "Ephesus (431)", []),
+           ("chalcedon-451", "xi", "Chalcedon (451)", []),
+           ("constantinople-ii", "xii", "Constantinople II (553)", ["xii.xi"]),
+           ("constantinople-iii", "xiii", "Constantinople III (680–81)", []),
+           ("nicaea-ii", "xvi", "Nicaea II (787)", [])]},
     "meister-eckhart-sermons": dict(
         src="eckhart_sermons.xml", parts=("", 1), skip=["Title Page", "Preface", "Indexes"],
         head=titled, edition="Tr. Claud Field (1909), all the sermons in the collection",
@@ -174,8 +188,17 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", plain(s).lower()).strip()
 
 
-def convert(inner, sec_level, drop_titles, extra_drop=()):
-    """ThML fragment → (list of v2 blocks, list of asides)."""
+# Parts of a council in NPNF II.14 that are the editor's (Percival's) essays, not the council's.
+PART_SKIP = re.compile(r"^(Title Page|Historical|Introduction|General Introduction|Excursus|Note on|Proposed Action|"
+                       r"The Captions of the Arabic|Examination of the Caroline)", re.I)
+COUNCIL_SKIP = re.compile(r"^(Excursus|Historical Introduction|General Introduction|Introductory|"
+                          r"Introduction|Title Page|Note on|Notes? on)", re.I)
+
+
+def convert(inner, sec_level, drop_titles, extra_drop=(), council=False):
+    """ThML fragment → (list of v2 blocks, list of asides). With council=True, the editor's
+    commentary is cut: everything from a "Notes." paragraph to the next sub-division, and any
+    sub-division titled Excursus/Introduction."""
     notes = []
 
     def nt(m):
@@ -193,6 +216,7 @@ def convert(inner, sec_level, drop_titles, extra_drop=()):
     tok = re.compile(r"\x05(\d+)\x07(.*?)\x06|<h(\d)\b[^>]*>(.*?)</h\3>|<(p|li|l|td)\b[^>]*>(.*?)</\5>"
                      r"|<(/?)blockquote\b[^>]*>", re.S)
     blocks, used, pending, inq = [], [], set(drop_titles), False
+    skip_depth = None            # council mode: inside editorial matter down to this depth
 
     def marks(h):
         def rep(m):
@@ -202,6 +226,13 @@ def convert(inner, sec_level, drop_titles, extra_drop=()):
     for m in tok.finditer(s):
         if m.group(1) is not None:                                   # a sub-division heading
             depth, title = int(m.group(1)), m.group(2).strip()
+            if council:
+                if skip_depth is not None and depth <= skip_depth:
+                    skip_depth = None
+                if skip_depth is None and COUNCIL_SKIP.match(title):
+                    skip_depth = depth
+                if skip_depth is not None:
+                    continue
             if title:
                 blocks.append(f"<h{min(3 + depth - 1, 4)}>{esc(title.rstrip('.'))}</h{min(3 + depth - 1, 4)}>")
                 pending = set(drop_titles) | {norm(title)}
@@ -211,6 +242,12 @@ def convert(inner, sec_level, drop_titles, extra_drop=()):
             continue
         raw = m.group(4) if m.group(3) else m.group(6)
         txt = norm(re.sub(r"\x03\d+\x04", "", raw))
+        if council:
+            if skip_depth is not None:
+                continue
+            if txt in ("notes", "note") or txt.startswith("excursus"):
+                skip_depth = 99          # to the next sub-division of any depth
+                continue
         if not txt or re.fullmatch(r"[\W_]*", plain(raw)):
             continue
         # a heading or short paragraph that only repeats a title already shown
@@ -248,6 +285,8 @@ def part_list(xml, cfg):
                 if any(a.get("id") == k or a.get("title", "").strip().startswith(k)
                        for k in cfg.get("skip", [])):
                     continue
+                if cfg.get("council") and PART_SKIP.match(a.get("title", "").strip()):
+                    continue
                 lvl, aa, inner = get_div(xml, a["id"])
                 out.append((aa, inner, lvl, ptitle))
         else:
@@ -267,7 +306,8 @@ def build(wid):
             head = f"{clean_head(ptitle)}, {head}"
         drop = {norm(head), norm(a.get("title", "")), norm(a.get("shorttitle", "")),
                 norm(ptitle)} - {""}
-        blocks, asides = convert(inner, lvl, drop, [norm(d) for d in cfg.get("drop", [])])
+        blocks, asides = convert(inner, lvl, drop, [norm(d) for d in cfg.get("drop", [])],
+                                 council=cfg.get("council", False))
         sections.append([head, blocks, asides])
     if cfg.get("group"):              # many short parts: join every N into one section
         g, joined = cfg["group"], []

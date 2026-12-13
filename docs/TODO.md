@@ -42,9 +42,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Pseudo-Dionysius, Dark Night, Interior Castle, Owen's Mortification, Bonaventure, Watson's Body
   of Divinity, Pilgrim's Progress (both parts), Eckhart's Sermons — from CCEL, with the editors'
   notes as footnotes.
-- [ ] **Still excerpted:** the councils (Nicaea I, Constantinople I, Ephesus, Chalcedon — NPNF II.14
-  has the full acts); Kuyper's *Lectures on Calvinism* and Francis' *Writings* (not on CCEL; find
-  another pre-1931 source); Gregory's *Morals* (selections; no clean full text yet);
+- [x] **The seven ecumenical councils** *(2026-12-13)*: Nicaea I, Constantinople I, Ephesus,
+  Chalcedon, Constantinople II, Constantinople III, Nicaea II — the councils' documents from NPNF
+  II.14 (creeds, definitions, letters such as Cyril's and Leo's Tome, canons, extracts from the
+  Acts), without Percival's introductions, excursus and canon notes; the old `/library/<slug>/`
+  council pages redirect.
+- [ ] **Still excerpted, needing a clean transcription:** Kuyper's *Lectures on Calvinism* (CCEL's
+  copy has no text; the 1899 scan interleaves long Dutch/German footnotes with the lectures) and
+  Francis' *Writings* (Robinson 1906: Wikisource has 2 of 27 parts; the scan garbles the Gothic side
+  headings into the text). Gregory's *Morals* (selections; no clean full text yet).
   `watson-body-of-divinity-vol1` now duplicates part of the full Watson. Maximus, Palamas and
   Symeon have no pre-1931 English translation, so they stay as selections.
 - [ ] **The reader** (§3.8) and **waves 1–5** (§5).

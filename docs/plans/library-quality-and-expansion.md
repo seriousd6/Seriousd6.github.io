@@ -439,5 +439,13 @@ to treat them in depth.
 | Eckhart, *Sermons* | 7,917 | 11,631 | Field 1909 |
 
 Translators' prefaces, prolegomena and indexes are left out; the NPNF editors' notes (about
-13,000) are kept as footnotes. Still excerpted: the councils, Kuyper, Francis, Gregory's
-*Morals*; Maximus, Palamas and Symeon have no pre-1931 English translation.
+13,000) are kept as footnotes.
+
+The seven ecumenical councils followed from NPNF II.14 (Nicaea I 4,290 words; Constantinople I
+4,237; Ephesus 14,829; Chalcedon 17,013; Constantinople II 11,521; Constantinople III 16,322;
+Nicaea II 20,195): the councils' own documents, Percival's essays and canon notes left out.
+
+Not done, for want of a clean text: Kuyper (CCEL has page images only; the 1899 scan mixes long
+foreign-language notes into the lectures), Francis (Wikisource has 2 of 27 parts; the scan garbles
+the side headings), Gregory's *Morals*. Maximus, Palamas and Symeon have no pre-1931 English
+translation.

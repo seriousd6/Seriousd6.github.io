@@ -43,7 +43,7 @@ var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   bible: 'v1', commentary: 'v1', interlinear: 'v1', strongs: 'v1',
   crossrefs: 'v1', echoes: 'v1', parallels: 'v1', 'red-letter': 'v1',
-  library: 'v4', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
+  library: 'v5', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
   books: 'v1', dictionary: 'v1', smith: 'v1', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v1', plans: 'v1', devotionals: 'v1', translation: 'v1', synthesis: 'v1'
 };
@@ -268,10 +268,10 @@ var SHELL_URLS = [
   // Generic library full-screen reader (target of every "Open in reader" button)
   './library/read/index.html',
   // Standalone library pages (council/confession docs with inline HTML)
-  './library/nicaea-i/index.html',
-  './library/constantinople-i/index.html',
-  './library/ephesus-431/index.html',
-  './library/chalcedon-451/index.html',
+  './library/read/nicaea-i/index.html',  // was /library/nicaea-i/ (now a redirect)
+  './library/read/constantinople-i/index.html',  // was /library/constantinople-i/ (now a redirect)
+  './library/read/ephesus-431/index.html',  // was /library/ephesus-431/ (now a redirect)
+  './library/read/chalcedon-451/index.html',  // was /library/chalcedon-451/ (now a redirect)
   './library/orange-529/index.html',
   './library/read/smalcald-articles/index.html',  // was /library/smalcald-articles/ (now a redirect)
   './timeline/index.html',
