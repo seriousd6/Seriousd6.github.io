@@ -306,6 +306,36 @@ New apologetics documents added from Wikisource (ANF) and CCEL:
 - **License:** Public domain (per CCEL)
 - **Last pulled:** 2026-06-04
 
+### Complete confessions and Butler's Analogy (2026-12-13)
+
+Replaced files that were abridged inside the articles (and one wrong book) with complete texts.
+Built by `scripts/import-library-texts.py` (sources cached in `scratchpad/library-sources/`);
+each work's `edition` and `source` are also in `data/library/index.json`.
+- **Westminster Confession, Larger Catechism (1647, with proof texts); 1689 London Baptist; Canons
+  of Dort** — Creeds.json (github.com/NonlinearFruit/Creeds.json), transcribed from the 1647/1648
+  and 1689 printings and the older public-domain Dort translation. *Not used:* its Belgic (the
+  1985 CRC translation, still in copyright, though labelled public domain there) and its Savoy
+  (marked copyright by Reformed Standards).
+- **Belgic Confession, Methodist Articles (1784), New Hampshire Confession (1833)** — Schaff,
+  *The Creeds of Christendom* vol. III (1877), CCEL ThML. Belgic proof texts come from Schaff's
+  French text; its Psalm references are left out (French Psalm verse numbers differ). CCEL's
+  machine-parsed references are checked against the printed citation (one, "Psa. cxix. 11", is
+  parsed as Ps 19:11).
+- **Thirty-Nine Articles** — Wikisource, *Book of Common Prayer (1863)/Articles of Religion*.
+- **Augsburg Confession, Smalcald Articles** — Bente and Dau, *Triglot Concordia* (1921), Project
+  Gutenberg #275 and #273.
+- **Dordrecht Confession** — Wikisource (Sohm, *Martyrs Mirror*, 1886).
+- **Schleitheim Confession** — McGlothlin, *Baptist Confessions of Faith* (1911), archive.org
+  cu31924029452566; the English of Zwingli's 1527 Latin version. (The text it replaced appears to
+  be Yoder's 1973 translation, in copyright.)
+- **Butler, *The Analogy of Religion*** — Project Gutenberg #53346 (ed. Howard Malcolm). The file
+  previously held W. D. Howells' *The Garroters* (1897).
+- **Scripture references added for the site** to the Thirty-Nine Articles, Augsburg, Dort and the
+  1689 (which have no proof texts in these editions) are kept from the old files in
+  `scripts/library-site-refs.json` and shown as "Scripture references added for this site".
+- **Copyright rule:** in the US, works published in 1930 or earlier are public domain as of
+  2026 (1931 works on 1 January 2027); earlier notes here say "pre-1928".
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

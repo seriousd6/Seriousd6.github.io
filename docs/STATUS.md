@@ -1,7 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-10-21** (new single-page topical study, **Signs,
+> Last updated: **2026-12-13** (library: the confessions and Butler's *Analogy* replaced with
+> complete public-domain texts — the confessions had every heading but were cut inside the
+> articles, and the Butler file held another book; 72 hidden works re-added to the catalog
+> (143 → 215 entries); verse index rebuilt and the Confessions tab fixed. Plan and audit in
+> [plans/library-quality-and-expansion.md](plans/library-quality-and-expansion.md)).
+> Previously **2026-10-21** (new single-page topical study, **Signs,
 > Tongues, and the Marks of a True Believer**, at `topics/signs-and-tongues/` —
 > Mark 16:17–18 and the textual question about Mark 16:9–20, tongues and gifts
 > in Acts and 1 Corinthians 12–14, why no single sign proves the Spirit's

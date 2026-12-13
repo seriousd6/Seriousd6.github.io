@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  READER_URL, FATHER_SLUGS, escHtml,
+  READER_URL, LIB_READER_URL, FATHER_SLUGS, escHtml,
   _torreyLoad, _torreyData, _torreyMap, _torreyByLetter,
   _torreyLoadVidx, _torreyTopicsForVerse,
   _torreyVidxCache,
@@ -265,8 +265,13 @@ export function renderModalConfessions(parsed, container) {
       html += '<div class="bsw-conf-group">';
       html += '<div class="bsw-conf-group__doc">' + escHtml(doc) + '</div>';
       byDoc[doc].forEach(function (c) {
+        // INTENT: open the cited section in the library reader. Entries carry `idx` (the
+        //   section's position) since 2026-12-13 (scripts/update-library-verse-index.py);
+        //   the old link sent "WCF 3" to the Bible reader, which cannot parse it.
         var refLabel = c.doc + ' ' + c.section;
-        var href = READER_URL + '?ref=' + encodeURIComponent(refLabel);
+        var href = (c.slug && c.idx != null)
+          ? LIB_READER_URL + c.slug + '/?section=' + c.idx
+          : READER_URL + '?ref=' + encodeURIComponent(refLabel);
         html += '<a class="bsw-conf-item" href="' + escHtml(href) + '">' +
           '<span class="bsw-conf-item__ref">' + escHtml(refLabel) + '</span>' +
           '<span class="bsw-conf-item__text">' + escHtml(c.heading) + '</span>' +

@@ -51,7 +51,7 @@
     "type": "council",
     "tradition": "ecumenical",
     "era": "patristic",
-    "totalSections": 3,
+    "totalSections": 2,
     "desc": "The second ecumenical council (381) — completed the Nicene Creed and affirmed the full deity of the Holy Spirit against the Pneumatomachi."
   },
   {
@@ -73,7 +73,7 @@
     "type": "council",
     "tradition": "ecumenical",
     "era": "patristic",
-    "totalSections": 3,
+    "totalSections": 2,
     "desc": "The fourth ecumenical council (451) — defined Christ as one Person in two natures, inconfusedly, unchangeably, indivisibly, inseparably."
   },
   {
@@ -96,8 +96,10 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Philip Melanchthon",
-    "totalSections": 28,
-    "desc": "28 articles presented to Emperor Charles V — the founding document of Lutheran theology."
+    "totalSections": 30,
+    "desc": "28 articles presented to Emperor Charles V — the founding document of Lutheran theology.",
+    "edition": "Translation of the Latin text, Bente and Dau, Triglot Concordia (1921)",
+    "source": "Project Gutenberg #275"
   },
   {
     "id": "belgic-confession",
@@ -109,7 +111,9 @@
     "era": "reformation",
     "author": "Guido de Brès",
     "totalSections": 37,
-    "desc": "37 articles affirming Reformed doctrine, written by Guido de Brès against Rome and Anabaptism."
+    "desc": "37 articles affirming Reformed doctrine, written by Guido de Brès against Rome and Anabaptism.",
+    "edition": "Revision of the Synod of Dort (1619); English of the Reformed (Dutch) Church in America; proof texts from the French text of 1580 (its Psalm references left out: French Psalm verse numbers differ from English)",
+    "source": "Schaff, The Creeds of Christendom, vol. III (1877), CCEL"
   },
   {
     "id": "heidelberg-catechism",
@@ -120,7 +124,7 @@
     "tradition": "reformed",
     "era": "reformation",
     "author": "Zacharias Ursinus",
-    "totalSections": 52,
+    "totalSections": 129,
     "desc": "129 Q&As organized around comfort in life and death, structured in 52 Lord's Days."
   },
   {
@@ -132,7 +136,9 @@
     "tradition": "anglican",
     "era": "reformation",
     "totalSections": 39,
-    "desc": "Doctrinal standard of the Church of England, combining Reformed theology with episcopal polity."
+    "desc": "Doctrinal standard of the Church of England, combining Reformed theology with episcopal polity.",
+    "edition": "The Articles as printed in the Book of Common Prayer (1863 printing of the 1662 book)",
+    "source": "Wikisource, Book of Common Prayer (1863)/Articles of Religion"
   },
   {
     "id": "canons-of-dort",
@@ -143,7 +149,9 @@
     "tradition": "reformed",
     "era": "reformation",
     "totalSections": 4,
-    "desc": "Five heads of doctrine affirming particular grace against the Arminian Remonstrance (TULIP)."
+    "desc": "Five heads of doctrine affirming particular grace against the Arminian Remonstrance (TULIP).",
+    "edition": "The older English translation, with the Rejection of Errors",
+    "source": "Creeds.json (apostles-creed.org edition of the public-domain translation)"
   },
   {
     "id": "westminster-confession",
@@ -154,7 +162,9 @@
     "tradition": "reformed",
     "era": "post-reformation",
     "totalSections": 33,
-    "desc": "33 chapters of systematic Reformed theology — the most comprehensive English-language confession."
+    "desc": "33 chapters of systematic Reformed theology — the most comprehensive English-language confession.",
+    "edition": "Original 1647 text (the American revision of 1788 alters XX.4, XXIII.3 and XXXI.1–2), with the Assembly's proof texts",
+    "source": "Creeds.json, transcribed from The Humble Advice of the Assembly of Divines (1647), archive.org humbleadviceofas00west"
   },
   {
     "id": "westminster-shorter-catechism",
@@ -176,7 +186,9 @@
     "tradition": "reformed",
     "era": "post-reformation",
     "totalSections": 196,
-    "desc": "196 Q&As with full exposition of the Ten Commandments and Lord's Prayer."
+    "desc": "196 Q&As with full exposition of the Ten Commandments and Lord's Prayer.",
+    "edition": "Original 1647/48 text with the Assembly's proof texts",
+    "source": "Creeds.json, transcribed from the 1648 printing, archive.org humbleadviceofas200west"
   },
   {
     "id": "london-baptist-confession",
@@ -187,7 +199,9 @@
     "tradition": "baptist",
     "era": "post-reformation",
     "totalSections": 32,
-    "desc": "32 chapters following the WCF, adapted for Particular Baptist doctrine of believers' baptism."
+    "desc": "32 chapters following the WCF, adapted for Particular Baptist doctrine of believers' baptism.",
+    "edition": "Text of 1677/1689, original spelling and capitals",
+    "source": "Creeds.json, transcribed from the 1689 printing"
   },
   {
     "id": "ignatius-ephesians",
@@ -198,12 +212,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "totalSections": 4,
-    "desc": "On unity with the bishop, faith and love as the beginning and end of life, and the medicine of immortality.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 1,
     "volume_label": "To the Ephesians",
+    "totalSections": 21,
+    "desc": "On unity with the bishop, faith and love as the beginning and end of life, and the medicine of immortality.",
     "html_url": "ignatius-ephesians.html"
   },
   {
@@ -215,12 +229,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "totalSections": 3,
-    "desc": "Against Judaizing; on respecting a youthful bishop; living on the Lord's Day not the Sabbath.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 2,
     "volume_label": "To the Magnesians",
+    "totalSections": 14,
+    "desc": "Against Judaizing; on respecting a youthful bishop; living on the Lord's Day not the Sabbath.",
     "html_url": "ignatius-magnesians.html"
   },
   {
@@ -232,12 +246,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "totalSections": 3,
-    "desc": "On obedience to bishop and deacons; against Docetism — Christ truly suffered and rose.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 3,
     "volume_label": "To the Trallians",
+    "totalSections": 13,
+    "desc": "On obedience to bishop and deacons; against Docetism — Christ truly suffered and rose.",
     "html_url": "ignatius-trallians.html"
   },
   {
@@ -249,13 +263,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Justin Martyr",
-    "totalSections": 4,
-    "desc": "Philosopher-apologist on the Logos, fulfilment of prophecy, and Christian worship.",
-    "textType": "overview",
     "series": "justin-martyr",
     "series_title": "Works of Justin Martyr",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "Philosopher-apologist on the Logos, fulfilment of prophecy, and Christian worship.",
+    "textType": "overview"
   },
   {
     "id": "justin-first-apology",
@@ -266,12 +280,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Justin Martyr",
-    "html_url": "justin-first-apology.html",
-    "desc": "Addressed to Emperor Antoninus Pius — defence of Christians, the Logos doctrine, baptism, and the Eucharist.",
     "series": "justin-martyr",
     "series_title": "Works of Justin Martyr",
     "volume": 1,
-    "volume_label": "First Apology"
+    "volume_label": "First Apology",
+    "totalSections": 6,
+    "desc": "Addressed to Emperor Antoninus Pius — defence of Christians, the Logos doctrine, baptism, and the Eucharist.",
+    "html_url": "justin-first-apology.html"
   },
   {
     "id": "justin-second-apology",
@@ -282,12 +297,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Justin Martyr",
-    "html_url": "justin-second-apology.html",
-    "desc": "A brief supplement responding to three recent executions and defending Christian philosophy against Crescens.",
     "series": "justin-martyr",
     "series_title": "Works of Justin Martyr",
     "volume": 2,
-    "volume_label": "Second Apology"
+    "volume_label": "Second Apology",
+    "totalSections": 15,
+    "desc": "A brief supplement responding to three recent executions and defending Christian philosophy against Crescens.",
+    "html_url": "justin-second-apology.html"
   },
   {
     "id": "irenaeus",
@@ -298,13 +314,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Irenaeus of Lyons",
-    "totalSections": 4,
-    "desc": "On the Rule of Faith, apostolic tradition, and recapitulation — Christ as the new Adam.",
-    "textType": "overview",
     "series": "irenaeus",
     "series_title": "Works of Irenaeus",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "On the Rule of Faith, apostolic tradition, and recapitulation — Christ as the new Adam.",
+    "textType": "overview"
   },
   {
     "id": "tertullian",
@@ -315,13 +331,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Tertullian",
-    "totalSections": 4,
-    "desc": "First major Latin theologian; coined trinitas and established Trinitarian vocabulary.",
-    "textType": "overview",
     "series": "tertullian",
     "series_title": "Works of Tertullian",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "First major Latin theologian; coined trinitas and established Trinitarian vocabulary.",
+    "textType": "overview"
   },
   {
     "id": "athanasius",
@@ -332,13 +348,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Athanasius of Alexandria",
-    "totalSections": 4,
-    "desc": "Champion of Nicene orthodoxy; on the Incarnation and salvation by union with Christ.",
-    "textType": "overview",
     "series": "athanasius",
     "series_title": "Works of Athanasius",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "Champion of Nicene orthodoxy; on the Incarnation and salvation by union with Christ.",
+    "textType": "overview"
   },
   {
     "id": "gregory-nazianzus",
@@ -349,13 +365,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Gregory of Nazianzus",
-    "totalSections": 4,
-    "desc": "\"The Theologian\" on the Trinity, the full deity of the Spirit, and Christ's two natures.",
-    "textType": "overview",
     "series": "gregory-nazianzus",
     "series_title": "Works of Gregory of Nazianzus",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "\"The Theologian\" on the Trinity, the full deity of the Spirit, and Christ's two natures.",
+    "textType": "overview"
   },
   {
     "id": "chrysostom",
@@ -366,13 +382,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "John Chrysostom",
-    "totalSections": 4,
-    "desc": "The greatest ancient preacher on Scripture, grace, prayer, and care for the poor.",
-    "textType": "overview",
     "series": "chrysostom",
     "series_title": "Works of Chrysostom",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "The greatest ancient preacher on Scripture, grace, prayer, and care for the poor.",
+    "textType": "overview"
   },
   {
     "id": "chrysostom-on-priesthood",
@@ -383,12 +399,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "John Chrysostom",
-    "html_url": "chrysostom-on-priesthood.html",
-    "desc": "Six books on the high calling and terrible weight of pastoral ministry — why Chrysostom fled ordination.",
     "series": "chrysostom",
     "series_title": "Works of Chrysostom",
     "volume": 1,
-    "volume_label": "On the Priesthood"
+    "volume_label": "On the Priesthood",
+    "totalSections": 6,
+    "desc": "Six books on the high calling and terrible weight of pastoral ministry — why Chrysostom fled ordination.",
+    "html_url": "chrysostom-on-priesthood.html"
   },
   {
     "id": "augustine",
@@ -399,13 +416,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "totalSections": 5,
-    "desc": "On the restless heart, sovereign grace, original sin, the Trinity, and the two cities.",
-    "textType": "overview",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 5,
+    "desc": "On the restless heart, sovereign grace, original sin, the Trinity, and the two cities.",
+    "textType": "overview"
   },
   {
     "id": "augustine-confessions",
@@ -416,12 +433,13 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "html_url": "augustine-confessions.html",
-    "desc": "\"Our heart is restless until it rests in Thee\" — autobiography, prayer, and meditation on grace across 13 books.",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 1,
-    "volume_label": "Confessions"
+    "volume_label": "Confessions",
+    "totalSections": 13,
+    "desc": "\"Our heart is restless until it rests in Thee\" — autobiography, prayer, and meditation on grace across 13 books.",
+    "html_url": "augustine-confessions.html"
   },
   {
     "id": "luther-95-theses",
@@ -432,71 +450,76 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Martin Luther",
-    "html_url": "luther-95-theses.html",
-    "desc": "The 95 propositions challenging indulgences that sparked the Reformation — posted at Wittenberg, October 1517."
+    "totalSections": 4,
+    "desc": "The 95 propositions challenging indulgences that sparked the Reformation — posted at Wittenberg, October 1517.",
+    "html_url": "luther-95-theses.html"
   },
   {
     "id": "clement-first-epistle",
-    "html_url": "clement-first-epistle.html",
     "abbrev": "Clem",
     "title": "First Epistle of Clement",
     "year": 96,
     "type": "father",
     "tradition": "patristic",
     "author": "Clement of Rome",
-    "desc": "A pastoral letter from the Roman church to Corinth on order, humility, and obedience — one of the earliest post-apostolic writings."
+    "totalSections": 6,
+    "desc": "A pastoral letter from the Roman church to Corinth on order, humility, and obedience — one of the earliest post-apostolic writings.",
+    "html_url": "clement-first-epistle.html"
   },
   {
     "id": "polycarp-philippians",
-    "html_url": "polycarp-philippians.html",
     "abbrev": "PolP",
     "title": "Letter to the Philippians",
     "year": 110,
     "type": "father",
     "tradition": "patristic",
     "author": "Polycarp of Smyrna",
-    "desc": "A letter to the church at Philippi on righteousness, avoiding heresy, and enduring persecution faithfully."
+    "totalSections": 16,
+    "desc": "A letter to the church at Philippi on righteousness, avoiding heresy, and enduring persecution faithfully.",
+    "html_url": "polycarp-philippians.html"
   },
   {
     "id": "martyrdom-of-polycarp",
-    "html_url": "martyrdom-of-polycarp.html",
     "abbrev": "MrtP",
     "title": "Martyrdom of Polycarp",
     "year": 155,
     "type": "father",
     "tradition": "patristic",
     "author": "Smyrnaean Church",
-    "desc": "The earliest detailed account of Christian martyrdom — Polycarp's arrest, trial, and death at age 86."
+    "totalSections": 5,
+    "desc": "The earliest detailed account of Christian martyrdom — Polycarp's arrest, trial, and death at age 86.",
+    "html_url": "martyrdom-of-polycarp.html"
   },
   {
     "id": "anselm-proslogion",
-    "html_url": "anselm-proslogion.html",
     "abbrev": "AnsP",
     "title": "Proslogion",
     "year": 1078,
     "type": "apologetics",
     "tradition": "roman-catholic",
     "author": "Anselm of Canterbury",
-    "desc": "The ontological argument for God's existence: \"that than which nothing greater can be conceived\" — faith seeking understanding.",
     "series": "anselm",
     "series_title": "Works of Anselm of Canterbury",
     "volume": 1,
-    "volume_label": "Proslogion"
+    "volume_label": "Proslogion",
+    "totalSections": 6,
+    "desc": "The ontological argument for God's existence: \"that than which nothing greater can be conceived\" — faith seeking understanding.",
+    "html_url": "anselm-proslogion.html"
   },
   {
     "id": "epistle-of-barnabas",
-    "html_url": "epistle-of-barnabas.html",
     "abbrev": "Barn",
     "title": "Epistle of Barnabas",
     "year": 130,
     "type": "father",
     "tradition": "patristic",
     "era": "patristic",
-    "desc": "An early letter reading the Old Testament typologically — the covenant, circumcision, and sabbath fulfilled in Christ."
+    "totalSections": 4,
+    "desc": "An early letter reading the Old Testament typologically — the covenant, circumcision, and sabbath fulfilled in Christ.",
+    "html_url": "epistle-of-barnabas.html"
   },
   {
     "id": "anselm-cur-deus-homo",
-    "html_url": "anselm-cur-deus-homo.html",
     "abbrev": "AnsC",
     "title": "Cur Deus Homo",
     "year": 1098,
@@ -504,15 +527,16 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Anselm of Canterbury",
-    "desc": "\"Why Did God Become Man?\" — the foundational satisfaction theory of the Atonement, presented as a dialogue.",
     "series": "anselm",
     "series_title": "Works of Anselm of Canterbury",
     "volume": 2,
-    "volume_label": "Cur Deus Homo"
+    "volume_label": "Cur Deus Homo",
+    "totalSections": 47,
+    "desc": "\"Why Did God Become Man?\" — the foundational satisfaction theory of the Atonement, presented as a dialogue.",
+    "html_url": "anselm-cur-deus-homo.html"
   },
   {
     "id": "imitation-of-christ",
-    "html_url": "imitation-of-christ.html",
     "abbrev": "Imit",
     "title": "The Imitation of Christ",
     "year": 1427,
@@ -520,44 +544,48 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Thomas à Kempis",
-    "desc": "The most-read Christian devotional after the Bible — four books on forsaking the world, following Christ inwardly, and the Eucharist."
+    "totalSections": 5,
+    "desc": "The most-read Christian devotional after the Bible — four books on forsaking the world, following Christ inwardly, and the Eucharist.",
+    "html_url": "imitation-of-christ.html"
   },
   {
     "id": "didache",
-    "html_url": "didache.html",
     "abbrev": "Did",
     "title": "Didache",
     "year": 100,
     "type": "liturgy",
     "tradition": "patristic",
     "era": "patristic",
-    "desc": "\"The Teaching of the Twelve Apostles\" — the earliest known manual of Christian ethics, baptism, Eucharist, and church order."
+    "totalSections": 16,
+    "desc": "\"The Teaching of the Twelve Apostles\" — the earliest known manual of Christian ethics, baptism, Eucharist, and church order.",
+    "html_url": "didache.html"
   },
   {
     "id": "epistle-to-diognetus",
-    "html_url": "epistle-to-diognetus.html",
     "abbrev": "Diog",
     "title": "Epistle to Diognetus",
     "year": 150,
     "type": "apologetics",
     "tradition": "patristic",
     "era": "patristic",
-    "desc": "\"What the soul is to the body, Christians are to the world\" — an elegant early apology on the Christian way of life."
+    "totalSections": 1,
+    "desc": "\"What the soul is to the body, Christians are to the world\" — an elegant early apology on the Christian way of life.",
+    "html_url": "epistle-to-diognetus.html"
   },
   {
     "id": "shepherd-of-hermas",
-    "html_url": "shepherd-of-hermas.html",
     "abbrev": "Herm",
     "title": "The Shepherd of Hermas",
     "year": 140,
     "type": "father",
     "tradition": "patristic",
     "era": "patristic",
-    "desc": "Visions, Mandates, and Similitudes — an influential early Christian apocalypse on repentance and the church as a building under construction."
+    "totalSections": 127,
+    "desc": "Visions, Mandates, and Similitudes — an influential early Christian apocalypse on repentance and the church as a building under construction.",
+    "html_url": "shepherd-of-hermas.html"
   },
   {
     "id": "luther-freedom-christian",
-    "html_url": "luther-freedom-christian.html",
     "abbrev": "LutF",
     "title": "The Freedom of a Christian",
     "year": 1520,
@@ -565,11 +593,12 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Martin Luther",
-    "desc": "\"A Christian is a perfectly free lord of all, subject to none; a perfectly dutiful servant of all, subject to all.\""
+    "totalSections": 1,
+    "desc": "\"A Christian is a perfectly free lord of all, subject to none; a perfectly dutiful servant of all, subject to all.\"",
+    "html_url": "luther-freedom-christian.html"
   },
   {
     "id": "pilgrims-progress",
-    "html_url": "pilgrims-progress.html",
     "abbrev": "BunP",
     "title": "Pilgrim's Progress",
     "year": 1678,
@@ -577,15 +606,16 @@
     "tradition": "baptist",
     "era": "post-reformation",
     "author": "John Bunyan",
-    "desc": "The great allegorical journey of Christian from the City of Destruction to the Celestial City.",
     "series": "john-bunyan",
     "series_title": "Works of John Bunyan",
     "volume": 1,
-    "volume_label": "Pilgrim's Progress"
+    "volume_label": "Pilgrim's Progress",
+    "totalSections": 10,
+    "desc": "The great allegorical journey of Christian from the City of Destruction to the Celestial City.",
+    "html_url": "pilgrims-progress.html"
   },
   {
     "id": "edwards-sinners",
-    "html_url": "edwards-sinners.html",
     "abbrev": "EdwS",
     "title": "Sinners in the Hands of an Angry God",
     "year": 1741,
@@ -593,11 +623,13 @@
     "tradition": "reformed",
     "era": "post-reformation",
     "author": "Jonathan Edwards",
-    "desc": "The most famous sermon of the Great Awakening — on God's wrath, sovereign mercy, and the urgency of repentance.",
     "series": "jonathan-edwards",
     "series_title": "Works of Jonathan Edwards",
     "volume": 1,
-    "volume_label": "Sinners in the Hands of an Angry God"
+    "volume_label": "Sinners in the Hands of an Angry God",
+    "totalSections": 1,
+    "desc": "The most famous sermon of the Great Awakening — on God's wrath, sovereign mercy, and the urgency of repentance.",
+    "html_url": "edwards-sinners.html"
   },
   {
     "id": "smalcald-articles",
@@ -608,8 +640,10 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Martin Luther",
-    "totalSections": 3,
-    "desc": "Luther's personal theological testament — the non-negotiables on justification and papal primacy, written for a council that never met."
+    "totalSections": 22,
+    "desc": "Luther's personal theological testament — the non-negotiables on justification and papal primacy, written for a council that never met.",
+    "edition": "Bente and Dau, Triglot Concordia (1921)",
+    "source": "Project Gutenberg #273"
   },
   {
     "id": "leo-tome",
@@ -620,12 +654,12 @@
     "tradition": "ecumenical",
     "era": "patristic",
     "author": "Leo I of Rome",
-    "totalSections": 3,
-    "desc": "Pope Leo's letter defining Christ's two natures — the theological foundation ratified at Chalcedon (451).",
     "series": "leo",
     "series_title": "Works of Leo the Great",
     "volume": 1,
-    "volume_label": "Tome of Leo"
+    "volume_label": "Tome of Leo",
+    "totalSections": 3,
+    "desc": "Pope Leo's letter defining Christ's two natures — the theological foundation ratified at Chalcedon (451)."
   },
   {
     "id": "schleitheim-confession",
@@ -635,8 +669,10 @@
     "type": "confession",
     "tradition": "anabaptist",
     "era": "reformation",
-    "totalSections": 3,
-    "desc": "Seven articles defining the Anabaptist movement: believers' baptism, the ban, the Lord's Supper, separation, shepherds, the sword, and the oath."
+    "totalSections": 9,
+    "desc": "Seven articles defining the Anabaptist movement: believers' baptism, the ban, the Lord's Supper, separation, shepherds, the sword, and the oath.",
+    "edition": "English of Zwingli's 1527 Latin version, W. J. McGlothlin, Baptist Confessions of Faith (1911), pp. 3–9; Sattler's covering letter is not in this version",
+    "source": "archive.org cu31924029452566"
   },
   {
     "id": "dordrecht-confession",
@@ -646,8 +682,10 @@
     "type": "confession",
     "tradition": "anabaptist",
     "era": "post-reformation",
-    "totalSections": 3,
-    "desc": "Eighteen articles of the Dutch Mennonite tradition — baptism, the ban, foot-washing, non-resistance, and the oath."
+    "totalSections": 18,
+    "desc": "Eighteen articles of the Dutch Mennonite tradition — baptism, the ban, foot-washing, non-resistance, and the oath.",
+    "edition": "Translated by Joseph F. Sohm, Martyrs Mirror (1886)",
+    "source": "Wikisource, Dordrecht Confession of Faith"
   },
   {
     "id": "savoy-declaration",
@@ -662,7 +700,6 @@
   },
   {
     "id": "luther-small-catechism",
-    "html_url": "luther-small-catechism.html",
     "abbrev": "LutC",
     "title": "Small Catechism",
     "year": 1529,
@@ -670,11 +707,12 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Martin Luther",
-    "desc": "Luther's brief instruction for household heads — the Ten Commandments, Creed, Lord's Prayer, Baptism, Confession, and the Lord's Supper."
+    "totalSections": 6,
+    "desc": "Luther's brief instruction for household heads — the Ten Commandments, Creed, Lord's Prayer, Baptism, Confession, and the Lord's Supper.",
+    "html_url": "luther-small-catechism.html"
   },
   {
     "id": "machen-christianity-liberalism",
-    "html_url": "machen-christianity-liberalism.html",
     "abbrev": "MchL",
     "title": "Christianity and Liberalism",
     "year": 1923,
@@ -682,7 +720,9 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "J. Gresham Machen",
-    "desc": "The classic defence of historic Christianity against early twentieth-century theological liberalism — arguing they are two distinct religions."
+    "totalSections": 7,
+    "desc": "The classic defence of historic Christianity against early twentieth-century theological liberalism — arguing they are two distinct religions.",
+    "html_url": "machen-christianity-liberalism.html"
   },
   {
     "id": "owen-mortification",
@@ -706,12 +746,12 @@
     "tradition": "reformed",
     "era": "post-reformation",
     "author": "Thomas Watson",
-    "totalSections": 3,
-    "desc": "A clear and warm exposition of the Westminster Shorter Catechism — God's attributes, the covenant of grace, justification, sanctification, and glorification.",
     "series": "thomas-watson",
     "series_title": "Works of Thomas Watson",
     "volume": 0,
     "volume_label": "Overview",
+    "totalSections": 3,
+    "desc": "A clear and warm exposition of the Westminster Shorter Catechism — God's attributes, the covenant of grace, justification, sanctification, and glorification.",
     "textType": "overview"
   },
   {
@@ -723,16 +763,15 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Gregory of Nazianzus",
-    "totalSections": 3,
-    "desc": "The five orations that earned Gregory the title 'The Theologian' — on who may do theology, the incomprehensibility of God, the Son's eternal generation, and the full deity of the Spirit.",
     "series": "gregory-nazianzus",
     "series_title": "Works of Gregory of Nazianzus",
     "volume": 1,
-    "volume_label": "Five Theological Orations"
+    "volume_label": "Five Theological Orations",
+    "totalSections": 3,
+    "desc": "The five orations that earned Gregory the title 'The Theologian' — on who may do theology, the incomprehensibility of God, the Son's eternal generation, and the full deity of the Spirit."
   },
   {
     "id": "ryle-holiness",
-    "html_url": "ryle-holiness.html",
     "abbrev": "Ryle",
     "title": "Holiness",
     "year": 1879,
@@ -740,7 +779,9 @@
     "tradition": "anglican",
     "era": "modern",
     "author": "J. C. Ryle",
-    "desc": "The Victorian bishop's thorough and searching treatment of sin, sanctification, the fight of faith, and practical godliness — deeply Puritan in spirit."
+    "totalSections": 21,
+    "desc": "The Victorian bishop's thorough and searching treatment of sin, sanctification, the fight of faith, and practical godliness — deeply Puritan in spirit.",
+    "html_url": "ryle-holiness.html"
   },
   {
     "id": "basil-on-holy-spirit",
@@ -751,7 +792,7 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Basil of Caesarea",
-    "totalSections": 3,
+    "totalSections": 30,
     "desc": "Basil's defence of the Spirit's full deity — the doxological controversy, the Spirit as Lord and Life-giver, and the Spirit's indispensable role in sanctification and worship.",
     "html_url": "basil-on-holy-spirit.html"
   },
@@ -764,7 +805,7 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Bernard of Clairvaux",
-    "totalSections": 3,
+    "totalSections": 1,
     "desc": "Bernard's classic meditation on why God is to be loved without limit and the four ascending degrees of love — from self-love to loving even oneself only for God's sake.",
     "html_url": "bernard-on-loving-god.html"
   },
@@ -783,7 +824,6 @@
   },
   {
     "id": "wesley-sermons",
-    "html_url": "wesley-sermons.html",
     "abbrev": "WesS",
     "title": "Selected Sermons",
     "year": 1746,
@@ -791,11 +831,12 @@
     "tradition": "methodist",
     "era": "modern",
     "author": "John Wesley",
-    "desc": "Six of Wesley's Forty-Four Standard Sermons — salvation by faith, scriptural Christianity, the means of grace, and the catholic spirit of Christian unity."
+    "totalSections": 6,
+    "desc": "Six of Wesley's Forty-Four Standard Sermons — salvation by faith, scriptural Christianity, the means of grace, and the catholic spirit of Christian unity.",
+    "html_url": "wesley-sermons.html"
   },
   {
     "id": "spurgeon-all-of-grace",
-    "html_url": "spurgeon-all-of-grace.html",
     "abbrev": "SpuG",
     "title": "All of Grace",
     "year": 1886,
@@ -803,7 +844,9 @@
     "tradition": "baptist",
     "era": "modern",
     "author": "Charles Spurgeon",
-    "desc": "Spurgeon's most-read work — a plain-hearted appeal to sinners to receive the free grace of God in Christ, without money and without price."
+    "totalSections": 20,
+    "desc": "Spurgeon's most-read work — a plain-hearted appeal to sinners to receive the free grace of God in Christ, without money and without price.",
+    "html_url": "spurgeon-all-of-grace.html"
   },
   {
     "id": "baltimore-catechism",
@@ -813,7 +856,7 @@
     "type": "catechism",
     "tradition": "roman-catholic",
     "era": "modern",
-    "totalSections": 3,
+    "totalSections": 51,
     "desc": "The standard American Catholic catechism for nearly a century — God, creation, the Creed, the sacraments, the commandments, and the last things in Q&A form.",
     "html_url": "baltimore-catechism.html"
   },
@@ -825,7 +868,7 @@
     "type": "catechism",
     "tradition": "roman-catholic",
     "era": "post-reformation",
-    "totalSections": 3,
+    "totalSections": 5,
     "desc": "The Catechism of the Council of Trent — the definitive Counter-Reformation statement on the Creed, the sacraments, the commandments, and prayer.",
     "html_url": "roman-catechism.html"
   },
@@ -880,12 +923,12 @@
     "tradition": "reformed",
     "era": "reformation",
     "author": "John Calvin",
-    "totalSections": 4,
-    "desc": "The systematic masterwork of Reformed theology — knowledge of God and self, the law, the person and work of Christ, faith, justification, election, and the Church.",
     "series": "calvin-institutes",
     "series_title": "Institutes of the Christian Religion",
     "volume": 0,
     "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "The systematic masterwork of Reformed theology — knowledge of God and self, the law, the person and work of Christ, faith, justification, election, and the Church.",
     "textType": "overview"
   },
   {
@@ -897,7 +940,7 @@
     "tradition": "roman-catholic",
     "era": "reformation",
     "author": "Teresa of Ávila",
-    "totalSections": 3,
+    "totalSections": 5,
     "desc": "Teresa's seven-mansioned castle of the soul — from self-knowledge and vocal prayer through the prayer of quiet and union to the spiritual marriage and Trinitarian indwelling.",
     "html_url": "teresa-interior-castle.html"
   },
@@ -923,13 +966,13 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Thomas Aquinas",
-    "totalSections": 4,
-    "desc": "A guided tour of the Summa's four parts — God and creation, the last end and human acts, the virtues in detail, and the Incarnation with the sacraments.",
-    "textType": "overview",
     "series": "aquinas-summa",
     "series_title": "Summa Theologica",
     "volume": 0,
-    "volume_label": "Overview"
+    "volume_label": "Overview",
+    "totalSections": 4,
+    "desc": "A guided tour of the Summa's four parts — God and creation, the last end and human acts, the virtues in detail, and the Incarnation with the sacraments.",
+    "textType": "overview"
   },
   {
     "id": "francis-de-sales-devout-life",
@@ -940,7 +983,7 @@
     "tradition": "roman-catholic",
     "era": "post-reformation",
     "author": "Francis de Sales",
-    "totalSections": 3,
+    "totalSections": 121,
     "desc": "The gentle bishop's guide to sanctity in ordinary life — devotion for the married, the widowed, and the active, built on mental prayer, the sacraments, and the little virtues.",
     "html_url": "francis-de-sales-devout-life.html"
   },
@@ -958,7 +1001,6 @@
   },
   {
     "id": "murray-humility",
-    "html_url": "murray-humility.html",
     "abbrev": "MurH",
     "title": "Humility",
     "year": 1895,
@@ -966,15 +1008,16 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "Andrew Murray",
-    "desc": "Murray's searching study of the one virtue that underlies all others — Christ as the model of humility, and self-emptying as the path to union with God.",
     "series": "andrew-murray",
     "series_title": "Works of Andrew Murray",
     "volume": 1,
-    "volume_label": "Humility"
+    "volume_label": "Humility",
+    "totalSections": 12,
+    "desc": "Murray's searching study of the one virtue that underlies all others — Christ as the model of humility, and self-emptying as the path to union with God.",
+    "html_url": "murray-humility.html"
   },
   {
     "id": "murray-deeper-christian-life",
-    "html_url": "murray-deeper-christian-life.html",
     "abbrev": "MurD",
     "title": "The Deeper Christian Life",
     "year": 1895,
@@ -982,27 +1025,30 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "Andrew Murray",
-    "desc": "Murray's practical guide to Spirit-filled living — daily fellowship with God, the fullness of the Spirit, abiding in Christ, and the consecrated life of service.",
     "series": "andrew-murray",
     "series_title": "Works of Andrew Murray",
     "volume": 2,
-    "volume_label": "The Deeper Christian Life"
+    "volume_label": "The Deeper Christian Life",
+    "totalSections": 4,
+    "desc": "Murray's practical guide to Spirit-filled living — daily fellowship with God, the fullness of the Spirit, abiding in Christ, and the consecrated life of service.",
+    "html_url": "murray-deeper-christian-life.html"
   },
   {
     "id": "chesterton-orthodoxy",
-    "html_url": "chesterton-orthodoxy.html",
     "abbrev": "ChsO",
     "title": "Orthodoxy",
     "year": 1908,
     "type": "apologetics",
-    "tradition": "roman-catholic",
+    "tradition": "anglican",
     "era": "modern",
     "author": "G.K. Chesterton",
-    "desc": "Chesterton's intellectual autobiography of faith — the argument from wonder, the paradoxes of Christianity, and why orthodoxy is the most adventurous idea in the world.",
     "series": "chesterton",
     "series_title": "Works of G.K. Chesterton",
     "volume": 1,
-    "volume_label": "Orthodoxy"
+    "volume_label": "Orthodoxy",
+    "totalSections": 9,
+    "desc": "Chesterton's intellectual autobiography of faith — the argument from wonder, the paradoxes of Christianity, and why orthodoxy is the most adventurous idea in the world.",
+    "html_url": "chesterton-orthodoxy.html"
   },
   {
     "id": "lewis-apologetics",
@@ -1065,12 +1111,12 @@
     "tradition": "roman-catholic",
     "era": "modern",
     "author": "G.K. Chesterton",
-    "totalSections": 3,
-    "desc": "Man as qualitatively different from animals, pagan myth as anticipation of Christ, and the Incarnation as the hinge of all history — the book that converted C.S. Lewis.",
     "series": "chesterton",
     "series_title": "Works of G.K. Chesterton",
     "volume": 2,
     "volume_label": "The Everlasting Man",
+    "totalSections": 16,
+    "desc": "Man as qualitatively different from animals, pagan myth as anticipation of Christ, and the Incarnation as the hinge of all history — the book that converted C.S. Lewis.",
     "html_url": "chesterton-everlasting-man.html"
   },
   {
@@ -1082,7 +1128,7 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "Abraham Kuyper",
-    "totalSections": 3,
+    "totalSections": 5,
     "desc": "Calvinism as a comprehensive life-system, the doctrine of sphere sovereignty, and the Reformed vision for science, art, and the state — the Stone Lectures at Princeton.",
     "html_url": "kuyper-calvinism.html"
   },
@@ -1095,13 +1141,12 @@
     "tradition": "roman-catholic",
     "era": "modern",
     "author": "John Henry Newman",
-    "totalSections": 3,
+    "totalSections": 29,
     "desc": "Newman's intellectual autobiography — the Oxford Movement, the Via Media, doctrinal development, and the role of conscience in his journey from Anglicanism to Rome.",
     "html_url": "newman-apologia.html"
   },
   {
     "id": "ignatius-romans",
-    "html_url": "ignatius-romans.html",
     "abbrev": "IgnR",
     "title": "Letter to the Romans",
     "year": 108,
@@ -1109,15 +1154,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "desc": "Ignatius's most passionate letter — written en route to martyrdom, pleading with Rome not to prevent his death so he may be \"ground by the teeth of wild beasts\" as wheat into bread for Christ.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 4,
-    "volume_label": "To the Romans"
+    "volume_label": "To the Romans",
+    "totalSections": 10,
+    "desc": "Ignatius's most passionate letter — written en route to martyrdom, pleading with Rome not to prevent his death so he may be \"ground by the teeth of wild beasts\" as wheat into bread for Christ.",
+    "html_url": "ignatius-romans.html"
   },
   {
     "id": "ignatius-philadelphians",
-    "html_url": "ignatius-philadelphians.html",
     "abbrev": "IgnPh",
     "title": "Letter to the Philadelphians",
     "year": 108,
@@ -1125,15 +1171,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "desc": "On unity around the one bishop, the danger of Judaizing schism, and the one Eucharist as the flesh of Christ and the one cup as his blood.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 5,
-    "volume_label": "To the Philadelphians"
+    "volume_label": "To the Philadelphians",
+    "totalSections": 10,
+    "desc": "On unity around the one bishop, the danger of Judaizing schism, and the one Eucharist as the flesh of Christ and the one cup as his blood.",
+    "html_url": "ignatius-philadelphians.html"
   },
   {
     "id": "ignatius-smyrnaeans",
-    "html_url": "ignatius-smyrnaeans.html",
     "abbrev": "IgnSm",
     "title": "Letter to the Smyrnaeans",
     "year": 108,
@@ -1141,15 +1188,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "desc": "The strongest anti-Docetic letter — Christ truly suffered and rose bodily; without the bishop there is no valid Eucharist, baptism, or love-feast.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 6,
-    "volume_label": "To the Smyrnaeans"
+    "volume_label": "To the Smyrnaeans",
+    "totalSections": 12,
+    "desc": "The strongest anti-Docetic letter — Christ truly suffered and rose bodily; without the bishop there is no valid Eucharist, baptism, or love-feast.",
+    "html_url": "ignatius-smyrnaeans.html"
   },
   {
     "id": "ignatius-polycarp",
-    "html_url": "ignatius-polycarp.html",
     "abbrev": "IgnPo",
     "title": "Letter to Polycarp",
     "year": 108,
@@ -1157,15 +1205,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ignatius of Antioch",
-    "desc": "Personal counsel from a martyr-bishop to a younger bishop on pastoral vigilance, duties of the flock, marriage in the Lord, and the spiritual warfare of ministry.",
     "series": "ignatius",
     "series_title": "Letters of Ignatius of Antioch",
     "volume": 7,
-    "volume_label": "To Polycarp"
+    "volume_label": "To Polycarp",
+    "totalSections": 7,
+    "desc": "Personal counsel from a martyr-bishop to a younger bishop on pastoral vigilance, duties of the flock, marriage in the Lord, and the spiritual warfare of ministry.",
+    "html_url": "ignatius-polycarp.html"
   },
   {
     "id": "athenagoras-writings",
-    "html_url": "athenagoras-writings.html",
     "abbrev": "Aten",
     "title": "Writings of Athenagoras",
     "year": 177,
@@ -1173,11 +1222,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Athenagoras of Athens",
-    "desc": "Two works: A Plea for the Christians (to Marcus Aurelius, refuting charges of atheism, incest, and cannibalism) and On the Resurrection of the Dead — the most philosophically polished early apology."
+    "totalSections": 2,
+    "desc": "Two works: A Plea for the Christians (to Marcus Aurelius, refuting charges of atheism, incest, and cannibalism) and On the Resurrection of the Dead — the most philosophically polished early apology.",
+    "html_url": "athenagoras-writings.html"
   },
   {
     "id": "justin-dialogue-trypho",
-    "html_url": "justin-dialogue-trypho.html",
     "abbrev": "JusD",
     "title": "Dialogue with Trypho",
     "year": 155,
@@ -1185,15 +1235,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Justin Martyr",
-    "desc": "The longest surviving Christian apologetic dialogue — Justin debates a learned Jew on Christ as the fulfilment of Old Testament prophecy, the true circumcision, the two advents, and the calling of the Gentiles.",
     "series": "justin-martyr",
     "series_title": "Works of Justin Martyr",
     "volume": 3,
-    "volume_label": "Dialogue with Trypho"
+    "volume_label": "Dialogue with Trypho",
+    "totalSections": 6,
+    "desc": "The longest surviving Christian apologetic dialogue — Justin debates a learned Jew on Christ as the fulfilment of Old Testament prophecy, the true circumcision, the two advents, and the calling of the Gentiles.",
+    "html_url": "justin-dialogue-trypho.html"
   },
   {
     "id": "irenaeus-against-heresies",
-    "html_url": "irenaeus-against-heresies.html",
     "abbrev": "IreH",
     "title": "Against Heresies",
     "year": 180,
@@ -1201,15 +1252,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Irenaeus of Lyons",
-    "desc": "The foundational anti-Gnostic work in five books — exposing Valentinian and other Gnostic systems, then refuting them through the Rule of Faith, apostolic succession, and the unity of Scripture.",
     "series": "irenaeus",
     "series_title": "Works of Irenaeus",
     "volume": 1,
-    "volume_label": "Against Heresies"
+    "volume_label": "Against Heresies",
+    "totalSections": 5,
+    "desc": "The foundational anti-Gnostic work in five books — exposing Valentinian and other Gnostic systems, then refuting them through the Rule of Faith, apostolic succession, and the unity of Scripture.",
+    "html_url": "irenaeus-against-heresies.html"
   },
   {
     "id": "tertullian-apology",
-    "html_url": "tertullian-apology.html",
     "abbrev": "TertA",
     "title": "Apology",
     "year": 197,
@@ -1217,15 +1269,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Tertullian",
-    "desc": "The greatest Latin apology — addressed to the governors of the Roman provinces, defending Christians against all legal and social charges and arguing that Christianity is the true philosophy.",
     "series": "tertullian",
     "series_title": "Works of Tertullian",
     "volume": 1,
-    "volume_label": "Apology"
+    "volume_label": "Apology",
+    "totalSections": 5,
+    "desc": "The greatest Latin apology — addressed to the governors of the Roman provinces, defending Christians against all legal and social charges and arguing that Christianity is the true philosophy.",
+    "html_url": "tertullian-apology.html"
   },
   {
     "id": "tertullian-prescription",
-    "html_url": "tertullian-prescription.html",
     "abbrev": "TertP",
     "title": "The Prescription Against Heretics",
     "year": 200,
@@ -1233,15 +1286,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Tertullian",
-    "desc": "Tertullian's brilliant juridical argument that heretics have no legal standing to use Scripture — the apostolic churches possess the faith; heretics are trespassers. Foundational for the concept of tradition.",
     "series": "tertullian",
     "series_title": "Works of Tertullian",
     "volume": 2,
-    "volume_label": "Prescription Against Heretics"
+    "volume_label": "Prescription Against Heretics",
+    "totalSections": 44,
+    "desc": "Tertullian's brilliant juridical argument that heretics have no legal standing to use Scripture — the apostolic churches possess the faith; heretics are trespassers. Foundational for the concept of tradition.",
+    "html_url": "tertullian-prescription.html"
   },
   {
     "id": "tertullian-against-marcion",
-    "html_url": "tertullian-against-marcion.html",
     "abbrev": "TertM",
     "title": "Against Marcion — Books IV–V",
     "year": 207,
@@ -1249,15 +1303,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Tertullian",
-    "desc": "Tertullian's five-book refutation of Marcion's dualist gospel and Pauline canon. Book IV is the earliest extended Latin commentary on Luke; Book V defends Paul's epistles against Marcion's mutilations. Tr. Peter Holmes, ANF vol. 3 (1885).",
     "series": "tertullian",
     "series_title": "Works of Tertullian",
     "volume": 3,
-    "volume_label": "Against Marcion"
+    "volume_label": "Against Marcion",
+    "totalSections": 64,
+    "desc": "Tertullian's five-book refutation of Marcion's dualist gospel and Pauline canon. Book IV is the earliest extended Latin commentary on Luke; Book V defends Paul's epistles against Marcion's mutilations. Tr. Peter Holmes, ANF vol. 3 (1885).",
+    "html_url": "tertullian-against-marcion.html"
   },
   {
     "id": "origen-against-celsus",
-    "html_url": "origen-against-celsus.html",
     "abbrev": "OriC",
     "title": "Against Celsus",
     "year": 248,
@@ -1265,15 +1320,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Origen",
-    "desc": "Eight books answering Celsus's comprehensive attack on Christianity — the most extensive and systematic early Christian apologetic, covering history, philosophy, Scripture, miracles, and the nature of God.",
     "series": "origen",
     "series_title": "Works of Origen",
     "volume": 1,
-    "volume_label": "Against Celsus"
+    "volume_label": "Against Celsus",
+    "totalSections": 9,
+    "desc": "Eight books answering Celsus's comprehensive attack on Christianity — the most extensive and systematic early Christian apologetic, covering history, philosophy, Scripture, miracles, and the nature of God.",
+    "html_url": "origen-against-celsus.html"
   },
   {
     "id": "cyprian-on-unity",
-    "html_url": "cyprian-on-unity.html",
     "abbrev": "CypU",
     "title": "On the Unity of the Church",
     "year": 251,
@@ -1281,15 +1337,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Cyprian of Carthage",
-    "desc": "\"He cannot have God for his father who has not the Church for his mother\" — the foundational treatise on ecclesiology, written during the Novatianist schism, arguing that the one Church is the body of Christ.",
     "series": "cyprian",
     "series_title": "Works of Cyprian of Carthage",
     "volume": 1,
-    "volume_label": "On the Unity of the Church"
+    "volume_label": "On the Unity of the Church",
+    "totalSections": 1,
+    "desc": "\"He cannot have God for his father who has not the Church for his mother\" — the foundational treatise on ecclesiology, written during the Novatianist schism, arguing that the one Church is the body of Christ.",
+    "html_url": "cyprian-on-unity.html"
   },
   {
     "id": "cyprian-on-the-lapsed",
-    "html_url": "cyprian-on-the-lapsed.html",
     "abbrev": "CypL",
     "title": "On the Lapsed",
     "year": 251,
@@ -1297,15 +1354,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Cyprian of Carthage",
-    "desc": "On the pastoral handling of those who lapsed during the Decian persecution — repentance, discipline, and the mercy of the Church toward those who fell and wish to return.",
     "series": "cyprian",
     "series_title": "Works of Cyprian of Carthage",
     "volume": 2,
-    "volume_label": "On the Lapsed"
+    "volume_label": "On the Lapsed",
+    "totalSections": 1,
+    "desc": "On the pastoral handling of those who lapsed during the Decian persecution — repentance, discipline, and the mercy of the Church toward those who fell and wish to return.",
+    "html_url": "cyprian-on-the-lapsed.html"
   },
   {
     "id": "athanasius-on-incarnation",
-    "html_url": "athanasius-on-incarnation.html",
     "abbrev": "AthI",
     "title": "On the Incarnation",
     "year": 318,
@@ -1313,15 +1371,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Athanasius of Alexandria",
-    "desc": "\"He became what we are that He might make us what He is\" — the young Athanasius's masterwork on why the Word became flesh, the nature of the Atonement, and the proof of the Resurrection. C.S. Lewis called it a masterpiece.",
     "series": "athanasius",
     "series_title": "Works of Athanasius",
     "volume": 1,
-    "volume_label": "On the Incarnation"
+    "volume_label": "On the Incarnation",
+    "totalSections": 2,
+    "desc": "\"He became what we are that He might make us what He is\" — the young Athanasius's masterwork on why the Word became flesh, the nature of the Atonement, and the proof of the Resurrection. C.S. Lewis called it a masterpiece.",
+    "html_url": "athanasius-on-incarnation.html"
   },
   {
     "id": "athanasius-life-of-antony",
-    "html_url": "athanasius-life-of-antony.html",
     "abbrev": "AthL",
     "title": "Life of Antony",
     "year": 360,
@@ -1329,15 +1388,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Athanasius of Alexandria",
-    "desc": "The biography of St. Antony of Egypt that launched Christian monasticism — his combat with demons, his counsel to monks, and his long life of desert contemplation as a mirror of the spiritual warfare every Christian faces.",
     "series": "athanasius",
     "series_title": "Works of Athanasius",
     "volume": 2,
-    "volume_label": "Life of Antony"
+    "volume_label": "Life of Antony",
+    "totalSections": 11,
+    "desc": "The biography of St. Antony of Egypt that launched Christian monasticism — his combat with demons, his counsel to monks, and his long life of desert contemplation as a mirror of the spiritual warfare every Christian faces.",
+    "html_url": "athanasius-life-of-antony.html"
   },
   {
     "id": "gregory-nazianzus-orations",
-    "html_url": "gregory-nazianzus-orations.html",
     "abbrev": "GNaO",
     "title": "Orations of Gregory of Nazianzus",
     "year": 380,
@@ -1345,15 +1405,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Gregory of Nazianzus",
-    "desc": "The complete surviving orations including the Five Theological Orations (27–31) on the incomprehensibility of God, the eternal generation of the Son, and the full deity of the Spirit — the works that earned him the title \"The Theologian.\"",
     "series": "gregory-nazianzus",
     "series_title": "Works of Gregory of Nazianzus",
     "volume": 2,
-    "volume_label": "Complete Orations"
+    "volume_label": "Complete Orations",
+    "totalSections": 25,
+    "desc": "The complete surviving orations including the Five Theological Orations (27–31) on the incomprehensibility of God, the eternal generation of the Son, and the full deity of the Spirit — the works that earned him the title \"The Theologian.\"",
+    "html_url": "gregory-nazianzus-orations.html"
   },
   {
     "id": "gregory-nyssa-great-catechism",
-    "html_url": "gregory-nyssa-great-catechism.html",
     "abbrev": "GNyC",
     "title": "The Great Catechism",
     "year": 385,
@@ -1361,11 +1422,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Gregory of Nyssa",
-    "desc": "A systematic apologetic theology — the Trinity, creation and the fall, the Incarnation and Atonement, baptism, and the Eucharist — written as a manual for catechists converting pagans, Jews, and heretics."
+    "totalSections": 38,
+    "desc": "A systematic apologetic theology — the Trinity, creation and the fall, the Incarnation and Atonement, baptism, and the Eucharist — written as a manual for catechists converting pagans, Jews, and heretics.",
+    "html_url": "gregory-nyssa-great-catechism.html"
   },
   {
     "id": "cyril-catechetical-lectures",
-    "html_url": "cyril-catechetical-lectures.html",
     "abbrev": "CyrC",
     "title": "Catechetical Lectures",
     "year": 350,
@@ -1373,11 +1435,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Cyril of Jerusalem",
-    "desc": "24 lectures delivered to candidates for baptism — a systematic introduction to the faith through the Creed, Scripture, the sacraments, and the Holy Spirit. The most complete surviving example of 4th-century catechesis."
+    "totalSections": 39,
+    "desc": "24 lectures delivered to candidates for baptism — a systematic introduction to the faith through the Creed, Scripture, the sacraments, and the Holy Spirit. The most complete surviving example of 4th-century catechesis.",
+    "html_url": "cyril-catechetical-lectures.html"
   },
   {
     "id": "ambrose-on-duties",
-    "html_url": "ambrose-on-duties.html",
     "abbrev": "AmbD",
     "title": "On the Duties of the Clergy",
     "year": 391,
@@ -1385,11 +1448,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Ambrose of Milan",
-    "desc": "Three books on clerical ethics modeled on Cicero's De Officiis but radically Christianized — the four cardinal virtues, true honor, charity as the highest good, and the example of the patriarchs and Christ."
+    "totalSections": 104,
+    "desc": "Three books on clerical ethics modeled on Cicero's De Officiis but radically Christianized — the four cardinal virtues, true honor, charity as the highest good, and the example of the patriarchs and Christ.",
+    "html_url": "ambrose-on-duties.html"
   },
   {
     "id": "vincent-of-lerins-commonitory",
-    "html_url": "vincent-of-lerins-commonitory.html",
     "abbrev": "VinC",
     "title": "The Commonitory",
     "year": 434,
@@ -1397,12 +1461,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Vincent of Lerins",
+    "totalSections": 8,
     "desc": "The \"Vincentian Canon\" — that true Catholic faith is what has been believed \"everywhere, always, and by all.\" A concise guide to distinguishing orthodox development of doctrine from heretical innovation.",
-    "totalSections": 8
+    "html_url": "vincent-of-lerins-commonitory.html"
   },
   {
     "id": "augustine-city-of-god",
-    "html_url": "augustine-city-of-god.html",
     "abbrev": "AugCG",
     "title": "The City of God",
     "year": 426,
@@ -1410,15 +1474,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "desc": "22 books written in the wake of Rome's sack — demolishing pagan religion, tracing the two cities (love of God vs. love of self) through all history, and culminating in the eternal Sabbath of the City of God.",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 2,
-    "volume_label": "City of God"
+    "volume_label": "City of God",
+    "totalSections": 5,
+    "desc": "22 books written in the wake of Rome's sack — demolishing pagan religion, tracing the two cities (love of God vs. love of self) through all history, and culminating in the eternal Sabbath of the City of God.",
+    "html_url": "augustine-city-of-god.html"
   },
   {
     "id": "augustine-on-trinity",
-    "html_url": "augustine-on-trinity.html",
     "abbrev": "AugT",
     "title": "On the Trinity",
     "year": 419,
@@ -1426,15 +1491,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "desc": "15 books — the first seven establishing Trinitarian doctrine from Scripture, the remaining eight exploring psychological analogies of the Trinity in memory, understanding, and will. Augustine's greatest speculative work.",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 3,
-    "volume_label": "On the Trinity"
+    "volume_label": "On the Trinity",
+    "totalSections": 4,
+    "desc": "15 books — the first seven establishing Trinitarian doctrine from Scripture, the remaining eight exploring psychological analogies of the Trinity in memory, understanding, and will. Augustine's greatest speculative work.",
+    "html_url": "augustine-on-trinity.html"
   },
   {
     "id": "augustine-on-christian-doctrine",
-    "html_url": "augustine-on-christian-doctrine.html",
     "abbrev": "AugD",
     "title": "On Christian Doctrine",
     "year": 397,
@@ -1442,15 +1508,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "desc": "The foundational text of Christian hermeneutics — how to read Scripture, the distinction between signs and things, the primacy of love in interpretation, and the cultivation of wisdom and eloquence for preaching.",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 4,
-    "volume_label": "On Christian Doctrine"
+    "volume_label": "On Christian Doctrine",
+    "totalSections": 4,
+    "desc": "The foundational text of Christian hermeneutics — how to read Scripture, the distinction between signs and things, the primacy of love in interpretation, and the cultivation of wisdom and eloquence for preaching.",
+    "html_url": "augustine-on-christian-doctrine.html"
   },
   {
     "id": "augustine-enchiridion",
-    "html_url": "augustine-enchiridion.html",
     "abbrev": "AugE",
     "title": "Enchiridion (Faith, Hope, and Love)",
     "year": 421,
@@ -1458,16 +1525,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Augustine of Hippo",
-    "totalSections": 6,
-    "desc": "\"What should be believed, what hoped for, and what loved\" — Augustine's compact handbook of Christian doctrine organized around the three theological virtues: the Creed (faith), the Lord's Prayer (hope), and the two great commandments (love).",
     "series": "augustine",
     "series_title": "Works of Augustine",
     "volume": 5,
-    "volume_label": "Enchiridion"
+    "volume_label": "Enchiridion",
+    "totalSections": 6,
+    "desc": "\"What should be believed, what hoped for, and what loved\" — Augustine's compact handbook of Christian doctrine organized around the three theological virtues: the Creed (faith), the Lord's Prayer (hope), and the two great commandments (love).",
+    "html_url": "augustine-enchiridion.html"
   },
   {
     "id": "eusebius-church-history",
-    "html_url": "eusebius-church-history.html",
     "abbrev": "EusH",
     "title": "Ecclesiastical History",
     "year": 313,
@@ -1475,11 +1542,12 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Eusebius of Caesarea",
-    "desc": "10 books tracing the history of the Church from the apostles to Constantine — the succession of bishops, the martyrs, the heresies refuted, and the providential triumph of Christianity. The founding document of church history."
+    "totalSections": 3,
+    "desc": "10 books tracing the history of the Church from the apostles to Constantine — the succession of bishops, the martyrs, the heresies refuted, and the providential triumph of Christianity. The founding document of church history.",
+    "html_url": "eusebius-church-history.html"
   },
   {
     "id": "cassian-conferences",
-    "html_url": "cassian-conferences.html",
     "abbrev": "CasC",
     "title": "The Conferences",
     "year": 420,
@@ -1488,11 +1556,11 @@
     "era": "patristic",
     "author": "John Cassian",
     "totalSections": 25,
-    "desc": "24 recorded conversations with the Egyptian desert fathers on discretion, prayer, the eight deadly thoughts, friendship, and grace — the foundational text of Western monastic spirituality, deeply formative for Benedict of Nursia."
+    "desc": "24 recorded conversations with the Egyptian desert fathers on discretion, prayer, the eight deadly thoughts, friendship, and grace — the foundational text of Western monastic spirituality, deeply formative for Benedict of Nursia.",
+    "html_url": "cassian-conferences.html"
   },
   {
     "id": "leo-sermons",
-    "html_url": "leo-sermons.html",
     "abbrev": "LeoS",
     "title": "Sermons of Leo the Great",
     "year": 461,
@@ -1500,15 +1568,16 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Leo I of Rome",
-    "desc": "96 sermons on the Incarnation, the Lord's Prayer, Lent, the Passion, and Easter — a treasury of patristic preaching that shaped the Western liturgical year and the theology of Christ's two natures.",
     "series": "leo",
     "series_title": "Works of Leo the Great",
     "volume": 2,
-    "volume_label": "Sermons"
+    "volume_label": "Sermons",
+    "totalSections": 48,
+    "desc": "96 sermons on the Incarnation, the Lord's Prayer, Lent, the Passion, and Easter — a treasury of patristic preaching that shaped the Western liturgical year and the theology of Christ's two natures.",
+    "html_url": "leo-sermons.html"
   },
   {
     "id": "gregory-great-pastoral-rule",
-    "html_url": "gregory-great-pastoral-rule.html",
     "abbrev": "GrPR",
     "title": "The Book of Pastoral Rule",
     "year": 591,
@@ -1516,24 +1585,25 @@
     "tradition": "patristic",
     "era": "patristic",
     "author": "Gregory the Great",
+    "totalSections": 4,
     "desc": "Four parts on who should undertake pastoral office, the inner life of the shepherd, how to address the different conditions of hearers, and how to return to oneself after engagement with the world. Alfred the Great called it essential reading.",
-    "totalSections": 4
+    "html_url": "gregory-great-pastoral-rule.html"
   },
   {
     "id": "boethius-consolation",
-    "html_url": "boethius-consolation.html",
     "abbrev": "Boet",
     "title": "The Consolation of Philosophy",
     "year": 524,
     "type": "father",
-    "tradition": "roman-catholic",
+    "tradition": "patristic",
     "era": "medieval",
     "author": "Boethius",
-    "desc": "Written in prison awaiting execution — Lady Philosophy visits Boethius, argues against Fortune's wheel, and leads him through providence, free will, and the highest good to the vision of God as the true source of all happiness. The most read philosophical text of the Middle Ages."
+    "totalSections": 66,
+    "desc": "Written in prison awaiting execution — Lady Philosophy visits Boethius, argues against Fortune's wheel, and leads him through providence, free will, and the highest good to the vision of God as the true source of all happiness. The most read philosophical text of the Middle Ages.",
+    "html_url": "boethius-consolation.html"
   },
   {
     "id": "brother-lawrence-practice",
-    "html_url": "brother-lawrence-practice.html",
     "abbrev": "BroL",
     "title": "The Practice of the Presence of God",
     "year": 1692,
@@ -1541,11 +1611,12 @@
     "tradition": "roman-catholic",
     "era": "post-reformation",
     "author": "Brother Lawrence",
-    "desc": "Letters and conversations of a humble lay brother in a Paris monastery on cultivating unbroken awareness of God's presence in the midst of kitchen work and daily life. One of the most beloved short spiritual classics."
+    "totalSections": 4,
+    "desc": "Letters and conversations of a humble lay brother in a Paris monastery on cultivating unbroken awareness of God's presence in the midst of kitchen work and daily life. One of the most beloved short spiritual classics.",
+    "html_url": "brother-lawrence-practice.html"
   },
   {
     "id": "bunyan-holy-war",
-    "html_url": "bunyan-holy-war.html",
     "abbrev": "BunW",
     "title": "The Holy War",
     "year": 1682,
@@ -1553,15 +1624,16 @@
     "tradition": "baptist",
     "era": "post-reformation",
     "author": "John Bunyan",
-    "desc": "The allegory of Mansoul — its creation, fall to Diabolus, siege and redemption by Emmanuel, and the ongoing war for its streets and gates. Bunyan's second great allegory, often considered his most theological.",
     "series": "john-bunyan",
     "series_title": "Works of John Bunyan",
     "volume": 2,
-    "volume_label": "The Holy War"
+    "volume_label": "The Holy War",
+    "totalSections": 1,
+    "desc": "The allegory of Mansoul — its creation, fall to Diabolus, siege and redemption by Emmanuel, and the ongoing war for its streets and gates. Bunyan's second great allegory, often considered his most theological.",
+    "html_url": "bunyan-holy-war.html"
   },
   {
     "id": "bunyan-grace-abounding",
-    "html_url": "bunyan-grace-abounding.html",
     "abbrev": "BunGA",
     "title": "Grace Abounding to the Chief of Sinners",
     "year": 1666,
@@ -1569,15 +1641,16 @@
     "tradition": "baptist",
     "era": "post-reformation",
     "author": "John Bunyan",
-    "desc": "Bunyan's spiritual autobiography — years of spiritual torment, Satanic temptations, wrestling with Scripture, and the final assurance of grace \"abounding\" to the chief of sinners. The direct source from which Pilgrim's Progress grew.",
     "series": "john-bunyan",
     "series_title": "Works of John Bunyan",
     "volume": 3,
-    "volume_label": "Grace Abounding"
+    "volume_label": "Grace Abounding",
+    "totalSections": 4,
+    "desc": "Bunyan's spiritual autobiography — years of spiritual torment, Satanic temptations, wrestling with Scripture, and the final assurance of grace \"abounding\" to the chief of sinners. The direct source from which Pilgrim's Progress grew.",
+    "html_url": "bunyan-grace-abounding.html"
   },
   {
     "id": "calvin-institutes-book1",
-    "html_url": "calvin-institutes-book1.html",
     "abbrev": "Ins1",
     "title": "Institutes — Book I: Knowledge of God the Creator",
     "year": 1559,
@@ -1585,15 +1658,16 @@
     "tradition": "reformed",
     "era": "reformation",
     "author": "John Calvin",
-    "desc": "Book I of Calvin's Institutes — the knowledge of God and of ourselves, Scripture as the spectacles of faith, the Trinity, creation, providence, and angels. The opening of the most comprehensive work of Reformed theology.",
     "series": "calvin-institutes",
     "series_title": "Institutes of the Christian Religion",
     "volume": 1,
-    "volume_label": "Book I (Wikisource)"
+    "volume_label": "Book I (Wikisource)",
+    "totalSections": 1,
+    "desc": "Book I of Calvin's Institutes — the knowledge of God and of ourselves, Scripture as the spectacles of faith, the Trinity, creation, providence, and angels. The opening of the most comprehensive work of Reformed theology.",
+    "html_url": "calvin-institutes-book1.html"
   },
   {
     "id": "calvin-institutes-vol1",
-    "html_url": "calvin-institutes-vol1.html",
     "abbrev": "InsA",
     "title": "Institutes of the Christian Religion — Vol. I (Books I–II)",
     "year": 1559,
@@ -1601,15 +1675,16 @@
     "tradition": "reformed",
     "era": "reformation",
     "author": "John Calvin",
-    "desc": "Books I–II of the Institutes — the knowledge of God the Creator and Redeemer. The Trinity, Scripture, the fall, the law, the Mosaic economy, and the two natures of Christ.",
     "series": "calvin-institutes",
     "series_title": "Institutes of the Christian Religion",
     "volume": 2,
-    "volume_label": "Vol. I — Books I–II"
+    "volume_label": "Vol. I — Books I–II",
+    "totalSections": 55,
+    "desc": "Books I–II of the Institutes — the knowledge of God the Creator and Redeemer. The Trinity, Scripture, the fall, the law, the Mosaic economy, and the two natures of Christ.",
+    "html_url": "calvin-institutes-vol1.html"
   },
   {
     "id": "calvin-institutes-vol2",
-    "html_url": "calvin-institutes-vol2.html",
     "abbrev": "InsB",
     "title": "Institutes of the Christian Religion — Vol. II (Books III–IV)",
     "year": 1559,
@@ -1617,27 +1692,29 @@
     "tradition": "reformed",
     "era": "reformation",
     "author": "John Calvin",
-    "desc": "Books III–IV of the Institutes — the way we receive Christ's grace (faith, justification, sanctification, election) and the external means by which God invites us into the society of Christ (the Church, ministry, sacraments, civil government).",
     "series": "calvin-institutes",
     "series_title": "Institutes of the Christian Religion",
     "volume": 3,
-    "volume_label": "Vol. II — Books III–IV"
+    "volume_label": "Vol. II — Books III–IV",
+    "totalSections": 28,
+    "desc": "Books III–IV of the Institutes — the way we receive Christ's grace (faith, justification, sanctification, election) and the external means by which God invites us into the society of Christ (the Church, ministry, sacraments, civil government).",
+    "html_url": "calvin-institutes-vol2.html"
   },
   {
     "id": "fox-book-of-martyrs",
-    "html_url": "fox-book-of-martyrs.html",
     "abbrev": "FoxM",
     "title": "Fox's Book of Martyrs",
     "year": 1563,
     "type": "history",
-    "tradition": "reformed",
+    "tradition": "anglican",
     "era": "reformation",
     "author": "John Foxe",
-    "desc": "The great Protestant martyrology — from the early church through the Marian persecution in England, recording the sufferings of those who died for the Protestant faith. Hugely formative for Anglophone Protestant identity."
+    "totalSections": 25,
+    "desc": "The great Protestant martyrology — from the early church through the Marian persecution in England, recording the sufferings of those who died for the Protestant faith. Hugely formative for Anglophone Protestant identity.",
+    "html_url": "fox-book-of-martyrs.html"
   },
   {
     "id": "murray-ministry-of-intercession",
-    "html_url": "murray-ministry-of-intercession.html",
     "abbrev": "MurI",
     "title": "The Ministry of Intercession",
     "year": 1897,
@@ -1645,15 +1722,16 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "Andrew Murray",
-    "desc": "Murray's call to the church to recover the ministry of intercession — why the Church fails to pray, how to pray with power, and how every believer can become a channel of God's grace to the world through persistent intercession.",
     "series": "andrew-murray",
     "series_title": "Works of Andrew Murray",
     "volume": 3,
-    "volume_label": "Ministry of Intercession"
+    "volume_label": "Ministry of Intercession",
+    "totalSections": 18,
+    "desc": "Murray's call to the church to recover the ministry of intercession — why the Church fails to pray, how to pray with power, and how every believer can become a channel of God's grace to the world through persistent intercession.",
+    "html_url": "murray-ministry-of-intercession.html"
   },
   {
     "id": "murray-lord-teach-us-to-pray",
-    "html_url": "murray-lord-teach-us-to-pray.html",
     "abbrev": "MurL",
     "title": "Lord, Teach Us to Pray",
     "year": 1895,
@@ -1661,15 +1739,16 @@
     "tradition": "reformed",
     "era": "modern",
     "author": "Andrew Murray",
-    "desc": "Thirty-one meditations on the Lord's Prayer and the life of prayer — working through each petition to show how the Lord's Prayer is both a model of prayer and a school of the entire Christian life.",
     "series": "andrew-murray",
     "series_title": "Works of Andrew Murray",
     "volume": 4,
-    "volume_label": "Lord, Teach Us to Pray"
+    "volume_label": "Lord, Teach Us to Pray",
+    "totalSections": 1,
+    "desc": "Thirty-one meditations on the Lord's Prayer and the life of prayer — working through each petition to show how the Lord's Prayer is both a model of prayer and a school of the entire Christian life.",
+    "html_url": "murray-lord-teach-us-to-pray.html"
   },
   {
     "id": "watson-body-of-divinity-vol1",
-    "html_url": "watson-body-of-divinity-vol1.html",
     "abbrev": "Wat1",
     "title": "A Body of Divinity — Vol. I",
     "year": 1692,
@@ -1681,11 +1760,12 @@
     "series_title": "Works of Thomas Watson",
     "volume": 1,
     "volume_label": "A Body of Divinity — Vol. I",
-    "desc": "Watson's warm and clear exposition of the Westminster Shorter Catechism — God's nature and attributes, creation, the covenant of grace, sin, and the person of Christ."
+    "totalSections": 13,
+    "desc": "Watson's warm and clear exposition of the Westminster Shorter Catechism — God's nature and attributes, creation, the covenant of grace, sin, and the person of Christ.",
+    "html_url": "watson-body-of-divinity-vol1.html"
   },
   {
     "id": "aquinas-summa-part-i",
-    "html_url": "aquinas-summa-part-i.html",
     "abbrev": "STh1",
     "title": "Summa Theologica — Part I (Prima Pars)",
     "year": 1274,
@@ -1697,11 +1777,12 @@
     "series_title": "Summa Theologica",
     "volume": 1,
     "volume_label": "Part I — Prima Pars",
-    "desc": "Questions 1–119 — Sacred doctrine, the existence and nature of God, the Trinity, creation, angels, human nature, and divine governance."
+    "totalSections": 132,
+    "desc": "Questions 1–119 — Sacred doctrine, the existence and nature of God, the Trinity, creation, angels, human nature, and divine governance.",
+    "html_url": "aquinas-summa-part-i.html"
   },
   {
     "id": "aquinas-summa-part-i-ii",
-    "html_url": "aquinas-summa-part-i-ii.html",
     "abbrev": "STh2",
     "title": "Summa Theologica — Part I–II (Prima Secundae)",
     "year": 1274,
@@ -1713,11 +1794,12 @@
     "series_title": "Summa Theologica",
     "volume": 2,
     "volume_label": "Part I–II — Prima Secundae",
-    "desc": "Questions 1–114 — The last end of man, human acts, the passions, habits and virtue, law (eternal, natural, human, divine), and the grace of God."
+    "totalSections": 122,
+    "desc": "Questions 1–114 — The last end of man, human acts, the passions, habits and virtue, law (eternal, natural, human, divine), and the grace of God.",
+    "html_url": "aquinas-summa-part-i-ii.html"
   },
   {
     "id": "aquinas-summa-part-ii-ii",
-    "html_url": "aquinas-summa-part-ii-ii.html",
     "abbrev": "STh3",
     "title": "Summa Theologica — Part II–II (Secunda Secundae)",
     "year": 1274,
@@ -1729,11 +1811,12 @@
     "series_title": "Summa Theologica",
     "volume": 3,
     "volume_label": "Part II–II — Secunda Secundae",
-    "desc": "Questions 1–189 — The three theological virtues (faith, hope, charity) and the four cardinal virtues (prudence, justice, fortitude, temperance), each examined alongside its opposing vices."
+    "totalSections": 198,
+    "desc": "Questions 1–189 — The three theological virtues (faith, hope, charity) and the four cardinal virtues (prudence, justice, fortitude, temperance), each examined alongside its opposing vices.",
+    "html_url": "aquinas-summa-part-ii-ii.html"
   },
   {
     "id": "aquinas-summa-part-iii",
-    "html_url": "aquinas-summa-part-iii.html",
     "abbrev": "STh4",
     "title": "Summa Theologica — Part III (Tertia Pars)",
     "year": 1274,
@@ -1745,11 +1828,12 @@
     "series_title": "Summa Theologica",
     "volume": 4,
     "volume_label": "Part III — Tertia Pars",
-    "desc": "Questions 1–90 plus the Supplement — The Incarnation, life of Christ, the sacraments, and the last things. Left incomplete at Aquinas's death."
+    "totalSections": 98,
+    "desc": "Questions 1–90 plus the Supplement — The Incarnation, life of Christ, the sacraments, and the last things. Left incomplete at Aquinas's death.",
+    "html_url": "aquinas-summa-part-iii.html"
   },
   {
     "id": "origen-de-principiis",
-    "html_url": "origen-de-principiis.html",
     "abbrev": "OriD",
     "title": "On First Principles (De Principiis)",
     "year": 225,
@@ -1761,11 +1845,12 @@
     "series_title": "Works of Origen",
     "volume": 2,
     "volume_label": "De Principiis",
-    "desc": "The first systematic Christian theology — four books on God and the Trinity, the soul and the world, free will and redemption, and the spiritual interpretation of Scripture."
+    "totalSections": 5,
+    "desc": "The first systematic Christian theology — four books on God and the Trinity, the soul and the world, free will and redemption, and the spiritual interpretation of Scripture.",
+    "html_url": "origen-de-principiis.html"
   },
   {
     "id": "chrysostom-homilies-acts",
-    "html_url": "chrysostom-homilies-acts.html",
     "abbrev": "ChryA",
     "title": "Homilies on the Acts of the Apostles",
     "year": 400,
@@ -1777,11 +1862,12 @@
     "series_title": "Works of Chrysostom",
     "volume": 2,
     "volume_label": "Homilies on Acts",
-    "desc": "55 homilies on the missionary expansion of the Church — rich in practical exhortation on prayer, almsgiving, unity, and bold witness to the resurrection."
+    "totalSections": 55,
+    "desc": "55 homilies on the missionary expansion of the Church — rich in practical exhortation on prayer, almsgiving, unity, and bold witness to the resurrection.",
+    "html_url": "chrysostom-homilies-acts.html"
   },
   {
     "id": "edwards-religious-affections",
-    "html_url": "edwards-religious-affections.html",
     "abbrev": "EdwR",
     "title": "Religious Affections",
     "year": 1746,
@@ -1793,11 +1879,12 @@
     "series_title": "Works of Jonathan Edwards",
     "volume": 2,
     "volume_label": "Religious Affections",
-    "desc": "Edwards's masterwork on the nature of genuine religion — twelve unreliable signs vs. the twelve reliable marks of truly gracious and holy affections."
+    "totalSections": 3,
+    "desc": "Edwards's masterwork on the nature of genuine religion — twelve unreliable signs vs. the twelve reliable marks of truly gracious and holy affections.",
+    "html_url": "edwards-religious-affections.html"
   },
   {
     "id": "edwards-freedom-of-will",
-    "html_url": "edwards-freedom-of-will.html",
     "abbrev": "EdwF",
     "title": "Freedom of the Will",
     "year": 1754,
@@ -1809,7 +1896,9 @@
     "series_title": "Works of Jonathan Edwards",
     "volume": 3,
     "volume_label": "Freedom of the Will",
-    "desc": "The most rigorous philosophical defence of Calvinist determinism in English — arguing that moral necessity is compatible with freedom and that God's sovereignty over the will is essential to all true virtue."
+    "totalSections": 6,
+    "desc": "The most rigorous philosophical defence of Calvinist determinism in English — arguing that moral necessity is compatible with freedom and that God's sovereignty over the will is essential to all true virtue.",
+    "html_url": "edwards-freedom-of-will.html"
   },
   {
     "id": "francis-of-assisi-writings",
@@ -1821,8 +1910,8 @@
     "era": "medieval",
     "author": "Francis of Assisi",
     "totalSections": 3,
-    "html_url": "francis-of-assisi-writings.html",
-    "desc": "The Canticle of the Sun, selected Admonitions, and the Testament — the personal writings of the Poverello: praise, poverty, and the love of all creatures."
+    "desc": "The Canticle of the Sun, selected Admonitions, and the Testament — the personal writings of the Poverello: praise, poverty, and the love of all creatures.",
+    "html_url": "francis-of-assisi-writings.html"
   },
   {
     "id": "julian-revelations",
@@ -1834,8 +1923,8 @@
     "era": "medieval",
     "author": "Julian of Norwich",
     "totalSections": 13,
-    "html_url": "julian-revelations.html",
-    "desc": "\"All shall be well\" — 86 chapters of mystical theology, the first book written in English by a woman: divine love, the hazelnut, the lord and the servant, and the motherhood of God."
+    "desc": "\"All shall be well\" — 86 chapters of mystical theology, the first book written in English by a woman: divine love, the hazelnut, the lord and the servant, and the motherhood of God.",
+    "html_url": "julian-revelations.html"
   },
   {
     "id": "ignatius-spiritual-exercises",
@@ -1846,9 +1935,9 @@
     "tradition": "roman-catholic",
     "era": "reformation",
     "author": "Ignatius of Loyola",
-    "totalSections": 4,
-    "html_url": "ignatius-spiritual-exercises.html",
-    "desc": "The four-week retreat program that formed the Jesuits — meditation on sin, the life of Christ, election, and the Contemplation to Attain Love."
+    "totalSections": 2,
+    "desc": "The four-week retreat program that formed the Jesuits — meditation on sin, the life of Christ, election, and the Contemplation to Attain Love.",
+    "html_url": "ignatius-spiritual-exercises.html"
   },
   {
     "id": "william-law-serious-call",
@@ -1859,9 +1948,9 @@
     "tradition": "anglican",
     "era": "modern",
     "author": "William Law",
-    "totalSections": 3,
-    "html_url": "william-law-serious-call.html",
-    "desc": "The book that converted John Wesley and moved C.S. Lewis — bringing every hour and occupation under the rule of devotion to God."
+    "totalSections": 20,
+    "desc": "The book that converted John Wesley and moved C.S. Lewis — bringing every hour and occupation under the rule of devotion to God.",
+    "html_url": "william-law-serious-call.html"
   },
   {
     "id": "luther-bondage-of-will",
@@ -1872,17 +1961,16 @@
     "tradition": "lutheran",
     "era": "reformation",
     "author": "Martin Luther",
-    "totalSections": 4,
-    "html_url": "luther-bondage-of-will.html",
     "series": "luther",
     "series_title": "Works of Martin Luther",
     "volume": 5,
     "volume_label": "Bondage of the Will",
-    "desc": "Luther's reply to Erasmus: apart from grace the will is bound to sin; salvation is entirely of God. The book Luther himself considered his most important."
+    "totalSections": 3,
+    "desc": "Luther's reply to Erasmus: apart from grace the will is bound to sin; salvation is entirely of God. The book Luther himself considered his most important.",
+    "html_url": "luther-bondage-of-will.html"
   },
   {
     "id": "luther-commentary-galatians",
-    "html_url": "luther-commentary-galatians.html",
     "abbrev": "LutG",
     "title": "Commentary on Galatians",
     "year": 1519,
@@ -1894,7 +1982,9 @@
     "series_title": "Works of Martin Luther",
     "volume": 4,
     "volume_label": "Commentary on Galatians",
-    "desc": "Luther’s verse-by-verse exposition of Galatians — his most-read commentary, where he identifies Paul’s doctrine of justification by faith alone as the heart of the Gospel."
+    "totalSections": 6,
+    "desc": "Luther’s verse-by-verse exposition of Galatians — his most-read commentary, where he identifies Paul’s doctrine of justification by faith alone as the heart of the Gospel.",
+    "html_url": "luther-commentary-galatians.html"
   },
   {
     "id": "whitefield-sermons",
@@ -1905,9 +1995,9 @@
     "tradition": "methodist",
     "era": "modern",
     "author": "George Whitefield",
-    "totalSections": 2,
-    "html_url": "whitefield-sermons.html",
-    "desc": "Five sermons from the preacher of the Great Awakening — imputed righteousness, the new birth, walking with God, and the danger of almost believing."
+    "totalSections": 7,
+    "desc": "Five sermons from the preacher of the Great Awakening — imputed righteousness, the new birth, walking with God, and the danger of almost believing.",
+    "html_url": "whitefield-sermons.html"
   },
   {
     "id": "baxter-reformed-pastor",
@@ -1918,9 +2008,9 @@
     "tradition": "reformed",
     "era": "post-reformation",
     "author": "Richard Baxter",
-    "totalSections": 4,
-    "html_url": "baxter-reformed-pastor.html",
-    "desc": "The Puritan classic on pastoral ministry — overseeing yourself before your flock; diligent catechizing and personal visitation as the heart of the pastor's work."
+    "totalSections": 5,
+    "desc": "The Puritan classic on pastoral ministry — overseeing yourself before your flock; diligent catechizing and personal visitation as the heart of the pastor's work.",
+    "html_url": "baxter-reformed-pastor.html"
   },
   {
     "id": "benedict-rule",
@@ -1928,12 +2018,12 @@
     "title": "The Rule of St. Benedict",
     "year": 530,
     "type": "liturgy",
-    "tradition": "roman-catholic",
+    "tradition": "patristic",
     "era": "patristic",
     "author": "Benedict of Nursia",
-    "totalSections": 3,
-    "html_url": "benedict-rule.html",
-    "desc": "The foundational rule of Western monasticism — governing prayer, work, humility, and community life with extraordinary wisdom. Followed continuously for 1,500 years."
+    "totalSections": 49,
+    "desc": "The foundational rule of Western monasticism — governing prayer, work, humility, and community life with extraordinary wisdom. Followed continuously for 1,500 years.",
+    "html_url": "benedict-rule.html"
   },
   {
     "id": "pseudo-dionysius-works",
@@ -1945,8 +2035,8 @@
     "era": "patristic",
     "author": "Pseudo-Dionysius the Areopagite",
     "totalSections": 3,
-    "html_url": "pseudo-dionysius-works.html",
-    "desc": "The Celestial Hierarchy, Divine Names, and Ecclesiastical Hierarchy — foundational for all Christian mysticism East and West, profoundly shaping Aquinas, Eckhart, and hesychasm."
+    "desc": "The Celestial Hierarchy, Divine Names, and Ecclesiastical Hierarchy — foundational for all Christian mysticism East and West, profoundly shaping Aquinas, Eckhart, and hesychasm.",
+    "html_url": "pseudo-dionysius-works.html"
   },
   {
     "id": "cloud-of-unknowing",
@@ -1956,9 +2046,9 @@
     "type": "devotional",
     "tradition": "roman-catholic",
     "era": "medieval",
-    "totalSections": 2,
-    "html_url": "cloud-of-unknowing.html",
-    "desc": "Anonymous 14th-century English apophatic mysticism — contemplating God not through ideas but through love alone, in the cloud where all thought must cease."
+    "totalSections": 24,
+    "desc": "Anonymous 14th-century English apophatic mysticism — contemplating God not through ideas but through love alone, in the cloud where all thought must cease.",
+    "html_url": "cloud-of-unknowing.html"
   },
   {
     "id": "catherine-dialogue",
@@ -1969,9 +2059,9 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Catherine of Siena",
-    "totalSections": 3,
-    "html_url": "catherine-dialogue.html",
-    "desc": "Dictated in ecstasy — Catherine's dialogue with God the Father on discretion, prayer, the Three Stairs of the soul, and divine providence. Doctor of the Church."
+    "totalSections": 4,
+    "desc": "Dictated in ecstasy — Catherine's dialogue with God the Father on discretion, prayer, the Three Stairs of the soul, and divine providence. Doctor of the Church.",
+    "html_url": "catherine-dialogue.html"
   },
   {
     "id": "meister-eckhart-sermons",
@@ -1982,9 +2072,9 @@
     "tradition": "roman-catholic",
     "era": "medieval",
     "author": "Meister Eckhart",
-    "totalSections": 1,
-    "html_url": "meister-eckhart-sermons.html",
-    "desc": "German Dominican sermons on the birth of the Word in the soul, detachment, and the ground of being — the most radical and influential of the medieval German mystics."
+    "totalSections": 5,
+    "desc": "German Dominican sermons on the birth of the Word in the soul, detachment, and the ground of being — the most radical and influential of the medieval German mystics.",
+    "html_url": "meister-eckhart-sermons.html"
   },
   {
     "id": "taylor-holy-living",
@@ -1995,8 +2085,937 @@
     "tradition": "anglican",
     "era": "post-reformation",
     "author": "Jeremy Taylor",
+    "totalSections": 13,
+    "desc": "The greatest Anglican devotional classic — means of holy living, sobriety, justice, and religion in daily life, with rules and prayers for ordinary Christian existence.",
+    "html_url": "taylor-holy-living.html"
+  },
+  {
+    "id": "aristides-apology",
+    "abbrev": "ArAp",
+    "title": "Apology of Aristides",
+    "year": 140,
+    "type": "apologetics",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Aristides of Athens",
+    "totalSections": 2,
+    "desc": "One of the earliest surviving Christian apologies — addressed to Emperor Hadrian, arguing from creation and moral order that the Christians alone worship the true God, superior to Greek, Chaldean, Egyptian, and Jewish religion.",
+    "html_url": "aristides-apology.html"
+  },
+  {
+    "id": "theophilus-autolycus",
+    "abbrev": "TheophA",
+    "title": "To Autolycus",
+    "year": 180,
+    "type": "father",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Theophilus of Antioch",
     "totalSections": 3,
-    "html_url": "taylor-holy-living.html",
-    "desc": "The greatest Anglican devotional classic — means of holy living, sobriety, justice, and religion in daily life, with rules and prayers for ordinary Christian existence."
+    "desc": "Three books addressed to the pagan Autolycus — the earliest surviving Christian apology to a named individual. Theophilus argues for the existence and nature of God from creation, defends Scripture against pagan mythology, and demonstrates the moral superiority of Christian teaching. Contains the first recorded use of the word \"Trinity\" (τριάς) in Christian literature.",
+    "html_url": "theophilus-autolycus.html"
+  },
+  {
+    "id": "minucius-felix-octavius",
+    "abbrev": "Oct",
+    "title": "The Octavius",
+    "year": 200,
+    "type": "apologetics",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Minucius Felix",
+    "totalSections": 2,
+    "desc": "The most rhetorically polished early Latin apology — a Ciceronian dialogue between the pagan Caecilius and the Christian Octavius, defending monotheism, Christian morality, and the resurrection against pagan charges of atheism and immorality.",
+    "html_url": "minucius-felix-octavius.html"
+  },
+  {
+    "id": "constantinople-ii",
+    "abbrev": "CP553",
+    "title": "Council of Constantinople II",
+    "year": 553,
+    "type": "council",
+    "tradition": "ecumenical",
+    "era": "patristic",
+    "totalSections": 2,
+    "desc": "The Fifth Ecumenical Council (553) — condemned the Three Chapters (writings of Theodore of Mopsuestia, Theodoret, and Ibas) as implicitly Nestorian; issued fourteen anathemas reaffirming the hypostatic union."
+  },
+  {
+    "id": "constantinople-iii",
+    "abbrev": "CP681",
+    "title": "Council of Constantinople III",
+    "year": 681,
+    "type": "council",
+    "tradition": "ecumenical",
+    "era": "patristic",
+    "totalSections": 2,
+    "desc": "The Sixth Ecumenical Council (680-681) — condemned monothelitism by defining that Christ has two natural wills and two natural operations, the human will subject to the divine; anathematized Pope Honorius among others."
+  },
+  {
+    "id": "nicaea-ii",
+    "abbrev": "Nic787",
+    "title": "Council of Nicaea II",
+    "year": 787,
+    "type": "council",
+    "tradition": "ecumenical",
+    "era": "patristic",
+    "totalSections": 3,
+    "desc": "The Seventh and last Ecumenical Council (787) — ended the first iconoclasm by defining that icons should receive honourable reverence (proskunesis) but not true worship (latreia), which belongs to God alone."
+  },
+  {
+    "id": "lateran-iv",
+    "abbrev": "Lat4",
+    "title": "Council of Lateran IV",
+    "year": 1215,
+    "type": "council",
+    "tradition": "roman-catholic",
+    "era": "medieval",
+    "totalSections": 3,
+    "desc": "The Fourth Lateran Council (1215), the most significant medieval council — defined transubstantiation (Canon 1), condemned Joachim of Fiore's trinitarianism (Canon 2), mandated annual confession and Easter communion (Canon 21)."
+  },
+  {
+    "id": "zwingli-true-false-religion",
+    "abbrev": "ZwinRel",
+    "title": "Commentary on True and False Religion",
+    "year": 1525,
+    "type": "father",
+    "tradition": "reformed",
+    "era": "reformation",
+    "author": "Ulrich Zwingli",
+    "totalSections": 9,
+    "desc": "Zwingli's most comprehensive theological work — 29 chapters covering God, man, faith, the church, the sacraments, prayer, and purgatory. The pioneering Protestant systematic theology (1525).",
+    "html_url": "zwingli-true-false-religion.html"
+  },
+  {
+    "id": "luther-german-mass",
+    "abbrev": "DtM",
+    "title": "German Mass",
+    "year": 1526,
+    "type": "liturgy",
+    "tradition": "lutheran",
+    "era": "reformation",
+    "author": "Martin Luther",
+    "totalSections": 4,
+    "desc": "Luther's German-language order of service (Deutsche Messe) — the liturgical counterpart to his catechisms, setting Sunday worship, daily offices, and the Lord's Supper in the vernacular.",
+    "html_url": "luther-german-mass.html"
+  },
+  {
+    "id": "tyndale-obedience",
+    "abbrev": "TynOb",
+    "title": "The Obedience of a Christian Man",
+    "year": 1528,
+    "type": "father",
+    "tradition": "anglican",
+    "era": "reformation",
+    "author": "William Tyndale",
+    "totalSections": 16,
+    "desc": "Tyndale's foundational manifesto on biblical authority, the duty of Christian rulers, and the right of all to read Scripture — foundational for the English Reformation.",
+    "html_url": "tyndale-obedience.html"
+  },
+  {
+    "id": "bullinger-decades",
+    "abbrev": "BullDec",
+    "title": "Decades (Selections: Decades I–II)",
+    "year": 1549,
+    "type": "sermon",
+    "tradition": "reformed",
+    "era": "reformation",
+    "author": "Heinrich Bullinger",
+    "totalSections": 20,
+    "desc": "The first twenty of Bullinger's fifty doctrinal sermons — the theological standard for the English church under Edward VI and Elizabeth I.",
+    "html_url": "bullinger-decades.html"
+  },
+  {
+    "id": "cranmer-defence",
+    "abbrev": "CranDef",
+    "title": "A Defence of the True and Catholic Doctrine of the Sacrament",
+    "year": 1550,
+    "type": "father",
+    "tradition": "anglican",
+    "era": "reformation",
+    "author": "Thomas Cranmer",
+    "totalSections": 5,
+    "desc": "Cranmer's five-book defence of Reformed eucharistic doctrine against transubstantiation — the foundational Anglican statement on the Lord's Supper.",
+    "html_url": "cranmer-defence.html"
+  },
+  {
+    "id": "trent-council",
+    "abbrev": "Trent",
+    "title": "Council of Trent",
+    "year": 1563,
+    "type": "council",
+    "tradition": "roman-catholic",
+    "era": "reformation",
+    "totalSections": 4,
+    "desc": "The Council of Trent (1545-1563), the Counter-Reformation council — defined Scripture and tradition as dual sources, original sin, justification (as internal renewal not imputed, against sola fide/sola scriptura), seven sacraments, purgatory, and indulgences."
+  },
+  {
+    "id": "westminster-directory",
+    "abbrev": "WDir",
+    "title": "Directory for Public Worship",
+    "year": 1645,
+    "type": "liturgy",
+    "tradition": "reformed",
+    "era": "reformation",
+    "totalSections": 8,
+    "desc": "The Westminster Assembly's order for Reformed public worship — prescribing prayer, Scripture reading, preaching, psalm-singing, baptism, the Lord's Supper, marriage, burial, fasting, and thanksgiving without imposing fixed forms.",
+    "html_url": "westminster-directory.html"
+  },
+  {
+    "id": "form-presbyterial-government",
+    "abbrev": "FPG",
+    "title": "Form of Presbyterial Church Government",
+    "year": 1645,
+    "type": "liturgy",
+    "tradition": "reformed",
+    "era": "reformation",
+    "totalSections": 6,
+    "desc": "The Westminster Assembly's polity document defining the offices of pastor, teacher, ruling elder, and deacon; congregational, classical, provincial, and national assemblies; ordination; and church discipline.",
+    "html_url": "form-presbyterial-government.html"
+  },
+  {
+    "id": "jerusalem-1672",
+    "abbrev": "Jer1672",
+    "title": "Confession of Dositheus (Council of Jerusalem)",
+    "year": 1672,
+    "type": "council",
+    "tradition": "orthodox",
+    "era": "reformation",
+    "totalSections": 3,
+    "desc": "The Synod of Jerusalem (1672) — Patriarch Dositheus's 18 Decrees responding to Calvinist influence in Orthodoxy; affirms free will in predestination, seven sacraments, transubstantiation in the Eucharist, intercession of saints, and prayers for the departed."
+  },
+  {
+    "id": "butler-analogy",
+    "abbrev": "ButAn",
+    "title": "The Analogy of Religion",
+    "year": 1736,
+    "type": "apologetics",
+    "tradition": "anglican",
+    "era": "modern",
+    "author": "Joseph Butler",
+    "totalSections": 22,
+    "desc": "The most influential 18th-century apologetic — Butler argues by analogy that the same objections raised against revealed religion apply equally to natural religion, making the honest doubter's position incoherent. Enormously influential on Newman and 19th-century Anglican thought.",
+    "edition": "Butler's text of 1736 (Advertisement, Introduction, Parts I–II, Dissertations), ed. Howard Malcolm (1860); the editor's introduction, outline and indexes are left out",
+    "source": "Project Gutenberg #53346",
+    "html_url": "butler-analogy.html"
+  },
+  {
+    "id": "brainerd-journal",
+    "abbrev": "BrainJ",
+    "title": "The Life of David Brainerd",
+    "year": 1749,
+    "type": "devotional",
+    "tradition": "reformed",
+    "era": "modern",
+    "author": "David Brainerd",
+    "totalSections": 14,
+    "desc": "Jonathan Edwards' edition of Brainerd's diary and missionary journal — spiritual anguish and deep prayer, pioneer work among Native Americans, and a life of total consecration that shaped Hudson Taylor, Jim Elliot, and a generation of missionaries.",
+    "html_url": "brainerd-journal.html"
+  },
+  {
+    "id": "carey-enquiry",
+    "abbrev": "CareyE",
+    "title": "An Enquiry into the Obligations of Christians",
+    "year": 1792,
+    "type": "father",
+    "tradition": "reformed",
+    "era": "modern",
+    "author": "William Carey",
+    "totalSections": 9,
+    "desc": "The founding document of the modern Protestant missions movement — Carey argues from the Great Commission that the obligation to evangelize the nations is permanent and binding, surveys the current state of the world, and calls for a missionary society.",
+    "html_url": "carey-enquiry.html"
+  },
+  {
+    "id": "paley-natural-theology",
+    "abbrev": "PalNT",
+    "title": "Natural Theology",
+    "year": 1802,
+    "type": "apologetics",
+    "tradition": "anglican",
+    "era": "modern",
+    "author": "William Paley",
+    "totalSections": 27,
+    "desc": "The classical design argument — the watchmaker analogy argues that the complexity of living organisms requires an intelligent designer, just as a watch found on a heath requires a watchmaker. Essential for understanding the apologetic tradition and Darwin's specific intellectual target.",
+    "html_url": "paley-natural-theology.html"
+  },
+  {
+    "id": "vatican-i",
+    "abbrev": "VatI",
+    "title": "Council of Vatican I",
+    "year": 1870,
+    "type": "council",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "totalSections": 3,
+    "desc": "The First Vatican Council (1869-1870) — Dei Filius defined the relationship between faith and reason, Scripture and tradition; Pastor Aeternus defined the primacy and ex cathedra infallibility of the Roman pontiff."
+  },
+  {
+    "id": "chesterton-heretics",
+    "abbrev": "Herit",
+    "title": "Heretics",
+    "year": 1905,
+    "type": "apologetics",
+    "tradition": "anglican",
+    "era": "modern",
+    "author": "G.K. Chesterton",
+    "series": "chesterton",
+    "series_title": "Works of G.K. Chesterton",
+    "volume": 3,
+    "volume_label": "Heretics",
+    "totalSections": 20,
+    "desc": "Chesterton's polemical precursor to Orthodoxy — twenty witty essays exposing the hidden heresies of leading modern thinkers (Shaw, Wells, Kipling, Whistler) and arguing that every practical man has a philosophy, whether he admits it or not.",
+    "html_url": "chesterton-heretics.html"
+  },
+  {
+    "id": "orr-christian-view",
+    "abbrev": "OrrCVGW",
+    "title": "The Christian View of God and the World",
+    "year": 1893,
+    "type": "father",
+    "tradition": "reformed",
+    "era": "modern",
+    "author": "James Orr",
+    "totalSections": 5,
+    "desc": "Nine Kerr Lectures presenting Christianity as a unified world-view against materialist and idealist alternatives — covering the theistic postulate, the nature of man and sin, the Incarnation, redemption, and human destiny. The most systematic conservative Reformed apologetic of the 19th century.",
+    "html_url": "orr-christian-view.html"
+  },
+  {
+    "id": "rerum-novarum",
+    "abbrev": "RN",
+    "title": "Rerum Novarum",
+    "year": 1891,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Leo XIII",
+    "totalSections": 5,
+    "desc": "On Capital and Labor — foundational Catholic social teaching defending private property, workers' rights, the family, and the proper role of the state; one of the most influential encyclicals.",
+    "html_url": "rerum-novarum.html"
+  },
+  {
+    "id": "providentissimus-deus",
+    "abbrev": "PD",
+    "title": "Providentissimus Deus",
+    "year": 1893,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Leo XIII",
+    "totalSections": 3,
+    "desc": "On the Study of Holy Scripture — calls for scholarly engagement with Scripture, defends its inerrancy, and establishes guidelines for Catholic biblical interpretation and seminary education.",
+    "html_url": "providentissimus-deus.html"
+  },
+  {
+    "id": "divino-afflante-spiritu",
+    "abbrev": "DAS",
+    "title": "Divino Afflante Spiritu",
+    "year": 1943,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Pius XII",
+    "totalSections": 5,
+    "desc": "On Promoting Biblical Studies — landmark encyclical opening Catholic scholarship to textual criticism and literary form analysis; widely called the 'Magna Carta of Catholic biblical scholarship.'",
+    "html_url": "divino-afflante-spiritu.html"
+  },
+  {
+    "id": "dei-verbum",
+    "abbrev": "DV",
+    "title": "Dei Verbum",
+    "year": 1965,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Second Vatican Council",
+    "totalSections": 7,
+    "desc": "Dogmatic Constitution on Divine Revelation — Vatican II's definitive statement on Scripture and Tradition, inspiration, inerrancy, biblical interpretation, and the role of Scripture in the Church.",
+    "html_url": "dei-verbum.html"
+  },
+  {
+    "id": "fides-et-ratio",
+    "abbrev": "FR",
+    "title": "Fides et Ratio",
+    "year": 1998,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope John Paul II",
+    "totalSections": 9,
+    "desc": "On the Relationship Between Faith and Reason — argues that faith and reason are complementary, critiques modern philosophical trends that undermine metaphysics, and calls for renewed philosophical engagement.",
+    "html_url": "fides-et-ratio.html"
+  },
+  {
+    "id": "aeterni-patris",
+    "abbrev": "AP",
+    "title": "Aeterni Patris",
+    "year": 1879,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Leo XIII",
+    "totalSections": 2,
+    "desc": "On the Restoration of Scholastic Philosophy — calls for the revival of Thomism as the Church's official philosophical framework; shaped Catholic intellectual life for decades.",
+    "html_url": "aeterni-patris.html"
+  },
+  {
+    "id": "humani-generis",
+    "abbrev": "HG",
+    "title": "Humani Generis",
+    "year": 1950,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Pius XII",
+    "totalSections": 2,
+    "desc": "Concerning Some False Opinions Threatening to Undermine the Foundations of Catholic Doctrine — addresses polygenism, evolution, biblical interpretation, and theological relativism.",
+    "html_url": "humani-generis.html"
+  },
+  {
+    "id": "deus-caritas-est",
+    "abbrev": "DCE",
+    "title": "Deus Caritas Est",
+    "year": 2005,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Benedict XVI",
+    "totalSections": 2,
+    "desc": "God Is Love — on the nature of Christian love (eros, philia, agape), grounded in Scripture and the theological tradition; accessible and highly readable.",
+    "html_url": "deus-caritas-est.html"
+  },
+  {
+    "id": "pascendi",
+    "abbrev": "Pasc",
+    "title": "Pascendi Dominici Gregis",
+    "year": 1907,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Pius X",
+    "totalSections": 6,
+    "desc": "On the Doctrines of the Modernists — describes, condemns, and prescribes remedies against theological modernism; historically significant for the 20th-century Catholic intellectual controversy.",
+    "html_url": "pascendi.html"
+  },
+  {
+    "id": "pacem-in-terris",
+    "abbrev": "PT",
+    "title": "Pacem in Terris",
+    "year": 1963,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope John XXIII",
+    "totalSections": 5,
+    "desc": "Peace on Earth — on peace and human rights; addressed to all people of good will, not only Catholics; identifies universal human rights grounded in natural law.",
+    "html_url": "pacem-in-terris.html"
+  },
+  {
+    "id": "spe-salvi",
+    "abbrev": "SS",
+    "title": "Spe Salvi",
+    "year": 2007,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Benedict XVI",
+    "totalSections": 6,
+    "desc": "On Christian Hope — explores the meaning of Christian hope from Scripture, the Fathers, and modern philosophy; treats eternal life, prayer, judgment, and Mary as Star of Hope.",
+    "html_url": "spe-salvi.html"
+  },
+  {
+    "id": "lumen-gentium",
+    "abbrev": "LG",
+    "title": "Lumen Gentium",
+    "year": 1964,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Second Vatican Council",
+    "totalSections": 8,
+    "desc": "Dogmatic Constitution on the Church - Vatican II's comprehensive teaching on the nature of the Church, the People of God, hierarchy, laity, universal call to holiness, and Mary.",
+    "html_url": "lumen-gentium.html"
+  },
+  {
+    "id": "gaudium-et-spes",
+    "abbrev": "GS",
+    "title": "Gaudium et Spes",
+    "year": 1965,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Second Vatican Council",
+    "totalSections": 10,
+    "desc": "Pastoral Constitution on the Church in the Modern World - addresses human dignity, culture, economic life, political community, and peace.",
+    "html_url": "gaudium-et-spes.html"
+  },
+  {
+    "id": "humanae-vitae",
+    "abbrev": "HV",
+    "title": "Humanae Vitae",
+    "year": 1968,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope Paul VI",
+    "totalSections": 3,
+    "desc": "On Human Life - affirms the Church's teaching on marriage and the regulation of birth; one of the most discussed encyclicals of the 20th century.",
+    "html_url": "humanae-vitae.html"
+  },
+  {
+    "id": "veritatis-splendor",
+    "abbrev": "VS",
+    "title": "Veritatis Splendor",
+    "year": 1993,
+    "type": "encyclical",
+    "tradition": "roman-catholic",
+    "era": "modern",
+    "author": "Pope John Paul II",
+    "totalSections": 5,
+    "desc": "The Splendor of Truth - on the foundations of Catholic moral teaching; addresses moral relativism, intrinsic evil, conscience, and the relationship between freedom and truth.",
+    "html_url": "veritatis-splendor.html"
+  },
+  {
+    "id": "book-of-common-prayer",
+    "abbrev": "BCP62",
+    "title": "Book of Common Prayer (1662)",
+    "year": 1662,
+    "type": "liturgy",
+    "tradition": "anglican",
+    "era": "post-reformation",
+    "author": "Church of England",
+    "totalSections": 4,
+    "desc": "The 1662 revision of the Church of England's liturgical standard — the most influential Protestant worship text in the English language. Included here: Morning Prayer, Evening Prayer, Holy Communion, and the Litany.",
+    "html_url": "book-of-common-prayer.html"
+  },
+  {
+    "id": "bcp-1662-ordinal",
+    "abbrev": "Ord",
+    "title": "Ordinal (1662)",
+    "year": 1662,
+    "type": "liturgy",
+    "tradition": "anglican",
+    "era": "modern",
+    "totalSections": 4,
+    "desc": "The Anglican rites for making Deacons, Ordering Priests, and Consecrating Bishops — the examination, laying on of hands, and charge as set out in the 1662 Book of Common Prayer.",
+    "html_url": "bcp-1662-ordinal.html"
+  },
+  {
+    "id": "apostolic-constitutions",
+    "abbrev": "ApCon",
+    "title": "Apostolic Constitutions",
+    "year": 380,
+    "type": "liturgy",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Unknown (attributed to Clement of Rome)",
+    "totalSections": 6,
+    "desc": "The most comprehensive early church order in eight books — prescribing conduct for the laity, clergy, widows, and orphans; addressing martyrdom, heresy, and schism; and culminating in the Eucharistic prayer, baptismal rites, ordination formularies, and 85 Apostolic Canons. The fullest window into 3rd–4th-century Christian worship and polity.",
+    "html_url": "apostolic-constitutions.html"
+  },
+  {
+    "id": "ignatius",
+    "abbrev": "Ign",
+    "title": "Ignatius of Antioch — Overview",
+    "year": 108,
+    "type": "father",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Ignatius of Antioch",
+    "totalSections": 4,
+    "desc": "Key passages from Ignatius' seven letters on Christ, the church, the Eucharist and martyrdom, each cited to the Apostolic Fathers.",
+    "textType": "overview"
+  },
+  {
+    "id": "origen-commentary-john",
+    "abbrev": "OriJn",
+    "title": "Commentary on the Gospel of John",
+    "year": 231,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Origen",
+    "totalSections": 144,
+    "desc": "The surviving books of Origen's great commentary on John, the first systematic commentary on a Gospel (ANF IX).",
+    "html_url": "origen-commentary-john.html"
+  },
+  {
+    "id": "origen-commentary-matthew",
+    "abbrev": "OriMt",
+    "title": "Commentary on Matthew",
+    "year": 246,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Origen",
+    "totalSections": 145,
+    "desc": "The surviving books of Origen's commentary on Matthew 13–22 (ANF IX).",
+    "html_url": "origen-commentary-matthew.html"
+  },
+  {
+    "id": "victorinus-commentary-revelation",
+    "abbrev": "VicR",
+    "title": "Commentary on the Apocalypse",
+    "year": 300,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Victorinus of Pettau",
+    "totalSections": 19,
+    "desc": "The oldest surviving Latin commentary on Revelation, by a bishop martyred under Diocletian (ANF VII).",
+    "html_url": "victorinus-commentary-revelation.html"
+  },
+  {
+    "id": "basil-hexaemeron",
+    "abbrev": "BasHx",
+    "title": "Hexaemeron",
+    "year": 370,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Basil of Caesarea",
+    "totalSections": 9,
+    "desc": "Nine Lenten homilies on the six days of creation, joining Genesis to the natural science of the day (NPNF II.8).",
+    "html_url": "basil-hexaemeron.html"
+  },
+  {
+    "id": "chrysostom-homilies-matthew",
+    "abbrev": "ChrMt",
+    "title": "Homilies on Matthew",
+    "year": 390,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 86,
+    "desc": "Ninety homilies preached at Antioch, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-matthew.html"
+  },
+  {
+    "id": "chrysostom-homilies-john",
+    "abbrev": "ChrJn",
+    "title": "Homilies on John",
+    "year": 391,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 88,
+    "desc": "Eighty-eight homilies preached at Antioch, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-john.html"
+  },
+  {
+    "id": "chrysostom-homilies-romans",
+    "abbrev": "ChrRo",
+    "title": "Homilies on Romans",
+    "year": 391,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 32,
+    "desc": "Thirty-two homilies, reckoned among his finest, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-romans.html"
+  },
+  {
+    "id": "chrysostom-homilies-corinthians",
+    "abbrev": "ChrCo",
+    "title": "Homilies on First and Second Corinthians",
+    "year": 392,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 74,
+    "desc": "Seventy-four homilies on both letters, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-corinthians.html"
+  },
+  {
+    "id": "chrysostom-commentary-galatians",
+    "abbrev": "ChrGa",
+    "title": "Commentary on Galatians",
+    "year": 395,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 6,
+    "desc": "Chrysostom's running commentary on Galatians (NPNF I.13).",
+    "html_url": "chrysostom-commentary-galatians.html"
+  },
+  {
+    "id": "chrysostom-homilies-ephesians",
+    "abbrev": "ChrEp",
+    "title": "Homilies on Ephesians",
+    "year": 397,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 24,
+    "desc": "Twenty-four homilies, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-ephesians.html"
+  },
+  {
+    "id": "chrysostom-homilies-philippians",
+    "abbrev": "ChrPh",
+    "title": "Homilies on Philippians",
+    "year": 399,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 15,
+    "desc": "Fifteen homilies, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-philippians.html"
+  },
+  {
+    "id": "chrysostom-homilies-colossians",
+    "abbrev": "ChrCl",
+    "title": "Homilies on Colossians",
+    "year": 399,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 12,
+    "desc": "Twelve homilies, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-colossians.html"
+  },
+  {
+    "id": "chrysostom-homilies-thessalonians",
+    "abbrev": "ChrTh",
+    "title": "Homilies on First and Second Thessalonians",
+    "year": 400,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 15,
+    "desc": "Sixteen homilies on both letters, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-thessalonians.html"
+  },
+  {
+    "id": "chrysostom-homilies-timothy-titus-philemon",
+    "abbrev": "ChrTi",
+    "title": "Homilies on Timothy, Titus and Philemon",
+    "year": 400,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 37,
+    "desc": "Homilies on the Pastoral Letters and Philemon, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-timothy-titus-philemon.html"
+  },
+  {
+    "id": "chrysostom-homilies-hebrews",
+    "abbrev": "ChrHb",
+    "title": "Homilies on Hebrews",
+    "year": 403,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "John Chrysostom",
+    "totalSections": 34,
+    "desc": "Thirty-four homilies, published after his death, verse by verse, with practical application (NPNF I).",
+    "html_url": "chrysostom-homilies-hebrews.html"
+  },
+  {
+    "id": "augustine-homilies-1john",
+    "abbrev": "Aug1J",
+    "title": "Homilies on the First Epistle of John",
+    "year": 407,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Augustine of Hippo",
+    "totalSections": 10,
+    "desc": "Ten Easter-week homilies on love — \"love, and do what you will\" (NPNF I.7).",
+    "html_url": "augustine-homilies-1john.html"
+  },
+  {
+    "id": "augustine-tractates-john",
+    "abbrev": "AugJn",
+    "title": "Tractates on the Gospel of John (Selections)",
+    "year": 416,
+    "type": "sermon",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Augustine of Hippo",
+    "totalSections": 124,
+    "desc": "Passages from each of Augustine's 124 sermons on John's Gospel (NPNF I.7); selections, not the complete tractates.",
+    "textType": "selections",
+    "html_url": "augustine-tractates-john.html"
+  },
+  {
+    "id": "augustine-expositions-psalms",
+    "abbrev": "AugPs",
+    "title": "Expositions on the Psalms",
+    "year": 420,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Augustine of Hippo",
+    "totalSections": 150,
+    "desc": "Augustine's sermons and expositions on all 150 Psalms, hearing in them the voice of Christ and of his Church (NPNF I.8).",
+    "html_url": "augustine-expositions-psalms.html"
+  },
+  {
+    "id": "cyril-commentary-luke",
+    "abbrev": "CyrLk",
+    "title": "Commentary on Luke",
+    "year": 430,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Cyril of Alexandria",
+    "totalSections": 132,
+    "desc": "Cyril's sermons through Luke's Gospel, preserved in Syriac (tr. R. Payne Smith, 1859).",
+    "html_url": "cyril-commentary-luke.html"
+  },
+  {
+    "id": "theodoret-commentary-romans",
+    "abbrev": "ThdR",
+    "title": "Commentary on Romans",
+    "year": 440,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Theodoret of Cyrrhus",
+    "totalSections": 16,
+    "desc": "The Antiochene reading of Romans, plain and historical, by the bishop of Cyrrhus (English translation of 1839).",
+    "html_url": "theodoret-commentary-romans.html"
+  },
+  {
+    "id": "gregory-morals-job",
+    "abbrev": "GrMJ",
+    "title": "Morals on the Book of Job (Selections)",
+    "year": 595,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "patristic",
+    "author": "Gregory the Great",
+    "totalSections": 32,
+    "desc": "From Gregory's vast commentary reading Job in its historical, allegorical and moral senses (Library of the Fathers, 1844–50); about a fifth of the whole.",
+    "textType": "selections",
+    "html_url": "gregory-morals-job.html"
+  },
+  {
+    "id": "bede-explanation-revelation",
+    "abbrev": "BedeR",
+    "title": "Explanation of the Apocalypse",
+    "year": 710,
+    "type": "commentary",
+    "tradition": "patristic",
+    "era": "medieval",
+    "author": "Bede",
+    "totalSections": 21,
+    "desc": "Bede's chapter-by-chapter reading of Revelation as the story of the Church from the apostles to the end (tr. Edward Marshall, 1878).",
+    "html_url": "bede-explanation-revelation.html"
+  },
+  {
+    "id": "luther-large-catechism",
+    "abbrev": "LutL",
+    "title": "Large Catechism",
+    "year": 1529,
+    "type": "catechism",
+    "tradition": "lutheran",
+    "era": "reformation",
+    "author": "Martin Luther",
+    "totalSections": 10,
+    "desc": "Luther's fuller exposition of the Commandments, Creed, Lord's Prayer and sacraments, written for pastors and heads of households (Bente and Dau, 1921).",
+    "html_url": "luther-large-catechism.html"
+  },
+  {
+    "id": "apology-augsburg-confession",
+    "abbrev": "ApAC",
+    "title": "Apology of the Augsburg Confession",
+    "year": 1531,
+    "type": "confession",
+    "tradition": "lutheran",
+    "era": "reformation",
+    "author": "Philip Melanchthon",
+    "totalSections": 12,
+    "desc": "Melanchthon's defence of the Augsburg Confession against the Roman Confutation, above all on justification by faith; part of the Book of Concord (Bente and Dau, 1921).",
+    "html_url": "apology-augsburg-confession.html"
+  },
+  {
+    "id": "gallican-confession",
+    "abbrev": "Gall",
+    "title": "French (Gallican) Confession",
+    "year": 1559,
+    "type": "confession",
+    "tradition": "reformed",
+    "era": "reformation",
+    "author": "John Calvin and Antoine de la Roche Chandieu",
+    "totalSections": 3,
+    "desc": "The confession of the French Reformed churches, from Calvin's draft, adopted at the first national synod in Paris, 1559 (Schaff, Creeds of Christendom III).",
+    "html_url": "gallican-confession.html"
+  },
+  {
+    "id": "scots-confession",
+    "abbrev": "Scot",
+    "title": "Scots Confession",
+    "year": 1560,
+    "type": "confession",
+    "tradition": "reformed",
+    "era": "reformation",
+    "author": "John Knox and others",
+    "totalSections": 26,
+    "desc": "Drawn up in four days by John Knox and five colleagues and ratified by the Scottish Parliament in 1560: the first confession of the Church of Scotland.",
+    "html_url": "scots-confession.html"
+  },
+  {
+    "id": "pascal-pensees",
+    "abbrev": "PasP",
+    "title": "Pensées",
+    "year": 1670,
+    "type": "apologetics",
+    "tradition": "roman-catholic",
+    "era": "post-reformation",
+    "author": "Blaise Pascal",
+    "totalSections": 21,
+    "desc": "The notes for Pascal's unfinished apology for Christianity: the wager, the misery and greatness of man, the hidden God (tr. W. F. Trotter, 1910).",
+    "html_url": "pascal-pensees.html"
+  },
+  {
+    "id": "methodist-articles-of-religion",
+    "abbrev": "MethA",
+    "title": "Methodist Articles of Religion",
+    "year": 1784,
+    "type": "confession",
+    "tradition": "methodist",
+    "era": "post-reformation",
+    "author": "John Wesley",
+    "totalSections": 25,
+    "desc": "Wesley's abridgment of the Thirty-Nine Articles to twenty-five, adopted by the Methodist Episcopal Church in America at the Christmas Conference of 1784.",
+    "edition": "The twenty-five Articles as adopted in 1784",
+    "source": "Schaff, The Creeds of Christendom, vol. III (1877), CCEL"
+  },
+  {
+    "id": "new-hampshire-confession",
+    "abbrev": "NHC",
+    "title": "New Hampshire Confession of Faith",
+    "year": 1833,
+    "type": "confession",
+    "tradition": "baptist",
+    "era": "modern",
+    "author": "New Hampshire Baptist Convention",
+    "totalSections": 18,
+    "desc": "A moderately Calvinistic Baptist confession of eighteen articles, widely adopted in America and the basis of later Southern Baptist statements; with its proof texts.",
+    "edition": "Text of 1833 with its proof texts",
+    "source": "Schaff, The Creeds of Christendom, vol. III (1877), CCEL"
+  },
+  {
+    "id": "abstract-of-principles",
+    "abbrev": "AbsP",
+    "title": "Abstract of Principles",
+    "year": 1858,
+    "type": "confession",
+    "tradition": "baptist",
+    "era": "modern",
+    "author": "Basil Manly Jr.",
+    "totalSections": 20,
+    "desc": "Twenty articles written for the founding of the Southern Baptist Theological Seminary (1858): a Reformed Baptist summary of the faith.",
+    "html_url": "abstract-of-principles.html"
   }
 ]

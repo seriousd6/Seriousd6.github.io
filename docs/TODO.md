@@ -6,6 +6,33 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 ## Now
 
+### Library — quality fixes, then expansion
+
+> Plan and audit: [plans/library-quality-and-expansion.md](plans/library-quality-and-expansion.md).
+> Owner's decisions 2026-12-12: fixes first (Butler and the confessions); re-add every work to
+> the catalog; non-Christian scriptures go only to the NOMAD box for now; the reference
+> encyclopedias go both into the site's dictionary layer and onto the box.
+
+- [x] **Butler and the confessions replaced with complete texts** *(2026-12-13)*. `butler-analogy`
+  held another book (Howells' *The Garroters*); now Butler's *Analogy* (Malcolm ed., 303 notes).
+  Westminster Confession and Larger Catechism (1647, with proof texts), 1689, Belgic, Dort,
+  Thirty-Nine Articles, Augsburg, Smalcald, Dordrecht, Schleitheim, Methodist Articles and New
+  Hampshire rebuilt whole by `scripts/import-library-texts.py`; the old abridged pages under
+  `/library/<slug>/` now redirect to the reader. Verse index rebuilt
+  (`scripts/update-library-verse-index.py`), which also fixed the Confessions tab ("WCF
+  undefined", links into the Bible reader).
+- [x] **Catalog: 72 hidden works re-added** *(2026-12-13)*: 41 dropped on 2026-06-14 and 31 never
+  listed (`scripts/update-library-index.py`); section counts and tradition tags corrected;
+  `edition`/`source` recorded for rebuilt works.
+- [ ] **Savoy Declaration** is still the 802-word abridgment: Schaff gives the Confession only as its
+  differences from Westminster; a full 1658 text is needed (Walker 1893 is one source).
+- [ ] **Mechanical cleanup** (plan §3.5): broken quotes in Calvin *Institutes* I–II, Brainerd,
+  *Everlasting Man*, Newman; Zwingli's split words; orphan `[n]` markers; Pascal's front matter and
+  "Transcriber's Notes" section; page numbers glued to Chrysostom headings ("314Homily XII.");
+  "anf09.xvi.i.html" in an Origen heading; OCR noise in Bede and Gregory's *Morals*.
+- [ ] **Replace the excerpts with full texts** (plan §2.2: *City of God*, Eusebius, *On the
+  Trinity*, John of Damascus, …), then **the reader** (§3.8) and **waves 1–5** (§5).
+
 ### Looping work — fills the Studies tool (`/studies/`)
 
 > Shared architecture: [plans/book-capstone-plan.md](plans/book-capstone-plan.md).

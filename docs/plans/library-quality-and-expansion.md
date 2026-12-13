@@ -1,0 +1,377 @@
+# Library: quality audit and expansion plan — 2026-12-12
+
+> Two asks from the owner: (1) evaluate the library's works for **quality, readability and
+> accessibility**; (2) find the **gaps** for a comprehensive view of church history, world
+> history as it meets the church, other beliefs, and Christianity and Islam, and say how to
+> fill them.
+>
+> Tool: [`scripts/audit-library.py`](../../scripts/audit-library.py) measures every file in
+> `data/library/` (indexed or not). The figures below are its output plus targeted reading of
+> the files it flagged. Full-length figures for works ("about 430,000 words") are estimates from
+> the standard public-domain editions, to be confirmed when the full text is fetched.
+>
+> **Nothing in `data/` has been changed.** Every fix and addition below waits for the owner.
+
+---
+
+## 1. The headline
+
+| | works | words |
+|---|---:|---:|
+| Listed in `index.json` (what the library shows) | 143 | 7.7 million |
+| On disk, **dropped** from the index on 2026-06-14 (commit 9a58cce) | 41 | 1.5 million |
+| On disk, **never** indexed | 34 | 3.7 million |
+| **All files** | **218** | **12.9 million** |
+
+Five findings matter most:
+
+1. **The confessions are abridged without notice.** Westminster, the 1689 London Baptist,
+   Belgic, Thirty-Nine Articles, Augsburg, Canons of Dort, Smalcald and Savoy carry every
+   article *heading* but skip paragraphs inside the articles (e.g. Westminster III jumps
+   I → III → V; Article XVII stops after one paragraph; London Baptist 1.1 runs straight into
+   1.4). They have been this way since they were committed (5-28-sync). For a confessional
+   library this is the most serious defect.
+2. **Many headline works are short excerpts under the full title.** *The City of God* is 2,214
+   words of about 430,000; Eusebius' *Church History* 8,386 of about 150,000 (§2.2).
+3. **One file is the wrong book.** `html/butler-analogy.html` holds W. D. Howells' 1897 farce
+   *The Garroters*, not Butler's *Analogy of Religion*.
+4. **75 works (5.1 million words) are on the site but unreachable**, because `index.json` is
+   the only catalog the library pages read.
+5. **Nothing tells a reader what they are reading.** The index has no translator, edition,
+   source or "complete/abridged" field, and six site-written essays without sources sit
+   beside the primary texts under titles like "A.W. Tozer — Overview".
+
+The good news: the format is sound (all 170 HTML files pass `validate-library-format.py`), the
+encoding is clean in 213 of 218 files, the reader is well built (§2.5), and most damage is
+mechanical and fixable by script.
+
+---
+
+## 2. Quality
+
+### 2.1 Reachability
+
+- **Dropped 2026-06-14 (41):** Councils of Constantinople II and III, Nicaea II, Lateran IV,
+  Trent and Vatican I; the Confession of Dositheus (the only Orthodox confession); Apostolic
+  Constitutions, Aristides, Theophilus *To Autolycus*, Minucius Felix; Zwingli, Tyndale,
+  Bullinger, Cranmer; the 1662 Book of Common Prayer and Ordinal, the Westminster Directory and
+  Form of Government; Butler, Paley, Orr, Chesterton's *Heretics*; Carey, Brainerd; 15 papal and
+  Vatican II documents from *Aeterni Patris* (1879) to *Spe Salvi* (2007). The commit gives no
+  reason. If it was copyright: the four pre-1931 encyclicals (*Aeterni Patris*, *Rerum
+  Novarum*, *Providentissimus Deus*, *Pascendi*) are public domain in the US if their English
+  translations are also pre-1931. The 11 post-1930 Vatican texts are © Libreria Editrice
+  Vaticana, so whether to show them publicly is the owner's call.
+- **Never indexed (34):** most are the patristic commentary corpora that feed Commentary A
+  (Chrysostom's homilies on Matthew, John, Romans, Corinthians and the shorter epistles;
+  Augustine on the Psalms, John and 1 John; Origen on Matthew and John; Gregory's *Morals on
+  Job*; Bede and Victorinus on Revelation; Cyril on Luke; Theodoret; Basil's *Hexaemeron*).
+  They are complete, readable books (Chrysostom reads at grade 5–8) and belong on the shelf too.
+  Also never indexed: Pascal's *Pensées*, Luther's *Large Catechism*, the *Apology of the
+  Augsburg Confession*, the Scots, Gallican and New Hampshire confessions, the Abstract of
+  Principles, and the Methodist Articles of Religion.
+
+### 2.2 Completeness: excerpts presented as whole works
+
+| Work | Words on site | Full work, about | |
+|---|---:|---:|---|
+| Augustine, *The City of God* | 2,214 | 430,000 | five "Books I–V…" sections, each a fragment |
+| Augustine, *On the Trinity* | 1,963 | 150,000 | |
+| Augustine, *On Christian Doctrine* | 1,299 | 60,000 | |
+| Eusebius, *Church History* | 8,386 | 150,000 | the only narrative history on the site |
+| John of Damascus, *Exact Exposition* | 2,645 | 100,000 | |
+| Athanasius, *On the Incarnation* | 2,801 | 30,000 | |
+| Luther, *Bondage of the Will* | 14,113 | 130,000 | |
+| Catherine of Siena, *Dialogue* | 23,181 | 150,000 | |
+| Pseudo-Dionysius, *Works* | 5,417 | 60,000 | |
+| John of the Cross, *Dark Night* | 2,173 | 60,000 | |
+| Teresa, *Interior Castle* | 2,406 | 70,000 | |
+| Owen, *Mortification of Sin* | 2,071 | 35,000 | |
+| Kuyper, *Lectures on Calvinism* | 1,878 | 70,000 | a longer 3,151-word copy sits unused in `docs/` |
+| Bonaventure, *Soul's Journey* | 2,294 | 15,000 | a longer 5,511-word copy sits unused in `html/` |
+| Maximus, *Four Centuries on Love* | 2,013 | 20,000 | |
+| Watson, *Body of Divinity* (vol. 1) | 36,208 | 250,000 (both vols) | |
+| Bunyan, *Pilgrim's Progress* | 37,065 | 110,000 (both parts) | Part II begins at "Stage 9" |
+| Council of Chalcedon | 896 | 4,000 | definition plus canons |
+| Westminster Confession | 4,857 | 12,000 | **abridged within articles** |
+| 1689 London Baptist Confession | 3,472 | 20,000 | **abridged within articles** |
+| Belgic Confession | 3,383 | 10,000 | **abridged within articles** |
+| Canons of Dort | 2,590 | 13,000 | rejections of errors missing |
+| Thirty-Nine Articles | 2,942 | 6,500 | |
+
+Also short selections, acceptable if labelled: Francis of Assisi (1,955), Palamas (2,208),
+Symeon (2,523), Eckhart (7,917), Gregory's *Five Theological Orations* (2,112, though the
+complete *Orations* at 197,611 words is also listed).
+
+**Complete and good:** the four parts of the *Summa* (2.16 million words), Calvin's *Institutes*
+vols. I–II, *Confessions*, Irenaeus, Origen's *Against Celsus* and *First Principles*,
+Chrysostom on Acts, Cassian's *Conferences*, Leo's sermons, Gregory's *Pastoral Rule*, the
+Apostolic Fathers, Justin, Tertullian, *Imitation*, Julian of Norwich, Law, Ryle, Edwards,
+Newman, Machen, Chesterton, Westminster Shorter and Heidelberg catechisms, among others.
+
+### 2.3 Text damage
+
+| Problem | Where | Count |
+|---|---|---:|
+| **Wrong book in the file** | `butler-analogy` (*The Garroters*, 1897) | whole file |
+| Curly quotes and dashes decoded wrongly ("Adamâthat âthe heart") | Calvin *Institutes* vol. I / vol. II | 4,718 / 4,799 |
+| | Brainerd's journal | 2,662 |
+| | Chesterton, *Everlasting Man* · Newman | 295 · 24 |
+| Mac-Roman decoding ("le moyen ‰ge Žnorme") | Catherine's *Dialogue* intro, Luther on Galatians | a few |
+| Words split at old line ends ("ignor- ant") | Zwingli | 1,812 |
+| Footnote markers `[1]` with no notes | Calvin vol. II (999), Pascal (760), Spe Salvi (86), Deus Caritas Est (74), Divino Afflante (48), Ryle (48), Newman (42), Rerum Novarum (41), Zwingli (101) | 9 works |
+| Publisher's front matter left in | Pascal (1958 Dutton paperback page and ISBN), New Hampshire (ISBN) | 2 |
+| Raw 1528–1577 spelling ("euery", "reuealed", "ALl") | Bullinger, Cranmer, Tyndale, 1662 BCP | 4 works |
+
+No long-s, no U+FFFD replacement characters, and almost no OCR misreadings ("tbe", "tlie") in
+any file.
+
+### 2.4 Catalog accuracy
+
+- **Section counts wrong in 31 entries** (e.g. Heidelberg says 52 and has 129; Benedict says 3
+  and has 49; Augsburg says 28 and has 6). The library browser shows these numbers.
+- **Duplicates:** 23 works exist in both `docs/` and `html/`, and in two of them (Kuyper,
+  Bonaventure) the reader serves the shorter copy. Overlapping entries: four Calvin
+  *Institutes* entries (summary, Book I extract, vol. I, vol. II), two Watson, two Gregory
+  Nazianzus, an Aquinas overview beside the four parts.
+- **Tradition tags:** Boethius (524) and Benedict (530) are tagged `roman-catholic` while
+  Gregory the Great (591) is `patristic`; Chesterton's *Orthodoxy* (1908, written as an
+  Anglican) is `roman-catholic`; *Heretics* uses a non-standard `catholic`; Foxe is `reformed`
+  (he was an English, Anglican, Protestant).
+- **Site-written summaries:** Tozer, Lewis, Bonhoeffer, Warfield, the Calvin and Aquinas
+  overviews are unsigned essays with no cited sources and no AI-assisted flag (Commentary A has
+  one). The seven Father anthologies (Augustine, Athanasius, Chrysostom, Gregory Nazianzen,
+  Irenaeus, Justin, Tertullian; 9–12 quotations each) are fine: each quotation is cited to
+  NPNF/ANF. An eighth, Ignatius, is on disk but not indexed.
+- **Lost tooling:** `SOURCES.md` names `fetch-library-docs.py`, `fetch-reform-works.py` and
+  `build-library-data.py`; none exist in `scripts/` any more. Additions need a new importer.
+
+### 2.5 Readability
+
+Measured over the 191 works of 1,500 words or more.
+
+| Flesch-Kincaid grade | works | | Archaic language (thee, hath, -eth per 1,000 words) | works |
+|---|---:|---|---|---:|
+| 10 or below | 131 | | under 2: modern | 62 |
+| 11–14 | 53 | | 2–10: light | 60 |
+| 15–19 | 7 | | 10–25: like the KJV | 44 |
+| | | | 25 or more: heavy | 25 |
+
+Median: grade 8.6, 20 words a sentence. The grade understates old prose, so read the two
+columns together. Hardest: the Vatican II-era documents (grade 14–19, 30–42-word sentences),
+Origen, *City of God*, Vincent of Lérins. Most archaic: Anselm's *Proslogion*, the *Didache*,
+*Imitation*, *Cloud of Unknowing*, the BCP, Augustine on the Psalms. Easiest: the catechisms,
+*Pilgrim's Progress*, Chrysostom's homilies.
+
+### 2.6 Accessibility of the reader
+
+**Good:** one section at a time, sub-pages of 50 paragraphs inside long sections, find-in-text,
+remembered position, arrow-key navigation, Scripture references tagged at run time
+(`autoTagRefs`), term tooltips, completion tracking. It works offline on the NOMAD box.
+
+**Missing:**
+- No text-size or line-spacing control in the library reader (the Bible reader has
+  `bsw_fontsize`).
+- One ARIA attribute in the whole reader; tabs and prev/next buttons have no labels.
+- No translator, edition or source shown anywhere.
+- 32 works have a single section over 15,000 words (*Religious Affections* is one 140,000-word
+  section; *Holy War* 100,000), so the table of contents cannot reach their chapters.
+  The validator's "~100,000 characters" maximum is not enforced.
+- Greek and Latin spans carry no `lang` attribute for screen readers.
+
+---
+
+## 3. Fixes, in order (no new texts needed)
+
+1. **Replace `butler-analogy.html`** with Butler's *Analogy* (1736; Gutenberg/CCEL).
+2. **Replace the abridged confessions with complete texts.** Schaff, *The Creeds of
+   Christendom* vol. III (1877, CCEL) has complete English texts of most of them in one place;
+   the 1689 and Savoy from their standard printed editions.
+3. **Add catalog fields** and show them in the reader header: `translator`, `edition`,
+   `source`, `license`, `extent` (`complete` · `abridged` · `selections` · `summary`), and
+   `perspective` (one line, for polemical works; see §5). Label the six unsigned essays
+   "Study summary (written for this site)" with the AI-assisted flag Commentary A uses.
+4. **Re-index:** the 34 never-indexed works and the 26 dropped works that are not papal
+   documents (after replacing Butler) at once; the four pre-1931 encyclicals once their
+   translations are dated. The 11 post-1930 Vatican documents are the owner's decision.
+5. **Mechanical cleanup by script** (re-decode the Calvin, Brainerd, Chesterton and Newman
+   quotes; join Zwingli's split words; strip orphan `[n]` markers or restore the notes; cut
+   publisher front matter; fix section counts and tradition tags; drop the shorter duplicates).
+6. **Replace the excerpts in §2.2 with full texts** (all in NPNF/ANF/CCEL or Gutenberg), keeping
+   the curated excerpts as "Selections" where they are useful.
+7. **Split the 32 giant sections** at their chapters.
+8. **Reader:** a text-size and line-spacing control shared with the Bible reader; ARIA labels;
+   `lang` on Greek/Latin; the new metadata in the header; a reading-level badge from the audit.
+   Add a modern-spelling edition of the four 16th-century texts, made by script, and keep the
+   original beside it.
+9. **A "Start here" path** for new readers: Hurlbut (§4, wave 1), the Apostolic Fathers,
+   *Confessions*, *Pilgrim's Progress*, the Heidelberg and Shorter catechisms, Brother Lawrence,
+   *Orthodoxy*.
+
+Gate for every change: `audit-library.py` before and after (length against the expected full
+length, the title found in the text, zero damage counts), plus `validate-library-format.py`.
+
+---
+
+## 4. Gaps
+
+### 4.1 Coverage map
+
+| Theme | On the shelf now | Hidden on disk | Gap |
+|---|---|---|---|
+| Narrative church history | Eusebius (excerpt), Foxe | | Nothing after 324 tells the story |
+| Early church to 451 | Strong (55 patristic works) | Apostolic Constitutions, Aristides, Theophilus, Minucius | Later historians (Socrates, Sozomen, Theodoret, Evagrius), Clement of Alexandria, Hippolytus, Lactantius, Jerome, Ephrem, Aphrahat |
+| The seven ecumenical councils | 4, mostly abridged | Const. II, III, Nicaea II | Complete canons and acts |
+| Early medieval West, 500–1050 | Benedict, Gregory, Boethius | Bede on Revelation | Bede's *History*, Gregory of Tours, Patrick, the papacy and the empire |
+| Byzantium and Orthodoxy | 4 excerpts | Dositheus | Byzantine history, 1054, the Russian church, Orthodox catechism and confession |
+| Oriental Orthodox and Church of the East | none | | Everything: Copts, Ethiopians, Armenians, Syriac Christians, the church in Persia, India and China |
+| High and late medieval West | Anselm to Aquinas, the mystics | Lateran IV | Investiture, crusades, Unam Sanctam, Wycliffe, Hus, councils of Constance and Basel, Dante |
+| **Christianity and Islam** | none | | Everything |
+| Judaism and Christianity | Justin's *Trypho*, Barnabas | | Josephus, Philo, the rabbinic voice, medieval Jewish thought, the Second Temple writings |
+| Paganism, philosophy, heresy | Origen vs Celsus, Irenaeus, Tertullian | | Clement's *Exhortation*, Lactantius, Eusebius' *Preparation*, Hippolytus, Manichaeism, Julian, Plotinus, the NT apocrypha |
+| Reformation | Luther, Calvin, abridged confessions, Schleitheim | Zwingli, Tyndale, Cranmer, Bullinger, Large Catechism, Apology, BCP | Formula of Concord, Erasmus, Menno Simons, source collections |
+| Catholic Reformation and later | Ignatius, Teresa, John of the Cross (excerpts), de Sales, catechisms, Newman | Trent, Vatican I, encyclicals | (post-1930 copyright limits) |
+| Missions and the global church | | Carey, Brainerd | Xavier, the Jesuits in America and Asia, Las Casas, Livingstone, Hudson Taylor, Crowther, Edinburgh 1910 |
+| America, slavery, revival | Edwards, Whitefield, Wesley | | Bradford, Woolman, Equiano, Richard Allen, Douglass, Finney, Azusa Street |
+| Enlightenment, science, modernism | Machen, Chesterton | Butler (wrong file), Paley, Orr, Pascal | Hume and Paine with their answers, Schleiermacher, Harnack, *The Fundamentals*, Hodge on Darwin |
+| Religions of Asia | none | | Their own texts and the missionary encounter |
+| Reference works | (site dictionaries: ISBE, Easton, Smith) | | Catholic and Jewish encyclopedias, Schaff-Herzog, Dictionary of Christian Biography, a dictionary of Islam |
+
+### 4.2 Copyright rule for additions
+
+In the US, works **published in 1930 or earlier** are public domain as of 2026 (1931 works join
+on 1 January 2027). `SOURCES.md` still says "pre-1928"; update it. A translation has its own
+date: an ancient text in a 1950 translation is not free. Every row below is a pre-1931 edition
+unless marked **(check)**.
+
+---
+
+## 5. What to add
+
+Each wave stands on its own. Hosts named are where these editions are commonly found
+(CCEL, Project Gutenberg, Wikisource, archive.org, tertullian.org, sacred-texts); confirm each
+address and edition at fetch.
+
+**Balance rule for other faiths:** where the library holds a Christian polemic against another
+faith, it also holds that faith's own primary voice, and the polemic carries a `perspective`
+line (who wrote it, for what purpose, what later scholarship corrects).
+
+### Wave 1 — the spine of church history
+
+| Work | Edition | Why |
+|---|---|---|
+| Hurlbut, *The Story of the Christian Church* | 1918 | A readable one-volume overview from Pentecost to 1900: the "start here" history |
+| Schaff, *History of the Christian Church*, 8 vols | 1858–1910, CCEL | The standard multi-volume history, apostles to the Swiss Reformation |
+| Schaff, *The Creeds of Christendom*, 3 vols | 1877, CCEL | Complete texts for §3.2, plus the Orthodox confessions (Dositheus, Mogila, Philaret's catechism), Formula of Concord, Irish Articles |
+| Eusebius, *Church History* (complete) and *Life of Constantine* | NPNF II.1 | Replaces the excerpt |
+| Socrates, Sozomen, Theodoret: church histories | NPNF II.2–3 | The church 305–440 |
+| Evagrius, *Ecclesiastical History* | Bohn 1854 | The church 431–594, Chalcedon's aftermath |
+| *The Seven Ecumenical Councils* | NPNF II.14 | All seven councils' creeds, canons and key acts, complete |
+| Ayer, *A Source Book for Ancient Church History* | 1913 | Documents to about 800 |
+| Henderson, *Select Historical Documents of the Middle Ages* | 1892 | *Dictatus Papae*, Concordat of Worms, Unam Sanctam, Clermont |
+| Thatcher & McNeal, *A Source Book for Mediaeval History* | 1905 | Church and state, crusades, universities |
+| Kidd, *Documents Illustrative of the Continental Reformation* | 1911 | The Reformation in its own documents |
+| Bede, *Ecclesiastical History of the English People* | Sellar 1907 | |
+| Gregory of Tours, *History of the Franks* | Dalton 1927 (full) or Brehaut 1916 (selections) | |
+| Fortescue, *The Orthodox Eastern Church* and *The Lesser Eastern Churches* | 1907, 1913 | Copts, Ethiopians, Armenians, Jacobites, the Church of the East (Catholic author; scholarly) |
+| Wigram, *Introduction to the History of the Assyrian Church* | 1910 | The church in Persia, 100–640 |
+| Hus, *The Church* | Schaff 1915 | The pre-Reformation critique |
+| Bryce, *The Holy Roman Empire* | 1904 | Church and empire in the West |
+| *Cambridge Medieval History* vol. II | 1913 | Includes the rise of Islam and the Carolingian church, by period specialists |
+
+### Wave 2 — Christianity and Islam
+
+| Voice | Work | Edition | Note |
+|---|---|---|---|
+| Muslim | *The Meaning of the Glorious Koran*, Pickthall | 1930 | By a Muslim, in plain English; public domain in the US since 1 Jan 2026 |
+| Muslim | al-Ghazali, *Confessions* (*Deliverance from Error*) and *Alchemy of Happiness* | Field 1909, 1910 | The classical Sunni theologian and mystic |
+| Muslim | Usama ibn Munqidh, *Memoirs* | Hitti 1929 | A Syrian nobleman's view of the crusaders |
+| Muslim | Baha ad-Din, *Life of Saladin* | Palestine Pilgrims' Text Society 1897 | |
+| Muslim | Ibn Battuta, *Travels in Asia and Africa* | Gibb 1929 | Christians under and beside Islam, 1325–54 |
+| Muslim | Ameer Ali, *The Spirit of Islam* | 1922 | A modern Muslim answer to Western critics |
+| Christian | Timothy I, *Apology before the Caliph al-Mahdi* | Mingana 1928 | A patriarch's debate with a caliph, c. 781 |
+| Christian | *The Apology of al-Kindi* | Muir 1882 | A 9th-century Christian-Muslim exchange |
+| Christian | Aquinas, *Summa contra Gentiles* | English Dominicans 1923–29 (Rickaby's 1905 abridgment on CCEL) | Written for mission among Muslims and Jews |
+| Christian | Zwemer, *Raymund Lull: First Missionary to the Moslems* | 1902 | |
+| Christian (polemic) | Pfander, *The Mizan ul Haqq* | Tisdall 1910 | 19th-century polemic; needs `perspective`; Rahmatullah's Muslim reply has no free English edition |
+| History | T. W. Arnold, *The Preaching of Islam* | 1913 | How Islam spread, including among Christians; still cited |
+| History | D. B. Macdonald, *Development of Muslim Theology* | 1903 | |
+| History | Dozy, *Spanish Islam* | Stokes 1913 | Al-Andalus, Christians under Muslim rule, the Córdoba martyrs |
+| History | Krey, *The First Crusade: Accounts of Eyewitnesses* | 1921 | Urban II's speech in its versions, Fulcher, the *Gesta* |
+| History | Anna Comnena, *The Alexiad* | Dawes 1928 | Byzantium between crusaders and Turks |
+| History | Villehardouin and Joinville, *Memoirs of the Crusades* | Marzials 1908 | The sack of Constantinople (1204), Louis IX |
+| History | Pears, *The Destruction of the Greek Empire* | 1903 | The fall of Constantinople, 1453 |
+| Reference | Hughes, *A Dictionary of Islam* | 1885 | Comprehensive; written by a missionary, needs `perspective` |
+
+Cannot be filled from free texts: John of Damascus' chapter on "the heresy of the Ishmaelites"
+(no pre-1931 English translation found), Nicholas of Cusa's *De pace fidei*, and modern Muslim
+replies to Christian polemic. Luther's *On War Against the Turk* (Philadelphia Edition vol. 5)
+may become free on 1 January 2027 **(check the date)**.
+
+### Wave 3 — other beliefs
+
+| Area | Works (edition) |
+|---|---|
+| Judaism | Josephus, *Antiquities* and *Jewish War* (Whiston); Philo, selections (Yonge 1854); *Sayings of the Jewish Fathers* (Taylor 1897); Edersheim, *Life and Times of Jesus the Messiah* (1883); Judah Halevi, *Kuzari* (Hirschfeld 1905): a philosopher, a Christian, a Muslim and a rabbi before the Khazar king; Maimonides, *Guide for the Perplexed* (Friedländer 1904) |
+| Second Temple | Charles, *Apocrypha and Pseudepigrapha of the OT* (1913): 1 Enoch, Jubilees, Testaments of the Twelve Patriarchs, Psalms of Solomon. Feeds the site's existing `second-temple/` context |
+| Greek and Roman religion and philosophy | Clement of Alexandria, *Exhortation to the Greeks* (ANF II); Lactantius, *Divine Institutes* and *Deaths of the Persecutors* (ANF VII); Eusebius, *Preparation for the Gospel* (Gifford 1903); Athanasius, *Against the Heathen* (NPNF II.4); Julian, *Against the Galileans* (Wright 1923); Ambrose and Symmachus on the Altar of Victory (NPNF II.10); Plotinus (MacKenna 1917–30); Plato's *Apology*, *Phaedo*, *Timaeus* (Jowett); Pliny's letter to Trajan and Tacitus, *Annals* 15.44 as a short "pagan witnesses" anthology |
+| Gnosticism, Manichaeism, apocrypha | Hippolytus, *Refutation of All Heresies* (ANF V); Augustine, *Against Faustus* (NPNF I.4); *Acts of Archelaus* (ANF VI); M. R. James, *The Apocryphal New Testament* (1924) |
+| Persia and Zoroastrianism | Elishe, *History of Vartan* (Neumann 1830): Armenian Christians against Persia, 451; *Zend-Avesta* selections (Sacred Books of the East) |
+| Church of the East in Asia | *The Nestorian Monument in China* (Saeki 1916); Mingana, *Early Spread of Christianity in Central Asia and the Far East* (1925) and *in India* (1926); Stewart, *Nestorian Missionary Enterprise* (1928); Isaac of Nineveh, *Mystic Treatises* (Wensinck 1923); William of Rubruck's journey (Rockhill 1900): the 1254 debate among Christians, Muslims and Buddhists at the Mongol court; Marco Polo (Yule-Cordier 1903) |
+| Religions of Asia | Sacred Books of the East selections (the *Dhammapada*, the *Bhagavad Gita*, the *Analects*, the *Tao Te Ching*); Legge, *The Religions of China* (1880); World Missionary Conference 1910, vol. IV, *The Missionary Message in Relation to Non-Christian Religions* |
+| Russia and Orthodoxy | *Russian Primary Chronicle* (Cross 1930): Vladimir weighs Islam, Judaism, Rome and Byzantium; *The Way of a Pilgrim* (French 1930); Khomiakov, *The Church Is One* (Birkbeck 1895); Budge, *The Paradise of the Holy Fathers* (1907); Ephrem and Aphrahat (NPNF II.13) |
+| Ethiopia and Egypt | *Kebra Nagast* (Budge 1922; legendary, needs `perspective`); Budge, *Book of the Saints of the Ethiopian Church* (1928) |
+
+### Wave 4 — missions, the Americas, slavery and revival
+
+Francis Xavier's letters (Coleridge 1872); *The Jesuit Relations* (Thwaites 1896–1901,
+selections); Las Casas, *Tears of the Indians* (1656) and MacNutt's *Las Casas* (1909); Vitoria,
+*On the Indians* (Bate 1917); Bradford, *Of Plymouth Plantation*; Woolman's *Journal*; Equiano's
+*Narrative*; Richard Allen's *Life* (1833); Douglass' *Narrative* (with its appendix on
+slaveholding religion); Wesley's *Journal*; Finney, *Lectures on Revivals*; Livingstone,
+*Missionary Travels*; Hudson Taylor, *China's Spiritual Need and Claims*; Crowther's Niger
+journal (1855); World Missionary Conference 1910, vol. I; Bartleman, *How Pentecost Came to Los
+Angeles* (1925); Menno Simons, *Complete Works* (1871); Erasmus, *Praise of Folly* and *Manual of
+the Christian Knight*; Dante, *Divine Comedy* (Longfellow).
+
+Enlightenment and modern thought, each with its answer: Hume's *Dialogues* and Paine's *Age of
+Reason* beside Watson's *Apology for the Bible* (1796) and Butler; Schleiermacher, *On Religion*
+(Oman 1893) and Harnack, *What Is Christianity?* (1901) beside Machen; Hodge, *What Is
+Darwinism?* (1874); *The Fundamentals* (1910–15); Harnack, *Mission and Expansion of
+Christianity* (Moffatt 1908); Gibbon, *Decline and Fall* (Bury 1896–1900), chapters 15–16,
+47–52, 57–59, 68, with a `perspective` line.
+
+### Wave 5 — reference works
+
+*Catholic Encyclopedia* (1907–14), *Jewish Encyclopedia* (1901–06), *New Schaff-Herzog
+Encyclopedia of Religious Knowledge* (1908–14, CCEL), Wace, *Dictionary of Christian Biography*
+(1911, CCEL), Hastings, *Encyclopaedia of Religion and Ethics* (1908–26). These are tens of
+thousands of articles each. They suit the site's existing dictionary layer, or a library pack on
+the NOMAD box (`packs/make_pack.py` in nomad-pantry), better than the reader.
+
+### After 1930
+
+Free texts end at 1930: Barmen, Vatican II, Lausanne, the church under communism, the growth of
+the church in Africa, Asia and Latin America are not available this way. The box's Wikipedia
+and Got Questions cover them for reference; the site's own sourced topical studies are the way
+to treat them in depth.
+
+---
+
+## 6. How to add works
+
+- A new importer replaces the lost fetch scripts: one source adapter each for CCEL, Gutenberg,
+  Wikisource and archive.org text, emitting v2 HTML. Conversion is done by script, not by a
+  session reading pages.
+- Each work enters with its catalog fields filled (§3.3) and passes the gate (§3, end) before it
+  is indexed.
+- Waves 1–4 are about 150 works. Roughly: wave 1 about 10 million words (Schaff and the NPNF
+  histories dominate), waves 2–4 about 6–8 million together.
+
+## 7. Decisions for the owner
+
+1. The 11 post-1930 Vatican documents: re-index publicly, keep them for the box only, or leave
+   them out? (Was the 2026-06-14 drop deliberate?)
+2. Non-Christian scriptures (Qur'an, Avesta, Sacred Books of the East) on the public site, or
+   only in the NOMAD box's library?
+3. The reference encyclopedias: in the site's dictionary layer, or as box packs?
+4. The order of work: fixes (§3) first, then waves 1–5 as listed, is the recommendation.

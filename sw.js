@@ -43,7 +43,7 @@ var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   bible: 'v1', commentary: 'v1', interlinear: 'v1', strongs: 'v1',
   crossrefs: 'v1', echoes: 'v1', parallels: 'v1', 'red-letter': 'v1',
-  library: 'v1', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
+  library: 'v2', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
   books: 'v1', dictionary: 'v1', smith: 'v1', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v1', plans: 'v1', devotionals: 'v1', translation: 'v1', synthesis: 'v1'
 };
@@ -119,14 +119,14 @@ var SHELL_URLS = [
   './library/nicene-creed/index.html',
   './library/athanasian-creed/index.html',
   './library/heidelberg-catechism/index.html',
-  './library/westminster-confession/index.html',
+  './library/read/westminster-confession/index.html',  // was /library/westminster-confession/ (now a redirect)
   './library/westminster-shorter-catechism/index.html',
-  './library/westminster-larger-catechism/index.html',
-  './library/belgic-confession/index.html',
-  './library/canons-of-dort/index.html',
-  './library/london-baptist-confession/index.html',
-  './library/augsburg-confession/index.html',
-  './library/39-articles/index.html',
+  './library/read/westminster-larger-catechism/index.html',  // was /library/westminster-larger-catechism/ (now a redirect)
+  './library/read/belgic-confession/index.html',  // was /library/belgic-confession/ (now a redirect)
+  './library/read/canons-of-dort/index.html',  // was /library/canons-of-dort/ (now a redirect)
+  './library/read/london-baptist-confession/index.html',  // was /library/london-baptist-confession/ (now a redirect)
+  './library/read/augsburg-confession/index.html',  // was /library/augsburg-confession/ (now a redirect)
+  './library/read/39-articles/index.html',  // was /library/39-articles/ (now a redirect)
   './word/index.html',
   './dictionary/index.html',
   './apocrypha/index.html',
@@ -273,7 +273,7 @@ var SHELL_URLS = [
   './library/ephesus-431/index.html',
   './library/chalcedon-451/index.html',
   './library/orange-529/index.html',
-  './library/smalcald-articles/index.html',
+  './library/read/smalcald-articles/index.html',  // was /library/smalcald-articles/ (now a redirect)
   './timeline/index.html',
   './maps/index.html',
   './wordcloud/index.html',
