@@ -62,7 +62,10 @@ def known_voices():
     return names
 
 def surname_keys(name):
-    toks = [t for t in re.findall(r"[A-Za-z]+", name) if t.lower() not in {'of', 'the', 'and', 'de', 'saint', 'john', 'charles', 'adam', 'matthew', 'albert', 'martin', 'c', 'h'}]
+    toks = [t for t in re.findall(r"[A-Za-z]+", name) if t.lower() not in {'of', 'the', 'and', 'de', 'saint', 'john', 'charles', 'adam', 'matthew', 'albert', 'martin', 'c', 'h',
+        # places, epithets and ordinary words that occur in Psalms prose on their own
+        'jerusalem', 'alexandria', 'antioch', 'hippo', 'caesarea', 'great', 'greek', 'latin',
+        'exposition', 'commentary', 'venerable', 'pseudo', 'fathers', 'father'}]
     return [t for t in toks if len(t) >= 4]
 
 def chat(host, model, system, user, schema):
@@ -139,12 +142,12 @@ def autolink_bare(html):
             names += [a for a in b.get('abbrevs', []) if len(a) > 2]
         names.append('Psalm')
         _BOOKS = re.compile(r'\b((?:[1-3] )?(?:' + '|'.join(sorted(map(re.escape, set(names)), key=len, reverse=True)) +
-                            r'))\.? (\d+):(\d+)(?:[-–]\d+)?\b')
+                            r'))\.? (\d+)(?::(\d+)(?:[-–]\d+)?)?\b')
     parts = re.split(r'(<a\b[^>]*>.*?</a>)', html or '', flags=re.S)
     canon = {b['name'].lower(): b['name'] for b in load(os.path.join(ROOT, 'data/bible/books.json'))}
     def rep(m):
         name = 'Psalms' if m.group(1) in ('Psalm', 'Ps', 'Psa') else canon.get(m.group(1).lower(), m.group(1))
-        return f'<a class="ref" data-ref="{name} {m.group(2)}:{m.group(3)}">{m.group(0)}</a>'
+        return f'<a class="ref" data-ref="{name} {m.group(2)}:{m.group(3) or 1}">{m.group(0)}</a>'
     return ''.join(p if p.startswith('<a') else _BOOKS.sub(rep, p) for p in parts)
 
 VERIFY_SCHEMA = {'type': 'object', 'properties': {'problems': {'type': 'array', 'items': {'type': 'string'}}},
@@ -200,10 +203,14 @@ def gen_chapter(args, book, ch, all_voices):
             blob = json.dumps(r, ensure_ascii=False)
             bad = [n for n in forbidden if any(re.search(r'\b' + re.escape(s) + r'\b', blob) for s in surname_keys(n))
                    and not any(s in ' '.join(allowed) for s in surname_keys(n))]
-            notes = {str(x.get('v')).strip(): x.get('note') for x in r.get('verses') or []}
+            notes = {}
+            for x in r.get('verses') or []:
+                mv = re.search(r'(\d+)\s*$', str(x.get('v')).strip())
+                if mv and x.get('note'):
+                    notes.setdefault(str(int(mv.group(1))), x.get('note'))
             missing = [v for v in vkeys if not notes.get(v)]
             if bad or missing:
-                print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]}')
+                print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
                 continue
             probs = verify(args, syn, json.dumps({'verses': r.get('verses'), 'witnesses': r.get('witnesses'),
                                                   'exposition': r.get('exposition'), 'christ': r.get('christ')}, ensure_ascii=False))
