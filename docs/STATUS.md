@@ -1,7 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 4, batch B begun: Watson's *Apology for the Bible*,
+> Last updated: **2026-12-14** (library wave 4, batch B: Coleridge's *Life and Letters of St.
+> Francis Xavier* and Edinburgh 1910's *Report of Commission I*; 342 catalog entries).
+> Earlier the same day (library wave 4, batch B begun: Watson's *Apology for the Bible*,
 > Schleiermacher's *On Religion*, Vitoria's *On the Indians*, Crowther's Niger journal from
 > archive.org OCR, and Harnack's *Mission and Expansion* vol. I from CCEL; 340 catalog entries).
 > Earlier the same day (library wave 4, batch A part 2: Richard Allen's *Life* and *The

@@ -490,6 +490,10 @@ running heads and page numbers removed):
   (Carnegie Institution, 1917): the English translation only.
 - `journalofexpedit00crow` — Crowther, *Journal of an Expedition up the Niger and Tshadda Rivers*
   (Church Missionary House, 1855); the word lists and Bleek's note not used.
+- `lifelettersofstf01coleuoft`, `thelifeandletter02coleuoft` — Coleridge, *The Life and Letters of
+  St. Francis Xavier* (Burns and Oates, 1872; 2nd ed. 1881), vols. I–II.
+- `reportofcommissi01worluoft` — World Missionary Conference 1910, vol. I, *Report of Commission I*;
+  the appendices (lists of correspondents, survey scheme) and index not used.
 - **CCEL ThML**: `harnack/mission` — Harnack, *The Mission and Expansion of Christianity*, tr.
   Moffatt (1908), vol. I (`scripts/import-library-missions.py`).
 - License: public domain (all published before 1931).

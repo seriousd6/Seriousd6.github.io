@@ -856,6 +856,12 @@ throughout; Schleiermacher from Cornell's scan, the Toronto one having lost and 
 Vitoria's margin notes and in-line page numbers removed by rule; sections over 15,000 words split at
 paragraph breaks. Schleiermacher carries tradition `reformed` and a `perspective` line; his
 response file is pass 4 with the other critics. Paine's and Hume's perspective lines now point to
-Watson. Held back: Erasmus' *Enchiridion* (the 1905 OCR sets the margin glosses inside the lines),
+Watson. Then (342 entries): Coleridge's *Life and Letters of St. Francis Xavier* (1872, both volumes,
+396,898 words; `lifelettersofstf01coleuoft`, `thelifeandletter02coleuoft`) and Edinburgh 1910,
+*Report of Commission I* (130,080 words; `reportofcommissi01worluoft`). In Xavier the pages often
+run on mid-sentence, which the footnote stripper reads as a note, so there footnotes are caught by
+the clean-up rules alone. Held back: Harnack vol. II (Book IV, the spread province by province:
+the OCR garbles its small-capital headings and its Greek and Latin), Erasmus' *Enchiridion* (the
+1905 OCR sets the margin glosses inside the lines),
 Hudson Taylor's *China's Spiritual Need* (the scan is mostly maps), Bartleman (no free scan of the
 1925 book found).
