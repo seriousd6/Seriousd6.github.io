@@ -109,9 +109,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   the Saints of the Ethiopian Church* (all four volumes, archive.org OCR). *Waiting for a clean text*: the Psalms of Solomon (Gray's APOT
   translation interleaves with its commentary in every OCR tried). The "pagan witnesses" anthology is
   not needed: Ayer already gives Pliny and Trajan and Tacitus on Nero.
-- [ ] **Wave 3 scriptures, box only** (plan §7.2): the Avesta, the Sacred Books of the East
-  selections (*Dhammapada*, *Bhagavad Gita*, *Analects*, *Tao Te Ching*) and the Mishnah's
-  *Sayings of the Fathers* (Taylor 1897) — with Pickthall, one box-only pack in nomad-pantry.
+- [ ] **Wave 3 scriptures, box only** (plan §7.2): *Built* in nomad-pantry
+  (`content/build_scripture_pack.py`): Pickthall's Qur'an (Tanzil text), the SBE Avesta (avesta.org)
+  with Moulton's Gathas (1913), and from Gutenberg the Gita (Arnold), Dhammapada (Müller), Analects and
+  Tao Te Ching (Legge), Pirke Avot (Gorfinkle 1913, in place of Taylor's scan). *Install held* until its
+  Christian response notes are in (§7.1).
+- [ ] **Christian response in every non-Christian work** (plan §7.1, David 2026-12-14): reader panel
+  and passage notes; script and validator; add the missing polemics (Wilson, Goreh, Slater, Kellogg,
+  Muir, McCaul, Lukyn Williams, Gregory Nazianzen on Julian); then the site's 18 works and the box's
+  scriptures.
 - [ ] **Waves 4–5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)

@@ -377,6 +377,48 @@ to treat them in depth.
 4. **Fixes first**, Butler and the confessions before anything else.
 5. **Commit and push after every piece of work** (2026-12-13).
 
+6. **A Christian response in every non-Christian work** (2026-12-14): "For every non-christian
+   work, i want christian polemical integration into each." Scope: both the box-only scripture
+   library (nomad-pantry `content/build_scripture_pack.py`) and the non-Christian works on this site
+   (tradition `muslim`, `jewish`, `classical`). Depth: passage-level notes as well as a response
+   section per work. See §7.1.
+
+### 7.1 The Christian response layer (plan, 2026-12-14)
+
+**What each non-Christian work gets.**
+- A **response panel** in the reader's header, beside *Perspective*: two or three sentences on how
+  the church has answered this work, then the polemical works that answer it, each linked to the
+  section that does (`responses` in `index.json`).
+- **Passage notes**: an `<aside class="lib-response">` after the paragraph it answers, quoting a
+  public-domain Christian polemic (a sentence or a short paragraph, never more than about 150 words)
+  and linking to that place in the library. The notes are drawn from the polemics, not written
+  fresh: each quotation is checked word for word against the polemic's file in `data/library/html/`
+  by `scripts/build-christian-responses.py`, and the build fails on a quotation it cannot find.
+- Where to put a note is found first by the polemics' own citations (al-Kindy, Pfander and Muir cite
+  suras; McCaul cites the Mishnah; Slater cites the Gita; Wilson cites the Vendidad and Yashts;
+  Augustine cites the *Timaeus* and Plotinus), then by reading.
+
+**Data.** One file per work, `data/library/responses/<work-id>.json`: the framing note, the list
+of answering works and sections, and the passage notes (`at`: words in the work that the note follows;
+`from`: the polemic's id and section; `quote`). For the box scriptures the same files live in
+nomad-pantry (`content/scripture-responses/`), since the scriptures are not in this repo; their
+quotations are checked against this repo's files when they are written.
+
+**Polemics to add first** (public domain, Christian, so on this site): John Wilson, *The Pársí
+Religion … Unfolded, Refuted, and Contrasted with Christianity* (1843) for the Avesta; Nehemiah Goreh,
+*A Rational Refutation of the Hindu Philosophical Systems* (tr. Hall, 1862) and T. E. Slater, *The
+Higher Hinduism in Relation to Christianity* (1902) for the Gita; S. H. Kellogg, *The Light of Asia and
+the Light of the World* (1885) for the Dhammapada; William Muir, *The Corân: Its Composition and
+Teaching* (1878) for the Qur'an; Alexander McCaul, *The Old Paths* (1837) and A. Lukyn Williams, *A
+Manual of Christian Evidences for Jewish People* (1911) for Pirke Avot, Maimonides and the Kuzari;
+Gregory Nazianzen's two invectives against Julian (tr. C. W. King, 1888). Already here: al-Kindy,
+Timothy I, Pfander, Aquinas' *Summa contra Gentiles*, Justin's *Trypho*, Origen's *Against Celsus*,
+Augustine's *City of God*, Eusebius' *Preparation*, Legge's *Religions of China*.
+
+**Order.** (1) the reader's panel and notes, the script and the validator, with one pilot work;
+(2) the missing polemics; (3) the site's works, tradition by tradition; (4) the box scriptures, then
+the box install of the scripture library with its notes.
+
 ## 8. Progress
 
 **2026-12-13 — Butler, the confessions, the catalog** (commit 21a4f8cd4)
