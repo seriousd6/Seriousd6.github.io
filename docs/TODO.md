@@ -108,7 +108,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   `legacy-unversioned` count and the whole of the remaining C/D debt.
   Procedure, still current if a queue is ever refilled:
   [agents/cow-synthesis-loop.md](agents/cow-synthesis-loop.md).
-- [ ] **The poke Routine should now be turned off, not merely slowed**
+- [x] **Both poke Routines turned off** *(2026-12-14, owner-approved)*: "poke
+  worker A (:13)" and "poke worker B (:43)" are disabled (not deleted) — re-enable
+  them from claude.ai if a queue is ever refilled. The record below is kept for
+  the lesson. Was: **The poke Routine should now be turned off, not merely slowed**
   *(owner action — the queues it feeds are empty)*. With polish and the legacy
   rewrite complete, every firing of this Routine now asks a worker to run a
   batch for which no chapter exists; the only chapter left is blocklisted. The
@@ -152,11 +155,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   [agents/study-pipeline-tracker.md](agents/study-pipeline-tracker.md).
   **Eligibility: only books with complete COW synthesis — all 66 since
   2026-09-12.** Done: **Philemon** (seed), **Hebrews**, **Romans** (16 ch),
-  **Revelation** (22 ch); 62 books remain. **Psalms is no longer blocked** — its
+  **Revelation** (22 ch); 62 books remain, none added since 2026-07-22 —
+  **restarting 2026-12-14 with Psalms**, generation on local models
+  (frontier credit is kept for review). **Psalms is no longer blocked** — its
   synthesis is complete and its overview `_book.json` is already there as a
   head-start (not wired); it still needs a big-book nav (grouped by the 5 books /
   search) before its 150-ch picker scales.
-- [ ] **COW synthesis quality debt — 43% of the corpus is filler**
+- [x] **COW synthesis quality debt — 43% of the corpus is filler** *(closed: repair
+  done 2026-09-12, polish and legacy rewrite done 2026-12-06; only numbers 31 left,
+  tracked above)*
   *(audit done 2026-08-09, repair NOT started —
   [plans/cow-synthesis-quality-audit.md](plans/cow-synthesis-quality-audit.md))*.
   The 2026-07-22 mass batch (19,178 verses, 88% of the corpus) reached the
@@ -259,8 +266,14 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   **Done:** Hebrews, Romans, Revelation — their `topics/<book>/{index,deep-dive}`
   (+ `study-guides/hebrews/`) now redirect to the Full Treatment. Also still to do:
   the `/study-guides/` hub itself once Psalms is retired.
-- [ ] Delete merged remote branch `claude/repo-overhaul-context-1ixq9c`
-  (0 ahead of master; remote op — bundle with the next approved push).
+- [ ] **Delete stale remote branches** *(remote deletion — owner OK needed)*. Fully
+  merged (0 ahead): `claude/repo-overhaul-context-1ixq9c`, `claude/korah-rebellion-study-xz49m9`,
+  `claude/papacy-biblical-historical-rmdbiv`, `claude/salvation-assurance-article-23ct2x`,
+  `claude/straight-narrow-path-article-j5k80g`, `claude/confessional-apostolic-beliefs-lurctp`,
+  `ccr-cb013677-6yft9k`; merged 2026-12-14 after sitting unmerged:
+  `claude/christian-denominations-biblical-wzx7sn` (reader commentary fix) and
+  `claude/church-history-primary-sources-j2kiw5` (*How the Church Took Shape*). Ten
+  `dependabot/*` branches (July–Oct bumps) to review or close.
 - [ ] Audit leftovers ([archive/AUDIT.md](archive/AUDIT.md)): verse-ranking
   depth (proximity/length normalization); sw.js precache tiering (225 assets on
   install); phone reader-toolbar density; answers build scans the BSB twice;

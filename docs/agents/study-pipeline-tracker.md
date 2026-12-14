@@ -7,24 +7,21 @@
 >
 > Legend: `⬜` not started · `🔄 @<ISO-time> <agent> (n/N ch)` in progress ·
 > `✅` complete (overview + all chapters exist + validate) · `♻️` reframe (fold
-> existing hand-authored content into the treatment) · `⛔` blocked (no COW
-> synthesis yet — not eligible).
+> existing hand-authored content into the treatment) · `⛔` blocked.
 >
 > **Eligibility rule (owner, 2026-07-22):** a book gets a Full Treatment ONLY
 > once its COW synthesis is complete — the treatment is built on the distilled
-> `cow-synthesis/` tree, not the raw catena. Today **45 books** qualify
-> (Genesis–**Job** + the whole NT — 2 Chronicles, Ezra, Nehemiah, Esther, and all
-> 42 chapters of **Job** finished by 2026-08-02); the remaining zero-synthesis OT
-> books (Psalms→Malachi + poetic/wisdom) are blocked until the COW loop reaches
-> them — it is now working through **Psalms** (150 ch), which will unblock the
-> long-pending Psalms treatment when complete. See
-> [cow-synthesis-loop.md](cow-synthesis-loop.md).
+> synthesis tree, not the raw catena. **Since 2026-09-12 all 66 books qualify**
+> (COW generation 1,189/1,189; polish and legacy queues closed 2026-12-06).
+> Numbers 31 is the one chapter still below standard (see docs/TODO.md).
 >
-> Snapshot: **4/66** treatments complete (Philemon, Hebrews, **Romans**,
-> **Revelation**); **41** more eligible now. Reference exemplar: **Philemon**.
-> Reframe exemplars done: Hebrews, Romans (16 ch), Revelation (22 ch).
-> **Psalms** is `⛔` blocked — it has NO COW synthesis; its overview `_book.json`
-> is kept as a head-start for when synthesis lands.
+> Snapshot (2026-12-14): **4/66** treatments complete (Philemon, Hebrews,
+> **Romans**, **Revelation**); **62** eligible and not started. Reference
+> exemplar: **Philemon**. Reframe exemplars done: Hebrews, Romans (16 ch),
+> Revelation (22 ch). **Psalms** is next in line: its overview `_book.json` is
+> already written (not wired) and it needs the big-book nav (grouped by the
+> five books / search) before a 150-chapter picker scales; its hand-authored
+> `topics/psalms/` and `study-guides/psalms/` pages fold into it (reframe).
 
 | # | Book | T | Ch | Full Treatment |
 |---:|------|:--:|--:|:--------------:|
@@ -46,7 +43,7 @@
 | 16 | Nehemiah | OT | 13 | ⬜ |
 | 17 | Esther | OT | 10 | ⬜ |
 | 18 | Job | OT | 42 | ⬜ |
-| 19 | Psalms | OT | 150 | ⛔ blocked — no COW synthesis (overview only) |
+| 19 | Psalms | OT | 150 | ♻️ eligible — overview written, chapters not started |
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ⬜ |
 | 22 | Song of Solomon | OT | 8 | ⬜ |

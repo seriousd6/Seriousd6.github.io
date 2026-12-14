@@ -7,7 +7,9 @@
 > defect across books; both now resolve each verse's own book and chapter, fetching only the
 > selected source and each chapter as it nears the viewport), and the topical study **How the
 > Church Took Shape: Doctrine, Sacrament & Order** (`topics/doctrine-sacrament-order/`, written
-> 2026-08-27, also left on a branch) is now registered and live. Previously **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
+> 2026-08-27, also left on a branch) is now registered and live. Same day: /study/passage/ fixed (blank at 700px and wider — the
+> solo override never set `display`); the COW Routines turned off; tracker and stale STATUS lines
+> corrected. Previously **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
 > Articles, the Second Helvetic Confession, the Formula of Concord (Epitome) and Philaret's
 > Longer Catechism of the Orthodox Church; 247 catalog entries). Earlier the same day (library wave 1 nearly complete: eleven more histories and
 > source books — Ayer, Thatcher & McNeal, Henderson, Bryce, Gregory of Tours, Evagrius, Hus,
@@ -117,7 +119,7 @@
 > 62.1%**, frontier now Psalms 1)
 
 - **Site**: LIVE at https://kingdombiblestudy.com — deploy on every push to
-  master (owner approval required before pushing).
+  master (pushing master is standing-approved — see CLAUDE.md).
 - **Design**: Daylight (2026-07-12). Self-hosted font subsets extended to
   **Greek + Greek-Extended (polytonic) + Latin-Extended** (2026-07-21) so
   original-language notes (Greek words, macron transliterations) render in
@@ -165,15 +167,13 @@
   versification-checked before commit). Their hand-authored `topics/<book>/
   {index,deep-dive}` pages now redirect to the treatment. **Eligibility (owner,
   2026-07-22):** a book is treatment-ready ONLY when its COW synthesis is
-  complete — **38 books qualify today** (Genesis–1 Kings + all NT); 34 remain
-  eligible. **Psalms is `⛔` blocked** — it has NO synthesis; its overview
-  `_book.json` is kept as a head-start, but no chapters were generated and it is
-  not wired live. (It will also need a big-book nav — grouped by the 5 books /
+  complete — **all 66 have qualified since 2026-09-12**, so 62 are eligible and
+  not started (none added since 2026-07-22). **Psalms is next in line**: its
+  overview `_book.json` is written as a head-start, but no chapters were
+  generated and it is not wired live. (It will also need a big-book nav — grouped by the 5 books /
   search — before its 150-chapter picker scales.) The Guide/Study-Guide tiers,
   pages, data, and stage docs were removed.
-  Guarded by `scripts/validate-commentary.py` (CI). Note: the earlier 3-tier commit
-  was pushed but its deploy is stuck in an ongoing GitHub Actions outage; all of
-  this supersedes it and is **local-only pending review**.
+  Guarded by `scripts/validate-commentary.py` (CI). All of this is live.
 - **Multi-part studies use sub-tabs (2026-08-09)**: a multi-part study is one
   page with a sticky part-picker, not N linked pages — the same paradigm as
   the book-commentary chapter picker (`.bkc-chapternav`), reused as the generic
@@ -220,7 +220,7 @@
   because it was registered only there. It is now in `topical[]`, the dead grid
   is removed, and `scripts/validate-topics-registry.py` fails CI if any live
   study under `src/pages/topics/<slug>/` is missing from the registry.
-- **Topical studies (hand-authored, separate from the book pipeline)**: eleven
+- **Topical studies (hand-authored, separate from the book pipeline)**: eighteen
   live under `topics/`, listed via the `topical` array in
   `data/books-content.json`. The multi-part ones are built on the
   `topic-guide.css` component set with no per-study CSS; each part carries its
@@ -302,7 +302,10 @@
   only when both are done); the launch prompt is
   `docs/agents/cow-synthesis-loop-prompt.md` and the run writes what it could
   not stop to ask into `docs/agents/cow-synthesis-notes.json`.
-- **COW synthesis is scheduled (2026-08-14)**: two Routines, an hour apart in
+- **COW synthesis Routines — turned OFF 2026-12-14** (both "poke worker A
+  (:13)" and "poke worker B (:43)" disabled, not deleted: every queue has been
+  empty since 2026-12-06, so each hourly fire was pure cost; re-enable from
+  claude.ai if a queue is ever refilled). History: scheduled 2026-08-14 — two Routines, an hour apart in
   phase, fire every 30 minutes into a fresh session running
   `docs/agents/cow-synthesis-scheduled-prompt.md` — a bounded 3-chapter batch,
   then stop. Because those runs overlap, two things changed in the driver:

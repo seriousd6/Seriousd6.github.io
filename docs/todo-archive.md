@@ -15,3 +15,7 @@ completing commit when known.
 - 2026-07-19 — Central docs restructure: CLAUDE.md hub, docs/ tree, agent
   prompts reconstructed from the About page, gitignore knowledge policy
   reversed, historical migration tooling deleted (4b301385a, 2c887a517).
+- 2026-12-14 — Site review: two finished branches merged (reader per-chapter
+  commentary fix of 2026-09-13; *How the Church Took Shape* study of
+  2026-08-27); /study/passage/ blank-at-700px fixed; COW poke Routines
+  disabled; tracker/STATUS drift corrected; published Nehushtan draft removed.
