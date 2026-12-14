@@ -131,8 +131,9 @@ what historical commentators said. Rules:
   The synthesis says "a commentator" where a name was removed: never write "a commentator" yourself.
   Do not invent quotations.
 - Write in plain HTML paragraphs (<p>...</p>). Use <em> for Hebrew/Greek transliterations.
-- Every scripture reference must be written as a token: [[23:4]] for this psalm/chapter, or
-  [[Isaiah 40:11]] / [[John 10:11]] for other books. Never write a bare reference like "John 10:11".
+- Every scripture reference must be written as a token: [[V]] for verse V of this chapter, or [[Book C:V]]
+  for another passage (book name, chapter, verse). Cite only a passage you are sure says what you claim;
+  never write a bare reference, and never a token just to decorate a sentence.
 - Write plain English throughout: "the LORD", "the wicked", "the way". Do not write Hebrew or Greek words
   (a separate note covers the original language), except a word the synthesis itself discusses.
 - christ: how the section anticipates or is fulfilled in Christ, drawing on the readings in the synthesis.
@@ -160,7 +161,8 @@ def to_links(html, book_name, ch):
         if mm:
             return f'<a class="ref" data-ref="{mm.group(1)} {mm.group(2)}:1">{ref}</a>'
         return ref
-    return re.sub(r'\[\[([^\]]+)\]\]', rep, html or '')
+    html = re.sub(r'\s*\[\[(?:V|Book C:V|C:V)\]\]', '', html or '')   # the prompt's placeholders, copied
+    return re.sub(r'\[\[([^\]]+)\]\]', rep, html)
 
 _BOOKS = None
 def autolink_bare(html):
@@ -531,7 +533,7 @@ def gen_chapter(args, book, ch, all_voices):
     whole = '\n'.join(f'{v}. {bsb.get(v, "")}' for v in src_keys)
     try:
         m = chat(args.host, args.model, 'You write a short title and 3-4 reflection questions for a Bible chapter study. '
-                 'Each question quotes or points to a verse using a token like [[23:4]] and asks the reader to apply it. '
+                 'Each question points to a verse of this chapter with a token [[V]] (V = its verse number) and asks the reader to apply it. '
                  'Name no commentators.', f'{book_name} {ch}:\n{whole}', META_SCHEMA)
         out = {'_meta': {'title': m.get('title', ''), 'reflection': [autolink_bare(to_links(q, book_name, ch)) for q in m.get('reflection', [])][:4]}, **out}
     except Exception as e:
