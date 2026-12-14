@@ -121,7 +121,12 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   scriptures. *Done:* the reader, script and validator; the eight polemics; notes in all 18 site
   works (48); the box scriptures' 30 notes, installed and checked on the box. Layer complete; new
   non-Christian works get a response file when they are added.
-- [ ] **Waves 4–5** (§5).
+- [ ] **Wave 4** (§5, started 2026-12-14): missions, the Americas, slavery, revival, and the
+  Enlightenment critics with their answers. Batch A (clean texts) first, then batch B (scans).
+- [ ] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for
+  Hume, Paine, Gibbon, Schleiermacher and Harnack's *What Is Christianity?*; much more work than the
+  earlier ones, so held until wave 4 is in (plan §5, wave 4).
+- [ ] **Wave 5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

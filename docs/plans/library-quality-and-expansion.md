@@ -323,6 +323,16 @@ may become free on 1 January 2027 **(check the date)**.
 
 ### Wave 4 — missions, the Americas, slavery and revival
 
+**Started 2026-12-14.** **Pass 4 (David, 2026-12-14): the Christian response to wave 4's critics.**
+Hume's *Dialogues*, Paine's *Age of Reason*, Gibbon's chapters, Schleiermacher's *On Religion* and
+Harnack's *What Is Christianity?* enter now as whole works with a `perspective` line naming their
+answer, but their response files (§7.1 panel and passage notes) wait for pass 4: answering them well
+takes much more than the earlier works did (answering books to find or add, such as Watson's
+*Apology*, Paley, Leland, Campbell on miracles, Orr, and passage-by-passage reading of long
+arguments). Until then §6's rule that such a work enters with its response file is waived for these
+five. Batch A is the works with clean electronic texts (Gutenberg, CCEL, Documenting the American
+South); batch B the archive.org scans.
+
 Francis Xavier's letters (Coleridge 1872); *The Jesuit Relations* (Thwaites 1896–1901,
 selections); Las Casas, *Tears of the Indians* (1656) and MacNutt's *Las Casas* (1909); Vitoria,
 *On the Indians* (Bate 1917); Bradford, *Of Plymouth Plantation*; Woolman's *Journal*; Equiano's
@@ -367,7 +377,8 @@ to treat them in depth.
 - Waves 1–4 are about 150 works. Roughly: wave 1 about 10 million words (Schaff and the NPNF
   histories dominate), waves 2–4 about 6–8 million together.
 - A non-Christian work (tradition `muslim`, `jewish`, `classical`) enters with its Christian
-  response file (§7.1). After re-importing any work that has one, or any polemic it quotes, run
+  response file (§7.1); wave 4's critics (tradition `skeptic`, and the liberal theologians) get
+  theirs in pass 4 (§5, wave 4). After re-importing any work that has one, or any polemic it quotes, run
   `python -X utf8 scripts/build-christian-responses.py`; `validate-data.py` fails until the notes are back.
 
 ## 7. Decisions (owner, 2026-12-12)
