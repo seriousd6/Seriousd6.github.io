@@ -71,3 +71,21 @@ topic, not a `books.json` id, and is not a tracked book.)
    `books.<book>.commentary.exists = true` (+ `coverage` / `chapters_done`) and
    update the tracker. **Do not push** — deploys need owner approval.
 5. Mark `✅` only when `_book.json` and every chapter exist.
+
+## Local drafting (2026-12-14)
+
+Bulk chapters are drafted on the local GPU model, not frontier time:
+`python scripts/generate-exposition-local.py <book> <a-b> --skip-existing` (Ollama,
+`gemma3:12b` by default). One model call per COW-synthesis pericope, written from that
+pericope's A-graded synthesis and the BSB text only. A second local pass checks every
+attribution against the synthesis and retries the section on a problem. Only the
+section's own tagged voices may be named, `external` is left empty (a local model cannot
+be trusted to paraphrase modern scholars), references are linked in code, and a chapter
+is kept only if `validate-commentary.py --chapter` passes (otherwise `<ch>.json.invalid`).
+Progress goes to `scratchpad/exposition-<book>.log`.
+
+**Drafts are not the deliverable.** They stay uncommitted until reviewed: read each
+chapter against its synthesis, fix or regenerate what leans, then commit with the usual
+message and flip `books-content.json`. Psalms also still needs the big-book nav (grouped by
+the five books / search) before its treatment page goes live.
+

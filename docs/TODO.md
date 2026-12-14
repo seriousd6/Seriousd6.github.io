@@ -163,8 +163,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   **Eligibility: only books with complete COW synthesis — all 66 since
   2026-09-12.** Done: **Philemon** (seed), **Hebrews**, **Romans** (16 ch),
   **Revelation** (22 ch); 62 books remain, none added since 2026-07-22 —
-  **restarting 2026-12-14 with Psalms**, generation on local models
-  (frontier credit is kept for review). **Psalms is no longer blocked** — its
+  **restarted 2026-12-14 with Psalms**: drafting on the local model with
+  `scripts/generate-exposition-local.py` (see study-pipeline.md, "Local drafting"); drafts
+  are reviewed before they are committed, and Psalms needs the big-book nav before going live. **Psalms is no longer blocked** — its
   synthesis is complete and its overview `_book.json` is already there as a
   head-start (not wired); it still needs a big-book nav (grouped by the 5 books /
   search) before its 150-ch picker scales.

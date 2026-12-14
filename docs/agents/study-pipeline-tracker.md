@@ -43,7 +43,7 @@
 | 16 | Nehemiah | OT | 13 | ⬜ |
 | 17 | Esther | OT | 10 | ⬜ |
 | 18 | Job | OT | 42 | ⬜ |
-| 19 | Psalms | OT | 150 | ♻️ eligible — overview written, chapters not started |
+| 19 | Psalms | OT | 150 | 🔄 @2026-12-14T00:30 local gemma3:12b drafting (see study-pipeline.md, "Local drafting") |
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ⬜ |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
