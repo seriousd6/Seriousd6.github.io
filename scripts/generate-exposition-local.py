@@ -110,18 +110,13 @@ SECTION_SCHEMA = {
     'required': ['pericope_label', 'exposition', 'historical_context', 'christ',
                  'verses', 'application'],
 }
-LANG_SCHEMA = {'type': 'object', 'properties': {'original_language': {'type': 'string'}},
-               'required': ['original_language']}
-LANG_SYSTEM = """You write the "Original language" note for one section of a Bible commentary.
-Use ONLY words in the WORDS list (the section's own Hebrew/Greek words from the lexicon). Pick one to three that
-matter, write each transliteration exactly as listed, in <em>, and say what English loses. A word's meaning in
-this verse is the quoted English after "=" (e.g. "enemies", "name"); its root sense may explain it but is never
-its translation. Never supply a word from memory, no Strong's numbers, name no commentator or scholar, and
-never write "a commentator" or "commentators".
-Write prose in <p>...</p>, 40-90 words, ending on a complete sentence. Quote English with curly quotes
-(“like this”), never straight double quotes. No Hebrew or Greek letters unless they appear in the WORDS list. Example: "<p>Behind “my shepherd” stands <em>râʻâh</em>, a verb whose
-root sense is to tend: the shepherd's work is ongoing care, not a title.</p>"
-If the WORDS list is empty, write about the English rendering only, with no Hebrew or Greek."""
+PICK_SCHEMA = {'type': 'object', 'properties': {'words': {'type': 'array', 'items': {'type': 'string'},
+               'minItems': 1, 'maxItems': 3}}, 'required': ['words']}
+
+PICK_SYSTEM = """You choose the original-language words a Bible student should look at in one section.
+From the WORDS list pick the 1 to 3 that matter most for reading these verses: words the commentary discusses,
+key images, or theologically weighty terms. Never pick particles or pronouns.
+Answer only with their Strong's numbers exactly as listed (e.g. "H1471")."""
 
 META_SCHEMA = {'type': 'object', 'properties': {'title': {'type': 'string'},
                'reflection': {'type': 'array', 'items': {'type': 'string'}}},
@@ -133,8 +128,8 @@ what historical commentators said. Rules:
 - Name NO commentator, scholar, church father or translator, ancient or modern. The commentators are
   credited elsewhere on the page. Where the synthesis reports different readings, present them as readings
   ("one reading takes...", "others hear...", "an older line of interpretation..."), never as a person's view.
-  The synthesis says "a commentator" where a name was removed: never write "a commentator" or "commentators"
-  yourself. Do not invent quotations.
+  The synthesis says "a commentator" where a name was removed: never write "a commentator" yourself.
+  Do not invent quotations.
 - Write in plain HTML paragraphs (<p>...</p>). Use <em> for Hebrew/Greek transliterations.
 - Every scripture reference must be written as a token: [[23:4]] for this psalm/chapter, or
   [[Isaiah 40:11]] / [[John 10:11]] for other books. Never write a bare reference like "John 10:11".
@@ -294,7 +289,7 @@ def bad_translits(html, allowed):
             out.append(em)
     return out
 
-PLACEHOLDER = re.compile(r'\b(?:[Aa] commentator|[Cc]ommentators)\b')
+PLACEHOLDER = re.compile(r'\b[Aa] commentator\b')   # "commentators disagree" names no one and is fine
 # talk about the prompt itself ("as referenced in the synthesis")
 LEAKS = re.compile(r'\b(?:the synthesis|witness synthesis|the inputs?|the WORDS list|word list|as an ai|language model)\b', re.I)
 
@@ -315,9 +310,10 @@ def voice_cards(t, allowed):
     summary covers. No model involved."""
     cards = []
     for e in t.get('schools') or []:
-        summary = (e.get('summary') or '').strip()
-        if not summary:
+        summary = e.get('summary')
+        if not isinstance(summary, str) or not summary.strip():
             continue
+        summary = summary.strip()
         names, seen = [], set()
         for a in allowed:
             keys = tuple(surname_keys(a))
@@ -330,7 +326,102 @@ def voice_cards(t, allowed):
         cards.append({'voice': ' \u00b7 '.join(names),
                       'tradition': SCHOOL_DISPLAY.get(e.get('school'), (e.get('school') or '').replace('-', ' ').title()),
                       'point': autolink_bare(summary)})
+    if cards:
+        return cards
+    # older tags (2026-08) list each school's voices in place of a summary: build the cards from the graded
+    # debates and outliers instead, which carry who held each view
+    school = {}
+    for e in t.get('schools') or []:
+        if isinstance(e.get('summary'), list):
+            for n in e['summary']:
+                school.setdefault(n, e.get('school'))
+    def trad(who):
+        ss = {school.get(w) or VOICE_SCHOOL.get(w) for w in who} - {None}
+        return SCHOOL_DISPLAY.get(next(iter(ss)), '') if len(ss) == 1 else ''
+    def end(x):
+        x = x.strip()
+        return x if x[-1:] in '.!?' else x + '.'
+    for d in t.get('debates') or []:
+        q = (d.get('q') or '').strip()
+        for side in d.get('sides') or []:
+            who = [w for w in side.get('who') or [] if w]
+            view = (side.get('view') or '').strip()
+            if who and view:
+                cards.append({'voice': ' \u00b7 '.join(who), 'tradition': trad(who),
+                              'point': autolink_bare((f'On \u201c{q}\u201d ' if q else '') + end(view))})
+    for o in t.get('outliers') or []:
+        who = o.get('who')
+        who = [who] if isinstance(who, str) else [w for w in who or [] if w]
+        view = (o.get('view') or '').strip()
+        if who and view:
+            cards.append({'voice': ' \u00b7 '.join(who), 'tradition': trad(who), 'point': autolink_bare(end(view))})
     return cards
+
+# particles and pronouns: never worth a word card
+STOP_WORDS = {'H834', 'H3588', 'H853', 'H413', 'H5921', 'H3808', 'H408', 'H3605', 'H1931', 'H589', 'H859',
+              'H3651', 'H518', 'H5973', 'H854', 'H4480', 'H1571', 'H3863', 'H2088', 'H1992', 'H587', 'H595',
+              'H3627', 'H5704', 'H8033', 'H6258', 'H1768', 'H4100', 'H4310', 'H371', 'H369', 'H3426', 'H1097'}
+
+def word_entries(book, ch, vkeys):
+    """The section's own Hebrew words: one entry per Strong's number, first occurrence, with the KJV words it
+    stands behind in this verse and Strong's definition (not its derivation: origin guesses invite word-study
+    fallacies). Divine names, particles and pronouns are left out."""
+    lexicon_for(book, ch, vkeys)                       # loads _LEX
+    if 'heb' not in _LEX:
+        _LEX['heb'] = load(os.path.join(ROOT, 'data/strongs/hebrew.json'))
+    il = (_LEX['il'].get(book) or {}).get(str(ch)) or {}
+    out, seen = [], set()
+    for v in vkeys:
+        for w in il.get(str(v)) or []:
+            sn = w.get('s', '')
+            e, h = _LEX['bdb'].get(sn) or {}, _LEX['heb'].get(sn) or {}
+            if sn in seen or sn in DIVINE_NAMES or sn in STOP_WORDS or not e.get('translit') or not h.get('def'):
+                continue
+            seen.add(sn)
+            out.append({'s': sn, 'v': str(v), 'translit': e['translit'], 'lemma': h.get('lemma') or e.get('lemma', ''),
+                        'kjv': (w.get('text') or '').strip(), 'def': h['def'].strip(), 'gloss': (h.get('gloss') or '').strip()})
+    return out
+
+def word_card(e):
+    import html
+    esc = lambda x: html.escape(x, quote=False)
+    d = e['def'].rstrip('.;,: ')
+    gloss = re.sub(r'\[(?:idiom|phrase)\]\s*|\u00d7\s*', '', e['gloss']).strip().rstrip('.;, ')
+    if len(re.split(r',\s*', gloss)) > 12:            # a common word's long list helps nobody
+        gloss = ''
+    out = (f'<p><strong><em>{esc(e["translit"])}</em></strong> ({esc(e["lemma"])}, {e["s"]}), '
+           f'\u201c{esc(e["kjv"])}\u201d in the KJV of verse {e["v"]}. Strong\u2019s: {esc(d)}.')
+    if gloss:
+        out += f' KJV renderings: {esc(gloss)}.'
+    return out + '</p>'
+
+def lang_note(args, book, ch, k, text, entries, anon, syn_plain):
+    """'Original language' as word cards from the lexicon; the model only chooses which words. If its picks are
+    unusable, fall back to the words the synthesis itself discusses; with none, the note is left out."""
+    if not entries:
+        return ''
+    by = {e['s']: e for e in entries}
+    lines = '\n'.join(f'{e["s"]} {e["translit"]}, v.{e["v"]} \u201c{e["kjv"]}\u201d: {e["def"][:120]}' for e in entries)
+    user = (f'BIBLE TEXT (BSB):\n{text}\n\nWORDS (Strong\'s, transliteration, verse, KJV words, meaning):\n{lines}'
+            f'\n\nWHAT THE COMMENTATORS SAID (for context):\n{anon}')
+    picked = []
+    for la in range(args.tries):
+        try:
+            r = chat(args.host, args.model, PICK_SYSTEM, user, PICK_SCHEMA)
+        except Exception as ex:
+            print(f'    {book} {ch}:{k} pick model error: {ex}'); time.sleep(5); continue
+        picked = []
+        for x in r.get('words') or []:
+            m = re.search(r'[HG]\d+', str(x).upper())
+            if m and m.group(0) in by and m.group(0) not in picked:
+                picked.append(m.group(0))
+        if picked:
+            break
+        print(f'    {book} {ch}:{k} pick retry {la + 1}: {r.get("words")}')
+    if not picked:
+        picked = [e['s'] for e in entries if len(e['translit']) > 2 and _plain(e['translit']) in syn_plain]
+    picked = picked[:3]
+    return ''.join(word_card(e) for e in entries if e['s'] in picked)
 
 def gen_chapter(args, book, ch, all_voices):
     books = load(os.path.join(ROOT, 'data/bible/books.json'))
@@ -361,9 +452,6 @@ def gen_chapter(args, book, ch, all_voices):
         anon = anonymize(syn, all_voices)
         user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\nVERSES TO NOTE: {", ".join(vkeys)}\n'
                 f'\nBIBLE TEXT (BSB):\n{text}\n\nWITNESS SYNTHESIS:\n{anon}')
-        lang_user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\n\nBIBLE TEXT (BSB):\n{text}\n\n'
-                     f'WORDS (verse. transliteration (word, Strong\'s) = its English in the KJV here; root sense):\n'
-                     f'{words or "(empty)"}\n\nWHAT THE COMMENTATORS SAID (for context):\n{anon}')
         syn_plain = _plain(syn)
         sec = None
         for attempt in range(args.tries):
@@ -397,38 +485,13 @@ def gen_chapter(args, book, ch, all_voices):
             if bad or missing:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
                 continue
-            lang = None
-            for la in range(args.tries):
-                try:
-                    lr = chat(args.host, args.model, LANG_SYSTEM, lang_user, LANG_SCHEMA)
-                except Exception as e:
-                    print(f'    {book} {ch}:{k} lang model error: {e}'); time.sleep(5); continue
-                lh = md_to_html(lr.get('original_language') or '')
-                why = []
-                if len(re.sub(r'<[^>]+>', ' ', lh).split()) < 15: why.append('too short')
-                if len(re.sub(r'<[^>]+>', ' ', lh).split()) > 120: why.append('too long')
-                if len(set(re.findall(r'<em>([^<]+)</em>', lh))) > 4: why.append('more than four words')
-                if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', lh): why.append('stray tag')
-                why += [f'not listed: {x}' for x in bad_translits(lh, tr_ok)[:3]]
-                why += [f'names {x}' for x in forbidden_keys if re.search(r'\b' + re.escape(x) + r'\b', lh)][:2]
-                why += [f'wrote "{x}"' for x in PLACEHOLDER.findall(lh)[:1]]
-                if cut_off(lh): why.append('cut off')
-                why += [f'wrote "{x}"' for x in LEAKS.findall(lh)[:1]]
-                why += [f'letters not listed: {x}' for x in SCRIPT.findall(lh) if x not in (words or '')][:2]
-                if why:
-                    print(f'    {book} {ch}:{k} lang retry {la + 1}: {why}')
-                    continue
-                lang = lh
-                break
-            if lang is None:
-                print(f'    {book} {ch}:{k} retry {attempt + 1}: no usable original-language note')
-                continue
+            lang = lang_note(args, book, ch, k, text, word_entries(book, ch, vkeys), anon, syn_plain)
             wit = voice_cards(t, allowed)
             sec = {
                 'pericope_label': t.get('pericope_label') or r['pericope_label'],
                 'range': f'{lo}-{hi}' if hi > lo else str(lo),
                 'exposition': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['exposition']), book_name, ch), tr_ok))),
-                'original_language': wrap_p(to_links(lang, book_name, ch)),
+                'original_language': lang,
                 'historical_context': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['historical_context']), book_name, ch), tr_ok))),
                 'christ': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['christ']), book_name, ch), tr_ok))),
                 'verses': [{'v': v, 'note': fix_labels(wrap_p(drop_translits(to_links(md_to_html(notes[v]), book_name, ch), tr_ok)))} for v in vkeys],
@@ -449,11 +512,27 @@ def gen_chapter(args, book, ch, all_voices):
         print(f'    {book} {ch}: meta failed ({e}); writing without it')
     return out, None
 
+def relang_chapter(args, book, ch, all_voices):
+    """The existing draft with each section's original_language rebuilt as word cards."""
+    data = load(os.path.join(ROOT, f'data/commentary/exposition/{book}/{ch}.json'))
+    bsb = load(os.path.join(ROOT, f'data/bible/BSB/{book}.json'))['chapters'][str(ch)]
+    prose = load(os.path.join(ROOT, f'data/commentary/cow-synthesis/{book}/{ch}.json'))
+    for k, sec in data.items():
+        if k == '_meta':
+            continue
+        vkeys = [x['v'] for x in sec.get('verses') or []]
+        syn = re.sub(r'<[^>]+>', ' ', prose.get(k) or '')
+        text = '\n'.join(f'{v}. {bsb.get(v, "")}' for v in vkeys)
+        sec['original_language'] = lang_note(args, book, ch, k, text, word_entries(book, ch, vkeys),
+                                             anonymize(syn, all_voices), _plain(syn))
+    return data, None
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('book'); ap.add_argument('chapters')
     ap.add_argument('--model', default='gemma3:12b'); ap.add_argument('--host', default='http://localhost:11434')
     ap.add_argument('--tries', type=int, default=3); ap.add_argument('--skip-existing', action='store_true')
+    ap.add_argument('--lang-only', action='store_true', help='rewrite only original_language in existing drafts')
     args = ap.parse_args()
     a, _, b = args.chapters.partition('-')
     chs = range(int(a), int(b or a) + 1)
@@ -465,8 +544,10 @@ def main():
         p = os.path.join(outdir, f'{ch}.json')
         if args.skip_existing and os.path.exists(p):
             continue
+        if args.lang_only and not os.path.exists(p):
+            continue
         t0 = time.time()
-        data, err = gen_chapter(args, args.book, ch, all_voices)
+        data, err = (relang_chapter if args.lang_only else gen_chapter)(args, args.book, ch, all_voices)
         status = 'FAILED ' + err if err else ''
         if data:
             tmp = p + '.tmp'
