@@ -22,11 +22,11 @@ function lens(cls, label, html) {
 }
 
 // Build one chapter's HTML, matching src/pages/topics/[book]/commentary.astro.
-function renderChapter(bookName, ch, data) {
+function renderChapter(bookName, ch, data, unitName) {
   var cmeta = data._meta || {};
   var keys = Object.keys(data).filter(function (k) { return k !== '_meta'; })
     .sort(function (a, z) { return parseInt(a, 10) - parseInt(z, 10); });
-  var head = '<div class="bkc-chapter__head"><span class="bkc-chapter__num">' + bookName + ' ' + ch + '</span>' +
+  var head = '<div class="bkc-chapter__head"><span class="bkc-chapter__num">' + (unitName || bookName) + ' ' + ch + '</span>' +
     (cmeta.title ? '<span class="bkc-chapter__title">' + cmeta.title + '</span>' : '') +
     refLink(bookName + ' ' + ch, 'read the chapter →', 'bkc-chapter__read') + '</div>';
 
@@ -82,12 +82,17 @@ function initCommentaryTreatment() {
   var host = root.querySelector('#bkc-commentary');
   if (!nav || !host) return;
   var bookId = root.dataset.book, bookName = root.dataset.bookName || bookId;
+  var unitName = root.dataset.unitName || bookName;
   var lazy = root.dataset.lazy === '1';
   var btns = Array.prototype.slice.call(nav.querySelectorAll('.bkc-chapternav__btn'));
+  var chList = (root.dataset.chapters || '').split(',').filter(Boolean).map(Number);
+  var big = nav.classList.contains('bkc-chapternav--big');
+  var current = nav.querySelector('.bkc-bignav__current');
 
   function setActive(ch) {
     btns.forEach(function (b) { b.classList.toggle('is-active', b.dataset.ch === String(ch)); });
     nav.dataset.current = String(ch);
+    if (current) current.textContent = String(ch);
   }
 
   if (!lazy) {
@@ -107,6 +112,25 @@ function initCommentaryTreatment() {
 
   // lazy: one chapter at a time; swap on click
   var loading = false;
+  function neighbour(ch, step) {
+    var i = chList.indexOf(Number(ch));
+    return i < 0 ? null : (chList[i + step] || null);
+  }
+  // "<- Psalm 22 . Psalm 24 ->" under the chapter, so a reader can walk the book in order
+  function addPager(ch) {
+    var sec = host.querySelector('.bkc-chapter');
+    if (!sec || sec.querySelector('.bkc-pager')) return;
+    var prev = neighbour(ch, -1), next = neighbour(ch, 1);
+    if (!prev && !next) return;
+    var html = '<nav class="bkc-pager" aria-label="' + unitName + ' by ' + unitName + '">' +
+      (prev ? '<a class="bkc-pager__link bkc-pager__link--prev" href="#ch-' + prev + '" data-ch="' + prev + '">\u2190 ' + unitName + ' ' + prev + '</a>' : '<span></span>') +
+      (next ? '<a class="bkc-pager__link bkc-pager__link--next" href="#ch-' + next + '" data-ch="' + next + '">' + unitName + ' ' + next + ' \u2192</a>' : '<span></span>') +
+      '</nav>';
+    sec.insertAdjacentHTML('beforeend', html);
+    Array.prototype.forEach.call(sec.querySelectorAll('.bkc-pager__link'), function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); show(parseInt(a.dataset.ch, 10)); });
+    });
+  }
   function show(ch) {
     if (loading || nav.dataset.current === String(ch)) return;
     loading = true;
@@ -115,9 +139,11 @@ function initCommentaryTreatment() {
     loadCommentary(bookId, 'exposition', ch).then(function (res) {
       var data = res && res[String(ch)];
       if (data) {
-        host.innerHTML = renderChapter(bookName, ch, data);
+        host.innerHTML = renderChapter(bookName, ch, data, unitName);
         wireRefLinks();
         setActive(ch);
+        addPager(ch);
+        closePanel();
         try { history.replaceState(null, '', '#ch-' + ch); } catch (e) {}
         nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
@@ -129,9 +155,83 @@ function initCommentaryTreatment() {
   btns.forEach(function (b) {
     b.addEventListener('click', function (e) { e.preventDefault(); show(parseInt(b.dataset.ch, 10)); });
   });
+
+  // big-book nav: grouped panel, find box, prev/next
+  var panel = nav.querySelector('.bkc-bignav__panel');
+  var toggle = nav.querySelector('.bkc-bignav__toggle');
+  var find = nav.querySelector('.bkc-bignav__find');
+  var none = nav.querySelector('.bkc-bignav__none');
+  var groups = Array.prototype.slice.call(nav.querySelectorAll('.bkc-bignav__group'));
+  function openPanel() {
+    if (!panel) return;
+    panel.hidden = false; toggle.setAttribute('aria-expanded', 'true');
+  }
+  function closePanel() {
+    if (!panel) return;
+    panel.hidden = true; toggle.setAttribute('aria-expanded', 'false');
+    if (find) { find.value = ''; filter(''); }
+  }
+  // open only the group holding the current chapter
+  function openCurrentGroup() {
+    var cur = nav.dataset.current;
+    groups.forEach(function (g) { g.open = !!g.querySelector('.bkc-chapternav__btn[data-ch="' + cur + '"]'); });
+  }
+  function matches(q) {
+    if (!q) return btns;
+    if (/^\d+$/.test(q)) return btns.filter(function (b) { return b.dataset.ch === String(parseInt(q, 10)); });
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    return btns.filter(function (b) {
+      var t = b.dataset.title || '';
+      return words.every(function (w) { return t.indexOf(w) >= 0; });
+    });
+  }
+  function filter(q) {
+    if (!big) return null;
+    q = (q || '').trim();
+    var hits = matches(q);
+    btns.forEach(function (b) { b.hidden = hits.indexOf(b) < 0; });
+    groups.forEach(function (g) {
+      var any = !!g.querySelector('.bkc-chapternav__btn:not([hidden])');
+      g.hidden = !any;
+      if (q) g.open = any;
+    });
+    if (!q) openCurrentGroup();
+    if (none) none.hidden = hits.length > 0;
+    return hits;
+  }
+  if (big) {
+    toggle.addEventListener('click', function () {
+      if (panel.hidden) { openCurrentGroup(); openPanel(); } else closePanel();
+    });
+    Array.prototype.forEach.call(nav.querySelectorAll('.bkc-bignav__step'), function (b) {
+      b.addEventListener('click', function () {
+        var n = neighbour(nav.dataset.current, parseInt(b.dataset.step, 10));
+        if (n) show(n);
+      });
+    });
+    find.addEventListener('input', function () {
+      var q = find.value.trim();
+      if (q) openPanel();
+      filter(q);
+    });
+    find.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        var hits = filter(find.value);
+        if (hits && hits.length) { e.preventDefault(); show(parseInt(hits[0].dataset.ch, 10)); }
+      } else if (e.key === 'Escape') { closePanel(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (panel && !panel.hidden && !nav.contains(e.target)) closePanel();
+    });
+  }
+  addPager(chList[0]);
   // deep-link support (#ch-N)
-  var m = (location.hash || '').match(/^#ch-(\d+)$/);
-  if (m) show(parseInt(m[1], 10));
+  function fromHash() {
+    var m = (location.hash || '').match(/^#ch-(\d+)$/);
+    if (m && chList.indexOf(parseInt(m[1], 10)) >= 0) show(parseInt(m[1], 10));
+  }
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
 }
 
 boot(initCommentaryTreatment);

@@ -17,6 +17,7 @@ import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
 
 const LAZY_THRESHOLD = 6; // books with more chapters-with-data than this lazy-load
+const BIG_THRESHOLD = 30; // books with more chapters-with-data than this get the grouped big-book nav
 
 export async function getStaticPaths() {
   const readJSON = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return null; } };
@@ -100,6 +101,30 @@ const lazy = chapters.length > LAZY_THRESHOLD;
 // statically rendered chapters: all if not lazy, else just the first (lazy loads the rest)
 const staticChapters = lazy ? chapters.slice(0, 1) : chapters;
 const chapterList = chapters.map(c => c.ch);
+
+// Big-book nav (Psalms, Isaiah, ...): chapters grouped (meta.nav_groups, e.g. the five books of
+// the Psalter; otherwise runs of ten), a find box (number or a word of the chapter title), and
+// prev/next. Only the slim bar is sticky; the grouped list opens as a panel under it.
+const big = lazy && chapters.length > BIG_THRESHOLD;
+const isPsalms = book.id === 'psalms';
+const unitNoun = isPsalms ? 'Psalm' : 'Chapter';
+const chName = (n) => isPsalms ? `Psalm ${n}` : `${book.name} ${n}`;
+const titleOf = Object.fromEntries(chapters.map(c => [c.ch, c.title || '']));
+// what the find box searches: the chapter title plus its section headings (for Psalms these quote
+// the psalm's own lines, so "shepherd" finds Psalm 23)
+const findOf = Object.fromEntries(chapters.map(c => [c.ch,
+  [c.title, ...c.sections.map(x => x.pericope_label)].filter(Boolean).join(' \u00b7 ').toLowerCase()]));
+const parseRange = (r) => { const m = String(r || '').match(/(\d+)\s*[-\u2013\u2014]\s*(\d+)/); return m ? [+m[1], +m[2]] : null; };
+let navGroups = [];
+if (big) {
+  const declared = (meta.nav_groups || []).map(g => ({ label: g.label, range: parseRange(g.range) })).filter(g => g.range);
+  const spans = declared.length ? declared : Array.from({ length: Math.ceil(book.chapters / 10) }, (_, i) => {
+    const lo = i * 10 + 1, hi = Math.min(book.chapters, lo + 9);
+    return { label: `${unitNoun}s ${lo}\u2013${hi}`, range: [lo, hi] };
+  });
+  navGroups = spans.map(g => ({ ...g, chs: chapterList.filter(n => n >= g.range[0] && n <= g.range[1]) }))
+    .filter(g => g.chs.length);
+}
 ---
 
 <Base entry="commentary" title={title} description={description} bodyAttrs={{ class: bodyClass }} footer={false}>
@@ -116,7 +141,7 @@ const chapterList = chapters.map(c => c.ch);
   </nav>
 
   <div class="container commentary treatment"
-       data-book={book.id} data-book-name={book.name}
+       data-book={book.id} data-book-name={book.name} data-unit-name={isPsalms ? 'Psalm' : book.name}
        data-chapters={chapterList.join(',')} data-lazy={lazy ? '1' : ''}>
 
     <!-- ══ INTRO ══ -->
@@ -249,7 +274,7 @@ const chapterList = chapters.map(c => c.ch);
     <div class="bkc-rule bkc-rule--major" aria-hidden="true"><span class="bkc-rule__mark">❦</span></div>
     <h2 class="bkc-commentary-head">Commentary</h2>
 
-    {multi && (
+    {multi && !big && (
       <nav class="bkc-chapternav" aria-label="Chapters" data-current="1">
         <span class="bkc-chapternav__label">Chapter</span>
         <div class="bkc-chapternav__grid">
@@ -260,11 +285,40 @@ const chapterList = chapters.map(c => c.ch);
       </nav>
     )}
 
+    {big && (
+      <nav class="bkc-chapternav bkc-chapternav--big" aria-label={`${unitNoun}s`} data-current={chapterList[0]}>
+        <div class="bkc-bignav__bar">
+          <span class="bkc-chapternav__label">{unitNoun}</span>
+          <button type="button" class="bkc-bignav__step" data-step="-1" aria-label={`Previous ${unitNoun.toLowerCase()}`}>‹</button>
+          <span class="bkc-bignav__current" aria-live="polite">{chapterList[0]}</span>
+          <button type="button" class="bkc-bignav__step" data-step="1" aria-label={`Next ${unitNoun.toLowerCase()}`}>›</button>
+          <input type="search" class="bkc-bignav__find" inputmode="search" autocomplete="off"
+                 placeholder={isPsalms ? 'Psalm number or a word (23, shepherd)' : 'Chapter number or a word'}
+                 aria-label={`Go to a ${unitNoun.toLowerCase()} by number, or find one by a word in its title`} />
+          <button type="button" class="bkc-bignav__toggle" aria-expanded="false" aria-controls="bkc-bignav-panel">All {unitNoun.toLowerCase()}s ▾</button>
+        </div>
+        <div class="bkc-bignav__panel" id="bkc-bignav-panel" hidden>
+          {navGroups.map((g, gi) => (
+            <details class="bkc-bignav__group" open={gi === 0}>
+              <summary><span class="bkc-bignav__glabel">{g.label}</span><span class="bkc-bignav__grange">{g.range[0]}–{g.range[1]}</span></summary>
+              <div class="bkc-chapternav__grid">
+                {g.chs.map(n => (
+                  <a class={`bkc-chapternav__btn${n === chapterList[0] ? ' is-active' : ''}`} href={`#ch-${n}`} data-ch={n}
+                     data-title={findOf[n]} title={titleOf[n] ? `${chName(n)} — ${titleOf[n]}` : chName(n)}>{n}</a>
+                ))}
+              </div>
+            </details>
+          ))}
+          <p class="bkc-bignav__none" hidden>No {unitNoun.toLowerCase()} matches.</p>
+        </div>
+      </nav>
+    )}
+
     <div id="bkc-commentary" class="bkc-commentary-host">
       {staticChapters.map(chp => (
         <section class="bkc-chapter" id={`ch-${chp.ch}`} data-ch={chp.ch}>
           <div class="bkc-chapter__head">
-            <span class="bkc-chapter__num">{book.name} {chp.ch}</span>
+            <span class="bkc-chapter__num">{chName(chp.ch)}</span>
             {chp.title && <span class="bkc-chapter__title">{chp.title}</span>}
             <a class="bkc-chapter__read ref" data-ref={`${book.name} ${chp.ch}`} href={readerHref(`${book.name} ${chp.ch}`)}>read the chapter →</a>
           </div>

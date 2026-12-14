@@ -479,6 +479,63 @@
 .commentary-page .bkc-chapternav__btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .commentary-page .bkc-chapternav__btn.is-active { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-primary, #fff); }
 
+/* Big-book nav (Psalms, Isaiah, ...): slim sticky bar + grouped panel. See commentary.astro. */
+.commentary-page .bkc-chapternav--big { display: block; padding: 0.45rem 0; }
+.commentary-page .bkc-bignav__bar { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+.commentary-page .bkc-bignav__step,
+.commentary-page .bkc-bignav__toggle {
+  font-family: var(--font-ui); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+  padding: 0.25rem 0.6rem; border-radius: 6px; border: 1px solid var(--color-border);
+  background: var(--color-surface); color: var(--color-muted);
+}
+.commentary-page .bkc-bignav__step { min-width: 2rem; font-size: 1rem; line-height: 1.1; }
+.commentary-page .bkc-bignav__step:hover,
+.commentary-page .bkc-bignav__toggle:hover,
+.commentary-page .bkc-bignav__toggle[aria-expanded="true"] { border-color: var(--color-accent); color: var(--color-accent); }
+.commentary-page .bkc-bignav__current {
+  font-family: var(--font-ui); font-weight: 800; font-size: 0.95rem; min-width: 2.2rem; text-align: center;
+  color: var(--bk-accent, var(--color-primary));
+}
+.commentary-page .bkc-bignav__find {
+  flex: 1 1 12rem; min-width: 0; font: inherit; font-size: 0.85rem;
+  padding: 0.3rem 0.6rem; border-radius: 6px; border: 1px solid var(--color-border);
+  background: var(--color-surface); color: var(--color-text);
+}
+.commentary-page .bkc-bignav__find:focus { outline: 2px solid color-mix(in srgb, var(--color-accent) 45%, transparent); outline-offset: 1px; border-color: var(--color-accent); }
+.commentary-page .bkc-bignav__panel {
+  margin-top: 0.5rem; max-height: min(60vh, 32rem); overflow-y: auto; overscroll-behavior: contain;
+  padding: 0.4rem 0.2rem 0.2rem; border-top: 1px solid var(--color-border);
+}
+.commentary-page .bkc-bignav__panel[hidden] { display: none; }
+.commentary-page .bkc-bignav__group { margin: 0 0 0.35rem; }
+.commentary-page .bkc-bignav__group[hidden] { display: none; }
+.commentary-page .bkc-bignav__group > summary {
+  display: flex; align-items: baseline; gap: 0.6rem; cursor: pointer; padding: 0.3rem 0.2rem;
+  font-family: var(--font-ui); font-size: 0.82rem; font-weight: 700; color: var(--color-text);
+}
+.commentary-page .bkc-bignav__group > summary { list-style: none; }
+.commentary-page .bkc-bignav__group > summary::-webkit-details-marker { display: none; }
+.commentary-page .bkc-bignav__group > summary::before {
+  content: '\25B8'; display: inline-block; width: 0.8rem; color: var(--color-muted); transition: transform 0.15s;
+}
+.commentary-page .bkc-bignav__group[open] > summary::before { transform: rotate(90deg); }
+.commentary-page .bkc-bignav__grange { font-weight: 500; font-size: 0.75rem; color: var(--color-muted); }
+.commentary-page .bkc-bignav__group .bkc-chapternav__grid { padding: 0.2rem 0 0.45rem 1.1rem; overflow: visible; }
+.commentary-page .bkc-chapternav__btn[hidden] { display: none; }
+.commentary-page .bkc-bignav__none { font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-muted); margin: 0.3rem 0.2rem; }
+@media (max-width: 560px) {
+  .commentary-page .bkc-bignav__find { order: 5; flex-basis: 100%; }
+}
+
+/* Prev/next under a lazily loaded chapter */
+.commentary-page .bkc-pager {
+  display: flex; justify-content: space-between; gap: 1rem; margin: 1.4rem 0 0; padding-top: 0.9rem;
+  border-top: 1px solid color-mix(in srgb, var(--ill-gild) 30%, transparent);
+  font-family: var(--font-ui); font-size: 0.88rem; font-weight: 600;
+}
+.commentary-page .bkc-pager__link { color: var(--color-accent); text-decoration: none; }
+.commentary-page .bkc-pager__link:hover { text-decoration: underline; }
+
 /* For-reflection block */
 .commentary-page .bkc-reflection {
   margin: 1.25rem 0 0; padding: 0.9rem 1.15rem; border-radius: 8px;
