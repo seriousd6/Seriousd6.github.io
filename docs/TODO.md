@@ -144,17 +144,16 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   the other's handoff before starting. Exit 5 already exists for "the other
   worker got there first", so the missing piece is a claim written at pick
   time and cleared at finish or on expiry.
-- [ ] **numbers 31 — owner decision on the source file** *(blocked, not
-  forgotten)*. The only chapter on
-  [agents/cow-synthesis-blocklist.json](agents/cow-synthesis-blocklist.json),
-  and the whole of the corpus's remaining C/D debt (42 verses). Its catena is
-  missing vv.33-35, 38-41, 43-47 and carries a 207-word JFB block on Numbers 7
-  inserted at every sixth key; keys 36 and 42 hold nothing else. A re-scrape is
-  impossible from a CCR container (egress proxy denies studylight.org), so this
-  needs a fetch from a machine with egress or a decision to accept a partial
-  tiling. **Until then the blocklist keeps it out of every queue** — before that
-  file existed it sat at the head of the repair queue for nine days and cost
-  every worker a draw. Delete the entry to put it back in circulation.
+- [x] **numbers 31 — source repaired and chapter rewritten** *(2026-12-14)*. Studylight
+  still refuses automated fetches, so the source was checked against Bible Hub's per-verse
+  pages for the same public-domain commentators. That settled the "missing" verses: no
+  witness comments on vv.33-47 one by one — Gill ("from hence to the end of v.47"), JFB
+  (32-47), Henry (25-47) and Keil and Delitzsch all treat 32-47 as one unit, filed under 32.
+  `cow/numbers/31.json` now carries those keys present but empty, the nine JFB blocks on
+  Numbers 7 are gone, and JFB's real notes on this chapter (twelve, at the start of each of
+  his ranges) are in. The chapter is rewritten as nine pericopes (1-2, 3-6, 7-8, 9-12,
+  13-18, 19-24, 25-31, 32-47, 48-54), all graded A and stamped to the current standard;
+  the blocklist is empty and every queue reads zero.
 - [ ] **Book Treatment loop** — the single per-book study that fills the Studies
   tool: **one Full Treatment** per book (auto-assembled intro + synthesized
   multi-perspective commentary in per-chapter divisions, chapter picker +
