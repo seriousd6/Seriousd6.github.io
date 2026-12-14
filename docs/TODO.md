@@ -128,7 +128,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Gibbon, Harnack, Hodge), then Richard Allen's *Life* and *The Jesuit Relations, 1632–1635*.
   Batch B begun: Watson's *Apology*, Schleiermacher *On Religion*, Vitoria *On the Indians*,
   Crowther's Niger journal, Harnack *Mission and Expansion* vol. I (CCEL), Coleridge's Xavier,
-  Edinburgh 1910 vol. I. *Left:* Menno Simons, *The Fundamentals*; held back: Harnack vol. II
+  Edinburgh 1910 vol. I, Menno Simons' *Complete Works*, *The Fundamentals* (1917, 4 vols.).
+  Batch B is in; held back: Harnack vol. II
   (OCR garbles Book IV's headings, Greek and Latin), Erasmus' *Enchiridion* (OCR runs margin glosses into the lines),
   Hudson Taylor's *China's Spiritual Need* (scan mostly maps), Bartleman (no free scan found).
 - [ ] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for

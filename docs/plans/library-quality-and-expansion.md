@@ -865,3 +865,25 @@ the OCR garbles its small-capital headings and its Greek and Latin), Erasmus' *E
 1905 OCR sets the margin glosses inside the lines),
 Hudson Taylor's *China's Spiritual Need* (the scan is mostly maps), Bartleman (no free scan of the
 1925 book found).
+
+**2026-12-14 — wave 4, batch B done** (344 catalog entries)
+
+| Work | Words | Source |
+|---|---:|---|
+| Menno Simons, *Complete Works* (Funk, Elkhart 1871), both parts: 50 treatises, letters and accounts | 501,037 | archive.org OCR (`completeworksofm00menn`) |
+| *The Fundamentals*, ed. Torrey (Bible Institute of Los Angeles, 1917), 4 vols.: the preface and 90 articles | 477,359 | archive.org OCR (`fundamentalstest0001unse`, `…0002vari`, `…0003vari`, `…0004vari`) |
+
+Choices made: in Menno every page's running head is the treatise's own title, and the OCR prints the
+title at a treatise's opening the same way, so each cut is at the copy of the title that has no page
+number beside it; *Foundation of Christian Doctrine* is cut at its seventeen parts. Its sub-headings
+go through a table (`MENNO_H3`): running heads and title-page scraps dropped, garbled real headings
+spelled out. *The Fundamentals* is the 1917 regathering, not the twelve booklets of 1910–15 (Torrey
+left out "a very few" articles): its OCR is clean, the contents pages are not, so titles and authors
+are typed in the table from the chapter openings; its page heads ("368 The Fundamentals", the
+article's title with a page number) are removed by rule, and `FUND_H3` fixes the garbled
+sub-headings. A shared helper (`fix_heads`) also restores paragraph tags the OCR helper drops when a
+paragraph opens with "[" or "|". Menno is tradition `anabaptist` with a `perspective` line on his
+celestial-flesh Christology; *The Fundamentals* is the first `evangelical` work, a new label on the
+library page, with a `perspective` line. Neither needs a response file: both are Christian works.
+Wave 4 is in, apart from the four held back above; pass 4 (the critics' response files) is next
+when David says.

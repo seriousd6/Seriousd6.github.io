@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 4, batch B: Coleridge's *Life and Letters of St.
+> Last updated: **2026-12-14** (library wave 4, batch B done: Menno Simons' *Complete Works*
+> (Funk 1871) and *The Fundamentals* (Torrey's 1917 four-volume edition, 90 articles); a new
+> tradition label, Evangelical; 344 catalog entries).
+> Earlier the same day (library wave 4, batch B: Coleridge's *Life and Letters of St.
 > Francis Xavier* and Edinburgh 1910's *Report of Commission I*; 342 catalog entries).
 > Earlier the same day (library wave 4, batch B begun: Watson's *Apology for the Bible*,
 > Schleiermacher's *On Religion*, Vitoria's *On the Indians*, Crowther's Niger journal from

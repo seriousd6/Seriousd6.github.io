@@ -494,6 +494,11 @@ running heads and page numbers removed):
   St. Francis Xavier* (Burns and Oates, 1872; 2nd ed. 1881), vols. I–II.
 - `reportofcommissi01worluoft` — World Missionary Conference 1910, vol. I, *Report of Commission I*;
   the appendices (lists of correspondents, survey scheme) and index not used.
+- `completeworksofm00menn` — *The Complete Works of Menno Simon* (Elkhart, Indiana: John F. Funk and
+  Brother, 1871), both parts; the publishers' preface and the subject indexes not used.
+- `fundamentalstest0001unse`, `fundamentalstest0002vari`, `fundamentalstest0003vari`,
+  `fundamentalstest0004vari` — *The Fundamentals: A Testimony to the Truth*, ed. R. A. Torrey (Bible
+  Institute of Los Angeles, 1917), vols. I–IV; the publisher's book lists not used.
 - **CCEL ThML**: `harnack/mission` — Harnack, *The Mission and Expansion of Christianity*, tr.
   Moffatt (1908), vol. I (`scripts/import-library-missions.py`).
 - License: public domain (all published before 1931).
