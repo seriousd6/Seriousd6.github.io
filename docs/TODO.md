@@ -138,10 +138,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Hodge's *Systematic Theology* vol. I; Paley's *Natural Theology* re-imported (the old copy was the
   wrong book) (plan §5, wave 4).
 - [ ] **Wave 5** (§5): reference encyclopedias inside Biblepedia (`data/encyclopedia/`,
-  `assets/js/encyclopedia.js`). *Done:* the layer, and Wace's *Dictionary of Christian Biography*
-  (928 articles). *Next:* the *Catholic Encyclopedia* (Wikisource), *New Schaff-Herzog* (CCEL +
-  OCR), the *Jewish Encyclopedia* (with response notes on its Christian articles), Hastings' *ERE*;
-  then Kiwix packs for the box.
+  `assets/js/encyclopedia.js`). *Done:* the layer; Wace's *Dictionary of Christian Biography*
+  (928 articles); *The Catholic Encyclopedia* (11,599). *Next:* *New Schaff-Herzog* (CCEL +
+  OCR), the *Jewish Encyclopedia* (archive.org OCR; response notes on its Christian articles),
+  Hastings' *ERE*; then Kiwix packs for the box.
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

@@ -1064,9 +1064,10 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   }
 
   bodyEl.innerHTML = html;
-  var encAlso = document.createElement('div');
+  // After the whole article body (Nave's and Original Languages sections are added to it later).
+  var encAlso = container.querySelector('.bp-enc-also') || document.createElement('div');
   encAlso.className = 'bp-enc-also';
-  bodyEl.appendChild(encAlso);
+  bodyEl.parentNode.appendChild(encAlso);
   encycLookup(encAlso, term);
   if (cat === 'regions') _renderRegionMap(container, slug, term);
   wireRefLinks(bodyEl);

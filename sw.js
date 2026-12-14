@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v189';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v190';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -46,7 +46,7 @@ var DATA_VERSIONS = {
   library: 'v24', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
   books: 'v1', dictionary: 'v1', smith: 'v1', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v1', plans: 'v1', devotionals: 'v1', translation: 'v1', synthesis: 'v1',
-  encyclopedia: 'v1'
+  encyclopedia: 'v2'
 };
 function _dataSeg(path) {
   var m = path.match(/\/data\/([^\/?#]+)(\/|$)/);

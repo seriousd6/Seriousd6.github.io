@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 5 begun: reference encyclopedias inside Biblepedia —
+> Last updated: **2026-12-14** (library wave 5: *The Catholic Encyclopedia* in Biblepedia,
+> 11,599 articles from Wikisource's proofread transcription, with verse links for its Douay
+> citations).
+> Earlier the same day (library wave 5 begun: reference encyclopedias inside Biblepedia —
 > a new layer, `data/encyclopedia/` (term index + gzip shards) and `assets/js/encyclopedia.js`
 > (browse a work, open an article, title matches in Biblepedia's search, a lookup button on every
 > article); first work Wace's *Dictionary of Christian Biography* (1911), 928 articles).

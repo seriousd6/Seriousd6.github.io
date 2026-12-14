@@ -372,10 +372,13 @@ the NOMAD box (`packs/make_pack.py` in nomad-pantry), better than the reader.
   `encyclopedia` bumped in `sw.js`'s `DATA_VERSIONS`.
 - *Order,* cleanest source first, each committed and pushed on its own:
   1. Wace, *Dictionary of Christian Biography* (CCEL) — **done**, 928 articles.
-  2. *Catholic Encyclopedia* — Wikisource, 13,184 pages under "Catholic Encyclopedia (1913)/";
-     the API allows few requests a minute, so fetch in batches of 50 titles.
+  2. *Catholic Encyclopedia* — **done**, 11,599 articles. Wikisource, from the Wikimedia dump:
+     only the streams holding its pages, by HTTP Range (the API allowed a few requests a minute).
+     Proofread articles transclude page scans; `build_wikisource` assembles them by section.
   3. *New Schaff-Herzog* — CCEL text for vols. I, II, IX; vols. III–VIII, X–XII by archive.org OCR.
-  4. *Jewish Encyclopedia* — a reference work, not scripture, so it goes on the site. Its articles
+  4. *Jewish Encyclopedia* — a reference work, not scripture, so it goes on the site. Not from
+     jewishencyclopedia.com, whose terms forbid systematic downloading; archive.org OCR instead,
+     with Wikisource's proofread pages. Its articles
      on Jesus, Paul, the New Testament and Christianity get Christian response notes (§7.1); the
      rest is reference and gets the perspective line only.
   5. Hastings, *Encyclopaedia of Religion and Ethics* — archive.org OCR only; last.

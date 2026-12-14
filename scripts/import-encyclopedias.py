@@ -30,7 +30,7 @@ import unicodedata
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "data", "encyclopedia")
+OUT = os.environ.get("ENC_OUT") or os.path.join(ROOT, "data", "encyclopedia")   # ENC_OUT: a trial build
 SRC = os.path.join(ROOT, "scratchpad", "library-sources", "encyc")
 UA = "library-import/1.0 (offline Bible study site)"
 
@@ -75,6 +75,20 @@ WORKS = {
         "files": {"biodict.xml": "https://ccel.org/ccel/w/wace/biodict.xml"},
         "kind": "ccel",
     },
+    "ce": {
+        "title": "The Catholic Encyclopedia",
+        "short": "Catholic Enc.", "badge": "CE", "color": "#7a2e2e",
+        "meta": "The Catholic Encyclopedia (1907–1914)",
+        "credit": "Charles G. Herbermann et al., eds. New York: Robert Appleton Company, 1907–1914. "
+                  "Text from Wikisource (the 1913 reissue).",
+        "perspective": "Written by Roman Catholic scholars under ecclesiastical approval; it teaches "
+                       "Catholic doctrine, and its articles on Protestants, the Reformation and the "
+                       "papacy argue the Catholic side.",
+        "kind": "wikisource",
+        "prefix": "Catholic Encyclopedia (1913)/",
+        "pages": "Page:Catholic Encyclopedia, volume ",
+        "jsonl": "ce-pages.jsonl",
+    },
 }
 
 
@@ -104,8 +118,60 @@ def clean_term(t):
     return t
 
 
+DUMP = "https://dumps.wikimedia.org/enwikisource/latest/enwikisource-latest-pages-articles-multistream"
+
+
+def fetch_wikisource(code):
+    """Only the dump's bz2 streams that hold the work's pages, by HTTP Range (the API allows a few
+    requests a minute; the dump's title index says which streams to read)."""
+    import bz2
+    w = WORKS[code]
+    ws = os.path.join(SRC, "ws")
+    out = os.path.join(ws, w["jsonl"])
+    if os.path.exists(out) and os.path.getsize(out) > 0:
+        return
+    os.makedirs(ws, exist_ok=True)
+    idx = os.path.join(ws, "index.txt.bz2")
+    if not os.path.exists(idx):
+        req = urllib.request.Request(DUMP + "-index.txt.bz2", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=600) as r, open(idx, "wb") as f:
+            f.write(r.read())
+    want = (w["prefix"], w["pages"])
+    offs, need = set(), set()
+    with bz2.open(idx, "rt", encoding="utf8") as f:
+        for line in f:
+            off, _, title = line.rstrip("\n").split(":", 2)
+            offs.add(int(off))
+            if title.startswith(want):
+                need.add(int(off))
+    allo = sorted(offs)
+    nxt = dict(zip(allo, allo[1:]))
+    page = re.compile(r"<page>.*?<title>(.*?)</title>.*?<ns>(\d+)</ns>.*?<text[^>]*?(?:/>|>(.*?)</text>)", re.S)
+    with open(out + ".part", "w", encoding="utf8") as o:
+        for i, off in enumerate(sorted(need)):
+            rng = f"bytes={off}-{nxt[off] - 1}" if off in nxt else f"bytes={off}-"
+            for a in range(6):
+                try:
+                    req = urllib.request.Request(DUMP + ".xml.bz2", headers={"User-Agent": UA, "Range": rng})
+                    data = urllib.request.urlopen(req, timeout=120).read()
+                    break
+                except Exception as e:
+                    print("retry", off, e); time.sleep(10 * (a + 1))
+            for m in page.finditer(bz2.decompress(data).decode("utf8")):
+                title = html.unescape(m.group(1))
+                if title.startswith(want):
+                    o.write(json.dumps({"title": title, "ns": int(m.group(2)),
+                                        "text": html.unescape(m.group(3) or "")}, ensure_ascii=False) + "\n")
+            if i % 100 == 0:
+                print(f"{code}: stream {i} of {len(need)}")
+            time.sleep(0.3)
+    os.replace(out + ".part", out)
+
+
 def fetch(code):
     os.makedirs(SRC, exist_ok=True)
+    if WORKS[code]["kind"] == "wikisource":
+        return fetch_wikisource(code)
     for fn, url in WORKS[code]["files"].items():
         path = os.path.join(SRC, fn)
         if os.path.exists(path) and os.path.getsize(path) > 0:
@@ -202,6 +268,371 @@ def build_ccel(code):
     return arts
 
 
+# ── Wikisource: articles that hold their text, or transclude it from proofread page scans ───
+UNKNOWN = {}                       # template name → count, reported after a build
+SYMBOL_T = {"0": "", "fsp": "", "em": " ", "ad": "A.D.", "'": "'", "' \"": "'\"", "\" '": "\"'",
+            "ae": "æ", "...": "…", "ditto": "\"", "brace2": "", "bar": "", "raw image": "",
+            "missing table": "", "section": "", "pb": "", "incomplete": "", "ce needs hebrew": "",
+            "hebrew missing": "", "#tag:pages": "", "symbol image": "", "cleanup": "", "oe": "œ",
+            "longdash": "——", "table missing": "", "score missing": "", "np2": ""}
+DROP_T = {"rh", "running header", "rh/2", "pagequality", "nop", "ce13", "similar", "header",
+          "header2", "dhr", "nopt", "anchor", "anchor+", "pline", "clear", "-", "gap", "hr",
+          "rule", "loop", "dotted tc", "missing image", "img float", "fs", "pg", "ce disambig",
+          "ce header", "featured", "versions", "other versions", "ppoem", "custom rule",
+          "ce wikipedia", "wikipedia", "wpbox", "plain sister", "textquality", "ce misc",
+          "dent", "ce sidebar", "authority control", "cl-act-p", "cl-act-p ", "sic", "sp",
+          "nowrap", "nw", "page break", "ldash", "ce footnote", "smallrefs", "reflist"}
+TEXT_T = {"sc", "smallcaps", "small-caps", "lang", "polytonic", "greek", "hebrew", "center",
+          "c", "larger", "x-larger", "smaller", "small", "fine", "uc", "lc", "nowrap", "nw",
+          "bold", "italic", "i", "u", "nobold", "noitalic", "font", "fs90", "fs85", "abbr",
+          "tooltip", "hi", "hanging indent", "block center", "bc", "float right", "fr",
+          "float left", "fl", "ls", "gr", "sm", "di", "dropinitial", "drop initial", "ts",
+          "overfloat left", "overfloat right", "sub", "sup", "nu", "transl", "lang-he", "lang-el",
+          "hebrew text", "smaller block", "dtpl", "asc", "overline", "left", "x-smaller",
+          "blockquote", "rotate", "x-larger", "xx-larger"}
+
+
+def _split_params(inner):
+    """Split a template's inside on top-level pipes (not inside [[ ]] or nested markers)."""
+    parts, depth, cur, i = [], 0, [], 0
+    while i < len(inner):
+        two = inner[i:i + 2]
+        if two == "[[":
+            depth += 1; cur.append(two); i += 2; continue
+        if two == "]]" and depth:
+            depth -= 1; cur.append(two); i += 2; continue
+        if inner[i] == "|" and depth == 0:
+            parts.append("".join(cur)); cur = []; i += 1; continue
+        cur.append(inner[i]); i += 1
+    parts.append("".join(cur))
+    return parts
+
+
+def _template(inner, title_ids):
+    parts = _split_params(inner)
+    name = re.sub(r"\s+", " ", parts[0].strip().lower().replace("_", " "))
+    pos = [p for p in parts[1:] if not re.match(r"^\s*[\w -]+\s*=", p)]
+    named = {k.strip().lower(): v for k, v in (p.split("=", 1) for p in parts[1:] if re.match(r"^\s*[\w -]+\s*=", p))}
+    if name in ("hws", "hyphenated word start"):
+        return (pos[1] if len(pos) > 1 else pos[0] if pos else "").strip()
+    if name in ("hwe", "hyphenated word end"):
+        return ""
+    if name in ("ce lksc", "ce lkpl", "ce lk", "ce link", "ce lkfw", "ce lkfn", "ce article link",
+                "ce lkqv", "dnb lkpl"):
+        target = pos[0].strip() if pos else ""
+        shown = (pos[1] if len(pos) > 1 else target).strip()
+        tid = title_ids.get(target) if name != "dnb lkpl" else None
+        tail = " (q.v.)" if name == "ce lkqv" else ""
+        return (f"\x01={tid}\x02{shown}\x01\x02" if tid else shown) + tail
+    if name in SYMBOL_T:
+        return SYMBOL_T[name]
+    if name == "sfrac":
+        return "/".join(p.strip() for p in pos)
+    if name.endswith(("/s", "/e")):              # a block split across pages: the text lies between
+        return ""
+    if name in ("fine block", "smaller block", "small block", "ce bibliography"):
+        return "\n\n\x0bbib\x0c" + (pos[0] if pos else "") + "\n\n"
+    if name in ("right", "float right", "align right", "rj"):
+        return "\n\n\x0bsign\x0c" + (pos[-1] if pos else "") + "\n\n"
+    if name in DROP_T or name.startswith(("ce13", "rh", "running header", "defaultsort", "page:")):
+        return ""
+    if name in TEXT_T:
+        return (pos[-1] if pos else named.get("1", "")) if name in ("lang", "lang-he", "lang-el", "font", "tooltip", "abbr") and len(pos) > 1 \
+            else (pos[0] if pos else named.get("text", ""))
+    UNKNOWN[name] = UNKNOWN.get(name, 0) + 1
+    return pos[0] if pos else ""
+
+
+def _expand(text, title_ids):
+    """Expand templates innermost first."""
+    pat = re.compile(r"\{\{([^{}]*)\}\}")
+    for _ in range(12):
+        new = pat.sub(lambda m: _template(m.group(1), title_ids), text)
+        if new == text:
+            break
+        text = new
+    return re.sub(r"\{\{|\}\}", "", text)
+
+
+def _links(text, title_ids, prefix):
+    def link(m):
+        target, _, shown = m.group(1).partition("|")
+        t = target.strip()
+        if re.match(r"(?i)(file|image|category):", t):
+            return ""
+        if not shown:
+            shown = re.sub(r"^.*[:/]", "", t)
+        if t.startswith(prefix):
+            tid = title_ids.get(t[len(prefix):])
+            if tid:
+                return f"\x01={tid}\x02{shown}\x01\x02"
+        return shown
+    text = re.sub(r"\[\[([^\[\]]*)\]\]", link, text)
+    return re.sub(r"\[(?:https?:)?//\S+\s+([^\]]*)\]|\[(?:https?:)?//\S+\]", lambda m: m.group(1) or "", text)
+
+
+def _inline(s):
+    """Escape, then wiki bold/italic → <strong>/<em>; keep the \x01id\x02…\x01\x02 link markers."""
+    s = html.unescape(s)
+    s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    s = re.sub(r"'''''(.+?)'''''", r"<strong><em>\1</em></strong>", s)
+    s = re.sub(r"'''(.+?)'''", r"<strong>\1</strong>", s)
+    s = re.sub(r"''(.+?)''", r"<em>\1</em>", s)
+    s = s.replace("'''", "").replace("''", "")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def wiki_html(text, title_ids, prefix):
+    notes = []
+
+    def ref(m):
+        notes.append(m.group(1)); return f"\x03{len(notes)}\x04"
+    s = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    s = re.sub(r"<ref\b[^>/]*/>", "", s)
+    s = re.sub(r"<ref\b[^>]*>(.*?)</ref>", ref, s, flags=re.S)
+    s = re.sub(r"</?(?:noinclude|includeonly|onlyinclude)>|<section\b[^>]*/>|<references\s*/>", "", s)
+    s = re.sub(r"<math\b.*?</math>|<score\b.*?</score>|<gallery\b.*?</gallery>", "", s, flags=re.S)
+    s = re.sub(r"<poem\b[^>]*>(.*?)</poem>", lambda m: "\n\n" + "\n\n".join(
+        "\x0bverse\x0c" + l for l in m.group(1).split("\n") if l.strip()) + "\n\n", s, flags=re.S)
+    s = _expand(s, title_ids)
+    s = _links(s, title_ids, prefix)
+    s = re.sub(r"\{\|.*?\|\}", lambda m: "\n\n" + "\n\n".join(
+        "\x0brow\x0c" + " — ".join(c.strip() for c in re.split(r"\|\||!!", r.strip().lstrip("|!")) if c.strip())
+        for r in re.split(r"\n\|-[^\n]*", m.group(0)[2:-2])[1:] if r.strip()) + "\n\n", s, flags=re.S)
+    s = re.sub(r"<br\s*/?>", " ", s)
+    s = re.sub(r"</?(?:div|span|center|small|big|font|p|sup|sub|u|s|tt|abbr|blockquote)\b[^>]*>", "", s)
+    s = re.sub(r"<[a-z][^>]*>|</[a-z]+>", "", s)
+    out = []
+    for block in re.split(r"\n\s*\n", s):
+        b = block.strip()
+        if not b:
+            continue
+        hm = re.fullmatch(r"(={2,6})\s*(.*?)\s*\1", b)
+        if hm:
+            out.append(f"<h{4 if len(hm.group(1)) <= 3 else 5}>{_inline(hm.group(2))}</h{4 if len(hm.group(1)) <= 3 else 5}>")
+            continue
+        kind = None
+        km = re.match(r"\x0b(\w+)\x0c", b)
+        if km:
+            kind, b = km.group(1), b[km.end():].strip()
+        if b.startswith(":"):
+            kind = kind or "quote"; b = re.sub(r"(?m)^:+\s*", "", b)
+        b = re.sub(r"(?m)^[*#;]+\s*", "", b)
+        h = _inline(b)
+        if not re.sub(r"<[^>]+>|\W", "", h):
+            continue
+        h = re.sub(r"\x03(\d+)\x04", r"<sup>\1</sup>", h)
+        plain = re.sub(r"<[^>]+>", "", h)
+        if kind is None and re.fullmatch(r"<strong>[^<]{2,80}</strong>", h) and plain.upper() == plain:
+            out.append(f"<h4>{plain.strip().title() if len(plain) > 3 else plain}</h4>")
+        elif kind == "bib":
+            out.append(f'<p class="enc-bib">{h}</p>')
+        elif kind == "sign":
+            out.append(f'<p class="enc-sign">{h}</p>')
+        elif kind == "verse":
+            out.append(f'<p class="enc-verse">{h}</p>')
+        elif kind == "quote":
+            out.append(f"<blockquote><p>{h}</p></blockquote>")
+        elif kind == "row":
+            out.append(f'<p class="enc-row">{h}</p>')
+        else:
+            out.append(f"<p>{h}</p>")
+    for i, n in enumerate(notes, 1):
+        nh = _inline(_links(_expand(n, title_ids), title_ids, prefix))
+        out.append(f'<p class="enc-note"><sup>{i}</sup> {nh}</p>')
+    return "".join(out)
+
+
+# The Catholic Encyclopedia cites Scripture by Douay names and Roman chapters: "Ex., xxxii, 21",
+# "III Kings, viii, 2". Link the first verse of each. Left as text: the Psalms (Vulgate numbering),
+# the deuterocanonical books, and Daniel iii (the Douay chapter is longer).
+DOUAY = {
+    "gen": "Genesis", "ex": "Exodus", "exod": "Exodus", "lev": "Leviticus", "num": "Numbers",
+    "deut": "Deuteronomy", "jos": "Joshua", "josue": "Joshua", "judges": "Judges", "judg": "Judges",
+    "ruth": "Ruth", "i kings": "1 Samuel", "ii kings": "2 Samuel", "iii kings": "1 Kings",
+    "iv kings": "2 Kings", "i par": "1 Chronicles", "ii par": "2 Chronicles", "i paral": "1 Chronicles",
+    "ii paral": "2 Chronicles", "i esd": "Ezra", "ii esd": "Nehemiah", "neh": "Nehemiah",
+    "esth": "Esther", "job": "Job", "prov": "Proverbs", "eccl": "Ecclesiastes", "eccles": "Ecclesiastes",
+    "cant": "Song of Solomon", "is": "Isaiah", "isa": "Isaiah", "jer": "Jeremiah", "lam": "Lamentations",
+    "ezech": "Ezekiel", "ez": "Ezekiel", "dan": "Daniel", "os": "Hosea", "osee": "Hosea", "joel": "Joel",
+    "amos": "Amos", "abd": "Obadiah", "jon": "Jonah", "jonas": "Jonah", "mich": "Micah", "nah": "Nahum",
+    "hab": "Habakkuk", "soph": "Zephaniah", "agg": "Haggai", "zach": "Zechariah", "mal": "Malachi",
+    "matt": "Matthew", "mark": "Mark", "marc": "Mark", "luke": "Luke", "luc": "Luke", "john": "John",
+    "joan": "John", "acts": "Acts", "rom": "Romans", "i cor": "1 Corinthians", "ii cor": "2 Corinthians",
+    "gal": "Galatians", "eph": "Ephesians", "phil": "Philippians", "col": "Colossians",
+    "i thess": "1 Thessalonians", "ii thess": "2 Thessalonians", "i tim": "1 Timothy",
+    "ii tim": "2 Timothy", "tit": "Titus", "philem": "Philemon", "heb": "Hebrews", "jas": "James",
+    "james": "James", "jac": "James", "i pet": "1 Peter", "ii pet": "2 Peter", "i john": "1 John",
+    "ii john": "2 John", "iii john": "3 John", "jude": "Jude", "apoc": "Revelation",
+}
+_ROM = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
+DOUAY_RE = re.compile(r"\b((?:I{1,3}V?|IV)\s+)?([A-Z][a-z]{1,6})\.?,?\s+([ivxlc]{1,8}),\s*(\d{1,3})\b")
+
+
+def _unroman(r):
+    n = 0
+    for a, b in zip(r, r[1:] + " "):
+        v = _ROM[a]; n += -v if b != " " and _ROM.get(b, 0) > v else v
+    return n
+
+
+_BOOKS = sorted(set(DOUAY.values()), key=len, reverse=True)   # no Psalms: Vulgate numbering
+ENGLISH_RE = re.compile(r"\b(" + "|".join(re.escape(b) for b in _BOOKS) + r")\s+(\d{1,3}):(\d{1,3})\b")
+
+
+def douay_refs(h):
+    def rep(m):
+        book = ((m.group(1) or "").strip() + " " + m.group(2)).strip().lower()
+        name = DOUAY.get(book)
+        ch = _unroman(m.group(3))
+        if not name or not 0 < ch < 151 or (name == "Daniel" and ch == 3):
+            return m.group(0)
+        return f'<a class="ref" data-ref="{name} {ch}:{m.group(4)}">{m.group(0)}</a>'
+    parts = re.split(r"(<[^>]+>)", h)
+    inside_a = False
+    for i, p in enumerate(parts):
+        if p.startswith("<a"):
+            inside_a = True
+        elif p == "</a>":
+            inside_a = False
+        elif not p.startswith("<") and not inside_a:
+            p = DOUAY_RE.sub(rep, p)
+            # modern citations in the older transcriptions: "Matthew 11:27; John 10:36"
+            pieces = re.split(r"(<a\b.*?</a>)", p)
+            parts[i] = "".join(x if x.startswith("<a") else ENGLISH_RE.sub(
+                lambda m: f'<a class="ref" data-ref="{"Psalm" if m.group(1).startswith("Psalm") else m.group(1)} '
+                          f'{m.group(2)}:{m.group(3)}">{m.group(0)}</a>', x) for x in pieces)
+    return "".join(parts)
+
+
+def _page_text(t):
+    t = re.sub(r"<noinclude>.*?</noinclude>", "", t, flags=re.S)
+    # "## Name ##" section syntax → <section begin/end>
+    parts = re.split(r"(?m)^##\s*(.+?)\s*##\s*$", t)
+    if len(parts) > 1:
+        t = parts[0] + "".join(f'<section begin="{parts[i]}"/>{parts[i + 1]}<section end="{parts[i]}"/>'
+                               for i in range(1, len(parts), 2))
+    return t
+
+
+def _section(t, name, edge):
+    """The part of a page that belongs to section `name` (edge = 'from' or 'to' page)."""
+    if not name:
+        return t
+    q = re.escape(name)
+    b = re.search(r'<section\s+begin\s*=\s*"?' + q + r'"?\s*/>', t)
+    e = re.search(r'<section\s+end\s*=\s*"?' + q + r'"?\s*/>', t)
+    if b and e and e.start() > b.end():
+        return t[b.end():e.start()]
+    if b:
+        return t[b.end():]
+    if e:
+        return t[:e.start()]
+    return t
+
+
+def _join_pages(texts):
+    out = ""
+    for t in texts:
+        t = t.strip("\n")
+        if not out:
+            out = t
+        elif re.search(r"\n\s*$", out) or re.match(r"\s*\n", t):
+            out += "\n\n" + t
+        else:
+            out += " " + t if not out.endswith("-") else t
+    return out
+
+
+def build_wikisource(code):
+    w = WORKS[code]
+    prefix = w["prefix"]
+    pages, mains = {}, {}
+    with open(os.path.join(SRC, "ws", w["jsonl"]), encoding="utf8") as f:
+        for line in f:
+            r = json.loads(line)
+            if r["title"].startswith(w["pages"]):
+                pages[r["title"][len("Page:"):]] = r["text"]
+            elif r["title"].startswith(prefix) and r["ns"] == 0:
+                mains[r["title"][len(prefix):]] = r["text"]
+    arts, skipped = [], {"redirect": 0, "no header": 0, "empty": 0}
+    names = [n for n, t in mains.items() if not re.match(r"\s*#redirect", t, re.I)
+             and "/" not in n and not re.match(r"(Volume \d+|Index|Header|Front Matter)\b", n)]
+    title_ids, seen = {}, {}
+    for n in sorted(names):
+        base = slug(n); i = seen.get(base, 0) + 1; seen[base] = i
+        title_ids[n] = base if i == 1 else f"{base}-{i}"
+    # a redirect title links to its target
+    for n, t in mains.items():
+        m = re.match(r"\s*#redirect\s*\[\[" + re.escape(prefix) + r"([^\]|#]+)", t, re.I)
+        if m and m.group(1).strip() in title_ids:
+            title_ids.setdefault(n, title_ids[m.group(1).strip()])
+    missing_pages = 0
+    for n in sorted(names):
+        t = mains[n]
+        hdr = re.search(r"\{\{\s*CE13\b(.*?)\}\}", t, re.S | re.I)
+        if not hdr:
+            skipped["no header"] += 1
+            continue
+        contributor = re.search(r"\|\s*contributor\s*=\s*([^|\n}]*)", hdr.group(1))
+        body = t[hdr.end():]
+
+        def trans(m):
+            nonlocal missing_pages
+            a = dict(re.findall(r'(\w+)\s*=\s*"([^"]*)"', m.group(0)))
+            a.update({k: v for k, v in re.findall(r"(\w+)\s*=\s*([^\s\"/>]+)", m.group(0)) if k not in a})
+            idx, lo, hi = a.get("index", ""), int(a.get("from", 0) or 0), int(a.get("to", a.get("from", 0)) or 0)
+            if idx.endswith(".djvu"):
+                key = lambda p: f"{idx}/{p}"
+            else:
+                key = lambda p: f"{idx}/{p}"
+            plist = list(range(lo, hi + 1)) if lo else []
+            for part in (a.get("include") or "").replace(" ", "").split(","):
+                if re.fullmatch(r"\d+-\d+", part):
+                    x, y = map(int, part.split("-")); plist += range(x, y + 1)
+                elif part.isdigit():
+                    plist.append(int(part))
+            drop = {int(x) for x in re.findall(r"\d+", a.get("exclude") or "")}
+            plist = sorted(set(plist) - drop)
+            lo, hi = (plist[0], plist[-1]) if plist else (0, -1)
+            texts = []
+            for p in plist:
+                pt = pages.get(key(p))
+                if pt is None:
+                    missing_pages += 1
+                    continue
+                pt = _page_text(pt)
+                if p == lo:
+                    pt = _section(pt, a.get("fromsection") or a.get("onlysection"), "from")
+                if p == hi:
+                    pt = _section(pt, a.get("tosection") or a.get("onlysection"), "to")
+                texts.append(pt)
+            return "\n" + _join_pages(texts) + "\n"
+        body = re.sub(r"<pages\b[^>]*?(?:/>|>\s*</pages>)", trans, body, flags=re.S)
+        h = wiki_html(body, title_ids, prefix)
+        if code == "ce":
+            h = douay_refs(h)
+        if not h:
+            skipped["empty"] += 1
+            continue
+        h = re.sub(r"\[\[Category:[^\]]*\]+", "", h)
+        h = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]?", r"\1", h).replace("[[", "").replace("]]", "")
+        h = re.sub(r"<p>\s*</p>", "", h)
+        who = contributor.group(1).strip() if contributor else ""
+        if who and "enc-sign" not in h:
+            # older articles end with the author in capitals ("A. VAN HOVE"): name him once
+            last = re.search(r"<p>([^<]{2,60})</p>$", h)
+            if last and norm(last.group(1)) and norm(last.group(1)).split()[-1] in norm(who).split():
+                h = h[:last.start()]
+            h += f'<p class="enc-sign">{esc(who)}</p>'
+        arts.append({"term": n, "html": h, "xrefs": [], "id": title_ids[n]})
+    print(f"{code}: {len(mains)} main pages, {len(pages)} scan pages; skipped {skipped}; "
+          f"page scans missing {missing_pages}")
+    if UNKNOWN:
+        print("unhandled templates:", sorted(UNKNOWN.items(), key=lambda x: -x[1])[:40])
+    return arts
+
+
 # ── assemble ─────────────────────────────────────────────────────────────────────────────────
 def resolve_xrefs(code, arts):
     """Turn each \x01i\x02text\x01\x02 marker into a link to the article it names, or plain text."""
@@ -229,6 +660,7 @@ def resolve_xrefs(code, arts):
                 return same[0][2]
             cands = [c for c in cands if c[1] is None]
         return cands[0][2] if len(cands) == 1 else None
+    ids = {a["id"] for a in arts}
     linked = unlinked = 0
     for a in arts:
         def rep(m):
@@ -242,6 +674,9 @@ def resolve_xrefs(code, arts):
             unlinked += 1
             return m.group(2)
         a["html"] = re.sub(r"\x01(\d+)\x02(.*?)\x01\x02", rep, a["html"], flags=re.S)
+        a["html"] = re.sub(r"\x01=([^\x02]+)\x02(.*?)\x01\x02", lambda m: (
+            f'<a class="enc-xref" data-id="{m.group(1)}" href="?src={code}&amp;entry={m.group(1)}">{m.group(2)}</a>'
+            if m.group(1) in ids and m.group(1) != a["id"] else m.group(2)), a["html"], flags=re.S)
         a["html"] = a["html"].replace("\x01", "").replace("\x02", "")
     return linked, unlinked
 
@@ -250,6 +685,8 @@ def write(code, arts):
     w = WORKS[code]
     seen = {}
     for a in arts:
+        if a.get("id"):                          # the Wikisource path assigns ids itself
+            continue
         base = slug(a["term"]); i = seen.get(base, 0) + 1; seen[base] = i
         a["id"] = base if i == 1 else f"{base}-{i}"
     linked, unlinked = resolve_xrefs(code, arts)
@@ -290,7 +727,8 @@ def write(code, arts):
     with open(reg_path, "w", encoding="utf8") as f:
         json.dump(reg, f, ensure_ascii=False, indent=1)
     print(f"{code}: {len(arts)} articles, {words:,} words, {n} shards; "
-          f"cross-references linked {linked}, left as text {unlinked}")
+          f"cross-references linked {sum(a['html'].count('class="enc-xref"') for a in arts)}"
+          + (f" (Wace-style: {linked} resolved, {unlinked} left as text)" if linked or unlinked else ""))
 
 
 def check():
@@ -331,7 +769,7 @@ def main(argv):
             fetch(code)
         elif cmd == "build":
             fetch(code)
-            arts = {"ccel": build_ccel}[WORKS[code]["kind"]](code)
+            arts = {"ccel": build_ccel, "wikisource": build_wikisource}[WORKS[code]["kind"]](code)
             write(code, arts)
     return 0
 

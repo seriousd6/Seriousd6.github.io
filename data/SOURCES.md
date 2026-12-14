@@ -196,6 +196,19 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
   CCEL ThML `https://ccel.org/ccel/w/wace/biodict.xml`; pulled 2026-12-14. Public domain (1911).
   928 articles, 1.12 million words, 20 shards. Cross-references are linked only where the title
   is certain (382); a bare name several articles share stays as text (250).
+- ***The Catholic Encyclopedia*** (New York: Robert Appleton, 1907–14; Wikisource's "Catholic
+  Encyclopedia (1913)"), code `ce`. Wikimedia dump of 2026-12-01
+  (`enwikisource-latest-pages-articles-multistream.xml.bz2`): only the bz2 streams holding the
+  13,184 article pages and 15,032 proofread page scans were fetched, by HTTP Range, using the
+  dump's title index. Public domain (1907–14); a faithful transcription adds no rights. 11,599 articles,
+  14.9 million words, 267 shards; 755 links between articles; 11,951 verse links (Douay
+  citations such as "III Kings, viii, 2" mapped to English book names; the Psalms, with their
+  Vulgate numbering, and the deuterocanonical books left as text). A few unproofread pages keep
+  OCR faults in their bibliographies.
+- ***Jewish Encyclopedia*** — not from jewishencyclopedia.com: its terms of use (§3.2) forbid
+  systematic downloading and republishing, though the text is public domain. Source to be
+  archive.org scans (Cornell `cu31924091768188`…, Wellcome `b29000488_0002`…) with Wikisource's
+  1,827 proofread pages. Not yet built.
 - **New Schaff-Herzog** — CCEL has text for vols. I, II and IX only (`schaff/encyc01.xml`,
   `encyc02.xml`, `encyc09.xml`, pulled 2026-12-14); vols. III–VIII and X–XII are page images
   there and need archive.org OCR. Not yet built.
