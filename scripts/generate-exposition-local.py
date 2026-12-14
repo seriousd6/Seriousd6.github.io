@@ -40,7 +40,24 @@ VOICE_SCHOOL = {
     'Charles Ellicott': 'grammatical-historical', 'Albert Barnes': 'grammatical-historical',
     'Jamieson, Fausset and Brown': 'grammatical-historical', 'Augustine of Hippo': 'latin-fathers',
     'Martin Luther': 'lutheran', 'John Chrysostom': 'eastern-antiochene',
+    'Augustine': 'latin-fathers', 'Charles Spurgeon': 'puritan-evangelical',
 }
+
+_LABELS = set(SCHOOL_DISPLAY.values())
+_LABELLED = re.compile(r'<strong>([^<]{2,40})</strong>(\s*)((?:[A-Z][\w.\'\u2019-]*\s?){1,4})')
+def fix_labels(html):
+    """The model picks tradition labels loosely ("Reformed Spurgeon"). Every <strong>Label</strong> Name whose
+    label is a tradition and whose name is a known voice gets that voice's own tradition."""
+    def rep(m):
+        lab, gap, who = m.group(1).strip(), m.group(2), m.group(3)
+        if lab not in _LABELS and lab.lower().replace(' ', '-') not in SCHOOL_DISPLAY:   # display name or slug
+            return m.group(0)
+        for voice, school in VOICE_SCHOOL.items():
+            if any(re.search(r'\b' + re.escape(k) + r'\b', who) for k in surname_keys(voice)):
+                want = SCHOOL_DISPLAY.get(school)
+                return f'<strong>{want}</strong>{gap}{who}' if want else m.group(0)
+        return m.group(0)
+    return _LABELLED.sub(rep, html or '')
 
 def load(p):
     with open(p, encoding='utf-8') as f:
@@ -188,10 +205,14 @@ def gen_chapter(args, book, ch, all_voices):
         else:
             lo = int(k); hi = (int(keys[i + 1]) - 1) if i + 1 < len(keys) else int(src_keys[-1])
         vkeys = [v for v in src_keys if lo <= int(v) <= hi]
+        syn = re.sub(r'<[^>]+>', ' ', prose[k])
         allowed = list(t.get('voices') or [])
+        # some tags are stale (the prose was rewritten with more voices than tags.voices lists, e.g. Psalm 4:7):
+        # anyone the synthesis prose itself names is allowed too
+        allowed += [n for n in sorted(all_voices) if n not in allowed
+                    and any(re.search(r'\b' + re.escape(sk) + r'\b', syn) for sk in surname_keys(n))]
         forbidden = [n for n in all_voices if n not in allowed]
         text = '\n'.join(f'{v}. {bsb.get(v, "")}' for v in vkeys)
-        syn = re.sub(r'<[^>]+>', ' ', prose[k])
         user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\nVERSES TO NOTE: {", ".join(vkeys)}\n'
                 f'ALLOWED VOICES (with tradition): ' + '; '.join(f'{a} ({SCHOOL_DISPLAY.get(VOICE_SCHOOL.get(a, ""), "")})' for a in allowed) +
                 f'\n\nBIBLE TEXT (BSB):\n{text}\n\nWITNESS SYNTHESIS:\n{syn}')
@@ -225,13 +246,13 @@ def gen_chapter(args, book, ch, all_voices):
             sec = {
                 'pericope_label': t.get('pericope_label') or r['pericope_label'],
                 'range': f'{lo}-{hi}' if hi > lo else str(lo),
-                'exposition': wrap_p(to_links(r['exposition'], book_name, ch)),
-                'original_language': wrap_p(to_links(r['original_language'], book_name, ch)),
-                'historical_context': wrap_p(to_links(r['historical_context'], book_name, ch)),
-                'christ': wrap_p(to_links(r['christ'], book_name, ch)),
-                'verses': [{'v': v, 'note': wrap_p(to_links(notes[v], book_name, ch))} for v in vkeys],
+                'exposition': fix_labels(wrap_p(to_links(r['exposition'], book_name, ch))),
+                'original_language': fix_labels(wrap_p(to_links(r['original_language'], book_name, ch))),
+                'historical_context': fix_labels(wrap_p(to_links(r['historical_context'], book_name, ch))),
+                'christ': fix_labels(wrap_p(to_links(r['christ'], book_name, ch))),
+                'verses': [{'v': v, 'note': fix_labels(wrap_p(to_links(notes[v], book_name, ch)))} for v in vkeys],
                 'witnesses': wit,
-                'application': wrap_p(to_links(r['application'], book_name, ch)),
+                'application': fix_labels(wrap_p(to_links(r['application'], book_name, ch))),
             }
             break
         if not sec:
