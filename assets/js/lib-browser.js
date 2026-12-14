@@ -324,7 +324,8 @@ var _TRADITIONS = [
   { value: 'methodist',        label: 'Methodist' },
   { value: 'orthodox',         label: 'Orthodox' },
   { value: 'roman-catholic',    label: 'Roman Catholic' },
-  { value: 'patristic',        label: 'Patristic' }
+  { value: 'patristic',        label: 'Patristic' },
+  { value: 'muslim',           label: 'Muslim' }
 ];
 
 var _ERAS = [
@@ -350,6 +351,7 @@ var _TYPES = [
   { value: 'devotional', label: 'Devotional' },
   { value: 'history',    label: 'History' },
   { value: 'liturgy',    label: 'Liturgy' },
+  { value: 'reference',  label: 'Reference' },
   { value: 'sermon',     label: 'Sermon' }
 ];
 
@@ -357,14 +359,16 @@ var _TRAD_LABELS = {
   ecumenical: 'Ecumenical', reformed: 'Reformed', lutheran: 'Lutheran',
   anglican: 'Anglican', baptist: 'Baptist', anabaptist: 'Anabaptist',
   congregationalist: 'Congregationalist', methodist: 'Methodist',
-  orthodox: 'Orthodox', 'roman-catholic': 'Roman Catholic', patristic: 'Patristic'
+  orthodox: 'Orthodox', 'roman-catholic': 'Roman Catholic', patristic: 'Patristic',
+  muslim: 'Muslim'
 };
 
 var _TYPE_LABELS = {
   creed: 'Creed', confession: 'Confession', catechism: 'Catechism',
   canons: 'Canons', council: 'Council', encyclical: 'Encyclical',
   father: 'Father', apologetics: 'Apologetics', commentary: 'Commentary',
-  devotional: 'Devotional', history: 'History', liturgy: 'Liturgy', sermon: 'Sermon'
+  devotional: 'Devotional', history: 'History', liturgy: 'Liturgy',
+  reference: 'Reference', sermon: 'Sermon'
 };
 
 /* ── Filter panel ────────────────────────────────────────────────────────── */

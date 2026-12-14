@@ -537,6 +537,7 @@
 
 /* Language-tagged spans (e.g. Greek) */
 .wst-lang, .wst-lang-grc { font-style: italic; }
+.wst-lang[lang="ar"] { font-style: normal; }
 
 /* Superscript (footnote markers) */
 .wst-sup { vertical-align: super; font-size: .7em; }

@@ -523,3 +523,25 @@ in Greek quotations and proper names. Hurlbut is left out: the only scan is the 
 and Latin, so it waits for an English translation (Overbury, 1898, is a candidate); the
 Confession of Dositheus was already in the library. Schaff leaves out the Formula's Solid
 Declaration; the Triglot (Bente, 1921) has it in English if it is wanted later. Wave 1 is done.
+
+**2026-12-13 — wave 2 begun: Christianity and Islam, batch A (clean texts)**
+
+| Work | Words | Notes | Source |
+|---|---:|---:|---|
+| al-Ghazali, *The Confessions* (Field) | 11,552 | 3 | Gutenberg |
+| al-Ghazali, *The Alchemy of Happiness* (Field) | 22,684 | 24 | Wikisource |
+| Timothy I, *Apology* before the Caliph al-Mahdi (Mingana) | 31,341 | 185 | tertullian.org |
+| Aquinas, *Summa contra Gentiles* (Rickaby, abridged) | 205,002 | 1,006 | CCEL |
+| Arnold, *The Preaching of Islam* (1913) | 146,948 | 1,393 | Gutenberg |
+| Macdonald, *Development of Muslim Theology* | 105,939 | 7 | Gutenberg |
+| Anna Comnena, *The Alexiad* (Dawes) | 188,480 | — | Internet Medieval Sourcebook |
+| Villehardouin, *The Conquest of Constantinople* (Marzials) | 52,017 | 17 | Gutenberg |
+| Pears, *The Destruction of the Greek Empire* | 149,059 | 594 | Gutenberg |
+| Hughes, *A Dictionary of Islam* | 654,086 | — | Gutenberg |
+
+`scripts/import-library-islam.py`. New in the library for this wave: a `muslim` tradition and a
+`reference` type in the browser, a `perspective` line in the reader (Hughes has one), and Arabic
+script marked `lang="ar" dir="rtl"` by `clean-library-texts.py`. Pickthall's Qur'an is box-only
+(§7.2) and is not in this repo. Left for wave 2 (batch B, scans on archive.org): Usama ibn
+Munqidh, Baha ad-Din, Ibn Battuta, Ameer Ali, al-Kindi, Zwemer's *Raymund Lull*, Pfander, Dozy,
+Krey, Joinville.

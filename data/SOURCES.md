@@ -393,6 +393,25 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
 - Schaff's introductions are left out; his notes on the English text are kept.
 - License: public domain (published before 1931).
 
+### Christianity and Islam, wave 2 — batch A (2026-12-13)
+
+`scripts/import-library-islam.py`:
+- **Project Gutenberg HTML**: al-Ghazali, *The Confessions* (tr. Field, 1909; #58977); T. W.
+  Arnold, *The Preaching of Islam* (2nd ed., 1913; #66960); D. B. Macdonald, *Development of
+  Muslim Theology, Jurisprudence, and Constitutional Theory* (1903; #59135); Villehardouin,
+  *Chronicle of the Fourth Crusade* (tr. Marzials, Everyman 1908; #6032); Edwin Pears, *The
+  Destruction of the Greek Empire* (1903; #58119); T. P. Hughes, *A Dictionary of Islam* (1885;
+  #61526).
+- **Wikisource**: al-Ghazali, *The Alchemy of Happiness* (tr. Field, 1910).
+- **CCEL ThML**: Aquinas, *Summa contra Gentiles*, tr. Rickaby, *Of God and His Creatures*
+  (1905, abridged).
+- **tertullian.org**: Timothy I, *Apology for Christianity* before the Caliph al-Mahdi (tr.
+  Mingana, Woodbrooke Studies 2, 1928), transcribed by Roger Pearse (2008), public domain.
+- **Internet Medieval Sourcebook** (Fordham, ed. Paul Halsall): Anna Comnena, *The Alexiad* (tr.
+  Dawes, 1928). The underlying translation is public domain; the Sourcebook allows
+  non-commercial copying with credit, which the catalog's `source` line gives.
+- License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

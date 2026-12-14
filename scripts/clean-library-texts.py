@@ -565,10 +565,12 @@ def place_notes(wid):
     save(wid, s, before)
 
 
-# ── 8. Greek and Hebrew marked with their language (screen readers, fonts) ─────────────────────
+# ── 8. Greek, Hebrew and Arabic marked with their language (screen readers, fonts) ─────────────────────
 GREEK = "Ͱ-Ͽἀ-῿"
 GREEK_RUN = re.compile(f"[{GREEK}](?:[{GREEK}̀-ͯ\\s.,;:·’'()\\-]*[{GREEK}])?")
 HEBREW_RUN = re.compile("[֐-׿](?:[֐-׿\\s]*[֐-׿])?")
+ARABIC = "؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿"
+ARABIC_RUN = re.compile(f"[{ARABIC}](?:[{ARABIC}\\s‎‏]*[{ARABIC}])?")
 
 
 def tag_lang(wid):
@@ -588,11 +590,15 @@ def tag_lang(wid):
         def he(m):
             nonlocal n; n += 1
             return f'<span class="wst-lang" lang="he" dir="rtl">{m.group(0)}</span>'
+        def ar(m):
+            nonlocal n; n += 1
+            return f'<span class="wst-lang" lang="ar" dir="rtl">{m.group(0)}</span>'
         t = GREEK_RUN.sub(gr, parts[i])
-        parts[i] = HEBREW_RUN.sub(he, t)
+        t = HEBREW_RUN.sub(he, t)
+        parts[i] = ARABIC_RUN.sub(ar, t)
     s = "".join(parts)
     if n:
-        note(f"{wid}: {n} Greek/Hebrew passages marked with their language")
+        note(f"{wid}: {n} Greek/Hebrew/Arabic passages marked with their language")
     save(wid, s, before)
 
 
