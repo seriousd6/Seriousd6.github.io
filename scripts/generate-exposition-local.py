@@ -313,6 +313,8 @@ def voice_cards(t, allowed):
     summary covers. No model involved."""
     cards = []
     for e in t.get('schools') or []:
+        if not isinstance(e, dict):
+            continue
         summary = e.get('summary')
         if not isinstance(summary, str) or not summary.strip():
             continue
@@ -335,29 +337,47 @@ def voice_cards(t, allowed):
     # debates and outliers instead, which carry who held each view
     school = {}
     for e in t.get('schools') or []:
-        if isinstance(e.get('summary'), list):
+        if isinstance(e, dict) and isinstance(e.get('summary'), list):
             for n in e['summary']:
-                school.setdefault(n, e.get('school'))
+                school.setdefault(next((a for a in allowed if a == n or n in surname_keys(a)), n), e.get('school'))
     def trad(who):
         ss = {school.get(w) or VOICE_SCHOOL.get(w) for w in who} - {None}
         return SCHOOL_DISPLAY.get(next(iter(ss)), '') if len(ss) == 1 else ''
     def end(x):
         x = x.strip()
         return x if x[-1:] in '.!?' else x + '.'
+    def full(n):                                       # "Gill" -> "John Gill" when the section's voices say so
+        return next((a for a in allowed if a == n or n in surname_keys(a)), n)
+    def who_of(x):
+        x = [x] if isinstance(x, str) else [w for w in x or [] if isinstance(w, str) and w]
+        return [full(w) for w in x]
     for d in t.get('debates') or []:
+        if not isinstance(d, dict):                    # a bare question: no record of who held what
+            continue
         q = (d.get('q') or '').strip()
         for side in d.get('sides') or []:
-            who = [w for w in side.get('who') or [] if w]
+            if not isinstance(side, dict):
+                continue
+            who = who_of(side.get('who'))
             view = (side.get('view') or '').strip()
             if who and view:
                 cards.append({'voice': ' \u00b7 '.join(who), 'tradition': trad(who),
                               'point': autolink_bare((f'On \u201c{q}\u201d ' if q else '') + end(view))})
     for o in t.get('outliers') or []:
-        who = o.get('who')
-        who = [who] if isinstance(who, str) else [w for w in who or [] if w]
-        view = (o.get('view') or '').strip()
+        if isinstance(o, dict):
+            who, view = who_of(o.get('who')), (o.get('view') or '').strip()
+        else:                                          # a sentence: credit only the voices it names itself
+            view = str(o).strip()
+            who = [a for a in allowed if any(re.search(r'\b' + re.escape(k) + r'\b', view) for k in surname_keys(a))]
         if who and view:
             cards.append({'voice': ' \u00b7 '.join(who), 'tradition': trad(who), 'point': autolink_bare(end(view))})
+    if not cards:                                      # nothing attributed: each tradition and its voices, no claim
+        for e in t.get('schools') or []:
+            names = who_of(e.get('summary') if isinstance(e.get('summary'), list) else [])
+            if names:
+                cards.append({'voice': ' \u00b7 '.join(names),
+                              'tradition': SCHOOL_DISPLAY.get(e.get('school'), (e.get('school') or '').replace('-', ' ').title()),
+                              'point': ''})
     return cards
 
 # particles and pronouns: never worth a word card
