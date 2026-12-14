@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
+> Last updated: **2026-12-13** (library wave 2 begun, Christianity and Islam: al-Ghazali's
+> *Confessions* and *Alchemy of Happiness*, Timothy I's *Apology*, Aquinas' *Summa contra
+> Gentiles*, Arnold, Macdonald, the *Alexiad*, Villehardouin, Pears, Hughes' *Dictionary of
+> Islam*; a Muslim tradition, a Reference type and a Perspective line in the library; 257 catalog
+> entries). Earlier the same day (library wave 1 complete: from Schaff's *Creeds*, the Irish
 > Articles, the Second Helvetic Confession, the Formula of Concord (Epitome) and Philaret's
 > Longer Catechism of the Orthodox Church; 247 catalog entries). Earlier the same day (library wave 1 nearly complete: eleven more histories and
 > source books — Ayer, Thatcher & McNeal, Henderson, Bryce, Gregory of Tours, Evagrius, Hus,

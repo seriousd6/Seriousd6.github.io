@@ -86,6 +86,9 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
             {entry.source && <><span class="lr-edition__label">Source</span> {entry.source}</>}
           </p>
         )}
+        {entry.perspective && (
+          <p class="lr-edition lr-perspective"><span class="lr-edition__label">Perspective</span> {entry.perspective}</p>
+        )}
       </div>
 
       <div class="lr-layout">

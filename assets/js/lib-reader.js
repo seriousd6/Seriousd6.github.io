@@ -218,6 +218,11 @@ function _aboutHtml(entry) {
       (entry.source  ? '<span class="lr-edition__label">Source</span> ' + escHtml(entry.source) : '') +
       '</p>';
   }
+  // A polemic or a partisan source says who wrote it and why (plan §5, balance rule).
+  if (entry.perspective) {
+    html += '<p class="lr-edition lr-perspective"><span class="lr-edition__label">Perspective</span> ' +
+      escHtml(entry.perspective) + '</p>';
+  }
   return html;
 }
 
