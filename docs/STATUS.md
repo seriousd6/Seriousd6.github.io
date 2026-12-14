@@ -5,7 +5,9 @@
 > branch: in multi-chapter views — "John 3; John 4", "John 3-4", a whole book — Commentary mode
 > repeated the FIRST chapter's notes against every later chapter, and Cross-Refs mode had the same
 > defect across books; both now resolve each verse's own book and chapter, fetching only the
-> selected source and each chapter as it nears the viewport). Previously **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
+> selected source and each chapter as it nears the viewport), and the topical study **How the
+> Church Took Shape: Doctrine, Sacrament & Order** (`topics/doctrine-sacrament-order/`, written
+> 2026-08-27, also left on a branch) is now registered and live. Previously **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
 > Articles, the Second Helvetic Confession, the Formula of Concord (Epitome) and Philaret's
 > Longer Catechism of the Orthodox Church; 247 catalog entries). Earlier the same day (library wave 1 nearly complete: eleven more histories and
 > source books — Ayer, Thatcher & McNeal, Henderson, Bryce, Gregory of Tours, Evagrius, Hus,
