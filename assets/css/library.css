@@ -35,6 +35,9 @@
 .lib-badge--orthodox        { border-color: #8b2252; color: #8b2252; }
 .lib-badge--roman-catholic  { border-color: #8b1a1a; color: #8b1a1a; }
 .lib-badge--patristic       { border-color: #8b6914; color: #8b6914; }
+.lib-badge--jewish          { border-color: #2a4a8a; color: #2a4a8a; }
+.lib-badge--classical       { border-color: #6a5a3a; color: #6a5a3a; }
+.lib-badge--muslim          { border-color: #1a6a5a; color: #1a6a5a; }
 
 /* ── Table of contents ──────────────────────────────────── */
 .lib-toc {
@@ -409,6 +412,9 @@
 [data-theme="dark"] .lib-badge--patristic       { border-color: #c09940; color: #c09940; }
 [data-theme="dark"] .lib-badge--father          { border-color: #8b6b3a; color: #8b6b3a; }
 [data-theme="dark"] .lib-badge--roman-catholic  { border-color: #bf4a4a; color: #bf4a4a; }
+[data-theme="dark"] .lib-badge--jewish          { border-color: #7a9ad4; color: #7a9ad4; }
+[data-theme="dark"] .lib-badge--classical       { border-color: #bfa878; color: #bfa878; }
+[data-theme="dark"] .lib-badge--muslim          { border-color: #5ac0a8; color: #5ac0a8; }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .lib-badge--reformed        { border-color: #c47c4a; color: #c47c4a; }
@@ -422,6 +428,9 @@
   :root:not([data-theme="light"]) .lib-badge--patristic       { border-color: #c09940; color: #c09940; }
   :root:not([data-theme="light"]) .lib-badge--father          { border-color: #8b6b3a; color: #8b6b3a; }
   :root:not([data-theme="light"]) .lib-badge--roman-catholic  { border-color: #bf4a4a; color: #bf4a4a; }
+  :root:not([data-theme="light"]) .lib-badge--jewish          { border-color: #7a9ad4; color: #7a9ad4; }
+  :root:not([data-theme="light"]) .lib-badge--classical       { border-color: #bfa878; color: #bfa878; }
+  :root:not([data-theme="light"]) .lib-badge--muslim          { border-color: #5ac0a8; color: #5ac0a8; }
 }
 
 /* ── Mobile: Q&A grid and touch targets ─────────────────────────────────────── */

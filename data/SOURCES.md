@@ -429,6 +429,31 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
 - Joinville, *The Life of St. Louis* (tr. Marzials, Everyman 1908): `memoirsofcrusade00villuoft`.
 - License: public domain (all published before 1931).
 
+### Other beliefs, wave 3 — batch A (2026-12-14)
+
+`scripts/import-library-beliefs.py`, from clean electronic texts:
+- **CCEL ThML** (`scripts/import-ccel-works.py` converter): ANF II (Clement, *Exhortation*), ANF V
+  (Hippolytus, *Refutation*), ANF VI (*Acts of Archelaus*), ANF VII (Lactantius, *Divine
+  Institutes*, *Deaths of the Persecutors*), ANF VIII (*Testaments of the Twelve Patriarchs*,
+  Sinker), NPNF I.4 (Augustine, *Reply to Faustus*), NPNF II.4 (Athanasius, *Against the
+  Heathen*), NPNF II.10 (Symmachus and Ambrose on the Altar of Victory), NPNF II.13 (Ephrem;
+  Aphrahat); `josephus/complete` (Whiston), `philo/works` (Yonge, eight treatises),
+  `edersheim/lifetimes`, `philip_allan/pilgrim` (*The Way of a Pilgrim*, tr. French 1930).
+- **tertullian.org** (Roger Pearse, *Early Church Fathers — Additional Texts*): Eusebius,
+  *Preparation for the Gospel* (tr. Gifford 1903; `eusebius_pe_01_book1.htm` … `_15_book15.htm`);
+  Julian, *Against the Galileans* (tr. Wright, Loeb 1923; `julian_apostate_galileans_1_text.htm`).
+- **sacred-texts.com** (archive mirror, `archive.sacred-texts.com`): Halevi, *Kuzari* (tr.
+  Hirschfeld 1905, `jud/khz`); Charles, *Book of Enoch* (1917, `bib/boe`) and *Book of Jubilees*
+  (1917, `bib/jub`); Budge, *Kebra Nagast* (1922 translation, from the 1932 edition, `chr/kn`;
+  the 1932 introduction is not used); Maimonides, *Guide for the Perplexed* (tr. Friedländer 1904,
+  `jud/gfp`); Plotinus, *Enneads* (tr. MacKenna and Page 1917–30, `cla/plotenn`).
+- **Project Gutenberg**: Plato, *Apology* (#1656), *Phaedo* (#1658), *Timaeus* (#1572), tr. Jowett.
+- **Khomiakov**, *The Church Is One* (tr. in Birkbeck, *Russia and the English Church*, 1895):
+  University of Oregon course text, `pages.uoregon.edu/sshoemak/325/texts/Khomiakov/`.
+- Non-Christian scripture (the Avesta, the Sacred Books of the East selections, the Mishnah's
+  *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
+- License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

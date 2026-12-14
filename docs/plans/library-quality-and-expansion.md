@@ -568,3 +568,47 @@ edition, whose margin notes are fewer; no scan of Tisdall's 1910 Pfander was fou
 Weakley's 1866 translation). Perspective lines on al-Kindy, Pfander and Zwemer. Some OCR damage
 remains, mostly in accented names (Saladin's scan is the worst); the edition lines say the text is
 machine-cleaned. With batch A, wave 2 is done except Pickthall's Qur'an (box only, §7.2).
+
+**2026-12-14 — wave 3 begun: other beliefs, batch A (clean texts)**
+
+| Area | Work | Words | Notes | Source |
+|---|---|---:|---:|---|
+| Greek and Roman religion | Clement, *Exhortation to the Greeks* | 31,982 | 177 | CCEL, ANF II |
+| | Lactantius, *Divine Institutes* (with the Epitome) | 220,686 | 1,603 | CCEL, ANF VII |
+| | Lactantius, *On the Deaths of the Persecutors* | 18,510 | 45 | CCEL, ANF VII |
+| | Athanasius, *Against the Heathen* | 24,503 | 90 | CCEL, NPNF II.4 |
+| | Symmachus and Ambrose, *The Altar of Victory* | 9,279 | 27 | CCEL, NPNF II.10 |
+| | Eusebius, *Preparation for the Gospel* (Gifford) | 320,234 | 1,208 | tertullian.org |
+| | Julian, *Against the Galileans* (Wright) | 16,330 | 163 | tertullian.org |
+| | Plato, *Apology*, *Phaedo*, *Timaeus* (Jowett) | 71,020 | — | Gutenberg |
+| | Plotinus, *Enneads* (MacKenna and Page), with Porphyry's *Life* | 312,148 | — | sacred-texts |
+| Gnosticism, Manichaeism | Hippolytus, *Refutation of All Heresies* | 111,649 | 1,082 | CCEL, ANF V |
+| | Augustine, *Reply to Faustus the Manichaean* | 172,051 | 790 | CCEL, NPNF I.4 |
+| | *Acts of the Disputation with Manes* (Archelaus) | 49,631 | 722 | CCEL, ANF VI |
+| Judaism | Josephus, *Antiquities* | 473,910 | 595 | CCEL (Whiston) |
+| | Josephus, *Jewish War* | 216,572 | 195 | CCEL (Whiston) |
+| | Josephus, *Life* and *Against Apion* | 62,463 | 81 | CCEL (Whiston) |
+| | Philo, eight treatises (Yonge) | 168,424 | 72 | CCEL |
+| | Edersheim, *Life and Times of Jesus the Messiah* | 610,845 | 6,485 | CCEL |
+| | Halevi, *Kuzari* (Hirschfeld) | 76,834 | 2 | sacred-texts |
+| | Maimonides, *Guide for the Perplexed* (Friedländer) | 245,545 | — | sacred-texts |
+| Second Temple | 1 Enoch (Charles 1917) | 39,230 | 1 | sacred-texts |
+| | Jubilees (Charles 1917) | 54,919 | 719 | sacred-texts |
+| | *Testaments of the Twelve Patriarchs* (Sinker) | 26,850 | 156 | CCEL, ANF VIII |
+| Syriac Christianity | Ephrem, *Hymns and Homilies* | 105,915 | 297 | CCEL, NPNF II.13 |
+| | Aphrahat, *Select Demonstrations* | 48,961 | 570 | CCEL, NPNF II.13 |
+| Russia and Orthodoxy | *The Way of a Pilgrim* (French 1930) | 35,143 | 9 | CCEL |
+| | Khomiakov, *The Church Is One* (Birkbeck 1895) | 10,154 | 3 | Univ. of Oregon |
+| Ethiopia | *Kebra Nagast* (Budge 1922) | 78,735 | 283 | sacred-texts |
+
+`scripts/import-library-beliefs.py`. New in the library browser: a `jewish` and a `classical`
+(Greek & Roman) tradition, an `ancient` era (works before about AD 100), and `philosophy` and
+`apocrypha` types. Perspective lines on the *Acts of Archelaus* (a legendary polemic), Julian
+(fragments chosen by his opponent) and the *Kebra Nagast*. Choices made: Philo is eight treatises,
+not all of Yonge; the 1 Enoch is Charles' 1917 translation and the *Testaments* Sinker's (ANF),
+both clean texts, rather than the scanned *Apocrypha and Pseudepigrapha* of 1913; the Kebra
+Nagast's text is Budge's 1922 translation as printed in his 1932 edition, without the 1932
+introduction. The "pagan witnesses" anthology is dropped: Ayer's *Source Book* already gives
+Pliny's letter with Trajan's reply and Tacitus on Nero. Box only (§7.2), not in this repo: the
+Avesta, the Sacred Books of the East selections and the Mishnah's *Sayings of the Fathers*. Left
+for batch B: see docs/TODO.md.

@@ -325,11 +325,14 @@ var _TRADITIONS = [
   { value: 'orthodox',         label: 'Orthodox' },
   { value: 'roman-catholic',    label: 'Roman Catholic' },
   { value: 'patristic',        label: 'Patristic' },
+  { value: 'jewish',           label: 'Jewish' },
+  { value: 'classical',        label: 'Greek & Roman' },
   { value: 'muslim',           label: 'Muslim' }
 ];
 
 var _ERAS = [
   { value: 'all',              label: 'All' },
+  { value: 'ancient',          label: 'Ancient' },
   { value: 'patristic',        label: 'Patristic' },
   { value: 'medieval',         label: 'Medieval' },
   { value: 'reformation',      label: 'Reformation' },
@@ -347,10 +350,12 @@ var _TYPES = [
   { value: 'encyclical', label: 'Encyclical' },
   { value: 'father',     label: 'Father' },
   { value: 'apologetics',label: 'Apologetics' },
+  { value: 'apocrypha',  label: 'Apocrypha' },
   { value: 'commentary', label: 'Commentary' },
   { value: 'devotional', label: 'Devotional' },
   { value: 'history',    label: 'History' },
   { value: 'liturgy',    label: 'Liturgy' },
+  { value: 'philosophy', label: 'Philosophy' },
   { value: 'reference',  label: 'Reference' },
   { value: 'sermon',     label: 'Sermon' }
 ];
@@ -360,7 +365,7 @@ var _TRAD_LABELS = {
   anglican: 'Anglican', baptist: 'Baptist', anabaptist: 'Anabaptist',
   congregationalist: 'Congregationalist', methodist: 'Methodist',
   orthodox: 'Orthodox', 'roman-catholic': 'Roman Catholic', patristic: 'Patristic',
-  muslim: 'Muslim'
+  muslim: 'Muslim', jewish: 'Jewish', classical: 'Greek & Roman'
 };
 
 var _TYPE_LABELS = {
@@ -368,7 +373,7 @@ var _TYPE_LABELS = {
   canons: 'Canons', council: 'Council', encyclical: 'Encyclical',
   father: 'Father', apologetics: 'Apologetics', commentary: 'Commentary',
   devotional: 'Devotional', history: 'History', liturgy: 'Liturgy',
-  reference: 'Reference', sermon: 'Sermon'
+  reference: 'Reference', sermon: 'Sermon', apocrypha: 'Apocrypha', philosophy: 'Philosophy'
 };
 
 /* ── Filter panel ────────────────────────────────────────────────────────── */

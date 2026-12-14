@@ -163,7 +163,8 @@ var _TYPE_LABEL = {
   creed: 'Creed', confession: 'Confession', catechism: 'Catechism', canons: 'Canons',
   council: 'Council', encyclical: 'Encyclical', father: 'Church Father',
   apologetics: 'Apologetics', commentary: 'Commentary', devotional: 'Devotional',
-  history: 'History', liturgy: 'Liturgy', sermon: 'Sermon'
+  history: 'History', liturgy: 'Liturgy', sermon: 'Sermon', reference: 'Reference',
+  apocrypha: 'Apocrypha', philosophy: 'Philosophy'
 };
 
 function _volHtml(doc, entry) {
@@ -865,7 +866,8 @@ function _saveLibProgress(docId, title, sectionCount, tradition) {
 var _TRAD_DISPLAY = {
   patristic: 'Church Fathers', reformed: 'Reformed', lutheran: 'Lutheran',
   anglican: 'Anglican', baptist: 'Baptist', orthodox: 'Orthodox',
-  'roman-catholic': 'Roman Catholic', methodist: 'Methodist', ecumenical: 'Ecumenical'
+  'roman-catholic': 'Roman Catholic', methodist: 'Methodist', ecumenical: 'Ecumenical',
+  muslim: 'Muslim', jewish: 'Jewish', classical: 'Greek & Roman'
 };
 
 var _TRAD_GAP_ORDER = ['orthodox', 'patristic', 'reformed', 'lutheran', 'roman-catholic', 'anglican', 'baptist'];

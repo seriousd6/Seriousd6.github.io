@@ -15,12 +15,16 @@ var _TRAD_DISPLAY = {
   orthodox:       'Orthodox',
   'roman-catholic': 'Roman Catholic',
   methodist:      'Methodist',
-  ecumenical:     'Ecumenical'
+  ecumenical:     'Ecumenical',
+  jewish:         'Jewish',
+  classical:      'Greek & Roman',
+  muslim:         'Muslim'
 };
 
 var _TRAD_ORDER = [
   'patristic', 'reformed', 'lutheran', 'anglican',
-  'baptist', 'orthodox', 'roman-catholic', 'methodist', 'ecumenical'
+  'baptist', 'orthodox', 'roman-catholic', 'methodist', 'ecumenical',
+  'jewish', 'classical', 'muslim'
 ];
 
 var _TRAD_COLORS = {
@@ -32,7 +36,10 @@ var _TRAD_COLORS = {
   orthodox:        '#c0792a',
   'roman-catholic': '#8a1a2a',
   methodist:       '#1a6b8a',
-  ecumenical:      '#4a6a4a'
+  ecumenical:      '#4a6a4a',
+  jewish:          '#2a4a8a',
+  classical:       '#6a5a3a',
+  muslim:          '#1a6a5a'
 };
 
 // INTENT: Fetch data/library/index.json for tradition totals, read bsw_lib_complete

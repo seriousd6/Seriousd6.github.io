@@ -330,6 +330,9 @@
 .lb-author-dot--roman-catholic { background: #b0813a; }
 .lb-author-dot--patristic     { background: #5a7a9e; }
 .lb-author-dot--ecumenical    { background: #888; }
+.lb-author-dot--jewish        { background: #2a4a8a; }
+.lb-author-dot--classical     { background: #6a5a3a; }
+.lb-author-dot--muslim        { background: #1a6a5a; }
 
 .lb-author-name {
   flex: 1;
@@ -429,6 +432,9 @@
 .lb-item-abbrev--orthodox        { border-color: #8b2252; color: #8b2252; }
 .lb-item-abbrev--roman-catholic  { border-color: #8b1a1a; color: #8b1a1a; }
 .lb-item-abbrev--patristic       { border-color: #8b6914; color: #8b6914; }
+.lb-item-abbrev--jewish          { border-color: #2a4a8a; color: #2a4a8a; }
+.lb-item-abbrev--classical       { border-color: #6a5a3a; color: #6a5a3a; }
+.lb-item-abbrev--muslim          { border-color: #1a6a5a; color: #1a6a5a; }
 
 .lb-item-body {
   display: flex;
@@ -1174,6 +1180,9 @@ mark.lb-find-mark {
 [data-theme="dark"] .lb-item-abbrev--orthodox        { border-color: #d45c90; color: #d45c90; }
 [data-theme="dark"] .lb-item-abbrev--roman-catholic  { border-color: #d45c5c; color: #d45c5c; }
 [data-theme="dark"] .lb-item-abbrev--patristic       { border-color: #d4a83a; color: #d4a83a; }
+[data-theme="dark"] .lb-item-abbrev--jewish          { border-color: #7a9ad4; color: #7a9ad4; }
+[data-theme="dark"] .lb-item-abbrev--classical       { border-color: #bfa878; color: #bfa878; }
+[data-theme="dark"] .lb-item-abbrev--muslim          { border-color: #5ac0a8; color: #5ac0a8; }
 [data-theme="dark"] mark.lb-find-mark                { background: rgba(253,230,138,0.25); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .lb-item-abbrev--reformed        { border-color: #d4895a; color: #d4895a; }
@@ -1186,6 +1195,9 @@ mark.lb-find-mark {
   :root:not([data-theme="light"]) .lb-item-abbrev--orthodox        { border-color: #d45c90; color: #d45c90; }
   :root:not([data-theme="light"]) .lb-item-abbrev--roman-catholic  { border-color: #d45c5c; color: #d45c5c; }
   :root:not([data-theme="light"]) .lb-item-abbrev--patristic       { border-color: #d4a83a; color: #d4a83a; }
+  :root:not([data-theme="light"]) .lb-item-abbrev--jewish          { border-color: #7a9ad4; color: #7a9ad4; }
+  :root:not([data-theme="light"]) .lb-item-abbrev--classical       { border-color: #bfa878; color: #bfa878; }
+  :root:not([data-theme="light"]) .lb-item-abbrev--muslim          { border-color: #5ac0a8; color: #5ac0a8; }
   :root:not([data-theme="light"]) mark.lb-find-mark                { background: rgba(253,230,138,0.25); }
 }
 

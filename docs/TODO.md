@@ -90,7 +90,27 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   al-Kindy, Pfander and Zwemer.
 - [ ] **Pickthall's Qur'an (1930), box only** (plan §7.2): needs a box-only library pack in
   nomad-pantry; never in this repo.
-- [ ] **Waves 3–5** (§5). Non-Christian scriptures go to the NOMAD box only, never this repo.
+- [ ] **Wave 3, other beliefs** (plan §5). *Done 2026-12-14, batch A* (clean texts,
+  `scripts/import-library-beliefs.py`, 27 works): Clement's *Exhortation*, Lactantius (*Divine
+  Institutes*, *Deaths of the Persecutors*), Athanasius *Against the Heathen*, Symmachus and
+  Ambrose on the Altar of Victory, Eusebius' *Preparation for the Gospel*, Julian's *Against the
+  Galileans*, Plato (*Apology*, *Phaedo*, *Timaeus*), Plotinus; Hippolytus' *Refutation*,
+  Augustine's *Reply to Faustus*, the *Acts of Archelaus*; Josephus (three entries), Philo
+  (selections), Edersheim, Halevi's *Kuzari*, Maimonides' *Guide*; 1 Enoch, Jubilees, the
+  *Testaments of the Twelve Patriarchs*; Ephrem, Aphrahat; *The Way of a Pilgrim*, Khomiakov;
+  the *Kebra Nagast* (with a `perspective` line). New in the browser: `jewish` and `classical`
+  traditions, an `ancient` era, `philosophy` and `apocrypha` types. *Left, batch B* (scans or
+  harder layouts): Psalms of Solomon (Charles, APOT 1913), M. R. James' *Apocryphal New
+  Testament* (1924), Elishe's *Vartan*, Saeki's *Nestorian Monument*, Mingana's *Early Spread*
+  (Central Asia and India), Stewart's *Nestorian Missionary Enterprise*, Isaac of Nineveh
+  (Wensinck), Rubruck (Rockhill), Marco Polo (Yule–Cordier), Legge's *Religions of China*, WMC
+  1910 vol. IV, the *Russian Primary Chronicle* (Cross 1930), Budge's *Paradise of the Holy
+  Fathers* and *Book of the Saints of the Ethiopian Church*. The "pagan witnesses" anthology is
+  not needed: Ayer already gives Pliny and Trajan and Tacitus on Nero.
+- [ ] **Wave 3 scriptures, box only** (plan §7.2): the Avesta, the Sacred Books of the East
+  selections (*Dhammapada*, *Bhagavad Gita*, *Analects*, *Tao Te Ching*) and the Mishnah's
+  *Sayings of the Fathers* (Taylor 1897) — with Pickthall, one box-only pack in nomad-pantry.
+- [ ] **Waves 4–5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

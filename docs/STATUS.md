@@ -1,7 +1,14 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 2 done, Christianity and Islam batch B from archive.org
+> Last updated: **2026-12-14** (library wave 3 begun, other beliefs batch A: 27 works from clean
+> texts — Clement's *Exhortation*, Lactantius, Athanasius *Against the Heathen*, the Altar of
+> Victory, Eusebius' *Preparation for the Gospel*, Julian, Plato, Plotinus, Hippolytus, Augustine
+> *Against Faustus*, the *Acts of Archelaus*, Josephus, Philo, Edersheim, the *Kuzari*,
+> Maimonides' *Guide*, 1 Enoch, Jubilees, the *Testaments of the Twelve Patriarchs*, Ephrem,
+> Aphrahat, *The Way of a Pilgrim*, Khomiakov, the *Kebra Nagast*; Jewish and Greek & Roman
+> traditions, an Ancient era and Philosophy and Apocrypha types in the library; 294 catalog
+> entries). Earlier the same day (library wave 2 done, Christianity and Islam batch B from archive.org
 > scans: Usamah ibn Munqidh's *Memoirs*, Baha ad-Din's *Life of Saladin*, Ibn Battuta, Ameer Ali's
 > *Spirit of Islam*, the *Apology of al-Kindy*, Zwemer's *Raymund Lull*, Pfander's *Mizan ul Haqq*,
 > Dozy's *Spanish Islam*, Krey's *First Crusade*, Joinville's *Life of St. Louis*; 267 catalog
