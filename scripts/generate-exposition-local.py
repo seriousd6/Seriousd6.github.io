@@ -205,7 +205,10 @@ def md_to_html(s):
 # a field cut off mid-sentence: a straight " inside a JSON-mode string ends the string early
 ENDS = re.compile(r'[.!?\u2026\u201d\u2019")\]]\s*$')
 def cut_off(h):
-    return not ENDS.search(re.sub(r'<[^>]+>', '', h or '').strip())
+    if ENDS.search(re.sub(r'<[^>]+>', '', h or '').strip()):
+        return False
+    h = re.sub(r'(?:\s*(?:<a [^>]*>[^<]*</a>|\[\[[^\]]+\]\])[\s.,;)]*)+(?:</p>)?\s*$', '', h or '')   # a closing reference
+    return not ENDS.search(re.sub(r'<[^>]+>', '', h).strip())
 
 # Hebrew or Greek letters (the site shows transliterations; letters are allowed only as listed in WORDS)
 SCRIPT = re.compile(r'[\u0590-\u05ff\u0370-\u03ff\u1f00-\u1fff]+')
@@ -378,7 +381,7 @@ def word_entries(book, ch, vkeys):
             if sn in seen or sn in DIVINE_NAMES or sn in STOP_WORDS or not e.get('translit') or not h.get('def'):
                 continue
             seen.add(sn)
-            out.append({'s': sn, 'v': str(v), 'translit': e['translit'], 'lemma': h.get('lemma') or e.get('lemma', ''),
+            out.append({'s': sn, 'v': str(v), 'translit': e['translit'], 'lemma': e.get('lemma') or h.get('lemma', ''),   # hebrew.json's pointing is off (chesed)
                         'kjv': (w.get('text') or '').strip(), 'def': h['def'].strip(), 'gloss': (h.get('gloss') or '').strip()})
     return out
 
