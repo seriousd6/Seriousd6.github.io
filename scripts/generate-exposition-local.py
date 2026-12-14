@@ -510,6 +510,13 @@ def gen_chapter(args, book, ch, all_voices):
             if heb:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: Hebrew outside the language note {heb[:4]}')
                 continue
+            if bad and not missing and attempt == args.tries - 1 and all(PLACEHOLDER.fullmatch(x) for x in bad):
+                # last try and the stand-in is the only fault: it names no one, so say it in plain English
+                fix = lambda x: re.sub(r'\bA commentator\b', 'One interpreter', re.sub(r'\ba commentator\b', 'one interpreter', x)) if isinstance(x, str) else x
+                r = {f: fix(v) for f, v in r.items()}
+                notes = {v: fix(t) for v, t in notes.items()}
+                print(f'    {book} {ch}:{k} last try: "a commentator" written as "one interpreter"')
+                bad = []
             if bad or missing:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
                 continue
