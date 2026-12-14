@@ -380,6 +380,9 @@ def word_entries(book, ch, vkeys):
             e, h = _LEX['bdb'].get(sn) or {}, _LEX['heb'].get(sn) or {}
             if sn in seen or sn in DIVINE_NAMES or sn in STOP_WORDS or not e.get('translit') or not h.get('def'):
                 continue
+            items = [x for x in re.split(r'[,.;]\s*', re.sub(r'\[[a-z]+\]|\([^)]*\)', '', h.get('gloss') or '')) if x.strip()]
+            if items and all(x.strip()[:1].isupper() for x in items):   # a proper name (David, Zion): no help as a card
+                continue
             seen.add(sn)
             out.append({'s': sn, 'v': str(v), 'translit': e['translit'], 'lemma': e.get('lemma') or h.get('lemma', ''),   # hebrew.json's pointing is off (chesed)
                         'kjv': (w.get('text') or '').strip(), 'def': h['def'].strip(), 'gloss': (h.get('gloss') or '').strip()})
