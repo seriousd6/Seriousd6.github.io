@@ -454,6 +454,23 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
 - License: public domain (all published before 1931).
 
+### Other beliefs, wave 3 — batch B, part 1 (2026-12-14)
+
+`scripts/import-library-beliefs-b.py`:
+- **Project Gutenberg**: Marco Polo, tr. Yule, 3rd ed. rev. Cordier (1903), vols. I–II (#10636,
+  #12410), with Yule's and Cordier's chapter notes; the introductory notices, memoir, appendices
+  and Cordier's 1920 *Notes and Addenda* (bundled in #12410) are not used.
+- **Wikisource**: Budge, *The Paradise or Garden of the Holy Fathers* (1907), both volumes
+  (`The Paradise/Volume 1`, `/Volume 2`); vol. I p. 282, not yet transcribed there, from the
+  archive.org OCR (`theparadiseorgar01unkwuoft`). M. R. James, *The Apocryphal New Testament*
+  (1924), the transcribed parts (`The Apocryphal New Testament (1924)/…`).
+- **archive.org OCR** (`<identifier>_djvu.txt`, cleaned by `scripts/import-scanned-works.py`):
+  `JAMESApocryphalNewTestament1924` (the Bartholomew and Assumption texts and the Acts of John,
+  Peter, Andrew, Thomas and Philip, which Wikisource has not transcribed);
+  `IsaacOfNinevehMysticTreatises` (Wensinck 1923; treatise titles from the Wikisource contents
+  page). OCR footnotes are left out.
+- License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

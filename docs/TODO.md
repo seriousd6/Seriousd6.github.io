@@ -99,13 +99,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   (selections), Edersheim, Halevi's *Kuzari*, Maimonides' *Guide*; 1 Enoch, Jubilees, the
   *Testaments of the Twelve Patriarchs*; Ephrem, Aphrahat; *The Way of a Pilgrim*, Khomiakov;
   the *Kebra Nagast* (with a `perspective` line). New in the browser: `jewish` and `classical`
-  traditions, an `ancient` era, `philosophy` and `apocrypha` types. *Left, batch B* (scans or
-  harder layouts): Psalms of Solomon (Charles, APOT 1913), M. R. James' *Apocryphal New
-  Testament* (1924), Elishe's *Vartan*, Saeki's *Nestorian Monument*, Mingana's *Early Spread*
-  (Central Asia and India), Stewart's *Nestorian Missionary Enterprise*, Isaac of Nineveh
-  (Wensinck), Rubruck (Rockhill), Marco Polo (Yule–Cordier), Legge's *Religions of China*, WMC
-  1910 vol. IV, the *Russian Primary Chronicle* (Cross 1930), Budge's *Paradise of the Holy
-  Fathers* and *Book of the Saints of the Ethiopian Church*. The "pagan witnesses" anthology is
+  traditions, an `ancient` era, `philosophy` and `apocrypha` types. *Done, batch B part 1*
+  (`scripts/import-library-beliefs-b.py`): Marco Polo (Yule–Cordier, with notes), Budge's
+  *Paradise of the Holy Fathers*, M. R. James' *Apocryphal New Testament* (Wikisource + OCR),
+  Isaac of Nineveh (Wensinck). *Left, batch B part 2* (archive.org OCR, all fetched): Elishe's
+  *Vartan*, Saeki's *Nestorian Monument*, Mingana's *Early Spread* (Central Asia and India),
+  Stewart's *Nestorian Missionary Enterprise*, Rubruck (Rockhill), Legge's *Religions of China*,
+  WMC 1910 vol. IV, the *Russian Primary Chronicle* (Cross 1930), Budge's *Book of the Saints of
+  the Ethiopian Church*. *Waiting for a clean text*: the Psalms of Solomon (Gray's APOT
+  translation interleaves with its commentary in every OCR tried). The "pagan witnesses" anthology is
   not needed: Ayer already gives Pliny and Trajan and Tacitus on Nero.
 - [ ] **Wave 3 scriptures, box only** (plan §7.2): the Avesta, the Sacred Books of the East
   selections (*Dhammapada*, *Bhagavad Gita*, *Analects*, *Tao Te Ching*) and the Mishnah's

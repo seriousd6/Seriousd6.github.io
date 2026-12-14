@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 3 begun, other beliefs batch A: 27 works from clean
+> Last updated: **2026-12-14** (library wave 3, other beliefs batch B part 1: Marco Polo (Yule–Cordier,
+> with Yule's notes), Budge's *Paradise of the Holy Fathers*, M. R. James' *Apocryphal New Testament*
+> (Wikisource and OCR), Isaac of Nineveh's *Mystic Treatises*; 298 catalog entries). Earlier the same
+> day (library wave 3 begun, other beliefs batch A: 27 works from clean
 > texts — Clement's *Exhortation*, Lactantius, Athanasius *Against the Heathen*, the Altar of
 > Victory, Eusebius' *Preparation for the Gospel*, Julian, Plato, Plotinus, Hippolytus, Augustine
 > *Against Faustus*, the *Acts of Archelaus*, Josephus, Philo, Edersheim, the *Kuzari*,

@@ -569,6 +569,28 @@ Weakley's 1866 translation). Perspective lines on al-Kindy, Pfander and Zwemer. 
 remains, mostly in accented names (Saladin's scan is the worst); the edition lines say the text is
 machine-cleaned. With batch A, wave 2 is done except Pickthall's Qur'an (box only, §7.2).
 
+**2026-12-14 — wave 3, batch B part 1 (harder sources)**
+
+| Area | Work | Words | Notes | Source |
+|---|---|---:|---:|---|
+| Christianity in Asia | Marco Polo, *The Book of Ser Marco Polo* (Yule–Cordier 1903) | 111,956 | 774 | Gutenberg |
+| Desert and Syriac monasticism | Budge, *The Paradise of the Holy Fathers* (1907) | 357,560 | 2 | Wikisource (+1 page OCR) |
+| | Isaac of Nineveh, *Mystic Treatises* (Wensinck 1923) | 157,989 | — | archive.org OCR |
+| Apocrypha | M. R. James, *The Apocryphal New Testament* (1924) | 250,884 | 100 | Wikisource + archive.org OCR |
+
+`scripts/import-library-beliefs-b.py`. Yule's chapter notes are kept as notes (they are half the
+value of the edition); his introductory notices, memoir and appendices are left out. James is
+built from two sources, section by section: Wikisource's proofread transcription where it exists
+(with James's notes), the scan's OCR for the Bartholomew and Assumption texts and the five great
+Acts (John, Peter, Andrew, Thomas) and the Acts of Philip; James carries a `perspective` line.
+Isaac's 82 treatises are cut at the scan's numerals (three misread ones fixed by hand), with
+titles from the Wikisource contents page. *The Paradise* is joined across Wikisource's pages and
+cut at Budge's own chapter headings (the page breaks fall mid-chapter); its one untranscribed page
+(Jerome's chapter on John of Diolcos) is patched from the OCR. Dropped from this batch: the
+Psalms of Solomon. The only pre-1931 English (Gray, in Charles' *Apocrypha and Pseudepigrapha*,
+1913) shares every page with dense textual commentary that the OCR interleaves with the verse, so
+whole stanzas were lost; it waits for a clean transcription.
+
 **2026-12-14 — wave 3 begun: other beliefs, batch A (clean texts)**
 
 | Area | Work | Words | Notes | Source |
