@@ -224,6 +224,16 @@ function _aboutHtml(entry) {
     html += '<p class="lr-edition lr-perspective"><span class="lr-edition__label">Perspective</span> ' +
       escHtml(entry.perspective) + '</p>';
   }
+  // A non-Christian work names the Christian works that answer it (plan §7.1); its passage notes
+  // are <aside class="lib-response"> in the text, made by scripts/build-christian-responses.py.
+  if (entry.responses && entry.responses.length) {
+    html += '<div class="lr-edition lr-response-panel"><p><span class="lr-edition__label">Christian response</span> ' +
+      escHtml(entry.responseNote || '') + '</p><ul class="lr-response-list">' +
+      entry.responses.map(function(r) {
+        return '<li><a href="' + _LIB_READ_BASE + encodeURIComponent(r.id) + '/' + (r.section ? '?section=' + r.section : '') + '">' +
+          escHtml(r.title) + '</a>' + (r.author ? ', ' + escHtml(r.author) : '') + (r.label ? ' — ' + escHtml(r.label) : '') + '</li>';
+      }).join('') + '</ul></div>';
+  }
   return html;
 }
 

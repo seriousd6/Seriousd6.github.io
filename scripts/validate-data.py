@@ -94,6 +94,15 @@ for book in ['matthew', 'mark', 'luke', 'john']:
     check(ok, f'{book}: {len(chfiles)} chapter files, {nverses} verse keys, all str')
 
 
+# Christian responses (plan 7.1): every quotation stands in its polemic, every note and panel is in place.
+print('\n[responses] Christian response layer')
+import subprocess
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'build-christian-responses.py'), '--check'],
+                     capture_output=True, text=True, encoding='utf-8')
+for line in (got.stdout + got.stderr).splitlines():
+    print('      ' + line)
+check(got.returncode == 0, 'build-christian-responses.py --check')
+
 print()
 if fails:
     print(f'{len(fails)} FAILURE(S)')

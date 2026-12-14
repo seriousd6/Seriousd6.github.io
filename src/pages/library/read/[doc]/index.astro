@@ -89,6 +89,16 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
         {entry.perspective && (
           <p class="lr-edition lr-perspective"><span class="lr-edition__label">Perspective</span> {entry.perspective}</p>
         )}
+        {entry.responses && entry.responses.length > 0 && (
+          <div class="lr-edition lr-response-panel">
+            <p><span class="lr-edition__label">Christian response</span> {entry.responseNote}</p>
+            <ul class="lr-response-list">
+              {entry.responses.map(r => (
+                <li><a href={`/library/read/${r.id}/${r.section ? `?section=${r.section}` : ''}`}>{r.title}</a>{r.author ? `, ${r.author}` : ''}{r.label ? ` — ${r.label}` : ''}</li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
 
       <div class="lr-layout">

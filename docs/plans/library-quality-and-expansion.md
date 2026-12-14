@@ -366,6 +366,9 @@ to treat them in depth.
   is indexed.
 - Waves 1–4 are about 150 works. Roughly: wave 1 about 10 million words (Schaff and the NPNF
   histories dominate), waves 2–4 about 6–8 million together.
+- A non-Christian work (tradition `muslim`, `jewish`, `classical`) enters with its Christian
+  response file (§7.1). After re-importing any work that has one, or any polemic it quotes, run
+  `python -X utf8 scripts/build-christian-responses.py`; `validate-data.py` fails until the notes are back.
 
 ## 7. Decisions (owner, 2026-12-12)
 
@@ -635,6 +638,20 @@ still sit inside paragraphs in Stewart, Mingana and Saeki, where a note ran on f
 the next without a mark (Saeki's carried-over notes are set in longer lines and could be caught that
 way in a later pass).
 Budge's *Book of the Saints of the Ethiopian Church* was held for its own batch (below).
+
+**2026-12-14 — the Christian response layer, step 1 (reader, script, pilot)**
+
+- Reader: a *Christian response* panel under *Perspective* (the Astro page and `lib-reader.js`),
+  and `aside.lib-response` passage notes styled apart from footnotes (`lib-reader.css`).
+- `scripts/build-christian-responses.py`: checks every quotation word for word in the named section
+  of its polemic, places each note after the one paragraph its `at` names, writes the panel into
+  `index.json`; all or nothing. `--check` (run by `validate-data.py`) also fails when a work has lost
+  its notes or panel, e.g. after a re-import.
+- Pilot: Ameer Ali, *The Spirit of Islam* — 7 notes from Pfander's *Mizan ul Haqq* (miracles, the
+  Nakhla raid and Badr, the captives, the sword, Abu Bakr's order to his generals, polygamy, the
+  church after Constantine) and a panel naming Pfander (three chapters), al-Kindy, Timothy I and
+  Aquinas. Eleven OCR slips in the quoted parts of Pfander corrected in its file ("afler", "febles",
+  "many the wife" and others).
 
 **2026-12-14 — wave 3, the Ethiopian Synaxarium**
 

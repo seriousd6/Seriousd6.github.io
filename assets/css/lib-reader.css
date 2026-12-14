@@ -571,6 +571,32 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
   padding: 0 .1em;
 }
 
+/* ── Christian response: the header panel and passage notes (plan §7.1, 2026-12-14) ─────── */
+.lr-response-panel { border-left: 3px solid var(--color-primary); }
+.lr-response-panel p { margin: 0 0 .3rem; }
+.lr-response-list { margin: .2rem 0 0; padding-left: 1.1rem; }
+.lr-response-list li { margin: .15rem 0; }
+.lr-main aside.lib-response,
+.lr-section aside.lib-response {
+  margin: .2rem 0 1rem 1rem;
+  padding: .45rem .8rem;
+  border-left: 3px solid var(--color-primary);
+  background: var(--color-surface-subtle, var(--color-surface));
+  font-family: var(--font-ui);
+  font-size: .86em;
+  line-height: 1.5;
+}
+.lr-main aside.lib-response p { margin: .2rem 0; }
+.lib-response__label {
+  font-size: .78em;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+.lr-main aside.lib-response blockquote { margin: .25rem 0; padding: 0; font-family: var(--font-body, Georgia, serif); }
+.lib-response__cite { color: var(--color-muted, #777); }
+
 /* ── What you are reading: edition, source, extent, level ──────────────────────────────── */
 .lr-texttype {
   margin: .5rem 0;
