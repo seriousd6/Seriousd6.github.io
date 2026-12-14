@@ -105,8 +105,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Isaac of Nineveh (Wensinck). *Done, batch B part 2* (archive.org OCR): Elishe's *Vartan*,
   Saeki's *Nestorian Monument*, Mingana's *Early Spread* (Central Asia and India), Stewart's
   *Nestorian Missionary Enterprise*, Rubruck (Rockhill), Legge's *Religions of China*, WMC 1910
-  vol. IV, the *Russian Primary Chronicle* (Cross 1930). *Left, its own batch*: Budge's *Book of
-  the Saints of the Ethiopian Church* (four volumes, fetched: `bookofsaintsofet00yait`). *Waiting for a clean text*: the Psalms of Solomon (Gray's APOT
+  vol. IV, the *Russian Primary Chronicle* (Cross 1930). *Done, its own batch*: Budge's *Book of
+  the Saints of the Ethiopian Church* (all four volumes, archive.org OCR). *Waiting for a clean text*: the Psalms of Solomon (Gray's APOT
   translation interleaves with its commentary in every OCR tried). The "pagan witnesses" anthology is
   not needed: Ayer already gives Pliny and Trajan and Tacitus on Nero.
 - [ ] **Wave 3 scriptures, box only** (plan §7.2): the Avesta, the Sacred Books of the East

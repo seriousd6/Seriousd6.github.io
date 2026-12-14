@@ -1,7 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 3, other beliefs batch B part 2, nine works from
+> Last updated: **2026-12-14** (library wave 3, other beliefs batch B finished: Budge's *Book of the
+> Saints of the Ethiopian Church*, the whole Ethiopic Synaxarium, every day of the thirteen months,
+> from archive.org OCR; 308 catalog entries). Earlier the same day (batch B part 2, nine works from
 > archive.org OCR: Saeki's *Nestorian Monument*, Rubruck (Rockhill, with Carpini), Elishe's *Vartan*,
 > Mingana's *Early Spread* in Central Asia and in India, Stewart's *Nestorian Missionary Enterprise*,
 > Legge's *Religions of China*, WMC 1910 Commission IV, Cross's *Russian Primary Chronicle*; 307

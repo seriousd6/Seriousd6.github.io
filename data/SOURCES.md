@@ -454,6 +454,17 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
 - License: public domain (all published before 1931).
 
+### Other beliefs, wave 3 — the Ethiopian Synaxarium (2026-12-14)
+
+`scripts/import-library-beliefs-b.py` (`build_synaxarium`), from **archive.org OCR**:
+- `bookofsaintsofet0001unse`, `bookofsaintsofet0002unse` — Budge, *The Book of the Saints of the
+  Ethiopian Church* (Cambridge, 1928), vols. I–II: preface, introduction, Maskaram to Yakatit.
+- `bookofsaintsofet00yait` — a microfilm of all four volumes, used for vols. III–IV (Magabit to
+  Paguemen); the clean scan of vol. IV (`bookofsaintsofet0004unse`) is lending-only.
+- Left out: the plates, the Ethiopic text Budge quotes (the OCR reads it as Latin letters), his
+  lists of the patriarchs (columns the OCR scrambled) and the indexes. Each day gets a heading.
+- License: public domain (published 1928).
+
 ### Other beliefs, wave 3 — batch B, part 2 (2026-12-14)
 
 `scripts/import-library-beliefs-b.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`,

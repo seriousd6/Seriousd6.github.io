@@ -482,7 +482,8 @@ def ocr_segment(raw, a, b, heads, counts):
             continue
         if caps_line(l) or (junk(l) and l.strip() and len(l.strip()) > 6):
             group = [l]
-            while n + 1 < b and raw[n].strip() and (caps_line(raw[n]) or re.fullmatch(r"\s*[A-Z][A-Z-]{5,}\s*", raw[n])):
+            while n + 1 < b and n + 1 not in heads and raw[n].strip() \
+                    and (caps_line(raw[n]) or re.fullmatch(r"\s*[A-Z][A-Z-]{5,}\s*", raw[n])):
                 n += 1
                 group.append(raw[n - 1])
             keep = []
@@ -1092,6 +1093,186 @@ def build_cross(wid):
     return write_ocr(wid, drop_short_notes(secs))
 
 
+# ── Budge, The Book of the Saints of the Ethiopian Church (Cambridge, 1928), 4 vols. ──────────
+SYN_V1, SYN_V2, SYN_V34 = "bookofsaintsofet0001unse.txt", "bookofsaintsofet0002unse.txt", "bookofsaintsofet00yait.txt"
+SYN = [  # (file, heading, first line, end line, month name or None); vols. III–IV only on the microfilm
+    (SYN_V1, "Budge's Preface", 224, 374, None),
+    (SYN_V1, "Budge's Introduction", 374, 5609, None),
+    (SYN_V1, "The First Month: Maskaram (September 8 – October 7)", 6488, 11220, "Maskaram"),
+    (SYN_V1, "The Second Month: Tekemt (October 8 – November 6)", 11220, 15513, "Tekemt"),
+    (SYN_V1, "The Third Month: Hedar (November 7 – December 6)", 15513, 20254, "Khedar"),
+    (SYN_V2, "The Fourth Month: Takhshash (December 7 – January 5)", 1103, 6694, "Takhshash"),
+    (SYN_V2, "The Fifth Month: Ter (January 6 – February 4)", 6694, 12821, "Ter"),
+    (SYN_V2, "The Sixth Month: Yakatit (February 5 – March 6)", 12821, 16872, "Yakatit"),
+    (SYN_V34, "The Seventh Month: Magabit (March 7 – April 5)", 18593, 23779, "Magabit"),
+    (SYN_V34, "The Eighth Month: Miyazya (April 6 – May 5)", 23779, 27208, "Miyazya"),
+    (SYN_V34, "The Ninth Month: Genbot (May 6 – June 4)", 27208, 32417, "Genbot"),
+    (SYN_V34, "The Tenth Month: Sane (June 5 – July 4)", 33504, 37955, "Sane"),
+    (SYN_V34, "The Eleventh Month: Hamle (July 5 – August 3)", 37955, 44115, "Hamle"),
+    (SYN_V34, "The Twelfth Month: Nahase (August 4 – September 2)", 44115, 48452, "Nahasse"),
+    (SYN_V34, "The Intercalary Month: Paguemen (September 3 – 7)", 48452, 49418, "Paguemen"),
+]
+SYN_SHOW = {"Khedar": "Hedar", "Nahasse": "Nahase"}
+SYN_DAYS = {"Paguemen": 6}
+
+
+SYN_INVOKE = re.compile(r"\bNAME\s+OF\s+\w+\s+FATHER|IN\s+\w+\s+NAME\s+OF|FATHER\s+AND\W+\w+\s+SON|"
+                        r"SON\s+AND\s+THE\s+HOLY|AND\s+THE\s+HOLY\s+GHOST|HOLY\s+GHOS|GHOST,\s+ONE\s+GOD")
+SYN_FURNITURE = re.compile(r"MONTH\s*[—-]|SYNAXARIUM|CAMBRIDGE\s*:|^\s*\(?[A-Za-z]{3,5}\.?\s*\d{1,2}\s*[-–]|End\s+of\s+Volume", re.I)
+
+
+def syn_day(raw, i, month):
+    """Line i (1-based) heads a day ('XIII. Magabit', 'I. TAKHSHASH', 'Ik YARATIT'): a short line
+    whose last word is like the month's name, or any short line just before the invocation that
+    opens each day. → the day's number (0 when the numeral is unreadable), or None."""
+    import difflib
+    l = raw[i - 1].strip()
+    if not l or len(l) > 26 or SYN_INVOKE.search(l) or SYN_FURNITURE.search(l):
+        return None
+    m = re.fullmatch(r"\[?([A-Za-z1]{1,8})[.,]?\s+([A-Za-z£ffi0-9\\]{2,12})[.,;:\]^]{0,2}", l)
+    like = m and difflib.SequenceMatcher(None, m.group(2).lower(), month.lower()).ratio() >= 0.6
+    j = i
+    while j < len(raw) and not raw[j].strip():
+        j += 1
+    before_invocation = j < len(raw) and SYN_INVOKE.search(raw[j])
+    if not (like or before_invocation and len(l.split()) <= 4 and not l.endswith(".")):
+        return None
+    toks = l.split()
+    if l.startswith("(") or not re.search(r"[A-Za-z]{2}", l) or re.search(r"[“”\"]", l):
+        return None                      # "(JUNE 5-JULY 4)", "979", "•"
+    if l.endswith(".") and re.fullmatch(r"[a-z]{2,}", toks[0]) and toks[0] in sw.vocab():
+        return None                      # prose ending just before the invocation: "baptized PETER."
+    if len(toks) == 1 and difflib.SequenceMatcher(None, toks[0].lower()[-len(month):], month.lower()).ratio() < 0.4:
+        return None                      # "SON", "iki"
+    if m:
+        r = m.group(1).upper().replace("L", "I").replace("J", "I").replace("1", "I").replace("T", "I")
+        if re.fullmatch(r"[IVX]+", r):
+            try:
+                return roman_value(r)
+            except Exception:
+                pass
+    return 0
+
+
+def syn_names():
+    """Names the clean volumes print in capitals (AHAB, PETER), for the microfilm, whose OCR
+    reads them in lower case ("ahab", "peter"): any word in capitals there that the clean volumes
+    never use in lower case."""
+    caps, lower = set(), set()
+    for fn in (SYN_V1, SYN_V2):
+        text = open(os.path.join(sw.CACHE, fn), encoding="utf-8").read()
+        caps |= {w.lower() for w in re.findall(r"\b[A-Z]{3,}\b", text) if not re.fullmatch(r"[IVXLCDM]+", w)}
+        lower |= set(re.findall(r"(?<![A-Za-z])[a-z]{3,}(?![A-Za-z])", text))
+    SYN_LOWER.update(lower)
+    return caps - lower
+
+
+SYN_LOWER = set()            # words the clean volumes use in lower case (filled by syn_names)
+SYN_TITLE = re.compile(r"\b(Saint|Saints|Mar|Anba|Abba|Apa|Abuna|King|Queen|Emperor|Bishop|Archbishop) ([a-z][a-z1]{2,})\b")
+SYN_MONTHS = "january|february|march|april|may|june|july|august|september|october|november|december|sept|oct|nov|dec|jan|feb|aug"
+
+
+def syn_case(x, names=None):
+    """In running text, a name in capitals becomes Elias; on the microfilm, a known name read
+    in lower case becomes Ahab."""
+    def para(m):
+        t = m.group(1)
+        t = re.sub(r"\b([A-Z])([A-Z]+)\b", lambda w: w.group(0) if re.fullmatch(r"[IVXLCDM]+", w.group(0))
+                   else w.group(1) + w.group(2).lower(), t)
+        t = re.sub(r"(?<![\w’'])[A-Za-z]*[a-z][A-Z][A-Za-z]*|(?<![\w’'])[A-Z]{2,}[a-z]+[A-Za-z]*",
+                   lambda w: w.group(0).capitalize(), t)                  # small capitals half read: ARius, ToBit
+        if names:
+            t = re.sub(r"(?<![\w’'])([a-z]{3,})\b", lambda w: w.group(1).capitalize() if w.group(1) in names else w.group(1), t)
+            t = SYN_TITLE.sub(lambda w: w.group(0) if w.group(2) in SYN_LOWER
+                              else w.group(1) + " " + w.group(2).replace("1", "i").capitalize(), t)   # Abba simon
+        return "<p>" + t + "</p>"
+    return re.sub(r"<p>(.*?)</p>", para, x, flags=re.S)
+
+
+SYN_GEEZ = re.compile(r"(?:[^\s<>]{1,12}[:;]\s+){3,}[^\s<>]{0,12}[:;]?")
+
+
+def syn_ethiopic(m):
+    """Ethiopic script read as Latin letters ("Ber: hav: Ke-U=: Mhhav-t-:"), its word dividers
+    as colons: a paragraph mostly of it goes; otherwise the runs go, and the scraps before the
+    English that follows."""
+    t = m.group(1)
+    junk = sum(len(r.group(0)) for r in SYN_GEEZ.finditer(t))
+    if not junk:
+        return m.group(0)
+    if junk > 0.4 * len(t):
+        return ""
+    t = SYN_GEEZ.sub(" ", t)
+    t = re.sub(r"^\s*(?:\S{1,10}\s+){0,6}?(?=(?:The|And|On|In|This|Salutation|Now)\s+[a-z])", "", t)
+    return "<p>" + re.sub(r"\s{2,}", " ", t).strip() + "</p>"
+
+
+def build_synaxarium(wid):
+    names = syn_names()
+    secs = []
+    for fn, head, a, b, month in SYN:
+        raw = open(os.path.join(sw.CACHE, fn), encoding="utf-8").read().replace("\r", "").split("\n")
+        heads, day, text_caps, last = {a: None}, 0, set(), a
+        for i in range(a, b):
+            l = raw[i - 1]
+            n = syn_day(raw, i, month) if month and i > a + 1 else None
+            if n is not None and day and all(not x.strip() or SYN_INVOKE.search(x) or SYN_FURNITURE.search(x)
+                                             or (j + last + 1) in heads for j, x in enumerate(raw[last:i - 1])):
+                n = None                         # a second marker with no text since the first
+            if n is not None:
+                last = i
+                day = n if day < n <= day + 3 else day + 1
+                heads[i] = f"{SYN_SHOW.get(month, month)} {day}"
+            elif SYN_INVOKE.search(l) or (i < a + 8 and re.match(r"\s*\(", l)) or re.search(r"CAMBRIDGE\s*:", l):
+                heads[i] = None
+            elif month and caps_line(l) and not SYN_FURNITURE.search(l):
+                text_caps.add(i)             # a line of names in capitals: text, not a heading
+
+        days = [i for i, h in sorted(heads.items()) if h]
+        if month and len(days) == SYN_DAYS.get(month, 30):           # all found: number them in order
+            for k, i in enumerate(days, 1):
+                heads[i] = f"{SYN_SHOW.get(month, month)} {k}"
+
+        def fix(raw, text_caps=text_caps):
+            raw = list(raw)
+            for i in text_caps:
+                raw[i - 1] = re.sub(r"[A-Z][A-Z’']+", lambda w: w.group(0) if re.fullmatch(r"[IVXLCDM]+", w.group(0))
+                                    else w.group(0)[0] + w.group(0)[1:].lower(), raw[i - 1])
+            return raw
+        part = ocr_book(fn, [(head, a, b, heads)], fix=fix)[0]
+        part = re.sub(r"\s*\[\s*fol\.[^\]]{0,14}\]\s*", " ", part)                    # folio references
+        part = syn_case(part, names if fn == SYN_V34 else None)
+        part = re.sub(r"\s*<p>([^<]{0,90})</p>", lambda m: "" if re.search(
+            r"(?i)name\W+of\W+the|holy\W*ghos|ghost|one\W+\(?god", m.group(1)) else m.group(0), part)   # the invocation
+        if not month:                                            # running heads, Ethiopic, the signature
+            part = re.sub(r"\s*<h3>(?:[^<]*Introduction|[^<]*:[^<]*:[^<]*|[^<]*Has Been|E\. a\. Wallis Budge)</h3>", "", part)
+        part = re.sub(r"\s*<h3>[^<]*\((?i:sept)\.[^<]*</h3>", "", part)
+        part = re.sub(r"<h3>([IVXLivxl]+)\.", lambda m: "<h3>" + m.group(1).upper() + ".", part)    # Xxii. Sane
+        part = re.sub(r"(<h3>[^<]*)</h3>", lambda m: re.sub(rf"\(({SYN_MONTHS})\b|-({SYN_MONTHS})\b",
+                      lambda w: w.group(0)[0] + w.group(0)[1:].capitalize(), m.group(1)) + "</h3>", part)
+        part = part.replace("<h3>Tlie ", "<h3>The ").replace(": Wo on Dubrw Nh</h3>", "</h3>")
+        part = re.sub(r"\s*<h3>The Patriarchs of Alexandria</h3>.*?(?=\s*<h3>Commemoration of)", "", part,
+                      flags=re.S)                     # Budge's lists of patriarchs: columns the OCR scrambled
+        part = re.sub(r"\b[Ff]yasts\s+M[o6]’(?:[Aa]\b)?", "Iyasus Mo’a", part)        # the OCR's Iyasu
+        part = re.sub(r"\b(?:[Ff]yasts|[Ff]yasus|iyasus)\b", "Iyasus", part)
+        part = re.sub(r"\b(?:[Ff]yas(?:t|v|b|bt)?|Iyast|Iyasi|fy Ast)\b", "Iyasu", part)
+        part = part.replace("<h3>Mary Ut (mareotis)</h3>", "<h3>Maryut (Mareotis)</h3>")
+        part = part.replace("Iyasu I ’adyam Sagad: V. Tekemt (1)</h3>", "Iyasu I ’Adyam Sagad (V. Tekemt)</h3>")
+        if not month:                                            # a running head over several pages
+            seen = set()
+            def once(m):
+                if m.group(1) in seen:
+                    return ""
+                seen.add(m.group(1))
+                return m.group(0)
+            part = re.sub(r"\s*<h3>([^<]*)</h3>", once, part)
+        part = re.sub(r"\s*<h3>(?:Adtbab[^<]*|Salutations to the Saints and Martyrs Xxxix)</h3>", "", part)
+        part = re.sub(r"<p>(.*?)</p>", syn_ethiopic, part, flags=re.S)
+        part = re.sub(r"\s*<p>\s*</p>", "", part)
+        secs.append(part)
+    return write_ocr(wid, drop_short_notes(secs))
+
+
 # ── registry ─────────────────────────────────────────────────────────────────────────────────
 BUILDERS = {
     "marco-polo-travels": build_polo,
@@ -1107,6 +1288,7 @@ BUILDERS = {
     "legge-religions-of-china": build_legge,
     "wmc-1910-commission-iv": build_wmc,
     "russian-primary-chronicle": build_cross,
+    "budge-ethiopian-synaxarium": build_synaxarium,
 }
 EDITIONS = {
     "marco-polo-travels": (
@@ -1190,6 +1372,14 @@ EDITIONS = {
         "Monomakh, his letter to Oleg and a prayer, and the Hypatian entries for 1110–1113); the notes, "
         "Karski's page numbers and the map left out; section titles added at the reigns",
         "archive.org OCR (doncarlosthemeha0000fred, the volume that opens with a study of Don Carlos)"),
+    "budge-ethiopian-synaxarium": (
+        "Tr. E. A. Wallis Budge from the Ethiopic Mashafa Senkesar (The Book of the Saints of the "
+        "Ethiopian Church, 4 vols., Cambridge University Press, 1928), complete: Budge's preface and "
+        "introduction and the commemorations for every day of the "
+        "thirteen months, Maskaram to Paguemen, with the salutation verses in English; the plates, "
+        "the Ethiopic text Budge quotes, his lists of the patriarchs and the indexes left out; each day given its own heading",
+        "archive.org OCR (bookofsaintsofet0001unse and bookofsaintsofet0002unse for vols. I–II; "
+        "bookofsaintsofet00yait, a microfilm of the whole set, for vols. III–IV)"),
 }
 CATALOG = {
     "marco-polo-travels": dict(
@@ -1285,6 +1475,20 @@ CATALOG = {
              "coming of the Varangians, Olga's baptism, Vladimir's search among the faiths and the "
              "baptism of Kiev in 988, the martyr princes Boris and Gleb, the Caves Monastery and the "
              "wars of the princes, with Vladimir Monomakh's Testament."),
+    "budge-ethiopian-synaxarium": dict(
+        abbrev="EthSyn", title="The Book of the Saints of the Ethiopian Church", year=1400,
+        type="devotional", tradition="orthodox", era="medieval",
+        author="The Ethiopic Synaxarium (tr. E. A. Wallis Budge)",
+        desc="The Synaxarium read day by day in the Ethiopian Orthodox Church: for every day of the "
+             "year the lives of the prophets, apostles, martyrs, monks, patriarchs of Alexandria and "
+             "Ethiopian saints remembered on it, with the hymn of salutation. Translated from the "
+             "Arabic Coptic Synaxarium in the fourteenth and fifteenth centuries and enlarged with "
+             "Ethiopia's own saints, from Frumentius and the Nine Saints to Takla Haymanot.",
+        perspective="A book of church tradition, not history in the modern sense. Many of the lives are "
+                    "legendary, with miracles and martyrdoms told as the medieval church loved to tell "
+                    "them, and some saints are honoured only in the Coptic and Ethiopian churches, which "
+                    "reject the Council of Chalcedon. It shows how the Ethiopian church remembered its "
+                    "past and taught its people through the year."),
 }
 
 

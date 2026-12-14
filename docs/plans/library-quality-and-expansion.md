@@ -592,8 +592,22 @@ with added titles. Rubruck's lost decorated initials are restored ("HEN" → "WH
 still sit inside paragraphs in Stewart, Mingana and Saeki, where a note ran on from one page to
 the next without a mark (Saeki's carried-over notes are set in longer lines and could be caught that
 way in a later pass).
-Not done: Budge's *Book of the Saints of the Ethiopian Church* (four volumes, about 58,000 OCR
-lines) is held for its own batch.
+Budge's *Book of the Saints of the Ethiopian Church* was held for its own batch (below).
+
+**2026-12-14 — wave 3, the Ethiopian Synaxarium**
+
+| Area | Work | Words | Source |
+|---|---|---:|---|
+| Ethiopia and Egypt | Budge, *The Book of the Saints of the Ethiopian Church* (1928), 4 vols. | 517,647 | archive.org OCR |
+
+One section per month (Maskaram to Paguemen) plus Budge's preface and introduction; inside each
+month a heading per day, found by the day line ("III. Maskaram") that comes before the opening
+invocation, and checked: every month has its 30 days, Paguemen its 6. Vols. I–II come from clean
+scans; vols. III–IV only from a 1992 microfilm, whose OCR reads Budge's small-capital names in lower
+case, so names the clean volumes print in capitals are capitalised again, as are names after Saint,
+Abba or Mar. Left out: the Ethiopic text Budge quotes, his lists of the patriarchs (scrambled
+columns), the plates and the indexes. Catalogued as devotional, Orthodox, with a `perspective` line
+(legendary lives; some saints honoured only by the non-Chalcedonian churches). Batch B is done.
 
 **2026-12-14 — wave 3, batch B part 1 (harder sources)**
 
