@@ -463,6 +463,8 @@ def ocr_segment(raw, a, b, heads, counts):
         k = key(l)
         if counts[k] >= 3 or re.search(r"\b\d{2,}\b|\d[a-z]?\s", l) or k in seen or len(k) < 8:
             return True
+        if re.match(r"\s*(?:[ivxlcIVXLC]{1,5}|Mil|Vlll?)\s+\S", l) or re.search(r"\s(?:[ivxlcIVXLC]{1,5})\s*$", l):
+            return True                          # a page number in roman figures beside the head
         return any(f in k or difflib.SequenceMatcher(None, k, f).ratio() > 0.8 for f in frequent)
 
     def junk(l):
@@ -503,7 +505,7 @@ def ocr_segment(raw, a, b, heads, counts):
         if kind == "head":
             blocks.append(f"<h4>{esc(x.replace('Gardeners', 'Gardener’s'))}</h4>")
         else:
-            blocks += ocr.paras("\n".join(x))
+            blocks += ocr.paras("\n".join(x).strip(), drop=[r"^[\[{(]?\s*To\s*face\b", r"^\(The title is translated"])
     out = []
     for blk in blocks:
         if out and out[-1].startswith("<h4>") and blk.startswith("<h4>"):
@@ -651,21 +653,34 @@ def build_paradise(wid):
 
 
 # ── shared: OCR books cut at their own headings ──────────────────────────────────────────────
-GARBLED = re.compile(r"\s*\((?=[^()]{0,40}\))(?=[^()]*[§|^$%#@{}<>~£¥*\\]|[^()]*\b[A-Za-z]{1,2}\s+[A-Za-z]{1,2}\b"
-                     r"(?![^()]*[a-z]{4}))[^()]*\)")
-
-
 def ungarble(blocks):
     """Chinese (or Syriac) characters quoted in brackets come out of the OCR as noise:
-    "(ffj jg 3§)". Such a bracket is dropped; "(7)", "(i.e. …)" and "(A.D. 781)" stay."""
-    return [GARBLED.sub("", b) for b in blocks]
+    "(ffj jg 3§)". A bracket with no English word, number or note numeral in it is dropped;
+    "(7)", "(i.e. …)" and "(A.D. 781)" stay. A stray run of symbols goes too."""
+    v = sw.vocab()
+
+    def bracket(m):
+        c = m.group(1)
+        if re.fullmatch(r"\s*(?:[ivxlcIVXLC]{1,6}|\d{1,3}[a-z]?)\s*", c) or re.search(r"\d{2,}", c):
+            return m.group(0)
+        if any(w.lower() in v for w in re.findall(r"[A-Za-z]{3,}", c)):
+            return m.group(0)
+        return ""
+    out = []
+    for blk in blocks:
+        blk = re.sub(r"\s*\(([^()<>]{0,60})\)", bracket, blk)
+        blk = re.sub(r"\s*\(?\S*[$%§|^#@£¥]\S*", "", blk)
+        out.append(blk)
+    return out
 
 
-def ocr_book(fn, parts, words=None, promote=True):
+def ocr_book(fn, parts, words=None, promote=True, fix=None):
     """parts: [(section heading, first line, end line, {line: h4 or None})] → sections, each cut
     with ocr_segment; one-off capital lines become sub-headings (<h3> when `promote`)."""
     import collections
     raw = open(os.path.join(sw.CACHE, fn), encoding="utf-8").read().replace("\r", "").split("\n")
+    if fix:
+        raw = fix(raw)
     key = lambda l: re.sub(r"\s+", " ", re.sub(r"[^A-Z ]", "", l.upper())).strip()
     counts = collections.Counter(key(l) for l in raw if caps_line(l))
     secs = []
@@ -680,24 +695,401 @@ def ocr_book(fn, parts, words=None, promote=True):
 
 
 def write_ocr(wid, secs, words=None):
-    text = "\n\n".join(secs) + "\n"
-    text = re.sub(r"(\w)¬\s+(\w)", r"\1\2", text)
-    return ocr.write(wid, [text], words)
+    secs = [re.sub(r"(\w)¬\s+(\w)", r"\1\2", x) for x in secs]
+    return ocr.write(wid, secs, words)
 
 
 # ── Saeki, The Nestorian Monument in China (SPCK, 1916) ───────────────────────────────────────
 SAEKI_FN = "nestorianmove00saekuoft.txt"
 SAEKI = [
-    ("Introductory Note, Prefaces", 117, 364, {}),
-    ("Part I. Introduction", 370, 8193, {}),
-    ("Part II. The Translation of the Inscription", 8200, "*  This is the Syriac name Hanan-isho", {}),
+    ("Introductory Note and Prefaces", 117, 364, {
+        117: "Introductory Note, by Lord William Gascoyne-Cecil", 161: None, 164: "Preface, by A. H. Sayce",
+        225: None, 228: "The Author's Preface", 346: None, 357: None}),
+    ("Part I. Introduction", 370, 8193, {548: None, 2136: None, 2427: None, 3309: None, 3310: None}),
+    ("Part II. The Translation of the Inscription", 8200, 8814, {8233: None}),
     ("Part III. Notes on the Text", 10499, 13986, {}),
-    ("Appendices", 13986, 15145, {}),
+    ("Appendix I. The Inscription of A-lo-han (A.D. 710)", 14025, 14093, {}),
 ]
 
 
 def build_saeki(wid):
     return write_ocr(wid, ocr_book(SAEKI_FN, SAEKI))
+
+
+# ── Rockhill, The Journey of William of Rubruck (Hakluyt Society, 1900) ──────────────────────
+RUB_FN = "journeyofwilliam00ruys.txt"
+RUB_TEXT = (2712, 16300)                 # the two journeys; the "(213)" page numbers of the Latin go
+RUB_INITIALS = {                         # chapter openings whose decorated initial the OCR lost
+    4177: ("N", "IN"), 4495: ("O", "TO"), 6724: ("HEN", "WHEN"), 6853: ("SN", "IN"),
+    10525: ("JN", "IN"), 11079: ("^|N", "IN"), 11641: ("T", "AT"), 12046: ("T", "IT"),
+    13569: ("HAD", "I HAD"), 15523: ("HEN", "WHEN"), 16144: ("T", "I"), 2729: (",HEN", "WHEN")}
+RUB_INITIALS_TEXT = [("<p>N publishing", "<p>IN publishing"), ("<p>HE country", "<p>THE country"),
+                     ("<p>T the time when", "<p>AT the time when"), ("<p>N 1222", "<p>IN 1222")]
+RUB_CITES = re.compile(
+    r"op\.\s*ci|d'Avezac|\b(?:supra|infra|ibid)\b|Yule|Hakluyt|Bretschneider|\b[Cc]onf\.?\s|Joinville|"
+    r"Ibn Batuta|Klaproth|Marco Polo|\b[PR]lan de Carpi|\bpp?\.\s*\d|e[ti] seq|Rockhill|\bMSS?\.|"
+    r"\b[ivx]{1,5},\s+\d{2,}")
+RUB = [
+    ("Rockhill's Preface", 172, 322, {}),
+    ("Introductory Notice", 322, 1842, {}),
+    ("The Journey of John of Pian de Carpine, 1245–1247", 2712, 4165, {
+        **{n: None for n in range(2712, 2721)},
+        2722: "Chapter I. Of the Route We Went, and of the Countries through Which We Passed",
+        3537: "Chapter II. Concerning the Arrangement of the Emperor's Court",
+        4081: "Chapter III. Concerning the Route We Travelled in Coming Back"}),
+    ("The Narrative of Friar Benedict the Pole", 4165, 4478, {n: None for n in range(4165, 4174)}),
+    ("Rubruck I. To the Crimea; the Tartars and Their Ways", 4478, 6724, {n: None for n in range(4478, 4492)}),
+    ("Rubruck II. To Scacatai, Sartach and Baatu", 6724, 8929, {}),
+    ("Rubruck III. From Baatu's Camp across Asia to Mangu Chan", 8929, 11079, {}),
+    ("Rubruck IV. At the Court of Mangu Chan", 11079, 13569, {}),
+    ("Rubruck V. The Debate before the Chan, and the Road Back to Baatu", 13569, 15523, {}),
+    ("Rubruck VI. Through Armenia and Turkey to Syria", 15523, 16300, {}),
+]
+
+
+def rub_fix(raw):
+    raw = list(raw)
+    for n, (old, new) in RUB_INITIALS.items():
+        if raw[n - 1].lstrip().startswith(old):
+            raw[n - 1] = new + raw[n - 1].lstrip()[len(old):]
+        else:
+            print(f"  rubruck: line {n} does not open with {old!r}: {raw[n - 1][:40]!r}")
+    # each page is laid out: body, two blank lines, the footnotes, the next page's running head.
+    # A block after two blank lines that opens with anything but a capital is a footnote (or a
+    # note carried over from the page before); everything from it to the running head goes.
+    notes = False
+    for i in range(171, RUB_TEXT[1] - 1):
+        l = raw[i]
+        if caps_line(l) or re.fullmatch(r"\s*[\dIl]{1,3}\s+[A-Z][A-Z\s.,'’]+|[A-Z][A-Z\s.,'’]+\s[\dIlO]{1,3}\s*", l):
+            notes = False                # a running head
+        elif l.strip() and not raw[i - 1].strip() and (
+                not raw[i - 2].strip() and re.match(r"\s*(?:[^A-Z(\s]|\((?!\d{3}\))|[1-9I]\s)", l)
+                or re.match(r"\s*(?:[1-9]|\^\|?|[*■-])\s{1,3}[A-Z(]", l)):
+            notes = True
+        elif l.strip() and not raw[i - 1].strip() and i >= RUB_TEXT[0] - 1:
+            j = i
+            while j < len(raw) and raw[j].strip():
+                j += 1
+            if RUB_CITES.search(" ".join(x.strip() for x in raw[i:j])):
+                notes = True             # the friars never cite Yule or "op. cit."; the editor does
+        if notes:
+            raw[i] = ""
+    for i in range(171, 1842):           # the preface's and the notice's running heads, its signature
+        if re.fullmatch(r"\s*\S{0,8}\s*(?:PREFACE|INTRODUCTORY\s+NOTICE)\.?\s*\S{0,8}\s*|\s*W\.\s+WOODVILLE\s+ROCKHILL\.\s*", raw[i]):
+            raw[i] = ""
+    a, b = RUB_TEXT
+    for i in range(a - 1, b - 1):
+        l = raw[i]
+        if l.strip() and not re.fullmatch(r"\s*\(\d{3}\)\S?\s*", l):
+            l = re.sub(r"\s*\(\d{3}\)'?(?=[\s,.;:)]|$)", "", l)
+            l = re.sub(r"\(\d{3}\)(?=[A-Za-z])", "", l)
+        if re.fullmatch(r"\s*[A-Z]{1,2}\s*\d{0,2}\s*", l):
+            l = ""                       # a printer's signature at the foot of the page ("G 3")
+        elif not raw[i - 1].strip() and not caps_line(l) \
+                and re.match(r"\s*(?:[-*]|\^\|?|[1-9])\s+[A-Z(]", l):
+            l = re.sub(r"^\s*(?:[-*]|\^\|?|[1-9])\s+", "* ", l)   # a footnote's mark
+        raw[i] = l
+    return raw
+
+
+def build_rubruck(wid):
+    secs = ocr_book(RUB_FN, RUB, fix=rub_fix)
+    out = []
+    for x in secs:
+        for a, b in RUB_INITIALS_TEXT:
+            x = x.replace(a, b)
+        x = re.sub(r"\s*<p>(?:\d|\* )[^<]{0,200}</p>", "", x)     # a stray short note
+        x = re.sub(r"(?<=[\w.,;:?!)\"'’])\*(?=[\s<])", "", x)          # a call to a note left out
+        x = re.sub(r"\s+\d\s+[A-Z][a-z]+(?: [A-Z][a-z]+)?, op\. ?ci[^<]{0,40}?\.(?=</p>)", "", x)
+        out.append(x)
+    return write_ocr(wid, out)
+
+
+# ── Elishe, The History of Vartan, tr. C. F. Neumann (Oriental Translation Fund, 1830) ─────────
+VARTAN_FN = "thehistoryofvartan.txt"
+VARTAN_TEXT = (1141, 4931)               # the history itself; Neumann's endnotes follow
+VARTAN = [
+    ("Neumann's Preface", 168, 1073, {168: None}),
+    ("Dedication: To the Priest David, of the House of the Mamigonians", 1073, 1141, {1073: None, 1076: None}),
+    ("Chapter I. A Review of the Times", 1141, 1439, {n: None for n in range(1141, 1153)}),
+    ("Chapter II. Events in the Country towards the East", 1439, 2610, {1439: None, 1442: None}),
+    ("Chapter III. Of the Union for the Holy Belief of the Church", 2610, 3609, {2610: None, 2613: None}),
+    ("Chapter IV. Of the Apostasy of the Prince of Siunik and His Ungodly Friends", 3609, 3858,
+     {3609: None, 3612: None}),
+    ("Chapter V. Of the Insurrection in the Country towards the East", 3858, 4074, {n: None for n in range(3858, 3863)}),
+    ("Chapter VI. The Second Battle of the Armenians against the King of the Persians", 4074, 4326,
+     {n: None for n in range(4074, 4082)}),
+    ("Chapter VII. A Further Account of the Bravery of the Armenians, and of the Iniquity of the "
+     "Godless Vasag", 4326, 4931, {n: None for n in range(4326, 4330)}),
+]
+
+
+def vartan_fix(raw):
+    raw = list(raw)
+    for i, l in enumerate(raw):
+        if re.search(r"Digitized by", l):
+            raw[i] = ""
+            continue
+        if VARTAN_TEXT[0] <= i + 1 < VARTAN_TEXT[1]:
+            l = re.sub(r"\s*\b[aA]\s*[.\-]\s*[dD]\s*[.\-]\s*\d{3}\s*[.<,]?(?=\s|$)", " ", l)   # margin dates
+        l = re.sub(r"\s*/?\s*\(\s*[\d*]{1,2}\s*\)|(?<=\w)\s*[/?]\s*[\d\s*\"”'’®]{1,6}\)|C?\*+\)", "", l)  # note calls
+        l = re.sub(r"^\s*(?:[/•'_]\s*)+(?=[A-Z])", "", l).replace(" • ", " ")
+        raw[i] = l
+    return raw
+
+
+def build_vartan(wid):
+    secs = ocr_book(VARTAN_FN, VARTAN, fix=vartan_fix)
+    secs = [s.replace("<p>When* the", "<p>When the").replace(" • ", " ") for s in secs]
+    secs = [re.sub(r"\s*<p>[•*]?\s*Here some spiritual reflections are omitted\.</p>", "", s) for s in secs]
+    return write_ocr(wid, secs)
+
+
+# ── Mingana, The Early Spread of Christianity in Central Asia (1925) and in India (1926) ──────
+MING_CA_FN = "earlyspreadofchr00ming.txt"
+MING_CA = [
+    ("Part I. The Peoples beyond the Oxus and Their Conversion", 53, 1145, {}),
+    ("Part I (continued). The Bishoprics of Central Asia", 1145, 1811, {
+        1145: None, 1147: "A. Western Banks of the River", 1285: None, 1287: "B. Eastern Banks of the River"}),
+    ("Part I (continued). Monuments, Gravestones and Writings", 1811, 2469, {
+        1811: None, 1813: "A. The Monument of Si-ngan-fu", 1976: None, 1978: "B. Gravestones",
+        2096: None, 2098: "C. Liturgical Manuscripts", 2232: None, 2234: "D. Manichaean Writings",
+        2373: None, 2375: "E. Central Asian Alphabets", 2385: None, 2387: "F. Miscellanies"}),
+    ("Part II. The Letter of Philoxenus: Introduction", 2469, 2940, {2469: None}),
+    ("Part III. The Letter of Philoxenus to Abu ʿAfr: Translation", 2940, 3716, {2940: None, 2942: None}),
+    ("Appendices", 3716, 3889, {
+        3716: None, 3718: "Appendix I. Strength of Christianity beyond the Oxus in A.D. 650",
+        3756: None, 3758: "Appendix II. Statement of the Canonists on the Episcopal Sees beyond the Oxus",
+        3771: None, 3773: "A. Ibn at-Tayyib", 3833: None, 3835: "B. ʿAbdishoʿ"}),
+]
+MING_IN_FN = "earlyspreadofchr00ming_0.txt"
+MING_IN = [
+    ("Part I. Thomas, Persia and the Earliest Witnesses", 53, 1014, {}),
+    ("Part I (continued). India in the Writers of East and West", 1014, 1774, {}),
+    ("Part I (continued). The Malabar Church and the Coming of the Portuguese", 1774, 2810, {}),
+    ("Part II. Synods and Bishoprics", 2810, 3402, {
+        2810: None, 2868: None, 2870: "A. Bishoprics in the Proximity of India", 3174: None,
+        3176: "B. Bishoprics in India Proper"}),
+    ("Part III. Remaining Traces and Monuments", 3402, 3988, {
+        3402: None, 3404: None, 3406: "A. Liturgical Manuscripts", 3705: None, 3707: "B. Monuments and Inscriptions"}),
+]
+
+
+def drop_short_notes(secs):
+    """A footnote that slipped past clean_ocr: a short paragraph opening with its number."""
+    return [re.sub(r"\s*<p>[’']?\s*\d{1,2}\s+[A-Z][^<]{0,350}</p>", "", x) for x in secs]
+
+
+def build_mingana_ca(wid):
+    return write_ocr(wid, drop_short_notes(ocr_book(MING_CA_FN, MING_CA)))
+
+
+def build_mingana_in(wid):
+    return write_ocr(wid, drop_short_notes(ocr_book(MING_IN_FN, MING_IN)))
+
+
+# ── Stewart, Nestorian Missionary Enterprise (T. & T. Clark, 1928) ─────────────────────────────
+STEWART_FN = "nestorianmission0000revj.txt"
+STEWART = [  # (heading, first line, end line, lines of the printed heading)
+    ("Foreword, by Samuel M. Zwemer", 91, 191, 1),
+    ("Introduction", 885, 1274, 1),
+    ("Chapter I. The Church in Persia, Its Missionary Centre", 1274, 1886, 3),
+    ("Chapter II. Contributing Factors: Persecution and Monastic Bible Training Schools", 1886, 3259, 3),
+    ("Chapter III. Nestorianism in Arabia", 3259, 4309, 2),
+    ("Chapter IV. Expansion in Central and Eastern Asia", 4309, 5377, 2),
+    ("Chapter V. Syrian Christians of South-West India", 5377, 6801, 2),
+    ("Chapter VI. Nestorian Missionary Enterprise in Further Asia", 6801, 8063, 3),
+    ("Chapter VII. The Nestorian Sino-Syriac Monument at Hsi-an-fu and the Spread of Christianity in "
+     "China and Japan", 8063, 9330, 4),
+    ("Chapter VIII. Semiryechensk Cemetery Inscriptions", 9330, 10012, 2),
+    ("Chapter IX. Factors in the Decadence of Nestorian Missionary Activity: Persecution, Deception, "
+     "Compromise", 10012, 11849, 4),
+    ("Chapter X. Additional Factors in Nestorian Decadence: Extermination by Mongols and Tamerlane, "
+     "Absorption by Roman Catholicism", 11849, 13417, 5),
+    ("Chapter XI. By-Products of Nestorianism", 13417, 13877, 2),
+    ("Chapter XII. Present Condition. Conclusion", 13877, 15313, 2),
+]
+
+
+def counted_heads(fn, table):
+    """[(heading, a, b, n)] → ocr_book parts, the printed heading's first n lines (blank ones not
+    counted) dropped."""
+    raw = open(os.path.join(sw.CACHE, fn), encoding="utf-8").read().replace("\r", "").split("\n")
+    parts = []
+    for head, a, b, n in table:
+        heads, i = {}, a
+        while len(heads) < n:
+            if raw[i - 1].strip():
+                heads[i] = None
+            i += 1
+        parts.append((head, a, b, heads))
+    return parts
+
+
+def strip_page_notes(raw, a, b, start=r"\s*(?:[^A-Z(\s]|\((?!\d{3}\))|[1-9I]\s)"):
+    """Blank each page's footnotes in raw lines a … b-1. The pages are laid out: body, two blank
+    lines, the notes, the next page's running head; a block after two blank lines that opens with
+    a note mark (or anything but a capital) begins the notes, which run to the running head."""
+    raw = list(raw)
+    notes, after_head = False, False
+    for i in range(a - 1, b - 1):
+        l = raw[i]
+        if not l.strip():
+            continue
+        if caps_line(l) or re.fullmatch(r"\s*[\dIl]{1,3}\s+[A-Z][A-Z\s.,'’]+|[A-Z][A-Z\s.,'’]+\s[\dIlO]{1,3}\s*", l):
+            notes, after_head = False, True      # a running head; the body follows it
+            continue
+        if not after_head and not raw[i - 1].strip() and not raw[i - 2].strip() and re.match(start, l):
+            notes = True
+        after_head = False
+        if notes:
+            raw[i] = ""
+    return raw
+
+
+def build_stewart(wid):
+    parts = counted_heads(STEWART_FN, STEWART)
+    out = []
+    fix = lambda raw: strip_page_notes(raw, 91, 15313)
+    for x in drop_short_notes(ocr_book(STEWART_FN, parts, fix=fix)):
+        x = re.sub(r"\*\s?(?=[A-Z][^<’*]{0,400}’)", "‘", x)          # the OCR reads an opening ‘ as *
+        x = re.sub(r"\s*<p>[^<]{0,300}</p>",
+                   lambda m: "" if re.search(r"\bpp?[.,]\s*[\dIl]|Vol\.|[Ii]bid|op\.\s*cit", m.group(0)) else m.group(0), x)
+        x = re.sub(r"\s*<h3>(?:Enterprise|Xxviii Introduction)</h3>", "", x)
+        x = x.replace("<h3>The Name</h3>", "<h3>Appendix A. The Name</h3>").replace(
+            "<h3>The Bible of the Nestorians", "<h3>Appendix B. The Bible of the Nestorians")
+        out.append(x)
+    return write_ocr(wid, out)
+
+
+# ── Legge, The Religions of China (Hodder & Stoughton, 1880) ───────────────────────────────────
+LEGGE_FN = "thereligionsofch00legguoft.txt"
+LEGGE = [  # the four lectures; Legge's notes after each are left out
+    ("Lecture I. Confucianism: Its Doctrine and Worship of God", 242, 2178),
+    ("Lecture II. Confucianism: Its Worship of the Dead, and Teaching about Man", 2496, 5365),
+    ("Lecture III. Taoism, as a Religion and a Philosophy", 5645, 8137),
+    ("Lecture IV. The Chinese Religions, as Compared with Christianity", 8390, 10773),
+]
+
+
+def legge_fix(raw):
+    """The lecture's own title goes (the section heading carries it); each numbered division
+    ("II." over a title in ordinary type) becomes one capital line, which ocr_segment makes a
+    sub-heading."""
+    raw = list(raw)
+    for _, a, b in LEGGE:
+        i = a - 1
+        raw[i] = ""
+        i += 1
+        while not raw[i].strip() or caps_line(raw[i]):
+            raw[i] = ""
+            i += 1
+        while i < b - 1:
+            if re.fullmatch(r"\s*[IVXL]{1,5}\.\s*", raw[i]):
+                j, title = i + 1, []
+                while j < b - 1 and not raw[j].strip():
+                    j += 1
+                while j < b - 1 and raw[j].strip() and len(title) < 4:
+                    title.append(raw[j].strip())
+                    j += 1
+                t = " ".join(title)
+                if len(t) < 160 and t.endswith("."):
+                    raw[i] = (raw[i].strip() + " " + re.sub(r"(\w) (\w)", r"\1 \2", t)).upper()
+                    for k in range(i + 1, j):
+                        raw[k] = ""
+                    i = j
+                    continue
+            i += 1
+    return raw
+
+
+def build_legge(wid):
+    secs = ocr_book(LEGGE_FN, [(h, a, b, {}) for h, a, b in LEGGE], fix=legge_fix)
+    out = []
+    for x in secs:
+        x = re.sub(r"<p>(?:[\dIil]{1,3}|[ivx]{1,4})\.\s+['~\-*•p]*", "<p>", x)    # Legge's paragraph numbers
+        x = re.sub(r"<p>v?HE ", "<p>THE ", x).replace(" -*• ", " ")
+        x = re.sub(r"\s*<h3>[^<]*</h3>|\s*<p>[A-Z]{4,}\.</p>", "", x)     # one division a lecture: no need
+        out.append(x)
+    return write_ocr(wid, drop_short_notes(out))
+
+
+# ── World Missionary Conference 1910, Report of Commission IV ──────────────────────────────────
+WMC_FN = "in.ernet.dli.2015.167824.txt"
+WMC = [
+    ("Chapter I. Introduction", 748, 1000, 2),
+    ("Chapter II. Animistic Religions", 1000, 2464, 2),
+    ("Chapter III. Chinese Religions", 2464, 4154, 2),
+    ("Chapter IV. The Religions of Japan", 4154, 6497, 2),
+    ("Chapter V. Islam", 6497, 8117, 2),
+    ("Chapter VI. Hinduism", 8117, 10927, 2),
+    ("Chapter VII. General Conclusions", 10927, 13723, 2),
+    ("Concluding Note", 13723, 13973, 1),
+    ("Appendix A. Burma, Siam, Ceylon", 13973, 14422, 2),
+    ("Appendix B. Bahaism", 14422, 14480, 2),
+    ("Supplement: Presentation and Discussion of the Report in the Conference, 18 June 1910", 14480, 16496, 1),
+]
+
+
+def build_wmc(wid):
+    """A sub-heading printed on two lines loses a line in ocr_segment when that line is also a
+    frequent one ("HINDRANCES IN THE WAY OF CONVERSION TO" / "CHRISTIAN FAITH"); such pairs are
+    given whole here."""
+    raw = open(os.path.join(sw.CACHE, WMC_FN), encoding="utf-8").read().replace("\r", "").split("\n")
+    parts = []
+    for head, a, b, heads in counted_heads(WMC_FN, WMC):
+        for i in range(a + 3, b - 1):
+            l, nxt = raw[i - 1], raw[i]
+            caps = lambda x: re.fullmatch(r"\s*[A-Z][A-Z ,;:'’-]+\s*", x)
+            if caps(l) and caps(nxt) and len(l.split()) >= 3 and "MISSIONARY MESSAGE" not in l + nxt:
+                heads[i] = ocr.title(l.strip() + " " + nxt.strip())
+                heads[i + 1] = None
+        parts.append((head, a, b, heads))
+    secs = ocr_book(WMC_FN, parts)
+    secs = [re.sub(r"\s*<h3>Com\. IV[^<]*</h3>", "", x) for x in secs]
+    return write_ocr(wid, drop_short_notes(secs), WMC_WORDS)
+
+
+WMC_WORDS = {"<h3>To Christianity</h3>": "<h3>Hindrances in the Way of Conversion to Christianity</h3>",
+             "Attraciion": "Attraction", "Immortal Itv": "Immortality", "Subreme God": "Supreme God",
+             "Repulsloxx": "Repulsion", "Especial Ly": "Especially", "<h3>Jhe ": "<h3>The "}
+
+
+# ── The Russian Primary Chronicle, tr. S. H. Cross (Harvard Studies and Notes XII, 1930) ───────
+CROSS_FN = "doncarlosthemeha0000fred.txt"
+CROSS_END = 16258
+CROSS = [
+    ("Cross's Introduction", 4305, 7291, {
+        4298: None, 4301: None, 4305: None, 4308: "Manuscripts and Editions", 4479: "Authorship",
+        4813: "Composition", 5420: "Sources", 5948: "Chronology", 6266: "The Traditional Origin of Rus",
+        7196: None}),
+    ("The Chronicle I. The Origins of Rus", 7291, 7711, {7291: None, 7292: None}),
+    ("The Chronicle II. Rurik, Oleg and Igor (859–945)", 7711, 8666, {}),
+    ("The Chronicle III. Olga and Svyatoslav (945–972)", 8666, 9292, {}),
+    ("The Chronicle IV. Yaropolk and Vladimir; the Conversion of Rus (973–1015)", 9292, 10968, {}),
+    ("The Chronicle V. Boris and Gleb; Yaroslav the Wise (1015–1054)", 10968, 11882, {}),
+    ("The Chronicle VI. The Sons of Yaroslav (1054–1093)", 11882, 13501, {}),
+    ("The Chronicle VII. Svyatopolk and Vladimir Monomakh (1093–1110)", 13501, 15102, {}),
+    ("Appendix I. The Testament of Vladimir Monomakh", 15210, 15696, {15210: None, 15213: None, 15216: None}),
+    ("Appendix II. Monomakh's Letter to Oleg, and a Prayer", 15696, 15906, {
+        15696: None, 15699: "A. Letter of Vladimir Monomakh to Oleg, Son of Svyatoslav",
+        15851: "B. Prayer Attributed to Vladimir Monomakh"}),
+    ("Appendix III. Events of 1110–1113 from the Hypatian Text", 15906, CROSS_END, {15906: None, 15909: None}),
+]
+
+
+def cross_fix(raw):
+    return [re.sub(r"\s*\[\s*(?:H\s*\d?\s*)?\d{1,3}\s*\]\s*", " ", l) if 7291 <= i + 1 < CROSS_END else l
+            for i, l in enumerate(raw)]                                   # Karski's page numbers
+
+
+def build_cross(wid):
+    secs = ocr_book(CROSS_FN, CROSS, fix=cross_fix)
+    secs = [re.sub(r"\s*<p>Note\. The pages of the latest diplomatic text[^<]*</p>", "", x) for x in secs]
+    secs = [x.replace("<p>HE earliest", "<p>THE earliest").replace("<p>Tuts letter", "<p>This letter")
+            for x in secs]
+    secs[0] = re.sub(r"\s*<p>[’‘']?\s*\d{1,2}\s*[A-Z][^<]*</p>", "", secs[0])      # the introduction's notes
+    return write_ocr(wid, drop_short_notes(secs))
 
 
 # ── registry ─────────────────────────────────────────────────────────────────────────────────
@@ -706,6 +1098,15 @@ BUILDERS = {
     "budge-paradise-holy-fathers": build_paradise,
     "james-apocryphal-new-testament": build_james,
     "isaac-nineveh-mystic-treatises": build_isaac,
+    "saeki-nestorian-monument": build_saeki,
+    "rubruck-journey": build_rubruck,
+    "elishe-history-vartan": build_vartan,
+    "mingana-early-spread-central-asia": build_mingana_ca,
+    "mingana-early-spread-india": build_mingana_in,
+    "stewart-nestorian-missionary-enterprise": build_stewart,
+    "legge-religions-of-china": build_legge,
+    "wmc-1910-commission-iv": build_wmc,
+    "russian-primary-chronicle": build_cross,
 }
 EDITIONS = {
     "marco-polo-travels": (
@@ -733,6 +1134,62 @@ EDITIONS = {
         "(not in the scan), the registers and the footnotes left out; the titles follow the contents "
         "page of the Wikisource transcription, the longest shortened",
         "archive.org OCR (IsaacOfNinevehMysticTreatises); titles from Wikisource"),
+    "saeki-nestorian-monument": (
+        "P. Y. Saeki, The Nestorian Monument in China (SPCK, London, 1916): the introductory note and "
+        "prefaces, Saeki's introduction, his translation of the inscription, his notes on the text and "
+        "the A-lo-han inscription of 710; the Chinese text, the plates and the later appendices (mostly "
+        "Chinese characters the OCR cannot read) left out, as are characters quoted in the running text",
+        "archive.org OCR (nestorianmove00saekuoft)"),
+    "rubruck-journey": (
+        "Tr. and ed. W. W. Rockhill, The Journey of William of Rubruck to the Eastern Parts of the World, "
+        "1253–55, with Two Accounts of the Earlier Journey of John of Pian de Carpine (Hakluyt Society, "
+        "1900): Rockhill's preface and introductory notice, Carpini's own account of his journey (the "
+        "ninth chapter of his History of the Mongols), Benedict the Pole's narrative and Rubruck's whole "
+        "report to King Louis. Rockhill's footnotes, itinerary and index left out; section titles added "
+        "at the stages of the journey, as the edition has no chapter titles",
+        "archive.org OCR (journeyofwilliam00ruys)"),
+    "elishe-history-vartan": (
+        "Tr. C. F. Neumann from the Armenian, The History of Vartan and of the Battle of the Armenians "
+        "(Oriental Translation Fund, London, 1830): Neumann's preface, Elishe's dedication and all seven "
+        "chapters; Neumann's endnotes and his calls to them left out. Neumann himself passed over "
+        "some of Elishe's \"spiritual reflections\"",
+        "archive.org OCR (thehistoryofvartan)"),
+    "mingana-early-spread-central-asia": (
+        "Reprinted with additions from the Bulletin of the John Rylands Library 9.2 (Manchester "
+        "University Press, 1925): the whole study, Mingana's translation of the letter of Philoxenus "
+        "and the two appendices; the Syriac text and the footnotes left out; sub-headings follow "
+        "Mingana's lettered divisions, section titles added",
+        "archive.org OCR (earlyspreadofchr00ming)"),
+    "mingana-early-spread-india": (
+        "Reprinted from the Bulletin of the John Rylands Library 10.2 (Manchester University Press, "
+        "1926): the whole study; the appendix of unpublished Syriac texts and the footnotes left out; "
+        "the long first part divided at its turns of subject, section titles added",
+        "archive.org OCR (earlyspreadofchr00ming_0)"),
+    "stewart-nestorian-missionary-enterprise": (
+        "John Stewart, Nestorian Missionary Enterprise: The Story of a Church on Fire (T. & T. Clark, "
+        "Edinburgh, 1928), with Samuel M. Zwemer's foreword: the introduction, all twelve chapters and "
+        "the appendices; the analytical contents, chronology, bibliography, index, maps and footnotes "
+        "left out",
+        "archive.org OCR (nestorianmission0000revj)"),
+    "legge-religions-of-china": (
+        "James Legge, The Religions of China: Confucianism and Taoism Described and Compared with "
+        "Christianity (Hodder and Stoughton, London, 1880), the four lectures complete; Legge's notes "
+        "to the lectures, his paragraph numbers and the Chinese characters left out",
+        "archive.org OCR (thereligionsofch00legguoft)"),
+    "wmc-1910-commission-iv": (
+        "World Missionary Conference, 1910: Report of Commission IV, The Missionary Message in Relation "
+        "to Non-Christian Religions (Oliphant, Anderson & Ferrier, Edinburgh, and Revell, New York, "
+        "1910): all seven chapters, the concluding note, both appendices and the supplement reporting "
+        "the presentation and discussion in the Conference; the lists of members and correspondents "
+        "and the index left out",
+        "archive.org OCR (in.ernet.dli.2015.167824)"),
+    "russian-primary-chronicle": (
+        "Tr. Samuel Hazzard Cross from the Laurentian text, in Harvard Studies and Notes in Philology "
+        "and Literature XII (Harvard University Press, 1930), pp. 77–320: Cross's introduction, the whole "
+        "chronicle to 1110 with Sylvester's colophon, and the three appendices (the Testament of Vladimir "
+        "Monomakh, his letter to Oleg and a prayer, and the Hypatian entries for 1110–1113); the notes, "
+        "Karski's page numbers and the map left out; section titles added at the reigns",
+        "archive.org OCR (doncarlosthemeha0000fred, the volume that opens with a study of Don Carlos)"),
 }
 CATALOG = {
     "marco-polo-travels": dict(
@@ -766,6 +1223,68 @@ CATALOG = {
         desc="The ascetic homilies of the seventh-century bishop of Nineveh and hermit of the Church of "
              "the East: on solitude, prayer, tears, humility, temptation and the love of God. Read "
              "across the churches of the East, Greek and Syriac alike, ever since."),
+    "saeki-nestorian-monument": dict(
+        abbrev="Saeki", title="The Nestorian Monument in China", year=1916, type="history",
+        tradition="ecumenical", era="modern", author="P. Y. Saeki",
+        desc="The stone set up at Xi'an in 781 to record the coming of the Church of the East to Tang "
+             "China in 635, translated with a long introduction on the mission, the emperors who "
+             "welcomed it and its later disappearance, and notes on every line of the inscription."),
+    "rubruck-journey": dict(
+        abbrev="Rubr", title="The Journey of William of Rubruck", year=1255, type="history",
+        tradition="roman-catholic", era="medieval", author="William of Rubruck (and John of Pian de Carpine)",
+        desc="A Franciscan friar's report to Louis IX of France on two years among the Mongols, "
+             "1253–55: the steppe peoples and their ways, the court of Mangu Khan at Karakorum, the "
+             "Church of the East's priests there, and the debate he held before the Khan with Muslims "
+             "and Buddhists. With the account of Carpini's earlier embassy to Guyuk Khan."),
+    "elishe-history-vartan": dict(
+        abbrev="Elishe", title="The History of Vartan and the Battle of the Armenians", year=465,
+        type="history", tradition="patristic", era="patristic", author="Elishe (Elisaeus) the Armenian",
+        desc="An eyewitness account of Armenia's stand in 450–451 against the Persian king Yazdegerd II, "
+             "who demanded that the Christian nation return to Zoroastrian fire-worship: the bishops' "
+             "reply, the covenant of the princes, the betrayal by Vasak and the battle of Avarayr, "
+             "where Vartan Mamikonian and his companions fell, remembered ever since as martyrs."),
+    "mingana-early-spread-central-asia": dict(
+        abbrev="MingCA", title="The Early Spread of Christianity in Central Asia and the Far East",
+        year=1925, type="history", tradition="ecumenical", era="modern", author="Alphonse Mingana",
+        desc="The Syriac scholar's survey of the Church of the East among the Turks and Mongols: the "
+             "conversion of the Keraits and others, the bishoprics beyond the Oxus, the Xi'an monument, "
+             "the gravestones of Semirechye, and a Syriac letter (ascribed to Philoxenus, a hostile "
+             "witness) on the spread of the faith among the Turkish peoples."),
+    "mingana-early-spread-india": dict(
+        abbrev="MingIn", title="The Early Spread of Christianity in India", year=1926, type="history",
+        tradition="ecumenical", era="modern", author="Alphonse Mingana",
+        desc="The evidence, Syriac above all, for Christianity in India from the Thomas tradition to "
+             "the Portuguese: the Persian church's missions, Indian bishoprics in the synods, the letters "
+             "of the Malabar bishops of 1504, and the manuscripts and stone crosses that remain."),
+    "stewart-nestorian-missionary-enterprise": dict(
+        abbrev="StewNME", title="Nestorian Missionary Enterprise", year=1928, type="history",
+        tradition="reformed", era="modern", author="John Stewart",
+        desc="A Scottish missionary's history of the Church of the East as a missionary church: its "
+             "Persian centre and schools, its spread through Arabia, Central Asia, India, China and "
+             "Mongolia, the Xi'an monument and the Semirechye gravestones, and the persecution, "
+             "compromise and Mongol and Timurid destruction that brought it down."),
+    "legge-religions-of-china": dict(
+        abbrev="LegRC", title="The Religions of China", year=1880, type="apologetics",
+        tradition="congregationalist", era="modern", author="James Legge",
+        desc="Four lectures by the missionary scholar who translated the Chinese classics: the "
+             "worship of God and of ancestors in the old Confucian religion, Taoism as philosophy and "
+             "as popular religion, and a careful comparison of both with Christianity, fair to China "
+             "and plain about where he believed the gospel goes further."),
+    "wmc-1910-commission-iv": dict(
+        abbrev="WMC4", title="The Missionary Message in Relation to Non-Christian Religions", year=1910,
+        type="history", tradition="ecumenical", era="modern",
+        author="World Missionary Conference, Edinburgh 1910 (Commission IV, chaired by D. S. Cairns)",
+        desc="The Edinburgh conference's report on how missionaries in the field understood the "
+             "religions they met: animism, the religions of China and Japan, Islam and Hinduism, what "
+             "missionaries found of value in each, where they met the gospel and where they resisted "
+             "it, and what the encounter taught the church about its own faith."),
+    "russian-primary-chronicle": dict(
+        abbrev="RPC", title="The Russian Primary Chronicle", year=1113, type="history",
+        tradition="orthodox", era="medieval", author="Nestor and Sylvester of Kiev (tr. S. H. Cross)",
+        desc="The Tale of Bygone Years, the Kievan monks' history of Rus from the Flood to 1110: the "
+             "coming of the Varangians, Olga's baptism, Vladimir's search among the faiths and the "
+             "baptism of Kiev in 988, the martyr princes Boris and Gleb, the Caves Monastery and the "
+             "wars of the princes, with Vladimir Monomakh's Testament."),
 }
 
 

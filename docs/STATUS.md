@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 3, other beliefs batch B part 1: Marco Polo (Yule–Cordier,
+> Last updated: **2026-12-14** (library wave 3, other beliefs batch B part 2, nine works from
+> archive.org OCR: Saeki's *Nestorian Monument*, Rubruck (Rockhill, with Carpini), Elishe's *Vartan*,
+> Mingana's *Early Spread* in Central Asia and in India, Stewart's *Nestorian Missionary Enterprise*,
+> Legge's *Religions of China*, WMC 1910 Commission IV, Cross's *Russian Primary Chronicle*; 307
+> catalog entries). Earlier the same day (batch B part 1: Marco Polo (Yule–Cordier,
 > with Yule's notes), Budge's *Paradise of the Holy Fathers*, M. R. James' *Apocryphal New Testament*
 > (Wikisource and OCR), Isaac of Nineveh's *Mystic Treatises*; 298 catalog entries). Earlier the same
 > day (library wave 3 begun, other beliefs batch A: 27 works from clean

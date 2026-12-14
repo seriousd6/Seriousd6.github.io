@@ -454,6 +454,27 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
 - License: public domain (all published before 1931).
 
+### Other beliefs, wave 3 — batch B, part 2 (2026-12-14)
+
+`scripts/import-library-beliefs-b.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`,
+cleaned by `scripts/import-scanned-works.py`; footnotes, page numbers and running heads removed):
+- `nestorianmove00saekuoft` — Saeki, *The Nestorian Monument in China* (SPCK, 1916): prefaces,
+  introduction, translation, notes, the A-lo-han inscription; the Chinese text and the later
+  appendices (Chinese characters the OCR cannot read) are not used.
+- `journeyofwilliam00ruys` — Rockhill, *The Journey of William of Rubruck* (Hakluyt Society,
+  1900), with Carpini's journey and Benedict the Pole; Rockhill's footnotes left out.
+- `thehistoryofvartan` — Elishe, *The History of Vartan*, tr. Neumann (1830); endnotes left out.
+- `earlyspreadofchr00ming`, `earlyspreadofchr00ming_0` — Mingana, *The Early Spread of
+  Christianity in Central Asia and the Far East* (1925) and *… in India* (1926); the Syriac texts
+  are not used.
+- `nestorianmission0000revj` — Stewart, *Nestorian Missionary Enterprise* (1928). (The DLI scan
+  `in.ernet.dli.2015.206488` sets its footnotes inside the text and was not used.)
+- `thereligionsofch00legguoft` — Legge, *The Religions of China* (1880); his notes left out.
+- `in.ernet.dli.2015.167824` — World Missionary Conference 1910, *Report of Commission IV*.
+- `doncarlosthemeha0000fred` — *Harvard Studies and Notes in Philology and Literature* XII (1930),
+  pp. 77–320: Cross's *Russian Primary Chronicle* with its appendices; notes and map left out.
+- License: public domain (all published before 1931).
+
 ### Other beliefs, wave 3 — batch B, part 1 (2026-12-14)
 
 `scripts/import-library-beliefs-b.py`:

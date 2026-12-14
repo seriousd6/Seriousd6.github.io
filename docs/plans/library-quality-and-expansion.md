@@ -569,6 +569,32 @@ Weakley's 1866 translation). Perspective lines on al-Kindy, Pfander and Zwemer. 
 remains, mostly in accented names (Saladin's scan is the worst); the edition lines say the text is
 machine-cleaned. With batch A, wave 2 is done except Pickthall's Qur'an (box only, §7.2).
 
+**2026-12-14 — wave 3, batch B part 2 (archive.org OCR)**
+
+| Area | Work | Words | Source |
+|---|---|---:|---|
+| Church of the East | Saeki, *The Nestorian Monument in China* (1916) | 80,227 | archive.org OCR |
+| | Mingana, *The Early Spread of Christianity in Central Asia and the Far East* (1925) | 27,716 | archive.org OCR |
+| | Mingana, *The Early Spread of Christianity in India* (1926) | 27,523 | archive.org OCR |
+| | Stewart, *Nestorian Missionary Enterprise* (1928) | 82,912 | archive.org OCR |
+| Christianity and the Mongols | Rubruck, *Journey* (Rockhill 1900, with Carpini and Benedict) | 65,701 | archive.org OCR |
+| Christianity and Persia | Elishe, *The History of Vartan* (Neumann 1830) | 38,051 | archive.org OCR |
+| China and the world religions | Legge, *The Religions of China* (1880) | 59,108 | archive.org OCR |
+| | World Missionary Conference 1910, *Report of Commission IV* | 118,562 | archive.org OCR |
+| Slavic Christianity | Cross, *The Russian Primary Chronicle* (1930) | 104,280 | archive.org OCR |
+
+All OCR; no notes kept. The scans' footnotes are removed by page layout (body, two blank lines,
+the notes, the next running head) and, for Rubruck, also by the editor's citations ("op. cit.",
+d'Avezac, Yule), which the friars never use. Rubruck and the Russian Chronicle have no chapter
+titles in these editions; their sections are cut at the stages of the journey and at the reigns,
+with added titles. Rubruck's lost decorated initials are restored ("HEN" → "WHEN"). Stewart uses the
+`revj` scan; the DLI scan splices its footnotes into the middle of sentences. A few citations
+still sit inside paragraphs in Stewart, Mingana and Saeki, where a note ran on from one page to
+the next without a mark (Saeki's carried-over notes are set in longer lines and could be caught that
+way in a later pass).
+Not done: Budge's *Book of the Saints of the Ethiopian Church* (four volumes, about 58,000 OCR
+lines) is held for its own batch.
+
 **2026-12-14 — wave 3, batch B part 1 (harder sources)**
 
 | Area | Work | Words | Notes | Source |
