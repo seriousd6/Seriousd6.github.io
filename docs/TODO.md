@@ -277,14 +277,14 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   **Done:** Hebrews, Romans, Revelation — their `topics/<book>/{index,deep-dive}`
   (+ `study-guides/hebrews/`) now redirect to the Full Treatment. Also still to do:
   the `/study-guides/` hub itself once Psalms is retired.
-- [ ] **Delete stale remote branches** *(remote deletion — owner OK needed)*. Fully
-  merged (0 ahead): `claude/repo-overhaul-context-1ixq9c`, `claude/korah-rebellion-study-xz49m9`,
-  `claude/papacy-biblical-historical-rmdbiv`, `claude/salvation-assurance-article-23ct2x`,
-  `claude/straight-narrow-path-article-j5k80g`, `claude/confessional-apostolic-beliefs-lurctp`,
-  `ccr-cb013677-6yft9k`; merged 2026-12-14 after sitting unmerged:
-  `claude/christian-denominations-biblical-wzx7sn` (reader commentary fix) and
-  `claude/church-history-primary-sources-j2kiw5` (*How the Church Took Shape*). Ten
-  `dependabot/*` branches (July–Oct bumps) to review or close.
+- [x] **Delete stale remote branches** — done 2026-12-14 with owner OK: nine merged
+  `claude/*` / `ccr-*` branches deleted; the four open dependabot PRs (#6 svgo, #7
+  sharp+astro, #13 undici, #14 devalue) closed with their branches.
+- [ ] **Dependency bump** — one tested update replacing the closed dependabot PRs.
+  Open Dependabot alerts (2026-12-14, all build-time): devalue → 5.9.3, undici →
+  8.12.2, vite → 8.2.4, astro → 7.4.7, zod → 4.6.6, source-map-js → 1.2.2. Run
+  `npm update`, build, smoke-test, push. Do it from a tree with its own
+  `node_modules` (the kbs-review worktree's is a junction into the main repo).
 - [ ] Audit leftovers ([archive/AUDIT.md](archive/AUDIT.md)): verse-ranking
   depth (proximity/length normalization); sw.js precache tiering (225 assets on
   install); phone reader-toolbar density; answers build scans the BSB twice;
