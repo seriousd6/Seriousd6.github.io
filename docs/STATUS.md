@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library pass 4: the Christian response to wave 4's critics,
+> Last updated: **2026-12-14** (library wave 5 begun: reference encyclopedias inside Biblepedia —
+> a new layer, `data/encyclopedia/` (term index + gzip shards) and `assets/js/encyclopedia.js`
+> (browse a work, open an article, title matches in Biblepedia's search, a lookup button on every
+> article); first work Wace's *Dictionary of Christian Biography* (1911), 928 articles).
+> Earlier the same day (library pass 4: the Christian response to wave 4's critics,
 > 52 passage notes and a response panel in Paine, Hume's *Dialogues*, Gibbon, Schleiermacher and
 > Harnack, every quotation checked word for word; answering works added: Watson's *Apology for
 > Christianity*, Newman's *Grammar of Assent*, Hodge's *Systematic Theology* vol. I; Paley's

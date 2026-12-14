@@ -185,6 +185,21 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Last pulled:** 2026
 - **Commit/version:** n/a
 
+### Reference encyclopedias (library wave 5)
+Built by `scripts/import-encyclopedias.py` into `data/encyclopedia/CODE/` (a term index and
+gzip shards of about 60 articles); `data/encyclopedia/index.json` lists the works. Shown inside
+Biblepedia (`assets/js/encyclopedia.js`): `?enc=CODE` browses a work, `&e=ID` opens an article.
+Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
+
+- **Wace & Piercy, *A Dictionary of Christian Biography and Literature to the End of the Sixth
+  Century*** (London: John Murray, 1911), code `dcb`.
+  CCEL ThML `https://ccel.org/ccel/w/wace/biodict.xml`; pulled 2026-12-14. Public domain (1911).
+  928 articles, 1.12 million words, 20 shards. Cross-references are linked only where the title
+  is certain (382); a bare name several articles share stays as text (250).
+- **New Schaff-Herzog** — CCEL has text for vols. I, II and IX only (`schaff/encyc01.xml`,
+  `encyc02.xml`, `encyc09.xml`, pulled 2026-12-14); vols. III–VIII and X–XII are page images
+  there and need archive.org OCR. Not yet built.
+
 ---
 
 ## Devotionals

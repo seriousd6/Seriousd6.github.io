@@ -1759,3 +1759,52 @@ details.bp-src-section[open] summary {
 /* Daylight: stroke SVG category icons (replacing emoji) */
 .bp-cat-svg { width: 1.35em; height: 1.35em; vertical-align: -0.22em; }
 .bp-category-tile__icon .bp-cat-svg { width: 26px; height: 26px; color: var(--color-primary); }
+
+/* ── Reference encyclopedias (assets/js/encyclopedia.js, library plan wave 5) ── */
+.bp-enc-badge {
+  display: inline-block; min-width: 2.1em; padding: 0.1em 0.4em; border-radius: 0.3em;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.03em; color: #fff; text-align: center;
+  vertical-align: middle;
+}
+.bp-enc-about { margin: 0.4rem 0 0; font-size: 0.85rem; font-style: italic; color: var(--color-muted, #777); }
+.bp-enc-credit { font-style: normal; }
+.bp-enc-count { margin: 0.3rem 0 0; font-size: 0.8rem; color: var(--color-muted, #777); }
+.bp-enc-notice { font-size: 0.85rem; color: var(--color-muted, #777); }
+.bp-enc-body { max-width: 46rem; font-size: 0.98rem; line-height: 1.7; }
+.bp-enc-body p { margin: 0 0 0.85em; }
+.bp-enc-body h4 { font-size: 1.02rem; margin: 1.2em 0 0.4em; }
+.bp-enc-body h5 { font-size: 0.95rem; margin: 1em 0 0.35em; font-style: italic; }
+.bp-enc-body .enc-bib, .bp-enc-body .enc-note { font-size: 0.84rem; color: var(--color-muted, #777); }
+.bp-enc-body .enc-verse { margin: 0 0 0.15em 1.5em; }
+.bp-enc-body blockquote { margin: 0.5em 0 0.9em 1em; padding-left: 0.8em; border-left: 2px solid var(--color-border, #ddd); }
+.bp-enc-body .enc-table { border-collapse: collapse; font-size: 0.85rem; margin: 0.5em 0 1em; }
+.bp-enc-body .enc-table td { border: 1px solid var(--color-border, #ddd); padding: 0.2em 0.5em; vertical-align: top; }
+.bp-enc-body .enc-xref { text-decoration: underline dotted; }
+.bp-enc-letters { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0.75rem 0; }
+.bp-enc-letter {
+  min-width: 2rem; padding: 0.25rem 0.4rem; border: 1px solid var(--color-border, #ddd); border-radius: 0.3rem;
+  background: transparent; color: inherit; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.bp-enc-letter--on { background: var(--color-accent, #6b4f2a); border-color: transparent; color: #fff; }
+.bp-enc-list { list-style: none; margin: 0.25rem 0 1rem; padding: 0; columns: 2 16rem; column-gap: 1.5rem; }
+.bp-enc-list li { break-inside: avoid; padding: 0.18rem 0; font-size: 0.9rem; }
+.bp-enc-more { color: var(--color-muted, #777); font-style: italic; }
+.bp-enc-home { margin: 1.5rem 0; }
+.bp-enc-home__title { font-size: 1.1rem; margin: 0 0 0.2rem; }
+.bp-enc-home__sub { margin: 0 0 0.6rem; font-size: 0.85rem; color: var(--color-muted, #777); }
+.bp-enc-home__list { display: flex; flex-direction: column; gap: 0.35rem; }
+.bp-enc-home__item {
+  display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.7rem; text-decoration: none; color: inherit;
+  border: 1px solid var(--color-border, #e0e0e0); border-radius: 0.45rem;
+}
+.bp-enc-home__item:hover { border-color: var(--color-accent, #6b4f2a); }
+.bp-enc-home__name { flex: 1; font-size: 0.92rem; }
+.bp-enc-home__count { font-size: 0.78rem; color: var(--color-muted, #777); }
+.bp-enc-results { margin-top: 1.25rem; }
+.bp-enc-results__work { display: flex; align-items: center; gap: 0.5rem; margin: 0.6rem 0 0.2rem; font-size: 0.88rem; font-weight: 600; }
+.bp-enc-also { margin-top: 1.5rem; }
+.bp-enc-lookup {
+  padding: 0.45rem 0.8rem; border: 1px solid var(--color-border, #ddd); border-radius: 0.4rem;
+  background: transparent; color: inherit; font: inherit; font-size: 0.88rem; cursor: pointer;
+}
+.bp-enc-lookup:disabled { opacity: 0.6; cursor: default; }

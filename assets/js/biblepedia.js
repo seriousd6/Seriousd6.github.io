@@ -15,6 +15,7 @@ import {
   BIBLEPEDIA_URL
 } from './library.js';
 import { wireRefLinks } from './wire.js';
+import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
 import { ensureLeaflet as _ensureLeaflet, CARTO_TILES, CARTO_ATTR } from './leaflet-loader.js';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -197,6 +198,13 @@ export function initBiblepediaPage() {
   if (!container) return;
 
   var params   = new URLSearchParams(window.location.search);
+  // Reference encyclopedias (encyclopedia.js): ?enc=CODE browses a work, &e=ID opens an article.
+  var encCode  = params.get('enc');
+  if (encCode) {
+    if (params.get('e')) showEncycArticle(container, encCode, params.get('e'));
+    else showEncycBrowse(container, encCode);
+    return;
+  }
   var slug     = (params.get('a') || params.get('entry') || '').toLowerCase().replace(/\s+/g, '-');
   // Static article pages (Phase 4): /biblepedia/<slug>/ is pre-rendered at build
   // time; detect the path and enhance it exactly like the ?a= flow (the client
@@ -249,11 +257,13 @@ function _showHome(container) {
         }).join('') +
       '</div>' +
       '<div id="bp-featured-wrap"></div>' +
+      '<div id="bp-enc-home"></div>' +
       '<div id="bp-alpha-wrap">' +
         '<p class="bp-loading-init">Loading A–Z index…</p>' +
       '</div>' +
     '</div>';
 
+  fillEncycHome(container.querySelector('#bp-enc-home'));
   var searchEl = container.querySelector('#bp-home-search');
   if (searchEl) {
     _ensureDocListener();
@@ -710,6 +720,14 @@ function _showSearchResults(container, query) {
 
     var backBtn = wrap.querySelector('#bp-search-home');
     if (backBtn) backBtn.addEventListener('click', function () { _showHome(container); });
+
+    // Titles from the reference encyclopedias, after Biblepedia's own results.
+    encycSearchHtml(query).then(function (encHtml) {
+      if (!encHtml || token !== _searchToken) return;
+      var encWrap = document.createElement('div');
+      encWrap.innerHTML = encHtml;
+      container.appendChild(encWrap);
+    });
   });
 }
 
@@ -1046,6 +1064,10 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   }
 
   bodyEl.innerHTML = html;
+  var encAlso = document.createElement('div');
+  encAlso.className = 'bp-enc-also';
+  bodyEl.appendChild(encAlso);
+  encycLookup(encAlso, term);
   if (cat === 'regions') _renderRegionMap(container, slug, term);
   wireRefLinks(bodyEl);
   bodyEl.querySelectorAll('[data-wikilink-src]').forEach(function (srcBody) {

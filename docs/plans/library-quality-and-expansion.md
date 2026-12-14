@@ -358,6 +358,30 @@ Encyclopedia of Religious Knowledge* (1908–14, CCEL), Wace, *Dictionary of Chr
 thousands of articles each. They suit the site's existing dictionary layer, or a library pack on
 the NOMAD box (`packs/make_pack.py` in nomad-pantry), better than the reader.
 
+**Wave 5 begun (2026-12-14).** Decisions, by the project's purpose:
+- *Where.* The old `/dictionary/` page now only redirects to Biblepedia, so Biblepedia is the
+  dictionary layer. Encyclopedias live there (`assets/js/encyclopedia.js`): `?enc=CODE` browses a
+  work (letter strip, title filter), `&e=ID` opens an article, Biblepedia's search lists title
+  matches from every encyclopedia, and each Biblepedia article has a "Look up in the reference
+  encyclopedias" button. Nothing loads until asked, so the page costs nothing for other readers.
+- *Format.* The five works run to some 50–60 million words; the tracked tree is already about
+  1.3 GB. Each work is a term index plus gzip shards of about 60 articles
+  (`data/encyclopedia/CODE/s/N.json.gz`), about a third of the plain size and a few hundred files
+  instead of tens of thousands. `scripts/import-encyclopedias.py check` (run by `validate-data.py`)
+  proves the registry, indexes, shards and cross-references agree. A rebuilt work needs
+  `encyclopedia` bumped in `sw.js`'s `DATA_VERSIONS`.
+- *Order,* cleanest source first, each committed and pushed on its own:
+  1. Wace, *Dictionary of Christian Biography* (CCEL) — **done**, 928 articles.
+  2. *Catholic Encyclopedia* — Wikisource, 13,184 pages under "Catholic Encyclopedia (1913)/";
+     the API allows few requests a minute, so fetch in batches of 50 titles.
+  3. *New Schaff-Herzog* — CCEL text for vols. I, II, IX; vols. III–VIII, X–XII by archive.org OCR.
+  4. *Jewish Encyclopedia* — a reference work, not scripture, so it goes on the site. Its articles
+     on Jesus, Paul, the New Testament and Christianity get Christian response notes (§7.1); the
+     rest is reference and gets the perspective line only.
+  5. Hastings, *Encyclopaedia of Religion and Ethics* — archive.org OCR only; last.
+- *The box.* The box serves the site, so each work reaches it with the next site refresh; a Kiwix
+  pack for the box's own search comes after the site copies, through the manager.
+
 ### After 1930
 
 Free texts end at 1930: Barmen, Vatican II, Lausanne, the church under communism, the growth of

@@ -103,6 +103,14 @@ for line in (got.stdout + got.stderr).splitlines():
     print('      ' + line)
 check(got.returncode == 0, 'build-christian-responses.py --check')
 
+# Reference encyclopedias (plan §5, wave 5): registry, term indexes and gzip shards agree.
+print('\n[encyclopedia] reference encyclopedias')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-encyclopedias.py'), 'check'],
+                     capture_output=True, text=True, encoding='utf-8')
+for line in (got.stdout + got.stderr).splitlines():
+    print('      ' + line)
+check(got.returncode == 0, 'import-encyclopedias.py check')
+
 print()
 if fails:
     print(f'{len(fails)} FAILURE(S)')
