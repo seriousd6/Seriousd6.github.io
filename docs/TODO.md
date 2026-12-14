@@ -112,13 +112,14 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [ ] **Wave 3 scriptures, box only** (plan §7.2): *Built* in nomad-pantry
   (`content/build_scripture_pack.py`): Pickthall's Qur'an (Tanzil text), the SBE Avesta (avesta.org)
   with Moulton's Gathas (1913), and from Gutenberg the Gita (Arnold), Dhammapada (Müller), Analects and
-  Tao Te Ching (Legge), Pirke Avot (Gorfinkle 1913, in place of Taylor's scan). *Install held* until its
-  Christian response notes are in (§7.1).
+  Tao Te Ching (Legge), Pirke Avot (Gorfinkle 1913, in place of Taylor's scan). Its Christian response
+  notes are in (`content/scripture-responses.json`, 30 notes); *install requested* of the box's manager.
 - [ ] **Christian response in every non-Christian work** (plan §7.1, David 2026-12-14): reader panel
   and passage notes; script and validator; add the missing polemics (Wilson, Goreh, Slater, Kellogg,
   Muir, McCaul, Lukyn Williams, Gregory Nazianzen on Julian); then the site's 18 works and the box's
-  scriptures. *Done:* the reader, script and validator; the eight polemics; notes in Ameer Ali,
-  Julian, Plato and Plotinus. *Next:* the other 14 site works, then the box scriptures.
+  scriptures. *Done:* the reader, script and validator; the eight polemics; notes in all 18 site
+  works (48); the box scriptures' notes written and checked (30). *Next:* confirm them on the box
+  once the scripture library is installed.
 - [ ] **Waves 4–5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)

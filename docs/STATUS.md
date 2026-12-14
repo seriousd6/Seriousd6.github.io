@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (the Christian response layer, step 2: the eight missing Christian
+> Last updated: **2026-12-14** (the Christian response layer, step 3: passage notes and a response
+> panel in all 18 of the site's non-Christian works, 48 notes, every quotation checked word for word
+> against the polemic it comes from; step 4 written in nomad-pantry: 30 notes in the seven box-only
+> scriptures, install requested; the Kuzari loses an empty footer section, Pfander an OCR slip).
+> Earlier the same day (the Christian response layer, step 2: the eight missing Christian
 > polemics added from archive.org OCR — Muir's *Corân*, Wilson's *Parsi Religion*, Goreh's *Rational
 > Refutation*, Slater's *Higher Hinduism*, Kellogg's *Light of Asia and the Light of the World*,
 > McCaul's *Old Paths*, Lukyn Williams' *Christian Evidences for Jewish People* I, Gregory Nazianzen's

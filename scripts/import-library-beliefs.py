@@ -605,7 +605,9 @@ def build_kuzari(wid):
     for name in ["khz01.htm", "khz02.htm", "khz03.htm", "khz04.htm", "khz05.htm", "khz06.htm"]:
         items, notes = st_page("jud_khz", name)
         head = next((t for k, t in items if k.startswith("h") and not t.startswith("THE BOOK")), name)
-        items = [(k, t) for k, t in items if not k.startswith("h")]
+        items = [(k, t) for k, t in items if not k.startswith("h") and not re.match(r"Sacred Texts \|", plain(t))]
+        if not items:                                  # khz06.htm holds only the site's footer
+            continue
         used = []
         blocks = st_blocks(items, notes, used)
         out.append(section(heading_case(plain(head)).rstrip("."), blocks + st_asides(notes, used)))

@@ -403,9 +403,10 @@ to treat them in depth.
 
 **Data.** One file per work, `data/library/responses/<work-id>.json`: the framing note, the list
 of answering works and sections, and the passage notes (`at`: words in the work that the note follows;
-`from`: the polemic's id and section; `quote`). For the box scriptures the same files live in
-nomad-pantry (`content/scripture-responses/`), since the scriptures are not in this repo; their
-quotations are checked against this repo's files when they are written.
+`from`: the polemic's id and section; `quote`). For the box scriptures the same data lives in
+nomad-pantry, one file for all seven (`content/scripture-responses.json`), since the scriptures are not
+in this repo; `build_scripture_pack.py check-responses <this repo>` checks their quotations against this
+repo's files (its test runs whenever this repo sits beside nomad-pantry), and `build` places them.
 
 **Polemics to add first** (public domain, Christian, so on this site): John Wilson, *The Pársí
 Religion … Unfolded, Refuted, and Contrasted with Christianity* (1843) for the Avesta; Nehemiah Goreh,
@@ -638,6 +639,27 @@ still sit inside paragraphs in Stewart, Mingana and Saeki, where a note ran on f
 the next without a mark (Saeki's carried-over notes are set in longer lines and could be caught that
 way in a later pass).
 Budge's *Book of the Saints of the Ethiopian Church* was held for its own batch (below).
+
+**2026-12-14 — the Christian response layer, steps 3 and 4 (every non-Christian work)**
+
+Step 3, the site: response files for the other 14 works, so all 18 now carry the panel and passage
+notes (48 notes; every quotation verified by `scripts/build-christian-responses.py`, every note in
+exactly one paragraph). Islam: al-Ghazali's *Confessions* and *Alchemy of Happiness*, Usamah,
+Baha' ad-Din's *Saladin*, Ibn Battuta (notes from Pfander, Timothy I, John of Damascus, Augustine's
+*Homilies on 1 John*). Judaism: the three Josephus volumes, Philo, Maimonides, the Kuzari (Eusebius'
+*Church History*, Origen, Justin's *Trypho*, Athanasius, Tertullian, Aquinas, Lukyn Williams). The
+pseudepigrapha: Enoch, Jubilees, the Testaments of the Twelve Patriarchs (Augustine's *City of God*,
+Justin's *Trypho*). Each panel also lists answering works that have no passage note (al-Kindy,
+McCaul, Aquinas' *Contra Gentiles*, Eusebius' *Preparation*, Theophilus). Two faults fixed on the way: the Kuzari ended in an empty section holding only
+sacred-texts' footer (removed, and `import-library-beliefs.py` now drops such a page); Pfander's
+"instead pf terror" read "of".
+
+Step 4, the box: nomad-pantry `content/scripture-responses.json`, 30 notes in the seven scriptures,
+quoted from the polemics added in step 2 and Pfander and Legge: the Qur'an 8 (Muir, Pfander: 2:75, 4:157,
+4:171, 5:47, 9:29, 10:94, 19:35, 61:6), the Avesta 4 (Wilson: the Gathas' twin spirits, the fire, the
+Vendidad), the Gita 5 (Slater, Goreh), the Dhammapada 4 (Kellogg), the Analects 3 and the Tao Te Ching
+2 (Legge), Pirke Avot 4 (McCaul, Lukyn Williams). A panel at the start of each book says how the church
+has answered it and lists the answering works. Built and placed on the real sources on the PC.
 
 **2026-12-14 — the Christian response layer, step 2 (the polemics) and the first classical works**
 
