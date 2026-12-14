@@ -280,11 +280,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [x] **Delete stale remote branches** — done 2026-12-14 with owner OK: nine merged
   `claude/*` / `ccr-*` branches deleted; the four open dependabot PRs (#6 svgo, #7
   sharp+astro, #13 undici, #14 devalue) closed with their branches.
-- [ ] **Dependency bump** — one tested update replacing the closed dependabot PRs.
-  Open Dependabot alerts (2026-12-14, all build-time): devalue → 5.9.3, undici →
-  8.12.2, vite → 8.2.4, astro → 7.4.7, zod → 4.6.6, source-map-js → 1.2.2. Run
-  `npm update`, build, smoke-test, push. Do it from a tree with its own
-  `node_modules` (the kbs-review worktree's is a junction into the main repo).
+- [x] **Dependency bump** — done 2026-12-14 from a clean clone: astro 7.2.8 → 7.5.1,
+  @astrojs/sitemap 3.7.3 → 3.7.8 (brings vite 8.4.3, devalue 6.0.4, undici 8.14.1,
+  zod 4.6.7, source-map-js 1.3.0). Audit 11 → 4 (all moderate). `esbuild` is now a
+  declared devDependency: tools/build-assets.mjs imports it and it used to arrive only as
+  a hoisted vite dependency (override now `$esbuild`). Build output compared page by
+  page with the old build: identical apart from whitespace and bundle hashes.
+- [ ] **css-what advisory (moderate, build-time only)** — astro → svgo 4.1.0 →
+  css-select 6 / css-what 7; the fix is css-what 8.1.0, which svgo does not accept yet.
+  npm's suggested fix (downgrade astro to 5) is wrong. Bump when svgo releases.
 - [ ] Audit leftovers ([archive/AUDIT.md](archive/AUDIT.md)): verse-ranking
   depth (proximity/length normalization); sw.js precache tiering (225 assets on
   install); phone reader-toolbar density; answers build scans the BSB twice;

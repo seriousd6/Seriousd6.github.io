@@ -15,9 +15,10 @@
   "devDependencies": {
     "@fontsource-variable/archivo": "^5.2.8",
     "@fontsource-variable/literata": "^5.2.8",
+    "esbuild": "^0.28.2",
     "parse5": "^7.1.2"
   },
   "overrides": {
-    "esbuild": "^0.28.1"
+    "esbuild": "$esbuild"
   }
 }
