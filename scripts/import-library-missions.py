@@ -251,6 +251,20 @@ GUT = {
         source="Project Gutenberg #731–736"),
 }
 
+HARNACK_BOOKS = {"iii": "Book I", "iv": "Book II", "v": "Book III"}
+HARNACK_FIX = {"Missonaries": "Missionaries", "Christian's as": "Christians as", "Christiandom": "Christendom",
+               "Chapter 5.": "Chapter V.", "Chapter 6.": "Chapter VI.", "Chapter 7.": "Chapter VII.",
+               "Chapter 8.": "Chapter VIII.", "Chapter 9.": "Chapter IX.", "Excursus 2.": "Excursus II.",
+               "Excursus 3.": "Excursus III."}
+
+
+def harnack_head(i, a):
+    t = " ".join(a["title"].split()).rstrip(".")
+    for x, y in HARNACK_FIX.items():
+        t = t.replace(x, y)
+    return f"{HARNACK_BOOKS[a['id'].split('.')[0]]}, {t}"
+
+
 CCEL = {
     "wesley-journal": dict(
         src="wesley_journal.xml", parts=("vi", 2),
@@ -267,6 +281,12 @@ CCEL = {
         src="finney_revivals.xml", parts=("iii", 2), head=lambda i, a: ccel.titled(i, a),
         edition="Lectures on Revivals of Religion (1835; Revell edition, 1868), all twenty-two "
                 "lectures", source="CCEL, Finney, Lectures on Revivals of Religion"),
+    "harnack-mission-expansion": dict(
+        src="harnack_mission.xml", parts=[("iii", 2), ("iv", 2), ("v", 2)], head=harnack_head,
+        edition="The Mission and Expansion of Christianity in the First Three Centuries, tr. James "
+                "Moffatt (2nd ed., London: Williams & Norgate, 1908), vol. I, Books I–III; Book IV "
+                "(the spread, province by province, in vol. II) not yet in",
+        source="CCEL, Harnack, The Mission and Expansion of Christianity"),
     "harnack-what-is-christianity": dict(
         src="harnack_christianity.xml", parts=("iii", 2), head=lambda i, a: ccel.titled(i, a),
         edition="Tr. Thomas Bailey Saunders (2nd ed., Putnam, 1908), all sixteen lectures",
@@ -336,7 +356,8 @@ CATALOG = {
              "sceptical attack on the argument from design, published after Hume's death.",
         perspective="A sceptic's critique of natural theology. Christian replies: Butler's Analogy "
                     "(in this library) answered the deists before Hume; Paley's Natural Theology "
-                    "(1802) and later theists answered the Dialogues. The library's passage-level "
+                    "(1802) and later theists answered the Dialogues, and the reprint of Watson's "
+                    "Apology in this library adds short answers to Hume on miracles. The library's passage-level "
                     "response is planned (pass 4)."),
     "paine-age-of-reason": dict(
         abbrev="PaineAR", title="The Age of Reason", year=1794, type="philosophy", tradition="skeptic",
@@ -344,8 +365,8 @@ CATALOG = {
         desc="The deist revolutionary's attack on revealed religion: Part I against revelation and "
              "the churches, Part II against the Bible book by book. Widely read in America and Britain.",
         perspective="A deist polemic against Christianity. Answered at once by Bishop Richard Watson's "
-                    "Apology for the Bible (1796) and by many others; the library's passage-level "
-                    "response is planned (pass 4)."),
+                    "Apology for the Bible (1796, in this library), letter by letter against Part II, "
+                    "and by many others; the library's passage-level response is planned (pass 4)."),
     "hodge-what-is-darwinism": dict(
         abbrev="HodgeD", title="What Is Darwinism?", year=1874, type="apologetics", tradition="reformed",
         era="modern", author="Charles Hodge",
@@ -397,6 +418,14 @@ CATALOG = {
         tradition="congregationalist", era="modern", author="Charles G. Finney",
         desc="The revivalist's lectures on what a revival is, prayer, preaching and 'new measures': "
              "the handbook of the Second Great Awakening."),
+    "harnack-mission-expansion": dict(
+        abbrev="HarnME", title="The Mission and Expansion of Christianity in the First Three Centuries",
+        year=1902, type="history", tradition="lutheran", era="modern", author="Adolf von Harnack",
+        textType="selections",
+        desc="The standard study of how Christianity spread before Constantine: the Jewish dispersion "
+             "and the Roman world, the preaching of salvation, healing and charity, the missionaries, "
+             "catechism and baptism, the names believers took, the church's organization, and the "
+             "pagan counter-movements."),
     "harnack-what-is-christianity": dict(
         abbrev="HarnWC", title="What Is Christianity?", year=1900, type="philosophy",
         tradition="lutheran", era="modern", author="Adolf von Harnack",
@@ -669,7 +698,7 @@ def fetch():
             for c in GUT.values() if "n" in c}
     want.update({f"gutenberg/pg{n}.html": f"https://www.gutenberg.org/cache/epub/{n}/pg{n}-images.html"
                  for n in GIBBON_VOLS})
-    paths = {"wesley_journal.xml": "w/wesley/journal", "woolman_journal.xml": "w/woolman/journal",
+    paths = {"harnack_mission.xml": "h/harnack/mission", "wesley_journal.xml": "w/wesley/journal", "woolman_journal.xml": "w/woolman/journal",
              "finney_revivals.xml": "f/finney/revivals", "harnack_christianity.xml": "h/harnack/christianity"}
     want.update({f"ccel/{f}": f"https://ccel.org/ccel/{p}.xml" for f, p in paths.items()})
     want.update({f"gutenberg/pg{n}.html": f"https://www.gutenberg.org/cache/epub/{n}/pg{n}-images.html"

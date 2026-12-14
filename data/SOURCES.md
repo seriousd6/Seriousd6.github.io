@@ -478,6 +478,22 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   appreciations by Whittier (Woolman), Hughes and Birrell (Wesley).
 - License: public domain (all published before 1931).
 
+### Wave 4 — batch B (2026-12-14)
+
+`scripts/import-library-missions-b.py`, from **archive.org OCR** (`<identifier>_djvu.txt`; footnotes,
+running heads and page numbers removed):
+- `replytopaineorap00wats` — Watson, *An Apology for the Bible* (1796), American Tract Society
+  reprint as *Reply to Paine* (c. 1880), with its notices of Hume, Starkie and Gilbert West.
+- `cu31924070675743` — Schleiermacher, *On Religion*, tr. Oman (Kegan Paul, 1893); Oman's
+  introduction, his account of the first edition and the index not used.
+- `franciscidevicto0000vito` — Vitoria, *De Indis et De Iure Belli Relectiones*, tr. Bate, ed. Nys
+  (Carnegie Institution, 1917): the English translation only.
+- `journalofexpedit00crow` — Crowther, *Journal of an Expedition up the Niger and Tshadda Rivers*
+  (Church Missionary House, 1855); the word lists and Bleek's note not used.
+- **CCEL ThML**: `harnack/mission` — Harnack, *The Mission and Expansion of Christianity*, tr.
+  Moffatt (1908), vol. I (`scripts/import-library-missions.py`).
+- License: public domain (all published before 1931).
+
 ### The Christian response layer — the polemics (2026-12-14)
 
 `scripts/import-library-polemics.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`), cut at

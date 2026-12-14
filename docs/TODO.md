@@ -126,10 +126,11 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   *Done:* batch A, 17 works (Equiano, Douglass, Woolman, Bradford, Las Casas and MacNutt,
   Livingstone, Hudson Taylor's *Retrospect*, Wesley, Finney, Erasmus' *Folly*, Dante, Hume, Paine,
   Gibbon, Harnack, Hodge), then Richard Allen's *Life* and *The Jesuit Relations, 1632–1635*.
-  *Left:* batch B from archive.org: Xavier's letters, Vitoria
-  *On the Indians*, Crowther's Niger journal, Edinburgh 1910 vol. I, Bartleman, Menno Simons,
-  Erasmus' *Enchiridion*, Watson's *Apology*, Schleiermacher *On Religion*, Harnack *Mission and
-  Expansion*, *The Fundamentals*, Hudson Taylor's *China's Spiritual Need*.
+  Batch B begun: Watson's *Apology*, Schleiermacher *On Religion*, Vitoria *On the Indians*,
+  Crowther's Niger journal, Harnack *Mission and Expansion* vol. I (CCEL). *Left:* Xavier's
+  letters (Coleridge, 2 vols.), Edinburgh 1910 vol. I, Menno Simons, Harnack vol. II (Book IV),
+  *The Fundamentals*; held back: Erasmus' *Enchiridion* (OCR runs margin glosses into the lines),
+  Hudson Taylor's *China's Spiritual Need* (scan mostly maps), Bartleman (no free scan found).
 - [ ] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for
   Hume, Paine, Gibbon, Schleiermacher and Harnack's *What Is Christianity?*; much more work than the
   earlier ones, so held until wave 4 is in (plan §5, wave 4).

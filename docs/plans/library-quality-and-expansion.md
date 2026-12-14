@@ -839,3 +839,23 @@ Huron Relation; the Relation of 1636 is left out because it continues in vol. IX
 lacks). Dante is now set line by line, each tercet apart, and the reader styles verse lines
 (`lib-verse`, `lib-verse--stanza`), centred lines and set-off quotations, which it did not before.
 Left in wave 4: batch B from archive.org scans (docs/TODO.md).
+
+**2026-12-14 — wave 4, batch B begun** (340 catalog entries)
+
+| Work | Words | Source |
+|---|---:|---|
+| Watson, *An Apology for the Bible*, with the reprint's notices of Hume on miracles | 49,413 | archive.org OCR (`replytopaineorap00wats`, ATS reprint c. 1880) |
+| Schleiermacher, *On Religion* (Oman 1893), the five speeches, his Explanations and the Epilogue | 101,892 | archive.org OCR (`cu31924070675743`) |
+| Vitoria, *On the Indians* and *On the Law of War* (Bate 1917) | 42,334 | archive.org OCR (`franciscidevicto0000vito`) |
+| Crowther, *Journal of an Expedition up the Niger and Tshadda* (1855) | 35,762 | archive.org OCR (`journalofexpedit00crow`) |
+| Harnack, *Mission and Expansion of Christianity*, vol. I (Moffatt 1908) | 134,679 (879 notes) | CCEL |
+
+`scripts/import-library-missions-b.py` (OCR) and `scripts/import-library-missions.py` (Harnack).
+Choices made: Watson from the 1880 reprint, because the 1796 printing's long s reads as "f"
+throughout; Schleiermacher from Cornell's scan, the Toronto one having lost and reordered lines;
+Vitoria's margin notes and in-line page numbers removed by rule; sections over 15,000 words split at
+paragraph breaks. Schleiermacher carries tradition `reformed` and a `perspective` line; his
+response file is pass 4 with the other critics. Paine's and Hume's perspective lines now point to
+Watson. Held back: Erasmus' *Enchiridion* (the 1905 OCR sets the margin glosses inside the lines),
+Hudson Taylor's *China's Spiritual Need* (the scan is mostly maps), Bartleman (no free scan of the
+1925 book found).
