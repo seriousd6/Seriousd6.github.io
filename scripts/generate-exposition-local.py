@@ -101,23 +101,33 @@ SECTION_SCHEMA = {
     'properties': {
         'pericope_label': {'type': 'string'},
         'exposition': {'type': 'string'},
-        'original_language': {'type': 'string'},
         'historical_context': {'type': 'string'},
         'christ': {'type': 'string'},
         'verses': {'type': 'array', 'items': {'type': 'object', 'properties': {
             'v': {'type': 'string'}, 'note': {'type': 'string'}}, 'required': ['v', 'note']}},
         'application': {'type': 'string'},
     },
-    'required': ['pericope_label', 'exposition', 'original_language', 'historical_context', 'christ',
+    'required': ['pericope_label', 'exposition', 'historical_context', 'christ',
                  'verses', 'application'],
 }
+LANG_SCHEMA = {'type': 'object', 'properties': {'original_language': {'type': 'string'}},
+               'required': ['original_language']}
+LANG_SYSTEM = """You write the "Original language" note for one section of a Bible commentary.
+Use ONLY words in the WORDS list (the section's own Hebrew/Greek words from the lexicon). Pick one to three that
+matter, write each transliteration exactly as listed, in <em>, and say what English loses. A word's meaning in
+this verse is the quoted English after "=" (e.g. "enemies", "name"); its root sense may explain it but is never
+its translation. Never supply a word from memory, no Strong's numbers, name no commentator or scholar.
+Write prose in <p>...</p>, 40-90 words. Example: "<p>Behind “my shepherd” stands <em>râʻâh</em>, a verb whose
+root sense is to tend: the shepherd's work is ongoing care, not a title.</p>"
+If the WORDS list is empty, write about the English rendering only, with no Hebrew or Greek."""
+
 META_SCHEMA = {'type': 'object', 'properties': {'title': {'type': 'string'},
                'reflection': {'type': 'array', 'items': {'type': 'string'}}},
                'required': ['title', 'reflection']}
 
 SYSTEM = """You write one section of a verse-by-verse Bible commentary for a study website.
-Ground every statement ONLY in the inputs: the Bible text (BSB), the WORDS list (each verse's original
-words from the lexicon) and the WITNESS SYNTHESIS, which summarizes what historical commentators said. Rules:
+Ground every statement ONLY in the inputs: the Bible text (BSB) and the WITNESS SYNTHESIS, which summarizes
+what historical commentators said. Rules:
 - Name NO commentator, scholar, church father or translator, ancient or modern. The commentators are
   credited elsewhere on the page. Where the synthesis reports different readings, present them as readings
   ("one reading takes...", "others hear...", "an older line of interpretation..."), never as a person's view.
@@ -125,13 +135,8 @@ words from the lexicon) and the WITNESS SYNTHESIS, which summarizes what histori
 - Write in plain HTML paragraphs (<p>...</p>). Use <em> for Hebrew/Greek transliterations.
 - Every scripture reference must be written as a token: [[23:4]] for this psalm/chapter, or
   [[Isaiah 40:11]] / [[John 10:11]] for other books. Never write a bare reference like "John 10:11".
-- original_language: one to three words from the WORDS list and what English loses. Use ONLY words in that
-  list and write each transliteration exactly as listed, in <em>. Its meaning in this verse is the quoted
-  English after "=" (e.g. "enemies", "name"); the root sense may explain the word but is never its translation.
-  Write it as prose, not as the list's format. Example: "Behind “my shepherd” stands <em>râʻâh</em>, a verb
-  whose root sense is to tend: the shepherd's work is ongoing care, not a title." No Strong's numbers.
-  Never supply a Hebrew or Greek word from memory. Write 40-90 words. Hebrew/Greek words appear ONLY in this
-  field, never in the verse notes or elsewhere.
+- Write plain English throughout: "the LORD", "the wicked", "the way". Do not write Hebrew or Greek words
+  (a separate note covers the original language), except a word the synthesis itself discusses.
 - christ: how the section anticipates or is fulfilled in Christ, drawing on the readings in the synthesis.
 - verses: one entry per verse listed; v is the bare verse number as a string ("4", not "[4]" or "23:4");
   each note 40-120 words, drawing in the readings that bear on that verse.
@@ -142,6 +147,9 @@ words from the lexicon) and the WITNESS SYNTHESIS, which summarizes what histori
 def to_links(html, book_name, ch):
     def rep(m):
         ref = m.group(1).strip()
+        if re.fullmatch(r'\d+(?:[-–]\d+)?', ref):          # [[3]] = verse 3 of this chapter
+            start = re.split(r'[-–]', ref)[0]
+            return f'<a class="ref" data-ref="{book_name} {ch}:{start}">v.{ref}</a>'
         if re.fullmatch(r'\d+:\d+(?:[-–]\d+)?', ref):
             c, v = ref.split(':')
             start = re.split(r'[-–]', v)[0]
@@ -197,7 +205,7 @@ def md_to_html(s):
     return re.sub(r'(?<![*\w])\*([^*\n]{1,60})\*(?![*\w])', r'<em>\1</em>', s)
 
 # minimum words per field; anything shorter (or carrying stray tags) is a degenerate answer
-MIN_WORDS = {'exposition': 80, 'original_language': 12, 'historical_context': 20, 'christ': 20, 'application': 25}
+MIN_WORDS = {'exposition': 80, 'historical_context': 20, 'christ': 20, 'application': 25}
 def degenerate(r, notes):
     out = []
     for f, n in MIN_WORDS.items():
@@ -233,6 +241,7 @@ MODERN_NAMES = ['Gunkel', 'Brueggemann', 'Westermann', 'Kidner', 'Mowinckel', 'D
                 'Craigie', 'Goldingay', 'Alter', 'Bonhoeffer', 'Barth', 'Waltke', 'Longman', 'Boice']
 
 _LEX = {}
+DIVINE_NAMES = {'H3068', 'H3069', 'H3050', 'H136', 'H430', 'H410'}   # always "the LORD"/"God" in English
 def lexicon_for(book, ch, vkeys):
     """Each verse's original words from the site's interlinear + BDB: 'KJV phrase = lemma (translit, H1234):
     short definition'. Returns (text for the prompt, set of allowed transliterations). Hebrew only for now:
@@ -250,7 +259,7 @@ def lexicon_for(book, ch, vkeys):
     for v in vkeys:
         for w in il.get(str(v)) or []:
             e = _LEX['bdb'].get(w.get('s', '')) or {}
-            if not e.get('translit'):
+            if not e.get('translit') or w.get('s') in DIVINE_NAMES:
                 continue
             allowed.add(e['translit'])
             lines.append(f'{v}. {e["translit"]} ({e.get("lemma", "")}, {w["s"]}) = "{w.get("text", "")}" here; '
@@ -330,10 +339,13 @@ def gen_chapter(args, book, ch, all_voices):
         forbidden_keys = sorted({k for n in all_voices for k in surname_keys(n)} | set(MODERN_NAMES))
         text = '\n'.join(f'{v}. {bsb.get(v, "")}' for v in vkeys)
         words, tr_ok = lexicon_for(book, ch, vkeys)
+        anon = anonymize(syn, all_voices)
         user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\nVERSES TO NOTE: {", ".join(vkeys)}\n'
-                f'\nBIBLE TEXT (BSB):\n{text}\n\nWORDS (verse. transliteration (word, Strong\'s) = its English in the KJV here; root sense):\n'
-                f'{words or "(none available: write original_language about the English rendering only, with no Hebrew or Greek words)"}'
-                f'\n\nWITNESS SYNTHESIS:\n{anonymize(syn, all_voices)}')
+                f'\nBIBLE TEXT (BSB):\n{text}\n\nWITNESS SYNTHESIS:\n{anon}')
+        lang_user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\n\nBIBLE TEXT (BSB):\n{text}\n\n'
+                     f'WORDS (verse. transliteration (word, Strong\'s) = its English in the KJV here; root sense):\n'
+                     f'{words or "(empty)"}\n\nWHAT THE COMMENTATORS SAID (for context):\n{anon}')
+        syn_plain = _plain(syn)
         sec = None
         for attempt in range(args.tries):
             try:
@@ -354,20 +366,44 @@ def gen_chapter(args, book, ch, all_voices):
             if dg:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: {dg[:4]}')
                 continue
-            bt = bad_translits(md_to_html(' '.join(str(r.get(f) or '') for f in ('exposition', 'original_language', 'historical_context',
-                                                                       'christ', 'application')) + ' '.join(notes.values())), tr_ok)
-            if bt:
-                print(f'    {book} {ch}:{k} retry {attempt + 1}: transliterations not in the word list {bt[:4]}')
+            elsewhere = drop_translits(md_to_html(' '.join(str(r.get(f) or '') for f in ('exposition', 'historical_context', 'christ',
+                                                                                     'application')) + ' ' + ' '.join(notes.values())), tr_ok)
+            heb = sorted({a for a in tr_ok if len(a) > 2 and _plain(a) not in syn_plain
+                          and re.search(r'(?<![\w\u02b0-\u02ff])' + re.escape(a) + r'(?![\w\u02b0-\u02ff])', elsewhere)})
+            if heb:
+                print(f'    {book} {ch}:{k} retry {attempt + 1}: Hebrew outside the language note {heb[:4]}')
                 continue
             if bad or missing:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
+                continue
+            lang = None
+            for la in range(args.tries):
+                try:
+                    lr = chat(args.host, args.model, LANG_SYSTEM, lang_user, LANG_SCHEMA)
+                except Exception as e:
+                    print(f'    {book} {ch}:{k} lang model error: {e}'); time.sleep(5); continue
+                lh = md_to_html(lr.get('original_language') or '')
+                why = []
+                if len(re.sub(r'<[^>]+>', ' ', lh).split()) < 15: why.append('too short')
+                if len(re.sub(r'<[^>]+>', ' ', lh).split()) > 120: why.append('too long')
+                if len(set(re.findall(r'<em>([^<]+)</em>', lh))) > 4: why.append('more than four words')
+                if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', lh): why.append('stray tag')
+                why += [f'not listed: {x}' for x in bad_translits(lh, tr_ok)[:3]]
+                why += [f'names {x}' for x in forbidden_keys if re.search(r'\b' + re.escape(x) + r'\b', lh)][:2]
+                if why:
+                    print(f'    {book} {ch}:{k} lang retry {la + 1}: {why}')
+                    continue
+                lang = lh
+                break
+            if lang is None:
+                print(f'    {book} {ch}:{k} retry {attempt + 1}: no usable original-language note')
                 continue
             wit = voice_cards(t, allowed)
             sec = {
                 'pericope_label': t.get('pericope_label') or r['pericope_label'],
                 'range': f'{lo}-{hi}' if hi > lo else str(lo),
                 'exposition': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['exposition']), book_name, ch), tr_ok))),
-                'original_language': fix_labels(wrap_p(to_links(r['original_language'], book_name, ch))),
+                'original_language': wrap_p(to_links(lang, book_name, ch)),
                 'historical_context': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['historical_context']), book_name, ch), tr_ok))),
                 'christ': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['christ']), book_name, ch), tr_ok))),
                 'verses': [{'v': v, 'note': fix_labels(wrap_p(drop_translits(to_links(md_to_html(notes[v]), book_name, ch), tr_ok)))} for v in vkeys],
