@@ -796,3 +796,39 @@ introduction. The "pagan witnesses" anthology is dropped: Ayer's *Source Book* a
 Pliny's letter with Trajan's reply and Tacitus on Nero. Box only (§7.2), not in this repo: the
 Avesta, the Sacred Books of the East selections and the Mishnah's *Sayings of the Fathers*. Left
 for batch B: see docs/TODO.md.
+
+**2026-12-14 — wave 4 begun: missions, the Americas, slavery and revival, the critics** (batch A,
+17 works from clean texts; 333 catalog entries)
+
+| Area | Work | Words | Notes | Source |
+|---|---|---:|---:|---|
+| Slavery | Equiano, *Interesting Narrative* | 78,806 | 24 | Gutenberg |
+| | Douglass, *Narrative* (with Garrison, Phillips and the appendix) | 40,270 | 4 | Gutenberg |
+| | Woolman, *Journal* | 61,211 | 8 | CCEL |
+| The Americas | Bradford, *Of Plymouth Plantation* (Paget's modern English, 1909) | 116,638 | 11 | Gutenberg |
+| | Las Casas, *Brief Report of the Destruction of the Indies* (MacNutt) | 34,072 | — | Gutenberg |
+| | MacNutt, *Bartholomew de las Casas* (1909) | 75,787 | — | Gutenberg |
+| Missions | Livingstone, *Missionary Travels* | 275,483 | — | Gutenberg |
+| | Hudson Taylor, *A Retrospect* | 35,845 | 2 | Gutenberg |
+| Revival | Wesley, *Journal* (Parker's abridgment) | 148,381 | 39 | CCEL |
+| | Finney, *Lectures on Revivals of Religion* | 199,293 | 7 | CCEL |
+| Renaissance and medieval | Erasmus, *Praise of Folly* (Wilson 1668) | 36,845 | — | Gutenberg |
+| | Dante, *Divine Comedy* (Longfellow), 100 cantos | 111,060 | — | Gutenberg |
+| Critics and answers | Hume, *Dialogues Concerning Natural Religion* | 35,921 | — | Gutenberg |
+| | Paine, *Age of Reason*, Parts I–II | 64,933 | — | Gutenberg |
+| | Gibbon, *Decline and Fall*, chapters 15–16, 47–52, 57–59, 68 | 266,435 | 1,808 | Gutenberg |
+| | Harnack, *What Is Christianity?* (Saunders) | 75,033 | — | CCEL |
+| | Hodge, *What Is Darwinism?* | 34,059 | 61 | Gutenberg |
+
+`scripts/import-library-missions.py`. A `skeptic` tradition (Hume, Paine, Gibbon) with
+`perspective` lines naming the answers, as on Harnack and the *Brief Report*; their response files
+are pass 4. The library browser now labels every tradition and type. Choices made: Gibbon is
+Milman's 1845 edition with Guizot's notes (Bury's is not on Gutenberg), cut at the e-text's own
+part divisions so no section passes about 12,500 words; Las Casas' report is MacNutt's 1909
+translation (his Appendix I) rather than the 1656 *Tears of the Indians*; its paragraph numbers,
+garbled in the e-text, are left out, as are MacNutt's notes, which the e-text lost. Bradford is
+Paget's modern-English rendering, the one clean full text; Wesley's *Journal* is Parker's
+standard one-volume abridgment (marked "selections"). Left out: Livingstone's appendices (a
+table of positions and a magazine review), Longfellow's notes, the editors' introductions.
+Still to come in wave 4: Richard Allen's *Life* and Jesuit Relations selections (clean texts),
+then batch B from archive.org scans (docs/TODO.md).

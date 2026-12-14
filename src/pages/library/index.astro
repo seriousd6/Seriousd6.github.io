@@ -11,9 +11,16 @@ const index = JSON.parse(fs.readFileSync('./data/library/index.json', 'utf8'));
 const docs = [...index].sort((a, b) => (a.year || 0) - (b.year || 0));
 const TRAD = { ecumenical: 'Ecumenical', patristic: 'Patristic', reformed: 'Reformed',
                lutheran: 'Lutheran', anglican: 'Anglican', baptist: 'Baptist',
-               catholic: 'Catholic', medieval: 'Medieval' };
+               catholic: 'Catholic', 'roman-catholic': 'Catholic', medieval: 'Medieval',
+               orthodox: 'Orthodox', congregationalist: 'Congregationalist', methodist: 'Methodist',
+               anabaptist: 'Anabaptist', jewish: 'Jewish', muslim: 'Muslim', classical: 'Classical',
+               skeptic: 'Sceptic' };
 const TYPE = { creed: 'Creed', confession: 'Confession', catechism: 'Catechism',
-               father: 'Church Father', council: 'Council', treatise: 'Treatise' };
+               father: 'Church Father', council: 'Council', treatise: 'Treatise',
+               history: 'History', apologetics: 'Apologetics', devotional: 'Devotional',
+               sermon: 'Sermons', encyclical: 'Encyclical', liturgy: 'Liturgy',
+               commentary: 'Commentary', philosophy: 'Philosophy', apocrypha: 'Apocrypha',
+               canons: 'Canons', reference: 'Reference' };
 const yearStr = (y) => !y ? '' : (y < 500 ? `c. ${y} AD` : String(y));
 
 // "Start here": a short path for a new reader — readable, complete works across the traditions,

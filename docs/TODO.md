@@ -123,6 +123,13 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   non-Christian works get a response file when they are added.
 - [ ] **Wave 4** (§5, started 2026-12-14): missions, the Americas, slavery, revival, and the
   Enlightenment critics with their answers. Batch A (clean texts) first, then batch B (scans).
+  *Done:* batch A, 17 works (Equiano, Douglass, Woolman, Bradford, Las Casas and MacNutt,
+  Livingstone, Hudson Taylor's *Retrospect*, Wesley, Finney, Erasmus' *Folly*, Dante, Hume, Paine,
+  Gibbon, Harnack, Hodge). *Left:* Richard Allen's *Life* (Documenting the American South); Jesuit
+  Relations selections (Thwaites, Gutenberg); batch B from archive.org: Xavier's letters, Vitoria
+  *On the Indians*, Crowther's Niger journal, Edinburgh 1910 vol. I, Bartleman, Menno Simons,
+  Erasmus' *Enchiridion*, Watson's *Apology*, Schleiermacher *On Religion*, Harnack *Mission and
+  Expansion*, *The Fundamentals*, Hudson Taylor's *China's Spiritual Need*.
 - [ ] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for
   Hume, Paine, Gibbon, Schleiermacher and Harnack's *What Is Christianity?*; much more work than the
   earlier ones, so held until wave 4 is in (plan §5, wave 4).

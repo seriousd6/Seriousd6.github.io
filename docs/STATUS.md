@@ -1,7 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (the Christian response layer, step 3: passage notes and a response
+> Last updated: **2026-12-14** (library wave 4 begun, batch A: 17 works from clean texts —
+> Equiano, Douglass, Woolman, Bradford, Las Casas' *Brief Report* and MacNutt's life of him,
+> Livingstone, Hudson Taylor's *Retrospect*, Wesley's *Journal*, Finney's *Revivals*, Erasmus'
+> *Praise of Folly*, Dante (Longfellow), and the critics Hume, Paine, Gibbon and Harnack beside
+> Hodge's *What Is Darwinism?*; a Sceptic tradition with perspective lines, the critics' response
+> files held for pass 4; 333 catalog entries; every tradition and type now labelled in the library).
+> Earlier the same day (the Christian response layer, step 3: passage notes and a response
 > panel in all 18 of the site's non-Christian works, 48 notes, every quotation checked word for word
 > against the polemic it comes from; step 4 written in nomad-pantry: 30 notes in the seven box-only
 > scriptures, installed on the box as `scriptures-other-faiths_2026-12.zim` and checked there; the Kuzari loses an empty footer section, Pfander an OCR slip).

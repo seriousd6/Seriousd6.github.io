@@ -454,6 +454,25 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
 - License: public domain (all published before 1931).
 
+### Missions, the Americas, slavery, revival and the critics, wave 4 — batch A (2026-12-14)
+
+`scripts/import-library-missions.py`, from clean electronic texts:
+- **Project Gutenberg** (HTML): Equiano, *Interesting Narrative* (#15399); Douglass, *Narrative*
+  (#23); Livingstone, *Missionary Travels* (#1039); Bradford, *History of the Plymouth Settlement*,
+  modern English by Paget (1909, #69871); Hudson Taylor, *A Retrospect* (#26744); MacNutt,
+  *Bartholomew de las Casas* (1909, #23466), with his translation of the *Brevissima relacion* (its
+  Appendix I); Erasmus, *The Praise of Folly*, tr. Wilson (1668), ed. Allen (1913, #9371); Dante,
+  *Divine Comedy*, tr. Longfellow (#1004); Hume, *Dialogues Concerning Natural Religion* (#4583);
+  Paine, *The Age of Reason*, ed. Conway (1896, #3743); Hodge, *What Is Darwinism?* (1874, #19192);
+  Gibbon, *Decline and Fall*, Milman's edition (1845) with Guizot's notes, vols. 1–6 (#731–#736),
+  chapters 15–16, 47–52, 57–59 and 68 only.
+- **CCEL ThML** (`scripts/import-ccel-works.py` converter): `wesley/journal` (Parker's
+  abridgment, 1903), `woolman/journal`, `finney/revivals`, `harnack/christianity` (tr. Saunders,
+  2nd ed., 1908).
+- Left out: editors' introductions, indexes, Livingstone's appendices, Longfellow's notes, the
+  appreciations by Whittier (Woolman), Hughes and Birrell (Wesley).
+- License: public domain (all published before 1931).
+
 ### The Christian response layer — the polemics (2026-12-14)
 
 `scripts/import-library-polemics.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`), cut at
