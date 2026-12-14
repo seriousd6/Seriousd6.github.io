@@ -509,4 +509,17 @@ The OCR cleaner removes running heads and page numbers, drops footnotes (they ca
 back to their calls), rejoins broken words and paragraphs, and corrects letter confusions only
 where the result is a word the library already uses often. Residual misreadings remain, mostly
 in Greek quotations and proper names. Hurlbut is left out: the only scan is the 1933 revision.
-Left for wave 1: the rest of Schaff's *Creeds*.
+
+**2026-12-13 — wave 1 finished: the rest of Schaff's *Creeds***
+
+| Work | Words | Notes | Text in Schaff |
+|---|---:|---:|---|
+| Irish Articles of Religion (1615) | 6,878 | 12 | vol. III, English |
+| Second Helvetic Confession (1566) | 33,506 | 10 | vol. III appendix, English version |
+| Formula of Concord, the Epitome (1577) | 17,368 | 7 | vol. III, English column of the Latin–English table |
+| Philaret, *Longer Catechism of the Orthodox Church* (1839) | 36,337 | — | vol. II, English, all 611 questions |
+
+`scripts/import-schaff-creeds.py`. Schaff gives Mogila's *Orthodox Confession* only in Greek
+and Latin, so it waits for an English translation (Overbury, 1898, is a candidate); the
+Confession of Dositheus was already in the library. Schaff leaves out the Formula's Solid
+Declaration; the Triglot (Bente, 1921) has it in English if it is wanted later. Wave 1 is done.

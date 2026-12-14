@@ -379,6 +379,20 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   chapters are left out.
 - License: public domain (all published before 1931).
 
+### Church history, wave 1 — Schaff's *Creeds of Christendom* (2026-12-13)
+
+- **CCEL ThML** of Schaff, *The Creeds of Christendom*, 4th ed. (1877; 1905, 1919),
+  `scripts/import-schaff-creeds.py`:
+  - vol. III, iv.xiv: **Irish Articles of Religion** (1615), modern spelling;
+  - vol. III, v.ix: **Second Helvetic Confession**, English version from the appendix of the 3rd
+    edition (1882), partly from the *Harmony of Reformed Confessions* (1586);
+  - vol. III, iii.iv: **Formula of Concord**, the Epitome, English column only (Schaff's
+    translation);
+  - vol. II, vi.iii: **Longer Catechism of the Orthodox Church** (Philaret, 1839), English text
+    after Blackmore (1845).
+- Schaff's introductions are left out; his notes on the English text are kept.
+- License: public domain (published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

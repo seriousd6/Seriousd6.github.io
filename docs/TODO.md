@@ -47,15 +47,18 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   II.14 (creeds, definitions, letters such as Cyril's and Leo's Tome, canons, extracts from the
   Acts), without Percival's introductions, excursus and canon notes; the old `/library/<slug>/`
   council pages redirect.
-- [ ] **Wave 1, the spine of church history** (plan §5). *Done 2026-12-13:* Schaff's *History
+- [x] **Wave 1, the spine of church history** (plan §5). *Done 2026-12-13:* Schaff's *History
   of the Christian Church* (8 vols.), Eusebius' *Life of Constantine*, Socrates, Sozomen,
   Theodoret, Bede (`scripts/import-library-history.py`, CCEL); Ayer, Thatcher & McNeal, Bryce,
   Gregory of Tours (Brehaut's abridgment), Evagrius (`scripts/import-gutenberg-works.py`);
   Henderson, Hus (`scripts/import-wikisource-works.py`); *Cambridge Medieval History* II,
   Fortescue's *Orthodox Eastern Church* and *Lesser Eastern Churches*, Wigram
   (`scripts/import-scanned-works.py`: proofread Wikisource chapters where they exist, cleaned
-  archive.org OCR for the rest). *Left:* the rest of Schaff's *Creeds* (Orthodox confessions,
-  Formula of Concord, Irish Articles). *Not available:* Hurlbut (the only scan is the 1933
+  archive.org OCR for the rest); from Schaff's *Creeds*, the Irish Articles, the Second Helvetic
+  Confession, the Formula of Concord (Epitome) and Philaret's Longer Catechism
+  (`scripts/import-schaff-creeds.py`). *Left for later:* Mogila's *Orthodox Confession* (Schaff
+  has only Greek and Latin; Overbury's 1898 English is a candidate) and the Formula's Solid
+  Declaration (Triglot, 1921). *Not available:* Hurlbut (the only scan is the 1933
   revision, whose added matter may still be in copyright); Kidd's *Documents of the
   Continental Reformation* (mostly untranslated Latin and German). *To improve:* the OCR
   chapters (CMH II all, Fortescue OEC XII–XIII, LEC VI–XIV, Wigram IX–XIV) have their
