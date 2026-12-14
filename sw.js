@@ -43,7 +43,7 @@ var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   bible: 'v1', commentary: 'v1', interlinear: 'v1', strongs: 'v1',
   crossrefs: 'v1', echoes: 'v1', parallels: 'v1', 'red-letter': 'v1',
-  library: 'v10', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
+  library: 'v11', biblepedia: 'v19', maps: 'v4', timeline: 'v1', study: 'v1',
   books: 'v1', dictionary: 'v1', smith: 'v1', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v1', plans: 'v1', devotionals: 'v1', translation: 'v1', synthesis: 'v1'
 };

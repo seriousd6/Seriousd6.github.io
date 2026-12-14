@@ -79,14 +79,17 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   long sections; ARIA labels on section and chapter navigation; Greek and Hebrew marked with
   `lang`; "Start here" on the library page; modern-spelling copies of Tyndale, Cranmer, Bullinger
   and the 1662 BCP (`scripts/make-modern-spelling.py`), linked both ways.
-- [ ] **Wave 2, Christianity and Islam** (plan §5). *Done 2026-12-13, batch A* (clean texts,
+- [x] **Wave 2, Christianity and Islam** (plan §5). *Done 2026-12-13, batch A* (clean texts,
   `scripts/import-library-islam.py`): al-Ghazali's *Confessions* and *Alchemy of Happiness*,
   Timothy I's *Apology*, Aquinas' *Summa contra Gentiles* (Rickaby, abridged), Arnold, Macdonald,
   the *Alexiad*, Villehardouin, Pears, Hughes' *Dictionary of Islam* (with a `perspective` line).
-  *Left, batch B (archive.org scans):* Usama ibn Munqidh (Hitti 1929), Baha ad-Din (PPTS 1897),
-  Ibn Battuta (Gibb 1929), Ameer Ali (1922), al-Kindi (Muir 1882), Zwemer's *Raymund Lull* (1902),
-  Pfander's *Mizan ul Haqq* (needs `perspective`), Dozy (Stokes 1913), Krey (1921), Joinville
-  (Marzials 1908). *Box only:* Pickthall's Qur'an (1930).
+  *Done 2026-12-14, batch B* (archive.org scans, `scripts/import-library-islam-ocr.py`): Usamah
+  ibn Munqidh (Hitti 1929), Baha ad-Din (PPTS 1897), Ibn Battuta (Gibb 1929), Ameer Ali (1922),
+  al-Kindy (Muir, 1887 ed.), Zwemer's *Raymund Lull* (1902), Pfander's *Mizan ul Haqq* (Weakley
+  1866), Dozy (Stokes 1913), Krey (1921), Joinville (Marzials 1908); `perspective` lines on
+  al-Kindy, Pfander and Zwemer.
+- [ ] **Pickthall's Qur'an (1930), box only** (plan §7.2): needs a box-only library pack in
+  nomad-pantry; never in this repo.
 - [ ] **Waves 3–5** (§5). Non-Christian scriptures go to the NOMAD box only, never this repo.
 
 ### Looping work — fills the Studies tool (`/studies/`)

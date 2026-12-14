@@ -412,6 +412,23 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   non-commercial copying with credit, which the catalog's `source` line gives.
 - License: public domain (all published before 1931).
 
+### Christianity and Islam, wave 2 — batch B (2026-12-14)
+
+`scripts/import-library-islam-ocr.py`: archive.org scans (`_djvu.txt` OCR text), cleaned by
+`clean_ocr` in `scripts/import-scanned-works.py`, footnotes left out. Identifiers:
+- Usamah ibn Munqidh, *Memoirs* (tr. Hitti, 1929): `arabsyriangentle00usma`.
+- Baha ad-Din, *Life of Saladin* (Palestine Pilgrims' Text Society 13, 1897): `lifesaladin00condgoog`.
+- Ibn Battuta, *Travels in Asia and Africa* (tr. Gibb, 1929): `travelsinasiaafr0000ibnb`.
+- Ameer Ali, *The Spirit of Islam* (1922): `spiritofislmhist0000alis`; lost chapter openings from
+  `dli.ernet.4773`.
+- *The Apology of al-Kindy* (tr. Muir, SPCK 1911 reprint of the 1887 2nd ed.): `ldpd_7746463_000`.
+- Zwemer, *Raymund Lull* (1902): `raymundlullfirst0000samu`.
+- Pfander, *Mizan ul Haqq* (tr. Weakley, 1866): `mizanulhaqqorba00pfangoog`.
+- Dozy, *Spanish Islam* (tr. Stokes, 1913): `spanishislamhis00dozy`.
+- Krey, *The First Crusade* (1921): `firstcrusade00krey`.
+- Joinville, *The Life of St. Louis* (tr. Marzials, Everyman 1908): `memoirsofcrusade00villuoft`.
+- License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

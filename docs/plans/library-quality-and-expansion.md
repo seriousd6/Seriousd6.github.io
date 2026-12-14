@@ -545,3 +545,26 @@ script marked `lang="ar" dir="rtl"` by `clean-library-texts.py`. Pickthall's Qur
 (§7.2) and is not in this repo. Left for wave 2 (batch B, scans on archive.org): Usama ibn
 Munqidh, Baha ad-Din, Ibn Battuta, Ameer Ali, al-Kindi, Zwemer's *Raymund Lull*, Pfander, Dozy,
 Krey, Joinville.
+
+**2026-12-14 — wave 2 done: batch B (archive.org scans)**
+
+| Work | Words | Sections | Scan |
+|---|---:|---:|---|
+| Usamah ibn Munqidh, *Memoirs* (Hitti 1929) | 98,469 | 14 | arabsyriangentle00usma |
+| Baha ad-Din, *Life of Saladin* (PPTS 1897) | 123,130 | 19 (190 chapters) | lifesaladin00condgoog |
+| Ibn Battuta, *Travels* (Gibb 1929, selections) | 113,402 | 15 | travelsinasiaafr0000ibnb |
+| Ameer Ali, *The Spirit of Islam* (1922) | 191,095 | 22 | spiritofislmhist0000alis |
+| *The Apology of al-Kindy* (Muir, 1887 ed.) | 30,320 | 3 | ldpd_7746463_000 |
+| Zwemer, *Raymund Lull* (1902) | 23,898 | 12 | raymundlullfirst0000samu |
+| Pfander, *Mizan ul Haqq* (Weakley 1866) | 60,781 | 16 | mizanulhaqqorba00pfangoog |
+| Dozy, *Spanish Islam* (Stokes 1913) | 288,273 | 68 | spanishislamhis00dozy |
+| Krey, *The First Crusade* (1921) | 133,099 | 10 | firstcrusade00krey |
+| Joinville, *The Life of St. Louis* (Marzials 1908) | 82,278 | 12 | memoirsofcrusade00villuoft |
+
+`scripts/import-library-islam-ocr.py`, on the `clean_ocr` pipeline of
+`import-scanned-works.py`; footnotes are left out, as for the other OCR works. Where a book had
+more than one scan, the cleaner OCR was used (al-Kindy from the 1911 reprint of Muir's second
+edition, whose margin notes are fewer; no scan of Tisdall's 1910 Pfander was found, so it is
+Weakley's 1866 translation). Perspective lines on al-Kindy, Pfander and Zwemer. Some OCR damage
+remains, mostly in accented names (Saladin's scan is the worst); the edition lines say the text is
+machine-cleaned. With batch A, wave 2 is done except Pickthall's Qur'an (box only, §7.2).

@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (merged the 2026-09-13 reader fix that had sat unmerged on a
+> Last updated: **2026-12-14** (library wave 2 done, Christianity and Islam batch B from archive.org
+> scans: Usamah ibn Munqidh's *Memoirs*, Baha ad-Din's *Life of Saladin*, Ibn Battuta, Ameer Ali's
+> *Spirit of Islam*, the *Apology of al-Kindy*, Zwemer's *Raymund Lull*, Pfander's *Mizan ul Haqq*,
+> Dozy's *Spanish Islam*, Krey's *First Crusade*, Joinville's *Life of St. Louis*; 267 catalog
+> entries). Earlier the same day (merged the 2026-09-13 reader fix that had sat unmerged on a
 > branch: in multi-chapter views — "John 3; John 4", "John 3-4", a whole book — Commentary mode
 > repeated the FIRST chapter's notes against every later chapter, and Cross-Refs mode had the same
 > defect across books; both now resolve each verse's own book and chapter, fetching only the
