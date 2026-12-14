@@ -466,6 +466,11 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   Paine, *The Age of Reason*, ed. Conway (1896, #3743); Hodge, *What Is Darwinism?* (1874, #19192);
   Gibbon, *Decline and Fall*, Milman's edition (1845) with Guizot's notes, vols. 1–6 (#731–#736),
   chapters 15–16, 47–52, 57–59 and 68 only.
+- **Project Gutenberg**, Thwaites, *The Jesuit Relations and Allied Documents* (1896–1901), vols.
+  V–VIII (#48562, #51262, #53138, #54797): the English translation only, with Thwaites' notes and
+  Carayon's footnotes.
+- **Documenting the American South** (University of North Carolina): Richard Allen, *The Life,
+  Experience, and Gospel Labours* (1833), `docsouth.unc.edu/neh/allen/allen.html`.
 - **CCEL ThML** (`scripts/import-ccel-works.py` converter): `wesley/journal` (Parker's
   abridgment, 1903), `woolman/journal`, `finney/revivals`, `harnack/christianity` (tr. Saunders,
   2nd ed., 1908).

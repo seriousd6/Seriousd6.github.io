@@ -571,6 +571,24 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
   padding: 0 .1em;
 }
 
+/* ── Verse, centred lines and set-off quotations from the importers ────────────────────── */
+/* Each verse line is its own <p class="lib-verse">: lines sit together, a stanza's first line
+   (lib-verse--stanza) and the first line after prose open a gap, a long line hangs. */
+.lr-section p.lib-verse {
+  margin: 0 0 0 1.25rem;
+  padding-left: 1.25rem;
+  text-indent: -1.25rem;
+}
+.lr-section p.lib-verse--stanza,
+.lr-section :not(.lib-verse) + p.lib-verse { margin-top: .85rem; }
+.lr-section p.lib-verse + :not(.lib-verse):not(aside) { margin-top: .85rem; }
+.lr-section p.lib-center { text-align: center; }
+.lr-section blockquote.lib-quote {
+  margin: .6rem 0 .6rem 1.25rem;
+  padding-left: .8rem;
+  border-left: 2px solid var(--color-border, #ddd);
+}
+
 /* ── Christian response: the header panel and passage notes (plan §7.1, 2026-12-14) ─────── */
 .lr-response-panel { border-left: 3px solid var(--color-primary); }
 .lr-response-panel p { margin: 0 0 .3rem; }

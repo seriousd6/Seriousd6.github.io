@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 4 begun, batch A: 17 works from clean texts —
+> Last updated: **2026-12-14** (library wave 4, batch A part 2: Richard Allen's *Life* and *The
+> Jesuit Relations, 1632–1635* (Le Jeune and Brébeuf, Thwaites' translation with his notes); Dante
+> set line by line; the reader now styles verse, centred lines and quotations; 335 catalog entries).
+> Earlier the same day (library wave 4 begun, batch A: 17 works from clean texts —
 > Equiano, Douglass, Woolman, Bradford, Las Casas' *Brief Report* and MacNutt's life of him,
 > Livingstone, Hudson Taylor's *Retrospect*, Wesley's *Journal*, Finney's *Revivals*, Erasmus'
 > *Praise of Folly*, Dante (Longfellow), and the critics Hume, Paine, Gibbon and Harnack beside

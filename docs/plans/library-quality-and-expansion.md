@@ -830,5 +830,12 @@ garbled in the e-text, are left out, as are MacNutt's notes, which the e-text lo
 Paget's modern-English rendering, the one clean full text; Wesley's *Journal* is Parker's
 standard one-volume abridgment (marked "selections"). Left out: Livingstone's appendices (a
 table of positions and a magazine review), Longfellow's notes, the editors' introductions.
-Still to come in wave 4: Richard Allen's *Life* and Jesuit Relations selections (clean texts),
-then batch B from archive.org scans (docs/TODO.md).
+
+Batch A, part 2 (the same day; 335 catalog entries): Richard Allen's *Life* (1833, with the 1794
+*Narrative* of the yellow fever and his addresses against slavery; 21,974 words, Documenting the
+American South) and *The Jesuit Relations, 1632–1635* (155,638 words, 166 notes; Thwaites vols.
+V–VIII on Gutenberg, the English side only: Le Jeune's Relations of 1632–1635 with Brébeuf's
+Huron Relation; the Relation of 1636 is left out because it continues in vol. IX, which Gutenberg
+lacks). Dante is now set line by line, each tercet apart, and the reader styles verse lines
+(`lib-verse`, `lib-verse--stanza`), centred lines and set-off quotations, which it did not before.
+Left in wave 4: batch B from archive.org scans (docs/TODO.md).

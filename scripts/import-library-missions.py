@@ -13,6 +13,9 @@ Sources (every edition pre-1931, so US public domain):
     church (Milman's edition).
   * CCEL ThML, through scripts/import-ccel-works.py: Wesley's Journal (Parker's abridgment),
     Woolman's Journal, Finney's Lectures on Revivals, Harnack's What Is Christianity?
+  * Thwaites' Jesuit Relations, vols. V-VIII (Gutenberg; the English side only), and Richard
+    Allen's Life (Documenting the American South), by their own builders below. Dante is built
+    line by line (lib-verse) so the tercets stay visible.
 
 Editors' introductions and indexes are left out; authors' and editors' notes are kept as
 <aside class="lib-fn">. The critics (Hume, Paine, Gibbon) carry tradition "skeptic" and a
@@ -44,7 +47,7 @@ def _load(name, file):
 
 isl = _load("isl", "import-library-islam.py")
 gut, ccel, hist = isl.gut, isl.ccel, isl.hist
-heading_case, plain, esc, roman = gut.heading_case, gut.plain, gut.esc, ccel.roman
+heading_case, plain, esc, roman, inline = gut.heading_case, gut.plain, gut.esc, ccel.roman, gut.inline
 section, write = isl.section, isl.write
 
 
@@ -291,7 +294,7 @@ CATALOG = {
              "Luanda to the Zambezi mouth, and the slave trade he set out to end."),
     "bradford-plymouth": dict(
         abbrev="BradP", title="History of the Plymouth Settlement (Of Plymouth Plantation)", year=1650,
-        type="history", tradition="congregationalist", era="reformation", author="William Bradford",
+        type="history", tradition="congregationalist", era="post-reformation", author="William Bradford",
         desc="The governor of Plymouth colony on the Separatist congregation's flight from England to "
              "Holland, the Mayflower voyage, the first winter and the colony's first thirty years. "
              "In Paget's modern-English rendering."),
@@ -360,6 +363,24 @@ CATALOG = {
                     "Christianity's growth by 'secondary causes' and his low counts of martyrs drew "
                     "replies from Watson, Milner and others, and Milman's and Guizot's notes here "
                     "correct him. The library's passage-level response is planned (pass 4)."),
+    "jesuit-relations-1632-1635": dict(
+        abbrev="JesRel", title="The Jesuit Relations, 1632–1635: Le Jeune and Brébeuf", year=1632,
+        type="history", tradition="roman-catholic", era="post-reformation",
+        author="Paul Le Jeune, Jean de Brébeuf and others", textType="selections",
+        desc="The superior of the Jesuit mission at Quebec reports year by year to Paris: learning "
+             "the Montagnais language, a winter spent hunting with a Montagnais band, the first "
+             "baptisms, and Brébeuf's account of the journey to the Hurons and the founding of their "
+             "mission. The first four years of the Relations, in Thwaites' translation.",
+        perspective="Missionaries' reports, printed each year to win support in France: first-hand "
+                    "accounts of Montagnais and Huron life, judged by French and Catholic standards. "
+                    "'Savages' renders sauvages, the ordinary French word of the day."),
+    "richard-allen-life": dict(
+        abbrev="AllenL", title="The Life, Experience, and Gospel Labours of Richard Allen", year=1833,
+        type="history", tradition="methodist", era="modern", author="Richard Allen",
+        desc="The founder and first bishop of the African Methodist Episcopal Church tells of his "
+             "conversion as a slave, buying his freedom, preaching, and the walk-out from St. "
+             "George's that led to Bethel Church; with his and Absalom Jones' account of the Black "
+             "nurses in Philadelphia's yellow fever of 1793 and his addresses against slavery."),
     "wesley-journal": dict(
         abbrev="WesJ", title="The Journal of John Wesley", year=1791, type="devotional",
         tradition="methodist", era="modern", author="John Wesley", textType="selections",
@@ -405,12 +426,221 @@ def build_gut(wid):
     return n
 
 
+def build_dante(wid):
+    """Longfellow's cantos, line for line: each line a <p class="lib-verse">, the first line of
+    each tercet also lib-verse--stanza (a gap before it), so the terza rima stays visible."""
+    t = open(os.path.join(gut.CACHE, "pg1004.html"), encoding="utf-8").read()
+    t = t[t.find("<h3><a id=\"CantoI.I\"></a>"):t.find("APPENDIX</h2>")]
+    out = []
+    for head, body in re.findall(r"<h3>(?:<a [^>]*></a>)?(.*?)</h3>(.*?)(?=<h3>|$)", t, S):
+        blocks = []
+        for stanza in re.findall(r"<p\b[^>]*>(.*?)</p>", body, S):
+            lines = [gut.inline(x) for x in re.split(r"<br\s*/?>", stanza)]
+            for k, line in enumerate(x for x in lines if x):
+                blocks.append(f'<p class="lib-verse{" lib-verse--stanza" if k == 0 else ""}">{line}</p>')
+        out.append(section(plain(head).strip(), blocks))
+    return write(wid, out)
+
+
+JR_VOLS = {48562: "V", 51262: "VI", 53138: "VII", 54797: "VIII"}   # Gutenberg number: Thwaites' volume
+# Thwaites' document dividers -> the library's name for the document; None drops it
+JR_DOCS = {
+    "Le Jeune's Brieve Relation": "Brief Relation of the Journey to New France (1632)",
+    "Le Jeune's Relation, 1633": "Relation of 1633",
+    "Lettre du Le Jeune": "Le Jeune to the Father Provincial (1634)",
+    "Le Jeune's Relation, 1634": "Relation of 1634",
+    "Lettre de Paul le Jeune": "Le Jeune to Cardinal Richelieu (1635)",
+    "Le Jeune's Relation, 1635": "Relation of 1635",
+    "Le Jeune's Relation, 1636": None,   # continues in vol. 9, not on Gutenberg
+}
+JR_DROP = re.compile(r"^(Extract from the Royal License|Approbation|Table of Chapters)", re.I)
+
+
+def jr_sections():
+    """Thwaites' English side of vols. V-VIII: the documents of 1632-1635 whole, with his
+    endnotes and Carayon's footnotes; long chapters in parts of about 5,000 words."""
+    inline = gut.inline
+
+    def clean_head(x):
+        x = re.sub(r'<span class="pagenum">.*?</span>|<a [^>]*class="endanchor[^"]*"[^>]*>.*?</a>', "", x, flags=S)
+        x = plain(x)
+        x = re.sub(r"\[[ivx\d]+\]\s*", "", x)
+        x = re.sub(r"^\d+\s+", "", x)
+        return re.sub(r"\s+", " ", x).strip(" .,").replace(" ,", ",")
+
+    out = []          # [doc, head, [blocks], [asides]]
+    for n in JR_VOLS:
+        t = open(os.path.join(gut.CACHE, f"pg{n}.html"), encoding="utf-8").read()
+        notes = {}
+        for m in re.finditer(r'<p><a id="(Endnote_[^"]+)"></a><a [^>]*><span class="label">(.*?)</span></a>\s*'
+                             r'(?:\(p\. <a [^>]*>\d+</a>\)\.?)?\s*[—-]*\s*(.*?)</p>', t, S):
+            notes[m.group(1)] = (m.group(2), m.group(3))
+        for m in re.finditer(r'<div class="footnote">\s*<p><a id="(Footnote_[^"]+)"></a><a [^>]*><span class="label">'
+                             r'\[?(.*?)\]?</span></a>\s*(.*?)</p>\s*</div>', t, S):
+            notes[m.group(1)] = (m.group(2), m.group(3))
+        a = t.find("</h2>", t.find("PREFACE TO VOL"))
+        t = t[a:t.find("BIBLIOGRAPHICAL DATA")]
+        t = t[re.search(r"<h2", t).start():]
+        t = re.sub(r'<div class="footnotes">.*?(?=<div class="(?:sync|original)"|<h2)', "", t, flags=S)
+        doc, cur, title_next = None, None, False
+        for m in re.finditer(r'<div class="translation">(.*?)</div>\s*(?=<div class="(?:sync|original|translation|chapter)"|<h2|<hr|$)'
+                             r'|<h2[^>]*>(.*?)</h2>', t, S):
+            if m.group(2) is not None:
+                h = clean_head(m.group(2))
+                if h in JR_DOCS:
+                    doc = JR_DOCS[h]
+                cur = None
+                continue
+            if doc is None:
+                continue
+            for piece in re.split(r"(<h[23][^>]*>.*?</h[23]>)", m.group(1), flags=S):
+                hm = re.match(r"<h[23][^>]*>(.*?)</h[23]>", piece, S)
+                if hm:
+                    cur = [doc, clean_head(hm.group(1)), [], []]
+                    out.append(cur); title_next = True
+                    continue
+                for pm in re.finditer(r'<p\b([^>]*)>(.*?)</p>', piece, S):
+                    p = pm.group(2)
+                    if cur is None:
+                        cur = [doc, "", [], []]; out.append(cur)
+                    if title_next and 'class="center"' in pm.group(1) and not cur[2]:
+                        cur[1] = (cur[1] + " — " + plain(p).strip(" .")) if cur[1] else plain(p).strip(" .")
+                        continue
+                    title_next = False
+                    def mark(mm):
+                        k = mm.group(1)
+                        if k not in notes:
+                            return ""
+                        lab = f"{JR_VOLS[n]}.{notes[k][0]}" if k.startswith("Endnote") else notes[k][0]
+                        cur[3].append(f'<aside class="lib-fn"><p><sup>{gut.esc(lab)}</sup> {inline(notes[k][1])}</p></aside>')
+                        return f"\x03{lab}\x04"
+                    p = re.sub(r'<a id="(?:endanchor|FNanchor)[^"]*"></a>', "", p)
+                    p = re.sub(r'<a class="(?:endanchor|fnanchor)[^"]*" href="#([^"]+)">.*?</a>', mark, p, flags=S)
+                    p = re.sub(r"\[\d+\]\s*", "", p)
+                    txt = inline(p)
+                    txt = re.sub("\x03(.*?)\x04", r'<sup><span class="lib-fn__marker">\1</span></sup>', txt)
+                    if txt:
+                        cur[2].append(f"<p>{txt}</p>")
+    # headings, drops, merges
+    secs = []
+    for doc, head, blocks, asides in out:
+        words = len(plain(" ".join(blocks)).split())
+        if JR_DROP.match(head) or not blocks or (not head and words < 150 and not asides):
+            continue   # licences, tables of contents, title pages
+        if not head and secs and secs[-1][0].startswith(doc):   # a continuation (vol. 6 continues 1633)
+            secs[-1][1].extend(blocks); secs[-1][2].extend(asides); continue
+        m = re.match(r"CHAPTER ([IVXL]+|FIRST)\b\.?\s*(?:—\s*)?(.*)", head)
+        if m:
+            num = "I" if m.group(1) == "FIRST" else m.group(1)
+            t = re.sub(r"^\d+\s+", "", m.group(2).strip())
+            t = heading_case(t) if t.isupper() else t
+            name = f"{doc}, Chapter {num}" + (f" — {t}" if t else "")
+        elif head.startswith("Relation of what occurred among the Hurons"):
+            name = f"{doc}: Brébeuf's Relation of the Hurons"
+        elif head.startswith("Relation of certain details regarding the Island of Cape Breton"):
+            name = f"{doc}: Perrault on Cape Breton"
+        elif head.startswith("Various Sentiments"):
+            name = f"{doc}: Various Sentiments of the Fathers"
+        elif head.startswith("Relation of what occurred in New France") and doc != "Relation of 1633":
+            name = f"{doc}: To the Father Provincial"
+        elif head.startswith(("Relation of what occurred in New France", "Brief Relation")):
+            name = doc
+        elif head.startswith("Letter"):
+            name = doc
+        elif head:
+            name = f"{doc}: {head.split(' — ')[0]}"
+        else:
+            name = doc
+        secs.append([name, blocks, asides])
+    # long documents and chapters into parts of about 5,000 words, at paragraph breaks
+    def label(x):
+        return re.search(r"<sup>([^<]+)</sup>", x).group(1)
+
+    final = []
+    for name, blocks, asides in secs:
+        asides = list({label(x): x for x in reversed(asides)}.values())[::-1]   # a note cited twice: once
+        words = len(plain(" ".join(blocks)).split())
+        if words <= 9000:
+            final.append((name, blocks + asides)); continue
+        k = round(words / 5000); target = words / k
+        parts, cur, cw = [], [], 0
+        for b in blocks:
+            cur.append(b); cw += len(plain(b).split())
+            if cw >= target and len(parts) < k - 1:
+                parts.append(cur); cur, cw = [], 0
+        parts.append(cur)
+        for i, part in enumerate(parts, 1):     # each part carries the notes it cites
+            marks = set(re.findall(r'lib-fn__marker">([^<]+)<', " ".join(part)))
+            mine = [x for x in asides if label(x) in marks]
+            final.append((f"{name}, part {i}", part + mine))
+    return final
+
+
+def build_jesuit(wid):
+    return write(wid, [section(h, b) for h, b in jr_sections()])
+
+ALLEN_HEADS = {
+    "LIFE, &c": "The Life and Experience of Richard Allen",
+    "A NARRATIVE": "A Narrative of the Proceedings of the Black People during the Calamity in "
+                   "Philadelphia, 1793 (with Absalom Jones)",
+    "To Matthew Clarkson, Esq. Mayor of the City of Philadelphia": "To Matthew Clarkson, Mayor of Philadelphia",
+    "AN ADDRESS": "An Address to Those Who Keep Slaves, and Approve the Practice",
+    "TO THE PEOPLE OF COLOUR": "To the People of Colour",
+    "A short Address to the friends of him who hath no helper":
+        "A Short Address to the Friends of Him Who Hath No Helper",
+}
+
+
+def allen_sections():
+    """Richard Allen's Life (1833) from Documenting the American South: the e-text's <H3>
+    divisions; its page-break markers, which fall mid-sentence, are removed and the halves
+    joined; hymns (lines ending in <br>) become verse lines."""
+    t = open(os.path.join(SRC, "docsouth", "allen.html"), encoding="utf-8", errors="replace").read()
+    t = t[t.rfind("<H3", 0, t.find("PREFACE.")):]
+    t = re.split(r'<div class="(?:links|menu)"|Return to The Church in the Southern', t)[0]
+    t = re.sub(r'\s*<hr>\s*<a name="allen\d+">\s*Page \d+\s*</a>\s*<p>\s*', " ", t, flags=re.I)
+    out = []
+    for head, body in re.findall(r"<H3\b[^>]*>(.*?)</H3>(.*?)(?=<H3\b|$)", t, S | re.I):
+        h = plain(head).strip(" .")
+        h = ALLEN_HEADS.get(h, heading_case(h) if h.isupper() else h)
+        blocks = []
+        for para in re.split(r"<p\b[^>]*>", body, flags=re.I):
+            para = re.sub(r"</?p>|</?font[^>]*>", "", para, flags=re.I)
+            if re.search(r"<br\s*/?>", para, re.I):
+                for k, line in enumerate(x for x in (inline(y) for y in re.split(r"<br\s*/?>", para, flags=re.I)) if x):
+                    blocks.append(f'<p class="lib-verse{" lib-verse--stanza" if k == 0 else ""}">{line}</p>')
+                continue
+            x = inline(para)
+            if x:
+                blocks.append(f"<p>{x}</p>")
+        out.append([h, blocks])
+    return out
+
+
 def build_ccel(wid):
     ccel.WORKS[wid] = CCEL[wid]
     return ccel.build(wid)
 
 
-BUILDERS = {**{w: build_gut for w in GUT}, **{w: build_ccel for w in CCEL}}
+OTHER = {
+    "jesuit-relations-1632-1635": dict(
+        build=build_jesuit,
+        edition="The Jesuit Relations and Allied Documents, ed. R. G. Thwaites (Cleveland: Burrows, "
+                "1896–1901), vols. V–VIII, the English translation: Le Jeune's Brief Relation (1632), "
+                "his Relations of 1633, 1634 and 1635 (with Brébeuf's Huron Relation and Perrault on "
+                "Cape Breton) and two letters, with Thwaites' notes; the French text, the Relation of "
+                "1636 (continued in vol. IX) and the bibliographical data left out",
+        source="Project Gutenberg #48562, #51262, #53138, #54797"),
+    "richard-allen-life": dict(
+        build=lambda wid: write(wid, [section(h, b) for h, b in allen_sections()]),
+        edition="The Life, Experience, and Gospel Labours of the Rt. Rev. Richard Allen (Philadelphia: "
+                "Martin & Boden, 1833), complete, with the Narrative of 1794 (with Absalom Jones) and "
+                "the addresses printed with it",
+        source="Documenting the American South, University of North Carolina (docsouth.unc.edu/neh/allen/)"),
+}
+
+BUILDERS = {**{w: build_gut for w in GUT}, **{w: build_ccel for w in CCEL}, "dante-divine-comedy": build_dante,
+            **{w: c["build"] for w, c in OTHER.items()}}
 
 
 def update_index(built):
@@ -423,7 +653,7 @@ def update_index(built):
             e = {"id": wid}
             idx.append(e); by_id[wid] = e
         e.update(CATALOG[wid])
-        cfg = GUT.get(wid) or CCEL[wid]
+        cfg = GUT.get(wid) or CCEL.get(wid) or OTHER[wid]
         e.update(totalSections=n, edition=cfg["edition"], source=cfg["source"], html_url=f"{wid}.html")
     abbrevs = [e["abbrev"] for e in idx]
     dup = {a for a in abbrevs if abbrevs.count(a) > 1}
@@ -442,6 +672,9 @@ def fetch():
     paths = {"wesley_journal.xml": "w/wesley/journal", "woolman_journal.xml": "w/woolman/journal",
              "finney_revivals.xml": "f/finney/revivals", "harnack_christianity.xml": "h/harnack/christianity"}
     want.update({f"ccel/{f}": f"https://ccel.org/ccel/{p}.xml" for f, p in paths.items()})
+    want.update({f"gutenberg/pg{n}.html": f"https://www.gutenberg.org/cache/epub/{n}/pg{n}-images.html"
+                 for n in JR_VOLS})
+    want["docsouth/allen.html"] = "https://docsouth.unc.edu/neh/allen/allen.html"
     for rel, url in want.items():
         path = os.path.join(SRC, rel)
         if os.path.exists(path) and os.path.getsize(path) > 50_000:
@@ -459,7 +692,7 @@ if __name__ == "__main__":
         fetch()
     elif cmd == "list":
         for w in BUILDERS:
-            print(w, "-", (GUT.get(w) or CCEL[w])["source"])
+            print(w, "-", (GUT.get(w) or CCEL.get(w) or OTHER[w])["source"])
     elif cmd == "build":
         ids = sys.argv[2:] or list(BUILDERS)
         update_index({w: BUILDERS[w](w) for w in ids})
