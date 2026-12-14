@@ -10,8 +10,11 @@ narrower than docs/agents/book-commentary-loop.md allows a frontier writer:
 
 * Each section is one COW-synthesis pericope (data/commentary/cow-synthesis/<book>/<ch>.json),
   already graded A against its catena. The model writes FROM that prose and the BSB text.
-* Witnesses are limited to the voices the section's tags list. A known commentator named
-  anywhere in the output who is not on that list rejects the section (retry).
+* The model names NO commentator (owner's decision, 2026-12-14): a 12B model confuses "reports a
+  view" with "holds it" about once every few chapters, and no local check caught it. Its prose
+  presents readings unattributed; any known commentator's name in its output rejects the section.
+  The "Voices on this section" cards are built here, without the model, from the section's tags
+  (`schools[].summary`), which were graded with the synthesis.
 * `external` (named modern scholarship) is left EMPTY: a local model cannot be trusted to
   paraphrase a modern scholar it may never have read correctly.
 * Scripture references are written by the model as [[ch:v]] / [[Book ch:v]] tokens and turned
@@ -21,7 +24,7 @@ narrower than docs/agents/book-commentary-loop.md allows a frontier writer:
 Usage:
   python scripts/generate-exposition-local.py psalms 1            # one chapter
   python scripts/generate-exposition-local.py psalms 1-150 --skip-existing
-Options: --model gemma3:12b  --host http://localhost:11434  --tries 3  --out DIR
+Options: --model gemma3:12b  --host http://localhost:11434  --tries 3
 """
 import argparse, json, os, re, subprocess, sys, time, urllib.request, datetime
 
@@ -103,31 +106,35 @@ SECTION_SCHEMA = {
         'christ': {'type': 'string'},
         'verses': {'type': 'array', 'items': {'type': 'object', 'properties': {
             'v': {'type': 'string'}, 'note': {'type': 'string'}}, 'required': ['v', 'note']}},
-        'witnesses': {'type': 'array', 'items': {'type': 'object', 'properties': {
-            'voice': {'type': 'string'}, 'point': {'type': 'string'}}, 'required': ['voice', 'point']}},
         'application': {'type': 'string'},
     },
     'required': ['pericope_label', 'exposition', 'original_language', 'historical_context', 'christ',
-                 'verses', 'witnesses', 'application'],
+                 'verses', 'application'],
 }
 META_SCHEMA = {'type': 'object', 'properties': {'title': {'type': 'string'},
                'reflection': {'type': 'array', 'items': {'type': 'string'}}},
                'required': ['title', 'reflection']}
 
 SYSTEM = """You write one section of a verse-by-verse Bible commentary for a study website.
-Ground every statement ONLY in the two inputs: the Bible text (BSB) and the WITNESS SYNTHESIS,
-which summarizes what named historical commentators said. Rules:
-- Name a commentator ONLY if he appears in ALLOWED VOICES, and only for a view the synthesis gives him.
-  Never name any other scholar, modern or ancient. Do not invent quotations.
-- When you name a commentator, put his tradition in bold right before it, like <strong>Reformed</strong> Calvin.
+Ground every statement ONLY in the inputs: the Bible text (BSB), the WORDS list (each verse's original
+words from the lexicon) and the WITNESS SYNTHESIS, which summarizes what historical commentators said. Rules:
+- Name NO commentator, scholar, church father or translator, ancient or modern. The commentators are
+  credited elsewhere on the page. Where the synthesis reports different readings, present them as readings
+  ("one reading takes...", "others hear...", "an older line of interpretation..."), never as a person's view.
+  Do not invent quotations.
 - Write in plain HTML paragraphs (<p>...</p>). Use <em> for Hebrew/Greek transliterations.
 - Every scripture reference must be written as a token: [[23:4]] for this psalm/chapter, or
   [[Isaiah 40:11]] / [[John 10:11]] for other books. Never write a bare reference like "John 10:11".
-- original_language: key Hebrew/Greek words in the section and what English loses — only what the synthesis
-  or common lexical knowledge supports; keep it modest.
-- christ: how the section anticipates or is fulfilled in Christ, drawing on the witnesses where they do so.
+- original_language: one to three words from the WORDS list and what English loses. Use ONLY words in that
+  list and write each transliteration exactly as listed, in <em>. Its meaning in this verse is the quoted
+  English after "=" (e.g. "enemies", "name"); the root sense may explain the word but is never its translation.
+  Write it as prose, not as the list's format. Example: "Behind “my shepherd” stands <em>râʻâh</em>, a verb
+  whose root sense is to tend: the shepherd's work is ongoing care, not a title." No Strong's numbers.
+  Never supply a Hebrew or Greek word from memory. Write 40-90 words. Hebrew/Greek words appear ONLY in this
+  field, never in the verse notes or elsewhere.
+- christ: how the section anticipates or is fulfilled in Christ, drawing on the readings in the synthesis.
 - verses: one entry per verse listed; v is the bare verse number as a string ("4", not "[4]" or "23:4");
-  each note 40-120 words, weaving the witnesses by name.
+  each note 40-120 words, drawing in the readings that bear on that verse.
 - exposition: 120-250 words of flowing commentary on the whole section.
 - application: 40-90 words, one pastoral turn.
 - Do not mention 'the synthesis', 'the inputs', 'the source' or that you are summarizing."""
@@ -184,9 +191,118 @@ def verify(args, syn, sec_json):
     except Exception as e:
         return [f'verifier error: {e}']
 
+def md_to_html(s):
+    """The model sometimes writes markdown emphasis: **x** -> <strong>, *x* -> <em>."""
+    s = re.sub(r'\*\*([^*\n]{1,80})\*\*', r'<strong>\1</strong>', s or '')
+    return re.sub(r'(?<![*\w])\*([^*\n]{1,60})\*(?![*\w])', r'<em>\1</em>', s)
+
+# minimum words per field; anything shorter (or carrying stray tags) is a degenerate answer
+MIN_WORDS = {'exposition': 80, 'original_language': 12, 'historical_context': 20, 'christ': 20, 'application': 25}
+def degenerate(r, notes):
+    out = []
+    for f, n in MIN_WORDS.items():
+        h = md_to_html(r.get(f) or '')
+        if len(re.sub(r'<[^>]+>', ' ', h).split()) < n:
+            out.append(f'{f} too short')
+        if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', h):
+            out.append(f'{f} has a stray tag')
+    for v, h in notes.items():
+        h = md_to_html(h)
+        if len(re.sub(r'<[^>]+>', ' ', h).split()) < 25:
+            out.append(f'v{v} note too short')
+        if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', h):
+            out.append(f'v{v} note has a stray tag')
+    return out
+
+def drop_translits(html, allowed):
+    """Outside the original-language lens, remove transliterations the model sprinkled in anyway:
+    ' (<em>x</em>)' / ', <em>x</em>,' / ' <em>x</em>' when x is a listed transliteration."""
+    ok = {_plain(a) for a in allowed}
+    def gone(m):
+        return '' if _plain(m.group(1)) in ok else m.group(0)
+    html = re.sub(r'\s*\(\s*<em>([^<]{1,40})</em>\s*\)', gone, html or '')
+    html = re.sub(r',\s*<em>([^<]{1,40})</em>\s*,', lambda m: '' if _plain(m.group(1)) in ok else m.group(0), html)
+    return html
+
 def wrap_p(html):
-    html = autolink_bare((html or '').strip())
+    html = autolink_bare(md_to_html((html or '').strip()))
     return html if html.startswith('<') else f'<p>{html}</p>'
+
+# names the model must never write: every catena voice, plus modern names it reaches for unprompted
+MODERN_NAMES = ['Gunkel', 'Brueggemann', 'Westermann', 'Kidner', 'Mowinckel', 'Dahood', 'Kraus', 'Weiser',
+                'Craigie', 'Goldingay', 'Alter', 'Bonhoeffer', 'Barth', 'Waltke', 'Longman', 'Boice']
+
+_LEX = {}
+def lexicon_for(book, ch, vkeys):
+    """Each verse's original words from the site's interlinear + BDB: 'KJV phrase = lemma (translit, H1234):
+    short definition'. Returns (text for the prompt, set of allowed transliterations). Hebrew only for now:
+    the NT interlinear's Greek lexicon has no transliterations, so a NT book gets an empty list."""
+    if 'il' not in _LEX:
+        _LEX['bdb'] = load(os.path.join(ROOT, 'data/strongs/bdb.json'))
+        _LEX['il'] = {}
+    if book not in _LEX['il']:
+        try:
+            _LEX['il'][book] = load(os.path.join(ROOT, f'data/interlinear/{book}.json'))
+        except Exception:
+            _LEX['il'][book] = {}
+    il = (_LEX['il'].get(book) or {}).get(str(ch)) or {}
+    lines, allowed = [], set()
+    for v in vkeys:
+        for w in il.get(str(v)) or []:
+            e = _LEX['bdb'].get(w.get('s', '')) or {}
+            if not e.get('translit'):
+                continue
+            allowed.add(e['translit'])
+            lines.append(f'{v}. {e["translit"]} ({e.get("lemma", "")}, {w["s"]}) = "{w.get("text", "")}" here; '
+                         f'root sense: {e.get("short_def", "")}')
+    return '\n'.join(lines), allowed
+
+def _plain(s):
+    import unicodedata
+    return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower())
+
+def bad_translits(html, allowed):
+    """<em> words that look like transliterations (non-ASCII letters or ʼ) but are not in the WORDS list."""
+    ok = {_plain(a) for a in allowed}
+    out = []
+    for em in re.findall(r'<em>([^<]{1,40})</em>', html or ''):
+        if re.search(r'[^\x00-\x7f]', em) and _plain(em) not in ok:
+            out.append(em)
+    return out
+
+def anonymize(syn, all_voices):
+    """The synthesis with every commentator's name replaced by 'a commentator', so the model has the readings
+    but no names to reach for (it named them anyway when it could see them)."""
+    out = syn
+    for n in sorted(all_voices, key=len, reverse=True):          # full names first ("Keil and Delitzsch")
+        out = re.sub(r'\b' + re.escape(n) + r'\b', 'a commentator', out)
+    keys = sorted({k for n in all_voices for k in surname_keys(n)} | set(MODERN_NAMES), key=len, reverse=True)
+    for k in keys:
+        out = re.sub(r'\b' + re.escape(k) + r'\b', 'a commentator', out)
+    out = re.sub(r'(?:a commentator(?:,| and| or)?\s+){2,}', 'commentators ', out)   # "a commentator and a commentator"
+    return re.sub(r'(^\s*|[.!?]\s+)a commentator', lambda m: m.group(1) + 'A commentator', out)
+
+def voice_cards(t, allowed):
+    """'Voices on this section' from the section's graded tags: one card per tradition, naming the voices its
+    summary covers. No model involved."""
+    cards = []
+    for e in t.get('schools') or []:
+        summary = (e.get('summary') or '').strip()
+        if not summary:
+            continue
+        names, seen = [], set()
+        for a in allowed:
+            keys = tuple(surname_keys(a))
+            if keys and keys not in seen and any(re.search(r'\b' + re.escape(k) + r'\b', summary) for k in keys):
+                seen.add(keys); names.append(a)
+        if not names:
+            names = [a for a in allowed if VOICE_SCHOOL.get(a) == e.get('school')][:3]
+        if not names:
+            continue
+        cards.append({'voice': ' \u00b7 '.join(names),
+                      'tradition': SCHOOL_DISPLAY.get(e.get('school'), (e.get('school') or '').replace('-', ' ').title()),
+                      'point': autolink_bare(summary)})
+    return cards
 
 def gen_chapter(args, book, ch, all_voices):
     books = load(os.path.join(ROOT, 'data/bible/books.json'))
@@ -211,11 +327,13 @@ def gen_chapter(args, book, ch, all_voices):
         # anyone the synthesis prose itself names is allowed too
         allowed += [n for n in sorted(all_voices) if n not in allowed
                     and any(re.search(r'\b' + re.escape(sk) + r'\b', syn) for sk in surname_keys(n))]
-        forbidden = [n for n in all_voices if n not in allowed]
+        forbidden_keys = sorted({k for n in all_voices for k in surname_keys(n)} | set(MODERN_NAMES))
         text = '\n'.join(f'{v}. {bsb.get(v, "")}' for v in vkeys)
+        words, tr_ok = lexicon_for(book, ch, vkeys)
         user = (f'BOOK: {book_name} {ch}, verses {lo}-{hi}\nVERSES TO NOTE: {", ".join(vkeys)}\n'
-                f'ALLOWED VOICES (with tradition): ' + '; '.join(f'{a} ({SCHOOL_DISPLAY.get(VOICE_SCHOOL.get(a, ""), "")})' for a in allowed) +
-                f'\n\nBIBLE TEXT (BSB):\n{text}\n\nWITNESS SYNTHESIS:\n{syn}')
+                f'\nBIBLE TEXT (BSB):\n{text}\n\nWORDS (verse. transliteration (word, Strong\'s) = its English in the KJV here; root sense):\n'
+                f'{words or "(none available: write original_language about the English rendering only, with no Hebrew or Greek words)"}'
+                f'\n\nWITNESS SYNTHESIS:\n{anonymize(syn, all_voices)}')
         sec = None
         for attempt in range(args.tries):
             try:
@@ -225,34 +343,36 @@ def gen_chapter(args, book, ch, all_voices):
             blob = json.dumps(r, ensure_ascii=False)
             # Jerome as the Vulgate's translator is history, not a commentator being cited
             blob = re.sub(r"Jerome(?:['\u2019]s)?\s+(?:Latin\s+)?Vulgate|Vulgate\W{0,3}(?:of|by)\s+Jerome", 'the Vulgate', blob)
-            bad = [n for n in forbidden if any(re.search(r'\b' + re.escape(s) + r'\b', blob) for s in surname_keys(n))
-                   and not any(s in ' '.join(allowed) for s in surname_keys(n))]
+            bad = [k for k in forbidden_keys if re.search(r'\b' + re.escape(k) + r'\b', blob)]
             notes = {}
             for x in r.get('verses') or []:
                 nums = re.findall(r'\d+', str(x.get('v')))   # "4", "[4]", "23:4", "v. 4" -> the last number
                 if nums and x.get('note'):
                     notes.setdefault(str(int(nums[-1])), x.get('note'))
             missing = [v for v in vkeys if not notes.get(v)]
+            dg = degenerate(r, notes)
+            if dg:
+                print(f'    {book} {ch}:{k} retry {attempt + 1}: {dg[:4]}')
+                continue
+            bt = bad_translits(md_to_html(' '.join(str(r.get(f) or '') for f in ('exposition', 'original_language', 'historical_context',
+                                                                       'christ', 'application')) + ' '.join(notes.values())), tr_ok)
+            if bt:
+                print(f'    {book} {ch}:{k} retry {attempt + 1}: transliterations not in the word list {bt[:4]}')
+                continue
             if bad or missing:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
                 continue
-            probs = verify(args, syn, json.dumps({'verses': r.get('verses'), 'witnesses': r.get('witnesses'),
-                                                  'exposition': r.get('exposition'), 'christ': r.get('christ')}, ensure_ascii=False))
-            if probs:
-                print(f'    {book} {ch}:{k} retry {attempt + 1}: verifier {probs[:2]}')
-                continue
-            wit = [{'voice': w['voice'], 'tradition': SCHOOL_DISPLAY.get(VOICE_SCHOOL.get(w['voice'], ''), ''), 'point': w['point']}
-                   for w in r.get('witnesses') or [] if w.get('voice') in allowed]
+            wit = voice_cards(t, allowed)
             sec = {
                 'pericope_label': t.get('pericope_label') or r['pericope_label'],
                 'range': f'{lo}-{hi}' if hi > lo else str(lo),
-                'exposition': fix_labels(wrap_p(to_links(r['exposition'], book_name, ch))),
+                'exposition': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['exposition']), book_name, ch), tr_ok))),
                 'original_language': fix_labels(wrap_p(to_links(r['original_language'], book_name, ch))),
-                'historical_context': fix_labels(wrap_p(to_links(r['historical_context'], book_name, ch))),
-                'christ': fix_labels(wrap_p(to_links(r['christ'], book_name, ch))),
-                'verses': [{'v': v, 'note': fix_labels(wrap_p(to_links(notes[v], book_name, ch)))} for v in vkeys],
+                'historical_context': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['historical_context']), book_name, ch), tr_ok))),
+                'christ': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['christ']), book_name, ch), tr_ok))),
+                'verses': [{'v': v, 'note': fix_labels(wrap_p(drop_translits(to_links(md_to_html(notes[v]), book_name, ch), tr_ok)))} for v in vkeys],
                 'witnesses': wit,
-                'application': fix_labels(wrap_p(to_links(r['application'], book_name, ch))),
+                'application': fix_labels(wrap_p(drop_translits(to_links(md_to_html(r['application']), book_name, ch), tr_ok))),
             }
             break
         if not sec:
