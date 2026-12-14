@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
+> Last updated: **2026-12-14** (merged the 2026-09-13 reader fix that had sat unmerged on a
+> branch: in multi-chapter views — "John 3; John 4", "John 3-4", a whole book — Commentary mode
+> repeated the FIRST chapter's notes against every later chapter, and Cross-Refs mode had the same
+> defect across books; both now resolve each verse's own book and chapter, fetching only the
+> selected source and each chapter as it nears the viewport). Previously **2026-12-13** (library wave 1 complete: from Schaff's *Creeds*, the Irish
 > Articles, the Second Helvetic Confession, the Formula of Concord (Epitome) and Philaret's
 > Longer Catechism of the Orthodox Church; 247 catalog entries). Earlier the same day (library wave 1 nearly complete: eleven more histories and
 > source books — Ayer, Thatcher & McNeal, Henderson, Bryce, Gregory of Tours, Evagrius, Hus,
