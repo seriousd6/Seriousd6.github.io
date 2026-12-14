@@ -109,7 +109,8 @@ which summarizes what named historical commentators said. Rules:
 - original_language: key Hebrew/Greek words in the section and what English loses — only what the synthesis
   or common lexical knowledge supports; keep it modest.
 - christ: how the section anticipates or is fulfilled in Christ, drawing on the witnesses where they do so.
-- verses: one note per verse listed, 40-120 words each, weaving the witnesses by name.
+- verses: one entry per verse listed; v is the bare verse number as a string ("4", not "[4]" or "23:4");
+  each note 40-120 words, weaving the witnesses by name.
 - exposition: 120-250 words of flowing commentary on the whole section.
 - application: 40-90 words, one pastoral turn.
 - Do not mention 'the synthesis', 'the inputs', 'the source' or that you are summarizing."""
@@ -201,13 +202,15 @@ def gen_chapter(args, book, ch, all_voices):
             except Exception as e:
                 print(f'    {book} {ch}:{k} model error: {e}'); time.sleep(5); continue
             blob = json.dumps(r, ensure_ascii=False)
+            # Jerome as the Vulgate's translator is history, not a commentator being cited
+            blob = re.sub(r"Jerome(?:['\u2019]s)?\s+(?:Latin\s+)?Vulgate|Vulgate\W{0,3}(?:of|by)\s+Jerome", 'the Vulgate', blob)
             bad = [n for n in forbidden if any(re.search(r'\b' + re.escape(s) + r'\b', blob) for s in surname_keys(n))
                    and not any(s in ' '.join(allowed) for s in surname_keys(n))]
             notes = {}
             for x in r.get('verses') or []:
-                mv = re.search(r'(\d+)\s*$', str(x.get('v')).strip())
-                if mv and x.get('note'):
-                    notes.setdefault(str(int(mv.group(1))), x.get('note'))
+                nums = re.findall(r'\d+', str(x.get('v')))   # "4", "[4]", "23:4", "v. 4" -> the last number
+                if nums and x.get('note'):
+                    notes.setdefault(str(int(nums[-1])), x.get('note'))
             missing = [v for v in vkeys if not notes.get(v)]
             if bad or missing:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: names {bad[:3]} missing {missing[:5]} got {[x.get('v') for x in r.get('verses') or []][:8]}')
