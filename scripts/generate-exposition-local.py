@@ -118,7 +118,8 @@ matter, write each transliteration exactly as listed, in <em>, and say what Engl
 this verse is the quoted English after "=" (e.g. "enemies", "name"); its root sense may explain it but is never
 its translation. Never supply a word from memory, no Strong's numbers, name no commentator or scholar, and
 never write "a commentator" or "commentators".
-Write prose in <p>...</p>, 40-90 words. Example: "<p>Behind “my shepherd” stands <em>râʻâh</em>, a verb whose
+Write prose in <p>...</p>, 40-90 words, ending on a complete sentence. Quote English with curly quotes
+(“like this”), never straight double quotes. No Hebrew or Greek letters unless they appear in the WORDS list. Example: "<p>Behind “my shepherd” stands <em>râʻâh</em>, a verb whose
 root sense is to tend: the shepherd's work is ongoing care, not a title.</p>"
 If the WORDS list is empty, write about the English rendering only, with no Hebrew or Greek."""
 
@@ -206,6 +207,14 @@ def md_to_html(s):
     s = re.sub(r'\*\*([^*\n]{1,80})\*\*', r'<strong>\1</strong>', s or '')
     return re.sub(r'(?<![*\w])\*([^*\n]{1,60})\*(?![*\w])', r'<em>\1</em>', s)
 
+# a field cut off mid-sentence: a straight " inside a JSON-mode string ends the string early
+ENDS = re.compile(r'[.!?\u2026\u201d\u2019")\]]\s*$')
+def cut_off(h):
+    return not ENDS.search(re.sub(r'<[^>]+>', '', h or '').strip())
+
+# Hebrew or Greek letters (the site shows transliterations; letters are allowed only as listed in WORDS)
+SCRIPT = re.compile(r'[\u0590-\u05ff\u0370-\u03ff\u1f00-\u1fff]+')
+
 # minimum words per field; anything shorter (or carrying stray tags) is a degenerate answer
 MIN_WORDS = {'exposition': 80, 'historical_context': 20, 'christ': 20, 'application': 25}
 def degenerate(r, notes):
@@ -216,12 +225,16 @@ def degenerate(r, notes):
             out.append(f'{f} too short')
         if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', h):
             out.append(f'{f} has a stray tag')
+        if cut_off(h):
+            out.append(f'{f} cut off')
     for v, h in notes.items():
         h = md_to_html(h)
         if len(re.sub(r'<[^>]+>', ' ', h).split()) < 25:
             out.append(f'v{v} note too short')
         if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', h):
             out.append(f'v{v} note has a stray tag')
+        if cut_off(h):
+            out.append(f'v{v} note cut off')
     return out
 
 def drop_translits(html, allowed):
@@ -396,6 +409,8 @@ def gen_chapter(args, book, ch, all_voices):
                 why += [f'not listed: {x}' for x in bad_translits(lh, tr_ok)[:3]]
                 why += [f'names {x}' for x in forbidden_keys if re.search(r'\b' + re.escape(x) + r'\b', lh)][:2]
                 why += [f'wrote "{x}"' for x in PLACEHOLDER.findall(lh)[:1]]
+                if cut_off(lh): why.append('cut off')
+                why += [f'letters not listed: {x}' for x in SCRIPT.findall(lh) if x not in (words or '')][:2]
                 if why:
                     print(f'    {book} {ch}:{k} lang retry {la + 1}: {why}')
                     continue
