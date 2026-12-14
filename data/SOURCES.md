@@ -359,6 +359,26 @@ II.2, Zenos and Hartranft 1890); Theodoret, *Ecclesiastical History* (NPNF II.3,
 Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sellar, George Bell
 1907). License: public domain (all published before 1931).
 
+### Church history, wave 1 — Gutenberg, Wikisource, tertullian.org, archive.org (2026-12-13)
+
+- **Project Gutenberg HTML** (`scripts/import-gutenberg-works.py`): Ayer, *A Source Book for
+  Ancient Church History* (1913, #24979); Thatcher and McNeal, *A Source Book for Mediæval
+  History* (1905, #42707); Bryce, *The Holy Roman Empire* (1904 printing, #44101); Gregory of
+  Tours, *History of the Franks*, tr. Brehaut (1916, abridged, #74955).
+- **tertullian.org**: Evagrius, *Ecclesiastical History*, tr. Walford (1846), transcribed by
+  Roger Pearse (2002), public domain.
+- **Wikisource, proofread** (`scripts/import-wikisource-works.py`, MediaWiki API): Hus, *The
+  Church*, tr. D. S. Schaff (1915); Henderson, *Select Historical Documents of the Middle Ages*
+  (1892).
+- **archive.org OCR, cleaned by script** (`scripts/import-scanned-works.py`), with Wikisource's
+  proofread chapters used where they exist: *Cambridge Medieval History* vol. II (1913;
+  `CambridgeMedievalHistoryV2`); Fortescue, *The Orthodox Eastern Church* (1907;
+  `orthodoxeasternc00fort`, chs. XII–XIII) and *The Lesser Eastern Churches* (1913;
+  `lessereasternchu00fortuoft`, chs. VI–XIV); Wigram, *An Introduction to the History of the
+  Assyrian Church* (1910; `introductiontohi0000wawi`, chs. IX–XIV). Footnotes of the OCR
+  chapters are left out.
+- License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

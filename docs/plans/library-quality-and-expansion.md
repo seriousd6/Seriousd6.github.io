@@ -488,3 +488,25 @@ sections, his §§ the "jump to chapter" pages. Stand-alone bibliographies, pref
 addenda are left out; the lists of literature inside chapters are Schaff's text and stay. Kidd's
 *Documents* turned out to be in the original languages, not English. Left for wave 1: see
 docs/TODO.md.
+
+**2026-12-13 — wave 1 continued: source books, the East, the medieval West**
+
+| Work | Words | Notes | Source |
+|---|---:|---:|---|
+| Ayer, *Source Book for Ancient Church History* | 241,714 | 332 | Gutenberg |
+| Thatcher & McNeal, *Source Book for Mediæval History* | 211,187 | 135 | Gutenberg |
+| Henderson, *Select Historical Documents of the Middle Ages* | 120,720 | 19 | Wikisource |
+| Bryce, *The Holy Roman Empire* | 102,460 | 424 | Gutenberg |
+| Gregory of Tours, *History of the Franks* (Brehaut, abridged) | 102,187 | 239 | Gutenberg |
+| Evagrius, *Ecclesiastical History* | 68,542 | 55 | tertullian.org |
+| Hus, *The Church* | 95,041 | 239 | Wikisource |
+| *Cambridge Medieval History* II | 348,925 | — | archive.org OCR |
+| Fortescue, *The Orthodox Eastern Church* | 141,136 | 869 | Wikisource + OCR (XII–XIII) |
+| Fortescue, *The Lesser Eastern Churches* | 136,116 | 572 | Wikisource + OCR (VI–XIV) |
+| Wigram, *History of the Assyrian Church* | 84,368 | 216 | Wikisource + OCR (IX–XIV) |
+
+The OCR cleaner removes running heads and page numbers, drops footnotes (they cannot be tied
+back to their calls), rejoins broken words and paragraphs, and corrects letter confusions only
+where the result is a word the library already uses often. Residual misreadings remain, mostly
+in Greek quotations and proper names. Hurlbut is left out: the only scan is the 1933 revision.
+Left for wave 1: the rest of Schaff's *Creeds*.

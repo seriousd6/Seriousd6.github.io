@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-13** (library wave 1 begun: Schaff's *History of the Christian
+> Last updated: **2026-12-13** (library wave 1 nearly complete: eleven more histories and
+> source books — Ayer, Thatcher & McNeal, Henderson, Bryce, Gregory of Tours, Evagrius, Hus,
+> the *Cambridge Medieval History* II, Fortescue's two books on the Eastern churches, Wigram on
+> the Church of the East; 243 catalog entries). Earlier the same day (library wave 1 begun: Schaff's *History of the Christian
 > Church* in eight volumes, Eusebius' *Life of Constantine*, the church histories of Socrates,
 > Sozomen and Theodoret, and Bede's *Ecclesiastical History* — 13 new works, about 3.2 million
 > words, 232 catalog entries). Earlier the same day (library: the confessions and Butler's *Analogy* replaced with
