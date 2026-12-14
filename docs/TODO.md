@@ -308,6 +308,12 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   declared devDependency: tools/build-assets.mjs imports it and it used to arrive only as
   a hoisted vite dependency (override now `$esbuild`). Build output compared page by
   page with the old build: identical apart from whitespace and bundle hashes.
+- [ ] **Stale COW tags: voices fewer than the prose names** (found 2026-12-14 by the Psalms
+  drafter). In these Psalms entries `cow-synthesis-tags` `voices` (and probably `schools`/`debates`)
+  still describe an older, shorter prose: 4:7 (lists Henry; prose names Gill, Spurgeon, Clarke,
+  Ellicott too), 4:8, 1:1 (Spurgeon), 1:3 (Henry), 2:10 (Delitzsch), 17:13 and 36:11 (Augustine).
+  The qa stamp still says `tags-match`, so that check doesn't catch it. Re-derive the tags from the prose
+  and extend the check to all books. The exposition drafter now allows any voice the prose names.
 - [ ] **css-what advisory (moderate, build-time only)** — astro → svgo 4.1.0 →
   css-select 6 / css-what 7; the fix is css-what 8.1.0, which svgo does not accept yet.
   npm's suggested fix (downgrade astro to 5) is wrong. Bump when svgo releases.
