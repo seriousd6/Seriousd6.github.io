@@ -464,3 +464,27 @@ Not done, for want of a clean text: Kuyper (CCEL has page images only; the 1899 
 foreign-language notes into the lectures), Francis (Wikisource has 2 of 27 parts; the scan garbles
 the side headings), Gregory's *Morals*. Maximus, Palamas and Symeon have no pre-1931 English
 translation.
+
+**2026-12-13 — wave 1 begun: the spine of church history** (`scripts/import-library-history.py`)
+
+| Work | Words (text, notes apart) | Notes | Edition |
+|---|---:|---:|---|
+| Schaff, *History of the Christian Church*, vol. 1 (with the General Introduction) | 271,529 | 1,269 | rev. 1882 |
+| vol. 2, Ante-Nicene | 259,111 | 1,592 | 1883 |
+| vol. 3, Nicene and Post-Nicene | 288,277 | 2,194 | 1884 |
+| vol. 4, Mediaeval, 590–1073 | 230,573 | 1,544 | 1885 |
+| vol. 5, 1049–1294 (D. S. Schaff) | 237,706 | 2,161 | 1907 |
+| vol. 6, 1294–1517 (D. S. Schaff) | 261,219 | 1,352 | 1910 |
+| vol. 7, German Reformation | 213,586 | 1,010 | 1888 |
+| vol. 8, Swiss Reformation | 263,479 | 1,308 | 1892 |
+| Eusebius, *Life of Constantine* and two orations | 94,593 | 515 | NPNF II.1 |
+| Socrates, *Ecclesiastical History* | 137,220 | 914 | NPNF II.2 |
+| Sozomen, *Ecclesiastical History* | 160,513 | 583 | NPNF II.2 |
+| Theodoret, *Ecclesiastical History* | 90,617 | 701 | NPNF II.3 |
+| Bede, *Ecclesiastical History* | 114,095 | — | Sellar 1907 |
+
+Schaff's volumes are one catalog entry each, linked as a series. Chapters are the reader's
+sections, his §§ the "jump to chapter" pages. Stand-alone bibliographies, prefaces and the 1893
+addenda are left out; the lists of literature inside chapters are Schaff's text and stay. Kidd's
+*Documents* turned out to be in the original languages, not English. Left for wave 1: see
+docs/TODO.md.

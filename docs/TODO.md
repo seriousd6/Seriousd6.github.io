@@ -47,6 +47,14 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   II.14 (creeds, definitions, letters such as Cyril's and Leo's Tome, canons, extracts from the
   Acts), without Percival's introductions, excursus and canon notes; the old `/library/<slug>/`
   council pages redirect.
+- [ ] **Wave 1, the spine of church history** (plan §5). *Done 2026-12-13
+  (`scripts/import-library-history.py`):* Schaff's *History of the Christian Church* (8 vols.),
+  Eusebius' *Life of Constantine*, Socrates, Sozomen, Theodoret, Bede. *Left:* Hurlbut (no
+  Gutenberg copy found; archive.org), Evagrius (tertullian.org), Henderson, Thatcher & McNeal
+  (Gutenberg 42707), Ayer, Gregory of Tours, Fortescue (2), Wigram, Hus, Bryce (Gutenberg
+  44101), *Cambridge Medieval History* II, the rest of Schaff's *Creeds* (Orthodox confessions,
+  Formula of Concord, Irish Articles). Kidd's *Documents of the Continental Reformation* is
+  mostly untranslated Latin and German: drop it or replace it with an English source book.
 - [ ] **Still excerpted, needing a clean transcription:** Kuyper's *Lectures on Calvinism* (CCEL's
   copy has no text; the 1899 scan interleaves long Dutch/German footnotes with the lectures) and
   Francis' *Writings* (Robinson 1906: Wikisource has 2 of 27 parts; the scan garbles the Gothic side

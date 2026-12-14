@@ -348,6 +348,17 @@ Interior Castle (Stanbrook 1921); Owen, Mortification; Bonaventure, Mind's Road 
 public domain per CCEL); Watson, Body of Divinity; Bunyan, Pilgrim's Progress; Eckhart, Sermons
 (Field 1909). License: public domain (all pre-1931 editions, Boas as noted).
 
+### Church history, wave 1 — CCEL ThML (2026-12-13)
+
+New works built by `scripts/import-library-history.py` with the same converter (sources cached
+in `scratchpad/library-sources/ccel/`): Schaff, *History of the Christian Church*, vols. 1–8
+(`ccel.org/ccel/s/schaff/hcc1`–`hcc8`; 1882–1910, vols. 5–6 by David S. Schaff; prefaces,
+stand-alone bibliographies and indexes left out, footnotes kept); Eusebius, *Life of
+Constantine* with the two orations (NPNF II.1, Richardson 1890); Socrates and Sozomen (NPNF
+II.2, Zenos and Hartranft 1890); Theodoret, *Ecclesiastical History* (NPNF II.3, Jackson 1892);
+Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sellar, George Bell
+1907). License: public domain (all published before 1931).
+
 ### Liturgical & Church-Order Documents (2026-06-03)
 
 New liturgical documents added from Wikisource:

@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-13** (library: the confessions and Butler's *Analogy* replaced with
+> Last updated: **2026-12-13** (library wave 1 begun: Schaff's *History of the Christian
+> Church* in eight volumes, Eusebius' *Life of Constantine*, the church histories of Socrates,
+> Sozomen and Theodoret, and Bede's *Ecclesiastical History* — 13 new works, about 3.2 million
+> words, 232 catalog entries). Earlier the same day (library: the confessions and Butler's *Analogy* replaced with
 > complete public-domain texts — the confessions had every heading but were cut inside the
 > articles, and the Butler file held another book; 72 hidden works re-added to the catalog
 > (143 → 215 entries); verse index rebuilt and the Confessions tab fixed. Plan and audit in
