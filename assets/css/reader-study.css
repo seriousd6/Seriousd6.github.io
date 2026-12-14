@@ -608,6 +608,7 @@
 body.study-solo .study-panel-main { height: calc(100vh - var(--topbar-h, 0px)); }
 body.study-solo #study-panel-root { height: 100%; }
 body.study-solo .reader-study-desk {
+  display: flex;   /* beat the ≥700px "hidden unless open" rule above: solo is always open */
   position: relative;
   top: auto; right: auto; bottom: auto;
   width: 100%;
