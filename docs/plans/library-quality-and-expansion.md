@@ -659,7 +659,9 @@ quoted from the polemics added in step 2 and Pfander and Legge: the Qur'an 8 (Mu
 4:171, 5:47, 9:29, 10:94, 19:35, 61:6), the Avesta 4 (Wilson: the Gathas' twin spirits, the fire, the
 Vendidad), the Gita 5 (Slater, Goreh), the Dhammapada 4 (Kellogg), the Analects 3 and the Tao Te Ching
 2 (Legge), Pirke Avot 4 (McCaul, Lukyn Williams). A panel at the start of each book says how the church
-has answered it and lists the answering works. Built and placed on the real sources on the PC.
+has answered it and lists the answering works. Built and placed on the real sources on the PC. Installed on the box
+the same day (`scriptures-other-faiths_2026-12.zim`, 1.9 MB); Surah 4, the Gita, the Analects, the Gathas and
+the Qur'an's contents page checked there: every panel and note in place.
 
 **2026-12-14 — the Christian response layer, step 2 (the polemics) and the first classical works**
 
