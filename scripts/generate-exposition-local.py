@@ -295,6 +295,8 @@ def bad_translits(html, allowed):
     return out
 
 PLACEHOLDER = re.compile(r'\b(?:[Aa] commentator|[Cc]ommentators)\b')
+# talk about the prompt itself ("as referenced in the synthesis")
+LEAKS = re.compile(r'\b(?:the synthesis|witness synthesis|the inputs?|the WORDS list|word list|as an ai|language model)\b', re.I)
 
 def anonymize(syn, all_voices):
     """The synthesis with every commentator's name replaced by 'a commentator', so the model has the readings
@@ -374,6 +376,7 @@ def gen_chapter(args, book, ch, all_voices):
             blob = re.sub(r"Jerome(?:['\u2019]s)?\s+(?:Latin\s+)?Vulgate|Vulgate\W{0,3}(?:of|by)\s+Jerome", 'the Vulgate', blob)
             bad = [k for k in forbidden_keys if re.search(r'\b' + re.escape(k) + r'\b', blob)]
             bad += PLACEHOLDER.findall(blob)[:1]          # the anonymizer's stand-in, copied into the prose
+            bad += LEAKS.findall(blob)[:1]
             notes = {}
             for x in r.get('verses') or []:
                 nums = re.findall(r'\d+', str(x.get('v')))   # "4", "[4]", "23:4", "v. 4" -> the last number
@@ -410,6 +413,7 @@ def gen_chapter(args, book, ch, all_voices):
                 why += [f'names {x}' for x in forbidden_keys if re.search(r'\b' + re.escape(x) + r'\b', lh)][:2]
                 why += [f'wrote "{x}"' for x in PLACEHOLDER.findall(lh)[:1]]
                 if cut_off(lh): why.append('cut off')
+                why += [f'wrote "{x}"' for x in LEAKS.findall(lh)[:1]]
                 why += [f'letters not listed: {x}' for x in SCRIPT.findall(lh) if x not in (words or '')][:2]
                 if why:
                     print(f'    {book} {ch}:{k} lang retry {la + 1}: {why}')
