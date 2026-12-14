@@ -117,7 +117,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [ ] **Christian response in every non-Christian work** (plan §7.1, David 2026-12-14): reader panel
   and passage notes; script and validator; add the missing polemics (Wilson, Goreh, Slater, Kellogg,
   Muir, McCaul, Lukyn Williams, Gregory Nazianzen on Julian); then the site's 18 works and the box's
-  scriptures.
+  scriptures. *Done:* the reader, script and validator; the eight polemics; notes in Ameer Ali,
+  Julian, Plato and Plotinus. *Next:* the other 14 site works, then the box scriptures.
 - [ ] **Waves 4–5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)

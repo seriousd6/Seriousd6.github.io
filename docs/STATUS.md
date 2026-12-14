@@ -1,7 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 3, other beliefs batch B finished: Budge's *Book of the
+> Last updated: **2026-12-14** (the Christian response layer, step 2: the eight missing Christian
+> polemics added from archive.org OCR — Muir's *Corân*, Wilson's *Parsi Religion*, Goreh's *Rational
+> Refutation*, Slater's *Higher Hinduism*, Kellogg's *Light of Asia and the Light of the World*,
+> McCaul's *Old Paths*, Lukyn Williams' *Christian Evidences for Jewish People* I, Gregory Nazianzen's
+> *Invectives against Julian*; 316 catalog entries; response notes now in four works: Ameer Ali,
+> Julian, Plato, Plotinus). Earlier the same day (library wave 3, other beliefs batch B finished: Budge's *Book of the
 > Saints of the Ethiopian Church*, the whole Ethiopic Synaxarium, every day of the thirteen months,
 > from archive.org OCR; 308 catalog entries). Earlier the same day (batch B part 2, nine works from
 > archive.org OCR: Saeki's *Nestorian Monument*, Rubruck (Rockhill, with Carpini), Elishe's *Vartan*,

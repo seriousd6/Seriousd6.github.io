@@ -454,6 +454,28 @@ Bede, *Ecclesiastical History* (`ccel.org/ccel/b/bede/history`; Jane, rev. Sella
   *Sayings of the Fathers*) is **not** in this repo: NOMAD box only (plan §7.2).
 - License: public domain (all published before 1931).
 
+### The Christian response layer — the polemics (2026-12-14)
+
+`scripts/import-library-polemics.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`), cut at
+the books' own chapter headings; footnotes, running heads, page numbers and the Hebrew, Arabic and
+Sanskrit type (which the OCR reads as Latin letters) removed:
+- `thecoraanitscomp00muiruoft` — Muir, *The Corân: Its Composition and Teaching* (SPCK, 1878); each
+  passage of Part II headed by its sura and verse.
+- `parsireligiona00wils` — Wilson, *The Pársí Religion … Unfolded, Refuted, and Contrasted with
+  Christianity* (Bombay, 1843); the appendices not used.
+- `rationalrefutati00gorerich` — Goreh, *A Rational Refutation of the Hindu Philosophical Systems*,
+  tr. Fitz-Edward Hall (Calcutta, 1862); Hall's notes and the list of Sanskrit works not used.
+- `thehigherhinduis00slatuoft` — Slater, *The Higher Hinduism in Relation to Christianity* (Elliot
+  Stock, 2nd ed., 1903), with Barrows' introduction.
+- `lightofasialight00kell` — Kellogg, *The Light of Asia and the Light of the World* (Macmillan, 1885).
+- `theoldpathsorthe00mcauuoft` — McCaul, *The Old Paths* (1880 printing of the 2nd edition, 1846; first
+  published 1837).
+- `manualofchristia01williala` — Lukyn Williams, *A Manual of Christian Evidences for Jewish People*,
+  vol. I (SPCK, 1911).
+- `julianemperorcon0000king` — King, *Julian the Emperor* (Bohn, 1888): only Gregory Nazianzen's two
+  Invectives are used.
+- License: public domain (all published before 1931).
+
 ### Other beliefs, wave 3 — the Ethiopian Synaxarium (2026-12-14)
 
 `scripts/import-library-beliefs-b.py` (`build_synaxarium`), from **archive.org OCR**:

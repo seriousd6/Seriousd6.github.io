@@ -639,6 +639,34 @@ the next without a mark (Saeki's carried-over notes are set in longer lines and 
 way in a later pass).
 Budge's *Book of the Saints of the Ethiopian Church* was held for its own batch (below).
 
+**2026-12-14 — the Christian response layer, step 2 (the polemics) and the first classical works**
+
+| Answers | Work | Words |
+|---|---|---:|
+| Islam | Muir, *The Corân: Its Composition and Teaching* (1878) | 46,646 |
+| Zoroastrianism | Wilson, *The Parsi Religion* (1843) | 161,339 |
+| Hinduism | Goreh, *A Rational Refutation of the Hindu Philosophical Systems* (tr. Hall, 1862) | 74,546 |
+| Hinduism | Slater, *The Higher Hinduism in Relation to Christianity* (1903) | 88,945 |
+| Buddhism | Kellogg, *The Light of Asia and the Light of the World* (1885) | 96,750 |
+| Rabbinic Judaism | McCaul, *The Old Paths* (1837; 2nd ed. 1846) | 160,752 |
+| Rabbinic Judaism | Lukyn Williams, *Christian Evidences for Jewish People* I (1911) | 69,283 |
+| Julian's paganism | Gregory Nazianzen, *Invectives against Julian* (tr. King, 1888) | 36,632 |
+
+`scripts/import-library-polemics.py`, all archive.org OCR, reusing the batch B helpers. New in it: a
+filter that removes the Hebrew, Arabic and Sanskrit type the OCR reads as Latin letters (runs of
+tokens that are not English words, against a vocabulary taken from clean texts already in the
+library), the merging of paragraphs the page breaks cut, and footnotes recognised by their citations
+when the OCR lost their marks. Muir's Part II gets a sub-heading per sura passage (136). Each work is
+catalogued as apologetics with a `perspective` line. Not used: Wilson's appendices, Hall's notes to
+Goreh, Lukyn Williams vol. II (1919; not yet fetched), the rest of King's volume (Libanius, Julian).
+Known OCR faults left: some Hebrew remnants inside McCaul's paragraphs; Gregory's §§103–105 are not in
+the scan.
+
+Response notes added from works already in the library: Julian, *Against the Galileans* (Origen,
+Augustine, Gregory: 4 notes); Plato, *Apology, Phaedo, Timaeus* (Justin's *Second Apology* x,
+Augustine's *City of God* XI, XIII, XXII: 4); Plotinus (Augustine's *Confessions* VII and *City of
+God* X: 4).
+
 **2026-12-14 — the Christian response layer, step 1 (reader, script, pilot)**
 
 - Reader: a *Christian response* panel under *Perspective* (the Astro page and `lib-reader.js`),
