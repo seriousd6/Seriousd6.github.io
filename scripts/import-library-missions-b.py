@@ -80,8 +80,42 @@ WATSON = [
 ]
 
 
+# OCR slips in the passages the Christian-response notes on Paine quote (checked against the
+# sense of the sentence; where a word is lost and not certain, the notes quote around it).
+WATSON_FIXES = [
+    (r"\bbehig\b", "being"), (r"\bdevourcrs\b", "devourers"), (r"\bimnatural\b", "unnatural"),
+    (r"\bhisjrengeance\b", "his vengeance"), (r"\bJhat\b", "that"), (r"\bnivalidated\b", "invalidated"),
+    (r"veracity\s+m\s+one\s+point", "veracity in one point"), (r"\band\.\s+this\s+proof", "and this proof"),
+    (r"reality\s+of\s+faints", "reality of facts"), (r"\bmain\s+l\)art\b", "main part"),
+    (r"\bauthor\s+oi\s+it", "author of it"), (r"\btliiit\b", "that"), (r"\bMouses\b", "Moses"),
+    (r"Havre-dc-Grace", "Havre-de-Grace"), (r"\bIlavre-Marat", "Havre-Marat"), (r"\bwritino:", "writing"),
+    (r"\bCloses\s+would\s+have\s+been\s+the\s+wfetcii\b", "Moses would have been the wretch"),
+    (r"\bIiap\[\)iness\b", "happiness"), (r"\bto'all\b", "to all"), (r"\bag-es\b", "ages"),
+    (r"\bcondemninjj\b", "condemning"), (r"\[Moses\b", "Moses"), (r"\barc\s+calculated", "are calculated"),
+    (r"\bfin\s+his\s+abhorrence", "in his abhorrence"),
+    (r"\bnodisagreement\b", "no disagreement"), (r"\btlieni\b", "them"), (r"\btlierc\b", "there"),
+    (r"\bAfary\b", "Mary"), (r"\biivangel\[sts\b", "evangelists"),
+    (r"\bthey\s+I\s+were\s+owned", "they were owned"), (r"\barc\s+enumerated", "are enumerated"),
+    (r"\blie\s+was\s+ignorant", "He was ignorant"), (r"\bsuflfcient\b", "sufficient"),
+    (r"\bHe\s+Is\s+always\s+mentioned\s+in\s+the\s+third\s+ITcrson", "he is always mentioned in the third person"),
+    (r"\b1\s+did\s+not\s+think", "I did not think"), (r"\bac\s+count\b", "account"),
+    (r"\bcnj\)able\b", "capable"), (r"\bliavc\b", "have"), (r"\bhccn\b", "been"), (r"\bAverc\b", "were"),
+    (r"\bimpro\]\)able\b", "improbable"),
+    (r"\bprcvidence\b", "providence"), (r"concern-\s+Rep-to\s+Paine-\s+13\s+ing\b", "concerning"),
+    (r"\bmfetakcs\b", "mistakes"), (r"\bsul\)ject\b", "subject"), (r"—\s+iii\s+every", "— in every"),
+    (r"\buirfold\b", "unfold"), (r"\bcontemphitiou\b", "contemplation"), (r"\binsufliciency\b", "insufficiency"),
+    (r"\bI'ationally\b", "rationally"), (r"\bcomformable\b", "conformable"),
+    (r"\bdei\)ends\b", "depends"), (r"\bui\)on\b", "upon"), (r"\binexperiena\b", "inexperience"),
+    (r"\binexpcrioncc\b", "inexperience"), (r"\bviohition\b", "violation"), (r"\bpowcilul\b", "powerful"),
+    (r"\bwcx'e\b", "were"), (r"\bthis\s+bo\s+not\b", "this be not"), (r"\bpincijple\b", "principle"),
+    (r"\bviatter\b", "matter"), (r"\bdestntdion\b", "destruction"), (r"\bnmst\b", "must"),
+    (r"\bhumnn\b", "human"), (r"\bIje\b", "be"), (r"\bwliicli\b", "which"),
+    (r"\bin\s+other\s+ends,\s+it\s+is\s+plain", "in other words, it is plain"), (r"\beflfect\b", "effect"),
+]
+
+
 def build_watson(wid):
-    return build(wid, WATSON_FN, WATSON, (90, 7298))
+    return build(wid, WATSON_FN, WATSON, (90, 7298), fixes=WATSON_FIXES)
 
 
 # ── Friedrich Schleiermacher, On Religion: Speeches to Its Cultured Despisers, tr. John Oman

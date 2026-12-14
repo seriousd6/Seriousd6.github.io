@@ -1,7 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 4, batch B done: Menno Simons' *Complete Works*
+> Last updated: **2026-12-14** (library pass 4: the Christian response to wave 4's critics,
+> 52 passage notes and a response panel in Paine, Hume's *Dialogues*, Gibbon, Schleiermacher and
+> Harnack, every quotation checked word for word; answering works added: Watson's *Apology for
+> Christianity*, Newman's *Grammar of Assent*, Hodge's *Systematic Theology* vol. I; Paley's
+> *Natural Theology* re-imported, as the old file held the wrong book; 347 catalog entries).
+> Earlier the same day (library wave 4, batch B done: Menno Simons' *Complete Works*
 > (Funk 1871) and *The Fundamentals* (Torrey's 1917 four-volume edition, 90 articles); a new
 > tradition label, Evangelical; 344 catalog entries).
 > Earlier the same day (library wave 4, batch B: Coleridge's *Life and Letters of St.

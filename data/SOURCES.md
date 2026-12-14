@@ -503,6 +503,21 @@ running heads and page numbers removed):
   Moffatt (1908), vol. I (`scripts/import-library-missions.py`).
 - License: public domain (all published before 1931).
 
+### Pass 4 — the answering works (2026-12-14)
+
+`scripts/import-library-answers.py`:
+- archive.org OCR `twoapologiesonef00watsiala` — Watson, *An Apology for Christianity, in a Series of
+  Letters Addressed to Edward Gibbon* (1776), as reprinted in *Two Apologies* (London, 1816), with the
+  preface of 1791; footnotes not used.
+- archive.org OCR `b22036660` (Wellcome Collection) — Paley, *Natural Theology*, twelfth edition
+  (London: Faulder, 1809), all 27 chapters; footnotes and plates not used. Replaces an earlier file
+  under this id that held the wrong book.
+- **Project Gutenberg #34022** — Newman, *An Essay in Aid of a Grammar of Assent* (1870; text of the
+  1889 edition), with his closing Note.
+- **CCEL ThML** `hodge/theology1` — Hodge, *Systematic Theology*, vol. I (Scribner, 1872): the
+  Introduction and Part I.
+- License: public domain (all published before 1931).
+
 ### The Christian response layer — the polemics (2026-12-14)
 
 `scripts/import-library-polemics.py`, all from **archive.org OCR** (`<identifier>_djvu.txt`), cut at

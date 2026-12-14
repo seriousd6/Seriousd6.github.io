@@ -377,7 +377,7 @@ to treat them in depth.
 - Waves 1–4 are about 150 works. Roughly: wave 1 about 10 million words (Schaff and the NPNF
   histories dominate), waves 2–4 about 6–8 million together.
 - A non-Christian work (tradition `muslim`, `jewish`, `classical`) enters with its Christian
-  response file (§7.1); wave 4's critics (tradition `skeptic`, and the liberal theologians) get
+  response file (§7.1); wave 4's critics (tradition `skeptic`, and the liberal theologians) got
   theirs in pass 4 (§5, wave 4). After re-importing any work that has one, or any polemic it quotes, run
   `python -X utf8 scripts/build-christian-responses.py`; `validate-data.py` fails until the notes are back.
 
@@ -885,5 +885,22 @@ sub-headings. A shared helper (`fix_heads`) also restores paragraph tags the OCR
 paragraph opens with "[" or "|". Menno is tradition `anabaptist` with a `perspective` line on his
 celestial-flesh Christology; *The Fundamentals* is the first `evangelical` work, a new label on the
 library page, with a `perspective` line. Neither needs a response file: both are Christian works.
-Wave 4 is in, apart from the four held back above; pass 4 (the critics' response files) is next
-when David says.
+Wave 4 is in, apart from the four held back above.
+
+**Pass 4 done (2026-12-14).** The five critics now have response files, 52 passage notes in all:
+Paine 14 (Watson's *Apology for the Bible* letter by letter, Starkie on Hume's argument against
+miracles, Butler, Torrey on the four witnesses), Hume's *Dialogues* 11 (Paley point by point, Hodge
+on Hume's appeal to experience, Butler on objections from evil), Gibbon 11 (Watson's *Apology for
+Christianity*, Newman's *Grammar of Assent* ch. X on the five causes, Schaff on the martyrs),
+Schleiermacher 8 (Hodge on religion as feeling, on revelation, Scripture, miracle and immortality;
+Machen) and Harnack 8 (Machen, Orr, Warfield and Torrey in *The Fundamentals*, Hodge on miracles).
+Three answering works were added by `scripts/import-library-answers.py`: Watson's *Apology for
+Christianity* (1776; archive.org OCR of the 1816 reprint), Newman's *Grammar of Assent* (Gutenberg)
+and Hodge's *Systematic Theology* vol. I (CCEL; long chapters in parts). **A wrong-book fault found
+on the way:** `paley-natural-theology` held a translated German novel, not Paley; it is re-imported
+from the twelfth edition (London, 1809; Wellcome scan `b22036660`), all 27 chapters, Paley's
+footnotes left out (on that scan's small pages the footnote stripper takes the text after each page
+break for a note, so it is not used; every sub-heading the helper finds is a misread running head and
+goes). A check of every entry's description words against its text found no other wrong book. Watson's
+*Apology for the Bible* gained OCR fixes (`WATSON_FIXES`) where the notes quote it; where a word is lost
+and not certain, the notes quote around it with " … ". 347 catalog entries.

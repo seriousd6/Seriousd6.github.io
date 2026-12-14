@@ -132,9 +132,11 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Batch B is in; held back: Harnack vol. II
   (OCR garbles Book IV's headings, Greek and Latin), Erasmus' *Enchiridion* (OCR runs margin glosses into the lines),
   Hudson Taylor's *China's Spiritual Need* (scan mostly maps), Bartleman (no free scan found).
-- [ ] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for
-  Hume, Paine, Gibbon, Schleiermacher and Harnack's *What Is Christianity?*; much more work than the
-  earlier ones, so held until wave 4 is in (plan §5, wave 4).
+- [x] **Pass 4: the Christian response to wave 4's critics** (David, 2026-12-14): response files for
+  Hume (11 notes), Paine (14), Gibbon (11), Schleiermacher (8) and Harnack's *What Is Christianity?* (8);
+  answering works added: Watson's *Apology for Christianity* (to Gibbon), Newman's *Grammar of Assent*,
+  Hodge's *Systematic Theology* vol. I; Paley's *Natural Theology* re-imported (the old copy was the
+  wrong book) (plan §5, wave 4).
 - [ ] **Wave 5** (§5).
 
 ### Looping work — fills the Studies tool (`/studies/`)
