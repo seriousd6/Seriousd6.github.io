@@ -116,7 +116,8 @@ LANG_SYSTEM = """You write the "Original language" note for one section of a Bib
 Use ONLY words in the WORDS list (the section's own Hebrew/Greek words from the lexicon). Pick one to three that
 matter, write each transliteration exactly as listed, in <em>, and say what English loses. A word's meaning in
 this verse is the quoted English after "=" (e.g. "enemies", "name"); its root sense may explain it but is never
-its translation. Never supply a word from memory, no Strong's numbers, name no commentator or scholar.
+its translation. Never supply a word from memory, no Strong's numbers, name no commentator or scholar, and
+never write "a commentator" or "commentators".
 Write prose in <p>...</p>, 40-90 words. Example: "<p>Behind “my shepherd” stands <em>râʻâh</em>, a verb whose
 root sense is to tend: the shepherd's work is ongoing care, not a title.</p>"
 If the WORDS list is empty, write about the English rendering only, with no Hebrew or Greek."""
@@ -131,7 +132,8 @@ what historical commentators said. Rules:
 - Name NO commentator, scholar, church father or translator, ancient or modern. The commentators are
   credited elsewhere on the page. Where the synthesis reports different readings, present them as readings
   ("one reading takes...", "others hear...", "an older line of interpretation..."), never as a person's view.
-  Do not invent quotations.
+  The synthesis says "a commentator" where a name was removed: never write "a commentator" or "commentators"
+  yourself. Do not invent quotations.
 - Write in plain HTML paragraphs (<p>...</p>). Use <em> for Hebrew/Greek transliterations.
 - Every scripture reference must be written as a token: [[23:4]] for this psalm/chapter, or
   [[Isaiah 40:11]] / [[John 10:11]] for other books. Never write a bare reference like "John 10:11".
@@ -279,6 +281,8 @@ def bad_translits(html, allowed):
             out.append(em)
     return out
 
+PLACEHOLDER = re.compile(r'\b(?:[Aa] commentator|[Cc]ommentators)\b')
+
 def anonymize(syn, all_voices):
     """The synthesis with every commentator's name replaced by 'a commentator', so the model has the readings
     but no names to reach for (it named them anyway when it could see them)."""
@@ -356,6 +360,7 @@ def gen_chapter(args, book, ch, all_voices):
             # Jerome as the Vulgate's translator is history, not a commentator being cited
             blob = re.sub(r"Jerome(?:['\u2019]s)?\s+(?:Latin\s+)?Vulgate|Vulgate\W{0,3}(?:of|by)\s+Jerome", 'the Vulgate', blob)
             bad = [k for k in forbidden_keys if re.search(r'\b' + re.escape(k) + r'\b', blob)]
+            bad += PLACEHOLDER.findall(blob)[:1]          # the anonymizer's stand-in, copied into the prose
             notes = {}
             for x in r.get('verses') or []:
                 nums = re.findall(r'\d+', str(x.get('v')))   # "4", "[4]", "23:4", "v. 4" -> the last number
@@ -390,6 +395,7 @@ def gen_chapter(args, book, ch, all_voices):
                 if re.search(r'<(?!/?(?:p|em|strong)>)[A-Za-z/]', lh): why.append('stray tag')
                 why += [f'not listed: {x}' for x in bad_translits(lh, tr_ok)[:3]]
                 why += [f'names {x}' for x in forbidden_keys if re.search(r'\b' + re.escape(x) + r'\b', lh)][:2]
+                why += [f'wrote "{x}"' for x in PLACEHOLDER.findall(lh)[:1]]
                 if why:
                     print(f'    {book} {ch}:{k} lang retry {la + 1}: {why}')
                     continue
