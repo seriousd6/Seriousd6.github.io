@@ -57,3 +57,15 @@ credentials.*
 
 # Astro
 /.astro/
+
+# Bible texts: only versions approved for the public site (see tools/check-bible-versions.mjs)
+/data/bible/*/
+!/data/bible/KJV/
+!/data/bible/BSB/
+!/data/bible/WEB/
+!/data/bible/ASV/
+/data/bible-apocrypha/*/
+!/data/bible-apocrypha/DR/
+!/data/bible-apocrypha/WEB-CE/
+!/data/bible-apocrypha/KJV-APO/
+!/data/bible-apocrypha/BRENTON/
