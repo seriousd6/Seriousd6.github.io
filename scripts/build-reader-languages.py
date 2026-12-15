@@ -7,6 +7,7 @@ Book names are read from each translation's own USFM files (\\h or \\toc2), one 
 id under USFM_ROOT. NAMES below corrects typing slips and shortens very long titles to the usual
 short form. LABELS holds the reader's own words; the key is the English the reader prints.
 assets/js/reader-language.js reads the result.
+The headings over parallel passages come from reader-titles.json beside this script: {English: {lang: text}}.
 """
 import glob, json, os, re, sys, unicodedata
 
@@ -111,6 +112,7 @@ def main():
     assert len(books) == 66
     rows = [r.split('|') for r in LABELS.strip().splitlines()]
     for r in rows: assert len(r) == 17 and all(r), r[0]
+    titles = json.load(open(os.path.join(ROOT, 'scripts/reader-titles.json'), encoding='utf-8'))
     for i, lang in enumerate(ORDER):
         names = {}
         if SOURCES[lang]:
@@ -124,7 +126,8 @@ def main():
         names.update(NAMES.get(lang, {}))
         out = {b['id']: names[c] for b, c in zip(books, CODES)}
         assert len(set(out.values())) == 66, lang
-        json.dump({'lang': lang, 'books': out, 'ui': {r[0]: r[i + 1] for r in rows}},
+        json.dump({'lang': lang, 'books': out, 'ui': {r[0]: r[i + 1] for r in rows},
+                   'titles': {t: v[lang] for t, v in titles.items()}},
                   open(os.path.join(ROOT, 'data/languages', lang + '.json'), 'w', encoding='utf-8', newline='\n'),
                   ensure_ascii=False, indent=1)
         print(lang, len(out), 'books,', len(rows), 'labels')

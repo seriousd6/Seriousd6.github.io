@@ -19,7 +19,7 @@ var SKIP = 'script,style,textarea,.reader-result-group__text,.reader-compare-cel
   '#reader-ver-select,.reader-compare-ver-sel';
 // Labels that sit inside the verse text: connection cards open between the verses.
 var ALLOW = '.reader-echo-card__badge,.reader-echo-card__target,.reader-echo-card__read,.reader-echo-inline__head';
-var BLOCK = '.reader-nav-btn,.reader-echo-card__read,.reader-echo-inline__head,.bsw-note-textarea,' +
+var BLOCK = '.reader-synoptic-label-text,.reader-nav-btn,.reader-echo-card__read,.reader-echo-inline__head,.bsw-note-textarea,' +
    '.reader-result-group__title,.reader-sidebar__book,.reader-chapter-break__label,.reader-hint';
 var BARE_BOOK = '#reader-book-select,.reader-sidebar__book,.reader-result-group__title';
 var REF = /^([1-3]? ?[A-Z][A-Za-z ]*?)(?: (\d+(?::\d+)?(?:[-–]\d+(?::\d+)?)?))?$/;
@@ -87,7 +87,9 @@ function _visit(node) {
   if (!el) return;
   if (!el.closest(ALLOW) && (el.closest(SKIP) ||
       (!el.closest('.reader-hint') && el.closest('p,blockquote')))) return;   // prose stays as written
-  var out = _translate(s.replace(/\u00a0/g, ' ').replace(/ +/g, ' '), !!el.closest(BARE_BOOK));
+  // Headings over parallel passages have their own list, so "Crucifixion" is never taken for a label.
+  var out = el.matches('.reader-synoptic-label-text') ? (_pack.titles || {})[s]
+    : _translate(s.replace(/\u00a0/g, ' ').replace(/ +/g, ' '), !!el.closest(BARE_BOOK));
   if (!out) return;
   if (_pack.dir === 'rtl') out = out.replace(/[←→]/g, function (a) { return a === '←' ? '→' : '←'; });
   var now = en.replace(s, function () { return out; });
