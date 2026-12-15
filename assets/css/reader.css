@@ -15,7 +15,7 @@
 /* ── Page layout: reading text + optional notes panel ────── */
 .reader-layout {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   align-items: start;
 }
@@ -25,12 +25,12 @@
   .reader-main { grid-column: 1; grid-row: 1; }
   /* Notes panel open: add panel column */
   .reader-layout--notes-open {
-    grid-template-columns: 1fr 290px;
+    grid-template-columns: minmax(0, 1fr) 290px;
   }
   .reader-layout--notes-open .reader-xref-panel { grid-column: 2; grid-row: 1; }
 }
 @media (min-width: 1300px) {
-  .reader-layout--notes-open { grid-template-columns: 1fr 400px; }
+  .reader-layout--notes-open { grid-template-columns: minmax(0, 1fr) 400px; }
 }
 
 /* Chapter sidebar: hidden by default; shown when .reader-layout--with-sidebar is set */
@@ -38,10 +38,10 @@
 
 @media (min-width: 700px) {
   .reader-layout--with-sidebar {
-    grid-template-columns: 160px 1fr !important;
+    grid-template-columns: 160px minmax(0, 1fr) !important;
   }
   .reader-layout--with-sidebar.reader-layout--notes-open {
-    grid-template-columns: 160px 1fr 290px !important;
+    grid-template-columns: 160px minmax(0, 1fr) 290px !important;
   }
   .reader-layout--with-sidebar .reader-sidebar {
     display: block;
