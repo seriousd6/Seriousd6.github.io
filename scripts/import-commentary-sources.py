@@ -56,6 +56,35 @@ VOICES = {
                'ccel_books': {'psalms', 'isaiah', 'zechariah', 'malachi', '1timothy', '2timothy', 'titus'}},
 }
 
+# The Fathers: the scrape kept about 1,700 characters of each; the library holds the full texts
+# (data/library/html/<id>.html). Each maps a source slug to its voice and library works.
+LIBRARY = {
+    'augustine-psalms': ('Augustine of Hippo', ['augustine-expositions-psalms']),
+    'augustine-john': ('Augustine of Hippo', ['augustine-tractates-john']),
+    'augustine-1john': ('Augustine of Hippo', ['augustine-homilies-1john']),
+    'chrysostom-acts': ('John Chrysostom', ['chrysostom-homilies-acts']),
+    'chrysostom-corinthians': ('John Chrysostom', ['chrysostom-homilies-corinthians']),
+    'chrysostom-galatians-philemon': ('John Chrysostom', [
+        'chrysostom-commentary-galatians', 'chrysostom-homilies-ephesians', 'chrysostom-homilies-philippians',
+        'chrysostom-homilies-colossians', 'chrysostom-homilies-thessalonians',
+        'chrysostom-homilies-timothy-titus-philemon']),
+    'chrysostom-hebrews': ('John Chrysostom', ['chrysostom-homilies-hebrews']),
+    'chrysostom-john': ('John Chrysostom', ['chrysostom-homilies-john']),
+    'chrysostom-matthew': ('John Chrysostom', ['chrysostom-homilies-matthew']),
+    'chrysostom-romans': ('John Chrysostom', ['chrysostom-homilies-romans']),
+    'origen-john': ('Origen', ['origen-commentary-john']),
+    'origen-matthew': ('Origen', ['origen-commentary-matthew']),
+    'gregory-job': ('Gregory the Great', ['gregory-morals-job']),
+    'theodoret-epistles': ('Theodoret of Cyrrhus', ['theodoret-commentary-romans']),
+    'bede-revelation': ('Bede', ['bede-explanation-revelation']),
+    'victorinus-revelation': ('Victorinus of Pettau', ['victorinus-commentary-revelation']),
+    'basil-hexaemeron': ('Basil the Great', ['basil-hexaemeron']),
+    'cyril-luke': ('Cyril of Alexandria', ['cyril-commentary-luke']),
+    'tertullian-marcion': ('Tertullian', ['tertullian-against-marcion']),
+}
+for _slug, (_voice, _works) in LIBRARY.items():
+    VOICES[_slug] = {'voice': _voice, 'ccel_books': set(), 'library': _works}
+
 def kjv_counts(book):
     c = json.load(open(os.path.join(KJV, book + '.json'), encoding='utf-8'))['chapters']
     return [len(c[str(i)]) for i in range(1, len(c) + 1)]
@@ -240,12 +269,193 @@ def ccel(files, wanted):
         take(s[pos:])
     return out
 
+# ── library (the Fathers) ───────────────────────────────────────────────────
+def _book_names():
+    books = json.load(open(os.path.join(ROOT, 'data/bible/books.json'), encoding='utf-8'))
+    books = books if isinstance(books, list) else books.get('books', [])
+    names = {}
+    for b in books:
+        for n in [b['name']] + list(b.get('abbrevs', [])):
+            names[n.lower().rstrip('.')] = b['id']
+    names['psalm'] = 'psalms'
+    return names
+
+ROMAN = {'i': 1, 'v': 5, 'x': 10, 'l': 50, 'c': 100}
+def _roman(r):
+    n = 0
+    for a, b in zip(r, r[1:] + ' '):
+        n += -ROMAN[a] if ROMAN.get(b, 0) > ROMAN[a] else ROMAN[a]
+    return n
+
+def _heading_start(h, names, book):
+    """(book, ch, v) from a heading's text: "John 1:1-5", "John i. 1", "Psalm 23", "Revelation 4", or a bare
+    "2:21-24" in a work whose book is already known."""
+    for m in re.finditer(r'\b([1-3]?\s?[A-Z][a-z]+)\.?\s+(?:(\d+)(?::(\d+))?|([ivxlc]+)\.\s?(\d+))\b', h):
+        b = names.get(m.group(1).strip().lower())
+        if not b:
+            continue
+        if m.group(2):
+            return (b, int(m.group(2)), int(m.group(3) or 1))
+        return (b, _roman(m.group(4)), int(m.group(5)))
+    m = re.search(r'(?<![\d:])(\d{1,3}):(\d{1,3})\b', h)
+    if book and m:
+        return (book, int(m.group(1)), int(m.group(2)))
+    return None
+
+PARA = '\ue000'                                          # paragraph start, kept through clean()
+STOP = set('the and of to that in he unto a for is not be it his with shall ye i was which they them but have this all as by from are thou thee my me said'.split())
+
+def _words(t):
+    return [w for w in re.findall(r"[a-z]+", t.lower()) if w not in STOP]
+
+def _kjv(book):
+    return json.load(open(os.path.join(KJV, book + '.json'), encoding='utf-8'))['chapters']
+
+def _quote_verse(quote, kjv, frm, to):
+    """The verse in [frm, to) (each (ch, v)) that a quoted lemma gives, or None."""
+    q = _words(quote)[:8]                                 # its opening words: a lemma may run into the next verse
+    if len(q) < 3:
+        return None
+    best = None
+    c, v = frm
+    while (c, v) < to and str(c) in kjv:
+        verse = kjv[str(c)].get(str(v))
+        if verse is None:
+            c, v = c + 1, 1
+            continue
+        vw = set(_words(verse))
+        score = sum(1 for w in q if w in vw) / len(q)
+        if score >= 0.75 and (best is None or score > best[0]):
+            best = (score, c, v)
+        v += 1
+    return best and (best[1], best[2])
+
+def library(works):
+    """{book: {ch: {v: text}}} from library works. A section's start comes from its heading (a Bible link,
+    or "Psalm 23", "John i. 1", "Revelation 4", a bare "2:21" once the book is known). Inside a section the
+    verse moves on at: "Ver. 9." before the comment (Chrysostom); "(ver. 4)" after the quoted verse
+    (Augustine), the comment starting at that quotation; and a paragraph that opens by quoting a verse
+    between the current one and the next section's start (the homilies' lemmas). Verse numbers only move
+    forward; a marker back to verses 1-3 near a chapter's end starts the next chapter."""
+    names = _book_names()
+    out = {}
+    pre = re.compile(r'(?<![\w(])(?:Vers?(?:e|es)?|V)\.?\s?(\d+)(?:\s?[-\u2013,]\s?\d+)?\.(?=\s)')
+    post = re.compile(r'\((?:ver|verse|verses|vv?)\.?\s?(\d+)(?:\s?[-\u2013,]\s?\d+)?\)', re.I)
+    lemma = re.compile(PARA + r'\s*(?:\d+\.\s*)?\u201c([^\u201d]{8,300})')
+    italic = re.compile(PARA + r'\s*(?:\d+\.\s*)?([^.\u201c\ue000]{8,250}?) [.,;:]')   # a lemma once in italics
+    bare = re.compile(PARA + r'\s*(\d{1,3}):\s?(\d{1,3})\b')                    # "12:22-31. And He said..." (Cyril)
+    inline = re.compile(r'(?<![\w:])(\d{1,3})\.\s(?=[A-Z\u201c"])')        # "2. For the law of..." (checked)
+    for w in works:
+        s = open(os.path.join(ROOT, 'data/library/html', w + '.html'), encoding='utf-8').read()
+        s = re.sub(r'<aside\b.*?</aside>|<div class="(?:footnotes?|footer_note)".*?</div>', ' ', s, flags=re.S)
+        secs = []
+        book = None
+        for sec in re.split(r'<h2 class="lib-section__title">', s)[1:]:
+            head, _, body = sec.partition('</h2>')
+            m = re.search(r'data-ref="([^"]+?) (\d+):(\d+)"', head)
+            if m and m.group(1).lower() in names:
+                start = (names[m.group(1).lower()], int(m.group(2)), int(m.group(3)))
+            else:
+                start = _heading_start(html.unescape(re.sub(r'<[^>]+>', '', head)), names, book)
+            if start:
+                book = start[0]
+            secs.append((start, body))
+        book = ch = None
+        for i, (start, body) in enumerate(secs):
+            if start:
+                book, ch, v = start
+            elif book is None:
+                continue                                  # front matter before any passage
+            else:
+                v = None                                  # a heading without a passage: carry on
+            text = clean(re.sub(r'<p\b[^>]*>', '<p>' + PARA, body))
+            if not text.replace(PARA, '').strip():
+                continue
+            kjv = _kjv(book)
+            counts = [len(kjv[str(i)]) for i in range(1, len(kjv) + 1)]
+            mb = re.match(r'\s*(?:[^.\d]{0,120}\.\s*)?(\d{1,3}):\s?(\d{1,3})\b[^.]{0,40}\.', text.replace(PARA, ''))
+            if mb and 0 < int(mb.group(1)) <= len(counts):  # the body names its passage: it outranks the heading
+                ch, v = int(mb.group(1)), int(mb.group(2))
+            nxt = next((st for st, _ in secs[i + 1:] if st and st[0] == book and (st[1], st[2]) > (ch, v or 0)), None)
+            end = (nxt[1], nxt[2] + 1) if nxt else (ch + 2, 1)
+            cur_v = v if v is not None else (max((int(x) for x in out.get(book, {}).get(str(ch), {})), default=1))
+            cuts = []
+            for mm in pre.finditer(text):
+                cuts.append((mm.start(), 'n', int(mm.group(1))))
+            for mm in post.finditer(text):
+                q = text.rfind('“', max(0, mm.start() - 800), mm.start())
+                cuts.append((q if q >= 0 else mm.start(), 'n', int(mm.group(1))))
+            for mm in lemma.finditer(text):
+                cuts.append((mm.start(), 'q', mm.group(1)))
+            for mm in italic.finditer(text):
+                cuts.append((mm.start(), 'q', mm.group(1)))
+            for mm in bare.finditer(text):
+                cuts.append((mm.start(), 'r', (int(mm.group(1)), int(mm.group(2)))))
+            for mm in inline.finditer(text):
+                cuts.append((mm.start(), 'v', (int(mm.group(1)), text[mm.end():mm.end() + 400])))
+            cuts.sort(key=lambda c: c[0])
+            pieces = []; last = 0; pos_v = cur_v; pos_ch = ch
+            for at, kind, n in cuts:
+                if at < last:
+                    continue
+                if kind == 'r':                           # a passage named at a paragraph's start
+                    tc, tv = n
+                    if (tc, tv) <= (pos_ch, pos_v) or tc > len(counts) or tc > pos_ch + 1:
+                        continue
+                    pieces.append((pos_ch, pos_v, text[last:at])); last = at
+                    pos_ch, pos_v = tc, min(tv, counts[tc - 1])
+                    continue
+                if kind == 'v':                           # a verse number, if the verse follows it
+                    n, after = n
+                    if n > pos_v:
+                        tc, tv = pos_ch, n
+                    elif n <= 3 and pos_v >= counts[pos_ch - 1] - 3 and pos_ch < len(counts):
+                        tc, tv = pos_ch + 1, n
+                    else:
+                        continue
+                    verse = kjv.get(str(tc), {}).get(str(tv))
+                    if not verse or (tc, tv) >= end:
+                        continue
+                    vw = set(_words(verse)); aw = _words(after)[:8]
+                    if len(aw) < 3 or sum(1 for x in aw if x in vw) / len(aw) < 0.75:
+                        continue
+                    pieces.append((pos_ch, pos_v, text[last:at])); last = at
+                    pos_ch, pos_v = tc, tv
+                    continue
+                if kind == 'q':
+                    hit = _quote_verse(n, kjv, (pos_ch, pos_v + 1), end)
+                    if not hit:
+                        continue
+                    pieces.append((pos_ch, pos_v, text[last:at])); last = at
+                    pos_ch, pos_v = hit
+                    continue
+                pieces.append((pos_ch, pos_v, text[last:at])); last = at
+                if n > pos_v:
+                    pos_v = n
+                elif n < pos_v and n <= 3 and pos_v >= counts[pos_ch - 1] - 3 and pos_ch < len(counts):
+                    pos_ch, pos_v = pos_ch + 1, n
+            pieces.append((pos_ch, pos_v, text[last:]))
+            ch = pos_ch
+            for c, vv, t in pieces:
+                t = re.sub(r'\s+', ' ', t.replace(PARA, ' ')).strip()
+                if not t:
+                    continue
+                vv = min(vv, counts[c - 1])
+                d = out.setdefault(book, {}).setdefault(str(c), {})
+                d[str(vv)] = (d.get(str(vv), '') + ' ' + t).strip()
+    return out
+
 # ── merge into the catena ───────────────────────────────────────────────────
 def para(voice, text):
     return f'<p><strong>{voice}:</strong> {html.escape(text, quote=False)}</p>'
 
-def merge_chapter(cow_ch, voice, verses):
-    """cow_ch: {key: html}; verses: {v: text}. Returns the new dict and how many keys changed."""
+def _letters(t):
+    return re.sub(r'[^a-z]', '', html.unescape(re.sub(r'<[^>]+>', '', t)).lower())
+
+def merge_chapter(cow_ch, voice, verses, only=None):
+    """cow_ch: {key: html}; verses: {v: text}. Returns the new dict and how many keys changed.
+    only: openings (letters) of the old source's entries; when given, a paragraph under this voice name
+    is replaced only if it came from that source (the Catena Aurea also speaks as "Origen")."""
     keys = sorted((k for k in cow_ch if k.isdigit()), key=int)
     if not keys:
         return cow_ch, 0
@@ -259,8 +469,13 @@ def merge_chapter(cow_ch, voice, verses):
     for k in keys:
         old = cow_ch[k] if isinstance(cow_ch[k], str) else ''
         mine = gathered.get(k)
-        m = pat.search(old)
-        stripped = pat.sub('', old)
+        def ours(mm):
+            if only is None:
+                return True
+            body = _letters(re.sub(r'^<p><strong>[^<]*</strong>', '', mm.group(0)))[:60]
+            return any(body.startswith(o) or o.startswith(body) for o in only if o)
+        m = next((mm for mm in pat.finditer(old) if ours(mm)), None)
+        stripped = pat.sub(lambda mm: '' if ours(mm) else mm.group(0), old)
         if mine:
             p = para(voice, ' '.join(mine))
             if m:                                             # keep the voice where it stood
@@ -285,7 +500,10 @@ def main():
     ap.add_argument('--write', action='store_true')
     a = ap.parse_args()
     cfg = VOICES[a.slug]; voice = cfg['voice']
-    data = (tdavid if cfg.get('reader') == 'tdavid' else sword)(a.sword) if a.sword else {}
+    if cfg.get('library'):
+        data = library(cfg['library'])
+    else:
+        data = (tdavid if cfg.get('reader') == 'tdavid' else sword)(a.sword) if a.sword else {}
     if a.ccel and cfg['ccel_books']:
         extra = ccel(glob.glob(os.path.join(a.ccel, '*.xml')), cfg['ccel_books'])
         for b in cfg['ccel_books']:
@@ -300,6 +518,11 @@ def main():
         oldsize = len(json.dumps(old, ensure_ascii=False))
         src = {ch: {v: [{'f': voice, 'html': t}] for v, t in sorted(vs.items(), key=lambda x: int(x[0]))}
                for ch, vs in sorted(data[b].items(), key=lambda x: int(x[0]))}
+        if cfg.get('library'):                    # a chapter the new reading misses keeps its old excerpt
+            kept = {ch: old[ch] for ch in old if ch not in src}
+            if kept:
+                print(f'  {b}: keeping old excerpts for chapters {sorted(kept, key=int)}')
+                src = dict(sorted({**src, **kept}.items(), key=lambda x: int(x[0])))
         newsize = len(json.dumps(src, ensure_ascii=False))
         total_old += oldsize; total_new += newsize
         nch = len(kjv_counts(b))
@@ -308,12 +531,16 @@ def main():
             os.makedirs(os.path.dirname(sp), exist_ok=True)
             with open(sp, 'w', encoding='utf-8', newline='\n') as fh:
                 json.dump(src, fh, ensure_ascii=False, separators=(',', ':'))
-        for ch, vs in data[b].items():
+        for ch in set(data[b]):
+            vs = data[b].get(ch, {})
             cp = os.path.join(COW, b, f'{ch}.json')
             if not os.path.exists(cp):
                 continue
             cow_ch = json.load(open(cp, encoding='utf-8'))
-            new, n = merge_chapter(cow_ch, voice, vs)
+            only = None
+            if cfg.get('library'):
+                only = {_letters(e['html'])[:60] for es in (old.get(ch) or {}).values() for e in es}
+            new, n = merge_chapter(cow_ch, voice, vs, only)
             if n:
                 changed_keys += n; files += 1
                 if a.write:
