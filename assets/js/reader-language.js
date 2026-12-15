@@ -91,7 +91,9 @@ function _visit(node) {
   var out = el.matches('.reader-synoptic-label-text') ? (_pack.titles || {})[s]
     : _translate(s.replace(/\u00a0/g, ' ').replace(/ +/g, ' '), !!el.closest(BARE_BOOK));
   if (!out) return;
-  if (_pack.dir === 'rtl') out = out.replace(/[←→]/g, function (a) { return a === '←' ? '→' : '←'; });
+  if (_pack.dir === 'rtl') out = out
+    .replace(/\d+:\d+[-–]\d+(?::\d+)?/g, '\u2066$&\u2069')   // keep "22:14–20" in that order
+    .replace(/[←→]/g, function (a) { return a === '←' ? '→' : '←'; });
   var now = en.replace(s, function () { return out; });
   _done.set(node, { en: en, now: now });
   node.nodeValue = now;
