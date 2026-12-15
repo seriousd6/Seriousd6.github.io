@@ -2,65 +2,116 @@
  "1": {
   "voices": [
    "Augustine",
+   "Augustine of Hippo",
    "John Calvin",
    "Charles Ellicott",
-   "Robertson",
+   "A.T. Robertson",
    "John Gill",
-   "Lightfoot",
+   "John Lightfoot",
    "Albert Barnes",
    "John Wesley",
    "Matthew Henry",
-   "Chrysostom"
+   "Chrysostom",
+   "John Chrysostom",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine supplies the interval John omits, the contention over which was greater, the warning to Peter, and the hymn before they went out."
+    "summary": "Augustine supplies the interval John omits, argues that the band was a cohort of soldiers lent by the governor, finds in the lanterns the day hidden in the flesh and hunted by darkness, and says Christ allowed the arrest because it was what he came to do."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds the omissions deliberate, John's purpose being to collect what the others passed over, and shows that the brook's name turns on which reading is preferred."
+    "summary": "Calvin holds the omissions deliberate and shows that the brook's name turns on which reading is preferred; Gill reckons the band far larger than a convenient detachment and sees in David crossing the black brook a type of Christ going to meet his father's wrath."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott calls it the winter torrent and the Niger of Judaea; Robertson takes the derivation Lightfoot rejected, brook of the cedars, and notes it was always dry save after heavy rain; Barnes describes a stream swollen by rain or snow."
+    "summary": "Ellicott calls the torrent the Niger of that country; Robertson takes the brook of the cedars; Vincent allows that rendering and takes the band for the Roman garrison; Barnes guesses the garden a wealthy friend's; Lightfoot prefers blackness and calls it the city's sewer; Jamieson, Fausset and Brown say Jesus went to the place where Judas would look for him, like a lamb to the slaughter."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Lightfoot warns against deriving the brook from cedars, prefers blackness from its muddied waters, and delivers the verdict that it was rather the city's common sewer than a brook; Henry marks the moonlight of a full-moon passover."
+    "summary": "Poole takes the band as a detachment of the temple guard, not a Roman cohort; Henry marks the full moon and reads the going forth as valour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads the name as a dark shady valley and supplies a tactical reason for the private garden, that the people might not attempt a tumultuous rescue; Clarke places the route eastward of the city."
+    "summary": "Wesley reads the name as darkness and supplies a tactical reason for the private garden, that the people might not attempt a tumultuous rescue."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom presses that Christ went to the Passion willingly, crossing the ravine at midnight and hastening to a place the traitor knew, so lessening the labour of those who plotted against him."
+    "summary": "Chrysostom presses that Christ went to the Passion willingly, since Jesus habitually passed the night outdoors, the place was known, and earlier attempts to seize him had failed."
    }
   ],
   "debates": [
-   "Whether the brook's name comes from cedars or from blackness, Lightfoot, Ellicott and Wesley taking blackness while Robertson renders it brook of the cedars, with Calvin showing the question turns on a disputed reading.",
-   "What this Evangelist's omissions signify, Augustine filling them in from the others, Calvin making them deliberate selection, and Ellicott noting the agony is placed in the narrative without being told."
+   {
+    "question": "Whether the band that came to take him was Roman or Jewish",
+    "sides": [
+     {
+      "position": "A convenient detachment of the temple guard, not a Roman cohort",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "A Roman cohort lent by the governor, with the officers as temple police",
+      "holders": [
+       "Augustine",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether the brook's name means cedars or blackness",
+    "sides": [
+     {
+      "position": "Blackness, from its muddied waters",
+      "holders": [
+       "Lightfoot",
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Of the cedars",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley alone gives a tactical motive for the garden, that a private place would keep the people from attempting a rescue in the first sallies of their zeal."
+   {
+    "voice": "Gill",
+    "note": "Alone he reads the black brook as an emblem of the world and David's flight from Absalom as a type of Christ's going to meet his father's wrath."
+   },
+   {
+    "voice": "Wesley",
+    "note": "Alone he gives a tactical motive for the garden, that a private place would keep the people from attempting a rescue."
+   }
   ],
   "themes": [
    "over the brook Cedron",
    "the garden not his own",
+   "the band and the lanterns",
    "the willingness of the Passion",
    "what the Evangelist omits"
   ],
+  "range": "1-3",
+  "pericope_label": "Over the brook Cedron to the garden: Judas with a band of men",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -79,46 +130,125 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.05
+    "expansion": 0.04
    }
-  },
-  "range": "1-3",
-  "pericope_label": "Over the brook Cedron to the garden: Judas with a band of men"
+  }
  },
  "4": {
   "voices": [
+   "John Chrysostom",
    "Charles Ellicott",
-   "Robertson",
+   "A.T. Robertson",
    "Adam Clarke",
    "John Gill",
    "John Calvin",
    "Albert Barnes",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott denies any miracle was needed, finding the recoil in the majesty of his person and the unutterable name, and is candidly critical of the inexact quotation; Barnes objects that supposing a miracle detracts from the scene's moral sublimity; Robertson reports Burkitt's rendering."
+    "summary": "Ellicott denies any miracle was needed, finding the recoil in the majesty of his person and the unutterable name, and is candidly critical of the inexact quotation; Barnes objects that supposing a miracle detracts from the scene's moral sublimity; Jamieson, Fausset and Brown call it the effulgence of his majesty and see in the quotation the Evangelist's care for the form of his Lord's words."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads a deliberate display of infinite power, the breath of his mouth striking them to the earth, and hears authority rather than entreaty in the word about the disciples; Wesley finds the same power in their not seizing Peter."
+    "summary": "Clarke reads a deliberate display of infinite power and hears authority in the word about the disciples; Wesley finds the same power in their not seizing Peter."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill supposes their eyes were holden so that they could not see who stood before them, and Calvin makes the evidential point that wine drawn from vessels filled with water leaves no room for suspicion."
+    "summary": "Gill supposes their eyes were holden, finds a foretaste of the great day in the fall, and reads the loss of none as the keeping of the apostles while he was with them; Calvin has them laid low as by a thunderbolt and fiercely condemns their hardness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole puts the kiss of Judas before Jesus came forward and takes the saying that he lost none primarily of temporal death."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads invincible power in their failure to recognise him, and takes the loss that Christ meant to be eternal loss."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the loss as eternal, since the disciples had not yet believed and so would have been lost had they died then."
    }
   ],
   "debates": [
-   "Where the kiss of Judas belongs, Ellicott placing it between the going forth and the question, Tatian before the verse, and some harmonists after the words about the disciples.",
-   "What made them fall backward, Clarke and Calvin reading a display of power where Barnes and Ellicott deny any miracle, Barnes holding that to suppose one greatly detracts from the moral sublimity of the scene.",
-   "What the second clause of the question means, Robertson reporting Burkitt's what is it to us, which turns a rebuff into a shared concern."
+   {
+    "question": "What made them fall backward",
+    "sides": [
+     {
+      "position": "A display of divine power",
+      "holders": [
+       "Clarke",
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "No miracle, only his majesty, the frankness of the address and their consciences",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What loss the saying that he lost none means",
+    "sides": [
+     {
+      "position": "Eternal loss",
+      "holders": [
+       "Chrysostom",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Primarily temporal death",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Only his keeping of them while he was with them",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where the kiss of Judas belongs",
+    "sides": [
+     {
+      "position": "Before Jesus came forward",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Between the going forth and the question",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott observes that the fulfilment quoted is not verbally accurate though the Evangelist had recorded the words himself a few verses earlier, and applies to a temporal danger what was spoken of a spiritual one."
+   {
+    "voice": "Ellicott",
+    "note": "He observes that the fulfilment quoted is not verbally accurate and applies to a temporal danger what was spoken of a spiritual one."
+   }
   ],
   "themes": [
    "whom seek ye",
@@ -126,843 +256,12 @@
    "let these go their way",
    "the saying fulfilled"
   ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  },
   "range": "4-9",
   "pericope_label": "Whom seek ye? I am he; and they went backward and fell to the ground",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "10": {
-  "voices": [
-   "Chrysostom",
-   "Theophylact",
-   "John Gill",
-   "Robertson",
-   "Lightfoot",
-   "John Calvin",
-   "Adam Clarke",
-   "Albert Barnes",
-   "John Wesley",
-   "Charles Ellicott",
-   "Augustine"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom half excuses the blow, since Peter was avenging his Master and not himself, and reads impetuosity in a stroke aimed at the head; Theophylact suggests the sword had been brought for the paschal lamb."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill offers the Galilean travelling custom for the sword and warns that so imprudent an act risked the lives of all the disciples; Calvin calls the zeal foolish and grounds the rebuke in the limits of private authority."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes it was unlawful to carry a weapon on a feast day and accounts for the lost ear by the man swerving; Ellicott finds the cup the only occurrence of that imagery in this Gospel and hears an echo of the Gethsemane prayer; Barnes dates the naming prudentially."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot turns aside to the servant's name, common among the Jews and borne later by Porphyrius and his father."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supposes Peter designed to cleave the skull and that God turned the stroke aside to make room for the healing, and glosses the cup as the lot of life; Wesley reasons that the earlier Evangelists could not safely name him."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine turns the binding into paradox, that they bound him by whom they ought to have wished to be loosed, and that some of them may afterwards have been freed by him."
-   }
-  ],
-  "debates": [
-   "How Peter came to be carrying a sword, Chrysostom guessing foresight, Theophylact the paschal lamb's knife, Gill the Galilean road custom, and Robertson alarm at his Master's warnings, against the rule that forbade weapons on the feast.",
-   "Whether the stroke deserves excuse, Chrysostom half defending it as vengeance taken for his Master rather than himself, where Calvin calls it zeal without calling and severely blamed.",
-   "Why only an ear was lost, Chrysostom reading impetuosity, Clarke a stroke providentially deflected to make room for the healing, and Robertson the man swerving to his left."
-  ],
-  "outliers": [
-   "Barnes, Clarke, Wesley and Robertson agree unanimously on a prudential dating argument, that the earlier Gospels suppressed both names because Peter and Malchus were still living."
-  ],
-  "themes": [
-   "Peter's sword",
-   "the right ear of Malchus",
-   "put up thy sword",
-   "the cup the Father gave"
-  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  },
-  "range": "10-12",
-  "pericope_label": "Peter drew his sword: put up thy sword into the sheath",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "13": {
-  "voices": [
-   "Augustine",
-   "Albert Barnes",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Lightfoot",
-   "Adam Clarke",
-   "Chrysostom",
-   "Robertson",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine notes the Evangelists do not agree on where to place Peter's temptation, and will not decide hastily who the other disciple was."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the identification of the other disciple probable but refuses to treat it as necessary and floats the Evangelist's brother James; Robertson reports from Sanday that the account reads as told from the servants' hall; Barnes thinks it probably John."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill explains the sagan's office as supplying the deficiencies of high priests sometimes weak and unlearned, and Calvin corrects the error that the priesthood was annual, the Law making it lifelong until Roman governors sold and deposed at pleasure."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke thinks Annas chief of the Sanhedrin, notes a Vienna manuscript inserting the later verse at this point, and sharpens the prejudgment into irony, that Christ must not be tried by the rules of justice or he could not have died; Wesley urges Annas's age and experience."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Lightfoot reports the proposal that a later verse belongs here and documents the versions on both sides; Henry marks the route, led as a lamb and through the sheep-gate."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom has no doubt it is the Evangelist, who omits his name from humility while showing he was inside the hall and could report more surely than the others."
-   }
-  ],
-  "debates": [
-   "Who the other disciple was, Chrysostom and Robertson certain of the Evangelist, Augustine and Barnes thinking it probable, Ellicott floating his brother James, and Clarke and Calvin rejecting the identification on the ground that a Galilean fisherman could have no intimacy with a proud high priest.",
-   "Why Annas was visited first, answered variously from the family tie, from the convenience of the house, from his seniority and experience, and from his standing in the council.",
-   "Whether the order of the narrative needs repair, Lightfoot and Clarke both reporting the transposition of a later verse to this place, with versions and a manuscript divided."
-  ],
-  "outliers": [
-   "Calvin concludes the other disciple was not one of the twelve at all but a disciple in the wider sense, having embraced the doctrine of the Son of God."
-  ],
-  "themes": [
-   "led to Annas first",
-   "the high priesthood that year",
-   "the other disciple",
-   "Peter following afar off"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  },
-  "range": "13-15",
-  "pericope_label": "They led him away to Annas first, father in law to Caiaphas"
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Robertson",
-   "John Wesley",
-   "John Calvin",
-   "Lightfoot"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the difficulty of entry as a providential hint Peter should have taken, since he stood now at the door of temptation; Calvin takes the occasion to show that all the strength appearing in men is smoke driven away by a breath."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott explains the terror by Peter's knowledge that he had wounded a servant of this very household, and notes that standing aloof would only have drawn attention; Robertson finds the invitation to deny in the grammar of the question."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke assembles ancient testimony that women served as porters, from the Greek and Latin versions through Aristophanes, Euripides and Plautus, then admits he cannot conceive why; Wesley judges the maid had no design to hurt him."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot answers the objection that the season was warm from a traveller's firsthand report of heavy dews making the nights cold, and adds the canon that the year is not intercalated for frost."
-   }
-  ],
-  "debates": [
-   "Why so mild a question frightened him, Ellicott pointing to the wound he had just inflicted on this household's servant and Robertson to a question framed to expect the answer no."
-  ],
-  "outliers": [
-   "Clarke marshals four ancient authorities that women kept doors and then concedes he cannot conceive why they were preferred for the office, only that the usage was common to all ancient nations."
-  ],
-  "themes": [
-   "Peter at the door",
-   "the portress",
-   "the first denial",
-   "the fire of coals"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  },
-  "range": "16-18",
-  "pericope_label": "Art not thou also one of this man’s disciples? He said, I am not",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "19": {
-  "voices": [
-   "Chrysostom",
-   "Albert Barnes",
-   "Theophylact",
-   "John Calvin",
-   "Alcuin",
-   "John Gill",
-   "Robertson",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Lightfoot",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom holds they asked after the disciples because they could bring no charge, hoping to show a dangerous faction; Theophylact makes the enquiry after doctrine a search for enmity to Moses."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the questions a search for technical evidence in Christ's own words; Robertson takes it for Annas's preliminary hearing; Barnes argues from how conspirators actually behave."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill explains the silence about the disciples, since if the doctrine was good it could be no fault to have taught it, and notes the prisoner was not obliged to accuse himself; Calvin defends those who expound the word in private when tyranny forbids it publicly."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Alcuin says plainly he did not ask in order to learn the truth but to find a charge on which to hand him to the Roman governor."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke cites the Talmud to show the trial illegal on three counts and argues from the word for world that this Evangelist means the Jewish people only; Wesley parses the reply into manner, time and place."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot enumerates the procedural duties neglected, whether defence witnesses were heard first, whether the testimony was sifted, whether the witnesses were admonished to speak truth."
-   }
-  ],
-  "debates": [
-   "Which charge the questioning aimed at, Chrysostom and Barnes reading sedition against Caesar where Theophylact and Calvin read enmity to Moses and the Law.",
-   "Whose examination this was, Gill taking it for Caiaphas, Robertson for a preliminary hearing before Annas, and Ellicott splitting the difference between the title and the place."
-  ],
-  "outliers": [
-   "Calvin corrects a misuse of the verse, that it cannot condemn those who expound God's word in private rooms when tyranny forbids public teaching, and reconciles it with the command to proclaim from the house-tops by distinguishing substance from form."
-  ],
-  "themes": [
-   "the question of doctrine",
-   "the illegality of a night trial",
-   "I spake openly to the world",
-   "ask them which heard me"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  },
-  "range": "19-21",
-  "pericope_label": "I spake openly to the world: ask them which heard me"
- },
- "22": {
-  "voices": [
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Robertson",
-   "Augustine",
-   "Theophylact",
-   "Adam Clarke",
-   "John Calvin",
-   "John Gill",
-   "Alcuin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott argues from the Acts that such a blow was ordered by the high priest himself, so that one struck without authority proves no judicial body was sitting, and refuses the pluperfect as doing violence to language; Robertson agrees the tense is a plain aorist; Barnes finds the Greek undecided between hand and rod."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine takes the officer's words as proof that Annas held the title, since this happened before the sending to Caiaphas; Alcuin reads the blow as fulfilling the prophecy of giving the cheek to the smiters."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact supplies the officer's motive, that he wished to clear himself and show he was not among those who admired the prisoner."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke urges that a prisoner before condemnation is under the special protection of justice and agrees the verse belongs earlier as a recapitulation; Wesley takes it the same way."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notices that neither the high priest nor any of the council took the least notice of the blow; Calvin renders the last verse as a pluperfect and reads it as a parenthesis, admitting the tense has misled many."
-   }
-  ],
-  "debates": [
-   "Whether the blow was struck with the hand or a rod, Barnes finding the Greek undetermined, Ellicott tracing the word from rod to slap, and Robertson inclining to the open hand as more insulting.",
-   "Whether Christ broke his own rule about the other cheek, Barnes limiting the precept to private matters, Calvin distinguishing patient endurance from silence, Robertson conceding he did not turn it, and Alcuin removing the difficulty by reading the blow as prophecy fulfilled.",
-   "How the last verse is to be construed, Calvin, Clarke and Wesley taking a pluperfect and a parenthesis where Ellicott and Robertson insist on the aorist and say the expedient does violence to language."
-  ],
-  "outliers": [
-   "Ellicott's argument that an unauthorised blow proves this no legal trial, since the Acts show such a penalty was ordered by the high priest himself."
-  ],
-  "themes": [
-   "answerest thou the high priest so",
-   "bear witness of the evil",
-   "the other cheek",
-   "sent bound to Caiaphas"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  },
-  "range": "22-24",
-  "pericope_label": "Answerest thou the high priest so? and Annas sent him bound to Caiaphas",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "25": {
-  "voices": [
-   "Augustine",
-   "Adam Clarke",
-   "Robertson",
-   "John Gill",
-   "Charles Ellicott",
-   "Chrysostom",
-   "John Calvin",
-   "Bede"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine places all three denials in the house of Annas and reconciles this Gospel with Matthew by a reconstruction of Peter's movements; Bede reads the whole scene allegorically."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke builds a stage-by-stage reconstruction of the three denials with their places and hours, setting the whole in the house of Caiaphas."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reasons from the kinsman's silence about the wound that he must have seen Peter before the blow was struck; Robertson doubts any clear parallel can be drawn between the four accounts and notes the grammar of this question expects a yes."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill prices the penalty Peter feared, four hundred pence for plucking a man's ears, which he computes at twelve pounds ten shillings, and finds the warning in the fire he had sought for his body; Calvin traces the progress of sin from a small fault to habit to a sleeping conscience."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom finds the once fervid disciple grown too torpid to stir as his Master was led away, which shows how weak man's nature is when God withdraws."
-   }
-  ],
-  "debates": [
-   "Whether the four accounts of the denials can be harmonised at all, Augustine and Clarke each offering a reconstruction, and in different houses, while Robertson holds no clear parallel can be drawn since several people probably joined in each time."
-  ],
-  "outliers": [
-   "Bede alone allegorises, the two denials standing for those who denied Christ's divinity before the Passion and after the resurrection, the crowings for his rising and the general resurrection, the maids for lust and carnal delight.",
-   "Calvin finds the turning point not in the cock but in the look, holding that once a man begins to fall no voice, no sign and no warning will recover him until the Lord casts his eyes upon him."
-  ],
-  "themes": [
-   "the second denial",
-   "the kinsman of Malchus",
-   "cursing and swearing",
-   "the cock crew"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  },
-  "range": "25-27",
-  "pericope_label": "Did not I see thee in the garden with him? And immediately the cock crew"
- },
- "28": {
-  "voices": [
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Augustine",
-   "Bede",
-   "Robertson",
-   "Charles Ellicott",
-   "John Wesley",
-   "Lightfoot",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry finds four motives for going to Pilate, a death that looked legal, a death that was safe from tumult, a death of the utmost shame, and the odium falling elsewhere; Lightfoot resolves the passover difficulty by the Chagigah."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott counts seven renderings our translators gave the one word for the praetorium and places the hour between cock-crowing and sunrise; Robertson weighs Herod's palace against the Castle of Antonia; Barnes supplies the legal ground that the council could not execute its own sentence."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the Evangelist's omissions on the view that his is properly a supplementary Gospel, and reports the solution that the word covers the festival's other sacrifices; Wesley alone grounds the defilement in unpurged leaven."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine offers two ways to reconcile the leading to Caiaphas with the leading to the governor's residence, and asks why the leading to Caiaphas came so late; Bede derives the word from the praetor who issued decrees."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has the whole council lead him bound from one house to the other; Calvin commends the scruple so far as it obeyed the Law before naming the two heinous faults, and notes their bellows had been at work through the city though the trial was before daybreak."
-   }
-  ],
-  "debates": [
-   "Why they would not enter, Barnes and Clarke taking the touch of a Gentile for a legal defilement where Wesley grounds it in a house unpurged from leaven.",
-   "What passover was still to be eaten, Lightfoot arguing that the lamb was never transferred from the evening of the fourteenth and that the word here means the Chagigah from the herd, a solution Clarke reports as held by some.",
-   "Where the praetorium stood, Robertson weighing Herod's palace on the western hill against the Castle of Antonia north of the temple."
-  ],
-  "outliers": [
-   "Barnes finds nowhere among men such another instance of petty regard for ceremony joined to malice, where Calvin first commends the obedience and only then condemns the faults."
-  ],
-  "themes": [
-   "led to the judgment hall",
-   "lest they should be defiled",
-   "that they might eat the passover",
-   "what accusation bring ye"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  },
-  "range": "28-30",
-  "pericope_label": "They led him to the hall of judgment: what accusation bring ye?",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "31": {
-  "voices": [
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Lightfoot",
-   "Albert Barnes",
-   "John Gill",
-   "John Calvin",
-   "Robertson",
-   "Theophylact",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke dates the loss of capital power to the deposition of Archelaus and adds the refinement that it may have been withdrawn only in affairs of state; Wesley puts the loss in that very year and draws from it that the sceptre had departed from Judah."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott dates the loss to about A.D. 6 or 7, names the Roman charge as treason rather than blasphemy, and puts their answer at its sharpest; Robertson reads a shrewd manoeuvre that extracted the admission; Barnes argues they had no right to crucify even granting a right to kill."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry answers for the kingdom that it is not worldly but set up in hearts and consciences, with spiritual riches and weapons, opposing no kingdom but that of sin."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill leaves open whether Pilate spoke ironically or in indignation at being asked to condemn a man without knowing the charge; Calvin lifts the history above its agents to the eternal purpose of God, in which our own condemnation is blotted out."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact explains the withdrawal indoors as a wish to examine him away from the crowd, suspecting him innocent, and reads the counter-question as exposing a blind inquiry."
-   }
-  ],
-  "debates": [
-   "When the Jews lost the power of life and death, Wesley placing it in that very year, Clarke and Ellicott at the deposition of Archelaus some fifty years before the destruction, and Lightfoot above forty years before it.",
-   "Whether Pilate's offer was ironical or a legal manoeuvre, Calvin and Lightfoot reading irony where Ellicott and Robertson read a shrewd move that drew out their real purpose."
-  ],
-  "outliers": [
-   "Clarke's refinement that capital power may have been withdrawn only in affairs of state while left to them in matters wholly ecclesiastical.",
-   "Ellicott's formulation that their words verbally surrender the power of life and death while in reality claiming it, treating the procurator as their executioner."
-  ],
-  "themes": [
-   "judge him by your own law",
-   "it is not lawful for us",
-   "the manner of his death foretold",
-   "art thou the King of the Jews"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.12
-   }
-  },
-  "range": "31-33",
-  "pericope_label": "That the saying might be fulfilled: Art thou the King of the Jews?"
- },
- "34": {
-  "voices": [
-   "Charles Ellicott",
-   "Albert Barnes",
-   "John Gill",
-   "Adam Clarke",
-   "Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the counter-question as separating the political sense of the title from the theocratic, and qualifies that not of this world describes the kingdom's nature and origin and not its extent; Barnes sets out the counterfactual of an armed kingdom; Robertson wonders whether the legions of angels were in view."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill hears derision in the retort from a man who was no Jew by birth or religion, and distinguishes the mediatorial kingdom meant here from Christ's natural and universal rule as Creator."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke supplies from Eusebius a later echo of these words, the relatives of our Lord brought before Domitian and answering that the kingdom was altogether heavenly and would not appear until the end of the world."
-   }
-  ],
-  "debates": [
-   "What the counter-question does, Ellicott making it separate two senses of one title while Barnes reads a procedural demand for a just trial and Robertson leaves it open between sincere inquiry and a trap.",
-   "How the retort is to be heard, Gill, Ellicott and Robertson all finding scorn in it where Barnes alone takes it as a claim to judge impartially."
-  ],
-  "outliers": [
-   "Clarke's citation of Eusebius, that the Lord's own relatives were interrogated by Domitian about the nature of this kingdom and answered in the words of this verse."
-  ],
-  "themes": [
-   "sayest thou this of thyself",
-   "am I a Jew",
-   "my kingdom is not of this world",
-   "then would my servants fight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  },
-  "range": "34-36",
-  "pericope_label": "My kingdom is not of this world: else would my servants fight",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "37": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "Robertson",
-   "Charles Ellicott",
-   "John Wesley",
-   "Augustine",
-   "Chrysostom",
-   "Alcuin",
-   "Lightfoot",
-   "John Gill",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott catalogues the readings of the question, quotes Bacon, and rejects them all for irritation at the want of a formal accusation; Robertson calls it a sneer betraying ignorance of truth before Truth incarnate and notes the name means son of a father; Barnes thinks it asked in contempt."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke allows mockery or mere indifference, reports the reading that makes Barabbas a captain of banditti, and confesses he finds Pilate's character hard to read; Wesley notes the birth spoken of is the human one."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine reads the departure kindly, that Pilate did not wait because he had remembered the custom and feared to lose a chance of saving him; Alcuin says he did not hear the reply because he was unworthy."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom notices the generous form the offer took, Pilate acquitting him first and then asking his release as a favour, which was more than he needed to do."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot makes the question no philosophical one but a demand to resolve a riddle, how a poor wretch can claim a kingdom and deny it is of this world."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the question as asking after the truth Christ had spoken of, and supposes the custom no law but a usage the governors had introduced to ingratiate themselves; Calvin explains the offer as Pilate's middle path and finds providence in the choice falling the other way."
-   }
-  ],
-  "debates": [
-   "What the question about truth means, Barnes and Robertson hearing contempt and a sneer, Clarke mockery or indifference, Augustine and Chrysostom a man hurrying away to save the prisoner, Alcuin unworthiness to hear, Lightfoot a demand to resolve a riddle, and Ellicott irritation at the want of a formal accusation.",
-   "What the clause about his birth asserts, Ellicott objecting that one Greek phrase was rendered by two English ones and that both point to the bearing of witness, with Barnes denying he was born to reign rather than to exhibit truth."
-  ],
-  "outliers": [
-   "Robertson's observation that Jesus apparently died on the very cross prepared for Barabbas.",
-   "Clarke's note on this verse also carries a sweeping condemnation of the Jewish people as a whole; it is not exegesis of the text and has been deliberately left uncarried."
-  ],
-  "themes": [
-   "to this end was I born",
-   "what is truth",
-   "I find in him no fault",
-   "not this man, but Barabbas"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -983,8 +282,1575 @@
     "checked_by": "self",
     "expansion": 0.07
    }
-  },
+  }
+ },
+ "10": {
+  "voices": [
+   "Chrysostom",
+   "Theophylact",
+   "John Gill",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "John Calvin",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Wesley",
+   "Charles Ellicott",
+   "Augustine",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom half excuses the blow, since Peter was avenging his Master and not himself, and reads impetuosity in a stroke aimed at the head; Theophylact suggests the sword had been brought for the paschal lamb."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill offers the Galilean travelling custom for the sword, warns that so imprudent an act risked the lives of all the disciples, and calls the cup the wrath of God; Calvin calls the zeal foolish and grounds the rebuke in the limits of private authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson notes it was unlawful to carry a weapon on a feast day and accounts for the lost ear by the man swerving; Ellicott hears an echo of the Gethsemane prayer and a trustfulness that robs the cup of its bitterness; Barnes dates the naming prudentially; Jamieson, Fausset and Brown find the naming a natural mark of truth and read the cup as holding both aversion and readiness; Lightfoot turns aside to the servant's name."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke supposes Peter designed to cleave the skull and that God turned the stroke aside to make room for the healing, and glosses the cup as the lot of life; Wesley reasons that the earlier Evangelists could not safely name him."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the healed ear as hearing renewed from the letter to the spirit and turns the binding into paradox, that they bound him by whom they ought to have wished to be loosed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole cannot understand how anyone can excuse the stroke, takes the cup as the measure of affliction God allots, and argues that the stroke fell before the arrest was complete."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whether the stroke deserves excuse",
+    "sides": [
+     {
+      "position": "It is half excused as vengeance taken for his Master and not for himself",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "It was sin and foolish zeal beyond Peter's calling",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the cup is",
+    "sides": [
+     {
+      "position": "The lot of life, or the measure of affliction God allots",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The wrath of God and the punishment due to sin",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Both aversion and readiness, an echo of the agony",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why only this Evangelist names the striker and the struck",
+    "sides": [
+     {
+      "position": "The others could not safely name men still living",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "John, known to the high priest, would naturally know the servant's name",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "He alone reads the cut and healed ear as hearing renewed from the oldness of the letter to the newness of the spirit."
+   }
+  ],
+  "themes": [
+   "Peter's sword",
+   "the right ear of Malchus",
+   "put up thy sword",
+   "the cup the Father gave"
+  ],
+  "range": "10-12",
+  "pericope_label": "Peter drew his sword: put up thy sword into the sheath",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Augustine",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "John Wesley",
+   "John Lightfoot",
+   "Adam Clarke",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine notes the Evangelists do not agree on where to place Peter's temptation, takes the denial of discipleship as a denial of Christ, and says the saying that none was lost kept Peter alive to repent."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott calls the identification of the other disciple probable but not necessary and floats the Evangelist's brother James; Robertson reports from Sanday that the account reads as told from the servants' hall; Barnes thinks it probably John; Vincent says the text reads another disciple and that Annas first supplies a preliminary examination; Jamieson, Fausset and Brown take the disciple for the Evangelist and Peter's following for a fatal step; Lightfoot documents the title sagan and reports the versions on the transposed verse."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill explains the sagan's office, thinks the high priesthood often changed and sold, doubts the other disciple was John, and limits the people Christ died for to the elect; Calvin corrects the error that the priesthood was annual and rejects the identification of the other disciple with John."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke thinks Annas chief of the Sanhedrin, notes a Vienna manuscript inserting the later verse at this point, and sharpens the prejudgment into irony; Wesley urges Annas's age and experience."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry marks the route, led as a lamb and through the sheep-gate; Poole calls the identification with John a conjecture and thinks the disciple more probably the master of the passover house or a person of note acquainted with Caiaphas."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom is sure the other disciple is the Evangelist, who omits his name from humility, says love brought Peter and fear kept him outside, and takes Caiaphas's prophecy as the salvation of the world."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who the other disciple was",
+    "sides": [
+     {
+      "position": "The Evangelist John himself",
+      "holders": [
+       "Chrysostom",
+       "Robertson",
+       "Jamieson, Fausset and Brown",
+       "Augustine",
+       "Barnes",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Not John, but a person of note or a secret believer known to the high priest",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Calvin",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether the high priesthood was for life",
+    "sides": [
+     {
+      "position": "It was for life by the Law, and made to look annual by Roman deposing",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It was often changed, bought and sold, so that same year is properly added",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "For whom Caiaphas said one man should die",
+    "sides": [
+     {
+      "position": "The elect only",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The salvation of the world",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Peter did well to follow",
+    "sides": [
+     {
+      "position": "He did not, being warned and dismissed",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Love brought him, and the Evangelist prepares an excuse for his denial",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "He concludes the other disciple was not one of the twelve at all but a disciple in the wider sense."
+   }
+  ],
+  "themes": [
+   "led to Annas first",
+   "the high priesthood that year",
+   "the other disciple",
+   "Peter following"
+  ],
+  "range": "13-15",
+  "pericope_label": "They led him away to Annas first, father in law to Caiaphas",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Wesley",
+   "John Calvin",
+   "John Lightfoot",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the difficulty of entry as a hint Peter should have taken, hears contempt in this man, and limits what Peter denied; Calvin shows that all the strength appearing in men is smoke driven away by a breath."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott explains the terror by Peter's knowledge that he had wounded a servant of this household; Robertson finds the invitation to deny in the grammar of the question; Lightfoot answers the objection that the season was warm from a traveller's report of heavy dews; Jamieson, Fausset and Brown describe the house, the arrangement by which Peter was brought in, and how the trial was within sight."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke assembles ancient testimony that women served as porters, then admits he cannot conceive why; Wesley judges the maid had no design to hurt him."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom hears in that man the speech of one pitying and relenting, and says Peter could not bear even this."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole answers the cold at passover by the hour, about three in the morning, when the nights are cold toward morning."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How the maid's words are to be heard",
+    "sides": [
+     {
+      "position": "With contempt, this man being a worthless man",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     },
+     {
+      "position": "As the speech of one pitying and relenting, or with no design to hurt",
+      "holders": [
+       "Chrysostom",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why it was cold at the passover",
+    "sides": [
+     {
+      "position": "Heavy dews made the spring nights cold",
+      "holders": [
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "It was about three in the morning, when nights are cold",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Jewish winter reached half of Nisan",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Clarke",
+    "note": "He marshals ancient authorities that women kept doors and then concedes he cannot conceive why they were preferred for the office."
+   },
+   {
+    "voice": "Gill",
+    "note": "Alone he limits Peter's denial to a very great untruth about being a disciple, never a denial of Christ's deity or Messiahship."
+   }
+  ],
+  "themes": [
+   "Peter at the door",
+   "the portress",
+   "the first denial",
+   "the fire of coals"
+  ],
+  "range": "16-18",
+  "pericope_label": "Art not thou also one of this man’s disciples? He said, I am not",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Chrysostom",
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Lightfoot",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom holds they asked after the disciples because they could bring no charge, hoping to show a dangerous faction, grants that some things were said in secret only when too high for the many, and names Annas as the questioner."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott makes the questions a search for technical evidence in Christ's own words; Robertson takes it for Annas's preliminary hearing; Barnes argues from how conspirators actually behave; Lightfoot enumerates the procedural duties neglected; Jamieson, Fausset and Brown say nothing in secret means nothing of a different nature; Vincent says the best texts omit the article before synagogue."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill thinks the high priest wanted a seditious charge for the governor, explains the silence about the disciples, and notes the defence witnesses were not called; Calvin defends those who expound the word in private when tyranny forbids it publicly and holds the substance of the doctrine always one."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke cites the Talmud to show the trial illegal on three counts and argues from the word for world that this Evangelist means the Jewish people only; Wesley parses the reply into manner, time and place."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole holds sedition was for the governor and that the question aimed to convict him as a false prophet, and adds that Jewish capital trials began with the defence; Scofield glosses the world as mankind."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which charge the questioning aimed at",
+    "sides": [
+     {
+      "position": "Sedition against the government, for the Roman governor",
+      "holders": [
+       "Chrysostom",
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Enmity to Moses, a false prophet corrupting the faith",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose examination this was",
+    "sides": [
+     {
+      "position": "Caiaphas, the high priest",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Annas, in a preliminary hearing",
+      "holders": [
+       "Robertson",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The title is Caiaphas's though the hearing was before Annas",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the world means here",
+    "sides": [
+     {
+      "position": "The Jewish people only",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Mankind",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether he said nothing in secret",
+    "sides": [
+     {
+      "position": "He did speak some things in secret, when too high for the many",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Nothing of a different nature, only explanations of his public teaching",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "He corrects a misuse of the verse, that it cannot condemn those who expound God's word in private rooms when tyranny forbids public teaching, and reconciles it with the command to proclaim from the house-tops by distinguishing substance from form."
+   }
+  ],
+  "themes": [
+   "the question of doctrine",
+   "the illegality of a night trial",
+   "I spake openly to the world",
+   "ask them which heard me"
+  ],
+  "range": "19-21",
+  "pericope_label": "I spake openly to the world: ask them which heard me",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Theophylact",
+   "Adam Clarke",
+   "John Calvin",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott argues from the Acts that such a blow was ordered by the high priest himself, so that one struck without authority proves no judicial body was sitting, and refuses the pluperfect as doing violence to language; Robertson agrees the tense is a plain aorist; Barnes finds the Greek undecided between hand and rod; Vincent and Jamieson, Fausset and Brown read Annas sent him and make the interview a preliminary one."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the officer's words as proof that Annas held the title, says the two pontiffs acted year by year alternately, and holds the precept of the other cheek is kept by the preparation of the heart; Alcuin reads the blow as fulfilling the prophecy of giving the cheek to the smiters."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact supplies the officer's motive, that he wished to clear himself and show he was not among those who admired the prisoner."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke urges that a prisoner before condemnation is under the special protection of justice and agrees the verse belongs earlier as a recapitulation; Wesley takes it the same way."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill notices that neither the high priest nor any of the council took the least notice of the blow, reports that some took the officer for Malchus, and holds the examination was before Caiaphas; Calvin renders the last verse as a pluperfect and reads it as a parenthesis, admitting the tense has misled many."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the words only tell us that these things were done before Caiaphas, his proper judge, to whom Annas had sent him bound."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whether the blow was struck with the hand or a rod",
+    "sides": [
+     {
+      "position": "The Greek leaves it undetermined",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The open hand, as more insulting",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A slap in the face, as the word came to mean in classical use",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Christ broke his own rule about the other cheek",
+    "sides": [
+     {
+      "position": "The precept concerns private matters and is consistent with a firm demand for justice",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It is kept by the preparation of the heart, not by bodily show",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "He did not turn it, and the words show the precept is not to be taken to the letter",
+      "holders": [
+       "Robertson",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How the last verse is to be construed",
+    "sides": [
+     {
+      "position": "A pluperfect or past reference, the examination being before Caiaphas",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Wesley",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A plain aorist, Annas sent him, the interview being a preliminary one with Annas",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Vincent",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ellicott",
+    "note": "His argument that an unauthorised blow proves this no legal trial, since the Acts show such a penalty was ordered by the high priest himself."
+   }
+  ],
+  "themes": [
+   "answerest thou the high priest so",
+   "bear witness of the evil",
+   "the other cheek",
+   "sent bound to Caiaphas"
+  ],
+  "range": "22-24",
+  "pericope_label": "Answerest thou the high priest so? and Annas sent him bound to Caiaphas",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Augustine",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Gill",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "John Calvin",
+   "Bede",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine places all three denials in the house of Annas and reconciles this Gospel with Matthew by a reconstruction of Peter's movements; Bede reads the whole scene allegorically."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke builds a stage-by-stage reconstruction of the three denials with their places and hours, setting the whole in the house of Caiaphas."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reasons from the kinsman's silence about the wound that he must have seen Peter before the blow was struck; Robertson doubts any clear parallel can be drawn between the four accounts; Vincent notes that the Greek has no article before the cock; Jamieson, Fausset and Brown say the variations confirm the narrative, that the kinsman identified Peter, and that the Lord's look kept him from despair."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill prices the penalty Peter feared, finds the warning in the fire he had sought for his body, and says the denial came from fear of men; Calvin traces the progress of sin from a small fault to habit to a sleeping conscience."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom finds the once fervid disciple grown too torpid to stir as his Master was led away, hears the kinsman as grieving at what had happened, and says Peter's fall is written to teach how great an evil it is to trust oneself."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whether the four accounts of the denials can be harmonised",
+    "sides": [
+     {
+      "position": "They can be reconstructed, though in different houses",
+      "holders": [
+       "Augustine",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "No clear parallel can be drawn, since several people probably joined in each time",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The variations only confirm the narrative",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the kinsman's question was",
+    "sides": [
+     {
+      "position": "A dangerous accusation by a kinsman of the wounded servant",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A grieving remark that should have recalled the garden to Peter",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Peter hardened by indulgence in sin",
+    "sides": [
+     {
+      "position": "He hardened himself by the very indulgence of sinning",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "His denial was only a momentary obscuration of his love, and the Lord's look kept him from despair",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "He alone allegorises, the two denials standing for those who denied Christ's divinity before the Passion and after the resurrection, the maids for lust and carnal delight."
+   },
+   {
+    "voice": "Calvin",
+    "note": "He finds the turning point not in the cock but in the look, holding that once a man begins to fall no voice, no sign and no warning will recover him until the Lord casts his eyes upon him."
+   }
+  ],
+  "themes": [
+   "the second denial",
+   "the kinsman of Malchus",
+   "cursing and swearing",
+   "the cock crew"
+  ],
+  "range": "25-27",
+  "pericope_label": "Did not I see thee in the garden with him? And immediately the cock crew",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Augustine",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Wesley",
+   "John Lightfoot",
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry finds four motives for going to Pilate, a death that looked legal, a death safe from tumult, a death of the utmost shame, and the odium falling elsewhere; Poole says they kept blasphemy from Pilate and cried only that he was a malefactor, and reports the views on the passover without choosing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott counts seven renderings our translators gave the one word for the praetorium and places the hour between cock-crowing and sunrise; Robertson weighs Herod's palace against the Castle of Antonia and counts two violations of procedure; Barnes supplies the legal ground; Vincent grounds the defilement in unremoved leaven and adds the illegality of a night sentence; Lightfoot resolves the passover difficulty by the Chagigah; Jamieson, Fausset and Brown say they insinuated that he was worthy of death by their own law."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reports the solution that the word covers the festival's other sacrifices; Wesley alone grounds the defilement in unpurged leaven."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine offers two ways to reconcile the leading to Caiaphas with the leading to the governor's residence, and asks why the leading to Caiaphas came so late."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says they hinted at a crime Caesar's court could try, supports the Chagigah, and notes a condemning Sanhedrin was forbidden to eat that day; Calvin commends the scruple so far as it obeyed the Law, and notes their bellows had been at work through the city."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom thinks well of Pilate, who was free from love of rule and from malice."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why they would not enter",
+    "sides": [
+     {
+      "position": "Contact with a Gentile was a legal defilement",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The house was not purged from leaven",
+      "holders": [
+       "Wesley",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What passover was still to be eaten",
+    "sides": [
+     {
+      "position": "The Chagigah, the festal offering, the lamb having been eaten the evening before",
+      "holders": [
+       "Lightfoot",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The festival of the fifteenth with its sacrifices, or a passover put off for the sabbath, left undecided",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What charge they brought to Pilate",
+    "sides": [
+     {
+      "position": "Blasphemy, which they dared not mention",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "A crime recognisable by Caesar's court, hinted and not named",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No case Pilate could try, so they claimed only his sanction of their own judgment",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Barnes",
+    "note": "He finds nowhere among men such another instance of petty regard for ceremony joined to malice, where Calvin first commends the obedience and only then condemns the faults."
+   }
+  ],
+  "themes": [
+   "led to the judgment hall",
+   "lest they should be defiled",
+   "that they might eat the passover",
+   "what accusation bring ye"
+  ],
+  "range": "28-30",
+  "pericope_label": "They led him to the hall of judgment: what accusation bring ye?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Lightfoot",
+   "Albert Barnes",
+   "John Gill",
+   "John Calvin",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "John Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke dates the loss of capital power to the deposition of Archelaus and adds that it may have been withdrawn only in affairs of state; Wesley puts the loss in that very year and draws from it that the sceptre had departed from Judah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott dates the loss to about A.D. 6 or 7, names the Roman charge as treason rather than blasphemy, and puts their answer at its sharpest; Robertson reads a shrewd manoeuvre that extracted the admission; Barnes argues they had no right to crucify even granting a right to kill; Lightfoot reports the Jews' own confession of the loss."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry answers for the kingdom that it is not worldly but set up in hearts and consciences; Poole reports that some thought the power taken by their own court, and finds in crucifying the curse of the tree that Christ must bear."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill holds the power was not wholly taken but that the Jews said so to give Christ up to the Romans, and leaves open whether Pilate spoke ironically; Calvin lifts the history above its agents to the eternal purpose of God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads not lawful as the sanctity of the festal day and rejects the reading that the saying signified the cross, taking it of delivery to the Gentiles; he adds that Christ's kingdom is in this world but not of it."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom offers two readings of the fulfilment and has Pilate ask as one likely to be endangered himself."
+   }
+  ],
+  "debates": [
+   {
+    "question": "When and how the Jews lost the power of life and death",
+    "sides": [
+     {
+      "position": "It was taken by Roman rule, at the deposition of Archelaus or in that very year",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Ellicott",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "Their own court gave it up, because crime had grown",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "It was not wholly gone, and they said so to give Christ up to the Romans",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not lawful meant the sanctity of the festal day",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Pilate's offer was ironical or a legal manoeuvre",
+    "sides": [
+     {
+      "position": "Irony",
+      "holders": [
+       "Calvin",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "A shrewd move that drew out their real purpose",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether the saying about the manner of death means the cross",
+    "sides": [
+     {
+      "position": "It was fulfilled in his being executed by Roman authority by crucifixion",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "It means only that he would be delivered to the Gentiles",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why Pilate asked about kingship",
+    "sides": [
+     {
+      "position": "Suspecting him innocent, he wished to examine him away from the crowd",
+      "holders": [
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "As one likely to be endangered himself",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "He alone rejects the reading that the saying of Jesus signified the death of the cross, finding it absurd to allow those to crucify who were not allowed to put to death."
+   },
+   {
+    "voice": "Clarke",
+    "note": "He alone suggests that capital power may have been withdrawn only in affairs of state and left in matters wholly ecclesiastical."
+   }
+  ],
+  "themes": [
+   "judge him by your own law",
+   "it is not lawful for us",
+   "the manner of his death foretold",
+   "art thou the King of the Jews"
+  ],
+  "range": "31-33",
+  "pericope_label": "That the saying might be fulfilled: Art thou the King of the Jews?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "34": {
+  "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Calvin",
+   "Matthew Poole",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the counter-question as separating the political sense of the title from the theocratic, and qualifies that not of this world describes the kingdom's nature and origin and not its extent; Barnes sets out the counterfactual of an armed kingdom; Robertson notes the word for servants means officers; Vincent says it is used only here, of Christians; Jamieson, Fausset and Brown say Jesus tells only whence his kingdom is not."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill hears derision in the retort yet also a Pilate reasoning that there must be something in the charge, and distinguishes the mediatorial kingdom meant here from Christ's natural rule as Creator; Calvin finds no quarrel between this kingdom and political order."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke supplies from Eusebius a later echo of these words, the relatives of our Lord brought before Domitian and answering that the kingdom was altogether heavenly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Christ neither affirms nor denies, since we are bound to speak the truth but not always the whole truth; Scofield glosses of as out of or according to, and world as the world-system."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom hears in the counter-question a reproof that Pilate had not made accurate inquiry, and says the kingdom is of this world too, but with its empire from above."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What the counter-question does",
+    "sides": [
+     {
+      "position": "It separates two senses of one title",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "It is a demand for a just trial",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "It asks whether the suspicion is his own or borrowed, or reproves him for not inquiring",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How the retort is to be heard",
+    "sides": [
+     {
+      "position": "As scorn",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "As a claim to impartiality",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Christ's natural rule as Creator is excluded from the kingdom he speaks of",
+    "sides": [
+     {
+      "position": "It is the mediatorial kingdom, distinct from his rule as Creator",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The kingdom is of this world too, with its empire from above",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who the servants are",
+    "sides": [
+     {
+      "position": "Officers or guards",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Christians, corresponding to Christ as king",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Clarke",
+    "note": "He cites Eusebius, that the Lord's own relatives were interrogated by Domitian about the nature of this kingdom and answered in the words of this verse."
+   }
+  ],
+  "themes": [
+   "sayest thou this of thyself",
+   "am I a Jew",
+   "my kingdom is not of this world",
+   "then would my servants fight"
+  ],
+  "range": "34-36",
+  "pericope_label": "My kingdom is not of this world: else would my servants fight",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "37": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Wesley",
+   "Augustine",
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "John Lightfoot",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott catalogues the readings of the question and rejects them all for irritation at the want of a formal accusation; Robertson calls it a sneer before Truth incarnate and notes the name means son of a father; Barnes thinks it asked in contempt; Vincent finds the particle ironical and the question frivolous scepticism; Jamieson, Fausset and Brown deny any sarcasm; Lightfoot makes it a demand to resolve a riddle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke allows mockery or mere indifference, reports the reading that makes Barabbas a captain of banditti, and confesses he finds Pilate's character hard to read; Wesley notes the birth spoken of is the human one."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the departure kindly, takes both phrases of the temporal nativity, sees hearing as a gift of grace, and finds in the release at the passover a shadow of the true passover; Alcuin says Pilate did not hear the reply because he was unworthy."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notices the generous form the offer took, Pilate acquitting him first and then asking his release as a favour, reads the question as the hurry of a man seeking to rescue him, and argues that a king born has all by generation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill supposes the custom a usage the governors introduced to ingratiate themselves, and takes Barabbas as an emblem of the elect released when Christ was condemned; Calvin explains the offer as Pilate's middle path and finds providence in the choice falling the other way."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Pilate spoke in derision, thinking talk of truth and a spiritual kingdom mere cant, and never waited for an answer."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What the question about truth means",
+    "sides": [
+     {
+      "position": "Derision, contempt or a sneer",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Surprise, uneasiness and awe, with no sarcasm",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A man hurrying away to save the prisoner",
+      "holders": [
+       "Augustine",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A demand to resolve a riddle",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the clause about his birth asserts",
+    "sides": [
+     {
+      "position": "His human nativity, the Incarnation",
+      "holders": [
+       "Wesley",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "His birth as manhood and his coming into the world as his prior existence",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A king by generation, having nothing received in addition",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Not born to reign but to exhibit the truth",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Robertson",
+    "note": "He observes that Jesus apparently died on the very cross prepared for Barabbas."
+   },
+   {
+    "voice": "Augustine",
+    "note": "He alone sees the release at the passover as a shadow of the truth, the guilty freed while the innocent is slain."
+   }
+  ],
+  "themes": [
+   "to this end was I born",
+   "what is truth",
+   "I find in him no fault",
+   "not this man, but Barabbas"
+  ],
   "range": "37-40",
-  "pericope_label": "What is truth? Not this man, but Barabbas"
+  "pericope_label": "What is truth? Not this man, but Barabbas",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
  }
 }
