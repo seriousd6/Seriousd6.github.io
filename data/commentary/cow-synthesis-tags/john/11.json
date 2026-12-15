@@ -1,89 +1,112 @@
 {
  "1": {
   "voices": [
-   "Bede",
-   "Chrysostom",
-   "Augustine",
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Augustine of Hippo",
+   "Bede",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
    "John Wesley",
-   "Theophylact"
+   "Matthew Henry",
+   "Matthew Poole"
   ],
-  "range": "1-4",
-  "pericope_label": "A certain man was sick, named Lazarus: this sickness is not unto death, but for the glory of God",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Barnes and Clarke explain John’s sole record by the danger to a living Lazarus, and date the interval from the dedication; Robertson derives Lazarus from Eleazar and, with Ellicott and Lightfoot, resists merging Mary of Bethany with the sinner of Luke 7 or with Magdalene."
+    "summary": "Augustine hears restraint in a message that neither asks a cure nor prescribes one, reads the three raisings as figures of the soul, and hears an indirect claim of deity in the reply; Bede reads the name Lazarus as helped."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom distinguishes this Mary from the harlot of Luke and explains the sending rather than coming by confidence and grief."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin sets the miracle at the close of Christ’s life as a lively image of our own resurrection, power displayed on a rotting corpse, and rejects the legend that made Bethany a castle."
+    "prevalence": "several",
+    "summary": "Calvin sets the miracle at the close of Christ's life as a lively image of our own resurrection and insists that the glory of God is the glory of the Son, though he will not let the clause prove too much; Gill places the anointing ahead in the twelfth chapter."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke declines to fix the chronology beyond the evidence; Wesley reads “not unto death” as denying not death but its permanence."
+    "summary": "Clarke gives the aorist its full force, so that Mary had anointed him formerly; Wesley reads not unto death as denying not death but its permanence."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears the sisters’ plea resting wholly on Christ’s love and not their own: not he who loveth thee, but he whom thou lovest."
+    "prevalence": "several",
+    "summary": "Henry hears the sisters' plea resting wholly on Christ's love and not their own; Poole holds that God sent the sickness that his Son might be glorified in raising Lazarus."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Chrysostom distinguishes this Mary from the harlot of Luke and explains the sending rather than coming by confidence and grief; Theophylact adds that women should not leave the house."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine hears restraint in a message that neither asks a cure nor prescribes one; Bede reads the name Lazarus as “helped”; Augustine of Hippo bids us rejoice rather than wonder, creation being the greater work."
+    "summary": "Barnes and Clarke explain John's sole record by the danger to a living Lazarus; Robertson and Ellicott read the anointing as looking ahead to the twelfth chapter, and Jamieson, Fausset and Brown give the reason, its fame in the churches."
    }
   ],
   "debates": [
    {
-    "question": "Is the anointing that identifies Mary a past act or a forward reference to chapter 12?",
-    "positions": [
+    "question": "Is the anointing that identifies Mary a past act or a forward reference?",
+    "sides": [
      {
-      "view": "A former anointing, which explains the family’s confidence in sending",
-      "held_by": [
-       "John Lightfoot",
-       "Adam Clarke"
+      "position": "A former anointing, which explains the family's confidence in sending",
+      "holders": [
+       "Lightfoot",
+       "Clarke"
       ]
      },
      {
-      "view": "A proleptic reference to the anointing John narrates later",
-      "held_by": [
-       "A.T. Robertson",
-       "Charles Ellicott"
+      "position": "A forward reference to the anointing John narrates in the twelfth chapter, well known in the churches",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Gill",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
    },
    {
-    "question": "How far does “for the glory of God” reach?",
-    "positions": [
+    "question": "Is Mary of Bethany the sinner of Luke?",
+    "sides": [
      {
-      "view": "To the raising of Lazarus and the Son’s glory in it",
-      "held_by": [
-       "Albert Barnes",
-       "A.T. Robertson"
+      "position": "No, the two must be kept apart",
+      "holders": [
+       "Chrysostom",
+       "Calvin",
+       "Gill"
       ]
      },
      {
-      "view": "Forward as well, the illness being the immediate cause of the Son of Man’s own death",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Perhaps so, if indeed it was she, delivered from a sinful character",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does not unto death mean?",
+    "sides": [
+     {
+      "position": "Not lasting death, since Lazarus would die and be raised",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not death as the end, but the immediate cause of the death of the Son of Man",
+      "holders": [
+       "Ellicott",
+       "Robertson"
       ]
      }
     ]
@@ -91,24 +114,26 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "claim": "Guards the clause from proving too much: God is glorified in the ruin of the reprobate also, so Christ speaks here only of what belongs to his saving office."
+    "voice": "Augustine",
+    "note": "Alone in leaning, though only with the qualification if indeed it was she, toward the view that Lazarus's sister was the woman who anointed the Lord's feet in Luke."
    },
    {
-    "voice": "John Lightfoot",
-    "claim": "Illustrates the name Martha from the Talmud’s Martha daughter of Boethus, who had tapestry laid to the Temple and was later dragged behind Arabian horses."
+    "voice": "Calvin",
+    "note": "Guards the clause from proving too much, since God is glorified in the ruin of the reprobate also."
    }
   ],
   "themes": [
-   "Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.",
-   "(It was that Mary which anointed the Lord with ointment, and wiped his feet with her hair, whose brother Lazarus was sick.)",
-   "Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick.",
-   "When Jesus heard that, he said, This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby."
+   "why only John records the raising",
+   "which Mary, and which anointing",
+   "the sisters' restrained message",
+   "not unto death, but for the glory of God"
   ],
+  "range": "1-4",
+  "pericope_label": "A certain man was sick, named Lazarus: this sickness is not unto death, but for the glory of God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -127,651 +152,109 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.05
+    "expansion": 0.04
    }
   }
  },
  "5": {
   "voices": [
-   "Alcuin",
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Alcuin",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
+   "John Chrysostom",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
-  "range": "5-10",
-  "pericope_label": "He abode two days still in the same place: are there not twelve hours in the day?",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott makes the Evangelist’s word for love a matter of who is speaking rather than who is loved, refuses the usual explanations of the delay in favour of the appointed hour, and with Barnes reckons the four days from the journey; Robertson reads the imperfect as continued love."
+    "summary": "Augustine notes he returned to the place he had just escaped, and hears a reproof of disciples who would counsel their Master; Alcuin explains the delay as allowing death and burial."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom, with Alcuin, explains the delay as allowing death and burial, that none might call it a trance."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin warns against judging God’s love by the condition before our eyes, since delay increases ardour and exercises patience, and makes the calling of God the daylight in which a man walks safely; Gill separates everlasting love from the particular human affection."
+    "summary": "Calvin warns against judging God's love by the condition before our eyes, and makes the calling of God the daylight in which a man walks safely; Gill separates everlasting love from the particular human affection, takes the wait as a trial of the sisters' faith, and reads the night as Christ's death."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke rules that Christ never denies a lesser favour but to confer a greater, and puts the twelve hours into Christ’s own mouth: I am immortal till my work is done; Wesley reports the Jewish reckoning of the day."
+    "prevalence": "single",
+    "summary": "Clarke rules that Christ never denies a lesser favour but to confer a greater."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry compresses the figure: light in us is to moral actions what light about us is to natural."
+    "prevalence": "several",
+    "summary": "Henry compresses the figure: light in us is to moral actions what light about us is to natural; Poole holds that Christ loved his Father's glory more than the family, gives every man his twelve hours, and reads the night as God's light withdrawn."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Chrysostom and Alcuin explain the delay as allowing death and burial, that none might call it a trance; Theophylact alone reads day and night as the time before the Passion and the Passion itself."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine notes he returned to the place he had just escaped — leaving as man, in weakness, returning in power — and allegorises the twelve hours of the appointed disciples."
+    "summary": "Ellicott makes the Evangelist's word for love a matter of who speaks, refuses the usual explanations of the delay in favour of the appointed hour, and hears the second half of the figure turn to the light within a man; Robertson denies fatalism in the answer; Vincent reads the disciples' protest as were but now seeking; Jamieson, Fausset and Brown set Christ under the law of duty at his eleventh hour."
    }
   ],
   "debates": [
    {
     "question": "Why did Christ delay two days?",
-    "positions": [
+    "sides": [
      {
-      "view": "To allow death and burial beyond dispute",
-      "held_by": [
+      "position": "To allow death and burial beyond dispute",
+      "holders": [
        "Alcuin",
-       "Chrysostom",
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Because every hour has its own appointed work, not to test a faith already shown",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To exercise the patience of those who prayed",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Reads the disciples’ concern for their Master as a plausible cover for fear of their own danger, as men still dread the cross and hide indolence behind excuses."
-   }
-  ],
-  "themes": [
-   "Now Jesus loved Martha, and her sister, and Lazarus.",
-   "When he had heard therefore that he was sick, he abode two days still in the same place where he was.",
-   "Then after that saith he to his disciples, Let us go into Judea again.",
-   "His disciples say unto him, Master, the Jews of late sought to stone thee; and goest thou thither again?",
-   "Jesus answered, Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world.",
-   "But if a man walk in the night, he stumbleth, because there is no light in him."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.13
-   }
-  }
- },
- "11": {
-  "voices": [
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "Bede",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "range": "11-16",
-  "pericope_label": "Our friend Lazarus sleepeth: Lazarus is dead, and I am glad for your sakes that I was not there",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes the perfect of the verb behind “cemetery”; Barnes takes sleep as tender by design, holding out a resurrection; Ellicott traces the twin figures of sleep and death to Homer and explains the disciples’ mistake from the rabbinic list of favourable symptoms."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin denies the pious etymology of sleep, since profane writers use it as freely, and acquits the disciples of craft while noting they seized gladly on a reason not to go; he generalises that works near the ordinary course of nature are less valued, so deliverance had to be delayed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports the idiom as common among the Jews and answers the charge of peevishness in Thomas with a rule of charitable construction; Wesley calls sleep the language of heaven for the death of good men."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the figure to comfort, death being better than sleep as the end of earthly cares rather than a pause in them."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom hears a second consolation in the errand to Bethany, meets the objection that the disciples must have understood, marks the miracle left unannounced, and looks past Thomas’s weakness to the man who later crossed the earth; Theophylact reduces the gladness to a line."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine refuses to treat sleep as euphemism — asleep to the Lord, dead to men who could not raise him; Bede sees in Thomas an appearance of firmness in one unmindful, like Peter, of his frailty."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why is death called sleep?",
-    "positions": [
-     {
-      "view": "Because raising the dead is as easy to God as waking a sleeper is to us",
-      "held_by": [
-       "Augustine"
-      ]
-     },
-     {
-      "view": "Because a corpse lies without feeling, as profane writers also use the word",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "To intimate that death is not final and remove what is dreadful in it",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "With whom did Thomas propose to die?",
-    "positions": [
-     {
-      "view": "With Christ, whose danger he foresaw",
-      "held_by": [
-       "Albert Barnes",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "With Lazarus, the words then being ironical",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Lays down a rule of interpretation for another man’s words — where a saying touching character will bear both senses, take the favourable one, though most men feed like flies, passing over the whole man to light on his sores."
-   }
-  ],
-  "themes": [
-   "These things said he: and after that he saith unto them, Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.",
-   "Then said his disciples, Lord, if he sleep, he shall do well.",
-   "Howbeit Jesus spake of his death: but they thought that he had spoken of taking of rest in sleep.",
-   "Then said Jesus unto them plainly, Lazarus is dead.",
-   "And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him.",
-   "Then said Thomas, which is called Didymus, unto his fellowdisciples, Let us also go, that we may die with him."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.13
-   }
-  }
- },
- "17": {
-  "voices": [
-   "Alcuin",
-   "Augustine",
-   "Chrysostom",
-   "Theophylact",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "17-22",
-  "pericope_label": "He had lain in the grave four days already: Lord, if thou hadst been here, my brother had not died",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot measures the Jewish mile and reckons the furlong from the numeral value of its letters, and describes the seven standings and sittings of the mourners; Barnes quotes a traveller on the reputed sepulchre; Ellicott hears in John’s past tense a writer whose Jerusalem no longer stood, and Robertson catches the imperfect that leaves Mary sitting."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin turns the visitors’ kindness into providence — assembled by a secret decree so the miracle should not rest on the household’s testimony — and judges Martha’s confidence to rest on no promise of Christ, so that only a few sparks of faith shine through."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets out the thirty days of mourning and concludes the sisters thought Christ could cure at hand but not at a distance, taking him for no more than a prophet; Wesley finds in Martha’s next words a hope she dare not speak."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry dates the death to the moment Christ said “our friend sleepeth”, draws from it that promised salvations come surely but slowly, and reads the sisters’ different conduct as the advantage and the snare of their natural tempers."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom does the arithmetic of the four days, asks how these Jews could console the friends of one they had resolved to expel, and says Martha went alone to speak with Christ by herself; Theophylact adds her fear that the visitors would follow."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine turns the four days into four deaths — the law of birth, natural law transgressed, written law despised, the Gospel transgressed — and defends Martha’s reticence as leaving the matter to Christ’s judgment; Alcuin says the delay made the raising more glorious."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How much faith is in “if thou hadst been here”?",
-    "positions": [
-     {
-      "view": "A faith that ties saving power to bodily presence, taking Christ for a prophet",
-      "held_by": [
-       "Adam Clarke",
-       "Charles Ellicott",
        "Chrysostom"
       ]
      },
      {
-      "view": "Presumption resting on no promise, only sparks of faith",
-      "held_by": [
-       "John Calvin"
+      "position": "Because every hour has its own appointed work, not to test a faith already shown",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "Modesty that leaves the outcome to his judgment",
-      "held_by": [
-       "Augustine"
+      "position": "To try the faith and patience of the sisters and let things come to their worst",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "To exercise the patience of those who prayed",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Lightfoot",
-    "claim": "Reports that the seven standings and sittings on the way back from the grave were ordained, on one account he has seen, because evil spirits followed from the tomb and needed that time to leave."
-   }
-  ],
-  "themes": [
-   "Then when Jesus came, he found that he had lain in the grave four days already.",
-   "Now Bethany was nigh unto Jerusalem, about fifteen furlongs off:",
-   "And many of the Jews came to Martha and Mary, to comfort them concerning their brother.",
-   "Then Martha, as soon as she heard that Jesus was coming, went and met him: but Mary sat still in the house.",
-   "Then said Martha unto Jesus, Lord, if thou hadst been here, my brother had not died.",
-   "But I know, that even now, whatsoever thou wilt ask of God, God will give it thee."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  }
- },
- "23": {
-  "voices": [
-   "Augustine",
-   "Chrysostom",
-   "Alcuin",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
-  "range": "23-27",
-  "pericope_label": "I am the resurrection, and the life: believest thou this?",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads Martha’s retreat as the most human moment in the chapter, dwells on the emphatic pronoun that makes resurrection a present person rather than a distant date, and guards “never die” as denying not the fact of death but its sting; Robertson takes from Westcott that resurrection is one manifestation of the Life, and ranks Martha’s confession above Peter’s; Barnes and Lightfoot supply the doctrine and the rabbinic foil."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin forgives Martha the fault of fabricating hope and then the opposite fault of stopping short when Christ stretches out his hand, makes faith a spiritual resurrection of the soul against those who think nature prepares men for grace, and grounds perpetual life on Christ’s power to finish what he began."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the promise flatly as immediate, and turns the claim into a question — by whom shall he rise, if not by me, and is it not as easy now as then?; Wesley reduces the saying to the resurrection of the dead and the life of the living."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom finds a middle course between asking God and disclaiming help, argues that one needing help could not be the resurrection, and doubts Martha understood, being asked one thing and answering another."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine marks the deliberate ambiguity, that he does not say now; Alcuin gives the logic in a line, that he is the resurrection because he is the life."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does Martha’s confession show understanding or its lack?",
-    "positions": [
+    "question": "What is the night in which a man stumbles?",
+    "sides": [
      {
-      "view": "Heroic faith, outranking Peter’s because made with her brother four days buried",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "The light within a man, which is not its own source",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "Assent without comprehension — asked one thing, she answers another",
-      "held_by": [
-       "Chrysostom",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Lightfoot",
-    "claim": "Answers the rabbis on their own ground with the bone luz that water would not steep nor fire burn, which Hadrian was shown as the seed of resurrection, and asks why they never mauled the Sadducees with the argument."
-   }
-  ],
-  "themes": [
-   "Jesus saith unto her, Thy brother shall rise again.",
-   "Martha saith unto him, I know that he shall rise again in the resurrection at the last day.",
-   "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
-   "And whosoever liveth and believeth in me shall never die. Believest thou this?",
-   "She saith unto him, Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  }
- },
- "28": {
-  "voices": [
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "Alcuin",
-   "Bede",
-   "John Chrysostom",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "28-32",
-  "pericope_label": "The Master is come, and calleth for thee: Mary fell down at his feet",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson take the household title to be Teacher rather than Rabbi, note that Martha reports only what she herself heard, and judge the crowd of consolers to have meant kindly and done the one wrong thing; Lightfoot cites the rule against following a woman on the road and then withdraws it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin thinks Christ stayed outside the village at Martha’s request, since his escape from stoning was fresh, and turns the mourners’ kindness against them: the bereaved are eager to increase their grief by every method, and friends who indulge that excess do them little good; Gill supplies the topography."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke assumes Christ did ask for Mary, to strengthen her faith beforehand, and reports the custom of visiting the grave during the three days of weeping; Wesley notes that Martha had not fallen at his feet."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom explains the secrecy and the slow approach, finds Mary the more fervent for forgetting the crowd, and in his homilies observes that mourning women wish to be made much of on account of their case; Theophylact adds her fear the visitors would follow."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine glosses “secretly” as in a low voice and infers from Mary’s haste that she would not have let Martha go alone had she known; Bede says she could not bring out what she wanted for weeping; Alcuin turns her words into a compliment."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was the crowd’s following Mary a defeat of the plan or a providence?",
-    "positions": [
-     {
-      "view": "A well-meant blunder that undid Martha’s secrecy",
-      "held_by": [
-       "A.T. Robertson",
-       "Charles Ellicott"
+      "position": "God's light and protection withdrawn when a man's working time is over",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "A providence securing witnesses to the miracle",
-      "held_by": [
-       "Augustine",
-       "Chrysostom",
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Reads Mary’s prostration as an implicit confession, since nothing about Christ after the flesh was royal enough to draw such honour, while still charging her with tying an infinite power to a bodily presence."
-   }
-  ],
-  "themes": [
-   "And when she had so said, she went her way, and called Mary her sister secretly, saying, The Master is come, and calleth for thee.",
-   "As soon as she heard that, she arose quickly, and came unto him.",
-   "Now Jesus was not yet come into the town, but was in that place where Martha met him.",
-   "The Jews then which were with her in the house, and comforted her, when they saw Mary, that she rose up hastily and went out, followed her, saying, She goeth unto the grave to weep there.",
-   "Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "33": {
-  "voices": [
-   "Augustine",
-   "Theophylact",
-   "Alcuin",
-   "Chrysostom",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "33-37",
-  "pericope_label": "He groaned in the spirit, and was troubled: Jesus wept",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott distinguishes the calm shedding of tears from the cry of lamentation and turns the verse into an apology — a God in tears has drawn the stoic’s smile, yet humanity has never seen the divinity of the Son of Man more clearly; he also separates the two parties among the bystanders, the second inferring that this failure discredits the healing of the blind man. Robertson reads an ingressive aorist of a verb that never means to wail, and notes they say could not rather than cannot. Barnes concludes that religion neither forbids nor condemns such grief."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin weighs the two parties, finding the first more modest for allowing Christ nothing beyond a man than the second who praise his power to reproach him with withholding it, and diagnoses a twofold disease in men who complain the moment God declines a wish."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke is indignant that certain ancients thought weeping a degradation and struck from Luke the place where Christ wept over Jerusalem, and calls the sceptics’ reasoning madness; Wesley marvels that men who thought he might have prevented death never dreamed he could undo it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry fastens on the idiom “he troubled himself”, concluding he was never troubled but voluntarily, and observes that we never read he laughed but more than once find him in tears."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact says he gave his nature vent or restrained it as suited the lesson, since absence of sympathy is brutal and excess of it unmanly; Chrysostom says his enemies turned against him the very works that should have proved his power."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine answers that he was troubled because it pleased him, as he hungered because it pleased him, and asks why Christ wept if not to teach men to weep; Alcuin says he wept in the nature by which he could not raise."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What caused the groaning?",
-    "positions": [
-     {
-      "view": "Condescension to the bystanders, that they might be witnesses",
-      "held_by": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "view": "A voluntary self-troubling proper to the higher nature",
-      "held_by": [
-       "Augustine",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Instruction in the due measure of grief",
-      "held_by": [
+      "position": "The time of Christ's death and Passion",
+      "holders": [
+       "Gill",
        "Theophylact"
       ]
      }
@@ -780,280 +263,23 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "Reports on Epiphanius that ancients improperly styled fathers of the Church excised Christ’s weeping over Jerusalem from Luke as a degradation of his character."
+    "voice": "Calvin",
+    "note": "Reads the disciples' concern for their Master as a cover for fear of their own danger, the danger being common to all."
    }
   ],
   "themes": [
-   "When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled,",
-   "And said, Where have ye laid him? They said unto him, Lord, come and see.",
-   "Jesus wept.",
-   "Then said the Jews, Behold how he loved him!",
-   "And some of them said, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?"
+   "two kinds of love in the verse",
+   "why Christ delayed",
+   "the disciples' fear of Judea",
+   "the twelve hours of the day",
+   "the night in which a man stumbles"
   ],
+  "range": "5-10",
+  "pericope_label": "He abode two days still in the same place: are there not twelve hours in the day?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.05
-   }
-  }
- },
- "38": {
-  "voices": [
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "Bede",
-   "Origen",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "range": "38-40",
-  "pericope_label": "Take ye away the stone: if thou wouldest believe, thou shouldest see the glory of God",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson renders the idiom as “he is a fourth-day man”, an ordinal Herodotus uses of one four days dead, and notes the verb means only to give out an odour; Ellicott alone questions the inference, since the text never says decomposition had begun and the sepulchre stood open while Jesus prayed; Lightfoot supplies the three-day belief about the hovering spirit and the changed face."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin sees a champion preparing for a contest rather than an idle spectator, judges Martha to measure an incomprehensible power by the perception of her flesh, and makes faith the condition under which the glory is displayed, unbelief keeping God’s hands shut; Gill notes the opened grave broke a rabbinic rule."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke asks how, on the vertical arrangement of the tomb, Lazarus could have come forth at all; Wesley says in six words that reason and faith struggled together."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the line exactly: men may prepare the way and take away the stone, and Christ alone gives life."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom answers why the stone was not moved by a word — that the miracle should happen in full sight and none say, as of the blind man, that this was not the same person; Theophylact hears weakness of faith in Martha’s protest; Cyril of Jerusalem draws out that some are saved by others’ faith, the sisters supplying what the dead man lacked."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen draws the rule that nothing should come between Jesus’ commands and the doing of them."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine also hears weakness of faith, while Bede takes her words for wonder rather than despair."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Had the body actually begun to decay?",
-    "positions": [
-     {
-      "view": "Assumed by the expositors generally from the fourth day",
-      "held_by": [
-       "A.T. Robertson",
-       "John Lightfoot",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Not stated in the text, and told against by the interval when the sepulchre stood open",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Do Martha’s words express despair or wonder?",
-    "positions": [
-     {
-      "view": "Weakness of faith",
-      "held_by": [
-       "Theophylact",
-       "Augustine",
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Wonder rather than despair",
-      "held_by": [
-       "Bede"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "claim": "Makes the sisters’ faith supply the dead man’s own, so that faith exercised on another’s behalf recalled him from the gates of hell."
-   }
-  ],
-  "themes": [
-   "Jesus therefore again groaning in himself cometh to the grave. It was a cave, and a stone lay upon it.",
-   "Jesus said, Take ye away the stone. Martha, the sister of him that was dead, saith unto him, Lord, by this time he stinketh: for he hath been dead four days.",
-   "Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  }
- },
- "41": {
-  "voices": [
-   "Alcuin",
-   "Origen",
-   "Gregory",
-   "Chrysostom",
-   "Hilary",
-   "Augustine",
-   "Theophylact",
-   "John Lightfoot",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "range": "41-44",
-  "pericope_label": "Father, I thank thee that thou hast heard me: Lazarus, come forth",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson infers a prayer already offered and answered before the act, quoting Dods that there is no pomp of incantation but simple thanksgiving, and notes the command is two adverbs without a verb; Ellicott corrects the tense, presses the emphatic pronoun as the law of Christ’s human life, and refuses to make the bound man’s walking a second miracle, since the order to loose him tells against it; Lightfoot takes the opposite view."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin makes the lifted eyes posture and not rule, since the publican pierced heaven with his face to the ground, and reads the last command as evidential — Christ could have loosed the bands himself but employed the spectators’ hands as witnesses — turning sharply on those who draw auricular confession from the words."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke explains the audible prayer by the current belief that great wonders might be worked by the devil’s power, so that the supreme God was invoked openly."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom denies that “thou hast heard me” confesses any lack of power, calling it the language of friends and equals, and marks that Christ says neither arise nor in my Father’s name; Theophylact takes the loud voice for the trumpet of the general resurrection, raised against the fable that the soul stayed in the tomb."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen reads the lifted eyes as the lifting of the mind, and makes Christ’s prayer the pattern of our own."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine says the calling by name was necessary lest all the dead come out, and with Gregory reads the loosing as confession and absolution; Hilary states the case exactly, that he prayed not from need but for our instruction; Alcuin divides the labour between Christ who wakes and the ministry that absolves."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the last command mean?",
-    "positions": [
-     {
-      "view": "An evidential act, employing the spectators as witnesses, and addressed to the Jews rather than the disciples",
-      "held_by": [
-       "John Calvin",
-       "Chrysostom"
-      ]
-     },
-     {
-      "view": "A word to the ministers, the loosing of sins figured in the loosing of the bands",
-      "held_by": [
-       "Augustine",
-       "Gregory",
-       "Alcuin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was the bound man’s walking itself a miracle?",
-    "positions": [
-     {
-      "view": "Yes, a wonder within a wonder",
-      "held_by": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "view": "No, and the order to loose him tells against it",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Hilary",
-    "claim": "He did not need to pray but prayed for our sakes: the prayer benefited not himself but our faith — he wanted no help, we wanted instruction."
-   }
-  ],
-  "themes": [
-   "Then they took away the stone from the place where the dead was laid. And Jesus lifted up his eyes, and said, Father, I thank thee that thou hast heard me.",
-   "And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.",
-   "And when he thus had spoken, he cried with a loud voice, Lazarus, come forth.",
-   "And he that was dead came forth, bound hand and foot with graveclothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1076,92 +302,1136 @@
    }
   }
  },
- "45": {
+ "11": {
   "voices": [
-   "Theophylact",
-   "Origen",
-   "Chrysostom",
-   "Augustine",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
-  "range": "45-48",
-  "pericope_label": "Many believed on him; but some went to the Pharisees: what do we? for this man doeth many miracles",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson observes that the Sadducean priesthood now takes the lead, supported by its own opponents, and that Lazarus is never named in the debate though plainly included in the many signs; Ellicott hears in the present tense the confession of men who feel they have delayed too long, and marks the contradiction in a sentence granting many signs while calling him only this Man; Barnes supplies the theory that let them grant the works and refuse the claim; Lightfoot believes the council knew whom it condemned."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine refuses to treat sleep as euphemism and says raising the dead is as easy to God as waking a sleeper; Bede sees in Thomas an appearance of firmness in one unmindful, like Peter, of his frailty."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom hears a second consolation in the errand to Bethany, calls the saying an enigma to the disciples, gives a reason for the gladness, and reads Thomas's words as cowardice that Christ bore with."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin says they assemble deliberately to bury a glory that astonishes them, setting their own industry as a shield against divine power as if perseverance could vanquish God."
+    "prevalence": "several",
+    "summary": "Calvin denies the pious etymology of sleep and rejects its application to souls, finds amazing ignorance in the disciples while acquitting them of craft; Gill hears Christ's omniscience and omnipotence in the words."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke observes that Pharisees as such could not convene a council, and that the miracle was so incontestable they were at their wit’s end, their own spies having borne the testimony; Wesley answers their question in four words — what do we? believe."
+    "summary": "Clarke answers the charge of peevishness in Thomas with a rule of charitable construction; Wesley calls sleep the language of heaven for the death of good men."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the informers witnesses against themselves, acknowledging his credentials and denying his commission, and holds that perverting what is true is as bad as forging what is false."
+    "summary": "Henry turns the figure to comfort, death being better than sleep as the end of earthly cares rather than a pause in them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson calls Thomas's words pessimistic courage; Barnes takes sleep as tender by design and, with Ellicott, notes it was a good sign in sickness; Vincent quotes Bengel that no one died while the Prince of life was present; Jamieson, Fausset and Brown find in our friend a returned affection, deny that Thomas showed unbelief, and say Lazarus would not have died had Christ been there."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why is death called sleep?",
+    "sides": [
+     {
+      "position": "Because raising the dead is as easy to God as waking a sleeper is to us",
+      "holders": [
+       "Augustine",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Because a corpse lies without feeling, as profane writers also use the word",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "To remove what is dreadful in death and hold out a resurrection",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was Christ glad not to have been there?",
+    "sides": [
+     {
+      "position": "The sisters' entreaties would have prevailed and cost the greater sign",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Death could not have reached his friend in the presence of the Life",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did Thomas mean, and was it faith?",
+    "sides": [
+     {
+      "position": "To die with Christ, out of love that could not outlive him",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "An expression of cowardice that Christ bore with",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Clarke",
+    "note": "Lays down a rule for another man's words: where a saying touching character will bear both senses, take the favourable one."
+   }
+  ],
+  "themes": [
+   "our friend sleepeth",
+   "why death is called sleep",
+   "the disciples' mistake",
+   "gladness at being absent",
+   "Thomas's willingness to die"
+  ],
+  "range": "11-16",
+  "pericope_label": "Our friend Lazarus sleepeth: Lazarus is dead, and I am glad for your sakes that I was not there",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine turns the four days into four deaths, and defends Martha's reticence as leaving the matter to Christ's judgment."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom does the arithmetic of the four days, asks how these Jews could console the friends of one they had resolved to expel, and says Mary had simply not been told and Martha was the weaker."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin turns the visitors' kindness into providence, assembled by a secret decree so the miracle should not rest on the household's testimony, and judges Martha's confidence to rest on no promise of Christ; Gill suspects the comforters came because comforting mourners was thought meritorious, and says Mary sat because she did not know Jesus was coming."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke sets out the thirty days of mourning and concludes the sisters thought Christ could cure at hand but not at a distance, taking him for no more than a prophet; Wesley finds in Martha's next words a hope she dare not speak."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the sisters' different conduct as the advantage and the snare of their natural tempers; Poole holds both sisters in error, Lazarus's death having been fixed by eternal counsel, though Martha hoped Christ might intercede."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott take sitting as the posture of grief; Lightfoot adds the standings and sittings of the return from the grave; Robertson hears in the greeting wistful longing if not reproach; Vincent denies that Lazarus's friendship with Jesus made his burial dishonoured and finds in Martha's word for asking an inferior's, taking him for a prophet; Jamieson, Fausset and Brown count the four days inclusively."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the Jews come to console the sisters?",
+    "sides": [
+     {
+      "position": "Sympathy, respect for the family's rank, or because these were of the better sort",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Lazarus's friendship with Jesus had not made him an apostate, and respect was shown",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The comforting of mourners was thought a meritorious act",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A secret decree of providence assembled them as witnesses",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did Mary stay in the house?",
+    "sides": [
+     {
+      "position": "The difference of temperament between the busy sister and the contemplative one",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "She had not been told that Jesus was coming",
+      "holders": [
+       "Chrysostom",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How much faith is in if thou hadst been here?",
+    "sides": [
+     {
+      "position": "A faith that ties saving power to his bodily presence, taking him for a prophet",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Presumption resting on no promise",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Modesty that leaves the outcome to his judgment",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "A real error that made his presence necessary to the cure",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Poole",
+    "note": "Holds that both sisters erred, since Lazarus's death was fixed by eternal counsel and nothing else could have saved him."
+   }
+  ],
+  "themes": [
+   "how the four days are counted",
+   "the comforters and their customs",
+   "why Mary stayed in the house",
+   "what Martha's greeting shows of her faith"
+  ],
+  "range": "17-22",
+  "pericope_label": "He had lain in the grave four days already: Lord, if thou hadst been here, my brother had not died",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "C.I. Scofield",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine marks the deliberate ambiguity, that he does not say now, reads her confession as the whole creed, and distinguishes the death of the soul from that of the body; Alcuin gives the logic in a line, that he is the resurrection because he is the life."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom finds a middle course between asking God and disclaiming help, and doubts Martha understood what she confessed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin balances Martha's two faults and also reads her reply as a probe, holding that Christ meant both the life of the soul and the raising of Lazarus; Gill says she held him the natural Son of God and the Messiah, and gives the believer's death a particular answer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke turns the claim into a question, by whom shall he rise if not by me, and thinks Martha's faith went no further than a running to call her sister."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads I am the resurrection as the cause put for the effect and finds Martha's confession the nearest in Scripture to Peter's; Scofield takes never die to mean the second death."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads Martha's answer as the chapter's most human moment and dwells on the emphatic pronoun that makes resurrection a present person; Robertson takes the death denied to be the eternal one and ranks Martha's confession above Peter's; Vincent holds that I am makes resurrection a fact in his person; Jamieson, Fausset and Brown say her yea hides ignorance."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does I am the resurrection mean?",
+    "sides": [
+     {
+      "position": "He is the resurrection in his own person, not one who merely performs it",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The effect put for the cause: he is the principal cause of the resurrection",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does Martha's confession show understanding or its lack?",
+    "sides": [
+     {
+      "position": "Full faith, outranking Peter's or nearest to it, or the whole creed",
+      "holders": [
+       "Robertson",
+       "Poole",
+       "Gill",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Assent without comprehension, covering much she knew she did not know",
+      "holders": [
+       "Chrysostom",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What death does the believer never die?",
+    "sides": [
+     {
+      "position": "The eternal or second death",
+      "holders": [
+       "Robertson",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The physical fact is not denied, but its sting is gone",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "Reads Martha's retreat also as a probe, by which she meant to learn whether Christ intended more than the resurrection of the last day."
+   }
+  ],
+  "themes": [
+   "a promise deliberately ambiguous",
+   "Martha's retreat to the last day",
+   "I am the resurrection and the life",
+   "never die",
+   "Martha's confession"
+  ],
+  "range": "23-27",
+  "pericope_label": "I am the resurrection, and the life: believest thou this?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the following crowd as the Evangelist's way of showing how many came to witness the miracle."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom explains the secrecy and the slow approach, finds Mary the more fervent for forgetting the crowd, and holds that the secret call was wise, since it brought the crowd as witnesses."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin thinks Christ stayed outside at Martha's request, turns the mourners' kindness against them, and reads Mary's prostration as confession while charging her with tying an infinite power to a bodily presence; Gill makes the title a privacy, the place Christ's choice, and Mary's fall a worship of her Lord and God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke assumes Christ asked for Mary, to strengthen her faith beforehand; Wesley notes that Martha had not fallen at his feet."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds it cannot be known whether Mary's fall was civil respect or worship, the disciples having only a faint persuasion of his divine nature before the resurrection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott agree the secrecy served to keep the Jews from learning Christ had come; Ellicott observes we are told only what Martha reported; Robertson calls the crowd well-meaning and finds in the grammar Mary's impulse; Vincent reads supposing for saying; Jamieson, Fausset and Brown infer from Martha's words that Christ had asked for Mary, and count the Jews unprejudiced witnesses."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the crowd's following Mary a defeat of the plan or a providence?",
+    "sides": [
+     {
+      "position": "A well-meant blunder that undid Martha's secrecy",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A providence securing witnesses to the miracle",
+      "holders": [
+       "Augustine",
+       "Chrysostom",
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did the Jews follow her?",
+    "sides": [
+     {
+      "position": "They supposed she went to weep and went with her, instead of dissuading her",
+      "holders": [
+       "Calvin",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "They went to see where she went and to persuade her to return",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Mary's fall at his feet worship?",
+    "sides": [
+     {
+      "position": "Great reverence, worshipping him as her Lord and God",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Whether civil respect or worship cannot be known",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "Reads Mary's prostration as an implicit confession, while charging her with tying an infinite power to a bodily presence."
+   }
+  ],
+  "themes": [
+   "the secret call and the title Master",
+   "why Jesus stayed outside the village",
+   "nuisance or providence in the crowd that followed",
+   "Mary at his feet"
+  ],
+  "range": "28-32",
+  "pericope_label": "The Master is come, and calleth for thee: Mary fell down at his feet",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine answers that he was troubled because it pleased him, as he hungered because it pleased him, and asks why Christ wept if not to teach men to weep."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the enemies turned against him the very works that should have proved his power."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin denies that Christ took grief on himself only at times, holding that he submitted once for all, calls the tears a look at the misery of all mankind, and weighs the two parties among the bystanders; Gill hears indignation or sympathy in the groaning and calls the sneer a specious one."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, with Henry, turns the cry see how he loved him forward to the cross; Wesley marvels that men who thought he might have prevented death never dreamed he could undo it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry fastens on the idiom he troubled himself, so that his trouble was always voluntary; Poole reports the dispute whether Christ was troubled by necessity or choice and finds the reproach in the second party weak."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott distinguishes the calm shedding of tears from lamentation and turns the verse into an apology, and recovers the past tense in how he used to love him; Robertson reads an ingressive aorist, Jesus burst into tears; Barnes concludes that religion neither forbids nor condemns such grief; Vincent finds the word for groaned elsewhere a remonstrance with displeasure but admits the emotion remains conjecture; Jamieson, Fausset and Brown say he powerfully checked his emotion, and heard in the scene the law that the wages of sin is death."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Christ's trouble taken up at will or by natural necessity?",
+    "sides": [
+     {
+      "position": "A voluntary trouble, as he hungered because it pleased him",
+      "holders": [
+       "Augustine",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A submission made once for all, so that from the start he was not exempt from our feelings, though still voluntary",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the emotion of the groaning?",
+    "sides": [
+     {
+      "position": "A powerful checking of emotion, a visible effort to restrain tears",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Indignation, at the weakness of Mary's faith or the Jews' hypocrisy",
+      "holders": [
+       "Gill",
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "Holds that Christ submitted to our feelings once for all, and rejects the view that he took grief on himself whenever he chose."
+   }
+  ],
+  "themes": [
+   "voluntary or necessary trouble",
+   "the nature of the groaning",
+   "Jesus wept",
+   "the two parties among the bystanders"
+  ],
+  "range": "33-37",
+  "pericope_label": "He groaned in the spirit, and was troubled: Jesus wept",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "38": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears weakness of faith in Martha and takes the stone as the law that crushes the guilty, with take ye away the stone a charge to preach grace."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom asks what evidence there was of an usurper in one who chose desert places, and says they declared the state in danger lest they seem to consult their own interest; Theophylact notes that a miracle which should have drawn wonder became the occasion of a plot."
+    "summary": "Chrysostom answers why the stone was not moved by a word, that the miracle should happen in full sight, and notes the different words to Martha and to the disciples; Cyril of Jerusalem draws out that some are saved by others' faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees a champion preparing for a contest rather than an idle spectator, judges Martha to measure an incomprehensible power by the perception of her flesh, and makes faith the condition under which the glory is displayed; Gill would render the stone as laid to the grave's side, and says Martha imagined he only wanted a sight of the dead."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks how, on the vertical arrangement of the tomb, Lazarus could have come forth at all; Wesley is cited with Gill and Calvin for the promise John never recorded."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry draws the line exactly: men may prepare the way and take away the stone, and Christ alone gives life; Poole thinks Martha supposed Christ wanted only to view the body."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson renders the idiom he is a fourth-day man and, with Ellicott, traces the second groaning to the sneer; Ellicott alone questions the inference of decay, since the sepulchre stood open while Jesus prayed; Jamieson, Fausset and Brown read the groaning as righteous indignation at their unbelief, find Martha's hope only eclipsed, and compare the stone to Elijah's water."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did Martha expect when she objected to the stone being moved?",
+    "sides": [
+     {
+      "position": "She supposed he wanted only to view the body, with no notion of a raising",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "She had not given up thought of his restoration, her hope suffering only a momentary eclipse",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did the second groaning come?",
+    "sides": [
+     {
+      "position": "Indignation at the sneer or at the Jews' unreasonable unbelief",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Contemplation of the contest with death",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Had the body actually begun to decay?",
+    "sides": [
+     {
+      "position": "Assumed from the fourth day and the idiom",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Not stated in the text, and told against by the interval when the sepulchre stood open",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Makes the sisters' faith supply the dead man's own, so that faith exercised on another's behalf recalled him from the gates of hell."
+   }
+  ],
+  "themes": [
+   "the second groaning",
+   "the stone and the tomb",
+   "Martha's protest about the smell",
+   "the glory of God to be seen"
+  ],
+  "range": "38-40",
+  "pericope_label": "Take ye away the stone: if thou wouldest believe, thou shouldest see the glory of God",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "41": {
+  "voices": [
+   "A.T. Robertson",
+   "Alcuin",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Gregory",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Origen"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the calling by name was necessary lest all the dead come out, and with Gregory reads the loosing as confession and absolution; Hilary says he prayed for our instruction, not from need; Alcuin divides the labour between Christ who wakes and the ministry that absolves."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom denies that thou hast heard me confesses any lack of power, and hears humility and evidence in the last command."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen judges the informers to be of the unbelieving party, since the believers are the larger group, and finds both audacity and blindness in men who own the miracles yet expect to prevail."
+    "summary": "Origen reads the lifted eyes as the lifting of the mind by prayer."
    },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes the lifted eyes posture and not rule, holds that there was a prayer before, perhaps amid the groanings, and reads the last command as evidential, turning on those who draw auricular confession from it; Gill says thou hast heard me is not a prayer for the raising."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that Christ often worked miracles without prayer and prayed here for the people's conviction, and counts the bound man's walking a second miracle."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson infers a prayer already offered and answered before the act, quoting Dods that there is only simple thanksgiving, and says the cry was for the crowd; Ellicott presses the emphatic pronoun as the law of Christ's human life and refuses to make the bound man's walking a second miracle; Lightfoot takes the opposite view; Jamieson, Fausset and Brown hold that he gives thanks for an answer to a prayer offered before he left Perea, and that the loud cry is matched only on the cross."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the thanks refer to?",
+    "sides": [
+     {
+      "position": "A particular prayer already offered and answered",
+      "holders": [
+       "Robertson",
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Not a prayer for the raising, but all that the Father had heard before",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No prayer was needed, and he prayed only for the people's conviction",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the last command mean?",
+    "sides": [
+     {
+      "position": "An evidential act, employing the spectators as witnesses, and addressed to the Jews rather than the disciples",
+      "holders": [
+       "Calvin",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A word to the ministers, the loosing of sins figured in the loosing of the bands",
+      "holders": [
+       "Augustine",
+       "Gregory",
+       "Alcuin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the bound man's walking itself a miracle?",
+    "sides": [
+     {
+      "position": "Yes, a second miracle within the great one",
+      "holders": [
+       "Lightfoot",
+       "Poole"
+      ]
+     },
+     {
+      "position": "No, and the order to loose him tells against it",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "Reads the last command as purely evidential, the order being given to the Jews and not to the disciples, and turns on those who draw auricular confession from it."
+   }
+  ],
+  "themes": [
+   "the lifted eyes and the thanksgiving",
+   "the language of prayer without need",
+   "the loud cry",
+   "a bound man walking",
+   "the loosing of the bands"
+  ],
+  "range": "41-44",
+  "pericope_label": "Father, I thank thee that thou hast heard me: Lazarus, come forth",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "45": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "John Calvin",
+   "John Chrysostom",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Origen"
+  ],
+  "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine says the wretched men considered only how to kill him, not how to be saved, and that fearing to lose temporal things they lost both."
+    "summary": "Augustine leaves open whether the informers came to help or to betray, and takes the Roman fear as real, men who feared to lose temporal things and lost both."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom asks what evidence there was of an usurper in one who chose desert places."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen judges the informers to be unbelievers, since the believers are the larger group, and finds both audacity and blindness in men who own the miracles yet expect to prevail."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin takes believed as only a willingness to embrace the doctrine, says they assemble to bury a glory that astonishes them while deceived by their own pretext, and holds that the right deliberation asks first what God commands."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke observes that Pharisees as such could not convene a council; Wesley answers their question in four words, what do we? believe."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry makes the informers witnesses against themselves, their truth tinctured with malice, and holds the Roman fear a colour of malicious designs; Poole puts the difference between the believers and the informers down to the freedom of divine grace, and thinks the rulers might truly fear Rome."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson observes that the Sadducean priesthood now takes the lead and that Lazarus is never named in the debate; Ellicott hears in the present tense the confession of men who feel they have delayed too long; Barnes supplies the theory that let them grant the works and refuse the claim; Vincent reads a council, not the council, and takes the informers for other Jews drawn by curiosity; Lightfoot believes the council knew whom it condemned."
    }
   ],
   "debates": [
    {
     "question": "Who were the men who reported to the Pharisees?",
-    "positions": [
+    "sides": [
      {
-      "view": "Unbelievers meaning to inflame the authorities",
-      "held_by": [
-       "Origen",
-       "Matthew Henry"
+      "position": "Unbelievers meaning to inflame the authorities, since the believers were the larger group",
+      "holders": [
+       "Origen"
       ]
      },
      {
-      "view": "Possibly believers hoping to conciliate them — a reading Origen states and rejects",
-      "held_by": [
-       "Origen"
+      "position": "Perhaps either, to inform them so that they might believe or in treachery",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Other Jews, not those who had come to Mary, perhaps drawn by curiosity",
+      "holders": [
+       "Vincent"
       ]
      }
     ]
    },
    {
     "question": "Was the fear of Rome sincere?",
-    "positions": [
+    "sides": [
      {
-      "view": "A pretext colouring malice, the gospel being no threat to kings or provinces",
-      "held_by": [
-       "Matthew Henry",
+      "position": "A pretext colouring malice, the gospel being no threat to kings",
+      "holders": [
+       "Henry",
        "Chrysostom"
       ]
      },
      {
-      "view": "A real dread of losing temporal things, which cost them both",
-      "held_by": [
+      "position": "A real dread, whether or not used to hasten his death",
+      "holders": [
+       "Poole",
        "Augustine"
       ]
      }
@@ -1170,20 +1440,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Lightfoot",
-    "claim": "Believes the Sanhedrin knew or strongly suspected whom they condemned, since the vinedressers say “this is the heir” and the council knew Daniel’s weeks were accomplished."
+    "voice": "Lightfoot",
+    "note": "Believes the Sanhedrin knew or strongly suspected whom they condemned, since they knew Daniel's weeks were accomplished."
    }
   ],
   "themes": [
-   "Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.",
-   "But some of them went their ways to the Pharisees, and told them what things Jesus had done.",
-   "Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.",
-   "If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation."
+   "a savour of life and of death",
+   "who the informers were",
+   "a council and its question",
+   "the Roman plea"
   ],
+  "range": "45-48",
+  "pericope_label": "Many believed on him; but some went to the Pharisees: what do we? for this man doeth many miracles",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1202,88 +1474,126 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.05
+    "expansion": 0.04
    }
   }
  },
  "49": {
   "voices": [
-   "Chrysostom",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "John Calvin",
    "John Chrysostom",
-   "Augustine",
-   "Origen",
-   "Gregory",
    "John Gill",
    "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
-  "range": "49-53",
-  "pericope_label": "It is expedient that one man should die for the people: he prophesied that Jesus should die for that nation",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains the office as originally for life and cautions that prophecy here is not used strictly; Ellicott derives Caiaphas from Cephas and hears in the thrice-repeated phrase a solemnity marking that fatal and decisive year; Robertson allows him the point that no solution had been offered, notes the preposition will bear “instead of”, and remarks drily that politicians are often willing to sacrifice the other fellow; Lightfoot asks bluntly whether Caiaphas is among the prophets."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine holds that ambition and contention led to more than one high priest, and reads the Evangelist's enlargement as a correction, since there were other sheep not of that fold."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom calls his insult shameless and audacious, and says grace used his mouth but never touched his corrupt heart."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the phrase means an annual office, the dignity having become purchasable contrary to a Law that meant it to end only with the holder’s death; he restates the maxim as a resolve to provoke God’s wrath in order to prosper, and gives Caiaphas two tongues, one vomiting his own design while God turned the other to a prediction."
+    "summary": "Calvin denies that the phrase means an annual office, restates the maxim as a resolve to provoke God's wrath in order to prosper, gives Caiaphas two tongues and says the oracle came from the high priest's seat to leave the Jews less excuse, and reckons the children of God such by election; Gill localises expedient for us to the rulers, and holds them children by election and adoption."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke concedes the maxim is sound politics but answers that we may not do evil that good may come and that none of the premises were certain; he compares Virgil’s line that one life shall fall that many may be saved; Wesley reads the reproof as aimed at slow deliberation."
+    "summary": "Clarke concedes the maxim is sound politics but answers that we may not do evil that good may come, and that none of the premises were certain; Wesley reads the reproof as aimed at slow deliberation."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the dying both attraction and centre, gathering those far from Christ and uniting those far from each other."
+    "summary": "Poole calls the saying the most diabolical ever spoken, holds that Caiaphas prophesied only materially and not intentionally, and takes the children of God to be such because they would be born again of the word; Henry makes the dying both attraction and centre."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Chrysostom says divine grace used the high priest’s mouth but never touched his corrupt heart; in his homilies he notes that what the others put forward doubtfully this man cried aloud, shamelessly and audaciously."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen separates the act from the character — not everyone who prophesies is a prophet — and denies that the resolve to kill came from the same Spirit as the prophecy."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine reads the Evangelist’s enlargement as a correction, since there were other sheep not of that fold; Gregory observes that killing him to extinguish his followers’ devotion made faith grow from the very thing meant to destroy it."
+    "summary": "Barnes explains the office as originally for life and cautions that prophecy here is not used strictly; Vincent finds in that year a link between the office and the sacrifice of the Lamb; Robertson allows the insult its point and remarks drily that politicians are often willing to sacrifice the other fellow; Lightfoot asks whether Caiaphas is among the prophets, and answers that the year, not the man, was the occasion; Ellicott supposes suggestions had missed the mark."
    }
   ],
   "debates": [
    {
     "question": "In what sense did Caiaphas prophesy?",
-    "positions": [
+    "sides": [
      {
-      "view": "By the virtue of the office, grace using his mouth without touching his heart",
-      "held_by": [
-       "Chrysostom",
-       "John Calvin"
+      "position": "By the year rather than the office, some drops of that outpouring falling on a wicked man",
+      "holders": [
+       "Lightfoot"
       ]
      },
      {
-      "view": "By the year rather than the office, some drops of that outpouring falling on a wicked man",
-      "held_by": [
-       "John Lightfoot"
+      "position": "Only materially, his words a divine revelation though his own meaning was base",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "Not in the strict sense of prophecy at all",
-      "held_by": [
-       "Albert Barnes",
-       "Origen"
+      "position": "With two tongues, his own design on one and God's prediction on the other",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Grace used his mouth but never touched his heart",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the children of God who were scattered abroad?",
+    "sides": [
+     {
+      "position": "Children by election and adoption in the covenant, not merely by foreseen faith",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "So called because they were to be so, begotten of the word, Gentiles as well as Jews",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does that same year mean?",
+    "sides": [
+     {
+      "position": "A purchasable office passed about, not an annual one",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "An annual turn of service among several high priests",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "A link between the office and the yearly atonement",
+      "holders": [
+       "Vincent"
       ]
      }
     ]
@@ -1291,21 +1601,22 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "Cites Virgil’s Neptune — one life shall fall that many may be saved — as an episode neither historical nor ornamental, introduced purely to state the poet’s creed on vicarious atonement."
+    "voice": "Poole",
+    "note": "Calls the saying the most diabolical ever spoken, Caiaphas regarding only what was expedient."
    }
   ],
   "themes": [
-   "And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,",
-   "Nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not.",
-   "And this spake he not of himself: but being high priest that year, he prophesied that Jesus should die for that nation;",
-   "And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.",
-   "Then from that day forth they took counsel together for to put him to death."
+   "high priest that year",
+   "the maxim of expediency",
+   "how Caiaphas could prophesy",
+   "the children of God scattered abroad"
   ],
+  "range": "49-53",
+  "pericope_label": "It is expedient that one man should die for the people: he prophesied that Jesus should die for that nation",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1324,75 +1635,102 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.06
    }
   }
  },
  "54": {
   "voices": [
-   "Origen",
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "Alcuin",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Origen"
   ],
-  "range": "54-57",
-  "pericope_label": "He went unto a city called Ephraim: what think ye, that he will not come to the feast?",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sets out the uncertainty about Ephraim, the manuscripts spelling it four ways and Eusebius and Jerome differing by twelve miles, and points out that the Law ordained no special purification before the passover; Robertson notes the manhunt is now in earnest and finds in a perfect participle the knots of people about the temple precincts; Lightfoot reports the graduated times of purifying; Barnes sets danger against duty."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Calvin declines the topographical search, since language and landscape both changed after the captivity, restricts “his disciples” to the constant companions who lived under one roof, and agrees the sanctification was voluntary, the Evangelist writing many and not all."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke places the town near Bethel and reports that Christ stayed there two months."
+    "summary": "Augustine defends the withdrawal as example, since whoever causes another's sin is answerable for it, and bids those who would find Christ hold him by the heart."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom looks at the disciples, troubled to see him save himself by merely human means while the nation kept the feast; Theophylact lays the Passion at the door of the Pharisees rather than the people’s ignorance."
+    "prevalence": "single",
+    "summary": "Chrysostom says he escaped them again and again so that they would know that his taking was by his permission, and looks at the disciples troubled to see him hidden."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen reads the retreat as figure — the Word ceasing to walk openly among that people and going to Ephraim, whose name means fruitfulness, when Manasseh, the forgotten elder, was passed over — and notes the Evangelist calls the feast the Jews’ passover and not the Lord’s."
+    "summary": "Origen alone reads the retreat as figure, and notes the Evangelist calls the feast the Jews' passover and not the Lord's."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Augustine defends the withdrawal as example, since whoever causes another’s sin is answerable for it, and contrasts a passover kept in the dark with doorposts stained by a slain animal against one kept in the light; Alcuin turns the search around, that they sought him with bad intent while we seek him in God’s temple."
+    "summary": "Calvin declines the topographical search, holds that the sanctification was voluntary, the Evangelist writing many and not all, and hears in the talk the tyranny of the priests; Gill places Ephraim near Bethel, thinks Christ used the time to teach his disciples, and says the seekers were of different minds."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that he withdrew because the true paschal Lamb was to be slain at that feast."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott sets out the uncertainty about Ephraim and points out that the Law ordained no special purification before the passover; Robertson finds in a perfect participle the knots of people about the temple, and notes that an open walk would have hastened the end; Vincent identifies the site tentatively with el-Taiyibeh; Lightfoot reports the rule that every man must purify himself; Barnes sets danger against duty; Jamieson, Fausset and Brown say the form of the question implies he would come."
    }
   ],
   "debates": [
    {
     "question": "Was any purification actually required before the passover?",
-    "positions": [
+    "sides": [
      {
-      "view": "Yes, with graduated times set by the nature of the defilement",
-      "held_by": [
-       "John Lightfoot",
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "Yes, with graduated times set by the nature of the defilement",
+      "holders": [
+       "Lightfoot"
       ]
      },
      {
-      "view": "No special rite, only the general requirement of cleanness, and this undertaken voluntarily",
-      "held_by": [
-       "Charles Ellicott",
-       "John Calvin"
+      "position": "Not generally: those who came were mostly in particular uncleanness",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No special rite, only the general requirement of cleanness, undertaken voluntarily",
+      "holders": [
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did the seekers expect him to come?",
+    "sides": [
+     {
+      "position": "They framed the question as if he would not dare come",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The form of the question implies they thought he would come",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Some thought so, some did not, and they sought for different ends",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -1400,20 +1738,22 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine",
-    "claim": "Makes the retirement a lesson in not multiplying another man’s guilt: it is praiseworthy to confess when the struggle comes, and no less praiseworthy to avoid giving occasion for it."
+    "voice": "Origen",
+    "note": "Alone in reading the retreat to Ephraim as a figure of the Word passing to the Gentiles, ephraim meaning fruitfulness."
    }
   ],
   "themes": [
-   "Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.",
-   "And the Jews’ passover was nigh at hand: and many went out of the country up to Jerusalem before the passover, to purify themselves.",
-   "Then sought they for Jesus, and spake among themselves, as they stood in the temple, What think ye, that he will not come to the feast?",
-   "Now both the chief priests and the Pharisees had given a commandment, that, if any man knew where he were, he should shew it, that they might take him."
+   "why he withdrew",
+   "where Ephraim stood",
+   "who needed purification",
+   "the manhunt in the temple"
   ],
+  "range": "54-57",
+  "pericope_label": "He went unto a city called Ephraim: what think ye, that he will not come to the feast?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1432,7 +1772,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.04
    }
   }
  }
