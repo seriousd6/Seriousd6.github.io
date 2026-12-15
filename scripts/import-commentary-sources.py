@@ -66,6 +66,8 @@ VOICES = {
                'books': set(NT) | {'job', 'psalms', 'isaiah', 'daniel'}},
     'poole': {'voice': 'Matthew Poole', 'ccel_books': set(), 'reader': 'mysword'},
     'vincent': {'voice': 'Marvin Vincent', 'ccel_books': set(), 'reader': 'mysword'},
+    'scofield': {'voice': 'C.I. Scofield', 'ccel_books': set(), 'reader': 'mysword',
+                 'tidy': lambda t: scofield_tidy(t), 'intro_first': True},
 }
 
 # The Fathers: the scrape kept about 1,700 characters of each; the library holds the full texts
@@ -176,10 +178,26 @@ def sword(moddir):
         out.setdefault(b, {}).setdefault(str(ch), {})[str(v)] = text
     return out
 
-def mysword(path):
+def scofield_tidy(t):
+    """The module's link furniture: (See Scofield " Matthew 6:33 ") and an introduction's chapter link."""
+    t = re.sub(r'\bRead first chapter of (?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?\s*', '', t)
+    t = re.sub(r'\(\s*See Scofield\s*"\s*([^"]*?)\s*"\s*\)', r'(See note on \1)', t)
+    t = re.sub(r'\b(?:See )?Scofield\s*"\s*([^"]*?)\s*"', r'See note on \1', t)
+    t = re.sub(r'\bSee Scofield\s*"?\s*(?=(?:[1-3] ?)?[A-Z][a-z]+ \d)', 'See note on ', t)
+    # the module compiler's own insertions: his topic links and running headers are not Scofield's
+    t = re.sub(r'SCOFIELD\'S "GAP" THEORY!\s*', '', t)
+    t = re.sub(r'(?:For )?(?:Another Point of View|(?:Additional|Other) Factors(?: to Consider)?):?\s*'
+               r'See Topic \d+(?:\s*\([^)]*\))?\s*', '', t)
+    t = re.sub(r'SCOFIELD REFERENCE NOTES \(Old Scofield 1917 Edition\)\s*', '', t)
+    t = re.sub(r'(?:^|(?<=\s))\d\s*\{([^\]}]*)[\]}]', r'\1', t)
+    t = re.sub(r'\(\s+', '(', t); t = re.sub(r'\s+([),.;])', r'\1', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+def mysword(path, tidy=None, intro_first=False):
     """{book: {ch: {v: text}}} from a MySword commentary (.cmt.mybible, SQLite): books numbered 1-66,
     chapter 0 the book's introduction, verse 0 a chapter's; both join the first verse, as in sword().
-    A range (fromverse-toverse) stands at its first verse."""
+    A range (fromverse-toverse) stands at its first verse. With intro_first an introduction stands at
+    verse 1 even where the module has no note there (Scofield's first note on the Psalms is at 2:6)."""
     import sqlite3
     db = sqlite3.connect('file:' + os.path.abspath(path).replace('\\', '/') + '?mode=ro', uri=True)
     order = OT + NT
@@ -191,8 +209,12 @@ def mysword(path):
         b = order[bn - 1]
         raw = re.sub(r'&lt;/?[A-Za-z][^&<>]*?&gt;', ' ', raw).replace('&lt;Ver.', 'Ver.')   # markup escaped as text
         text = clean(raw)
+        if tidy:
+            text = tidy(text)
         if not text:
             continue
+        if intro_first:
+            ch, v = ch or 1, v or 1
         if not ch or not v:
             pending.setdefault(b, []).append(text); continue
         if pending.get(b):
@@ -561,7 +583,10 @@ def main():
     elif cfg.get('reader') == 'scrape-footer':
         data = scrape_footer(a.slug)
     elif cfg.get('reader') == 'mysword':
-        data = mysword(a.mysword)
+        data = mysword(a.mysword, cfg.get('tidy'), cfg.get('intro_first', False))
+        if a.slug == 'scofield':
+            from scofield_corrections import correct
+            data = correct(data)
     else:
         data = (tdavid if cfg.get('reader') == 'tdavid' else sword)(a.sword) if a.sword else {}
     if cfg.get('books'):

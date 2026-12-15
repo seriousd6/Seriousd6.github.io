@@ -45,6 +45,7 @@ VOICE_SCHOOL = {
     'Martin Luther': 'lutheran', 'John Chrysostom': 'eastern-antiochene',
     'Augustine': 'latin-fathers', 'Charles Spurgeon': 'puritan-evangelical',
     'Matthew Poole': 'puritan-evangelical', 'Marvin Vincent': 'grammatical-historical',
+    'C.I. Scofield': 'puritan-evangelical',
 }
 
 _LABELS = set(SCHOOL_DISPLAY.values())

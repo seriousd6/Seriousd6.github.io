@@ -962,6 +962,7 @@ var _CATENA_ROWS = [
   ['Jamieson, Fausset and Brown','Reformed','1871',['jamieson, fausset and brown','jfb','jamieson']],
   ['A.T. Robertson','Baptist','1863–1934',['a.t. robertson','robertson']],
   ['Marvin Vincent','Reformed','1834–1922',['marvin vincent','vincent']],
+  ['C.I. Scofield','Dispensationalist','1843–1921',['c.i. scofield','scofield']],
   ['John Calvin','Reformed','1509–1564',['john calvin','calvin']],
   ['John Wesley','Methodist','1703–1791',['john wesley','wesley']],
   ['C.H. Spurgeon','Reformed','1834–1892',['c.h. spurgeon','spurgeon']],

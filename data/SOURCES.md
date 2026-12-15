@@ -54,6 +54,22 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Last pulled:** 2026
 - **Commit/version:** unknown — pin on next re-sync
 
+### Scofield Reference Notes (1917)
+- **Source:** MySword module `scofield.cmt.mybible` (mysword.info), from the same web edition as
+  CrossWire's `Scofield` module. C. I. Scofield's book introductions and notes.
+- **Import script:** `scripts/import-commentary-sources.py scofield --mysword FILE --write`, with
+  `scripts/scofield_corrections.py`
+- **Data path:** `data/commentary/cow-sources/scofield/`; merged into `data/commentary/cow/`
+- **License:** Public domain (1917)
+- **Last pulled:** 2026-12-15
+- **Coverage:** 3,202 verse notes in all 66 books
+- **Corrections:** every digital copy carries the compiler's own topic links and headers (removed)
+  and Greek type in place of Scofield's transliterations, often the wrong word. The 81 places are
+  set back to the printed wording, read from archive.org scans of the 1917 edition
+  (`scofieldreferenc00unse`, `scofieldreferenc0000revc`, `scofield-reference-bible-1917`). The note
+  on 2 Corinthians 9:7 ("cheerful") is left out: its Greek could not be read in the scans. Some
+  unmatched parentheses and small typing errors of the digital text remain.
+
 ### Ellicott's Commentary for English Readers
 - **Source:** StudyLight.org (https://www.studylight.org/commentaries/eng/ebc/) — text is public domain
 - **Fetch script:** `scripts/fetch-ellicott.py`
