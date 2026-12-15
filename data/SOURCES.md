@@ -10,9 +10,23 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 ### KJV, BSB, WEB, ASV (committed)
 - **Source:** Committed directly; KJV/WEB/ASV from public domain; BSB from Berean Standard Bible
 - **Data path:** `data/bible/KJV/`, `data/bible/BSB/`, `data/bible/WEB/`, `data/bible/ASV/`
-- **License:** KJV/WEB/ASV: public domain; BSB: free for personal/non-commercial use
+- **License:** KJV/WEB/ASV: public domain; BSB: public domain since 2023-04-30 (berean.bible/terms.htm)
 - **Last pulled:** 2026 (initial setup)
 - **Commit/version:** unknown — pin on next re-sync
+
+### MSB (Majority Standard Bible)
+- **Source:** https://majoritybible.com/msb.txt (the publisher's file), pulled 2026-12-15
+- **Import:** `python scripts/import-bible-version.py MSB --tsv msb.txt`
+- **License:** Public domain, stated at the head of the file
+- **Notes:** The BSB with a New Testament from the Byzantine Majority Text, so Romans 16:25-27 stands at 14:24-26. 31,098
+  verses. eBible.org's copy differs in 30 verses; the publisher's file was kept. Psalm titles are part of verse 1, as published.
+
+### LSV (Literal Standard Version)
+- **Source:** https://ebible.org/Scriptures/englsv_usfm.zip, pulled 2026-12-15; all 31,104 verses match eBible's plain-text copy
+- **Import:** `python scripts/import-bible-version.py LSV --usfm DIR`
+- **License:** CC BY-SA 4.0, © 2020 Covenant Press and the Covenant Christian Coalition (lsvbible.com). Credit is shown under the text.
+- **Notes:** Words unchanged; word tags and extra spaces removed. `||` marks the LSV's poetry lines, `[ ]` supplied words and
+  `[[ ]]` alternate or disputed readings. Psalm titles are part of verse 1, as published.
 
 ### YLT, DBY, GNV, AKJV, WEBBE (public domain versions)
 - **Source:** https://github.com/wldeh/bible-api

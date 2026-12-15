@@ -750,9 +750,11 @@ export function loadEchoes(bookId) {
 // Centralised here so adding a new version only requires one edit.
 export var ATTRIBUTION = {
   'KJV':   'King James Version (1611) — Public Domain',
-  'BSB':   'Berean Standard Bible — Copyright © 2022 by Bible Hub. Used by permission. All rights reserved worldwide.',
+  'BSB':   'Berean Standard Bible — Public Domain (dedicated April 30, 2023). <a href="https://berean.bible/">berean.bible</a>',
   'WEB':   'World English Bible — Public Domain',
   'ASV':   'American Standard Version (1901) — Public Domain',
+  'MSB':   'Majority Standard Bible — Public Domain. <a href="https://majoritybible.com/">majoritybible.com</a>',
+  'LSV':   'The Holy Bible, Literal Standard Version. © 2020 Covenant Press and the Covenant Christian Coalition. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://www.lsvbible.com/">lsvbible.com</a>. Text unchanged.',
   'MKT-L': 'Modern Kingdom Translation — Literal Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-M': 'Modern Kingdom Translation — Mediating Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-T': 'Modern Kingdom Translation — Thought Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.'

@@ -2,9 +2,11 @@
   "_note": "Master provenance manifest. Keys match data path prefixes used in JS. UI reads this via assets/js/provenance.js to render source badges.",
 
   "bible/KJV":            { "name": "King James Version (1769)", "type": "external", "license": "Public domain", "year": "1769" },
-  "bible/BSB":            { "name": "Berean Standard Bible", "type": "external", "license": "Free for personal/non-commercial use", "year": "2022", "url": "https://berean.bible" },
+  "bible/BSB":            { "name": "Berean Standard Bible", "type": "external", "license": "Public domain", "year": "2022", "url": "https://berean.bible" },
   "bible/WEB":            { "name": "World English Bible", "type": "external", "license": "Public domain (CC0)", "year": "2020", "url": "https://worldenglish.bible" },
   "bible/ASV":            { "name": "American Standard Version", "type": "external", "license": "Public domain", "year": "1901" },
+  "bible/MSB":            { "name": "Majority Standard Bible", "type": "external", "license": "Public domain", "year": "2025", "url": "https://majoritybible.com" },
+  "bible/LSV":            { "name": "Literal Standard Version", "author": "Covenant Press", "type": "external", "license": "CC BY-SA 4.0", "year": "2020", "url": "https://www.lsvbible.com" },
   "bible/YLT":            { "name": "Young's Literal Translation", "author": "Robert Young", "type": "external", "license": "Public domain", "year": "1898", "url": "https://github.com/wldeh/bible-api" },
   "bible/DBY":            { "name": "Darby Translation", "author": "John Nelson Darby", "type": "external", "license": "Public domain", "year": "1890", "url": "https://github.com/wldeh/bible-api" },
   "bible/GNV":            { "name": "Geneva Bible (1599)", "type": "external", "license": "Public domain", "year": "1599", "url": "https://github.com/wldeh/bible-api" },

@@ -2060,6 +2060,7 @@ function _fillCommentaryContent(params, host) {
 // loadBook() understands the MKT tier ids (data/translation/draft/{tier}) too, so the three
 // MKT renderings sit alongside the public-domain versions; missing drafts just .catch → null.
 var _CV_VERSIONS = [['KJV', 'KJV'], ['BSB', 'BSB'], ['WEB', 'WEB'], ['ASV', 'ASV'],
+  ['MSB', 'MSB'], ['LSV', 'LSV'],
   ['MKT-L', 'MKT-L'], ['MKT-M', 'MKT-M'], ['MKT-T', 'MKT-T']];
 function _renderCrossVersionBlade(params, body) {
   var code = params.code;

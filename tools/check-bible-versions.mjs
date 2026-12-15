@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TEXTS = {
-  'data/bible': ['KJV', 'BSB', 'WEB', 'ASV'],
+  'data/bible': ['KJV', 'BSB', 'WEB', 'ASV', 'MSB', 'LSV'],
   'data/bible-apocrypha': ['DR', 'WEB-CE', 'KJV-APO', 'BRENTON'],
 };
 const LISTED = [...Object.values(TEXTS).flat(),

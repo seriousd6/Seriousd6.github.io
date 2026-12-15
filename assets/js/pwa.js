@@ -106,6 +106,8 @@ export function initPWA() {
     //   fire 66 silent 404 requests during background precache.
     // CHANGE? If data files are added for a stub version, remove its "stub":true field in
     //   data/versions/versions.json and it will automatically be included here.
+    //   "precache": false keeps a version out of this background download (about 4 MB each);
+    //   its books are still cached as they are read.
     // VERIFY: After first page load, open DevTools Application → Cache Storage → bsw-data-bible-*;
     //   no data/bible/DR/, data/bible/MKT-L/, or data/bible/AKJV/ entries should appear.
     function triggerPrecache(sw) {
@@ -115,7 +117,7 @@ export function initPWA() {
         base:     SITE_ROOT,
         books:    metaBooks.map(function (b) { return b.id; }),
         versions: metaVersions
-          .filter(function (v) { return !v.stub && !v.group && v.tier < 3; })
+          .filter(function (v) { return !v.stub && !v.group && v.tier < 3 && v.precache !== false; })
           .map(function (v) { return v.id; })
       });
     }
