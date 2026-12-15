@@ -6,6 +6,16 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 ## Now
 
+### Content review follow-ups (2026-12-15)
+
+- [ ] **Psalms expositions: edit the remaining stock phrasing.** 3,157 of 4,932 paragraphs still carried
+  at least one stock phrase after the plain-text cleanup, 1,418 of them two or more. Each edit must keep
+  every quotation, reference, number and "who said what"; waiting for the owner's choice of model.
+- [ ] **Council of Orange page (`library/orange-529`)**: says it is adapted from J.N.D. Kelly (d. 1997) and
+  also "Public domain"; both cannot be right. Needs a fresh translation from the Latin or a cleared text.
+- [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
+  Mark 3 and 15; needs a better edition.
+
 ### Library — quality fixes, then expansion
 
 > Plan and audit: [plans/library-quality-and-expansion.md](plans/library-quality-and-expansion.md).

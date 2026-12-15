@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v197';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v198';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -41,7 +41,7 @@ var APP_CACHE_V  = 'bsw-app-v197';  // bump when HTML/CSS/JS/icon changes
 //   download / precacheBible funcs — keep them consistent.
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
-  bible: 'v2', commentary: 'v4', interlinear: 'v1', strongs: 'v1',
+  bible: 'v2', commentary: 'v5', interlinear: 'v1', strongs: 'v1',
   crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v1',
   library: 'v24', biblepedia: 'v21', maps: 'v4', timeline: 'v1', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',

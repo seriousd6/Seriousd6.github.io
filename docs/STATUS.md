@@ -1,7 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (the *Biblical Illustrator* behind its own button: 71,335 titled
+> Last updated: **2026-12-15** (content review, all fixes but one in: studies and study guides quote the
+> BSB instead of uncredited ESV wording, with a Translation note; 83 BSB/WEB verses with lost spaces
+> repaired; 30 JFB comments filed under the wrong chapters removed and 12 synthesis notes written;
+> in the Psalms expositions about 25 misquotes corrected, 28 stray "christ:" labels and broken
+> paragraphs repaired, and fixed stock phrases cut from some 3,100 paragraphs without a model).
+> Earlier the same day (the *Biblical Illustrator* behind its own button: 71,335 titled
 > extracts in `data/illustrator/`, opened in a drawer from the reader's commentary view, the
 > study desk and Study Tools; `scripts/import-illustrator.py`, `assets/js/illustrator.js`).
 > Earlier the same day (C. I. Scofield's *Reference Notes* (1917) added to the Cloud of
