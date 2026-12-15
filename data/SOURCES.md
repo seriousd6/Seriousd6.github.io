@@ -209,9 +209,25 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
   systematic downloading and republishing, though the text is public domain. Source to be
   archive.org scans (Cornell `cu31924091768188`…, Wellcome `b29000488_0002`…) with Wikisource's
   1,827 proofread pages. Not yet built.
-- **New Schaff-Herzog** — CCEL has text for vols. I, II and IX only (`schaff/encyc01.xml`,
-  `encyc02.xml`, `encyc09.xml`, pulled 2026-12-14); vols. III–VIII and X–XII are page images
-  there and need archive.org OCR. Not yet built.
+- ***The New Schaff-Herzog Encyclopedia of Religious Knowledge*** (New York: Funk and Wagnalls,
+  1908–12; S. M. Jackson, ed.), code `nsh`. Public domain (1908–12).
+  - Vols. I, II and IX: CCEL ThML (`https://ccel.org/ccel/schaff/encyc01.xml`, `encyc02.xml`,
+    `encyc09.xml`), pulled 2026-12-14; built like Wace. CCEL's other volumes are page images only.
+  - Vols. III–VIII and X–XII: the Internet Archive's OCR with word positions (`_djvu.xml`) of
+    scans of the first printings, pulled 2026-12-15: `newschaffherzoge0003samu_s1t6` (III, 1909),
+    `newschaffherzogo0004samu` (IV), `newschaffherzoge0005samu` (V), `newschaffherzoge0006samu_g7w2`
+    (VI), `schaffherzogency0007samu` (VII), `newschaffherzoge0000unse_u3y3` (VIII),
+    `newschaffherzoge0010samu` (X), `newschaffherzoge0011samu` (XI), `newschaffherzoge0012samu`
+    (XII; the contributors list from scan page 607 is left out). All open to download, not
+    lending copies. `scripts/encyclopedia_ocr.py` rebuilds each page from the word boxes: the two
+    columns, the running head dropped, full-width headings, side headings lifted out of the
+    lines beside them (shown as sub-headings), headwords, paragraphs, bibliographies,
+    signatures and foot-notes; "See X" and "(q.v.)" become links where the title is certain,
+    and Authorized Version citations ("I Cor. vi. 19, xii. 4") become verse links.
+  - 9,518 articles (about 2,400 from CCEL, 7,100 from OCR), 6.45 million words, 167 shards. Checked
+    against the catchwords printed at each page head, about 95% of headwords are found; an
+    article whose headword was missed stays inside the one before it. The OCR text keeps
+    misreadings and has no italics; the credit line says so.
 
 ---
 

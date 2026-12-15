@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-14** (library wave 5: *The Catholic Encyclopedia* in Biblepedia,
+> Last updated: **2026-12-15** (library wave 5: the *New Schaff-Herzog Encyclopedia of
+> Religious Knowledge* in Biblepedia, 9,518 articles — vols. I, II, IX from CCEL, the other nine
+> rebuilt from the Internet Archive's OCR by a new two-column reader, `scripts/encyclopedia_ocr.py`;
+> Wace's signatures now set as signatures).
+> 2026-12-14 (library wave 5: *The Catholic Encyclopedia* in Biblepedia,
 > 11,599 articles from Wikisource's proofread transcription, with verse links for its Douay
 > citations).
 > Earlier the same day (library wave 5 begun: reference encyclopedias inside Biblepedia —

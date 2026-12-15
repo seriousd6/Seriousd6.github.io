@@ -89,6 +89,26 @@ WORKS = {
         "pages": "Page:Catholic Encyclopedia, volume ",
         "jsonl": "ce-pages.jsonl",
     },
+    "nsh": {
+        "title": "The New Schaff-Herzog Encyclopedia of Religious Knowledge",
+        "short": "Schaff-Herzog", "badge": "NSH", "color": "#2f5873",
+        "meta": "The New Schaff-Herzog Encyclopedia of Religious Knowledge (1908–1912)",
+        "credit": "Samuel Macauley Jackson, ed. New York: Funk and Wagnalls, 1908–1912. Volumes I, II and "
+                  "IX from the Christian Classics Ethereal Library; the other nine read by machine (OCR) "
+                  "from scans at the Internet Archive, so their text has misreadings and lost italics.",
+        "perspective": "American and German Protestant scholarship of 1908–1912, built on Hauck's German "
+                       "Realencyklopädie; broad and mostly mainline, and its Old Testament articles "
+                       "generally follow the critical scholarship of the day.",
+        "kind": "nsh",
+        "files": {f"encyc{v}.xml": f"https://ccel.org/ccel/schaff/encyc{v}.xml" for v in ("01", "02", "09")},
+        # archive.org scans of the first printings, one per volume: its first headword, and the page
+        # (in the scan) where the articles end if back matter follows
+        "ocr": [("newschaffherzoge0003samu_s1t6", "CHAMIER"), ("newschaffherzogo0004samu", "DRAESEKE"),
+                ("newschaffherzoge0005samu", "GOAR"), ("newschaffherzoge0006samu_g7w2", "INNOCENTS"),
+                ("schaffherzogency0007samu", "LIUTPRAND"), ("newschaffherzoge0000unse_u3y3", "MOR"),
+                ("newschaffherzoge0010samu", "REUSCH"), ("newschaffherzoge0011samu", "SON OF MAN"),
+                ("newschaffherzoge0012samu", "TRENCH", 607)],     # page 607 on: the list of contributors
+    },
 }
 
 
@@ -172,6 +192,18 @@ def fetch(code):
     os.makedirs(SRC, exist_ok=True)
     if WORKS[code]["kind"] == "wikisource":
         return fetch_wikisource(code)
+    for ident, *_ in WORKS[code].get("ocr", []):
+        path = os.path.join(SRC, "nsh", "xml", f"{ident}_djvu.xml")
+        if os.path.exists(path) and os.path.getsize(path) > 0:
+            continue
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        url = f"https://archive.org/download/{ident}/{ident}_djvu.xml"
+        print("fetch", url)
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=900) as r, open(path + ".part", "wb") as f:
+            f.write(r.read())
+        os.replace(path + ".part", path)
+        time.sleep(2)
     for fn, url in WORKS[code]["files"].items():
         path = os.path.join(SRC, fn)
         if os.path.exists(path) and os.path.getsize(path) > 0:
@@ -235,6 +267,8 @@ def ccel_html(inner, xrefs):
                 out.append(f'<blockquote><p>{h}</p></blockquote>')
             elif m.group(3) == "l":
                 out.append(f'<p class="enc-verse">{h}</p>')
+            elif cls.lower() == "author":
+                out.append(f'<p class="enc-sign">{h}</p>')
             elif cls.lower().startswith("bib"):
                 out.append(f'<p class="enc-bib">{h}</p>')
             else:
@@ -266,6 +300,58 @@ def build_ccel(code):
                 continue
             arts.append({"term": clean_term(term), "html": body, "xrefs": xrefs, "raw": term})
     return arts
+
+
+def build_nsh(code):
+    """CCEL's three transcribed volumes, then the other nine from OCR (scripts/encyclopedia_ocr.py)."""
+    w = WORKS[code]
+    ocr = _load("encyclopedia_ocr", "encyclopedia_ocr.py")
+    arts = build_ccel(code)
+    oarts = []
+    for ident, first, *last in w["ocr"]:
+        vol = ocr.articles(os.path.join(SRC, "nsh", "xml", f"{ident}_djvu.xml"), first, *last)
+        print(f"{code}: {ident}: {len(vol)} articles")
+        oarts += vol
+    for a in oarts:
+        a["term"] = clean_term(a["head"])
+        a["xrefs"] = []
+    everything = arts + oarts
+    seen = {}
+    for n, a in sorted(enumerate(everything), key=lambda x: (norm(x[1]["term"]), x[0])):
+        base = slug(a["term"]); i = seen.get(base, 0) + 1; seen[base] = i
+        a["id"] = base if i == 1 else f"{base}-{i}"
+    by_norm, by_first = {}, {}
+    for a in everything:
+        n = norm(a["term"])
+        by_norm.setdefault(n, a["id"])
+        if n:
+            by_first.setdefault(n.split()[0], []).append((n, a["id"]))
+
+    def link(text):
+        """'VESTMENTS AND INSIGNIA, ECCLESIASTICAL' or 'Martin Chemnitz' → the article's id."""
+        n = norm(text)
+        if not n or len(n) < 3:
+            return None
+        if n in by_norm:
+            return by_norm[n]
+        words = n.split()
+        cands = {i for t, i in by_first.get(words[0], []) if t.startswith(n + " ")}
+        if len(cands) == 1:
+            return cands.pop()
+        if len(words) > 1:                                 # a name in natural order: surname last
+            rows = [(t, i) for t, i in by_first.get(words[-1], []) if set(words[:-1]) <= set(t.split())]
+            exact = {i for t, i in rows if set(t.split()) == set(words)}
+            cands = exact if len(exact) == 1 else {i for t, i in rows}
+            if len(cands) == 1:
+                return cands.pop()
+        return None
+    freq = ocr.word_freq(oarts)
+    out = list(arts)
+    for a in oarts:
+        a["html"] = ocr.article_html(a, freq, link)
+        if re.sub(r"<[^>]+>", "", a["html"]).strip():
+            out.append(a)
+    return out
 
 
 # ── Wikisource: articles that hold their text, or transclude it from proofread page scans ───
@@ -769,7 +855,7 @@ def main(argv):
             fetch(code)
         elif cmd == "build":
             fetch(code)
-            arts = {"ccel": build_ccel, "wikisource": build_wikisource}[WORKS[code]["kind"]](code)
+            arts = {"ccel": build_ccel, "wikisource": build_wikisource, "nsh": build_nsh}[WORKS[code]["kind"]](code)
             write(code, arts)
     return 0
 

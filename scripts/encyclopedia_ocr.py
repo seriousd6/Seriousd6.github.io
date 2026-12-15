@@ -1,0 +1,515 @@
+"""Articles from the OCR of a two-column encyclopedia scan (archive.org `_djvu.xml`, word boxes).
+
+Written for the New Schaff-Herzog (library plan §5, wave 5), whose volumes III–VIII and X–XII
+have no transcription. Used by import-encyclopedias.py:
+
+    arts = articles(path, first="CHAMIER")   # [{"head", "raw", "blocks", "notes", "page"}]
+    html = article_html(art, freq, link)     # link(text) → article id or None
+
+The layout step reads each page as the printer set it: two columns split at the emptiest strip
+near the middle (scans are not centered), the running head and catchwords dropped, full-width
+headings ("CHRISTOLOGY.") cutting the page into bands, and the side headings that NSH sets in a
+box cut into the column ("1. Pre- / theological / Activity.") lifted out of the lines they sit
+beside. The assembly step finds headwords (indented capitals before a colon, or a centered
+heading over a "(§ 1)" outline), paragraphs (first-line indent), bibliographies (small type,
+hanging indent), signatures (capitals set right) and foot-notes.
+"""
+import collections
+import difflib
+import html
+import re
+import statistics
+
+OBJ = re.compile(r"<OBJECT\b[^>]*width=\"(\d+)\" height=\"(\d+)\"[^>]*>(.*?)</OBJECT>", re.S)
+LINE = re.compile(r"<LINE\b[^>]*>(.*?)</LINE>", re.S)
+WORD = re.compile(r'<WORD coords="(\d+),(\d+),(\d+),(\d+)"[^>]*>([^<]*)</WORD>')
+CAPS = "A-ZÀ-ÖØ-ÞŒŠŽ"
+LOWER = "a-zß-öø-ÿœšž"
+
+
+def _unesc(s):
+    return html.unescape(s)
+
+
+def _caps_share(s):
+    letters = re.findall(rf"[{CAPS}{LOWER}]", s)
+    return sum(1 for c in letters if re.match(rf"[{CAPS}]", c)) / len(letters) if letters else 0
+
+
+# ── layout ───────────────────────────────────────────────────────────────────────────────────
+def _page_lines(body, W):
+    lines_ = []
+    for lm in LINE.finditer(body):
+        ws = [(int(a), int(d), int(c), int(b), _unesc(t)) for a, b, c, d, t in WORD.findall(lm.group(1))]
+        ws = sorted((w for w in ws if w[4].strip()), key=lambda w: w[0])
+        if ws:
+            lines_.append(ws)
+    # the gutter: the emptiest vertical strip in the middle of the page
+    cov = [0] * (W // 4 + 2)
+    for ws in lines_:
+        for w in ws:
+            for x in range(max(w[0], 0) // 4, min(w[2], W) // 4 + 1):
+                cov[x] += 1
+    lo, hi = int(0.3 * W) // 4, int(0.7 * W) // 4
+    mid = W / 2
+    if hi > lo:
+        best = min(cov[lo:hi])
+        runs, cur = [], []
+        for x in range(lo, hi):
+            if cov[x] <= best + 1:
+                if cur and x != cur[-1] + 1:
+                    runs.append(cur); cur = []
+                cur.append(x)
+        if cur:
+            runs.append(cur)
+        r = max(runs, key=len)
+        mid = (r[0] + r[-1]) / 2 * 4
+    raw = []
+    for ws in lines_:
+        t = " ".join(w[4] for w in ws)
+        if len(t) < 60 and _caps_share(t) > 0.8 and ws[-1][2] - ws[0][0] < 0.6 * W:
+            raw.append(ws)                             # a heading centered across the gutter
+            continue
+        cur = [ws[0]]                                  # else split a line that runs across the gutter
+        for w in ws[1:]:
+            if cur[-1][2] <= mid + 0.01 * W and w[0] >= mid - 0.01 * W and w[0] - cur[-1][2] > 0.012 * W:
+                raw.append(cur); cur = [w]
+            else:
+                cur.append(w)
+        raw.append(cur)
+    out = []
+    for ws in raw:
+        x1, x2 = ws[0][0], ws[-1][2]
+        col = -1 if x1 < mid - 0.02 * W and x2 > mid + 0.02 * W else (0 if (x1 + x2) / 2 < mid else 1)
+        out.append({"ws": ws, "x1": x1, "x2": x2, "y": statistics.median(w[1] for w in ws),
+                    "h": statistics.median(w[3] - w[1] for w in ws), "col": col})
+    return out
+
+
+def _boxes(cl, left, right, cw, sp, hmed):
+    """Side-heading boxes: (top, bottom, x where the column text resumes)."""
+    boxes = []
+    for l in cl:                                       # lines set short beside the box
+        if 0.17 * cw < l["x1"] - left < 0.40 * cw and l["x2"] > right - 0.06 * cw:
+            if boxes and l["y"] - boxes[-1][1] < 9 * sp:
+                boxes[-1][1] = l["y"]; boxes[-1][2].append(l["x1"])
+            else:
+                boxes.append([l["y"], l["y"], [l["x1"]]])
+    cands = []                                         # boxes whose every line carries side words
+    for l in cl:
+        ws = l["ws"]
+        for a, b in zip(ws, ws[1:]):
+            if 0.19 * cw < b[0] - left < 0.38 * cw and b[0] - a[2] > 0.04 * cw and a[0] - left < 0.2 * cw \
+                    and l["h"] > 0.9 * hmed:
+                cands.append((l["y"], b[0])); break
+    groups = []
+    for y, x in cands:
+        for g in groups:
+            if y - g[1] < 3.5 * sp and abs(x - statistics.median(g[2])) < 0.008 * cw:
+                g[1] = y; g[2].append(x); break
+        else:
+            groups.append([y, y, [x]])
+    for g in groups:
+        if len(g[2]) >= 3 and not any(b0 - sp <= g[0] <= b1 + sp for b0, b1, _ in boxes):
+            boxes.append([g[0], g[1], [min(g[2])]])
+    return [(b0, b1, min(xs)) for b0, b1, xs in boxes]
+
+
+def lines(path):
+    """Text lines in reading order: page, col, ind/right (shares of the column width), y,
+    hpx (median word height), gpx (distance from the previous line), text, side."""
+    xml = open(path, encoding="utf8").read()
+    for pno, m in enumerate(OBJ.finditer(xml)):
+        W = int(m.group(1))
+        ls = _page_lines(m.group(3), W)
+        body = [l for l in ls if l["col"] >= 0]
+        if len(body) < 12:
+            continue                                   # a plate, a blank or a title page
+        hmed = sorted(l["h"] for l in body)[len(body) // 2]
+        cols = {}
+        for col in (0, 1):
+            cl = sorted((l for l in body if l["col"] == col), key=lambda l: l["y"])
+            if len(cl) < 4:
+                continue
+            xs1 = sorted(l["x1"] for l in cl); xs2 = sorted(l["x2"] for l in cl)
+            left, right = xs1[len(xs1) // 5], xs2[len(xs2) * 4 // 5]
+            cw = max(right - left, 1)
+            wide = [l for l in cl if l["x2"] - l["x1"] > 0.75 * cw]
+            if not wide:
+                continue
+            gaps = [b["y"] - a["y"] for a, b in zip(wide, wide[1:]) if 0 < b["y"] - a["y"] < 4 * hmed]
+            sp = statistics.median(gaps) if gaps else 2 * hmed
+            cl = [l for l in cl if l["y"] >= wide[0]["y"] - 1.6 * sp]     # catchwords and running head off
+            cols[col] = (cl, left, right, cw, sp, _boxes(cl, left, right, cw, sp, hmed))
+        if not cols:
+            continue
+        top = min(x["y"] for x in ls) + 3 * hmed
+        seps = sorted((l["y"], " ".join(w[4] for w in l["ws"]).strip()) for l in ls
+                      if l["col"] == -1 and l["y"] > top)
+        seps = [(y, t) for y, t in seps if len(t) <= 70 and len(re.findall(r"[^\W\d_]", t)) >= 3
+                and _caps_share(t) > 0.7]
+        edges = [-1e9] + [y for y, _ in seps] + [1e9]
+        for bi in range(len(edges) - 1):
+            if bi > 0:
+                yield {"page": pno, "col": -1, "ind": 0.3, "right": 0.7, "text": seps[bi - 1][1], "side": "",
+                       "hpx": hmed * 1.2, "gpx": None}
+            for col, (cl, left, right, cw, sp, boxes) in cols.items():
+                band = [l for l in cl if edges[bi] < l["y"] < edges[bi + 1]]
+                if bi > 0:                             # the outline under a full-width heading
+                    while band and ("§" in " ".join(w[4] for w in band[0]["ws"])
+                                    or band[0]["x2"] - band[0]["x1"] < 0.75 * cw):
+                        band.pop(0)
+                prev_y = None
+                for l in band:
+                    side, ws = "", l["ws"]
+                    for b0, b1, x in boxes:
+                        if b0 - 0.5 * sp <= l["y"] <= b1 + 0.5 * sp:
+                            cut = x - 0.012 * cw
+                            sw = [w for w in ws if w[2] < cut]
+                            if sw and len(sw) < len(ws):
+                                side = " ".join(w[4] for w in sw)
+                                ws = [w for w in ws if w[2] >= cut]
+                            break
+                    yield {"page": pno, "col": col, "ind": (ws[0][0] - left) / cw,
+                           "right": (ws[-1][2] - left) / cw, "text": " ".join(w[4] for w in ws).strip(" |"),
+                           "side": side, "hpx": l["h"], "gpx": (l["y"] - prev_y) if prev_y is not None else None}
+                    prev_y = l["y"]
+
+
+# ── assembly ─────────────────────────────────────────────────────────────────────────────────
+PRON = re.compile(r",\s*[^,:()]*?[’'´‘\"”/][^,:()]*?(?=\s*[,(:.]|$)"
+                  r"|,\s*[^,:()A-ZÀ-Þ]*[a-zß-ÿ][^,:()A-ZÀ-Þ]*?(?=\s*[,(:]|$)")
+LOWER_WORDS = re.compile(r"\b(?:or|and|de|du|des|von|van|der|den|la|le|of|the|à|y|e|da|di|ben|ibn)\b")
+
+
+def _strip_pron(head):
+    """'CHYTRAUS, kai-tri’us (KOCHHAFE), DAVID' → 'CHYTRAUS (KOCHHAFE), DAVID'."""
+    return re.sub(r"\s+,", ",", PRON.sub(
+        lambda m: m.group(0) if re.search(rf"[{CAPS}]{{2}}", m.group(0)) else "", head)).strip(" ,")
+
+
+def _is_bib(t, l=None):
+    w = t.split(":")[0].split()
+    if not w or len(w) != 1 or not 9 <= len(w[0]) <= 14 or ":" not in t[:16]:
+        return False
+    r = difflib.SequenceMatcher(None, w[0].upper(), "BIBLIOGRAPHY").ratio()
+    return r > 0.6 or (r > 0.3 and w[0][0] in "BR" and l is not None and l["h"] < 0.93 and l["ind"] < 0.02)
+
+
+OUTLINE = re.compile(r"\((?:§|\$|S|8|3)\s*\d+\)")
+
+
+def _headword(l, nxt=None):
+    """(title, printed heading, rest of line) if this line opens an article, else None."""
+    t = l["text"].strip()
+    if l["col"] == -1 and _caps_share(t) > 0.8:        # a full-width heading
+        t = t.rstrip(" ,;") + ("" if t.rstrip(" ,;").endswith((".", ":")) else ".")
+    centered = l["ind"] > 0.012 and abs(l["ind"] - (1 - l["right"])) < 0.12 and l["right"] < 0.985
+    outline_next = bool(nxt and (OUTLINE.search(nxt["text"]) or re.match(r"[IVX]+\.\s+[A-Z]", nxt["text"])))
+    end, depth = None, 0
+    for k, ch in enumerate(t[:160]):
+        if ch in "([":
+            depth += 1
+        elif ch in ")]":
+            depth = max(depth - 1, 0)
+        elif depth == 0 and k >= 3:
+            if ch == ":" or (ch == "." and (k == len(t) - 1 or re.match(r"\.\s+(?:See|SEE)\b|\.\s+[A-Z][a-z]", t[k:]))):
+                end = k; break
+            if ch == " " and t[k:].strip() == "See":
+                end = k; break
+    if end is None:
+        return None
+    if l["ind"] < 0.012 and not (l["ind"] > -0.04 and (outline_next or (t[end] == ":" and l["h"] >= 1.1))):
+        return None
+    head = _strip_pron(t[:end].strip())
+    test = re.sub(rf"\s*\([^)]*[{LOWER}]{{2}}[^)]*\)?", "", head).strip(" ,")
+    first = test.split()[0] if test.split() else ""
+    if _is_bib(test) or re.fullmatch(r"[IVX]+\.?|\d+\.?|\(.*", first):
+        return None
+    if len(re.findall(rf"[{CAPS}]", test)) < 3 or _caps_share(LOWER_WORDS.sub("", test)) < 0.9 \
+            or re.search(r"[;\d]|\b(?:D\.D|LL\.D|PH\.D|TH\.D)", re.sub(r"\([^)]*\)", "", test), re.I):
+        return None
+    if not re.match(rf"[{CAPS}]", test) or not re.search(rf"[{CAPS}]{{2}}", test) or l["h"] < 0.88:
+        return None
+    if l["ind"] > 0.12 and not centered:
+        return None                                    # a signature, a table, a side heading
+    if l["ind"] > 0.25 and l["right"] > 0.9 and head == t[:end].strip() and not outline_next:
+        return None
+    return test, t[:end + 1].strip(), t[end:].lstrip(":. ")
+
+
+ABBR = set("lat gk heb ger fr eng st ed eds vol vols cf ib ibid transl chap comp sq sqq viz rev dr mr mrs gen ex "
+           "lev num deut josh judg sam chron neh ps prov eccl isa jer ezek dan matt rom cor gal eph phil col thess "
+           "tim tit jas pet b d m n s e w c ca ff pp p no hist eccl ant ser pt bk art cap sect".split())
+SIGN_END = re.compile(r"\s*[\[(]([^()\[\]]{3,70}?)\.?\s*[)\]]\s*$")
+
+
+def _split_sign(t):
+    m = SIGN_END.search(t)
+    if m and _caps_share(m.group(1)) > 0.6 and len(re.findall(rf"[{CAPS}]", m.group(1))) >= 4:
+        return t[:m.start()].rstrip(), m.group(1).strip()
+    return t, None
+
+
+def articles(path, first=None, last_page=None):
+    ls = [l for l in lines(path) if l["text"] and (last_page is None or l["page"] < last_page)]
+    # sizes against the whole volume: a page or a column all in small type is not normal on its own scale
+    hv = sorted(l["hpx"] for l in ls)
+    gv = sorted(l["gpx"] for l in ls if l["gpx"] and l["gpx"] > 0)
+    H0, G0 = hv[len(hv) // 2], gv[len(gv) // 2]
+    for l in ls:
+        l["h"] = l["hpx"] / H0
+        l["gap"] = l["gpx"] / G0 if l["gpx"] else 9.0
+    arts, cur, para, kind = [], None, [], "p"
+    side_block, side_wait, last_side, prev_small, prev_ind, foot_col = None, False, -9, False, -1, None
+    outline = False
+
+    def flush():
+        nonlocal para, kind
+        if cur is not None and para:
+            cur["blocks"].append((kind, para))
+        para, kind = [], "p"
+    i = 0
+    while i < len(ls):
+        l = ls[i]; i += 1
+        t = l["text"]
+        colkey = (l["page"], l["col"])
+        if foot_col is not None:
+            if colkey == foot_col and (l["h"] < 0.93 or l["gap"] < 0.9):
+                cur and cur["notes"][-1].append(t)
+                continue
+            foot_col = None
+        hw = _headword(l, ls[i] if i < len(ls) else None)
+        if not hw and -0.03 < l["ind"] < 0.3 and re.match(rf"[{CAPS}]{{3}}", t) and not re.search(r":|\.$", t) \
+                and (l["ind"] > 0.012 or _caps_share(_strip_pron(t)) > 0.9):
+            t2 = t                                     # a headword over two or three lines
+            for k in (0, 1):
+                if i + k >= len(ls):
+                    break
+                nt = ls[i + k]["text"]
+                t2 = (t2[:-1] + nt) if t2.endswith("-") else (t2 + " " + nt)
+                hw = _headword(dict(l, text=t2), ls[i + k + 1] if i + k + 1 < len(ls) else None)
+                if hw or ":" in nt:
+                    break
+            if hw:
+                i += k + 1
+        if hw:
+            flush()
+            side_block, side_wait = None, False
+            cur = {"head": hw[0], "raw": hw[1], "blocks": [], "notes": [], "page": l["page"]}
+            arts.append(cur)
+            para = [hw[2]] if hw[2] else []
+            outline = not hw[2]                        # a heading alone on its line: an outline may follow
+            continue
+        if cur is None:
+            continue
+        if re.fullmatch(r"[IVXLl1t]{1,5}\.?\s*[—-]\s*\d{1,3}", t):
+            continue                                   # a sheet signature at a page foot: "III.—20"
+        if outline:
+            if l["h"] < 0.93 or OUTLINE.search(t) or l["right"] < 0.75:
+                continue
+            outline = False
+        small = l["gap"] < 0.9 or (l["gap"] > 3 and l["h"] < 0.9)
+        if re.match(r"[*†‡]\s", t) and (l["h"] < 0.93 or l["gap"] > 1.5):
+            cur["notes"].append([t[1:].strip()]); foot_col = colkey
+            continue
+        if l["ind"] > 0.25 and l["right"] > 0.9 and _caps_share(t) > (0.6 if l["ind"] > 0.4 else 0.7) and len(t) < 70:
+            flush(); cur["blocks"].append(("sign", [t.strip("() .")]))
+            continue
+        if l["side"]:
+            if side_block is not None and last_side == i - 1:
+                side_block.append(l["side"])
+            else:
+                side_block, side_wait = [l["side"]], True
+            last_side = i
+        if _is_bib(t, l):
+            flush(); kind = "bib"; para = ["Bibliography:" + t.split(":", 1)[1]]
+            continue
+        if OUTLINE.search(t) and re.search(r"\)\.?,?$", t) and len(t) < 90:
+            continue                                   # the outline under a heading: the side headings repeat it
+        if kind == "bib":
+            if (l["h"] < 0.97 if l["gap"] > 3 else (small or l["ind"] < 0.02 and l["gap"] < 1.3)):
+                para.append(t)
+                continue
+            flush()
+        if re.fullmatch(r"[IVX]+\.\s+[A-Z][^.]{2,70}\.", t) and l["ind"] > 0.012:
+            flush(); cur["blocks"].append(("sec", [t]))
+            continue
+        tight = l["h"] < 0.9 or l["gap"] < 0.88
+        hanging = 0.025 < l["ind"] < 0.07 and abs(l["ind"] - prev_ind) < 0.012
+        newp = 0.025 < l["ind"] < 0.12 and not (tight and prev_small and l["ind"] < 0.07) and not hanging
+        prev_small, prev_ind = tight, l["ind"]
+        body, who = _split_sign(t)
+        if newp and para:
+            flush()
+        if side_wait:
+            if not para:
+                cur["blocks"].append(("side", side_block)); side_wait = False
+            else:
+                sb = next((m for m in re.finditer(r"(\w+)[.?!][”’\"]?\s+(?=[A-Z“‘(])", body)
+                           if m.group(1).lower() not in ABBR and not re.fullmatch(r"[A-Z]|[IVXL]+", m.group(1))), None)
+                if sb:
+                    para.append(body[:sb.end()].rstrip()); flush()
+                    cur["blocks"].append(("side", side_block)); side_wait = False
+                    body = body[sb.end():]
+        para.append(body)
+        if who:
+            flush(); cur["blocks"].append(("sign", [who]))
+    flush()
+    if first:
+        k = next((n for n, a in enumerate(arts) if a["head"].startswith(first)), 0)
+        arts = arts[k:]
+    k = next((n for n, a in enumerate(arts) if a["head"].startswith("END OF VOL")), len(arts))
+    return arts[:k]
+
+
+# ── html ─────────────────────────────────────────────────────────────────────────────────────
+def word_freq(arts):
+    freq = collections.Counter()
+    for a in arts:
+        for _, ls in a["blocks"]:
+            for t in ls:
+                freq.update(re.findall(r"[\w'-]+", t.lower()))
+    return freq
+
+
+def join_lines(ls, freq):
+    """Lines → one string, rejoining words hyphenated at a line end unless the hyphen belongs."""
+    out = ""
+    for t in ls:
+        if not t:
+            continue
+        m = re.search(r"(\S+)-$", out)
+        if m and (re.match(rf"[{LOWER}]", t) or (re.search(rf"[{CAPS}]{{2}}-$", out) and re.match(rf"[{CAPS}]{{2}}", t))):
+            a, b = m.group(1), re.match(r"(\S+)", t).group(1)
+            wa, wb = re.sub(r"[^\w-]", "", a.lower()), re.sub(r"\W", "", b.lower())
+            out = out + t if "-" in wa or freq.get(wa + "-" + wb, 0) > freq.get(wa + wb, 0) else out[:-1] + t
+        else:
+            out += (" " if out else "") + t
+    return out
+
+
+# Scripture as NSH prints it: Authorized Version names, Roman chapters, "I Cor. vi. 19, xii. 4".
+AV = {
+    "gen": "Genesis", "ex": "Exodus", "exod": "Exodus", "lev": "Leviticus", "num": "Numbers",
+    "deut": "Deuteronomy", "josh": "Joshua", "judges": "Judges", "judg": "Judges", "ruth": "Ruth",
+    "i sam": "1 Samuel", "ii sam": "2 Samuel", "i kings": "1 Kings", "ii kings": "2 Kings",
+    "i chron": "1 Chronicles", "ii chron": "2 Chronicles", "ezra": "Ezra", "neh": "Nehemiah",
+    "esth": "Esther", "job": "Job", "ps": "Psalm", "psalm": "Psalm", "prov": "Proverbs",
+    "eccl": "Ecclesiastes", "eccles": "Ecclesiastes", "cant": "Song of Solomon", "isa": "Isaiah",
+    "jer": "Jeremiah", "lam": "Lamentations", "ezek": "Ezekiel", "dan": "Daniel", "hos": "Hosea",
+    "joel": "Joel", "amos": "Amos", "obad": "Obadiah", "jonah": "Jonah", "mic": "Micah",
+    "nah": "Nahum", "hab": "Habakkuk", "zeph": "Zephaniah", "hag": "Haggai", "zech": "Zechariah",
+    "mal": "Malachi", "matt": "Matthew", "mark": "Mark", "luke": "Luke", "john": "John",
+    "acts": "Acts", "rom": "Romans", "i cor": "1 Corinthians", "ii cor": "2 Corinthians",
+    "gal": "Galatians", "eph": "Ephesians", "phil": "Philippians", "col": "Colossians",
+    "i thess": "1 Thessalonians", "ii thess": "2 Thessalonians", "i tim": "1 Timothy",
+    "ii tim": "2 Timothy", "tit": "Titus", "titus": "Titus", "philem": "Philemon", "heb": "Hebrews",
+    "jas": "James", "i pet": "1 Peter", "ii pet": "2 Peter", "i john": "1 John", "ii john": "2 John",
+    "iii john": "3 John", "jude": "Jude", "rev": "Revelation",
+}
+_ROM = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
+AV_RE = re.compile(r"\b((?:I{1,3}|[123])\s+)?([A-Z][a-z]{1,6})\.?\s+([ivxlc]{1,8})\.\s*(\d{1,3})\b")
+
+
+def _unroman(r):
+    n = 0
+    for a, b in zip(r, r[1:] + " "):
+        v = _ROM[a]; n += -v if b != " " and _ROM.get(b, 0) > v else v
+    return n
+
+
+def scripture(s):
+    """Link verse citations in escaped text (no tags in it)."""
+    out, pos = [], 0
+    for m in AV_RE.finditer(s):
+        if m.start() < pos:
+            continue
+        pre = (m.group(1) or "").strip().replace("1", "i").replace("2", "ii").replace("3", "iii").lower()
+        name = AV.get((pre + " " + m.group(2).lower()).strip())
+        ch = _unroman(m.group(3))
+        if not name or not 0 < ch < 151:
+            continue
+        out.append(s[pos:m.start()])
+        out.append(f'<a class="ref" data-ref="{name} {ch}:{m.group(4)}">{m.group(0)}</a>')
+        pos = m.end()
+        while True:                                   # "xv. 18, xx. 7" after it: the same book
+            mm = re.compile(r"(,\s*|;\s*)([ivxlc]{1,8})\.\s*(\d{1,3})\b").match(s, pos)
+            if not mm or not 0 < _unroman(mm.group(2)) < 151:
+                break
+            out.append(mm.group(1))
+            out.append(f'<a class="ref" data-ref="{name} {_unroman(mm.group(2))}:{mm.group(3)}">'
+                       f'{mm.group(0)[len(mm.group(1)):]}</a>')
+            pos = mm.end()
+    out.append(s[pos:])
+    return "".join(out)
+
+
+SEE = re.compile(r"\b([Ss]ee(?: also)?)\s+([^.()]{3,160}?)(?=[.)]|$)")
+
+
+def cross_refs(s, link):
+    """'See VESTMENTS AND INSIGNIA, ECCLESIASTICAL; MASS.' and 'Mellitus (q.v.)' → link markers."""
+    def one(seg):
+        lead = len(seg) - len(seg.lstrip())
+        core = seg.strip()
+        # drop section pointers: ", I., § 5", ", III., 2"
+        name = re.sub(r"(,\s*(?:[IVX]+\.|\d+|§+\s*\d+(?:-\d+)?|vol\.[^,]*|p\.[^,]*))+\s*$", "", core)
+        parts = [p.strip() for p in name.split(",")]
+        for n in range(len(parts), 0, -1):
+            hit = link(", ".join(parts[:n]))
+            if hit:
+                text = ", ".join(parts[:n])
+                k = core.find(text)
+                if k == 0:
+                    return " " * lead + f"\x01={hit}\x02{text}\x01\x02" + core[len(text):]
+        return seg
+
+    def rep(m):
+        return m.group(1) + " " + ";".join(one(seg) for seg in m.group(2).split(";"))
+    s = SEE.sub(rep, s)
+
+    def qv(m):
+        words = m.group(1).split()
+        for n in range(min(6, len(words)), 0, -1):
+            phrase = " ".join(words[-n:])
+            hit = link(phrase)
+            if hit:
+                head = " ".join(words[:-n])
+                return (head + " " if head else "") + f"\x01={hit}\x02{phrase}\x01\x02" + m.group(2)
+        return m.group(0)
+    return re.sub(r"((?:[A-ZÀ-Þ][\w’'.-]*\s+){0,5}[A-ZÀ-Þ][\w’'.-]*)(\s*\(q\.v\.\))", qv, s)
+
+
+def _text_html(t, link):
+    h = html.escape(re.sub(r"\s+", " ", t).strip(), quote=False)
+    h = cross_refs(h, link)
+    return scripture(h)
+
+
+def article_html(a, freq, link):
+    out = []
+    first = True
+    for kind, ls in a["blocks"]:
+        t = join_lines(ls, freq)
+        if not t.strip(" .,;:"):
+            continue
+        if kind == "p":
+            body = _text_html(t, link)
+            if first:
+                body = f"<strong>{html.escape(a['raw'], quote=False)}</strong> " + body
+                first = False
+            out.append(f"<p>{body}</p>")
+        elif kind == "side":
+            out.append(f"<h5>{html.escape(t, quote=False)}</h5>")
+        elif kind == "sec":
+            out.append(f"<h4>{html.escape(t, quote=False)}</h4>")
+        elif kind == "sign":
+            out.append(f'<p class="enc-sign">{html.escape(t, quote=False)}</p>')
+        elif kind == "bib":
+            out.append(f'<p class="enc-bib">{_text_html(t, link)}</p>')
+    if first:
+        out.insert(0, f"<p><strong>{html.escape(a['raw'], quote=False)}</strong></p>")
+    for n, ls in enumerate(a["notes"], 1):
+        out.append(f'<p class="enc-note"><sup>*</sup> {_text_html(join_lines(ls, freq), link)}</p>')
+    return "".join(out)

@@ -375,7 +375,11 @@ the NOMAD box (`packs/make_pack.py` in nomad-pantry), better than the reader.
   2. *Catholic Encyclopedia* — **done**, 11,599 articles. Wikisource, from the Wikimedia dump:
      only the streams holding its pages, by HTTP Range (the API allowed a few requests a minute).
      Proofread articles transclude page scans; `build_wikisource` assembles them by section.
-  3. *New Schaff-Herzog* — CCEL text for vols. I, II, IX; vols. III–VIII, X–XII by archive.org OCR.
+  3. *New Schaff-Herzog* — **done**, 9,518 articles. CCEL text for vols. I, II, IX; vols.
+     III–VIII, X–XII from the Internet Archive's word-position OCR, rebuilt page by page by
+     `scripts/encyclopedia_ocr.py` (columns, side headings, headwords, bibliographies), which
+     the *Jewish Encyclopedia* and the *ERE* can reuse. About 95% of headwords found (checked
+     against the printed catchwords); the OCR keeps misreadings, said in the credit line.
   4. *Jewish Encyclopedia* — a reference work, not scripture, so it goes on the site. Not from
      jewishencyclopedia.com, whose terms forbid systematic downloading; archive.org OCR instead,
      with Wikisource's proofread pages. Its articles
