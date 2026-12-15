@@ -446,38 +446,59 @@
  "7": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
   ],
-  "thin": true,
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott re-orders the English so the number covers the whole group, and suggests the twelve were living together as a kind of ascetic community."
-   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes the versions that drop the qualifying word, and takes these men for the first materials of the Ephesian church, very likely its elders."
+    "summary": "Gill notes the versions that read exactly twelve and takes the men as the first materials, very likely the elders, of the Ephesian church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes glosses the whole number; Ellicott re-orders the English and suggests an ascetic community; JFB reads verses 5-7 together, the baptism not by Paul and into the fulness of the new economy."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reports the same conjecture about the elders."
+    "prevalence": "several",
+    "summary": "Poole takes the twelve as exact, answering to the apostles; Henry reports the conjecture that they were the elders of Ephesus."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the number approximate or exact?",
+    "sides": [
+     {
+      "position": "Exact, as several versions read",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The qualifier covers the group: in all about twelve",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "about twelve",
-   "an ascetic community",
-   "the first materials of a church"
+   "the church at Ephesus",
+   "John's disciples",
+   "baptism in the name of Jesus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -494,10 +515,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "the closing sentence, weighing the number against what these men had just confessed not to know, is the summary's own framing; the facts in it are Luke's and the conjecture about the elders is Gill's and Henry's",
-    "expansion": 1.96
+    "expansion": 1.6
    }
   }
  },

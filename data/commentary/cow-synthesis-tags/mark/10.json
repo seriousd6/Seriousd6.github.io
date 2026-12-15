@@ -755,44 +755,42 @@
   },
   "22": {
     "voices": [
-      "John Gill",
-      "Adam Clarke",
       "Charles Ellicott",
-      "A.T. Robertson"
+      "A.T. Robertson",
+      "Marvin Vincent",
+      "John Gill",
+      "Adam Clarke"
     ],
-    "range": "22",
-    "pericope_label": "And he was sad at that saying, and went away grieved, for he had great possessions",
     "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott, Robertson and Vincent read the verb as the lowering of a sky: he frowned, his face darkened."
+      },
       {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Gill lists everything the man had been asked to bear, the one lack, the selling and giving away of all he had, and the taking up of a cross of reproach and persecution."
+        "summary": "Gill traces the sadness to the command to sell and to the cross, and to the loss of his self-righteousness and his mammon."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke declines the philology and pronounces on the man instead, that he might have been a saint and an eminent apostle had he been poor, and draws the general lesson that it is often a misfortune to be rich."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott prefers he frowned and identifies the verb with the word used of a lowering sky; Robertson derives it from an adjective meaning sombre and notes how rare the word is."
+        "summary": "Clarke: he might have been a saint and an apostle had he been poor; it is often a misfortune to be rich."
       }
     ],
     "debates": [],
-    "outliers": [
-      "Clarke turns the verse into a judgment on wealth itself, asking who is aware that riches are a misfortune and who believes it."
-    ],
+    "outliers": [],
     "themes": [
-      "a countenance fallen",
-      "the cross refused",
-      "wealth as misfortune"
+      "riches",
+      "the cost of discipleship",
+      "self-righteousness"
     ],
-    "thin": true,
+    "range": "22",
+    "pericope_label": "And he was sad at that saying, and went away grieved, for he had great possessions",
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-25",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -811,7 +809,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 1.14
+        "expansion": 1.39
       }
     }
   },

@@ -547,44 +547,71 @@
  "14": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Matthew Poole",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the order as a command to the guards to take them captive."
+    "summary": "Gill traces the princes to Ahab's house through their grandmother, names the political fears behind the killing, but holds they were cut off by God's judgment as idolaters."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has the forty-two appointed as sheep for the sacrifice and slain with solemnity."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke guesses the pit was where sheep or fleeces were washed."
+    "prevalence": "several",
+    "summary": "Poole gives both the divine command and Jehu's fear of a claim or of revenge, and takes the pit as their burial place; Henry has them slain as sheep for the sacrifice."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott renders the killing literally and notes the number may stand for an indefinite one."
+    "summary": "Ellicott suggests resistance, reports Keil's view of Jehu's fear of conspiracy, renders the slaughter \"into the cistern of Betheked\", and reads forty-two as possibly indefinite."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes the shearing house as the place where sheep or fleeces were washed."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why were the princes killed?",
+    "sides": [
+     {
+      "position": "Within Jehu's commission against the house of Ahab",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To forestall a claim to the throne or revenge",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Fear of conspiracy with partisans in Samaria",
+      "holders": [
+       "Keil (as reported by Ellicott)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "take them alive",
-   "the cistern of Beth-eked",
-   "forty-two men",
-   "a definite for an indefinite number"
+   "judgment on the house of Ahab",
+   "Jehu's zeal"
   ],
+  "pericope_label": "Taken alive and slain at the pit",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -603,11 +630,9 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.1
+    "expansion": 1.19
    }
-  },
-  "pericope_label": "Taken alive and slain at the pit",
-  "thin": true
+  }
  },
  "15": {
   "voices": [

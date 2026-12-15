@@ -198,43 +198,41 @@
  },
  "27": {
   "voices": [
+   "Charles Ellicott",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown"
   ],
-  "range": "27-30",
-  "pericope_label": "The tunics, the turban and caps, the drawers, the girdle, and the plate of the holy crown",
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott corrects tunics, turban, caps and drawers, assigns each to Aaron or his sons, and notes the girdle is described more fully than in the instructions; JFB explains the signet inscription from Egyptian seal-rings."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Correct four Authorised renderings in succession — tunics for coats, turban for mitre, caps for goodly bonnets, drawers for linen breeches — assigning each garment to Aaron or to his sons, and note that the girdle is described more fully here than in the instructions themselves."
+    "summary": "Gill notes the common priests' coats are first said here to be linen, expressive of purity, and that heathen priests imitated the dress."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Set the golden plate beside the crowns and tiaras worn by priests on Persian and Egyptian monuments and the laurel crowns of Greek priests and priestesses, who were styled crown-bearers for the practice."
+    "summary": "Clarke compares the crowns and tiaras of Persian and Egyptian priests and the Greek \"crown-bearers\"."
    }
   ],
-  "debates": [
-   "Whether the Authorised vocabulary for the priestly dress is accurate — Ellicott replaces mitre, bonnets and breeches with turban, caps and drawers throughout.",
-   "Whether the execution narrative merely repeats the instructions: Ellicott observes that the girdle is described more fully here than where it was commanded.",
-   "How the golden plate is to be understood — by reference to the instruction that prescribed it (Ellicott) or by comparison with the crowned priesthoods of Persia, Egypt and Greece (Clarke)."
-  ],
-  "outliers": [
-   "Ellicott alone distributes the garments between Aaron and his sons item by item.",
-   "Clarke alone treats the crown as a piece of general ancient priestly costume and gathers monumental and Greek evidence for it."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Vesture",
-   "Translation",
-   "Priesthood",
-   "Comparative custom"
+   "priestly garments",
+   "holiness to the Lord",
+   "linen and purity"
   ],
-  "thin": true,
+  "range": "27-30",
+  "pericope_label": "The tunics, the turban and caps, the drawers, the girdle, and the plate of the holy crown",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -252,8 +250,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.41
+    "checked_by": "self",
+    "expansion": 1.39
    }
   }
  },

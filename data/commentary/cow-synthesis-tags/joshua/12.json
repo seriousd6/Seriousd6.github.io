@@ -474,32 +474,61 @@
  "9": {
   "voices": [
    "John Gill",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes Jericho was taken first and so is named first."
+    "summary": "Gill: Jericho named first because taken first, then Ai; Bethel, though near, had its own king."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: \"beside Bethel\" distinguishes this Ai from the Ammonite Ai."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke refers this and the following verses to his notes on the earlier narrative."
+    "summary": "Clarke refers this and following verses to his notes on the southern campaign."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch: the kings are listed in the order of their defeat, a principle that places Tappuach, Aphek, Hefer and Lassaron in the south; they identify many of the sites."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Where are Tappuach, Aphek and Hefer to be sought?",
+    "sides": [
+     {
+      "position": "In the south, among the conquests of the southern war",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "In the north (Tappuach near Nablus, Aphek near Jezreel)",
+      "holders": [
+       "Van de Velde and Knobel (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "Jericho first",
-   "Ai beside Bethel",
-   "the counting formula"
+   "the conquered kings",
+   "order of the conquest",
+   "biblical geography"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -518,7 +547,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.7
+    "expansion": 0.49
    }
   }
  },
@@ -1062,32 +1091,37 @@
  "21": {
   "voices": [
    "John Gill",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill places Taanach in Manasseh and passes on Jerome's report of a large village three miles from Legion."
+    "summary": "Gill places both towns in Manasseh, passes on Jerome's report of Taanach near Legio, and recalls Megiddo's waters and the valley where Josiah fell."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke locates it near the Zebulun frontier and notes its assignment to the Levites."
+    "summary": "Clarke locates Taanach near Zebulun's frontier and notes it became a Levitical city."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch identify Tell Taenak and Lejun, note both towns were never fully taken from the Canaanites, and trace Megiddo's later history."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Taanach in Manasseh",
-   "Jerome's village",
-   "given to the Levites"
+   "the conquered kings",
+   "incomplete possession",
+   "biblical geography"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1106,7 +1140,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.99
+    "expansion": 1.24
    }
   }
  },

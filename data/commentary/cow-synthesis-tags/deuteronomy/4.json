@@ -595,34 +595,35 @@
   }
  },
  "13": {
-  "thin": true,
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch keep the order exact — no form seen, only a voice heard, and then the ten words written by God on two tables of stone."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains why the law is called a covenant: it carried God's requirements with promises annexed, and Israel's agreement to hear and obey."
+    "summary": "Gill explains the law as a covenant of requirement, promise and consent, and the stone as denoting durableness, preferring marble to the Targum's sapphire."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: no form was seen, only the voice heard, and the ten words afterwards given written on stone; Ellicott defers to later notes."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "covenant, not merely command",
-   "a text rather than a likeness"
+   "covenant",
+   "the ten commandments",
+   "word rather than image"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-15",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -640,7 +641,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.38
+    "expansion": 1.64
    }
   }
  },
@@ -2093,38 +2094,41 @@
   }
  },
  "46": {
-  "range": "46-49",
-  "pericope_label": "Where the address was given: the valley over against Beth-peor",
-  "thin": true,
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds meaning in the two halves of the description: an idol-temple of the Moabites opposite, and their own new conquest under their feet, so that the triumph itself argued for obedience."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill walks the boundaries — Aroer on the Arnon, Mount Sion, the plain east of Jordan to the salt sea, under the springs of Pisgah — and notes the two Amorite kingdoms divided among two tribes and a half."
+    "summary": "Gill fixes the place and the recent conquest, walks the boundaries from Aroer to Hermon, and distinguishes this Sion from Zion at Jerusalem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB explains Beth-peor as the temple of Peor probably in view of the camp, calls the paragraph a preface to the rehearsal of the law, and glosses Ashdoth-pisgah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the idol-temple opposite and the new conquest underfoot as a caution and an argument for obedience."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "preached within sight of a shrine",
-   "the conquered land as argument"
+   "the setting of the law",
+   "Beth-peor",
+   "the conquest east of Jordan"
   ],
+  "range": "46-49",
+  "pericope_label": "Where the address was given: the valley over against Beth-peor",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2143,7 +2147,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.92
+    "expansion": 0.78
    }
   }
  }

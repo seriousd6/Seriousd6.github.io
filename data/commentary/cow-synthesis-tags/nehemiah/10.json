@@ -206,32 +206,41 @@
  },
  "14": {
   "voices": [
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill"
   ],
-  "range": "14",
-  "pericope_label": "The chief of the people; Parosh, Pahath–moab, Elam, Zatthu, Bani,",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the chief of the people sealed as representatives of the rest."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Ellicott is again the only commentator, and his note is about the kind of list this is rather than about any name in it. The heading covers a mixture: some of the names are personal, some belong to families, some represent places, and some stand independent of any of these, so that the list can be read neither as a roll of individuals nor as a roll of clans. His second observation is comparative, that setting this catalogue beside the register of those who returned from the captivity shows the years between to have added to the number of houses. The growth is left as an observation rather than pressed into an argument, with no figure given and no account of whether it came from natural increase, from the subdivision of older kindreds, or from families joining the community after the return."
+    "prevalence": "several",
+    "summary": "Ellicott: the names are personal, family, place and independent, and show the houses had increased since Ezra 2; Keil and Delitzsch count forty-four names against thirty-three and explain the growth."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill counts forty-four chiefs among eighty-four sealers, traceable in the list of those who came with Zerubbabel."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Notes that the heading covers personal names, family names, place names and independent names together, so the catalogue cannot be read consistently as either a roll of persons or a roll of clans."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "The chief of the people; Parosh, Pahath–moab, Elam, Zatthu, Bani,"
+   "the covenant renewed",
+   "representation",
+   "the growth of the community"
   ],
-  "thin": true,
+  "range": "14",
+  "pericope_label": "The chief of the people; Parosh, Pahath–moab, Elam, Zatthu, Bani,",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -250,7 +259,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.98
+    "expansion": 1.56
    }
   }
  },

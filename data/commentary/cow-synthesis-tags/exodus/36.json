@@ -258,30 +258,35 @@
  },
  "14": {
   "voices": [
+   "Matthew Poole",
+   "John Gill",
    "Matthew Henry"
   ],
-  "range": "14",
-  "pericope_label": "And he made curtains of goats&rsquo; hair for the tent over the tabernacle",
   "schools": [
    {
     "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole gives the curtain's function as the outward covering; Henry reads the coverings as the church's shelter and the boards and bars as its strength through union."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry reads the hair-cloth curtains and the skins above them as the shelter and special protection the church enjoys, a shadow from the heat and a covert from storm that does not let the rain in however long the dropping, and the boards and bars beneath as its strength and stability, since it is the union of those who are the church&rsquo;s stays that holds the frame together."
+    "summary": "Gill treats verses 8-38 as one account of the tabernacle made exactly as ordered, the work ascribed to Moses, Bezaleel or each artificer."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "shelter",
-   "protection from wrath",
-   "stability",
-   "union"
+   "the tabernacle coverings",
+   "the protection of the church",
+   "the unity of the church"
   ],
-  "thin": true,
+  "range": "14",
+  "pericope_label": "And he made curtains of goats&rsquo; hair for the tent over the tabernacle",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -298,9 +303,10 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "A",
+    "grade": "B",
     "checked_by": "self",
-    "expansion": 1.15
+    "note": "Thin per-verse source (Henry, Poole, Gill's cross-reference); Gill's view is drawn from his note on verse 8, which he says covers verses 8-38.",
+    "expansion": 1.63
    }
   }
  },
@@ -414,35 +420,46 @@
  },
  "37": {
   "voices": [
-   "Adam Clarke"
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
-  "range": "37-38",
-  "pericope_label": "And he made a hanging for the tabernacle door, and the five pillars of it with their hooks",
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke refers the reader back to the earlier chapter and glosses the hooks as capitals, observes that this chapter and those following are in general a repetition of what was given in detail from the twenty-fifth chapter on, and explains why the repetition was necessary: the command had been recorded, and without an account of the execution it could not be known that the work was done according to the pattern. He also explains an apparent discrepancy in his own chapter dates, the years of the world and before Christ beginning at Tisri while the years of the exodus are dated from Abib."
+    "summary": "Clarke glosses the hooks as capitals and explains why the execution narrative repeats the instructions: to show the work was done according to the pattern."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole places the door between holy place and court and explains the gilding of the pillars as synecdoche, the later account explaining the earlier."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB compares the needlework hangings of nomad sheiks' tents and Persian buildings, and draws a lesson on liberality in worship."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill treats the hanging and pillars within his single note on verses 8-38, made exactly as ordered."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Clarke closes with a note reconciling two of his own dating scales rather than with a comment on the verse."
-  ],
+  "outliers": [],
   "themes": [
-   "repetition as record",
-   "execution verified",
-   "cross-reference",
-   "chronology"
+   "obedience to the pattern",
+   "the tabernacle door",
+   "liberality in worship"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "thin": true,
+  "range": "37-38",
+  "pericope_label": "And he made a hanging for the tabernacle door, and the five pillars of it with their hooks",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -460,8 +477,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.87
+    "checked_by": "self",
+    "expansion": 1.11
    }
   }
  }
