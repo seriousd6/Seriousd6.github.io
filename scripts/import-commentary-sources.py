@@ -51,6 +51,7 @@ VOICES = {
     'keil-delitzsch': {'voice': 'Keil and Delitzsch', 'ccel_books': set()},
     # the SWORD module carries Calvin's Psalms, Zechariah-Malachi and Pastorals only in part and lacks
     # Isaiah 49-66: those books come from the CCEL volumes in full
+    'spurgeon-psalms': {'voice': 'C.H. Spurgeon', 'ccel_books': set(), 'reader': 'tdavid'},
     'calvin': {'voice': 'John Calvin',
                'ccel_books': {'psalms', 'isaiah', 'zechariah', 'malachi', '1timothy', '2timothy', 'titus'}},
 }
@@ -70,12 +71,11 @@ def clean(raw):
     return re.sub(r'\s+([,.;:!?])', r'\1', t)
 
 # ── SWORD ───────────────────────────────────────────────────────────────────
-def sword(moddir):
-    """{book: {ch: {v: text}}}; chapter (v 0) and book (ch 0) introductions join the first verse."""
+def sword_raw(moddir):
+    """Yield (book, ch, v, raw OSIS) for each distinct entry, in index order."""
     conf = open(glob.glob(os.path.join(moddir, 'mods.d', '*.conf'))[0], encoding='utf-8', errors='replace').read()
     data = os.path.join(moddir, re.search(r'^DataPath=\.?/?(.*?)/?\s*$', conf, re.M).group(1))
     four = re.search(r'^ModDrv=zCom4', conf, re.M) is not None
-    out = {}
     for prefix, books in (('ot', OT), ('nt', NT)):
         if not os.path.exists(os.path.join(data, prefix + '.bzv')):
             continue
@@ -110,7 +110,7 @@ def sword(moddir):
             ss = sorted(ss)
             for a, c in zip(ss, ss[1:] + [None]):
                 nxt[(b, a)] = c
-        prev = None; pending = {}
+        prev = None
         for i in range(count):
             loc = locs[i]
             k = keys[i]
@@ -119,16 +119,67 @@ def sword(moddir):
                 continue
             prev = (loc[0], loc[1])
             blk = block(loc[0]); end = nxt[(loc[0], loc[1])]
-            text = clean(blk[loc[1]:end if end is not None else len(blk)].decode('utf-8', 'replace'))
-            if not text:
-                continue
-            b, ch, v = k
-            if v == 0:                                       # book or chapter introduction
-                pending.setdefault(b, []).append(text); continue
-            if pending.get(b):
-                text = ' '.join(pending.pop(b) + [text])
-            out.setdefault(b, {}).setdefault(str(ch), {})[str(v)] = text
+            yield k + (blk[loc[1]:end if end is not None else len(blk)].decode('utf-8', 'replace'),)
+
+def sword(moddir):
+    """{book: {ch: {v: text}}}; chapter (v 0) and book (ch 0) introductions join the first verse."""
+    out = {}; pending = {}
+    for b, ch, v, raw in sword_raw(moddir):
+        text = clean(raw)
+        if not text:
+            continue
+        if v == 0:                                           # book or chapter introduction
+            pending.setdefault(b, []).append(text); continue
+        if pending.get(b):
+            text = ' '.join(pending.pop(b) + [text])
+        out.setdefault(b, {}).setdefault(str(ch), {})[str(v)] = text
     return out
+
+def tdavid(moddir):
+    """Spurgeon's own words from The Treasury of David: each psalm's overview, title and division notes and
+    its EXPOSITION, split at the bold "Verse N." headings. The EXPLANATORY NOTES AND QUAINT SAYINGS (other
+    writers, each signed), HINTS TO THE VILLAGE PREACHER and the WORKS UPON lists are not Spurgeon's and
+    are left out."""
+    chapters = {}
+    for b, ch, v, raw in sword_raw(moddir):
+        if b == 'psalms' and ch:
+            chapters.setdefault(ch, []).append(raw)
+    out = {}
+    for ch, parts in chapters.items():
+        s = ' '.join(parts)
+        pieces = re.split(r'(<title\b[^>]*>.*?</title>)', s, flags=re.S)
+        keep = False; pending = []; cur = None; verses = {}
+        for piece in pieces:
+            m = re.match(r'<title\b[^>]*>(.*?)</title>', piece, re.S)
+            if m:
+                head = clean(m.group(1)).upper()
+                # everything is Spurgeon's except the anthology, the preaching hints, the book lists and the
+                # occasional borrowed translation (Psalm 68's exposition runs on under its own hymn heading)
+                keep = not re.search(r'EXPLANATORY NOTES|QUAINT SAYINGS|HINTS TO|WORKS? UPON|TRANSLATION', head)
+                cur = None
+                continue
+            if not keep:
+                continue
+            for seg in re.split(r'(<hi type="bold">\s*(?:Verses?|Vers?\.)\s*\d[^<]{0,20}</hi>)', piece):
+                mv = re.match(r'<hi type="bold">\s*(?:Verses?|Vers?\.)\s*(\d+)', seg)
+                if mv:
+                    cur = str(int(mv.group(1)))
+                    if pending:
+                        verses[cur] = (verses.get(cur, '') + ' ' + ' '.join(pending)).strip(); pending = []
+                    verses[cur] = (verses.get(cur, '') + ' ' + clean(seg)).strip()
+                    continue
+                t = clean(seg)
+                if not t:
+                    continue
+                if cur:
+                    verses[cur] = (verses.get(cur, '') + ' ' + t).strip()
+                else:
+                    pending.append(t)
+        if pending:                                  # an exposition with no verse headings
+            first = min(verses, key=int) if verses else '1'
+            verses[first] = (' '.join(pending) + ' ' + verses.get(first, '')).strip()
+        out[str(ch)] = verses
+    return {'psalms': out}
 
 # ── CCEL ThML ───────────────────────────────────────────────────────────────
 SKIP_TITLE = re.compile(r'translation|index|words and phrases|prayer|lecture|preface|facsimile|dedicat|^back', re.I)
@@ -234,7 +285,7 @@ def main():
     ap.add_argument('--write', action='store_true')
     a = ap.parse_args()
     cfg = VOICES[a.slug]; voice = cfg['voice']
-    data = sword(a.sword) if a.sword else {}
+    data = (tdavid if cfg.get('reader') == 'tdavid' else sword)(a.sword) if a.sword else {}
     if a.ccel and cfg['ccel_books']:
         extra = ccel(glob.glob(os.path.join(a.ccel, '*.xml')), cfg['ccel_books'])
         for b in cfg['ccel_books']:
