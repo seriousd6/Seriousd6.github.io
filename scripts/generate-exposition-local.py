@@ -427,7 +427,7 @@ def word_card(e):
            f'\u201c{esc(e["kjv"])}\u201d in the KJV of verse {e["v"]}. Strong\u2019s: {esc(d)}.')
     if gloss:
         out += f' KJV renderings: {esc(gloss)}.'
-    return out + '</p>'
+    return autolink_bare(out + '</p>')            # Strong's text cites passages ("1 Kings 22:48 marg")
 
 def lang_note(args, book, ch, k, text, entries, anon, syn_plain):
     """'Original language' as word cards from the lexicon; the model only chooses which words. If its picks are
@@ -466,6 +466,8 @@ def gen_chapter(args, book, ch, all_voices):
     prose = load(os.path.join(ROOT, f'data/commentary/cow-synthesis/{book}/{ch}.json'))
     tags = load(os.path.join(ROOT, f'data/commentary/cow-synthesis-tags/{book}/{ch}.json'))
     keys = sorted(prose, key=int)
+    # a transliteration that is also an English word of the chapter (Rahab, Selah) is not stray Hebrew
+    bible_words = {_plain(w) for w in re.findall(r'[A-Za-z]+', ' '.join(map(str, bsb.values())))}
     out = {}
     for i, k in enumerate(keys):
         t = tags.get(k) or {}
@@ -473,6 +475,10 @@ def gen_chapter(args, book, ch, all_voices):
             lo, hi = [int(x) for x in t['range'].split('-')] if '-' in t['range'] else (int(t['range']),) * 2
         else:
             lo = int(k); hi = (int(keys[i + 1]) - 1) if i + 1 < len(keys) else int(src_keys[-1])
+        if i + 1 == len(keys):
+            # the synthesis can stop short of the chapter (Psalm 108 ends at v.7; 8-13 repeat Psalm 60):
+            # the last section still notes every remaining verse
+            hi = max(hi, int(src_keys[-1]))
         vkeys = [v for v in src_keys if lo <= int(v) <= hi]
         syn = re.sub(r'<[^>]+>', ' ', prose[k])
         allowed = list(t.get('voices') or [])
@@ -511,7 +517,7 @@ def gen_chapter(args, book, ch, all_voices):
                 continue
             elsewhere = drop_translits(md_to_html(' '.join(str(r.get(f) or '') for f in ('exposition', 'historical_context', 'christ',
                                                                                      'application')) + ' ' + ' '.join(notes.values())), tr_ok)
-            heb = sorted({a for a in tr_ok if len(a) > 2 and _plain(a) not in syn_plain
+            heb = sorted({a for a in tr_ok if len(a) > 2 and _plain(a) not in syn_plain and _plain(a) not in bible_words
                           and re.search(r'(?<![\w\u02b0-\u02ff])' + re.escape(a) + r'(?![\w\u02b0-\u02ff])', elsewhere)})
             if heb:
                 print(f'    {book} {ch}:{k} retry {attempt + 1}: Hebrew outside the language note {heb[:4]}')
