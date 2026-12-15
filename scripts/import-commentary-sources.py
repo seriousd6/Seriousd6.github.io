@@ -54,6 +54,18 @@ VOICES = {
     'spurgeon-psalms': {'voice': 'C.H. Spurgeon', 'ccel_books': set(), 'reader': 'tdavid'},
     'calvin': {'voice': 'John Calvin',
                'ccel_books': {'psalms', 'isaiah', 'zechariah', 'malachi', '1timothy', '2timothy', 'titus'}},
+    # no clean edition to hand: the scraped text is whole, but each chapter's last verse carries the
+    # page's navigation links, copyright notice, styles and scripts; cut them off
+    'ellicott': {'voice': 'Charles Ellicott', 'ccel_books': set(), 'reader': 'scrape-footer'},
+    # MySword modules (SQLite, one row per verse or range): pass the .cmt.mybible file with --mysword
+    'gill': {'voice': 'John Gill', 'ccel_books': set(), 'reader': 'mysword'},
+    'jfb': {'voice': 'Jamieson, Fausset and Brown', 'ccel_books': set(), 'reader': 'mysword'},
+    # "Barnes' Notes on the Bible" fills the Old Testament with other men's notes (Genesis is Murphy's);
+    # Barnes himself wrote on Job, Psalms, Isaiah and Daniel only
+    'barnes': {'voice': 'Albert Barnes', 'ccel_books': set(), 'reader': 'mysword',
+               'books': set(NT) | {'job', 'psalms', 'isaiah', 'daniel'}},
+    'poole': {'voice': 'Matthew Poole', 'ccel_books': set(), 'reader': 'mysword'},
+    'vincent': {'voice': 'Marvin Vincent', 'ccel_books': set(), 'reader': 'mysword'},
 }
 
 # The Fathers: the scrape kept about 1,700 characters of each; the library holds the full texts
@@ -162,6 +174,31 @@ def sword(moddir):
         if pending.get(b):
             text = ' '.join(pending.pop(b) + [text])
         out.setdefault(b, {}).setdefault(str(ch), {})[str(v)] = text
+    return out
+
+def mysword(path):
+    """{book: {ch: {v: text}}} from a MySword commentary (.cmt.mybible, SQLite): books numbered 1-66,
+    chapter 0 the book's introduction, verse 0 a chapter's; both join the first verse, as in sword().
+    A range (fromverse-toverse) stands at its first verse."""
+    import sqlite3
+    db = sqlite3.connect('file:' + os.path.abspath(path).replace('\\', '/') + '?mode=ro', uri=True)
+    order = OT + NT
+    out = {}; pending = {}
+    rows = db.execute('select book, chapter, fromverse, data from commentary order by book, chapter, fromverse, id')
+    for bn, ch, v, raw in rows:
+        if not 1 <= bn <= len(order) or not raw:
+            continue
+        b = order[bn - 1]
+        raw = re.sub(r'&lt;/?[A-Za-z][^&<>]*?&gt;', ' ', raw).replace('&lt;Ver.', 'Ver.')   # markup escaped as text
+        text = clean(raw)
+        if not text:
+            continue
+        if not ch or not v:
+            pending.setdefault(b, []).append(text); continue
+        if pending.get(b):
+            text = ' '.join(pending.pop(b) + [text])
+        d = out.setdefault(b, {}).setdefault(str(ch), {})
+        d[str(v)] = (d.get(str(v), '') + ' ' + text).strip()
     return out
 
 def tdavid(moddir):
@@ -445,6 +482,24 @@ def library(works):
                 d[str(vv)] = (d.get(str(vv), '') + ' ' + t).strip()
     return out
 
+# ── a scraped corpus with its page footer cut off ───────────────────────────
+def scrape_footer(slug):
+    books = json.load(open(os.path.join(ROOT, 'data/bible/books.json'), encoding='utf-8'))
+    books = books if isinstance(books, list) else books.get('books', [])
+    alt = '|'.join(sorted({re.escape(b['name']) for b in books} | {'Psalm', 'Song of Songs', 'Song of Solomon'},
+                          key=len, reverse=True))
+    # "... Romans  Rom  7 Romans  Rom Romans  Rom  9 Footnotes: Copyright Statement ... StudyLight ..."
+    footer = re.compile(r'(?:\s+(?:' + alt + r')\s+[1-3]?[A-Z][a-z]{1,3}(?:\s+\d+)?){1,3}\s*'
+                        r'Footnotes: Copyright Statement.*$', re.S)
+    out = {}
+    for fp in glob.glob(os.path.join(SRC, slug, '*.json')):
+        b = os.path.basename(fp)[:-5]
+        for ch, vs in json.load(open(fp, encoding='utf-8')).items():
+            for v, es in vs.items():
+                t = ' '.join(e['html'] for e in es)
+                out.setdefault(b, {}).setdefault(ch, {})[v] = footer.sub('', t).strip()
+    return out
+
 # ── merge into the catena ───────────────────────────────────────────────────
 def para(voice, text):
     return f'<p><strong>{voice}:</strong> {html.escape(text, quote=False)}</p>'
@@ -496,14 +551,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('slug', choices=sorted(VOICES))
     ap.add_argument('--sword', help='folder of the unzipped SWORD module (holds mods.d/)')
+    ap.add_argument('--mysword', help='a MySword commentary module (.cmt.mybible)')
     ap.add_argument('--ccel', help='folder of CCEL ThML volumes (*.xml)')
     ap.add_argument('--write', action='store_true')
     a = ap.parse_args()
     cfg = VOICES[a.slug]; voice = cfg['voice']
     if cfg.get('library'):
         data = library(cfg['library'])
+    elif cfg.get('reader') == 'scrape-footer':
+        data = scrape_footer(a.slug)
+    elif cfg.get('reader') == 'mysword':
+        data = mysword(a.mysword)
     else:
         data = (tdavid if cfg.get('reader') == 'tdavid' else sword)(a.sword) if a.sword else {}
+    if cfg.get('books'):
+        data = {b: v for b, v in data.items() if b in cfg['books']}
     if a.ccel and cfg['ccel_books']:
         extra = ccel(glob.glob(os.path.join(a.ccel, '*.xml')), cfg['ccel_books'])
         for b in cfg['ccel_books']:

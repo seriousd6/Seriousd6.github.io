@@ -141,6 +141,7 @@ VOICE_LABELS = [
     'Charles Ellicott', 'Robertson', 'Charles Spurgeon', 'Martin Luther',
     'Augustine', 'Chrysostom', 'Origen', 'Basil', 'Bede', 'Tertullian',
     'Theodoret', 'Victorinus', 'Cyril', 'Gregory', 'Leo', 'Lightfoot',
+    'Matthew Poole', 'Marvin Vincent',
 ]
 _LABEL_RE = re.compile('(' + '|'.join(re.escape(v) for v in VOICE_LABELS) + r')\s*:')
 

@@ -44,6 +44,7 @@ VOICE_SCHOOL = {
     'Jamieson, Fausset and Brown': 'grammatical-historical', 'Augustine of Hippo': 'latin-fathers',
     'Martin Luther': 'lutheran', 'John Chrysostom': 'eastern-antiochene',
     'Augustine': 'latin-fathers', 'Charles Spurgeon': 'puritan-evangelical',
+    'Matthew Poole': 'puritan-evangelical', 'Marvin Vincent': 'grammatical-historical',
 }
 
 _LABELS = set(SCHOOL_DISPLAY.values())
