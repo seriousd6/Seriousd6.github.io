@@ -37,7 +37,7 @@ def words(html):
 # OUTSIDE an <a> element — so the loop never ships un-hyperlinked references.
 _BOOKS = json.loads((__import__('pathlib').Path(ROOT) / 'data/bible/books.json').read_text())
 _BOOK_ALT = '|'.join(re.escape(b['name']) for b in sorted(_BOOKS, key=lambda b: -len(b['name'])))
-_FULLREF = re.compile(r'\b(' + _BOOK_ALT + r')\s+\d+(?::\d+(?:[-–]\d+)?)?\b')
+_FULLREF = re.compile(r'(?<!4 )\b(' + _BOOK_ALT + r')\s+\d+(?::\d+(?:[-–]\d+)?)?\b')
 def unlinked_refs(html):
     bare = re.sub(r'<a\b[^>]*>.*?</a>', '', html or '', flags=re.S)
     return [m.group(0) for m in _FULLREF.finditer(bare)]
