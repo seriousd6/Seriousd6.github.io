@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (content review, all fixes but one in: studies and study guides quote the
+> Last updated: **2026-12-15** (Psalms expositions: 1,419 paragraphs with two or more stock phrases edited in plain
+> English, each checked for quotations, references, numbers, negations and who said what; adjectives the earlier
+> plain cleanup had wrongly removed put back. The Second Council of Orange (529) newly translated from the Latin,
+> complete, in place of an abridged modern translation wrongly marked public domain; `scripts/build-orange-529.py`).
+> Earlier the same day (content review, all fixes but one in: studies and study guides quote the
 > BSB instead of uncredited ESV wording, with a Translation note; 83 BSB/WEB verses with lost spaces
 > repaired; 30 JFB comments filed under the wrong chapters removed and 12 synthesis notes written;
 > in the Psalms expositions about 25 misquotes corrected, 28 stray "christ:" labels and broken
