@@ -162,7 +162,13 @@ def to_links(html, book_name, ch):
             return f'<a class="ref" data-ref="{mm.group(1)} {mm.group(2)}:1">{ref}</a>'
         return ref
     html = re.sub(r'\s*\[\[(?:V|Book C:V|C:V)\]\]', '', html or '')   # the prompt's placeholders, copied
+    html = verse_tokens(html)
     return re.sub(r'\[\[([^\]]+)\]\]', rep, html)
+
+def verse_tokens(html):
+    """The model sometimes writes the placeholder's shape with a real number: [[V:3]], (V:3) or a bare V:3.
+    Each means verse 3 of this chapter; make it the token [[3]]."""
+    return re.sub(r'(?:\[\[|\()?\bV:(\d+(?:[-–]\d+)?)\b(?:\]\]|\))?', r'[[\1]]', html or '')
 
 _BOOKS = None
 def autolink_bare(html):
