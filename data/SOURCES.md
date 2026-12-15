@@ -205,10 +205,32 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
   citations such as "III Kings, viii, 2" mapped to English book names; the Psalms, with their
   Vulgate numbering, and the deuterocanonical books left as text). A few unproofread pages keep
   OCR faults in their bibliographies.
-- ***Jewish Encyclopedia*** — not from jewishencyclopedia.com: its terms of use (§3.2) forbid
-  systematic downloading and republishing, though the text is public domain. Source to be
-  archive.org scans (Cornell `cu31924091768188`…, Wellcome `b29000488_0002`…) with Wikisource's
-  1,827 proofread pages. Not yet built.
+- ***The Jewish Encyclopedia*** (New York: Funk and Wagnalls, 1901–06; Isidore Singer, managing
+  ed.), code `je`. Public domain (1901–06). Not from jewishencyclopedia.com: its terms of use
+  (§3.2) forbid systematic downloading and republishing, though the text is public domain.
+  - The Internet Archive's OCR with word positions (`_djvu.xml`), pulled 2026-12-15, one scan per
+    volume: `jewishencycloped01newy` (I), `jewishencycloped0000vari_i9f4` (II, with APOCRYPHA from
+    Cornell's `cu31924091768196`, whose scan keeps the page this one lacks),
+    `jewishencycloped0003isid` (III), `jewishencycloped0004isid` (IV), `jewishencycloped0005isid`
+    (V), `jewishencycloped0006isid` (VI), `jewishencyclopedia07sing` (VII),
+    `jewishencycloped0008vari` (VIII), `cu31924091768261` (IX, the only full scan),
+    `jewishencycloped0010unse` (X), `jewishencycloped0000unse_z6d8` (XI),
+    `jewishencycloped0012talm` (XII; the patrons list from scan page 748 is left out). For I and
+    VII the Toronto and New York scans read better than Cornell's; Wellcome's `b29000488_*` set
+    was passed over (its rights field says in copyright). Wikisource's proofread pages were not
+    used: they cover a small share of the work.
+  - Read by `scripts/encyclopedia_ocr.py` with `bands=False`: the JE sets no full-width headings,
+    so full-width and centred capitals are captions and running heads and are dropped; its
+    sub-headings ("——In Rabbinical Literature:", "1.—Biblical Data:") become headings. The older
+    scans' OCR gives each word a box running up to the next word; the reader allows for that.
+  - 14,890 articles, 8.0 million words, 250 shards; about 4,950 links between articles. Headwords
+    found: about 95% in the clean scans, checked against the printed catchwords (fewer in IX).
+    OCR misreadings stay, and the Hebrew is lost; the credit line says so.
+  - Christian response (plan §7.1): `data/encyclopedia/responses/je.json`, applied to the built
+    shards by `import-encyclopedias.py respond je` (and on every build): a panel and passage
+    notes on the articles that argue against the faith (Jesus of Nazareth, Saul of Tarsus, New
+    Testament, Christianity in Its Relation to Judaism, Messiah, Crucifixion), quoting works in
+    the site's library word for word (checked like the library's own response layer).
 - ***The New Schaff-Herzog Encyclopedia of Religious Knowledge*** (New York: Funk and Wagnalls,
   1908–12; S. M. Jackson, ed.), code `nsh`. Public domain (1908–12).
   - Vols. I, II and IX: CCEL ThML (`https://ccel.org/ccel/schaff/encyc01.xml`, `encyc02.xml`,
@@ -224,7 +246,7 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     lines beside them (shown as sub-headings), headwords, paragraphs, bibliographies,
     signatures and foot-notes; "See X" and "(q.v.)" become links where the title is certain,
     and Authorized Version citations ("I Cor. vi. 19, xii. 4") become verse links.
-  - 9,518 articles (about 2,400 from CCEL, 7,100 from OCR), 6.45 million words, 167 shards. Checked
+  - 9,508 articles (about 2,400 from CCEL, 7,100 from OCR), 6.45 million words, 167 shards. Checked
     against the catchwords printed at each page head, about 95% of headwords are found; an
     article whose headword was missed stays inside the one before it. The OCR text keeps
     misreadings and has no italics; the credit line says so.

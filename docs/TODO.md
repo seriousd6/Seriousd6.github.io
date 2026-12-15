@@ -139,11 +139,12 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   wrong book) (plan §5, wave 4).
 - [ ] **Wave 5** (§5): reference encyclopedias inside Biblepedia (`data/encyclopedia/`,
   `assets/js/encyclopedia.js`). *Done:* the layer; Wace's *Dictionary of Christian Biography*
-  (928 articles); *The Catholic Encyclopedia* (11,599); the *New Schaff-Herzog* (9,518: CCEL
-  vols. I, II, IX, the rest from archive.org OCR by `scripts/encyclopedia_ocr.py`). *Next:* the
-  *Jewish Encyclopedia* (archive.org OCR; response notes on its Christian articles), Hastings'
-  *ERE*; then Kiwix packs for the box. *Later:* proofread the NSH OCR's worst pages; recover the
-  ~5% of NSH headwords the OCR pass misses.
+  (928 articles); *The Catholic Encyclopedia* (11,599); the *New Schaff-Herzog* (9,508: CCEL
+  vols. I, II, IX, the rest from archive.org OCR by `scripts/encyclopedia_ocr.py`); *The Jewish
+  Encyclopedia* (14,890, archive.org OCR, with Christian response panels and notes on its articles
+  on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion). *Next:*
+  Hastings' *ERE*; then Kiwix packs for the box. *Later:* proofread the NSH and JE OCR's worst
+  pages; recover the ~5% of headwords the OCR pass misses (more in JE vol. IX, Cornell's scan).
 
 ### Looping work — fills the Studies tool (`/studies/`)
 

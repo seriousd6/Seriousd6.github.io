@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (library wave 5: the *New Schaff-Herzog Encyclopedia of
+> Last updated: **2026-12-15** (library wave 5: *The Jewish Encyclopedia* in Biblepedia, 14,890
+> articles from the Internet Archive's OCR, with Christian response panels and passage notes on
+> its articles on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion;
+> the OCR reader improved, so the *New Schaff-Herzog* was rebuilt with fewer false headwords).
+> Earlier the same day (library wave 5: the *New Schaff-Herzog Encyclopedia of
 > Religious Knowledge* in Biblepedia, 9,518 articles — vols. I, II, IX from CCEL, the other nine
 > rebuilt from the Internet Archive's OCR by a new two-column reader, `scripts/encyclopedia_ocr.py`;
 > Wace's signatures now set as signatures).

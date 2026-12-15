@@ -99,7 +99,7 @@ WORKS = {
         "perspective": "American and German Protestant scholarship of 1908–1912, built on Hauck's German "
                        "Realencyklopädie; broad and mostly mainline, and its Old Testament articles "
                        "generally follow the critical scholarship of the day.",
-        "kind": "nsh",
+        "kind": "ocr",
         "files": {f"encyc{v}.xml": f"https://ccel.org/ccel/schaff/encyc{v}.xml" for v in ("01", "02", "09")},
         # archive.org scans of the first printings, one per volume: its first headword, and the page
         # (in the scan) where the articles end if back matter follows
@@ -108,6 +108,32 @@ WORKS = {
                 ("schaffherzogency0007samu", "LIUTPRAND"), ("newschaffherzoge0000unse_u3y3", "MOR"),
                 ("newschaffherzoge0010samu", "REUSCH"), ("newschaffherzoge0011samu", "SON OF MAN"),
                 ("newschaffherzoge0012samu", "TRENCH", 607)],     # page 607 on: the list of contributors
+    },
+    "je": {
+        "title": "The Jewish Encyclopedia",
+        "short": "Jewish Encyclopedia", "badge": "JE", "color": "#6b4f1d",
+        "meta": "The Jewish Encyclopedia (1901–1906)",
+        "credit": "Isidore Singer, managing ed. New York: Funk and Wagnalls, 1901–1906. Read by machine "
+                  "(OCR) from scans at the Internet Archive, so the text has misreadings, lost italics, "
+                  "and no Hebrew.",
+        "perspective": "Jewish scholarship of 1901–1906, Reform and traditional writers together; it speaks "
+                       "for Judaism, often follows the critical Bible scholarship of the day, and its "
+                       "articles on Jesus, Paul and the New Testament argue against Christian claims.",
+        "kind": "ocr",
+        "bands": False,             # no full-width headings: those capitals are captions and running heads
+        # archive.org scans, one per volume: (identifier, first headword[, page where the articles
+        # end, headword to stop before]). Volume II's scan lacks the page where APOCRYPHA begins,
+        # so that article comes from Cornell's scan. Volumes I and VII: the Toronto and New York
+        # scans read better than Cornell's; IX has only Cornell's.
+        "ocr": [("jewishencycloped01newy", "AACH"),
+                ("cu31924091768196", "APOCRYPHA", None, "APOLANT"),
+                ("jewishencycloped0000vari_i9f4", "APOLANT"),
+                ("jewishencycloped0003isid", "BENCEMERO"), ("jewishencycloped0004isid", "CHAZARS"),
+                ("jewishencycloped0005isid", "DREYFUS-BRISAC"), ("jewishencycloped0006isid", "GOD"),
+                ("jewishencyclopedia07sing", "ITALY"), ("jewishencycloped0008vari", "LEON"),
+                ("cu31924091768261", "MORAWCZYK"), ("jewishencycloped0010unse", "PHILIPSON"),
+                ("jewishencycloped0000unse_z6d8", "SAMSON"),
+                ("jewishencycloped0012talm", "TALMUD", 748)],    # page 748 on: the list of patrons
     },
 }
 
@@ -193,7 +219,7 @@ def fetch(code):
     if WORKS[code]["kind"] == "wikisource":
         return fetch_wikisource(code)
     for ident, *_ in WORKS[code].get("ocr", []):
-        path = os.path.join(SRC, "nsh", "xml", f"{ident}_djvu.xml")
+        path = os.path.join(SRC, code, "xml", f"{ident}_djvu.xml")
         if os.path.exists(path) and os.path.getsize(path) > 0:
             continue
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -202,9 +228,12 @@ def fetch(code):
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=900) as r, open(path + ".part", "wb") as f:
             f.write(r.read())
+        with open(path + ".part", "rb") as f:
+            if not f.read(5) == b"<?xml":              # archive.org answers an overload with a page
+                raise SystemExit(f"{url}: not XML; try again later")
         os.replace(path + ".part", path)
         time.sleep(2)
-    for fn, url in WORKS[code]["files"].items():
+    for fn, url in WORKS[code].get("files", {}).items():
         path = os.path.join(SRC, fn)
         if os.path.exists(path) and os.path.getsize(path) > 0:
             continue
@@ -302,14 +331,17 @@ def build_ccel(code):
     return arts
 
 
-def build_nsh(code):
-    """CCEL's three transcribed volumes, then the other nine from OCR (scripts/encyclopedia_ocr.py)."""
+def build_ocr(code):
+    """Transcribed volumes from CCEL if any (the NSH's I, II, IX), then the rest from the Internet
+    Archive's OCR (scripts/encyclopedia_ocr.py)."""
     w = WORKS[code]
     ocr = _load("encyclopedia_ocr", "encyclopedia_ocr.py")
-    arts = build_ccel(code)
+    arts = build_ccel(code) if w.get("files") else []
     oarts = []
-    for ident, first, *last in w["ocr"]:
-        vol = ocr.articles(os.path.join(SRC, "nsh", "xml", f"{ident}_djvu.xml"), first, *last)
+    for ident, first, *rest in w["ocr"]:
+        last, stop = (list(rest) + [None, None])[:2]
+        vol = ocr.articles(os.path.join(SRC, code, "xml", f"{ident}_djvu.xml"), first, last,
+                           bands=w.get("bands", True), stop=stop)
         print(f"{code}: {ident}: {len(vol)} articles")
         oarts += vol
     for a in oarts:
@@ -817,6 +849,90 @@ def write(code, arts):
           + (f" (Wace-style: {linked} resolved, {unlinked} left as text)" if linked or unlinked else ""))
 
 
+# ── The Christian response layer (plan §7.1): a work's articles that argue against the faith ──
+RESP_ENC = os.path.join(ROOT, "data", "encyclopedia", "responses")
+ENC_ASIDE = re.compile(r'<aside class="lib-response enc-response[^"]*">.*?</aside>', re.S)
+
+
+def respond(code, check_only=False):
+    """data/encyclopedia/responses/<code>.json → panels and passage notes in the built shards.
+
+        {"note": "what the panels are", "articles": {"<article id>": {
+            "note": "how the church answers this article",
+            "responses": [{"id": "<library work>", "section": "words of a heading", "label": "..."}],
+            "notes": [{"at": "words of the article's paragraph", "from": "<library work>",
+                       "section": "...", "quote": "the work's own words; ' … ' joins two pieces"}]}}}
+
+    Quotations are checked word for word against the library works, as the library's own
+    response layer checks them (scripts/build-christian-responses.py); any fault writes nothing."""
+    path = os.path.join(RESP_ENC, f"{code}.json")
+    if not os.path.exists(path):
+        return 0
+    cr = _load("christian_responses", "build-christian-responses.py")
+    lib = cr.Library()
+    spec = json.load(open(path, encoding="utf8"))
+    idx = json.load(open(os.path.join(OUT, code, "index.json"), encoding="utf8"))
+    where_s = {e["id"]: e["s"] for e in idx}
+    shards, faults, notes = {}, 0, 0
+    for aid, r in spec["articles"].items():
+        where = f"responses/{code}.json {aid}"
+        if aid not in where_s:
+            print(f"FAULT {where}: no such article"); faults += 1; continue
+        n = where_s[aid]
+        if n not in shards:
+            shards[n] = json.loads(gzip.decompress(open(os.path.join(OUT, code, "s", f"{n}.json.gz"), "rb").read()))
+        doc = ENC_ASIDE.sub("", shards[n][aid])
+        try:
+            for k, note in enumerate(r.get("notes", [])):
+                w = f"{where} note {k + 1}"
+                i, heading = cr.check_quote(lib, note, w)
+                block = cr.aside(lib, note, i, heading).replace('<aside class="lib-response">',
+                                                                '<aside class="lib-response enc-response">')
+                want = cr.norm(note["at"])
+                hits = [m for m in re.finditer(r"<p\b[^>]*>.*?</p>", doc, re.S) if want in cr.norm(m.group(0))]
+                if len(hits) != 1:
+                    raise ValueError(f"{w}: 'at' {note['at'][:60]!r} is in {len(hits)} paragraphs")
+                doc = doc[:hits[0].end()] + block + doc[hits[0].end():]
+                notes += 1
+            items = []
+            for k, resp in enumerate(r.get("responses", [])):
+                e = lib.by_id.get(resp["id"])
+                if not e:
+                    raise ValueError(f"{where} response {k + 1}: {resp['id']} is not in the library")
+                sec = cr.find_section(cr.sections(lib.text(resp["id"])), resp["section"], f"{where} response {k + 1}") \
+                    if resp.get("section") is not None else 0
+                href = f'/library/read/{e["id"]}/' + (f"?section={sec}" if sec else "")
+                items.append(f'<li><a href="{href}">{html.escape(e["title"])}</a>'
+                             + (f', {html.escape(e["author"])}' if e.get("author") else "")
+                             + (f' — {html.escape(resp["label"])}' if resp.get("label") else "") + "</li>")
+            panel = ('<aside class="lib-response enc-response enc-response--panel">'
+                     '<p class="lib-response__label">Christian response</p>'
+                     f'<p>{html.escape(r["note"])}</p>'
+                     + (f'<ul class="enc-response__list">{"".join(items)}</ul>' if items else "")
+                     + "</aside>")
+            m = re.search(r"<p\b[^>]*>.*?</p>", doc, re.S)           # after the article's opening paragraph
+            doc = doc[:m.end()] + panel + doc[m.end():] if m else panel + doc
+        except (ValueError, KeyError, OSError) as ex:
+            print(f"FAULT {ex}"); faults += 1; continue
+        if check_only and doc != shards[n][aid]:
+            print(f"FAULT {where}: the shard holds an older response; run import-encyclopedias.py respond {code}")
+            faults += 1
+        shards[n][aid] = doc
+    if faults:
+        print("nothing written" if not check_only else f"{faults} fault(s)")
+        return faults
+    if not check_only:
+        for n, shard in shards.items():
+            raw = json.dumps(shard, ensure_ascii=False, separators=(",", ":")).encode("utf8")
+            buf = io.BytesIO()
+            with gzip.GzipFile(fileobj=buf, mode="wb", compresslevel=9, mtime=0) as g:
+                g.write(raw)
+            open(os.path.join(OUT, code, "s", f"{n}.json.gz"), "wb").write(buf.getvalue())
+    print(f"{code}: Christian responses on {len(spec['articles'])} articles, {notes} passage notes"
+          + (" (checked)" if check_only else ""))
+    return 0
+
+
 def check():
     """The registry, each index and its shards agree; every cross-reference lands."""
     bad = 0
@@ -839,6 +955,7 @@ def check():
                 if t not in ids:
                     print(f"FAULT {code}: {k} links to missing {t}"); bad += 1
         print(f"{code}: {len(idx)} articles in {r['shards']} shards (checked)")
+        bad += respond(code, check_only=True)
     return bad
 
 
@@ -855,8 +972,13 @@ def main(argv):
             fetch(code)
         elif cmd == "build":
             fetch(code)
-            arts = {"ccel": build_ccel, "wikisource": build_wikisource, "nsh": build_nsh}[WORKS[code]["kind"]](code)
+            arts = {"ccel": build_ccel, "wikisource": build_wikisource, "ocr": build_ocr}[WORKS[code]["kind"]](code)
             write(code, arts)
+            if respond(code):
+                return 1
+        elif cmd == "respond":
+            if respond(code):
+                return 1
     return 0
 
 

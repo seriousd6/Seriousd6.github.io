@@ -115,9 +115,11 @@ def _boxes(cl, left, right, cw, sp, hmed):
     return [(b0, b1, min(xs)) for b0, b1, xs in boxes]
 
 
-def lines(path):
+def lines(path, bands=True):
     """Text lines in reading order: page, col, ind/right (shares of the column width), y,
-    hpx (median word height), gpx (distance from the previous line), text, side."""
+    hpx (median word height), gpx (distance from the previous line), text, side.
+    bands=False: no full-width headings (the Jewish Encyclopedia sets none; its full-width
+    capitals are captions and running heads), so those lines are dropped."""
     xml = open(path, encoding="utf8").read()
     for pno, m in enumerate(OBJ.finditer(xml)):
         W = int(m.group(1))
@@ -126,6 +128,10 @@ def lines(path):
         if len(body) < 12:
             continue                                   # a plate, a blank or a title page
         hmed = sorted(l["h"] for l in body)[len(body) // 2]
+        # Older OCR (Cornell's scans) gives each word a box running up to the next word, and
+        # the first word after a hyphenated line a start too far right
+        pairs = [(a, b) for l in body for a, b in zip(l["ws"], l["ws"][1:])]
+        abut = bool(pairs) and sum(1 for a, b in pairs if b[0] - a[2] <= 1) > 0.5 * len(pairs)
         cols = {}
         for col in (0, 1):
             cl = sorted((l for l in body if l["col"] == col), key=lambda l: l["y"])
@@ -134,6 +140,11 @@ def lines(path):
             xs1 = sorted(l["x1"] for l in cl); xs2 = sorted(l["x2"] for l in cl)
             left, right = xs1[len(xs1) // 5], xs2[len(xs2) * 4 // 5]
             cw = max(right - left, 1)
+            if abut:
+                for a, b in zip(cl, cl[1:]):
+                    if a["ws"][-1][4].rstrip().endswith("-") and 0 < b["x1"] - left < 0.2 * cw:
+                        w0 = b["ws"][0]
+                        b["ws"][0] = (left, w0[1], w0[2], w0[3], w0[4]); b["x1"] = left
             wide = [l for l in cl if l["x2"] - l["x1"] > 0.75 * cw]
             if not wide:
                 continue
@@ -146,7 +157,7 @@ def lines(path):
         top = min(x["y"] for x in ls) + 3 * hmed
         seps = sorted((l["y"], " ".join(w[4] for w in l["ws"]).strip()) for l in ls
                       if l["col"] == -1 and l["y"] > top)
-        seps = [(y, t) for y, t in seps if len(t) <= 70 and len(re.findall(r"[^\W\d_]", t)) >= 3
+        seps = [(y, t) for y, t in seps if bands and len(t) <= 70 and len(re.findall(r"[^\W\d_]", t)) >= 3
                 and _caps_share(t) > 0.7]
         edges = [-1e9] + [y for y, _ in seps] + [1e9]
         for bi in range(len(edges) - 1):
@@ -165,10 +176,10 @@ def lines(path):
                     for b0, b1, x in boxes:
                         if b0 - 0.5 * sp <= l["y"] <= b1 + 0.5 * sp:
                             cut = x - 0.012 * cw
-                            sw = [w for w in ws if w[2] < cut]
+                            sw = [w for w in ws if w[0] < cut]
                             if sw and len(sw) < len(ws):
                                 side = " ".join(w[4] for w in sw)
-                                ws = [w for w in ws if w[2] >= cut]
+                                ws = [w for w in ws if w[0] >= cut]
                             break
                     yield {"page": pno, "col": col, "ind": (ws[0][0] - left) / cw,
                            "right": (ws[-1][2] - left) / cw, "text": " ".join(w[4] for w in ws).strip(" |"),
@@ -199,9 +210,11 @@ def _is_bib(t, l=None):
 OUTLINE = re.compile(r"\((?:§|\$|S|8|3)\s*\d+\)")
 
 
-def _headword(l, nxt=None):
-    """(title, printed heading, rest of line) if this line opens an article, else None."""
-    t = l["text"].strip()
+def _headword(l, nxt=None, loose=False):
+    """(title, printed heading, rest of line) if this line opens an article, else None.
+    loose (the JE): also capitals before a parenthesis that runs on ("ESSENES (etymology..."),
+    and a place qualifier after the capitals ("GALICIA, Austria:")."""
+    t = re.sub(rf"^[*•'‘\"“]+(?=[{CAPS}])", "", l["text"].strip())      # "*AFRICA :" (a speck read as a mark)
     if l["col"] == -1 and _caps_share(t) > 0.8:        # a full-width heading
         t = t.rstrip(" ,;") + ("" if t.rstrip(" ,;").endswith((".", ":")) else ".")
     centered = l["ind"] > 0.012 and abs(l["ind"] - (1 - l["right"])) < 0.12 and l["right"] < 0.985
@@ -213,26 +226,39 @@ def _headword(l, nxt=None):
         elif ch in ")]":
             depth = max(depth - 1, 0)
         elif depth == 0 and k >= 3:
-            if ch == ":" or (ch == "." and (k == len(t) - 1 or re.match(r"\.\s+(?:See|SEE)\b|\.\s+[A-Z][a-z]", t[k:]))):
+            if ch == ":" or (ch == "." and (k == len(t) - 1 or re.match(r"\.\s+(?:See|SEE)\b|\.\s+[A-Z][a-z]|\.\s*[—–]\s*[A-Z]", t[k:]))):
                 end = k; break
             if ch == " " and t[k:].strip() == "See":
                 end = k; break
     if end is None:
-        return None
+        m = loose and re.match(rf"([{CAPS}][{CAPS}\s,'’.-]{{2,80}}?),?\s*\((?![^)]*\)\s*$)", t)
+        if not m or not 0.012 < l["ind"] < 0.08 or l["h"] < 0.88:
+            return None
+        head = m.group(1).strip(" ,")
+        if len(re.findall(rf"[{CAPS}]", head)) < 3 or not re.search(rf"[{CAPS}]{{3}}", head) or _is_bib(head) \
+                or _caps_share(LOWER_WORDS.sub("", head)) < 0.9 or re.search(r"\d", head):
+            return None
+        return head, head, t[m.end(1):].strip(" ,")
     if l["ind"] < 0.012 and not (l["ind"] > -0.04 and (outline_next or (t[end] == ":" and l["h"] >= 1.1))):
         return None
+    if t[:end].count(")") > t[:end].count("(") and t[:end].rstrip().endswith(")"):
+        return None                                    # the end of a parenthesis run over from the line above
     head = _strip_pron(t[:end].strip())
     test = re.sub(rf"\s*\([^)]*[{LOWER}]{{2}}[^)]*\)?", "", head).strip(" ,")
     first = test.split()[0] if test.split() else ""
-    if _is_bib(test) or re.fullmatch(r"[IVX]+\.?|\d+\.?|\(.*", first):
-        return None
-    if len(re.findall(rf"[{CAPS}]", test)) < 3 or _caps_share(LOWER_WORDS.sub("", test)) < 0.9 \
+    if _is_bib(test) or difflib.SequenceMatcher(None, test.upper(), "BIBLIOGRAPHY").ratio() > 0.8 or re.fullmatch(r"[IVX]+\.?|\d+\.?|\(.*", first) or (loose and re.match(r"[A-Z][.,]\s", test)):
+        return None                                    # loose: "A. FEAPS H:" is debris from a plate or table
+    capt = re.sub(r"(?:,\s*[A-Z][a-z]+(?:\s+[A-Za-z]+){0,2})+$", "", re.sub(r"\([^)]*\)", "", test)) if loose else test
+    if len(re.findall(rf"[{CAPS}]", test)) < 3 or _caps_share(LOWER_WORDS.sub("", capt)) < 0.9 \
             or re.search(r"[;\d]|\b(?:D\.D|LL\.D|PH\.D|TH\.D)", re.sub(r"\([^)]*\)", "", test), re.I):
         return None
     if not re.match(rf"[{CAPS}]", test) or not re.search(rf"[{CAPS}]{{2}}", test) or l["h"] < 0.88:
         return None
     if l["ind"] > 0.12 and not centered:
         return None                                    # a signature, a table, a side heading
+    if len(re.findall(rf"(?:^|\s)[{CAPS}]{{1,2}}\.", test)) >= max(2, len(test.split()) / 2) \
+            or (loose and re.fullmatch(rf"(?:[{CAPS}]{{1,3}}[.:]?\s+){{1,3}}[{CAPS}]\.\s*[{CAPS}]{{2,4}}\.?", test)):
+        return None                                    # signature initials: "T. M. SEL."
     if l["ind"] > 0.25 and l["right"] > 0.9 and head == t[:end].strip() and not outline_next:
         return None
     return test, t[:end + 1].strip(), t[end:].lstrip(":. ")
@@ -244,6 +270,11 @@ ABBR = set("lat gk heb ger fr eng st ed eds vol vols cf ib ibid transl chap comp
 SIGN_END = re.compile(r"\s*[\[(]([^()\[\]]{3,70}?)\.?\s*[)\]]\s*$")
 
 
+SUBHEAD = re.compile(r"\s*(\d{1,2}\.\s*)?(?:[—–-]{1,2}\s*((?:[A-Z][a-z’']+|in|the|and|of|to)(?:\s+(?:[A-Z][a-z’']+|in|the|and|of|to)){0,5})"
+                     r"|(Biblical Data|Critical View|In Rabbinical Literature|In Rabbinic Literature|In Arabic Literature"
+                     r"|In Mohammedan Literature|In Hellenistic Literature|In the Talmud))\s*:\s*")
+
+
 def _split_sign(t):
     m = SIGN_END.search(t)
     if m and _caps_share(m.group(1)) > 0.6 and len(re.findall(rf"[{CAPS}]", m.group(1))) >= 4:
@@ -251,8 +282,12 @@ def _split_sign(t):
     return t, None
 
 
-def articles(path, first=None, last_page=None):
-    ls = [l for l in lines(path) if l["text"] and (last_page is None or l["page"] < last_page)]
+def articles(path, first=None, last_page=None, bands=True, stop=None):
+    """bands=False (the Jewish Encyclopedia): headwords only at the column's left, and a line
+    centered in its column is a caption, not text."""
+    ls = [l for l in lines(path, bands) if l["text"] and (last_page is None or l["page"] < last_page)]
+    if not bands:
+        ls = [l for l in ls if not (l["ind"] > 0.08 and l["right"] < 0.92 and abs(l["ind"] - (1 - l["right"])) < 0.08)]
     # sizes against the whole volume: a page or a column all in small type is not normal on its own scale
     hv = sorted(l["hpx"] for l in ls)
     gv = sorted(l["gpx"] for l in ls if l["gpx"] and l["gpx"] > 0)
@@ -279,7 +314,7 @@ def articles(path, first=None, last_page=None):
                 cur and cur["notes"][-1].append(t)
                 continue
             foot_col = None
-        hw = _headword(l, ls[i] if i < len(ls) else None)
+        hw = _headword(l, ls[i] if i < len(ls) else None, not bands)
         if not hw and -0.03 < l["ind"] < 0.3 and re.match(rf"[{CAPS}]{{3}}", t) and not re.search(r":|\.$", t) \
                 and (l["ind"] > 0.012 or _caps_share(_strip_pron(t)) > 0.9):
             t2 = t                                     # a headword over two or three lines
@@ -288,7 +323,7 @@ def articles(path, first=None, last_page=None):
                     break
                 nt = ls[i + k]["text"]
                 t2 = (t2[:-1] + nt) if t2.endswith("-") else (t2 + " " + nt)
-                hw = _headword(dict(l, text=t2), ls[i + k + 1] if i + k + 1 < len(ls) else None)
+                hw = _headword(dict(l, text=t2), ls[i + k + 1] if i + k + 1 < len(ls) else None, not bands)
                 if hw or ":" in nt:
                     break
             if hw:
@@ -296,10 +331,12 @@ def articles(path, first=None, last_page=None):
         if hw:
             flush()
             side_block, side_wait = None, False
-            cur = {"head": hw[0], "raw": hw[1], "blocks": [], "notes": [], "page": l["page"]}
+            cur = {"head": re.sub(r"\s+", " ", hw[0]),
+                   "raw": re.sub(r"\s+([:.,])", r"\1", re.sub(r"\s+", " ", hw[1])),
+                   "blocks": [], "notes": [], "page": l["page"]}
             arts.append(cur)
             para = [hw[2]] if hw[2] else []
-            outline = not hw[2]                        # a heading alone on its line: an outline may follow
+            outline = bands and not hw[2]              # a heading alone on its line: an outline may follow
             continue
         if cur is None:
             continue
@@ -337,11 +374,16 @@ def articles(path, first=None, last_page=None):
             continue
         tight = l["h"] < 0.9 or l["gap"] < 0.88
         hanging = 0.025 < l["ind"] < 0.07 and abs(l["ind"] - prev_ind) < 0.012
-        newp = 0.025 < l["ind"] < 0.12 and not (tight and prev_small and l["ind"] < 0.07) and not hanging
+        newp = 0.025 < l["ind"] < 0.12 and not (tight and prev_small and l["ind"] < 0.07) and not hanging \
+            and not (para and para[-1].endswith("-"))     # a word broken over the line: no new paragraph
         prev_small, prev_ind = tight, l["ind"]
         body, who = _split_sign(t)
-        if newp and para:
+        sub = SUBHEAD.match(body)
+        if newp and para or sub:
             flush()
+        if sub:                                        # "——In Rabbinical Literature:" (the JE)
+            cur["blocks"].append(("sec", [((sub.group(1) or "").replace(" ", "") + " " + (sub.group(2) or sub.group(3))).strip()]))
+            body = body[sub.end():]
         if side_wait:
             if not para:
                 cur["blocks"].append(("side", side_block)); side_wait = False
@@ -359,7 +401,7 @@ def articles(path, first=None, last_page=None):
     if first:
         k = next((n for n, a in enumerate(arts) if a["head"].startswith(first)), 0)
         arts = arts[k:]
-    k = next((n for n, a in enumerate(arts) if a["head"].startswith("END OF VOL")), len(arts))
+    k = next((n for n, a in enumerate(arts) if a["head"].startswith(stop or "END OF VOL")), len(arts))
     return arts[:k]
 
 
@@ -482,7 +524,7 @@ def cross_refs(s, link):
 
 
 def _text_html(t, link):
-    h = html.escape(re.sub(r"\s+", " ", t).strip(), quote=False)
+    h = html.escape(re.sub(r"\bS[ce][ce](?=\s+[A-Z])", "See", re.sub(r"\s+", " ", t)).strip(), quote=False)
     h = cross_refs(h, link)
     return scripture(h)
 

@@ -375,16 +375,18 @@ the NOMAD box (`packs/make_pack.py` in nomad-pantry), better than the reader.
   2. *Catholic Encyclopedia* — **done**, 11,599 articles. Wikisource, from the Wikimedia dump:
      only the streams holding its pages, by HTTP Range (the API allowed a few requests a minute).
      Proofread articles transclude page scans; `build_wikisource` assembles them by section.
-  3. *New Schaff-Herzog* — **done**, 9,518 articles. CCEL text for vols. I, II, IX; vols.
+  3. *New Schaff-Herzog* — **done**, 9,508 articles. CCEL text for vols. I, II, IX; vols.
      III–VIII, X–XII from the Internet Archive's word-position OCR, rebuilt page by page by
      `scripts/encyclopedia_ocr.py` (columns, side headings, headwords, bibliographies), which
      the *Jewish Encyclopedia* and the *ERE* can reuse. About 95% of headwords found (checked
      against the printed catchwords); the OCR keeps misreadings, said in the credit line.
-  4. *Jewish Encyclopedia* — a reference work, not scripture, so it goes on the site. Not from
-     jewishencyclopedia.com, whose terms forbid systematic downloading; archive.org OCR instead,
-     with Wikisource's proofread pages. Its articles
-     on Jesus, Paul, the New Testament and Christianity get Christian response notes (§7.1); the
-     rest is reference and gets the perspective line only.
+  4. *Jewish Encyclopedia* — **done**, 14,890 articles. A reference work, not scripture, so it
+     goes on the site. Not from jewishencyclopedia.com, whose terms forbid systematic
+     downloading; archive.org OCR, read by `scripts/encyclopedia_ocr.py` without full-width
+     headings (JE's are captions). Wikisource's proofread pages cover too little to use. Its
+     articles on Jesus, Paul (as *Saul of Tarsus*), the New Testament, Christianity, the Messiah
+     and the Crucifixion carry Christian response panels and passage notes (§7.1), kept in
+     `data/encyclopedia/responses/je.json`; the rest is reference and gets the perspective line.
   5. Hastings, *Encyclopaedia of Religion and Ethics* — archive.org OCR only; last.
 - *The box.* The box serves the site, so each work reaches it with the next site refresh; a Kiwix
   pack for the box's own search comes after the site copies, through the manager.

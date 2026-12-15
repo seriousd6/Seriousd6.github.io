@@ -1780,6 +1780,23 @@ details.bp-src-section[open] summary {
 .bp-enc-body .enc-table { border-collapse: collapse; font-size: 0.85rem; margin: 0.5em 0 1em; }
 .bp-enc-body .enc-table td { border: 1px solid var(--color-border, #ddd); padding: 0.2em 0.5em; vertical-align: top; }
 .bp-enc-body .enc-xref { text-decoration: underline dotted; }
+/* Christian response (plan §7.1): a panel after the opening paragraph, notes after the passages */
+.bp-enc-body aside.enc-response {
+  margin: 0.3rem 0 1rem 1rem; padding: 0.45rem 0.8rem;
+  border-left: 3px solid var(--color-primary, #6b4f2a);
+  background: var(--color-surface-subtle, var(--color-surface, transparent));
+  font-family: var(--font-ui); font-size: 0.86em; line-height: 1.5;
+}
+.bp-enc-body aside.enc-response--panel { margin-left: 0; }
+.bp-enc-body aside.enc-response p { margin: 0.2rem 0; }
+.bp-enc-body .lib-response__label {
+  font-size: 0.78em; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--color-primary, #6b4f2a);
+}
+.bp-enc-body aside.enc-response blockquote { margin: 0.25rem 0; padding: 0; border: 0; font-family: var(--font-body, Georgia, serif); }
+.bp-enc-body .lib-response__cite { color: var(--color-muted, #777); }
+.bp-enc-body .enc-response__list { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+.bp-enc-body .enc-response__list li { margin: 0.15rem 0; }
 .bp-enc-letters { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0.75rem 0; }
 .bp-enc-letter {
   min-width: 2rem; padding: 0.25rem 0.4rem; border: 1px solid var(--color-border, #ddd); border-radius: 0.3rem;
