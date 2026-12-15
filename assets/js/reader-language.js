@@ -19,7 +19,7 @@ var SKIP = 'script,style,textarea,.reader-result-group__text,.reader-compare-cel
   '#reader-ver-select,.reader-compare-ver-sel';
 // Labels that sit inside the verse text: connection cards open between the verses.
 var ALLOW = '.reader-echo-card__badge,.reader-echo-card__target,.reader-echo-card__read,.reader-echo-inline__head';
-var BLOCK = '.reader-synoptic-label-text,.reader-nav-btn,.reader-echo-card__read,.reader-echo-inline__head,.bsw-note-textarea,' +
+var BLOCK = '.reader-synoptic-label-text,.reader-synoptic-col-ref,.reader-nav-btn,.reader-echo-card__read,.reader-echo-inline__head,.bsw-note-textarea,' +
    '.reader-result-group__title,.reader-sidebar__book,.reader-chapter-break__label,.reader-hint';
 var BARE_BOOK = '#reader-book-select,.reader-sidebar__book,.reader-result-group__title';
 var REF = /^([1-3]? ?[A-Z][A-Za-z ]*?)(?: (\d+(?::\d+)?(?:[-–]\d+(?::\d+)?)?))?$/;
