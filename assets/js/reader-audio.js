@@ -77,6 +77,9 @@ function _speakFrom(i) {
   if (!text) { _speakFrom(i + 1); return; }
   var u = new SpeechSynthesisUtterance(text);
   u.rate = _rate();
+  // Read other-language versions with a voice for that language, if the device has one.
+  var langEl = _verses[i].closest('[lang]');
+  if (langEl) u.lang = langEl.lang;
   u.onend   = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
   u.onerror = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
   _synth.speak(u);

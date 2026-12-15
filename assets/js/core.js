@@ -371,7 +371,12 @@ export function loadVersions() {
   // newly-added translations appear immediately without requiring a SW cache bust.
   return fetch(VERSIONS_URL, { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
-    .then(function (data) { metaVersions = data; return data; })
+    .then(function (data) {
+      metaVersions = data;
+      // A version can carry its own credit line in versions.json (the other-language texts do).
+      data.forEach(function (v) { if (v.credit && !ATTRIBUTION[v.id]) ATTRIBUTION[v.id] = v.credit; });
+      return data;
+    })
     .catch(function () {
       // Degrade gracefully: allow the site to function with just KJV.
       metaVersions = [{ id: 'KJV', name: 'King James Version', tier: 1 }];
@@ -408,6 +413,34 @@ export function loadBooks() {
     });
 }
 
+// markVersionLang: labels an element holding Bible text with its language and direction, so the
+// browser picks the right font, line breaks, voice and (Arabic, Urdu) right-to-left layout.
+export function markVersionLang(el, id) {
+  if (!el) return;
+  var v = (metaVersions || []).filter(function (x) { return x.id === id; })[0] || {};
+  if (v.lang) { el.lang = v.lang; el.dir = v.dir || 'ltr'; }
+  else { el.removeAttribute('lang'); el.removeAttribute('dir'); }
+}
+
+// appendOtherLanguages: adds one <optgroup> per language to a version <select>, after the
+// English versions. `label(v)` gives the option's text.
+export function appendOtherLanguages(sel, versions, label, selectedId) {
+  var groups = {};
+  versions.forEach(function (v) {
+    if (!v.lang || v.stub || v.group === 'apocrypha') return;
+    var g = groups[v.lang];
+    if (!g) {
+      g = groups[v.lang] = document.createElement('optgroup');
+      g.label = v.langName || v.lang;
+      sel.appendChild(g);
+    }
+    var opt = document.createElement('option');
+    opt.value = v.id; opt.textContent = label(v); opt.title = v.name;
+    if (v.id === selectedId) opt.selected = true;
+    g.appendChild(opt);
+  });
+}
+
 // populateVersionPicker: fills the #bible-version <select> with options from metaVersions.
 // Called after loadVersions() resolves. Preserves the user's stored selection.
 // INTENT: Renders only versions with actual data files; stub:true versions have empty
@@ -423,12 +456,14 @@ export function populateVersionPicker() {
   metaVersions.forEach(function (v) {
     if (v.group === 'apocrypha') return;  // excluded from main reader
     if (v.stub) return;                   // no data files yet — would 404 on every load
+    if (v.lang) return;                   // grouped by language below
     var opt = document.createElement('option');
     opt.value       = v.id;
     opt.textContent = v.id;
     opt.title       = v.name;
     picker.appendChild(opt);
   });
+  appendOtherLanguages(picker, metaVersions, function (v) { return v.id; }, current);
   picker.value = current;
   if (!picker.value) picker.selectedIndex = 0;
 }

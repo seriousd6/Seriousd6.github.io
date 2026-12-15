@@ -19,7 +19,7 @@
 
 import {
   getVersion, parseRef, resolveVerses, normalizeBook, metaBooks, bookLookup, bookOrder,
-  escHtml, callScheduleShow, callOpenModal
+  escHtml, callScheduleShow, callOpenModal, markVersionLang
 } from './core.js';
 import { getNotes, getNote, saveNote, getBookmarks, isBookmarked, toggleBookmark } from './storage.js';
 import { scheduleHide, cancelShow, hideTooltip } from './tooltip.js';
@@ -485,6 +485,7 @@ export function populateInlineVerse(el, versionId) {
       return '<sup class="bsw-verse__num">' + vr.verse + '</sup>' +
              '<span class="bsw-verse__text">' + escHtml(vr.text) + '</span>';
     }).join(' ');
+    markVersionLang(el, versionId);
   }).catch(function () { el.classList.remove('bsw-verse--loading'); });
 }
 

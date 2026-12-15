@@ -6,7 +6,7 @@ import {
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
   ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  onVersionChange, _resolve, BOOKMARKS_URL, NOTES_URL,
+  onVersionChange, markVersionLang, appendOtherLanguages, _resolve, BOOKMARKS_URL, NOTES_URL,
   BOOK_MAP_LINKS, MAP_LABELS, commSpan
 } from './core.js';
 import { autoTagTerms, autoTagTermsWhenReady } from './terms.js';
@@ -158,6 +158,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellA = document.createElement('div');
       cellA.className = 'reader-compare-cell reader-compare-cell--a';
       cellA.dataset.verse = key;
+      markVersionLang(cellA, primaryVer);
       cellA.setAttribute('data-book', g.ref.bookName);
       cellA.setAttribute('data-ch', String(vObj.chapter));
       cellA.setAttribute('data-v', String(vObj.verse));
@@ -170,6 +171,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellB = document.createElement('div');
       cellB.className = 'reader-compare-cell reader-compare-cell--b reader-compare-cell--loading';
       cellB.dataset.verse = key;
+      markVersionLang(cellB, cmpVer);
       cellB.innerHTML = '<span class="reader-compare-loading">…</span>';
 
       grid.appendChild(cellA);
@@ -259,12 +261,13 @@ function _buildComparePanelHdr(versionId, role) {
   if (metaVersions) {
     metaVersions.forEach(function (mv) {
       if (mv.group === 'apocrypha') return;
-      if (mv.stub) return;
+      if (mv.stub || mv.lang) return;
       var opt = document.createElement('option');
       opt.value = mv.id; opt.textContent = mv.id; opt.title = mv.name;
       if (mv.id === versionId) opt.selected = true;
       sel.appendChild(opt);
     });
+    appendOtherLanguages(sel, metaVersions, function (v) { return v.id; }, versionId);
   }
   sel.addEventListener('change', function () {
     if (role === 'primary') { setVersion(sel.value); }
@@ -570,6 +573,7 @@ export function initReaderLookup() {
         // Use a <div> container for whole-book so chapter-break <div>s are valid children.
         var textEl = document.createElement(g.ref.wholeBook ? 'div' : 'p');
         textEl.className = 'reader-result-group__text';
+        markVersionLang(textEl, ver);
         var _prevCh = null;
         g.verses.forEach(function (vObj) {
           // Insert a chapter-break divider whenever the chapter number advances.
@@ -880,6 +884,7 @@ export function initReaderBrowse() {
     metaVersions.forEach(function (v) {
       if (v.group === 'apocrypha') return;  // apocrypha-only versions live in the separate reader
       if (v.stub) return;                   // no data files yet
+      if (v.lang) return;                   // grouped by language below
       var t = v.tier || 3;
       if (!groups[t]) groups[t] = [];
       groups[t].push(v);
@@ -896,6 +901,7 @@ export function initReaderBrowse() {
       });
       verSel.appendChild(grp);
     });
+    appendOtherLanguages(verSel, metaVersions, function (v) { return v.id + ' — ' + v.name; }, curVer);
 
     verSel.addEventListener('change', function () {
       setVersion(verSel.value);

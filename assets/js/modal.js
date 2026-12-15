@@ -6,7 +6,7 @@ import {
   parseCrossRefEntry, _compareCanonical, parseRef,
   escHtml, READER_URL, COMPARE_URL,
   COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  ATTRIBUTION, metaVersions, metaBooks,
+  ATTRIBUTION, metaVersions, metaBooks, markVersionLang, appendOtherLanguages,
   registerOpenModal, _resolve, NOTES_URL
 } from './core.js';
 import {
@@ -315,12 +315,14 @@ export function syncModalVersionPicker() {
   sel.innerHTML = '';
   metaVersions.forEach(function (v) {
     if (v.stub) return;  // no data files — would 404 on every book load
+    if (v.lang) return;  // grouped by language below
     var opt = document.createElement('option');
     opt.value       = v.id;
     opt.textContent = v.id + ' — ' + v.name;
     opt.title       = v.name;
     sel.appendChild(opt);
   });
+  appendOtherLanguages(sel, metaVersions, function (v) { return v.id + ' — ' + v.name; }, current);
   sel.value = current;
   if (!sel.value) sel.selectedIndex = 0;
 }
@@ -517,6 +519,7 @@ export function renderModal(parsed, versionId) {
       }
 
       body.innerHTML = html;
+      body.querySelectorAll('.bsw-modal__verse').forEach(function (el) { markVersionLang(el, versionId); });
       attr.innerHTML = ATTRIBUTION[versionId] || '';
       applyModalHighlights(body, parsed);
       _maybeAutoTag(body);
