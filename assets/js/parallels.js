@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  READER_URL, getVersion, loadBook, parseRef, escHtml, loadEchoes
+  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes
 } from './core.js';
 import { autoTagTermsWhenReady } from './terms.js';
 
@@ -263,6 +263,7 @@ function _buildInlineCards(items, container, verseRef) {
     if (note) {
       var noteEl = document.createElement('p');
       noteEl.className = 'reader-echo-card__note';
+      noteEl.lang = 'en'; noteEl.dir = 'ltr';   // the note is English even beside an Arabic verse
       noteEl.textContent = note;
       body.appendChild(noteEl);
     }
@@ -374,6 +375,7 @@ function _loadEchoText(ref, version, container, page) {
     }
 
     container.innerHTML = textHtml + navHtml;
+    markVersionLang(container.querySelector('.reader-parallel-text'), version);
     if (parts.length) autoTagTermsWhenReady(container);
 
     container.querySelectorAll('.reader-parallel-pager__btn').forEach(function (btn) {

@@ -689,6 +689,9 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
   margin-bottom: 0.65rem;
 }
 
+/* Arabic and Urdu read right to left, so "previous" sits on the right */
+.reader-chapter-nav:has([dir="rtl"]) { flex-direction: row-reverse; }
+
 .reader-nav-btn {
   background: none;
   border: 1px solid var(--color-border);

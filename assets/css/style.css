@@ -1341,10 +1341,40 @@ blockquote.scripture,
 /* ── Bible text in other languages ─────────────────────────────────────────
    markVersionLang() (core.js) sets lang and dir on the verse text only. The fonts are ones
    devices already have; Arabic and Urdu need taller lines for their marks. */
-:is(p, div, span)[lang|="ar"] { font-family: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Segoe UI", serif; line-height: 2.1; }
-:is(p, div, span)[lang|="ur"] { font-family: "Noto Nastaliq Urdu", "Urdu Typesetting", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; line-height: 2.5; }
-:is(p, div, span)[lang|="zh"] { font-family: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, "Microsoft YaHei", serif; line-height: 1.95; }
-:is(p, div, span)[lang|="ja"] { font-family: "Noto Serif JP", "Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "Yu Gothic", serif; line-height: 1.95; }
-:is(p, div, span)[lang|="ko"] { font-family: "Noto Serif KR", "Noto Serif CJK KR", AppleMyungjo, Batang, "Malgun Gothic", serif; line-height: 1.9; word-break: keep-all; }
-:is(p, div, span)[lang|="hi"] { font-family: "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", Mangal, serif; line-height: 2; }
-:is(p, div, span)[lang|="bn"] { font-family: "Noto Serif Bengali", "Kohinoor Bangla", "Nirmala UI", Vrinda, serif; line-height: 2; }
+:is(p, div, span):not([data-label])[lang|="ar"] { font-family: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Segoe UI", serif; line-height: 2.1; }
+:is(p, div, span):not([data-label])[lang|="ur"] { font-family: "Noto Nastaliq Urdu", "Urdu Typesetting", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; line-height: 2.5; }
+:is(p, div, span):not([data-label])[lang|="zh"] { font-family: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, "Microsoft YaHei", serif; line-height: 1.95; }
+:is(p, div, span):not([data-label])[lang|="ja"] { font-family: "Noto Serif JP", "Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "Yu Gothic", serif; line-height: 1.95; }
+:is(p, div, span):not([data-label])[lang|="ko"] { font-family: "Noto Serif KR", "Noto Serif CJK KR", AppleMyungjo, Batang, "Malgun Gothic", serif; line-height: 1.9; word-break: keep-all; }
+:is(p, div, span):not([data-label])[lang|="hi"] { font-family: "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", Mangal, serif; line-height: 2; }
+:is(p, div, span):not([data-label])[lang|="bn"] { font-family: "Noto Serif Bengali", "Kohinoor Bangla", "Nirmala UI", Vrinda, serif; line-height: 2; }
+
+/* ── "Other languages" submenu of the version pickers (version-languages.js) ── */
+.version-langs {
+  position: fixed; margin: 0; padding: 0;
+  width: min(27rem, calc(100vw - 16px)); max-height: min(32rem, calc(100vh - 16px));
+  overflow: auto; overscroll-behavior: contain;
+  background: var(--color-surface); color: var(--color-text);
+  border: 1px solid var(--color-border); border-radius: var(--radius-card);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, .22);
+  font-family: var(--font-ui); font-size: .92rem; line-height: 1.5;
+}
+.version-langs::backdrop { background: transparent; }
+.version-langs__head {
+  position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center;
+  padding: .55rem .6rem .55rem 1rem; background: var(--color-surface-subtle);
+  border-bottom: 1px solid var(--color-border); font-weight: 600;
+}
+.version-langs__close { min-width: 2.2rem; min-height: 2.2rem; border: 0; background: none; color: var(--color-muted); font-size: 1rem; cursor: pointer; }
+.version-langs__list { list-style: none; margin: 0; padding: .3rem 0; }
+.version-langs__list li { margin: 0; padding: .4rem 1rem; }
+.version-langs__list li + li { border-top: 1px solid var(--color-border); }
+.version-langs__lang span { color: var(--color-muted); margin-inline-start: .35rem; }
+.version-langs__ver {
+  display: block; width: 100%; min-height: 2.2rem; padding: .3rem .6rem; text-align: start;
+  border: 0; border-radius: 6px; background: none; color: var(--color-primary); font: inherit; cursor: pointer;
+}
+.version-langs__ver:hover { background: var(--color-surface-alt); }
+.version-langs__ver:focus-visible, .version-langs__close:focus-visible { outline: 2px solid var(--color-primary); outline-offset: -2px; }
+.version-langs__ver[aria-current] { font-weight: 700; background: var(--color-surface-alt); }
+.version-langs__ver[aria-current]::after { content: " ✓"; }

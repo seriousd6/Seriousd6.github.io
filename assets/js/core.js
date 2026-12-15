@@ -13,6 +13,8 @@
  */
 'use strict';
 
+import { addOtherLanguages, showVersion } from './version-languages.js';
+
 // ── Path auto-detection ────────────────────────────────────────────────────
 // _resolve() converts a relative path to an absolute URL anchored at this
 // file's own location. This lets the site work from any subdirectory without
@@ -325,7 +327,7 @@ export function getVersion() {
 export function setVersion(id) {
   localStorage.setItem(STORAGE_KEY, id);
   var picker = document.getElementById('bible-version');
-  if (picker) picker.value = id;
+  if (picker) showVersion(picker, metaVersions, id);
   _fireVersionChange(id);
 }
 
@@ -422,25 +424,6 @@ export function markVersionLang(el, id) {
   else { el.removeAttribute('lang'); el.removeAttribute('dir'); }
 }
 
-// appendOtherLanguages: adds one <optgroup> per language to a version <select>, after the
-// English versions. `label(v)` gives the option's text.
-export function appendOtherLanguages(sel, versions, label, selectedId) {
-  var groups = {};
-  versions.forEach(function (v) {
-    if (!v.lang || v.stub || v.group === 'apocrypha') return;
-    var g = groups[v.lang];
-    if (!g) {
-      g = groups[v.lang] = document.createElement('optgroup');
-      g.label = v.langName || v.lang;
-      sel.appendChild(g);
-    }
-    var opt = document.createElement('option');
-    opt.value = v.id; opt.textContent = label(v); opt.title = v.name;
-    if (v.id === selectedId) opt.selected = true;
-    g.appendChild(opt);
-  });
-}
-
 // populateVersionPicker: fills the #bible-version <select> with options from metaVersions.
 // Called after loadVersions() resolves. Preserves the user's stored selection.
 // INTENT: Renders only versions with actual data files; stub:true versions have empty
@@ -456,15 +439,14 @@ export function populateVersionPicker() {
   metaVersions.forEach(function (v) {
     if (v.group === 'apocrypha') return;  // excluded from main reader
     if (v.stub) return;                   // no data files yet — would 404 on every load
-    if (v.lang) return;                   // grouped by language below
+    if (v.lang) return;                   // in the "Other languages…" panel
     var opt = document.createElement('option');
     opt.value       = v.id;
     opt.textContent = v.id;
     opt.title       = v.name;
     picker.appendChild(opt);
   });
-  appendOtherLanguages(picker, metaVersions, function (v) { return v.id; }, current);
-  picker.value = current;
+  addOtherLanguages(picker, metaVersions, current);
   if (!picker.value) picker.selectedIndex = 0;
 }
 

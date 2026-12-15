@@ -6,9 +6,10 @@ import {
   parseCrossRefEntry, _compareCanonical, parseRef,
   escHtml, READER_URL, COMPARE_URL,
   COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  ATTRIBUTION, metaVersions, metaBooks, markVersionLang, appendOtherLanguages,
+  ATTRIBUTION, metaVersions, metaBooks, markVersionLang,
   registerOpenModal, _resolve, NOTES_URL
 } from './core.js';
+import { addOtherLanguages, showVersion } from './version-languages.js';
 import {
   getNotes, getNote, saveNote, toggleHighlight, getTags, addTag, removeTag,
   _HL_COLORS, createNoteV2, updateNoteV2, deleteNoteV2,
@@ -310,20 +311,24 @@ export function buildModalDOM() {
 export function syncModalVersionPicker() {
   var sel = document.getElementById('bsw-modal-version');
   if (!sel || !metaVersions) return;
-  if (sel.options.length > 0) return;  // already populated
   var current = getVersion();
+  var changed = sel._siteVersion !== current;   // the site's version changed since the last sync
+  sel._siteVersion = current;
+  if (sel.options.length > 0) {  // already populated; a version chosen in the modal itself is kept
+    if (changed) showVersion(sel, metaVersions, current);
+    return;
+  }
   sel.innerHTML = '';
   metaVersions.forEach(function (v) {
     if (v.stub) return;  // no data files — would 404 on every book load
-    if (v.lang) return;  // grouped by language below
+    if (v.lang) return;  // in the "Other languages…" panel
     var opt = document.createElement('option');
     opt.value       = v.id;
     opt.textContent = v.id + ' — ' + v.name;
     opt.title       = v.name;
     sel.appendChild(opt);
   });
-  appendOtherLanguages(sel, metaVersions, function (v) { return v.id + ' — ' + v.name; }, current);
-  sel.value = current;
+  addOtherLanguages(sel, metaVersions, current);
   if (!sel.value) sel.selectedIndex = 0;
 }
 

@@ -6,9 +6,11 @@ import {
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
   ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  onVersionChange, markVersionLang, appendOtherLanguages, _resolve, BOOKMARKS_URL, NOTES_URL,
+  onVersionChange, markVersionLang, _resolve, BOOKMARKS_URL, NOTES_URL,
   BOOK_MAP_LINKS, MAP_LABELS, commSpan
 } from './core.js';
+import { addOtherLanguages, showVersion } from './version-languages.js';
+import { initReaderLanguage, localizeRef, englishRef } from './reader-language.js';
 import { autoTagTerms, autoTagTermsWhenReady } from './terms.js';
 import { loadSectionData, resolveAlias, runSectionSearch } from './sections.js';
 import {
@@ -110,9 +112,11 @@ export function initCompareToggle() {
       if (metaVersions) {
         for (var i = 0; i < metaVersions.length; i++) {
           var mv = metaVersions[i];
-          if (!mv.stub && mv.id !== primary) { def = mv.id; break; }
+          if (!mv.stub && !mv.lang && mv.id !== primary) { def = mv.id; break; }
         }
       }
+      // A Bible in another language is set beside the default English one.
+      if (metaVersions && metaVersions.some(function (v) { return v.id === primary && v.lang; })) def = 'BSB';
       setCompareVersion(def || 'KJV');
     } else {
       setCompareVersion('');
@@ -267,7 +271,7 @@ function _buildComparePanelHdr(versionId, role) {
       if (mv.id === versionId) opt.selected = true;
       sel.appendChild(opt);
     });
-    appendOtherLanguages(sel, metaVersions, function (v) { return v.id; }, versionId);
+    addOtherLanguages(sel, metaVersions, versionId);
   }
   sel.addEventListener('change', function () {
     if (role === 'primary') { setVersion(sel.value); }
@@ -317,6 +321,7 @@ var STRONGS_PAGE_SIZE  = 100;   // range-refs per page
 export function initReaderPage() {
   initReaderLookup();
   initReaderBrowse();
+  initReaderLanguage();
   initReaderKeyboard();
 
   // Desk panel linking: a link-toggled sibling reader navigated — follow it.
@@ -326,7 +331,7 @@ export function initReaderPage() {
   window.addEventListener('bsw:desk-goto', function (e) {
     var input = document.getElementById('reader-lookup-input');
     if (!input || !window._readerLookupFn || !e.detail || !e.detail.ref) return;
-    if (input.value.trim() === e.detail.ref) return;   // already there
+    if (englishRef(input.value.trim()) === e.detail.ref) return;   // already there
     _deskFollowing = true;
     input.value = e.detail.ref;
     try { window._readerLookupFn(); } finally { _deskFollowing = false; }
@@ -479,7 +484,7 @@ export function initReaderLookup() {
   // VERIFY: Navigate to Romans 8; URL should update to ?ref=Romans+8, history
   //   dropdown should prepend the entry, and all three panel tabs should refresh.
   function doLookup() {
-    var q         = input.value.trim();
+    var q         = englishRef(input.value.trim());   // book names may be typed in the Bible's language
     var resultsEl = document.getElementById('reader-results');
     if (!q) { if (resultsEl) resultsEl.innerHTML = ''; return; }
 
@@ -522,6 +527,7 @@ export function initReaderLookup() {
       return;
     }
     setStatus('');
+    if (!_strongsModeCode) input.value = localizeRef(q);
 
     // URL is already ?strongs=CODE during Strongs mode; skip the ref update
     if (!_strongsModeCode) {
@@ -884,7 +890,7 @@ export function initReaderBrowse() {
     metaVersions.forEach(function (v) {
       if (v.group === 'apocrypha') return;  // apocrypha-only versions live in the separate reader
       if (v.stub) return;                   // no data files yet
-      if (v.lang) return;                   // grouped by language below
+      if (v.lang) return;                   // in the "Other languages…" panel
       var t = v.tier || 3;
       if (!groups[t]) groups[t] = [];
       groups[t].push(v);
@@ -901,7 +907,7 @@ export function initReaderBrowse() {
       });
       verSel.appendChild(grp);
     });
-    appendOtherLanguages(verSel, metaVersions, function (v) { return v.id + ' — ' + v.name; }, curVer);
+    addOtherLanguages(verSel, metaVersions, curVer);
 
     verSel.addEventListener('change', function () {
       setVersion(verSel.value);
@@ -910,7 +916,7 @@ export function initReaderBrowse() {
 
     // Keep in sync if version changes from the global sidebar picker
     onVersionChange(function (newId) {
-      if (verSel.value !== newId) verSel.value = newId;
+      showVersion(verSel, metaVersions, newId);
     });
   }
 
@@ -966,7 +972,8 @@ export function initReaderBrowse() {
 export function syncBrowseSelects(bookId, ch) {
   var bookSel    = document.getElementById('reader-book-select');
   var chapterSel = document.getElementById('reader-ch-select');
-  if (bookSel) bookSel.value = bookId;
+  if (bookSel && bookSel.value !== bookId) bookSel.value = bookId;
+  if (bookSel && chapterSel && chapterSel._bookId !== bookId) bookSel.dispatchEvent(new Event('change'));  // fills the chapter list
   if (chapterSel) chapterSel.value = String(ch);
 }
 

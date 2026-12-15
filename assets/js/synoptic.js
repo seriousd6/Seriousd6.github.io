@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  getVersion, resolveVerses, parseRef, loadParallels, escHtml
+  getVersion, markVersionLang, resolveVerses, parseRef, loadParallels, escHtml
 } from './core.js';
 
 // ── Parallels toggle ──────────────────────────────────────────────────────────
@@ -244,6 +244,7 @@ function _fillColText(textEl, verses) {
   }
   var p = document.createElement('p');
   p.className = 'reader-synoptic-text';
+  markVersionLang(p, getVersion());
   verses.forEach(function (vObj) {
     var sup = document.createElement('sup');
     sup.className = 'reader-synoptic-vnum';
