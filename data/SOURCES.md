@@ -223,7 +223,7 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     so full-width and centred capitals are captions and running heads and are dropped; its
     sub-headings ("——In Rabbinical Literature:", "1.—Biblical Data:") become headings. The older
     scans' OCR gives each word a box running up to the next word; the reader allows for that.
-  - 14,890 articles, 8.0 million words, 250 shards; about 4,950 links between articles. Headwords
+  - 14,896 articles, 8.0 million words, 249 shards; about 4,970 links between articles. Headwords
     found: about 95% in the clean scans, checked against the printed catchwords (fewer in IX).
     OCR misreadings stay, and the Hebrew is lost; the credit line says so.
   - Christian response (plan §7.1): `data/encyclopedia/responses/je.json`, applied to the built
@@ -231,6 +231,24 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     notes on the articles that argue against the faith (Jesus of Nazareth, Saul of Tarsus, New
     Testament, Christianity in Its Relation to Judaism, Messiah, Crucifixion), quoting works in
     the site's library word for word (checked like the library's own response layer).
+- ***Encyclopaedia of Religion and Ethics*** (Edinburgh: T. & T. Clark; New York: Scribner,
+  1908–21; James Hastings, ed., with J. A. Selbie and L. H. Gray), code `ere`. Public domain in
+  the United States (published before 1931); some contributors died after 1955, so it may still be
+  in copyright in Britain. The index volume (1926) is left out.
+  - The Internet Archive's OCR with word positions (`_djvu.xml`), pulled 2026-12-15:
+    `encyclopdiaofrel0001unse` … `encyclopdiaofrel0011unse` (I–XI) and `encyclopaediaofr0012unse`
+    (XII), chosen because their word boxes are accurate (the older Toronto scans' are not).
+  - Read by `scripts/encyclopedia_ocr.py` with `qual=True`: the parts of a composite article keep
+    their qualifier in the title ("BAPTISM (Christian)", "ANCESTOR-WORSHIP AND CULT OF THE DEAD
+    (Celtic)"), parenthesised etymologies are dropped; "LITERATURE.—" opens the bibliography;
+    numbered and lettered parts ("II. THE ABSOLUTE IN METAPHYSICS.—", "A. SWITZERLAND AND
+    FRANCE.—") become headings inside the article; a composite title with nothing of its own is
+    dropped (its parts stand as articles). A running head read as a title is dropped: it is the
+    first line of its page and has no closing period, as the ERE's own full-width titles do.
+  - 4,078 articles, 14.7 million words, 237 shards; about 2,000 links between articles.
+    Scripture citations are not linked: ERE prints them as "Is 49<sup>14</sup>", and the OCR runs
+    the verse into the chapter. A few plate captions in the architecture articles stand as
+    articles. OCR misreadings stay and the non-Latin scripts are garbled; the credit line says so.
 - ***The New Schaff-Herzog Encyclopedia of Religious Knowledge*** (New York: Funk and Wagnalls,
   1908–12; S. M. Jackson, ed.), code `nsh`. Public domain (1908–12).
   - Vols. I, II and IX: CCEL ThML (`https://ccel.org/ccel/schaff/encyc01.xml`, `encyc02.xml`,
@@ -246,7 +264,7 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     lines beside them (shown as sub-headings), headwords, paragraphs, bibliographies,
     signatures and foot-notes; "See X" and "(q.v.)" become links where the title is certain,
     and Authorized Version citations ("I Cor. vi. 19, xii. 4") become verse links.
-  - 9,508 articles (about 2,400 from CCEL, 7,100 from OCR), 6.45 million words, 167 shards. Checked
+  - 9,434 articles (about 2,400 from CCEL, 7,000 from OCR), 6.45 million words, 166 shards. Checked
     against the catchwords printed at each page head, about 95% of headwords are found; an
     article whose headword was missed stays inside the one before it. The OCR text keeps
     misreadings and has no italics; the credit line says so.

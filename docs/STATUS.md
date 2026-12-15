@@ -1,7 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (library wave 5: *The Jewish Encyclopedia* in Biblepedia, 14,890
+> Last updated: **2026-12-15** (library wave 5: Hastings' *Encyclopaedia of Religion and Ethics*
+> in Biblepedia, 4,078 articles from the Internet Archive's OCR; the reader now keeps
+> composite articles' qualifiers and ERE's numbered parts; NSH and JE rebuilt with it,
+> which took about 70 false "Religious Encyclopedia" articles out of NSH).
+> Earlier the same day (library wave 5: *The Jewish Encyclopedia* in Biblepedia, 14,890
 > articles from the Internet Archive's OCR, with Christian response panels and passage notes on
 > its articles on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion;
 > the OCR reader improved, so the *New Schaff-Herzog* was rebuilt with fewer false headwords).

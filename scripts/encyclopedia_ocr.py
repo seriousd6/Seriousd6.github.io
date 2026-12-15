@@ -199,10 +199,26 @@ def _strip_pron(head):
         lambda m: m.group(0) if re.search(rf"[{CAPS}]{{2}}", m.group(0)) else "", head)).strip(" ,")
 
 
+BIB_SEP = re.compile(r"\s*(?::|\.\s*[—–]|[—–])\s*")
+
+
+def _bib_word(t):
+    """'Bibliography' or 'Literature' if t opens a bibliography ("LITERATURE.—", the ERE's), else None."""
+    m = BIB_SEP.search(t[:18])
+    w = t[:m.start()].split() if m else []
+    if not w or len(w) != 1 or not 9 <= len(w[0]) <= 14:
+        return None
+    if difflib.SequenceMatcher(None, w[0].upper(), "LITERATURE").ratio() > 0.75:
+        return "Literature"
+    return "Bibliography"
+
+
 def _is_bib(t, l=None):
-    w = t.split(":")[0].split()
-    if not w or len(w) != 1 or not 9 <= len(w[0]) <= 14 or ":" not in t[:16]:
+    if not _bib_word(t):
         return False
+    w = BIB_SEP.split(t, 1)[0].split()
+    if _bib_word(t) == "Literature":
+        return True
     r = difflib.SequenceMatcher(None, w[0].upper(), "BIBLIOGRAPHY").ratio()
     return r > 0.6 or (r > 0.3 and w[0][0] in "BR" and l is not None and l["h"] < 0.93 and l["ind"] < 0.02)
 
@@ -210,11 +226,31 @@ def _is_bib(t, l=None):
 OUTLINE = re.compile(r"\((?:§|\$|S|8|3)\s*\d+\)")
 
 
-def _headword(l, nxt=None, loose=False):
+SHEET = re.compile(r"(?:VOL\.\s*)?[IVXLTl1t]{1,5}\.?\s*[—-]\s*\d{1,3}(?=\s|$)")     # a sheet signature at a page foot: "VIII.—25"
+
+
+def _qualifier(q):
+    """'Hindu', 'Psychological and Ethical', 'II.': a part of a composite article, not an etymology."""
+    q = q.strip()
+    if re.fullmatch(r"[IVXl1]{1,4}\.?", q):
+        return True
+    words = q.split()
+    return bool(words) and len(words) <= 6 and re.match(r"[A-Z][a-z]", q) and not re.search(r"[\[\]'‘’\"“”\d;=]", q) \
+        and not re.fullmatch(r"[A-Z][a-z]{0,4}\.", words[0])
+
+
+def _headword(l, nxt=None, loose=False, qual=False):
     """(title, printed heading, rest of line) if this line opens an article, else None.
     loose (the JE): also capitals before a parenthesis that runs on ("ESSENES (etymology..."),
     and a place qualifier after the capitals ("GALICIA, Austria:")."""
     t = re.sub(rf"^[*•'‘\"“]+(?=[{CAPS}])", "", l["text"].strip())      # "*AFRICA :" (a speck read as a mark)
+    if qual:
+        t = re.sub(r"(?<=[)A-Z])\.\d(?=\s*[—–])", ".", t, count=1)        # "(Greek).2—A writer": a footnote's number
+        t = re.sub(rf"^([{CAPS}][{CAPS} ,'’-]{{3,60}}),\s*(?=[—–])", r"\1.", t)              # "AVICENNA, AVICENNISM,—1. Life"
+        if 0.03 < l["ind"] < 0.08:
+            t = re.sub(rf"^([{CAPS}]{{5,}}), (?=the [a-z])", r"\1.—", t)  # "EURIPIDES, the last of the three"
+    if SHEET.match(t):
+        return None                                    # also joined to the line below: "VIII.—25 in 1869."
     if l["col"] == -1 and _caps_share(t) > 0.8:        # a full-width heading
         t = t.rstrip(" ,;") + ("" if t.rstrip(" ,;").endswith((".", ":")) else ".")
     centered = l["ind"] > 0.012 and abs(l["ind"] - (1 - l["right"])) < 0.12 and l["right"] < 0.985
@@ -226,7 +262,7 @@ def _headword(l, nxt=None, loose=False):
         elif ch in ")]":
             depth = max(depth - 1, 0)
         elif depth == 0 and k >= 3:
-            if ch == ":" or (ch == "." and (k == len(t) - 1 or re.match(r"\.\s+(?:See|SEE)\b|\.\s+[A-Z][a-z]|\.\s*[—–]\s*[A-Z]", t[k:]))):
+            if ch == ":" or (ch == "." and (k == len(t) - 1 or re.match(r"\.\s+(?:See|SEE)\b|\.\s+[A-Z][a-z]|\.\s*[—–]\s*(?:\S|$)", t[k:]))):
                 end = k; break
             if ch == " " and t[k:].strip() == "See":
                 end = k; break
@@ -245,8 +281,13 @@ def _headword(l, nxt=None, loose=False):
         return None                                    # the end of a parenthesis run over from the line above
     head = _strip_pron(t[:end].strip())
     test = re.sub(rf"\s*\([^)]*[{LOWER}]{{2}}[^)]*\)?", "", head).strip(" ,")
+    if loose:                                          # Hebrew type read as "(7w)" or "(533)"
+        test = re.sub(rf"\s*\((?=[^)]*[\d{LOWER}])[^)]{{1,8}}\)", "", test).strip(" ,")
     first = test.split()[0] if test.split() else ""
-    if _is_bib(test) or difflib.SequenceMatcher(None, test.upper(), "BIBLIOGRAPHY").ratio() > 0.8 or re.fullmatch(r"[IVX]+\.?|\d+\.?|\(.*", first) or (loose and re.match(r"[A-Z][.,]\s", test)):
+    alone = len(head.split()) == 1                     # not "LITERATURE, HEBREW", "LITERATURE (Buddhist)"
+    if _is_bib(test) or difflib.SequenceMatcher(None, test.upper(), "BIBLIOGRAPHY").ratio() > 0.8 \
+            or alone and difflib.SequenceMatcher(None, first.upper().strip(".:"), "LITERATURE").ratio() > 0.8 \
+            or re.fullmatch(("" if qual else r"(?!IL$)") + r"[IVXLl1]+[.,]?|\d+\.?|\(.*", first) or (loose and re.match(r"[A-Z][.,]\s", test)):
         return None                                    # loose: "A. FEAPS H:" is debris from a plate or table
     capt = re.sub(r"(?:,\s*[A-Z][a-z]+(?:\s+[A-Za-z]+){0,2})+$", "", re.sub(r"\([^)]*\)", "", test)) if loose else test
     if len(re.findall(rf"[{CAPS}]", test)) < 3 or _caps_share(LOWER_WORDS.sub("", capt)) < 0.9 \
@@ -261,7 +302,20 @@ def _headword(l, nxt=None, loose=False):
         return None                                    # signature initials: "T. M. SEL."
     if l["ind"] > 0.25 and l["right"] > 0.9 and head == t[:end].strip() and not outline_next:
         return None
-    return test, t[:end + 1].strip(), t[end:].lstrip(":. ")
+    if qual and (re.match(r"[A-H][.,]\s", test) or test in ("INTRODUCTION", "INTRODUCTORY", "CONCLUSION", "SUMMARY")
+                 or re.fullmatch(rf"[{CAPS}][{CAPS} ,'’-]+\s*[—–]\s*[{CAPS}][{CAPS} ,'’-]+", test)):   # "ATONEMENT—ATROPHY": a running head
+        return None                                    # "A. SWITZERLAND AND FRANCE.—": a section of a long article
+    if qual:                                           # the ERE: keep "(Hindu)", "(Mount)", "(II.)", drop etymologies
+        head = re.sub(r"\s*\(([^()]*)\)?", lambda m: m.group(0) if _qualifier(m.group(1)) else "", head).strip(" ,")
+    rest = t[end:].lstrip(":. —–")
+    if qual:
+        rest = re.sub(r"^(?:xz?|tr|rz?|z)\.\s*(?=[A-Z]|$)", "1. ", rest)      # ".—1. The family": the 1 misread
+        if re.match(rf"[{LOWER}]{{2}}", rest or (nxt["text"] if nxt else "")) and not PARTS.search(nxt["text"] if nxt else "") \
+                and not re.match(r"[.:]?\s*[—–]", t[end:]):  # ".—his is the name": only the T is lost
+            return None                                # text running on: a caption or a running head
+        if len(set(re.sub(r"[\W\d_]", "", head).upper())) < 3 and head not in ("ISIS", "EVE") or re.search(r"[AEIOU]{5}", head):
+            return None                                # "SSS SS", "EEIEIU": a ruled line read as letters
+    return (head if qual else test), t[:end + 1].strip(), rest
 
 
 ABBR = set("lat gk heb ger fr eng st ed eds vol vols cf ib ibid transl chap comp sq sqq viz rev dr mr mrs gen ex "
@@ -275,6 +329,12 @@ SUBHEAD = re.compile(r"\s*(\d{1,2}\.\s*)?(?:[—–-]{1,2}\s*((?:[A-Z][a-z’']+
                      r"|In Mohammedan Literature|In Hellenistic Literature|In the Talmud))\s*:\s*")
 
 
+ROMAN_SEC = re.compile(r"\s*([IVXl1]{1,5}|[A-H])[.,]\s+([A-Z][A-Za-z0-9 ,'’&()-]{2,80}?)\.?\s*[—–]\s*")
+
+
+SEC_WORD = re.compile(r"\s*()(INTRODUCTION|INTRODUCTORY|CONCLUSION|SUMMARY)\.?\s*[—–]\s*")
+
+
 def _split_sign(t):
     m = SIGN_END.search(t)
     if m and _caps_share(m.group(1)) > 0.6 and len(re.findall(rf"[{CAPS}]", m.group(1))) >= 4:
@@ -282,10 +342,30 @@ def _split_sign(t):
     return t, None
 
 
-def articles(path, first=None, last_page=None, bands=True, stop=None):
+PARTS = re.compile(r"\([A-Z]\. ?[A-Z][^)]*\),? p{1,2}\. ?\d")      # a composite article's list: "Buddhist (T. W. RHYS DAVIDS), p. 271."
+
+
+def _running_head(ls, i, qual):
+    """The running head read as a full-width heading: the first line of its page. The ERE's own
+    full-width titles end in a period ("CELIBACY."); its running heads do not."""
+    l = ls[i]
+    if l["col"] != -1 or (i and ls[i - 1]["page"] == l["page"]):
+        return False
+    t = l["text"].strip()
+    if i + 1 < len(ls) and PARTS.search(ls[i + 1]["text"]):
+        return False
+    if re.search(r"ENCYCLOP|RELIGION AND ETHICS", t):
+        return True
+    return qual and (not t.endswith((".", ":")) or "continued" in t
+                     or bool(i + 1 < len(ls) and re.match(rf"[{LOWER}]", ls[i + 1]["text"])))
+
+
+def articles(path, first=None, last_page=None, bands=True, stop=None, qual=False):
     """bands=False (the Jewish Encyclopedia): headwords only at the column's left, and a line
     centered in its column is a caption, not text."""
-    ls = [l for l in lines(path, bands) if l["text"] and (last_page is None or l["page"] < last_page)]
+    ls = [l for l in lines(path, bands) if l["text"] and (last_page is None or l["page"] < last_page)
+          and not (SHEET.fullmatch(l["text"].strip()) and re.search(r"[IVXL]", l["text"]))]
+    ls = [l for i, l in enumerate(ls) if not _running_head(ls, i, qual)]
     if not bands:
         ls = [l for l in ls if not (l["ind"] > 0.08 and l["right"] < 0.92 and abs(l["ind"] - (1 - l["right"])) < 0.08)]
     # sizes against the whole volume: a page or a column all in small type is not normal on its own scale
@@ -314,7 +394,7 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
                 cur and cur["notes"][-1].append(t)
                 continue
             foot_col = None
-        hw = _headword(l, ls[i] if i < len(ls) else None, not bands)
+        hw = _headword(l, ls[i] if i < len(ls) else None, not bands, qual)
         if not hw and -0.03 < l["ind"] < 0.3 and re.match(rf"[{CAPS}]{{3}}", t) and not re.search(r":|\.$", t) \
                 and (l["ind"] > 0.012 or _caps_share(_strip_pron(t)) > 0.9):
             t2 = t                                     # a headword over two or three lines
@@ -323,7 +403,7 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
                     break
                 nt = ls[i + k]["text"]
                 t2 = (t2[:-1] + nt) if t2.endswith("-") else (t2 + " " + nt)
-                hw = _headword(dict(l, text=t2), ls[i + k + 1] if i + k + 1 < len(ls) else None, not bands)
+                hw = _headword(dict(l, text=t2), ls[i + k + 1] if i + k + 1 < len(ls) else None, not bands, qual)
                 if hw or ":" in nt:
                     break
             if hw:
@@ -331,16 +411,16 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
         if hw:
             flush()
             side_block, side_wait = None, False
-            cur = {"head": re.sub(r"\s+", " ", hw[0]),
+            cur = {"head": re.sub(r"\s+", " ", hw[0]), "alone": not hw[2] and not re.search(r"[—–-]\s*$", t),
                    "raw": re.sub(r"\s+([:.,])", r"\1", re.sub(r"\s+", " ", hw[1])),
                    "blocks": [], "notes": [], "page": l["page"]}
             arts.append(cur)
             para = [hw[2]] if hw[2] else []
-            outline = bands and not hw[2]              # a heading alone on its line: an outline may follow
+            outline = bands and not qual and not hw[2]              # a heading alone on its line: an outline may follow
             continue
         if cur is None:
             continue
-        if re.fullmatch(r"[IVXLl1t]{1,5}\.?\s*[—-]\s*\d{1,3}", t):
+        if re.fullmatch(r"[IVXLTl1t]{1,5}\.?\s*[—-]\s*\d{1,3}", t):
             continue                                   # a sheet signature at a page foot: "III.—20"
         if outline:
             if l["h"] < 0.93 or OUTLINE.search(t) or l["right"] < 0.75:
@@ -350,7 +430,8 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
         if re.match(r"[*†‡]\s", t) and (l["h"] < 0.93 or l["gap"] > 1.5):
             cur["notes"].append([t[1:].strip()]); foot_col = colkey
             continue
-        if l["ind"] > 0.25 and l["right"] > 0.9 and _caps_share(t) > (0.6 if l["ind"] > 0.4 else 0.7) and len(t) < 70:
+        if l["ind"] > 0.25 and l["right"] > 0.9 and len(t) < 70 and (_caps_share(t) > (0.6 if l["ind"] > 0.4 else 0.7)
+                or l["ind"] > 0.4 and re.fullmatch(r"(?:[A-Z‘'][\w‘’'.-]*[,.]?\s*){2,7}", t)):   # "Louis H. GRAy."
             flush(); cur["blocks"].append(("sign", [t.strip("() .")]))
             continue
         if l["side"]:
@@ -360,7 +441,7 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
                 side_block, side_wait = [l["side"]], True
             last_side = i
         if _is_bib(t, l):
-            flush(); kind = "bib"; para = ["Bibliography:" + t.split(":", 1)[1]]
+            flush(); kind = "bib"; para = [_bib_word(t) + ": " + BIB_SEP.split(t, 1)[1]]
             continue
         if OUTLINE.search(t) and re.search(r"\)\.?,?$", t) and len(t) < 90:
             continue                                   # the outline under a heading: the side headings repeat it
@@ -379,11 +460,19 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
         prev_small, prev_ind = tight, l["ind"]
         body, who = _split_sign(t)
         sub = SUBHEAD.match(body)
-        if newp and para or sub:
+        rsec = ROMAN_SEC.match(body) or (qual and SEC_WORD.match(body))
+        if rsec and _caps_share(rsec.group(2)) < 0.8:
+            rsec = None
+        if newp and para or sub or rsec:
             flush()
         if sub:                                        # "——In Rabbinical Literature:" (the JE)
             cur["blocks"].append(("sec", [((sub.group(1) or "").replace(" ", "") + " " + (sub.group(2) or sub.group(3))).strip()]))
             body = body[sub.end():]
+        elif rsec:                                     # "II. THE ABSOLUTE IN METAPHYSICS.—" (the ERE)
+            num = rsec.group(1).replace("l", "I").replace("1", "I")
+            cur["blocks"].append(("sec", [(num + ". " if num else "") + rsec.group(2).strip().capitalize() if not num
+                                          else num + ". " + rsec.group(2).strip()]))
+            body = body[rsec.end():]
         if side_wait:
             if not para:
                 cur["blocks"].append(("side", side_block)); side_wait = False
@@ -398,10 +487,22 @@ def articles(path, first=None, last_page=None, bands=True, stop=None):
         if who:
             flush(); cur["blocks"].append(("sign", [who]))
     flush()
+    if qual:                                           # a caption or a running head cut an article in two: rejoin it
+        whole = []
+        for a in arts:
+            t0 = next((ls[0] for k, ls in a["blocks"] if ls and ls[0].strip()), "")
+            if whole and a["alone"] and re.match(rf"[{LOWER}]{{2}}", t0.strip()):
+                whole[-1]["blocks"] += a["blocks"]; whole[-1]["notes"] += a["notes"]
+            else:
+                whole.append(a)
+        arts = whole
+    if qual:                                           # a composite title with its parts following: nothing of its own
+        arts = [a for a in arts if any(t.strip() for _, ls in a["blocks"] for t in ls)]
     if first:
         k = next((n for n, a in enumerate(arts) if a["head"].startswith(first)), 0)
         arts = arts[k:]
-    k = next((n for n, a in enumerate(arts) if a["head"].startswith(stop or "END OF VOL")), len(arts))
+    k = next((n for n, a in enumerate(arts) if (a["head"].startswith(stop) if stop else re.search(r"E?ND OF VOL", a["head"]))),
+             len(arts))
     return arts[:k]
 
 

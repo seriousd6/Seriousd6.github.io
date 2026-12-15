@@ -120,6 +120,7 @@ WORKS = {
                        "for Judaism, often follows the critical Bible scholarship of the day, and its "
                        "articles on Jesus, Paul and the New Testament argue against Christian claims.",
         "kind": "ocr",
+        "heads": {"CHSAREA": "CÆSAREA", "EDGE SOT URIAH, URIJAH": "URIAH, URIJAH"},   # titles the OCR misread
         "bands": False,             # no full-width headings: those capitals are captions and running heads
         # archive.org scans, one per volume: (identifier, first headword[, page where the articles
         # end, headword to stop before]). Volume II's scan lacks the page where APOCRYPHA begins,
@@ -134,6 +135,27 @@ WORKS = {
                 ("cu31924091768261", "MORAWCZYK"), ("jewishencycloped0010unse", "PHILIPSON"),
                 ("jewishencycloped0000unse_z6d8", "SAMSON"),
                 ("jewishencycloped0012talm", "TALMUD", 748)],    # page 748 on: the list of patrons
+    },
+    "ere": {
+        "title": "Encyclopaedia of Religion and Ethics",
+        "short": "Hastings' ERE", "badge": "ERE", "color": "#5b3d6e",
+        "meta": "Encyclopaedia of Religion and Ethics (1908–1921)",
+        "credit": "James Hastings, ed., with John A. Selbie and Louis H. Gray. Edinburgh: T. & T. Clark; "
+                  "New York: Scribner, 1908–1921 (twelve volumes; the index volume of 1926 is left out). "
+                  "Read by machine (OCR) from scans at the Internet Archive, so the text has misreadings, "
+                  "lost italics, and garbled Greek, Hebrew and other scripts.",
+        "perspective": "British and American scholarship of 1908–1921, much of it by Christian scholars but "
+                       "written as comparative religion: it describes each faith on its own terms, and its "
+                       "articles generally follow the critical and evolutionary scholarship of the day.",
+        "kind": "ocr",
+        "qual": True,               # composite articles: keep "(Hindu)", "(Christian)" in the title
+        # archive.org scans with good OCR word boxes, one per volume: (identifier, first headword)
+        "ocr": [("encyclopdiaofrel0001unse", "ABANDONMENT"), ("encyclopdiaofrel0002unse", "ARTHUR"),
+                ("encyclopdiaofrel0003unse", "BURIAL"), ("encyclopdiaofrel0004unse", "CONFIRMATION"),
+                ("encyclopdiaofrel0005unse", "DRAVIDIANS"), ("encyclopdiaofrel0006unse", "FICTION"),
+                ("encyclopdiaofrel0007unse", "HYMNS"), ("encyclopdiaofrel0008unse", "LIFE AND DEATH (Biological)"),
+                ("encyclopdiaofrel0009unse", "MUONDAS"), ("encyclopdiaofrel0010unse", "PICTS"),
+                ("encyclopdiaofrel0011unse", "SACRIFICE"), ("encyclopaediaofr0012unse", "SUFFERING")],
     },
 }
 
@@ -341,10 +363,13 @@ def build_ocr(code):
     for ident, first, *rest in w["ocr"]:
         last, stop = (list(rest) + [None, None])[:2]
         vol = ocr.articles(os.path.join(SRC, code, "xml", f"{ident}_djvu.xml"), first, last,
-                           bands=w.get("bands", True), stop=stop)
+                           bands=w.get("bands", True), stop=stop, qual=w.get("qual", False))
         print(f"{code}: {ident}: {len(vol)} articles")
         oarts += vol
     for a in oarts:
+        if a["head"] in w.get("heads", {}):                # a title the OCR misread
+            a["raw"] = a["raw"].replace(a["head"], w["heads"][a["head"]])
+            a["head"] = w["heads"][a["head"]]
         a["term"] = clean_term(a["head"])
         a["xrefs"] = []
     everything = arts + oarts
