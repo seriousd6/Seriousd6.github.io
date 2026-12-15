@@ -760,6 +760,19 @@ export var ATTRIBUTION = {
   'MKT-T': 'Modern Kingdom Translation — Thought Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.'
 };
 
+// readGzJson: one .json.gz data file (encyclopedia shards, Biblical Illustrator chapters) → object.
+// The body is gzip unless the server already decoded it: the first two bytes tell.
+export function readGzJson(resp) {
+  return resp.arrayBuffer().then(function (buf) {
+    var b = new Uint8Array(buf);
+    if (b[0] === 0x1f && b[1] === 0x8b) {
+      if (typeof DecompressionStream === 'undefined') return Promise.reject('no gzip support');
+      return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }
+    return new TextDecoder('utf-8').decode(b);
+  }).then(function (t) { return JSON.parse(t); });
+}
+
 // ── COMMENTARY_SOURCES / loadCommentary ──────────────────────────────────
 // Defines the available commentary sources. The default source (mhcc) lives at
 // data/commentary/<bookId>.json; all others live at data/commentary/<source>/<bookId>.json.

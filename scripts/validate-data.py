@@ -111,6 +111,14 @@ for line in (got.stdout + got.stderr).splitlines():
     print('      ' + line)
 check(got.returncode == 0, 'import-encyclopedias.py check')
 
+# The Biblical Illustrator: index and chapter files agree, every tag closes.
+print('\n[illustrator] The Biblical Illustrator')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-illustrator.py'), 'check'],
+                     capture_output=True, text=True, encoding='utf-8')
+for line in (got.stdout + got.stderr).splitlines():
+    print('      ' + line)
+check(got.returncode == 0, 'import-illustrator.py check')
+
 print()
 if fails:
     print(f'{len(fails)} FAILURE(S)')

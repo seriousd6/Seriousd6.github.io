@@ -21,6 +21,7 @@ import {
   autoTagBareRefs, autoTagBareChapters
 } from './wire.js';
 import { markEchoVerses } from './parallels.js';
+import { illustratorButton } from './illustrator.js';
 import { emitDeskNav } from './desk-frame.js';
 import { isParallelsEnabled, setParallelsEnabled, injectParallelPanels } from './synoptic.js';
 import {
@@ -1381,6 +1382,10 @@ function _loadReaderCommentary(parsed, container) {
     '</div>' +
     '<div class="reader-panel-comm-body"><p class="reader-hint">Loading commentary…</p></div>';
 
+  // The Biblical Illustrator is an anthology, not a source in the list: it has its own button.
+  container.querySelector('.reader-panel-comm-picker').appendChild(
+    illustratorButton(function () { return parsed; }));
+
   var sel    = container.querySelector('.reader-panel-comm-select');
   var bodyEl = container.querySelector('.reader-panel-comm-body');
 
@@ -2106,6 +2111,11 @@ export function initCommModeToggle() {
   if (stPop) stPop.appendChild(xrefBtn);
   else       browseBar.insertBefore(xrefBtn, hint || null);
 
+  var illBtn = illustratorButton(_illustratorPlace, 'reader-comm-toggle');
+  illBtn.id = 'reader-illustrator-open';
+  if (stPop) stPop.appendChild(illBtn);
+  else       browseBar.insertBefore(illBtn, hint || null);
+
   xrefBtn.addEventListener('click', function () {
     if (xrefBtn.getAttribute('aria-pressed') === 'true') {
       _deactivateXrefMode();
@@ -2389,6 +2399,11 @@ function _buildCommGrid() {
   });
 }
 
+// Where the Biblical Illustrator opens: the passage looked up, else the first chapter on the page.
+function _illustratorPlace() {
+  return _readerPanelParsed && _readerPanelParsed.bookId ? _readerPanelParsed : _readerPassages()[0];
+}
+
 function _buildCommGlobalPicker() {
   var curSrc = getCommentarySource();
   var wrap   = document.createElement('div');
@@ -2410,6 +2425,7 @@ function _buildCommGlobalPicker() {
     sel.appendChild(opt);
   });
   wrap.appendChild(sel);
+  wrap.appendChild(illustratorButton(_illustratorPlace));
 
   sel.addEventListener('change', function () {
     setCommentarySource(sel.value);

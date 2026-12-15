@@ -1,10 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (C. I. Scofield's *Reference Notes* (1917) added to the Cloud of
+> Last updated: **2026-12-15** (the *Biblical Illustrator* behind its own button: 71,335 titled
+> extracts in `data/illustrator/`, opened in a drawer from the reader's commentary view, the
+> study desk and Study Tools; `scripts/import-illustrator.py`, `assets/js/illustrator.js`).
+> Earlier the same day (C. I. Scofield's *Reference Notes* (1917) added to the Cloud of
 > Witnesses, 3,202 verse notes with the digital text's false Greek set back to the printed wording;
 > the `commentary` cache version raised, so readers also get the repaired Calvin, Keil & Delitzsch,
-> Gill, JFB, Barnes and Spurgeon). *Next:* the *Biblical Illustrator* behind its own button.
+> Gill, JFB, Barnes and Spurgeon).
 > Earlier the same day (library wave 5: Hastings' *Encyclopaedia of Religion and Ethics*
 > in Biblepedia, 4,078 articles from the Internet Archive's OCR; the reader now keeps
 > composite articles' qualifiers and ERE's numbered parts; NSH and JE rebuilt with it,

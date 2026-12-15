@@ -4155,3 +4155,91 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   .bsw-placepop { max-width: none; border-radius: 14px 14px 0 0; max-height: 92vh; }
   .bsw-placepop__map { height: 220px; }
 }
+
+/* ── The Biblical Illustrator: its button and drawer (assets/js/illustrator.js) ── */
+.ill-open {
+  flex: 0 0 auto;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: none;
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ill-open:hover { background: color-mix(in srgb, var(--color-primary) 7%, transparent); }
+.ill-open:focus-visible,
+.ill button:focus-visible,
+.ill select:focus-visible,
+.ill input:focus-visible,
+.ill summary:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.reader-panel-comm-picker,
+.reader-comm-picker-row,
+.study-comm-srcrow { flex-wrap: wrap; }
+.reader-panel-comm-picker { gap: 0.4rem; }
+.reader-panel-comm-picker .reader-panel-comm-select { flex: 1 1 9rem; width: auto; min-width: 0; }
+
+.ill-lock { overflow: hidden; }
+.ill-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9050;          /* under the verse modal (9100), so a verse link opens on top */
+  background: rgba(0, 0, 0, 0.4);
+}
+.ill {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(44rem, 100%);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  color: var(--color-text);
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.25);
+}
+.ill__head { display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1rem 0.4rem; }
+.ill__title { flex: 1; margin: 0; padding: 0; border: 0; font-size: 1.15rem; }
+.ill__close {
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  cursor: pointer;
+}
+.ill__bar { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0 1rem; }
+.ill__bar select,
+.ill__bar input {
+  padding: 0.35rem 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+.ill__filter { flex: 1 1 12rem; min-width: 0; }
+.ill__count { margin: 0.5rem 1rem 0.35rem; font-family: var(--font-ui); font-size: 0.78rem; color: var(--color-muted); }
+.ill__body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 1rem 1rem; border-top: 1px solid var(--color-border); }
+.ill__note { color: var(--color-muted); padding: 1rem 0; }
+.ill__ref { margin: 1.1rem 0 0.15rem; font-size: 1rem; color: var(--color-primary); }
+.ill__quote { margin: 0 0 0.5rem; font-style: italic; color: var(--color-muted); }
+.ill__sub { margin: 0.9rem 0 0.2rem; font-size: 0.9rem; }
+.ill__x { border-bottom: 1px solid var(--color-border); }
+.ill__x summary { margin-left: 1.2rem; padding: 0.5rem 0; cursor: pointer; line-height: 1.35; list-style-position: outside; }
+.ill__xt { font-weight: 600; }
+.ill__xa { display: block; font-family: var(--font-ui); font-size: 0.78rem; color: var(--color-muted); }
+.ill__text { padding: 0.1rem 0 0.9rem 1.2rem; font-size: 0.95rem; line-height: 1.65; }
+.ill__text p { margin: 0 0 0.6rem; }
+.ill__text .il1 { margin-left: 1rem; }
+.ill__text .il2 { margin-left: 2rem; }
+.ill__text .il3 { margin-left: 3rem; }
+.ill__credit { margin: 0; padding: 0.5rem 1rem; border-top: 1px solid var(--color-border); font-size: 0.72rem; color: var(--color-muted); }
+@media (max-width: 600px) {
+  .ill__text { padding-left: 0; }
+  .ill__text .il1 { margin-left: 0.6rem; }
+  .ill__text .il2 { margin-left: 1.2rem; }
+  .ill__text .il3 { margin-left: 1.8rem; }
+}

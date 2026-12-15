@@ -84,6 +84,22 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
   on 2 Corinthians 9:7 ("cheerful") is left out: its Greek could not be read in the scans. Some
   unmatched parentheses and small typing errors of the digital text remain.
 
+### The Biblical Illustrator (Exell, 1887–1905)
+- **Source:** MySword module `biblical_illustrator.cmt.mybible` (mysword.info), 203,825,152 bytes.
+  Joseph S. Exell's anthology of sermon extracts, anecdotes and illustrations on the whole Bible.
+- **Import script:** `scripts/import-illustrator.py build FILE` (`check` runs inside
+  `scripts/validate-data.py`)
+- **Data path:** `data/illustrator/{bookId}/{chapter}.json.gz` and `index.json`; chapter 0 is a
+  book's introduction
+- **Shown by:** `assets/js/illustrator.js`, a drawer behind its own button. It is an anthology of
+  thousands of voices, not a commentator, so it is not in the Cloud of Witnesses or its sources.
+- **License:** Public domain
+- **Last pulled:** 2026-12-15
+- **Coverage:** 71,335 extracts in 1,240 chapter files, all 66 books. 3,709 extracts name nobody
+  in the source. 310 had no title, and take their first words as one.
+- **Known limits:** preachers' names stand as the digital text has them, so one man can appear in
+  several forms, and scanning errors in the text remain ("Nod" for "God").
+
 ### Ellicott's Commentary for English Readers
 - **Source:** StudyLight.org (https://www.studylight.org/commentaries/eng/ebc/) — text is public domain
 - **Fetch script:** `scripts/fetch-ellicott.py`

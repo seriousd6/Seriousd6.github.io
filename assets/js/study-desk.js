@@ -44,6 +44,7 @@ import { _resolve,
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
 import { renderEchoCardsGrouped } from './parallels.js';
+import { illustratorButton } from './illustrator.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
 var _PLACES_URL = _resolve('../../data/maps/places.json');
@@ -1993,6 +1994,9 @@ function _renderCommentaryBlade(params, body) {
     }
     _renderTopBlade();   // re-render chips (new active) + source row + content in place
   });
+  // Its own button, not a source in the list: the Biblical Illustrator is an anthology.
+  var row = body.querySelector('.study-comm-srcrow');
+  if (row) row.appendChild(illustratorButton(function () { return { bookId: params.bookId, ch: params.ch, v: startV }; }));
   var sel = body.querySelector('.study-comm-src');
   if (sel) sel.addEventListener('change', function () {
     var t = _bladeStack[_bladeStack.length - 1];
