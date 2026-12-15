@@ -1,44 +1,50 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Gill",
+   "John Lightfoot",
+   "Matthew Poole",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
    "Augustine"
   ],
-  "range": "1",
-  "pericope_label": "After this there was a feast of the Jews",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill weighs three feasts and settles on the passover; Calvin argues Pentecost from the itinerary, while declining to press it."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the feast for the passover and gives two reasons why Christ attended, one of obedience and one of opportunity."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott argues from the chronology for Purim; Lightfoot counts this the second of the Gospel&rsquo;s passovers; Barnes and Robertson hold the question undecidable."
+    "summary": "Henry takes the feast for the passover and gives two reasons for Christ's attendance, obedience and opportunity; Poole reports the harvest argument for the passover."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the passover as the critics&rsquo; verdict and the manuscript support for the article; Wesley names Pentecost instead."
+    "summary": "Clarke reports the passover as the critics' verdict, with manuscript support for the article; Wesley names Pentecost."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill weighs three feasts and settles on the passover; Calvin argues for Pentecost from the itinerary while declining to press it."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom tentatively guesses Pentecost and says Christ went up to appear to feast with the people and to draw the simple multitude."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott argues from the chronology for Purim; Lightfoot counts this the second passover of the Gospel; Barnes and Robertson hold the question undecidable; Jamieson, Fausset and Brown note that the ministry's length hangs on it and favour the passover."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine explains the attendance as a public demonstration that Christ was no enemy to the law, and as an opportunity given by the crowds."
+    "summary": "Augustine explains the attendance as a public sign that Christ was no enemy to the law, and as an opportunity given by the crowds."
    }
   ],
   "debates": [
@@ -51,7 +57,9 @@
        "Henry",
        "Clarke",
        "Gill",
-       "Lightfoot"
+       "Lightfoot",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -59,7 +67,7 @@
       "holders": [
        "Calvin",
        "Wesley",
-       "Augustine"
+       "Chrysostom"
       ]
      },
      {
@@ -74,12 +82,6 @@
        "Barnes",
        "Robertson"
       ]
-     },
-     {
-      "position": "The Day of Atonement",
-      "holders": [
-       "Caspari (as reported by Ellicott)"
-      ]
      }
     ]
    }
@@ -87,19 +89,21 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Alone reasons from an intercalary year with a doubled month of Adar to fix the feast as Purim, against the whole weight of the older identifications."
+    "note": "Alone reasons from an intercalary year with a doubled month of Adar to fix the feast as Purim."
    }
   ],
   "themes": [
    "the unnamed feast",
+   "length of the ministry",
    "Christ under the law",
-   "Jerusalem at the festivals",
-   "chronology of the Gospel"
+   "Jerusalem at the festivals"
   ],
+  "range": "1",
+  "pericope_label": "After this there was a feast of the Jews",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -117,8 +121,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -126,35 +130,45 @@
   "voices": [
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Charles Ellicott",
    "John Wesley",
+   "John Calvin",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Matthew Poole",
    "John Lightfoot"
   ],
-  "range": "2",
-  "pericope_label": "A pool, which is called in the Hebrew tongue Bethesda",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill removes the word <em>market</em> from the text; Calvin derives the name from the conduits or from the washing of sacrificial beasts, and reads the setting as a guarantee of publicity."
+    "summary": "Gill removes the word market from the text, cites evidence that the pool outlasted the city, and refuses the baptism figure for the fountain of Christ's blood or the gospel; Calvin derives the name from the conduits or the washing of sacrificial beasts and reads the setting as a guarantee of publicity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson agree on the sheep gate and canvass the site and the manuscript forms of the name; Lightfoot explains what <em>the Hebrew tongue</em> meant to a first-century writer."
+    "summary": "Barnes, Ellicott and Robertson agree on the sheep gate and canvass the site and the manuscript forms of the name; Lightfoot explains what the Hebrew tongue meant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley dates the Gospel from the present tense and guesses at the shape of the basin; Clarke doubts the argument and reports the versions that read a past tense."
+    "summary": "Wesley dates the Gospel from the present tense and guesses at the basin's shape; Clarke doubts the argument and reports the versions that read a past tense."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the pool as a type of baptism whose limits are removed in the Christian case."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that the water's healing virtue came from the Lord and not from any natural cause."
    }
   ],
   "debates": [
    {
-    "question": "Does the present tense <em>there is</em> date the Gospel before the fall of Jerusalem?",
+    "question": "Does the present tense there is date the Gospel before the fall of Jerusalem?",
     "sides": [
      {
       "position": "Yes, it shows the pool was still standing",
@@ -163,15 +177,32 @@
       ]
      },
      {
-      "position": "No &mdash; the versions read <em>was</em>, and in any case the pool could outlast the city",
+      "position": "No, the versions read was, and in any case the pool could outlast the city",
       "holders": [
        "Clarke"
       ]
      },
      {
-      "position": "No &mdash; it is only vivid memory",
+      "position": "No, it is only vivid memory",
       "holders": [
        "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the pool a figure of baptism?",
+    "sides": [
+     {
+      "position": "Yes, it prepared men to believe that water could heal the soul",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "No, baptism presupposes cleansing; better the fountain of Christ's blood or the gospel",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -211,13 +242,15 @@
   "themes": [
    "the sheep gate",
    "the site of Bethesda",
-   "the date of the Gospel",
-   "Aramaic"
+   "the pool as a figure of baptism",
+   "the date of the Gospel"
   ],
+  "range": "2",
+  "pericope_label": "A pool, which is called in the Hebrew tongue Bethesda",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -235,39 +268,44 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Wesley",
-   "John Lightfoot"
+   "John Lightfoot",
+   "John Calvin"
   ],
-  "range": "3-4",
-  "pericope_label": "Waiting for the moving of the water; an angel went down",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill rejects the sanhedrin-messenger theory and allegorises the crowd; Calvin uses the angel to argue against making angels intermediaries between God and men."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Robertson judge the clause and the following verse a second-century gloss and explain how it entered; Barnes keeps the angel but reduces the pool to strong medicinal water; Lightfoot confines the troubling to the feasts."
+    "summary": "Ellicott and Robertson judge the clause and the following verse a gloss; Jamieson, Fausset and Brown defend them and stress the miracle's distinctive character; Barnes keeps the angel but reduces the pool to strong medicinal water; Lightfoot confines the troubling to the feasts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defends the disputed text and demolishes the naturalising conjecture; Wesley concedes many thought the thing natural and reads a providential purpose in it."
+    "summary": "Clarke defends the disputed text and demolishes the naturalising conjecture; Wesley concedes that many thought the thing natural and reads a providential purpose in it."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill rejects the naturalising theory, weighs the possible seasons and allegorises the angel and the crowd; Calvin uses the angel to argue against making angels intermediaries between God and men."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole refutes the natural explanation with three marks of the virtue, denies that the angel was seen, and rejects a feasts-only troubling."
    }
   ],
   "debates": [
@@ -275,16 +313,17 @@
     "question": "Are the words about the moving of the water and the angel genuine?",
     "sides": [
      {
-      "position": "No &mdash; a gloss absent from the oldest manuscripts and rejected by modern editors",
+      "position": "No, a gloss absent from the oldest manuscripts and rejected by modern editors",
       "holders": [
        "Ellicott",
        "Robertson"
       ]
      },
      {
-      "position": "Yes &mdash; the manuscript evidence against them is not sufficient",
+      "position": "Yes, the evidence against them is not sufficient",
       "holders": [
-       "Clarke"
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -297,7 +336,8 @@
       "holders": [
        "Clarke",
        "Gill",
-       "Calvin"
+       "Calvin",
+       "Poole"
       ]
      },
      {
@@ -307,9 +347,26 @@
       ]
      },
      {
-      "position": "An intermittent spring, the angelic explanation being the Jews&rsquo; own and hard to credit",
+      "position": "An intermittent spring, the angelic explanation being the Jews' own and hard to credit",
       "holders": [
        "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the troubling confined to the great feasts?",
+    "sides": [
+     {
+      "position": "Yes, the sick could not lie there all year",
+      "holders": [
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "No, Scripture says no such thing",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -325,12 +382,14 @@
    "a disputed text",
    "angelic ministry",
    "the pool and its virtue",
-   "the sick at the porches"
+   "the season of the troubling"
   ],
+  "range": "3-4",
+  "pericope_label": "Waiting for the moving of the water; an angel went down",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -348,34 +407,30 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Gill",
    "John Calvin",
    "John Lightfoot",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "A.T. Robertson",
    "John Chrysostom"
   ],
-  "range": "5-6",
-  "pericope_label": "Wilt thou be made whole?",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin lists the circumstances that make the miracle certain and gives the question a double purpose, toward the man and toward the witnesses; Gill fixes the place."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott measures the years and notes that this man alone was addressed first; Barnes withholds a diagnosis; Robertson presses the verb of willing and the question of how Jesus knew; Lightfoot refers the question to the sabbath."
+    "summary": "Ellicott measures the years and notes that this man alone was addressed first; Jamieson, Fausset and Brown say his was the most pitiable case and give three aims for the question; Vincent suggests apathy; Robertson presses the verb of willing and the question of how Jesus knew; Lightfoot refers the question to the sabbath."
    },
    {
     "school": "wesleyan-arminian",
@@ -383,9 +438,19 @@
     "summary": "Clarke turns the long affliction into proof against collusion and reads the question as a model for gospel preaching."
    },
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin lists the circumstances that make the miracle certain and gives the question a double purpose; Gill tentatively traces the illness to the man's own sin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Christ knew as God when the infirmity began, pitied the man as man, and asked the question to draw out faith and rouse the onlookers."
+   },
+   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "John Chrysostom uses the paralytic&rsquo;s endurance to argue for the medicinal power of Scripture itself."
+    "summary": "Chrysostom uses the paralytic's endurance to argue for the medicinal power of Scripture itself."
    }
   ],
   "debates": [
@@ -401,20 +466,23 @@
      {
       "position": "To excite faith, hope and desire in the sufferer",
       "holders": [
-       "Clarke"
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
       "position": "To kindle desire and to make the bystanders attend",
       "holders": [
-       "Calvin"
+       "Calvin",
+       "Poole"
       ]
      },
      {
       "position": "The verb asks after the will, not the expectation",
       "holders": [
        "Ellicott",
-       "Robertson"
+       "Robertson",
+       "Vincent"
       ]
      }
     ]
@@ -432,13 +500,12 @@
    "proof against imposture",
    "the sabbath question"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "5-6",
+  "pericope_label": "Wilt thou be made whole?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -456,39 +523,49 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
+   "John Wesley",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Charles Ellicott",
    "John Calvin",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Matthew Poole",
    "John Lightfoot"
   ],
-  "range": "7-9",
-  "pericope_label": "Rise, take up thy bed, and walk",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes the courtesy of the address; Calvin makes the reply a mirror of our own habit of limiting God to the means we can see, and defends the deliberate offence of the command."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Ellicott read the reply as helplessness rather than refusal, Ellicott finding faith in it without a profession; Robertson explains the belief about the spring and marks the first sabbath collision; Lightfoot supplies the rabbinic carrying rule."
+    "summary": "Barnes and Ellicott read the reply as helplessness, Ellicott finding faith in it without a profession; Robertson explains the belief about the spring and marks the first sabbath collision; Lightfoot supplies the carrying rule; Jamieson, Fausset and Brown hold up the man's waiting and the deliberate timing of the sabbath healing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the fuller reading of the reply, hears God speaking in the command, and lists the attesting circumstance Christ attached to his miracles; Wesley states the man&rsquo;s difficulty plainly."
+    "summary": "Clarke hears God speaking in the command and lists the attesting circumstance Christ attached to his miracles; Wesley states the man's difficulty plainly."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin makes the reply a mirror of our habit of limiting God to the means we can see, and defends the deliberate offence of the command."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says faith was not asked because the man did not yet know Jesus, and treats the carried bed as proof of the cure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the command as showing that the waters drew their power from Christ, and holds the carrying against the law's letter but not its sense."
    }
   ],
   "debates": [
@@ -496,22 +573,45 @@
     "question": "Why command a man to carry his bed on the sabbath?",
     "sides": [
      {
-      "position": "Lordship over the sabbath, the man&rsquo;s poverty, and a standing correction of superstitious observance",
+      "position": "Lordship over the sabbath, the man's poverty, and a standing correction of superstitious observance",
       "holders": [
        "Barnes",
        "Clarke"
       ]
      },
      {
-      "position": "To spread the miracle and to open the way for the discourse that follows",
+      "position": "Against the letter but not the sense of the law, opening the way to correct notions of the sabbath",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Chosen so that the miracle would be widely known and the discourse follow",
       "holders": [
        "Calvin"
       ]
      },
      {
-      "position": "It deliberately begins the sabbath controversy in Jerusalem",
+      "position": "Intentional, to compel men to hear his claims",
       "holders": [
-       "Robertson"
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was no faith asked of the man?",
+    "sides": [
+     {
+      "position": "Faith lives in the man's helpless waiting, whatever his words",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "He did not yet know who Jesus was; faith is asked after miracles",
+      "holders": [
+       "Chrysostom"
       ]
      }
     ]
@@ -524,15 +624,17 @@
    }
   ],
   "themes": [
-   "helplessness",
+   "helplessness and patience",
    "the command and the strength to obey",
    "sabbath carrying",
    "proof of the cure"
   ],
+  "range": "7-9",
+  "pericope_label": "Rise, take up thy bed, and walk",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -550,37 +652,48 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "A.T. Robertson",
-   "John Calvin"
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke",
+   "John Chrysostom"
   ],
-  "range": "10-11",
-  "pericope_label": "It is the sabbath day: it is not lawful for thee to carry thy bed",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill fixes the scene; Calvin allows that the accusation was proper in itself and locates the fault in the refusal to weigh the answer."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott reads the objection as formalism that has crushed the heart out of the law; Robertson notes the penalty and the treatment of the healing as incidental; Barnes defends the man&rsquo;s inference and generalises it."
+    "summary": "Ellicott reads the objection as formalism that has crushed the heart out of the law; Robertson notes the penalty and the treatment of the healing as incidental; Barnes defends the man's inference and generalises it; Jamieson, Fausset and Brown grant the rulers the law and find testimony to the cure in their protest."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill cites the rabbinic rules on carrying; Calvin allows that the accusation was proper in itself and locates the fault in the refusal to weigh the answer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the cavil showed want of faith in Christ and charity to the man, and that the man took his healer for a prophet."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke sets the healed man&rsquo;s reasoning out as a formal argument from the character of his healer."
+    "summary": "Clarke sets the healed man's reasoning out as a formal argument from the character of his healer."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom praises the man for confessing his Benefactor, knowing the Jews were vexed at the cure rather than at the sabbath."
    }
   ],
   "debates": [
@@ -588,15 +701,16 @@
     "question": "Were the Jews wrong to raise the objection at all?",
     "sides": [
      {
-      "position": "Yes &mdash; it was cavil, and formalism blind to the miracle in front of it",
+      "position": "Yes, it was cavil, and formalism blind to the miracle in front of it",
       "holders": [
        "Ellicott",
        "Robertson",
-       "Barnes"
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "position": "No &mdash; the accusation was just and proper; the fault lay in not accepting the answer",
+      "position": "No, the accusation was just and proper; the fault lay in not accepting the answer",
       "holders": [
        "Calvin"
       ]
@@ -616,10 +730,12 @@
    "the authority behind the command",
    "rash judgement"
   ],
+  "range": "10-11",
+  "pericope_label": "It is the sabbath day: it is not lawful for thee to carry thy bed",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -637,32 +753,44 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "John Chrysostom",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "John Calvin"
   ],
-  "range": "12-13",
-  "pericope_label": "He that was healed wist not who he was",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill explains the man&rsquo;s ignorance from the brevity of the encounter; Calvin gives the withdrawal a purpose and denies that the cure can be credited to the man&rsquo;s faith."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Ellicott read the question as evasion of the evidence; Robertson notes the contemptuous phrasing and the rare verb of withdrawal; Ellicott rejects the idea that Christ left to escape a crowd."
+    "summary": "Barnes, Ellicott, Vincent and Robertson read the question as a refusal to face the evidence; Ellicott locates the motive in the power the people were feeling and rejects the crowd as the reason for the departure; Jamieson, Fausset and Brown say the man knew only of some unparalleled benefactor."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom finds envy at the restoration behind the question, and says Christ withdrew so that the man's testimony would be unsuspected and the deed would speak for itself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole hears in the question the setting of God's command against a man's, with no regard to who Christ was."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill explains the man's ignorance, answers the objection to the carried bed, and has Christ pass through the crowd to the temple; Calvin gives the withdrawal a purpose and denies that the cure can be credited to the man's faith."
    },
    {
     "school": "wesleyan-arminian",
@@ -675,28 +803,47 @@
     "question": "Why did Jesus withdraw?",
     "sides": [
      {
-      "position": "To avoid a gathering tumult, the work being unfinished",
+      "position": "To avoid a tumult and the rulers' malice, his work being unfinished",
       "holders": [
-       "Clarke"
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "He simply passed on with the crowd; it explains how he went unrecognised, not why he left",
+      "position": "So that the man's testimony and the deed itself might be judged apart from him",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "So that the fact might be weighed on its own before its author was known",
-      "holders": [
+       "Chrysostom",
        "Calvin"
       ]
      },
      {
-      "position": "The crowd is the stated reason for the departure",
+      "position": "The crowd is the stated reason for his going",
       "holders": [
-       "Robertson",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "He merely passed on among the crowd, which explains how he went unrecognised, not why he left",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Jesus hide among the crowd?",
+    "sides": [
+     {
+      "position": "Yes, and so went unrecognised",
+      "holders": [
+       "Ellicott",
        "Barnes"
+      ]
+     },
+     {
+      "position": "No, he passed through them to the temple",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -704,23 +851,23 @@
   ],
   "outliers": [
    {
-    "voice": "Albert Barnes",
-    "note": "Turns the exchange into a general observation about controversy, that men attend only to the point of difference and never to the reasons behind it."
+    "voice": "Matthew Poole",
+    "note": "Alone hears in the question a genuine, if blind, concern for God's command set against a man's authority."
    }
   ],
   "themes": [
-   "evasion of evidence",
+   "the question that ignores the cure",
+   "what lay behind the charge",
    "the unknown healer",
-   "withdrawal",
+   "why Jesus withdrew",
    "faith and the cure"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "12-13",
+  "pericope_label": "He that was healed wist not who he was",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -738,76 +885,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
+   "Charles Ellicott",
+   "Chrysostom",
+   "John Chrysostom",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "Chrysostom",
-   "John Chrysostom"
+   "Matthew Poole",
+   "John Calvin"
   ],
-  "range": "14",
-  "pericope_label": "Sin no more, lest a worse thing come unto thee",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sends the man straight to the temple; Calvin reads the encounter as a lesson in gratitude rather than a diagnosis, and explains why Christ now comes forward."
+    "summary": "Gill sends the man to the temple and holds that all bodily disease springs from sin, though Christ did not expect him to live without sin; Calvin takes the verse for gratitude rather than diagnosis."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Robertson take the warning to name the cause of the illness, Robertson qualifying the principle; Ellicott presses the present imperative and weighs what could be worse."
+    "summary": "Ellicott presses the present imperative and the sadness of the threat; Barnes and Robertson read the warning as naming a cause, Robertson limiting the rule; Jamieson, Fausset and Brown say the meeting was no accident and hint at a reckless earlier life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke warns against using restored health in the service of sin and finds proof of Christ&rsquo;s knowledge of the past; Wesley states the causal reading briefly."
+    "summary": "Clarke warns against using restored health in sin and finds proof of Christ's knowledge of the past; Wesley states the causal reading briefly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the warning as a rule that sin is the usual cause of disease, and adds that God's wrath reaches beyond this life."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom praises the man for going to the temple rather than to pleasure; John Chrysostom generalises that God scourges the body to heal the soul."
+    "prevalence": "single",
+    "summary": "Chrysostom praises the man for going to the temple, holds that most but not all disease comes from sin, and that God scourges the body to heal the soul, and stresses that the cure was of grace."
    }
   ],
   "debates": [
    {
-    "question": "Does the warning mean the man&rsquo;s illness was caused by his own sin?",
+    "question": "Was all of the man's sickness, and all sickness, caused by sin?",
     "sides": [
      {
-      "position": "Yes, and Christ names the cause he already knew",
+      "position": "All bodily diseases spring from sin",
       "holders": [
-       "Barnes",
-       "Wesley",
-       "Clarke",
-       "Ellicott"
+       "Gill"
       ]
      },
      {
-      "position": "Yes in this case, though not all sickness has that cause",
+      "position": "Not all, but most or much",
       "holders": [
+       "Chrysostom",
        "Robertson"
       ]
      },
      {
-      "position": "Yes as a general principle: the body is punished to heal the soul",
+      "position": "Sin is the usual cause",
       "holders": [
-       "John Chrysostom"
+       "Poole"
       ]
      },
      {
-      "position": "The verse is about gratitude for the gift, not the aetiology of the disease",
+      "position": "The verse concerns gratitude for the gift, not the cause of the disease",
       "holders": [
-       "John Calvin"
+       "Calvin"
       ]
      }
     ]
@@ -816,19 +966,21 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "note": "Alone declines to read the warning as an explanation of the illness, taking it instead as the demand that a received mercy be answered by a life of service."
+    "note": "Alone declines to read the warning as an explanation of the illness, taking it as the demand that a received mercy be answered by a life of service."
    }
   ],
   "themes": [
    "the temple and thanksgiving",
    "sin and sickness",
    "something worse",
-   "gratitude for mercy"
+   "grace and gratitude"
   ],
+  "range": "14",
+  "pericope_label": "Sin no more, lest a worse thing come unto thee",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -846,65 +998,68 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Chrysostom",
+   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
   ],
-  "range": "15-16",
-  "pericope_label": "Therefore did the Jews persecute Jesus",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin and Gill find the report pious and grateful rather than treacherous; Gill notes the persecution began with the tongue."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott acquits the healed man of any hostile intent and argues that the clause about seeking to slay is a later insertion; Barnes catalogues the injustice of the persecution; Robertson reads the man&rsquo;s report as self-protection and marks the open breach."
+    "summary": "Ellicott acquits the man and argues that the clause about seeking to slay is a later insertion; Robertson reads the report as self-protection and hears a beginning of persecution; Barnes catalogues the injustice; Vincent takes the imperfect as habit and omits the clause; Jamieson, Fausset and Brown say Jesus gave the handle on purpose."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill find the report pious; Gill sends the man to the sanhedrim and describes the seeking to slay as probably judicial."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke observes what the man carefully did not say, defends the disputed clause, and describes religious persecution as the most dangerous of dispositions; Wesley draws the lesson for readers whose good is evil spoken of."
+    "summary": "Clarke notes what the man carefully did not say and defends the disputed clause; Wesley contrasts the crowds one might have expected with the conspiracy that came."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom defends the man: a slanderer would have urged the sabbath breach, not the cure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole thinks it uncharitable to suspect the man, and notes that the Jews used the cure against Christ because sabbath breach was often a capital crime."
    }
   ],
   "debates": [
    {
-    "question": "What was the healed man&rsquo;s motive in naming Jesus?",
+    "question": "What was the healed man's motive in naming Jesus?",
     "sides": [
      {
-      "position": "Innocent, and probably hopeful that the rulers would recognise a prophet",
+      "position": "Innocent, even hopeful that the rulers would recognise a prophet",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Pious &mdash; to render his Physician the honour due",
-      "holders": [
+       "Ellicott",
        "Calvin",
-       "Gill"
+       "Gill",
+       "Poole",
+       "Chrysostom"
       ]
      },
      {
-      "position": "Careful: he named his healer, not the one who told him to carry the bed",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Either ungrateful betrayal or incompetence, and deserving small respect either way",
+      "position": "Self-protection, either ungrateful betrayal or incompetence",
       "holders": [
        "Robertson"
       ]
@@ -912,18 +1067,36 @@
     ]
    },
    {
-    "question": "Are the words <em>and sought to slay him</em> genuine?",
+    "question": "Are the words and sought to slay him genuine?",
     "sides": [
      {
-      "position": "No &mdash; inserted to explain the following verse",
+      "position": "No, inserted to explain the next verse",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Vincent"
       ]
      },
      {
-      "position": "Yes &mdash; and true of them in any case",
+      "position": "Yes, and true of them in any case",
       "holders": [
        "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the tense of persecuted mark a beginning or a habit?",
+    "sides": [
+     {
+      "position": "A beginning, kept up",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "More probably a habit, matching he was wont to do",
+      "holders": [
+       "Vincent"
       ]
      }
     ]
@@ -931,8 +1104,8 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "Passes over the man and the text alike to ask why the publication of such a cure produced conspiracy rather than crowds."
+    "voice": "A.T. Robertson",
+    "note": "Alone reads the man's report to the rulers as ungrateful or incompetent."
    }
   ],
   "themes": [
@@ -941,10 +1114,12 @@
    "a disputed clause",
    "habitual sabbath work"
   ],
+  "range": "15-16",
+  "pericope_label": "Therefore did the Jews persecute Jesus",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -962,48 +1137,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
+   "John Chrysostom",
+   "John Gill",
+   "Matthew Poole",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley",
+   "John Calvin",
    "John Lightfoot"
   ],
-  "range": "17",
-  "pericope_label": "My Father worketh hitherto, and I work",
   "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry marks the change of ground from precedents in the law to the example of the Father; Poole doubts that the Jews had objected in so many words."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the defence claims equality, since otherwise it would be worse than the charge, and that Christ answers now as man and now as God."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets the scene before the council; Calvin insists the defence is not that the sabbath law has lapsed but that works of God never broke it, circumcision being the standing parallel."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the change of ground, from precedents in the law to the example of the Father and Christ&rsquo;s own authority."
+    "summary": "Gill sets the scene and offers two readings of I work; Calvin insists the defence is not that the sabbath law has lapsed but that works of God never broke it."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Clarke argue from God&rsquo;s unbroken providence to his exemption and the Son&rsquo;s; Ellicott and Robertson show the premise was a commonplace of contemporary thought and press the possessive <em>my</em>; Lightfoot hears a double claim laid before the council."
+    "summary": "Barnes, Ellicott and Robertson ground the plea in God's unceasing providence; Vincent reads the clauses as coordinated, equal in will and procedure, and sees negative rest giving way to positive; Lightfoot hears a double claim before the council."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley states the proposition and notes that the rest of the chapter defends it."
+    "summary": "Clarke concludes that neither Father nor Son keeps a sabbath of providence; Wesley states the proposition and notes that the rest of the chapter defends it."
    }
   ],
   "debates": [
+   {
+    "question": "Does I work mean imitation of the Father or equality with him?",
+    "sides": [
+     {
+      "position": "Perhaps co-working in providence, or perhaps imitation in doing good on the sabbath",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Equality of will and procedure, not imitation",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   },
    {
     "question": "What exactly is the defence?",
     "sides": [
@@ -1012,13 +1210,6 @@
       "holders": [
        "Barnes",
        "Clarke"
-      ]
-     },
-     {
-      "position": "The unbroken activity of God is a premise both sides already grant",
-      "holders": [
-       "Ellicott",
-       "Robertson"
       ]
      },
      {
@@ -1039,19 +1230,21 @@
   "outliers": [
    {
     "voice": "John Lightfoot",
-    "note": "Answers the verse from the rabbinic debate over whether sonship can be predicated of the Messiah at all, rather than from the sabbath question."
+    "note": "Answers the verse from the rabbinic debate over whether sonship can be predicated of the Messiah at all."
    }
   ],
   "themes": [
    "divine work on the sabbath",
    "the Father and the Son",
-   "providence",
+   "a defence above precedent",
    "sonship"
   ],
+  "range": "17",
+  "pericope_label": "My Father worketh hitherto, and I work",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1069,57 +1262,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "John Chrysostom",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
    "John Calvin",
-   "John Wesley"
+   "A.T. Robertson"
   ],
-  "range": "18",
-  "pericope_label": "Making himself equal with God",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill marks their resolve; Calvin explains why Christ pressed a defence that would inflame them, and distinguishes the charge they made from the truth of the case."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Barnes agree that the hearers read the claim rightly; Robertson traces how the sabbath grudge became a graver charge and how the hostility hardened."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom rebuts those who say the Jews only suspected a claim to equality, and reads the saying as declaring absolute equality."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke lists the two capital charges now available to them; Wesley presses the untranslatable force of <em>his own Father</em> and notes that Christ never corrected the inference."
+    "summary": "Clarke lists the two capital charges now available to them; Wesley presses the force of his own Father and notes that Christ never corrected the inference."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Jamieson, Fausset and Brown agree that the hearers read the claim rightly; Robertson traces how the sabbath grudge became a graver charge; Barnes draws three rules for those who speak truth that enrages."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole finds the equality in Christ's claim to co-operate in works proper to God alone."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill finds the claim in the title Son of God and holds the sabbath charge false; Calvin explains why Christ pressed a defence that would inflame them and distinguishes the charge from the truth."
    }
   ],
   "debates": [
    {
-    "question": "Did the Jews misunderstand what Christ claimed?",
+    "question": "Did Christ really claim equality with God, or did the Jews merely suspect it?",
     "sides": [
      {
-      "position": "No &mdash; the inference to equality was correct, and was never withdrawn",
+      "position": "He claimed it, and never corrected their understanding",
       "holders": [
+       "Chrysostom",
        "Clarke",
        "Wesley",
+       "Ellicott",
        "Barnes",
-       "Ellicott"
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Had Christ in fact broken the sabbath?",
+    "sides": [
+     {
+      "position": "No, the evangelist reports their opinion and an act of mercy is no breach",
+      "holders": [
+       "Calvin",
+       "Gill"
       ]
      },
      {
-      "position": "They were right about the claim and wrong about the sabbath; the evangelist reports their opinion, not the fact",
+      "position": "In their eyes a regular breaker of it",
       "holders": [
-       "Calvin"
+       "Robertson"
       ]
      }
     ]
@@ -1134,366 +1352,15 @@
   "themes": [
    "equality with God",
    "two capital charges",
-   "hardening hostility",
-   "speaking truth at cost"
+   "the Jews' understanding",
+   "hardening hostility"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "18",
+  "pericope_label": "Making himself equal with God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Cyril of Jerusalem",
-   "Hilary",
-   "Augustine of Hippo"
-  ],
-  "range": "19",
-  "pericope_label": "The Son can do nothing of himself, but what he seeth the Father do",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill and Calvin agree that Christ concedes rather than corrects the charge; Calvin rejects both the Arian and the standard patristic reading of the verse."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott shows the words answering the charge of blasphemy and the later charge of inferiority alike; Barnes and Robertson define the dependence; Lightfoot reads it as a rabbinic maxim about the Messiah as servant."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues that only a non-creature could be so limited, and turns it back on the sabbath charge; Wesley calls the incapacity a glory rather than a defect."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem grounds the saying in the Father&rsquo;s will that the Son should reign over the creation he made."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Hilary makes the works of the Son the Father&rsquo;s own acting in him; Augustine of Hippo describes the kind of hearing this Gospel demands."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Do the words concede that the Son is inferior?",
-    "sides": [
-     {
-      "position": "Yes",
-      "holders": [
-       "Arius (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "No &mdash; they mark only the distinction of persons",
-      "holders": [
-       "the orthodox fathers (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "Neither answer will do; the discourse is not about the simple divinity",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "They prove the opposite, since only a non-creature could be incapable of acting apart from God",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "They answer blasphemy and inferiority together, by the relation of Son to Father",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "They state the obedience of the Messiah as sent servant, not any weakness",
-      "holders": [
-       "Lightfoot"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Augustine of Hippo",
-    "note": "Opens with a note on the evangelist rather than the verse, warning that these sayings exercise larger minds and can only unsettle the unready."
-   }
-  ],
-  "themes": [
-   "dependence of the Son",
-   "the Arian controversy",
-   "sonship and obedience",
-   "the sabbath defence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Augustine of Hippo"
-  ],
-  "range": "20",
-  "pericope_label": "The Father loveth the Son, and sheweth him all things that himself doeth",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill grounds the love in the Son&rsquo;s being the Father&rsquo;s image; Calvin rejects the older reading that God loves himself in the Son and refers the love to Christ incarnate as Head of the church."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes infers omniscience from the completeness of the showing; Ellicott pairs the Son&rsquo;s inability with the Father&rsquo;s necessity to impart; Robertson weighs the two Greek verbs for love."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies the greater works and warns that Christ speaks now as God and now as the ambassador of God; Wesley presses the simultaneity of showing and doing."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine of Hippo restates the inseparability of the works of Father and Son, and sets knowing above both ignorance and error."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whom does the Father love, and in what capacity?",
-    "sides": [
-     {
-      "position": "The eternal Son, as his own image and equal",
-      "holders": [
-       "Gill",
-       "Ellicott",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Christ clothed with flesh, chosen as Head of the church, so that the love may flow from him to us",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What are the greater works?",
-    "sides": [
-     {
-      "position": "Raising the dead and judging the world, named in the verses that follow",
-      "holders": [
-       "Barnes",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The whole unfolding of the mediatorial work, of which the healings are first signs",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Supplies an interpretive rule for the discourse, that Christ speaks by turns as God and as God&rsquo;s ambassador, and blames many errors on the failure to observe it."
-   }
-  ],
-  "themes": [
-   "the Father&rsquo;s love",
-   "communication to the Son",
-   "greater works",
-   "two natures"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
-   }
-  }
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Augustine"
-  ],
-  "range": "21",
-  "pericope_label": "The Son quickeneth whom he will",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill leans to a spiritual raising on the strength of the present tense; Calvin takes the verse as declaring Christ the Author of life in the fullest sense."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson argue from the claim to equality and note it precedes any raising Christ had yet performed; Ellicott makes the works general, spiritual and physical at once, and refers the manifestation in time to the Son."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke contrasts Christ&rsquo;s raising at will with the prophets, who had to ask for the power; Wesley maps the structure of the discourse that follows."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine denies both that the Father and Son raise different people and that the Son is an instrument, insisting that the will as well as the power is shared. He also answers which dead are meant, and answers it against the miracle reading: the verse alludes to the general resurrection which is to be, not to the resurrection of those few who were raised that the rest might believe, as Lazarus, who rose again to die afterwards. He then divides the verse, referring the raising and quickening to the resurrection of the soul, which takes place by the substance of the Father and the Son and is therefore their work together, and the committed judgment to the resurrection of the body, which takes place by a dispensation of the Son's humanity, a temporal dispensation and not co-eternal with the Father."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the quickening bodily or spiritual?",
-    "sides": [
-     {
-      "position": "Chiefly spiritual, the present tense pointing to dead sinners raised now",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Both at once, and present as well as future",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Literal raising, of a kind the prophets performed only by request",
-      "holders": [
-       "Barnes",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The whole gift of life, righteousness and every part of salvation included",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "The general resurrection still to come, expressly NOT the few raised to prompt belief, since Lazarus rose only to die again; and the two clauses divided, the raising and quickening for the soul by the shared substance of Father and Son, the committed judgment for the body by a temporal dispensation of the Son's humanity",
-      "holders": [
-       "Augustine"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Augustine",
-    "note": "Fixes on the words <em>whom he will</em> to exclude any reading in which the Son is the Father&rsquo;s instrument rather than a joint agent."
-   }
-  ],
-  "themes": [
-   "raising the dead",
-   "equality of power and will",
-   "spiritual quickening",
-   "the prophets&rsquo; precedent"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1516,8 +1383,332 @@
    }
   }
  },
- "22": {
+ "19": {
   "voices": [
+   "John Gill",
+   "John Calvin",
+   "Hilary",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Lightfoot",
+   "Cyril of Jerusalem"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin agree that Christ concedes rather than corrects the charge; Calvin rejects both the Arian and the standard patristic reading; Gill takes seeth of the Son's privity to the Father's plan."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary makes the works of the Son the Father's own acting in him; Augustine of Hippo takes of himself to mean not from himself, refutes the apprentice picture, and explains how the Father shows the Son."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott shows the words answering blasphemy and inferiority alike, and Jamieson, Fausset and Brown find in them the highest claim to equality; Vincent reads likewise as identity of nature; Lightfoot reads it as a maxim about the Messiah as servant."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke argues that only a non-creature could be so limited; Wesley calls the incapacity a glory rather than a defect."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom takes cannot as power, not weakness, and rejects a Son who learns daily; Cyril of Jerusalem grounds the saying in the Father's will that the Son reign over his own workmanship."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads can do nothing as wills or does nothing, the Son doing only what the Father wills in him, and so one in essence."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Do the words concede that the Son is inferior?",
+    "sides": [
+     {
+      "position": "Yes (Arius, as reported by Calvin)",
+      "holders": [
+       "Arius, as reported by Calvin"
+      ]
+     },
+     {
+      "position": "No, they mark only the distinction of persons",
+      "holders": [
+       "the orthodox fathers, as reported by Calvin"
+      ]
+     },
+     {
+      "position": "Neither answer will do, for the discourse is not about the simple divinity",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "They prove equality: of himself means apart from and in rivalry with the Father, and to do the same as he does is absolute equality",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "They prove the opposite, since only a non-creature could be incapable of acting apart from God",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "They state origin by generation, the Son not being from himself",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does cannot mean?",
+    "sides": [
+     {
+      "position": "An impossibility resulting from eternal unity, a glory and not a defect",
+      "holders": [
+       "Wesley",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Merely does not or will not",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Tests the apprentice picture against the Lord's walking on the sea, which the Father never did."
+   }
+  ],
+  "themes": [
+   "dependence of the Son",
+   "the Arian controversy",
+   "sonship and obedience",
+   "what the Son sees"
+  ],
+  "range": "19",
+  "pericope_label": "The Son can do nothing of himself, but what he seeth the Father do",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.03
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Wesley",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes infers omniscience from the completeness of the showing; Ellicott pairs the Son's inability with the Father's necessity to impart; Robertson and Vincent weigh the verb for love; Jamieson, Fausset and Brown identify the greater things with life and judgment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill grounds the love in the Son's being the Father's image and denies that showing implies ignorance; Calvin rejects the older reading that God loves himself in the Son and refers the love to Christ incarnate."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that the Father loves the Son both by eternal generation and as the Messiah sent, and that marvel without faith leaves men without excuse."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke identifies the greater works and warns that Christ speaks now as God and now as the ambassador of God; Wesley presses the simultaneity of showing and doing."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom rejects a literal future showing as absurd and takes it as humble speech meaning that they shall see greater things."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine of Hippo takes the showing to be to us as members of Christ and the greater works to be raising the dead."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom does the Father love, and in what capacity?",
+    "sides": [
+     {
+      "position": "The eternal Son, as his own image and equal",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Both the Son by eternal generation and the Messiah sent",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Christ clothed with flesh, as Head of the church, so that love may flow to us",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How can the Son be shown what he knows?",
+    "sides": [
+     {
+      "position": "The word means making acquainted; showing proves omniscience",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "It implies no ignorance; the Father shows him by doing all things through him",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A literal future showing is absurd; it is humble speech",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The showing is to us, the members, and so to the Head in them",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the greater works?",
+    "sides": [
+     {
+      "position": "Raising the dead and judging the world, named in the verses that follow",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Augustine of Hippo",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The whole unfolding of the mediatorial work, of which the healings are first signs",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Redemption and regeneration, or rather greater miracles such as raising Lazarus",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Supplies an interpretive rule for the discourse, that Christ speaks by turns as God and as God's ambassador."
+   }
+  ],
+  "themes": [
+   "the Father's love",
+   "what the Son is shown",
+   "greater works",
+   "marvel without faith"
+  ],
+  "range": "20",
+  "pericope_label": "The Father loveth the Son, and sheweth him all things that himself doeth",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.03
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -1525,21 +1716,148 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem",
-   "John Chrysostom"
+   "Augustine"
   ],
-  "range": "22-23",
-  "pericope_label": "That all men should honour the Son, even as they honour the Father",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine denies both that Father and Son raise different people and that the Son is an instrument, insists the will is shared, takes the dead to be the general resurrection, and divides the clauses between soul and body."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues that whom he will and can do nothing of himself express one likeness of power and will with the Father, in every work."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill supplies the missing qualification to the denial; Calvin answers the objection that the Father is thereby left idle, and makes the honour clause the rule of all worship."
+    "summary": "Gill holds that the Son quickens both spiritually and at the last day, those the Father gave him; Calvin takes the verse to declare Christ the Author of life in its fullest sense."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke contrasts Christ's raising at will with the prophets, who had to ask for the power; Wesley maps the structure of the discourse that follows."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole tentatively reads the verse of the Old Testament raisings and the Son's like raisings at will, not the general resurrection."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott presses the emphatic denial and pairs judging with quickening; Barnes defines the honour and cites early pagan testimony to it; Robertson takes the verse as a claim to worship."
+    "summary": "Barnes and Robertson argue from the claim to equality, Robertson noting it runs ahead of any raising so far; Vincent treats the clauses as coextensive; Ellicott makes the works general, spiritual and physical; Jamieson, Fausset and Brown set Christ's own will against the instrumental miracles of prophets."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which dead does the verse have in view?",
+    "sides": [
+     {
+      "position": "The general resurrection still to come, not the few raised to prompt belief",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Those raised in the Old Testament, and the Son's like raisings at will, rather than the general resurrection",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Both the spiritual and the bodily, now and hereafter",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the two clauses divided between soul and body?",
+    "sides": [
+     {
+      "position": "Yes: raising and quickening for the soul, committed judgment for the body",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "No: quickening includes raising, so the clauses are coextensive",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone takes whom he will as the answer to can do nothing of himself, reading both as one likeness of power and will."
+   }
+  ],
+  "themes": [
+   "raising the dead",
+   "equality of power and will",
+   "spiritual and bodily quickening",
+   "the prophets' precedent"
+  ],
+  "range": "21",
+  "pericope_label": "The Son quickeneth whom he will",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Chrysostom",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Cyril of Jerusalem"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Cyril of Jerusalem guards the Father's undiminished power; Chrysostom argues that given judgment means begotten as Judge, and that the high and low language of the passage serves different hearers."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the denial as not without the Son, takes the committed judgment as church government and the last judgment, and explains why the Son's honour needs guarding; Calvin answers the objection that the Father is left idle and makes the honour clause the rule of all worship."
    },
    {
     "school": "wesleyan-arminian",
@@ -1547,9 +1865,14 @@
     "summary": "Clarke argues from equal honour to the deity of the Son and calls any lesser worship idolatry; Wesley divides the honour into willing and unwilling."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the Father as judging only by the Son, in the mediatory kingdom and at the last day, and the Son as sent by an equal, not a master."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Cyril of Jerusalem guards the Father&rsquo;s undiminished power and turns the judgement on the conscience; John Chrysostom urges the tribunal as a daily discipline."
+    "summary": "Ellicott presses the emphatic denial and pairs judging with quickening; Barnes defines the honour and cites early pagan testimony to it; Robertson takes the verse as a claim to worship; Jamieson, Fausset and Brown hold that one act is done by the Father through the Son, and that no one honours the Father who refuses the Son."
    }
   ],
   "debates": [
@@ -1561,13 +1884,15 @@
       "holders": [
        "Gill",
        "Clarke",
-       "Wesley"
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Emphatically: not even the Father judges, all judgement being committed to the Son",
+      "position": "Emphatically, not even the Father judges; one act is done by the Father through the Son",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -1588,19 +1913,21 @@
   "outliers": [
    {
     "voice": "Albert Barnes",
-    "note": "Supports the claim to divine honour with a hostile external witness, a provincial governor&rsquo;s report that Christians sang hymns to Christ as God."
+    "note": "Supports the claim to divine honour with a hostile external witness, a provincial governor's report that Christians sang hymns to Christ as God."
    }
   ],
   "themes": [
    "judgement committed to the Son",
+   "sent yet equal",
    "equal honour",
-   "worship and idolatry",
-   "the tribunal"
+   "worship and idolatry"
   ],
+  "range": "22-23",
+  "pericope_label": "That all men should honour the Son, even as they honour the Father",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1618,13 +1945,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "24": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
@@ -1634,26 +1966,23 @@
    "John Calvin",
    "John Wesley",
    "Cyril of Jerusalem",
-   "Gloss",
-   "Augustine of Hippo"
+   "Gloss"
   ],
-  "range": "24",
-  "pericope_label": "He that heareth my word, and believeth on him that sent me, hath everlasting life",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gloss resolves the strange construction by identifying the Son with the Father's Word; Augustine places the passing from death to life now, in the heart, distinguishes judgment as discrimination from punishment, and warns that bodily death remains."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Cyril of Jerusalem takes the verse for the first of two senses of faith; Chrysostom explains the wording as a way of sparing the hearers any charge of pride, and takes not coming into judgment to mean not being punished."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes obedience to the gospel the whole of the honour demanded, and calls any other profession the kiss of Judas; Gill names the swearer."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the passage as a declaration of messianic authority covering both spiritual and bodily raising."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson read eternal life as a present possession and correct <em>condemnation</em> to <em>judgement</em>; Barnes defines hearing as obedience rather than audition."
+    "summary": "Calvin makes obedience to the gospel the whole of the honour demanded, and calls any other profession the kiss of Judas; Gill holds that the believer is acquitted in judgment by Christ's righteousness, and that hearing is internal and experimental."
    },
    {
     "school": "wesleyan-arminian",
@@ -1661,14 +1990,14 @@
     "summary": "Clarke describes the change of state as an emigration out of the country of death; Wesley qualifies the exemption from condemnation."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem takes the verse for the first of two senses of faith and marvels that an hour&rsquo;s belief gains what years of well-pleasing gained the ancients."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry treats the passage as a declaration of messianic authority covering both spiritual and bodily raising; Poole objects that the Greek means to give credit to the Father's words, not to believe on him."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Gloss resolves the strange construction by identifying the Son with the Father&rsquo;s Word; Augustine of Hippo reflects on the limits of both preacher and hearer."
+    "summary": "Ellicott and Robertson read eternal life as a present possession and correct condemnation to judgement; Barnes defines hearing as obedience; Vincent and Jamieson, Fausset and Brown add that life is had immediately and the present tense states a principle."
    }
   ],
   "debates": [
@@ -1676,7 +2005,7 @@
     "question": "Is the exemption from judgement unconditional?",
     "sides": [
      {
-      "position": "Yes &mdash; a completed passage out of death, so that no condemnation remains",
+      "position": "Yes, a completed passage out of death, so that no condemnation remains",
       "holders": [
        "Robertson",
        "Ellicott",
@@ -1696,27 +2025,45 @@
       ]
      }
     ]
+   },
+   {
+    "question": "Does believeth on him that sent me mean faith in the sender?",
+    "sides": [
+     {
+      "position": "Yes: to believe in the sender is to believe in his Word, the Son",
+      "holders": [
+       "Gloss",
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "No: the Greek means to give credit to the Father's testimony that Jesus is his Son",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "John Wesley",
-    "note": "Attaches a single conditional clause to a promise every other witness here reads as absolute."
+    "note": "Attaches a single conditional clause to a promise most other voices here read as absolute."
    }
   ],
   "themes": [
    "hearing as obedience",
    "eternal life now",
-   "no condemnation",
+   "judgment and condemnation",
    "false profession"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "24",
+  "pericope_label": "He that heareth my word, and believeth on him that sent me, hath everlasting life",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1734,35 +2081,42 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "25": {
   "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Augustine of Hippo",
+   "Augustine",
+   "John Chrysostom",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot",
-   "Augustine"
+   "John Lightfoot"
   ],
-  "range": "25",
-  "pericope_label": "The dead shall hear the voice of the Son of God: and they that hear shall live",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine holds that men now dead rise by faith at the Son's voice, while the bodily resurrection is still to come, and takes now is to mean the hour is near."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom takes and now is as a proof by deeds that the promise is near, which a bare claim could not give."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds the spiritual sense and explicitly refutes the physical instances; Gill marks the continuing argument for equality."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott gives three arguments for a purely spiritual raising and Robertson concurs; Barnes refuses to choose and defends double reference from Scripture usage; Lightfoot recovers the Jewish expectation of resurrection at the Messiah&rsquo;s coming."
+    "summary": "Calvin holds the spiritual sense and refutes the physical instances; Gill gives four reasons for the spiritual and marks the continuing argument for equality."
    },
    {
     "school": "wesleyan-arminian",
@@ -1770,9 +2124,14 @@
     "summary": "Wesley names three literal raisings; Clarke sets out three kinds of death and three answering kinds of life without choosing between them."
    },
    {
-    "school": "latin-fathers",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Augustine reads the verse as proof that the Son quickens as the Father does, and takes <em>now is</em> to mean the hour is near."
+    "summary": "Poole weighs three views of the dead, grants the case for the bodily one, and prefers the spiritual."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott gives three arguments for a purely spiritual raising and Robertson concurs; Barnes refuses to choose and defends double reference from Scripture usage; Jamieson, Fausset and Brown date the hour at Pentecost; Lightfoot recovers the Jewish expectation of resurrection at the Messiah's coming."
    }
   ],
   "debates": [
@@ -1784,11 +2143,14 @@
       "holders": [
        "Ellicott",
        "Robertson",
-       "Calvin"
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Those actually raised &mdash; the ruler&rsquo;s daughter, the widow&rsquo;s son, Lazarus",
+      "position": "Those actually raised: the ruler's daughter, the widow's son, Lazarus",
       "holders": [
        "Wesley"
       ]
@@ -1814,10 +2176,12 @@
    "resurrection expectation",
    "the voice of the Son"
   ],
+  "range": "25",
+  "pericope_label": "The dead shall hear the voice of the Son of God: and they that hear shall live",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1835,13 +2199,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "26": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -1853,18 +2221,16 @@
    "Cyril of Jerusalem",
    "Theophylact"
   ],
-  "range": "26-27",
-  "pericope_label": "As the Father hath life in himself, so hath he given to the Son",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Cyril of Jerusalem guards the generation against any loss or lack; Chrysostom holds that given shows perfect likeness, and rejects reading the grant of judgment as owed to his manhood; Theophylact refuses the common punctuation and explains why judgement is preached so insistently."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the possession of life the reason the voice gives life, and Christ the open fountain of a hidden source; Gill refers it to life laid up in covenant."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott argue from underived life to the necessity of an original source in the Son; Ellicott and Robertson press the missing articles in <em>a son of man</em> and refer the judicial office to his humanity; Lightfoot supplies the prophetic figure behind the title."
+    "summary": "Calvin makes the possession of life the reason the voice gives life, and Christ the open fountain of a hidden source; Gill holds that the Son has life essentially, so that what is given is eternal life for the elect, and reads the Son of man as the Messiah of Daniel."
    },
    {
     "school": "wesleyan-arminian",
@@ -1872,9 +2238,14 @@
     "summary": "Wesley grounds the gift in eternal generation and the judicial office in the incarnation; Clarke reads the verse of Christ as envoy and follows the older punctuation."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole tentatively prefers the interpreters who take the gift of life as made to Christ as Mediator, and reports the office-title reading of Son of man."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Cyril of Jerusalem guards the generation against any loss or lack; Theophylact refuses the common punctuation and explains why judgement is preached so insistently."
+    "summary": "Barnes and Ellicott argue from underived life to the necessity of an original source in the Son; Ellicott, Robertson and Vincent press the missing articles in a son of man and refer the judicial office to his humanity; Jamieson, Fausset and Brown leave the question of the gift difficult and admire a Judge in our nature; Lightfoot supplies the prophetic figure behind the title."
    }
   ],
   "debates": [
@@ -1882,17 +2253,25 @@
     "question": "When was life in himself given to the Son?",
     "sides": [
      {
-      "position": "By eternal generation, absolute and independent",
+      "position": "By eternal generation, absolute and independent, the aorist pointing to eternity",
       "holders": [
        "Wesley",
-       "Cyril of Jerusalem"
+       "Cyril of Jerusalem",
+       "Vincent"
       ]
      },
      {
-      "position": "In time, to one who had possessed it before all time, for the mediatorial work",
+      "position": "In time, to one who had it before all time, for the mediatorial work",
       "holders": [
        "Ellicott",
-       "Clarke"
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Son has it essentially; what is given is eternal life for the elect",
+      "holders": [
+       "Gill"
       ]
      },
      {
@@ -1904,13 +2283,14 @@
     ]
    },
    {
-    "question": "What does <em>because he is the Son of man</em> govern?",
+    "question": "What does because he is the Son of man govern?",
     "sides": [
      {
-      "position": "The words that follow &mdash; it cannot be the ground of judicial power",
+      "position": "The words that follow; it cannot be the ground of judicial power, which rests on his being the Son of the ineffable essence",
       "holders": [
        "Theophylact",
-       "Clarke"
+       "Clarke",
+       "Chrysostom"
       ]
      },
      {
@@ -1918,13 +2298,15 @@
       "holders": [
        "Ellicott",
        "Robertson",
-       "Wesley"
+       "Wesley",
+       "Vincent"
       ]
      },
      {
-      "position": "It means the Messiah of the prophet&rsquo;s vision",
+      "position": "It means the Messiah of the prophet's vision",
       "holders": [
-       "Lightfoot"
+       "Lightfoot",
+       "Gill"
       ]
      }
     ]
@@ -1938,14 +2320,16 @@
   ],
   "themes": [
    "life in himself",
-   "eternal generation",
+   "eternal generation or the Mediator",
    "authority to judge",
    "the son of man"
   ],
+  "range": "26-27",
+  "pericope_label": "As the Father hath life in himself, so hath he given to the Son",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1963,13 +2347,16 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "28": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -1978,26 +2365,51 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "28-29",
-  "pericope_label": "All that are in the graves shall hear his voice",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads resurrection and judgment together as a warning that faith alone is not enough, and the indirect claim as a way to spare his hearers' offence."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists what the marvel might be and reads the coming forth by the pattern of Lazarus; Calvin defends the logic of arguing from the bodily resurrection and keeps good works from becoming a ground of merit."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the absence of <em>and now is</em> and ties the future judgement to the present law of light and darkness; Robertson distinguishes the word for grave and finds two resurrections as to result; Barnes presses the extent and the meaning of a resurrection of life."
+    "summary": "Gill lists what the marvel might be, argues from graves that the same bodies are raised, and reads those who have done good as believers; Calvin defends the logic of arguing from the bodily resurrection and keeps good works from becoming a ground of merit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley defines the resurrection of life in a line."
+    "summary": "Clarke refers the marvel to the Daniel vision; Wesley defines the resurrection of life in a line."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that the resurrection to life is gained by those who have done good, but never as merit, since eternal life is God's gift."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott marks the absence of and now is and ties the future judgement to the present law of light and darkness; Robertson distinguishes the word for grave and finds two resurrections as to result; Barnes presses the extent and denies that graves prove the same particles; Jamieson, Fausset and Brown contrast grace and justice in the two resurrections."
    }
   ],
   "debates": [
+   {
+    "question": "Do the graves prove that the same bodies are raised?",
+    "sides": [
+     {
+      "position": "Yes: only bodies are in graves, and only the same bodies can come out",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No: the phrase does not prove that the same particles of matter will be raised",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
    {
     "question": "Why appeal to the bodily resurrection at all, when raising souls is no lesser work?",
     "sides": [
@@ -2008,7 +2420,7 @@
       ]
      },
      {
-      "position": "Because it is a further and greater work still to come, announced without <em>and now is</em>",
+      "position": "Because it is a further work still to come, announced without and now is",
       "holders": [
        "Ellicott",
        "Robertson"
@@ -2019,20 +2431,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "note": "Concedes that the argument concedes something to human carnality, since men wonder at raised bodies and pass over raised souls unmoved."
+    "voice": "John Gill",
+    "note": "Alone adds a millennial order, the dead in Christ rising at the beginning of the thousand years and the wicked at their end."
    }
   ],
   "themes": [
    "the general resurrection",
    "two resurrections",
-   "works as evidence",
+   "good works not merit",
    "judgement not damnation"
   ],
+  "range": "28-29",
+  "pericope_label": "All that are in the graves shall hear his voice",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2050,13 +2464,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "30": {
   "voices": [
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Augustine",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
@@ -2065,41 +2484,72 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot",
-   "Augustine"
+   "John Lightfoot"
   ],
-  "range": "30",
-  "pericope_label": "I seek not mine own will, but the will of the Father which hath sent me",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine anticipates the objection that the Son does not judge as the Father does, weighs whether hearing is human subordination or immutable nature, and finds in the Son's disowning of his own will the one will of the Trinity."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom takes hearing and not seeking his own will as condescension to the hearers' suspicion, declaring identity of decision with the Father."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill treats the verse as the application of the whole argument to Christ himself; Calvin dismisses the ancient debate over what the Son hears as beside the point."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads it as a return to the declaration of agreement between Father and Son."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott grounds the justice of the judgement in its accord with the eternal will; Robertson notes the return to the first person and the simplicity of the Son&rsquo;s task; Barnes defines hearing as commission; Lightfoot finds an allusion to appellate practice."
+    "summary": "Gill treats the verse as the application of the whole argument to Christ himself and reads hearing as perfect knowledge; Calvin dismisses the ancient debate over what the Son hears."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley grounds the incapacity in essential union; Clarke makes the subjection of Christ&rsquo;s humanity the pattern for every disciple&rsquo;s will."
+    "summary": "Wesley grounds the incapacity in essential union; Clarke makes the subjection of Christ's humanity the pattern for every disciple's will."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes the words as anticipating an objection and weighs whether the hearing belongs to the human subordination or to the divine nature."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads it as a return to the declaration of agreement between Father and Son; Poole applies the words to both his divine and his mediatorial office."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott grounds the justice of the judgement in its accord with the eternal will; Robertson notes the first person and the simplicity of the Son's task; Barnes defines hearing as commission; Lightfoot finds an allusion to appellate practice; Jamieson, Fausset and Brown say his judgments are anticipated in the Father's bosom."
    }
   ],
   "debates": [
    {
-    "question": "What does <em>as I hear, I judge</em> describe?",
+    "question": "Do the words as I hear, I judge describe his divine nature?",
+    "sides": [
+     {
+      "position": "Not the eternal divinity at all; the ancients wasted effort refuting Arius from it",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Both his divine and his mediatorial office",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Either the human subordination or the immutable nature; both readings are open",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Condescension to the hearers' suspicion, declaring one decision with the Father",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does hearing mean here?",
     "sides": [
      {
       "position": "The condition of one commissioned and instructed",
@@ -2108,21 +2558,9 @@
       ]
      },
      {
-      "position": "Either the human subordination or the immutable nature &mdash; both readings are open",
+      "position": "Perfect knowledge of a cause, as in Jewish courts",
       "holders": [
-       "Augustine"
-      ]
-     },
-     {
-      "position": "Not the eternal divinity at all; the ancients wasted effort refuting Arius from it",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "The guarantee that the sentence accords with the eternal will and so is just",
-      "holders": [
-       "Ellicott"
+       "Gill"
       ]
      },
      {
@@ -2143,13 +2581,15 @@
   "themes": [
    "the will of the sender",
    "just judgement",
-   "human subordination",
+   "human subordination or one will",
    "submission of the will"
   ],
+  "range": "30",
+  "pericope_label": "I seek not mine own will, but the will of the Father which hath sent me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2167,13 +2607,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "31": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Chrysostom",
+   "Chrysostom",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
@@ -2181,37 +2627,33 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "John Chrysostom"
+   "John Wesley"
   ],
-  "range": "31",
-  "pericope_label": "If I bear witness of myself, my witness is not true",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom states the difficulty at its sharpest, refers true to their suspicions rather than the testimony, and reconciles the verse with John 8:14 by attending to speaker and hearers."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the words as a voluntary concession, a surrender of a right in order to win the argument on the opponents&rsquo; own terms; Gill supplies the rabbinic rule."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the legal maxim as a standing reproach to human veracity."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson set the saying against the two-witness rule of ancient law, Robertson noting the paradox that elsewhere Christ affirms the opposite; Ellicott makes the verse the hinge between the person and the witnesses."
+    "summary": "Calvin reads the words as a voluntary concession, a surrender of a right in order to win the argument on the opponents' own terms; Gill supplies the rabbinic rule and takes true to mean valid in law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley resolves it by a parenthesis, Clarke by the evidence of the miracles, and reports a proposal to read the sentence as a question."
+    "summary": "Wesley resolves it by a parenthesis, Clarke by the evidence of the miracles, and Clarke reports a proposal to read the sentence as a question."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Chrysostom states the difficulty at its sharpest and resolves it by referring <em>true</em> to their suspicions rather than to the testimony itself; John Chrysostom prefaces it with a warning about careless reading."
+    "summary": "Henry takes the legal maxim as a standing reproach to human veracity; Poole and Scofield read the verse as speaking by the common opinion and the rule of two witnesses."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson set the saying against the two-witness rule of ancient law, Robertson noting the paradox that elsewhere Christ affirms the opposite; Ellicott makes the verse the hinge between the person and the witnesses; Vincent holds I alone and true as opposed to false; Jamieson, Fausset and Brown read a witness standing alone."
    }
   ],
   "debates": [
@@ -2219,9 +2661,11 @@
     "question": "How can Christ say his own witness is not true?",
     "sides": [
      {
-      "position": "<em>True</em> is said with reference to their suspicions, not to the testimony&rsquo;s intrinsic worth",
+      "position": "True is said with reference to their suspicions, not to the testimony's intrinsic worth",
       "holders": [
-       "Chrysostom"
+       "Chrysostom",
+       "Poole",
+       "Scofield"
       ]
      },
      {
@@ -2232,21 +2676,22 @@
       ]
      },
      {
-      "position": "A paradox resolved by the Father as second witness",
+      "position": "True means valid in law, not not false",
       "holders": [
-       "Robertson"
+       "Gill"
+      ]
+     },
+     {
+      "position": "True means not false; the I is emphatic, I alone",
+      "holders": [
+       "Vincent"
       ]
      },
      {
       "position": "It means if he testified alone, which is impossible",
       "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The clause may be a question, not a concession at all",
-      "holders": [
-       "Bishop Pearce (as reported by Clarke)"
+       "Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -2264,10 +2709,12 @@
    "concession",
    "method in reading"
   ],
+  "range": "31",
+  "pericope_label": "If I bear witness of myself, my witness is not true",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2285,13 +2732,16 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "32": {
   "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -2300,28 +2750,36 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "32-33",
-  "pericope_label": "There is another that beareth witness of me",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues that the Jews could not call John's testimony partial, since they had asked him about himself, not Christ."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill argues from the gradation of the discourse that the other witness is John, not the Father; Calvin turns the deputation into a charge of malice."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott, Robertson and Barnes identify the other witness as the Father and press the perfect tenses of the deputation to John; Ellicott and Barnes weigh the quality of that human testimony."
+    "summary": "Gill argues from the gradation of the discourse that the other witness is John, not the Father, and takes the testimony to the truth as to Christ himself; Calvin turns the deputation into a charge of malice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes the Father&rsquo;s witness through the prophets and lists four grounds for trusting the Baptist; Wesley appeals to the hearers&rsquo; own judgement."
+    "summary": "Clarke describes the Father's witness through the prophets and lists four grounds for trusting the Baptist; Wesley appeals to the hearers' own judgement."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the other witness as the Father at the baptism and transfiguration, and notes that John testified to the truth and not to himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Barnes identify the other witness as the Father and press the perfect tenses of the deputation; Ellicott and Barnes weigh the quality of that human testimony; Jamieson, Fausset and Brown add the Son's consciousness of the Father's righteousness."
    }
   ],
   "debates": [
    {
-    "question": "Who is <em>another that beareth witness</em>?",
+    "question": "Who is another that beareth witness?",
     "sides": [
      {
       "position": "The Father",
@@ -2330,7 +2788,9 @@
        "Robertson",
        "Barnes",
        "Clarke",
-       "Wesley"
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -2342,10 +2802,10 @@
     ]
    },
    {
-    "question": "Should the verse read <em>I know</em> or <em>ye know</em>?",
+    "question": "Should the verse read I know or ye know?",
     "sides": [
      {
-      "position": "<em>I know</em>; the origin of the variant is obvious",
+      "position": "I know; the origin of the variant is obvious",
       "holders": [
        "Ellicott"
       ]
@@ -2366,15 +2826,17 @@
    }
   ],
   "themes": [
-   "the Father&rsquo;s witness",
+   "the Father's witness",
    "the deputation to John",
    "a textual variant",
-   "malice and unbelief"
+   "what John witnessed"
   ],
+  "range": "32-33",
+  "pericope_label": "There is another that beareth witness of me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2392,13 +2854,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "34": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -2409,18 +2875,16 @@
    "John Lightfoot",
    "Cyril of Jerusalem"
   ],
-  "range": "34-35",
-  "pericope_label": "He was a burning and a shining light",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Cyril of Jerusalem turns the principle of the verse on his own teaching; Chrysostom takes John's witness as really God's and the phrase for a season as a mark of their levity."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill denies that Christ needed human testimony and describes John&rsquo;s burning and shining; Calvin explains why testimony is used at all and turns the lamp into evidence of wilful blindness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Barnes insist on <em>lamp</em> against <em>light</em> and explain the article; Robertson quotes the maxim that the lamp is not needed once the Light comes; Lightfoot supplies the rabbinic idiom."
+    "summary": "Gill denies that Christ needed human testimony, describes John's burning and shining, and gives salvation a national meaning; Calvin explains why testimony is used at all and turns the lamp into evidence of wilful blindness."
    },
    {
     "school": "wesleyan-arminian",
@@ -2428,9 +2892,14 @@
     "summary": "Clarke argues from their own estimate of John and renders the word as lamp; Wesley presses the purpose of salvation and the fact that it failed."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem turns the principle of the verse on his own teaching, refusing to be believed except on prophetic testimony."
+    "summary": "Poole holds that Christ received human witness but not for his own sake, and that the Jews cooled when John pointed only to Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Barnes insist on lamp against light; Vincent explains the transitory light and the restored article; Robertson quotes the maxim that the lamp is not needed once the Light comes; Lightfoot supplies the rabbinic idiom; Jamieson, Fausset and Brown note that Christ is never called a lamp and hear irony in the Jews' rejoicing."
    }
   ],
   "debates": [
@@ -2438,16 +2907,18 @@
     "question": "Does Christ need human testimony or not?",
     "sides": [
      {
-      "position": "He has no need of it; the works testify sufficiently",
+      "position": "He has no need of it; the works testify sufficiently, and John's testimony was really God's",
       "holders": [
        "Gill",
-       "Clarke"
+       "Clarke",
+       "Chrysostom"
       ]
      },
      {
-      "position": "He did receive it, but it was never the foundation &mdash; only a means of leading them to himself",
+      "position": "He did receive it, but not for his own sake or as the foundation, only to lead them to himself",
       "holders": [
        "Ellicott",
+       "Poole",
        "Robertson"
       ]
      },
@@ -2470,12 +2941,14 @@
    "lamp and light",
    "the witness of John",
    "testimony and need",
-   "wilful blindness"
+   "a season's rejoicing"
   ],
+  "range": "34-35",
+  "pericope_label": "He was a burning and a shining light",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2493,13 +2966,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "36": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -2507,23 +2984,31 @@
    "A.T. Robertson",
    "John Calvin"
   ],
-  "range": "36",
-  "pericope_label": "The works which the Father hath given me to finish bear witness of me",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads given me as a reply to the Sabbath charge and notes that Christ brings John in because they admired him."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill corrects a version that compares Christ with John rather than with his testimony; Calvin sets the verse in the argument and finds two proofs, the miracles now and the Scriptures beforehand."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes identifies the works with the miracles and presses the verb of completion; Ellicott widens them to the whole messianic task; Robertson renders the comparison and notes that the highest faith needs no such proof."
+    "summary": "Gill corrects a version that compares Christ with John rather than with his testimony, and extends the works to what Christ did later; Calvin sets the verse in the argument and finds two proofs, the miracles now and the Scriptures beforehand."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
     "summary": "Clarke grants the Baptist every honour before setting his testimony aside, and points to a thirty-eight-year cure worked by a word."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole stresses that the witness is greater, not truer, and argues from Christ's giving of power to others for an original power in himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes identifies the works with the miracles and presses the verb of completion; Ellicott widens them to the whole messianic task; Robertson renders the comparison and notes that the highest faith needs no such proof; Vincent and Jamieson, Fausset and Brown add the article and the manner of the works."
    }
   ],
   "debates": [
@@ -2538,9 +3023,17 @@
       ]
      },
      {
-      "position": "Not miracles only, but every part of the messianic work",
+      "position": "Not miracles only, but every part of the messianic work, and Gill adds what he did later",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Miracles as done with a will and power manifestly his own",
+      "holders": [
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -2564,13 +3057,12 @@
    "completion of a task",
    "recognition as Messiah"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "36",
+  "pericope_label": "The works which the Father hath given me to finish bear witness of me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2588,13 +3080,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  },
  "37": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -2603,23 +3099,31 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "37-38",
-  "pericope_label": "Ye have neither heard his voice at any time, nor seen his shape",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom names the voice at Jordan but takes the denial of voice and shape as teaching that God has neither, and reads his word as the law and prophets they do not truly possess."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin extends the witness over the whole history of promise; Gill weighs three senses of <em>his word</em>; Calvin makes the rejection of Christ proof that the word never lodged in them."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes leaves the Father&rsquo;s witness undecided among three and counts the charges; Ellicott rejects the heavenly voices as the reference and expounds the word that dwells in a mind; Robertson denies any audible witness and locates it in the believer&rsquo;s heart."
+    "summary": "Calvin extends the witness over the whole history of promise and makes the rejection of Christ proof that the word never lodged in them; Gill holds both a witness in the Old Testament and an audible one at the baptism, and weighs three senses of his word."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
     "summary": "Wesley names the baptism and disclaims Joseph; Clarke answers by the prophets and makes the negative clause a parenthesis."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the Father's witness at the baptism, transfiguration and through the prophets, and says an audible voice was formed at Sinai."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes leaves the Father's witness undecided among three; Ellicott rejects the heavenly voices as the reference and expounds the word that dwells in a mind; Robertson denies any audible witness and locates it in the believer's heart; Vincent and Jamieson, Fausset and Brown read the witness as the Old Testament Scriptures."
    }
   ],
   "debates": [
@@ -2633,9 +3137,12 @@
       ]
      },
      {
-      "position": "At the baptism",
+      "position": "At the baptism, and also at the transfiguration and in the prophets",
       "holders": [
-       "Wesley"
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Chrysostom"
       ]
      },
      {
@@ -2645,10 +3152,12 @@
       ]
      },
      {
-      "position": "Not in the heavenly voices at all; the words cover the whole span of earlier revelation",
+      "position": "Not in the heavenly voices at all; the words cover the whole span of earlier revelation in the Scriptures",
       "holders": [
        "Ellicott",
-       "Calvin"
+       "Calvin",
+       "Vincent",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -2667,16 +3176,18 @@
    }
   ],
   "themes": [
-   "the Father&rsquo;s witness",
+   "the Father's witness",
    "voice and shape",
    "the word abiding",
    "Moses and Christ"
   ],
+  "range": "37-38",
+  "pericope_label": "Ye have neither heard his voice at any time, nor seen his shape",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
-   "grade": "A",
+   "generated": "2026-12-15",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2693,13 +3204,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "39": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
@@ -2708,26 +3223,18 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot",
-   "John Chrysostom"
+   "John Lightfoot"
   ],
-  "range": "39",
-  "pericope_label": "Search the scriptures; for in them ye think ye have eternal life",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom presses the difference between reading and searching, explains why Christ sends them to the Scriptures rather than to the voices, and takes ye think as a sign that they gained nothing without faith."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill allows both moods and describes how generally the Scriptures were read; Calvin absolves the searching and condemns the reading that finds only the dead letter."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the words both ways and warns that study of the letter is compatible with being a stranger to its power."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott lays out the ancient dispute over mood and decides for the indicative from the parallel verbs; Lightfoot and Robertson agree; Barnes recovers the force of the verb from its use of miners, lioness and hounds."
+    "summary": "Gill allows both moods, describes how generally the Scriptures were read, and holds that the Jews imagined mere reading would secure life; Calvin absolves the searching and condemns the reading that finds only the dead letter."
    },
    {
     "school": "wesleyan-arminian",
@@ -2735,35 +3242,43 @@
     "summary": "Clarke argues the indicative from the sense of the next verse and documents the rabbinic esteem for study; Wesley calls the words a plain command to all men."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "John Chrysostom presses the difference between reading and searching as the difference between careless and profitable religion."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry takes the words both ways and warns that study of the letter is compatible with being a stranger to its power; Poole leaves the mood open and calls the Scriptures Christ's principal testimony."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott lays out the ancient dispute over mood and decides for the indicative from the parallel verbs; Lightfoot, Robertson and Vincent agree; Barnes recovers the force of the verb from its use of miners, lioness and hounds; Jamieson, Fausset and Brown take it as a command and draw the right of all to search."
    }
   ],
   "debates": [
    {
-    "question": "Is <em>search the scriptures</em> imperative or indicative?",
+    "question": "Is search the scriptures imperative or indicative?",
     "sides": [
      {
-      "position": "Indicative &mdash; a description of what they already do",
+      "position": "Indicative: a description of what they already do",
       "holders": [
        "Ellicott",
        "Lightfoot",
        "Clarke",
-       "Robertson"
+       "Robertson",
+       "Vincent"
       ]
      },
      {
-      "position": "Imperative &mdash; a plain command to all men",
+      "position": "Imperative: a plain command to all men",
       "holders": [
-       "Wesley"
+       "Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
       "position": "Either will serve, and both yield a lesson",
       "holders": [
        "Gill",
-       "Henry"
+       "Henry",
+       "Poole"
       ]
      }
     ]
@@ -2772,7 +3287,7 @@
   "outliers": [
    {
     "voice": "Albert Barnes",
-    "note": "Recovers the weight of the verb from its secular uses &mdash; the miner after ore, the robbed lioness after a trail, the hound after a scent."
+    "note": "Recovers the weight of the verb from its secular uses: the miner after ore, the robbed lioness after a trail, the hound after a scent."
    }
   ],
   "themes": [
@@ -2781,10 +3296,12 @@
    "the dead letter",
    "witness to Christ"
   ],
+  "range": "39",
+  "pericope_label": "Search the scriptures; for in them ye think ye have eternal life",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2802,33 +3319,34 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "40": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Chrysostom"
+   "John Calvin"
   ],
-  "range": "40-41",
-  "pericope_label": "Ye will not come to me, that ye might have life",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom explains the disclaimer as forestalling a suspicion, and compares the sun that gains nothing from a candle."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill distinguishes bodily from spiritual coming and guards the disclaimer of honour; Calvin makes the refusal deliberate flight from the light."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott locates the hindrance in the will and warns against a merely literary study of Scripture; Barnes draws rules from the refusal and from the disclaimer of applause; Robertson names the tragedy and denies any wounded pride in Christ."
+    "summary": "Gill distinguishes bodily from spiritual coming, argues that their will was as lacking as their power, and guards the disclaimer of honour; Calvin makes the refusal deliberate flight from the light."
    },
    {
     "school": "wesleyan-arminian",
@@ -2836,9 +3354,14 @@
     "summary": "Clarke states the irony of searching for a Messiah while refusing the one pointed out, and puts the disclaimer as pure disinterest."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Chrysostom explains the disclaimer as forestalling a suspicion, and compares the sun that gains nothing from a candle."
+    "summary": "Poole draws four lessons about Scripture and coming to Christ, and offers two readings of the disclaimer of honour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott locates the hindrance in the will and warns against a merely literary study of Scripture; Barnes draws rules from the refusal and from the disclaimer of applause; Robertson names the tragedy and denies any wounded pride in Christ; Vincent and Jamieson, Fausset and Brown set Christ's end against theirs."
    }
   ],
   "debates": [
@@ -2864,15 +3387,22 @@
       ]
      },
      {
-      "position": "To clear himself of pleading his own cause before pressing the charge that follows",
+      "position": "To clear himself of pleading his own cause before pressing the charge",
       "holders": [
        "Calvin"
       ]
      },
      {
-      "position": "Because ambition is no motive of his; he seeks the Father&rsquo;s glory",
+      "position": "Because ambition is no motive of his; he seeks the Father's glory and fellowship",
       "holders": [
-       "Robertson"
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Either that he does not depend on the single testimony of men, or that he does not seek human esteem",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -2890,10 +3420,12 @@
    "human applause",
    "searching without finding"
   ],
+  "range": "40-41",
+  "pericope_label": "Ye will not come to me, that ye might have life",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2911,13 +3443,16 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "42": {
   "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -2927,34 +3462,50 @@
    "John Wesley",
    "Cyril of Jerusalem"
   ],
-  "range": "42-43",
-  "pericope_label": "I am come in my Father&rsquo;s name, and ye receive me not",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom takes the other for the Antichrist and says Christ speaks to convict them that their persecution is not from love of God; Cyril of Jerusalem reads the clause as a prophecy already being fulfilled."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill grounds the knowledge in omniscience and defines coming in the Father&rsquo;s name as a commissioned mission; Calvin makes the phrase a standing test of true and false teachers."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson presses the perfect tense and the objective genitive; Ellicott turns their own confession of the first commandment against them and traces the rejection to want of love; Barnes describes the rival kind of teacher."
+    "summary": "Gill grounds the knowledge in omniscience, denies that love of God is natural, takes the other who comes as the false Christs, and defines coming in the Father's name as a commissioned mission; Calvin makes the phrase a standing test of true and false teachers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that zeal for God&rsquo;s honour is the real motive and explains the rabbinic convention of teaching in another&rsquo;s name; Wesley hears compassion in the rebuke."
+    "summary": "Clarke denies that zeal for God's honour is the real motive and explains the rabbinic convention of teaching in another's name; Wesley hears compassion in the rebuke."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem reads the clause as a prophecy already being fulfilled in an expectation of the deceiver."
+    "summary": "Poole traces their reception of seducers to the corruption of their hearts and God's just judgment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson presses the perfect tense and the objective genitive; Ellicott turns their own confession of the first commandment against them; Barnes describes the rival kind of teacher; Jamieson, Fausset and Brown report Bengel's count of false Christs and describe what love of God would inspire."
    }
   ],
   "debates": [
    {
-    "question": "What is meant by coming <em>in his own name</em>?",
+    "question": "Who is the other who comes in his own name?",
     "sides": [
+     {
+      "position": "The Antichrist",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The false Christs, such as Bar Kokhba, not antichrist",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
      {
       "position": "A teacher setting up himself with no pretence of divine commission",
       "holders": [
@@ -2962,13 +3513,7 @@
       ]
      },
      {
-      "position": "A breach of the rabbinic rule that a teacher cite an authority before him",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The mark that separates lawful teachers of the church from the spurious",
+      "position": "Whoever claims authority over souls in his own name, to be rejected by the test of the Father's name",
       "holders": [
        "Calvin"
       ]
@@ -2990,14 +3535,16 @@
   ],
   "themes": [
    "the love of God",
-   "coming in the Father&rsquo;s name",
-   "false teachers",
-   "phylacteries without principle"
+   "who comes in his own name",
+   "false Christs",
+   "coming in the Father's name"
   ],
+  "range": "42-43",
+  "pericope_label": "I am come in my Father&rsquo;s name, and ye receive me not",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -3015,13 +3562,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "44": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -3030,23 +3581,31 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "44",
-  "pericope_label": "How can ye believe, which receive honour one of another?",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues that their hostility could not be for God's honour, since they sought the honour of men."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill itemises the habits of honour-seeking; Calvin answers the charge of harshness by naming ambition as the thing that shuts the gate of faith."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson make the impossibility a matter of what the hearers already are; Barnes traces the refusal to an expectation of a splendid Messiah and generalises it to all unbelief."
+    "summary": "Gill itemises the habits of honour-seeking and the ban on confessing Christ; Calvin answers the charge of harshness by naming ambition as the thing that shuts the gate of faith."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
     "summary": "Clarke prices the choice exactly, reputation against the soul; Wesley notes the festival at which the words would have stung most."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds that honour from men is not itself condemned, only the seeking of it in neglect of God's praise."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson make the impossibility a matter of what the hearers already are; Barnes traces the refusal to an expectation of a splendid Messiah; Vincent presses the force of the only God; Jamieson, Fausset and Brown join the will not and the cannot as one state of heart."
    }
   ],
   "debates": [
@@ -3065,6 +3624,12 @@
       "holders": [
        "Barnes",
        "Gill"
+      ]
+     },
+     {
+      "position": "The will not and the cannot are different features of one state of heart",
+      "holders": [
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -3094,10 +3659,12 @@
    "ambition and unbelief",
    "a splendid Messiah"
   ],
+  "range": "44",
+  "pericope_label": "How can ye believe, which receive honour one of another?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -3115,13 +3682,16 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "45": {
   "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
@@ -3131,28 +3701,31 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "45-46",
-  "pericope_label": "There is one that accuseth you, even Moses, in whom ye trust",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom has the lawgiver himself accuse them, holding that they disbelieved Moses more than Christ, and notes that Christ names no passage so as to prompt them to search."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill denies the office of accuser to Christ altogether; Calvin makes the summoning of the hardened to God&rsquo;s judgement-seat a rule of pastoral practice, and grounds the accusation in contempt of a prophet&rsquo;s doctrine."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry generalises the failure to every trust in a form of doctrine that is never entered into."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson read the disclaimer as a refusal to imitate the accusers and press the legal force of the verb; Ellicott denies that love can accuse and turns the accusation inward; Ellicott and Robertson differ on whether the witness of Moses lies in particular texts or in the whole."
+    "summary": "Gill denies the office of accuser to Christ and takes Moses as the law that curses; Calvin makes the summoning of the hardened to God's judgement-seat a rule of pastoral practice, and grounds the accusation in contempt of a prophet's doctrine."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sets out the counter-charge Christ declines to make, reports the maxim that only Moses could accuse them, and lists both the express prophecies and the sacrificial system; Wesley answers in four words, by his writings."
+    "summary": "Clarke sets out the counter-charge Christ declines to make, and lists both the express prophecies and the sacrificial system; Wesley answers in four words, by his writings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry generalises the failure to every trust in a form of doctrine that is never entered into; Poole takes Moses for his writings, which prefigure Christ throughout."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson read the disclaimer as a refusal to imitate the accusers; Ellicott denies that love can accuse and turns the accusation inward; Ellicott and Robertson differ on whether the witness of Moses lies in particular texts or in the whole; Jamieson, Fausset and Brown take Moses for the Law."
    }
   ],
   "debates": [
@@ -3160,10 +3733,19 @@
     "question": "In what sense does Moses accuse them?",
     "sides": [
      {
-      "position": "By his writings, which foretold the Messiah and commanded them to hear him",
+      "position": "By his writings or law, not as a person, which foretold the Messiah and commanded them to hear him",
       "holders": [
+       "Gill",
+       "Poole",
        "Barnes",
-       "Wesley"
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "As the lawgiver himself, insulted by their disbelief of him",
+      "holders": [
+       "Chrysostom"
       ]
      },
      {
@@ -3186,7 +3768,8 @@
      {
       "position": "In express prophecies, and in the symbols and the whole sacrificial system",
       "holders": [
-       "Clarke"
+       "Clarke",
+       "Poole"
       ]
      },
      {
@@ -3216,10 +3799,12 @@
    "trust misplaced",
    "types and prophecies"
   ],
+  "range": "45-46",
+  "pericope_label": "There is one that accuseth you, even Moses, in whom ye trust",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -3237,13 +3822,16 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "47": {
   "voices": [
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
@@ -3251,8 +3839,6 @@
    "A.T. Robertson",
    "John Calvin"
   ],
-  "range": "47",
-  "pericope_label": "If ye believe not his writings, how shall ye believe my words?",
   "schools": [
    {
     "school": "reformed",
@@ -3260,36 +3846,48 @@
     "summary": "Gill distinguishes believing the books from believing what they contain; Calvin explains why Christ seems to rank Moses above himself and finds the comparison an aggravation of their guilt."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes draws four rules from the argument from greater to less; Robertson weighs the two terms and the range of the word for writings; Ellicott shifts the emphasis from the terms to the possessives and reads the verse as the previous one advanced in time."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
     "summary": "Clarke presses the prejudice that blocks the lesser testimony once the greater is refused."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reports three answers to the apparent clash between trusting Moses and not believing him, and says Christ's words had less credit with them though greater authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes draws rules from the argument from greater to less; Robertson weighs the two terms and the range of the word for writings; Ellicott shifts the emphasis from the terms to the possessives; Vincent finds the antithesis of letter and living word; Jamieson, Fausset and Brown suggest a middle way."
    }
   ],
   "debates": [
    {
-    "question": "Does the sentence rank Moses above Christ?",
+    "question": "Does the sentence set Moses' writings against Christ's words?",
     "sides": [
      {
-      "position": "It accommodates itself to hearers for whom the law was the supreme authority; Christ could not in fact be the inferior",
+      "position": "Yes: the letter reverenced by the Jews against the living words, though not excluding Moses against Jesus",
       "holders": [
-       "Calvin"
+       "Vincent"
       ]
      },
      {
-      "position": "The contrast is not between writings and words but between <em>his</em> and <em>mine</em>",
+      "position": "No: the contrast is between his and mine, the verse being the previous one advanced in time",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "The authority of Moses was simply the greatest that people acknowledged",
+      "position": "Not exalting the Old Testament above Christ's words, but pointing to its office of preparing his way",
       "holders": [
-       "Robertson"
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "It accommodates itself to hearers for whom the law was the supreme authority; Christ could not in fact be the inferior",
+      "holders": [
+       "Calvin",
+       "Poole"
       ]
      }
     ]
@@ -3307,10 +3905,12 @@
    "professed belief",
    "aggravated unbelief"
   ],
+  "range": "47",
+  "pericope_label": "If ye believe not his writings, how shall ye believe my words?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -3328,7 +3928,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.23
    }
   }
