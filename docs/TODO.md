@@ -22,8 +22,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 - [x] **Biblepedia subject list** (section J, point 1; 2026-12-16): `data/biblepedia/subjects.json`, read in
   [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md). It replaces `gaps.json`.
-- [ ] **Biblepedia, from that list:** merge the doubled articles among the 117 marked `twin_of`; make a list of modern
-  questions, which the old works lack; then the owner chooses how far to write.
+- [x] **Biblepedia merges** (2026-12-16): 33 doubled articles merged, 137 left-over files removed, 32 lost subjects findable again,
+  old addresses forward (`scripts/apply-biblepedia-merges.py`).
+- [ ] **Modern questions:** the owner edits the draft list of 88, [plans/modern-questions.md](plans/modern-questions.md), and then
+  chooses how far to write from the subject list.
 
 ### Content review follow-ups (2026-12-15)
 

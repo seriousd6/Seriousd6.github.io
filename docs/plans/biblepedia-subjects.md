@@ -3,20 +3,21 @@
 > Built 2026-12-16 for section J, point 1 of
 > [site-evaluation-and-improvement.md](site-evaluation-and-improvement.md). The list itself is
 > `data/biblepedia/subjects.json`, made by `scripts/build-biblepedia-subjects.py`. It replaces `gaps.json`.
-> No articles were written.
+> **Corrected the same day.** The first version counted 169 left-over files as articles: subjects already merged or folded into
+> a larger article. It also said 117 articles were doubled. Only 47 pairs were live, and 33 of them needed merging.
 
 ## The answer
 
-The site holds 71,994 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
-names, and five encyclopedias. Joined where they mean the same thing, they are **43,266 subjects**, or somewhat fewer: some
+The site holds 71,792 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
+names, and five encyclopedias. Joined where they mean the same thing, they are **43,097 subjects**, or somewhat fewer: some
 doubles remain that only a reader would catch.
 
-| Area | Good | Thin | No article of ours | Only "See X" |
-|---|---|---|---|---|
-| **The Bible**: in a Bible dictionary or topical index | 3,168 | 1,368 | 5,833 | 786 |
-| **Church history and teaching**: only in Wace, the Catholic or the Schaff-Herzog encyclopedia | 17 | 41 | 17,732 | 914 |
-| **World religions and thought**: only in Hastings | 0 | 0 | 1,386 | 374 |
-| **Jewish history and life**: only in the Jewish Encyclopedia | 0 | 0 | 9,612 | 2,035 |
+| Area | Good | Thin | A section of a larger article | No article of ours | Only "See X" |
+|---|---|---|---|---|---|
+| **The Bible**: in a Bible dictionary or topical index | 2,983 | 1,351 | 32 | 5,834 | 786 |
+| **Church history and teaching**: only in Wace, the Catholic or the Schaff-Herzog encyclopedia | 17 | 41 | 0 | 17,732 | 914 |
+| **World religions and thought**: only in Hastings | 0 | 0 | 0 | 1,386 | 374 |
+| **Jewish history and life**: only in the Jewish Encyclopedia | 0 | 0 | 0 | 9,612 | 2,035 |
 
 **"Good" measures length only.** It means at least half as long as the longest Bible-dictionary article on that
 subject, never asking for less than 60 words or more than 600. Nobody has judged the writing.
@@ -28,30 +29,31 @@ and the planned "one page per subject" can show those.
 
 | Job | Subjects |
 |---|---|
-| **1. Enrich the thin articles.** 673 of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,409 |
-| **2. Write the missing Bible subjects** with at least 200 words in an older work: Hospitality, Family, Suffering, Patience, Joy, Soul, Slavery | 944 |
+| **1. Enrich the thin articles.** 666 of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,392 |
+| **2. Write the missing Bible subjects** with at least 200 words in an older work: Hospitality, Family, Suffering, Patience, Joy, Soul, Slavery | 950 |
 | **3. Write church history subjects** treated at length (1,000 words) and by two or more works: Arianism, the Crusades, Calvinism, Thomas Aquinas, the Waldenses | 960 |
-| **4. Modern questions** | to be listed; see below |
+| **4. Modern questions** | 88 proposed in [modern-questions.md](modern-questions.md) |
 | **Together, before modern questions** | **about 3,300** |
 
 Left out of job 2:
 
-- 1,209 subjects where we have a related article that may already cover them ("Ark" for "Ark of the Covenant",
+- 1,200 subjects where we have a related article that may already cover them ("Ark" for "Ark of the Covenant",
   "Forgiveness of Sin" for "Forgiveness"). Some still deserve their own page, so each needs a look.
-- 115 where we have the same word in another form ("Anoint" for "Anointing").
-- 3,565 small ones: minor names, old English words, and 524 that are only lists of verses.
+- 113 where we have the same word in another form ("Anoint" for "Anointing").
+- 3,571 small ones: minor names, old English words, and 525 that are only lists of verses.
 
 ## Two things found on the way
 
 1. **Modern questions are mostly absent from every source.** The works are about a century old or more. Of 52 modern subjects
    tried, 30 have no headword anywhere, among them homosexuality, contraception, artificial intelligence, racism,
    depression, pornography, addiction and in vitro fertilization. Abortion, euthanasia, evolution,
-   gambling and atheism are there, but from the writers of that time. These subjects need a list made by hand, and
-   current sources.
-2. **117 of our articles share a title with another of ours.** Most are the same subject written twice: "Holy Spirit" and
-   "Spirit, Holy"; "Pontius Pilate" and "Pilate, Pontius"; three on the Ten Commandments; four where one title
-   is misspelt ("Charchemish", "Olves", "Reconcilation", "Caesara Philippi"). Some are rightly separate, such as "Son
-   of God" and "Sons of God". In the list they carry `twin_of`. Merging them belongs in `merges.json`.
+   gambling and atheism are there, but from the writers of that time. They need current sources.
+2. **Some of our articles were the same subject written twice.** 33 live pairs were merged on 2026-12-16 (Prophet into Prophets,
+   Canaanites into Canaanite). Each shorter article was read first, and what it alone had was carried over. 14 pairs with
+   like titles stay apart because they differ: Ash the tree and Ashes, Bath the measure and Baths, Judge and Judges. They carry
+   `twin_of` in the list. Merges are recorded in `merges.json` and applied by `scripts/apply-biblepedia-merges.py`.
+3. **32 subjects could not be found**, among them Pentecost, Purim and Providence. They had become sections of larger articles, and the
+   pointers to them were lost. Restored. Addresses of merged articles, such as `/biblepedia/calvary/`, gave "page not found"; they now forward.
 
 ## How far to trust it
 

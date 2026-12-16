@@ -883,6 +883,15 @@ function _showArticle(container, slug) {
     var hitch      = _hitchMap && (_hitchMap[slug] || _findHitchByTitle(slug));
     var bpIdx      = _bpIdxMap && _bpIdxMap[slug];
 
+    // The dictionaries know a merged subject by its other name: Easton has "Prophet", our article is "Prophets".
+    var titleMeta = eastonMeta || smithMeta || isbeMeta;
+    if (bpIdx) (_bpIdxData || []).forEach(function (e) {
+      if (e.redirect !== slug || e.anchor) return;
+      eastonMeta = eastonMeta || (_dictMap  && _dictMap[e.id])  || _findByTitle(_dictData,  e.id);
+      smithMeta  = smithMeta  || (_smithMap && _smithMap[e.id]) || _findByTitle(_smithData, e.id);
+      isbeMeta   = isbeMeta   || (_isbeMap  && _isbeMap[e.id])  || _findByTitle(_isbeData,  e.id);
+    });
+
     // Render if ANY source has the term — including a Biblepedia-only article (bpIdx),
     // e.g. Cloud of Witnesses church fathers, which are absent from the biblical
     // dictionaries Easton/Smith/ISBE. Without the bpIdx check those fall through to
@@ -892,11 +901,7 @@ function _showArticle(container, slug) {
       return;
     }
 
-    var displayTerm = (eastonMeta && eastonMeta.term) ||
-                      (smithMeta  && smithMeta.term)  ||
-                      (isbeMeta   && isbeMeta.term)   ||
-                      (bpIdx      && bpIdx.term)      ||
-                      slug;
+    var displayTerm = (titleMeta && titleMeta.term) || (bpIdx && bpIdx.term) || slug;
 
     _addRecent(slug, displayTerm);
     _renderArticleShell(container, slug, displayTerm, hitch, eastonMeta, smithMeta, isbeMeta, bpIdx);

@@ -91,6 +91,13 @@ for rlp in sorted((ROOT / 'data/red-letter').glob('*.json')):
     check(not bad, f'red-letter phrases {rlp.stem}: {n} verses; bad: {bad[:5]}')
 
 
+# 3b — Every Biblepedia merge is applied: an unapplied one shows readers the same subject twice, or loses it.
+print('\n[3b] Biblepedia merges applied')
+import subprocess
+res = subprocess.run([sys.executable, str(ROOT / 'scripts/apply-biblepedia-merges.py'), '--check'], capture_output=True, text=True)
+check(res.returncode == 0, 'merges.json and umbrellas.json match the index' if res.returncode == 0 else (res.stdout + res.stderr)[:400])
+
+
 # 4 — Offline manifest points only at files that exist (sample-safe: checks all paths).
 print('\n[4] offline manifest references exist')
 man = load('data/offline-manifest.json')

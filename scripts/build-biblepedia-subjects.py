@@ -25,6 +25,7 @@ State of our article:
   none     no article of ours
            ("near": we have the same word in another form, "Anoint" for "Anointing";
             "related": our title holds this one or the reverse, "Ark" for "Ark of the Covenant")
+  section  no article of its own, but a section of one ("part_of")
   pointer  no work has an article under this title, only "See X"
 """
 
@@ -175,8 +176,12 @@ class E:
 def read():
     out = []
     arts = {}
+    # Only articles a reader can open. A folded article leaves a pointer in the index, not an article.
+    live = {e['id'] for e in load('data/biblepedia/index.json') if e.get('has_article') and not e.get('redirect')}
     for f in glob.glob(str(ROOT / 'data/biblepedia/articles/*.json')):
         a = json.loads(pathlib.Path(f).read_text(encoding='utf-8'))
+        if a['id'] not in live:
+            continue
         body = text(a.get('intro'))
         for s in a.get('sections') or []:
             body += ' ' + text(s if isinstance(s, str) else ' '.join(v for v in s.values() if isinstance(v, str)))
@@ -268,7 +273,10 @@ def build():
             for t in a.get('aliases') or []:
                 join(ours[i], key(t if isinstance(t, str) else t.get('term', '')) or ours[i])
         r = a.get('redirect')
-        if r in ours and i not in ours and not a.get('anchor'):
+        for _ in range(6):                       # a merged article may point to one merged later
+            if r in index and index[r].get('redirect') and not index[r].get('anchor'):
+                r = index[r]['redirect']
+        if r in ours and not a.get('anchor'):
             join(ours[r], key(titles('ours', a['term'])[0][0]))
         if i in ours and i not in owner.values():
             continue
@@ -317,8 +325,7 @@ def build():
     for e in entries:
         groups[find(at[id(e)])].append(e)
 
-    parts = {m['id']: p for p, u in load('data/biblepedia/umbrellas.json')['umbrellas'].items() for m in u['members']}
-    twins = [(a, b) for a, b in twins if a not in parts and b not in parts]
+    folded = {find(key(titles('ours', e['term'])[0][0])): e['redirect'] for e in index.values() if e.get('anchor')}
     twin = {b: a for a, b in twins}
     full = {i: stems(k) for i, k in ours.items()}
     close, inside = collections.defaultdict(list), collections.defaultdict(list)
@@ -346,6 +353,8 @@ def build():
         need = min(600, max(60, longest // 2))
         if mine:
             state = 'good' if mine.words >= need else 'thin'
+        elif k in folded:
+            state = 'section'
         elif not have:
             state = 'pointer'
         else:
@@ -369,13 +378,13 @@ def build():
                'score': round(score, 1)}
         if mine:
             row['kind'] = arts[mine.id].get('category')
-            if mine.id in parts:
-                row['part_of'] = parts[mine.id]
-            elif mine.id in twin:
+            if mine.id in twin:
                 row['twin_of'] = twin[mine.id]
             row['words'] = mine.words
             if state == 'thin':
                 row['need'] = need
+        elif state == 'section':
+            row['part_of'] = folded[k]
         if anywhere:
             row['longest'] = anywhere
         if verses:
@@ -438,7 +447,7 @@ def main():
     print('none, but near:', sum('near' in r for r in rows), 'related:', sum('related' in r for r in rows))
     t = collections.Counter((r['area'], r['state']) for r in rows)
     for a in ('bible', 'church', 'religions', 'jewish'):
-        print(a, {s: t[a, s] for s in ('good', 'thin', 'none', 'pointer')})
+        print(a, {s: t[a, s] for s in ('good', 'thin', 'section', 'none', 'pointer')})
     print('two articles of ours under one title:', len(twins), twins[:40])
 
 

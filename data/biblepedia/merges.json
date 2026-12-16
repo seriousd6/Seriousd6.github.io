@@ -1,5 +1,5 @@
 {
- "_doc": "Canonical biblepedia article merges (synonym/alternate-name consolidation). Each key is the canonical article id; aliases list the alternate articles folded into it. Apply with scripts/apply-biblepedia-merges.py, which: (1) sets each alias index.json entry to {redirect:<canonical>, has_article:false} so it stays searchable but routes to the canonical article, (2) writes the canonical entry's aliases[] (alternate display names, for term-tagging + search 'aka' label), (3) deletes the alias article JSON files. The canonical article's prose is hand-authored, not generated here. build-biblepedia-index.py and build-biblepedia-links.py must re-apply this file after any regen, since they rebuild index.json/links.json from the article files.",
+ "_doc": "Canonical biblepedia article merges (synonym/alternate-name consolidation). Each key is the canonical article id; aliases list the alternate articles folded into it. Apply with scripts/apply-biblepedia-merges.py, which: (1) sets each alias index.json entry to {redirect:<canonical>, has_article:false} so it stays searchable but routes to the canonical article, (2) writes the canonical entry's aliases[] (alternate display names, for term-tagging + search 'aka' label), (3) deletes the alias article JSON files. The canonical article's prose is hand-authored, not generated here. Safe to run again at any time.",
  "merges": {
   "golgotha": {
    "canonical_term": "Golgotha",
@@ -516,18 +516,6 @@
     "Caiaphas"
    ]
   },
-  "canaanites": {
-   "canonical_term": "Canaanites",
-   "aliases": [
-    {
-     "id": "canaanites-the",
-     "term": "Canaanites, the"
-    }
-   ],
-   "alias_terms": [
-    "Canaanites, the"
-   ]
-  },
   "candace": {
    "canonical_term": "Candace",
    "aliases": [
@@ -647,10 +635,15 @@
     {
      "id": "refuge-cities-of",
      "term": "Refuge, Cities of"
+    },
+    {
+     "id": "refuges-cities-of",
+     "term": "Refuges, Cities of"
     }
    ],
    "alias_terms": [
-    "Refuge, Cities of"
+    "Refuge, Cities of",
+    "Refuges, Cities of"
    ]
   },
   "claudius-lysias": {
@@ -1634,6 +1627,395 @@
    ],
    "alias_terms": [
     "Ox goad"
+   ]
+  },
+  "prophets": {
+   "canonical_term": "Prophets",
+   "aliases": [
+    {
+     "id": "prophet",
+     "term": "Prophet"
+    }
+   ],
+   "alias_terms": [
+    "Prophet"
+   ]
+  },
+  "armies": {
+   "canonical_term": "Armies",
+   "aliases": [
+    {
+     "id": "army",
+     "term": "Army"
+    }
+   ],
+   "alias_terms": [
+    "Army"
+   ]
+  },
+  "levites": {
+   "canonical_term": "Levites",
+   "aliases": [
+    {
+     "id": "levite",
+     "term": "Levite"
+    }
+   ],
+   "alias_terms": [
+    "Levite"
+   ]
+  },
+  "parables": {
+   "canonical_term": "Parables",
+   "aliases": [
+    {
+     "id": "parable",
+     "term": "Parable"
+    }
+   ],
+   "alias_terms": [
+    "Parable"
+   ]
+  },
+  "sacrifices": {
+   "canonical_term": "Sacrifices",
+   "aliases": [
+    {
+     "id": "sacrifice",
+     "term": "Sacrifice"
+    }
+   ],
+   "alias_terms": [
+    "Sacrifice"
+   ]
+  },
+  "animals": {
+   "canonical_term": "Animals",
+   "aliases": [
+    {
+     "id": "animal",
+     "term": "Animal"
+    }
+   ],
+   "alias_terms": [
+    "Animal"
+   ]
+  },
+  "apostles": {
+   "canonical_term": "Apostles",
+   "aliases": [
+    {
+     "id": "apostle",
+     "term": "Apostle"
+    }
+   ],
+   "alias_terms": [
+    "Apostle"
+   ]
+  },
+  "punishments": {
+   "canonical_term": "Punishments",
+   "aliases": [
+    {
+     "id": "punishment",
+     "term": "Punishment"
+    }
+   ],
+   "alias_terms": [
+    "Punishment"
+   ]
+  },
+  "heaven": {
+   "canonical_term": "Heaven",
+   "aliases": [
+    {
+     "id": "heavens",
+     "term": "Heavens"
+    }
+   ],
+   "alias_terms": [
+    "Heavens"
+   ]
+  },
+  "miracles": {
+   "canonical_term": "Miracles",
+   "aliases": [
+    {
+     "id": "miracle",
+     "term": "Miracle"
+    }
+   ],
+   "alias_terms": [
+    "Miracle"
+   ]
+  },
+  "high-places": {
+   "canonical_term": "High Places",
+   "aliases": [
+    {
+     "id": "high-place",
+     "term": "High Place"
+    }
+   ],
+   "alias_terms": [
+    "High Place"
+   ]
+  },
+  "birds": {
+   "canonical_term": "Birds",
+   "aliases": [
+    {
+     "id": "bird",
+     "term": "Bird"
+    }
+   ],
+   "alias_terms": [
+    "Bird"
+   ]
+  },
+  "canaanite": {
+   "canonical_term": "Canaanite",
+   "aliases": [
+    {
+     "id": "canaanites",
+     "term": "Canaanites"
+    },
+    {
+     "id": "canaanites-the",
+     "term": "Canaanites, the"
+    }
+   ],
+   "alias_terms": [
+    "Canaanites",
+    "Canaanites, the"
+   ]
+  },
+  "midianite": {
+   "canonical_term": "Midianite",
+   "aliases": [
+    {
+     "id": "midianites",
+     "term": "Midianites"
+    }
+   ],
+   "alias_terms": [
+    "Midianites"
+   ]
+  },
+  "banquets": {
+   "canonical_term": "Banquets",
+   "aliases": [
+    {
+     "id": "banquet",
+     "term": "Banquet"
+    }
+   ],
+   "alias_terms": [
+    "Banquet"
+   ]
+  },
+  "trumpet": {
+   "canonical_term": "Trumpet",
+   "aliases": [
+    {
+     "id": "trumpets",
+     "term": "Trumpets"
+    }
+   ],
+   "alias_terms": [
+    "Trumpets"
+   ]
+  },
+  "type": {
+   "canonical_term": "Type",
+   "aliases": [
+    {
+     "id": "types",
+     "term": "Types"
+    }
+   ],
+   "alias_terms": [
+    "Types"
+   ]
+  },
+  "thorns": {
+   "canonical_term": "Thorns",
+   "aliases": [
+    {
+     "id": "thorn",
+     "term": "Thorn"
+    }
+   ],
+   "alias_terms": [
+    "Thorn"
+   ]
+  },
+  "tomb": {
+   "canonical_term": "Tomb",
+   "aliases": [
+    {
+     "id": "tombs",
+     "term": "Tombs"
+    }
+   ],
+   "alias_terms": [
+    "Tombs"
+   ]
+  },
+  "garden": {
+   "canonical_term": "Garden",
+   "aliases": [
+    {
+     "id": "gardens",
+     "term": "Gardens"
+    }
+   ],
+   "alias_terms": [
+    "Gardens"
+   ]
+  },
+  "booths": {
+   "canonical_term": "Booths",
+   "aliases": [
+    {
+     "id": "booth",
+     "term": "Booth"
+    }
+   ],
+   "alias_terms": [
+    "Booth"
+   ]
+  },
+  "lion": {
+   "canonical_term": "Lion",
+   "aliases": [
+    {
+     "id": "lions",
+     "term": "Lions"
+    }
+   ],
+   "alias_terms": [
+    "Lions"
+   ]
+  },
+  "balances": {
+   "canonical_term": "Balances",
+   "aliases": [
+    {
+     "id": "balance",
+     "term": "Balance"
+    }
+   ],
+   "alias_terms": [
+    "Balance"
+   ]
+  },
+  "phylactery": {
+   "canonical_term": "Phylactery",
+   "aliases": [
+    {
+     "id": "phylacteries",
+     "term": "Phylacteries"
+    }
+   ],
+   "alias_terms": [
+    "Phylacteries"
+   ]
+  },
+  "anthropomorphism": {
+   "canonical_term": "Anthropomorphism",
+   "aliases": [
+    {
+     "id": "anthropomorphisms",
+     "term": "Anthropomorphisms"
+    }
+   ],
+   "alias_terms": [
+    "Anthropomorphisms"
+   ]
+  },
+  "benediction": {
+   "canonical_term": "Benediction",
+   "aliases": [
+    {
+     "id": "benedictions",
+     "term": "Benedictions"
+    }
+   ],
+   "alias_terms": [
+    "Benedictions"
+   ]
+  },
+  "kenites": {
+   "canonical_term": "Kenites",
+   "aliases": [
+    {
+     "id": "kenite-the",
+     "term": "Kenite, The"
+    }
+   ],
+   "alias_terms": [
+    "Kenite, The"
+   ]
+  },
+  "publicans": {
+   "canonical_term": "Publicans",
+   "aliases": [
+    {
+     "id": "publican",
+     "term": "Publican"
+    }
+   ],
+   "alias_terms": [
+    "Publican"
+   ]
+  },
+  "libertines": {
+   "canonical_term": "Libertines",
+   "aliases": [
+    {
+     "id": "libertine",
+     "term": "Libertine"
+    }
+   ],
+   "alias_terms": [
+    "Libertine"
+   ]
+  },
+  "pharaohs-daughter": {
+   "canonical_term": "Pharaoh's Daughter",
+   "aliases": [
+    {
+     "id": "pharaohs-daughters",
+     "term": "Pharaoh's Daughters"
+    }
+   ],
+   "alias_terms": [
+    "Pharaoh's Daughters"
+   ]
+  },
+  "degrees-songs-of": {
+   "canonical_term": "Degrees, Songs of",
+   "aliases": [
+    {
+     "id": "degrees-song-of",
+     "term": "Degrees, Song of"
+    }
+   ],
+   "alias_terms": [
+    "Degrees, Song of"
+   ]
+  },
+  "water-of-jealousy": {
+   "canonical_term": "Water of jealousy",
+   "aliases": [
+    {
+     "id": "jealousy-waters-of",
+     "term": "Jealousy, Waters of"
+    }
+   ],
+   "alias_terms": [
+    "Jealousy, Waters of"
    ]
   }
  }

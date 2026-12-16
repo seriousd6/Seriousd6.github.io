@@ -123,6 +123,11 @@ const CHECKS = [
       if (!/John the Baptist/.test(s)) bad.push('John the Baptist is not named as a speaker: ' + s.slice(0, 200));
       if (/Memphis/.test(document.body.innerText)) bad.push('Memphis is listed as a place in John 3');
       return bad; })()` },
+  { name: 'Biblepedia, a merged article by its old address', url: '/biblepedia/prophet/', ready: `location.pathname === '/biblepedia/prophets/' && /Easton/.test(document.getElementById('bp-article-body')?.textContent || '')`,
+    test: `(() => { const bad = []; if (document.querySelector('.bp-article__title')?.textContent !== 'Prophets') bad.push('the title is ' + document.querySelector('.bp-article__title')?.textContent);
+      if (!/called and commissioned by God/.test(document.getElementById('bp-article-body').textContent)) bad.push('our own article is missing'); return bad; })()` },
+  { name: 'Biblepedia, a subject inside a larger article', url: '/biblepedia/?a=pentecost', ready: `!!document.querySelector('#bp-article-body details[open]')`,
+    test: `/Pentecost/.test(document.querySelector('#bp-article-body details[open]').textContent) ? [] : ['the Pentecost section did not open']` },
   { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (${MAP_READY})`, test: MAP_TEST },
 ];
 
