@@ -65,7 +65,7 @@ A person studying a passage does seven things. This is how the site serves each 
 | 3. Understand the words | Interlinear, word study, lexicons | **Weak.** The least trustworthy part of the site |
 | 4. Compare Scripture with Scripture | Cross-references, echoes, parallels | **Good** for links, uneven for explanation |
 | 5. Hear how the church has read it | Commentary, synthesis, Library | **Strong.** The site's best feature |
-| 6. Answer a question or follow a subject | Search, Answers, Studies, Biblepedia | **Weak for plain questions**, good for a single known word |
+| 6. Answer a question or follow a subject | Search, Answers, Studies, Biblepedia | Finds the right verses since Step 2; written answers come in Step 5 |
 | 7. Apply it, remember it, pass it on | Notes, memory, plans, export | **Useful**, but nothing leads the reader from 1–6 to here |
 
 Two gaps run through everything:
@@ -106,7 +106,7 @@ Interlinear, word studies, lexicons, grammar, original-language verse page, flas
   5. Grow the full word studies by importance: the words people search for and the key words of each book.
   6. Finish Phase 4b of [OL-DESK-PLAN.md](OL-DESK-PLAN.md): remove the retired workshop code.
 
-### B. Search and finding your way — Weak for questions, good for words
+### B. Search and finding your way — Weak for questions when evaluated; all six improvements built 2026-12-16
 Explore, the home page, menu, tour, first visit.
 
 - **Good:** "anxiety" and "Melchizedek" lead with the right verses; one misspelling is forgiven; results
@@ -137,6 +137,22 @@ Explore, the home page, menu, tour, first visit.
   4. Add commentary and the synthesis to search.
   5. Give newcomers a "Start here" with three doors: read a passage, ask a question, study a book.
   6. Show only the groups that found something. Add our own "page not found" page.
+- **Result (2026-12-16).** [tools/search-questions.json](../../tools/search-questions.json) holds the 100 questions.
+  `node tools/check-pages.mjs --search` scores the built site against them.
+
+  | | Before | After |
+  |---|---|---|
+  | A right answer in the first three results | 30 of 100 | 90 of 100 |
+  | Of these, the 40 questions never used for tuning | 9 of 40 | 34 of 40 |
+  | Questions that find nothing | 45 | 0 |
+
+  A right answer is a verse, topic, article or word on the list's own answers, which Claude chose; a topic page counts
+  only when a right verse stands beside it. The page check fails if the score drops below 86. What the score does
+  **not** say: these are the right verses, not a written answer. Written answers are Step 5.
+  Commentary search covers the site's own commentary and the summaries of the older commentators. The older
+  commentators' full text (296 MB) is not indexed.
+- **Still weak:** questions whose subject is not one word ("how do I know God's will for my life", "will we know each
+  other in heaven"). Step 5's answers are the cure.
 
 ### C. The reader — Useful, close to strong
 Reading, versions, Compare, Apocrypha, notes on the page, audio.
@@ -204,7 +220,8 @@ The Cloud of Witnesses, its synthesis, context, original-language and Christ not
   - Augustine appears twice on John 3:1, once without date or tradition. Augustine and Chrysostom each go by two names in the data.
   - "Reformed" is the label for most voices. Readers cannot filter by age or tradition.
   - New commentators are not yet in the synthesis (known; theology session, book by book).
-- **Improvements:** correct the label and merge the doubled names; a short "start with this" comment for each
+- **Done 2026-12-16 (theology):** the label corrected, the voices grouped by era, the doubled names merged.
+- **Improvements:** ~~correct the label and merge the doubled names~~; a short "start with this" comment for each
   passage; filters by era and tradition; continue the synthesis refresh; then add Fathers on the Old
   Testament. Content work belongs to the theology session.
 
@@ -389,7 +406,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 |---|---|---|---|
 | **0** | **Repairs** (the eight faults) | Readers are being misled now | All eight are gone on the live site and the box; the browser check guards them |
 | **1** | **A. Original languages** | Weakest at something every serious reader needs; D and G build on it | John 3:16 reads in Greek order with parsing in plain words; lexicon names are true |
-| **2** | **B. Search and finding your way** | Opens up everything already built | A target set from what the site can answer today is met; the 90-in-100 goal is measured after Step 5, when the answers exist |
+| **2** | **B. Search and finding your way** | Opens up everything already built. **Built 2026-12-16** | A target set from what the site can answer today is met; the 90-in-100 goal is measured after Step 5, when the answers exist |
 | **3** | **C. Reader, K. Library, O. Notes** | The pages used most, and one notes system serves both | See 3a–3d below |
 | **4** | **D. Passage Study and Desk** | Turns tools into a way of studying | A beginner can take John 3 from reading to a saved page in the notebook along one path; the Desk's linked panels tested |
 | **5** | **E. Answers** | Most visitors come with a question | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
