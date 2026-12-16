@@ -28,6 +28,12 @@ jobs:
       - name: Library format (v2 standard)
         run: python3 scripts/validate-library-format.py --all
 
+      # Reading paths point at the right chapters, and the search has the texts as they are now.
+      - name: Library reading paths and search index
+        run: |
+          python3 scripts/update-library-paths.py --check
+          python3 scripts/update-library-search-index.py --check
+
       - name: Topics registry (every live study is reachable)
         run: python3 scripts/validate-topics-registry.py
 

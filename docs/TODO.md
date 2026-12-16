@@ -50,6 +50,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 > the catalog; non-Christian scriptures go only to the NOMAD box for now; the reference
 > encyclopedias go both into the site's dictionary layer and onto the box.
 
+- [x] **Step 3c: subjects, reading paths and the damaged texts** *(2026-12-16)*. See the 3c row in
+  [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). After any
+  change to a text run `scripts/update-library-paths.py` and `scripts/update-library-search-index.py`.
+- [ ] **Works with no recorded edition** (about 170 in `data/library/index.json`) came from the first
+  importer, which dropped chapters from at least twelve works. Compare each with its source, and
+  record the edition as it is checked.
+- [ ] **Works we hold only in part** (`textType: selections`): the Westminster Directory and Form of
+  Government, Luther's German Mass, Lateran IV, Vatican I, the 1662 Ordinal, Francis of Assisi,
+  Jerusalem 1672, the Book of Common Prayer. Replace with whole texts where a free one exists.
 - [x] **Butler and the confessions replaced with complete texts** *(2026-12-13)*. `butler-analogy`
   held another book (Howells' *The Garroters*); now Butler's *Analogy* (Malcolm ed., 303 notes).
   Westminster Confession and Larger Catechism (1647, with proof texts), 1689, Belgic, Dort,

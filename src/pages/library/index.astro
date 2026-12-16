@@ -1,4 +1,7 @@
 ---
+// The page opens with a search box and the subjects (Step 3c, 2026-12-16): each subject is a
+// reading path of its own (/library/subjects/<id>/, data/library/paths.json). The four columns
+// are folded under "Browse all works"; assets/js/library-home.js opens them when the address asks.
 // Phase 4: the document list renders statically (default year-asc sort, real
 // links to the static /library/read/<id>/ pages) so the catalog is crawlable
 // and usable with JS disabled. lib-browser.js rebuilds the column on load —
@@ -6,41 +9,22 @@
 // with its interactive buttons.
 import fs from 'node:fs';
 import Base from '../../layouts/Base.astro';
+import { TRADITION as TRAD, year as yearStr } from '../../lib/library-labels.mjs';
 
 const index = JSON.parse(fs.readFileSync('./data/library/index.json', 'utf8'));
+const { subjects } = JSON.parse(fs.readFileSync('./data/library/paths.json', 'utf8'));
 const docs = [...index].sort((a, b) => (a.year || 0) - (b.year || 0));
-const TRAD = { ecumenical: 'Ecumenical', patristic: 'Patristic', reformed: 'Reformed',
-               lutheran: 'Lutheran', anglican: 'Anglican', baptist: 'Baptist',
-               catholic: 'Catholic', 'roman-catholic': 'Catholic', medieval: 'Medieval',
-               orthodox: 'Orthodox', congregationalist: 'Congregationalist', methodist: 'Methodist',
-               anabaptist: 'Anabaptist', jewish: 'Jewish', muslim: 'Muslim', classical: 'Classical',
-               skeptic: 'Sceptic', evangelical: 'Evangelical' };
 const TYPE = { creed: 'Creed', confession: 'Confession', catechism: 'Catechism',
                father: 'Church Father', council: 'Council', treatise: 'Treatise',
                history: 'History', apologetics: 'Apologetics', devotional: 'Devotional',
                sermon: 'Sermons', encyclical: 'Encyclical', liturgy: 'Liturgy',
                commentary: 'Commentary', philosophy: 'Philosophy', apocrypha: 'Apocrypha',
                canons: 'Canons', reference: 'Reference' };
-const yearStr = (y) => !y ? '' : (y < 500 ? `c. ${y} AD` : String(y));
-
-// "Start here": a short path for a new reader — readable, complete works across the traditions,
-// each with a reason and its reading level (index.json readingLevel, from
-// scripts/update-library-reading-levels.py). Edit the list here.
-const START = [
-  ['augustine-confessions', 'A life turned to God, told as a prayer.'],
-  ['pilgrims-progress', 'The Christian life as a journey, in plain and vivid English.'],
-  ['westminster-shorter-catechism', 'The faith in 107 short questions and answers.'],
-  ['heidelberg-catechism', 'Teaching built on one question: what is your only comfort?'],
-  ['athanasius-on-incarnation', 'Why God became man — the classic short treatise.'],
-  ['brother-lawrence-practice', 'Practising the presence of God in ordinary work.'],
-  ['eusebius-church-history', 'The first history of the Church, from the apostles to Constantine.'],
-  ['chesterton-orthodoxy', 'A lively modern case for the faith.'],
-].map(([id, why]) => ({ entry: index.find(e => e.id === id), why })).filter(s => s.entry);
 ---
 
-<Base entry="lib-browser" title={"Library — Kingdom Bible Study"} description={"Christian library — browse creeds, confessions, catechisms, and church fathers with filtering and an inline reader."} bodyAttrs={{"class":"lb-browser-page"}}>
+<Base entry="lib-browser" title={"Library — Kingdom Bible Study"} description={"A free Christian library: choose a subject such as prayer, suffering or who Jesus is, and follow a short reading path, or browse every work."} bodyAttrs={{"class":"lb-browser-page"}}>
 <Fragment slot="head-end">
-<link rel="stylesheet" href="../assets/css/library.css"><link rel="stylesheet" href="../assets/css/lib-browser.css">
+<link rel="stylesheet" href="../assets/css/library.css"><link rel="stylesheet" href="../assets/css/lib-browser.css"><link rel="stylesheet" href="../assets/css/library-home.css">
 </Fragment>
 <main>
     <div class="container lb-page">
@@ -48,25 +32,29 @@ const START = [
       <div class="lb-header">
         <div class="lb-header-row">
           <h1 class="lb-title">Library</h1>
-          <a class="lb-history-link" href="progress/">Reading History</a>
+          <a class="lb-history-link" href="progress/">Reading history</a>
         </div>
-        <p class="lb-sub">Creeds · Confessions · Catechisms · Church Fathers</p>
+        <p class="lh-sub">{index.length} Christian books, sermons, creeds and confessions, free to read here. Choose a subject, and we suggest where to start.</p>
       </div>
 
-      <details class="lb-start" open>
-        <summary class="lb-start__title">Start here</summary>
-        <p class="lb-start__intro">New to these books? Eight complete works to begin with — each readable without background.</p>
-        <ol class="lb-start__list">
-          {START.map(({ entry, why }) => (
-            <li class="lb-start__item">
-              <a href={`/library/read/${entry.id}/`}>{entry.title}</a>
-              <span class="lb-start__meta">{[entry.author, yearStr(entry.year)].filter(Boolean).join(' · ')}{entry.readingLevel && <span class="lb-start__level"> · {entry.readingLevel}</span>}</span>
-              <span class="lb-start__why">{why}</span>
-            </li>
-          ))}
-        </ol>
-      </details>
+      <form class="lh-search" role="search" action="/library/" method="get">
+        <label for="lh-q">Find a book, a writer or a subject</label>
+        <input id="lh-q" name="q" type="search" autocomplete="off" placeholder="For example: prayer, or Bunyan">
+      </form>
+      <div class="lh-found" id="lh-found"></div>
 
+      <h2 class="lh-h">Start with a subject</h2>
+      <ul class="lh-subjects">
+        {subjects.map(s => (
+          <li><a class="lh-subject" href={`/library/subjects/${s.id}/`} data-title={s.title} data-intro={s.intro} data-words={s.words.join(' ')}>
+            <span class="lh-subject__t">{s.title}</span>
+            <span class="lh-subject__i">{s.intro}</span>
+          </a></li>
+        ))}
+      </ul>
+
+      <details class="lh-browse" id="browse">
+      <summary>Browse all {index.length} works <span class="lh-browse__hint">by author, tradition, time and kind</span></summary>
       <div class="lb-layout" id="lb-container">
 
         <!-- Column 1: Filter panel (tradition / era / type — collapsible) -->
@@ -124,6 +112,7 @@ const START = [
         </div>
 
       </div><!-- /.lb-layout -->
+      </details>
 
     </div><!-- /.container -->
   </main>

@@ -1,0 +1,1066 @@
+{
+ "_comment": "Reading paths for the Library's opening page. Each path runs from the easiest reading to the hardest. `section` is the 0-based section of the work (as in /library/read/<id>/?section=N). scripts/update-library-paths.py checks every link and fills `minutes`.",
+ "subjects": [
+  {
+   "id": "new",
+   "title": "New to the faith",
+   "intro": "What Christians believe, and where to begin.",
+   "words": [
+    "beginner",
+    "begin",
+    "start",
+    "basics",
+    "creed",
+    "christianity",
+    "believe",
+    "gospel",
+    "introduction"
+   ],
+   "works": [
+    {
+     "id": "apostles-creed",
+     "why": "The whole faith in about a hundred words. Christians have said it together for well over a thousand years.",
+     "minutes": 1
+    },
+    {
+     "id": "luther-small-catechism",
+     "why": "The commandments, the creed and the Lord's Prayer explained for a family at home, in plain modern English.",
+     "minutes": 12
+    },
+    {
+     "id": "heidelberg-catechism",
+     "section": 0,
+     "part": "Question 1: your only comfort",
+     "why": "Teaching built on one question: what is your only comfort in life and in death?",
+     "heading": "Q1. What is your only comfort in life and in death?",
+     "minutes": 1
+    },
+    {
+     "id": "pilgrims-progress",
+     "section": 1,
+     "part": "The first stage",
+     "why": "The Christian life told as a journey, in vivid and simple English.",
+     "heading": "Part I, The First Stage",
+     "minutes": 25
+    },
+    {
+     "id": "westminster-shorter-catechism",
+     "why": "The faith in 107 short questions and answers, made to be learned by heart.",
+     "minutes": 22
+    },
+    {
+     "id": "augustine-confessions",
+     "section": 7,
+     "part": "Book VIII: the garden",
+     "why": "The hour in which Augustine, after years of running, was turned to God.",
+     "heading": "Book VIII — The Conversion in the Garden",
+     "minutes": 39
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "title": "Who Jesus is",
+   "intro": "True God and true man, and why both matter.",
+   "words": [
+    "christ",
+    "son",
+    "god",
+    "incarnation",
+    "deity",
+    "divine",
+    "messiah",
+    "lord",
+    "trinity"
+   ],
+   "works": [
+    {
+     "id": "nicene-creed",
+     "why": "What the Church confessed about the Son of God in the fourth century, and still does.",
+     "minutes": 1
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 31,
+     "part": "The deity of Christ, by B. B. Warfield",
+     "why": "A short, clear answer to the question whether Jesus is really God.",
+     "heading": "Vol. II, ch. X. The Deity of Christ (Benjamin B. Warfield)",
+     "minutes": 11
+    },
+    {
+     "id": "ryle-holiness",
+     "section": 20,
+     "part": "Christ is all",
+     "why": "A warm sermon on what Christ is to the person who trusts him.",
+     "heading": "Christ Is All",
+     "minutes": 36
+    },
+    {
+     "id": "leo-tome",
+     "why": "The letter that helped the Council of Chalcedon say how Christ is God and man in one person.",
+     "minutes": 18
+    },
+    {
+     "id": "athanasius-on-incarnation",
+     "why": "Why God became man. The classic short book on the subject.",
+     "minutes": 133
+    },
+    {
+     "id": "edersheim-life-times-jesus",
+     "why": "A long and detailed life of Jesus by a Jewish Christian scholar who knew the world he lived in.",
+     "minutes": 2657
+    }
+   ]
+  },
+  {
+   "id": "saved",
+   "title": "How a person is saved",
+   "intro": "Grace, faith, the cross, and being right with God.",
+   "words": [
+    "salvation",
+    "grace",
+    "faith",
+    "justification",
+    "cross",
+    "atonement",
+    "born",
+    "again",
+    "gospel",
+    "forgiveness",
+    "repent",
+    "repentance"
+   ],
+   "works": [
+    {
+     "id": "spurgeon-all-of-grace",
+     "why": "Written for a reader who wants to be saved today. Short chapters and plain words.",
+     "minutes": 150
+    },
+    {
+     "id": "wesley-sermons",
+     "section": 0,
+     "part": "Salvation by faith",
+     "why": "Preached at Oxford in June 1738, less than three weeks after his heart was \"strangely warmed\".",
+     "heading": "Sermon 1 — Salvation by Faith",
+     "minutes": 18
+    },
+    {
+     "id": "luther-freedom-christian",
+     "why": "How faith alone makes a person free, and why that freedom serves others.",
+     "minutes": 64
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 50,
+     "part": "Justification by faith, by H. C. G. Moule",
+     "why": "What it means to be counted righteous, explained step by step.",
+     "heading": "Vol. III, ch. XI. Justification by Faith (H. C. G. Moule)",
+     "minutes": 19
+    },
+    {
+     "id": "anselm-cur-deus-homo",
+     "why": "Why only the God-man could make satisfaction for sin, worked out as a conversation.",
+     "minutes": 145
+    },
+    {
+     "id": "calvin-institutes-vol1",
+     "section": 52,
+     "part": "Justification by faith",
+     "why": "The fullest Reformation treatment, with answers to the objections.",
+     "heading": "Chapter XI. Justification By Faith. The Name And Thing Defined.",
+     "minutes": 52
+    }
+   ]
+  },
+  {
+   "id": "prayer",
+   "title": "Prayer",
+   "intro": "How to begin, how to keep on, and what prayer is.",
+   "words": [
+    "pray",
+    "praying",
+    "intercession",
+    "lord's",
+    "lords",
+    "petition",
+    "devotion",
+    "quiet"
+   ],
+   "works": [
+    {
+     "id": "westminster-shorter-catechism",
+     "section": 97,
+     "part": "Question 98: what is prayer?",
+     "why": "One sentence that says what prayer is. The questions after it go through the Lord's Prayer.",
+     "heading": "Q98. What is prayer?",
+     "minutes": 1
+    },
+    {
+     "id": "hudson-taylor-retrospect",
+     "section": 0,
+     "part": "The power of prayer",
+     "why": "A missionary remembers how his mother's prayers were answered while she was still on her knees.",
+     "heading": "Chapter I — The Power of Prayer",
+     "minutes": 8
+    },
+    {
+     "id": "murray-lord-teach-us-to-pray",
+     "why": "A short booklet for anyone who says, \"I do not know how to pray.\"",
+     "minutes": 34
+    },
+    {
+     "id": "brother-lawrence-practice",
+     "section": 1,
+     "part": "The conversations",
+     "why": "A monastery cook on talking with God in the middle of ordinary work.",
+     "heading": "The Conversations",
+     "minutes": 17
+    },
+    {
+     "id": "luther-large-catechism",
+     "section": 7,
+     "part": "On the Lord's Prayer",
+     "why": "Why we may pray boldly, and what each request asks for.",
+     "heading": "Part III — The Lord's Prayer",
+     "minutes": 37
+    },
+    {
+     "id": "calvin-institutes-vol2",
+     "section": 6,
+     "part": "On prayer",
+     "why": "The great Reformation chapter on prayer: why we need it and the rules for it.",
+     "heading": "CHAPTER XX. ON PRAYER, THE PRINCIPAL EXERCISE OF FAITH, AND THE MEDIUM OF OUR DAILY RECEPTION OF DIVINE BLESSINGS.",
+     "minutes": 133
+    },
+    {
+     "id": "cassian-conferences",
+     "section": 9,
+     "part": "On prayer, with Abbot Isaac",
+     "why": "What the monks of the Egyptian desert learned about prayer without ceasing.",
+     "heading": "Conference IX — On Prayer (Abbot Isaac)",
+     "minutes": 52
+    }
+   ]
+  },
+  {
+   "id": "suffering",
+   "title": "Suffering and comfort",
+   "intro": "For a hard season, or for someone going through one.",
+   "words": [
+    "suffer",
+    "pain",
+    "grief",
+    "sorrow",
+    "comfort",
+    "illness",
+    "sickness",
+    "trial",
+    "trouble",
+    "loss",
+    "depression",
+    "evil",
+    "providence",
+    "why"
+   ],
+   "works": [
+    {
+     "id": "heidelberg-catechism",
+     "section": 0,
+     "part": "Question 1: your only comfort",
+     "why": "The answer many have held on to in their last illness.",
+     "heading": "Q1. What is your only comfort in life and in death?",
+     "minutes": 1
+    },
+    {
+     "id": "brother-lawrence-practice",
+     "section": 3,
+     "part": "Letters 9–15",
+     "why": "From the eleventh letter on, he writes to a friend in pain, as a man who was often in pain himself.",
+     "heading": "Letters 9–15",
+     "minutes": 11
+    },
+    {
+     "id": "ryle-holiness",
+     "section": 12,
+     "part": "The ruler of the waves",
+     "why": "A sermon on the storm at sea: believers do meet storms, and Christ is in the boat.",
+     "heading": "The Ruler of the Waves",
+     "minutes": 41
+    },
+    {
+     "id": "hudson-taylor-retrospect",
+     "section": 16,
+     "part": "God a refuge for us",
+     "why": "Danger and loss in China, and how he was kept through them.",
+     "heading": "Chapter XVII — God a Refuge for Us",
+     "minutes": 7
+    },
+    {
+     "id": "calvin-institutes-vol1",
+     "section": 49,
+     "part": "Bearing the cross",
+     "why": "Says plainly what trouble is for, and why it is no sign that God has left us.",
+     "heading": "Chapter VIII. Bearing The Cross, Which Is A Branch Of Self-Denial.",
+     "minutes": 19
+    },
+    {
+     "id": "boethius-consolation",
+     "why": "Written in prison by a man waiting to be executed. It asks why the wicked do well. It argues from reason and never names Christ.",
+     "minutes": 184
+    }
+   ]
+  },
+  {
+   "id": "holiness",
+   "title": "Holiness and fighting sin",
+   "intro": "Growing in a holy life by the grace of God.",
+   "words": [
+    "sin",
+    "temptation",
+    "sanctification",
+    "holy",
+    "humility",
+    "pride",
+    "lust",
+    "godliness",
+    "growth",
+    "obedience",
+    "repentance"
+   ],
+   "works": [
+    {
+     "id": "murray-humility",
+     "why": "Twelve short chapters on the root of every other grace.",
+     "minutes": 83
+    },
+    {
+     "id": "ryle-holiness",
+     "section": 2,
+     "part": "Sanctification",
+     "why": "What holiness is, what it is not, and why it matters.",
+     "heading": "Sanctification",
+     "minutes": 38
+    },
+    {
+     "id": "owen-mortification",
+     "why": "\"Be killing sin, or it will be killing you.\" The best-known Puritan book on the subject.",
+     "minutes": 181
+    },
+    {
+     "id": "imitation-of-christ",
+     "section": 0,
+     "part": "Book I",
+     "why": "Short sayings on turning from the world to Christ. Few Christian books have been read more.",
+     "heading": "Book I — Admonitions Profitable for the Spiritual Life",
+     "minutes": 54
+    },
+    {
+     "id": "william-law-serious-call",
+     "why": "A challenge to live as we pray. It deeply moved John Wesley and Samuel Johnson.",
+     "minutes": 548
+    },
+    {
+     "id": "taylor-holy-living",
+     "why": "Practical rules for time, speech, work and contentment, with prayers for each.",
+     "minutes": 515
+    }
+   ]
+  },
+  {
+   "id": "assurance",
+   "title": "Being sure of your salvation",
+   "intro": "Doubts about yourself, and how God answers them.",
+   "words": [
+    "assurance",
+    "doubt",
+    "sure",
+    "eternal",
+    "security",
+    "perseverance",
+    "faith",
+    "fear"
+   ],
+   "works": [
+    {
+     "id": "spurgeon-all-of-grace",
+     "why": "For the person who fears that his faith is too weak.",
+     "minutes": 150
+    },
+    {
+     "id": "westminster-confession",
+     "section": 17,
+     "part": "Chapter XVIII: assurance",
+     "why": "Four short paragraphs: assurance can be had, and it can be shaken.",
+     "heading": "Chapter XVIII — Of the Assurance of Grace and Salvation",
+     "minutes": 3
+    },
+    {
+     "id": "ryle-holiness",
+     "section": 7,
+     "part": "Assurance",
+     "why": "Why a Christian may be sure, and why some true Christians are not.",
+     "heading": "Assurance",
+     "minutes": 47
+    },
+    {
+     "id": "bunyan-grace-abounding",
+     "why": "John Bunyan's own long fight with doubt and despair, and how it ended.",
+     "minutes": 259
+    },
+    {
+     "id": "edwards-religious-affections",
+     "section": 15,
+     "part": "Part III: the true signs",
+     "why": "How to tell true religion of the heart from mere excitement. Twelve signs follow, one by one.",
+     "heading": "Part III: The signs of truly gracious and holy affections",
+     "minutes": 8
+    }
+   ]
+  },
+  {
+   "id": "bible",
+   "title": "The Bible",
+   "intro": "Why Christians trust it, and how to read it.",
+   "words": [
+    "scripture",
+    "scriptures",
+    "word",
+    "inspiration",
+    "inerrancy",
+    "interpretation",
+    "read",
+    "study",
+    "canon",
+    "authority"
+   ],
+   "works": [
+    {
+     "id": "westminster-confession",
+     "section": 0,
+     "part": "Chapter I: the holy scripture",
+     "why": "Ten paragraphs that still set out the subject better than most books.",
+     "heading": "Chapter I — Of the Holy Scripture",
+     "minutes": 6
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 84,
+     "part": "The Scriptures, by A. C. Dixon",
+     "why": "A short and simple case for the Bible as the word of God.",
+     "heading": "Vol. IV, ch. XIX. The Scriptures (A. C. Dixon)",
+     "minutes": 13
+    },
+    {
+     "id": "machen-christianity-liberalism",
+     "section": 3,
+     "part": "The Bible",
+     "why": "What is lost when the Bible is treated as only a record of religious feeling.",
+     "heading": "Chapter 4 — The Bible",
+     "minutes": 14
+    },
+    {
+     "id": "calvin-institutes-vol1",
+     "section": 11,
+     "part": "The testimony of the Spirit",
+     "why": "Why we are sure that scripture is from God: the Spirit who gave it bears witness to it.",
+     "heading": "Chapter VII. The Testimony Of The Spirit Necessary To Confirm The Scripture, In Order To The Complete Establishment Of Its Authority. The Suspension Of Its Authority On The Judgment Of The Church, An Impious Fiction.",
+     "minutes": 12
+    },
+    {
+     "id": "augustine-on-christian-doctrine",
+     "section": 2,
+     "part": "Book II",
+     "why": "How to study scripture: languages, history, and the fear of God. One of the first handbooks of its kind.",
+     "heading": "Book II",
+     "minutes": 79
+    },
+    {
+     "id": "origen-de-principiis",
+     "section": 4,
+     "part": "Book IV: how scripture is to be read",
+     "why": "The earliest full discussion of how to interpret the Bible. Read it with care: the Church later rejected some of Origen's teaching.",
+     "heading": "Book IV.",
+     "minutes": 125
+    }
+   ]
+  },
+  {
+   "id": "god",
+   "title": "God and the Trinity",
+   "intro": "One God, Father, Son and Holy Spirit.",
+   "words": [
+    "trinity",
+    "father",
+    "spirit",
+    "holy",
+    "ghost",
+    "attributes",
+    "sovereignty",
+    "theology"
+   ],
+   "works": [
+    {
+     "id": "westminster-confession",
+     "section": 1,
+     "part": "Chapter II: God and the Trinity",
+     "why": "Who God is, in three paragraphs.",
+     "heading": "Chapter II — Of God, and of the Holy Trinity",
+     "minutes": 3
+    },
+    {
+     "id": "athanasian-creed",
+     "why": "The most exact of the old creeds on the Trinity, made to be said aloud.",
+     "minutes": 2
+    },
+    {
+     "id": "watson-body-of-divinity",
+     "section": 2,
+     "part": "God and his creation",
+     "why": "A Puritan pastor on God's wisdom, power, holiness and mercy, with a picture in every paragraph.",
+     "heading": "God and his creation",
+     "minutes": 196
+    },
+    {
+     "id": "basil-on-holy-spirit",
+     "why": "Why the Holy Spirit is worshipped together with the Father and the Son.",
+     "minutes": 154
+    },
+    {
+     "id": "gregory-theological-orations",
+     "section": 2,
+     "part": "Third oration: on the Son",
+     "why": "Preached in a city where most churches denied that the Son is God.",
+     "heading": "The Third Theological Oration. On the Son",
+     "minutes": 32
+    },
+    {
+     "id": "augustine-on-trinity",
+     "why": "Fifteen books, and the deepest of them all. For a patient reader.",
+     "minutes": 812
+    }
+   ]
+  },
+  {
+   "id": "sacraments",
+   "title": "Baptism and the Lord's Supper",
+   "intro": "What they are, and where Christians have differed.",
+   "words": [
+    "baptism",
+    "baptised",
+    "eucharist",
+    "communion",
+    "supper",
+    "mass",
+    "sacrament",
+    "ordinance",
+    "bread",
+    "wine"
+   ],
+   "works": [
+    {
+     "id": "didache",
+     "section": 6,
+     "part": "On baptism",
+     "why": "How Christians baptised around the year 100.",
+     "heading": "Chapter 7",
+     "minutes": 1
+    },
+    {
+     "id": "justin-first-apology",
+     "section": 5,
+     "part": "How Christians worship",
+     "why": "A description of a baptism and a Sunday communion service in about 155, near the end of this part.",
+     "heading": "Chapters 59–68 — Baptism, the eucharist and Sunday worship",
+     "minutes": 19
+    },
+    {
+     "id": "luther-large-catechism",
+     "section": 9,
+     "part": "The sacrament of the altar",
+     "why": "What the Supper gives, and who should come. Luther held that Christ's body is truly present.",
+     "heading": "Part V — The Sacrament of the Altar",
+     "minutes": 24
+    },
+    {
+     "id": "cyril-catechetical-lectures",
+     "section": 22,
+     "part": "The body and blood of Christ",
+     "why": "Cyril tells the newly baptised in Jerusalem, about 350, to receive the bread and wine as the body and blood of Christ.",
+     "heading": "Lecture XXII — On the mysteries IV: the body and blood of Christ",
+     "minutes": 5
+    },
+    {
+     "id": "zwingli-true-false-religion",
+     "section": 5,
+     "part": "The Eucharist",
+     "why": "The memorial view: the bread and wine are signs, and the Supper is a thankful remembrance.",
+     "heading": "XVIII: The Eucharist",
+     "minutes": 163
+    },
+    {
+     "id": "calvin-institutes-vol2",
+     "section": 26,
+     "part": "The Lord's Supper",
+     "why": "The Reformed view: Christ truly feeds us, by the Spirit and through faith.",
+     "heading": "CHAPTER XVII. THE LORD’S SUPPER AND ITS ADVANTAGES.",
+     "minutes": 163
+    },
+    {
+     "id": "westminster-confession",
+     "section": 27,
+     "part": "Chapter XXVIII: baptism",
+     "why": "The Reformed view of baptism: the children of believers are to be baptised too.",
+     "heading": "Chapter XXVIII — Of Baptism",
+     "minutes": 2
+    },
+    {
+     "id": "london-baptist-confession",
+     "section": 28,
+     "part": "Chapter 29: baptism",
+     "why": "The Baptist view: baptism is for those who profess faith.",
+     "heading": "Chapter 29 — Of Baptism",
+     "minutes": 1
+    },
+    {
+     "id": "trent-council",
+     "section": 13,
+     "part": "Session XIII: the eucharist",
+     "why": "The Roman Catholic view, in the council's own words.",
+     "heading": "Session XIII — The eucharist",
+     "minutes": 24
+    }
+   ],
+   "note": "Christians have disagreed about these, so this path lets each side speak for itself."
+  },
+  {
+   "id": "doubts",
+   "title": "Reasons to believe",
+   "intro": "For the doubter, and for answering one.",
+   "words": [
+    "apologetics",
+    "atheism",
+    "atheist",
+    "evidence",
+    "proof",
+    "reason",
+    "science",
+    "resurrection",
+    "miracles",
+    "skeptic",
+    "doubt"
+   ],
+   "works": [
+    {
+     "id": "epistle-to-diognetus",
+     "why": "A letter from the second century to a curious outsider. Its picture of Christians living in the world is famous.",
+     "minutes": 18
+    },
+    {
+     "id": "chesterton-orthodoxy",
+     "why": "How a man went looking for his own philosophy and found that it was Christianity.",
+     "minutes": 277
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 35,
+     "part": "The bodily resurrection, by R. A. Torrey",
+     "why": "The evidence that Jesus rose, and what follows from it.",
+     "heading": "Vol. II, ch. XIV. The Certainty and Importance of the Bodily Resurrection of Jesus Christ from the Dead (R. A. Torrey)",
+     "minutes": 38
+    },
+    {
+     "id": "machen-christianity-liberalism",
+     "why": "Why a Christianity without miracles is a different religion.",
+     "minutes": 244
+    },
+    {
+     "id": "pascal-pensees",
+     "why": "Notes for a book that he never finished, by one of the great mathematicians. It can be read a page at a time.",
+     "minutes": 438
+    },
+    {
+     "id": "butler-analogy",
+     "why": "A slow and careful case that the difficulties in the Bible are no greater than those in nature itself.",
+     "minutes": 424
+    }
+   ]
+  },
+  {
+   "id": "islam",
+   "title": "Answering Islam",
+   "intro": "How Christians have answered Muslim questions.",
+   "words": [
+    "islam",
+    "muslim",
+    "muslims",
+    "quran",
+    "koran",
+    "muhammad",
+    "mohammed",
+    "caliph"
+   ],
+   "works": [
+    {
+     "id": "timothy-apology-al-mahdi",
+     "section": 0,
+     "part": "The first day",
+     "why": "A patriarch answers the questions of the caliph himself, face to face, in about 781.",
+     "heading": "The First Day",
+     "minutes": 80
+    },
+    {
+     "id": "zwemer-raymund-lull",
+     "why": "The short life of a man who loved Muslims, reasoned with them and, by tradition, died for it.",
+     "minutes": 104
+    },
+    {
+     "id": "muir-coran-testimony",
+     "section": 5,
+     "part": "Passages on the scriptures",
+     "why": "What the Qur'an itself says about the Torah and the Gospel.",
+     "heading": "Part II, Section First. Passages from Suras Revealed at Mecca",
+     "minutes": 42
+    },
+    {
+     "id": "pfander-mizan-ul-haqq",
+     "why": "A full answer to the charge that the Bible has been changed, written for Muslim readers.",
+     "minutes": 264
+    },
+    {
+     "id": "al-kindy-apology",
+     "section": 2,
+     "part": "The apology",
+     "why": "An early and outspoken defence of the faith, by tradition written at the caliph's court. Its date and author are disputed.",
+     "heading": "The Apology of al-Kindy (abridged by Muir)",
+     "minutes": 98
+    },
+    {
+     "id": "macdonald-muslim-theology",
+     "why": "What Muslims have taught, and how it grew. Read this to be fair to the other side.",
+     "minutes": 461
+    }
+   ]
+  },
+  {
+   "id": "early-church",
+   "title": "The early Church",
+   "intro": "From the apostles to Constantine.",
+   "words": [
+    "history",
+    "fathers",
+    "apostolic",
+    "ancient",
+    "rome",
+    "constantine",
+    "church"
+   ],
+   "works": [
+    {
+     "id": "didache",
+     "why": "A short handbook for the first congregations, perhaps from about 100.",
+     "minutes": 14
+    },
+    {
+     "id": "ignatius-romans",
+     "why": "A bishop on his way to the lions asks his friends not to save him.",
+     "minutes": 16
+    },
+    {
+     "id": "martyrdom-of-polycarp",
+     "why": "The death of a man who had known the apostle John: \"Eighty-six years have I served him.\"",
+     "minutes": 17
+    },
+    {
+     "id": "justin-first-apology",
+     "why": "A philosopher explains to the emperor what Christians really believe and do.",
+     "minutes": 91
+    },
+    {
+     "id": "eusebius-church-history",
+     "section": 1,
+     "part": "Book II: the apostles",
+     "why": "The first history of the Church. It saved many documents that would otherwise be lost.",
+     "heading": "Book II",
+     "minutes": 54
+    },
+    {
+     "id": "schaff-history-vol2",
+     "why": "The story told by a modern historian, clear and complete, from 100 to 325.",
+     "minutes": 1128
+    }
+   ]
+  },
+  {
+   "id": "martyrs",
+   "title": "Martyrs and persecution",
+   "intro": "Those who would not deny Christ.",
+   "words": [
+    "martyr",
+    "martyrdom",
+    "persecution",
+    "persecuted",
+    "courage",
+    "death"
+   ],
+   "works": [
+    {
+     "id": "martyrdom-of-polycarp",
+     "why": "The oldest account of a martyr's death outside the New Testament.",
+     "minutes": 17
+    },
+    {
+     "id": "fox-book-of-martyrs",
+     "section": 2,
+     "part": "The ten first persecutions",
+     "why": "The martyrs of the Roman Empire, from the book that stood beside the Bible in English homes. Some of the early stories are legend.",
+     "heading": "THE TEN PRIMITIVE PERSECUTIONS.",
+     "minutes": 55
+    },
+    {
+     "id": "lactantius-deaths-of-persecutors",
+     "why": "What became of the emperors who tried to destroy the Church, by a man who lived through it.",
+     "minutes": 80
+    },
+    {
+     "id": "tertullian-apology",
+     "why": "The case for the Christians, written to Roman governors who would not hear them.",
+     "minutes": 152
+    },
+    {
+     "id": "elishe-history-vartan",
+     "why": "A whole people, the Armenians, fight for their faith against Persia in 451.",
+     "minutes": 165
+    }
+   ]
+  },
+  {
+   "id": "missions",
+   "title": "Missions",
+   "intro": "Taking the gospel to all nations.",
+   "words": [
+    "mission",
+    "missionary",
+    "evangelism",
+    "evangelize",
+    "nations",
+    "world",
+    "china",
+    "africa",
+    "india"
+   ],
+   "works": [
+    {
+     "id": "carey-enquiry",
+     "why": "The small book that helped to start the modern missionary movement.",
+     "minutes": 65
+    },
+    {
+     "id": "hudson-taylor-retrospect",
+     "why": "How the China Inland Mission began, told by its founder.",
+     "minutes": 156
+    },
+    {
+     "id": "brainerd-journal",
+     "why": "A young man's work among Native Americans. His journal sent many others out.",
+     "minutes": 482
+    },
+    {
+     "id": "crowther-niger-journal",
+     "why": "Up the river Niger with the freed slave who became the first African Anglican bishop.",
+     "minutes": 155
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 56,
+     "part": "Foreign missions, by Robert E. Speer",
+     "why": "Why missions are not an extra but what the Church is for.",
+     "heading": "Vol. III, ch. XVII. Foreign Missions, or World-Wide Evangelism (Robert E. Speer)",
+     "minutes": 33
+    },
+    {
+     "id": "stewart-nestorian-missionary-enterprise",
+     "why": "The forgotten story: the Church of the East carried the gospel to China by the year 635.",
+     "minutes": 360
+    }
+   ]
+  },
+  {
+   "id": "justice",
+   "title": "Slavery and justice",
+   "intro": "Christians who spoke for the oppressed.",
+   "words": [
+    "slavery",
+    "slave",
+    "justice",
+    "race",
+    "poor",
+    "oppression",
+    "rights",
+    "work",
+    "workers",
+    "labour",
+    "abolition"
+   ],
+   "works": [
+    {
+     "id": "richard-allen-life",
+     "section": 8,
+     "part": "An address to those who keep slaves",
+     "why": "A short and searching appeal by a man who had been a slave.",
+     "heading": "An Address to Those Who Keep Slaves, and Approve the Practice",
+     "minutes": 4
+    },
+    {
+     "id": "douglass-narrative",
+     "why": "His own escape from slavery. The appendix tells the religion of Christ apart from that of the slaveholder.",
+     "minutes": 175
+    },
+    {
+     "id": "equiano-narrative",
+     "why": "He tells how he was stolen from Africa as a boy, became a Christian, and spoke out against the slave trade.",
+     "minutes": 343
+    },
+    {
+     "id": "woolman-journal",
+     "why": "A quiet Quaker tailor who went from house to house asking friends to free their slaves.",
+     "minutes": 266
+    },
+    {
+     "id": "las-casas-brief-report",
+     "why": "A priest tells the Spanish crown what was being done to the people of the Americas.",
+     "minutes": 149
+    },
+    {
+     "id": "rerum-novarum",
+     "why": "On fair wages and the dignity of work. The letter of Pope Leo XIII that shaped later Catholic teaching.",
+     "minutes": 61
+    }
+   ]
+  },
+  {
+   "id": "last-things",
+   "title": "Death, judgment and the life to come",
+   "intro": "What Christians hope for.",
+   "words": [
+    "heaven",
+    "hell",
+    "death",
+    "dying",
+    "judgment",
+    "resurrection",
+    "end",
+    "times",
+    "return",
+    "coming",
+    "eternity",
+    "afterlife"
+   ],
+   "works": [
+    {
+     "id": "westminster-confession",
+     "section": 31,
+     "part": "Chapter XXXII: after death",
+     "why": "What happens when a believer dies, and what happens when an unbeliever does.",
+     "heading": "Chapter XXXII — Of the State of Men after Death, and of the Resurrection of the Dead",
+     "minutes": 1
+    },
+    {
+     "id": "pilgrims-progress",
+     "section": 10,
+     "part": "The tenth stage",
+     "why": "The pilgrims cross the river and are welcomed into the city.",
+     "heading": "Part I, The Tenth Stage",
+     "minutes": 22
+    },
+    {
+     "id": "edwards-sinners",
+     "why": "A severe sermon on God's judgment, ending with a call to come to Christ while there is time.",
+     "minutes": 33
+    },
+    {
+     "id": "watson-body-of-divinity",
+     "section": 6,
+     "part": "Death and the last day",
+     "why": "A pastor prepares his people to die well.",
+     "heading": "Death and the last day",
+     "minutes": 59
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 87,
+     "part": "The coming of Christ, by Charles R. Erdman",
+     "why": "The hope of his return, with the points on which Christians differ.",
+     "heading": "Vol. IV, ch. XXII. The Coming of Christ (Charles R. Erdman)",
+     "minutes": 18
+    },
+    {
+     "id": "augustine-city-of-god",
+     "section": 19,
+     "part": "Book XX: the last judgment",
+     "why": "The last judgment, taken passage by passage through scripture. Books XXI and XXII go on to hell and heaven.",
+     "heading": "Book XX",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "leaders",
+   "title": "Leading and teaching a church",
+   "intro": "For pastors, elders and anyone who teaches.",
+   "words": [
+    "pastor",
+    "preacher",
+    "preaching",
+    "elder",
+    "teacher",
+    "teaching",
+    "ministry",
+    "minister",
+    "leadership",
+    "sermon"
+   ],
+   "works": [
+    {
+     "id": "baxter-reformed-pastor",
+     "section": 2,
+     "part": "The oversight of ourselves",
+     "why": "\"Take heed to yourselves\": the pastor's own soul comes first.",
+     "heading": "THE OVERSIGHT OF OURSELVES",
+     "minutes": 33
+    },
+    {
+     "id": "the-fundamentals",
+     "section": 52,
+     "part": "Preach the word, by Howard Crosby",
+     "why": "What preaching is for, in a few pages.",
+     "heading": "Vol. III, ch. XIII. Preach the Word (Howard Crosby)",
+     "minutes": 15
+    },
+    {
+     "id": "chrysostom-on-priesthood",
+     "section": 2,
+     "part": "Book III",
+     "why": "Why a man should tremble before taking up this work.",
+     "heading": "Book III — The Preacher and His Labours",
+     "minutes": 54
+    },
+    {
+     "id": "gregory-great-pastoral-rule",
+     "section": 2,
+     "part": "Part III: how to teach different people",
+     "why": "How to speak to the rich and the poor, the bold and the timid, the sick and the well.",
+     "heading": "Part III — How the Shepherd Should Teach and Admonish",
+     "minutes": 199
+    },
+    {
+     "id": "augustine-on-christian-doctrine",
+     "section": 4,
+     "part": "Book IV: on preaching",
+     "why": "How to teach so that people understand, listen and change.",
+     "heading": "Book IV",
+     "minutes": 91
+    }
+   ]
+  }
+ ]
+}

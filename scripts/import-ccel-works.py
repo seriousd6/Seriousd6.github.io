@@ -35,12 +35,17 @@ SOURCES = {f: f"https://ccel.org/ccel/{p}.xml" for f, p in {
     "schaff_npnf102.xml": "s/schaff/npnf102", "schaff_npnf103.xml": "s/schaff/npnf103",
     "schaff_npnf107.xml": "s/schaff/npnf107", "schaff_npnf201.xml": "s/schaff/npnf201",
     "schaff_npnf204.xml": "s/schaff/npnf204", "schaff_npnf207.xml": "s/schaff/npnf207",
-    "schaff_npnf209.xml": "s/schaff/npnf209", "schaff_npnf214.xml": "s/schaff/npnf214",
+    "schaff_npnf209.xml": "s/schaff/npnf209", "schaff_npnf212.xml": "s/schaff/npnf212", "schaff_npnf214.xml": "s/schaff/npnf214",
     "luther_bondage.xml": "l/luther/bondage", "catherine_dialog.xml": "c/catherine/dialog",
     "dionysius_works.xml": "d/dionysius/works", "john_cross_dark_night.xml": "j/john_cross/dark_night",
     "teresa_castle2.xml": "t/teresa/castle2", "owen_mort.xml": "o/owen/mort",
     "bonaventure_mindsroad.xml": "b/bonaventure/mindsroad", "watson_divinity.xml": "w/watson/divinity",
     "bunyan_pilgrim.xml": "b/bunyan/pilgrim", "eckhart_sermons.xml": "e/eckhart/sermons",
+    "schaff_anf03.xml": "s/schaff/anf03", "edwards_affections.xml": "e/edwards/affections",
+    "anselm_basic_works.xml": "a/anselm/basic_works", "luther_smallcat.xml": "l/luther/smallcat",
+    "law_serious_call.xml": "l/law/serious_call", "anonymous2_cloud.xml": "a/anonymous2/cloud",
+    "benedict_rule.xml": "b/benedict/rule", "murray_deeper.xml": "m/murray/deeper",
+    "ignatius_exercises.xml": "i/ignatius/exercises", "taylor_holy_living.xml": "t/taylor/holy_living",
 }.items()}
 
 
@@ -71,9 +76,109 @@ TITLE_LINE = re.compile(r"^(book|chapter|part|section|oration)\s+[ivxlc\d]+\b|^[
                         r"fifth|sixth|seventh|eighth|ninth|tenth) (book|part)\b")
 
 
+CYRIL = ["Procatechesis (Prologue)", "Lecture I — To those who are to be enlightened",
+         "Lecture II — On repentance and the remission of sins", "Lecture III — On baptism",
+         "Lecture IV — On the ten points of doctrine", "Lecture V — Of faith",
+         "Lecture VI — Of the unity of God", "Lecture VII — The Father", "Lecture VIII — Almighty",
+         "Lecture IX — Maker of heaven and earth", "Lecture X — One Lord Jesus Christ",
+         "Lecture XI — The only-begotten Son of God", "Lecture XII — Incarnate, and made man",
+         "Lecture XIII — Crucified and buried", "Lecture XIV — And rose again from the dead",
+         "Lecture XV — And shall come in glory", "Lecture XVI — One Holy Ghost",
+         "Lecture XVII — The Holy Ghost, continued",
+         "Lecture XVIII — One holy catholic church, the resurrection, the life everlasting",
+         "Lecture XIX — On the mysteries I: before baptism", "Lecture XX — On the mysteries II: of baptism",
+         "Lecture XXI — On the mysteries III: on chrism",
+         "Lecture XXII — On the mysteries IV: the body and blood of Christ",
+         "Lecture XXIII — On the mysteries V: the liturgy and communion"]
+
+
+def anselm_head(i, a):
+    return "Preface" if i == 1 else f"Book {'I' if i < 27 else 'II'}, {titled(i, a)}".replace("(b.)", "(b)")
+
+
+EDWARDS = ["Introduction", "Part I: The nature of the affections, and their importance in religion",
+           "Part II: What are no certain signs", "Part II, 1: They are very great, or raised very high",
+           "Part II, 2: They have great effects on the body", "Part II, 3: They make people talk much of religion",
+           "Part II, 4: They did not come from the person's own effort",
+           "Part II, 5: They come with texts of Scripture", "Part II, 6: There is an appearance of love",
+           "Part II, 7: Many kinds of affection come together",
+           "Part II, 8: Comfort and joy follow conviction, in a certain order",
+           "Part II, 9: They lead to much time spent in worship", "Part II, 10: They lead people to praise God aloud",
+           "Part II, 11: They make people very confident", "Part II, 12: Others are moved and pleased by them",
+           "Part III: The signs of truly gracious and holy affections",
+           "Part III, 1: They arise from the work of the Spirit on the heart",
+           "Part III, 2: They rest on the excellence of divine things themselves",
+           "Part III, 3: They are founded on the beauty of holiness",
+           "Part III, 4: They arise from a mind enlightened to understand divine things",
+           "Part III, 5: They come with a firm conviction that divine things are real",
+           "Part III, 6: They come with humility", "Part III, 7: They come with a change of nature",
+           "Part III, 8: They bring the gentle spirit of Christ", "Part III, 9: They soften the heart",
+           "Part III, 10: They have symmetry and proportion",
+           "Part III, 11: The higher they rise, the more the soul longs for more",
+           "Part III, 12: They bear fruit in Christian practice"]
+
+
+def edwards_head(i, a):
+    return EDWARDS[i - 1]
+
+
+def cyril_head(i, a):
+    return CYRIL[i - 1]
+
+
 # id → configuration. `parts`: (parent div id, child level) to take every child of, or a list
 # of div ids. `skip`: child ids or title words to leave out. `head`: section heading.
 WORKS = {
+    "leo-tome": dict(
+        src="schaff_npnf212.xml", parts=["ii.iv.xxviii"],
+        head=lambda i, a: "Letter XXVIII — To Flavian, called the Tome",
+        edition="Tr. C. L. Feltoe (NPNF II.12, 1895), complete", source="CCEL, NPNF II.12"),
+    "cyril-catechetical-lectures": dict(
+        src="schaff_npnf207.xml", parts=("ii", 2), skip=["Title Page", "Preface", "Introduction"],
+        head=cyril_head, edition="Tr. E. H. Gifford (NPNF II.7, 1894), the Procatechesis and all "
+        "twenty-three lectures", source="CCEL, NPNF II.7"),
+    "anselm-cur-deus-homo": dict(
+        src="anselm_basic_works.xml", parts=["vi.i", ("vi.ii", 3), ("vi.iii", 3)], head=anselm_head,
+        edition="Tr. Sidney Norton Deane (Open Court, 1903), both books",
+        source="CCEL, Anselm, Basic Works"),
+    "luther-small-catechism": dict(
+        src="luther_smallcat.xml", parts=("text", 2), skip=["Copyright"], head=titled,
+        edition="Luther\u2019s Little Instruction Book, tr. Robert E. Smith (Project Wittenberg, 1994, rev. 2002)",
+        source="CCEL, Luther, The Small Catechism"),
+    # The Apology had lost its first chapter, and Part III of the Affections was buried in Part II.
+    "tertullian-apology": dict(
+        src="schaff_anf03.xml", parts=("iv.iii", 3), skip=["Elucidations"], head=titled,
+        drop=["translated by the rev s thelwall late scholar of christ s college cantab", "the apology 77"],
+        edition="Tr. S. Thelwall (ANF III, 1885), all fifty chapters", source="CCEL, ANF III"),
+    "edwards-religious-affections": dict(
+        src="edwards_affections.xml",
+        parts=["ii", "iii", "iv!", ("iv", 2), "v", "vi!", ("vi", 2)], head=edwards_head,
+        drop=["a treatise", "concerning", "religious affections", "in three parts", "by", "jonathan edwards"],
+        edition="First published 1746, complete", source="CCEL, Edwards, Religious Affections"),
+    # 2026-12-16: these six had lost whole chapters (Law VII and XV, forty-seven chapters of the
+    # Cloud, fifteen of the Rule) or held only the opening (the Exercises, Holy Living).
+    "william-law-serious-call": dict(
+        src="law_serious_call.xml", parts=("", 1), skip=["Title Page", "Indexes", "Acknowledgements", "Appendix"],
+        head=titled, edition="First published 1729, complete", source="CCEL, Law, A Serious Call"),
+    "cloud-of-unknowing": dict(
+        src="anonymous2_cloud.xml", parts=("", 1), skip=["Title Page", "Introduction", "Glossary", "Table of", "Indexes"],
+        head=titled, drop=["here beginneth", "hereth beginneth"],
+        edition="Ed. Evelyn Underhill (1922), complete", source="CCEL, The Cloud of Unknowing"),
+    "benedict-rule": dict(
+        src="benedict_rule.xml", parts=("", 1), skip=["The Holy Rule", "Indexes"], head=titled,
+        edition="Tr. Boniface Verheyen (1902), all seventy-three chapters",
+        source="CCEL, The Holy Rule of St. Benedict"),
+    "murray-deeper-christian-life": dict(
+        src="murray_deeper.xml", parts=("", 1), skip=["Title Page", "Indexes"], head=titled,
+        edition="Revell, 1895, complete", source="CCEL, Murray, The Deeper Christian Life"),
+    "ignatius-spiritual-exercises": dict(
+        src="ignatius_exercises.xml", parts=("", 1),
+        skip=["Title Page", "APPROBATION", "PAUL III", "PREFACE", "CONTENTS", "GENERAL NOTE", "GENERAL INDEX", "Indexes"],
+        head=titled, edition="Tr. Elder Mullan (1914), complete", source="CCEL, The Spiritual Exercises"),
+    "taylor-holy-living": dict(
+        src="taylor_holy_living.xml", parts=("", 1), skip=["Title Page", "A Sketch", "Indexes"],
+        head=titled, edition="First published 1650, all four chapters",
+        source="CCEL, Taylor, The Rule and Exercises of Holy Living"),
     "augustine-city-of-god": dict(
         src="schaff_npnf102.xml", parts=("iv", 2), skip=["Translator"], head=book(),
         edition="Tr. Marcus Dods (NPNF I.2, 1887), all twenty-two books",
@@ -290,7 +395,10 @@ def part_list(xml, cfg):
                 lvl, aa, inner = get_div(xml, a["id"])
                 out.append((aa, inner, lvl, ptitle))
         else:
-            lvl, aa, inner = get_div(xml, spec)
+            # "id!" takes the division's own text, up to its first child division
+            lvl, aa, inner = get_div(xml, spec.rstrip("!"))
+            if spec.endswith("!"):
+                inner = re.split(rf"<div{lvl + 1}\b", inner)[0]
             out.append((aa, inner, lvl, ""))
     return out
 

@@ -172,7 +172,7 @@ def build(wid):
     cfg = WORKS[wid]
     out = []
     for head, title, kids in cfg["sections"]():
-        blocks, asides = blocks_of(page(title), cfg.get("drop", []) + [head])
+        blocks, asides = blocks_of(page(title), cfg.get("drop", []) + [head]) if title else ([], [])
         for kid_head, kid in kids:
             b, a = blocks_of(page(kid), cfg.get("drop", []) + [kid_head])
             blocks += [f"<h3>{esc(kid_head)}</h3>"] + b
@@ -183,6 +183,12 @@ def build(wid):
         out.append(f'<section data-heading="{esc(head).replace(chr(34), "&quot;")}">\n'
                    f'  <h2 class="lib-section__title">{esc(head)}</h2>\n{body}\n</section>')
     text = rejoin("\n\n".join(out) + "\n")
+    for head, first in cfg.get("split", []):       # one page cut into parts, by each part's first words
+        if text.count(f"  <p>{first}") != 1:
+            raise SystemExit(f"{wid}: the part '{head}' does not start once with: {first}")
+        text = text.replace(f"  <p>{first}", f'</section>\n\n<section data-heading="{esc(head)}">\n'
+                            f'  <h2 class="lib-section__title">{esc(head)}</h2>\n  <p>{first}')
+    out = re.findall(r"<section ", text)
     open(os.path.join(LIB, "html", f"{wid}.html"), "w", encoding="utf-8", newline="\n").write(text)
     words = len(plain(re.sub(r'<aside class="lib-fn">.*?</aside>', "", text, flags=S)).split())
     print(f"{wid}: {len(out)} sections, {words:,} words of text, {text.count('<aside class=\"lib-fn\">')} notes")
@@ -241,7 +247,47 @@ def henderson_sections():
     return out
 
 
+TRENT = "Canons and Decrees of the Council of Trent"
+TRENT_TITLES = {
+    "I": "Opening of the council", "II": "Manner of living", "III": "The creed",
+    "IV": "Scripture and tradition", "V": "Original sin", "VI": "Justification",
+    "VII": "The sacraments, baptism and confirmation", "VIII": "Translation of the council",
+    "IX": "Prorogation", "X": "Prorogation", "XI": "The council resumed", "XII": "Prorogation",
+    "XIII": "The eucharist", "XIV": "Penance and extreme unction", "XV": "Prorogation",
+    "XVI": "Suspension of the council", "XVII": "The council resumed", "XVIII": "The choice of books",
+    "XIX": "Prorogation", "XX": "Prorogation", "XXI": "Communion in both kinds",
+    "XXII": "The sacrifice of the mass", "XXIII": "Holy orders", "XXIV": "Matrimony",
+    "XXV": "Purgatory, saints, images and indulgences"}
+
+
+def trent_sections():
+    """The bull of summons and the twenty-five sessions; the index page gives their parts."""
+    out = [("The Bull of Summons", f"{TRENT}/Bull of Indiction", [])]
+    parts = {}
+    for m in re.finditer(r'href="[^"]*Council_of_Trent/Session_([IVX]+)/([^"#?]+)"', page(TRENT)):
+        name = urllib.parse.unquote(html.unescape(m.group(2))).replace("_", " ")
+        if name not in parts.setdefault(m.group(1), []):
+            parts[m.group(1)].append(name)
+    for s, name in TRENT_TITLES.items():
+        out.append((f"Session {s} — {name}", None,
+                    [(k, f"{TRENT}/Session {s}/{k}") for k in parts[s]]))
+    return out
+
+
 WORKS = {
+    "trent-council": dict(
+        sections=trent_sections, drop=[TRENT],
+        edition="Tr. Theodore Alois Buckley (Routledge, 1851), the summons and all twenty-five "
+                "sessions", source="Wikisource, Canons and Decrees of the Council of Trent"),
+    "rerum-novarum": dict(
+        sections=lambda: [("I. The Social Question", "The Great Encyclical Letters of Pope Leo XIII/"
+                           "The Condition of the Working Classes", [])],
+        split=[("II. Against Socialism — The Right to Private Property", "To remedy these wrongs"),
+               ("III. The Church and Social Harmony", "We approach the subject with confidence"),
+               ("IV. The Role of the State", "It cannot, however, be doubted"),
+               ("V. Workers\u2019 Associations", "In the last place")],
+        edition="The translation in The Great Encyclical Letters of Pope Leo XIII (Benziger, 1903), "
+                "with its notes", source="Wikisource, The Great Encyclical Letters of Pope Leo XIII"),
     "hus-the-church": dict(
         sections=hus_sections, drop=["De Ecclesia", "The Church"],
         edition="Tr. David S. Schaff (Scribner, 1915), all twenty-three chapters; the translator's "
@@ -271,7 +317,15 @@ CATALOG = {
 def update_index(built):
     gut.update_index.__globals__["hist"].WORKS.update(WORKS)
     gut.update_index.__globals__["hist"].CATALOG.update(CATALOG)
-    gut.hist.update_index(built)
+    gut.hist.update_index({w: n for w, n in built.items() if w in CATALOG})
+    p = os.path.join(LIB, "index.json")            # works already in the catalog: keep their entry
+    idx = json.loads(open(p, encoding="utf-8").read())
+    for e in idx:
+        if e["id"] in built and e["id"] not in CATALOG:
+            e.update(html_url=f"{e['id']}.html", totalSections=built[e["id"]],
+                     edition=WORKS[e["id"]]["edition"], source=WORKS[e["id"]]["source"])
+            e.pop("textType", None)
+    open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
 
 
 if __name__ == "__main__":

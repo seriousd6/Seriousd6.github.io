@@ -204,8 +204,21 @@ const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundi
 for (const url of ['/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
+// The Library opens by subject: prayer is one tap away and each reading leads to its chapter; the search and the old addresses work.
+CHECKS.push({ name: 'Library: subjects and search', url: '/library/', ready: `document.readyState === 'complete' && !!window.BibleUI && performance.now() > 1500`,
+  test: `(async () => { const bad = [], wait = (ms) => new Promise((r) => setTimeout(r, ms)), q = document.getElementById('lh-q'), ask = async (w) => { q.value = w; q.dispatchEvent(new Event('input')); for (let i = 0; i < 40 && !document.querySelector('#lh-found li, #lh-found > p:not(.sr-only)'); i++) await wait(100); await wait(400); return [...document.querySelectorAll('#lh-found li')].map((l) => l.textContent); };
+    if (document.querySelectorAll('.lh-subject').length < 14) bad.push('fewer than 14 subjects');
+    if (document.getElementById('browse').open) bad.push('the full list is open at the start');
+    if (!/^Prayer/.test((await ask('prayer'))[0] || '')) bad.push('a search for prayer does not give the subject first');
+    if (!(await ask('bunyan')).some((t) => /Pilgrim/.test(t))) bad.push('a search for bunyan does not give the Pilgrim');
+    const page = new DOMParser().parseFromString(await (await fetch('/library/subjects/prayer/')).text(), 'text/html'), links = [...page.querySelectorAll('.lh-work__title a')];
+    if (links.length < 4) bad.push('the prayer path has fewer than 4 readings');
+    for (const a of links) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
+    return bad; })()` });
+CHECKS.push({ name: 'Library: an old address opens the full list', url: '/library/?author=John+Bunyan', ready: `document.readyState === 'complete' && performance.now() > 2500`,
+  test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
-for (const url of ['/read/?ref=John+3', '/library/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
+for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
   '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
