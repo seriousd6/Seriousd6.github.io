@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-16** (Biblepedia's subject list: every headword on the site joined into 43,097 subjects, each marked
+> Last updated: **2026-12-16** (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
+> the screen; "Just read", the text alone by chapter or whole book; notes closed until opened; "Jon 3" offers John 3; the Apocrypha
+> opens at Tobit and says who receives these books; Compare has the site menu).
+> Earlier the same day (Biblepedia's subject list: every headword on the site joined into 43,097 subjects, each marked
 > good, thin or missing; [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md), `scripts/build-biblepedia-subjects.py`. 33 doubled
 > articles merged, 32 lost subjects findable again, and merged addresses forward; `scripts/apply-biblepedia-merges.py`).
 > Earlier the same day (the Bible in Hebrew, Aramaic and Greek is a version in the reader, HEB-GRK: every word opens its

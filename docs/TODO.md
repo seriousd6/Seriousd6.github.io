@@ -17,6 +17,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   other pages still show the wrong one.
 - [ ] **Steps 1-12**, in order: original languages, search, reader with Library and notes (3a-3d), Passage Study and
   Desk, Answers, Studies, Biblepedia, commentary, maps and timeline, connections, personal tools, foundations.
+- [ ] **Step 3a, the reader** *(in progress, 2026-12-16)*. Done: phone bar, "Just read", notes closed at first, short names that fit
+  two books, Apocrypha, Compare's menu. Next: type size, contrast, headings and tap size on every page.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

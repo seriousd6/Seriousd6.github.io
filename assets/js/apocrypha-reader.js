@@ -441,8 +441,7 @@ function _navigateTo(bookId, ch) {
       var verName = (_apoVersions.find(function (v) { return v.id === _currentVer; }) || {}).name || _currentVer;
       resultsEl.innerHTML = '<p class="apoc-msg apoc-msg--error">'
         + escHtml((_findBook(bookId) || {}).name || bookId) + ' is not yet available in '
-        + escHtml(verName) + '.'
-        + '<br>Run: <code>python3 scripts/fetch-apocrypha.py ' + escHtml(_currentVer) + '</code></p>';
+        + escHtml(verName) + '. Choose another translation above.</p>';
     });
 }
 
@@ -473,24 +472,28 @@ function _onVersionChange(newVerId) {
   //   ensures the UI always reflects the selected version's capabilities.
   // VERIFY: Switch from WEB-CE to a non-full-bible version; chips should change from
   //   OT/Apo/NT to Catholic/Orthodox/LXX.
+  var bookSel = _getEl('apoc-book-select'), chSel = _getEl('apoc-ch-select');
+  var bookId = bookSel && bookSel.value, ch = (chSel && chSel.value) || '1';
   _currentVer    = newVerId;
-  _currentFilter = 'all';
   try { localStorage.setItem(VER_KEY, _currentVer); } catch (e) {}
+  // Stay at the passage that was open, when the new version has it.
+  if (!_getOrderedAll().some(function (b) { return b.id === bookId; })) { bookId = FIRST_BOOK; ch = '1'; }
+  _currentFilter = _filterFor(bookId);
   _buildFilterChips();
-  var books   = _getActiveBooks();
-  var initBook = books[0] && books[0].id;
-  if (initBook) {
-    _populateBookSelect(initBook);
-    _populateChSelect(initBook, 1);
-    _navigateTo(initBook, 1);
-  }
+  _populateBookSelect(bookId);
+  _populateChSelect(bookId, ch);
+  _navigateTo(bookId, ch);
 }
 
 // ── Init ──────────────────────────────────────────────────────────────────────
 
+// The page opens on the books people come here for, not on Genesis; the other books stay one chip away.
+var FIRST_BOOK = 'tobit';
+function _filterFor(bookId) { return _isFullBible() && _apoIdSet()[bookId] ? 'apo' : 'all'; }
+
 export function initApocryphaReader() {
   // INTENT: Entry point from app.js. Loads all metadata in parallel then builds the UI
-  //   and navigates to the URL-specified book/ch (or defaults to the first book).
+  //   and navigates to the URL-specified book/ch (or defaults to Tobit).
   // CHANGE? Detection landmark is #apoc-reader-results — if it changes, update app.js.
   // VERIFY: Open apocrypha/?book=genesis&ch=1 with WEB-CE; Genesis 1 should render.
   if (!_getEl('apoc-reader-results')) return;
@@ -503,12 +506,10 @@ export function initApocryphaReader() {
       _currentVer = _apoVersions.length ? _apoVersions[0].id : '';
     }
 
+    var initBook = (params.book && _findBook(params.book)) ? params.book : FIRST_BOOK;
+    _currentFilter = _filterFor(initBook);
     _buildFilterChips();
     _populateVerSelect();
-
-    // Resolve initial book: prefer URL param, fall back to first visible book
-    var books    = _getActiveBooks();
-    var initBook = (params.book && _findBook(params.book)) ? params.book : (books[0] && books[0].id);
     var initCh   = params.ch || '1';
 
     _populateBookSelect(initBook);

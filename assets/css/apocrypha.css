@@ -281,3 +281,6 @@
   :root:not([data-theme="light"]) .apoc-canon-chip--active { color: var(--color-on-primary); }
   :root:not([data-theme="light"]) .apoc-nav-btn:hover      { color: var(--color-on-primary); }
 }
+
+/* Which churches receive these books */
+.apoc-about { font-family: var(--font-ui); font-size: 0.85rem; line-height: 1.55; color: var(--color-muted); max-width: 48rem; margin: 0 0 1.1rem; }

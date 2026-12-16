@@ -86,8 +86,9 @@ const CHECKS = [
       for (let i = 0; i < 20 && !document.querySelector('.bsw-wordtap__parse'); i++) await new Promise(r => setTimeout(r, 200));
       if (!/H7225/.test(document.querySelector('.bsw-wordtap')?.innerText || '')) bad.push('tapping the first word does not explain it');
       localStorage.removeItem('bsw_version'); return bad; })()` },
-  { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { if (document.querySelector('.ri-tile')) return true;
-      const b = document.getElementById('reader-interlinear-btn'); if (b && document.querySelector('.reader-verse') && !window.__on) { window.__on = 1; b.click(); } return false; })()`,
+  { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
+      if (v?.nextElementSibling?.querySelectorAll('.ri-tile').length > 4) return true;
+      if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
     test: `(() => { const bad = [], row = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]').nextElementSibling, tiles = [...row.querySelectorAll('.ri-tile')];
       const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
       if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
@@ -129,6 +130,10 @@ const CHECKS = [
   { name: 'Biblepedia, a subject inside a larger article', url: '/biblepedia/?a=pentecost', ready: `!!document.querySelector('#bp-article-body details[open]')`,
     test: `/Pentecost/.test(document.querySelector('#bp-article-body details[open]').textContent) ? [] : ['the Pentecost section did not open']` },
   { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (${MAP_READY})`, test: MAP_TEST },
+  { name: 'Apocrypha', url: '/apocrypha/', ready: `!!document.querySelector('.apoc-chapter-title')`,
+    test: `(() => { const t = document.querySelector('.apoc-chapter-title').textContent; return t === 'Tobit 1' ? [] : ['opens at ' + t + ', not at Tobit']; })()` },
+  { name: 'Compare, John 3:16', url: '/compare/?ref=John+3:16', ready: `document.querySelectorAll('.cmp-row').length > 3`,
+    test: `document.getElementById('site-sidebar')?.offsetWidth ? [] : ['the site menu is missing']` },
   { name: 'Reader on a phone', phone: true, url: '/read/?ref=1+Thessalonians+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail')`,
     test: `(() => { const bad = [], top = document.querySelector('.reader-verse').getBoundingClientRect().top;
       if (top > innerHeight / 3) bad.push('the first verse is below the top third of the screen: ' + Math.round(top) + ' of ' + innerHeight);
@@ -138,7 +143,7 @@ const CHECKS = [
       document.getElementById('reader-notes-panel-btn').click();
       if (!document.getElementById('reader-xref-panel').offsetHeight) bad.push('Notes does not open');
       localStorage.removeItem('bsw_reader_notes_panel'); return bad; })()` },
-  { name: 'Reader, two versions beside notes', url: '/read/?ref=Jon+3', ready: `(() => { const b = document.getElementById('reader-compare-btn'); if (!document.querySelector('.reader-verse') || !b) return false;
+  { name: 'Reader, two versions beside notes', url: '/read/?ref=Jon+3', ready: `(() => { const b = document.getElementById('reader-compare-btn'); if (!document.querySelector('.reader-verse, .reader-compare-cell') || !b) return false;
       if (!window.__on) { window.__on = 1; b.click(); document.getElementById('reader-notes-panel-btn').click(); } return !!document.querySelector('.reader-compare-cell'); })()`,
     test: `(() => { const bad = [];
       if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the window');
