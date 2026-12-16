@@ -70,7 +70,7 @@ const readerHref = (ref) => `/read/?ref=${encodeURIComponent(ref)}`;
       <nav class="bp-breadcrumb">
         <a href="/biblepedia/">Biblepedia</a>
         <span class="bp-breadcrumb__sep">›</span>
-        <span class={`bp-cat-badge bp-cat-badge--${CAT.cls}`} style="font-size:.72rem">{CAT.label}</span>
+        <span class={`bp-cat-badge bp-cat-badge--${CAT.cls}`} style="font-size:var(--type-min)">{CAT.label}</span>
         <span class="bp-breadcrumb__sep">›</span>
         <span>{term}</span>
       </nav>

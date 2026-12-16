@@ -28,7 +28,7 @@
 
 /* ── Subheadings ─────────────────────────────────────────────────────── */
 .olc-subhead {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -96,12 +96,12 @@
   font-weight: 600;
 }
 .olc-token__translit {
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   font-style: italic;
 }
 .olc-token__med {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   margin-top: 0.05rem;
 }
@@ -140,14 +140,14 @@
 .olc-exp__translit { font-size: 0.85rem; font-style: italic; color: var(--color-muted,#888); }
 .olc-exp__code     { font-family: monospace; font-size: 0.75rem; color: var(--color-muted,#888); }
 .olc-exp__pos {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   padding: 0.1rem 0.35rem;
   border: 1px solid var(--color-border,#c8a96e30);
   border-radius: 3px;
   color: var(--color-muted,#888);
 }
 .olc-exp__disp {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   padding: 0.1rem 0.35rem;
   border-radius: 3px;
@@ -168,7 +168,7 @@
 
 .olc-exp__tiers { margin: 0.6rem 0; }
 .olc-exp__tier-label {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -178,7 +178,7 @@
 .olc-exp__tier-table { border-collapse: collapse; font-size: 0.83rem; width: 100%; }
 .olc-exp__tier-table th {
   text-align: left;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   padding: 0.2rem 0.6rem 0.2rem 0;
   width: 80px;
@@ -202,7 +202,7 @@
 .olc-exp__note--div { border-left-color: var(--color-primary,#c8a96e); }
 
 .olc-exp__section-label {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -239,8 +239,8 @@
   gap: 0.4rem;
 }
 .olc-flag-lemma { font-size: 1.1rem; }
-.olc-flag-code  { font-family: monospace; font-size: 0.72rem; color: var(--color-muted,#888); }
-.olc-flag-disp  { font-size: 0.7rem; color: var(--color-muted,#888); }
+.olc-flag-code  { font-family: monospace; font-size: var(--type-min); color: var(--color-muted,#888); }
+.olc-flag-disp  { font-size: var(--type-min); color: var(--color-muted,#888); }
 
 .olc-flag-card__note {
   font-size: 0.81rem;
@@ -260,7 +260,7 @@
 .olc-tier-cmp { border-collapse: collapse; width: 100%; font-size: 0.84rem; margin-top: 0.25rem; }
 .olc-tier-cmp th {
   text-align: left;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   padding: 0.35rem 0.75rem 0.35rem 0;
   width: 80px;

@@ -7,6 +7,7 @@ import Base from '../../layouts/Base.astro';
 <link rel="stylesheet" href="../assets/css/memorize.css"><link rel="stylesheet" href="../assets/css/devotionals.css"><link rel="stylesheet" href="../assets/css/discipline.css">
 </Fragment>
 <main>
+    <h1 class="sr-only">Discipline</h1>
 
     <!-- ── Sticky tab bar ─────────────────────────────────────────────────── -->
     <div class="disc-tabbar-wrap">
@@ -94,7 +95,7 @@ import Base from '../../layouts/Base.astro';
     <!-- ══════════════════════════ MEMORY PANEL ═════════════════════════════ -->
     <div id="disc-memory" class="disc-panel disc-memory-body" role="tabpanel" aria-labelledby="disc-tab-memory" hidden="">
       <div class="mem-header">
-        <h1 class="mem-title">⭐ Scripture Memory</h1>
+        <h2 class="mem-title">⭐ Scripture Memory</h2>
         <p class="mem-subtitle">Memorize verses using spaced repetition — reviewed at the right time, every time.</p>
       </div>
       <div class="mem-tabs" role="tablist">
@@ -1039,7 +1040,7 @@ import Base from '../../layouts/Base.astro';
         function tagClass(t){return'journal-tag journal-tag--'+tagCategory(t);}
         function renderTagChip(t,rm){
           var cat=tagCategory(t),disp=escJ(tagDisplay(t));
-          var pre=cat!=='default'?'<span style="opacity:.6;font-size:.65rem">'+escJ(cat.slice(0,1).toUpperCase())+' </span>':'';
+          var pre=cat!=='default'?'<span style="opacity:.6;font-size:var(--type-min)">'+escJ(cat.slice(0,1).toUpperCase())+' </span>':'';
           return '<span class="'+escJ(tagClass(t))+'" data-tag="'+escJ(t)+'">'+pre+disp+(rm?'<button class="journal-tag__rm" data-rm-tag="'+escJ(t)+'" type="button">×</button>':'')+'</span>';
         }
         function allTags(){var s={};load().forEach(function(e){(e.tags||[]).forEach(function(t){s[t]=true;});});return Object.keys(s).sort();}

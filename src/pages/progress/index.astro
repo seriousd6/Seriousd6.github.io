@@ -19,7 +19,7 @@ import Base from '../../layouts/Base.astro';
     }
     .prog-stat { display: flex; flex-direction: column; align-items: center; }
     .prog-stat__num { font-size: 1.6rem; font-weight: 800; color: var(--color-primary); line-height: 1; }
-    .prog-stat__lbl { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--color-muted); margin-top: 0.2rem; }
+    .prog-stat__lbl { font-size: var(--type-min); text-transform: uppercase; letter-spacing: 0.07em; color: var(--color-muted); margin-top: 0.2rem; }
 
     /* Testament headers */
     .prog-testament {
@@ -43,14 +43,14 @@ import Base from '../../layouts/Base.astro';
     .prog-book__bar-wrap { height: 5px; background: var(--color-border); border-radius: 3px; overflow: hidden; margin-bottom: 0.2rem; }
     .prog-book__bar { height: 100%; background: var(--color-primary); border-radius: 3px; transition: width 0.3s; }
     .prog-book--complete .prog-book__bar { background: #4caf50; }
-    .prog-book__pct { font-size: 0.68rem; color: var(--color-muted); }
+    .prog-book__pct { font-size: var(--type-min); color: var(--color-muted); }
 
     /* Chapter grid (shown on expand) */
     .prog-book__chapters { display: none; margin-top: 0.55rem; padding-top: 0.5rem; border-top: 1px solid var(--color-border); }
     .prog-book__chapters--open { display: flex; flex-wrap: wrap; gap: 3px; }
     .prog-ch {
       width: 22px; height: 22px; border-radius: 3px; border: 1px solid var(--color-border);
-      font-size: 0.62rem; display: flex; align-items: center; justify-content: center;
+      font-size: var(--type-min); display: flex; align-items: center; justify-content: center;
       color: var(--color-muted); cursor: pointer; text-decoration: none;
       transition: background 0.12s, border-color 0.12s;
     }

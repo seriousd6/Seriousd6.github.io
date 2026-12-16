@@ -60,7 +60,7 @@
 }
 
 .apoc-ch-btn:hover   { background: var(--color-hover); }
-.apoc-ch-btn--active { background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
+.apoc-ch-btn--active { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
 
 /* ── Controls ────────────────────────────────────────────── */
 .apoc-controls {
@@ -115,7 +115,7 @@
 .apoc-canon-chip--active {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 
 /* ── Browse bar ──────────────────────────────────────────── */
@@ -167,7 +167,7 @@
 
 .apoc-canon-badge {
   font-family: var(--font-ui);
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   border: 1px solid var(--color-border);
   border-radius: 4px;
@@ -188,7 +188,7 @@
 }
 
 .apoc-verse-num {
-  font-size: .72em;
+  font-size: max(.72em, var(--type-mark));
   color: var(--color-muted);
   margin-right: .2em;
   vertical-align: super;
@@ -219,7 +219,7 @@
 
 .apoc-nav-btn:hover {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 
 .apoc-nav-info {

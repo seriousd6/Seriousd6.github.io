@@ -96,9 +96,9 @@ const CHECKS = [
       if (!/dog[^]*nominative masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping κύων does not explain it');
       if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
-      if (v?.nextElementSibling?.querySelectorAll('.ri-tile').length > 4) return true;
+      if (document.querySelector('.reader-interlinear-row')?.querySelectorAll('.ri-tile').length > 4) return true;   // the first row is verse 1's; a closed connections panel may stand before it
       if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
-    test: `(() => { const bad = [], row = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]').nextElementSibling, tiles = [...row.querySelectorAll('.ri-tile')];
+    test: `(() => { const bad = [], row = document.querySelector('.reader-interlinear-row'), tiles = [...row.querySelectorAll('.ri-tile')];
       const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
       if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
       tiles[2].dispatchEvent(new MouseEvent('mouseenter')); const lit = document.querySelector('.ri-word-hl')?.textContent;
@@ -143,7 +143,7 @@ const CHECKS = [
     test: `(() => { const t = document.querySelector('.apoc-chapter-title').textContent; return t === 'Tobit 1' ? [] : ['opens at ' + t + ', not at Tobit']; })()` },
   { name: 'Compare, John 3:16', url: '/compare/?ref=John+3:16', ready: `document.querySelectorAll('.cmp-row').length > 3`,
     test: `document.getElementById('site-sidebar')?.offsetWidth ? [] : ['the site menu is missing']` },
-  { name: 'Reader on a phone', phone: true, url: '/read/?ref=1+Thessalonians+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail')`,
+  { name: 'Reader on a phone', phone: true, url: '/read/?ref=Romans+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail') && !!document.querySelector('.reader-study-banner')`,
     test: `(() => { const bad = [], top = document.querySelector('.reader-verse').getBoundingClientRect().top;
       if (top > innerHeight / 3) bad.push('the first verse is below the top third of the screen: ' + Math.round(top) + ' of ' + innerHeight);
       if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the phone: ' + document.documentElement.scrollWidth);
@@ -166,6 +166,32 @@ const CHECKS = [
       if (document.querySelectorAll('.reader-chapter-break').length !== 20) bad.push('the whole book of John does not open');
       localStorage.removeItem('bsw_reader_mode'); return bad; })()` },
 ];
+
+// The standard for every page: nothing smaller than 11px, text dark enough to read (4.5:1, large text 3:1), one main
+// heading, and buttons of at least 24px. Ornaments, text over pictures and the chips inside a verse are left out.
+const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 1 && r.height > 1 && s.visibility !== 'hidden'; };
+  const pen = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const rgba = (c) => { pen.clearRect(0, 0, 1, 1); pen.fillStyle = c; pen.fillRect(0, 0, 1, 1); const d = pen.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
+  const over = (c, b) => b.map((v, i) => c[i] * c[3] + v * (1 - c[3]));
+  const light = (c) => { const a = c.map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * a[0] + .7152 * a[1] + .0722 * a[2]; };
+  const ground = (e) => { const st = []; for (; e; e = e.parentElement) { const s = getComputedStyle(e); if (s.backgroundImage !== 'none') return null; const c = rgba(s.backgroundColor); if (c[3]) st.push(c); if (c[3] > .99) break; }
+    return st.reverse().reduce((b, c) => over(c, b), [255, 255, 255]); };
+  const name = (e) => (typeof e.className === 'string' && e.className ? '.' + e.className.split(' ')[0] : e.tagName.toLowerCase()), small = new Set(), faint = new Set();
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
+  while ((n = walk.nextNode())) { const e = n.parentElement; if (!/[\\p{L}\\p{N}]/u.test(n.data) || e.closest('script, style, noscript, option, svg, [aria-hidden="true"], .leaflet-container, :disabled') || !seen(e)) continue;
+    const s = getComputedStyle(e), size = parseFloat(s.fontSize); if (size < 10.9) small.add(name(e) + ' ' + size.toFixed(1) + 'px');
+    const b = ground(e); if (!b) continue; const ink = rgba(s.color); for (let p = e; p; p = p.parentElement) ink[3] *= +getComputedStyle(p).opacity; const x = light(over(ink, b)), y = light(b), c = (Math.max(x, y) + .05) / (Math.min(x, y) + .05);
+    if (c < (size >= 24 || (size >= 18.6 && +s.fontWeight >= 700) ? 3 : 4.5) - .05) faint.add(name(e) + ' ' + c.toFixed(1) + ':1'); }
+  if (small.size) bad.push('type below 11px: ' + [...small].slice(0, 6).join(', '));
+  if (faint.size) bad.push('faint text: ' + [...faint].slice(0, 6).join(', '));
+  if (!document.querySelector('h1')) bad.push('no main heading'); if (!document.querySelector('main')) bad.push('no main landmark');
+  const tiny = [...document.querySelectorAll('button, select, summary')].filter((e) => seen(e) && !e.matches('.reader-echo-marker, .ll-w') && (e.getBoundingClientRect().height < 23.5 || e.getBoundingClientRect().width < 23.5)).map(name);
+  if (tiny.length) bad.push('too small to tap: ' + [...new Set(tiny)].slice(0, 6).join(', '));
+  return bad; })()`;
+// Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
+for (const url of ['/read/?ref=John+3', '/library/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
+  '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/start/'])
+  CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
 const exe = [process.env.CHROME_PATH, '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
@@ -401,6 +427,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   await sleep(300);
   errors = []; outside = []; missing = [];
   await send(c.phone ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : {});
+  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
   await send('Page.navigate', { url: SITE + c.url });
   let ok = false;
   for (let i = 0; i < 80 && !ok; i++) { await sleep(250);
@@ -409,7 +436,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   }
   const seen = ok ? '' : String(await run("location.pathname + location.search + ' · ' + document.readyState + ' · ' + document.body.innerText.slice(0, 160).replace(/\\s+/g, ' ')"));
   await sleep(600);
-  const bad = ok ? [...(await run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
+  const bad = ok ? [...(await run(STANDARD)) || [], ...(await run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
   if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
   if (outside.length) bad.push('asks another server: ' + [...new Set(outside)].join(', '));
   if (missing.length) bad.push('missing files: ' + [...new Set(missing)].slice(0, 5).join(', '));
@@ -419,7 +446,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   failed += bad.length ? 1 : 0;
   break;
 }
-await send('Emulation.clearDeviceMetricsOverride');
+await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmulatedMedia', { features: [] });
 {
   const found = await measureSearch(), good = found >= SEARCH_LEAST;
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);

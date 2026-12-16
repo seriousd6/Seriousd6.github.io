@@ -97,7 +97,7 @@
 }
 
 .maps-nav-group-label {
-  font-size: .55rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .07em;
@@ -132,7 +132,7 @@
   border-radius: 5px;
   cursor: pointer;
   text-align: left;
-  font-size: .74rem;
+  font-size: var(--type-min);
   font-weight: 500;
   color: var(--color-text);
   transition: background .12s, border-color .12s;
@@ -175,11 +175,12 @@
   z-index: 850;
 }
 
-.maps-legend-control[hidden] { display: none; }
+.maps-legend-control[hidden],
+.maps-legend-control:empty { display: none; }
 
 .maps-legend-title {
   font-weight: 700;
-  font-size: .68rem;
+  font-size: var(--type-min);
   text-transform: uppercase;
   letter-spacing: .06em;
   color: var(--color-muted, #888);
@@ -188,7 +189,7 @@
 
 .maps-legend-note {
   margin-top: .5rem;
-  font-size: .62rem;
+  font-size: var(--type-min);
   font-style: italic;
   color: var(--color-muted, #888);
   opacity: .9;
@@ -255,9 +256,11 @@
 
 /* Leaflet attribution */
 .leaflet-container .leaflet-control-attribution {
-  font-size: .62rem;
-  background: rgba(255,255,255,.75);
+  font-size: var(--type-min);
+  background: rgba(255,255,255,.85);
+  color: #333;
 }
+.leaflet-container .leaflet-control-attribution a { color: #1d5078; }
 
 /* ── Right detail panel ───────────────────────────────────────────────────── */
 
@@ -298,7 +301,7 @@
 }
 
 .maps-map-sub {
-  font-size: .73rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   margin: 0;
   line-height: 1.3;
@@ -328,7 +331,7 @@
 .maps-tl-chip {
   display: inline-block;
   margin-top: .28rem;
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-primary);
   text-decoration: none;
@@ -360,7 +363,7 @@
   border-bottom: 2px solid transparent;
   margin-bottom: -1px;
   cursor: pointer;
-  font-size: .70rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-muted, #888);
   transition: color .12s, border-color .12s;
@@ -394,7 +397,7 @@
   border: none;
   border-bottom: 1px solid var(--color-border, #eee);
   background: var(--color-surface, #fff);
-  font-size: .73rem;
+  font-size: var(--type-min);
   color: var(--color-text);
   outline: none;
 }
@@ -436,13 +439,13 @@
 }
 
 .maps-site-item-star {
-  font-size: .62rem;
+  font-size: var(--type-min);
   color: #b00010;
   line-height: 1;
 }
 
 .maps-site-item-desc {
-  font-size: .68rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   line-height: 1.35;
   margin-top: .08rem;
@@ -485,7 +488,7 @@
 
 .maps-city-nav-pos {
   flex: 1;
-  font-size: .67rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   text-align: center;
   user-select: none;
@@ -588,7 +591,7 @@
   border-radius: 20px;
   border: 1px solid var(--color-primary);
   color: var(--color-primary);
-  font-size: .73rem;
+  font-size: var(--type-min);
   font-weight: 500;
   cursor: pointer;
   text-decoration: none;
@@ -617,7 +620,7 @@
 }
 
 .maps-refs-count {
-  font-size: .68rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   margin: 0 0 .1rem;
 }
@@ -636,7 +639,7 @@
 }
 
 .maps-refs-book-label {
-  font-size: .63rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .07em;
@@ -651,7 +654,7 @@
 
 .maps-refs-chip {
   display: inline-block;
-  font-size: .70rem;
+  font-size: var(--type-min);
   font-weight: 500;
   padding: .15rem .45rem;
   border-radius: 4px;
@@ -680,7 +683,7 @@
   background: none;
   border: none;
   padding: 0;
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   cursor: pointer;
   transition: color .12s;
@@ -734,7 +737,7 @@
 .maps-city-map-chip {
   display: inline-block;
   margin-top: .55rem;
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-primary);
   text-decoration: none;
@@ -760,11 +763,11 @@
 
 .maps-region-label span {
   display: inline-block;
-  font-size: .6rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: rgba(40,40,40,.55);
+  color: rgba(30,30,30,.85);
   white-space: nowrap;
   transform: translate(-50%, -50%);
   text-shadow: 0 1px 2px rgba(255,255,255,.85), 0 -1px 2px rgba(255,255,255,.85);
@@ -782,11 +785,11 @@
 
 .maps-tribe-label span {
   display: inline-block;
-  font-size: .55rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .05em;
   text-transform: uppercase;
-  color: rgba(30,30,30,.65);
+  color: rgba(30,30,30,.85);
   white-space: nowrap;
   transform: translate(-50%, -50%);
   text-shadow: 0 1px 2px rgba(255,255,255,.9), 0 -1px 2px rgba(255,255,255,.9);

@@ -661,7 +661,7 @@ function _renderFigures(t) {
     var item = document.createElement('div');
     item.className = 'tl-figure-item';
     item.innerHTML =
-      '<span class="tl-figure-item__name" style="color:' + escHtml(f.color || '#c44d29') + '">' +
+      '<span class="tl-figure-item__name" style="color:color-mix(in srgb, ' + escHtml(f.color || '#c44d29') + ' 55%, var(--color-text))">' +
         escHtml(f.label) + '</span>' +
       (f.note ? '<span class="tl-figure-item__note">' + escHtml(f.note) + '</span>' : '');
     figEl.appendChild(item);

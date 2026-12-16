@@ -36,7 +36,7 @@ import Base from '../../layouts/Base.astro';
     /* Section headings */
     .studies-section { margin-bottom: 2.5rem; }
     .studies-section-head {
-      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+      font-size: var(--type-min); font-weight: 700; letter-spacing: 0.12em;
       text-transform: uppercase; color: var(--color-muted);
       margin-bottom: 0.75rem; padding-bottom: 0.4rem;
       border-bottom: 1px solid var(--color-border);
@@ -66,11 +66,11 @@ import Base from '../../layouts/Base.astro';
       font-size: 0.95rem; font-weight: 600; flex: 1;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .studies-card__ch { font-size: 0.72rem; color: var(--color-muted); flex-shrink: 0; }
+    .studies-card__ch { font-size: var(--type-min); color: var(--color-muted); flex-shrink: 0; }
 
     .studies-card__tiers { display: flex; gap: 0.35rem; flex-wrap: wrap; }
     .studies-tier-badge {
-      font-size: 0.63rem; font-weight: 600; letter-spacing: 0.04em;
+      font-size: var(--type-min); font-weight: 600; letter-spacing: 0.04em;
       padding: 0.12rem 0.45rem; border-radius: 10px;
       border: 1px solid currentColor;
     }

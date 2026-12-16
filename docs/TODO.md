@@ -17,8 +17,11 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   other pages still show the wrong one.
 - [ ] **Steps 1-12**, in order: original languages, search, reader with Library and notes (3a-3d), Passage Study and
   Desk, Answers, Studies, Biblepedia, commentary, maps and timeline, connections, personal tools, foundations.
-- [ ] **Step 3a, the reader** *(in progress, 2026-12-16)*. Done: phone bar, "Just read", notes closed at first, short names that fit
-  two books, Apocrypha, Compare's menu. Next: type size, contrast, headings and tap size on every page.
+- [x] **Step 3a, the reader** (2026-12-16). Phone bar, "Just read", notes closed at first, short names that fit two books, Apocrypha,
+  Compare's menu; and on every page one smallest type size, readable contrast, a main heading and buttons of at least 24px.
+  `tools/check-pages.mjs` holds each of these. Left over: Dictionary, Time-lapse and several study-guide pages have no site menu.
+- [ ] **Common words taken for names**: tapping "so" in John 3:16 opens the Biblepedia article on So, king of Egypt. Short common words
+  should match a name only when they have a capital letter.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

@@ -33,7 +33,7 @@ import Base from '../../layouts/Base.astro';
     .set-btn:disabled { opacity: 0.5; cursor: default; }
     .set-btn--primary { border-color: var(--color-primary); color: var(--color-on-primary); background: var(--color-primary); }
     .set-btn--primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--color-primary); }
-    .set-btn--danger { border-color: #b03a2e; color: #b03a2e; background: transparent; }
+    .set-btn--danger { border-color: var(--color-ember); color: var(--color-ember); background: transparent; }
     .set-btn--danger:hover:not(:disabled) { background: #b03a2e; color: #fff; }
     .set-btn--dl { border-color: var(--color-primary); color: var(--color-primary); }
     .set-btn--dl:hover:not(:disabled) { background: var(--color-primary); color: var(--color-on-primary); }
@@ -53,14 +53,14 @@ import Base from '../../layouts/Base.astro';
     .set-grp__barwrap { margin-top: 0.55rem; height: 6px; background: var(--color-border); border-radius: 99px; overflow: hidden; }
     .set-grp__bar { height: 100%; width: 0; background: var(--color-primary); transition: width 0.2s ease; }
     .set-grp__side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.45rem; flex-shrink: 0; }
-    .set-grp__status { font-family: var(--font-ui); font-size: 0.72rem; color: var(--color-muted); white-space: nowrap; }
+    .set-grp__status { font-family: var(--font-ui); font-size: var(--type-min); color: var(--color-muted); white-space: nowrap; }
     .set-grp__status--done { color: #1d7a4d; font-weight: 600; }
     .set-grp__status--working { color: var(--color-primary); }
     .set-grp__btns { display: flex; gap: 0.35rem; }
     .set-grp__btns .set-btn { padding: 0.3rem 0.7rem; font-size: 0.75rem; }
 
     .set-nosw, .set-err {
-      font-family: var(--font-ui); font-size: 0.85rem; color: #b03a2e;
+      font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-ember);
       background: rgba(176,58,46,0.08); border: 1px solid rgba(176,58,46,0.3);
       border-radius: 6px; padding: 0.7rem 0.9rem; margin-bottom: 1rem;
     }

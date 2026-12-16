@@ -19,7 +19,7 @@ import Base from '../../layouts/Base.astro';
     }
     .about-toc a { color: var(--color-accent); text-decoration: none; white-space: nowrap; }
     .about-toc a:hover { text-decoration: underline; }
-    .about-toc .toc-sep { color: var(--color-border); }
+    .about-toc .toc-sep { color: var(--color-muted); }
 
     /* Section blocks */
     .about-section { margin-bottom: 3rem; }
@@ -33,24 +33,24 @@ import Base from '../../layouts/Base.astro';
 
     /* Philosophy callout */
     .about-callout {
-      background: #fdf7ee; border-left: 4px solid var(--color-accent);
+      background: var(--color-surface-subtle); border-left: 4px solid var(--color-accent);
       padding: 1rem 1.25rem; border-radius: 0 6px 6px 0; margin-bottom: 1.25rem;
     }
     .about-callout p { margin: 0; }
 
     /* Data sources table */
     .src-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; font-family: var(--font-ui); margin-bottom: 1.5rem; display: block; overflow-x: auto; }
-    .src-table th { background: var(--color-primary); color: #fff; padding: 0.45rem 0.7rem; text-align: left; font-weight: 600; }
+    .src-table th { background: var(--color-primary); color: var(--color-on-primary); padding: 0.45rem 0.7rem; text-align: left; font-weight: 600; }
     .src-table td { padding: 0.4rem 0.7rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
     .src-table tr:nth-child(even) td { background: color-mix(in srgb, var(--color-border) 22%, var(--color-surface)); }
     .src-table tr:hover td { background: color-mix(in srgb, var(--color-border) 40%, var(--color-surface)); }
     .src-table a { color: var(--color-accent); }
     .src-table .cat-row td {
-      background: #f2ece0; font-weight: 600; color: var(--color-primary);
+      background: var(--color-surface-subtle); font-weight: 600; color: var(--color-primary);
       font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em;
       padding: 0.3rem 0.7rem;
     }
-    .src-table code { font-size: 0.78rem; background: #ede8df; padding: 1px 4px; border-radius: 3px; }
+    .src-table code { font-size: 0.78rem; background: var(--color-surface-alt); padding: 1px 4px; border-radius: 3px; }
     .license-pd { color: #3a7a3a; font-size: 0.78rem; }
     .license-cc { color: #2a6a9a; font-size: 0.78rem; }
     .license-other { color: #8a5a00; font-size: 0.78rem; }
@@ -73,10 +73,10 @@ import Base from '../../layouts/Base.astro';
     .workflow-card p { font-size: 0.88rem; margin-bottom: 0.5rem; line-height: 1.55; }
     .workflow-card .wf-path {
       font-size: 0.75rem; font-family: var(--font-mono);
-      background: #ede8df; border-radius: 4px; padding: 3px 6px;
-      display: inline-block; margin-top: 0.25rem; color: #4a3520;; display: block; overflow-wrap: anywhere; word-break: break-all; }
+      background: var(--color-surface-alt); border-radius: 4px; padding: 3px 6px;
+      display: inline-block; margin-top: 0.25rem; color: var(--color-text); display: block; overflow-wrap: anywhere; word-break: break-all; }
     .workflow-card .wf-model {
-      font-size: 0.72rem; font-family: var(--font-ui); color: var(--color-muted);
+      font-size: var(--type-min); font-family: var(--font-ui); color: var(--color-muted);
       margin-top: 0.5rem;
     }
 
@@ -84,7 +84,7 @@ import Base from '../../layouts/Base.astro';
     .prompt-block { border: 1px solid var(--color-border); border-radius: 8px; margin-bottom: 1.25rem; overflow: hidden; }
     .prompt-block summary {
       list-style: none; padding: 0.85rem 1rem; cursor: pointer;
-      background: #f5efe3; font-family: var(--font-ui); font-weight: 600;
+      background: var(--color-surface-subtle); font-family: var(--font-ui); font-weight: 600;
       font-size: 0.92rem; color: var(--color-primary);
       display: flex; align-items: center; justify-content: space-between;
       user-select: none;
@@ -92,15 +92,15 @@ import Base from '../../layouts/Base.astro';
     .prompt-block summary::after { content: '▸'; font-size: 0.8rem; color: var(--color-muted); }
     .prompt-block[open] summary::after { content: '▾'; }
     .prompt-block summary::-webkit-details-marker { display: none; }
-    .prompt-block summary:hover { background: #ede8df; }
+    .prompt-block summary:hover { background: var(--color-surface-alt); }
     .prompt-block .prompt-meta {
       padding: 0.6rem 1rem; border-bottom: 1px solid var(--color-border);
-      background: #fdfaf5; font-family: var(--font-ui); font-size: 0.8rem; color: var(--color-muted);
+      background: var(--color-surface); font-family: var(--font-ui); font-size: 0.8rem; color: var(--color-muted);
     }
     .prompt-block pre {
       margin: 0; padding: 1rem; overflow-x: auto;
       font-family: var(--font-mono); font-size: 0.78rem; line-height: 1.6;
-      background: #fefcf7; color: var(--color-text); white-space: pre-wrap; word-break: break-word;
+      background: var(--color-surface); color: var(--color-text); white-space: pre-wrap; word-break: break-word;
       max-height: 600px; overflow-y: auto;
     }
 

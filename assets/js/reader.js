@@ -1400,7 +1400,7 @@ function _loadReaderNotes(parsed, container) {
   // Compose form
   html += '<div class="reader-panel-compose">' +
     '<textarea class="bsw-note-textarea" placeholder="Add a chapter note for ' + escHtml(chLabel) + ' (click a verse number to note a specific verse)…" rows="3"></textarea>' +
-    '<p class="reader-hint" style="font-size:.72rem;margin:.15rem 0 .3rem;">Verse-specific notes: click the verse number ↑</p>' +
+    '<p class="reader-hint" style="font-size:var(--type-min);margin:.15rem 0 .3rem;">Verse-specific notes: click the verse number ↑</p>' +
     '<div style="margin-top:0.3rem;display:flex;gap:.4rem;justify-content:flex-end;">' +
       '<button class="bsw-note-action-btn reader-panel-note-save">Save</button>' +
     '</div>' +

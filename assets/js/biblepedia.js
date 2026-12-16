@@ -944,7 +944,7 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
     '<nav class="bp-breadcrumb">' +
       '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
-      '<span class="bp-cat-badge ' + _catClass(cat) + '" style="font-size:.72rem">' +
+      '<span class="bp-cat-badge ' + _catClass(cat) + '" style="font-size:var(--type-min)">' +
         escHtml(cat.charAt(0).toUpperCase() + cat.slice(1)) + '</span>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
       '<span>' + escHtml(term) + '</span>' +

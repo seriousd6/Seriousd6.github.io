@@ -52,7 +52,7 @@
 .daily-card__title {
   /* Candlelight: card titles set as quiet uppercase UI labels */
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: .74rem;
+  font-size: var(--type-min);
   font-weight: 600;
   margin: 0;
   color: var(--color-muted);
@@ -237,7 +237,7 @@
 /* ── Period badge (🌅 Morning / 🌙 Evening) ────────────────────────────────── */
 .daily-period-badge {
   display: inline-block;
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   padding: .1rem .45rem;
   border-radius: 4px;
@@ -307,7 +307,7 @@
   transition: width .4s ease;
 }
 .daily-plan-progress-text {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   white-space: nowrap;
   flex-shrink: 0;
@@ -335,7 +335,7 @@
   line-height: 1;
 }
 .daily-streak-label {
-  font-size: .7rem;
+  font-size: var(--type-min);
   text-transform: uppercase;
   letter-spacing: .07em;
   color: var(--color-muted, #888);
@@ -431,7 +431,7 @@
 .daily-tracker-hint {
   margin: 0;
   padding: .55rem 1.1rem .75rem;
-  font-size: .72rem;
+  font-size: var(--type-min);
   line-height: 1.45;
   color: var(--color-muted, #888);
   border-top: 1px solid var(--color-border, #e0e0e0);
@@ -559,7 +559,7 @@
   color: var(--color-muted);
 }
 .daily-plan-streak-best {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   margin-left: auto;
 }
@@ -571,7 +571,7 @@
 
 /* ── HP-B: Reading plan pace badge ──────────────────────────────────────────── */
 .daily-plan-pace {
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .04em;
@@ -591,7 +591,7 @@
   margin-right: .5rem;
 }
 .daily-mem-badge {
-  font-size: .7rem;
+  font-size: var(--type-min);
   background: #b71c1c;
   color: #fff;
   border-radius: 10px;
@@ -717,7 +717,7 @@
 
 /* ── Continue Reading — empty-state suggestion ──────────────────────────────── */
 .daily-lib-suggest-lbl {
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .06em;
@@ -739,7 +739,7 @@
 
 /* ── HP-I: Library tradition chip ───────────────────────────────────────────── */
 .daily-hist-tradition {
-  font-size: .68rem;
+  font-size: var(--type-min);
   background: var(--color-border);
   border-radius: 3px;
   padding: .05rem .35rem;

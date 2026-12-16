@@ -1424,7 +1424,7 @@ function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBoo
           + (lemma ? '<span class="sw-ptile__lemma">' + _esc(lemma) + '</span>' : '')
           + '<span class="sw-ptile__eng">' + _esc(gloss) + '</span>'
           + (tok.s ? '<span class="sw-ptile__s">' + _esc(tok.s) + '</span>' : '')
-          + (particle ? '<span class="sw-ptile__badge" data-abbr="' + _esc(particle.function_label.charAt(0).toUpperCase()) + '">' + _esc(particle.function_label.split(' ')[0].toLowerCase()) + '</span>' : '')
+          + (particle ? '<span class="sw-ptile__badge">' + _esc(particle.function_label.split(' ')[0].toLowerCase()) + '</span>' : '')
           + '</span>';
       });
       html += '</span></div>';

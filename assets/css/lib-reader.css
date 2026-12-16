@@ -49,7 +49,7 @@
 }
 
 .lr-toc-heading {
-  font-size: .67rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .08em;
@@ -163,7 +163,7 @@
 }
 
 .lr-pager-pos {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #aaa);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -241,7 +241,7 @@
 .lr-vol-chip {
   display: inline-block;
   padding: .22em .65em;
-  font-size: .74rem;
+  font-size: var(--type-min);
   font-weight: 500;
   line-height: 1.5;
   border-radius: 4px;
@@ -260,7 +260,7 @@
 .lr-vol-chip--active {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   pointer-events: none;
   cursor: default;
 }
@@ -284,7 +284,7 @@
 .lr-pager-num:focus { border-color: var(--color-primary); outline: none; }
 
 .lr-pager-of {
-  font-size: .74rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #aaa);
   white-space: nowrap;
   flex-shrink: 0;
@@ -408,7 +408,6 @@ mark.lr-find-mark {
 
 [data-theme="dark"] .lr-sidebar-inner { background: var(--color-surface, #1e1e1e); }
 [data-theme="dark"] .lr-pager-num { background: var(--color-surface-alt, #222); }
-[data-theme="dark"] .lr-vol-chip  { background: transparent; }
 [data-theme="dark"] .lr-find-bar  { background: var(--color-surface-alt, #222); }
 [data-theme="dark"] .lr-find-input { background: var(--color-surface, #1a1a1a); color: var(--color-text); }
 /* INTENT: Amber #92610a replaces the yellow #fde68a highlight so search matches stay
@@ -461,13 +460,13 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
 .lr-tab--active {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   pointer-events: none;
 }
 
 @media (max-width: 600px) {
   .lr-tab-bar { gap: .25rem; }
-  .lr-tab { font-size: .72rem; padding: .25em .6em; min-height: 44px; }
+  .lr-tab { font-size: var(--type-min); padding: .25em .6em; min-height: 44px; }
 }
 
 /* ── Sub-pager (within long sections) ─────────────────────────────────────── */
@@ -536,7 +535,7 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
 }
 .lib-mark-btn:hover:not(:disabled) {
   background: var(--color-primary, #4a6fa5);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 .lib-mark-btn--done {
   border-color: var(--color-muted, #888);
@@ -566,7 +565,7 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
 .lr-main aside.lib-fn sup:first-child { font-weight: 600; margin-right: .25em; }
 .lib-fn__marker {
   font-family: var(--font-ui);
-  font-size: .72em;
+  font-size: max(.72em, var(--type-mark));
   color: var(--color-primary);
   padding: 0 .1em;
 }
@@ -606,7 +605,7 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
 }
 .lr-main aside.lib-response p { margin: .2rem 0; }
 .lib-response__label {
-  font-size: .78em;
+  font-size: max(.78em, var(--type-min));
   font-weight: 600;
   letter-spacing: .04em;
   text-transform: uppercase;
@@ -654,7 +653,7 @@ mark.lr-find-mark--current { background: #fb923c; color: #1a1208; box-shadow: 0 
 .lr-edition__label {
   text-transform: uppercase;
   letter-spacing: .04em;
-  font-size: .68rem;
+  font-size: var(--type-min);
   margin-right: .3em;
   color: var(--color-text-soft, var(--color-muted));
 }

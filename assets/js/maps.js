@@ -1963,7 +1963,7 @@ function _renderTwelveTribes(map) {
     var center = poly.getBounds().getCenter();
     var labelIcon = L.divIcon({
       className: 'maps-tribe-label',
-      html:      '<span style="color:' + escHtml(t.color) + '">' + escHtml(t.name) + '</span>',
+      html:      '<span style="color:color-mix(in srgb, ' + escHtml(t.color) + ' 55%, #000)">' + escHtml(t.name) + '</span>',
       iconSize:  [1, 1],
       iconAnchor:[0, 0]
     });

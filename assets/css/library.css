@@ -54,7 +54,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   margin-bottom: 0.6rem;
 }
@@ -116,7 +116,7 @@
 
 .lib-article__num {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   color: var(--color-accent);
   min-width: 1.6rem;
@@ -154,7 +154,7 @@
   grid-row: 1 / span 2;
   align-self: start;
   font-family: var(--font-ui);
-  font-size: 0.7rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   color: var(--color-accent);
   padding-top: 0.25rem;
@@ -190,7 +190,7 @@
 /* ── Lord's Day header (Heidelberg) ─────────────────────── */
 .lib-lords-day {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
@@ -300,7 +300,7 @@
 
 .lib-section__heading {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
@@ -388,7 +388,7 @@
   background: var(--color-surface);
 }
 .lsr-head { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 0.3rem; flex-wrap: wrap; }
-.lsr-doc  { font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; color: var(--color-muted);
+.lsr-doc  { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; color: var(--color-muted);
             border: 1px solid currentColor; border-radius: 3px; padding: 0.05rem 0.4rem; white-space: nowrap; }
 .lsr-heading { font-family: var(--font-ui); font-size: 0.9rem; font-weight: 600; color: var(--color-primary); text-decoration: none; }
 .lsr-heading:hover { text-decoration: underline; }
@@ -441,7 +441,7 @@
     column-gap: 0.4rem;
   }
   .lib-qa__num {
-    font-size: 0.65rem;
+    font-size: var(--type-mark);
   }
 }
 
@@ -488,15 +488,15 @@
 .wst-verse, .wst-verse-default {
   display: inline;
   color: var(--color-muted, #aaa);
-  font-size: .72rem;
+  font-size: var(--type-min);
   margin-right: .15em;
   font-weight: 600;
 }
-.wst-verse sup, .wst-verse-default sup { font-size: .7em; vertical-align: super; }
+.wst-verse sup, .wst-verse-default sup { font-size: max(.7em, var(--type-mark)); vertical-align: super; }
 
 /* Chapter/section anchor spans (thesis numbers etc.) */
 .wst-anchor {
-  font-size: .7rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #aaa);
   font-weight: 700;
   margin-right: .3em;
@@ -508,7 +508,7 @@
   float: none !important;
   margin-left: 0 !important;
   width: auto !important;
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #aaa);
   margin: 0 .2em;
 }
@@ -549,7 +549,7 @@
 .wst-lang[lang="ar"] { font-style: normal; }
 
 /* Superscript (footnote markers) */
-.wst-sup { vertical-align: super; font-size: .7em; }
+.wst-sup { vertical-align: super; font-size: max(.7em, var(--type-mark)); }
 
 /* Hanging indent (liturgical rubrics, catechism answers) */
 .wst-hanging-indent { padding-left: 1.5em; text-indent: -1.5em; }
@@ -594,7 +594,7 @@
 @media (max-width: 480px) {
   .lb-reader-body  { padding: .85rem .85rem 2rem; }
   .lb-reader-title { font-size: 1rem; }
-  .lb-reader-toc-list a { font-size: .7rem; }
+  .lb-reader-toc-list a { font-size: var(--type-min); }
   /* Blockquotes: tighter indent on mobile */
   .lb-reader-body blockquote.scripture,
   .lr-section blockquote.scripture {

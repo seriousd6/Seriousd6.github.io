@@ -110,7 +110,7 @@
 .tg-hero__type {
   display: inline-block;
   font-family: var(--font-ui);
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -180,7 +180,7 @@
 }
 .tg-toc__title {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -339,7 +339,7 @@
 }
 .tg-point__label {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -366,7 +366,7 @@
 }
 .tg-application__label {
   font-family: var(--font-ui);
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -412,7 +412,7 @@
 }
 .tg-principle__label {
   font-family: var(--font-ui);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -437,7 +437,7 @@
 }
 .tg-example__label {
   font-family: var(--font-ui);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -485,7 +485,7 @@
 }
 .tg-note__label {
   font-family: var(--font-ui);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -521,7 +521,7 @@
 }
 .tg-reading__title {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -545,7 +545,7 @@
   .tg-hero--cross::before { font-size: 6rem; opacity: 0.04; }
   .tg-compare { font-size: 0.88rem; }
   .tg-timeline__row { grid-template-columns: 4rem 1fr; }
-  .tg-timeline__date { font-size: 0.68rem; }
+  .tg-timeline__date { font-size: var(--type-min); }
 
   /* Comparison tables: scrollable block so they don't overflow the viewport */
   .tg-compare {
@@ -583,7 +583,7 @@
   border-bottom: 1px solid var(--color-border);
 }
 .tg-tabs__label {
-  font-family: var(--font-ui); font-size: 0.64rem; font-weight: 700;
+  font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700;
   letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--color-muted); flex-shrink: 0;
 }
@@ -646,7 +646,7 @@
 }
 .tg-part__head { margin-bottom: var(--space-md); }
 .tg-part__kicker {
-  display: inline-block; font-family: var(--font-ui); font-size: 0.64rem;
+  display: inline-block; font-family: var(--font-ui); font-size: var(--type-min);
   font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--tg-accent, var(--color-primary)); margin-bottom: 0.4rem;
 }

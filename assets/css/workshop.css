@@ -49,7 +49,7 @@
   padding: 0.75rem 1.25rem;
 }
 .ws-section-title {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -63,7 +63,7 @@
 .ws-section--bdist {}
 .ws-bdist { display: flex; flex-direction: column; gap: 0.3rem; }
 .ws-bdist-row { display: flex; align-items: center; gap: 0.4rem; }
-.ws-bdist-label { font-size: 0.62rem; color: var(--color-muted, #888); width: 1.4rem; flex-shrink: 0; text-align: right; }
+.ws-bdist-label { font-size: var(--type-min); color: var(--color-muted, #888); width: 1.4rem; flex-shrink: 0; text-align: right; }
 .ws-bdist-cells { display: flex; flex-wrap: nowrap; gap: 2px; overflow-x: auto; }
 .ws-bdist-cell { display: inline-block; width: 9px; height: 13px; border-radius: 2px; flex-shrink: 0; cursor: default; }
 .ws-bdist-cell--zero { background: var(--color-border, #c8a96e15); }
@@ -84,12 +84,12 @@
   transition: background 0.15s;
 }
 .ws-btn:hover { background: var(--color-hover, rgba(200,169,110,0.07)); }
-.ws-btn--sm { font-size: 0.73rem; padding: 0.25rem 0.5rem; }
+.ws-btn--sm { font-size: var(--type-min); padding: 0.25rem 0.5rem; }
 .ws-btn--active { background: var(--color-primary, #8b4513); color: var(--color-on-primary, #fff); border-color: var(--color-primary, #8b4513); }
 
 /* ── Context overrides (original) ───────────────────────────────── */
 .ws-section-note {
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 400;
   color: var(--color-muted, #888);
   font-style: italic;
@@ -117,11 +117,11 @@
 }
 .ws-lxx-pair__code {
   font-family: var(--font-mono, monospace);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
 }
 .ws-lxx-pair__freq {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   background: var(--color-surface, #fff8f0);
   border: 1px solid var(--color-border, #c8a96e20);
@@ -158,10 +158,6 @@
     flex-wrap: nowrap;
   }
   .sw-passage-tabs::-webkit-scrollbar { display: none; }
-
-  /* Discourse marker badges: show only first-letter abbreviation on mobile */
-  .sw-ptile__badge { font-size: 0; padding: 0 0.2rem; }
-  .sw-ptile__badge::before { content: attr(data-abbr); font-size: 0.55rem; display: inline; }
 }
 
 /* Dark mode adjustments */
@@ -303,7 +299,7 @@
   margin-top: 0.4rem;
 }
 .sw-ws-lemma-pos {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-text-muted, #7a6a4a);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -311,7 +307,7 @@
 }
 .sw-ws-study p { margin: 0; font-size: 1rem; line-height: 1.6; }
 .sw-ws-section-head {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -341,7 +337,7 @@
   flex-shrink: 0;
 }
 .sw-ws-filter-label {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -382,7 +378,7 @@
   flex: 1;
 }
 .sw-dict-status {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-text-muted, #7a6a4a);
   padding: 0.3rem 0.75rem;
   border-bottom: 1px solid var(--color-border, #c8a96e10);
@@ -416,7 +412,7 @@
   white-space: nowrap;
 }
 .sw-dict-meta {
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   color: var(--color-text-muted, #7a6a4a);
   text-align: right;
   white-space: nowrap;
@@ -533,7 +529,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 /* ── SW-A: Interlinear tiles ─────────────────────────────────────── */
 .sw-verse-row { margin-bottom: 1.25rem; }
 .sw-verse-num {
-  font-size: 0.72rem;
+  font-size: var(--type-mark);
   color: var(--color-muted, #888);
   font-weight: 600;
   margin-bottom: 0.2rem;
@@ -579,17 +575,16 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   line-height: 1.2;
 }
 .sw-ptile__eng {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #666);
   text-align: center;
 }
 .sw-ptile--active .sw-ptile__eng { color: rgba(255,255,255,0.85); }
 .sw-ptile__s {
-  font-size: 0.62rem;
+  font-size: var(--type-min);
   color: var(--color-primary, #8b4513);
-  opacity: 0.7;
 }
-.sw-ptile--active .sw-ptile__s { color: rgba(255,255,255,0.7); }
+.sw-ptile--active .sw-ptile__s { color: inherit; }
 
 /* ── SW-A: Passage tabs ──────────────────────────────────────────── */
 .sw-passage-tabs {
@@ -715,7 +710,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 .sw-ptile__badge {
   display: block;
-  font-size: .58rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .03em;
   text-transform: uppercase;
@@ -778,7 +773,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   padding: .1rem .35rem;
   border-radius: 3px;
   border-left: 3px solid;
-  font-size: .65rem;
+  font-size: var(--type-min);
   font-weight: 600;
   letter-spacing: .02em;
   text-transform: uppercase;
@@ -802,7 +797,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   border-radius: 6px;
 }
 .sw-grammar-section__title {
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .07em;
   text-transform: uppercase;
@@ -872,7 +867,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-debate-card__title { font-weight: 700; font-size: .84rem; flex: 1; min-width: 0; }
 
 .sw-debate-status {
-  font-size: .64rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .05em;
   text-transform: uppercase;
@@ -892,7 +887,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 .sw-debate-card__triggers {
   padding: 0.2rem 0.65rem;
-  font-size: .73rem;
+  font-size: var(--type-min);
   color: var(--color-primary, #8b4513);
   background: color-mix(in srgb, var(--color-primary, #8b4513) 6%, transparent);
   border-bottom: 1px solid var(--color-border, #c8a96e20);
@@ -929,7 +924,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   justify-content: center;
   background: var(--color-primary, #8b4513);
   color: var(--color-on-primary, #fff);
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   border-radius: 50%;
   flex-shrink: 0;
@@ -960,7 +955,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   padding-left: 1.55rem;
 }
 .sw-proponent-chip {
-  font-size: .64rem;
+  font-size: var(--type-min);
   font-weight: 600;
   padding: .1rem .35rem;
   background: var(--color-border, #c8a96e30);
@@ -994,7 +989,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   align-items: center;
 }
 .sw-genre-badge {
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -1011,7 +1006,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-genre-badge--sermon     { background: #5b7a8a; }
 .sw-genre-badge--wisdom     { background: #6030a0; }
 .sw-genre-sub-badge {
-  font-size: .64rem;
+  font-size: var(--type-min);
   font-weight: 600;
   padding: .15rem .4rem;
   border-radius: 3px;
@@ -1056,7 +1051,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   flex: 1;
 }
 .sw-structure-type-badge {
-  font-size: .62rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .05em;
   text-transform: uppercase;
@@ -1100,7 +1095,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   text-align: center;
 }
 .sw-structure-el__ref {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   font-style: italic;
   white-space: nowrap;
@@ -1132,7 +1127,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-idiom-panel__summary::-webkit-details-marker { display: none; }
 .sw-idiom-panel__summary::before {
   content: '▶';
-  font-size: .65rem;
+  font-size: var(--type-min);
   transition: transform .15s;
 }
 .sw-idiom-panel[open] .sw-idiom-panel__summary::before { transform: rotate(90deg); }
@@ -1146,7 +1141,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   border-radius: 10px;
   background: var(--color-primary, #8b4513);
   color: var(--color-on-primary, #fff);
-  font-size: .7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   line-height: 1;
 }
@@ -1160,7 +1155,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-idiom-panel__item {
   padding: .4rem .6rem;
   border-left: 3px solid var(--color-primary, #8b4513);
-  background: #fff8f4;
+  background: var(--color-surface-subtle);
   border-radius: 0 4px 4px 0;
 }
 .sw-idiom-panel__item-phrase {
@@ -1197,7 +1192,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   margin-bottom: .3rem;
 }
 .sw-idiom-alert-card__refs {
-  font-size: .73rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   margin-top: .4rem;
 }
@@ -1222,7 +1217,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-idiom-details summary::-webkit-details-marker { display: none; }
 .sw-idiom-details summary::before {
   content: '▶ ';
-  font-size: .6rem;
+  font-size: var(--type-min);
 }
 .sw-idiom-details[open] summary::before { content: '▼ '; }
 .sw-idiom-details__body {
@@ -1286,7 +1281,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-framework-block__summary::-webkit-details-marker { display: none; }
 .sw-framework-block__summary::before {
   content: '▶';
-  font-size: .6rem;
+  font-size: var(--type-min);
   margin-right: .5rem;
   color: var(--color-primary, #8b4513);
   transition: transform .15s;
@@ -1326,7 +1321,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-concept-row__def { line-height: 1.45; color: var(--color-fg, #1a1209); }
 .sw-framework-block__passages {
   margin-top: .5rem;
-  font-size: .73rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
 }
 .sw-framework-block__passages a.ref {
@@ -1356,7 +1351,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-symbols-ref__summary::-webkit-details-marker { display: none; }
 .sw-symbols-ref__summary::before {
   content: '▶ ';
-  font-size: .6rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
 }
 .sw-symbols-ref[open] .sw-symbols-ref__summary::before { content: '▼ '; }
@@ -1369,7 +1364,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 .sw-symbol-cat { }
 .sw-symbol-cat__label {
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .05em;
@@ -1395,7 +1390,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 .sw-symbol-row__info { display: flex; flex-direction: column; gap: .1rem; }
 .sw-symbol-row__meaning { font-weight: 600; color: var(--color-fg, #1a1209); line-height: 1.35; }
-.sw-symbol-row__note { font-size: .72rem; color: var(--color-muted, #888); line-height: 1.4; }
+.sw-symbol-row__note { font-size: var(--type-min); color: var(--color-muted, #888); line-height: 1.4; }
 
 /* ── SW-G: First-load Depth Chooser Prompt ───────────────────────────────── */
 
@@ -1455,7 +1450,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   gap: .45rem;
 }
 .sw-depth-prompt__rec {
-  font-size: .66rem;
+  font-size: var(--type-min);
   font-weight: 700;
   padding: .1em .45em;
   border-radius: 8px;
@@ -1497,7 +1492,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   flex: 1;
 }
 .sw-notice-banner__count {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   padding: .1em .5em;
   border-radius: 8px;
@@ -1526,7 +1521,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   line-height: 1.4;
 }
 .sw-notice-banner__item-detail {
-  font-size: .74rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   line-height: 1.3;
 }
@@ -1632,7 +1627,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 .sw-cognate-chip--root .sw-cognate-chip__code::after {
   content: ' ✦';
-  font-size: .65em;
+  font-size: max(.65em, var(--type-mark));
   color: var(--color-primary, #8b4513);
 }
 .sw-cognate-chip__lemma {
@@ -1647,7 +1642,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   direction: ltr;
 }
 .sw-cognate-chip__gloss {
-  font-size: .67rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   max-width: 7rem;
   overflow: hidden;
@@ -1656,7 +1651,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   line-height: 1.1;
 }
 .sw-cognate-chip__code {
-  font-size: .6rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   font-family: monospace;
   margin-top: .1rem;
@@ -1690,7 +1685,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   display: inline-block;
   padding: .15rem .45rem;
   border-radius: 4px;
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 600;
   letter-spacing: .01em;
 }
@@ -1712,7 +1707,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-triple-col:last-child { border-right: none; }
 .sw-triple-col--nt { background: #2868c006; }
 .sw-triple-col__header {
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .05em;
@@ -1783,7 +1778,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   background: #7c3aed18;
   color: #6d28d9;
   border-radius: 4px;
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .01em;
 }
@@ -1794,7 +1789,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   flex: 1;
 }
 .sw-st-date {
-  font-size: .7rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   white-space: nowrap;
 }
@@ -1850,12 +1845,12 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 .sw-author-heat--3 { background: color-mix(in srgb, var(--color-primary, #8b4513) 56%, transparent); }
 .sw-author-heat--4 { background: var(--color-primary, #8b4513); }
 .sw-author-cell__label {
-  font-size: .65rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   white-space: nowrap;
 }
 .sw-author-cell__peak-badge {
-  font-size: .6rem;
+  font-size: var(--type-min);
   color: var(--color-primary, #8b4513);
   line-height: 1;
 }
@@ -1898,7 +1893,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   direction: ltr;
 }
 .sw-semantic-chip__gloss {
-  font-size: .65rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   max-width: 6rem;
   overflow: hidden;
@@ -1906,12 +1901,12 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   white-space: nowrap;
 }
 .sw-semantic-chip__code {
-  font-size: .58rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   font-family: monospace;
 }
 .sw-semantic-note {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #888);
   font-style: italic;
   margin: 0;
@@ -1935,7 +1930,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   color: var(--color-on-primary, #fff);
 }
 .sw-synthesis-ref {
-  font-size: .7rem;
+  font-size: var(--type-min);
   font-family: monospace;
   opacity: .8;
   letter-spacing: .04em;
@@ -1952,7 +1947,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   border-top: 1px solid var(--color-border, #eee);
 }
 .sw-synthesis-section-title {
-  font-size: .65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -1983,7 +1978,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   border: 1px solid var(--color-primary, #3b6ba5);
   background: transparent;
   color: var(--color-primary, #3b6ba5);
-  font-size: .7rem;
+  font-size: var(--type-min);
   font-family: monospace;
   font-weight: 600;
   cursor: pointer;
@@ -2046,7 +2041,7 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   list-style: none;
 }
 .sw-tradition-era::marker, .sw-tradition-era::-webkit-details-marker { display: none; }
-.sw-tradition-era::before { content: '▶ '; font-size: .65rem; }
+.sw-tradition-era::before { content: '▶ '; font-size: var(--type-min); }
 details[open] > .sw-tradition-era::before { content: '▼ '; }
 .sw-tradition-text {
   font-size: .8rem;
@@ -2161,7 +2156,7 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
   color: #fff;
   border-radius: 9px;
   padding: 0 5px;
-  font-size: .65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   min-width: 1.3em;
   text-align: center;
@@ -2303,13 +2298,13 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
   text-align: center;
   padding-top: .5rem;
 }
-.sw-fc-hint { font-size: .72rem; color: var(--color-muted, #888); }
+.sw-fc-hint { font-size: var(--type-min); color: var(--color-muted, #888); }
 .sw-fc-hint kbd {
   background: var(--color-surface, #fff);
   border: 1px solid var(--color-border, #ccc);
   border-radius: 3px;
   padding: 0 3px;
-  font-size: .68rem;
+  font-size: var(--type-min);
 }
 
 /* ── Commentary Tab ──────────────────────────────────────────────── */
@@ -2338,7 +2333,7 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
   border-bottom: 1px solid var(--color-border, #c8a96e15);
 }
 .sw-comm-verse__ref {
-  font-size: 0.72rem; font-weight: 700; color: var(--color-primary, #c8a96e);
+  font-size: var(--type-min); font-weight: 700; color: var(--color-primary, #c8a96e);
   margin-bottom: 0.25rem;
 }
 .sw-comm-verse__text {
@@ -2349,13 +2344,13 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
 /* ── SW-T5: Grammar tab ─────────────────────────────────────────────── */
 .sw-grammar-verse { margin-bottom: 1rem; }
 .sw-grammar-verse__ref {
-  font-size: 0.72rem; font-weight: 600; color: var(--color-muted, #888); margin-bottom: 0.3rem;
+  font-size: var(--type-min); font-weight: 600; color: var(--color-muted, #888); margin-bottom: 0.3rem;
 }
 .sw-grammar-table {
   width: 100%; border-collapse: collapse; font-size: 0.8rem;
 }
 .sw-grammar-table th {
-  text-align: left; font-size: 0.7rem; color: var(--color-muted, #888);
+  text-align: left; font-size: var(--type-min); color: var(--color-muted, #888);
   border-bottom: 1px solid var(--color-border, #c8a96e30); padding: 0.15rem 0.3rem;
 }
 .sw-grammar-table td { padding: 0.15rem 0.3rem; vertical-align: top; }
@@ -2364,13 +2359,13 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
   font-family: var(--font-body, Georgia, serif); font-size: 0.95rem;
 }
 .sw-grammar-gloss { color: var(--color-text, #2c2218); }
-.sw-grammar-code { font-size: 0.7rem; color: var(--color-muted, #888); opacity: 0.7; }
-.sw-grammar-particle { font-size: 0.72rem; padding: 0.05rem 0.35rem; border-radius: 3px; }
-.sw-grammar-pos { font-size: 0.72rem; color: var(--color-muted, #888); font-style: italic; }
+.sw-grammar-code { font-size: var(--type-min); color: var(--color-muted, #888); opacity: 0.7; }
+.sw-grammar-particle { font-size: var(--type-min); padding: 0.05rem 0.35rem; border-radius: 3px; }
+.sw-grammar-pos { font-size: var(--type-min); color: var(--color-muted, #888); font-style: italic; }
 .sw-grammar-prose-section { margin-top: 1.25rem; border-top: 1px solid var(--color-border, #c8a96e30); padding-top: 0.75rem; }
 .sw-grammar-prose { margin-bottom: 0.75rem; }
 .sw-grammar-prose__ref {
-  font-size: 0.72rem; font-weight: 600; color: var(--color-primary, #8b4513); margin-bottom: 0.35rem;
+  font-size: var(--type-min); font-weight: 600; color: var(--color-primary, #8b4513); margin-bottom: 0.35rem;
 }
 .sw-grammar-prose p { font-size: 0.87rem; line-height: 1.6; margin: 0.3rem 0; color: var(--color-text, #2c2218); }
 .sw-grammar-no-prose { font-size: 0.8rem; font-style: italic; color: var(--color-muted, #888); margin-top: 1rem; }
@@ -2408,7 +2403,7 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
 .sw-xref-tab { padding: 0.25rem 0; }
 .sw-xref-verse { margin-bottom: 1.1rem; }
 .sw-xref-verse__ref {
-  font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+  font-size: var(--type-min); font-weight: 700; text-transform: uppercase;
   letter-spacing: 0.05em; color: var(--color-primary, #c8a96e);
   margin-bottom: 0.4rem;
 }
