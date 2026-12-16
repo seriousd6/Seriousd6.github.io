@@ -164,10 +164,12 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Import script:** `scripts/import-lexicons.py` (its header explains sources, matching and checks)
 - **BDB:** github.com/unfoldingWord/Brown-Driver-Briggs-Enhanced, CC BY, link required; 8,612 words. Hebrew-to-English
   verse numbers from openscriptures/morphhb `wlc/VerseMap.xml` (CC BY 4.0).
-- **Thayer:** github.com/nigelmsipa/thayers-greek-lexicon-dataset, CC0; 4,965 words. An unproofread machine reading,
-  checked against archive.org `greekenglishlexi00grimuoft`. 286 words are held back because their entry is empty or has
-  lost text, and 272 have no matching headword, many of them on pages the dataset skipped.
-- **Imported:** 2026-12-15
+- **Thayer:** github.com/nigelmsipa/thayers-greek-lexicon-dataset, CC0; 5,443 words. An unproofread machine reading,
+  checked against archive.org `greekenglishlexi00grimuoft`. Where it was empty, had lost text or skipped pages, 478 entries
+  were copied from the page images by Claude Sonnet into `scripts/thayer-readings.json`; each was checked against the same
+  scan's text, 13 of them by comparing with the page picture. The other 80 words are nearly all word forms with no entry of
+  their own in Thayer. Verse links are added by the script; Apocrypha and unclear references stay unlinked.
+- **Imported:** 2026-12-15, gaps and verse links 2026-12-16
 
 ### Gesenius' Hebrew-Chaldee Lexicon to the Old Testament (Tregelles tr., 1857)
 - **Source:** archive.org — public domain (pre-1923); preferred item: `geseniushebrew00geseuoft`

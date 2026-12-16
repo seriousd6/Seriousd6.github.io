@@ -10,7 +10,10 @@ import { wireRefLinks } from './wire.js';
 var ROOT = _resolve('../../data/lexicons');
 var BOOKS = ('Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 Samuel,2 Samuel,1 Kings,2 Kings,' +
   '1 Chronicles,2 Chronicles,Ezra,Nehemiah,Esther,Job,Psalms,Proverbs,Ecclesiastes,Song of Solomon,Isaiah,Jeremiah,' +
-  'Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi').split(',');
+  'Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,' +
+  'Matthew,Mark,Luke,John,Acts,Romans,1 Corinthians,2 Corinthians,Galatians,Ephesians,Philippians,Colossians,' +
+  '1 Thessalonians,2 Thessalonians,1 Timothy,2 Timothy,Titus,Philemon,Hebrews,James,1 Peter,2 Peter,1 John,2 John,' +
+  '3 John,Jude,Revelation').split(',');
 var _shards = Object.create(null);
 
 // Shown above every Thayer entry. Quotes checked against the entries for G2316 and G4151.
@@ -25,6 +28,9 @@ var ABOUT = {
     'Arabic, Syriac or another script that this text leaves out. Text: <a href="https://github.com/unfoldingWord/' +
     'Brown-Driver-Briggs-Enhanced" target="_blank" rel="noopener">unfoldingWord</a> (CC BY), layout adapted.',
   thayer: 'A machine reading of the printed pages, checked by program against a second scan but not proofread by hand. ' +
+    'Where that reading was damaged or missing, an AI copied the entry from a picture of the printed page. ' +
+    'The verse links were added by program: Psalms open at the English verse, and where a reference is unclear, or Hebrew ' +
+    'and English numbering differ, it is left unlinked. ' +
     'Text: <a href="https://github.com/nigelmsipa/thayers-greek-lexicon-dataset" target="_blank" rel="noopener">' +
     'Thayer’s Greek Lexicon dataset</a> (CC0).'
 };
