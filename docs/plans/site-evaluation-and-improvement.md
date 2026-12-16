@@ -424,7 +424,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | Part | What | Done when |
 |---|---|---|
 | **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step. **In progress 2026-12-16 (branch reader-3a)** | First verse visible on a phone without scrolling; reader faults cleared |
-| **3b** | Notes, highlights and snippets, with a simple notebook | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
+| **3b** | Notes, highlights and snippets, with a simple notebook. **In progress 2026-12-16 (N - Bible Study): storage first, then the notebook page, the Library reader, and the Bible reader after 3a is merged** | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
 | **3c** | The Library: opens by subject with reading paths; text faults closed | A newcomer finds something to read on prayer in two taps |
 | **3d** | The other languages | The owner has tried them and approved |
 
@@ -434,7 +434,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 |---|---|---|
 | **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
 | **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Built 2026-12-16, not published; waiting for the owner to try it** | The owner has worked through it and approved the way it teaches |
-| **N2** | Greek, full course | A learner who finishes can read 1 John with help only on rare words |
+| **N2** | Greek, full course. **In progress 2026-12-16, not published** | A learner who finishes can read 1 John with help only on rare words |
 | **N3** | Hebrew, full course | The same for Ruth and Jonah |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
 
