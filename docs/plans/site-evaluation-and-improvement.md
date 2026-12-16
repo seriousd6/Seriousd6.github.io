@@ -276,7 +276,8 @@ Book treatments, topical studies, study guides.
      950 Bible subjects and 960 church history subjects have 200+ words in the old dictionaries but no article of
      ours. **The missing Bible subjects are done (2026-12-16, c2d1b5cc5):** 194 articles written, 185 titles forward to an
      article that covers them, 9 left to the modern questions. 93 of the 194 are complete but short, so the thin
-     list is now 1,524. Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
+     list is now 1,524. Fifty of the largest short ones are being rewritten (B - Biblepedia, 2026-12-16); the rest wait until
+     the owner has judged those. Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
      subjects that had dropped out of search are findable again, and old addresses forward. Report:
      [biblepedia-subjects.md](biblepedia-subjects.md). A draft list of 88 modern questions is in
      [modern-questions.md](modern-questions.md); its "Christians differ" notes are from general knowledge, not yet
@@ -419,7 +420,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | **2** | **B. Search and finding your way** | Opens up everything already built. **Built 2026-12-16** | A target set from what the site can answer today is met; the 90-in-100 goal is measured after Step 5, when the answers exist |
 | **3** | **C. Reader, K. Library, O. Notes** | The pages used most, and one notes system serves both | See 3a–3d below |
 | **4** | **D. Passage Study and Desk** | Turns tools into a way of studying | A beginner can take John 3 from reading to a saved page in the notebook along one path; the Desk's linked panels tested |
-| **5** | **E. Answers** | Most visitors come with a question | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
+| **5** | **E. Answers** | Most visitors come with a question. **88 of about 150 written and live 2026-12-16 (the modern questions); waiting for the owner's review** | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
 | **6** | **H. Studies** | Needs 1–5; depth for groups | John and five more books, each with questions and a print version |
 | **7** | **J. Biblepedia** | The owner wants articles on nearly everything | The subject list is true; the first 200 articles are enriched; every subject on it from the Bible, church history and modern questions has a sourced article |
 | **8** | **F. Commentary** | Already strong; refresh is under way | Labels true, voices filterable, synthesis refreshed |
