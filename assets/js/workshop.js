@@ -6,7 +6,7 @@
  */
 'use strict';
 
-import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadBook, getVersion, setVersion, loadCommentary, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
+import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
 import {
   _authorFreqCache, _cognatesFamilies, _cognatesIndex, _culturalCache, _debatesByCode, _idiomsData, _idiomsIndex,
   _literaryCache, _otInNtCache, _particlesCache, _semanticCache, _stContextCache, _synthesisCache,
@@ -828,7 +828,7 @@ async function _studyPassage(refStr) {
       loadInterlinear(parsed.bookId),
       loadStrongs(lang),
       _loadParticles(lang),
-      loadBook(getVersion(), parsed.bookId).catch(function() { return null; }),
+      loadBook(englishVersion(), parsed.bookId).catch(function() { return null; }),
       _loadDebates(),
       _loadLiterary(),
       _loadIdioms(),
@@ -2635,8 +2635,8 @@ export async function initWorkshopPage() {
   var $versionSel = document.getElementById('sw-version-sel');
   if ($versionSel) {
     loadVersions().then(function(versions) {
-      var current = getVersion();
-      versions.forEach(function(v) {
+      var current = englishVersion();   // the tiles are the Hebrew or Greek; the line above them is English
+      versions.filter(function (v) { return v.id !== ORIGINAL; }).forEach(function(v) {
         var opt = document.createElement('option');
         opt.value = v.id;
         opt.textContent = v.id + (v.name ? ' — ' + v.name.replace(/^The /, '') : '');
