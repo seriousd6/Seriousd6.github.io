@@ -8,19 +8,20 @@
 
 ## The answer
 
-The site holds 71,817 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
-names, and five encyclopedias. Joined where they mean the same thing, they are **42,998 subjects**, or somewhat fewer: some
+The site holds 71,986 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
+names, and five encyclopedias. Joined where they mean the same thing, they are **42,913 subjects**, or somewhat fewer: some
 doubles remain that only a reader would catch.
 
 | Area | Good | Thin | A section of a larger article | No article of ours | Only "See X" |
 |---|---|---|---|---|---|
-| **The Bible**: in a Bible dictionary or topical index | 2,973 | 1,386 | 32 | 5,710 | 786 |
+| **The Bible**: in a Bible dictionary or topical index | 3,045 | 1,483 | 32 | 5,456 | 786 |
 | **Church history and teaching**: only in Wace, the Catholic or the Schaff-Herzog encyclopedia | 17 | 41 | 0 | 17,732 | 914 |
 | **World religions and thought**: only in Hastings | 0 | 0 | 0 | 1,386 | 374 |
 | **Jewish history and life**: only in the Jewish Encyclopedia | 0 | 0 | 0 | 9,612 | 2,035 |
 
 **"Good" measures length only.** It means at least half as long as the longest Bible-dictionary article on that
 subject, never asking for less than 60 words or more than 600. Nobody has judged the writing.
+Of the 194 articles written on 2026-12-16, 101 count as good and 93 as thin: they are complete but short.
 
 ## What a sensible job looks like
 
@@ -29,11 +30,11 @@ and the planned "one page per subject" can show those.
 
 | Job | Subjects |
 |---|---|
-| **1. Enrich the thin articles.** About half of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,427 |
-| **2. Write the missing Bible subjects.** Sorted by hand on 2026-12-16, below. 25 written, 293 to go | 318 |
+| **1. Enrich the thin articles.** About half of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,524, of which 93 are new and only short |
+| **2. Write the missing Bible subjects.** Sorted by hand, below | Done 2026-12-16: 194 written |
 | **3. Write church history subjects** treated at length (1,000 words) and by two or more works: Arianism, the Crusades, Calvinism, Thomas Aquinas, the Waldenses | 960 |
 | **4. Modern questions** | 88 proposed in [modern-questions.md](modern-questions.md) |
-| **Together, before modern questions** | **about 2,700** |
+| **Left, before modern questions** | **about 2,500** |
 
 ### The 950 missing Bible subjects, sorted
 
@@ -41,12 +42,13 @@ The first count of 950 was every Bible-area title with 200 words or more in an o
 
 | | Subjects |
 |---|---|
-| Deserve an article | 316 |
-| Already covered under another form of the word: Lying by "Lie", Homicide by "Murder". Each now forwards there | 100 |
+| Deserved an article; all written | 192 |
+| Already covered under another form of the word: Lying by "Lie", Homicide by "Murder". Each now forwards there | 185 |
 | Belong to the modern questions: Suicide, Abortion, Evolution | 9 |
-| Need nothing: old English words ("Blast", "How"), other spellings, and subjects that are not the Bible's own ("Vampire") | 525 |
+| Need nothing: old English words ("Blast", "How"), other spellings, and subjects that are not the Bible's own ("Vampire") | 565 |
 
-The sorted list is [biblepedia-articles/queue.json](biblepedia-articles/queue.json), in order of use. The articles are written as plain text in
+The sorted list is [biblepedia-articles/queue.json](biblepedia-articles/queue.json), in order of use. The first sorting kept 316; a second
+reading found that many of those were covered already or needed nothing. The articles are written as plain text in
 the same folder, and `scripts/add-biblepedia-articles.py` turns them into pages. It refuses a batch if any reference does not exist, or if any
 Bible quotation of three words or more differs from the BSB. On a subject that Scripture calls sin, articles follow the rule at the top of
 [modern-questions.md](modern-questions.md). "Sodomy" and "Lawlessness" were added to the first batch for that reason.

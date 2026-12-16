@@ -1305,11 +1305,16 @@
     {
      "id": "theft-and-thieves",
      "term": "Theft and Thieves"
+    },
+    {
+     "id": "thief",
+     "term": "Thief"
     }
    ],
    "alias_terms": [
     "Theft and Thieves",
-    "Thieves"
+    "Thieves",
+    "Thief"
    ]
   },
   "sower": {
@@ -2676,10 +2681,15 @@
     {
      "id": "temper",
      "term": "Temper"
+    },
+    {
+     "id": "moderation",
+     "term": "Moderation"
     }
    ],
    "alias_terms": [
-    "Temper"
+    "Temper",
+    "Moderation"
    ]
   },
   "ahab": {
@@ -3153,6 +3163,939 @@
    ],
    "alias_terms": [
     "Cuth"
+   ]
+  },
+  "madness": {
+   "canonical_term": "Madness",
+   "aliases": [
+    {
+     "id": "insanity",
+     "term": "Insanity"
+    }
+   ],
+   "alias_terms": [
+    "Insanity"
+   ]
+  },
+  "freedom": {
+   "canonical_term": "Freedom",
+   "aliases": [
+    {
+     "id": "liberty",
+     "term": "Liberty"
+    }
+   ],
+   "alias_terms": [
+    "Liberty"
+   ]
+  },
+  "harlot": {
+   "canonical_term": "Harlot",
+   "aliases": [
+    {
+     "id": "prostitution",
+     "term": "Prostitution"
+    }
+   ],
+   "alias_terms": [
+    "Prostitution"
+   ]
+  },
+  "reins": {
+   "canonical_term": "Reins",
+   "aliases": [
+    {
+     "id": "kidneys",
+     "term": "Kidneys"
+    }
+   ],
+   "alias_terms": [
+    "Kidneys"
+   ]
+  },
+  "plough": {
+   "canonical_term": "Plough",
+   "aliases": [
+    {
+     "id": "plow",
+     "term": "Plow"
+    }
+   ],
+   "alias_terms": [
+    "Plow"
+   ]
+  },
+  "prison": {
+   "canonical_term": "Prison",
+   "aliases": [
+    {
+     "id": "imprisonment",
+     "term": "Imprisonment"
+    }
+   ],
+   "alias_terms": [
+    "Imprisonment"
+   ]
+  },
+  "mitre": {
+   "canonical_term": "Mitre",
+   "aliases": [
+    {
+     "id": "miter",
+     "term": "Miter"
+    }
+   ],
+   "alias_terms": [
+    "Miter"
+   ]
+  },
+  "balm": {
+   "canonical_term": "Balm",
+   "aliases": [
+    {
+     "id": "balsam",
+     "term": "Balsam"
+    }
+   ],
+   "alias_terms": [
+    "Balsam"
+   ]
+  },
+  "commerce": {
+   "canonical_term": "Commerce",
+   "aliases": [
+    {
+     "id": "trade",
+     "term": "Trade"
+    },
+    {
+     "id": "buying",
+     "term": "Buying"
+    }
+   ],
+   "alias_terms": [
+    "Trade",
+    "Buying"
+   ]
+  },
+  "thankfulness": {
+   "canonical_term": "Thankfulness",
+   "aliases": [
+    {
+     "id": "gratitude",
+     "term": "Gratitude"
+    }
+   ],
+   "alias_terms": [
+    "Gratitude"
+   ]
+  },
+  "plants": {
+   "canonical_term": "Plants",
+   "aliases": [
+    {
+     "id": "botany",
+     "term": "Botany"
+    }
+   ],
+   "alias_terms": [
+    "Botany"
+   ]
+  },
+  "birthright": {
+   "canonical_term": "Birthright",
+   "aliases": [
+    {
+     "id": "primogeniture",
+     "term": "Primogeniture"
+    }
+   ],
+   "alias_terms": [
+    "Primogeniture"
+   ]
+  },
+  "love-feasts": {
+   "canonical_term": "Love Feasts",
+   "aliases": [
+    {
+     "id": "agape",
+     "term": "Agape"
+    }
+   ],
+   "alias_terms": [
+    "Agape"
+   ]
+  },
+  "stones-precious": {
+   "canonical_term": "Stones, Precious",
+   "aliases": [
+    {
+     "id": "gem",
+     "term": "Gem"
+    }
+   ],
+   "alias_terms": [
+    "Gem"
+   ]
+  },
+  "praetorium": {
+   "canonical_term": "Praetorium",
+   "aliases": [
+    {
+     "id": "pretorium",
+     "term": "Pretorium"
+    }
+   ],
+   "alias_terms": [
+    "Pretorium"
+   ]
+  },
+  "alms": {
+   "canonical_term": "Alms",
+   "aliases": [
+    {
+     "id": "contribution",
+     "term": "Contribution"
+    }
+   ],
+   "alias_terms": [
+    "Contribution"
+   ]
+  },
+  "firstborn": {
+   "canonical_term": "Firstborn",
+   "aliases": [
+    {
+     "id": "first-begotten",
+     "term": "First-Begotten"
+    }
+   ],
+   "alias_terms": [
+    "First-Begotten"
+   ]
+  },
+  "happiness": {
+   "canonical_term": "Happiness",
+   "aliases": [
+    {
+     "id": "blessedness",
+     "term": "Blessedness"
+    }
+   ],
+   "alias_terms": [
+    "Blessedness"
+   ]
+  },
+  "false-teachers": {
+   "canonical_term": "False Teachers",
+   "aliases": [
+    {
+     "id": "false-prophesyings",
+     "term": "False Prophesyings"
+    }
+   ],
+   "alias_terms": [
+    "False Prophesyings"
+   ]
+  },
+  "gospel": {
+   "canonical_term": "Gospel",
+   "aliases": [
+    {
+     "id": "glad-tidings",
+     "term": "Glad Tidings"
+    }
+   ],
+   "alias_terms": [
+    "Glad Tidings"
+   ]
+  },
+  "reproof": {
+   "canonical_term": "Reproof",
+   "aliases": [
+    {
+     "id": "rebuke",
+     "term": "Rebuke"
+    }
+   ],
+   "alias_terms": [
+    "Rebuke"
+   ]
+  },
+  "revenge": {
+   "canonical_term": "Revenge",
+   "aliases": [
+    {
+     "id": "avenge",
+     "term": "Avenge"
+    }
+   ],
+   "alias_terms": [
+    "Avenge"
+   ]
+  },
+  "eye-for-eye": {
+   "canonical_term": "Eye for Eye",
+   "aliases": [
+    {
+     "id": "retaliation",
+     "term": "Retaliation"
+    }
+   ],
+   "alias_terms": [
+    "Retaliation"
+   ]
+  },
+  "chiefs-of-asia": {
+   "canonical_term": "Chiefs of Asia",
+   "aliases": [
+    {
+     "id": "asiarch",
+     "term": "Asiarch"
+    }
+   ],
+   "alias_terms": [
+    "Asiarch"
+   ]
+  },
+  "badger": {
+   "canonical_term": "Badger",
+   "aliases": [
+    {
+     "id": "tahash",
+     "term": "Tahash"
+    }
+   ],
+   "alias_terms": [
+    "Tahash"
+   ]
+  },
+  "clean": {
+   "canonical_term": "Clean and Unclean",
+   "aliases": [
+    {
+     "id": "cleanse",
+     "term": "Cleanse"
+    },
+    {
+     "id": "purge",
+     "term": "Purge"
+    }
+   ],
+   "alias_terms": [
+    "Cleanse",
+    "Purge"
+   ]
+  },
+  "sin": {
+   "canonical_term": "Sin",
+   "aliases": [
+    {
+     "id": "iniquity",
+     "term": "Iniquity"
+    },
+    {
+     "id": "wickedness",
+     "term": "Wickedness"
+    }
+   ],
+   "alias_terms": [
+    "Iniquity",
+    "Wickedness"
+   ]
+  },
+  "lapwing": {
+   "canonical_term": "Lapwing",
+   "aliases": [
+    {
+     "id": "hoopoe",
+     "term": "Hoopoe"
+    }
+   ],
+   "alias_terms": [
+    "Hoopoe"
+   ]
+  },
+  "scoffing": {
+   "canonical_term": "Scoffing",
+   "aliases": [
+    {
+     "id": "mock",
+     "term": "Mock"
+    },
+    {
+     "id": "scorn",
+     "term": "Scorn"
+    }
+   ],
+   "alias_terms": [
+    "Mock",
+    "Scorn"
+   ]
+  },
+  "destruction": {
+   "canonical_term": "Destruction",
+   "aliases": [
+    {
+     "id": "perdition",
+     "term": "Perdition"
+    }
+   ],
+   "alias_terms": [
+    "Perdition"
+   ]
+  },
+  "courage": {
+   "canonical_term": "Courage",
+   "aliases": [
+    {
+     "id": "boldness",
+     "term": "Boldness"
+    }
+   ],
+   "alias_terms": [
+    "Boldness"
+   ]
+  },
+  "repentance": {
+   "canonical_term": "Repentance",
+   "aliases": [
+    {
+     "id": "contrition",
+     "term": "Contrition"
+    }
+   ],
+   "alias_terms": [
+    "Contrition"
+   ]
+  },
+  "hermeneutics": {
+   "canonical_term": "Hermeneutics",
+   "aliases": [
+    {
+     "id": "interpretation",
+     "term": "Interpretation"
+    }
+   ],
+   "alias_terms": [
+    "Interpretation"
+   ]
+  },
+  "version": {
+   "canonical_term": "Version",
+   "aliases": [
+    {
+     "id": "translation",
+     "term": "Translation"
+    }
+   ],
+   "alias_terms": [
+    "Translation"
+   ]
+  },
+  "mediator": {
+   "canonical_term": "Mediator",
+   "aliases": [
+    {
+     "id": "mediation",
+     "term": "Mediation"
+    }
+   ],
+   "alias_terms": [
+    "Mediation"
+   ]
+  },
+  "physician": {
+   "canonical_term": "Physician",
+   "aliases": [
+    {
+     "id": "medicine",
+     "term": "Medicine"
+    }
+   ],
+   "alias_terms": [
+    "Medicine"
+   ]
+  },
+  "league": {
+   "canonical_term": "League",
+   "aliases": [
+    {
+     "id": "treaty",
+     "term": "Treaty"
+    }
+   ],
+   "alias_terms": [
+    "Treaty"
+   ]
+  },
+  "bullock": {
+   "canonical_term": "Bullock",
+   "aliases": [
+    {
+     "id": "bull",
+     "term": "Bull"
+    }
+   ],
+   "alias_terms": [
+    "Bull"
+   ]
+  },
+  "disease": {
+   "canonical_term": "Disease",
+   "aliases": [
+    {
+     "id": "sick",
+     "term": "Sick"
+    },
+    {
+     "id": "infirmity",
+     "term": "Infirmity"
+    },
+    {
+     "id": "health",
+     "term": "Health"
+    },
+    {
+     "id": "heal",
+     "term": "Heal"
+    }
+   ],
+   "alias_terms": [
+    "Sick",
+    "Infirmity",
+    "Health",
+    "Heal"
+   ]
+  },
+  "suffering": {
+   "canonical_term": "Suffering",
+   "aliases": [
+    {
+     "id": "pain",
+     "term": "Pain"
+    }
+   ],
+   "alias_terms": [
+    "Pain"
+   ]
+  },
+  "mourning": {
+   "canonical_term": "Mourning",
+   "aliases": [
+    {
+     "id": "sorrow",
+     "term": "Sorrow"
+    }
+   ],
+   "alias_terms": [
+    "Sorrow"
+   ]
+  },
+  "famine": {
+   "canonical_term": "Famine",
+   "aliases": [
+    {
+     "id": "hunger",
+     "term": "Hunger"
+    }
+   ],
+   "alias_terms": [
+    "Hunger"
+   ]
+  },
+  "artificer": {
+   "canonical_term": "Artificer",
+   "aliases": [
+    {
+     "id": "artisan",
+     "term": "Artisan"
+    }
+   ],
+   "alias_terms": [
+    "Artisan"
+   ]
+  },
+  "sign": {
+   "canonical_term": "Sign",
+   "aliases": [
+    {
+     "id": "token",
+     "term": "Token"
+    }
+   ],
+   "alias_terms": [
+    "Token"
+   ]
+  },
+  "pledge": {
+   "canonical_term": "Pledge",
+   "aliases": [
+    {
+     "id": "deposit",
+     "term": "Deposit"
+    }
+   ],
+   "alias_terms": [
+    "Deposit"
+   ]
+  },
+  "debt": {
+   "canonical_term": "Debt",
+   "aliases": [
+    {
+     "id": "mortgage",
+     "term": "Mortgage"
+    },
+    {
+     "id": "creditor",
+     "term": "Creditor"
+    }
+   ],
+   "alias_terms": [
+    "Mortgage",
+    "Creditor"
+   ]
+  },
+  "faithfulness": {
+   "canonical_term": "Faithfulness",
+   "aliases": [
+    {
+     "id": "constancy",
+     "term": "Constancy"
+    }
+   ],
+   "alias_terms": [
+    "Constancy"
+   ]
+  },
+  "beneficence": {
+   "canonical_term": "Beneficence",
+   "aliases": [
+    {
+     "id": "benevolence",
+     "term": "Benevolence"
+    }
+   ],
+   "alias_terms": [
+    "Benevolence"
+   ]
+  },
+  "faith": {
+   "canonical_term": "Faith",
+   "aliases": [
+    {
+     "id": "trust",
+     "term": "Trust"
+    }
+   ],
+   "alias_terms": [
+    "Trust"
+   ]
+  },
+  "reverence": {
+   "canonical_term": "Reverence",
+   "aliases": [
+    {
+     "id": "awe",
+     "term": "Awe"
+    }
+   ],
+   "alias_terms": [
+    "Awe"
+   ]
+  },
+  "world": {
+   "canonical_term": "World",
+   "aliases": [
+    {
+     "id": "cosmological-world",
+     "term": "Cosmological World"
+    }
+   ],
+   "alias_terms": [
+    "Cosmological World"
+   ]
+  },
+  "predestination": {
+   "canonical_term": "Predestination",
+   "aliases": [
+    {
+     "id": "foreordain",
+     "term": "Foreordain"
+    }
+   ],
+   "alias_terms": [
+    "Foreordain"
+   ]
+  },
+  "chastisement": {
+   "canonical_term": "Chastisement",
+   "aliases": [
+    {
+     "id": "chastening",
+     "term": "Chastening"
+    }
+   ],
+   "alias_terms": [
+    "Chastening"
+   ]
+  },
+  "guest-chamber": {
+   "canonical_term": "Guest-chamber",
+   "aliases": [
+    {
+     "id": "triclinium",
+     "term": "Triclinium"
+    }
+   ],
+   "alias_terms": [
+    "Triclinium"
+   ]
+  },
+  "apparel": {
+   "canonical_term": "Apparel",
+   "aliases": [
+    {
+     "id": "attire",
+     "term": "Attire"
+    }
+   ],
+   "alias_terms": [
+    "Attire"
+   ]
+  },
+  "eschatology": {
+   "canonical_term": "Eschatology",
+   "aliases": [
+    {
+     "id": "times-last-time",
+     "term": "Times Last Time"
+    }
+   ],
+   "alias_terms": [
+    "Times Last Time"
+   ]
+  },
+  "resurrection": {
+   "canonical_term": "Resurrection",
+   "aliases": [
+    {
+     "id": "spiritual-body",
+     "term": "Spiritual Body"
+    }
+   ],
+   "alias_terms": [
+    "Spiritual Body"
+   ]
+  },
+  "manger": {
+   "canonical_term": "Manger",
+   "aliases": [
+    {
+     "id": "crib",
+     "term": "Crib"
+    }
+   ],
+   "alias_terms": [
+    "Crib"
+   ]
+  },
+  "tooth": {
+   "canonical_term": "Tooth",
+   "aliases": [
+    {
+     "id": "teeth",
+     "term": "Teeth"
+    }
+   ],
+   "alias_terms": [
+    "Teeth"
+   ]
+  },
+  "writing": {
+   "canonical_term": "Writing",
+   "aliases": [
+    {
+     "id": "pen",
+     "term": "Pen"
+    }
+   ],
+   "alias_terms": [
+    "Pen"
+   ]
+  },
+  "salutation": {
+   "canonical_term": "Salutation",
+   "aliases": [
+    {
+     "id": "greeting",
+     "term": "Greeting"
+    }
+   ],
+   "alias_terms": [
+    "Greeting"
+   ]
+  },
+  "ships": {
+   "canonical_term": "Ships",
+   "aliases": [
+    {
+     "id": "navigation",
+     "term": "Navigation"
+    }
+   ],
+   "alias_terms": [
+    "Navigation"
+   ]
+  },
+  "metals": {
+   "canonical_term": "Metals",
+   "aliases": [
+    {
+     "id": "metallurgy",
+     "term": "Metallurgy"
+    },
+    {
+     "id": "minerals",
+     "term": "Minerals"
+    }
+   ],
+   "alias_terms": [
+    "Metallurgy",
+    "Minerals"
+   ]
+  },
+  "zaretan": {
+   "canonical_term": "Zaretan",
+   "aliases": [
+    {
+     "id": "zarethan",
+     "term": "Zarethan"
+    }
+   ],
+   "alias_terms": [
+    "Zarethan"
+   ]
+  },
+  "taches": {
+   "canonical_term": "Taches",
+   "aliases": [
+    {
+     "id": "clasps",
+     "term": "Clasps"
+    }
+   ],
+   "alias_terms": [
+    "Clasps"
+   ]
+  },
+  "swearing": {
+   "canonical_term": "Swearing",
+   "aliases": [
+    {
+     "id": "profanity",
+     "term": "Profanity"
+    }
+   ],
+   "alias_terms": [
+    "Profanity"
+   ]
+  },
+  "maccabees": {
+   "canonical_term": "Maccabees",
+   "aliases": [
+    {
+     "id": "asmoneans",
+     "term": "Asmoneans"
+    }
+   ],
+   "alias_terms": [
+    "Asmoneans"
+   ]
+  },
+  "gadarenes": {
+   "canonical_term": "Gadarenes",
+   "aliases": [
+    {
+     "id": "gerasa",
+     "term": "Gerasa"
+    }
+   ],
+   "alias_terms": [
+    "Gerasa"
+   ]
+  },
+  "magdala": {
+   "canonical_term": "Magdala",
+   "aliases": [
+    {
+     "id": "magadan",
+     "term": "Magadan"
+    }
+   ],
+   "alias_terms": [
+    "Magadan"
+   ]
+  },
+  "sebat": {
+   "canonical_term": "Sebat",
+   "aliases": [
+    {
+     "id": "shebat",
+     "term": "Shebat"
+    }
+   ],
+   "alias_terms": [
+    "Shebat"
+   ]
+  },
+  "asnapper": {
+   "canonical_term": "Asnapper",
+   "aliases": [
+    {
+     "id": "ashurbanipal",
+     "term": "Ashurbanipal"
+    }
+   ],
+   "alias_terms": [
+    "Ashurbanipal"
+   ]
+  },
+  "arioch": {
+   "canonical_term": "Arioch",
+   "aliases": [
+    {
+     "id": "eri-aku",
+     "term": "Eri-aku"
+    }
+   ],
+   "alias_terms": [
+    "Eri-aku"
+   ]
+  },
+  "sheba": {
+   "canonical_term": "Sheba",
+   "aliases": [
+    {
+     "id": "sabaeans",
+     "term": "Sabaeans"
+    }
+   ],
+   "alias_terms": [
+    "Sabaeans"
+   ]
+  },
+  "hagarene": {
+   "canonical_term": "Hagarene",
+   "aliases": [
+    {
+     "id": "hagrites",
+     "term": "Hagrites"
+    }
+   ],
+   "alias_terms": [
+    "Hagrites"
    ]
   }
  }

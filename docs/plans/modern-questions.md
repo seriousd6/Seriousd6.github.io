@@ -14,7 +14,7 @@ made by hand: **88 subjects in 9 groups**.
    option.** If a page has to mention its claim, it says what the claim is and why Scripture refuses it (Matthew 7:21-23; Isaiah 5:20; Romans 1:32;
    Jude 1:4).
 3. **"Where Christians differ" is only for real disputes among those who hold to Scripture**, such as the age of the earth or whether to
-   drink wine. 63 of the 88 have one. A dash means there is none to name.
+   drink wine. 62 of the 88 have one. A dash means there is none to name.
 4. **Firm about sin, and merciful to sinners.** "And that is what some of you were" (1 Corinthians 6:11). Every page on a sin
    ends with the way back, and never speaks with contempt.
 
@@ -148,7 +148,7 @@ points; each was checked to exist in the BSB.
 
 | Subject | What people ask | The historic Christian answer | Start from | Where Christians who hold to Scripture differ |
 |---|---|---|---|---|
-| **Women as pastors** | May a woman lead a church? | The historic teaching, held by Catholic, Orthodox and most Protestant churches until the last century, is that the office of pastor and elder is for qualified men. Women serve, teach and lead in many other ways in Scripture. | 1 Timothy 2:11-15; Galatians 3:28; Romans 16:1-7; 1 Corinthians 14:33-35; Acts 2:17-18; 1 Timothy 3:1-7 | Some who hold to Scripture's authority read these passages as allowing women pastors. **See decision 7** |
+| **Women as pastors** | May a woman lead a church? | No. The office of pastor and elder is for qualified men, as Paul teaches from creation and as the whole church held, Catholic, Orthodox and Protestant, until modern times. Women pastors are a modern interpretation. Women are honored in Scripture as prophets, witnesses, teachers of women and children, and fellow workers, and the church needs their gifts. | 1 Timothy 2:11-15; Galatians 3:28; Romans 16:1-7; 1 Corinthians 14:33-35; Acts 2:17-18; 1 Timothy 3:1-7 | — |
 | **Why so many denominations?** | Which church is right? | Some divisions came from sin, and some from standing for truth. All true Christians share one Lord, one faith and one baptism. Choose a church by its faithfulness to Scripture. | John 17:20-23; Ephesians 4:1-6; 1 Corinthians 1:10-13; Romans 14:1-4 | Where the visible church is found |
 | **Online church** | Is watching at home enough? | It is a help for those who cannot come, and no substitute for gathering. | Hebrews 10:24-25; Acts 2:42-47; 1 Corinthians 11:20-26; 2 John 1:12 | The sacraments at a distance |
 | **Abuse by church leaders** | What should a church do? | Report crimes to the police, protect the victims, remove the offender from office and tell the truth. No ministry is worth hiding it. | Matthew 18:6; Ezekiel 34:1-10; 1 Timothy 5:19-20; Romans 13:3-4; Ephesians 5:11-13 | — |
@@ -165,4 +165,4 @@ points; each was checked to exist in the BSB.
 | 4 | Who writes them? | The plan has bulk writing done by local models. These need more care than that: a stronger model, and the owner reads each one before it goes live. |
 | 5 | What do they rest on? | Scripture first, then the historic creeds, confessions and Fathers held in the Library. Where churches differ, each church's own published statement, named and dated. Where a fact is medical or legal, an official source. |
 | 6 | Help in a crisis | The pages on suicide, abuse, addiction and eating disorders open with where to get help now. |
-| 7 | Women as pastors: which rule applies? | Give the historic teaching as the answer, and say fairly that some who hold to Scripture read the passages otherwise. This is a dispute over church office, unlike approving what Scripture calls sin. The owner may want it firmer. |
+| 7 | Women as pastors: which rule applies? | **Decided 2026-12-16 (owner):** firm with tradition. The office is for men; women pastors are a modern interpretation, and the page does not offer it as an equal view. |

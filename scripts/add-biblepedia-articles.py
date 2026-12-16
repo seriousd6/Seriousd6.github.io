@@ -2,7 +2,7 @@
 Turn a plain-text batch of Biblepedia articles into site articles, checking every reference and quotation.
 
 Batch format (docs/plans/biblepedia-articles/*.txt):
-  # id | Title | Key Ref 1:1; Key Ref 2:2
+  # id | Title | Key Ref 1:1; Key Ref 2:2      or  # id | Title | people | Key Ref 1:1   (places, regions; else concepts)
   Paragraphs, parted by blank lines. *italic*, **bold**, and [Book 1:2-3] for a reference.
   A quotation in curly double quotes is checked against the BSB at the references in the same sentence.
   The meaning of a word may be put in quotation marks too: list it in GLOSS below.
@@ -89,7 +89,12 @@ def to_html(p):
     p = re.sub(r'\*(.+?)\*', r'<em>\1</em>', p)
     # "... [Ref]" at the end of a clause reads better in round brackets; a reference that is part of the sentence stays bare.
     link = r'<a class="ref"[^>]*>[^<]*</a>'
-    p = re.sub(rf'(?<!pointing to )(?<!\bIn )(?<!</a> and )({link}(?:; {link})*)(?! and <a| he lists)', r'(\1)', p)
+    def bracket(m):
+        before = p[:m.start()]
+        inside = re.search(r'(\b(in|at|after|of|to|from|with) |</a> and )$', before, re.I)
+        verb = re.search(r'\b(brought in|joins? in|were in|came from) $', before)   # here the sentence is already complete
+        return m.group(0) if inside and not verb else f'({m.group(0)})'
+    p = re.sub(rf'{link}(?:; {link})*(?! and <a| he lists)', bracket, p)
     return f'<p>{p}</p>'
 
 
@@ -97,8 +102,8 @@ def read(path):
     arts = []
     for block in re.split(r'^# ', pathlib.Path(path).read_text(encoding='utf-8'), flags=re.M)[1:]:
         head, body = block.split('\n', 1)
-        i, term, keys = [x.strip() for x in head.split('|')]
-        arts.append({'id': i, 'term': term, 'keys': [k.strip() for k in keys.split(';')],
+        i, term, *cat, keys = [x.strip() for x in head.split('|')]
+        arts.append({'id': i, 'term': term, 'cat': cat[0] if cat else 'concepts', 'keys': [k.strip() for k in keys.split(';')],
                      'paras': [p.strip() for p in body.split('\n\n') if p.strip()]})
     return arts
 
@@ -159,11 +164,11 @@ def main():
         intro = ''.join(to_html(p) for p in a['paras'])
         first = re.sub(r'<[^>]+>', '', intro.split('</p>')[0])
         brief = html.unescape(re.split(r'(?<=[a-z”][.?!])\s+(?=[A-Z“])', first)[0])
-        art = {'id': a['id'], 'term': a['term'], 'category': 'concepts', 'intro': intro, 'hitchcock_meaning': None,
+        art = {'id': a['id'], 'term': a['term'], 'category': a['cat'], 'intro': intro, 'hitchcock_meaning': None,
                'source_ids': src, 'key_refs': a['keys'], 'sections': [], 'nave_slugs': slugs, 'made_by': TAG}
         with open(BP / f"articles/{a['id']}.json", 'w', encoding='utf-8', newline='\n') as f:
             f.write(json.dumps(art, ensure_ascii=False, separators=(',', ':')))
-        e = {'id': a['id'], 'term': a['term'], 'category': 'concepts', 'brief': brief, 'hitchcock_meaning': None,
+        e = {'id': a['id'], 'term': a['term'], 'category': a['cat'], 'brief': brief, 'hitchcock_meaning': None,
              'nave_topics': [{'slug': s, 'title': nave[s]['title'].title(),
                               'count': len(nave[s].get('verses') or [])} for s in slugs],
              'key_refs': a['keys'], 'has_article': True}

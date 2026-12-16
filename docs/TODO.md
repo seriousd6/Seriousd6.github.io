@@ -30,8 +30,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md). It replaces `gaps.json`.
 - [x] **Biblepedia merges** (2026-12-16): 33 doubled articles merged, 137 left-over files removed, 32 lost subjects findable again,
   old addresses forward (`scripts/apply-biblepedia-merges.py`).
-- [ ] **Missing Bible subjects** (2026-12-16): the 950 sorted by hand; 25 articles written, 293 to go, in order, in
-  `docs/plans/biblepedia-articles/queue.json`. Write a batch as text there, then `scripts/add-biblepedia-articles.py` checks and adds it.
+- [x] **Missing Bible subjects** (2026-12-16): the 950 sorted by hand; 194 articles written, 185 titles forward to the article that covers them.
+  To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
+- [ ] **Thin Bible articles**: 1,524 are short for their subject, Jerusalem, Prayer and Faith among them. Waits for the owner's word to start.
 - [ ] **Modern questions**: the list now carries the historic Christian answer to each of 88; waits for the owner's edits and decisions
   ([plans/modern-questions.md](plans/modern-questions.md)).
 - [ ] **Modern questions:** the owner edits the draft list of 88, [plans/modern-questions.md](plans/modern-questions.md), and then
