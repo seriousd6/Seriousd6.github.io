@@ -266,7 +266,7 @@ async function checkMarks() {
   const said = await run(pickWords(paras + '[0]')); await sleep(500);
   need(await run("!document.querySelector('.nb-menu').hidden"), 'the menu does not open on a selection');
   await run("document.querySelector('.nb-dot--green').click()"); await sleep(300);
-  need(await run(`(() => { ${plainly} const m = [...document.querySelectorAll('mark.nb--green')]; const got = plain(m.map(x => x.textContent).join('')), said = plain(${JSON.stringify(said)}); return got.length > 60 && got.slice(0, 40) === said.slice(0, 40) && got.slice(-15) === said.slice(-15) || m.map(x => x.textContent); })()`), 'the marked words are not the chosen words');
+  need(await run(`(() => { ${plainly} const m = [...document.querySelectorAll('mark.nb--green')]; const got = plain(m.map(x => x.textContent).join('')), said = plain(${JSON.stringify(said)}); return got.length > 60 && got.slice(0, 40) === said.slice(0, 40) && said.length - got.length < 12 && got.includes(said.slice(-15).split(' ').slice(1, -1).join(' ')) || m.map(x => x.textContent); })()`), 'the marked words are not the chosen words');
   await run("document.querySelector('mark.nb').click()"); await sleep(200);
   await run("(() => { const t = document.querySelector('.nb-ed textarea'); t.value = 'a note from the check'; t.dispatchEvent(new Event('input')); document.querySelector('.nb-ed__x').click(); })()"); await sleep(400);
   need(await run("document.querySelector('#nb-here')?.textContent.includes('a note from the check')"), 'the note is not in the list beside the text');

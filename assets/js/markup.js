@@ -90,7 +90,14 @@ function pick(els, range) {
     if (a === -1) a = x.a + from;
     b = x.a + to;
   });
-  return a === -1 || !r.text.slice(a, b).trim() ? null : describe(r.text, a, b);
+  if (a === -1 || !r.text.slice(a, b).trim()) return null;
+  // Half a word at either end becomes the whole word.
+  var letter = /[\p{L}\p{M}\p{N}]/u, t = r.text;
+  while (a < b && /\s/.test(t[a])) a++;
+  while (b > a && /\s/.test(t[b - 1])) b--;
+  while (a > 0 && letter.test(t[a]) && letter.test(t[a - 1])) a--;
+  while (b < t.length && letter.test(t[b - 1]) && letter.test(t[b])) b++;
+  return describe(t, a, b);
 }
 
 /* ── Painting ──────────────────────────────────────────────── */
@@ -204,6 +211,8 @@ export function openEditor(id, focus) {
   _ed.append(row, ta, tags, foot); _ed.hidden = false;
   var at = _a && _a.root.querySelector('mark.nb[data-nb="' + id + '"]');
   place(_ed, at ? at.getBoundingClientRect() : { top: innerHeight / 2, bottom: innerHeight / 2, left: innerWidth / 2, width: 0 });
+  // On a phone the editor lies over the foot of the page: bring the words above it.
+  if (at && _ed.classList.contains('nb-low') && at.getBoundingClientRect().bottom > innerHeight - _ed.offsetHeight - 16) scrollBy(0, at.getBoundingClientRect().top - 90);
   if (focus) ta.focus({ preventScroll: true }); else _ed.querySelector('.nb-dot, .nb-ed__x').focus({ preventScroll: true });
 }
 
