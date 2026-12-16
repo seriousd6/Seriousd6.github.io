@@ -8,13 +8,13 @@
 
 ## The answer
 
-The site holds 71,792 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
-names, and five encyclopedias. Joined where they mean the same thing, they are **43,097 subjects**, or somewhat fewer: some
+The site holds 71,817 headwords: our own articles, five Bible dictionaries and topical indexes, *Hitchcock's*
+names, and five encyclopedias. Joined where they mean the same thing, they are **42,998 subjects**, or somewhat fewer: some
 doubles remain that only a reader would catch.
 
 | Area | Good | Thin | A section of a larger article | No article of ours | Only "See X" |
 |---|---|---|---|---|---|
-| **The Bible**: in a Bible dictionary or topical index | 2,983 | 1,351 | 32 | 5,834 | 786 |
+| **The Bible**: in a Bible dictionary or topical index | 2,973 | 1,386 | 32 | 5,710 | 786 |
 | **Church history and teaching**: only in Wace, the Catholic or the Schaff-Herzog encyclopedia | 17 | 41 | 0 | 17,732 | 914 |
 | **World religions and thought**: only in Hastings | 0 | 0 | 0 | 1,386 | 374 |
 | **Jewish history and life**: only in the Jewish Encyclopedia | 0 | 0 | 0 | 9,612 | 2,035 |
@@ -29,11 +29,27 @@ and the planned "one page per subject" can show those.
 
 | Job | Subjects |
 |---|---|
-| **1. Enrich the thin articles.** 666 of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,392 |
-| **2. Write the missing Bible subjects** with at least 200 words in an older work: Hospitality, Family, Suffering, Patience, Joy, Soul, Slavery | 950 |
+| **1. Enrich the thin articles.** About half of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,427 |
+| **2. Write the missing Bible subjects.** Sorted by hand on 2026-12-16, below. 25 written, 293 to go | 318 |
 | **3. Write church history subjects** treated at length (1,000 words) and by two or more works: Arianism, the Crusades, Calvinism, Thomas Aquinas, the Waldenses | 960 |
 | **4. Modern questions** | 88 proposed in [modern-questions.md](modern-questions.md) |
-| **Together, before modern questions** | **about 3,300** |
+| **Together, before modern questions** | **about 2,700** |
+
+### The 950 missing Bible subjects, sorted
+
+The first count of 950 was every Bible-area title with 200 words or more in an older work. Read one by one, most need no article:
+
+| | Subjects |
+|---|---|
+| Deserve an article | 316 |
+| Already covered under another form of the word: Lying by "Lie", Homicide by "Murder". Each now forwards there | 100 |
+| Belong to the modern questions: Suicide, Abortion, Evolution | 9 |
+| Need nothing: old English words ("Blast", "How"), other spellings, and subjects that are not the Bible's own ("Vampire") | 525 |
+
+The sorted list is [biblepedia-articles/queue.json](biblepedia-articles/queue.json), in order of use. The articles are written as plain text in
+the same folder, and `scripts/add-biblepedia-articles.py` turns them into pages. It refuses a batch if any reference does not exist, or if any
+Bible quotation of three words or more differs from the BSB. On a subject that Scripture calls sin, articles follow the rule at the top of
+[modern-questions.md](modern-questions.md). "Sodomy" and "Lawlessness" were added to the first batch for that reason.
 
 Left out of job 2:
 

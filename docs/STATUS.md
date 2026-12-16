@@ -6,6 +6,9 @@
 > opens at Tobit and says who receives these books; Compare has the site menu. And a standard for every page, held by
 `tools/check-pages.mjs`: no text under 12px except small marks at 11px (`--type-min`, `--type-mark`), contrast of 4.5:1, a main
 heading, and buttons of at least 24px).
+> Earlier the same day (Biblepedia: the first 25 missing Bible subjects written, from Hospitality to Lawlessness, every quotation checked against
+> the BSB by `scripts/add-biblepedia-articles.py`; 100 more titles forward to the article that covers them).
+>
 > Earlier the same day (Biblepedia's subject list: every headword on the site joined into 43,097 subjects, each marked
 > good, thin or missing; [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md), `scripts/build-biblepedia-subjects.py`. 33 doubled
 > articles merged, 32 lost subjects findable again, and merged addresses forward; `scripts/apply-biblepedia-merges.py`).

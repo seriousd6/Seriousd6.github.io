@@ -37,11 +37,12 @@ def main():
     index = load(BP / 'index.json')
     at = {e['id']: e for e in index}
     links = load(BP / 'links.json')
-    gone, into = [], {}
+    gone, into, title = [], {}, {}
 
     for canon, m in load(BP / 'merges.json')['merges'].items():
         for a in m['aliases']:
             into[a['id']] = canon
+            title[a['id']] = a['term']
     # A merged article can itself have been the target of an earlier merge.
     for a in into:
         while into[a] in into:
@@ -53,7 +54,7 @@ def main():
         e = at.get(a)
         if e is None or e.get('redirect') != canon or e.get('has_article'):
             todo.append(f'index: {a} -> {canon}')
-            stub = {'id': a, 'term': e['term'] if e else a, 'category': at[canon]['category'], 'brief': '',
+            stub = {'id': a, 'term': e['term'] if e else title[a], 'category': at[canon]['category'], 'brief': '',
                     'hitchcock_meaning': None, 'nave_topics': [], 'key_refs': [], 'redirect': canon, 'has_article': False}
             if e is None:
                 index.append(stub)
