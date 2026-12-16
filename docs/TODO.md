@@ -32,11 +32,11 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   old addresses forward (`scripts/apply-biblepedia-merges.py`).
 - [x] **Missing Bible subjects** (2026-12-16): the 950 sorted by hand; 194 articles written, 185 titles forward to the article that covers them.
   To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
-- [ ] **Thin Bible articles**: 1,524 are short for their subject, Jerusalem, Prayer and Faith among them. Waits for the owner's word to start.
-- [ ] **Modern questions**: the list now carries the historic Christian answer to each of 88; waits for the owner's edits and decisions
-  ([plans/modern-questions.md](plans/modern-questions.md)).
-- [ ] **Modern questions:** the owner edits the draft list of 88, [plans/modern-questions.md](plans/modern-questions.md), and then
-  chooses how far to write from the subject list.
+- [ ] **Thin Bible articles**: 1,524 are short for their subject, Jerusalem, Prayer and Faith among them. Started 2026-12-16 with the 50 most
+  important; the owner judges those before the rest.
+- [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
+  correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
+- [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
 
 ### Content review follow-ups (2026-12-15)
 

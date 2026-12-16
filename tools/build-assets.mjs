@@ -236,9 +236,16 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
       lite.push({ s: slug, t: slug.replace(/-/g, ' ').toUpperCase() });
     }
   }
+  // bp-answers.json: for each Biblepedia article, the written answers that send the reader to it.
+  const written = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/answers/written.json'), 'utf8')).answers, asked = {};
+  for (const a of written) for (const [, href] of a.read || []) {
+    const id = /^\/biblepedia\/([^/]+)\//.exec(href)?.[1];
+    if (id) (asked[id] ||= []).push([a.slug, a.question]);
+  }
+  fs.writeFileSync(path.join(DIST, 'assets', 'bp-answers.json'), JSON.stringify(asked));
   // A written answer: its question, the short answer and the words that lead to it (assets/js/search-index.js).
   const bySlug = new Map(lite.map(e => [e.s, e]));
-  for (const a of JSON.parse(fs.readFileSync(path.join(ROOT, 'data/answers/written.json'), 'utf8')).answers) {
+  for (const a of written) {
     const e = bySlug.get(a.slug);
     if (e) Object.assign(e, { t: a.title.toUpperCase(), q: a.question, a: a.short, k: a.asked });
   }

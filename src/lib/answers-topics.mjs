@@ -62,6 +62,7 @@ const ADDED = {
 // come first; a subject no source has gets a page of its own.
 const WRITTEN = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8'));
 export const writtenGroups = WRITTEN.groups;
+export const writtenOrder = WRITTEN.answers.map(a => a.slug);
 const siteRef = (r) => r.replace(/^Psalm /, 'Psalms ');
 for (const a of WRITTEN.answers) PINNED[a.slug] = a.keys.map(siteRef);
 const firstVerse = (r) => r.replace(/-[\d:]+$/, '');

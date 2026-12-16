@@ -28,6 +28,7 @@ var BP_STRONGS_URL    = _resolve('../../data/biblepedia/strongs/');
 var BP_LINKS_URL      = _resolve('../../data/biblepedia/links.json');
 // Reader page for full library texts; article JSONs carry library_refs:[{id,title,author,type}]
 // for works/authors that exist in the Library (creeds, councils, church-father writings).
+var BP_ANSWERS_URL    = _resolve('../bp-answers.json');
 var LIBRARY_READ_URL  = _resolve('../../library/read/');
 // Group registry: {groups:[{id,name,members:[articleId…]}]}. One source of truth for the
 // bidirectional group↔member relationship — the group article authors a link_table, while each
@@ -971,6 +972,10 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
           '<div class="bp-sidebar-panel__head">In the Library</div>' +
           '<div class="bp-sidebar-panel__body" id="bp-library-body"></div>' +
         '</div>' +
+        '<div class="bp-sidebar-panel" id="bp-asked-panel" style="display:none">' +
+          '<div class="bp-sidebar-panel__head">Questions people ask</div>' +
+          '<div class="bp-sidebar-panel__body" id="bp-asked-body"></div>' +
+        '</div>' +
         '<div class="bp-sidebar-panel" id="bp-related-panel">' +
           '<div class="bp-sidebar-panel__head">Connections</div>' +
           '<div class="bp-sidebar-panel__body" id="bp-related-body">' +
@@ -999,6 +1004,7 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   // "In the Library" panel — surfaces full-text Library docs for articles that ARE a Library
   // work (e.g. a creed) or are a church father whose writings are in the Library.
   _renderLibraryPanel(container, bpArticle);
+  _renderAskedPanel(container, slug);
 
   // "Location" panel — interactive mini-map for place articles (coords from place-coords.json).
   _renderLocationPanel(container, slug, cat, term);
@@ -1443,6 +1449,18 @@ function _renderLibraryPanel(container, bpArticle) {
 
   body.innerHTML = html;
   panel.style.display = '';
+}
+
+// "Questions people ask": the written answers (/answers/) that send the reader to this article.
+function _renderAskedPanel(container, slug) {
+  fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var list = all[slug], panel = container.querySelector('#bp-asked-panel'), body = container.querySelector('#bp-asked-body');
+    if (!list || !panel || !body) return;
+    body.innerHTML = '<div class="bp-lib-refs">' + list.map(function (a) {
+      return '<a class="bp-lib-ref bp-asked" href="' + escHtml(_resolve('../../answers/' + a[0] + '/')) + '"><span class="bp-lib-ref__title">' + escHtml(a[1]) + '</span></a>';
+    }).join('') + '</div>';
+    panel.style.display = '';
+  }).catch(function () {});
 }
 
 // ── Location mini-map panel (place articles only) ─────────────────────────────

@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-16** (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
+> Last updated: **2026-12-16** (Answers: 88 modern questions, from abortion to women as pastors, each with a short answer, the passages, the historic
+> teaching and its sources, and help first where a reader may be in danger. Search leads with them, and Biblepedia articles list the "Questions people
+> ask"; `docs/plans/answers/`, `scripts/add-answers.py`).
+> Earlier the same day (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
 > the screen; "Just read", the text alone by chapter or whole book; notes closed until opened; "Jon 3" offers John 3; the Apocrypha
 > opens at Tobit and says who receives these books; Compare has the site menu. And a standard for every page, held by
 > `tools/check-pages.mjs`: no text under 12px except small marks at 11px (`--type-min`, `--type-mark`), contrast of 4.5:1, a main

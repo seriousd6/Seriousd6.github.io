@@ -3,13 +3,16 @@ Turn a plain-text batch of Biblepedia articles into site articles, checking ever
 
 Batch format (docs/plans/biblepedia-articles/*.txt):
   # id | Title | Key Ref 1:1; Key Ref 2:2      or  # id | Title | people | Key Ref 1:1   (places, regions; else concepts)
-  Paragraphs, parted by blank lines. *italic*, **bold**, and [Book 1:2-3] for a reference.
+  Paragraphs, parted by blank lines; '## Heading' on a line of its own starts a part, lines that begin
+  with '- ' are a list, and [words](/answers/slug/) is a link to a page. *italic*, **bold**, and [Book 1:2-3] for a reference.
   A quotation in curly double quotes is checked against the BSB at the references in the same sentence.
   The meaning of a word may be put in quotation marks too: list it in GLOSS below.
 
 Run from repo root:
   python scripts/add-biblepedia-articles.py BATCH.txt           check only
   python scripts/add-biblepedia-articles.py BATCH.txt --write   check, then write articles and index entries
+  python scripts/add-biblepedia-articles.py BATCH.txt --enrich [--write]
+      the articles exist already: give each a fuller text, and keep its name links, folded sections, sources and connections.
 Nothing is written if any check fails. It will not overwrite an article that another hand has made;
 the batch text is the source of the articles it makes, so edit the text and run it again.
 """
@@ -23,6 +26,12 @@ REF = re.compile(r'\[((?:[123] )?[A-Z][A-Za-z ]+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d
 TAG = 'add-biblepedia-articles'
 # Meanings of words, put in quotation marks but not quoted from the Bible.
 GLOSS = {'love of strangers', 'praise the lord', 'the one near'}
+# Words of creeds and catechisms, quoted in full knowledge that they are not in the Bible.
+CREEDS = {'any want of conformity unto or transgression of the law of god', 'one holy catholic and apostolic', 'maker of heaven and earth', 'god alone is lord of the conscience',
+          'take up and read'}
+# What somebody says, not a quotation.
+SAID = {'i followed my conscience', 'follow your heart'}
+LINK = re.compile(r'\[([^\]]+)\]\((/[a-z0-9/-]+/)\)')
 
 
 def load(p):
@@ -57,12 +66,21 @@ def verses(m):
     return norm(' '.join(out))
 
 
+def answers():
+    return {a['slug'] for a in load(ROOT / 'data/answers/written.json')['answers']} | {a['slug'] for a in load(ROOT / 'data/topical/nave.json') if a.get('verses')}
+
+
 def check(art, faults):
     for k in art['keys']:
         m = REF.fullmatch('[' + k + ']')
         if not m or verses(m) is None:
             faults.append(f"{art['id']}: key reference {k} is not in the BSB")
     for p in art['paras']:
+        for m in LINK.finditer(p):
+            kind, slug = m.group(2).strip('/').split('/')[-2:]
+            if not ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers()):
+                faults.append(f"{art['id']}: {m.group(2)} is not a page")
+        p = LINK.sub(r'\1', p)
         for b in re.findall(r'\[[^\]]*\]', p):
             m = REF.fullmatch(b)
             if not m or verses(m) is None:
@@ -70,7 +88,7 @@ def check(art, faults):
         # A quotation belongs to the first reference after it; failing that, to any in its paragraph.
         for q in re.finditer(r'“([^“”]+)”', p):
             want = norm(q.group(1))
-            if len(want.split()) < 3 or want in GLOSS:
+            if len(want.split()) < 3 or want in GLOSS | CREEDS | SAID:
                 continue
             refs = [m for m in REF.finditer(p) if verses(m) is not None]
             after = [m for m in refs if m.start() > q.end()][:2]
@@ -82,7 +100,12 @@ def check(art, faults):
 
 
 def to_html(p):
+    if p.startswith('## '):
+        return f'<h3>{html.escape(p[3:], quote=False)}</h3>'
+    if p.startswith('- '):
+        return '<ul>' + ''.join(f'<li>{to_html(x[2:])[3:-4]}</li>' for x in p.split('\n')) + '</ul>'
     p = html.escape(p, quote=False)
+    p = LINK.sub(r'<a href="\2">\1</a>', p)
     p = REF.sub(lambda m: '<a class="ref" data-ref="{0}">{0}</a>'.format(m.group(0)[1:-1]), p)
     p = p.replace('</a> <a', '</a>; <a')
     p = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', p)
@@ -96,6 +119,11 @@ def to_html(p):
         return m.group(0) if inside and not verb else f'({m.group(0)})'
     p = re.sub(rf'{link}(?:; {link})*(?! and <a| he lists)', bracket, p)
     return f'<p>{p}</p>'
+
+
+def first_sentence(intro):
+    first = re.sub(r'<[^>]+>', '', intro.split('</p>')[0])
+    return html.unescape(re.split(r'(?<=[a-z”][.?!])\s+(?=[A-Z“])', first)[0])
 
 
 def read(path):
@@ -134,6 +162,19 @@ def connect(arts, index):
         f.write(json.dumps(links, ensure_ascii=False, separators=(',', ':')))
 
 
+def enrich(arts, index, at):
+    for a in arts:
+        f = BP / f"articles/{a['id']}.json"
+        art = load(f)
+        art.update(term=a['term'], intro=''.join(to_html(p) for p in a['paras']), key_refs=a['keys'], enriched=TAG)
+        with open(f, 'w', encoding='utf-8', newline='\n') as out:
+            out.write(json.dumps(art, ensure_ascii=False, separators=(',', ':')))
+        at[a['id']].update(term=a['term'], brief=first_sentence(art['intro']), key_refs=a['keys'])
+    with open(BP / 'index.json', 'w', encoding='utf-8', newline='\n') as f:
+        f.write(json.dumps(index, ensure_ascii=False) + '\n')
+    print('enriched')
+
+
 def main():
     arts, faults = read(sys.argv[1]), []
     index = load(BP / 'index.json')
@@ -143,7 +184,10 @@ def main():
     for a in arts:
         check(a, faults)
         f = BP / f"articles/{a['id']}.json"
-        if f.exists() and load(f).get('made_by') != TAG:
+        if '--enrich' in sys.argv:
+            if not f.exists():
+                faults.append(f"{a['id']}: there is no article to enrich")
+        elif f.exists() and (load(f).get('made_by') != TAG or load(f).get('enriched')):
             faults.append(f"{a['id']}: an article by another hand is already there")
         if at.get(a['id'], {}).get('redirect'):
             faults.append(f"{a['id']}: forwards to {at[a['id']]['redirect']}")
@@ -154,6 +198,8 @@ def main():
         sys.exit(1)
     if '--write' not in sys.argv:
         return
+    if '--enrich' in sys.argv:
+        return enrich(arts, index, at)
     for a in arts:
         old = subjects.get(a['id'], {}).get('in', {})
         src = {}
@@ -162,8 +208,7 @@ def main():
             src[name] = hit[0] if hit else None
         slugs = [s for s in old.get('nave', []) if s in nave]
         intro = ''.join(to_html(p) for p in a['paras'])
-        first = re.sub(r'<[^>]+>', '', intro.split('</p>')[0])
-        brief = html.unescape(re.split(r'(?<=[a-z”][.?!])\s+(?=[A-Z“])', first)[0])
+        brief = first_sentence(intro)
         art = {'id': a['id'], 'term': a['term'], 'category': a['cat'], 'intro': intro, 'hitchcock_meaning': None,
                'source_ids': src, 'key_refs': a['keys'], 'sections': [], 'nave_slugs': slugs, 'made_by': TAG}
         with open(BP / f"articles/{a['id']}.json", 'w', encoding='utf-8', newline='\n') as f:

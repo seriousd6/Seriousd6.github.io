@@ -1,7 +1,10 @@
-# Modern questions: a draft list for the owner
+# Modern questions: the list and the decisions
 
-> Drafted 2026-12-16 for section J of [site-evaluation-and-improvement.md](site-evaluation-and-improvement.md).
-> **A draft to edit: strike, add, rename or reorder.** Nothing here is written as an article yet, and nothing is on the site.
+> **All 88 are written and published (2026-12-16).** They stand at [/answers/](https://kingdombiblestudy.com/answers/); the text is in
+> [answers/](answers/), and `scripts/add-answers.py` checks every reference, quotation and link before it builds them.
+> The owner, 2026-12-16: "for now this is a good start, write them and i will review later once they are live". This replaced, for these 88,
+> the rule that the owner reads the first ones before the rest are written. **Open: the owner's review of the live pages.**
+> To correct one, edit its text file and run `python scripts/add-answers.py --write`.
 
 The old works behind Biblepedia know little of these subjects ([biblepedia-subjects.md](biblepedia-subjects.md)), so the list is
 made by hand: **88 subjects in 9 groups**.
@@ -18,9 +21,9 @@ made by hand: **88 subjects in 9 groups**.
 4. **Firm about sin, and merciful to sinners.** "And that is what some of you were" (1 Corinthians 6:11). Every page on a sin
    ends with the way back, and never speaks with contempt.
 
-The short answers below set the direction for each page. They are drafted from general knowledge of Scripture and historic
-teaching. Statements about a particular church still have to be checked against its own documents when the page is written. The passages are starting
-points; each was checked to exist in the BSB.
+The short answers below set the direction for each page; the page itself is the finished wording. Statements about a particular church were checked
+against its own documents, listed with the date in `data/answers/sources.json`. Nothing official could be opened for the Lutheran Church–Missouri Synod,
+the Assemblies of God or the 1995 Mennonite confession, so no page cites them.
 
 ## Life and death
 
@@ -155,14 +158,14 @@ points; each was checked to exist in the BSB.
 | **Healing today** | Why am I not healed? | God heals, and we should ask. He does not promise it to everyone in this life, and sickness does not prove weak faith. All will be healed at the resurrection. | James 5:14-16; 2 Corinthians 12:7-10; 1 Corinthians 12:9; 2 Timothy 4:20; Isaiah 53:4-5 | Whether healing gifts continue as in the apostles' time |
 | **Christmas and Easter** | Are they pagan? | No. They celebrate Christ's birth and rising. Easter comes from Passover and goes back to the early church. | Luke 2:8-14; Romans 14:5-6; Colossians 2:16-17; 1 Corinthians 5:7-8 | Whether to keep them, and some customs |
 
-## Decisions for the owner
+## Decisions (2026-12-16)
 
-| # | Question | Recommendation |
+| # | Question | Decided |
 |---|---|---|
-| 1 | Which subjects go, and what is missing? | Strike and add freely. |
-| 2 | One page or two? Many of these are also among the 150 questions planned for Answers (Step 5). | **One page each, written once, in Answers.** Biblepedia and search point to it. |
-| 3 | Which first? | The ones people carry alone: suicide, depression, abuse, miscarriage, doubt, addiction. |
-| 4 | Who writes them? | The plan has bulk writing done by local models. These need more care than that: a stronger model, and the owner reads each one before it goes live. |
-| 5 | What do they rest on? | Scripture first, then the historic creeds, confessions and Fathers held in the Library. Where churches differ, each church's own published statement, named and dated. Where a fact is medical or legal, an official source. |
-| 6 | Help in a crisis | The pages on suicide, abuse, addiction and eating disorders open with where to get help now. |
-| 7 | Women as pastors: which rule applies? | **Decided 2026-12-16 (owner):** firm with tradition. The office is for men; women pastors are a modern interpretation, and the page does not offer it as an equal view. |
+| 1 | Which subjects? | The owner read the list: "a good start". All 88 stay, and more can be added. |
+| 2 | One page or two? | One page each, in Answers. Search leads to it, and the Biblepedia articles it rests on point to it ("Questions people ask"). |
+| 3 | Which first? | All were written together. |
+| 4 | Who writes them? | A stronger model, not the local ones. The owner reviews them live. |
+| 5 | What do they rest on? | Scripture first, then the creeds, confessions and Fathers in the Library; a church's own published statement; an official source for medical or legal facts. |
+| 6 | Help in a crisis | Where a reader may be in danger, the page opens with where to get help now. |
+| 7 | Women as pastors | Firm with tradition. The office is for men; women pastors are a modern interpretation, and the page does not offer it as an equal view. |

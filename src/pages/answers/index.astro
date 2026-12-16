@@ -1,14 +1,15 @@
 ---
 // /answers/ — index of the topical answer pages, grouped by letter.
 import Base from '../../layouts/Base.astro';
-import { buildAnswerTopics, writtenGroups } from '../../lib/answers-topics.mjs';
+import { buildAnswerTopics, writtenGroups, writtenOrder } from '../../lib/answers-topics.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
   (m, pre, w, off) => pre + ((off > 0 && TC_SMALL.has(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)));
 const topics = buildAnswerTopics();
 const groups = Object.entries(writtenGroups)
-  .map(([id, name]) => ({ id, name, list: topics.filter(e => e.written && e.written.group === id).map(e => e.written) }))
+  .map(([id, name]) => ({ id, name, list: topics.filter(e => e.written && e.written.group === id).map(e => e.written)
+    .sort((a, b) => writtenOrder.indexOf(a.slug) - writtenOrder.indexOf(b.slug)) }))
   .filter(g => g.list.length);
 const entries = topics
   .map(e => ({ slug: e.slug, title: e.written ? e.written.title : titleCase(e.title), n: e.verses.length }));

@@ -24,15 +24,16 @@ export async function getStaticPaths() {
   const index = JSON.parse(fs.readFileSync(path.join(root, 'index.json'), 'utf8'));
   const files = new Set(fs.readdirSync(path.join(root, 'articles')).map(f => f.replace(/\.json$/, '')));
   const safe = /^[a-z0-9.-]+$/;
+  const written = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8')).answers;
   return index
     .filter(e => e.has_article !== false && files.has(e.id) && safe.test(e.id))
     .map(e => {
       const article = JSON.parse(fs.readFileSync(path.join(root, 'articles', `${e.id}.json`), 'utf8'));
-      return { params: { slug: e.id }, props: { meta: e, article } };
+      return { params: { slug: e.id }, props: { meta: e, article, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
     });
 }
 
-const { meta, article } = Astro.props;
+const { meta, article, asked } = Astro.props;
 const term = article.term || meta.term;
 const cat = article.category || meta.category || 'concepts';
 const CAT = {
@@ -97,6 +98,14 @@ const readerHref = (ref) => `/read/?ref=${encodeURIComponent(ref)}`;
                 : <p class="bp-sidebar-empty">None listed.</p>}
             </div>
           </div>
+          {asked.length > 0 && (
+            <div class="bp-sidebar-panel">
+              <div class="bp-sidebar-panel__head">Questions people ask</div>
+              <div class="bp-sidebar-panel__body">
+                <ul class="bp-keyrefs">{asked.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+              </div>
+            </div>
+          )}
           {sources.length > 0 && (
             <div class="bp-sidebar-panel">
               <div class="bp-sidebar-panel__head">Sources</div>

@@ -919,6 +919,9 @@ details.bp-src-section[open] summary {
 .bp-lib-ref__title::before {
   content: "📖 ";
 }
+.bp-asked .bp-lib-ref__title::before {
+  content: none;
+}
 .bp-lib-ref__meta {
   font-size: var(--type-min);
   color: var(--color-muted, #888);
