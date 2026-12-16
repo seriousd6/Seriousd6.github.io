@@ -274,7 +274,8 @@ Book treatments, topical studies, study guides.
      **Done 2026-12-16.** `data/biblepedia/subjects.json` joins 71,792 headwords into 43,097 subjects and marks each
      good, thin, section, none or pointer (good and thin measure length only, not quality). 1,392 articles are thin.
      950 Bible subjects and 960 church history subjects have 200+ words in the old dictionaries but no article of
-     ours. Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
+     ours. The 950 are sorted: 316 deserve an article, 100 forward to one we have, 9 belong to the modern questions,
+     525 need nothing. The first 25 are written; the queue is in [biblepedia-articles/](biblepedia-articles/). Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
      subjects that had dropped out of search are findable again, and old addresses forward. Report:
      [biblepedia-subjects.md](biblepedia-subjects.md). A draft list of 88 modern questions is in
      [modern-questions.md](modern-questions.md); its "Christians differ" notes are from general knowledge, not yet
@@ -431,9 +432,9 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 
 | Part | What | Done when |
 |---|---|---|
-| **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step. **In progress 2026-12-16 (branch reader-3a)** | First verse visible on a phone without scrolling; reader faults cleared |
-| **3b** | Notes, highlights and snippets, with a simple notebook. **In progress 2026-12-16 (N - Bible Study): storage first, then the notebook page, the Library reader, and the Bible reader after 3a is merged** | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
-| **3c** | The Library: opens by subject with reading paths; text faults closed | A newcomer finds something to read on prayer in two taps |
+| **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step. **Done 2026-12-16:** all eleven items; the standard (nothing under 12px but 11px marks, contrast 4.5:1, a main heading, 24px buttons) is now measured by `tools/check-pages.mjs` | First verse visible on a phone without scrolling; reader faults cleared |
+| **3b** | Notes, highlights and snippets, with a simple notebook. **In progress 2026-12-16 (N - Bible Study):** the storage, the notebook and marking in Library works are live; marking in the Bible is next | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
+| **3c** | The Library: opens by subject with reading paths; text faults closed. **Claimed 2026-12-16 (N - Bible Study)** | A newcomer finds something to read on prayer in two taps |
 | **3d** | The other languages | The owner has tried them and approved |
 
 **The language course** starts when Step 1's word data is finished, and runs beside the later steps.
@@ -443,7 +444,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
 | **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Done 2026-12-16:** the owner likes the stories and asked for the full course | The owner has worked through it and approved the way it teaches |
 | **N2** | Greek, full course: 45 lessons, ending with 1 John read whole. **Done 2026-12-16, live at /learn/greek/** | A learner who finishes can read 1 John with help only on rare words |
-| **N3** | Hebrew, full course. **In progress 2026-12-16** | The same for Ruth and Jonah |
+| **N3** | Hebrew, full course: 50 lessons, ending with Jonah and Ruth read whole. **Written 2026-12-16 and kept off the live site until the owner has seen it** | The same for Ruth and Jonah |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
 
 **Biblepedia's subject list** (J, point 1) was made early, so that the owner sees the size of the job before Step 7.
@@ -465,7 +466,7 @@ theology session. Bulk writing uses local models unless the owner approves anoth
 |---|---|---|
 | 1 | Map background: our own, or a free CARTO key? | **Done in Step 0: our own.** A key would sit openly in the page, could be withdrawn again, and does not work offline. |
 | 2 | Until real lexicons are in: relabel or hide "Thayer" and "BDB"? | **Done:** relabelled, and the real works are in. |
-| 3 | Answers state doctrine. Whose voice? | **Decided 2026-12-15:** a short plain answer drawn from the verses, then a note where Christians differ. Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. |
+| 3 | Answers state doctrine. Whose voice? | **Decided 2026-12-15:** a short plain answer drawn from the verses, then a note where Christians differ. Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. **Added 2026-12-16:** the answer is the strong historic Christian one, stated first. A group that approves what Scripture calls sin is not listed as a Christian view; "where Christians differ" is only for disputes among those who hold to Scripture. The full rule is at the top of [modern-questions.md](modern-questions.md) and guides the Answers too. |
 | 4 | Is the order right? | **Decided 2026-12-15:** Answers before Studies. Revised 2026-12-16, as above. |
 | 5 | How wide is "everything" in Biblepedia? | **Decided 2026-12-16:** everything in the Bible, church history, and modern questions. |
 | 6 | Which pronunciation does the course teach? | **Decided 2026-12-16: the most common.** Greek: the Erasmian sounds used in most seminaries, where each letter has its own sound. Hebrew: the modern Israeli sounds. |
