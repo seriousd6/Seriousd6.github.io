@@ -4,7 +4,7 @@
  * The verse modal gave verses the noun-hub treatment; this gives it to words.
  * Tapping a plain word in the reader opens a compact popover anchored at the
  * tap: the word, its Strong's lemma / transliteration / gloss (resolved by
- * matching the word against the verse's interlinear tokens), and actions —
+ * where the word stands in the verse; see _exactToken), and actions —
  * open the full word study in the study desk (window.bswStudyDesk, the same
  * deep link interlinear.js uses), search all occurrences, and, when the word
  * names a Biblepedia article (people, places), read the article.
@@ -15,7 +15,8 @@
  */
 'use strict';
 
-import { loadInterlinear, loadStrongs, escHtml } from './core.js';
+import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml } from './core.js';
+import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 import { _HL_COLORS, getNote, toggleHighlight } from './storage.js';
 import { emitDeskWord } from './desk-frame.js';
@@ -28,7 +29,7 @@ function _navState() {
 }
 
 // ── Word extraction at the tap point ───────────────────────────────────────
-function _wordAtPoint(x, y) {
+function _caretAt(x, y) {
   var pos = null;
   if (document.caretPositionFromPoint) {
     var cp = document.caretPositionFromPoint(x, y);
@@ -37,6 +38,10 @@ function _wordAtPoint(x, y) {
     var cr = document.caretRangeFromPoint(x, y);
     if (cr && cr.startContainer && cr.startContainer.nodeType === 3) pos = { node: cr.startContainer, offset: cr.startOffset };
   }
+  return pos;
+}
+function _wordAtPoint(x, y) {
+  var pos = _caretAt(x, y);
   if (!pos) return null;
   var text = pos.node.textContent;
   var isWordCh = function (c) { return /[A-Za-z’']/.test(c); };
@@ -47,7 +52,25 @@ function _wordAtPoint(x, y) {
   return word.length >= 2 ? word : null;
 }
 
-// ── Interlinear token match: which Strong's code covers this English word ──
+// ── Which original word stands behind the tapped one ───────────────────────
+// How far into the verse's own text the tap fell, counted the way data/interlinear/align counts:
+// verse numbers, note markers and interlinear rows are not part of the text.
+function _offsetInVerse(verseEl, node, offset) {
+  var tw = document.createTreeWalker(verseEl, NodeFilter.SHOW_TEXT, null), n, pos = 0;
+  while ((n = tw.nextNode())) {
+    if (n.parentElement.closest('sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row')) continue;
+    if (n === node) return pos + offset;
+    pos += n.nodeValue.length;
+  }
+  return -1;
+}
+function _exactToken(tokens, spans, at) {
+  for (var i = 0; spans && at >= 0 && i < spans.length; i++) {
+    if (spans[i] && at >= spans[i][0] && at <= spans[i][0] + spans[i][1]) return tokens[i];
+  }
+  return null;
+}
+// For a version without exact places: the first word of the verse translated with this English word.
 function _matchToken(tokens, word) {
   var w = word.toLowerCase();
   var re = new RegExp('(^|[^a-z])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z]|$)', 'i');
@@ -98,7 +121,7 @@ function _addAction(pop, label, onClick, href) {
 }
 
 // ── Lookups ────────────────────────────────────────────────────────────────
-function _fillLexeme(pop, word, verse) {
+function _fillLexeme(pop, word, verse, at) {
   var nav = _navState();
   var done = function (html) {
     var lex = pop && pop.querySelector('.bsw-wordtap__lex');
@@ -108,20 +131,24 @@ function _fillLexeme(pop, word, verse) {
     done('<span class="bsw-wordtap__dim">No original-language token matched — try the occurrence search.</span>');
   };
   if (!nav || !nav.bookId || !nav.ch || !verse) { fallback(); return; }
-  loadInterlinear(nav.bookId).then(function (data) {
+  Promise.all([loadInterlinear(nav.bookId), loadAlign(nav.bookId), loadParsing()]).then(function (got) {
+    var data = got[0], align = got[1];
     var tokens = data && data[String(nav.ch)] && data[String(nav.ch)][String(verse)];
-    var tok = tokens && _matchToken(tokens, word);
-    if (!tok) { fallback(); return; }
+    var places = align && align[String(nav.ch)] && align[String(nav.ch)][String(verse)];
+    var tok = tokens && (_exactToken(tokens, places && places[getVersion()], at) || _matchToken(tokens, word));
+    if (!tok || !tok.s) { fallback(); return; }
+    var parse = explainParsing(tok.p, got[2], tok.s.charAt(0) === 'H');
     var testament = tok.s.charAt(0) === 'H' ? 'hebrew' : 'greek';
     loadStrongs(testament).then(function (dict) {
       if (!_pop || _pop !== pop) return;
       var entry = dict && dict[tok.s];
       if (!entry) { fallback(); return; }
       done(
-        '<span class="bsw-wordtap__lemma">' + escHtml(entry.lemma || '') + '</span>' +
-        (entry.translit ? ' <span class="bsw-wordtap__translit">' + escHtml(entry.translit) + '</span>' : '') +
+        '<span class="bsw-wordtap__lemma">' + escHtml(tok.w || entry.lemma || '') + '</span>' +
+        (tok.t || entry.translit ? ' <span class="bsw-wordtap__translit">' + escHtml(tok.t || entry.translit) + '</span>' : '') +
         ' <span class="bsw-wordtap__code">' + escHtml(tok.s) + '</span>' +
-        '<div class="bsw-wordtap__gloss">' + escHtml(String(entry.gloss || entry.def || '').split(';')[0]) + '</div>'
+        (parse ? '<div class="bsw-wordtap__parse">' + escHtml(parse.line) + '</div>' : '') +
+        '<div class="bsw-wordtap__gloss">' + (tok.w && entry.lemma ? 'From ' + escHtml(entry.lemma) + ': ' : '') + escHtml(String(entry.gloss || entry.def || '').split(';')[0]) + '</div>'
       );
       // P22 word lock: any resolved word tap also feeds linked Word Dossier
       // panels on the Desk (no-op outside it).
@@ -204,7 +231,7 @@ function _addHighlightRow(pop, verseEl, ref) {
 // ── Init ───────────────────────────────────────────────────────────────────
 // Shared popover assembly for both entry paths (tap, and the keyboard
 // selection + W shortcut).
-function _openWordPopover(word, termKey, verseEl, rect) {
+function _openWordPopover(word, termKey, verseEl, rect, node, offset) {
   document.querySelectorAll('.reader-hl-picker').forEach(function (p) { p.hidden = true; });
   var book = verseEl && verseEl.getAttribute('data-book');
   var ch   = verseEl && verseEl.getAttribute('data-ch');
@@ -214,7 +241,7 @@ function _openWordPopover(word, termKey, verseEl, rect) {
 
   var pop = _showPopover(word, rect);
   _addAction(pop, 'All occurrences', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
-  if (verse) _fillLexeme(pop, word, verse);
+  if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1);
   else { var lexEl = pop.querySelector('.bsw-wordtap__lex'); if (lexEl) lexEl.remove(); }
   _fillArticle(pop, word, termKey);
   if (book && ch && v) _addHighlightRow(pop, verseEl, book + ' ' + ch + ':' + v);
@@ -238,7 +265,7 @@ export function initWordTap() {
     var rc = sel.getRangeAt(0).getBoundingClientRect();
     var anchorEl = sel.anchorNode.nodeType === 3 ? sel.anchorNode.parentElement : sel.anchorNode;
     e.preventDefault();
-    _openWordPopover(word, null, anchorEl && anchorEl.closest('.reader-verse, .reader-compare-cell'), { left: rc.left, bottom: rc.bottom });
+    _openWordPopover(word, null, anchorEl && anchorEl.closest('.reader-verse, .reader-compare-cell'), { left: rc.left, bottom: rc.bottom }, sel.anchorNode, sel.anchorOffset);
   });
 
   // Capture phase: reader.js's wireVerseTextHighlight listens on each verse
@@ -264,7 +291,7 @@ export function initWordTap() {
     var sel = window.getSelection && window.getSelection();
     if (sel && !sel.isCollapsed) return;
 
-    var word, termKey = null;
+    var word, termKey = null, at = _caretAt(e.clientX, e.clientY);
     if (termEl) {
       word = termEl.textContent.trim();
       termKey = (termEl.dataset.termKey || word).toLowerCase();
@@ -277,6 +304,6 @@ export function initWordTap() {
     if (!word) { _closePopover(); return; }
 
     e.stopPropagation();
-    _openWordPopover(word, termKey, verseEl, { left: e.clientX, bottom: e.clientY + 4 });
+    _openWordPopover(word, termKey, verseEl, { left: e.clientX, bottom: e.clientY + 4 }, at && at.node, at && at.offset);
   }, true);
 }

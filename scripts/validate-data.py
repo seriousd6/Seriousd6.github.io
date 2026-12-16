@@ -109,6 +109,51 @@ for book in ['matthew', 'mark', 'luke', 'john']:
     check(ok, f'{book}: {len(chfiles)} chapter files, {nverses} verse keys, all str')
 
 
+# The interlinear: every word has its form and parsing, and every place it points to is inside the verse.
+print('\n[interlinear] words, parsing and places in each version')
+parsing = {k: set(v) for k, v in load('data/grammar/parsing.json').items()}
+strongs = set(load('data/strongs/greek.json')) | set(load('data/strongs/hebrew.json'))
+bad, total, unparsed = [], 0, 0
+for p in sorted((ROOT / 'data/interlinear').glob('*.json')):
+    words, align = json.loads(p.read_text(encoding='utf-8')), load(f'data/interlinear/align/{p.name}')
+    bibles = {}
+    for v in ('BSB', 'MSB', 'LSV', 'WEB', 'KJV', 'ASV'):
+        b = ROOT / f'data/bible/{v}/{p.name}'
+        bibles[v] = json.loads(b.read_text(encoding='utf-8'))['chapters'] if b.exists() else {}
+    for ch, verses in words.items():
+        for v, tokens in verses.items():
+            at = f'{p.stem} {ch}:{v}'
+            total += len(tokens)
+            for t in tokens:
+                if t['s'] and t['s'] not in strongs:
+                    bad.append(f'{at}: unknown number {t["s"]}')
+                if 'w' not in t:
+                    unparsed += 1
+                elif any(c not in parsing['hebrew' if t['s'][:1] == 'H' or re.search('[\u0590-\u05ff]', t['w']) else 'greek'] for c in t['p'].split(' | ') if c):
+                    bad.append(f'{at}: parsing {t["p"]} not explained')
+            for ver, spans in align.get(ch, {}).get(v, {}).items():
+                if len(spans) != len(tokens):
+                    bad.append(f'{at}: {ver} has {len(spans)} places for {len(tokens)} words')
+                if ver != 'K':
+                    size = len(bibles[ver].get(ch, {}).get(v, ''))
+                    if any(s and (s[0] < 0 or s[1] < 1 or s[0] + s[1] > size) for s in spans):
+                        bad.append(f'{at}: a place outside the {ver} text')
+check(not bad and total > 440000 and unparsed < 600, f'{total} words, {unparsed} without a parsed form, {len(bad)} faults {bad[:5]}')
+
+# Key-word studies: every verse offered really has the word, and every verse mentioned exists.
+print('\n[studies] key-word studies')
+studies, bad, bsb = load('data/strongs/studies.json'), [], {}
+for code, s in studies.items():
+    have = set(load(f'data/strongs/refs/{code.lower()}.json')['refs'])
+    bad += [f'{code}: {r} does not have the word' for r in s['see'] if r not in have]
+    for book, ch, v in re.findall(r'((?:[123] )?[A-Z][a-z]+) (\d+):(\d+)', s['mean'] + ' ' + s['note']):
+        b = 'psalms' if book == 'Psalm' else book.lower().replace(' ', '')
+        if b not in bsb:
+            bsb[b] = load(f'data/bible/BSB/{b}.json')['chapters']
+        if v not in bsb[b].get(ch, {}):
+            bad.append(f'{code}: no such verse {book} {ch}:{v}')
+check(not bad, f'{len(studies)} words, {len(bad)} faults {bad[:5]}')
+
 # Christian responses (plan 7.1): every quotation stands in its polemic, every note and panel is in place.
 print('\n[responses] Christian response layer')
 import subprocess

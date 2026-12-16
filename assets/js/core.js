@@ -1302,7 +1302,17 @@ export function loadStrongs(testament) {
   var url = STRONGS_ROOT + '/' + testament + '.json';
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-    .then(function (data) { strongsCache[testament] = data; return data; });
+    .then(function (data) {
+      // Every page shows `gloss`. Strong's own is shorthand for the King James ("X exceeding, God,
+      // god(-ly, -ward)"), so the clean meaning from scripts/build-short-meanings.py takes its place;
+      // Strong's list stays available as `kjv`.
+      Object.keys(data).forEach(function (k) {
+        var e = data[k];
+        if (e.short) { e.kjv = e.gloss; e.gloss = e.short; }
+      });
+      strongsCache[testament] = data;
+      return data;
+    });
 }
 
 // loadLexicon: fetches the extra Strong's fields (transliteration, pronunciation, full entry).
@@ -1331,6 +1341,19 @@ export function loadInterlinear(bookId) {
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (data) { interlinearCache[bookId] = data; return data; })
     .catch(function () { interlinearCache[bookId] = null; return null; }));
+}
+
+// loadAlign: where each interlinear word stands in each version's verse text.
+// { ch: { v: { BSB: [[start, length] | null, …], …, K: [KJV phrase | 0, …] } } }, one entry per word of
+// loadInterlinear's verse. Built by scripts/build-interlinear.py; null when the book has no file.
+var _alignCache = {};
+export function loadAlign(bookId) {
+  if (!_alignCache[bookId]) {
+    _alignCache[bookId] = fetch(INTERLINEAR_ROOT + '/align/' + bookId + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { delete _alignCache[bookId]; return null; });
+  }
+  return _alignCache[bookId];
 }
 
 // ── Smith's Bible Dictionary loaders ─────────────────────────────────────

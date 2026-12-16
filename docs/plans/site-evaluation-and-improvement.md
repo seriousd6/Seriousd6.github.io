@@ -74,7 +74,7 @@ Two gaps run through everything:
 
 Ratings: **Strong**, **Useful** (works, with clear gaps), **Weak** (do not rely on it yet).
 
-### A. Original languages — Weak
+### A. Original languages — Weak when evaluated; improvements 1 to 5 done 2026-12-16
 Interlinear, word studies, lexicons, grammar, original-language verse page, flashcards.
 
 - **Good:** every word in the reader can be tapped; occurrence lists; word families; grammar debates;

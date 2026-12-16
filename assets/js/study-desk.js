@@ -410,14 +410,14 @@ function _fillSpeakers(breaks, maxV, bookId) {
 //   definite article", "a primary particle/preposition", "relative pronoun"); _KW_EXCLUDE
 //   catches the high-frequency ones whose deriv carries no such marker (e.g. G3756 οὐ, H3588 כִּי).
 // CHANGE? If new function words slip through, add their codes to _KW_EXCLUDE or a phrase to
-//   _KW_FN_RX. Keeping the copula (εἰμί/הָיָה) is deliberate — it is a verb.
+//   _KW_FN_RX. "To be" (εἰμί/הָיָה) is left out: it heads every list and says little.
 // VERIFY: John 1 key words → λόγος/word, φῶς/light, etc. — no "the/and/in".
 var _KW_EXCLUDE = new Set([
   // Greek articles, particles, conjunctions, prepositions, pronouns, negatives
   'G3588', 'G2532', 'G1161', 'G1063', 'G3756', 'G3361', 'G1722', 'G1519', 'G1537', 'G1909',
   'G4314', 'G2596', 'G3326', 'G575', 'G1223', 'G3767', 'G3754', 'G5613', 'G235', 'G3739',
   'G846', 'G3778', 'G1565', 'G2228', 'G3303', 'G5037', 'G4771', 'G1473', 'G2249', 'G5210',
-  'G5100', 'G5101', 'G1487', 'G1437', 'G302', 'G1438', 'G3588',
+  'G2443', 'G1510', 'G5100', 'G5101', 'G1487', 'G1437', 'G302', 'G1438', 'G3588',
   // Hebrew object marker, particles, prepositions, pronouns, quantifiers
   'H853', 'H834', 'H3605', 'H4480', 'H5921', 'H413', 'H3588', 'H518', 'H3808', 'H1571',
   'H3651', 'H2088', 'H1931', 'H859', 'H589', 'H5704', 'H5973', 'H4994', 'H6258', 'H3651',

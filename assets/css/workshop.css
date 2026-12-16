@@ -1293,6 +1293,7 @@ details[open] .ws-extrabib-summary::before { content: '▼ '; }
   letter-spacing: 0.06em;
   margin-top: 0.25rem;
 }
+.sw-ws-study p { margin: 0; font-size: 1rem; line-height: 1.6; }
 .sw-ws-section-head {
   font-size: 0.7rem;
   font-weight: 700;
@@ -1695,7 +1696,8 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
 }
 /* SW-T3: RTL tile flow for original Hebrew reading direction */
 .sw-ptiles--rtl .sw-tiles-wrap { direction: rtl; }
-.sw-ptiles--rtl .sw-ptile { text-align: right; }
+.sw-ptile__eng, .sw-ptile__s { direction: ltr; unicode-bidi: isolate; }
+.sw-ws-times { color: var(--color-muted); font-size: 0.85em; }
 .sw-ptiles {
   flex: 1;
   overflow-y: auto;

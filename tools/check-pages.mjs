@@ -65,9 +65,20 @@ const CHECKS = [
       if (!/born again/.test(red(3) || '')) bad.push('John 3:3 is not red');
       if (!red(10) || /Jesus/.test(red(10))) bad.push('John 3:10: the narrator is red');
       return bad; })()` },
+  { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { if (document.querySelector('.ri-tile')) return true;
+      const b = document.getElementById('reader-interlinear-btn'); if (b && document.querySelector('.reader-verse') && !window.__on) { window.__on = 1; b.click(); } return false; })()`,
+    test: `(() => { const bad = [], row = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]').nextElementSibling, tiles = [...row.querySelectorAll('.ri-tile')];
+      const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
+      if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
+      tiles[2].dispatchEvent(new MouseEvent('mouseenter')); const lit = document.querySelector('.ri-word-hl')?.textContent;
+      if (lit !== 'was') bad.push('ἦν lights up "' + lit + '", not "was"');
+      tiles[2].click();
+      if (!/imperfect indicative active/.test(document.querySelector('.ri-popover')?.innerText || '')) bad.push('the form of ἦν is not explained');
+      return bad; })()` },
   { name: 'Word page, Greek', url: '/ol/word/?s=G26', ready: `!!document.querySelector('.sw-ws-detail')`,
     test: `(() => { const b = document.getElementById('sw-ws-body'), bad = [];
       if (!b.textContent.includes('ἀγάπη')) bad.push('headword missing');
+      if (!/gives itself/.test(b.querySelector('.sw-ws-study')?.textContent || '')) bad.push('the word study is missing');
       if (b.querySelectorAll('#sw-ws-refs .ref').length < 40) bad.push('occurrences missing');
       if (!b.querySelector('.sw-author-freq-section')) bad.push('author section missing');
       if (!b.querySelector('.sw-cognate-section')) bad.push('word family missing');

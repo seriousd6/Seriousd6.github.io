@@ -21,6 +21,7 @@ import {
 } from './ol-data.js';
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
+import { loadParsing, explainParsing } from './parsing.js';
 import { autoTagTermsWhenReady } from './terms.js';
 import { lexSlot, fillLexicon } from './lexicon.js';
 
@@ -99,7 +100,7 @@ let _passageRef      = null;      // parsed ref object (bookId, ch, v, endCh, en
 let _translationMode = false;     // false = hides translator-only sections in dossier
 let _depth           = 2;         // 1=Reader, 2=Student, 3=Scholar
 let _lastWordCode    = null;      // last word opened in verse mode (for dossier tab re-render)
-let _originalWordOrder = false;  // when true, Hebrew tiles flow RTL (original language direction)
+let _originalWordOrder = true;  // when true, Hebrew tiles flow RTL (original language direction)
 
 // INTENT: Track the 8 most-recently studied passage refs in localStorage so the nav
 //   column can show a quick-access history list in study mode. Most recent first.
@@ -2652,22 +2653,24 @@ async function _studyPassage(refStr) {
   // VERIFY: Study John 1:1 → URL bar updates to ?ref=John+1%3A1; refresh → passage reloads.
   history.replaceState(null, '', '?ref=' + encodeURIComponent(refStr.trim()));
 
-  _originalWordOrder = false;
   const isHebrew = !NT_BOOKS.has(parsed.bookId);
+  _originalWordOrder = isHebrew;
   const header = document.getElementById('sw-passage-header');
   if (header) header.innerHTML = '<span class="sw-passage-ref-label">' + _esc(parsed.display) + '</span>'
-    + (isHebrew ? '<button type="button" class="sw-word-order-btn ws-btn ws-btn--sm" id="sw-word-order-btn" title="Toggle original Hebrew word order (right-to-left)">&#x2194; Order</button>' : '')
+    + (isHebrew ? '<button type="button" class="sw-word-order-btn ws-btn ws-btn--sm ws-btn--active" id="sw-word-order-btn" title="Hebrew runs right to left. Click to lay the words out left to right.">&#x2194; Order</button>' : '')
     + '<button type="button" class="sw-close-passage ws-btn ws-btn--sm" id="sw-close-passage-btn">✕ Close</button>';
 
   const tilesEl = document.getElementById('sw-ptiles');
-  if (tilesEl) tilesEl.innerHTML = '<span class="sw-ptile-loading">Loading…</span>';
+  if (tilesEl) {
+    tilesEl.innerHTML = '<span class="sw-ptile-loading">Loading…</span>';
+    tilesEl.classList.toggle('sw-ptiles--rtl', isHebrew);
+  }
 
   _switchToPassageMode();
 
-  // INTENT: Toggle Hebrew tile direction RTL/LTR so the user can view tokens in
-  //   original right-to-left reading flow vs. English left-to-right presentation.
+  // INTENT: Hebrew tiles run right to left, as the text does; this lays the same words out left to right.
   // CHANGE? If tile container id changes from sw-ptiles, update selector here.
-  // VERIFY: Study Genesis 1:1 → click Order button → tiles wrap right-to-left; click again → LTR restored.
+  // VERIFY: Study Genesis 1:1 → first word at the right; click Order → first word at the left.
   var wordOrderBtn = document.getElementById('sw-word-order-btn');
   if (wordOrderBtn) {
     wordOrderBtn.addEventListener('click', function () {
@@ -2676,8 +2679,8 @@ async function _studyPassage(refStr) {
       if (tilesEl2) tilesEl2.classList.toggle('sw-ptiles--rtl', _originalWordOrder);
       wordOrderBtn.classList.toggle('ws-btn--active', _originalWordOrder);
       wordOrderBtn.title = _originalWordOrder
-        ? 'Showing original Hebrew order (RTL) — click for English order (LTR)'
-        : 'Toggle original Hebrew word order (right-to-left)';
+        ? 'Hebrew runs right to left. Click to lay the words out left to right.'
+        : 'Laid out left to right. Click for right to left, as Hebrew is read.';
     });
   }
 
@@ -2748,7 +2751,7 @@ async function _studyPassage(refStr) {
       _loadSemanticFields(lang),
     ]);
     _interData = interData;
-    _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook);
+    _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook, await loadParsing());
   } catch (err) {
     if (tilesEl) tilesEl.innerHTML = '<span class="sw-ptile-loading">Could not load interlinear data.</span>';
   }
@@ -3240,7 +3243,7 @@ function _renderPassageNoticeBanner(parsed, codesInPassage, seenFunctions, parti
 // CHANGE? If bibleBook data shape changes from {ch:{v:"text"}}, update the accessor below.
 // VERIFY: Study John 1:1 → translation text "In the beginning was the Word…" appears above
 //   the interlinear tiles. Verse number is clickable to open verse-study for that verse.
-function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook) {
+function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook, parsing) {
   const tilesEl  = document.getElementById('sw-ptiles');
   const tabsEl   = document.getElementById('sw-passage-tabs');
   const tabCont  = document.getElementById('sw-tab-content');
@@ -3320,14 +3323,15 @@ function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBoo
       tokens.forEach(function (tok) {
         const sEntry    = strongsDict && tok.s && strongsDict[tok.s];
         const particle  = particles && tok.s && particles[tok.s];
-        const lemma     = (sEntry && sEntry.lemma)  || '';
+        const lemma     = tok.w || (sEntry && sEntry.lemma)  || '';   // the word as written, in the order written
+        const parse     = explainParsing(tok.p, parsing, tok.s ? tok.s.charAt(0) === 'H' : !NT_BOOKS.has(parsed.bookId));
         const gloss     = tok.text || (sEntry && sEntry.gloss) || '';
         const pClass    = particle ? (' sw-particle--' + particle.function) : '';
         const pTitle    = particle ? (' — ' + particle.function_label) : '';
         html += '<span class="sw-ptile' + pClass + '" data-strongs="' + _esc(tok.s || '') + '"'
           + ' data-lemma="' + _esc(lemma) + '" data-gloss="' + _esc(gloss) + '"'
           + ' tabindex="0" role="button"'
-          + (tok.s ? ' title="' + _esc(tok.s) + ' ' + _esc(lemma) + pTitle + '"' : '') + '>'
+          + (tok.s ? ' title="' + _esc(tok.s) + ' ' + _esc((sEntry && sEntry.lemma) || '') + pTitle + (parse ? ' — ' + _esc(parse.line) : '') + '"' : '') + '>'
           + (lemma ? '<span class="sw-ptile__lemma">' + _esc(lemma) + '</span>' : '')
           + '<span class="sw-ptile__eng">' + _esc(gloss) + '</span>'
           + (tok.s ? '<span class="sw-ptile__s">' + _esc(tok.s) + '</span>' : '')
@@ -4057,7 +4061,8 @@ async function _renderGrammarTab(parsed, container) {
   var mktUrl = _resolve('../../data/commentary/mkt-original/' + parsed.bookId + '.json');
   var mktPromise = fetch(mktUrl).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
 
-  var results = await Promise.all([particlePromise, mktPromise]);
+  var results = await Promise.all([particlePromise, mktPromise, loadParsing()]);
+  var parsing = results[2];
   var particlesData = results[0] || {};
   var mktData       = results[1];
 
@@ -4075,18 +4080,20 @@ async function _renderGrammarTab(parsed, container) {
         layer1Html += '<div class="sw-grammar-verse">'
           + '<div class="sw-grammar-verse__ref">' + ch + ':' + v + '</div>'
           + '<table class="sw-grammar-table"><thead><tr>'
-          + '<th>Word</th><th>Gloss</th><th>Code</th><th>Note</th>'
+          + '<th>Word</th><th>Meaning here</th><th>Number</th><th>Form</th>'
           + '</tr></thead><tbody>';
         tokens.forEach(function(tok) {
-          if (!tok.s) return;
+          if (!tok.s && !tok.w) return;
           var entry     = _getEntry(tok.s);
-          var lemma     = (entry && entry.lemma)  || '';
+          var lemma     = tok.w || (entry && entry.lemma)  || '';
+          var parse     = explainParsing(tok.p, parsing, lang === 'hebrew');
           var gloss     = tok.text || (entry && entry.gloss) || tok.s;
           var particle  = particlesData[tok.s];
           var noteHtml  = particle
             ? '<span class="sw-grammar-particle sw-marker-legend--' + _esc(particle.function) + '">'
               + _esc(particle.function_label) + '</span>'
-            : (entry && entry.pos ? '<span class="sw-grammar-pos">' + _esc(entry.pos) + '</span>' : '');
+            : '';
+          if (parse) noteHtml = '<span class="sw-grammar-pos">' + _esc(parse.line) + '</span> ' + noteHtml;
           layer1Html += '<tr>'
             + '<td class="sw-grammar-lemma">' + (lemma ? _esc(lemma) : '<span style="opacity:.5">' + _esc(tok.s) + '</span>') + '</td>'
             + '<td class="sw-grammar-gloss">' + _esc(gloss) + '</td>'
@@ -4385,6 +4392,7 @@ function _setStudyMode(mode) {
 var _WORD_REFS_SHOWN = 60;
 var _wordPanelCode = null;   // the word asked for last; a slower earlier request must not overwrite it
 var _lxxBridge = null;
+var _studies = null;         // data/strongs/studies.json: {code: {mean, note, see: [refs]}} for the key words
 
 function _fetchJson(path, fallback) {
   return fetch(_resolve(path)).then(function (r) { return r.ok ? r.json() : fallback; }).catch(function () { return fallback; });
@@ -4416,7 +4424,8 @@ async function _renderWordStudyPanel(code) {
     quiet(loadBooks()),
     quiet(_loadParticles(lang)), quiet(_loadMorphSig(lang)), quiet(_loadDebates()), quiet(_loadIdioms()),
     quiet(_loadCognates(lang)), quiet(_loadAuthorFreq(lang)), quiet(_loadSTContext()),
-    _depth >= 3 ? quiet(_loadSemanticFields(lang)) : null
+    _depth >= 3 ? quiet(_loadSemanticFields(lang)) : null,
+    _studies || (_studies = _fetchJson('../../data/strongs/studies.json', {}))
   ]);
   if (_wordPanelCode !== code) return;
   var dict = loaded[0] || {}, refsData = loaded[1] || {}, bridge = (loaded[2] || {})[code];
@@ -4446,9 +4455,24 @@ async function _renderWordStudyPanel(code) {
     + (_isInDeck(code) ? '★ In Your Deck' : '☆ Add to Deck')
     + '</button></div>';
 
+  var study = (loaded[12] || {})[code];
+  if (study) {
+    leftHtml += '<section class="sw-ws-study"><div class="sw-ws-section-head">What it means</div><p>' + _studyProse(study.mean) + '</p>'
+      + '<div class="sw-ws-section-head">Good to know</div><p>' + _studyProse(study.note) + '</p>'
+      + '<div class="sw-ws-section-head">Read it in</div><p>' + study.see.map(_wordRefLink).join(' · ') + '</p></section>';
+  }
+
   if (sEntry.def) {
     leftHtml += '<div class="sw-ws-section-head">Definition (Strong’s)</div>'
       + '<div class="sw-ws-prose">' + _esc(sEntry.def) + '</div>';
+  }
+  if (refsData.renders && refsData.renders.length) {
+    leftHtml += '<div class="sw-ws-section-head">How the BSB translates it</div><div class="sw-ws-prose">'
+      + refsData.renders.map(function (r) { return _esc(r[0]) + '\u00a0<span class="sw-ws-times">' + r[1].toLocaleString() + '</span>'; }).join(', ') + '</div>';
+  }
+  if (sEntry.kjv && sEntry.kjv !== gloss) {
+    leftHtml += '<div class="sw-ws-section-head">In the King James Version (Strong\'s list)</div><div class="sw-ws-prose">'
+      + _esc(sEntry.kjv.replace(/\[(?:idiom|phrase)\]\s*|(^|[\s,])[X+]\s+/g, '$1')) + '</div>';
   }
   if (sEntry.deriv) {
     leftHtml += '<div class="sw-ws-section-head">Origin</div>'
@@ -4516,6 +4540,11 @@ async function _renderWordStudyPanel(code) {
   });
 }
 
+// Study prose: *word* is a transliterated word, and a verse named in the text opens like any reference.
+function _studyProse(text) {
+  return _esc(text).replace(/\*([^*]+)\*/g, '<i>$1</i>')
+    .replace(/(?:[123] )?[A-Z][a-z]+ \d+:\d+(?:-\d+)?/g, function (r) { return '<a class="ref" data-ref="' + r.replace('Psalm ', 'Psalms ') + '">' + r + '</a>'; });
+}
 function _wordRefLink(r) { return '<a class="ref" data-ref="' + _esc(r) + '">' + _esc(r) + '</a>'; }
 
 /* ── Book Study Panel ──────────────────────────────────────── */

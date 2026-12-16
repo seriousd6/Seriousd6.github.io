@@ -236,6 +236,7 @@ import Base from '../../layouts/Base.astro';
         <tr><td>The Biblical Illustrator</td><td>Joseph S. Exell (compiler), 1887–1905</td><td class="license-pd">Public domain</td><td><a href="https://mysword.info" target="_blank">mysword.info</a></td></tr>
 
         <tr class="cat-row"><td colspan="4">Interlinear &amp; Morphology</td></tr>
+        <tr><td>BSB Translation Tables: every Greek, Hebrew and Aramaic word in its own order, with its form and parsing, tied to the Berean Standard Bible</td><td>Berean Bible</td><td class="license-pd">Public domain</td><td><a href="https://berean.bible/downloads.htm" target="_blank">berean.bible</a></td></tr>
         <tr><td>SBLGNT with Morphological Tagging</td><td>morphgnt project</td><td class="license-cc">CC BY 4.0</td><td><a href="https://github.com/morphgnt/sblgnt" target="_blank">morphgnt/sblgnt</a></td></tr>
         <tr><td>OpenScriptures Morphological Hebrew Bible (WLC)</td><td>openscriptures project</td><td class="license-cc">CC BY 4.0</td><td><a href="https://github.com/openscriptures/morphhb" target="_blank">openscriptures/morphhb</a></td></tr>
 
@@ -293,6 +294,14 @@ import Base from '../../layouts/Base.astro';
         <p>The agent explicitly could not reproduce content already present in <code>data/books/introductions/&#123;book&#125;.json</code>, which it was required to read first.</p>
         <code class="wf-path">data/workshop/book-study/&#123;book&#125;.json</code>
         <div class="wf-model">Model: claude-sonnet-4-6 · Overseen by: David Seis · 2026</div>
+      </div>
+
+      <div class="workflow-card">
+        <div class="wf-title">Key-Word Studies</div>
+        <div class="wf-scope">161 Greek and Hebrew words: what each means, what to watch for, where to read it</div>
+        <p>Short studies written by an AI model for the words people most often look up. Every verse they offer is checked by a script to contain the word. Where Christians differ, the study says so and does not choose a side. They have not been reviewed by a language scholar; the Thayer and Brown-Driver-Briggs entries on the same page are there to check them against.</p>
+        <code class="wf-path">data/strongs/studies.json</code>
+        <div class="wf-model">Model: claude-opus-5-5 · 2026</div>
       </div>
 
       <div class="workflow-card">
