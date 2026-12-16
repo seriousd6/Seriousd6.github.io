@@ -1067,6 +1067,14 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 }
 .cv-body > p { margin: 0; }
 .catena-voice--hidden { display: none; }
+.catena-era__head {                     /* Early Church / Medieval / Reformation and later */
+  margin: var(--space-sm) 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+.catena-era:not(:has(> .catena-voice:not(.catena-voice--hidden))) { display: none; }
 
 /* ── Catena voice filter — chips appear above voices when ≥2 voices are present ── */
 /* INTENT: buildCatenaFilter() (core.js) inserts this bar before the first voice; chips

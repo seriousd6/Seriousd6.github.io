@@ -6,7 +6,7 @@
  */
 'use strict';
 
-import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
+import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, decorateCatena, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
 import {
   _authorFreqCache, _cognatesFamilies, _cognatesIndex, _culturalCache, _debatesByCode, _idiomsData, _idiomsIndex,
   _literaryCache, _otInNtCache, _particlesCache, _semanticCache, _stContextCache, _synthesisCache,
@@ -2059,7 +2059,7 @@ async function _loadAndRenderCommentary(parsed, srcId, bodyEl) {
       if (!text) continue;
       html += '<div class="sw-comm-verse">'
         + '<div class="sw-comm-verse__ref">' + ch + ':' + v + '</div>'
-        + '<div class="sw-comm-verse__text">' + text + '</div>'
+        + '<div class="sw-comm-verse__text">' + (srcId === 'cow' ? decorateCatena(text) : text) + '</div>'
         + '</div>';
     }
   }

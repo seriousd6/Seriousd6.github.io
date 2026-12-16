@@ -38,7 +38,7 @@
 
 import { _resolve,
   loadInterlinear, loadStrongs, loadCrossRefs, loadEchoes, loadLexicon, loadCommentary, parseRef, WORD_URL,
-  COMMENTARY_SOURCES, getCommentarySource, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
+  COMMENTARY_SOURCES, getCommentarySource, CATENA_FATHERS, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
   englishVersion
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
@@ -1298,7 +1298,7 @@ var _TOOLS = [
     defaultParams: function () { return _sectionToolParams({ source: _commDefaultSource() }); } },
   { type: 'witnesses', label: 'Voices', icon: '☁️', scope: 'section',
     from: 'the Outline section',
-    defaultParams: function () { return _sectionToolParams({ source: 'cow' }); } },   // locked to Cloud of Witnesses — Church Fathers
+    defaultParams: function () { return _sectionToolParams({ source: 'cow' }); } },   // locked to Cloud of Witnesses
   { type: 'word-study', label: 'Word', icon: '🔤', scope: 'word',
     from: 'the Key words section (or tap a word in the passage)',
     defaultParams: function () {
@@ -1794,7 +1794,7 @@ function _fillSynthVoices(bookId, ch, range) {
       var h = chData[String(v)];
       if (!h) continue;
       var rx = /<strong>([^:<]+):<\/strong>/g, mm;
-      while ((mm = rx.exec(h))) names[mm[1]] = 1;
+      while ((mm = rx.exec(h))) names[(CATENA_FATHERS[mm[1].trim().toLowerCase()] || { display: mm[1] }).display] = 1;
     }
     var list = Object.keys(names);
     host.innerHTML = list.length
@@ -1961,7 +1961,7 @@ function _fillBPCard(id, host, brief) {
 
 // ── Commentary / Voices blade (section-scoped) ──────────────────────────────
 // INTENT: Read the historic-church commentary for a pericope WITHOUT leaving the desk. One
-//   renderer backs two binder tabs: "Voices" is LOCKED to Cloud of Witnesses — Church Fathers
+//   renderer backs two binder tabs: "Voices" is LOCKED to Cloud of Witnesses
 //   (the raw multi-voice catena, no picker); "Commentary" offers the rest of COMMENTARY_SOURCES
 //   (the COW synthesis, MKT cards) via a source selector — the raw 'cow' is intentionally absent
 //   there because it has its own Voices tab. Both share the SD-T2 section chips. The full text
@@ -1971,7 +1971,7 @@ function _fillBPCard(id, host, brief) {
 //   Commentary picker = _commSources() (COMMENTARY_SOURCES minus 'cow'). Data via
 //   loadCommentary/loadMktAll (per-chapter {ch:{v:html}}); range parsed from params.range.
 // VERIFY: Study desk → Voices tab → collapsible Father voices per verse, NO source dropdown;
-//   Commentary tab → dropdown lists Synthesis + MKT only (no "Church Fathers"); section chips
+//   Commentary tab → dropdown lists Synthesis + MKT only (not the raw voices); section chips
 //   swap the pericope without a Back trip.
 function _commSrcMeta(id) { for (var i = 0; i < COMMENTARY_SOURCES.length; i++) if (COMMENTARY_SOURCES[i].id === id) return COMMENTARY_SOURCES[i]; return null; }
 function _commSourceRow(source) {
@@ -1989,7 +1989,7 @@ function _renderCommentaryBlade(params, body) {
   var source = isVoices ? 'cow' : (params.source || _commDefaultSource());
   // Section switcher pinned at the top (SD-T2); Commentary also gets a source selector; content below.
   body.innerHTML = _sectionChips(startV) +
-    (isVoices ? '<p class="study-sec-note study-comm-locked">Cloud of Witnesses — Church Fathers</p>' : _commSourceRow(source)) +
+    (isVoices ? '<p class="study-sec-note study-comm-locked">' + _esc(_commSrcMeta('cow').label) + '</p>' : _commSourceRow(source)) +
     '<div class="study-comm-content"><p class="study-empty">Loading…</p></div>';
   _wireSectionChips(body, function (sec) {
     _bladeCtx.section = sec;

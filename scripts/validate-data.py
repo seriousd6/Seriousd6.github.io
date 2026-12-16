@@ -45,6 +45,11 @@ slug = lambda n: re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')
 art = ROOT / 'data/biblepedia/articles'
 missing = [d for d in displays if not (art / f'{slug(d)}.json').exists()]
 check(not missing, f'{len(displays)} fathers, missing articles: {missing}')
+# A voice whose name is not in _CATENA_ROWS shows with no date or tradition and no era heading.
+known = {n for row in re.findall(r",\[([^\]]+)\]\]", block) for n in re.findall(r"'([^']+)'", row)}
+unknown = {n for f in (ROOT / 'data/commentary/cow').glob('*/*.json')
+           for n in re.findall(r'<p><strong>([^:<]+):</strong>', f.read_text(encoding='utf-8')) if n.strip().lower() not in known}
+check(not unknown, f'every voice in the data has a date and tradition; unknown: {sorted(unknown)}')
 
 
 # 3 — Red-letter ranges are well-formed and within each chapter's verse count.

@@ -836,11 +836,12 @@ export function readGzJson(resp) {
 // data/commentary/<bookId>.json; all others live at data/commentary/<source>/<bookId>.json.
 // Users can switch sources via the verse modal.
 export var COMMENTARY_SOURCES = [
-  // 'Cloud of Witnesses' is the project name for this patristic layer; the internal
+  // 'Cloud of Witnesses' is the project name for this layer of historic voices. It was labelled
+  // "Church Fathers" until 2026-12-16, but about 95% of its comments are later Protestant ones. The internal
   // id is 'cow' (data path data/commentary/cow/, decorateCatena guard). The attr
   // keeps honest credit to the underlying texts — Catena Aurea for the Gospels,
   // plus Church Fathers and Reformers covering the full Bible.
-  { id: 'cow',  label: 'Cloud of Witnesses — Church Fathers', attr: "Cloud of Witnesses — a great cloud of witnesses (Heb 12:1), the historic church on every verse across the whole Bible. Primary text: Catena Aurea, Thomas Aquinas's chain of patristic comment (tr. J.H. Newman, 1841); supplemented by Chrysostom, Augustine, Calvin, Wesley, and many others. Public Domain." },
+  { id: 'cow',  label: 'Cloud of Witnesses — Voices Across the Centuries', attr: "Cloud of Witnesses (Heb 12:1): how the church has read each verse, from the early Fathers to the early twentieth century. Most comments are by later Protestant writers such as Gill, Poole, Ellicott and Clarke. The early and medieval voices come from Thomas Aquinas's Catena Aurea on the four Gospels (tr. J.H. Newman, 1841) and from works by Chrysostom, Augustine and others, mainly on the Psalms and the New Testament. Public Domain." },
   // 'cow-synthesis' distils ALL the Cloud-of-Witnesses voices on a verse into one ~500-word
   // grounded summary (one HTML blob per verse, NOT the multi-voice format — so it renders plain,
   // not via decorateCatena, whose guard is `=== 'cow'`). Data: data/commentary/cow-synthesis/{book}/{ch}.json.
@@ -975,13 +976,13 @@ export function commSpan(chd, key, lastV) {
 // Rows: [displayName, tradition, period, [raw variant tags, lowercased]]
 var _CATENA_ROWS = [
   // Greek (Eastern) Fathers
-  ['John Chrysostom','Greek','c. 349–407',['chrysostom']],
+  ['John Chrysostom','Greek','c. 349–407',['chrysostom','john chrysostom']],
   ['Pseudo-Chrysostom','Greek','5th c.',['pseudo-chrysostom','pseudo-chys']],
   ['Origen','Greek','c. 185–253',['origen']],
   ['Pseudo-Origen','Greek','',['pseudo-origen']],
   ['Cyril of Jerusalem','Greek','c. 313–386',['cyril of jerusalem']],
   ['Cyril of Alexandria','Greek','c. 376–444',['cyril','cyril of alexandria']],
-  ['Basil the Great','Greek','c. 330–379',['basil']],
+  ['Basil the Great','Greek','c. 330–379',['basil','basil the great']],
   ['Pseudo-Basil','Greek','',['pseudo-basil']],
   ['Eusebius of Caesarea','Greek','c. 263–339',['eusebius']],
   ['Gregory of Nyssa','Greek','c. 335–395',['gregory of nyssa']],
@@ -992,7 +993,7 @@ var _CATENA_ROWS = [
   ['John of Damascus','Greek','c. 675–749',['damascene']],
   ['Theodotus of Ancyra','Greek','d. c. 446',['theodotus']],
   ['Theodoret of Cyrrhus','Greek','c. 393–457',['theodoret','theodoret of cyrrhus']],
-  ['Dionysius the Areopagite','Greek','c. 500',['dionys','dionysius ar']],
+  ['Dionysius the Areopagite','Greek','c. 500',['dionys','dionysius ar','pseudo-']],
   ['Epiphanius','Greek','c. 310–403',['epiphan']],
   ['Gennadius','Greek','d. 471',['gennadius']],
   ['Nemesius of Emesa','Greek','fl. c. 390',['nemesius']],
@@ -1000,17 +1001,17 @@ var _CATENA_ROWS = [
   ['Isidore of Pelusium','Greek','d. c. 450',['isidore peleus']],
   ['Greek Exposition','Greek','',['greek ex']],
   // Latin (Western) Fathers
-  ['Augustine of Hippo','Latin','354–430',['augustine']],
+  ['Augustine of Hippo','Latin','354–430',['augustine','augustine of hippo']],
   ['Pseudo-Augustine','Latin','',['pseudo-augustine']],
   ['Jerome','Latin','c. 347–420',['jerome']],
   ['Pseudo-Jerome','Latin','',['pseudo-jerome']],
   ['Hilary of Poitiers','Latin','c. 310–367',['hilary','hil']],
-  ['Gregory the Great','Latin','c. 540–604',['gregory']],
+  ['Gregory the Great','Latin','c. 540–604',['gregory','gregory the great']],
   ['Ambrose of Milan','Latin','c. 339–397',['ambrose']],
   ['Leo the Great','Latin','c. 400–461',['leo']],
   ['Tertullian','Latin','c. 155–220',['tertullian']],
   ['Cyprian of Carthage','Latin','c. 210–258',['cyprian']],
-  ['Victorinus of Pettau','Latin','d. c. 304',['victorinus']],
+  ['Victorinus of Pettau','Latin','d. c. 304',['victorinus','victorinus of pettau']],
   ['Peter Chrysologus','Latin','c. 380–450',['chrysol','chrysologus']],
   ['Isidore of Seville','Latin','c. 560–636',['isidore']],
   // Medieval (Western) compilers
@@ -1068,15 +1069,28 @@ export function cowSlug(name) {
   return String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 var _CATENA_VOICE_RE = /<p><strong>([^:<]+):<\/strong>\s*([\s\S]*?)<\/p>/g;
+// The era a voice is listed under, and its first year for ordering within the era.
+var _CATENA_ERAS = [['early', 'Early Church'], ['medieval', 'Medieval'], ['later', 'Reformation and later'], ['other', 'Other voices']];
+function _catenaEra(meta) {
+  if (!meta) return 'other';
+  if (meta.tradition === 'Medieval' || meta.tradition === 'Greek (Byzantine)') return 'medieval';
+  return /^(Greek|Latin|Council)$/.test(meta.tradition) ? 'early' : 'later';
+}
+function _catenaYear(meta) {
+  var m = /(\d{1,2})th c|(\d{3,4})/.exec(meta ? meta.period : '');
+  return !m ? 9999 : m[1] ? m[1] * 100 - 50 : +m[2];
+}
 // INTENT: Rewrite each "<p><strong>Name:</strong> body</p>" voice into a collapsible
 //   <details> carrying tradition/period badges. data-voice holds the cowSlug so the
 //   voice filter (buildCatenaFilter) can show/hide by slug without re-parsing HTML.
+//   Voices are grouped under era headings, oldest first; text that is not a voice stays on top.
 // CHANGE? If voice HTML structure changes here, update buildCatenaFilter's querySelector
 //   and the .catena-voice[data-voice] CSS rule in style.css.
 // VERIFY: Open any verse with Cloud of Witnesses ('cow') → voices show collapsible cards with name + badges.
 export function decorateCatena(html) {
   if (!html || html.indexOf('<strong>') < 0) return html;
-  return html.replace(_CATENA_VOICE_RE, function (_m, name, body) {
+  var found = [];
+  var rest = html.replace(_CATENA_VOICE_RE, function (_m, name, body) {
     var meta = CATENA_FATHERS[name.trim().toLowerCase()];
     var display = meta ? meta.display : name.trim();
     var slug = cowSlug(display);
@@ -1091,9 +1105,17 @@ export function decorateCatena(html) {
               escHtml(meta.tradition) + '</span>';
     if (meta && meta.period)
       head += '<span class="cv-badge cv-period">' + escHtml(meta.period) + '</span>';
-    return '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
-           '</summary><div class="cv-body"><p>' + body + '</p></div></details>';
+    found.push({ era: _catenaEra(meta), year: _catenaYear(meta), html:
+      '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
+      '</summary><div class="cv-body"><p>' + body + '</p></div></details>' });
+    return '';
   });
+  return rest + _CATENA_ERAS.map(function (era) {
+    var group = found.filter(function (f) { return f.era === era[0]; })
+      .sort(function (a, b) { return a.year - b.year; });
+    return group.length ? '<section class="catena-era"><h4 class="catena-era__head">' + era[1] + '</h4>' +
+      group.map(function (f) { return f.html; }).join('') + '</section>' : '';
+  }).join('');
 }
 
 // INTENT: Build a voice-filter chip bar above a rendered catena block. Voices toggled
@@ -1196,7 +1218,7 @@ export function buildCatenaFilter(container) {
     });
   });
 
-  var first = container.querySelector('.catena-voice');
+  var first = container.querySelector('.catena-era');
   if (first) container.insertBefore(bar, first);
 }
 
