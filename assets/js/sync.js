@@ -12,6 +12,8 @@
  */
 'use strict';
 
+import * as db from './notes-db.js';
+
 // ── Configuration ──────────────────────────────────────────────────────────
 // GOOGLE_CLIENT_ID — one-time setup by the site owner:
 //   1. At https://console.cloud.google.com/apis/credentials create an
@@ -29,6 +31,7 @@ var GOOGLE_CLIENT_ID = '748747372821-u7p9esfm653b0pm9f0iqoo2nhcdripoo.apps.googl
 
 var SYNC_STATE_KEY  = 'bsw_sync_state';   // { connected, lastBackupAt, lastHash }
 var BACKUP_FILENAME = 'kbs-backup.json';
+var NOTE_KEYS       = { bsw_notes: 'notes', bsw_notes_v2: 'notes_v2', bsw_marks: 'marks' };   // kept by notes-db.js
 var DRIVE_SCOPE     = 'https://www.googleapis.com/auth/drive.appdata';
 var GIS_SRC         = 'https://accounts.google.com/gsi/client';
 var DRIVE_API       = 'https://www.googleapis.com/drive/v3';
@@ -78,6 +81,9 @@ function _buildSnapshot() {
       data[k] = localStorage.getItem(k);
     }
   } catch (e) { /* storage unavailable — snapshot stays empty */ }
+  // Notes, highlights and snippets come from the note store: localStorage holds only copies of some of them.
+  // They keep their old key names in the file, so an older copy of the site can still read it.
+  Object.assign(data, db.exportRaw());
   return {
     savedAt: new Date().toISOString(),
     origin:  location.hostname,
@@ -457,7 +463,7 @@ function _doBackup(snap, hash, auto) {
     .then(function () { _busy = false; });
 }
 
-// INTENT: Restore = destructive overwrite of local bsw_* keys from the Drive
+// INTENT: Restore joins notes, highlights and snippets (notes-db.js) and overwrites the other local bsw_* keys from the Drive
 //   snapshot, then a full reload so every module re-reads localStorage from
 //   scratch (no in-memory caches go stale). confirm() is mandatory because
 //   this clobbers anything written locally since the backup was taken.
@@ -472,9 +478,9 @@ function _doRestore() {
   if (_busy) return;
   var ok = confirm(
     'Restore from your Google Drive backup?\n\n' +
-    'This OVERWRITES the study data saved on this device (notes, bookmarks, ' +
-    'plans, progress) with the backed-up copy, then reloads the page. ' +
-    'Anything added on this device since that backup will be lost.'
+    'Your notes, highlights and snippets are joined: nothing written on this device is lost.\n\n' +
+    'Bookmarks, plans, journal and progress on this device are REPLACED by the backed-up copy. ' +
+    'Then the page reloads.'
   );
   if (!ok) return;
   _busy = true;
@@ -491,9 +497,19 @@ function _doRestore() {
       Object.keys(snap.data).forEach(function (k) {
         // Safety: only ever write bsw_* keys, and never the sync state itself.
         if (k.indexOf('bsw_') !== 0 || k === SYNC_STATE_KEY) return;
-        if (typeof snap.data[k] !== 'string') return;
+        if (typeof snap.data[k] !== 'string' || NOTE_KEYS[k]) return;
         try { localStorage.setItem(k, snap.data[k]); } catch (e) {}
       });
+      var notes = {};
+      Object.keys(NOTE_KEYS).forEach(function (k) {
+        if (typeof snap.data[k] === 'string') notes[NOTE_KEYS[k]] = JSON.parse(snap.data[k]);
+      });
+      return db.importNotes(notes, 'merge').then(function (kept) {
+        if (!kept) throw new Error('there is no room in this browser for all the notes; nothing that was here is lost');
+        return snap;
+      });
+    })
+    .then(function (snap) {
       // Re-hash what is now on disk so the reloaded page's auto-backup sees
       // "unchanged" and doesn't immediately re-upload the restored data.
       _patchSyncState({
@@ -551,7 +567,9 @@ export function initSyncSection() {
     _renderNotConfigured();
     return;
   }
-
+  db.ready().then(_start);   // a backup taken before the note store is open would miss the highlights
+}
+function _start() {
   if (_getSyncState().connected) {
     _renderConnecting();
     _requestToken('')

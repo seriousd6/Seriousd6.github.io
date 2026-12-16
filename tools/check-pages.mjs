@@ -6,6 +6,7 @@
  * Run after `npm run build`:   node tools/check-pages.mjs
  * Just serve the built site:   node tools/check-pages.mjs --serve [port]
  * Measure the search:          node tools/check-pages.mjs --search [--all]   (tools/search-questions.json)
+ * Only the notes check:        node tools/check-pages.mjs --notes
  * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
  *
  * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
@@ -247,6 +248,151 @@ async function measureSearch() {
 }
 if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); process.exit(0); }
 
+/* ── No note may be lost ──────────────────────────────────────
+   Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
+   a cleared localStorage, a full one, a backup and restore, Google Drive (a stand-in for it) and a browser with no database. */
+async function checkMarks() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + ': ' + JSON.stringify(ok ?? null).slice(0, 300)); };
+  const go = async (url, until) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
+    for (let i = 0; i < 80; i++) { await sleep(200); if (await run(until) === true) return; } bad.push('never ready: ' + url); };
+  const pickWords = (sel) => `(() => { const p = ${sel}, w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t = []; while (w.nextNode()) t.push(w.currentNode);
+    const r = document.createRange(), a = t.find(n => n.nodeValue.trim().length > 12), z = t.filter(n => n.nodeValue.trim()).pop(); r.setStart(a, a.nodeValue.search(/\\S/)); r.setEnd(z, Math.min(z.nodeValue.length, 60)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return s.toString(); })()`;
+  const plainly = "const plain = s => s.replace(/\\s+/g, ' ').trim();";
+  const IDLE = "!!document.querySelector('.nb-menu') && !!document.querySelector('.lr-section')";
+  const paras = "[...document.querySelectorAll('.lr-section p, .lr-section div')].filter(p => !p.querySelector('p, div') && p.textContent.trim().length > 80)";
+
+  // a work of many sections: mark words in the third section's second paragraph
+  await go('/library/read/?doc=westminster-confession&section=2', IDLE);
+  const said = await run(pickWords(paras + '[0]')); await sleep(500);
+  need(await run("!document.querySelector('.nb-menu').hidden"), 'the menu does not open on a selection');
+  await run("document.querySelector('.nb-dot--green').click()"); await sleep(300);
+  need(await run(`(() => { ${plainly} const m = [...document.querySelectorAll('mark.nb--green')]; const got = plain(m.map(x => x.textContent).join('')), said = plain(${JSON.stringify(said)}); return got.length > 60 && got.slice(0, 40) === said.slice(0, 40) && got.slice(-15) === said.slice(-15) || m.map(x => x.textContent); })()`), 'the marked words are not the chosen words');
+  await run("document.querySelector('mark.nb').click()"); await sleep(200);
+  await run("(() => { const t = document.querySelector('.nb-ed textarea'); t.value = 'a note from the check'; t.dispatchEvent(new Event('input')); document.querySelector('.nb-ed__x').click(); })()"); await sleep(400);
+  need(await run("document.querySelector('#nb-here')?.textContent.includes('a note from the check')"), 'the note is not in the list beside the text');
+  await run("document.getElementById('nb-place').click()"); await sleep(300);
+
+  // the Bible's own notes beside it, then the notebook
+  await go('/about/', "!!window.BibleUI");
+  await run("localStorage.setItem('bsw_notes', JSON.stringify({ 'John 3:16': { highlight: 'yellow', note: '', tags: ['love'] } }))");
+  await go('/notes/', "document.getElementById('nb-page')?.dataset.ready === '1'");
+  const cards = "[...document.querySelectorAll('.nb-card')]";
+  need(await run(cards + ".length === 3 || document.getElementById('nb-list').innerText"), 'My Study does not show the three things saved');
+  need(await run(cards + ".some(c => /John 3:16/.test(c.textContent) && /#love/.test(c.textContent)) && " + cards + ".some(c => /Westminster/.test(c.textContent) && /a note from the check/.test(c.textContent))"), 'My Study lacks the verse in John or the words in the Library work');
+  await run("(() => { const q = document.getElementById('nb-q'); q.value = 'note check'; q.dispatchEvent(new Event('input')); })()"); await sleep(400);
+  need(await run(cards + ".length === 1"), 'searching the notes'); await run("document.getElementById('nb-clear').click()");
+  await run("window.prompt = () => 'Lesson one'; document.querySelectorAll('.nb-card input[type=checkbox]').forEach(c => c.click()); (() => { const s = document.querySelector('.nb-pick select'); s.value = '+'; s.dispatchEvent(new Event('change')); })()"); await sleep(400);
+  await run("(() => { const s = document.getElementById('nb-study'); s.selectedIndex = 1; s.dispatchEvent(new Event('change')); })()"); await sleep(300);
+  const first = await run(cards + "[0].dataset.key"); await run("document.querySelector('.nb-card [aria-label=\"Move down\"]').click()"); await sleep(400);
+  need(await run(`document.querySelector('.nb-study h2')?.textContent === 'Lesson one' && ${cards}.length === 3 && ${cards}[1].dataset.key === ${JSON.stringify(first)}`), 'a study, and moving a card in it');
+
+  // the link in the notebook opens the work at the words, on another page of it
+  const link = await run(cards + ".find(c => /a note from the check/.test(c.textContent)).querySelector('a').getAttribute('href')");
+  await run("localStorage.setItem('bsw_lib_pos_westminster-confession', '5')");
+  await go(link, "!!document.querySelector('mark.nb--green')"); await sleep(600);
+  need(await run("(() => { const m = document.querySelector('mark.nb--green').getBoundingClientRect(); return m.top > 0 && m.bottom < innerHeight; })()"), 'the link does not bring the words into view');
+  await run("document.querySelector('mark.nb--green').click()"); await sleep(200); await run("[...document.querySelectorAll('.nb-ed .nb-menu__btn')].find(b => b.textContent === 'Remove').click()"); await sleep(300);
+  need(await run("!document.querySelector('mark.nb--green')"), 'removing a mark'); await run("document.querySelector('.nb-toast__btn').click()"); await sleep(300);
+  need(await run("!!document.querySelector('mark.nb--green')"), 'undoing the removal');
+  await run("new Promise(r => { localStorage.clear(); localStorage.setItem('bsw_onboarded', '1'); const q = indexedDB.deleteDatabase('kbs-notes'); q.onsuccess = q.onerror = q.onblocked = () => r(1); })");
+  return bad;
+}
+async function checkNotes() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
+  const open = async (url) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
+    for (let i = 0; i < 60; i++) { await sleep(150); if (await run("document.readyState === 'complete' && !!window.BibleUI") === true) break; } await sleep(500); };
+  const DBJS = "const db = await import('/assets/js/notes-db.js'); const store = await import('/assets/js/store.js'); await db.ready();";
+  const at = (body) => run(`(async () => { ${DBJS} ${body} })()`);
+  const OLD1 = { 'John 3:16': { highlight: 'green', note: 'first note', tags: ['love'] }, 'Psalms 23:1': { highlight: true }, 'Romans 8:28': { tags: ['hope'] } };
+  const OLD2 = [{ id: 'n_1_0', bookId: 'john', ch: 1, v: 1, endCh: null, endV: null, display: 'John 1:1', text: 'in the beginning', created: 5, updated: 9 },
+    { bookId: 'john', ch: 1, v: 14, endCh: 1, endV: 18, display: 'John 1:14–18', text: 'a note with no id', created: 5, updated: 5 }];
+  const ALL = `const has = () => { const v = db.verses(), n = db.notes(), t = n.map(x => x.text); return (v['John 3:16']?.note === 'first note' && v['John 3:16'].highlight === 'green' && v['John 3:16'].tags[0] === 'love' && v['Psalms 23:1']?.highlight === true && v['Romans 8:28']?.tags[0] === 'hope'
+    && ['in the beginning', 'a note with no id'].every(x => t.filter(y => y === x).length === 1) && n.length === 2) || { v, t }; };`;
+  const MARK = `{ id: 'm_test1', what: 'highlight', src: { t: 'l', work: 'x', sec: 0 }, quote: 'some words', color: 'blue', note: 'on a work', tags: ['t'] }`;
+  const wipe = `await new Promise(r => { const q = indexedDB.deleteDatabase('kbs-notes'); q.onsuccess = q.onerror = q.onblocked = r; }); localStorage.clear(); localStorage.setItem('bsw_onboarded', '1');`;
+
+  await open('/about/');
+  await run(`(async () => { ${wipe} localStorage.setItem('bsw_notes', ${JSON.stringify(JSON.stringify(OLD1))}); localStorage.setItem('bsw_notes_v2', ${JSON.stringify(JSON.stringify(OLD2))});
+    localStorage.setItem('bsw_gratitude_test', '[{"id":"g1"}]'); })()`);
+  await open('/about/');
+  need(await at(ALL + 'return has();'), 'old notes are not all there after the first load');
+  need(await at(`return JSON.stringify(JSON.parse(localStorage.getItem('bsw_notes'))) === ${JSON.stringify(JSON.stringify(OLD1))} || localStorage.getItem('bsw_notes');`), 'the old copy was changed by loading');
+  need(await at(`return (await db.save(${MARK})) === true;`), 'a mark was not saved');
+  await at(`localStorage.removeItem('bsw_notes'); localStorage.removeItem('bsw_notes_v2');`);
+  await open('/about/');
+  need(await at(ALL + `return has() === true && db.marks().length === 1 && !!localStorage.getItem('bsw_notes') && !localStorage.getItem('bsw_marks') || has();`), 'notes did not come back from the database after localStorage was cleared');
+
+  // a full localStorage
+  need(await at(`let s = 'x'.repeat(1 << 20), i = 0; for (; s.length > 8;) { try { localStorage.setItem('zz' + i++, s); } catch { s = s.slice(s.length / 2); } }
+    const a = await db.save({ id: 'n_1_0', bookId: 'john', ch: 1, v: 1, display: 'John 1:1', text: 'longer '.repeat(3000) }), b = await db.save({ ...${MARK}, id: 'm_test2' }); return a === true && b === true;`), 'saving failed when localStorage was full');
+  await open('/about/');
+  need(await at(`return db.item('n_1_0').text.length === 21000 && db.marks().length === 2 && db.notes().length === 2 || { n: db.notes().length, m: db.marks().length, l: db.item('n_1_0').text.length };`), 'what was saved with localStorage full is gone after a reload');
+  await at(`Object.keys(localStorage).filter(k => k.startsWith('zz')).forEach(k => localStorage.removeItem(k)); await db.save({ ...db.item('n_1_0'), text: 'in the beginning' }); await db.remove('m_test2');`);
+
+  // backup, empty browser, restore, restore again, an older backup over a newer note
+  need(await at(`window.name = JSON.stringify(await store.exportAll()); const b = JSON.parse(window.name); return b.marks.length === 1 && b.notes_v2.length === 2 && !!b.other.bsw_gratitude_test;`), 'the backup does not hold everything');
+  const back = await run('window.name');
+  await run(`(async () => { ${wipe} })()`); await open('/about/');
+  need(await at(`return !db.notes().length && !db.marks().length && !Object.keys(db.verses()).length;`), 'the test browser was not empty before the restore');
+  need(await at(ALL + `const b = ${back}; await store.importAll(b, { mode: 'merge' }); await store.importAll(b, { mode: 'merge' }); return has() === true && db.marks().length === 1 && localStorage.getItem('bsw_gratitude_test') === '[{"id":"g1"}]' || has();`), 'restoring a backup lost or doubled something');
+  need(await at(`const b = ${back}; await new Promise(r => setTimeout(r, 5)); await db.save({ ...db.item('n_1_0'), text: 'newer words' }); await store.importAll(b, { mode: 'merge' }); const n = db.item('n_1_0');
+    const ok = n.text === 'newer words' && n.earlier.join() === 'in the beginning'; await store.importAll(b, { mode: 'replace' }); return ok && db.item('n_1_0').text === 'in the beginning' && db.notes().length === 2 || n;`), 'an older backup over a newer note');
+  await open('/about/');
+  need(await at(ALL + 'return has() === true && db.marks().length === 1 || has();'), 'the restored notes are gone after a reload');
+  need(await at(`await db.remove('m_test1'); return true;`), 'removing');
+  await open('/about/');
+  need(await at(`return db.marks().length === 0 || db.marks();`), 'a removed mark came back');
+  await at(`await db.save(${MARK});`);
+
+  // another tab
+  need(await at(`const f = document.createElement('iframe'); f.src = '/about/?tab=2'; document.body.append(f); await new Promise(r => { f.onload = r; });
+    f.contentWindow.eval("import('/assets/js/notes-db.js').then(d => d.save({ id: 'm_tab', what: 'snippet', quote: 'from the other tab' }))");
+    for (let i = 0; i < 30 && !db.item('m_tab'); i++) await new Promise(r => setTimeout(r, 100)); const ok = db.item('m_tab')?.quote === 'from the other tab'; await db.remove('m_tab'); f.remove(); return ok;`), 'a note saved in another tab does not arrive');
+
+  // Google Drive: a stand-in that keeps one file
+  const DRIVE = `(() => { const real = window.fetch; window.confirm = () => true;
+    window.google = { accounts: { oauth2: { revoke() {}, initTokenClient: (c) => ({ requestAccessToken() { setTimeout(() => c.callback({ access_token: 'test', expires_in: 3600 }), 10); } }) } } };
+    window.fetch = async (u, o = {}) => { u = String(u); if (!u.includes('googleapis.com')) return real(u, o);
+      const file = sessionStorage.getItem('drive'), json = (x) => new Response(JSON.stringify(x));
+      if (u.includes('/upload/')) { const part = o.body.split('\\r\\n\\r\\n')[2]; sessionStorage.setItem('drive', part.slice(0, part.lastIndexOf('\\r\\n--'))); return json({ id: 'f1' }); }
+      if (u.includes('alt=media')) return new Response(file); return json({ files: file ? [{ id: 'f1', modifiedTime: new Date().toISOString() }] : [] }); }; })()`;
+  const fake = await send('Page.addScriptToEvaluateOnNewDocument', { source: DRIVE });
+  const click = async (id, until) => { await run(`document.getElementById('${id}')?.click()`); for (let i = 0; i < 50; i++) { await sleep(200); if (await run(until) === true) return true; } return String(await run("document.getElementById('sync-status')?.textContent || 'no status'")); };
+  await open('/settings/');
+  need(await click('sync-connect', "!!document.getElementById('sync-backup') && /Connected/.test(document.getElementById('sync-status').textContent)"), 'Drive: connecting');
+  need(await click('sync-backup', "/omplete/.test(document.getElementById('sync-status').textContent)"), 'Drive: backing up');
+  await at(`const keep = sessionStorage.getItem('drive'); ${wipe}`);
+  await open('/settings/');
+  await at(`await db.save({ id: 'm_local', what: 'snippet', quote: 'written here since', note: '' });`);
+  await click('sync-connect', "!!document.getElementById('sync-restore') && /Connected/.test(document.getElementById('sync-status').textContent)");
+  await run("window.notYet = 1; document.getElementById('sync-restore').click()");
+  for (let i = 0; i < 50; i++) { await sleep(200); if (await run("window.notYet !== 1 && document.readyState === 'complete' && !!window.BibleUI") === true) break; }
+  await sleep(500);
+  need(await at(ALL + `return has() === true && !!db.item('m_test1') && !!db.item('m_local') || { h: has(), m: db.marks(), s: document.getElementById('sync-status')?.textContent };`), 'Drive: restoring lost something');
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: fake.identifier });
+
+  // a browser that has no database, then has one again
+  const none = await send('Page.addScriptToEvaluateOnNewDocument', { source: "Object.defineProperty(window, 'indexedDB', { value: undefined })" });
+  await open('/about/');
+  need(await at(ALL + `const ok = await db.save({ ...${MARK}, id: 'm_nodb' }); return has() === true && ok === true || has();`), 'without a database, notes are missing or a mark cannot be saved');
+  await open('/about/');
+  need(await at(`return db.item('m_nodb')?.quote === 'some words';`), 'without a database, a mark is gone after a reload');
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: none.identifier });
+  await open('/about/');
+  need(await at(ALL + `return has() === true && !!db.item('m_nodb') && !!db.item('m_test1') && !localStorage.getItem('bsw_marks') || { h: has(), m: db.marks() };`), 'a mark saved without the database did not move into it');
+  await run(`(async () => { ${wipe} })()`);
+  return bad;
+}
+async function reportNotes() {
+  let n = 0;
+  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, Drive, no database', checkNotes], ['Marking words in a Library work, and My Study', checkMarks]]) {
+    errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
+    console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
+  }
+  return n;
+}
+if (process.argv.includes('--notes')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); process.exit(r); }
+
 let failed = 0;
 // The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more
 // and the line says so. A real fault fails both times.
@@ -279,6 +425,7 @@ await send('Emulation.clearDeviceMetricsOverride');
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
   failed += good ? 0 : 1;
 }
+failed += await reportNotes();
 ws.close(); chrome.kill(); server.close();
 await sleep(500); try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* Chrome may still hold it; it is a temporary folder */ }
 console.log(failed ? `\n${failed} of ${CHECKS.length} pages failed` : `\nAll ${CHECKS.length} pages pass`);
