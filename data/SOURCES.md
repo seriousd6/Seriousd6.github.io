@@ -93,15 +93,24 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
   on 2 Corinthians 9:7 ("cheerful") is left out: its Greek could not be read in the scans. Some
   unmatched parentheses and small typing errors of the digital text remain.
 
-### Church Fathers (New Testament and Psalms)
+### Church Fathers (New Testament, Psalms and 17 other Old Testament books)
 - **Data path:** `data/commentary/fathers/` (one file per chapter; each comment once, pointed to by verse)
-- **Import script:** `scripts/import-fathers.py` (its header lists inputs, the 95% rule and what is left out)
-- **Text:** older human translations only, all public domain: Ante-Nicene Fathers and Nicene and Post-Nicene Fathers
-  (CCEL ThML, 38 volumes, 1885–1900), Catena Aurea (Newman, 1841), Cyril of Alexandria on John (Library of Fathers,
-  1874/1885) and Luke (Payne Smith, 1859) from tertullian.org, Theodoret on Romans and Victorinus on Revelation.
+- **Import scripts:** `scripts/import-fathers.py` (its header lists inputs, the 95% rule and what is left out) and
+  `scripts/fathers_direct.py` (commentaries read whole, verse by verse)
+- **Read whole:** Gregory the Great on Job (Library of Fathers, 1844–50; lectionarycentral.com), Bede on Revelation
+  (tr. E. Marshall, 1878; ecatholic2000.com), Origen's homilies on Ezekiel (tr. Mischa Hooker, © Roger Pearse 2014:
+  "do whatever you like with them", but ask before commercial use), Eusebius on Luke, authorship doubtful
+  (tr. A. Poulos, 2017, public domain); the last two from roger-pearse.com
+- **Other text:** Ante-Nicene Fathers and Nicene and Post-Nicene Fathers (CCEL ThML, 38 volumes, 1885–1900), Catena Aurea
+  (Newman, 1841), Theodoret on Romans, Victorinus on Revelation; from tertullian.org, Cyril of Alexandria on John
+  (1874/1885), on Luke (Payne Smith, 1859) and *Scholia* (1881), Ambrose's letters (1881), Eusebius *Proof of the Gospel*
+  (Ferrar, 1920), *Theophania* (Lee, 1843) and *On Easter* (Eastbourne, 2010), Irenaeus *Demonstration* (Robinson, 1920),
+  Origen *Philocalia* (Lewis, 1911), Chrysostom *Four Discourses* (Allen, 1869). All public domain.
 - **Verse alignment:** github.com/HistoricalChristianFaith/Commentaries-Database (compilation dedicated to the public
   domain). It also holds AI translations and modern excerpts; the script keeps only what matches the editions above.
-- **Coverage:** 96% of verses. Gaps: 2–3 John, James, 2 Peter, Jude, Revelation.
+- **Coverage:** New Testament and Psalms about 97% of verses (gaps: 2–3 John, James, 2 Peter, Jude); Job 92%, Jonah 90%; the other
+  Old Testament books 27–72%, mostly verses quoted in works on something else. Other books had too little to show.
+- **Library:** `scripts/import-fathers-library.py` puts the complete Gregory and Bede in `data/library/html/`.
 - **Imported:** 2026-12-16
 
 ### The Biblical Illustrator (Exell, 1887–1905)

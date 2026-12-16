@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-import-fathers.py: build the "Church Fathers" commentary source (New Testament and Psalms) from older
-human translations only.
+import-fathers.py: build the "Church Fathers" commentary source (New Testament, Psalms and 17 other
+Old Testament books) from human translations only.
 
-    python -I scripts/import-fathers.py HCF_CLONE CCEL_DIR TERTULLIAN_DIR [--write]
+    python -I scripts/import-fathers.py HCF_CLONE CCEL_DIR TERTULLIAN_DIR EXTRA_DIR [--write]
 
 Inputs (not kept in the repository):
   HCF_CLONE       git clone (--no-checkout is enough) of github.com/HistoricalChristianFaith/Commentaries-Database:
@@ -12,27 +12,43 @@ Inputs (not kept in the repository):
   CCEL_DIR        ThML files from ccel.org: anf01-anf10, npnf101-npnf114, npnf201-npnf214, catena1, catena2
   TERTULLIAN_DIR  cyril-john.txt (Library of Fathers 43 and 48, 1874/1885) and cyril-luke.txt (Payne Smith, 1859),
                   plain text of the pages on tertullian.org
+  EXTRA_DIR       the complete commentaries read by scripts/fathers_direct.py (its header lists them), and
+                  editions/<name>/*.htm: more old translations from tertullian.org, named in EXTRA below
 The Catena Aurea on Luke and John and Theodoret on Romans are read from data/commentary/cow-sources/.
 
 An excerpt is kept only if at least 95% of its words stand in runs of five or more in one of those editions.
 Left out on purpose: writers after 750; ANF 8 (forged papal letters, Clementine romances, gnostic excerpts);
 spurious letters and the longer versions of Ignatius; works the editions mark dubious; dialogues and
-disputations, where the speaker may be the opponent; councils.
+disputations, where the speaker may be the opponent; councils. Also left out, though free on the web: Eusebius's
+Preparation for the Gospel (mostly other men's words), Cyril's Five Tomes and That Christ is One (disputes), Origen
+On Prayer (an unpublished translation of unknown standing), Jerome on Daniel (tr. 1958), Chrysostom Against the Jews.
+
+Old Testament books are those where about 40% of the verses have a comment, and Ezekiel for Origen's homilies. Most
+of their comments only quote the verse in a work on something else; the exceptions are Job and parts of Ezekiel,
+Genesis, Ecclesiastes and Daniel. Every chapter of a listed book gets a file, if only to say there is no comment.
 
 Writes data/commentary/fathers/<book>/<ch>.json:
   {"c": verses in the chapter,
    "n": [[writer, text, work and edition, 1 = comment on this passage | 0 = verse quoted in another work], ...],
    "v": {"16": [indexes into n], ...}}
-A verse keeps at most four comments per writer on the passage, and from other works two per writer, twelve in all.
+Besides those complete commentaries, a verse keeps at most four comments per writer on the passage, and from other works two per writer, twelve in all.
 """
 import array, bisect, collections, glob, html, json, os, re, subprocess, sys, tomllib, unicodedata
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fathers_direct
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/') + '/'
 OUT = ROOT + 'data/commentary/fathers/'
 NT = ('matthew mark luke john acts romans 1corinthians 2corinthians galatians ephesians philippians colossians '
       '1thessalonians 2thessalonians 1timothy 2timothy titus philemon hebrews james 1peter 2peter 1john 2john 3john '
       'jude revelation').split()
-BOOKS = NT + ['psalms']
+OT = ('genesis exodus job proverbs ecclesiastes songofsolomon isaiah ezekiel daniel joel amos jonah micah habakkuk haggai '
+      'zechariah malachi').split()
+BOOKS = NT + ['psalms'] + OT
+EXTRA = {'ambrose-letters': 'Library of Fathers, 1881', 'eusebius-proof': 'tr. W. J. Ferrar, 1920', 'eusebius-theophania': 'tr. S. Lee, 1843',
+         'philocalia': 'tr. G. Lewis, 1911', 'irenaeus-demonstration': 'tr. J. A. Robinson, 1920', 'cyril-scholia': 'tr. P. E. Pusey, 1881',
+         'chrysostom-four': 'tr. F. Allen, 1869', 'eusebius-easter': 'tr. A. Eastbourne, 2010', 'gregory-morals': 'Library of Fathers, 1844–50'}
 # the collection's name -> the name the site shows; a writer not listed here is left out
 NAMES = {
     'Alexander of Alexandria': '', 'Ambrose of Milan': '', 'Aphrahat the Persian Sage': 'Aphrahat', 'Apostolic Constitutions': '',
@@ -51,7 +67,7 @@ NAMES = {
 DROP = re.compile(r"Dubious and Spurious|Questionable Authority|Seventh Council of Carthage|Against the Pelagians|Dialogues?\b.*Eranistes|"
                   r"Dialogue with Trypho|Fortunatus|Letters of Petilian|Introductory|Prolegomena|Elucidation|Translator|Preface|"
                   r"Epistle to the (Tarsians|Antiochians|Philippians: Sp)|Epistle to Hero|IGNATIUS > (Epistle of Ignatius to|Epistle to) (the )?"
-                  r"(Tarsians|Antiochians|Hero|Philippians|Mary)|Epistle (from|of) Maria")
+                  r"(Tarsians|Antiochians|Hero|Philippians|Mary)|Epistle (from|of) Maria|Matter is not uncreated")
 MONTANIST = re.compile(r'^On (Modesty|Monogamy|Fasting)')
 K = 5   # words in a run
 KEEP = .95
@@ -81,7 +97,7 @@ def thml(p):
     return ''.join(out),heads
 
 
-def editions(ccel, tert):
+def editions(ccel, tert, extra=None):
     """[(id, text, [(offset, title path)])]"""
     docs = [(os.path.basename(p)[:-4],) + thml(p) for p in sorted(glob.glob(ccel + '/*.xml'))
             if os.path.basename(p) not in ('anf08.xml', 'npnf214.xml')]
@@ -97,6 +113,15 @@ def editions(ccel, tert):
                     t = html.unescape(re.sub('<[^>]+>', ' ', e['html'])) + '\n'
                     h.append((n, f"{p} > {c}:{v}")); o.append(t); n += len(t)
         docs.append((p, ''.join(o), h))
+    for name in (EXTRA if extra else ()):
+        files = sorted(glob.glob(f'{extra}/editions/{name}/*.htm')) if name != 'gregory-morals' else sorted(glob.glob(f'{extra}/gregory/Book*.html'))
+        assert files, name
+        o, n, h = [], 0, [(0, name)]
+        for f in files:
+            for t in fathers_direct.paras(f):
+                if name == 'philocalia' and t.startswith('CHAP. '): h.append((n, f'{name} > {t}'))
+                o.append(t + '\n'); n += len(t) + 1
+        docs.append((name, ''.join(o), h))
     return docs
 
 
@@ -189,6 +214,14 @@ ROMAN_BOOK = [('1 Timothy', '1timothy'), ('2 Timothy', '2timothy'), ('Titus', 't
               ('Hebrews', 'hebrews'), ('Gospel of St. John', 'john'), ('Acts', 'acts'), ('Romans', 'romans')]
 
 
+ON_BOOK = {b: re.compile(x) for b, x in {
+    'genesis': r'Hex(aë|æ|ae)meron|Creation of the World|Fragments[^|]*On Genesis|Making of Man',
+    'proverbs': r'(Fragments|Commentar)[^|]*On (the )?Proverbs', 'ecclesiastes': r'Beginning of Ecclesiastes|Metaphrase',
+    'songofsolomon': r'(Fragments|Commentar)[^|]*On the Song', 'isaiah': r'(Fragments|Commentar)[^|]*On Isaiah',
+    'ezekiel': r'(Fragments|Commentar)[^|]*On Ezekiel',
+    'daniel': r'(Fragments|Scholia|Commentar)[^|]*(On|of) (the visions of )?Daniel|Seventy Weeks|On Susannah|Song of the Three'}.items()}
+
+
 def about(doc, path, book, title):
     """Is the work itself a comment on this book?"""
     gospels = ('matthew', 'mark', 'luke', 'john')
@@ -208,7 +241,8 @@ def about(doc, path, book, title):
     if doc == 'anf09': return book == ('john' if 'Commentary on the Gospel of John' in path.split(' > ')[-1] + path and 'Matthew' not in path else 'matthew')
     if doc == 'npnf209': return book == 'psalms' and 'Homilies on Psalms' in path
     if doc == 'anf07': return book == 'revelation' and 'Apocalypse' in path
-    if doc == 'anf02': return 'Cassiodorus' in title
+    if doc == 'anf02' and 'Cassiodorus' in title: return True
+    if book in OT: return bool(ON_BOOK.get(book) and ON_BOOK[book].search(path + ' | ' + title))
     return False
 
 
@@ -217,6 +251,7 @@ def edition(doc):
     if m: return f'Ante-Nicene Fathers {int(m[1])}'
     m = re.match(r'npnf(\d)(\d\d)$', doc)
     if m: return f'Nicene and Post-Nicene Fathers, series {m[1]}, vol. {int(m[2])}'
+    if doc in EXTRA: return EXTRA[doc]
     if 'catena' in doc: return 'tr. J. H. Newman, 1841'
     return {'cyril-john': 'Library of Fathers, 1874 and 1885', 'cyril-luke': 'tr. R. Payne Smith, 1859'}.get(doc, 'older English translation')
 
@@ -229,8 +264,8 @@ def clean_title(t):
 
 def main():
     write = '--write' in sys.argv
-    hcf, ccel, tert = [a for a in sys.argv[1:] if a != '--write']
-    vc = verse_counts(); docs = editions(ccel, tert); text = {d[0]: d[1] for d in docs}
+    hcf, ccel, tert, extra = [a for a in sys.argv[1:] if a != '--write']
+    vc = verse_counts(); docs = editions(ccel, tert, extra); text = {d[0]: d[1] for d in docs}
     Q = excerpts(hcf, vc); R = match(Q, docs)
     stats, by = collections.Counter(), collections.defaultdict(list)
     for (who, refs, quote, title), r in zip(Q, R):
@@ -239,23 +274,33 @@ def main():
         _, doc, path, off, start = r
         if DROP.search(path) or DROP.search(title) or path.startswith('Archelaus'): stats['left out: dubious, dialogue or front matter'] += 1; continue
         if opponent(path, off, start, text[doc], quote): stats['left out: an opponent or a later version'] += 1; continue
+        if doc == 'gregory-morals' and refs[0][0] == 'job': stats['left out: Gregory on Job, taken whole below'] += 1; continue
         body = '<br>'.join(html.escape(re.sub(r'\s+', ' ', p).strip(), quote=False) for p in re.split(r'\n\s*\n', quote) if p.strip())
         here = about(doc, path, refs[0][0], title)
         if not here and not 60 <= len(body) <= 3000: stats['left out: too long or short for a passing quotation'] += 1; continue
         cite = clean_title(title) + (', written after he joined the Montanists' if who == 'Tertullian' and MONTANIST.match(title) else '')
         item = [who, body, f'{cite} ({edition(doc)})', int(here)]
         for b, c, v in refs: by[b, c, v].append(item)
+    whole = set()
+    for who, b, refs, P, work, ed in fathers_direct.direct(extra)[0]:
+        P = [html.escape(p.lstrip(' ,;'), quote=False) for p in P]
+        if b == 'job' and len(P) > 1 and len(P[0]) < 420: P[0] = f'<em>{P[0]}</em>'
+        item = [who, '<br>'.join(P), f'{work} ({ed})', 1]; whole.add(id(item)); stats['from complete commentaries'] += 1
+        for c, v in refs: by[b, c, v].append(item)
     files, kept = collections.defaultdict(dict), set()
     for (b, c, v), items in by.items():
         chosen = []
-        for it in sorted(items, key=lambda x: (-x[3], 'Catena' in x[2], abs(len(x[1]) - 900) if not x[3] else 0)):
+        for it in sorted(items, key=lambda x: (id(x) not in whole, -x[3], 'Catena' in x[2], abs(len(x[1]) - 900) if not x[3] else 0)):
             w = set(TOK.findall(norm(it[1])))
             same = [x for x in chosen if x[0] == it[0]]
+            if id(it) in whole: chosen.append(it); continue
             if any(len(w & set(TOK.findall(norm(x[1])))) > .8 * min(len(w), len(set(TOK.findall(norm(x[1]))))) for x in same): continue
             if sum(x[3] == it[3] for x in same) >= (4 if it[3] else 2): continue
             if not it[3] and sum(not x[3] for x in chosen) >= 12: continue
             chosen.append(it)
         files[b, c][v] = chosen
+    for b in OT:
+        for c in vc[b]: files[b, c]
     for (b, c), vs in sorted(files.items()):
         n, idx, v_out = [], {}, {}
         for v in sorted(vs):
