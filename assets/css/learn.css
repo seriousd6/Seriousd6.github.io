@@ -1,6 +1,18 @@
-/* learn.css — the language lessons (/learn/greek/). Loaded on that page only; names start with ll-. */
+/* learn.css — the language lessons (/learn/greek/, /learn/hebrew/). Loaded on those pages only; names start with ll-. */
 .ll { padding-top: 1.2rem; padding-bottom: 9rem; }
 .ll [lang="grc"] { font-family: var(--font-body); font-kerning: none; word-spacing: .12em; }
+/* Hebrew: vowel signs need a face that places them, more size and more air between lines. */
+.ll [lang="he"], .ll-tip [lang="he"] { font-family: "SBL Hebrew", "Ezra SIL", "Times New Roman", "Noto Serif Hebrew", serif; font-style: normal; }
+.ll [lang="he"] b { font-weight: 400; color: var(--color-primary); }
+.ll .ll-line[lang="he"] { font-size: 1.95rem; line-height: 1.9; text-align: right; }
+.ll section > p [lang="he"], .ll li [lang="he"], .ll-story-en [lang="he"] { font-size: 1.4em; line-height: 1.2; }
+.ll .ll-words__g [lang="he"], .ll .ll-letter__g [lang="he"], .ll .ll-read [lang="he"], .ll .ll-line [lang="he"] { font-size: 1.2em; }
+.ll h2 [lang="he"] { font-size: 1.2em; }
+.ll-table td[lang="he"] { font-size: 1.35em; text-align: right; padding: .35rem .9rem; }
+.ll-q__big[lang="he"] { font-size: 2.8rem; text-align: left; }
+.ll-q__opts button[lang="he"] { font-size: 1.6rem; line-height: 1.4; }
+.ll-tip__top [lang="he"] { font-size: 2rem; }
+.ll-line[lang="he"] .ll-v { margin-left: .3rem; }
 .ll h1 { margin: .2rem 0 .3rem; }
 .ll section { margin-top: 2.4rem; }
 .ll h3 { font-size: 1.05rem; margin: 1.4rem 0 .6rem; }

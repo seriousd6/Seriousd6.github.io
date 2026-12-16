@@ -1,16 +1,18 @@
-/* entries/learn.js — the language lessons at /learn/greek/.
+/* entries/learn.js — the language lessons at /learn/greek/ and /learn/hebrew/ (data-lang on #ll-root says which).
  *
  * Home (no #): the lessons in order, what is due for review. #<lesson id>: one lesson on one page, in the
- * order words → idea → story → practice → Bible; the last five are chapters of 1 John to read, each fetched when
+ * order words → idea → story → practice → Bible; the last ones are Bible chapters to read, each fetched when
  * opened. #review: cards for the words due today. #letters: the alphabet. #tables: every table in the course.
  *
  * What the reader has done is one flat record in localStorage (bsw_lessons), so two devices merge key by key:
  *   "greek:done:<lesson>" = date finished,  "greek:w:<word>" = [step 0–5, date next due]
  * A word known goes one step on (1, 3, 7, 16, 35, 90 days); a word missed starts again tomorrow.
  *
- * CHANGE? The lesson text is in scripts/lessons/greek.py to greek5.py; run scripts/build-lessons.py --write after editing it.
+ * CHANGE? The lesson text is in scripts/lessons/greek*.py (then scripts/build-lessons.py --write) and hebrew*.py
+ *   (then scripts/build-hebrew-lessons.py --write). What differs between the languages on the page is in LANGS below.
  *   Keep the key in STORE_KEYS (store.js), or backups and Drive sync lose it.
  * VERIFY: /learn/greek/#dog-and-bread → tap κύων in the story: a card says "dog", KÜ-ohn, nominative.
+ *   /learn/hebrew/#dog-and-bread → the same story runs right to left, and כֶּלֶב says "dog", KE-lev.
  */
 'use strict';
 
@@ -20,7 +22,23 @@ import { loadParsing, explainParsing } from '../parsing.js';
 import { picture } from '../lesson-pictures.js';
 
 var KEY = 'bsw_lessons', STEPS = [1, 3, 7, 16, 35, 90];
-var root, tip, lang, data, names = {}, rec = {};
+var root, tip, lang, data, L, names = {}, rec = {};
+var LANGS = {
+  greek: {
+    name: 'Greek', code: 'grc', dir: 'ltr', letters: 'Ͱ-Ͽἀ-῿̀-ͯ', joins: ' ,', order: 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ',
+    lead: 'Read the New Testament in the language it was written in. You start with the letters, read picture stories from the third lesson, and by the end you read the whole of 1 John.',
+    foot: 'Pronunciation is the one taught in most Bible colleges (Erasmian). The stories are written for this course unless one says otherwise: some retell a Gospel story or one of Aesop’s fables in easy Greek. Nearly every Greek form in them is in the New Testament; the few that are not are made by the regular rules. Every Bible line is word for word. Grammar follows J. G. Machen, <i>New Testament Greek for Beginners</i> (1923). Your progress is kept with your other notes, on this device.',
+    alphabet: 'All 24 letters, in order: the capital, the small letter, and its sound.', pairs: 'Pairs that make one sound',
+    bible: 'From the New Testament', grammar: 'Machen, ', keep: 'John uses each of these more than once in the letter.'
+  },
+  hebrew: {
+    name: 'Hebrew', code: 'he', dir: 'rtl', letters: '\u0590-\u05ff', joins: ' ', order: 'אבגדהוזחטיכלמנסעפצקרשת',
+    lead: 'Read the Old Testament in the language it was written in. You start with the letters, read picture stories from the fourth lesson, and by the end you read the whole of Jonah and of Ruth.',
+    foot: 'Pronunciation is the one used in Israel today; the syllable to lean on is in capitals. The stories are written for this course unless one says otherwise: many retell a Bible story or one of Aesop’s fables in easy Hebrew. Nearly every Hebrew form in them is in the Old Testament; the few that are not are made by the regular rules. Every Bible line is word for word. Grammar follows A. B. Davidson, <i>An Introductory Hebrew Grammar</i>. Your progress is kept with your other notes, on this device.',
+    alphabet: 'All 22 letters, in order, and the vowel signs. Hebrew runs from right to left and has no capitals.', pairs: '',
+    bible: 'From the Old Testament', grammar: 'Davidson, ', keep: 'The books of Jonah and Ruth use each of these more than once.'
+  }
+};
 
 // ── the reader's record ──────────────────────────────────────────────────────
 function load() { try { rec = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { rec = {}; } }
@@ -43,28 +61,30 @@ function due() {
 
 // ── small helpers ────────────────────────────────────────────────────────────
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-var GREEK = /([Ͱ-Ͽἀ-῿̀-ͯ]+(?:[ ,]+[Ͱ-Ͽἀ-῿̀-ͯ]+)*)/g;
-/* Plain lesson prose: **bold**, and Greek marked as Greek. Bold can stop inside a word (οἴκ**ῳ**), so it is set first. */
+/* Plain lesson prose: **bold**, and Greek or Hebrew marked as such. Bold can stop inside a word (οἴκ**ῳ**), so it is set first. */
 function prose(s) {
-  var mark = function (x) { return x.replace(GREEK, '<span lang="grc">$1</span>'); };
+  var ls = L.letters, run = new RegExp('([' + ls + ']+(?:[' + L.joins + ']+[' + ls + ']+)*)', 'g'), open = '<span' + langAttr() + '>';
+  var mark = function (x) { return x.replace(run, open + '$1</span>'); };
   return esc(s).replace(/\*\*(.+?)\*\*/g, '\u0001$1\u0002')
-    .replace(/[\u0001\u0002\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f]+/g, function (x) {   // one word, bold or part bold, is one piece
-      return /^[^\u0001\u0002]*(\u0001[^\u0001\u0002]+\u0002[^\u0001\u0002]*)*$/.test(x) ? '<span lang="grc">' + x + '</span>' : mark(x);
+    .replace(new RegExp('[\u0001\u0002' + ls + ']+', 'g'), function (x) {   // one word, bold or part bold, is one piece
+      return /^[^\u0001\u0002]*(\u0001[^\u0001\u0002]+\u0002[^\u0001\u0002]*)*$/.test(x) && x.replace(/[\u0001\u0002]/g, '') ? open + x + '</span>' : mark(x);
     }).replace(/\u0001/g, '<b>').replace(/\u0002/g, '</b>');
 }
-function gr(s) { return '<span lang="grc">' + esc(s) + '</span>'; }
+/* The language of a piece of text, and its direction where that is not the page's. */
+function langAttr() { return ' lang="' + L.code + '"' + (L.dir === 'rtl' ? ' dir="rtl"' : ''); }
+function gr(s) { return '<span' + langAttr() + '>' + esc(s) + '</span>'; }
 function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function wordButtons(words, skip) {
   return words.map(function (w, i) {
     var stop = w[5].replace(/\s+—\s*$/, '');
-    if (i === skip) return '<span class="ll-gap" data-gap> </span>' + esc(stop) + ' ';
-    return '<button type="button" class="ll-w' + (w[6] ? ' is-new' : '') + '" data-w=\'' + esc(JSON.stringify(w)).replace(/'/g, '&#39;') + '\'>' + esc(w[0]) + '</button>' + esc(stop.replace(/\s+$/, '')) + (/ —/.test(w[5]) ? '<br>' : ' ');
+    if (i === skip) return '<span class="ll-gap" data-gap> </span>' + esc(stop) + (/־$/.test(w[5]) ? '' : ' ');
+    return '<button type="button" class="ll-w' + (w[6] ? ' is-new' : '') + '" data-w=\'' + esc(JSON.stringify(w)).replace(/'/g, '&#39;') + '\'>' + esc(w[0]) + '</button>' + esc(stop.replace(/\s+$/, '')) + (/ —/.test(w[5]) ? '<br>' : /־$/.test(w[5]) ? '' : ' ');
   }).join('');
 }
 
 // ── the card under a tapped word ─────────────────────────────────────────────
 function showTip(btn) {
-  var w = JSON.parse(btn.dataset.w), g = data.dict[w[1]] || w[1], x = explainParsing(w[2], names, false);
+  var w = JSON.parse(btn.dataset.w), g = w[1] in data.dict ? data.dict[w[1]] : w[1], x = explainParsing(w[2], names, lang === 'hebrew');
   document.querySelectorAll('.ll-w.is-on').forEach(function (b) { b.classList.remove('is-on'); });
   btn.classList.add('is-on');
   var line = x ? x.line : '';
@@ -72,7 +92,7 @@ function showTip(btn) {
     '<p class="ll-tip__top">' + gr(w[0]) + ' <span class="ll-say">' + esc(w[4]) + '</span></p>' +
     '<p class="ll-tip__en">' + esc(w[3]) + '</p>' +
     (line ? '<p class="ll-tip__form">' + esc(line) + '</p>' : '') +
-    '<p class="ll-tip__more"><a href="/ol/word/?s=' + encodeURIComponent(g) + '" target="_blank" rel="noopener">Everything about this word</a></p>';
+    (g ? '<p class="ll-tip__more"><a href="/ol/word/?s=' + encodeURIComponent(g) + '" target="_blank" rel="noopener">Everything about this word</a></p>' : '');
   tip.hidden = false;
 }
 function hideTip() { tip.hidden = true; document.querySelectorAll('.ll-w.is-on').forEach(function (b) { b.classList.remove('is-on'); }); }
@@ -81,15 +101,15 @@ function hideTip() { tip.hidden = true; document.querySelectorAll('.ll-w.is-on')
 function home() {
   var n = due().length, next = data.lessons.filter(function (l) { return !isDone(l.id); })[0];
   var learnt = Object.keys(rec).filter(function (k) { return k.indexOf(lang + ':w:') === 0; }).length;
-  document.title = 'Learn Greek — Kingdom Bible Study';
-  root.innerHTML = '<h1>Learn Greek</h1>' +
-    '<p class="ll-lead">Read the New Testament in the language it was written in. You start with the letters, read picture stories from the third lesson, and by the end you read the whole of 1 John.</p>' +
+  document.title = 'Learn ' + L.name + ' — Kingdom Bible Study';
+  root.innerHTML = '<h1>Learn ' + L.name + '</h1>' +
+    '<p class="ll-lead">' + L.lead + '</p>' +
     '<div class="ll-now">' +
       (next ? '<a class="ll-btn" href="#' + next.id + '">' + (learnt || isDone(data.lessons[0].id) ? 'Go on: ' : 'Start: ') + esc(next.title) + '</a>' : '<p class="ll-fin">You have finished every lesson.</p>') +
       (learnt ? (n ? '<a class="ll-btn ll-btn--2" href="#review">Review ' + n + (n === 1 ? ' word' : ' words') + '</a>' : '<span class="ll-quiet">No words to review today.</span>') : '') +
       '<a class="ll-link" href="#letters">The alphabet</a><a class="ll-link" href="#tables">All the tables</a>' +
     '</div>' + parts(next ? next.n : 1) +
-    '<p class="ll-small">Pronunciation is the one taught in most Bible colleges (Erasmian). The stories are written for this course unless one says otherwise: some retell a Gospel story or one of Aesop’s fables in easy Greek. Nearly every Greek form in them is in the New Testament; the few that are not are made by the regular rules. Every Bible line is word for word. Grammar follows J. G. Machen, <i>New Testament Greek for Beginners</i> (1923). Your progress is kept with your other notes, on this device.</p>';
+    '<p class="ll-small">' + L.foot + '</p>';
 }
 /* The course in its parts; the one the reader has got to stands open. */
 function parts(now) {
@@ -106,7 +126,7 @@ function parts(now) {
 
 // ── every table in one place ─────────────────────────────────────────────────
 function tables() {
-  document.title = 'All the tables — Learn Greek';
+  document.title = 'All the tables — Learn ' + L.name;
   root.innerHTML = back() + '<h1>All the tables</h1><p class="ll-lead">The forms, in the order the course teaches them. Each links to the lesson that explains it.</p>' + data.lessons.filter(function (l) { return l.table; }).map(function (l) {
     return '<section class="ll-one">' + tableHtml(l.table) + '<a class="ll-link" href="#' + l.id + '">Lesson ' + l.n + ': ' + esc(l.title) + '</a></section>';
   }).join('');
@@ -115,18 +135,19 @@ function tables() {
 // ── the alphabet ─────────────────────────────────────────────────────────────
 function letterTable(ls) {
   return '<div class="ll-letters">' + ls.map(function (x) {
-    return '<div class="ll-letter"><span class="ll-letter__g">' + gr(x[0]) + ' ' + gr(x[1]) + '</span><span class="ll-letter__s">' + esc(x[3]) + '</span><span class="ll-letter__n">' + esc(x[2]) + ', as in ' + esc(x[4]) + '</span></div>';
+    return '<div class="ll-letter"><span class="ll-letter__g">' + gr(x[0]) + (x[1] ? ' ' + gr(x[1]) : '') + '</span><span class="ll-letter__s">' + esc(x[3]) + '</span><span class="ll-letter__n">' + esc(x[2]) + ', as in ' + esc(x[4]) + '</span></div>';
   }).join('') + '</div>';
 }
-function pairTable(ps) {
-  return '<h3>Pairs that make one sound</h3><div class="ll-letters">' + ps.map(function (x) {
+function pairTable(ps, title) {
+  return '<h3>' + esc(title || L.pairs) + '</h3><div class="ll-letters">' + ps.map(function (x) {
     return '<div class="ll-letter"><span class="ll-letter__g">' + gr(x[0]) + '</span><span class="ll-letter__s">' + esc(x[1]) + '</span><span class="ll-letter__n">as in ' + esc(x[2]) + '</span></div>';
   }).join('') + '</div>';
 }
 function alphabet() {
-  var two = data.lessons.filter(function (l) { return l.letters; }), order = 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ';
-  var all = two[0].letters.concat(two[1].letters).sort(function (a, b) { return order.indexOf(a[0]) - order.indexOf(b[0]); });
-  root.innerHTML = back() + '<h1>The Greek alphabet</h1><p class="ll-lead">All 24 letters, in order: the capital, the small letter, and its sound.</p>' + letterTable(all) + pairTable(two[1].pairs);
+  var ls = data.lessons.filter(function (l) { return l.letters; });
+  var all = ls.reduce(function (a, l) { return a.concat(l.letters); }, []).sort(function (a, b) { return L.order.indexOf(a[0][0]) - L.order.indexOf(b[0][0]); });
+  document.title = 'The alphabet — Learn ' + L.name;
+  root.innerHTML = back() + '<h1>The ' + L.name + ' alphabet</h1><p class="ll-lead">' + L.alphabet + '</p>' + letterTable(all) + ls.map(function (l) { return l.pairs ? pairTable(l.pairs, l.pairsTitle) : ''; }).join('');
 }
 
 // ── a lesson ─────────────────────────────────────────────────────────────────
@@ -138,7 +159,7 @@ function wordCards(ws) {
 }
 function tableHtml(t) {
   return '<div class="ll-scroll"><table class="ll-table"><caption>' + esc(t.title) + '</caption><thead><tr>' + t.cols.map(function (c) { return c ? '<th scope="col">' + esc(c) + '</th>' : '<td></td>'; }).join('') + '</tr></thead><tbody>' +
-    t.rows.map(function (r) { return '<tr><th scope="row">' + prose(r[0]) + '</th>' + r.slice(1).map(function (c) { return '<td lang="grc">' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+    t.rows.map(function (r) { return '<tr><th scope="row">' + prose(r[0]) + '</th>' + r.slice(1).map(function (c) { return '<td' + langAttr() + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
 }
 function bookName(b) { return b.replace(/^(\d?)(.)/, function (x, n, c) { return (n ? n + ' ' : '') + c.toUpperCase(); }); }
 function refLink(r) {
@@ -147,28 +168,28 @@ function refLink(r) {
 }
 
 function lesson(l) {
-  document.title = l.title + ' — Learn Greek';
+  document.title = l.title + ' — Learn ' + L.name;
   var h = back() + '<p class="ll-n">Lesson ' + l.n + ' of ' + data.lessons.length + '</p><h1>' + esc(l.title) + '</h1><p class="ll-lead">' + esc(l.sub) + '</p>';
   var idea = '<section><h2>' + (l.letters ? 'How they work' : 'The idea') + '</h2>' + l.idea.map(function (p) { return '<p>' + prose(p) + '</p>'; }).join('') + (l.table ? tableHtml(l.table) : '') + '</section>';
   if (l.letters) {
-    h += '<section><h2>The letters</h2>' + letterTable(l.letters) + (l.pairs ? pairTable(l.pairs) : '') + '</section>' + idea +
+    h += '<section><h2>The letters</h2>' + letterTable(l.letters) + (l.pairs ? pairTable(l.pairs, l.pairsTitle) : '') + '</section>' + idea +
       '<section><h2>Read</h2><p>' + esc(l.readIntro) + '</p><ul class="ll-read">' + l.read.map(function (r, i) {
         return '<li><button type="button" data-read="' + i + '" aria-expanded="false">' + gr(r[0]) + '</button><span hidden><span class="ll-say">' + esc(r[3]) + '</span> ' + esc(r[1]) + (r[2] !== r[1] ? '. Think of ' + esc(r[2]) : '') + '.</span></li>';
       }).join('') + '</ul></section>';
   } else {
     h += '<section><h2>New words</h2>' + wordCards(l.words) + (l.also.length ? '<h3>New forms of words you know</h3>' + wordCards(l.also) : '') + '</section>' + idea +
-      '<section><h2>' + wordLine(l.story.title) + '</h2><p class="ll-story-en">' + esc(l.story.en) + '. Read it aloud. Tap any word you are not sure of; ask for the English last.</p>' +
+      '<section><h2>' + wordLine(l.story.title) + '</h2><p class="ll-story-en">' + esc(l.story.en) + (/[.?!]$/.test(l.story.en) ? '' : '.') + ' Read it aloud. Tap any word you are not sure of; ask for the English last.</p>' +
       '<ol class="ll-story">' + l.story.frames.map(function (f) {
-        return '<li>' + picture(f.pic) + '<p class="ll-line" lang="grc">' + wordButtons(f.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false">English</button><p class="ll-en" hidden>' + esc(f.en) + '</p></li>';
+        return '<li>' + picture(f.pic) + '<p class="ll-line"' + langAttr() + '>' + wordButtons(f.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false">English</button><p class="ll-en" hidden>' + esc(f.en) + '</p></li>';
       }).join('') + '</ol><p class="ll-small">' + esc(l.story.note) + '</p></section>';
   }
   h += '<section id="ll-practice"><h2>Practice</h2><div id="ll-quiz"></div></section>';
   if (l.bible) {
-    h += '<section class="ll-bible"><h2>From the New Testament</h2>' + (l.bible.words.length ? wordCards(l.bible.words) : '') +
-      l.bible.lines.map(function (b) { return '<blockquote><p class="ll-line" lang="grc">' + wordButtons(b.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false">English</button><p class="ll-en" hidden>' + esc(b.en) + '</p><footer>' + (b.whole ? '' : 'From ') + refLink(b.ref) + '</footer></blockquote>'; }).join('') +
+    h += '<section class="ll-bible"><h2>' + L.bible + '</h2>' + (l.bible.words.length ? wordCards(l.bible.words) : '') +
+      l.bible.lines.map(function (b) { return '<blockquote><p class="ll-line"' + langAttr() + '>' + wordButtons(b.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false">English</button><p class="ll-en" hidden>' + esc(b.en) + '</p><footer>' + (b.whole ? '' : 'From ') + refLink(b.ref) + '</footer></blockquote>'; }).join('') +
       '<p>' + prose(l.bible.note) + '</p></section>';
   }
-  h += '<div class="ll-end" id="ll-end"></div>' + (l.machen ? '<p class="ll-small">More on this grammar: Machen, ' + esc(l.machen) + '.</p>' : '');
+  h += '<div class="ll-end" id="ll-end"></div>' + (l.machen ? '<p class="ll-small">More on this: ' + (/^section/.test(l.machen) ? L.grammar : '') + esc(l.machen) + '.</p>' : '');
   root.innerHTML = h;
   quiz(l);
   ending(l);
@@ -176,11 +197,11 @@ function lesson(l) {
 
 // ── a chapter to read ────────────────────────────────────────────────────────
 function reading(l) {
-  document.title = l.title + ' — Learn Greek';
+  document.title = l.title + ' — Learn ' + L.name;
   var name = bookName(l.ref[0]) + ' ' + l.ref[1];
   root.innerHTML = back() + '<p class="ll-n">Lesson ' + l.n + ' of ' + data.lessons.length + '</p><h1>' + esc(l.title) + '</h1><p class="ll-lead">' + esc(l.sub) + '</p>' +
     '<section><h2>Before you read</h2>' + l.idea.map(function (p) { return '<p>' + prose(p) + '</p>'; }).join('') + '</section>' +
-    (l.words.length ? '<section><h2>New words worth keeping</h2><p>John uses each of these more than once in the letter. They will come back for review.</p>' + wordCards(l.words) + '</section>' : '') +
+    (l.words.length ? '<section><h2>New words worth keeping</h2><p>' + L.keep + ' They will come back for review.</p>' + wordCards(l.words) + '</section>' : '') +
     (l.once.length ? '<section><h2>Words used only here</h2><p>No need to learn these now. They are underlined in the text, and a tap gives the meaning.</p>' + wordCards(l.once) + '</section>' : '') +
     '<section><h2>' + esc(name) + '</h2><p class="ll-story-en">Read it aloud. Tap any word you are not sure of; ask for the English last.</p><div id="ll-chapter"><p class="ll-wait">Opening the chapter…</p></div><p class="ll-small">English: Berean Standard Bible. ' + refLink(l.ref) + '</p></section>' +
     '<div class="ll-end" id="ll-end"></div>';
@@ -188,11 +209,11 @@ function reading(l) {
   var box = document.getElementById('ll-chapter');
   fetch(_resolve('../../data/lessons/' + lang + '-' + l.id + '.json')).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
     box.innerHTML = '<ol class="ll-verses">' + d.verses.map(function (v) {
-      return '<li><p class="ll-line" lang="grc"><span class="ll-v" lang="en">' + v.v + '</span> ' + wordButtons(v.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false" aria-label="English of verse ' + v.v + '">English</button><p class="ll-en" hidden>' + esc(v.en) + '</p></li>';
+      return '<li><p class="ll-line"' + langAttr() + '><span class="ll-v" lang="en">' + v.v + '</span> ' + wordButtons(v.w) + '</p><button type="button" class="ll-en-btn" data-en aria-expanded="false" aria-label="English of verse ' + v.v + '">English</button><p class="ll-en" hidden>' + esc(v.en) + '</p></li>';
     }).join('') + '</ol>';
   }).catch(function () { box.innerHTML = '<p>The chapter could not be opened. Check your connection and reload the page.</p>'; });
 }
-function wordLine(ws) { return '<span lang="grc">' + ws.map(function (w) { return esc(w[0] + w[5].replace(/\s+$/, '')); }).join(' ') + '</span>'; }
+function wordLine(ws) { return '<span' + langAttr() + '>' + ws.map(function (w) { return esc(w[0] + w[5].replace(/\s+$/, '')) + (/־$/.test(w[5]) ? '' : ' '); }).join('').trim() + '</span>'; }
 
 function ending(l) {
   var next = data.lessons[l.n], box = document.getElementById('ll-end');
@@ -221,7 +242,7 @@ function questions(l) {
   }
   var all = data.lessons.filter(function (x) { return x.letters && x.n <= l.n; }).reduce(function (a, x) { return a.concat(x.letters); }, []);
   return shuffle(l.letters).slice(0, 8).map(function (x) {
-    var small = x[1].split(' ')[0];
+    var small = (x[1] || x[0]).split(' ')[0];
     return { t: 'word', ask: 'What sound is this?', g: small, opts: [x[3]].concat(shuffle(all.filter(function (y) { return y[3] !== x[3]; })).slice(0, 3).map(function (y) { return y[3]; })), why: 'This is ' + x[2] + ', as in ' + x[4] + '.' };
   });
 }
@@ -236,11 +257,11 @@ function quiz(l) {
     var q = qs[at], first = true;
     var head = '<p class="ll-q__n">' + (at + 1) + ' of ' + qs.length + '</p>';
     if (q.t === 'table') { table(head); return; }
-    var body = q.t === 'word' ? '<p class="ll-q__ask">' + (q.ask || 'What does this mean?') + '</p><p class="ll-q__big" lang="grc">' + esc(q.g) + '</p>'
-      : q.t === 'mean' ? '<p class="ll-q__ask">What does this say?</p><p class="ll-line" lang="grc">' + wordButtons(q.w) + '</p>'
-      : '<p class="ll-q__ask">Which word fits? <span class="ll-q__en">“' + esc(q.en) + '”</span></p><p class="ll-line" lang="grc">' + wordButtons(q.w, q.at) + '</p>';
+    var body = q.t === 'word' ? '<p class="ll-q__ask">' + (q.ask || 'What does this mean?') + '</p><p class="ll-q__big"' + langAttr() + '>' + esc(q.g) + '</p>'
+      : q.t === 'mean' ? '<p class="ll-q__ask">What does this say?</p><p class="ll-line"' + langAttr() + '>' + wordButtons(q.w) + '</p>'
+      : '<p class="ll-q__ask">Which word fits? <span class="ll-q__en">“' + esc(q.en) + '”</span></p><p class="ll-line"' + langAttr() + '>' + wordButtons(q.w, q.at) + '</p>';
     var greek = q.t === 'gap';
-    box.innerHTML = '<div class="ll-q">' + head + body + '<div class="ll-q__opts">' + shuffle(q.opts).map(function (o) { return '<button type="button"' + (greek ? ' lang="grc"' : '') + ' data-o="' + esc(o) + '">' + esc(o) + '</button>'; }).join('') + '</div><div class="ll-q__say" role="status"></div></div>';
+    box.innerHTML = '<div class="ll-q">' + head + body + '<div class="ll-q__opts">' + shuffle(q.opts).map(function (o) { return '<button type="button"' + (greek ? langAttr() : '') + ' data-o="' + esc(o) + '">' + esc(o) + '</button>'; }).join('') + '</div><div class="ll-q__say" role="status"></div></div>';
     var say = box.querySelector('.ll-q__say');
     box.querySelector('.ll-q__opts').onclick = function (e) {
       var b = e.target.closest('button'); if (!b || b.disabled) return;
@@ -259,9 +280,9 @@ function quiz(l) {
   function table(head) {                                 // fill the lesson's table from its own forms
     var t = l.table, want = [], clean = true, cur = 0;
     t.rows.forEach(function (r) { r.slice(1).forEach(function (c) { want.push(c); }); });
-    var i = 0, rows = t.rows.map(function (r) { return '<tr><th scope="row">' + prose(r[0]) + '</th>' + r.slice(1).map(function () { return '<td lang="grc" data-c="' + (i++) + '"></td>'; }).join('') + '</tr>'; }).join('');
+    var i = 0, rows = t.rows.map(function (r) { return '<tr><th scope="row">' + prose(r[0]) + '</th>' + r.slice(1).map(function () { return '<td' + langAttr() + ' data-c="' + (i++) + '"></td>'; }).join('') + '</tr>'; }).join('');
     box.innerHTML = '<div class="ll-q">' + head + '<p class="ll-q__ask">Fill in the table. Choose the form for the marked box.</p><div class="ll-scroll"><table class="ll-table"><thead><tr>' + t.cols.map(function (c) { return c ? '<th scope="col">' + esc(c) + '</th>' : '<td></td>'; }).join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div><div class="ll-q__opts">' +
-      shuffle(want.map(function (w, k) { return k; })).map(function (k) { return '<button type="button" lang="grc" data-k="' + k + '">' + esc(want[k]) + '</button>'; }).join('') + '</div><div class="ll-q__say" role="status"></div></div>';
+      shuffle(want.map(function (w, k) { return k; })).map(function (k) { return '<button type="button"' + langAttr() + ' data-k="' + k + '">' + esc(want[k]) + '</button>'; }).join('') + '</div><div class="ll-q__say" role="status"></div></div>';
     var say = box.querySelector('.ll-q__say');
     function mark() { box.querySelectorAll('[data-c]').forEach(function (c) { c.classList.toggle('is-now', +c.dataset.c === cur); }); }
     mark();
@@ -286,7 +307,7 @@ function review() {
       return;
     }
     var w = list[at];
-    root.innerHTML = back() + '<h1>Review</h1><p class="ll-q__n">' + (at + 1) + ' of ' + total + '</p><div class="ll-card"><p class="ll-q__big" lang="grc">' + esc(w.show) + '</p><div data-face><button type="button" class="ll-btn">Show the meaning</button></div></div>';
+    root.innerHTML = back() + '<h1>Review</h1><p class="ll-q__n">' + (at + 1) + ' of ' + total + '</p><div class="ll-card"><p class="ll-q__big"' + langAttr() + '>' + esc(w.show) + '</p><div data-face><button type="button" class="ll-btn">Show the meaning</button></div></div>';
     var face = root.querySelector('[data-face]');
     face.firstChild.onclick = function () {
       face.innerHTML = '<p class="ll-say">' + esc(w.say) + '</p><p class="ll-card__en">' + esc(w.en) + '</p><div class="ll-card__btns"><button type="button" class="ll-btn ll-btn--2" data-v="0">Not yet</button><button type="button" class="ll-btn" data-v="1">I knew it</button></div>';
@@ -312,7 +333,7 @@ function route() {
 
 boot(function () {
   root = document.getElementById('ll-root'); tip = document.getElementById('ll-tip');
-  lang = root.dataset.lang; load();
+  lang = root.dataset.lang; L = LANGS[lang]; load();
   root.addEventListener('click', function (e) {
     var b = e.target.closest('.ll-w'); if (b) { b.classList.contains('is-on') ? hideTip() : showTip(b); return; }
     b = e.target.closest('[data-en]'); if (b) { var p = b.nextElementSibling, open = p.hidden; p.hidden = !open; b.setAttribute('aria-expanded', open); b.textContent = open ? 'Hide English' : 'English'; b.removeAttribute('aria-label'); return; }
@@ -324,5 +345,5 @@ boot(function () {
   fetch(_resolve('../../data/lessons/' + lang + '.json')).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
     data = d; window.addEventListener('hashchange', route); route();
     loadParsing().then(function (n) { names = n; });
-  }).catch(function () { root.innerHTML = '<h1>Learn Greek</h1><p>The lessons could not be opened. Check your connection and reload the page.</p>'; });
+  }).catch(function () { root.innerHTML = '<h1>Learn ' + L.name + '</h1><p>The lessons could not be opened. Check your connection and reload the page.</p>'; });
 });
