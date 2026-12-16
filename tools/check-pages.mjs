@@ -222,7 +222,7 @@ const tidy = async () => {
   console.log('The test browser\'s folder could not be removed: ' + profile);
 };
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
-const chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
+const chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', '--disable-extensions', '--disable-component-update', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
 const portFile = path.join(profile, 'DevToolsActivePort');
 let port = 0;
 for (let i = 0; i < 120 && !port; i++) { await sleep(250); try { port = Number(fs.readFileSync(portFile, 'utf8').split('\n')[0]); } catch { /* not started yet */ } }
