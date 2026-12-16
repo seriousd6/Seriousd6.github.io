@@ -3,7 +3,7 @@
 
 import {
   READER_URL, metaBooks, metaVersions,
-  getVersion, escHtml, parseRef, loadBook, resolveVerses,
+  englishVersion, escHtml, parseRef, loadBook, resolveVerses,
   _resolve
 } from './core.js';
 import { wireRefLinks } from './wire.js';
@@ -413,7 +413,7 @@ function _dailyRenderVOTD() {
         el.innerHTML = '<p class="daily-plan-empty">Could not load verse.</p>';
         return;
       }
-      var version = getVersion();
+      var version = englishVersion();
       return loadBook(version, parsed.bookId).then(function (chapters) {
         var chData = chapters && chapters[String(parsed.ch)];
         var text   = chData && chData[String(parsed.v)];
@@ -481,7 +481,7 @@ function _dailyRenderDevotional(source, period) {
   var now       = new Date();
   var dayOfYear = _dailyDayOfYear();
   var dom       = now.getDate();
-  var version   = getVersion();
+  var version   = englishVersion();
 
   if (source === 'daily-psalms') {
     var psalmNumMorning = ((dayOfYear - 1) % 150) + 1;
@@ -1054,7 +1054,7 @@ function _memRenderList() {
 
 function _memAnkiExport() {
   var state   = _memGet();
-  var version = getVersion();
+  var version = englishVersion();
   var refs    = Object.keys(state);
   if (_memTagFilter) {
     refs = refs.filter(function (r) {
@@ -1181,7 +1181,7 @@ function _memShowReviewCard() {
     frontEl.innerHTML = '<p class="mem-card__hint" style="font-size:.85rem">Loading…</p>';
     var parsed = parseRef(ref);
     if (parsed && parsed.bookId) {
-      loadBook(getVersion(), parsed.bookId).then(function (chs) {
+      loadBook(englishVersion(), parsed.bookId).then(function (chs) {
         var text = chs && chs[String(parsed.ch)] && chs[String(parsed.ch)][String(parsed.v)];
         frontEl.innerHTML =
           '<p class="mem-card__label">Verse Text</p>' +
@@ -1201,7 +1201,7 @@ function _memShowReviewCard() {
 function _memLoadPassageText(entry) {
   // Returns Promise<string> — all verses in a passage entry concatenated.
   var ps = entry.passStart, pe = entry.passEnd;
-  return loadBook(getVersion(), ps.bookId).then(function (chs) {
+  return loadBook(englishVersion(), ps.bookId).then(function (chs) {
     var lines = [];
     if (!chs) return '(text unavailable)';
     var ch = ps.ch, endCh = pe.ch, endV = pe.v;
@@ -1255,7 +1255,7 @@ function _memWireShowBtn(ref, mode, cachedText) {
     if (cachedText) { renderAnswer(cachedText); return; }
     var parsed = parseRef(ref);
     if (parsed && parsed.bookId) {
-      loadBook(getVersion(), parsed.bookId).then(function (chs) {
+      loadBook(englishVersion(), parsed.bookId).then(function (chs) {
         renderAnswer(chs && chs[String(parsed.ch)] && chs[String(parsed.ch)][String(parsed.v)]);
       }).catch(function () { renderAnswer(null); });
     } else { renderAnswer(null); }

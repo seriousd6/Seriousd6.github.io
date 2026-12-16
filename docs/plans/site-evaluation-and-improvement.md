@@ -410,7 +410,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 
 | Part | What | Done when |
 |---|---|---|
-| **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
+| **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
 | **N1** | A trial: the Greek letters, about ten lessons and the first children's stories | The owner has worked through it and approved the way it teaches |
 | **N2** | Greek, full course | A learner who finishes can read 1 John with help only on rare words |
 | **N3** | Hebrew, full course | The same for Ruth and Jonah |

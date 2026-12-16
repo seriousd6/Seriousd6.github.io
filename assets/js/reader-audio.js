@@ -67,6 +67,14 @@ function _highlight(i) {
   }
 }
 
+// The voice for a passage in the original languages; null for English, false when the device has none.
+function _voiceFor(verse) {
+  var el = verse && verse.closest('[lang="hbo"], [lang="grc"]');
+  if (!el) return null;
+  var want = el.lang === 'hbo' ? /^(he|iw)\b/i : /^el\b/i;
+  return _synth.getVoices().filter(function (v) { return want.test(v.lang); })[0] || false;
+}
+
 function _speakFrom(i) {
   if (!_synth) return;
   if (i >= _verses.length) { _stop(); return; }
@@ -77,6 +85,9 @@ function _speakFrom(i) {
   if (!text) { _speakFrom(i + 1); return; }
   var u = new SpeechSynthesisUtterance(text);
   u.rate = _rate();
+  // Biblical Hebrew and Greek are read by the device's modern Hebrew or Greek voice.
+  var voice = _voiceFor(_verses[i]);
+  if (voice) { u.voice = voice; u.lang = voice.lang; }
   u.onend   = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
   u.onerror = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
   _synth.speak(u);
@@ -85,6 +96,12 @@ function _speakFrom(i) {
 function _play() {
   _verses = _collectVerses();
   if (!_verses.length) return;
+  if (_voiceFor(_verses[0]) === false) {
+    _btn.textContent = 'No voice for this language';
+    _btn.title = 'This device has no ' + (_verses[0].closest('[lang="hbo"]') ? 'Hebrew' : 'Greek') + ' voice installed';
+    setTimeout(_updateUi, 3000);
+    return;
+  }
   _state = 'playing';
   _armObserver();
   _updateUi();

@@ -39,7 +39,7 @@
 import { _resolve,
   loadInterlinear, loadStrongs, loadCrossRefs, loadEchoes, loadLexicon, loadCommentary, parseRef, WORD_URL,
   COMMENTARY_SOURCES, getCommentarySource, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
-  getVersion
+  englishVersion
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
@@ -2259,7 +2259,7 @@ export function initStudyPanelPage() {
   function go(ref) {
     var p = parseRef(ref);
     if (!p) return;
-    loadBook(getVersion(), p.bookId).then(function (chapters) {
+    loadBook(englishVersion(), p.bookId).then(function (chapters) {
       var ch = chapters && chapters[String(p.ch)];
       _soloVerses = ch
         ? Object.keys(ch).map(function (v) { return { v: parseInt(v, 10), text: String(ch[v]) }; })

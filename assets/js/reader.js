@@ -6,7 +6,7 @@ import {
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
   ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  onVersionChange, _resolve, BOOKMARKS_URL, NOTES_URL,
+  onVersionChange, markVersionLang, ORIGINAL, originalMarks, setOriginalMarks, _resolve, BOOKMARKS_URL, NOTES_URL,
   BOOK_MAP_LINKS, MAP_LABELS, commSpan
 } from './core.js';
 import { autoTagTerms, autoTagTermsWhenReady } from './terms.js';
@@ -114,6 +114,7 @@ export function initCompareToggle() {
           if (!mv.stub && mv.id !== primary) { def = mv.id; break; }
         }
       }
+      if (primary === ORIGINAL) def = 'BSB';   // the translation its word data is tied to
       setCompareVersion(def || 'KJV');
     } else {
       setCompareVersion('');
@@ -159,6 +160,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellA = document.createElement('div');
       cellA.className = 'reader-compare-cell reader-compare-cell--a';
       cellA.dataset.verse = key;
+      markVersionLang(cellA, primaryVer, g.ref.bookId);
       cellA.setAttribute('data-book', g.ref.bookName);
       cellA.setAttribute('data-ch', String(vObj.chapter));
       cellA.setAttribute('data-v', String(vObj.verse));
@@ -171,6 +173,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellB = document.createElement('div');
       cellB.className = 'reader-compare-cell reader-compare-cell--b reader-compare-cell--loading';
       cellB.dataset.verse = key;
+      markVersionLang(cellB, cmpVer, g.ref.bookId);
       cellB.innerHTML = '<span class="reader-compare-loading">…</span>';
 
       grid.appendChild(cellA);
@@ -571,6 +574,8 @@ export function initReaderLookup() {
         // Use a <div> container for whole-book so chapter-break <div>s are valid children.
         var textEl = document.createElement(g.ref.wholeBook ? 'div' : 'p');
         textEl.className = 'reader-result-group__text';
+        markVersionLang(textEl, ver, g.ref.bookId);
+        if (ver === ORIGINAL) groupEl.appendChild(_buildOriginalBar(g));
         var _prevCh = null;
         g.verses.forEach(function (vObj) {
           // Insert a chapter-break divider whenever the chapter number advances.
@@ -866,6 +871,27 @@ function _navigateChapter(parsedRef, delta) {
   }).catch(function () {});
 }
 
+// The line above a passage in the original languages: how many marks to show, and which verses are Aramaic.
+function _buildOriginalBar(g) {
+  var bar = document.createElement('div'), ot = bookOrder[g.ref.bookId] < 39;
+  bar.className = 'reader-original-bar';
+  bar.innerHTML = '<label>' + (ot ? 'Vowels and marks' : 'Accents') + ' <select>' +
+    (ot ? '<option value="all">All marks</option><option value="vowels">Vowels</option><option value="none">Letters only</option>'
+        : '<option value="vowels">Shown</option><option value="none">Hidden</option>') + '</select></label>' +
+    '<span class="reader-original-bar__note"></span><span class="reader-original-bar__hint">Tap a word for its meaning</span>';
+  var sel = bar.querySelector('select');
+  sel.value = !ot && originalMarks() === 'all' ? 'vowels' : originalMarks();
+  sel.addEventListener('change', function () { setOriginalMarks(sel.value); if (window._readerLookupFn) window._readerLookupFn(); });
+  loadBook(ORIGINAL, g.ref.bookId).then(function (chapters) {
+    var last = g.verses[g.verses.length - 1].chapter, parts = [];
+    for (var c = g.verses[0].chapter; c <= last; c++) {
+      if (chapters.aramaic[c]) parts.push(c + ':' + chapters.aramaic[c]);
+    }
+    if (parts.length) bar.querySelector('.reader-original-bar__note').textContent = 'Aramaic: ' + parts.join('; ');
+  }).catch(function () {});
+  return bar;
+}
+
 // ── initReaderBrowse ──────────────────────────────────────────────────────
 export function initReaderBrowse() {
   var bookSel = document.getElementById('reader-book-select');
@@ -876,7 +902,7 @@ export function initReaderBrowse() {
   // ── Translation picker ─────────────────────────────────────────────────────
   if (verSel && metaVersions) {
     var curVer = getVersion();
-    var tierLabels = { 1: 'Common', 2: 'Literal', 3: 'Other' };
+    var tierLabels = { 1: 'Common', 2: 'Literal', 3: 'Other', 4: 'Original languages' };
     var groups = {};
     metaVersions.forEach(function (v) {
       if (v.group === 'apocrypha') return;  // apocrypha-only versions live in the separate reader
@@ -961,7 +987,8 @@ export function initReaderBrowse() {
 export function syncBrowseSelects(bookId, ch) {
   var bookSel    = document.getElementById('reader-book-select');
   var chapterSel = document.getElementById('reader-ch-select');
-  if (bookSel) bookSel.value = bookId;
+  if (bookSel && bookSel.value !== bookId) bookSel.value = bookId;
+  if (bookSel && chapterSel && chapterSel._bookId !== bookId) bookSel.dispatchEvent(new Event('change'));  // fills the chapter list
   if (chapterSel) chapterSel.value = String(ch);
 }
 
@@ -2875,7 +2902,7 @@ export function applyParagraphFormatting(resultsEl, groups) {
 //   two red phrases. Matt 3 — v17 "This is My beloved Son" is purple. Verse numbers stay gold.
 
 var _RED_LETTER_URL   = _resolve('../../data/red-letter.json');
-var _RED_PHRASES      = { BSB: 1, MSB: 1, LSV: 1, WEB: 1, KJV: 1, ASV: 1 };
+var _RED_PHRASES      = { BSB: 1, MSB: 1, LSV: 1, WEB: 1, KJV: 1, ASV: 1, 'HEB-GRK': 1 };
 var _RED_PHRASES_URL  = _resolve('../../data/red-letter/');
 var _NOT_VERSE_TEXT   = 'sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row';
 var _redLetterFiles   = Object.create(null);   // url → Promise of the data, or of false when it failed

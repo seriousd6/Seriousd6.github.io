@@ -15,7 +15,7 @@
  */
 'use strict';
 
-import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml } from './core.js';
+import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
 import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 import { _HL_COLORS, getNote, toggleHighlight } from './storage.js';
@@ -44,21 +44,22 @@ function _wordAtPoint(x, y) {
   var pos = _caretAt(x, y);
   if (!pos) return null;
   var text = pos.node.textContent;
-  var isWordCh = function (c) { return /[A-Za-z’']/.test(c); };
+  var isWordCh = function (c) { return /[A-Za-z’'\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f\u0591-\u05bd\u05bf-\u05c7\u05d0-\u05ea]/.test(c); };
   var a = pos.offset, b = pos.offset;
   while (a > 0 && isWordCh(text[a - 1])) a--;
   while (b < text.length && isWordCh(text[b])) b++;
   var word = text.slice(a, b).replace(/[’']s$/, '').replace(/^[’']|[’']$/g, '');
-  return word.length >= 2 ? word : null;
+  return word.length >= 2 || /[\u0370-\u1fff]/.test(word) ? word : null;
 }
 
 // ── Which original word stands behind the tapped one ───────────────────────
 // How far into the verse's own text the tap fell, counted the way data/interlinear/align counts:
 // verse numbers, note markers and interlinear rows are not part of the text.
+var _NOT_TEXT = 'sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row';
 function _offsetInVerse(verseEl, node, offset) {
   var tw = document.createTreeWalker(verseEl, NodeFilter.SHOW_TEXT, null), n, pos = 0;
   while ((n = tw.nextNode())) {
-    if (n.parentElement.closest('sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row')) continue;
+    if (n.parentElement.closest(_NOT_TEXT)) continue;
     if (n === node) return pos + offset;
     pos += n.nodeValue.length;
   }
@@ -69,6 +70,21 @@ function _exactToken(tokens, spans, at) {
     if (spans[i] && at >= spans[i][0] && at <= spans[i][0] + spans[i][1]) return tokens[i];
   }
   return null;
+}
+// In the Hebrew and Greek text itself each word is found by looking for the words in order.
+function _originalSpans(tokens, text) {
+  var pos = 0, marks = originalMarks();
+  return tokens.map(function (t) {
+    var w = t.w && thinMarks(cleanOriginalWord(t.w), marks), at = w ? text.indexOf(w, pos) : -1;
+    if (at < 0) return null;
+    pos = at + w.length;
+    return [at, w.length];
+  });
+}
+function _verseText(verseEl) {
+  var tw = document.createTreeWalker(verseEl, NodeFilter.SHOW_TEXT, null), n, text = '';
+  while ((n = tw.nextNode())) if (!n.parentElement.closest(_NOT_TEXT)) text += n.nodeValue;
+  return text;
 }
 // For a version without exact places: the first word of the verse translated with this English word.
 function _matchToken(tokens, word) {
@@ -121,7 +137,7 @@ function _addAction(pop, label, onClick, href) {
 }
 
 // ── Lookups ────────────────────────────────────────────────────────────────
-function _fillLexeme(pop, word, verse, at) {
+function _fillLexeme(pop, word, verse, at, shown) {
   var nav = _navState();
   var done = function (html) {
     var lex = pop && pop.querySelector('.bsw-wordtap__lex');
@@ -135,7 +151,12 @@ function _fillLexeme(pop, word, verse, at) {
     var data = got[0], align = got[1];
     var tokens = data && data[String(nav.ch)] && data[String(nav.ch)][String(verse)];
     var places = align && align[String(nav.ch)] && align[String(nav.ch)][String(verse)];
-    var tok = tokens && (_exactToken(tokens, places && places[getVersion()], at) || _matchToken(tokens, word));
+    var original = /[\u0370-\u1fff]/.test(word);
+    var tok = tokens && (_exactToken(tokens, original ? _originalSpans(tokens, shown) : places && places[getVersion()], at) || (!original && _matchToken(tokens, word)));
+    if (original && (!tok || !tok.s)) {
+      done('<span class="bsw-wordtap__dim">' + (/\u27e6/.test(shown) ? 'This verse is not in the base text, so its words have no parsing here.' : 'No dictionary entry for this word.') + '</span>');
+      return;
+    }
     if (!tok || !tok.s) { fallback(); return; }
     var parse = explainParsing(tok.p, got[2], tok.s.charAt(0) === 'H');
     var testament = tok.s.charAt(0) === 'H' ? 'hebrew' : 'greek';
@@ -148,11 +169,13 @@ function _fillLexeme(pop, word, verse, at) {
         (tok.t || entry.translit ? ' <span class="bsw-wordtap__translit">' + escHtml(tok.t || entry.translit) + '</span>' : '') +
         ' <span class="bsw-wordtap__code">' + escHtml(tok.s) + '</span>' +
         (parse ? '<div class="bsw-wordtap__parse">' + (tok.a ? 'Aramaic · ' : '') + escHtml(parse.line) + '</div>' : '') +
+        (original && /[a-z]/i.test(tok.text) ? '<div class="bsw-wordtap__gloss">BSB here: “' + escHtml(tok.text) + '”</div>' : '') +
         '<div class="bsw-wordtap__gloss">' + (tok.w && entry.lemma ? 'From ' + escHtml(entry.lemma) + ': ' : '') + escHtml(String(entry.gloss || entry.def || '').split(';')[0]) + '</div>'
       );
       // P22 word lock: any resolved word tap also feeds linked Word Dossier
       // panels on the Desk (no-op outside it).
       emitDeskWord(tok.s);
+      if (original) _addAction(pop, 'All occurrences', null, WORD_URL + '?s=' + tok.s);
       if (window.bswStudyDesk) {
         _addAction(pop, 'Full word study', function () {
           _closePopover();
@@ -240,8 +263,8 @@ function _openWordPopover(word, termKey, verseEl, rect, node, offset) {
   var verse = v ? parseInt(v, 10) : (numEl ? parseInt(numEl.textContent, 10) : null);
 
   var pop = _showPopover(word, rect);
-  _addAction(pop, 'All occurrences', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
-  if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1);
+  if (!/[\u0370-\u1fff]/.test(word)) _addAction(pop, 'All occurrences', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
+  if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1, verseEl ? _verseText(verseEl) : '');
   else { var lexEl = pop.querySelector('.bsw-wordtap__lex'); if (lexEl) lexEl.remove(); }
   _fillArticle(pop, word, termKey);
   if (book && ch && v) _addHighlightRow(pop, verseEl, book + ' ' + ch + ':' + v);
@@ -260,8 +283,8 @@ export function initWordTap() {
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     var sel = window.getSelection && window.getSelection();
     if (!sel || sel.isCollapsed || !sel.anchorNode || !results.contains(sel.anchorNode)) return;
-    var word = String(sel.toString()).trim().split(/\s+/)[0].replace(/^[^A-Za-z’']+|[^A-Za-z’']+$/g, '');
-    if (!word || word.length < 2) return;
+    var word = String(sel.toString()).trim().split(/\s+/)[0].replace(/^[^A-Za-z’'\u0370-\u1fff]+|[^A-Za-z’'\u0370-\u1fff]+$/g, '');
+    if (!word || (word.length < 2 && !/[\u0370-\u1fff]/.test(word))) return;
     var rc = sel.getRangeAt(0).getBoundingClientRect();
     var anchorEl = sel.anchorNode.nodeType === 3 ? sel.anchorNode.parentElement : sel.anchorNode;
     e.preventDefault();

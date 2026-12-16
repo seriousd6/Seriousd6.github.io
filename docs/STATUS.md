@@ -1,7 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (whole site evaluated aspect by aspect, with a plan that improves one at a time:
+> Last updated: **2026-12-16** (the Bible in Hebrew, Aramaic and Greek is a version in the reader, HEB-GRK: every word opens its
+> meaning and form, vowel points and accents can be hidden; `scripts/build-original-bible.py`).
+> On 2026-12-15 (whole site evaluated aspect by aspect, with a plan that improves one at a time:
 > [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md); the eight repairs that open it are done: our own map
 > background, red letters by phrase, a word page with real content for every word, the real Thayer and Brown-Driver-Briggs,
 > right speakers and places, readable colours, word families rebuilt, and a browser check in the Validate workflow).

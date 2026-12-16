@@ -65,6 +65,16 @@ const CHECKS = [
       if (!/born again/.test(red(3) || '')) bad.push('John 3:3 is not red');
       if (!red(10) || /Jesus/.test(red(10))) bad.push('John 3:10: the narrator is red');
       return bad; })()` },
+  { name: 'Hebrew Bible, Genesis 1', url: '/read/?ref=Genesis+1', ready: `(() => { if (localStorage.getItem('bsw_version') !== 'HEB-GRK') { localStorage.setItem('bsw_version', 'HEB-GRK'); location.reload(); return false; }
+      return !!document.querySelector('.reader-original-bar'); })()`,
+    test: `(async () => { const bad = [], t = document.querySelector('.reader-result-group__text'), v = t.querySelector('.reader-verse'), n = [...v.childNodes].find(x => x.nodeType === 3 || x.className === 'term-link');
+      if (getComputedStyle(t).direction !== 'rtl') bad.push('Hebrew does not run from right to left');
+      if (v.textContent.replace(/[^\u05d0-\u05ea ]/g, '').trim().split(' ').length !== 7) bad.push('Genesis 1:1 does not have 7 words: ' + v.textContent);
+      const r = document.createRange(); r.setStart(n, 1); r.setEnd(n, 2); const b = r.getBoundingClientRect();
+      n.parentElement.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+      for (let i = 0; i < 20 && !document.querySelector('.bsw-wordtap__parse'); i++) await new Promise(r => setTimeout(r, 200));
+      if (!/H7225/.test(document.querySelector('.bsw-wordtap')?.innerText || '')) bad.push('tapping the first word does not explain it');
+      localStorage.removeItem('bsw_version'); return bad; })()` },
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { if (document.querySelector('.ri-tile')) return true;
       const b = document.getElementById('reader-interlinear-btn'); if (b && document.querySelector('.reader-verse') && !window.__on) { window.__on = 1; b.click(); } return false; })()`,
     test: `(() => { const bad = [], row = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]').nextElementSibling, tiles = [...row.querySelectorAll('.ri-tile')];

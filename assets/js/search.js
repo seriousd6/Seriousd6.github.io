@@ -25,7 +25,7 @@
 'use strict';
 
 import {
-  getVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
+  englishVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
   READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL,
   escHtml, computeTextSimilarity, _scoreResult,
   _loadLibIndex, _loadLibSearch, libIndexCache, bookCache,
@@ -408,7 +408,7 @@ export function handleSearchInput(query) {
   var _kernel = _topicKernel(query);
   if (_kernel !== query) query = _kernel;
   var gen = ++_searchGeneration;
-  var version = getVersion();
+  var version = englishVersion();
 
   _saveSearchHistory(query);
 
@@ -648,7 +648,7 @@ function _applyCuratedBoost(results, query) {
     if (!slugs || !slugs.has(slug)) return results;
     return _loadAnswersKey(slug).then(function (key) {
       if (!key || !key.refs || !key.refs.length) return results;
-      var version = getVersion();
+      var version = englishVersion();
       var byKey = {};
       results.forEach(function (r) { byKey[r.bookId + '|' + r.ch + '|' + r.v] = r; });
       var missing = [];
@@ -725,7 +725,7 @@ function _maybeAnswersCard(query, gen) {
       if (!key || !key.refs || !key.refs.length) return;
       if (gen !== _searchGeneration || !panel.isConnected) return;
       // Resolve up to 4 single-verse refs against the current version.
-      var version = getVersion();
+      var version = englishVersion();
       var parsed = [];
       key.refs.forEach(function (ref) {
         if (parsed.length >= 8) return;
@@ -1022,7 +1022,7 @@ function _exploreSections(q, container) {
       container.innerHTML = '<p class="omni-none">No sections match. Try “parables”, “beatitudes”, “sower”, “David and Goliath”.</p>';
       return;
     }
-    var version = getVersion();
+    var version = englishVersion();
     // Title matches first, then fuzzy body-text matches; tag each so the UI can label body hits.
     var show = res.title.slice(0, SEC_MAX).map(function (s) { return { s: s, via: 'title' }; });
     if (show.length < SEC_MAX) {

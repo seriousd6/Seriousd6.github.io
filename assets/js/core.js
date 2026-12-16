@@ -633,6 +633,54 @@ export function parseMultiRef(str, defaultBookId) {
   return results;
 }
 
+// ── The Bible in its original languages ───────────────────────────────────
+// INTENT: HEB-GRK (scripts/build-original-bible.py) is one version holding the Hebrew, Aramaic and Greek.
+//   A reader can thin its marks: 'all' (as written), 'vowels' (no chant marks in the Hebrew, the usual
+//   way to study it) or 'none' (letters only). loadBook applies the choice, so every view agrees.
+// CHANGE? cleanOriginalWord() must match clean() in that script: the word popover finds a tapped word by
+//   looking for the interlinear's words in the verse, in order.
+// VERIFY: /read/?ref=Genesis+1 in HEB-GRK reads right to left; John 1 left to right; tap a word in each.
+export var ORIGINAL = 'HEB-GRK';
+var _MARKS_KEY = 'bsw_original_marks';
+export function originalMarks() {
+  var m = null;
+  try { m = localStorage.getItem(_MARKS_KEY); } catch (e) {}
+  return m === 'all' || m === 'none' ? m : 'vowels';
+}
+export function setOriginalMarks(m) {
+  try { localStorage.setItem(_MARKS_KEY, m); } catch (e) {}
+}
+export function thinMarks(text, marks) {
+  if (marks === 'all') return text;
+  if (/[\u0590-\u05ff]/.test(text)) {
+    text = text.replace(/[\u0591-\u05af\u05bd\u05c0\u05c4\u05c5\u034f\u200c\u200d]/g, '');
+    return marks === 'none' ? text.replace(/[\u05b0-\u05bc\u05bf\u05c1\u05c2\u05c7]/g, '') : text;
+  }
+  return marks === 'none' ? text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC') : text;
+}
+export function cleanOriginalWord(w) {
+  w = w.replace(/(?: |([\u05c3\u05c6]) ?)[\u05e4\u05e1]$/, '$1');
+  if (/^(\u1f45|\u1f4d|\u03ba\u03ac\u03c4\u03c9|\u1f00\u03b3\u03b1\u03b8\u1f78\u03bd)\u00a6/.test(w.normalize('NFC'))) w = w.replace('\u00a6', ' ');
+  return w.replace(/\u00a6(.)/g, function (m, c) { return c.toLowerCase(); }).replace(/\u203f/g, '');
+}
+
+// englishVersion: the version for pages that need English text (search, memory, plans, studies). Reading in
+// Hebrew or Greek should not turn those into Hebrew or Greek.
+export function englishVersion() {
+  var v = getVersion();
+  return v === ORIGINAL ? 'BSB' : v;
+}
+
+// markVersionLang: labels an element holding Bible text with its language and direction, so the browser
+// picks the right font, the right voice and right-to-left layout. English text has no label.
+export function markVersionLang(el, versionId, bookId) {
+  if (!el) return;
+  if (versionId !== ORIGINAL) { el.removeAttribute('lang'); el.removeAttribute('dir'); return; }
+  var ot = bookOrder && bookOrder[bookId] < 39;
+  el.lang = ot ? 'hbo' : 'grc';
+  el.dir  = ot ? 'rtl' : 'ltr';
+}
+
 // ── loadBook ──────────────────────────────────────────────────────────────
 // Fetches a single book's text for the given version from data/bible/<VERSION>/<bookId>.json.
 // Returns a promise resolving to the chapters object ({ "1": { "1": "text", … }, … }).
@@ -645,7 +693,8 @@ var _MKT_TIER = { 'MKT-L': 'literal', 'MKT-M': 'mediating', 'MKT-T': 'thought' }
 var _MKT_ROOT = _resolve('../../data/translation/draft');
 
 export function loadBook(version, bookId) {
-  var key = version + ':' + bookId;
+  var marks = version === ORIGINAL ? originalMarks() : 'all';
+  var key = version + ':' + bookId + (marks === 'all' ? '' : ':' + marks);
   if (key in bookCache) {
     return bookCache[key]
       ? Promise.resolve(bookCache[key])
@@ -663,6 +712,14 @@ export function loadBook(version, bookId) {
     .then(function (data) {
       // MKT files are raw {ch:{v:text}}; standard files wrap chapters under data.chapters
       bookCache[key] = tier ? data : (data.chapters || null);
+      if (version === ORIGINAL && bookCache[key]) {
+        var chapters = bookCache[key];
+        Object.keys(chapters).forEach(function (c) {
+          Object.keys(chapters[c]).forEach(function (v) { chapters[c][v] = thinMarks(chapters[c][v], marks); });
+        });
+        // Not enumerable: callers walk the chapters object by its keys.
+        Object.defineProperty(chapters, 'aramaic', { value: data.aramaic || {} });
+      }
       return bookCache[key];
     })
     .catch(function (err) {
@@ -755,6 +812,7 @@ export var ATTRIBUTION = {
   'ASV':   'American Standard Version (1901) — Public Domain',
   'MSB':   'Majority Standard Bible — Public Domain. <a href="https://majoritybible.com/">majoritybible.com</a>',
   'LSV':   'The Holy Bible, Literal Standard Version. © 2020 Covenant Press and the Covenant Christian Coalition. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://www.lsvbible.com/">lsvbible.com</a>. Text unchanged.',
+  'HEB-GRK': 'Hebrew and Aramaic: Westminster Leningrad Codex. Greek: Nestle 1904 base, with its punctuation. Words and parsing from the <a href="https://berean.bible/downloads.htm">BSB Translation Tables</a>. All public domain. Verse numbers follow English Bibles. ⟦ ⟧ marks a verse that is not in these texts; the Greek shown there is the Textus Receptus.',
   'MKT-L': 'Modern Kingdom Translation — Literal Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-M': 'Modern Kingdom Translation — Mediating Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-T': 'Modern Kingdom Translation — Thought Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.'

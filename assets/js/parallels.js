@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  READER_URL, getVersion, loadBook, parseRef, escHtml, loadEchoes
+  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes
 } from './core.js';
 import { autoTagTermsWhenReady } from './terms.js';
 
@@ -374,6 +374,7 @@ function _loadEchoText(ref, version, container, page) {
     }
 
     container.innerHTML = textHtml + navHtml;
+    markVersionLang(container.querySelector('.reader-parallel-text'), version, parsed.bookId);
     if (parts.length) autoTagTermsWhenReady(container);
 
     container.querySelectorAll('.reader-parallel-pager__btn').forEach(function (btn) {

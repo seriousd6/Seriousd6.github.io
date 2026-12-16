@@ -109,6 +109,32 @@ for book in ['matthew', 'mark', 'luke', 'john']:
     check(ok, f'{book}: {len(chfiles)} chapter files, {nverses} verse keys, all str')
 
 
+# The Hebrew and Greek Bible is built from the interlinear; a tapped word is found by looking for its words in order.
+print('\n[original] every interlinear word stands in the Hebrew or Greek text, in order')
+import importlib.util
+_spec = importlib.util.spec_from_file_location('original', ROOT / 'scripts/build-original-bible.py')
+_orig = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_orig)
+bad, n = [], 0
+for p in sorted((ROOT / 'data/interlinear').glob('*.json')):
+    text = load(f'data/bible/HEB-GRK/{p.name}')['chapters']
+    for ch, verses in json.loads(p.read_text(encoding='utf-8')).items():
+        for v, tokens in verses.items():
+            got, pos = text.get(ch, {}).get(v, ''), 0
+            if not got:
+                bad.append(f'{p.stem} {ch}:{v} is missing')
+            for t in tokens:
+                if t.get('w'):
+                    w = _orig.clean(t['w'])
+                    at = got.find(w, pos)
+                    n += 1
+                    if at < 0:
+                        bad.append(f'{p.stem} {ch}:{v} {t["s"]}')
+                    else:
+                        pos = at + len(w)
+check(not bad, f'{n} words; bad: {bad[:5]}')
+
+
 # The interlinear: every word has its form and parsing, and every place it points to is inside the verse.
 print('\n[interlinear] words, parsing and places in each version')
 parsing = {k: set(v) for k, v in load('data/grammar/parsing.json').items()}

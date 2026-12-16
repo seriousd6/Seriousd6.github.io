@@ -6,7 +6,7 @@ import {
   parseCrossRefEntry, _compareCanonical, parseRef,
   escHtml, READER_URL, COMPARE_URL,
   COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  ATTRIBUTION, metaVersions, metaBooks,
+  ATTRIBUTION, metaVersions, metaBooks, markVersionLang,
   registerOpenModal, _resolve, NOTES_URL
 } from './core.js';
 import {
@@ -517,6 +517,7 @@ export function renderModal(parsed, versionId) {
       }
 
       body.innerHTML = html;
+      body.querySelectorAll('.bsw-modal__verse').forEach(function (el) { markVersionLang(el, versionId, parsed.bookId); });
       attr.innerHTML = ATTRIBUTION[versionId] || '';
       applyModalHighlights(body, parsed);
       _maybeAutoTag(body);

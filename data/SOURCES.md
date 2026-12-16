@@ -28,6 +28,15 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Notes:** Words unchanged; word tags and extra spaces removed. `||` marks the LSV's poetry lines, `[ ]` supplied words and
   `[[ ]]` alternate or disputed readings. Psalm titles are part of verse 1, as published.
 
+### HEB-GRK (the Bible in Hebrew, Aramaic and Greek)
+- **Sources (all public domain):** words from the BSB Translation Tables by way of `data/interlinear/` (Westminster Leningrad
+  Codex; Nestle 1904 base); Greek punctuation from https://github.com/biblicalhumanities/Nestle1904 (`morph/Nestle1904.csv`,
+  CC0; base text by Diego Santos, public domain); 16 verses that the base text leaves out from the Textus Receptus,
+  https://ebible.org/find/details.php?id=grctr. Pulled 2026-12-16.
+- **Build:** `python scripts/build-original-bible.py Nestle1904.csv grctr_vpl.txt --write`; rerun it after `build-interlinear.py`
+- **Notes:** Verse numbers follow English Bibles. Nehemiah 7:68 is not in the Leningrad Codex and is shown as a dash. 99.5% of the
+  Greek words match Nestle 1904 in order; the rest keep their own spelling. Words of Jesus are carried over from the BSB's.
+
 ### YLT, DBY, GNV, AKJV, WEBBE (public domain versions)
 - **Source:** https://github.com/wldeh/bible-api
 - **Fetch script:** `scripts/fetch-versions.py`
