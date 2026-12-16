@@ -77,6 +77,9 @@ def check(art, faults):
         if not m or verses(m) is None:
             faults.append(f"{art['id']}: key reference {k} is not in the BSB")
     for p in art['paras']:
+        h = to_html(p)
+        if re.search(r'[\[\]*#]|\n', re.sub(r'<[^>]+>', '', h)) or h.startswith('<h3>') and len(h) > 80:
+            faults.append(f"{art['id']}: marks left in the text, or a heading too long: {p[:70]}")
         for m in LINK.finditer(p):
             kind, slug = m.group(2).strip('/').split('/')[-2:]
             if not ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers()):
@@ -131,6 +134,7 @@ def read(path):
     arts = []
     for block in re.split(r'^# ', pathlib.Path(path).read_text(encoding='utf-8'), flags=re.M)[1:]:
         head, body = block.split('\n', 1)
+        body = re.sub(r'^(## .+)\n(?!\n)', r'\1\n\n', body, flags=re.M)      # a heading is a block of its own
         i, term, *cat, keys = [x.strip() for x in head.split('|')]
         arts.append({'id': i, 'term': term, 'cat': cat[0] if cat else 'concepts', 'keys': [k.strip() for k in keys.split(';')],
                      'paras': [p.strip() for p in body.split('\n\n') if p.strip()]})

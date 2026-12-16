@@ -14,7 +14,7 @@ doubles remain that only a reader would catch.
 
 | Area | Good | Thin | A section of a larger article | No article of ours | Only "See X" |
 |---|---|---|---|---|---|
-| **The Bible**: in a Bible dictionary or topical index | 3,045 | 1,483 | 32 | 5,456 | 786 |
+| **The Bible**: in a Bible dictionary or topical index | 3,095 | 1,433 | 32 | 5,456 | 786 |
 | **Church history and teaching**: only in Wace, the Catholic or the Schaff-Herzog encyclopedia | 17 | 41 | 0 | 17,732 | 914 |
 | **World religions and thought**: only in Hastings | 0 | 0 | 0 | 1,386 | 374 |
 | **Jewish history and life**: only in the Jewish Encyclopedia | 0 | 0 | 0 | 9,612 | 2,035 |
@@ -30,11 +30,11 @@ and the planned "one page per subject" can show those.
 
 | Job | Subjects |
 |---|---|
-| **1. Enrich the thin articles.** The 50 largest were done on 2026-12-16 (Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation among them); the owner judges those before the rest | 1,474 |
+| **1. Enrich the thin articles.** Fifty of the largest were done on 2026-12-16 (Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation among them); the owner judges those before the rest | 1,474 |
 | **2. Write the missing Bible subjects.** Sorted by hand, below | Done 2026-12-16: 194 written |
 | **3. Write church history subjects** treated at length (1,000 words) and by two or more works: Arianism, the Crusades, Calvinism, Thomas Aquinas, the Waldenses | 960 |
-| **4. Modern questions** | 88 proposed in [modern-questions.md](modern-questions.md) |
-| **Left, before modern questions** | **about 2,500** |
+| **4. Modern questions** | Done 2026-12-16: 88 answered ([modern-questions.md](modern-questions.md)) |
+| **Left, before modern questions** | **about 2,400** |
 
 ### The 950 missing Bible subjects, sorted
 
