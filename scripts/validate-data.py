@@ -119,6 +119,12 @@ for line in (got.stdout + got.stderr).splitlines():
     print('      ' + line)
 check(got.returncode == 0, 'import-illustrator.py check')
 
+print('\n[lexicons] Thayer and Brown-Driver-Briggs')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-lexicons.py'), 'check'],
+                     capture_output=True, text=True, encoding='utf-8')
+print('      ' + got.stdout.strip().replace('\n', '\n      '))
+check(got.returncode == 0, 'import-lexicons.py check')
+
 print()
 if fails:
     print(f'{len(fails)} FAILURE(S)')

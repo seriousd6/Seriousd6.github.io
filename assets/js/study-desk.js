@@ -43,6 +43,7 @@ import { _resolve,
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
+import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
 import { illustratorButton } from './illustrator.js';
 
@@ -1584,6 +1585,7 @@ function _fillWordDetail(code, lang, host) {
       (gloss ? '<p class="study-word__gloss">' + _esc(gloss) + '</p>' : '') +
       (def ? '<div class="study-word__block"><h4>Definition</h4><p>' + _esc(def) + '</p></div>' : '') +
       (s.deriv ? '<p class="study-word__deriv">' + _esc(s.deriv) + '</p>' : '') +
+      lexSlot(code) +
       '</div>';
 
     html += '<div class="study-word__block"><h4>In this passage' + (here.length ? ' (' + here.length + ')' : '') + '</h4>' +
@@ -1605,6 +1607,7 @@ function _fillWordDetail(code, lang, host) {
       wireRefLinks(host);
     });
     wireRefLinks(host);
+    fillLexicon(host);
   }).catch(function () { host.innerHTML = '<p class="study-empty">Could not load this word.</p>'; });
 }
 

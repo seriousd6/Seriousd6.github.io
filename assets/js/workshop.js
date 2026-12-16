@@ -21,6 +21,7 @@ import {
 } from './ol-data.js';
 import { emitDeskWord } from './desk-frame.js';
 import { autoTagTermsWhenReady } from './terms.js';
+import { lexSlot, fillLexicon } from './lexicon.js';
 
 /* ── URLs ──────────────────────────────────────────────────── */
 const PHASE_URLS = {
@@ -703,6 +704,7 @@ function _renderDossier(code, targetEl, compact) {
     activeCards.forEach(function(s) { html += _sourceCard(s.label, s.gloss, s.def, s.extra); });
     html += '</div></details></div>';
   }
+  html += lexSlot(code);  // full Thayer / BDB entry, filled by fillLexicon below
 
   // ── LXX Bridge (Hebrew only — how Septuagint translators rendered this word)
   // INTENT: Renders after Lexical Sources so the user sees the scholarly dictionary
@@ -802,6 +804,7 @@ function _renderDossier(code, targetEl, compact) {
 
   html += '</div>';
   $el.innerHTML = html;
+  fillLexicon($el);
 
   // INTENT: On narrow screens, slide the dossier up as a bottom sheet when a word is opened.
   //   Only applies to the primary dossier column, not the tab-embedded version (targetEl).
@@ -4600,6 +4603,8 @@ async function _renderWordStudyPanel(code) {
       + 'Full dossier unavailable — word is outside the curated vocabulary set.</p>';
   }
 
+  leftHtml += lexSlot(code);  // full Thayer / BDB entry
+
   // ── Right column: concordance from loaded interlinear book ────────────
   var rightHtml = '<div class="sw-ws-section-head">Usage in Scripture</div>';
   if (_interData && _passageRef) {
@@ -4657,6 +4662,7 @@ async function _renderWordStudyPanel(code) {
 
   bodyEl.innerHTML = '<div class="sw-ws-detail"><div class="sw-ws-detail-left">' + leftHtml + '</div>'
     + '<div class="sw-ws-detail-right">' + rightHtml + '</div></div>';
+  fillLexicon(bodyEl);
 
   // Wire deck toggle
   var deckBtn = bodyEl.querySelector('.sw-add-deck-btn[data-code]');
