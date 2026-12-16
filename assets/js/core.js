@@ -597,6 +597,11 @@ export function parseMultiRef(str, defaultBookId) {
       if (!bid2) continue;
       bk   = metaBooks.find(function (b) { return b.id === bid2; });
       ch   = parseInt(m2[2], 10);
+      if (bk && bk.chapters === 1 && ch > 1) {   // "Jude 3" is a verse, as in parseRef
+        curBookId = bid2; curBookName = bk.name; curCh = 1;
+        results.push({ bookId: bid2, bookName: bk.name, ch: 1, v: ch, endCh: 1, endV: ch, display: bk.name + ' 1:' + ch });
+        continue;
+      }
       disp = (bk ? bk.name : m2[1]) + ' ' + ch;
       curBookId = bid2; curBookName = bk ? bk.name : m2[1]; curCh = ch;
       results.push({ bookId: curBookId, bookName: curBookName, ch: ch, v: 1, endCh: ch, endV: 9999, display: disp, wholeChapter: true });

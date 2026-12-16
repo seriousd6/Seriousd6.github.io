@@ -1295,34 +1295,15 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
 
 /* ── Mobile ──────────────────────────────────────────────── */
 @media (max-width: 640px) {
-  /* ── Lookup bar ──────────────────────────────── */
-  .reader-lookup-bar {
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
-  }
-  /* Input spans full width; Go button fills remaining row */
-  .reader-lookup-input {
-    width: 100%;
-    flex: none;
-    font-size: 1rem;   /* prevents iOS auto-zoom */
-    min-height: 44px;
-  }
-  .reader-lookup-btn {
-    flex: 1;
-    min-height: 44px;
-  }
-  .reader-lookup-status { flex-basis: 100%; }
-
   /* ── Browse bar: two rows ────────────────────── */
   /* Row 1: "Browse:" label + book select + chapter select  */
   /* Row 2: feature toggle buttons (Parallels, Compare, etc.) */
   .reader-browse-bar {
     gap: 0.4rem;
     row-gap: 0.5rem;
-    padding-top: 0.4rem;
+    padding-top: 0.1rem;
     padding-bottom: 0.65rem;
+    border-bottom: 0;
     align-items: center;
   }
 
@@ -1560,9 +1541,35 @@ body.bsw-columns-on .reader-layout--comm-mode .reader-result-group__text {
 }
 
 /* ── Reader mode (no verse numbers, no chapter markers) ────── */
-body.bsw-reader-mode .reader-verse__num       { display: none; }
-body.bsw-reader-mode .reader-chapter-break    { display: none; }
-body.bsw-reader-mode .reader-result-group__title { display: none; }
+body.bsw-reader-mode .reader-verse__num,
+body.bsw-reader-mode .reader-speaker-chip,
+body.bsw-reader-mode .reader-xref-panel,
+body.bsw-reader-mode #reader-compare-btn,
+body.bsw-reader-mode #reader-notes-panel-btn,
+body.bsw-reader-mode .reader-studytools-wrap { display: none; }
+body.bsw-reader-mode .reader-layout { grid-template-columns: minmax(0, 1fr); }
+body.bsw-reader-mode .reader-main { max-width: 46rem; width: 100%; margin: 0 auto; }
+body.bsw-reader-mode .reader-speaker-block { border: 0; padding: 0; margin: 0; background: none; }
+body.bsw-reader-mode .reader-para:not(.reader-para--poetry):not(.reader-para--list) { margin: 0 0 0.9em; padding: 0; border: 0; background: none; font-style: inherit; }
+.reader-plain-bar { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.6rem; }
+.reader-plain-bar button:last-child { margin-left: auto; }
+.reader-plain-bar button,
+.reader-lookup-other {
+  border: 0;
+  background: none;
+  padding: 0.3rem 0;
+  font: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.reader-lookup-other { font-size: inherit; font-weight: 600; }
+.reader-lookup-status:empty { display: none; }
+.reader-tools-btn,
+.reader-ver__id { display: none; }
 
 /* ── Xref footnotes toggle button ────────────────────────── */
 .reader-xref-notes-btn {
@@ -4273,3 +4280,63 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 .reader-original-bar select { min-height: 2rem; font: inherit; color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 6px; padding: 0 .4rem; }
 .reader-original-bar__note:empty { display: none; }
 .reader-original-bar__note { color: var(--color-text); }
+
+/* ── The reader on a phone ────────────────────────────────────────────────────
+   Last in the file on purpose: it changes rules from every part above. The aim is that the first
+   verse stands in the top third of the screen (tools/check-pages.mjs holds it there). */
+@media (max-width: 640px) {
+  .reader-page .container { padding: 0 16px; }
+  .reader-page main { padding-top: 8px; }
+  .reader-controls { margin-bottom: 0.4rem; border-bottom: 1px solid var(--color-border); }
+
+  /* ── One slim bar: passage, Go, version, Tools ─ */
+  .reader-lookup-bar {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0.25rem 0 0.5rem;
+  }
+  .reader-controls .reader-lookup-bar { padding-bottom: 0.5rem; }
+  .reader-lookup-input {
+    flex: 1 1 0;
+    min-width: 0;
+    font-size: 1rem;   /* prevents iOS auto-zoom */
+    min-height: 44px;
+    padding-left: 0.6rem;
+    padding-right: 0.3rem;
+  }
+  .reader-lookup-btn { min-height: 44px; padding: 0 0.7rem; }
+  .reader-lookup-status { flex-basis: 100%; }
+  .reader-tools-btn,
+  .reader-ver__id {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.65rem;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    background: var(--color-surface);
+    font-family: var(--font-ui);
+    font-size: 0.88rem;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+  .reader-tools-btn[aria-expanded="true"] { background: var(--color-surface-alt); border-color: var(--color-primary); }
+  /* The list lies unseen over its short name, so the bar shows "BSB" and not "BSB — Ber". */
+  .reader-ver { position: relative; }
+  .reader-ver .reader-browse-select { position: absolute; inset: 0; width: 100%; opacity: 0; }
+  .reader-ver:focus-within .reader-ver__id { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+  .reader-controls:not(.reader-controls--open) .reader-browse-bar { display: none; }
+
+  /* ── The study chips keep to one line ────────── */
+  .reader-rail { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 0.5rem; }
+  .reader-rail__chip { flex-shrink: 0; min-height: 32px; }
+  .reader-result-group { padding-top: 0.5rem; }
+  /* Previous, the chapter and Next share one line. */
+  .reader-chapter-nav--top { margin-bottom: -2.75rem; min-height: 2.75rem; align-items: center; }
+  .reader-chapter-nav--top .reader-nav-btn { min-width: 44px; min-height: 44px; }
+  .reader-chapter-nav--top .reader-nav-btn__label { display: none; }
+  .reader-chapter-nav--top + .reader-result-group__title { text-align: center; padding: 0 3.2rem; min-height: 2.75rem; line-height: 2.7rem; margin-bottom: 0.3rem; }
+
+  /* ── Notes open below the text ───────────────── */
+  .reader-layout--notes-open .reader-xref-panel { display: block; }
+}

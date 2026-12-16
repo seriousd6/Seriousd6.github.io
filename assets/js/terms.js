@@ -291,7 +291,7 @@ export function autoTagTerms(root) {
       if (!p) return NodeFilter.FILTER_REJECT;
       var tag = p.tagName.toLowerCase();
       if (skipTags.has(tag)) return NodeFilter.FILTER_REJECT;
-      if (p.closest('a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer')) {
+      if (p.closest('a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer, .bsw-reader-mode #reader-results')) {   // last one: "Just read"
         return NodeFilter.FILTER_REJECT;
       }
       if (!node.textContent.trim()) return NodeFilter.FILTER_REJECT;

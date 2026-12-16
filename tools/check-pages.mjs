@@ -9,7 +9,7 @@
  * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
  *
  * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
- *   empty list of complaints. Both run inside the page. Keep them about what a reader would notice.
+ *   empty list of complaints. `phone: true` opens the page at phone size. Both run inside the page. Keep them about what a reader would notice.
  * VERIFY: block data/maps/base/base.json (rename it) and the map checks fail by name.
  */
 import { spawn } from 'node:child_process';
@@ -129,6 +129,28 @@ const CHECKS = [
   { name: 'Biblepedia, a subject inside a larger article', url: '/biblepedia/?a=pentecost', ready: `!!document.querySelector('#bp-article-body details[open]')`,
     test: `/Pentecost/.test(document.querySelector('#bp-article-body details[open]').textContent) ? [] : ['the Pentecost section did not open']` },
   { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (${MAP_READY})`, test: MAP_TEST },
+  { name: 'Reader on a phone', phone: true, url: '/read/?ref=1+Thessalonians+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail')`,
+    test: `(() => { const bad = [], top = document.querySelector('.reader-verse').getBoundingClientRect().top;
+      if (top > innerHeight / 3) bad.push('the first verse is below the top third of the screen: ' + Math.round(top) + ' of ' + innerHeight);
+      if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the phone: ' + document.documentElement.scrollWidth);
+      const bar = document.getElementById('reader-browse-bar'); document.getElementById('reader-tools-btn').click();
+      if (!bar.offsetHeight) bad.push('Tools does not open the rest of the controls');
+      document.getElementById('reader-notes-panel-btn').click();
+      if (!document.getElementById('reader-xref-panel').offsetHeight) bad.push('Notes does not open');
+      localStorage.removeItem('bsw_reader_notes_panel'); return bad; })()` },
+  { name: 'Reader, two versions beside notes', url: '/read/?ref=Jon+3', ready: `(() => { const b = document.getElementById('reader-compare-btn'); if (!document.querySelector('.reader-verse') || !b) return false;
+      if (!window.__on) { window.__on = 1; b.click(); document.getElementById('reader-notes-panel-btn').click(); } return !!document.querySelector('.reader-compare-cell'); })()`,
+    test: `(() => { const bad = [];
+      if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the window');
+      if (document.querySelector('.reader-lookup-other')?.textContent !== 'John 3') bad.push('"Jon 3" does not offer John 3');
+      document.getElementById('reader-compare-btn').click(); localStorage.removeItem('bsw_reader_notes_panel'); return bad; })()` },
+  { name: 'Reader, Just read', url: '/read/?ref=John+3', ready: `(() => { const b = document.getElementById('reader-mode-btn'); if (!b || !document.querySelector('.reader-verse')) return false;
+      if (!window.__on) { window.__on = 1; b.click(); } return !!document.querySelector('.reader-plain-bar'); })()`,
+    test: `(async () => { const bad = [], n = () => document.querySelectorAll('#reader-results :is(.term-link, .map-place, .reader-echo-marker, .reader-rail, .reader-xref-note)').length;
+      await new Promise(r => setTimeout(r, 3000)); if (n()) bad.push(n() + ' study marks are left in the plain text');
+      document.querySelector('.reader-plain-bar button').click(); await new Promise(r => setTimeout(r, 3000));
+      if (document.querySelectorAll('.reader-chapter-break').length !== 20) bad.push('the whole book of John does not open');
+      localStorage.removeItem('bsw_reader_mode'); return bad; })()` },
 ];
 
 /* ── Browser ───────────────────────────────────────────────── */
@@ -219,6 +241,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   await send('Page.navigate', { url: 'about:blank' });
   await sleep(300);
   errors = []; outside = []; missing = [];
+  await send(c.phone ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : {});
   await send('Page.navigate', { url: SITE + c.url });
   let ok = false;
   for (let i = 0; i < 80 && !ok; i++) { await sleep(250);
@@ -237,6 +260,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   failed += bad.length ? 1 : 0;
   break;
 }
+await send('Emulation.clearDeviceMetricsOverride');
 {
   const found = await measureSearch(), good = found >= SEARCH_LEAST;
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);

@@ -463,6 +463,8 @@ function _initStrongsMode(code, input, doLookup, resultsEl) {
 }
 
 // ── initReaderLookup ──────────────────────────────────────────────────────
+var _OTHER_BOOK = { jon: 'john', jud: 'judges', ph: 'philippians' };
+
 export function initReaderLookup() {
   var input    = document.getElementById('reader-lookup-input');
   var btn      = document.getElementById('reader-lookup-btn');
@@ -470,6 +472,21 @@ export function initReaderLookup() {
   if (!input) return;
 
   function setStatus(msg) { if (statusEl) statusEl.textContent = msg; }
+
+  // A short name that fits two books opens the one books.json gives it, and offers the other.
+  function offerOtherBook(q, ref) {
+    var m  = q.match(/^\s*([A-Za-z]+)\.?\s+(\d+)/);
+    var id = m && _OTHER_BOOK[m[1].toLowerCase()];
+    var bk = id && metaBooks && metaBooks.find(function (b) { return b.id === id; });
+    if (!bk || !statusEl || +m[2] > bk.chapters) return;
+    var other = q.trim().replace(/^[A-Za-z]+\.?/, bk.name), link = document.createElement('button');
+    link.type = 'button';
+    link.className = 'reader-lookup-other';
+    link.textContent = other;
+    link.addEventListener('click', function () { input.value = other; doLookup(); });
+    statusEl.textContent = 'This is ' + ref.bookName + '. Did you mean ';
+    statusEl.append(link, '?');
+  }
 
   // INTENT: Single entry point for all in-page navigation. Parses the input,
   //   fetches verses, updates history.replaceState, writes bsw_history, and
@@ -523,6 +540,9 @@ export function initReaderLookup() {
       return;
     }
     setStatus('');
+    if (!_strongsModeCode && refs.length === 1) offerOtherBook(q, refs[0]);
+    var plain = isPlainMode();
+    document.body.classList.toggle('bsw-reader-mode', plain);
 
     // URL is already ?strongs=CODE during Strongs mode; skip the ref update
     if (!_strongsModeCode) {
@@ -576,6 +596,7 @@ export function initReaderLookup() {
         textEl.className = 'reader-result-group__text';
         markVersionLang(textEl, ver, g.ref.bookId);
         if (ver === ORIGINAL) groupEl.appendChild(_buildOriginalBar(g));
+        if (plain && g.ref.bookId && idx === 0) groupEl.insertBefore(_buildPlainBar(g.ref), groupEl.firstChild);
         var _prevCh = null;
         g.verses.forEach(function (vObj) {
           // Insert a chapter-break divider whenever the chapter number advances.
@@ -672,6 +693,7 @@ export function initReaderLookup() {
         wireVerseNumberPopup(resultsEl);
         wireVerseTextHighlight(resultsEl);
 
+        if (!plain) {
         if (isCompareEnabled()) injectComparePanel(window._readerGroups, getCompareVersion(), resultsEl);
         if (isParallelsEnabled()) injectParallelPanels(window._readerGroups, resultsEl);
         if (getInterlinearEnabled()) injectAllInterlinearRows(resultsEl);
@@ -683,16 +705,17 @@ export function initReaderLookup() {
           injectReaderFootnotes(resultsEl);
           markEchoVerses();
         }, { timeout: 2500 });
+        }
 
         if (_strongsBanner && resultsEl) resultsEl.prepend(_strongsBanner);
 
         if (!_strongsModeCode) _historyPush(q, ver);
         if (!_strongsModeCode) _recordReadingDay();
 
-        resultsEl.querySelectorAll('.reader-result-group__text').forEach(autoTagTermsWhenReady);
+        if (!plain) resultsEl.querySelectorAll('.reader-result-group__text').forEach(autoTagTermsWhenReady);
 
         // Last: Commentary / Cross Refs grids consume the text elements above.
-        if (!_strippedMode) _applyInlineGridModes();
+        if (!_strippedMode && !plain) _applyInlineGridModes();
 
         // ?study=1 deep link: now that the passage is on the page, open the full study view.
         // Cleared first (and undefined means "not pending") so chapter nav doesn't re-fire it.
@@ -703,7 +726,7 @@ export function initReaderLookup() {
         }
       }
 
-      if (isParaViewEnabled()) {
+      if (isParaViewEnabled() || plain) {
         applyParagraphFormatting(resultsEl, window._readerGroups).then(_finalizeLookup).catch(_finalizeLookup);
       } else {
         _finalizeLookup();
@@ -746,6 +769,7 @@ export function initReaderLookup() {
     // NOTE: these toggles persist (sticky) like any manual toggle — subsequent chapters stay
     // in study mode until the user turns them off.
     if (params.get('study') === '1') {
+      setPlainMode(false);
       setInterlinearEnabled(true);
       setParallelsEnabled(true);
       try { localStorage.setItem('bsw_reader_comm_mode', '1'); } catch (e) {}
@@ -817,12 +841,14 @@ function _buildNavButtons(parsedRef, pos) {
 
   var prevBtn = document.createElement('button');
   prevBtn.className  = 'reader-nav-btn reader-nav-btn--prev';
-  prevBtn.textContent = '← Previous';
+  prevBtn.innerHTML = '← <span class="reader-nav-btn__label">Previous</span>';
+  prevBtn.setAttribute('aria-label', 'Previous chapter');
   prevBtn.addEventListener('click', function () { _navigateChapter(parsedRef, -1); });
 
   var nextBtn = document.createElement('button');
   nextBtn.className  = 'reader-nav-btn reader-nav-btn--next';
-  nextBtn.textContent = 'Next →';
+  nextBtn.innerHTML = '<span class="reader-nav-btn__label">Next</span> →';
+  nextBtn.setAttribute('aria-label', 'Next chapter');
   nextBtn.addEventListener('click', function () { _navigateChapter(parsedRef, 1); });
 
   nav.appendChild(prevBtn);
@@ -899,9 +925,20 @@ export function initReaderBrowse() {
   var verSel  = document.getElementById('reader-ver-select');
   if (!bookSel || !chSel || !metaBooks) return;
 
+  // On a phone everything but the passage and the version waits behind "Tools".
+  var toolsBtn = document.getElementById('reader-tools-btn');
+  function openTools(on) {
+    if (!toolsBtn) return;
+    toolsBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    toolsBtn.closest('.reader-controls').classList.toggle('reader-controls--open', on);
+  }
+  if (toolsBtn) toolsBtn.addEventListener('click', function () { openTools(toolsBtn.getAttribute('aria-expanded') !== 'true'); });
+
   // ── Translation picker ─────────────────────────────────────────────────────
   if (verSel && metaVersions) {
     var curVer = getVersion();
+    var verId  = document.getElementById('reader-ver-id');   // the short name a phone shows
+    if (verId) verId.textContent = curVer;
     var tierLabels = { 1: 'Common', 2: 'Literal', 3: 'Other', 4: 'Original languages' };
     var groups = {};
     metaVersions.forEach(function (v) {
@@ -932,6 +969,7 @@ export function initReaderBrowse() {
     // Keep in sync if version changes from the global sidebar picker
     onVersionChange(function (newId) {
       if (verSel.value !== newId) verSel.value = newId;
+      if (verId) verId.textContent = newId;
     });
   }
 
@@ -980,6 +1018,7 @@ export function initReaderBrowse() {
     if (!bk) return;
     var ref = bk.name + ' ' + chSel.value;
     if (lookupInput) lookupInput.value = ref;
+    openTools(false);
     if (window._readerLookupFn) window._readerLookupFn();
   });
 }
@@ -1264,7 +1303,7 @@ export function initNotesPanelToggle() {
   var browseBar = document.querySelector('.reader-browse-bar');
   if (!browseBar || document.getElementById('reader-notes-panel-btn')) return;
 
-  var on = localStorage.getItem(_NOTES_PANEL_KEY) !== '0'; // default open
+  var on = localStorage.getItem(_NOTES_PANEL_KEY) === '1'; // closed until the reader opens it
   var layout = document.querySelector('.reader-layout');
   if (layout) layout.classList.toggle('reader-layout--notes-open', on);
 
@@ -1283,6 +1322,9 @@ export function initNotesPanelToggle() {
     try { localStorage.setItem(_NOTES_PANEL_KEY, on ? '1' : '0'); } catch (e) {}
     if (layout) layout.classList.toggle('reader-layout--notes-open', on);
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    // On a phone the panel sits below the text, so go to it.
+    var panel = document.getElementById('reader-xref-panel');
+    if (on && panel && panel.offsetTop > window.innerHeight) panel.scrollIntoView({ block: 'start' });
   });
 }
 
@@ -1334,6 +1376,8 @@ function _loadReaderBookmarks(container) {
 
 function _loadReaderNotes(parsed, container) {
   var notes = getNotesForChapter(parsed.bookId, parsed.ch);
+  var notesBtn = document.getElementById('reader-notes-panel-btn');
+  if (notesBtn) notesBtn.textContent = notes.length ? 'Notes (' + notes.length + ')' : 'Notes';
   var bk    = metaBooks && metaBooks.find(function (b) { return b.id === parsed.bookId; });
   var chLabel = (bk ? bk.name : parsed.bookId) + ' ' + parsed.ch;
 
@@ -2631,26 +2675,49 @@ export function initReaderModeToggle() {
   btn.id        = 'reader-mode-btn';
   btn.className = 'reader-mode-btn' + (on ? ' reader-mode-btn--on' : '');
   btn.type      = 'button';
-  btn.textContent = 'Reader';
+  btn.textContent = 'Just read';
   btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-  btn.title = 'Toggle reader mode (hides verse numbers and chapter markers)';
-  if (on) document.body.classList.add('bsw-reader-mode');
-
-  var viewPopoverR = document.getElementById('reader-view-popover');
-  if (viewPopoverR) {
-    viewPopoverR.appendChild(btn);
-  } else {
-    var hint = browseBar.querySelector('.reader-browse-hint');
-    browseBar.insertBefore(btn, hint || null);
-  }
+  btn.title = 'The text alone, without verse numbers, links or study tools';
+  browseBar.insertBefore(btn, browseBar.querySelector('.reader-view-wrap') || browseBar.querySelector('.reader-browse-hint'));
 
   btn.addEventListener('click', function () {
-    on = !on;
-    try { localStorage.setItem(_READER_MODE_KEY, on ? '1' : '0'); } catch (e) {}
-    btn.classList.toggle('reader-mode-btn--on', on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    document.body.classList.toggle('bsw-reader-mode', on);
+    setPlainMode(localStorage.getItem(_READER_MODE_KEY) !== '1');
+    if (window._readerLookupFn) window._readerLookupFn();
   });
+}
+
+// "Just read": the passage is rendered again without the study layers, so nothing has to be taken
+// back out of the text. A list of verses for one word (Strong's mode) always keeps its tools.
+export function isPlainMode() { return !_strongsModeCode && localStorage.getItem(_READER_MODE_KEY) === '1'; }
+
+export function setPlainMode(on) {
+  try { localStorage.setItem(_READER_MODE_KEY, on ? '1' : '0'); } catch (e) {}
+  var btn = document.getElementById('reader-mode-btn');
+  if (!btn) return;
+  btn.classList.toggle('reader-mode-btn--on', on);
+  btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+
+// The line above a passage in "Just read": one chapter or the whole book, and the way back.
+function _buildPlainBar(ref) {
+  var bar = document.createElement('div');
+  bar.className = 'reader-plain-bar';
+  var bk = metaBooks.find(function (b) { return b.id === ref.bookId; });
+  function add(label, fn) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    b.addEventListener('click', fn);
+    bar.appendChild(b);
+  }
+  function go(q) {
+    document.getElementById('reader-lookup-input').value = q;
+    window.scrollTo(0, 0);
+    window._readerLookupFn();
+  }
+  if (ref.wholeBook) add('One chapter at a time', function () { go(bk.name + ' 1'); });
+  else if (bk && bk.chapters > 1) add('Whole book', function () { go(bk.name); });
+  add('Back to study view', function () { setPlainMode(false); window._readerLookupFn(); });
+  return bar;
 }
 
 // ── Paragraph View — RD-PARA ─────────────────────────────────────────────
