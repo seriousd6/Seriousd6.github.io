@@ -30,7 +30,7 @@ and the planned "one page per subject" can show those.
 
 | Job | Subjects |
 |---|---|
-| **1. Enrich the thin articles.** About half of them are on large subjects: Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation | 1,524, of which 93 are new and only short |
+| **1. Enrich the thin articles.** The 50 largest were done on 2026-12-16 (Jerusalem, Prayer, Faith, David, Paul, Sin, Salvation among them); the owner judges those before the rest | 1,474 |
 | **2. Write the missing Bible subjects.** Sorted by hand, below | Done 2026-12-16: 194 written |
 | **3. Write church history subjects** treated at length (1,000 words) and by two or more works: Arianism, the Crusades, Calvinism, Thomas Aquinas, the Waldenses | 960 |
 | **4. Modern questions** | 88 proposed in [modern-questions.md](modern-questions.md) |

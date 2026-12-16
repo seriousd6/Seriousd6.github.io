@@ -32,8 +32,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   old addresses forward (`scripts/apply-biblepedia-merges.py`).
 - [x] **Missing Bible subjects** (2026-12-16): the 950 sorted by hand; 194 articles written, 185 titles forward to the article that covers them.
   To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
-- [ ] **Thin Bible articles**: 1,524 are short for their subject, Jerusalem, Prayer and Faith among them. Started 2026-12-16 with the 50 most
-  important; the owner judges those before the rest.
+- [x] **Thin Bible articles, the first 50** (2026-12-16): Jerusalem, Prayer, Faith, Sin, Salvation, David, Paul and 43 more written afresh at about 770 words
+  each, with BSB quotations in place of uncredited ESV wording.
+- [ ] **Thin Bible articles, the rest**: 1,474 are still short for their subject. **Waits for the owner to judge the first 50.** To go on, write a batch in
+  `docs/plans/biblepedia-articles/` and run `scripts/add-biblepedia-articles.py BATCH.txt --enrich --write`.
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).

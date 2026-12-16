@@ -1,7 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-16** (Answers: 88 modern questions, from abortion to women as pastors, each with a short answer, the passages, the historic
+> Last updated: **2026-12-16** (Biblepedia: 50 of the largest subjects that had short articles, from Abraham to the Tabernacle, written afresh in plain
+> English with headings, BSB quotations and the history; `docs/plans/biblepedia-articles/enrich-*.txt`, checked and applied by
+> `scripts/add-biblepedia-articles.py --enrich`).
+> Earlier the same day (Answers: 88 modern questions, from abortion to women as pastors, each with a short answer, the passages, the historic
 > teaching and its sources, and help first where a reader may be in danger. Search leads with them, and Biblepedia articles list the "Questions people
 > ask"; `docs/plans/answers/`, `scripts/add-answers.py`).
 > Earlier the same day (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
