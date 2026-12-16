@@ -208,7 +208,9 @@ async function measureSearch() {
 if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); process.exit(0); }
 
 let failed = 0;
-for (const c of CHECKS) {
+// The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more
+// and the line says so. A real fault fails both times.
+for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   await send('Page.navigate', { url: 'about:blank' });
   await sleep(300);
   errors = []; outside = []; missing = [];
@@ -224,9 +226,11 @@ for (const c of CHECKS) {
   if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
   if (outside.length) bad.push('asks another server: ' + [...new Set(outside)].join(', '));
   if (missing.length) bad.push('missing files: ' + [...new Set(missing)].slice(0, 5).join(', '));
-  console.log((bad.length ? 'FAIL  ' : 'ok    ') + c.name);
+  if (bad.length && attempt === 1) { console.log('again ' + c.name + ': ' + bad.join(' | ').slice(0, 200)); continue; }
+  console.log((bad.length ? 'FAIL  ' : 'ok    ') + c.name + (attempt === 2 ? ' (second try)' : ''));
   bad.forEach((b) => console.log('        ' + b));
   failed += bad.length ? 1 : 0;
+  break;
 }
 {
   const found = await measureSearch(), good = found >= SEARCH_LEAST;
