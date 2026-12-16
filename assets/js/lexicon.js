@@ -13,6 +13,13 @@ var BOOKS = ('Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 
   'Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi').split(',');
 var _shards = Object.create(null);
 
+// Shown above every Thayer entry. Quotes checked against the entries for G2316 and G4151.
+var CAUTION = '<p class="lex__caution"><b>Use with care on doctrine.</b> Thayer revised a German lexicon by C. L. W. Grimm, and some ' +
+  'entries carry more theology than word meaning. Under “God” (G2316) it calls Christ’s deity “still in dispute among ' +
+  'theologians”; under “spirit” (G4151) it says the Holy Spirit is “rhetorically represented as a Person.” Compare ' +
+  '<a class="ref" data-ref="John 1:1">John 1:1</a>, <a class="ref" data-ref="John 20:28">John 20:28</a> and ' +
+  '<a class="ref" data-ref="Acts 5:3-4">Acts 5:3–4</a>.</p>';
+
 var ABOUT = {
   bdb: 'Verse labels follow the Hebrew numbering; the links open the matching English verse. […] marks a word in ' +
     'Arabic, Syriac or another script that this text leaves out. Text: <a href="https://github.com/unfoldingWord/' +
@@ -56,6 +63,7 @@ export function fillLexicon(root) {
       if (!slot.isConnected || slot.firstChild || !res.entries.length) return;
       slot.innerHTML = '<details class="lex"><summary>' +
         (res.name === 'bdb' ? 'Brown-Driver-Briggs (1906)' : 'Thayer (1889)') + ' <span>full entry</span></summary>' +
+        (res.name === 'thayer' ? CAUTION : '') +
         res.entries.map(function (e) {
           return '<div class="lex__entry">' +
             (res.name === 'thayer' && e.h.indexOf('<div>' + escHtml(e.l.split(',')[0])) !== 0 ? '<p class="lex__head" lang="grc">' + escHtml(e.l) + '</p>'
