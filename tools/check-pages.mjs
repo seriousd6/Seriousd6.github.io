@@ -86,6 +86,14 @@ const CHECKS = [
       for (let i = 0; i < 20 && !document.querySelector('.bsw-wordtap__parse'); i++) await new Promise(r => setTimeout(r, 200));
       if (!/H7225/.test(document.querySelector('.bsw-wordtap')?.innerText || '')) bad.push('tapping the first word does not explain it');
       localStorage.removeItem('bsw_version'); return bad; })()` },
+  { name: 'Greek lessons, 1 John 1', url: '/learn/greek/#read-1john-1', ready: `document.querySelectorAll('.ll-verses li').length === 10`,
+    test: `(() => { const bad = []; if (document.querySelectorAll('.ll-verses .ll-w').length !== 207) bad.push('1 John 1 does not have 207 words');
+      if (document.querySelectorAll('.ll-verses .ll-w.is-new').length < 6) bad.push('the words not taught are not marked'); return bad; })()` },
+  { name: 'Greek lessons, the dog and the bread', url: '/learn/greek/#dog-and-bread', ready: `document.querySelectorAll('.ll-story .ll-pic').length === 7`,
+    test: `(async () => { const bad = [], miss = document.querySelector('[data-missing]'); if (miss) bad.push('a picture has a thing it cannot draw: ' + miss.dataset.missing);
+      for (let i = 0; i < 20 && !document.querySelector('.ll-tip__form'); i++) { document.querySelector('.ll-w.is-on')?.click(); document.querySelectorAll('.ll-story .ll-w')[1].click(); await new Promise(r => setTimeout(r, 200)); }
+      if (!/dog[^]*nominative masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping κύων does not explain it');
+      if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
       if (v?.nextElementSibling?.querySelectorAll('.ri-tile').length > 4) return true;
       if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,

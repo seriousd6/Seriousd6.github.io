@@ -41,6 +41,7 @@ export var STORE_KEYS = {
   ws_decisions:  'bsw_ws_decisions',  // translation workshop decisions
   ws_fc_deck:    'bsw_ws_fc_deck',    // workshop flashcard deck { greek:[…], hebrew:[…] }
   ws_fc_progress:'bsw_ws_fc_progress',// workshop flashcard SRS progress { code:{…} }
+  lessons:       'bsw_lessons',       // language lessons: finished lessons and word review (entries/learn.js)
 };
 
 // DATA-16: per-item content stored under one key *per item* can't be enumerated by a fixed
@@ -136,6 +137,7 @@ export function exportAll() {
     ws_decisions:   _get(STORE_KEYS.ws_decisions,   {}),
     ws_fc_deck:     _get(STORE_KEYS.ws_fc_deck,     {}),
     ws_fc_progress: _get(STORE_KEYS.ws_fc_progress, {}),
+    lessons:        _get(STORE_KEYS.lessons,        {}),
     prefixed: _exportPrefixed(),
     prefs: {
       version:      localStorage.getItem(STORE_KEYS.ver)         || null,
@@ -215,6 +217,7 @@ export function importAll(data, opts) {
     if (data.ws_decisions   !== undefined) _set(STORE_KEYS.ws_decisions,   data.ws_decisions);
     if (data.ws_fc_deck     !== undefined) _set(STORE_KEYS.ws_fc_deck,     data.ws_fc_deck);
     if (data.ws_fc_progress !== undefined) _set(STORE_KEYS.ws_fc_progress, data.ws_fc_progress);
+    if (data.lessons !== undefined) _set(STORE_KEYS.lessons, data.lessons);
   } else {
     // plans — object merge
     if (data.plans && typeof data.plans === 'object') {
@@ -301,7 +304,7 @@ export function importAll(data, opts) {
       _set(STORE_KEYS.streak, streak);
     }
     // DATA-16 — new content stores: shape-aware merge (object/array union, incoming wins)
-    ['lib_complete', 'sg_progress', 'ws_decisions', 'ws_fc_deck', 'ws_fc_progress'].forEach(function (k) {
+    ['lib_complete', 'sg_progress', 'ws_decisions', 'ws_fc_deck', 'ws_fc_progress', 'lessons'].forEach(function (k) {
       if (data[k] === undefined || data[k] === null) return;
       _set(STORE_KEYS[k], _mergeValue(_get(STORE_KEYS[k], Array.isArray(data[k]) ? [] : {}), data[k]));
     });

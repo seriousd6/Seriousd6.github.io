@@ -1,0 +1,139 @@
+/* learn.css — the language lessons (/learn/greek/). Loaded on that page only; names start with ll-. */
+.ll { padding-top: 1.2rem; padding-bottom: 9rem; }
+.ll [lang="grc"] { font-family: var(--font-body); font-kerning: none; word-spacing: .12em; }
+.ll h1 { margin: .2rem 0 .3rem; }
+.ll section { margin-top: 2.4rem; }
+.ll h3 { font-size: 1.05rem; margin: 1.4rem 0 .6rem; }
+.ll-lead { font-size: 1.08rem; max-width: 62ch; margin: 0 0 1rem; }
+.ll-small { font-size: .88rem; color: var(--color-muted); max-width: 70ch; }
+.ll-quiet { color: var(--color-muted); font-family: var(--font-ui); font-size: .92rem; }
+.ll-back, .ll-n { font-family: var(--font-ui); font-size: .9rem; margin: 0 0 .6rem; }
+.ll-n { color: var(--color-muted); margin: 1rem 0 0; }
+.ll-back a, .ll-link { display: inline-flex; align-items: center; min-height: 2.5rem; }
+.ll-link { font-family: var(--font-ui); font-size: .92rem; }
+.ll-say { font-family: var(--font-ui); font-size: .88rem; color: var(--color-muted); letter-spacing: .01em; }
+
+.ll-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .4rem 1.2rem; border-radius: 8px; border: 1px solid var(--color-primary);
+  background: var(--color-primary); color: var(--color-on-primary); font: 600 .98rem var(--font-ui); text-decoration: none; cursor: pointer; }
+.ll-btn--2 { background: transparent; color: var(--color-primary); }
+.ll-btn:hover { filter: brightness(1.07); }
+.ll :focus-visible, .ll-tip :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+
+/* home */
+.ll-now { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; margin: 1.2rem 0 1.6rem; }
+.ll-list { list-style: none; margin: 0 0 2rem; padding: 0; border-top: 1px solid var(--color-border); }
+.ll-list li { border-bottom: 1px solid var(--color-border); }
+.ll-list a { display: grid; grid-template-columns: 2.4rem 1fr; gap: .6rem; align-items: center; padding: .75rem .4rem; text-decoration: none; color: var(--color-text); }
+.ll-list a:hover { background: var(--color-surface-subtle); }
+.ll-list__n { font: 600 1.1rem var(--font-ui); color: var(--color-muted); text-align: center; }
+.is-done .ll-list__n { color: var(--color-primary); }
+.ll-list__sub { display: block; color: var(--color-muted); font-size: .94rem; }
+.ll-fin { font-family: var(--font-ui); font-weight: 600; color: var(--color-primary); margin: 0; }
+
+/* the parts of the course */
+.ll-part { border-top: 1px solid var(--color-border); }
+.ll-part:last-of-type { border-bottom: 1px solid var(--color-border); margin-bottom: 2rem; }
+.ll-part summary { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; align-items: baseline; padding: .9rem .4rem; cursor: pointer; list-style: none; }
+.ll-part summary::-webkit-details-marker { display: none; }
+.ll-part summary:hover { background: var(--color-surface-subtle); }
+.ll-part h2 { margin: 0; padding: 0; border: 0; font-size: 1.3rem; }
+.ll-part h2::before { content: "▸"; display: inline-block; width: 1.3rem; font-size: .9em; color: var(--color-muted); }
+.ll-part[open] h2::before { content: "▾"; }
+.ll-part__n { font: 500 .88rem var(--font-ui); color: var(--color-muted); }
+.ll-part__sub { grid-column: 1 / -1; padding-left: 1.3rem; color: var(--color-muted); font-size: .96rem; }
+.ll-part .ll-list { margin: 0 0 1rem; }
+.ll-part .ll-list li:last-child { border-bottom: 0; }
+
+/* every table, and the chapters to read */
+.ll .ll-one { margin-top: 1.6rem; }
+.ll-one .ll-scroll { margin: 0 0 .2rem; }
+.ll-verses { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: 1.1rem; max-width: 44rem; }
+.ll-v { font: 600 .8rem var(--font-ui); color: var(--color-muted); vertical-align: .35em; }
+.ll-w.is-new { border-bottom: 2px solid var(--color-accent); }
+
+/* letters */
+.ll-letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.2rem, 1fr)); gap: .6rem; }
+.ll-letter { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; padding: .6rem .8rem; display: grid; gap: .1rem; }
+.ll-letter__g { font-size: 1.9rem; line-height: 1.35; }
+.ll-letter__s { font: 600 1.05rem var(--font-ui); color: var(--color-primary); }
+.ll-letter__n { font-size: .86rem; color: var(--color-muted); }
+.ll-read { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .4rem; }
+.ll-read li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; }
+.ll-read button { font-size: 1.55rem; line-height: 1.5; min-height: 2.75rem; min-width: 9.5rem; text-align: left; padding: .1rem .8rem; background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); border-radius: 8px; cursor: pointer; }
+
+/* words */
+.ll-words { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0 2rem; }
+.ll-words li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 .8rem; padding: .45rem 0; border-bottom: 1px solid var(--color-border); }
+.ll-words__g { font-size: 1.35rem; line-height: 1.5; }
+.ll-words__en { grid-column: 1 / -1; }
+
+/* the idea and its table */
+.ll section > p { max-width: 66ch; }
+.ll section > p [lang="grc"] { font-size: 1.1em; margin-inline: .06em; }
+.ll-scroll { overflow-x: auto; margin: 1.2rem 0; }
+.ll-table { border-collapse: collapse; font-size: 1.1rem; }
+.ll-table caption { text-align: left; font: 600 .92rem var(--font-ui); color: var(--color-muted); padding-bottom: .4rem; }
+.ll-table th { font: 500 .88rem var(--font-ui); color: var(--color-muted); text-align: left; }
+.ll-table th, .ll-table td { padding: .5rem .9rem .5rem 0; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+.ll-table td[data-c] { min-width: 6.5rem; height: 2.9rem; padding-left: .5rem; border: 1px solid var(--color-border); }
+.ll-table td.is-now { box-shadow: inset 0 0 0 2px var(--color-accent); background: var(--color-surface-subtle); }
+
+/* the story */
+.ll-story-en { color: var(--color-muted); }
+.ll-story { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: 2rem; }
+.ll-story li { max-width: 34rem; }
+.ll-pic { display: block; width: 100%; height: auto; border-radius: 10px; }
+[data-theme="dark"] .ll-pic { filter: brightness(.86); }
+.ll-line { font-size: 1.5rem; line-height: 1.75; margin: .6rem 0 .1rem; max-width: none; }
+.ll-w { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px dotted var(--color-border); padding: 0 .04em; margin: 0; cursor: pointer; border-radius: 3px; }
+.ll-w:hover { background: var(--color-surface-alt); }
+.ll-w.is-on { background: var(--color-surface-alt); border-bottom-color: var(--color-primary); }
+.ll-en-btn { min-height: 2.5rem; padding: 0; border: 0; background: none; font: 500 .9rem var(--font-ui); color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ll-en { margin: 0; }
+
+/* practice */
+.ll-q, .ll-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: 1rem 1.2rem 1.2rem; max-width: 40rem; }
+.ll-q__n { font: 500 .86rem var(--font-ui); color: var(--color-muted); margin: 0 0 .3rem; }
+.ll-q__ask { font-family: var(--font-ui); margin: 0; }
+.ll-q__en { color: var(--color-text); font-family: var(--font-body); }
+.ll-q__big { font-size: 2.3rem; line-height: 1.5; margin: .2rem 0 .6rem; }
+.ll-q__opts { display: flex; flex-wrap: wrap; gap: .6rem; margin: .9rem 0 .2rem; }
+.ll-q__opts button { min-height: 2.9rem; min-width: 4.2rem; padding: .3rem 1rem; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg); color: var(--color-text); font: 1rem var(--font-body); cursor: pointer; text-align: left; }
+.ll-q__opts button[lang] { font-size: 1.25rem; }
+.ll-q__opts button:not(:disabled):hover { border-color: var(--color-primary); }
+.ll-q__opts button:disabled { cursor: default; opacity: .6; }
+.ll-q__opts .is-yes, .ll-q__opts .is-yes:disabled { opacity: 1; border: 2px solid var(--color-primary); font-weight: 600; }
+.ll-q__opts .is-no { text-decoration: line-through; text-decoration-color: var(--color-ember); border-color: var(--color-ember); }
+.ll-q__say { min-height: 2rem; }
+.ll-q__say p { margin: .6rem 0; }
+.ll-q__sum { font-size: 1.1rem; }
+.ll-gap { display: inline-block; min-width: 3.5em; border-bottom: 2px solid var(--color-accent); text-align: center; }
+.ll-gap.is-full { min-width: 0; color: var(--color-primary); }
+.ll-card { text-align: center; padding: 1.6rem 1.2rem; }
+.ll-card__en { font-size: 1.3rem; margin: .3rem 0 1.1rem; }
+.ll-card__btns { display: flex; justify-content: center; gap: .8rem; }
+
+/* from the Bible, and the end */
+.ll-bible blockquote { margin: 1rem 0; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--color-accent); }
+.ll-bible blockquote footer { font-size: .9rem; color: var(--color-muted); }
+.ll-end { margin: 2.6rem 0 1.4rem; display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; align-items: center; }
+
+/* the card for a tapped word */
+.ll-tip { position: fixed; z-index: 60; left: calc(var(--sidebar-w) + 1rem); right: 1rem; bottom: 1rem; margin: 0 auto; max-width: 30rem; background: var(--color-surface); color: var(--color-text);
+  border: 1px solid var(--color-border); border-radius: 12px; box-shadow: 0 6px 28px rgba(0, 0, 0, .22); padding: .8rem 3rem .7rem 1.1rem; }
+.ll-tip[hidden] { display: none; }
+.sidebar-collapsed .ll-tip { left: 1rem; }
+.ll-tip p { margin: 0; }
+.ll-tip__top [lang] { font-size: 1.6rem; font-family: var(--font-body); margin-right: .5rem; }
+.ll-tip__en { font-size: 1.1rem; font-weight: 600; }
+.ll-tip__form, .ll-tip__more { font: .9rem var(--font-ui); color: var(--color-muted); }
+.ll-tip__more a { display: inline-flex; align-items: center; min-height: 2.2rem; }
+.ll-tip__x { position: absolute; top: .3rem; right: .3rem; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--color-muted); font-size: 1.5rem; cursor: pointer; }
+@media (max-width: 768px) {
+  .ll-tip { left: .6rem; right: .6rem; bottom: .6rem; }
+  .ll-line { font-size: 1.4rem; }
+  .ll-table { font-size: .95rem; }
+  .ll-table th, .ll-table td { padding-right: .55rem; }
+  .ll-table tbody th { white-space: normal; }
+  .ll-table td[data-c] { min-width: 5.2rem; padding-left: .3rem; }
+}
