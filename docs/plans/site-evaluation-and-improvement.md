@@ -445,7 +445,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
 | **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Done 2026-12-16:** the owner likes the stories and asked for the full course | The owner has worked through it and approved the way it teaches |
 | **N2** | Greek, full course: 45 lessons, ending with 1 John read whole. **Done 2026-12-16, live at /learn/greek/** | A learner who finishes can read 1 John with help only on rare words |
-| **N3** | Hebrew, full course: 50 lessons, ending with Jonah and Ruth read whole. **Written 2026-12-16 and kept off the live site until the owner has seen it** | The same for Ruth and Jonah |
+| **N3** | Hebrew, full course: 50 lessons, ending with Jonah and Ruth read whole. **Done 2026-12-16, live at /learn/hebrew/** | The same for Ruth and Jonah (about 85–90% of each chapter's words known; Jonah 2, a psalm, 68%) |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
 
 **Biblepedia's subject list** (J, point 1) was made early, so that the owner sees the size of the job before Step 7.
