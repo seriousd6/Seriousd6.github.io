@@ -542,10 +542,8 @@ function _renderDossier(code, targetEl, compact) {
   const src         = entry;
   const hasSrcData  = !!(src.source_data);
   const dodson      = src.source_data?.dodson    || {};
-  const thayer      = src.source_data?.thayer    || {};
   const abbott      = src.source_data?.abbott    || {};
   const hebrew      = src.source_data?.hebrew    || {};
-  const bdb         = src.source_data?.bdb       || {};
   const gesenius    = src.source_data?.gesenius  || {};
   const freq        = src.nt_freq ?? src.ot_freq ?? 0;
   const freqLabel   = entry._lang === 'greek' ? 'NT' : 'OT';
@@ -686,16 +684,14 @@ function _renderDossier(code, targetEl, compact) {
   // CHANGE? To add a new source: add one entry to SOURCES_MANIFEST and ensure seed-glossary.py
   //   populates the corresponding source_data field and includes the source key in sources[].
   // VERIFY: Open G3056 (λόγος) — Lexical Sources section is collapsed (verse samples present).
-  //   Expand it: three source cards appear (Dodson, Thayer, Abbott-Smith). For H2617 (חֶסֶד):
-  //   three Hebrew cards appear (Strong's Hebrew, BDB, Gesenius).
+  //   Expand it: one card appears, Strong's (1890); the same for H2617 (חֶסֶד).
+  //   source_data.dodson / .thayer / .bdb all hold Strong's text, so only one is shown.
   if (hasSrcData) {
     var SOURCES_MANIFEST = entry._lang === 'greek' ? [
-      { label: 'Dodson (CC0)',        gloss: dodson.gloss,    def: dodson.def,    extra: dodson.deriv          },
-      { label: 'Thayer (1889)',       gloss: thayer.short,    def: thayer.long,   extra: ''                    },
+      { label: "Strong's (1890)",     gloss: dodson.gloss,    def: dodson.def,    extra: dodson.deriv          },
       { label: 'Abbott-Smith (1922)', gloss: abbott.gloss,    def: abbott.def,    extra: abbott.classical_note || '' },
     ] : [
-      { label: "Strong's Hebrew",     gloss: hebrew.gloss,    def: hebrew.def,    extra: hebrew.deriv          },
-      { label: 'BDB (1906)',          gloss: bdb.short,       def: bdb.long,      extra: ''                    },
+      { label: "Strong's (1890)",     gloss: hebrew.gloss,    def: hebrew.def,    extra: hebrew.deriv          },
       { label: 'Gesenius (1857)',     gloss: gesenius.gloss,  def: gesenius.def,  extra: gesenius.cognates || '' },
     ];
     var activeCards = SOURCES_MANIFEST.filter(function(s) { return s.gloss || s.def; });
@@ -1954,8 +1950,7 @@ function _renderDashboard() {
     <p class="ws-dash-premise">
       Every word has an <strong>attested semantic range</strong> — documented across biblical
       and extrabiblical use. Each dossier shows <strong>verse samples</strong> (the word in its
-      actual contexts), <strong>lexical sources</strong> (Dodson/Thayer/Abbott-Smith for Greek;
-      Strong's/BDB/Gesenius for Hebrew), and for Hebrew terms a <strong>LXX Bridge</strong>
+      actual contexts), <strong>lexical sources</strong> (Strong's Greek and Hebrew dictionaries), and for Hebrew terms a <strong>LXX Bridge</strong>
       showing how the Septuagint translators rendered the same word — and what their Greek
       choice captured or missed. What you <em>are</em> deciding is which rendering best fits
       <em>a specific passage</em>. Use the <strong>Default Rendering Tendency</strong> as a
@@ -4566,7 +4561,7 @@ async function _renderWordStudyPanel(code) {
         + (freq === 1 ? '' : 's') + ' in the ' + freqLabel + '</div>';
     }
 
-    // Lexical sources (Dodson/Thayer/BDB etc.)
+    // Lexical sources (Strong's)
     leftHtml += _renderLexicalSourcesSection(src);
 
     // LXX Bridge (Hebrew only — how Septuagint translators rendered this word)
@@ -4687,21 +4682,19 @@ async function _renderWordStudyPanel(code) {
   });
 }
 
-// INTENT: Render the Lexical Sources section (Dodson, Thayer, BDB, etc.) for the word study panel.
+// INTENT: Render the Lexical Sources section (Strong's) for the word study panel.
 //   Pulls from src.source_data directly without <details> wrapping since the panel is full-width.
 // CHANGE? If source_data field names change in seed-glossary.py, update the keys below.
-// VERIFY: Word Study → type G26 (ἀγάπη) → Lexical Sources section shows Dodson and Thayer cards.
+// VERIFY: Word Study → type G26 (ἀγάπη) → Lexical Sources section shows one Strong's (1890) card.
 function _renderLexicalSourcesSection(src) {
   if (!src.source_data) return '';
   var sd = src.source_data;
   var isGreek = (src._lang === 'greek');
   var manifest = isGreek ? [
-    { label: 'Dodson (CC0)',        gloss: sd.dodson?.gloss,   def: sd.dodson?.def,   extra: sd.dodson?.deriv },
-    { label: 'Thayer (1889)',       gloss: sd.thayer?.short,   def: sd.thayer?.long,  extra: '' },
+    { label: "Strong's (1890)",     gloss: sd.dodson?.gloss,   def: sd.dodson?.def,   extra: sd.dodson?.deriv },
     { label: 'Abbott-Smith (1922)', gloss: sd.abbott?.gloss,   def: sd.abbott?.def,   extra: sd.abbott?.classical_note || '' },
   ] : [
-    { label: "Strong's Hebrew",     gloss: sd.hebrew?.gloss,   def: sd.hebrew?.def,   extra: sd.hebrew?.deriv },
-    { label: 'BDB (1906)',          gloss: sd.bdb?.short,      def: sd.bdb?.long,     extra: '' },
+    { label: "Strong's (1890)",     gloss: sd.hebrew?.gloss,   def: sd.hebrew?.def,   extra: sd.hebrew?.deriv },
     { label: 'Gesenius (1857)',     gloss: sd.gesenius?.gloss, def: sd.gesenius?.def, extra: sd.gesenius?.cognates || '' },
   ];
   var active = manifest.filter(function(m) { return m.gloss || m.def; });

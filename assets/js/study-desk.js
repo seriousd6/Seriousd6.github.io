@@ -1558,7 +1558,7 @@ function _renderWordStudyBlade(params, body) {
 
 function _fillWordDetail(code, lang, host) {
   if (!host) return;
-  var lexType = (lang === 'hebrew') ? 'bdb' : 'thayer';
+  var lexType = (lang === 'hebrew') ? 'hebrew' : 'greek';
   Promise.all([
     loadStrongs(lang).catch(function () { return {}; }),
     loadLexicon(lexType).catch(function () { return {}; }),
@@ -1570,7 +1570,7 @@ function _fillWordDetail(code, lang, host) {
     var lemma = s.lemma || lx.lemma || refsData.lemma || code;
     var translit = s.translit || lx.translit || refsData.translit || '';
     var gloss = s.gloss || refsData.gloss || '';
-    var def = lx.long_def || lx.short_def || s.def || '';
+    var def = s.def || lx.long_def || lx.short_def || '';
     var refs = refsData.refs || [];
     var nav = window._readerNavState || {};
     var here = refs.filter(function (r) { var p = parseRef(r); return p && p.bookId === nav.bookId && String(p.ch) === String(nav.ch); });

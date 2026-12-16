@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v199';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v200';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -41,7 +41,7 @@ var APP_CACHE_V  = 'bsw-app-v199';  // bump when HTML/CSS/JS/icon changes
 //   download / precacheBible funcs — keep them consistent.
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
-  bible: 'v2', commentary: 'v9', interlinear: 'v1', strongs: 'v1',
+  bible: 'v2', commentary: 'v9', interlinear: 'v1', strongs: 'v2',
   crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v1',
   library: 'v25', biblepedia: 'v21', maps: 'v4', timeline: 'v2', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
@@ -259,8 +259,8 @@ var SHELL_URLS = [
   './data/devotionals/spurgeon-morning.json',
   './data/devotionals/spurgeon-evening.json',
   // Extended lexicons
-  './data/strongs/bdb.json',
-  './data/strongs/thayer.json',
+  './data/strongs/hebrew-extra.json',
+  './data/strongs/greek-extra.json',
   // Reference dictionaries & topical textbooks
   './data/dictionary/index.json',  // Easton's (parity with smith/index.json below)
   './data/smith/index.json',

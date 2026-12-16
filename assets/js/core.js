@@ -158,8 +158,8 @@ export var SW_URL           = _resolve('../../sw.js');             // service wo
 export var MANIFEST_URL     = _resolve('../../manifest.json');
 export var SITE_ROOT        = _resolve('../../');
 export var INTERLINEAR_ROOT = _resolve('../../data/interlinear'); // interlinear text per book
-export var BDB_URL          = _resolve('../../data/strongs/bdb.json');    // Brown-Driver-Briggs Hebrew lexicon
-export var THAYER_URL       = _resolve('../../data/strongs/thayer.json'); // Thayer's Greek lexicon
+export var HEBREW_EXTRA_URL = _resolve('../../data/strongs/hebrew-extra.json'); // Strong's Hebrew: transliteration + full entry
+export var GREEK_EXTRA_URL  = _resolve('../../data/strongs/greek-extra.json');  // Strong's Greek: transliteration, pronunciation + full entry
 export var SMITH_IDX_URL    = _resolve('../../data/smith/index.json');    // Smith's Bible Dictionary index
 export var SMITH_ENTRY_URL  = _resolve('../../data/smith/');              // individual entry JSON files
 export var ISBE_IDX_URL     = _resolve('../../data/isbe/index.json');     // ISBE index
@@ -230,7 +230,7 @@ export var strongsCache     = Object.create(null); // key: "greek"|"hebrew" → 
 export var interlinearCache = Object.create(null); // key: bookId → interlinear object
 export var libDocCache      = Object.create(null); // key: docId → document object
 export var libIndexCache    = null;                // single library manifest object
-export var _lexCache        = Object.create(null); // key: "bdb"|"thayer" → lexicon object
+export var _lexCache        = Object.create(null); // key: "hebrew"|"greek" → lexicon object
 
 // Smith's Bible Dictionary — split into index (terms list) and per-slug entry files.
 export var _smithData = null; export var _smithMap = null; export var _smithByLetter = null;
@@ -1305,11 +1305,11 @@ export function loadStrongs(testament) {
     .then(function (data) { strongsCache[testament] = data; return data; });
 }
 
-// loadLexicon: fetches BDB (Hebrew) or Thayer (Greek) extended lexicon entries.
-// type must be 'bdb' or 'thayer'.
+// loadLexicon: fetches the extra Strong's fields (transliteration, pronunciation, full entry).
+// type must be 'hebrew' or 'greek'. These files were once misnamed bdb.json and thayer.json.
 export function loadLexicon(type) {
   if (_lexCache[type]) return Promise.resolve(_lexCache[type]);
-  var url = type === 'bdb' ? BDB_URL : THAYER_URL;
+  var url = type === 'hebrew' ? HEBREW_EXTRA_URL : GREEK_EXTRA_URL;
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) { _lexCache[type] = data; return data; });

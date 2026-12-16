@@ -153,7 +153,9 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Source:** https://github.com/openscriptures/strongs
 - **Fetch script:** `scripts/fetch-strongs.py`
 - **Data path:** `data/strongs/greek.json`, `data/strongs/hebrew.json`
-- **License:** Public domain (Dodson Greek Lexicon: CC0; BDB Hebrew: public domain)
+- **License:** Public domain (James Strong, 1890)
+- **Also:** `data/strongs/greek-extra.json` and `hebrew-extra.json` hold Strong's again, with transliteration and
+  pronunciation. Until 2026-12-15 they were misnamed `thayer.json` and `bdb.json` and shown as those lexicons.
 - **Last pulled:** 2026
 - **Commit/version:** unknown — record hash on next pull
 
@@ -177,8 +179,7 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **License:** Public domain (published 1922, pre-1928)
 - **Last pulled:** (not yet run — run fetch-abbott-smith.py to populate)
 - **Why:** NT-specific lexicon with classical usage notes and LXX cross-references;
-  provides an independent third witness for Greek semantic range alongside Dodson (CC0)
-  and Thayer (1889). Cited as the compact scholarly standard for NT Greek.
+  provides an independent witness for Greek semantic range alongside Strong's. Cited as the compact scholarly standard for NT Greek.
 - **Workshop UI:** Shown as "Abbott-Smith (1922)" source card in the Lexical Sources section
   of the dossier. Injected into entries via `seed-glossary.py` (source_data.abbott).
 
