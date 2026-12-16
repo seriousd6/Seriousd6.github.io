@@ -343,8 +343,13 @@ the Bible in its own words.
   | [Project Ben-Yehuda](https://benyehuda.org/page/about) | Hebrew with vowel points: Berechiah's fables (medieval), Bialik's legends for children | Works marked public domain are free for any use; check each work |
   | [Lingua Graeca Per Se Illustrata](https://seumasjeltzz.github.io/LinguaeGraecaePerSeIllustrata/) | Ancient Greek, a graded story for beginners | CC BY-SA: credit, and share our version on the same terms |
   | [BiblicalHebrew.com](https://biblicalhebrew.com/creative-commons/) | Eight Bible stories as Hebrew cartoons (video) | Generally CC BY-NC-SA; check each one |
-  | [Aleph with Beth](https://freehebrew.online/resources/) | "Easy Stories" written in biblical Hebrew, with pictures. Closest to what the course needs | No licence stated: **the owner would need to ask** |
-  | [BYU Hebrew through stories](https://hebrew.byu.edu/about-stories) | Teaching stories | All rights reserved; not usable without permission |
+  | [Davidson's *Introductory Hebrew Grammar*](https://archive.org/details/introductoryhebr0000davi_w1b2), 22nd ed. (1923), and its [answer key](https://archive.org/details/keytoexercisesin0000mcfa) (1924) | Graded biblical Hebrew sentences with answers | Public domain in the United States |
+  | [coursekit](https://github.com/fatihd/coursekit) | 659 short Hebrew sentences in teaching order, each form found in the Hebrew Bible or Davidson; the same for Greek after Machen | Terms differ by part (code MIT; lesson text CC BY-SA; word data CC BY or CC BY-SA). Read the part's own licence file before use |
+  | [hebrew-book](https://github.com/ninjaaron/hebrew-book) | A biblical Hebrew textbook with exercises from the Bible's own sentences | CC BY-SA 3.0 |
+
+  We do not ask anyone for permission: only works already free to use (owner, 2026-12-16). No openly licensed picture
+  stories in biblical Hebrew have been found, so the first Hebrew children's stories are written for the course, as the
+  Greek ones were, with Davidson's sentences as the pattern. Ben-Yehuda's tales serve the fiction stage.
 
   Medieval and modern Hebrew differ from the Bible's in words and verb use, so those texts need adapting or come
   late in the course, labelled for what they are. The two share-alike licences cannot be mixed in one story.
@@ -411,7 +416,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | Part | What | Done when |
 |---|---|---|
 | **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
-| **N1** | A trial: the Greek letters, about ten lessons and the first children's stories | The owner has worked through it and approved the way it teaches |
+| **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Built 2026-12-16, not published; waiting for the owner to try it** | The owner has worked through it and approved the way it teaches |
 | **N2** | Greek, full course | A learner who finishes can read 1 John with help only on rare words |
 | **N3** | Hebrew, full course | The same for Ruth and Jonah |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
