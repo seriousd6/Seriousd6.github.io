@@ -264,14 +264,22 @@ Book treatments, topical studies, study guides.
 
 ### J. Biblepedia and dictionaries — Useful
 - **Good:** 4,594 articles of our own plus five large encyclopedias, dictionaries and Torrey.
-- **Gaps:** our articles are short (the Capernaum page is about 1,900 characters) and only 9 have sections. `gaps.json` is out of
-  date: it lists 425 subjects to write, and all but six have an article. The page says "4,600+ articles" and does
+- **Gaps:** our articles are short (the Capernaum page is about 1,900 characters) and only 9 have sections. The page says "4,600+ articles" and does
   not say that about 41,000 encyclopedia articles are there as well. Old works' outdated views are not flagged.
 - **Improvements** (widened by the owner, 2026-12-16: "a strong look at the Biblepedia", with "articles on pretty
   much everything")
   1. **A true subject list first.** Gather every headword from our own articles, the five encyclopedias, the
      dictionaries, Nave and Torrey; join the ones that mean the same thing; mark what has a good article, a
-     thin one or none. This replaces `gaps.json` and shows how large "everything" is before any writing starts.
+     thin one or none. This shows how large "everything" is before any writing starts.
+     **Done 2026-12-16.** `data/biblepedia/subjects.json` joins 71,792 headwords into 43,097 subjects and marks each
+     good, thin, section, none or pointer (good and thin measure length only, not quality). 1,392 articles are thin.
+     950 Bible subjects and 960 church history subjects have 200+ words in the old dictionaries but no article of
+     ours. Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
+     subjects that had dropped out of search are findable again, and old addresses forward. Report:
+     [biblepedia-subjects.md](biblepedia-subjects.md). A draft list of 88 modern questions is in
+     [modern-questions.md](modern-questions.md); its "Christians differ" notes are from general knowledge, not yet
+     checked against the churches' own statements. Waiting for the owner: edits to that list and its six decisions,
+     and how far to write from the subject list.
   2. **One page per subject**: our article first, then every older work's article on it, each with its date and
      point of view.
   3. **One shape for every article**: what it is, why it matters, key passages, history, what is disputed, read more.
@@ -433,13 +441,13 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | Part | What | Done when |
 |---|---|---|
 | **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader. **Built 2026-12-16** | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
-| **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Built 2026-12-16, not published; waiting for the owner to try it** | The owner has worked through it and approved the way it teaches |
-| **N2** | Greek, full course. **In progress 2026-12-16, not published** | A learner who finishes can read 1 John with help only on rare words |
-| **N3** | Hebrew, full course | The same for Ruth and Jonah |
+| **N1** | A trial: the Greek letters, about ten lessons and the first children's stories. **Done 2026-12-16:** the owner likes the stories and asked for the full course | The owner has worked through it and approved the way it teaches |
+| **N2** | Greek, full course: 45 lessons, ending with 1 John read whole. **Done 2026-12-16, live at /learn/greek/** | A learner who finishes can read 1 John with help only on rare words |
+| **N3** | Hebrew, full course. **In progress 2026-12-16** | The same for Ruth and Jonah |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
 
-**Biblepedia's subject list** (J, point 1) is script work. **In progress 2026-12-16 (branch biblepedia-subjects).** It can be made early, so that the owner sees the size of the
-job before Step 7.
+**Biblepedia's subject list** (J, point 1) was made early, so that the owner sees the size of the job before Step 7.
+**Done 2026-12-16;** see J, point 1. No articles have been written from it yet.
 
 **How each step runs**
 
