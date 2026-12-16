@@ -406,7 +406,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 
 | Part | What | Done when |
 |---|---|---|
-| **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step | First verse visible on a phone without scrolling; reader faults cleared |
+| **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step. **In progress 2026-12-16 (branch reader-3a)** | First verse visible on a phone without scrolling; reader faults cleared |
 | **3b** | Notes, highlights and snippets, with a simple notebook | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
 | **3c** | The Library: opens by subject with reading paths; text faults closed | A newcomer finds something to read on prayer in two taps |
 | **3d** | The other languages | The owner has tried them and approved |
@@ -421,7 +421,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | **N3** | Hebrew, full course | The same for Ruth and Jonah |
 | **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
 
-**Biblepedia's subject list** (J, point 1) is script work. It can be made early, so that the owner sees the size of the
+**Biblepedia's subject list** (J, point 1) is script work. **In progress 2026-12-16 (branch biblepedia-subjects).** It can be made early, so that the owner sees the size of the
 job before Step 7.
 
 **How each step runs**
