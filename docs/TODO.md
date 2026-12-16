@@ -9,14 +9,16 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 ### Site evaluation and improvement plan (2026-12-15)
 
 > Whole-site evaluation, thirteen aspects, worked one at a time:
-> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). **Step 0 is done; Steps 1-13 wait for the owner's go-ahead.**
+> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). **Step 0 is done and Step 1 is under way; each later step waits for the owner's go-ahead. Revised 2026-12-16.**
 
 - [x] **Step 0, repairs** (done 2026-12-15): what was done for each fault is in section 1 of the plan.
 - [ ] Left over from Step 0: eight wrong Hebrew headwords remain in `data/strongs/hebrew.json` (H1288, H1494, H2617,
   H3276, H3389, H4397, H5420, H7376); the word page now reads the right spelling from `data/strongs/refs/`,
   other pages still show the wrong one.
-- [ ] **Steps 1-13**, in order: original languages, search, reader, Passage Study and Desk, Answers, Studies, commentary,
-  maps and timeline, connections, Biblepedia, personal tools, Library, foundations.
+- [ ] **Steps 1-12**, in order: original languages, search, reader with Library and notes (3a-3d), Passage Study and
+  Desk, Answers, Studies, Biblepedia, commentary, maps and timeline, connections, personal tools, foundations.
+- [ ] **Beside them, the languages** (N0-N4): the Hebrew, Aramaic and Greek Bible as reader versions, then lessons. Starts when Step 1's word data is done, with a
+  trial for the owner to approve.
 
 ### Content review follow-ups (2026-12-15)
 

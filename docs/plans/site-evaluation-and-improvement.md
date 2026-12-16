@@ -13,7 +13,12 @@
 > Desk's linked panels, text inside Library works, and the doctrine and history in the topical
 > studies and Biblepedia. Each step below starts with that closer look at its own aspect.
 >
-> **Step 0, the eight repairs, was done on 2026-12-15** (see the end of section 1). Steps 1–13 wait for the owner.
+> **Step 0, the eight repairs, was done on 2026-12-15** (see the end of section 1). The owner has approved
+> Step 1, which is under way. Each later step waits for the owner's go-ahead.
+>
+> **Revised 2026-12-16** with three additions from the owner (aspects N, O and the wider J) and six
+> changes the owner agreed to. Section 3 keeps the evaluation as it was found on 2026-12-15, apart from
+> notes marked *Update*.
 
 ## 1. The headline
 
@@ -74,7 +79,7 @@ Two gaps run through everything:
 
 Ratings: **Strong**, **Useful** (works, with clear gaps), **Weak** (do not rely on it yet).
 
-### A. Original languages — Weak when evaluated; improvements 1 to 5 done 2026-12-16
+### A. Original languages — Weak when evaluated; improvements 1 to 5 built 2026-12-16
 Interlinear, word studies, lexicons, grammar, original-language verse page, flashcards.
 
 - **Good:** every word in the reader can be tapped; occurrence lists; word families; grammar debates;
@@ -88,7 +93,7 @@ Interlinear, word studies, lexicons, grammar, original-language verse page, flas
   - The about 400 "curated" word entries hold only Strong's text. All words have automatic glosses, some cut off in
     mid-phrase ("to love (in a"), and every one of the 5,523 Greek entries is still marked "draft".
   - Strong's raw shorthand is shown as meaning: *theos* = "X exceeding, God, god(-ly, -ward)".
-  - No real lexicon stands behind the two lexicon names.
+  - No real lexicon stands behind the two lexicon names. *Update: the real Thayer and Brown-Driver-Briggs are live since 2026-12-15.*
   - Eight Hebrew headwords have wrong vowels, among them *chesed* (חֵסֵד for חֶסֶד), "bless" (H1288) and
     "angel" (H4397).
 - **Improvements**
@@ -96,7 +101,7 @@ Interlinear, word studies, lexicons, grammar, original-language verse page, flas
      version, to the Greek and Hebrew word by word. The publisher's download page says: "All download
      files are now Public Domain". Confirm on arrival that they carry original order and parsing.
   2. Explain each parsing code in plain words ("he *keeps on* believing: present tense").
-  3. Import the real Thayer and BDB, or drop the names.
+  3. Import the real Thayer and BDB, or drop the names. *Done 2026-12-15.*
   4. Replace Strong's shorthand with a clean short meaning everywhere it is shown.
   5. Grow the full word studies by importance: the words people search for and the key words of each book.
   6. Finish Phase 4b of [OL-DESK-PLAN.md](OL-DESK-PLAN.md): remove the retired workshop code.
@@ -150,6 +155,9 @@ Reading, versions, Compare, Apocrypha, notes on the page, audio.
 - **Improvements:** red letters by phrase, not by verse; fix the chapter box; one compact phone toolbar;
   a plain reading view (text only, whole book) beside the study view; open the Apocrypha on Tobit with a
   line on who receives these books.
+- **Other languages** (added 2026-12-16): the reader in 16 other languages, with parallel passages, titles and
+  headings in the chosen language. Built, but held back: it is not on GitHub, the live site or the box, and
+  goes there only when the owner has tried it and approves.
 
 ### D. Passage Study and the Desk — Useful
 The study drawer, the Passage Study panel, the linked multi-panel Desk.
@@ -242,8 +250,19 @@ Book treatments, topical studies, study guides.
 - **Gaps:** our articles are short (the Capernaum page is about 1,900 characters) and only 9 have sections. `gaps.json` is out of
   date: it lists 425 subjects to write, and all but six have an article. The page says "4,600+ articles" and does
   not say that about 41,000 encyclopedia articles are there as well. Old works' outdated views are not flagged.
-- **Improvements:** enrich the 200 most-linked articles first (who, where, why it matters, key passages, what is
-  disputed); refresh the gap list; one page per subject that gathers every work's article.
+- **Improvements** (widened by the owner, 2026-12-16: "a strong look at the Biblepedia", with "articles on pretty
+  much everything")
+  1. **A true subject list first.** Gather every headword from our own articles, the five encyclopedias, the
+     dictionaries, Nave and Torrey; join the ones that mean the same thing; mark what has a good article, a
+     thin one or none. This replaces `gaps.json` and shows how large "everything" is before any writing starts.
+  2. **One page per subject**: our article first, then every older work's article on it, each with its date and
+     point of view.
+  3. **One shape for every article**: what it is, why it matters, key passages, history, what is disputed, read more.
+  4. **Write in order of use**: the 200 most-linked, then people, places, books, doctrines and events of the Bible,
+     with its customs, objects, plants and animals; then church history and worship; then modern questions.
+  5. **Every article rests on named sources** held on the site, and every Bible reference is checked by script.
+     A subject with no good source gets a short entry that says so, not a guess.
+  6. Flag outdated views in the old works.
 
 ### K. Library — Strong
 - **Good:** 347 works with a "Start here" list, reading level, summaries and Christian responses to critics.
@@ -277,6 +296,86 @@ Speed, phones, accessibility, offline, trust.
 - **Improvements:** a small automatic browser check of twelve key pages in `validate.yml`, plus a weekly check of the
   live site; minimum type size and contrast; headings; `_source` fields (open in TODO).
 
+### N. The original-language Bible, and learning to read it — New (owner, 2026-12-16)
+A full beginner's course in biblical **Greek, Hebrew and Aramaic**, inside the site: from the alphabet to reading
+the Bible in its own words.
+
+- **What we have:** flashcards with spaced repetition (kept on the word page when the workshop is retired;
+  saved decks carry over), short meanings for every word, both lexicons, and Step 1's word-by-word text. **There are no
+  lessons, no grammar tables and no graded reading.** The workshop's old primers are machine-written, unchecked
+  and doubtful in places, so the course is written fresh and does not use them.
+- **What the word data gives:** every Greek, Hebrew and Aramaic word with its form and parsing, from the BSB
+  Translation Tables. Two limits: they name Aramaic verb stems with Hebrew names ("Qal" for Peal), which the course
+  must correct; and our files do not yet mark which words are Aramaic, though the source does. 17 verses that are not
+  in the tables (such as John 5:4) have no parsing.
+- **The Bible in its original languages** (owner, 2026-12-16). Today the Greek and Hebrew appear only under or beside
+  the English, word by word. They become versions of their own, read in the reader like any other:
+  1. *Old Testament:* the Hebrew, with its Aramaic chapters marked. *New Testament:* the Greek.
+  2. Alone as running text, or side by side with any English version, verse by verse.
+  3. Tap any word for its meaning, form and parsing in plain words. Vowel points and accents can be hidden.
+  4. Linked to the course: words already learned look plain and new ones are marked, so a learner sees how much
+     of a chapter they can read. Lessons open the real chapter, not a copy.
+  5. Later: the Greek Old Testament (Septuagint), which the New Testament writers often quote, and a second Greek New Testament
+     text, so the places where manuscripts differ can be seen.
+  6. Name each edition and its licence on the page. Choose the editions when this part starts, so that the text matches the
+     word data from Step 1.
+  7. The right-to-left layout already built for the other languages (3d) can be reused.
+- **What it teaches**
+  - *Letters and sounds:* reading aloud, writing the letters, vowel points and accents.
+  - *Words:* the most frequent first. A few hundred words cover most of the running text of each Testament.
+  - *Greek:* the article, noun cases, adjectives, pronouns, prepositions; the verb by tense, voice and mood;
+    participles and infinitives; how sentences are built.
+  - *Hebrew:* nouns, the construct chain, attached pronouns; the verb by stem and form; weak verbs; how stories
+    and poetry are told.
+  - *Aramaic:* taken after Hebrew, as what is the same and what differs. The Bible's Aramaic is small (parts of
+    Daniel and Ezra, one verse of Jeremiah, two words in Genesis), so it can be read in full.
+- **How it teaches: by reading.** Each lesson gives a few words and one idea, then a story that uses only what has
+  been taught.
+  1. *Children's stories:* very short, with pictures and much repetition.
+  2. *Fiction:* longer tales, using existing ones before writing our own: Aesop's fables in Greek, Berechiah
+     ha-Nakdan's fox fables in Hebrew, the story of Ahiqar in Aramaic.
+  3. *Bible verses:* single verses early, as soon as one can be read whole; then passages; then whole chapters
+     (John 1, 1 John, Genesis 1, Ruth, Jonah, Daniel 2–7).
+- **Stories we can draw on** (terms read on each site's own pages, 2026-12-16; read again before use)
+
+  | Source | What | Terms |
+  |---|---|---|
+  | [Project Ben-Yehuda](https://benyehuda.org/page/about) | Hebrew with vowel points: Berechiah's fables (medieval), Bialik's legends for children | Works marked public domain are free for any use; check each work |
+  | [Lingua Graeca Per Se Illustrata](https://seumasjeltzz.github.io/LinguaeGraecaePerSeIllustrata/) | Ancient Greek, a graded story for beginners | CC BY-SA: credit, and share our version on the same terms |
+  | [BiblicalHebrew.com](https://biblicalhebrew.com/creative-commons/) | Eight Bible stories as Hebrew cartoons (video) | Generally CC BY-NC-SA; check each one |
+  | [Aleph with Beth](https://freehebrew.online/resources/) | "Easy Stories" written in biblical Hebrew, with pictures. Closest to what the course needs | No licence stated: **the owner would need to ask** |
+  | [BYU Hebrew through stories](https://hebrew.byu.edu/about-stories) | Teaching stories | All rights reserved; not usable without permission |
+
+  Medieval and modern Hebrew differ from the Bible's in words and verb use, so those texts need adapting or come
+  late in the course, labelled for what they are. The two share-alike licences cannot be mixed in one story.
+- **Practice:** tap any word for its form in plain words; build-the-form and fill-the-gap exercises; tables that
+  fill in as they are learned; daily review; progress kept with the reader's other data. Works offline.
+- **Keeping it correct.** No teacher of these languages will check the stories, so the method must:
+  1. Every word form in a story must be found in, or built by rule from, a checked table of forms. A script refuses
+     any other.
+  2. Sentences follow patterns found in the Bible or another ancient text, and each story lists them.
+  3. Stories written for the course are labelled as ours, so nobody takes them for ancient texts.
+  4. Grammar follows standard public-domain grammars, named in each lesson. Confirm the licence of every source
+     before use.
+
+### O. Notes, highlights and snippets — New (owner, 2026-12-16)
+One system for the Bible reader and the Library, and later for Biblepedia and the studies.
+
+- **What we have** *(read from code):* in the Bible reader, notes, tags and ten highlight colours, but only for
+  **whole verses**. In the Library, the place where you stopped and "mark as read", but **no notes, highlights or
+  saved passages at all**. Notes sit in several separate stores (verse, study desk, word, map place, sermon).
+- **Improvements**
+  1. **Select any words** in the Bible or a Library work, then: highlight, note, save as snippet, copy with its source.
+  2. **Snippets keep their source**: work, author, section and a link back to the exact place.
+  3. **One notebook** for everything saved: search it, sort by passage, work, tag or colour, group it into a study or
+     lesson, print or export it.
+  4. A margin mark wherever something was saved, and a list of one's own notes beside the text.
+  5. Bookmarks inside Library works.
+  6. Highlights still find their place after a text is corrected, by remembering the words and not only the position.
+- **Before building:** everything is kept in the browser's small local store, commonly limited to about 5 MB.
+  Snippets will outgrow it, so move to the browser's database first, carry every existing note across, and prove
+  that backup, restore and Google Drive sync still work. **No reader may lose a note.**
+
 ## 4. The plan, one aspect at a time
 
 **Order.** First what is broken or untrue. Then what most limits real study. Then what adds breadth.
@@ -285,18 +384,40 @@ Speed, phones, accessibility, offline, trust.
 |---|---|---|---|
 | **0** | **Repairs** (the eight faults) | Readers are being misled now | All eight are gone on the live site and the box; the browser check guards them |
 | **1** | **A. Original languages** | Weakest at something every serious reader needs; D and G build on it | John 3:16 reads in Greek order with parsing in plain words; lexicon names are true |
-| **2** | **B. Search and finding your way** | Opens up everything already built | 90 of the 100 test questions put a right passage, answer or study in the first three results |
-| **3** | **C. Reader** | The page used most | First verse visible on a phone without scrolling; reader faults cleared |
-| **4** | **D. Passage Study and Desk** | Turns tools into a way of studying | A beginner can take John 3 from reading to a saved page along one path |
-| **5** | **E. Answers** | Most visitors come with a question | 150 real answers written, checked, and found first by search |
+| **2** | **B. Search and finding your way** | Opens up everything already built | A target set from what the site can answer today is met; the 90-in-100 goal is measured after Step 5, when the answers exist |
+| **3** | **C. Reader, K. Library, O. Notes** | The pages used most, and one notes system serves both | See 3a–3d below |
+| **4** | **D. Passage Study and Desk** | Turns tools into a way of studying | A beginner can take John 3 from reading to a saved page in the notebook along one path; the Desk's linked panels tested |
+| **5** | **E. Answers** | Most visitors come with a question | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
 | **6** | **H. Studies** | Needs 1–5; depth for groups | John and five more books, each with questions and a print version |
-| **7** | **F. Commentary** | Already strong; refresh is under way | Labels true, voices filterable, synthesis refreshed |
-| **8** | **I. Maps and timeline** | The background is repaired in Step 0 | Better regions, dating notes, wider church history |
-| **9** | **G. Connections** | Uses the new word data | Six types; NT quotations of the OT fully explained |
-| **10** | **J. Biblepedia** | Breadth | Top 200 articles enriched, gap list true again |
-| **11** | **L. Personal tools** | Gathers the fruit of the rest | Study notebook in use; plans start when started |
-| **12** | **K. Library** | Already strong | Opens by subject; text faults closed |
-| **13** | **M. Foundations** | Checked in every step; finished here | Type, contrast and headings meet the standard on all pages |
+| **7** | **J. Biblepedia** | The owner wants articles on nearly everything | The subject list is true; the first 200 articles are enriched; every subject on it from the Bible, church history and modern questions has a sourced article |
+| **8** | **F. Commentary** | Already strong; refresh is under way | Labels true, voices filterable, synthesis refreshed |
+| **9** | **I. Maps and timeline** | The background is repaired in Step 0 | Better regions, dating notes, wider church history |
+| **10** | **G. Connections** | Uses the new word data | Six types; NT quotations of the OT fully explained |
+| **11** | **L. Personal tools** | Gathers the fruit of the rest | One "My Study" home; plans start when started; audio tested |
+| **12** | **M. Foundations** | Checked in every step; finished here | Type, contrast and headings meet the standard on all pages; offline use tested throughout |
+| **beside** | **N. Original-language Bible and course** | Long, and separate from the other pages | See below |
+
+**Step 3 in four parts**
+
+| Part | What | Done when |
+|---|---|---|
+| **3a** | Reader repairs and the phone layout; the site-wide standard for type size and contrast, used by every later step | First verse visible on a phone without scrolling; reader faults cleared |
+| **3b** | Notes, highlights and snippets, with a simple notebook | Words highlighted in John and in a Library work both appear in the notebook and survive backup, restore and Drive sync; no old note lost |
+| **3c** | The Library: opens by subject with reading paths; text faults closed | A newcomer finds something to read on prayer in two taps |
+| **3d** | The other languages | The owner has tried them and approved |
+
+**The language course** starts when Step 1's word data is finished, and runs beside the later steps.
+
+| Part | What | Done when |
+|---|---|---|
+| **N0** | The Hebrew, Aramaic and Greek Bible as versions in the reader | John 1, Genesis 1 and Daniel 2 read as running text, alone and beside the BSB, on computer and phone; every word opens its form and meaning |
+| **N1** | A trial: the Greek letters, about ten lessons and the first children's stories | The owner has worked through it and approved the way it teaches |
+| **N2** | Greek, full course | A learner who finishes can read 1 John with help only on rare words |
+| **N3** | Hebrew, full course | The same for Ruth and Jonah |
+| **N4** | Aramaic, after Hebrew | The same for Daniel 2–7 |
+
+**Biblepedia's subject list** (J, point 1) is script work. It can be made early, so that the owner sees the size of the
+job before Step 7.
 
 **How each step runs**
 
@@ -305,14 +426,16 @@ Speed, phones, accessibility, offline, trust.
 3. Build in small pieces. Each is validated, published, put on the box and checked in the browser.
 4. Use it again as a reader would, then record the result here.
 
-**Who does what.** This session owns tools, pages and checks. New sources, synthesis and doctrine belong to the
+**Who does what.** N - Bible Study owns tools, pages and checks. New sources, synthesis and doctrine belong to the
 theology session. Bulk writing uses local models unless the owner approves another for that job.
 
 ## 5. Decisions for the owner
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | Map background: our own, or a free CARTO key? | **Our own.** A key would sit openly in the page, could be withdrawn again, and does not work offline. |
-| 2 | Until real lexicons are in: relabel or hide "Thayer" and "BDB"? | **Relabel as Strong's** now; import the real works in Step 1. |
-| 3 | Answers state doctrine. Whose voice? | Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. |
-| 4 | Is the order right? | Yes as drafted. If groups and teaching matter most, move Studies (6) ahead of Answers (5). |
+| 1 | Map background: our own, or a free CARTO key? | **Done in Step 0: our own.** A key would sit openly in the page, could be withdrawn again, and does not work offline. |
+| 2 | Until real lexicons are in: relabel or hide "Thayer" and "BDB"? | **Done:** relabelled, and the real works are in. |
+| 3 | Answers state doctrine. Whose voice? | **Decided 2026-12-15:** a short plain answer drawn from the verses, then a note where Christians differ. Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. |
+| 4 | Is the order right? | **Decided 2026-12-15:** Answers before Studies. Revised 2026-12-16, as above. |
+| 5 | How wide is "everything" in Biblepedia? | **Decided 2026-12-16:** everything in the Bible, church history, and modern questions. |
+| 6 | Which pronunciation does the course teach? | **Decided 2026-12-16: the most common.** Greek: the Erasmian sounds used in most seminaries, where each letter has its own sound. Hebrew: the modern Israeli sounds. |
