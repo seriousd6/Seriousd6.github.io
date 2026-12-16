@@ -215,6 +215,12 @@ const exe = [process.env.CHROME_PATH, '/usr/bin/google-chrome', '/usr/bin/chromi
 if (!exe) { console.error('No Chrome found. Set CHROME_PATH.'); process.exit(1); }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// The test browser's folder is about 100 MB. Chrome goes on writing for a moment after it is told to stop, so wait for it, then try again.
+const tidy = async () => {
+  if (chrome.exitCode === null && chrome.signalCode === null) await Promise.race([new Promise((r) => chrome.once('exit', r)), sleep(5000)]);
+  for (let i = 0; i < 20; i++) { try { fs.rmSync(profile, { recursive: true, force: true }); return; } catch { await sleep(500); } }
+  console.log('The test browser\'s folder could not be removed: ' + profile);
+};
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
 const chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
 const portFile = path.join(profile, 'DevToolsActivePort');
@@ -287,7 +293,7 @@ async function measureSearch() {
   for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
   return Object.values(score).reduce((a, s) => a + s.top3, 0);
 }
-if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); process.exit(0); }
+if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 
 /* ── No note may be lost ──────────────────────────────────────
    Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
@@ -301,6 +307,22 @@ async function checkMarks() {
   const plainly = "const plain = s => s.replace(/\\s+/g, ' ').trim();";
   const IDLE = "!!document.querySelector('.nb-menu') && !!document.querySelector('.lr-section')";
   const paras = "[...document.querySelectorAll('.lr-section p, .lr-section div')].filter(p => !p.querySelector('p, div') && p.textContent.trim().length > 80)";
+
+  // the Bible: part of two verses, in one version; another version keeps its own words; "Just read" shows none
+  const V = "document.querySelectorAll('.reader-verse').length > 10 && !!document.querySelector('.nb-menu')";
+  await go('/read/?ref=John+3&v=BSB', V); await run("localStorage.setItem('bsw_version', 'BSB')"); await go('/read/?ref=John+3&v=BSB', V); await sleep(800);
+  await run(`(() => { const t = n => { const v = document.querySelector('.reader-verse[data-v="' + n + '"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT); let x; while ((x = w.nextNode())) if (!x.parentElement.closest('sup') && x.nodeValue.trim().length > 6) return x; };
+    const r = document.createRange(), a = t(16), z = t(17); r.setStart(a, 8); r.setEnd(z, 5); const s = getSelection(); s.removeAllRanges(); s.addRange(r); })()`); await sleep(500);
+  await run("document.querySelector('.nb-dot--pink').click()"); await sleep(400);
+  need(await run("(() => { const v = new Set([...document.querySelectorAll('mark.nb--pink')].map(m => m.closest('.reader-verse').dataset.v)); return [...v].join() === '16,17' || [...v]; })()"), 'Bible: words of John 3:16-17 are not marked');
+  need(await run("(() => { const g = window.__m = document.querySelector('mark.nb--pink').dataset.nb; return /John 3:16.17/.test(document.getElementById('reader-panel-notes').textContent); })()"), 'Bible: the mark is not in the notes panel');
+  const bibleMark = await run('window.__m');
+  await go('/read/?ref=John+3&v=BSB#' + bibleMark, "!!document.querySelector('mark.nb--pink')"); await sleep(900);
+  need(await run("(() => { const m = document.querySelector('mark.nb--pink').getBoundingClientRect(); return m.top > 0 && m.bottom < innerHeight; })()"), 'Bible: a link to a mark does not bring it into view');
+  await run("localStorage.setItem('bsw_version', 'KJV')"); await go('/read/?ref=John+3&v=KJV', V); await sleep(900);
+  need(await run("!document.querySelector('mark.nb') && !!document.querySelector('.reader-verse[data-v=\"16\"] .nb-elsewhere')"), 'Bible: in another version the verse number alone should show the mark');
+  await run("localStorage.setItem('bsw_version', 'BSB'); localStorage.setItem('bsw_reader_mode', '1')"); await go('/read/?ref=John+3&v=BSB', V); await sleep(900);
+  need(await run("document.body.classList.contains('bsw-reader-mode') && !document.querySelector('mark.nb')"), 'Bible: marks show in Just read'); await run("localStorage.removeItem('bsw_reader_mode')");
 
   // a work of many sections: mark words in the third section's second paragraph
   await go('/library/read/?doc=westminster-confession&section=2', IDLE);
@@ -318,14 +340,14 @@ async function checkMarks() {
   await run("localStorage.setItem('bsw_notes', JSON.stringify({ 'John 3:16': { highlight: 'yellow', note: '', tags: ['love'] } }))");
   await go('/notes/', "document.getElementById('nb-page')?.dataset.ready === '1'");
   const cards = "[...document.querySelectorAll('.nb-card')]";
-  need(await run(cards + ".length === 3 || document.getElementById('nb-list').innerText"), 'My Study does not show the three things saved');
+  need(await run(cards + ".length === 4 || document.getElementById('nb-list').innerText"), 'My Study does not show the four things saved');
   need(await run(cards + ".some(c => /John 3:16/.test(c.textContent) && /#love/.test(c.textContent)) && " + cards + ".some(c => /Westminster/.test(c.textContent) && /a note from the check/.test(c.textContent))"), 'My Study lacks the verse in John or the words in the Library work');
   await run("(() => { const q = document.getElementById('nb-q'); q.value = 'note check'; q.dispatchEvent(new Event('input')); })()"); await sleep(400);
   need(await run(cards + ".length === 1"), 'searching the notes'); await run("document.getElementById('nb-clear').click()");
   await run("window.prompt = () => 'Lesson one'; document.querySelectorAll('.nb-card input[type=checkbox]').forEach(c => c.click()); (() => { const s = document.querySelector('.nb-pick select'); s.value = '+'; s.dispatchEvent(new Event('change')); })()"); await sleep(400);
   await run("(() => { const s = document.getElementById('nb-study'); s.selectedIndex = 1; s.dispatchEvent(new Event('change')); })()"); await sleep(300);
   const first = await run(cards + "[0].dataset.key"); await run("document.querySelector('.nb-card [aria-label=\"Move down\"]').click()"); await sleep(400);
-  need(await run(`document.querySelector('.nb-study h2')?.textContent === 'Lesson one' && ${cards}.length === 3 && ${cards}[1].dataset.key === ${JSON.stringify(first)}`), 'a study, and moving a card in it');
+  need(await run(`document.querySelector('.nb-study h2')?.textContent === 'Lesson one' && ${cards}.length === 4 && ${cards}[1].dataset.key === ${JSON.stringify(first)}`), 'a study, and moving a card in it');
 
   // the link in the notebook opens the work at the words, on another page of it
   const link = await run(cards + ".find(c => /a note from the check/.test(c.textContent)).querySelector('a').getAttribute('href')");
@@ -426,13 +448,13 @@ async function checkNotes() {
 }
 async function reportNotes() {
   let n = 0;
-  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, Drive, no database', checkNotes], ['Marking words in a Library work, and My Study', checkMarks]]) {
+  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, Drive, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks]]) {
     errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
     console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
   }
   return n;
 }
-if (process.argv.includes('--notes')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); process.exit(r); }
+if (process.argv.includes('--notes')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 
 let failed = 0;
 // The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more
@@ -469,6 +491,6 @@ await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmu
 }
 failed += await reportNotes();
 ws.close(); chrome.kill(); server.close();
-await sleep(500); try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* Chrome may still hold it; it is a temporary folder */ }
+await tidy();
 console.log(failed ? `\n${failed} of ${CHECKS.length} pages failed` : `\nAll ${CHECKS.length} pages pass`);
 process.exit(failed ? 1 : 0);

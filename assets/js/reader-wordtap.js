@@ -19,6 +19,7 @@ import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml, ORIGINAL,
 import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 import { mayBeName } from './name-words.js';
+import { openEditor } from './markup.js';
 import { _HL_COLORS, getNote, toggleHighlight } from './storage.js';
 import { emitDeskWord } from './desk-frame.js';
 import { applyHighlights } from './wire.js';
@@ -268,6 +269,8 @@ function _openWordPopover(word, termKey, verseEl, rect, node, offset) {
   if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1, verseEl ? _verseText(verseEl) : '');
   else { var lexEl = pop.querySelector('.bsw-wordtap__lex'); if (lexEl) lexEl.remove(); }
   if (mayBeName(word, book && ch && v ? book + ' ' + ch + ':' + v : '', '')) _fillArticle(pop, word, termKey);
+  var mine = node && node.parentElement && node.parentElement.closest('mark.nb');   // the reader marked these words (bible-notes.js)
+  if (mine) _addAction(pop, mine.classList.contains('nb--noted') ? 'Your note on these words' : 'Your mark on these words', function () { _closePopover(); openEditor(mine.dataset.nb); });
   if (book && ch && v) _addHighlightRow(pop, verseEl, book + ' ' + ch + ':' + v);
 }
 

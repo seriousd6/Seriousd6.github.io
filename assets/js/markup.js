@@ -213,6 +213,8 @@ export function openEditor(id, focus) {
   place(_ed, at ? at.getBoundingClientRect() : { top: innerHeight / 2, bottom: innerHeight / 2, left: innerWidth / 2, width: 0 });
   // On a phone the editor lies over the foot of the page: bring the words above it.
   if (at && _ed.classList.contains('nb-low') && at.getBoundingClientRect().bottom > innerHeight - _ed.offsetHeight - 16) scrollBy(0, at.getBoundingClientRect().top - 90);
+  // A new mark can add a line above the text (a count, a list), which moves the words: place the editor once more.
+  setTimeout(function () { var m2 = _edId === id && !_ed.classList.contains('nb-low') && _a && _a.root.querySelector('mark.nb[data-nb="' + id + '"]'); if (m2) place(_ed, m2.getBoundingClientRect()); }, 300);
   if (focus) ta.focus({ preventScroll: true }); else _ed.querySelector('.nb-dot, .nb-ed__x').focus({ preventScroll: true });
 }
 

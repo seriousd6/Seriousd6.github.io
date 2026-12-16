@@ -111,7 +111,12 @@ export function getNotesForVerse(bookId, ch, v) {
 export function getNotesForChapter(bookId, ch) {
   return _getNotesV2().filter(function (note) {
     return note.bookId === bookId && note.ch === +ch;
-  });
+  }).concat(db.marks().filter(function (m) {      // words marked in this chapter: the note on them, or the words
+    return m.src && m.src.t === 'b' && m.src.book === bookId && m.src.ch === +ch;
+  }).map(function (m) {
+    var s = m.src, words = '\u201c' + m.quote.replace(/\s+/g, ' ') + '\u201d';
+    return { id: m.id, bookId: bookId, ch: s.ch, v: s.v, display: s.name + ' ' + s.ch + ':' + s.v + (s.endV > s.v ? '\u2013' + s.endV : ''), text: m.note ? words + '\n' + m.note : words, created: m.created };
+  })).sort(function (a, b) { return a.v - b.v; });
 }
 export function hasNotesForVerse(bookId, ch, v) {
   return getNotesForVerse(bookId, ch, v).length > 0;

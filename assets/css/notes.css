@@ -16,6 +16,7 @@ mark.nb--purple { background: var(--nb-purple); }
 mark.nb--saved  { border-bottom: 2px dotted var(--color-primary); }
 mark.nb--noted.nb--first::before { content: "\270E"; font-size: .85em; margin-right: .2em; color: inherit; }
 mark.nb--place.nb--first::before { content: "\2691"; font-size: .9em; margin-right: .25em; color: inherit; }
+.reader-verse__num.nb-elsewhere { text-decoration: underline dotted; text-underline-offset: .2em; }
 mark.nb:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 mark.nb--flash { animation: nb-flash 1.1s ease-in-out 2; }
 @keyframes nb-flash { 50% { box-shadow: 0 0 0 4px var(--color-primary); } }
