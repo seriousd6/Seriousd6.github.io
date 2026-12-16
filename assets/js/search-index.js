@@ -1,179 +1,290 @@
-/* search-index.js — client for the build-time verse search index (H5).
+/* search-index.js — finds the verses, topics, words and commentary that answer a query.
  *
- * tools/build-search-index.mjs emits /assets/search-index/<VERSION>/<a-z|0>.json
- * chunks of { token: [firstId, Δ, Δ, …] } with verse ids encoded
- * (bookIdx << 16) | (ch << 8) | v in data/bible/books.json order — the same
- * order core.js bookOrder uses. A query word downloads one letter chunk
- * (~100 KB) instead of the whole Bible; matching unions every token that
- * CONTAINS the word, preserving the legacy scan's substring semantics
- * ("love" still hits "loved" and "beloved").
+ * Nothing here touches the page or the reader's settings, so it also runs under Node (tools/ and the build use it).
+ * The caller passes `getJson(path)`, where path is relative to the site's assets folder.
  *
- * searchIndexLookup resolves null when it can't serve the query — version not
- * indexed, chunk fetch failed (offline / dev server without dist) — and the
- * caller (search.js) falls back to the legacy 66-book loop.
+ * FILES (tools/build-search-index.mjs):
+ *   search-index/BSB/<a-z|0>.json   token → verse ids, (bookIdx << 16) | (ch << 8) | v, delta-encoded
+ *   search-index/fame.json          how often each verse is cited by the cross-references, one character each (0–z)
+ *   search-index/headings.json      passage headings and well-known names: [title, bookIdx, chapter, from, to, name?]
+ *   search-index/notes/<xx>.json    stem → commentary sections, by the stem's first two letters
+ *   search-index/notes-list.json    what each section number is
+ *   search-index/articles.json      Biblepedia articles: name → title (used by search.js)
+ *   search-index/words.json         transliteration → Strong's numbers, and key verses for the words people search
+ *
+ * HOW A QUERY IS ANSWERED (findAnswers):
+ *   1. Words that only shape a question are set aside (search-words.js STOP). Each other word may match through its
+ *      stem, its synonyms, or the words the text uses for it (ASKED).
+ *   2. Five things then vote for verses: the words of the verse itself, the topic's key verses, the headings of
+ *      passages ("prodigal son"), the commentary sections that discuss the words, and how well known the verse is. A verse need not hold every word: before
+ *      this, "should christians keep the sabbath" found nothing, because no verse has all five words.
+ *   3. A verse that holds the query as a phrase comes first, whatever the votes say.
  */
 'use strict';
 
-import { _resolve } from './core.js';
+import { SYNONYMS } from './search-synonyms.js';
+import { STOP, WEAK, ASKED, ASKED_TOGETHER } from './search-words.js';
 
-var INDEXED_VERSIONS = { BSB: 1 };
-var _chunks = Object.create(null);   // "BSB/l" → Promise<tokens|null>
+/* ── Words ─────────────────────────────────────────────────── */
 
-function _loadChunk(version, letter) {
-  var key = version + '/' + letter;
-  if (_chunks[key]) return _chunks[key];
-  _chunks[key] = fetch(_resolve('../search-index/' + version + '/' + letter + '.json'))
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (data) { return (data && data.tokens) || null; })
-    .catch(function () { _chunks[key] = null; return null; });
-  return _chunks[key];
-}
-
-function _decode(deltas) {
-  var ids = new Array(deltas.length);
-  var acc = 0;
-  for (var i = 0; i < deltas.length; i++) { acc += deltas[i]; ids[i] = acc; }
-  return ids;
-}
-
-export function decodeVerseId(id) {
-  return { bookIdx: id >> 16, ch: (id >> 8) & 0xff, v: id & 0xff };
-}
-
-// Light stemmer (A3): enough to connect a query's inflection to the text's
-// ("loving" ↔ "loved" ↔ "love") without a real morphology pass. Suffix
-// strip + trailing-e drop; short words pass through.
+// Joins the forms of a word: forgive, forgiven, forgiveness; baptize, baptism; justified, justification.
+// Used for the query, the notes index and the topic pages, so all three agree. CHANGE? Rebuild the site.
 export function stemWord(w) {
-  if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
-  var s = w.replace(/(ing|ed|es|ly|s)$/, '');
-  if (s.length < 3) s = w;
-  return s.replace(/e$/, '');
+  w = w.replace(/'s?$/, '');
+  if (w.length < 4) return w;
+  var s = w.replace(/ification$/, 'ify').replace(/(ied|ies)$/, 'y').replace(/(iness|yness)$/, 'y').replace(/eness$/, 'e').replace(/ness$/, '')
+    .replace(/(izing|ized|izes|ize|ism|isms)$/, '').replace(/([^s])s$/, '$1');
+  s = s.replace(/(sh|ch|ss|x)e$/, '$1');
+  if (/ing$/.test(s) && s.length > 5) s = s.slice(0, -3); else if (/(ed|en)$/.test(s) && s.length > 4) s = s.slice(0, -2); else if (/ly$/.test(s) && s.length > 4) s = s.slice(0, -2);
+  s = s.replace(/([bdgklmnprt])\1$/, '$1').replace(/e$/, '');
+  return s.length < 3 ? w : s;
 }
 
-// Damerau-ish edit distance capped at 2 — enough for "did you mean".
+export function wordsOf(text) {
+  return String(text).toLowerCase().replace(/[‘’]/g, "'").split(/[^a-z0-9']+/)
+    .map(function (w) { return w.replace(/^'+|'+$/g, ''); }).filter(Boolean);
+}
+
+export function fold(s) {
+  return String(s).normalize('NFD').replace(/[\u0300-\u036f\u02bb-\u02bf'’‘`]/g, '').toLowerCase();
+}
+
+// Damerau-style edit distance, capped at 2: enough for a slip of the finger.
 function _editDist(a, b) {
   if (Math.abs(a.length - b.length) > 2) return 3;
-  var prev = [], cur = [];
+  var before = null, prev = [], cur;
   for (var j = 0; j <= b.length; j++) prev[j] = j;
   for (var i = 1; i <= a.length; i++) {
     cur = [i];
-    var rowMin = i;
+    var low = i;
     for (var k = 1; k <= b.length; k++) {
-      var cost = a[i - 1] === b[k - 1] ? 0 : 1;
-      cur[k] = Math.min(prev[k] + 1, cur[k - 1] + 1, prev[k - 1] + cost);
-      if (i > 1 && k > 1 && a[i - 1] === b[k - 2] && a[i - 2] === b[k - 1]) {
-        cur[k] = Math.min(cur[k], prev[k - 1]);   // transposition ≈ 1 via substitution row
-      }
-      if (cur[k] < rowMin) rowMin = cur[k];
+      cur[k] = Math.min(prev[k] + 1, cur[k - 1] + 1, prev[k - 1] + (a[i - 1] === b[k - 1] ? 0 : 1));
+      if (before && k > 1 && a[i - 1] === b[k - 2] && a[i - 2] === b[k - 1]) cur[k] = Math.min(cur[k], before[k - 2] + 1);
+      if (cur[k] < low) low = cur[k];
     }
-    if (rowMin > 2) return 3;   // row minimum exceeds cap — bail
-    prev = cur;
+    if (low > 2) return 3;
+    before = prev; prev = cur;
   }
   return prev[b.length];
 }
 
-// One word → { verseId: bestMatchWeight } across every token containing it
-// or sharing its stem. Weights: exact 4, stem match 3, prefix 2, substring 1.
-// Typo fallback: a word with NO matches at all retries as its closest token
-// (edit distance ≤ 2, same first letter) and reports the correction via
-// hits._corrected so the UI can say "showing results for …".
-function _wordMatches(version, word) {
-  var letter = /^[a-z]/.test(word) ? word[0] : '0';
-  var qStem = stemWord(word);
-  return _loadChunk(version, letter).then(function (tokens) {
-    if (!tokens) return null;
-    function collect(target, tStem) {
-      var out = Object.create(null);
-      var any = false;
+/* ── The search ────────────────────────────────────────────── */
+
+export function decodeVerseId(id) { return { bookIdx: id >> 16, ch: (id >> 8) & 0xff, v: id & 0xff }; }
+function _idOf(b, c, v) { return (b << 16) | (c << 8) | v; }
+var TOTAL = 31086;
+
+export function createSearch(getJson) {
+  var cache = Object.create(null);
+  function get(path) {
+    if (!cache[path]) cache[path] = Promise.resolve(getJson(path)).catch(function () { delete cache[path]; return null; });
+    return cache[path];
+  }
+  function chunk(word) { return get('search-index/BSB/' + (/^[a-z]/.test(word) ? word[0] : '0') + '.json').then(function (d) { return (d && d.tokens) || null; }); }
+  function notes(stem) { return get('search-index/notes/' + stem.slice(0, 2) + '.json').then(function (d) { return (d && d[stem]) || null; }); }
+
+  // One word → { verse id: 0–1 }. The word itself 1, another form of it 0.9, a longer word that begins with it 0.3.
+  function verseHits(word) {
+    return chunk(word).then(function (tokens) {
+      if (!tokens) return null;
+      var st = stemWord(word), out = Object.create(null), n = 0;
       for (var tok in tokens) {
-        var w;
-        if (tok === target) w = 4;
-        else if (stemWord(tok) === tStem) w = 3;
-        else if (tok.indexOf(target) === 0) w = 2;
-        else if (tok.indexOf(target) !== -1) w = 1;
-        else continue;
-        any = true;
-        var ids = _decode(tokens[tok]);
-        for (var i = 0; i < ids.length; i++) {
-          if (!(out[ids[i]] >= w)) out[ids[i]] = w;
-        }
+        var w = tok === word ? 1 : stemWord(tok) === st ? 0.9 : (word.length > 3 && tok.indexOf(word) === 0) ? 0.3 : 0;
+        if (!w) continue;
+        for (var i = 0, id = 0, list = tokens[tok]; i < list.length; i++) { id += list[i]; if (!(out[id] >= w)) out[id] = w; }
       }
-      return any ? out : null;
-    }
-    var hits = collect(word, qStem);
-    if (hits) return hits;
-    if (word.length < 4) return Object.create(null);
-    // No token matched anywhere — assume a typo and take the closest token.
-    var best = null, bestD = 3, bestN = 0;
-    for (var tok2 in tokens) {
-      var d = _editDist(word, tok2);
-      var n = tokens[tok2].length;
-      if (d < bestD || (d === bestD && n > bestN)) { best = tok2; bestD = d; bestN = n; }
-    }
-    if (!best || bestD > 2) return Object.create(null);
-    var corrected = collect(best, stemWord(best)) || Object.create(null);
-    corrected._corrected = best;
-    return corrected;
-  });
-}
-
-// groups: one entry per query word, each an array of alternatives
-// [{ w: 'anxiety', syn: false }, { w: 'worry', syn: true }, …] — lowercase,
-// length ≥ 2, apostrophes normalized (’ → '). Alternatives OR within a
-// group (synonym weights halved); groups AND across.
-// allowedBookIdx: Set of book indexes (testament/book filter), or null.
-// Resolves [{id, bookIdx, ch, v, weight}] sorted by weight desc, or null
-// when the index can't serve this query.
-export function searchIndexLookup(version, groups, allowedBookIdx) {
-  if (!INDEXED_VERSIONS[version]) return Promise.resolve(null);
-  if (!groups.length) return Promise.resolve(null);
-
-  function groupMatches(group) {
-    return Promise.all(group.map(function (alt) { return _wordMatches(version, alt.w); }))
-      .then(function (maps) {
-        if (!maps[0]) return null;   // the primary word's chunk must load
-        var merged = Object.create(null);
-        var corrections = [];
-        maps.forEach(function (m, i) {
-          if (!m) return;
-          if (m._corrected && !group[i].syn) corrections.push({ from: group[i].w, to: m._corrected });
-          var syn = group[i].syn;
-          for (var idStr in m) {
-            if (idStr === '_corrected') continue;
-            var w = syn ? Math.max(1, Math.round(m[idStr] / 2)) : m[idStr];
-            if (!(merged[idStr] >= w)) merged[idStr] = w;
-          }
-        });
-        return { map: merged, corrections: corrections };
-      });
+      for (var k in out) if (out[k] >= 0.9) n++;
+      return { map: out, n: n };
+    });
   }
 
-  return Promise.all(groups.map(groupMatches))
-    .then(function (results) {
-      var corrections = [];
-      for (var m = 0; m < results.length; m++) {
-        if (!results[m]) return null;   // fallback
-        corrections = corrections.concat(results[m].corrections);
+  function closest(word) {
+    return chunk(word).then(function (tokens) {
+      var best = null, bestD = 3, bestN = 0;
+      if (word.length < 4) return null;
+      for (var tok in tokens || {}) {
+        var d = _editDist(word, tok), n = tokens[tok].length;
+        if (d < bestD || (d === bestD && n > bestN)) { best = tok; bestD = d; bestN = n; }
       }
-      // AND-intersect: a verse must match every group; weight = sum.
-      var out = [];
-      var first = results[0].map;
-      for (var idStr in first) {
-        var weight = first[idStr];
-        var ok = true;
-        for (var j = 1; j < results.length; j++) {
-          var w2 = results[j].map[idStr];
-          if (!w2) { ok = false; break; }
-          weight += w2;
-        }
-        if (!ok) continue;
-        var id = +idStr;
-        if (allowedBookIdx && !allowedBookIdx.has(id >> 16)) continue;
-        var d = decodeVerseId(id);
-        out.push({ id: id, bookIdx: d.bookIdx, ch: d.ch, v: d.v, weight: weight });
-      }
-      out.sort(function (a, b) { return b.weight - a.weight || a.id - b.id; });
-      out.corrections = corrections;   // "did you mean" info for the UI
-      return out;
+      // A short word two letters away is another word, not a slip ("agape" is not "agate").
+      return best && bestD <= (word.length > 6 ? 2 : 1) ? best : null;
     });
+  }
+
+  /* Topics: the longest run of words that is a topic's name wins; then single words, by name, stem or ASKED. */
+  function findTopics(all, content, list, bookNames) {
+    var bySlug = Object.create(null), out = [], used = Object.create(null);
+    list.forEach(function (t) { bySlug[t.s] = t; });
+    // Only the plain forms of a word: by stem alone "plans" found the topic PLANE, and "spiritual" SPIRITUALISM.
+    function form(w) {
+      var f = [w, w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ies$/, 'y'), w + 's', w + 'es', w.replace(/y$/, 'ies'), w.replace(/(ing|ed)$/, ''), w.replace(/(ing|ed)$/, 'e'), w.replace(/e$/, '') + 'ing', w + 'ness'];
+      return f.map(function (x) { return bySlug[x]; }).filter(Boolean)[0];
+    }
+    function add(t, weight, sure) { if (t && !out.some(function (o) { return o.slug === t.s; })) out.push({ slug: t.s, title: t.t, n: t.n || 0, w: weight, sure: !!sure }); }
+    var whole = bySlug[all.join('-')];
+    if (whole && (whole.n || 0) > 0) { add(whole, 1.2, true); all.forEach(function (w) { used[w] = 1; }); }
+    ASKED_TOGETHER.forEach(function (rule) {
+      var fits = rule.slice(0, -1).every(function (alts) { return alts.split('|').some(function (w) { return all.indexOf(w) !== -1; }); });
+      if (fits) add(bySlug[rule[rule.length - 1]], 1.3, true);
+    });
+    for (var len = Math.min(5, all.length); len > 1; len--) for (var i = 0; i + len <= all.length; i++) {
+      var run = all.slice(i, i + len);
+      if (run.some(function (w) { return used[w]; }) || run.every(function (w) { return STOP.has(w); }) || STOP.has(run[0]) || STOP.has(run[len - 1])) continue;
+      var t = bySlug[run.join('-')] || bySlug[run.map(function (w) { return w.replace(/'?s$/, ''); }).join('-')];
+      if (t) { add(t, 1.1, true); run.forEach(function (w) { used[w] = 1; }); }
+    }
+    content.forEach(function (c) {
+      if (used[c.w] || (c.weak && content.some(function (o) { return !o.weak; }))) return;
+      var asked = ASKED[c.w] || ASKED[stemWord(c.w)];
+      if (asked) asked.t.forEach(function (s, i) { add(bySlug[s], c.idf * (i ? 0.7 : 1), true); });
+      if (asked && asked.t.length) return;
+      if (bookNames && bookNames.has(c.w) && !bySlug[c.w]) return;   // "Hebrews" is the letter, not the topic HEBREW
+      add(form(c.w), c.idf, content.length === 1);
+    });
+    return out;
+  }
+
+  /**
+   * query, { allowed: Set of book numbers or null, books: Set of one-word book names in lower case, parse: ref → {b, ch, v, v2} }
+   * → { words, set aside, corrections, related, topics, word, verses: [{id, score, key, all}], notes: [{…section, score}] } or null
+   *   when the index cannot be read (offline, or a server without the built files).
+   */
+  function findAnswers(query, opt) {
+    var all = wordsOf(query).filter(function (w) { return w.length > 1 || /\d/.test(w); });
+    var content = all.filter(function (w, i) { return !STOP.has(w) && all.indexOf(w) === i; });
+    if (!content.length) content = all.filter(function (w, i) { return all.indexOf(w) === i; });   // "I am", "from me"
+    if (!content.length) return Promise.resolve(null);
+    var res = { query: all, corrections: [], related: [], topics: [], word: null, verses: [], notes: [] };
+
+    return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-list.json'), get('search-index/headings.json')]).then(function (base) {
+      var words = base[0] || { key: {}, all: {} }, topicList = base[1] || [], fame = base[2] || [], sections = base[3] || [], headings = base[4] || [];
+      function fameOf(id) { var d = decodeVerseId(id), c = fame[d.bookIdx] && fame[d.bookIdx][d.ch - 1]; return c ? parseInt(c[d.v - 1] || '0', 36) / 35 : 0; }
+
+      return Promise.all(content.map(function (w) {
+        return Promise.all([verseHits(w), notes(stemWord(w))]).then(function (r) {
+          if (!r[0]) return null;
+          var c = { w: w, hits: r[0], notes: r[1], weak: WEAK.has(w) }, f = fold(w);
+          var codes = words.key[f] ? words.key[f].c : content.length === 1 ? words.all[f] : null;
+          if (codes && c.hits.n <= (words.key[f] ? 3 : 0)) { c.translit = true; res.word = { typed: w, codes: [].concat(codes), refs: (words.key[f] && words.key[f].r) || [], mean: words.key[f] && words.key[f].m, lemma: words.key[f] && words.key[f].l }; return c; }
+          if (codes && words.key[f]) res.word = { typed: w, codes: [].concat(codes), refs: [], mean: words.key[f].m, lemma: words.key[f].l, also: true };
+          var known = c.hits.n || ASKED[w] || SYNONYMS[w] || (r[1] && r[1].length > 6) || topicList.some(function (t) { return t.s === w || stemWord(t.s) === stemWord(w); });
+          if (known) return c;
+          return closest(w).then(function (to) {
+            if (!to) return c;
+            res.corrections.push({ from: w, to: to });
+            all = all.map(function (x) { return x === w ? to : x; });
+            return Promise.all([verseHits(to), notes(stemWord(to))]).then(function (r2) { return { w: to, hits: r2[0], notes: r2[1], weak: WEAK.has(to) }; });
+          });
+        });
+      })).then(function (cs) {
+        if (cs.some(function (c) { return !c; })) return null;
+        // Other words for the same thing, at part weight.
+        return Promise.all(cs.map(function (c) {
+          if (c.translit) { c.alts = []; return c; }
+          var asked = ASKED[c.w] || ASKED[stemWord(c.w)], alts = ((asked && asked.w) || []).concat(SYNONYMS[c.w] || []);
+          alts = alts.filter(function (a, i) { return alts.indexOf(a) === i && stemWord(a) !== stemWord(c.w); }).slice(0, 6);
+          if (alts.length) res.related.push({ from: c.w, to: alts });
+          return Promise.all(alts.map(function (a) { return Promise.all([verseHits(a), notes(stemWord(a))]); })).then(function (rs) {
+            c.alts = rs; c.map = Object.assign(Object.create(null), c.hits.map);
+            rs.forEach(function (r) { if (r[0]) for (var id in r[0].map) if (r[0].map[id] >= 0.9 && !(c.map[id] >= 0.6)) c.map[id] = 0.6; });
+            return c;
+          });
+        })).then(function (cs2) {
+          cs2.forEach(function (c) {
+            var n = c.hits.n || 1;
+            c.idf = c.translit ? 1 : Math.max(0.12, Math.min(1, Math.log(TOTAL / n) / Math.log(TOTAL / 8))) * (c.weak && cs2.length > 1 ? 0.35 : 1);
+          });
+          var text = cs2.filter(function (c) { return !c.translit; });
+          res.words = text.map(function (c) { return c.w; });
+          res.topics = findTopics(all, text, topicList, opt.books).sort(function (a, b) { return b.w - a.w; }).slice(0, 3);
+
+          return Promise.all(res.topics.map(function (t) { return get('../answers/' + t.slug + '/key.json'); })).then(function (keys) {
+            var score = Object.create(null), keyOf = Object.create(null), full = text.reduce(function (a, c) { return a + c.idf; }, 0) || 1;
+            function add(id, x) { score[id] = (score[id] || 0) + x; }
+
+            // 1. The verse's own words.
+            var own = Object.create(null);
+            text.forEach(function (c) { for (var id in c.map) own[id] = (own[id] || 0) + c.idf * c.map[id]; });
+            for (var id in own) add(id, 1.3 * Math.pow(own[id] / full, 1.6));
+
+            // 2. The topics' key verses. A verse that two of the topics share is more likely to be the answer.
+            var topW = res.topics.length ? res.topics[0].w : 1;
+            res.topics.forEach(function (t, ti) {
+              var k = keys[ti]; if (!k || !k.refs) return;
+              k.refs.forEach(function (ref, i) {
+                var r = opt.parse(ref); if (!r || !r.v) return;
+                var x = (t.w / topW) * (k.p && i < k.p ? 1.25 : 1) * (1 - 0.6 * i / 40), end = Math.min(r.v2 || r.v, r.v + 14);
+                for (var v = r.v; v <= end; v++) { var vid = _idOf(r.b, r.ch, v); add(vid, x * (v === r.v ? 1 : 0.5)); if (v === r.v && i < 12) keyOf[vid] = 1; }
+              });
+            });
+
+            // A passage whose heading holds the words. The whole query in the heading is nearly an answer by itself.
+            var stems = text.map(function (c) { return stemWord(c.w); }), headOf = Object.create(null);
+            if (stems.length) headings.forEach(function (h) {
+              if (opt.allowed && !opt.allowed.has(h[1])) return;
+              var best = 0;
+              [h[0], h[5]].forEach(function (name) {
+                if (!name) return;
+                var ws = wordsOf(name).filter(function (w) { return !STOP.has(w); }).map(stemWord), got = 0;
+                stems.forEach(function (s, i) { if (ws.indexOf(s) !== -1) got += text[i].idf; });
+                var share = got / full, fit = ws.length ? stems.filter(function (s) { return ws.indexOf(s) !== -1; }).length / ws.length : 0;
+                if (share > best && share >= 0.6) { best = share; h.fit = fit; }
+              });
+              if (!best) return;
+              var vid = _idOf(h[1], h[2], h[3]), x = (best > 0.98 ? 1.4 : 0.6 * best) * (0.45 + 0.55 * h.fit) * (text.length > 1 || h.fit === 1 ? 1 : 0.35);
+              if (!headOf[vid] || headOf[vid].x < x) { headOf[vid] = { title: h[0], to: h[4], x: x }; }
+            });
+            // Two or more words that are exactly a passage's name ("ten commandments") mean that passage.
+            for (var hv in headOf) add(hv, headOf[hv].x * (text.length > 1 && headOf[hv].x > 1.39 ? 3.6 : 1.3));
+
+            // 3. Commentary sections that discuss the words, shared among their verses by how well known each is.
+            var sec = Object.create(null);
+            text.forEach(function (c) {
+              var here = Object.create(null);
+              function take(list, w) { for (var i = 0, n = 0; list && i < list.length; i += 1) { n += Math.floor(list[i] / 10); var x = (list[i] % 10) / 9 * w; if (!(here[n] >= x)) here[n] = x; } }
+              take(c.notes, 1); c.alts.forEach(function (r) { take(r[1], 0.5); });
+              for (var s in here) sec[s] = (sec[s] || 0) + c.idf * here[s];
+            });
+            var ranked = Object.keys(sec).map(function (s) { return { i: +s, score: sec[s] / full }; }).filter(function (s) { var x = sections[s.i]; return x && (!opt.allowed || opt.allowed.has(x[1])); })
+              .sort(function (a, b) { return b.score - a.score; });
+            ranked.slice(0, 60).forEach(function (s) {
+              var x = sections[s.i], best = 0, vs = [];
+              for (var v = x[3]; v <= Math.min(x[4], x[3] + 40); v++) { var vid = _idOf(x[1], x[2], v), f = fameOf(vid) + (own[vid] || 0) / full; vs.push([vid, f]); if (f > best) best = f; }
+              vs.forEach(function (p) { add(p[0], 0.55 * s.score * s.score * Math.pow(best ? p[1] / best : 1, 2)); });
+            });
+            res.notes = ranked.slice(0, 40).map(function (s) { var x = sections[s.i]; return { kind: x[0], bookIdx: x[1], ch: x[2], from: x[3], to: x[4], label: x[5] || '', score: s.score }; });
+
+            // A Greek or Hebrew word: its chosen verses, in their order.
+            if (res.word) res.word.refs.forEach(function (ref, i) { var r = opt.parse(ref); if (r) { var vid = _idOf(r.b, r.ch, r.v); add(vid, 3 - i * 0.1); keyOf[vid] = 1; } });
+
+            // A question about Christians or the church is answered first from the New Testament.
+            var nt = all.some(function (w) { return /^(christian|christians|church|churches|christianity)$/.test(w); });
+            var out = [];
+            for (var k2 in score) {
+              var n = +k2; if (opt.allowed && !opt.allowed.has(n >> 16)) continue;
+              out.push({ id: n, score: score[k2] * (0.6 + 0.8 * fameOf(n)) * (nt && (n >> 16) < 39 ? 0.7 : 1), key: !!keyOf[n], head: headOf[n] && headOf[n].x > 0.5 ? headOf[n] : null, all: text.length > 0 && text.every(function (c) { return c.hits.map[n] >= 0.9; }) });
+            }
+            out.sort(function (a, b) { return b.score - a.score || a.id - b.id; });
+            res.total = Object.keys(own).length;
+            // Verses holding every word must reach the phrase check even when their score is low.
+            res.verses = out.slice(0, 120).concat(out.slice(120).filter(function (v) { return v.all; }).slice(0, 200));
+            res.query = all;
+            return res;
+          });
+        });
+      });
+    });
+  }
+
+  return { findAnswers: findAnswers, get: get };
+}
+
+/** How closely a verse's text holds the query: 1 as typed, 0.5 with its words close together in order, else 0. */
+export function phraseScore(text, query, content) {
+  var t = ' ' + wordsOf(text).join(' ') + ' ', q = ' ' + query.join(' ') + ' ';
+  if (query.length > 1 && t.indexOf(q) !== -1) return 1;
+  if (content.length < 2) return 0;
+  var toks = wordsOf(text).map(stemWord), want = content.map(stemWord), at = -1, first = -1;
+  for (var i = 0; i < want.length; i++) { at = toks.indexOf(want[i], at + 1); if (at < 0) return 0; if (!i) first = at; }
+  return at - first <= want.length * 3 ? 0.5 : 0;
 }

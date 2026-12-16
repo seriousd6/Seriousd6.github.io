@@ -3,7 +3,7 @@
 // WIRES it (collapse state, hamburger, theme button, active-link marking).
 //
 // Daylight IA (July 2026 UI overhaul): one flat hierarchy under four section
-// labels — Read / Study / Practice / Tools — replacing the old two-tier
+// labels — Read / Study / Practice / Tools, with "Start here" above them — replacing the old two-tier
 // tools+accordion layout whose labels overlapped ("Explore" and "Discipline"
 // each appeared twice). Destinations dropped from the nav remain reachable
 // in-page: Word Cloud lives in Explore's tabs, Discipline History in the
@@ -19,6 +19,10 @@
 // (sidebar-collapsed / sidebar-overlay / is-embedded) before this paints.
 const SECTIONS = [
   {
+    label: '',
+    items: [{ label: 'Start here', href: '/start/', icon: 'compass' }],
+  },
+  {
     label: 'Read',
     items: [
       { label: 'The Desk', href: '/desk/', icon: 'grid' },
@@ -30,11 +34,11 @@ const SECTIONS = [
   {
     label: 'Study',
     items: [
-      { label: 'Explore', href: '/search/', icon: 'search' },
-      { label: 'Answers', href: '/answers/', icon: 'question' },
-      { label: 'Studies', href: '/studies/', icon: 'list' },
-      { label: 'Biblepedia', href: '/biblepedia/', icon: 'globe' },
-      { label: 'Library', href: '/library/', icon: 'books' },
+      { label: 'Search', hint: 'ask, or look up', href: '/search/', icon: 'search' },
+      { label: 'Answers', hint: 'verses by topic', href: '/answers/', icon: 'question' },
+      { label: 'Studies', hint: 'step by step', href: '/studies/', icon: 'list' },
+      { label: 'Biblepedia', hint: 'people, places, ideas', href: '/biblepedia/', icon: 'globe' },
+      { label: 'Library', hint: 'older books', href: '/library/', icon: 'books' },
       { label: 'Maps & Timeline', href: '/history/', icon: 'map' },
       { label: 'My Study', href: '/notes/', icon: 'pen' },
     ],
@@ -98,11 +102,11 @@ const ICONS = {
          (the daily page). Two entries, two destinations. -->
     {SECTIONS.map((section) => (
       <div class="sb-section">
-        <div class="sb-section-label">{section.label}</div>
+        {section.label && <div class="sb-section-label">{section.label}</div>}
         {section.items.map((item) => (
           <a class="sb-group-btn sb-item" href={item.href}>
             <svg class="sb-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><Fragment set:html={ICONS[item.icon]} /></svg>
-            <span class="sb-group-label">{item.label}</span>
+            <span class="sb-group-label">{item.label}{item.hint && <span class="sb-hint">{item.hint}</span>}</span>
           </a>
         ))}
       </div>

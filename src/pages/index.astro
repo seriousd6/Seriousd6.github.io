@@ -14,6 +14,10 @@ import DailyHome from '../components/DailyHome.astro';
   (function () {
     try {
       var framed; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+      /* A first visit starts at /start/, whatever the screen. Search engines keep this page. */
+      if (!framed && !localStorage.getItem('bsw_onboarded') && !/[?&](classic|minimal)=1/.test(location.search) && !/bot|crawl|spider|slurp/i.test(navigator.userAgent)) {
+        location.replace('/start/'); return;
+      }
       if (!framed && window.innerWidth >= 1000 &&
           !/[?&](classic|minimal)=1/.test(location.search) &&
           localStorage.getItem('bsw_desk_home') !== '0') {

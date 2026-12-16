@@ -44,7 +44,7 @@ export async function getStaticPaths() {
   const entries = buildAnswerTopics();
   return entries.map((e, i) => {
     const preview = [];
-    for (const ref of e.verses) {
+    for (const ref of e.key) {
       if (preview.length >= 8) break;
       const text = verseText(ref);
       if (text) preview.push({ ref, text });
@@ -78,7 +78,7 @@ const listed = verses.slice(0, MAX_LIST);
 const desc = preview.length
   ? `${verses.length} Bible verses on ${title} — starting with ${preview[0].ref}: “${preview[0].text.slice(0, 90)}…”`
   : `${verses.length} Bible references on ${title}.`;
-const exploreHref = `/search/?tab=explore&q=${encodeURIComponent(title.toLowerCase())}`;
+const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
 ---
 
 <Base entry="generic" title={`What does the Bible say about ${title}? — Kingdom Bible Study`} description={desc.slice(0, 158)}>
@@ -124,7 +124,7 @@ const exploreHref = `/search/?tab=explore&q=${encodeURIComponent(title.toLowerCa
 
     <div class="ans-links">
       {bpLink && <a href={bpLink}>Read the {title} encyclopedia article →</a>}
-      <a href={exploreHref}>Everything on “{title}” in Explore →</a>
+      <a href={exploreHref}>Search the whole site for “{title}” →</a>
     </div>
 
     <div class="ans-rel">

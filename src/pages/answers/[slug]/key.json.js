@@ -10,13 +10,13 @@ import { buildAnswerTopics } from '../../../lib/answers-topics.mjs';
 export async function getStaticPaths() {
   return buildAnswerTopics().map((e) => ({
     params: { slug: e.slug },
-    props: { title: e.title, refs: e.verses.slice(0, 10), n: e.verses.length },
+    props: { title: e.title, refs: e.key, n: e.verses.length, pins: e.pins },
   }));
 }
 
 export async function GET({ props }) {
   return new Response(
-    JSON.stringify({ t: props.title, n: props.n, refs: props.refs }),
+    JSON.stringify({ t: props.title, n: props.n, p: props.pins || undefined, refs: props.refs }),
     { headers: { 'Content-Type': 'application/json' } }
   );
 }

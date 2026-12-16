@@ -10,14 +10,10 @@
 // Berean Standard Bible text" vs "Nave's Topical Bible").
 import fs from 'node:fs';
 import { SYNONYMS } from '../../assets/js/search-synonyms.js';
+import { stemWord } from '../../assets/js/search-index.js';
+import { rankTopicRefs } from './verse-weight.mjs';
 
-// Keep in sync with stemWord in assets/js/search-index.js.
-function stem(w) {
-  if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
-  let s = w.replace(/(ing|ed|es|ly|s)$/, '');
-  if (s.length < 3) s = w;
-  return s.replace(/e$/, '');
-}
+const stem = stemWord;
 
 const STOP = new Set(['the', 'and', 'of', 'in', 'to', 'for', 'with', 'a', 'an', 'or']);
 
@@ -55,6 +51,13 @@ const PINNED = {
   shame:       ['Romans 10:11', 'Psalms 34:5', 'Isaiah 61:7', 'Romans 8:1'],
 };
 
+// Subjects people ask about by a name that neither Nave nor the synonym table has. Only the verses are chosen; the
+// answer itself belongs to a written answer page.
+const ADDED = {
+  'second-coming':   ['Matthew 24:30', 'Acts 1:11', '1 Thessalonians 4:16', 'Matthew 24:36', '1 Thessalonians 5:2', '2 Peter 3:10', 'Revelation 1:7', 'Revelation 22:12', 'Titus 2:13', 'Hebrews 9:28', 'John 14:3', 'Mark 13:32', 'Matthew 25:31', '1 John 3:2'],
+  'deity-of-christ': ['John 1:1', 'John 10:30', 'John 8:58', 'John 20:28', 'John 5:18', 'Colossians 2:9', 'Titus 2:13', 'Hebrews 1:3', 'Philippians 2:6', 'John 14:9', 'Mark 14:62', 'Romans 9:5', 'John 1:14', 'Isaiah 9:6'],
+};
+
 function rankWithPins(slug, refs, canon, max) {
   const pins = (PINNED[slug] || []).filter(r => canon.has(r));
   const pinSet = new Set(pins);
@@ -67,6 +70,7 @@ function rankWithPins(slug, refs, canon, max) {
 const MIN_GENERATED = 3;   // fewer text matches than this → no page
 const MAX_GENERATED = 40;  // cap a generated topic's verse list
 
+const SPAN = /^(.+ \d+):(\d+)(?:[-–](\d+))?/;
 let _cache = null;
 
 export function buildAnswerTopics() {
@@ -151,9 +155,30 @@ export function buildAnswerTopics() {
     topics.push({ slug: key, title: key.toUpperCase(), verses: rankWithPins(key, refs, canon, MAX_GENERATED), generated: true });
   }
 
+  for (const [slug, refs] of Object.entries(ADDED)) {
+    for (const r of refs) if (!canon.has(r)) throw new Error(`answers-topics: ${slug} lists ${r}, which is not in the BSB`);
+    if (!have.has(slug)) { topics.push({ slug, title: slug.replace(/-/g, ' ').toUpperCase(), verses: refs, generated: true }); PINNED[slug] = refs; }
+  }
+
   // Nave has a couple of duplicate heads (SIN, REVERENCE); first wins so the
   // page and key.json routes never emit conflicting-path warnings.
   const seenSlugs = new Set();
   _cache = topics.filter(t => !seenSlugs.has(t.slug) && seenSlugs.add(t.slug));
+
+  // `key`: the verses to show first. `verses` keeps the order of its source for the full list.
+  for (const t of _cache) {
+    const pins = (PINNED[t.slug] || []).filter(r => canon.has(r));
+    const words = t.title.toLowerCase().split(/[^a-z]+/).filter(w => w.length >= 3 && !STOP.has(w));
+    const stems = new Set(words.flatMap(w => [w, ...(SYNONYMS[w] || [])]).map(stem));
+    const says = (text) => text.split(/[^a-z']+/).some(w => stems.has(stem(w)));
+    t.pins = pins.length;
+    t.key = [];
+    // "Mark 9:43" and "Mark 9:43-48" are one answer: the first of two that overlap is kept.
+    for (const r of [...pins, ...rankTopicRefs(t.verses, says)]) {
+      if (t.key.length >= 40) break;
+      const m = SPAN.exec(r), a = m && +m[2], z = m && +(m[3] || m[2]);
+      if (!m || !t.key.some(k => { const o = SPAN.exec(k); return o && o[1] === m[1] && a <= +(o[3] || o[2]) && +o[2] <= z; })) t.key.push(r);
+    }
+  }
   return _cache;
 }

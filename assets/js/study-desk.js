@@ -2256,7 +2256,9 @@ export function initStudyPanelPage() {
   host.appendChild(_deskEl);
   document.addEventListener('keydown', _onKeydown);   // Escape pops blades
 
-  function go(ref) {
+  // ?open=synthesis|digest&to=N (from a commentary result in the search): opens that commentary at the section from
+  // the reference's verse to N, instead of the outline.
+  function go(ref, open, to) {
     var p = parseRef(ref);
     if (!p) return;
     loadBook(englishVersion(), p.bookId).then(function (chapters) {
@@ -2269,6 +2271,11 @@ export function initStudyPanelPage() {
       _ensureStudyCss().then(function () {
         _open = true;
         _render();
+        if (open !== 'synthesis' && open !== 'digest') return;
+        var end = parseInt(to, 10) || p.v, range = p.v + (end > p.v ? '-' + end : '');
+        _bladeCtx.section = { startV: p.v, range: range, label: 'Verse' + (end > p.v ? 's ' : ' ') + range.replace('-', '–') };
+        if (open === 'synthesis') openTool('section-synthesis');
+        else openBlade('commentary', _sectionToolParams({ source: 'cow-synthesis' }), _commTitle('commentary', _bladeCtx.section.label));
       });
     }).catch(function () {
       if (_bodyEl) _bodyEl.innerHTML = '<p class="study-empty">Could not load that passage.</p>';
@@ -2276,7 +2283,7 @@ export function initStudyPanelPage() {
   }
 
   var params = new URLSearchParams(location.search);
-  go(params.get('ref') || 'John 1');
+  go(params.get('ref') || 'John 1', params.get('open'), params.get('to'));
 
   // Verse lock: follow a linked reader's navigation.
   window.addEventListener('bsw:desk-goto', function (e) {

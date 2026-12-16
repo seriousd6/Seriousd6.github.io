@@ -39,7 +39,7 @@ const server = http.createServer((req, res) => {
       fs.createReadStream(f).pipe(res); return;
     }
   }
-  res.writeHead(404).end('not found');
+  res.writeHead(404, { 'content-type': TYPES.html }).end(p.endsWith('.json') ? '' : fs.readFileSync(path.join(DIST, '404.html')));   // as GitHub Pages does
 });
 const serveOnly = process.argv.includes('--serve');
 await new Promise((r) => server.listen(serveOnly ? Number(process.argv[process.argv.indexOf('--serve') + 1]) || 4400 : 0, '127.0.0.1', r));
@@ -54,7 +54,17 @@ const MAP_TEST = `(() => { const bad = [];
   if (!document.querySelector('.kbs-base-map .leaflet-control-attribution')?.textContent.includes('Natural Earth')) bad.push('map credit missing');
   return bad; })()`;
 
+const SEARCH_LEAST = 86;   // raise it when the search improves; never lower it to let a change through
 const CHECKS = [
+  { name: 'Search, a question', url: '/search/?q=should+christians+keep+the+sabbath', ready: `document.querySelectorAll('[data-explore-section="notes"] .omni-note').length > 0`,
+    test: `(() => { const bad = [], open = [...document.querySelectorAll('[data-explore-section]')].filter(s => !s.hidden);
+      if (!document.querySelector('.search-lead a[href="/answers/sabbath/"]')) bad.push('the Sabbath topic does not lead');
+      if (open.some(s => !+s.dataset.n)) bad.push('a group that found nothing is shown');
+      if (document.getElementById('bsw-search-input').clientWidth < 400) bad.push('the search box is too narrow for a question');
+      return bad; })()` },
+  { name: 'Search, a Greek word', url: '/search/?q=agape', ready: `!!document.querySelector('.bsw-search-result')`,
+    test: `[...(document.querySelector('.search-lead a[href="/ol/word/?s=G26"]') ? [] : ['agape does not lead with the Greek word']), ...(/Exodus/.test(document.getElementById('bsw-search-output').textContent) ? ['agape was corrected to agate'] : [])]` },
+  { name: 'Start here', url: '/start/', ready: `document.readyState === 'complete'`, test: `document.querySelectorAll('.start-form').length === 3 && document.getElementById('start-book').value === 'John 1' ? [] : ['the three doors are not all there']` },
   { name: 'Maps page', url: '/maps/', ready: MAP_READY, test: MAP_TEST },
   { name: 'Jerusalem map', url: '/maps/#jerusalem', ready: MAP_READY, test: MAP_TEST },
   { name: 'Timelapse map', url: '/maps/timelapse/', ready: MAP_READY, test: MAP_TEST },
@@ -159,7 +169,7 @@ await send('Network.setBypassServiceWorker', { bypass: true });
 await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
 await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
 
-/* ── --search: how many real questions find a right answer in the first three results ──
+/* ── The search: how many real questions find a right answer in the first three results ──
    Every link in the results counts as one result, from the top. A verse is right when it falls inside a passage
    the list expects. A page is right when the list names it; a topic page must also show a right verse beside it.
    The "held-back" questions are never used to tune the search, so their score shows whether a change is general. */
@@ -171,7 +181,7 @@ const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-ou
       h.push({ page: id, topic: u.pathname.startsWith('/answers/') }); }
     if (h.length >= 12) break; }
   return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
-if (process.argv.includes('--search')) {
+async function measureSearch() {
   const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions.json'), 'utf8'));
   const span = (r) => { const m = /^(.+) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(r.replace(/[\u2013\u2014]/g, '-').replace(/^Psalm /, 'Psalms ')); return m && { b: m[1], c: +m[2], a: +(m[3] || 1), z: +(m[4] || m[3] || 999) }; };
   const meets = (x, y) => x && y && x.b === y.b && x.c === y.c && x.a <= y.z && y.a <= x.z;
@@ -193,10 +203,9 @@ if (process.argv.includes('--search')) {
   }
   console.log(lines.join('\n'));
   for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
-  const total = Object.values(score).reduce((a, s) => a + s.top3, 0), least = Number((process.argv.find((a) => a.startsWith('--least=')) || '').slice(8)) || 0;
-  console.log(`Total: ${total} of ${questions.length}`);
-  ws.close(); chrome.kill(); server.close(); process.exit(total < least ? 1 : 0);
+  return Object.values(score).reduce((a, s) => a + s.top3, 0);
 }
+if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); process.exit(0); }
 
 let failed = 0;
 for (const c of CHECKS) {
@@ -218,6 +227,11 @@ for (const c of CHECKS) {
   console.log((bad.length ? 'FAIL  ' : 'ok    ') + c.name);
   bad.forEach((b) => console.log('        ' + b));
   failed += bad.length ? 1 : 0;
+}
+{
+  const found = await measureSearch(), good = found >= SEARCH_LEAST;
+  console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
+  failed += good ? 0 : 1;
 }
 ws.close(); chrome.kill(); server.close();
 await sleep(500); try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* Chrome may still hold it; it is a temporary folder */ }

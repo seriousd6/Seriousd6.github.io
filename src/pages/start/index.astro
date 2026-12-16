@@ -1,0 +1,81 @@
+---
+// /start/ — the first page a newcomer sees, and "Start here" in the menu.
+//
+// Three doors: read a passage, ask a question, study a book. Each is a plain form, so it works before any script has
+// loaded. The home page sends a first visit here (src/pages/index.astro); opening this page marks the visit as made.
+import fs from 'node:fs';
+import Base from '../../layouts/Base.astro';
+const books = JSON.parse(fs.readFileSync('./data/bible/books.json', 'utf8'));
+const ot = books.filter((b) => b.testament === 'OT'), nt = books.filter((b) => b.testament === 'NT');
+const ask = (q) => `/search/?q=${encodeURIComponent(q)}`, read = (r) => `/read/?ref=${encodeURIComponent(r)}`;
+---
+
+<Base entry="generic" title={"Start here — Kingdom Bible Study"} description={"Read a passage, ask a question of the Bible, or study a book. Free, no account, with commentary, maps and the original languages."}>
+<Fragment slot="head-end">
+<script is:inline>try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}</script>
+<style is:inline>
+  .start { max-width: 760px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
+  .start h1 { font-family: var(--font-ui); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.7rem, 4.5vw, 2.3rem); margin: 0 0 0.4rem; }
+  .start-intro { font-size: 1.06rem; line-height: 1.6; margin: 0 0 1.6rem; }
+  .start-door { padding: 1.3rem 0 1.4rem; border-top: 1px solid var(--color-border); }
+  .start-door h2 { font-family: var(--font-ui); font-size: 1.25rem; margin: 0 0 0.2rem; border: 0; padding: 0; }
+  .start-door p { margin: 0 0 0.8rem; line-height: 1.6; }
+  .start-form { display: flex; gap: 0.5rem; max-width: 34rem; }
+  .start-form input, .start-form select { flex: 1; min-width: 0; font: inherit; font-family: var(--font-ui); font-size: 1rem; padding: 0.65rem 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface); color: var(--color-text); }
+  .start-form button { font-family: var(--font-ui); font-size: 1rem; font-weight: 650; padding: 0.65rem 1.2rem; border: 0; border-radius: 8px; background: var(--color-primary); color: var(--color-on-primary, #fff); cursor: pointer; }
+  .start-form :focus-visible, .start a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .start-try { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin: 0.8rem 0 0; font-family: var(--font-ui); font-size: 0.94rem; }
+  .start-try a, .start-more a { padding: 0.25rem 0; }
+  .start-more { border-top: 1px solid var(--color-border); padding-top: 1.2rem; font-family: var(--font-ui); font-size: 0.94rem; line-height: 1.6; }
+  .start-more ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+</style>
+</Fragment>
+<main>
+  <div class="start">
+    <h1>Start here</h1>
+    <p class="start-intro">The Bible, with commentary, maps, and the Hebrew and Greek. It is free, there is no account, and your notes stay in your own browser.</p>
+
+    <section class="start-door">
+      <h2><label for="start-read">Read a passage</label></h2>
+      <p>Tap any verse to see what it connects to and what has been said about it.</p>
+      <form class="start-form" action="/read/" method="get">
+        <input id="start-read" name="ref" type="text" placeholder="John 3, or Psalm 23" autocomplete="off" required>
+        <button type="submit">Read</button>
+      </form>
+      <div class="start-try"><a href={read('John 1')}>John 1</a><a href={read('Genesis 1')}>Genesis 1</a><a href={read('Psalms 23')}>Psalm 23</a><a href={read('Matthew 5')}>Matthew 5</a><a href={read('Romans 8')}>Romans 8</a></div>
+    </section>
+
+    <section class="start-door">
+      <h2><label for="start-ask">Ask a question</label></h2>
+      <p>Ask in your own words. The search finds verses, topics, commentary and older books that speak to it.</p>
+      <form class="start-form" action="/search/" method="get">
+        <input id="start-ask" name="q" type="search" placeholder="How do I forgive someone?" autocomplete="off" required>
+        <button type="submit">Ask</button>
+      </form>
+      <div class="start-try"><a href={ask('what happens when we die')}>What happens when we die?</a><a href={ask('how to pray')}>How do I pray?</a><a href={ask('anxiety')}>Anxiety</a><a href="/answers/">All topics, A to Z</a></div>
+    </section>
+
+    <section class="start-door">
+      <h2><label for="start-book">Study a book</label></h2>
+      <p>Go chapter by chapter with the commentary, background and key words beside you.</p>
+      <form class="start-form" action="/study/passage/" method="get">
+        <select id="start-book" name="ref">
+          <optgroup label="New Testament">{nt.map((b) => <option value={`${b.name} 1`} selected={b.id === 'john'}>{b.name}</option>)}</optgroup>
+          <optgroup label="Old Testament">{ot.map((b) => <option value={`${b.name} 1`}>{b.name}</option>)}</optgroup>
+        </select>
+        <button type="submit">Study</button>
+      </form>
+      <div class="start-try"><a href="/study-guides/ephesians/">Ephesians in 6 sessions</a><a href="/study-guides/romans-1-8/">Romans 1–8 in 8 sessions</a><a href="/study-guides/psalms/">Psalms in 4 weeks</a><a href="/studies/">All studies</a></div>
+    </section>
+
+    <div class="start-more">
+      When you know your way around:
+      <ul>
+        <li><a href="/tour/">See everything the site holds on one verse</a></li>
+        <li><a href="/today/">Read the Bible day by day</a></li>
+        <li><a href="/desk/">Open several books side by side on the Desk</a>, best on a large screen</li>
+      </ul>
+    </div>
+  </div>
+</main>
+</Base>

@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 ---
 
-<Base entry="search" title={"Explore — Kingdom Bible Study"} description={"Explore the Bible — search by keyword or phrase, browse topics, study guides, dictionary, and word cloud."}>
+<Base entry="search" title={"Search — Kingdom Bible Study"} description={"Ask a question or search the Bible, commentary, topics, dictionaries and Library in one place."}>
 <Fragment slot="head-end">
 <style is:inline="">
     /* ── Explore hub iframe panels ───────────────────────────── */
@@ -24,7 +24,7 @@ import Base from '../../layouts/Base.astro';
 <main>
     <div class="container">
 
-      <h1>Explore</h1>
+      <h1>Search</h1>
 
       <!-- Top-level hub tabs — search tabs + 4 browse tabs -->
       <div class="search-tab-row" role="tablist" aria-label="Explore sections">
@@ -40,7 +40,7 @@ import Base from '../../layouts/Base.astro';
 
         <div class="search-page-input-wrap">
           <div class="search-input-row">
-            <input id="bsw-search-input" class="search-page-input" type="search" placeholder="e.g. love, in the beginning, &quot;the word was God&quot;" autocomplete="off" spellcheck="false">
+            <input id="bsw-search-input" class="search-page-input" type="search" placeholder="Ask a question, or type a word, a verse or a name" aria-label="Search the Bible, commentary, topics and Library" autocomplete="off" spellcheck="false">
             <button id="bsw-search-go" class="search-go-btn" type="button" aria-label="Run search">Search</button>
           </div>
 
@@ -70,22 +70,23 @@ import Base from '../../layouts/Base.astro';
           <p class="search-page-status" id="bsw-search-status"></p>
         </div>
 
-        <div id="bsw-search-output" class="search-page-results" role="list"></div>
+        <div id="bsw-search-output" class="search-page-results" aria-live="polite"></div>
 
         <!-- P15: one search tool — the omni sections render under the verse
              results for every query instead of living on a separate tab. -->
         <div id="bsw-explore-ctx">
-          <div class="search-explore-filters">
-            <span class="search-explore-label">Across the library:</span>
+          <div class="search-explore-filters" id="bsw-explore-filters" hidden="">
+            <span class="search-explore-label">Also found:</span>
             <button class="search-explore-filter search-explore-filter--active" data-explore-filter="all" type="button">All</button>
-            <button class="search-explore-filter" data-explore-filter="sections" type="button">Sections</button>
-            <button class="search-explore-filter" data-explore-filter="words" type="button">Word Studies</button>
+            <button class="search-explore-filter" data-explore-filter="notes" type="button">Commentary</button>
+            <button class="search-explore-filter" data-explore-filter="voices" type="button">Earlier commentators</button>
+            <button class="search-explore-filter" data-explore-filter="sections" type="button">Passages</button>
             <button class="search-explore-filter" data-explore-filter="topics" type="button">Topics</button>
-            <button class="search-explore-filter" data-explore-filter="torrey" type="button">Torrey</button>
+            <button class="search-explore-filter" data-explore-filter="words" type="button">Greek and Hebrew</button>
+            <button class="search-explore-filter" data-explore-filter="guides" type="button">Studies</button>
             <button class="search-explore-filter" data-explore-filter="dictionary" type="button">Dictionary</button>
             <button class="search-explore-filter" data-explore-filter="names" type="button">Names</button>
             <button class="search-explore-filter" data-explore-filter="library" type="button">Library</button>
-            <button class="search-explore-filter" data-explore-filter="guides" type="button">Study Guides</button>
           </div>
           <div id="bsw-explore-output"></div>
         </div>
