@@ -65,10 +65,16 @@ function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').
 function prose(s) {
   var ls = L.letters, run = new RegExp('([' + ls + ']+(?:[' + L.joins + ']+[' + ls + ']+)*)', 'g'), open = '<span' + langAttr() + '>';
   var mark = function (x) { return x.replace(run, open + '$1</span>'); };
-  return esc(s).replace(/\*\*(.+?)\*\*/g, '\u0001$1\u0002')
+  s = esc(s).replace(/\*\*(.+?)\*\*/g, '\u0001$1\u0002');
+  if (L.dir === 'rtl') {                                  // the hyphen of an ending, and the dots of a beginning, run right to left with it
+    ls += '\ue000\ue001';
+    s = s.replace(/-(?=[\u0001\u0002]?[\u0591-\u05ea])|([\u0591-\u05ea][\u0001\u0002]?)-/g, '$1\ue000').replace(/([\u0591-\u05ea][\u0001\u0002]?)…/g, '$1\ue001');
+    run = new RegExp('([' + ls + ']+(?:[' + L.joins + ']+[' + ls + ']+)*)', 'g');
+  }
+  return s
     .replace(new RegExp('[\u0001\u0002' + ls + ']+', 'g'), function (x) {   // one word, bold or part bold, is one piece
       return /^[^\u0001\u0002]*(\u0001[^\u0001\u0002]+\u0002[^\u0001\u0002]*)*$/.test(x) && x.replace(/[\u0001\u0002]/g, '') ? open + x + '</span>' : mark(x);
-    }).replace(/\u0001/g, '<b>').replace(/\u0002/g, '</b>');
+    }).replace(/\u0001/g, '<b>').replace(/\u0002/g, '</b>').replace(/\ue000/g, '-').replace(/\ue001/g, '…');
 }
 /* The language of a piece of text, and its direction where that is not the page's. */
 function langAttr() { return ' lang="' + L.code + '"' + (L.dir === 'rtl' ? ' dir="rtl"' : ''); }
@@ -77,8 +83,9 @@ function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { va
 function wordButtons(words, skip) {
   return words.map(function (w, i) {
     var stop = w[5].replace(/\s+—\s*$/, '');
-    if (i === skip) return '<span class="ll-gap" data-gap> </span>' + esc(stop) + (/־$/.test(w[5]) ? '' : ' ');
-    return '<button type="button" class="ll-w' + (w[6] ? ' is-new' : '') + '" data-w=\'' + esc(JSON.stringify(w)).replace(/'/g, '&#39;') + '\'>' + esc(w[0]) + '</button>' + esc(stop.replace(/\s+$/, '')) + (/ —/.test(w[5]) ? '<br>' : /־$/.test(w[5]) ? '' : ' ');
+    var dots = esc(stop.replace(/\s+$/, '')), one = function (h) { return dots && dots !== '־' ? '<span class="ll-nb">' + h + dots + '</span>' : h + dots; };     // a stop never starts a line
+    if (i === skip) return one('<span class="ll-gap" data-gap> </span>') + (/־$/.test(w[5]) ? '' : ' ');
+    return one('<button type="button" class="ll-w' + (w[6] ? ' is-new' : '') + '" data-w=\'' + esc(JSON.stringify(w)).replace(/'/g, '&#39;') + '\'>' + esc(w[0]) + '</button>') + (/ —/.test(w[5]) ? '<br>' : /־$/.test(w[5]) ? '' : ' ');
   }).join('');
 }
 

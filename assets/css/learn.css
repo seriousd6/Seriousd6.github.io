@@ -98,6 +98,7 @@
 [data-theme="dark"] .ll-pic { filter: brightness(.86); }
 .ll-line { font-size: 1.5rem; line-height: 1.75; margin: .6rem 0 .1rem; max-width: none; }
 .ll-w { min-width: 0; min-height: 0; font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px dotted var(--color-border); padding: 0 .04em; margin: 0; cursor: pointer; border-radius: 3px; }
+.ll-nb { white-space: nowrap; }
 .ll-w:hover { background: var(--color-surface-alt); }
 .ll-w.is-on { background: var(--color-surface-alt); border-bottom-color: var(--color-primary); }
 .ll-en-btn { min-height: 2.5rem; padding: 0; border: 0; background: none; font: 500 .9rem var(--font-ui); color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
