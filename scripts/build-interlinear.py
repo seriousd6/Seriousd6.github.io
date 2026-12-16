@@ -12,6 +12,7 @@ Writes
         s Strong's number ("" for a bare "to him") · text the BSB's words ("–" not translated,
         "…" translated together with a neighbouring word, [ ] supplied) · w the word as written
         · t how it sounds · p parsing code, explained by data/grammar/parsing.json
+        · a 1 for an Aramaic word (the source names Aramaic stems as Hebrew ones: its "Qal" is the Peal)
   data/interlinear/align/<book>.json  {ch: {v: {BSB: [[start, length] | null, …], KJV: …, K: [KJV phrase | 0, …]}}}
         where each word stands in each version's verse text, one entry per word above
   data/grammar/parsing.json           {greek: {code: words}, hebrew: {code: words}}
@@ -27,6 +28,7 @@ import json
 import pathlib
 import re
 import sys
+import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, WRITE = ROOT / 'data', '--write' in sys.argv
@@ -93,8 +95,8 @@ def read_tables(path):
                     seen['greek' if greek else 'hebrew'][code.strip()][words.strip()] += 1
             b, c, v = where
             books.setdefault(b, collections.OrderedDict()).setdefault(c, collections.OrderedDict()).setdefault(v, []).append({
-                's': ('G' if greek else 'H') + number if number else '', 'text': english(r[18]), 'w': r[5].strip(),
-                't': r[7].strip(), 'p': re.sub(r'\s*\|\s*', ' | ', r[8].strip()),
+                's': ('G' if greek else 'H') + number if number else '', 'text': english(r[18]), 'w': unicodedata.normalize('NFC', r[5].strip()) if greek else r[5].strip(),
+                't': r[7].strip(), 'p': re.sub(r'\s*\|\s*', ' | ', r[8].strip()), **({'a': 1} if r[4] == 'Aramaic' else {}),
                 '_o': float(r[1] if greek else r[0]), '_e': float(r[2])})
     for lang, codes in seen.items():
         parsing[lang] = {c: n.most_common(1)[0][0] for c, n in sorted(codes.items())}

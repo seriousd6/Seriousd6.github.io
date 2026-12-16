@@ -682,7 +682,7 @@ function _riShowPopover(tile, strongsDict, tok, parse) {
       '<span class="ri-popover__lemma">' + escHtml(tok.w || entry.lemma || '') + '</span>' +
       (tok.t || entry.translit ? '<span class="ri-popover__translit">' + escHtml(tok.t || entry.translit) + '</span>' : '') +
     '</div>' +
-    (parse ? '<p class="ri-popover__morph">' + escHtml(parse.line) + '</p>' : '') +
+    (parse ? '<p class="ri-popover__morph">' + (tok.a ? 'Aramaic · ' : '') + escHtml(parse.line) + '</p>' : '') +
     (parse && parse.notes.length
       ? '<ul class="ri-popover__notes">' + parse.notes.map(function (n) { return '<li><b>' + escHtml(n[0]) + '</b>: ' + escHtml(n[1]) + '</li>'; }).join('') + '</ul>' : '') +
     (tok.w ? '<p class="ri-popover__from">From <b>' + escHtml(entry.lemma || '') + '</b>' + (entry.gloss ? ': ' + escHtml(entry.gloss) : '') + '</p>' : '') +

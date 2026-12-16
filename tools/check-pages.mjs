@@ -88,8 +88,15 @@ const CHECKS = [
       if (!b.textContent.includes('חֶסֶד')) bad.push('headword missing or wrongly pointed');
       if (b.querySelectorAll('#sw-ws-refs .ref').length < 40) bad.push('occurrences missing');
       return bad; })()` },
-  { name: 'Verse page, idle', url: '/ol/verse/', ready: `!!document.querySelector('#ws-dossier .ws-placeholder')`,
+  { name: 'Verse page, idle', url: '/ol/verse/', ready: `/Enter a verse reference/.test(document.getElementById('sw-verse-empty')?.textContent || '')`,
     test: `/python3|localStorage|git |scripts\\//.test(document.body.innerText) ? ['developer text is showing'] : []` },
+  { name: 'Verse page, Genesis 1:1', url: '/ol/verse/?ref=Genesis+1:1', ready: `(() => { if (document.querySelector('#sw-tab-content .sw-ws-study')) return true;
+      const t = document.querySelectorAll('.sw-ptile')[1]; if (t && !window.__on) { window.__on = 1; t.click(); } return false; })()`,
+    test: `(() => { const bad = [], t = [...document.querySelectorAll('.sw-ptile')];
+      if (t.length !== 7) bad.push('Genesis 1:1 has ' + t.length + ' words, not 7');
+      if (t[0].getBoundingClientRect().left < t[1].getBoundingClientRect().left) bad.push('Hebrew is not laid out from right to left');
+      if (!/feminine singular/.test(t[0].title)) bad.push('the form of the first word is not given');
+      return bad; })()` },
   { name: 'Passage Study, John 3', url: '/study/passage/?ref=John+3', ready: `document.querySelectorAll('.study-speaker').length > 1`,
     test: `(() => { const s = [...document.querySelectorAll('.study-speaker')].map(e => e.innerText.replace(/\\s+/g, ' ')).join(' | '), bad = [];
       if (!/John the Baptist/.test(s)) bad.push('John the Baptist is not named as a speaker: ' + s.slice(0, 200));

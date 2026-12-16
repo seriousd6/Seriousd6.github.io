@@ -171,7 +171,13 @@ Owner decisions (2026-07-14):
 
 Phase 4a (shipped): decisions applied — flashcards relocated + ?fc=1 deep
 link, translation chrome removed with guards, sidebar → /ol/word/.
-Phase 4b (remaining): /translation/workshop/ → param-preserving redirect;
+**Phase 4b done 2026-12-16.** The review queue, dashboard, primers, book study and translation mode are
+gone from workshop.js (5,135 lines to about 2,770) and its styles. The verse page and the word page now show a
+word with one renderer. The primers (62 KB, machine-written, never checked) were not brought back; they are
+in Git before this commit if a beginner's guide is wanted. `data/translation/{phase*,index-*,glossary*}.json`
+(21 MB) are no longer read by any page; deleting them waits for the owner.
+
+Phase 4b as planned: /translation/workshop/ → param-preserving redirect;
 purge the dead translation/dashboard/queue/primer code from workshop.js;
 decide where primer content resurfaces (candidate: ol-verse Grammar tab).
 - /translation/workshop/ → param-preserving redirect page.

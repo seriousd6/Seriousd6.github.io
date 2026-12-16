@@ -1,9 +1,6 @@
 ---
-// WorkshopApp.astro — the Original Languages app shell, shared by
-// /translation/workshop/ (full app) and the P22 solo facades /ol/word/ and
-// /ol/verse/ (docs/plans/OL-DESK-PLAN.md Phase 2). workshop.js derives its solo mode
-// from location.pathname, so the markup is identical across all three
-// routes; solo CSS classes hide the shell chrome.
+// WorkshopApp.astro — the Original Languages page shell, shared by /ol/word/ and /ol/verse/.
+// workshop.js takes its mode from the path, so the markup is the same for both.
 import Base from '../layouts/Base.astro';
 const { title } = Astro.props;
 ---
@@ -14,45 +11,10 @@ const { title } = Astro.props;
 </Fragment>
 <div id="workshop-container" class="ws-page">
 
-    <!-- Top bar -->
-    <div class="ws-topbar">
-      <div class="ws-topbar__title">
-        <a href="../../" class="ws-back-link" title="Back to main site">← Site</a>
-        <span class="ws-topbar__sep">|</span>
-        
-        <span>Original Language Study</span>
-      </div>
-      <div class="ws-topbar__stats" id="ws-topbar-stats"></div>
-      <div class="ws-topbar__actions"></div>
-    </div>
+    <a class="sw-home" id="sw-home" href="../../" hidden>← Kingdom Bible Study</a>
+    <div class="ws-layout" id="ws-layout">
 
-    <!-- Translation mode / dashboard / queue retired (owner decision,
-         OL-DESK-PLAN.md Phase 4a). Stored decisions stay untouched in
-         localStorage. -->
-
-    <!-- Loading state -->
-    <div id="ws-loading" class="ws-loading">
-      <div>
-        <div class="ws-loading__text" id="ws-loading-text">Loading glossaries…</div>
-        <div class="ws-loading__bar"><div class="ws-loading__bar-inner"></div></div>
-      </div>
-    </div>
-
-    <!-- Main 3-column layout -->
-    <div class="ws-layout" id="ws-layout" hidden="">
-
-      <!-- Column 1: Study nav (study tools by default; phases in translation mode) -->
-      <div class="ws-col ws-col--nav" id="ws-nav"></div>
-
-      <!-- Column 2: Mode-switched center panel -->
       <div class="ws-col ws-col--queue" id="ws-col-queue">
-
-        <!-- Mode selector bar (always visible) -->
-        <div class="sw-mode-bar" id="sw-mode-bar">
-          <button type="button" class="sw-mode-btn sw-mode-btn--active" data-mode="verse">Verse Study</button>
-          <button type="button" class="sw-mode-btn" data-mode="word">Word Study</button>
-          <button type="button" class="sw-mode-btn" data-mode="book">Book Study</button>
-        </div>
 
         <!-- ── VERSE STUDY mode ── -->
         <div id="sw-verse-mode" class="sw-panel">
@@ -64,15 +26,6 @@ const { title } = Astro.props;
               <select id="sw-version-sel" class="sw-version-sel" title="Bible translation for passage text"></select>
               <button type="button" id="sw-study-btn" class="ws-btn sw-study-btn">Study</button>
             </div>
-          </div>
-
-          <!-- Vocabulary browse sub-panel (kept for internal use; not directly reachable from nav) -->
-          <div id="ws-browse-panel" class="sw-panel" hidden="">
-            <div class="ws-queue-header">
-              <input type="search" id="ws-search" class="ws-search" placeholder="Filter entries…" autocomplete="off">
-              <span id="ws-count" class="ws-count"></span>
-            </div>
-            <div id="ws-queue" class="ws-queue"></div>
           </div>
 
           <!-- Passage tiles sub-panel -->
@@ -167,25 +120,6 @@ const { title } = Astro.props;
           </div>
         </div>
 
-        <!-- ── BOOK STUDY mode ── -->
-        <div id="sw-book-mode" class="sw-book-study-panel" hidden="">
-          <div class="sw-book-header">
-            <select id="sw-book-select" class="sw-book-select">
-              <option value="">Select a book…</option>
-            </select>
-          </div>
-          <div class="sw-book-body" id="sw-book-body">
-            <p class="sw-ws-placeholder">
-              Select a book to explore its themes, key vocabulary, and literary style.
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Column 3: Lexical dossier -->
-      <div class="ws-col ws-col--dossier" id="ws-dossier">
-        <p class="ws-placeholder">← Click any word in the passage to study it</p>
       </div>
 
     </div>
@@ -208,7 +142,6 @@ const { title } = Astro.props;
           </div>
           <div class="sw-fc-back" id="sw-fc-back" hidden="">
             <div class="sw-fc-word sw-fc-word--back" id="sw-fc-back-word"></div>
-            <div class="sw-fc-pos" id="sw-fc-pos"></div>
             <div class="sw-fc-gloss" id="sw-fc-gloss"></div>
             <div class="sw-fc-freq" id="sw-fc-freq"></div>
             <div class="sw-fc-samples" id="sw-fc-samples"></div>

@@ -147,7 +147,7 @@ function _fillLexeme(pop, word, verse, at) {
         '<span class="bsw-wordtap__lemma">' + escHtml(tok.w || entry.lemma || '') + '</span>' +
         (tok.t || entry.translit ? ' <span class="bsw-wordtap__translit">' + escHtml(tok.t || entry.translit) + '</span>' : '') +
         ' <span class="bsw-wordtap__code">' + escHtml(tok.s) + '</span>' +
-        (parse ? '<div class="bsw-wordtap__parse">' + escHtml(parse.line) + '</div>' : '') +
+        (parse ? '<div class="bsw-wordtap__parse">' + (tok.a ? 'Aramaic · ' : '') + escHtml(parse.line) + '</div>' : '') +
         '<div class="bsw-wordtap__gloss">' + (tok.w && entry.lemma ? 'From ' + escHtml(entry.lemma) + ': ' : '') + escHtml(String(entry.gloss || entry.def || '').split(';')[0]) + '</div>'
       );
       // P22 word lock: any resolved word tap also feeds linked Word Dossier
