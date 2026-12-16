@@ -10,7 +10,7 @@ import { buildAnswerTopics } from '../../../lib/answers-topics.mjs';
 export async function getStaticPaths() {
   return buildAnswerTopics().map((e) => ({
     params: { slug: e.slug },
-    props: { title: e.title, refs: e.key, n: e.verses.length, pins: e.pins },
+    props: { title: e.written ? e.written.title : e.title, refs: e.key, n: e.verses.length, pins: e.pins },
   }));
 }
 

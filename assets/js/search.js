@@ -489,6 +489,7 @@ function _leads(query, res, results) {
       res.words.length === 1 ? [res.words[0].replace(/s$/, '')] : []);
     var id = names.filter(function (n) { return n && articles[n]; })[0], article = id && ['Article', '/biblepedia/?a=' + encodeURIComponent(id)];
     if (book) leads.push({ kind: 'Book', title: book.name, links: [['Read it', READER_URL + '?ref=' + encodeURIComponent(book.name + ' 1')]].concat(article ? [article] : []) });
+    else if (topic && topic.question) leads.push({ kind: 'Answer', title: topic.question, sub: topic.short, links: [['Read the answer', '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
     else if (topic && !(res.word && topic.n < 5)) leads.push({ kind: 'Topic', title: _niceTitle(topic.title), links: [[topic.n + (topic.n === 1 ? ' verse' : ' verses'), '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
     else if (article) leads.push({ kind: 'Article', title: articles[id], links: [['Read it', article[1]]] });
     // A study, when every word that names it is in the query or its topics.

@@ -58,8 +58,16 @@ const ADDED = {
   'deity-of-christ': ['John 1:1', 'John 10:30', 'John 8:58', 'John 20:28', 'John 5:18', 'Colossians 2:9', 'Titus 2:13', 'Hebrews 1:3', 'Philippians 2:6', 'John 14:9', 'Mark 14:62', 'Romans 9:5', 'John 1:14', 'Isaiah 9:6'],
 };
 
+// The written answers (data/answers/written.json, made by scripts/add-answers.py). Each leads its topic's page, and its passages
+// come first; a subject no source has gets a page of its own.
+const WRITTEN = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8'));
+export const writtenGroups = WRITTEN.groups;
+const siteRef = (r) => r.replace(/^Psalm /, 'Psalms ');
+for (const a of WRITTEN.answers) PINNED[a.slug] = a.keys.map(siteRef);
+const firstVerse = (r) => r.replace(/-[\d:]+$/, '');
+
 function rankWithPins(slug, refs, canon, max) {
-  const pins = (PINNED[slug] || []).filter(r => canon.has(r));
+  const pins = (PINNED[slug] || []).filter(r => canon.has(firstVerse(r)));
   const pinSet = new Set(pins);
   const rest = [...refs.entries()]
     .filter(([r]) => !pinSet.has(r))
@@ -160,6 +168,13 @@ export function buildAnswerTopics() {
     if (!have.has(slug)) { topics.push({ slug, title: slug.replace(/-/g, ' ').toUpperCase(), verses: refs, generated: true }); PINNED[slug] = refs; }
   }
 
+  const bySlug = new Map(topics.map(t => [t.slug, t]));
+  for (const a of WRITTEN.answers) {
+    let t = bySlug.get(a.slug);
+    if (!t) topics.push(t = { slug: a.slug, title: a.title.toUpperCase(), verses: a.keys.map(siteRef), generated: true, own: true });
+    t.written = a;
+  }
+
   // Nave has a couple of duplicate heads (SIN, REVERENCE); first wins so the
   // page and key.json routes never emit conflicting-path warnings.
   const seenSlugs = new Set();
@@ -167,7 +182,7 @@ export function buildAnswerTopics() {
 
   // `key`: the verses to show first. `verses` keeps the order of its source for the full list.
   for (const t of _cache) {
-    const pins = (PINNED[t.slug] || []).filter(r => canon.has(r));
+    const pins = (PINNED[t.slug] || []).filter(r => canon.has(firstVerse(r)));
     const words = t.title.toLowerCase().split(/[^a-z]+/).filter(w => w.length >= 3 && !STOP.has(w));
     const stems = new Set(words.flatMap(w => [w, ...(SYNONYMS[w] || [])]).map(stem));
     const says = (text) => text.split(/[^a-z']+/).some(w => stems.has(stem(w)));

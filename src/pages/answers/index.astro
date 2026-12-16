@@ -1,13 +1,17 @@
 ---
 // /answers/ — index of the topical answer pages, grouped by letter.
 import Base from '../../layouts/Base.astro';
-import { buildAnswerTopics } from '../../lib/answers-topics.mjs';
+import { buildAnswerTopics, writtenGroups } from '../../lib/answers-topics.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
   (m, pre, w, off) => pre + ((off > 0 && TC_SMALL.has(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)));
-const entries = buildAnswerTopics()
-  .map(e => ({ slug: e.slug, title: titleCase(e.title), n: e.verses.length }));
+const topics = buildAnswerTopics();
+const groups = Object.entries(writtenGroups)
+  .map(([id, name]) => ({ id, name, list: topics.filter(e => e.written && e.written.group === id).map(e => e.written) }))
+  .filter(g => g.list.length);
+const entries = topics
+  .map(e => ({ slug: e.slug, title: e.written ? e.written.title : titleCase(e.title), n: e.verses.length }));
 const byLetter = {};
 for (const e of entries) {
   const L = /^[A-Z]/.test(e.title[0]) ? e.title[0] : '#';
@@ -27,11 +31,22 @@ const letters = Object.keys(byLetter).sort();
   .ansx-list { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.7rem 0 0.3rem; }
   .ansx-list a { font-family: var(--font-ui); font-size: 0.82rem; border: 1px solid var(--color-border); border-radius: 999px; padding: 0.2rem 0.65rem; }
   .ansx-list a b { font-weight: 400; color: var(--color-muted); }
+  .ansx h2 { font-family: var(--font-ui); font-weight: 750; font-size: 1.15rem; margin: 1.8rem 0 0.5rem; }
+  .ansx-q { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 0.1rem 1.6rem; }
+  .ansx-q a { display: block; padding: 0.4rem 0; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.45; }
 </style>
 </Fragment>
 <main>
   <div class="ansx">
-    <h1>What does the Bible say about…</h1>
+    <h1>Questions people ask</h1>
+    <p class="ansx-sub">A plain answer from Scripture and the historic teaching of the church, then the passages it rests on.</p>
+    {groups.map(g => (
+      <section>
+        <h2>{g.name}</h2>
+        <ul class="ansx-q">{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+      </section>
+    ))}
+    <h2>What does the Bible say about…</h2>
     <p class="ansx-sub">{entries.length} topics — from Nave's Topical Bible (1896), filled out with
     text matches from the Berean Standard Bible — each with key verses, the full
     reference list, and links deeper into the site. Or just type your question into

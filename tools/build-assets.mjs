@@ -236,6 +236,12 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
       lite.push({ s: slug, t: slug.replace(/-/g, ' ').toUpperCase() });
     }
   }
+  // A written answer: its question, the short answer and the words that lead to it (assets/js/search-index.js).
+  const bySlug = new Map(lite.map(e => [e.s, e]));
+  for (const a of JSON.parse(fs.readFileSync(path.join(ROOT, 'data/answers/written.json'), 'utf8')).answers) {
+    const e = bySlug.get(a.slug);
+    if (e) Object.assign(e, { t: a.title.toUpperCase(), q: a.question, a: a.short, k: a.asked });
+  }
   const json = JSON.stringify(lite);
   fs.writeFileSync(path.join(DIST, 'assets', 'topics-lite.json'), json);
   console.log(`[build-assets] topics-lite.json: ${lite.length} topics, ${(json.length / 1024).toFixed(0)} KB (nave.json: ${(fs.statSync(path.join(ROOT, 'data/topical/nave.json')).size / 1024).toFixed(0)} KB)`);

@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
-import { buildAnswerTopics } from '../../../lib/answers-topics.mjs';
+import { buildAnswerTopics, writtenGroups } from '../../../lib/answers-topics.mjs';
 
 export async function getStaticPaths() {
   const bpIndex = JSON.parse(fs.readFileSync('./data/biblepedia/index.json', 'utf8'));
@@ -34,23 +34,27 @@ export async function getStaticPaths() {
     if (!m || !m[3]) return null;               // whole-chapter refs: link only
     const book = loadBook(m[1]);
     const ch = book && book.chapters && book.chapters[m[2]];
-    const t = ch && ch[m[3]];
-    return t ? String(t).replace(/<[^>]+>/g, '') : null;
+    const out = [];
+    for (let v = +m[3]; v <= +(m[4] || m[3]); v++) if (ch && ch[v]) out.push(String(ch[v]).replace(/<[^>]+>/g, ''));
+    return out.length ? out.slice(0, 6).join(' ') + (out.length > 6 ? ' …' : '') : null;
   };
   const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
   const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
     (m, pre, w, off) => pre + ((off > 0 && TC_SMALL.has(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)));
 
   const entries = buildAnswerTopics();
+  const written = entries.filter(e => e.written).map(e => e.written);
   return entries.map((e, i) => {
     const preview = [];
     for (const ref of e.key) {
-      if (preview.length >= 8) break;
+      if (preview.length >= (e.written ? e.written.keys.length : 8)) break;
       const text = verseText(ref);
       if (text) preview.push({ ref, text });
     }
     const related = [];
-    for (let d = 1; related.length < 6 && d < 40; d++) {
+    const w = e.written;
+    if (w) for (const o of written) if (o.group === w.group && o.slug !== w.slug) related.push({ slug: o.slug, title: o.title });
+    for (let d = 1; !w && related.length < 6 && d < 40; d++) {
       for (const j of [i - d, i + d]) {
         if (related.length < 6 && entries[j]) related.push({ slug: entries[j].slug, title: titleCase(entries[j].title) });
       }
@@ -58,7 +62,8 @@ export async function getStaticPaths() {
     return {
       params: { slug: e.slug },
       props: {
-        title: titleCase(e.title),
+        title: w ? w.title : titleCase(e.title),
+        w: w || null, own: !!e.own, groupName: w ? writtenGroups[w.group] : null,
         verses: e.verses,
         preview,
         generated: e.generated,
@@ -69,7 +74,7 @@ export async function getStaticPaths() {
   });
 }
 
-const { title, verses, preview, generated, bpLink, related } = Astro.props;
+const { title, verses, preview, generated, bpLink, related, w, own, groupName } = Astro.props;
 const source = generated
   ? 'matched from the Berean Standard Bible text'
   : "Nave's Topical Bible (1896)";
@@ -78,10 +83,12 @@ const listed = verses.slice(0, MAX_LIST);
 const desc = preview.length
   ? `${verses.length} Bible verses on ${title} — starting with ${preview[0].ref}: “${preview[0].text.slice(0, 90)}…”`
   : `${verses.length} Bible references on ${title}.`;
+const pageTitle = w ? w.question : `What does the Bible say about ${title}?`;
+const pageDesc = w ? w.short : desc;
 const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
 ---
 
-<Base entry="generic" title={`What does the Bible say about ${title}? — Kingdom Bible Study`} description={desc.slice(0, 158)}>
+<Base entry="generic" title={`${pageTitle} — Kingdom Bible Study`} description={pageDesc.length > 158 ? pageDesc.slice(0, 155).replace(/\s+\S*$/, '') + '…' : pageDesc}>
 <Fragment slot="head-end">
 <style is:inline>
   .ans { max-width: 780px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
@@ -99,13 +106,38 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
   .ans-rel { margin-top: 1.4rem; }
   .ans-rel h2 { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-muted); margin: 0 0 0.5rem; }
   .ans-rel a { font-family: var(--font-ui); font-size: 0.84rem; border: 1px solid var(--color-border); border-radius: 999px; padding: 0.22rem 0.7rem; display: inline-block; margin: 0 0.35rem 0.4rem 0; }
+  .ans-short { font-family: var(--font-body); font-size: 1.18rem; line-height: 1.7; border-left: 4px solid var(--color-accent); padding: 0.2rem 0 0.2rem 1rem; margin: 1.1rem 0 1.4rem; }
+  .ans-short p, .ans-note p { margin: 0; }
+  .ans-text { font-family: var(--font-body); font-size: 1.06rem; line-height: 1.75; margin-bottom: 2rem; }
+  .ans-text p { margin: 0 0 1rem; }
+  .ans-text ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  .ans-text li { margin-bottom: 0.4rem; }
+  .ans h2.ans-h, .ans-text h2 { font-family: var(--font-ui); font-size: 1.15rem; font-weight: 750; letter-spacing: -0.01em; margin: 1.6rem 0 0.6rem; }
+  .ans-note { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 0.95rem 1.15rem; margin: 0 0 1.4rem; font-family: var(--font-body); font-size: 1.02rem; line-height: 1.7; }
+  .ans-note h2 { font-family: var(--font-ui); font-size: 1rem; font-weight: 750; margin: 0 0 0.35rem; }
+  .ans-help { border: 2px solid var(--color-accent); }
+  .ans-srcs { font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-muted); margin: 1.4rem 0 0; }
 </style>
 </Fragment>
 <main>
   <div class="ans">
-    <p class="ans-eyebrow">What the Bible says about</p>
-    <h1>{title}</h1>
-    <p class="ans-src">{verses.length} reference{verses.length === 1 ? '' : 's'} · {source} · tap any verse for study tools</p>
+    {w ? (
+      <>
+        <p class="ans-eyebrow"><a href="/answers/">Answers</a> · {groupName}</p>
+        <h1>{w.question}</h1>
+        {w.help && <section class="ans-note ans-help"><h2>If you need help now</h2><Fragment set:html={w.help} /></section>}
+        <div class="ans-short"><Fragment set:html={w.shortHtml} /></div>
+        <div class="ans-text"><Fragment set:html={w.html} /></div>
+        {w.differ && <section class="ans-note"><h2>Where Christians who hold to Scripture differ</h2><Fragment set:html={w.differ} /></section>}
+        <h2 class="ans-h">The passages</h2>
+      </>
+    ) : (
+      <>
+        <p class="ans-eyebrow">What the Bible says about</p>
+        <h1>{title}</h1>
+      </>
+    )}
+    <p class="ans-src">{w ? (own ? 'Berean Standard Bible' : `The main passages, then all ${verses.length} in ${source}`) : <>{verses.length} reference{verses.length === 1 ? '' : 's'} · {source}</>} · tap any verse for study tools</p>
 
     {preview.map(v => (
       <div class="ans-verse">
@@ -114,23 +146,28 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
       </div>
     ))}
 
-    <details class="ans-all" open={preview.length === 0}>
+    {!own && <details class="ans-all" open={preview.length === 0}>
       <summary>All {listed.length}{verses.length > MAX_LIST ? ` of ${verses.length}` : ''} references</summary>
       <div class="ans-reflist">
         {listed.map(r => <a class="ref" data-ref={r} href={`/read/?ref=${encodeURIComponent(r)}`}>{r}</a>)}
       </div>
       {verses.length > MAX_LIST && <p style="font-family:var(--font-ui); font-size:0.85rem; color:var(--color-muted)">The full list is large — <a href={exploreHref}>explore “{title}” in search</a> for the rest.</p>}
-    </details>
+    </details>}
 
     <div class="ans-links">
-      {bpLink && <a href={bpLink}>Read the {title} encyclopedia article →</a>}
+      {w && w.read.map(([t, h]) => <a href={h}>{t} →</a>)}
+      {bpLink && !(w && w.read.some(r => r[1] === bpLink)) && <a href={bpLink}>Read the {title} encyclopedia article →</a>}
       <a href={exploreHref}>Search the whole site for “{title}” →</a>
     </div>
 
     <div class="ans-rel">
-      <h2>Nearby topics</h2>
+      <h2>{w ? `More on ${groupName.charAt(0).toLowerCase() + groupName.slice(1)}` : 'Nearby topics'}</h2>
       {related.map(r => <a href={`/answers/${r.slug}/`}>{r.title}</a>)}
     </div>
+    {w && w.sources.length > 0 && (
+      <p class="ans-srcs">Other works quoted: {w.sources.map(([t, h, d], i) => <>{i > 0 && '; '}<a href={h}>{t}</a>{d && ` (read ${d})`}</>)}.
+      Bible text: Berean Standard Bible.</p>
+    )}
   </div>
 </main>
 </Base>

@@ -120,7 +120,15 @@ export function createSearch(getJson) {
       var f = [w, w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ies$/, 'y'), w + 's', w + 'es', w.replace(/y$/, 'ies'), w.replace(/(ing|ed)$/, ''), w.replace(/(ing|ed)$/, 'e'), w.replace(/e$/, '') + 'ing', w + 'ness'];
       return f.map(function (x) { return bySlug[x]; }).filter(Boolean)[0];
     }
-    function add(t, weight, sure) { if (t && !out.some(function (o) { return o.slug === t.s; })) out.push({ slug: t.s, title: t.t, n: t.n || 0, w: weight, sure: !!sure }); }
+    function add(t, weight, sure) { if (t && !out.some(function (o) { return o.slug === t.s; })) out.push({ slug: t.s, title: t.t, n: t.n || 0, w: weight, sure: !!sure, question: t.q, short: t.a }); }
+    // A written answer says for itself which words ask for it. The rule that uses the most of them wins.
+    list.map(function (t) {
+      return { t: t, n: Math.max.apply(null, [0].concat((t.k || []).map(function (rule) {
+        var words = rule.split(' ');
+        return words.every(function (w) { return w.split('|').some(function (x) { return all.indexOf(x) !== -1; }); }) ? words.length : 0;
+      }))) };
+    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 2)
+      .forEach(function (x, i, l) { if (x.n === l[0].n) add(x.t, 1.35, true); });
     var whole = bySlug[all.join('-')];
     if (whole && (whole.n || 0) > 0) { add(whole, 1.2, true); all.forEach(function (w) { used[w] = 1; }); }
     ASKED_TOGETHER.forEach(function (rule) {
