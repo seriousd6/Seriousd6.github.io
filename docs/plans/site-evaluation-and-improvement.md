@@ -274,8 +274,9 @@ Book treatments, topical studies, study guides.
      **Done 2026-12-16.** `data/biblepedia/subjects.json` joins 71,792 headwords into 43,097 subjects and marks each
      good, thin, section, none or pointer (good and thin measure length only, not quality). 1,392 articles are thin.
      950 Bible subjects and 960 church history subjects have 200+ words in the old dictionaries but no article of
-     ours. The 950 are sorted: 316 deserve an article, 100 forward to one we have, 9 belong to the modern questions,
-     525 need nothing. The first 25 are written; the queue is in [biblepedia-articles/](biblepedia-articles/). Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
+     ours. **The missing Bible subjects are done (2026-12-16, c2d1b5cc5):** 194 articles written, 185 titles forward to an
+     article that covers them, 9 left to the modern questions. 93 of the 194 are complete but short, so the thin
+     list is now 1,524. Of 47 live doubled pairs, 33 are merged and 14 stay apart because they are different subjects; 32 folded
      subjects that had dropped out of search are findable again, and old addresses forward. Report:
      [biblepedia-subjects.md](biblepedia-subjects.md). A draft list of 88 modern questions is in
      [modern-questions.md](modern-questions.md); its "Christians differ" notes are from general knowledge, not yet
@@ -466,7 +467,7 @@ theology session. Bulk writing uses local models unless the owner approves anoth
 |---|---|---|
 | 1 | Map background: our own, or a free CARTO key? | **Done in Step 0: our own.** A key would sit openly in the page, could be withdrawn again, and does not work offline. |
 | 2 | Until real lexicons are in: relabel or hide "Thayer" and "BDB"? | **Done:** relabelled, and the real works are in. |
-| 3 | Answers state doctrine. Whose voice? | **Decided 2026-12-15:** a short plain answer drawn from the verses, then a note where Christians differ. Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. **Added 2026-12-16:** the answer is the strong historic Christian one, stated first. A group that approves what Scripture calls sin is not listed as a Christian view; "where Christians differ" is only for disputes among those who hold to Scripture. The full rule is at the top of [modern-questions.md](modern-questions.md) and guides the Answers too. |
+| 3 | Answers state doctrine. Whose voice? | **Decided 2026-12-15:** a short plain answer drawn from the verses, then a note where Christians differ. Plain shared Christian teaching, with differences between traditions named fairly. The owner reads the first ten before the rest are written. **Added 2026-12-16:** the answer is the strong historic Christian one, stated first. A group that approves what Scripture calls sin is not listed as a Christian view; "where Christians differ" is only for disputes among those who hold to Scripture. The full rule is at the top of [modern-questions.md](modern-questions.md) and guides the Answers too, with its decision 7 (the office of pastor is for men). |
 | 4 | Is the order right? | **Decided 2026-12-15:** Answers before Studies. Revised 2026-12-16, as above. |
 | 5 | How wide is "everything" in Biblepedia? | **Decided 2026-12-16:** everything in the Bible, church history, and modern questions. |
 | 6 | Which pronunciation does the course teach? | **Decided 2026-12-16: the most common.** Greek: the Erasmian sounds used in most seminaries, where each letter has its own sound. Hebrew: the modern Israeli sounds. |
