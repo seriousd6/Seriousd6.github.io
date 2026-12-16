@@ -95,6 +95,18 @@ const CHECKS = [
       for (let i = 0; i < 20 && !document.querySelector('.ll-tip__form'); i++) { document.querySelector('.ll-w.is-on')?.click(); document.querySelectorAll('.ll-story .ll-w')[1].click(); await new Promise(r => setTimeout(r, 200)); }
       if (!/dog[^]*nominative masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping κύων does not explain it');
       if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
+  { name: 'The word so, John 3:16', url: '/read/?ref=John+3', ready: `!!document.querySelector('.reader-verse[data-ch="3"][data-v="16"]') && performance.now() > 3000`,
+    test: `(async () => { const bad = [], tap = async (re) => { const v = document.querySelector('.reader-verse[data-ch="3"][data-v="16"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { const m = re.exec(w.currentNode.data); if (!m) continue; const r = document.createRange(); r.setStart(w.currentNode, m.index); r.setEnd(w.currentNode, m.index + 2); v.scrollIntoView({ block: 'center' });
+        await new Promise(d => setTimeout(d, 300)); const b = r.getBoundingClientRect(); document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2).dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+        await new Promise(d => setTimeout(d, 2500)); return document.querySelector('.bsw-wordtap')?.innerHTML || ''; } return ''; };
+      const html = await tap(/\\bSo\\b/i); if (!html) bad.push('tapping "so" opens nothing'); if (/biblepedia\\/so\\//.test(html) !== false) bad.push('the ordinary word so opens the article on King So'); return bad; })()` },
+  { name: 'King So, 2 Kings 17:4', url: '/read/?ref=2+Kings+17', ready: `!!document.querySelector('.reader-verse[data-ch="17"][data-v="4"]') && performance.now() > 3000`,
+    test: `(async () => { const bad = [], tap = async (re) => { const v = document.querySelector('.reader-verse[data-ch="17"][data-v="4"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { const m = re.exec(w.currentNode.data); if (!m) continue; const r = document.createRange(); r.setStart(w.currentNode, m.index); r.setEnd(w.currentNode, m.index + 2); v.scrollIntoView({ block: 'center' });
+        await new Promise(d => setTimeout(d, 300)); const b = r.getBoundingClientRect(); document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2).dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+        await new Promise(d => setTimeout(d, 2500)); return document.querySelector('.bsw-wordtap')?.innerHTML || ''; } return ''; };
+      const html = await tap(/\\bSo\\b/i); if (!html) bad.push('tapping "so" opens nothing'); if (/biblepedia\\/so\\//.test(html) !== true) bad.push('King So no longer opens his article'); return bad; })()` },
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
       if (document.querySelector('.reader-interlinear-row')?.querySelectorAll('.ri-tile').length > 4) return true;   // the first row is verse 1's; a closed connections panel may stand before it
       if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
@@ -188,9 +200,12 @@ const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundi
   const tiny = [...document.querySelectorAll('button, select, summary')].filter((e) => seen(e) && !e.matches('.reader-echo-marker, .ll-w') && (e.getBoundingClientRect().height < 23.5 || e.getBoundingClientRect().width < 23.5)).map(name);
   if (tiny.length) bad.push('too small to tap: ' + [...new Set(tiny)].slice(0, 6).join(', '));
   return bad; })()`;
+for (const url of ['/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
+  CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
+    test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 for (const url of ['/read/?ref=John+3', '/library/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/start/'])
+  '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
@@ -426,7 +441,7 @@ for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
   await send('Page.navigate', { url: 'about:blank' });
   await sleep(300);
   errors = []; outside = []; missing = [];
-  await send(c.phone ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : {});
+  await send(c.phone || c.wide ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : c.wide ? { width: 1366, height: 850, deviceScaleFactor: 1, mobile: false } : {});
   await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
   await send('Page.navigate', { url: SITE + c.url });
   let ok = false;

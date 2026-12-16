@@ -18,6 +18,7 @@
 import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
 import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
+import { mayBeName } from './name-words.js';
 import { _HL_COLORS, getNote, toggleHighlight } from './storage.js';
 import { emitDeskWord } from './desk-frame.js';
 import { applyHighlights } from './wire.js';
@@ -266,7 +267,7 @@ function _openWordPopover(word, termKey, verseEl, rect, node, offset) {
   if (!/[\u0370-\u1fff]/.test(word)) _addAction(pop, 'All occurrences', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
   if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1, verseEl ? _verseText(verseEl) : '');
   else { var lexEl = pop.querySelector('.bsw-wordtap__lex'); if (lexEl) lexEl.remove(); }
-  _fillArticle(pop, word, termKey);
+  if (mayBeName(word, book && ch && v ? book + ' ' + ch + ':' + v : '', '')) _fillArticle(pop, word, termKey);
   if (book && ch && v) _addHighlightRow(pop, verseEl, book + ' ' + ch + ':' + v);
 }
 

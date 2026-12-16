@@ -4,8 +4,9 @@
 > Last updated: **2026-12-16** (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
 > the screen; "Just read", the text alone by chapter or whole book; notes closed until opened; "Jon 3" offers John 3; the Apocrypha
 > opens at Tobit and says who receives these books; Compare has the site menu. And a standard for every page, held by
-`tools/check-pages.mjs`: no text under 12px except small marks at 11px (`--type-min`, `--type-mark`), contrast of 4.5:1, a main
-heading, and buttons of at least 24px).
+> `tools/check-pages.mjs`: no text under 12px except small marks at 11px (`--type-min`, `--type-mark`), contrast of 4.5:1, a main
+> heading, and buttons of at least 24px. Time-lapse and the study guides have the site menu; "so", "on" and "no" no longer open the
+> articles on King So and the cities On and No).
 > Earlier the same day (Biblepedia: the first 25 missing Bible subjects written, from Hospitality to Lawlessness, every quotation checked against
 > the BSB by `scripts/add-biblepedia-articles.py`; 100 more titles forward to the article that covers them).
 >

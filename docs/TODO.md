@@ -19,9 +19,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Desk, Answers, Studies, Biblepedia, commentary, maps and timeline, connections, personal tools, foundations.
 - [x] **Step 3a, the reader** (2026-12-16). Phone bar, "Just read", notes closed at first, short names that fit two books, Apocrypha,
   Compare's menu; and on every page one smallest type size, readable contrast, a main heading and buttons of at least 24px.
-  `tools/check-pages.mjs` holds each of these. Left over: Dictionary, Time-lapse and several study-guide pages have no site menu.
-- [ ] **Common words taken for names**: tapping "so" in John 3:16 opens the Biblepedia article on So, king of Egypt. Short common words
-  should match a name only when they have a capital letter.
+  `tools/check-pages.mjs` holds each of these.
+  The site menu is on Time-lapse and the study guides too.
+- [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
+  place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

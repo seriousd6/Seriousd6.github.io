@@ -667,7 +667,7 @@
   display: none;
   position: absolute;
   top: .6rem;
-  left: .6rem;
+  right: .6rem;
   z-index: 1000;
   height: 2rem;
   padding: 0 .75rem;
@@ -682,6 +682,11 @@
 }
 
 /* ── Mobile ──────────────────────────────────────────────────────────────── */
+
+/* Under 1024px the site's top bar takes its share of the height. */
+@media (max-width: 1023px) {
+  .tl-page { height: calc(100vh - var(--topbar-h, 48px)); }
+}
 
 @media (max-width: 700px) {
   .tl-page  { height: auto; overflow: visible; }

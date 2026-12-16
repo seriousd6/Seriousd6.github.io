@@ -201,12 +201,16 @@
   opacity: 0.85;
 }
 
+/* The session tabs stay in view while reading; the book bar scrolls away, or it would cover them. */
+.bk-tier-nav { position: static; }
+
+/* Under 1024px the tabs stand below the site's top bar. */
+@media (max-width: 1023px) {
+  .sg-tabs { top: var(--topbar-h, 48px); }
+}
+
 /* ── Mobile ──────────────────────────────────────────────── */
 @media (max-width: 640px) {
-  /* Tab bar must clear the mobile topbar when sticky */
-  .sg-tabs {
-    top: var(--topbar-h, 48px);
-  }
 
   /* Session tab buttons: 44px touch target */
   .sg-tab-btn {

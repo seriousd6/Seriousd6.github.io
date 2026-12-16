@@ -9,6 +9,7 @@ import { escHtml, _resolve } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { BIBLEPEDIA_URL } from './library.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
+import { mayBeName } from './name-words.js';
 
 var _termTipEl     = null;
 var _termTipTimer  = null;
@@ -314,6 +315,8 @@ function _tagTextNode(textNode) {
   var text = textNode.textContent;
   if (text.length < 3) return;
 
+  var verseEl  = textNode.parentElement && textNode.parentElement.closest('[data-book][data-ch][data-v]');
+  var verseRef = verseEl ? verseEl.dataset.book + ' ' + verseEl.dataset.ch + ':' + verseEl.dataset.v : '';
   var modified = false;
   var html     = '';
   var last     = 0;
@@ -353,6 +356,7 @@ function _tagTextNode(textNode) {
     if (!_termSingleSet.has(key2)) continue;
 
     var absPos  = remaining_offset + wpos;
+    if (!mayBeName(word, verseRef, text.slice(0, absPos))) continue;
     var pre     = absPos > 0 ? text.charAt(absPos - 1) : '';
     if (absPos > 0 && /[.!?\n\r]/.test(pre)) continue;
     if (/["'"''""—]/.test(pre)) {

@@ -1041,7 +1041,7 @@ body.bk-nt { background-color: #f8f9fc; }
 .bk-tier-nav__link:hover { color: var(--color-primary); }
 .bk-tier-nav__icon { font-size: 0.95rem; line-height: 1; }
 .bk-tier-nav__label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; }
-.bk-tier-nav__sub   { font-size: var(--type-min); opacity: 0.7; }
+.bk-tier-nav__sub   { font-size: var(--type-min); }
 /* Active item inherits --bk-accent set by genre class on <body> */
 [data-tier="guide"]      [data-tier-item="guide"]      .bk-tier-nav__link,
 [data-tier="deep-dive"]  [data-tier-item="deep-dive"]  .bk-tier-nav__link,
