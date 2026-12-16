@@ -50,6 +50,14 @@ known = {n for row in re.findall(r",\[([^\]]+)\]\]", block) for n in re.findall(
 unknown = {n for f in (ROOT / 'data/commentary/cow').glob('*/*.json')
            for n in re.findall(r'<p><strong>([^:<]+):</strong>', f.read_text(encoding='utf-8')) if n.strip().lower() not in known}
 check(not unknown, f'every voice in the data has a date and tradition; unknown: {sorted(unknown)}')
+# The Church Fathers source (scripts/import-fathers.py): every writer has a row, every pointer an entry.
+rows = {n.lower() for n in displays + re.findall(r"\['([^']+)','[^']*','[^']*'\]", core[core.find('var _FATHER_ROWS'):core.find('_FATHER_ROWS.forEach')])}
+bad, n_f = set(), 0
+for f in (ROOT / 'data/commentary/fathers').glob('*/*.json'):
+    d = json.loads(f.read_text(encoding='utf-8')); n_f += 1
+    bad |= {e[0] for e in d['n'] if e[0].lower() not in rows or len(e) != 4 or not e[1] or not e[2]}
+    if any(not 1 <= int(v) <= d['c'] or not ix or max(ix) >= len(d['n']) for v, ix in d['v'].items()): bad.add(str(f))
+check(n_f > 400 and not bad, f'{n_f} Church Fathers chapters; bad: {sorted(bad)[:8]}')
 
 
 # 3 — Red-letter ranges are well-formed and within each chapter's verse count.

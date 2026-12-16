@@ -842,6 +842,9 @@ export var COMMENTARY_SOURCES = [
   // keeps honest credit to the underlying texts — Catena Aurea for the Gospels,
   // plus Church Fathers and Reformers covering the full Bible.
   { id: 'cow',  label: 'Cloud of Witnesses — Voices Across the Centuries', attr: "Cloud of Witnesses (Heb 12:1): how the church has read each verse, from the early Fathers to the early twentieth century. Most comments are by later Protestant writers such as Gill, Poole, Ellicott and Clarke. The early and medieval voices come from Thomas Aquinas's Catena Aurea on the four Gospels (tr. J.H. Newman, 1841) and from works by Chrysostom, Augustine and others, mainly on the Psalms and the New Testament. Public Domain." },
+  // Only the Fathers, only older human translations, with the work named. Compact files, expanded by
+  // _loadFathers() into ready-made cards, so no render site decorates it. Built by scripts/import-fathers.py.
+  { id: 'fathers', label: 'Church Fathers (New Testament and Psalms)', attr: 'Church Fathers: writers from the first century to Bede (d. 735), in older English translations, chiefly the Ante-Nicene and Nicene and Post-Nicene Fathers (1885–1900) and Newman’s Catena Aurea (1841). Each comment was checked by program against the printed edition. Where a work is not about the passage, its comment is listed under “Quoted in other works”. Public Domain.' },
   // 'cow-synthesis' distils ALL the Cloud-of-Witnesses voices on a verse into one ~500-word
   // grounded summary (one HTML blob per verse, NOT the multi-voice format — so it renders plain,
   // not via decorateCatena, whose guard is `=== 'cow'`). Data: data/commentary/cow-synthesis/{book}/{ch}.json.
@@ -886,6 +889,7 @@ export function loadCommentary(bookId, source, ch) {
     : COMMENTARY_ROOT + '/' + source + '/' + bookId;
   var key = source + ':' + bookId + (ch != null ? ':' + ch : '');
   if (key in commentaryCache) return Promise.resolve(commentaryCache[key]);
+  if (source === 'fathers') return ch == null ? Promise.resolve(null) : _loadFathers(bookId, ch, key);
 
   function fetchWholeBook() {
     return fetch(base + '.json')
@@ -1045,7 +1049,7 @@ var _CATENA_ROWS = [
 export var CATENA_FATHERS = (function () {
   var m = Object.create(null);
   _CATENA_ROWS.forEach(function (r) {
-    r[3].forEach(function (v) { m[v] = { display: r[0], tradition: r[1], period: r[2] }; });
+    r[3].concat(r[0].toLowerCase()).forEach(function (v) { m[v] = { display: r[0], tradition: r[1], period: r[2] }; });
   });
   return m;
 })();
@@ -1061,6 +1065,24 @@ function _catenaTradClass(t) {
   if (t === 'Baptist') return 'baptist';
   return 'other';
 }
+// Writers who appear only in the 'fathers' source. They have no Biblepedia article, so no link.
+// Every writer in data/commentary/fathers/ needs a row here or above (validate-data.py checks).
+var _FATHER_ROWS = [
+  ['Alexander of Alexandria','Greek','d. 328'], ['Aphrahat','Syriac','c. 280–345'], ['Apostolic Constitutions','Greek','c. 380'],
+  ['Arnobius of Sicca','Latin','d. c. 330'], ['Athenagoras of Athens','Greek','c. 133–190'], ['Clement of Alexandria','Greek','c. 150–215'],
+  ['Clement of Rome','Greek','d. c. 99'], ['Didache','Greek','c. 100'], ['Didymus the Blind','Greek','c. 313–398'],
+  ['Dionysius of Alexandria','Greek','d. 264'], ['Ephrem the Syrian','Syriac','c. 306–373'], ['Epistle of Barnabas','Greek','c. 100'],
+  ['Hegesippus','Greek','c. 110–180'], ['Hippolytus of Rome','Greek','c. 170–235'], ['Ignatius of Antioch','Greek','d. c. 110'],
+  ['Irenaeus','Greek','c. 130–202'], ['John Cassian','Latin','c. 360–435'], ['Julius Africanus','Greek','c. 160–240'],
+  ['Justin Martyr','Greek','c. 100–165'], ['Lactantius','Latin','c. 250–325'], ['Methodius of Olympus','Greek','d. c. 311'],
+  ['Papias of Hierapolis','Greek','c. 60–130'], ['Peter of Alexandria','Greek','d. 311'], ['Polycarp of Smyrna','Greek','69–155'],
+  ['Rufinus of Aquileia','Latin','c. 344–411'], ['Shepherd of Hermas','Greek','2nd c.'], ['Theonas of Alexandria','Greek','d. 300'],
+  ['Theophilus of Antioch','Greek','d. c. 183']
+];
+_FATHER_ROWS.forEach(function (r) {
+  CATENA_FATHERS[r[0].toLowerCase()] = { display: r[0], tradition: r[1], period: r[2], noArticle: true };
+});
+
 // Each known Father's name links to their Biblepedia article at {biblepedia}?a={slug}.
 // The slug must match the article filename produced by scripts/cow-father-articles.py
 // — keep _cowSlug identical to that script's slugify (lowercase, non-alnum→'-').
@@ -1074,10 +1096,10 @@ var _CATENA_ERAS = [['early', 'Early Church'], ['medieval', 'Medieval'], ['later
 function _catenaEra(meta) {
   if (!meta) return 'other';
   if (meta.tradition === 'Medieval' || meta.tradition === 'Greek (Byzantine)') return 'medieval';
-  return /^(Greek|Latin|Council)$/.test(meta.tradition) ? 'early' : 'later';
+  return /^(Greek|Latin|Syriac|Council)$/.test(meta.tradition) ? 'early' : 'later';
 }
 function _catenaYear(meta) {
-  var m = /(\d{1,2})th c|(\d{3,4})/.exec(meta ? meta.period : '');
+  var m = /(\d{1,2})(?:th|nd) c|(\d{2,4})/.exec(meta ? meta.period : '');
   return !m ? 9999 : m[1] ? m[1] * 100 - 50 : +m[2];
 }
 // INTENT: Rewrite each "<p><strong>Name:</strong> body</p>" voice into a collapsible
@@ -1087,16 +1109,13 @@ function _catenaYear(meta) {
 // CHANGE? If voice HTML structure changes here, update buildCatenaFilter's querySelector
 //   and the .catena-voice[data-voice] CSS rule in style.css.
 // VERIFY: Open any verse with Cloud of Witnesses ('cow') → voices show collapsible cards with name + badges.
-export function decorateCatena(html) {
-  if (!html || html.indexOf('<strong>') < 0) return html;
-  var found = [];
-  var rest = html.replace(_CATENA_VOICE_RE, function (_m, name, body) {
+function _voiceCard(name, body) {
     var meta = CATENA_FATHERS[name.trim().toLowerCase()];
     var display = meta ? meta.display : name.trim();
     var slug = cowSlug(display);
     // Known Fathers get a clickable name → their Biblepedia entry; unknown raw tags
     // (e.g. a malformed "Pseudo-") render as plain text since they have no article.
-    var head = meta
+    var head = meta && !meta.noArticle
       ? '<a class="cv-name" target="_blank" rel="noopener" href="' + _COW_BP_URL +
         '?a=' + cowSlug(meta.display) + '">' + escHtml(display) + '</a>'
       : '<span class="cv-name">' + escHtml(display) + '</span>';
@@ -1105,17 +1124,46 @@ export function decorateCatena(html) {
               escHtml(meta.tradition) + '</span>';
     if (meta && meta.period)
       head += '<span class="cv-badge cv-period">' + escHtml(meta.period) + '</span>';
-    found.push({ era: _catenaEra(meta), year: _catenaYear(meta), html:
+    return { era: _catenaEra(meta), year: _catenaYear(meta), html:
       '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
-      '</summary><div class="cv-body"><p>' + body + '</p></div></details>' });
-    return '';
-  });
+      '</summary><div class="cv-body"><p>' + body + '</p></div></details>' };
+}
+// One headed group of cards, oldest writer first.
+function _voiceGroup(title, cards) {
+  return cards.length ? '<section class="catena-era"><h4 class="catena-era__head">' + title + '</h4>' +
+    cards.sort(function (a, b) { return a.year - b.year; }).map(function (c) { return c.html; }).join('') + '</section>' : '';
+}
+export function decorateCatena(html) {
+  if (!html || html.indexOf('<strong>') < 0) return html;
+  var found = [];
+  var rest = html.replace(_CATENA_VOICE_RE, function (_m, name, body) { found.push(_voiceCard(name, body)); return ''; });
   return rest + _CATENA_ERAS.map(function (era) {
-    var group = found.filter(function (f) { return f.era === era[0]; })
-      .sort(function (a, b) { return a.year - b.year; });
-    return group.length ? '<section class="catena-era"><h4 class="catena-era__head">' + era[1] + '</h4>' +
-      group.map(function (f) { return f.html; }).join('') + '</section>' : '';
+    return _voiceGroup(era[1], found.filter(function (f) { return f.era === era[0]; }));
   }).join('');
+}
+
+// INTENT: Fetch one chapter of the Church Fathers source and expand it to the {ch:{v:html}} shape every
+//   commentary reader expects. The file lists each comment once (n) and points to it from each verse (v).
+//   A verse with no comment says so, or the readers would show an earlier verse's comment in its place.
+// VERIFY: /read/?ref=John 3:16 → source "Church Fathers" → "On this passage", "Quoted in other works".
+function _loadFathers(bookId, ch, key) {
+  return fetch(COMMENTARY_ROOT + '/fathers/' + bookId + '/' + ch + '.json')
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (d) {
+      var verses = {}, out = {};
+      for (var v = 1; v <= d.c; v++) {
+        var groups = [[], []];
+        (d.v[v] || []).forEach(function (i) {
+          var e = d.n[i];
+          groups[e[3]].push(_voiceCard(e[0], e[1] + '</p><p class="cv-work">' + escHtml(e[2])));
+        });
+        verses[v] = _voiceGroup('On this passage', groups[1]) + _voiceGroup('Quoted in other works', groups[0]) ||
+          '<p class="reader-hint">No comment by a Church Father on this verse in this collection.</p>';
+      }
+      out[String(ch)] = verses;
+      return (commentaryCache[key] = out);
+    })
+    .catch(function () { return (commentaryCache[key] = null); });
 }
 
 // INTENT: Build a voice-filter chip bar above a rendered catena block. Voices toggled

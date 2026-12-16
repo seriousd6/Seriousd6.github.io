@@ -93,6 +93,17 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
   on 2 Corinthians 9:7 ("cheerful") is left out: its Greek could not be read in the scans. Some
   unmatched parentheses and small typing errors of the digital text remain.
 
+### Church Fathers (New Testament and Psalms)
+- **Data path:** `data/commentary/fathers/` (one file per chapter; each comment once, pointed to by verse)
+- **Import script:** `scripts/import-fathers.py` (its header lists inputs, the 95% rule and what is left out)
+- **Text:** older human translations only, all public domain: Ante-Nicene Fathers and Nicene and Post-Nicene Fathers
+  (CCEL ThML, 38 volumes, 1885–1900), Catena Aurea (Newman, 1841), Cyril of Alexandria on John (Library of Fathers,
+  1874/1885) and Luke (Payne Smith, 1859) from tertullian.org, Theodoret on Romans and Victorinus on Revelation.
+- **Verse alignment:** github.com/HistoricalChristianFaith/Commentaries-Database (compilation dedicated to the public
+  domain). It also holds AI translations and modern excerpts; the script keeps only what matches the editions above.
+- **Coverage:** 96% of verses. Gaps: 2–3 John, James, 2 Peter, Jude, Revelation.
+- **Imported:** 2026-12-16
+
 ### The Biblical Illustrator (Exell, 1887–1905)
 - **Source:** MySword module `biblical_illustrator.cmt.mybible` (mysword.info), 203,825,152 bytes.
   Joseph S. Exell's anthology of sermon extracts, anecdotes and illustrations on the whole Bible.

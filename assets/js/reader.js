@@ -1476,7 +1476,7 @@ function _loadReaderCommentary(parsed, container) {
       var src2 = COMMENTARY_SOURCES.find(function (s) { return s.id === source; });
       html += '<p class="reader-hint" style="margin-top:1rem;font-style:italic">' + escHtml((src2 && src2.attr) || '') + '</p>';
       bodyEl.innerHTML = html;
-      if (source === 'cow') buildCatenaFilter(bodyEl);
+      if (source === 'cow' || source === 'fathers') buildCatenaFilter(bodyEl);
       wireRefLinks(bodyEl);
     }).catch(function () {
       bodyEl.innerHTML = '<p class="reader-hint">Could not load commentary.</p>';
@@ -2569,7 +2569,7 @@ function _rebuildCommCells(grid) {
       }
       if (srcId === 'cow') html = decorateCatena(html); // collapsible voices + Father badges
       cell.innerHTML = html;
-      if (srcId === 'cow') buildCatenaFilter(cell);
+      if (srcId === 'cow' || srcId === 'fathers') buildCatenaFilter(cell);
       wireRefLinks(cell);
     } else {
       cell.innerHTML = '<p class="reader-hint">No commentary available.</p>';
