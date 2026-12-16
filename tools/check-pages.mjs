@@ -110,10 +110,11 @@ const CHECKS = [
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
       if (document.querySelector('.reader-interlinear-row')?.querySelectorAll('.ri-tile').length > 4) return true;   // the first row is verse 1's; a closed connections panel may stand before it
       if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
-    test: `(() => { const bad = [], row = document.querySelector('.reader-interlinear-row'), tiles = [...row.querySelectorAll('.ri-tile')];
+    test: `(async () => { const bad = [], row = document.querySelector('.reader-interlinear-row'), tiles = [...row.querySelectorAll('.ri-tile')];
       const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
       if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
-      tiles[2].dispatchEvent(new MouseEvent('mouseenter')); const lit = document.querySelector('.ri-word-hl')?.textContent;
+      let lit;   // the file that matches Greek to English words may arrive just after the row
+      for (let i = 0; i < 20 && !lit; i++) { tiles[2].dispatchEvent(new MouseEvent('mouseenter')); lit = document.querySelector('.ri-word-hl')?.textContent; if (!lit) await new Promise(r => setTimeout(r, 200)); }
       if (lit !== 'was') bad.push('ἦν lights up "' + lit + '", not "was"');
       tiles[2].click();
       if (!/imperfect indicative active/.test(document.querySelector('.ri-popover')?.innerText || '')) bad.push('the form of ἦν is not explained');
