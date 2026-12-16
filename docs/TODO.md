@@ -6,6 +6,17 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 ## Now
 
+### Site evaluation and improvement plan (2026-12-15)
+
+> Whole-site evaluation, thirteen aspects, worked one at a time:
+> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). **Waiting for the owner's go-ahead.**
+
+- [ ] **Step 0, repairs**: map backgrounds (CARTO now needs a key); Word Dossier never loads its curated words; "Thayer"
+  and "BDB" hold Strong's text; red letters on other speakers (48 places); John the Baptist shown as the apostle;
+  "No" read as Memphis; developer panel and unreadable labels on `/ol/verse/`; a browser check to guard them.
+- [ ] **Steps 1-13**, in order: original languages, search, reader, Passage Study and Desk, Answers, Studies, commentary,
+  maps and timeline, connections, Biblepedia, personal tools, Library, foundations.
+
 ### Content review follow-ups (2026-12-15)
 
 - [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
