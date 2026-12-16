@@ -46,6 +46,7 @@ import { wireRefLinks } from './wire.js';
 import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
 import { illustratorButton } from './illustrator.js';
+import { addBaseMap } from './base-map.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
 var _PLACES_URL = _resolve('../../data/maps/places.json');
@@ -62,9 +63,6 @@ var _BP_URL      = _resolve('../../biblepedia/');            // article reader p
 var _BP_IDX_URL  = _resolve('../../data/biblepedia/index.json');
 var _BP_ART_URL  = _resolve('../../data/biblepedia/articles/');
 
-// Leaflet basemap config — mirrors maps.js so the desk map looks like the maps page.
-var _TILE_URL  = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-var _TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
 var _btn = null, _deskEl = null, _bodyEl = null, _observer = null;
 var _open = false;
@@ -85,7 +83,9 @@ var _lastData = { ref: '', outline: [], speakers: [], keywords: [], places: [], 
 var _COLLAPSE_KEY = 'bsw_study_collapsed';
 
 var _SPEAKER_LABELS = {
-  narrative: 'Narrator', jesus: 'Jesus', god: 'God', john: 'John', peter: 'Peter',
+  narrative: 'Narrator', jesus: 'Jesus', god: 'God', baptist: 'John the Baptist', peter: 'Peter',
+  zion: 'Daughter Zion', bride: 'The Bride', beloved: 'The Beloved', friends: 'The Friends',
+  folly: 'Lady Folly', interlocutor: 'An Objector', rabshakeh: 'The Rabshakeh', shunammite: 'The Shunammite',
   paul: 'Paul', crowd: 'The Crowd', disciples: 'Disciples', pharisees: 'Pharisees',
   scribes: 'Scribes', sadducees: 'Sadducees', pilate: 'Pilate', herod: 'Herod',
   angels: 'Angels', questioner: 'Questioner', mary: 'Mary', martha: 'Martha',
@@ -291,12 +291,13 @@ function _fillOutline(headings, maxV) {
 // speaker key falls back to its own slug (covers Moses/David/etc.) and simply stays un-linked if
 // no such article exists. Narration/role voices have no person article.
 var _SPEAKER_BP = {
-  jesus: 'jesus-christ', god: 'god', john: 'john', peter: 'peter', paul: 'paul',
+  jesus: 'jesus-christ', god: 'god', baptist: 'john-the-baptist', peter: 'peter', paul: 'paul',
   pharisees: 'pharisees', scribes: 'scribes', sadducees: 'sadducees',
   pilate: 'pilate', herod: 'herod', angels: 'angel', disciples: 'apostles',
   mary: 'mary', martha: 'martha', satan: 'satan', serpent: 'serpent', job: 'job'
 };
-var _SPEAKER_NOART = { narrative: 1, crowd: 1, questioner: 1, psalmist: 1, teacher: 1, wisdom: 1 };
+var _SPEAKER_NOART = { narrative: 1, crowd: 1, questioner: 1, psalmist: 1, teacher: 1, wisdom: 1,
+  zion: 1, bride: 1, beloved: 1, friends: 1, folly: 1, interlocutor: 1 };
 function _speakerBpId(spk) {
   if (_SPEAKER_NOART[spk]) return null;
   if (_SPEAKER_BP[spk]) return _SPEAKER_BP[spk];
@@ -346,6 +347,8 @@ function _fillSpeakers(breaks, maxV, bookId) {
   _lastData.speakers = [];
   if (!host) return;
   if (!breaks || !breaks.length) { host.innerHTML = '<p class="study-empty">No speaker data.</p>'; return; }
+  // A `break: false` row is only a pause in what is already being said: the speaker does not change.
+  breaks = breaks.filter(function (b) { return b.break !== false; });
   var bySpeaker = Object.create(null), order = [];
   breaks.forEach(function (b, i) {
     var spk = b.speaker || 'narrative';
@@ -767,7 +770,7 @@ function _buildPeriodMap(L, idx, period, ctx, detected, landmarks, byId, powers,
   var container = document.getElementById('sd-map-' + idx);
   if (!container) return;
   var map = L.map(container, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-  L.tileLayer(_TILE_URL, { maxZoom: 19, attribution: _TILE_ATTR }).addTo(map);
+  addBaseMap(map);
 
   var powersAtT = (period.t != null) ? _powersAt(powers, period.t) : [];
   // Regional-power polygons (shaded "spheres of influence"), with a centred label.

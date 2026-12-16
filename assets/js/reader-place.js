@@ -13,7 +13,8 @@
 
 import { escHtml } from './core.js';
 import { getPlace, getAllPlaces, hidePlaceTip, placeMapHref } from './places.js';
-import { ensureLeaflet, CARTO_TILES, CARTO_ATTR } from './leaflet-loader.js';
+import { ensureLeaflet } from './leaflet-loader.js';
+import { addBaseMap } from './base-map.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 
 // ── Era selection ───────────────────────────────────────────────────────────
@@ -128,7 +129,7 @@ function _fillMiniMap(place) {
     if (!_backdrop || !_backdrop.querySelector('.bsw-placepop__map')) return;
     var L = window.L;
     _leafletMap = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-    L.tileLayer(CARTO_TILES, { maxZoom: 19, attribution: CARTO_ATTR }).addTo(_leafletMap);
+    addBaseMap(_leafletMap);
     // Regions (Galilee, Judea, …) are areas, not points: wider view, and the
     // neighbor sweep widens with it so the towns of the region show.
     var isRegion = !!place.region;

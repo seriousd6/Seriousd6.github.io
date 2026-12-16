@@ -788,6 +788,28 @@ New liturgical documents added from Wikisource:
 - **Data path:** embedded in `assets/js/maps.js`
 - **License:** Public domain
 
+### Map background
+- **Source:** Coast, lakes and rivers from Natural Earth (naturalearthdata.com); height of the land from NOAA
+  (ETOPO1) and the US Geological Survey (GMTED2010, SRTM), read from the Terrain Tiles open data set
+- **Build script:** `scripts/build-map-base.py` (stops if a height tile comes from any other source)
+- **Data path:** `data/maps/base/`
+- **License:** Public domain
+
+## Red letters
+
+- **Source:** The words-of-Jesus markup in the World English Bible and King James Version files at eBible.org,
+  matched to the wording of the other versions; God's words are the project's own list
+- **Build script:** `scripts/build-red-letter.py`. Run it again whenever a version's text changes
+- **Data path:** `data/red-letter/` by phrase; `data/red-letter.json` by verse, for versions without a file there
+- **License:** Public domain
+
+## Word families
+
+- **Source:** The derivations in Strong's dictionary (`data/strongs/`)
+- **Build script:** `scripts/build-cognate-families.py`
+- **Data path:** `data/grammar/cognate-families-*.json`, `data/grammar/cognate-index-*.json`
+- **License:** Public domain
+
 ---
 
 ## Word Cloud

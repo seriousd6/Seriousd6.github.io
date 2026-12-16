@@ -16,7 +16,8 @@ import {
 } from './library.js';
 import { wireRefLinks } from './wire.js';
 import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
-import { ensureLeaflet as _ensureLeaflet, CARTO_TILES, CARTO_ATTR } from './leaflet-loader.js';
+import { ensureLeaflet as _ensureLeaflet } from './leaflet-loader.js';
+import { addBaseMap } from './base-map.js';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
@@ -1440,7 +1441,6 @@ function _renderLibraryPanel(container, bpArticle) {
 }
 
 // ── Location mini-map panel (place articles only) ─────────────────────────────
-// (CARTO_TILES / CARTO_ATTR come from leaflet-loader.js)
 
 function _locNorm(s) { return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ''); }
 
@@ -1496,7 +1496,7 @@ function _renderLocationPanel(container, slug, cat, term) {
       var mapEl = panel.querySelector('.bp-loc-map');
       // scrollWheelZoom off so the map doesn't trap page scroll on a long article
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-      L.tileLayer(CARTO_TILES, { maxZoom: 19, attribution: CARTO_ATTR }).addTo(map);
+      addBaseMap(map);
       map.setView([e.lat, e.lon], zoom);
       // Use circleMarkers (not L.marker) — the Biblepedia page doesn't ship Leaflet's default
       // marker icon images, so a plain marker would render broken.
@@ -1602,7 +1602,7 @@ function _renderRegionMap(container, slug, term) {
       var mapsDoc = r2[1];
       var mapEl = mount.querySelector('.bp-region-map');
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-      L.tileLayer(CARTO_TILES, { maxZoom: 19, attribution: CARTO_ATTR }).addTo(map);
+      addBaseMap(map);
 
       var bounds = [];
 

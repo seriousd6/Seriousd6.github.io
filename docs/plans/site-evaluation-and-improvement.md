@@ -13,7 +13,7 @@
 > Desk's linked panels, text inside Library works, and the doctrine and history in the topical
 > studies and Biblepedia. Each step below starts with that closer look at its own aspect.
 >
-> **Nothing has been changed.** Every improvement waits for the owner.
+> **Step 0, the eight repairs, was done on 2026-12-15** (see the end of section 1). Steps 1–13 wait for the owner.
 
 ## 1. The headline
 
@@ -33,6 +33,21 @@ Eight faults should be repaired before anything is improved (Step 0):
 | 6 | **Memphis, Egypt, is listed as a place in John 3.** Its alias "No" matches "No one…". | Same page, Places. A capital "No" stands in 227 BSB verses, in 188 chapters. |
 | 7 | **Original Language Verse shows a leftover developer panel**: how to run a Python script, "5,523 lemmas to review". | `/ol/verse/`, right-hand column. |
 | 8 | **That page's labels cannot be read in dark mode**, and its Prev/Next bar is nearly black in light mode. | `/ol/verse/`, both themes. |
+
+**What was done (2026-12-15)**
+
+| # | Repair |
+|---|---|
+| 1 | Our own map background in `data/maps/base/`, drawn from public-domain land, coast and river data. Every map uses it, asks no other server, and works offline. |
+| 2 | The word page now works for every Strong's number: definition, origin, grammar, authors, word family, and every reference, counted from one source. The "curated" entries turned out to hold only Strong's text, so they are no longer used there. |
+| 3 | The labels now say Strong's, and the real Thayer and Brown-Driver-Briggs were added. |
+| 4 | Red letters go by phrase in BSB, MSB, LSV, WEB, KJV and ASV; other versions go by whole verses where Jesus speaks most of the words. 166 verses lost red that was wrong, 160 gained it. |
+| 5 | John the Baptist is named in John 1 and 3. A paragraph row that means "no break" no longer changes the speaker. |
+| 6 | The alias "No" was removed from Memphis. |
+| 7 | The developer panel is gone; a one-line hint takes its place. |
+| 8 | Colour names that had no value now follow the theme, on every page that used them. Word markers have their own dark colours. |
+| + | **Found on the way:** word families were wrong, because "compare" notes in Strong's had been read as derivations (*chesed* stood in the family of "bless"). Rebuilt by `scripts/build-cognate-families.py`. |
+| + | **Guard:** `tools/check-pages.mjs` opens nine key pages in a browser after every push. |
 
 ## 2. What "works as a Bible study tool" means here
 
@@ -70,7 +85,7 @@ Interlinear, word studies, lexicons, grammar, original-language verse page, flas
     English, and **no parsing**: no tense, case, number or person.
   - Because of that, a reader cannot see emphasis, word order or verb forms, which is most of what an
     interlinear is for.
-  - Full word studies exist for about 400 words. The rest have automatic glosses, some cut off in
+  - The about 400 "curated" word entries hold only Strong's text. All words have automatic glosses, some cut off in
     mid-phrase ("to love (in a"), and every one of the 5,523 Greek entries is still marked "draft".
   - Strong's raw shorthand is shown as meaning: *theos* = "X exceeding, God, god(-ly, -ward)".
   - No real lexicon stands behind the two lexicon names.

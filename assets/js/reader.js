@@ -663,7 +663,7 @@ export function initReaderLookup() {
       function _finalizeLookup() {
         applyHighlights(resultsEl);
         applyBookmarks(resultsEl);
-        applyRedLetter(resultsEl);
+        applyRedLetter(resultsEl, ver);
         wireVerseNumberPopup(resultsEl);
         wireVerseTextHighlight(resultsEl);
 
@@ -2677,7 +2677,7 @@ function _formatSpeakerLabel(s) {
     disciples:'Disciples', pharisees:'Pharisees', scribes:'Scribes',
     sadducees:'Sadducees', pilate:'Pilate', herod:'Herod', angels:'Angels',
     questioner:'Questioner', peter:'Peter', paul:'Paul', stephen:'Stephen',
-    nicodemus:'Nicodemus', eliphaz:'Eliphaz', bildad:'Bildad',
+    nicodemus:'Nicodemus', baptist:'John the Baptist', interlocutor:'An Objector', eliphaz:'Eliphaz', bildad:'Bildad',
     zophar:'Zophar', elihu:'Elihu', job:'Job', mary:'Mary', martha:'Martha',
     gabriel:'Gabriel', satan:'Satan', serpent:'The Serpent',
     // Literary/symbolic speakers where the fallback (simple capitalize) is misleading
@@ -2864,61 +2864,88 @@ export function applyParagraphFormatting(resultsEl, groups) {
 }
 
 // ── Red / Purple letter ──────────────────────────────────────────────────────
-// INTENT: Colours verse spans by speaker — red for Jesus, purple for God — using
-//   pre-built verse-range data from data/red-letter.json. Ranges are inclusive
-//   [start, end] pairs per chapter; a verse matches if it falls inside any pair.
-// CHANGE? red-letter.json format change requires updating _isRedLetterVerse.
-//   If the post-render chain changes, update the _applyRedLetter call site in
-//   _finalizeLookup (or applyParagraphFormatting .then()) in initReaderLookup.
-// VERIFY: Load John 3 — verses 3-21 should render in red. Load Matt 3 — v17
-//   "This is my beloved Son" should render in purple. Verse numbers stay gold.
+// INTENT: Colours the words of Jesus red, phrase by phrase, and verses in which God speaks purple.
+//   data/red-letter/<VERSION>.json holds { book: { ch: { v: 1 | [[start, end], ...] } } }: 1 = the whole
+//   verse, otherwise character offsets into that version's verse text. A version without a file there
+//   falls back to the whole-verse ranges in data/red-letter.json, which also hold God's words.
+// CHANGE? Both files come from scripts/build-red-letter.py; rerun it when a version's text changes,
+//   because the offsets count characters. Add a new version to _RED_PHRASES once its file exists.
+//   Anything that adds text inside a verse span must match _NOT_VERSE_TEXT or offsets will slip.
+// VERIFY: John 3 — Nicodemus's questions (vv. 4, 9) stay black; in v. 10 "said Jesus" is black between
+//   two red phrases. Matt 3 — v17 "This is My beloved Son" is purple. Verse numbers stay gold.
 
 var _RED_LETTER_URL   = _resolve('../../data/red-letter.json');
-var _redLetterData    = null;   // null = not yet loaded; false = failed
-var _redLetterPromise = null;
+var _RED_PHRASES      = { BSB: 1, MSB: 1, LSV: 1, WEB: 1, KJV: 1, ASV: 1 };
+var _RED_PHRASES_URL  = _resolve('../../data/red-letter/');
+var _NOT_VERSE_TEXT   = 'sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row';
+var _redLetterFiles   = Object.create(null);   // url → Promise of the data, or of false when it failed
 
-function _loadRedLetterData() {
-  if (_redLetterData !== null) return Promise.resolve(_redLetterData);
-  if (_redLetterPromise)       return _redLetterPromise;
-  _redLetterPromise = fetch(_RED_LETTER_URL)
-    .then(function (r) { if (!r.ok) throw new Error('no red-letter data'); return r.json(); })
-    .then(function (data) { _redLetterData = data; return data; })
-    .catch(function () { _redLetterData = false; return false; });
-  return _redLetterPromise;
-}
-
-// Returns 'jesus', 'god', or null for a given book/chapter/verse.
-function _redLetterSpeaker(bookId, ch, v) {
-  if (!_redLetterData) return null;
-  var speakers = ['jesus', 'god'];
-  for (var s = 0; s < speakers.length; s++) {
-    var spk = speakers[s];
-    var bookData = _redLetterData[spk] && _redLetterData[spk][bookId];
-    if (!bookData) continue;
-    var ranges = bookData[String(ch)];
-    if (!ranges) continue;
-    for (var r = 0; r < ranges.length; r++) {
-      if (v >= ranges[r][0] && v <= ranges[r][1]) return spk;
-    }
+function _loadRedLetterFile(url) {
+  if (!_redLetterFiles[url]) {
+    _redLetterFiles[url] = fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error('no red-letter data'); return r.json(); })
+      .catch(function () { delete _redLetterFiles[url]; return false; });
   }
-  return null;
+  return _redLetterFiles[url];
 }
 
-// Adds reader-verse--jesus / reader-verse--god classes to matching verse spans.
-export function applyRedLetter(resultsEl) {
-  return _loadRedLetterData().then(function (data) {
-    if (!data || !resultsEl) return;
-    var verses = resultsEl.querySelectorAll('.reader-verse[data-book]');
-    verses.forEach(function (span) {
+function _inRedRanges(books, bookId, ch, v) {
+  var ranges = books && books[bookId] && books[bookId][String(ch)];
+  return !!ranges && ranges.some(function (r) { return v >= r[0] && v <= r[1]; });
+}
+
+// Wraps characters start–end of a verse's own text in <span class="reader-words--jesus">.
+function _markWords(verseEl, spans) {
+  var tw = document.createTreeWalker(verseEl, NodeFilter.SHOW_TEXT, null), nodes = [], pos = 0, n;
+  while ((n = tw.nextNode())) {
+    if (n.parentElement.closest(_NOT_VERSE_TEXT)) continue;
+    nodes.push({ node: n, from: pos, to: pos + n.nodeValue.length });
+    pos += n.nodeValue.length;
+  }
+  nodes.forEach(function (x) {
+    // right to left, so the offsets of what is still to come stay true after each split
+    spans.slice().reverse().forEach(function (s) {
+      var a = Math.max(s[0], x.from) - x.from, b = Math.min(s[1], x.to) - x.from;
+      if (a >= b) return;
+      var part = x.node;
+      if (b < part.nodeValue.length) part.splitText(b);
+      if (a > 0) part = part.splitText(a);
+      var w = document.createElement('span');
+      w.className = 'reader-words--jesus';
+      w.title = 'Words of Jesus';
+      part.parentNode.insertBefore(w, part);
+      w.appendChild(part);
+    });
+  });
+}
+
+// Adds reader-verse--jesus / --god to whole verses and marks the phrases of partly red ones.
+export function applyRedLetter(resultsEl, version) {
+  return Promise.all([
+    _loadRedLetterFile(_RED_LETTER_URL),
+    _RED_PHRASES[version] ? _loadRedLetterFile(_RED_PHRASES_URL + version + '.json') : false
+  ]).then(function (res) {
+    var ranges = res[0] || {}, phrases = res[1];
+    if (!resultsEl) return;
+    resultsEl.querySelectorAll('.reader-verse[data-book]').forEach(function (span) {
+      if (span.hasAttribute('data-red')) return;
+      span.setAttribute('data-red', '');
       var bookId = span.getAttribute('data-book').toLowerCase().replace(/\s+/g, '');
       var ch = parseInt(span.getAttribute('data-ch'), 10);
       var v  = parseInt(span.getAttribute('data-v'),  10);
-      var spk = _redLetterSpeaker(bookId, ch, v);
-      if (spk) {
-        span.classList.add('reader-verse--' + spk);
-        // AUD-21: non-colour cue for screen readers / hover (the visual non-colour
-        // marker is the verse-number glyph in reader.css).
-        span.setAttribute('title', spk === 'jesus' ? 'Words of Jesus' : 'Words of God');
+      var red = phrases ? (((phrases[bookId] || {})[ch] || {})[v] || 0)
+                        : (_inRedRanges(ranges.jesus, bookId, ch, v) ? 1 : 0);
+      // AUD-21: the title is a non-colour cue for screen readers / hover (the visual non-colour
+      // marker is the verse-number glyph in reader.css).
+      if (red === 1) {
+        span.classList.add('reader-verse--jesus');
+        span.setAttribute('title', 'Words of Jesus');
+      } else if (red) {
+        span.classList.add('reader-verse--jesus-part');
+        _markWords(span, red);
+      } else if (_inRedRanges(ranges.god, bookId, ch, v)) {
+        span.classList.add('reader-verse--god');
+        span.setAttribute('title', 'Words of God');
       }
     });
   });

@@ -3364,7 +3364,7 @@ mark.ri-word-hl {
 .reader-echo-card__badge--fulfillment{ background: rgba(40,160,80,0.15);  color: #1a7a3a; }
 .reader-echo-card__badge--type       { background: rgba(140,50,200,0.13); color: #7a1abf; }
 .reader-echo-card__badge--shadow     { background: rgba(140,50,200,0.13); color: #7a1abf; }
-.reader-echo-card__badge--theme      { background: rgba(20,150,180,0.13); color: #0e7a9a; }
+.reader-echo-card__badge--theme      { background: rgba(20,150,180,0.13); color: #0b6682; }
 .reader-echo-card__badge--parallel   { background: rgba(100,100,100,0.12);color: #555; }
 
 .reader-echo-card__target {
@@ -3806,24 +3806,25 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 }
 
 /* Red letter (Words of Jesus) and Purple letter (Words of God) */
-.reader-verse--jesus { color: var(--color-ember, #8c3f22); }
+.reader-verse--jesus,
+.reader-words--jesus { color: var(--color-ember, #8c3f22); }
 .reader-verse--god   { color: #59617e; }
 /* Verse numbers keep their accent gold regardless of speaker colour */
-.reader-verse--jesus .reader-verse__num,
+[class*="reader-verse--jesus"] .reader-verse__num,
 .reader-verse--god   .reader-verse__num { color: var(--color-accent); }
 
 /* AUD-21: non-colour speaker cue — a small distinct glyph after the verse number, so
    red-letter speakers are distinguishable without relying on text colour (cross = Jesus,
    star = God). Pairs with the title attribute set in applyRedLetter for hover / screen
    readers. Kept small and muted to preserve the reading experience. */
-.reader-verse--jesus .reader-verse__num::after,
+[class*="reader-verse--jesus"] .reader-verse__num::after,
 .reader-verse--god   .reader-verse__num::after {
   font-size: 0.66em;
   vertical-align: super;
   margin-left: 1px;
   opacity: 0.75;
 }
-.reader-verse--jesus .reader-verse__num::after { content: '\271D'; }  /* ✝ Jesus */
+[class*="reader-verse--jesus"] .reader-verse__num::after { content: '\271D'; }  /* ✝ Jesus */
 .reader-verse--god   .reader-verse__num::after { content: '\2736'; }  /* ✶ God */
 
 /* CSS-40: a verse can be both red-letter and highlighted; a same-hue highlight (red
@@ -3831,6 +3832,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
    highlight own the verse and revert the text to the normal high-contrast colour — the
    speaker is still shown by the verse-number glyph and title (AUD-21). */
 [class*="reader-verse--hl-"].reader-verse--jesus,
+[class*="reader-verse--hl-"] .reader-words--jesus,
 [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 
 /* Dark-mode heading colour */
@@ -3839,14 +3841,17 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 }
 
 /* Dark mode: soften red/purple letter to avoid harshness on dark backgrounds */
-[data-theme="dark"] .reader-verse--jesus { color: #e07060; }
+[data-theme="dark"] .reader-verse--jesus,
+[data-theme="dark"] .reader-words--jesus { color: #e07060; }
 [data-theme="dark"] .reader-verse--god   { color: #a070e0; }
 /* CSS-40 (dark): highlighted red-letter verses revert to normal text colour here too
    (higher specificity than the dark colour rules above, so it wins). */
 [data-theme="dark"] [class*="reader-verse--hl-"].reader-verse--jesus,
+[data-theme="dark"] [class*="reader-verse--hl-"] .reader-words--jesus,
 [data-theme="dark"] [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) [class*="reader-verse--hl-"].reader-verse--jesus,
+  :root:not([data-theme="light"]) [class*="reader-verse--hl-"] .reader-words--jesus,
   :root:not([data-theme="light"]) [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 }
 

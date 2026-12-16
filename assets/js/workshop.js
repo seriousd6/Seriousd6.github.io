@@ -20,6 +20,7 @@ import {
   _loadAuthorFreq, _loadSemanticFields, _loadSTContext, _loadSynthesis,
 } from './ol-data.js';
 import { emitDeskWord } from './desk-frame.js';
+import { wireRefLinks } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
 import { lexSlot, fillLexicon } from './lexicon.js';
 
@@ -124,7 +125,7 @@ function _getRecentPassages() {
 
 // P21 Phase 1 (docs/plans/OL-DESK-PLAN.md): the OL reference caches and their loaders
 // moved to ol-data.js so the coming /ol/ desk pages share one data layer.
-let _interData      = null; // last-loaded interlinear book data; set by _studyPassage, read by _renderWordStudyPanel concordance
+let _interData      = null; // last-loaded interlinear book data; set by _studyPassage, read by the verse bar and clause view
 
 // INTENT: Vocabulary flashcard state for SW-N. Deck is a Set of Strong's codes persisted
 //   in localStorage; progress tracks SRS due-dates and intervals per code.
@@ -1934,112 +1935,13 @@ function _renderPrimerContent() {
   $dossier.scrollTop = 0;
 }
 
-/* ── Dashboard ─────────────────────────────────────────────── */
+/* ── Idle message ──────────────────────────────────────────── */
+// What the word column says before a word is opened. (It used to show the translation project's
+// own progress board and terminal commands, which were never meant for readers.)
 function _renderDashboard() {
   $queue.innerHTML   = '';
   $count.textContent = '';
-  const st = _stats();
-  const p1 = _phaseStats('phase1');
-  const p2 = _phaseStats('phase2');
-  const p5 = _phaseStats('phase5');
-
-  const phaseRow = (label, ps) =>
-    ps.total !== null
-      ? `<strong>${ps.done}/${ps.total}</strong> ${label}`
-      : `${label} <em style="opacity:.5">(not loaded yet)</em>`;
-
-  $dossier.innerHTML = `<div class="ws-dashboard">
-    <h2 style="margin:0 0 .5rem;font-size:1.1rem">Dashboard</h2>
-    <p class="ws-dash-premise">
-      Every word has an <strong>attested semantic range</strong> — documented across biblical
-      and extrabiblical use. Each dossier shows <strong>verse samples</strong> (the word in its
-      actual contexts), <strong>lexical sources</strong> (Strong's Greek and Hebrew dictionaries), and for Hebrew terms a <strong>LXX Bridge</strong>
-      showing how the Septuagint translators rendered the same word — and what their Greek
-      choice captured or missed. What you <em>are</em> deciding is which rendering best fits
-      <em>a specific passage</em>. Use the <strong>Default Rendering Tendency</strong> as a
-      starting point, then add <strong>Contextual Renderings</strong> wherever a passage, book,
-      or construction calls for something different.
-    </p>
-    ${(st.gConf || st.hConf || st.disputed || st.locked || st.deferred) ? `
-    <div class="ws-dash-grid">
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Greek Reviewed</div>
-        <div class="ws-dash-card__value">${st.gConf}</div>
-        <div class="ws-dash-card__sub">of ${st.gTotal.toLocaleString()} · ${Math.round(st.gConf/st.gTotal*100)}%</div>
-      </div>
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Hebrew Reviewed</div>
-        <div class="ws-dash-card__value">${st.hConf}</div>
-        <div class="ws-dash-card__sub">of ${st.hTotal.toLocaleString()} · ${Math.round(st.hConf/st.hTotal*100)}%</div>
-      </div>
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Phase 1 (NT Greek)</div>
-        <div class="ws-dash-card__sub" style="font-size:1rem;margin-top:.35rem">${phaseRow('reviewed', p1)}</div>
-      </div>
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Phase 2 (OT Hebrew)</div>
-        <div class="ws-dash-card__sub" style="font-size:1rem;margin-top:.35rem">${phaseRow('reviewed', p2)}</div>
-      </div>
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Contested Terms</div>
-        <div class="ws-dash-card__sub" style="font-size:1rem;margin-top:.35rem">${phaseRow('reviewed', p5)}</div>
-      </div>
-      <div class="ws-dash-card">
-        <div class="ws-dash-card__label">Flagged / Locked</div>
-        <div class="ws-dash-card__value">${st.disputed} / ${st.locked}</div>
-        <div class="ws-dash-card__sub">${st.deferred} deferred</div>
-      </div>
-    </div>` : `
-    <div class="ws-dash-card" style="max-width:560px">
-      <div class="ws-dash-card__label">Getting started</div>
-      <div class="ws-dash-card__sub" style="font-size:.9rem;line-height:1.6;margin-top:.35rem">
-        Look up any word or verse above to open its dossier — your review
-        progress across the ${st.gTotal.toLocaleString()} Greek and
-        ${st.hTotal.toLocaleString()} Hebrew lemmas will appear here once you
-        rate your first entry.
-      </div>
-    </div>`}
-    <p style="font-size:.82rem;color:var(--color-muted);max-width:560px;line-height:1.6;margin-top:1rem">
-      <strong>Start with Phase 1</strong> (top 200 NT Greek, covering ~80% of NT occurrences), then Phase 2
-      (top 200 OT Hebrew). Phase 5 (Contested Terms) should be reviewed last.
-    </p>
-
-    <div class="ws-workflow">
-      <div class="ws-workflow__title">How decisions become a translation</div>
-      <ol class="ws-workflow__steps">
-        <li>
-          <strong>Review entries here</strong> — Confirm, Override, Dispute, or Defer each lemma.
-          Decisions are saved to your browser's localStorage instantly.
-        </li>
-        <li>
-          <strong>Export</strong> — Click <em>Export JSON</em> in the top bar to download
-          <code>mkt-decisions-YYYY-MM-DD.json</code>.
-        </li>
-        <li>
-          <strong>Apply to glossary files</strong> — Run in terminal:
-          <code>python3 scripts/apply-decisions.py mkt-decisions-YYYY-MM-DD.json</code><br>
-          This writes your confirmed statuses into <code>data/translation/glossary-*.json</code>.
-        </li>
-        <li>
-          <strong>Regenerate phase bundles</strong> (so the workshop shows updated statuses):
-          <code>python3 scripts/seed-glossary.py</code>
-        </li>
-        <li>
-          <strong>Generate the draft translation</strong>:
-          <code>python3 scripts/translate-bible.py --tier all --testament nt</code><br>
-          Output goes to <code>data/translation/draft/{tier}/{book}.json</code>.
-        </li>
-        <li>
-          <strong>Commit</strong> — <code>git add data/translation/ && git commit</code>
-        </li>
-      </ol>
-      <p class="ws-workflow__note">
-        Your localStorage decisions survive browser restarts and are the live working state.
-        The Export → Apply cycle is only needed when you want to run the translation script
-        or share decisions across devices.
-      </p>
-    </div>
-  </div>`;
+  $dossier.innerHTML = '<p class="ws-placeholder">Tap any word in the passage to see what it means, how it is used and where else it occurs.</p>';
 }
 
 /* ── Topbar stats ──────────────────────────────────────────── */
@@ -2230,7 +2132,6 @@ function _renderCognateSection(code) {
 
   // Build chip HTML — members sorted by is_root first, then others
   var rootMember  = family.members.find(function(m) { return m.is_root; }) || family.members[0];
-  var otherMembers= family.members.filter(function(m) { return m.code !== code && !m.is_root; });
   var selfMember  = family.members.find(function(m) { return m.code === code && !m.is_root; });
 
   function chip(m) {
@@ -2244,7 +2145,9 @@ function _renderCognateSection(code) {
   }
 
   // Show root callout + all chips (cap at 12 members to keep dossier scannable)
-  var allChips = family.members.slice(0, 12).map(chip).join('');
+  var shown = family.members.slice(0, 12);
+  if (selfMember && shown.indexOf(selfMember) < 0) shown[11] = selfMember;
+  var allChips = shown.map(chip).join('');
 
   var rootCallout = '<div class="sw-cognate-root-callout">'
     + '<span class="sw-cognate-root-callout__lemma">' + _esc(rootMember.lemma) + '</span>'
@@ -2254,7 +2157,7 @@ function _renderCognateSection(code) {
     + '</div>';
 
   return '<div class="ws-section sw-cognate-section" data-depth-min="2">'
-    + '<div class="ws-section-title">Word Family <span class="ws-section-note">— share root meaning with ' + _esc(family.root_meaning) + '</span></div>'
+    + '<div class="ws-section-title">Word Family <span class="ws-section-note">— derived from one root, according to Strong’s</span></div>'
     + rootCallout
     + '<div class="sw-cognate-chips">' + allChips + '</div>'
     + '</div>';
@@ -2377,7 +2280,7 @@ function _renderAuthorFreqSection(code, lang) {
     var isPeak    = author === entry.peak;
     cells += '<div class="sw-author-cell' + (isPeak ? ' sw-author-cell--peak' : '') + '" title="' + _esc(author) + ': ' + rate.toFixed(2) + '/1000 words">'
       + '<div class="sw-author-cell__bar sw-author-heat--' + intensity + '"></div>'
-      + '<span class="sw-author-cell__label">' + _esc(author.slice(0, 4)) + '</span>'
+      + '<span class="sw-author-cell__label">' + _esc(author) + '</span>'
       + (isPeak ? '<span class="sw-author-cell__peak-badge">★</span>' : '')
       + '</div>';
   });
@@ -2396,7 +2299,7 @@ function _renderAuthorFreqSection(code, lang) {
 //   If chip click should also update the queue highlight, call _renderQueueActive() after.
 // VERIFY: Click H2617 (חֶסֶד hesed) → "Semantic Neighborhood" chips include אֱמֶת, אֱמוּנָה.
 //   Click one of those chips → dossier navigates to that entry.
-function _renderSemanticSection(code, lang) {
+function _renderSemanticSection(code, lang, dict) {
   var key      = lang === 'greek' ? 'greek' : 'hebrew';
   var cache    = _semanticCache[key];
   if (!cache) return '';
@@ -2410,7 +2313,7 @@ function _renderSemanticSection(code, lang) {
   // Show top 8 neighbors
   var topN = neighbors.slice(0, 8);
   topN.forEach(function(n) {
-    var entry = _getEntry(n.code);
+    var entry = _getEntry(n.code) || (dict && dict[n.code]);
     var lemma = entry ? (entry.lemma || '') : '';
     var gloss = entry ? (entry.gloss || '').split(',')[0] : n.code;
     html += '<span class="sw-semantic-chip" data-code="' + _esc(n.code) + '" role="button" tabindex="0"'
@@ -2844,7 +2747,7 @@ async function _studyPassage(refStr) {
       _loadAuthorFreq(lang),
       _loadSemanticFields(lang),
     ]);
-    _interData = interData;  // cache for Word Study concordance
+    _interData = interData;
     _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook);
   } catch (err) {
     if (tilesEl) tilesEl.innerHTML = '<span class="sw-ptile-loading">Could not load interlinear data.</span>';
@@ -3673,7 +3576,6 @@ async function _openWord(code) {
         + '<p>' + _esc(sEntry.gloss || '') + '</p></div>'
         + '<div class="ws-section" data-depth-min="1"><div class="ws-section-title">Definition</div>'
         + '<p>' + _esc(sEntry.def || '') + '</p></div>'
-        + '<p class="ws-placeholder" style="font-size:.8rem;margin-top:1rem">Full dossier not available — word is outside the curated vocabulary sets.</p>'
         + '</div>';
     }
   }
@@ -4469,257 +4371,152 @@ function _setStudyMode(mode) {
 }
 
 /* ── Word Study Panel ──────────────────────────────────────── */
-// INTENT: Full-page word study in the center column. Uses curated vocabulary entry if available
-//   (rich dossier sections: grammar, debates, idioms, frequency, semantic neighborhood, cognates,
-//   second-temple context, lexical sources) with concordance in a second column. Falls back to
-//   Strongs-only data for words outside the curated set.
-// CHANGE? If Strong's data format changes (loadStrongs return shape), update destructuring below.
-//   If dossier rendering functions are renamed, update all calls inside this function.
-// VERIFY: Click "Word Study", type G3056 → λόγος lemma card shows; scroll to see grammar,
-//   idiom alerts, semantic neighborhood; right column shows usage from current book if loaded.
+// INTENT: Word Study view. Left: the word, its Strong's definition, then whatever the study files hold for
+//   it (grammar, debates, idioms, authors, neighbours, word family, Second Temple context, Septuagint,
+//   and the full Thayer or Brown-Driver-Briggs entry from lexicon.js).
+//   Right: where it occurs — a bar per book and every reference, from data/strongs/refs/<code>.json.
+//   Works for every Strong's number; a section with no data for the word is simply absent.
+// CHANGE? The headword comes from the refs file first: it has the correct Hebrew pointing and a
+//   transliteration where data/strongs/hebrew.json has neither (H2617). Occurrence numbers must all come
+//   from the refs file; the nt_freq/ot_freq/book_freq figures elsewhere count differently.
+//   Part of speech is left out on purpose: the only source for it here is wrong too often (G1343 "verb").
+// VERIFY: /ol/word/?s=G26 → ἀγάπη, definition, author bars, word family; right column lists references and
+//   "Show all" adds the rest. /ol/word/?s=H2617 → חֶסֶד, and the Septuagint section at Scholar depth.
+var _WORD_REFS_SHOWN = 60;
+var _wordPanelCode = null;   // the word asked for last; a slower earlier request must not overwrite it
+var _lxxBridge = null;
+
+function _fetchJson(path, fallback) {
+  return fetch(_resolve(path)).then(function (r) { return r.ok ? r.json() : fallback; }).catch(function () { return fallback; });
+}
+
+function _bookFreqFromRefs(refs) {
+  var out = {};
+  refs.forEach(function (r) {
+    var p = parseRef(r);
+    if (p) out[p.bookId] = (out[p.bookId] || 0) + (p.endV && p.endV > p.v && !p.endCh ? p.endV - p.v + 1 : 1);
+  });
+  return out;
+}
+
 async function _renderWordStudyPanel(code) {
   var bodyEl = document.getElementById('sw-ws-body');
   if (!bodyEl) return;
+  _wordPanelCode = code;
   bodyEl.innerHTML = '<p class="sw-tab-stub sw-tab-stub--loading">Loading…</p>';
 
   var lang = code.startsWith('G') ? 'greek' : 'hebrew';
+  function quiet(p) { return Promise.resolve(p).catch(function () { return null; }); }
+  if (!_lxxBridge && lang === 'hebrew') _lxxBridge = _fetchJson('../../data/strongs/lxx-bridge.json', {});
 
-  // Load both curated entry and Strongs fallback in parallel
-  var [strongsDict] = await Promise.all([
-    loadStrongs(lang).catch(function() { return {}; })
+  var loaded = await Promise.all([
+    loadStrongs(lang).catch(function () { return {}; }),
+    _fetchJson('../../data/strongs/refs/' + encodeURIComponent(code.toLowerCase()) + '.json', {}),
+    lang === 'hebrew' ? _lxxBridge : {},
+    quiet(loadBooks()),
+    quiet(_loadParticles(lang)), quiet(_loadMorphSig(lang)), quiet(_loadDebates()), quiet(_loadIdioms()),
+    quiet(_loadCognates(lang)), quiet(_loadAuthorFreq(lang)), quiet(_loadSTContext()),
+    _depth >= 3 ? quiet(_loadSemanticFields(lang)) : null
   ]);
+  if (_wordPanelCode !== code) return;
+  var dict = loaded[0] || {}, refsData = loaded[1] || {}, bridge = (loaded[2] || {})[code];
+  var sEntry = dict[code];
 
-  var curatedEntry = _getEntry(code);  // may be null if word not in curated vocab set
-  var sEntry = strongsDict[code];
-
-  if (!curatedEntry && !sEntry) {
+  if (!sEntry && !refsData.lemma) {
     bodyEl.innerHTML = '<p class="sw-ws-placeholder">No entry found for <strong>' + _esc(code) + '</strong>.</p>';
     return;
   }
+  sEntry = sEntry || {};
 
-  // Prefer curated data; fall back to Strongs fields
-  var src    = curatedEntry || {};
-  var lemma  = src.lemma    || sEntry?.lemma   || sEntry?.word   || code;
-  var gloss  = src.gloss    || sEntry?.gloss   || sEntry?.meaning || '';
-  var translit = src.translit || sEntry?.translit || sEntry?.transliteration || '';
-  var pos    = src.pos      || sEntry?.pos     || sEntry?.part_of_speech || '';
-  var freq   = src.nt_freq  ?? src.ot_freq     ?? sEntry?.frequency ?? 0;
-  var freqLabel = lang === 'greek' ? 'NT' : 'OT';
+  var lemma    = refsData.lemma || sEntry.lemma || code;
+  var translit = sEntry.translit || refsData.translit || '';
+  var gloss    = sEntry.gloss || refsData.gloss || '';
+  var refs     = refsData.refs || [];
 
-  // ── Left column: lemma card + rich lexical sections ──────────────────
+  // ── Left column: the word and what is known about it ─────────────────
   var leftHtml = '<div class="sw-ws-lemma-card">'
-    + '<div class="sw-ws-lemma-word">' + _esc(lemma) + '</div>'
+    + '<div class="sw-ws-lemma-word"' + (lang === 'hebrew' ? ' lang="he"' : ' lang="grc"') + '>' + _esc(lemma) + '</div>'
     + (translit ? '<div class="sw-ws-lemma-translit">' + _esc(translit) + '</div>' : '')
-    + '<div class="sw-ws-lemma-gloss">"' + _esc(gloss) + '"</div>'
-    + (pos ? '<div class="sw-ws-lemma-pos">' + _esc(pos) + ' · ' + _esc(code) + '</div>' : '<div class="sw-ws-lemma-pos">' + _esc(code) + '</div>')
+    + (gloss ? '<div class="sw-ws-lemma-gloss">' + _esc(gloss) + '</div>' : '')
+    + '<div class="sw-ws-lemma-pos">' + (lang === 'greek' ? 'Greek' : 'Hebrew') + ' · ' + _esc(code) + '</div>'
     + '</div>';
 
-  // Add-to-deck button
   leftHtml += '<div style="margin-top:0.75rem;margin-bottom:0.5rem">'
     + '<button type="button" class="sw-add-deck-btn ws-btn ws-btn--sm" data-code="' + _esc(code) + '">'
     + (_isInDeck(code) ? '★ In Your Deck' : '☆ Add to Deck')
     + '</button></div>';
 
-  if (curatedEntry) {
-    // ── Rich sections from curated dossier data ─────────────────────────
-    // Semantic range (attested range headline)
-    if (src.semantic_range) {
-      leftHtml += '<div class="sw-ws-section-head">Attested Range</div>'
-        + '<div class="sw-ws-prose">' + _esc(src.semantic_range) + '</div>';
-    }
-    if (src.attested_uses && src.attested_uses.length) {
-      leftHtml += _renderAttestedUses(src.attested_uses);
-    }
-
-    // Grammar significance (morphology hints, particle function card)
-    leftHtml += _renderGrammarSection(code, lang);
-
-    // Contested interpretations
-    leftHtml += _renderDebateSection(code);
-
-    // Idiom alerts
-    leftHtml += _renderIdiomAlertSection(code);
-
-    // Author frequency
-    leftHtml += _renderAuthorFreqSection(code, lang);
-
-    // Semantic neighborhood (PMI co-occurrence)
-    leftHtml += _renderSemanticSection(code, lang);
-
-    // Word family / cognates
-    leftHtml += _renderCognateSection(code);
-
-    // Second Temple context
-    leftHtml += _renderSTContext(code);
-
-    // Extrabiblical uses (M&M papyri — Greek only)
-    if (lang === 'greek' && src.extrabiblical_uses && src.extrabiblical_uses.length) {
-      leftHtml += _renderExtrabib(src.extrabiblical_uses);
-    }
-
-    // Frequency
-    if (freq) {
-      leftHtml += '<div class="sw-ws-section-head">Frequency</div>'
-        + '<div class="sw-ws-prose">Appears <strong>' + freq + '</strong> time'
-        + (freq === 1 ? '' : 's') + ' in the ' + freqLabel + '</div>';
-    }
-
-    // Lexical sources (Strong's)
-    leftHtml += _renderLexicalSourcesSection(src);
-
-    // LXX Bridge (Hebrew only — how Septuagint translators rendered this word)
-    if (lang === 'hebrew' && src.lxx_bridge && src.lxx_bridge.length) {
-      leftHtml += _renderLxxBridge(src.lxx_bridge);
-    }
-
-  } else {
-    // ── Strongs-only fallback (word not in curated vocab set) ─────────────
-    var definition = sEntry.def || sEntry.definition || sEntry.long_definition || '';
-    if (definition) {
-      leftHtml += '<div class="sw-ws-section-head">Definition</div>'
-        + '<div class="sw-ws-prose">' + _esc(definition) + '</div>';
-    }
-    if (sEntry.semantic_range) {
-      leftHtml += '<div class="sw-ws-section-head">Semantic Range</div>'
-        + '<div class="sw-ws-prose">' + _esc(sEntry.semantic_range) + '</div>';
-    }
-    if (freq) {
-      leftHtml += '<div class="sw-ws-section-head">Frequency</div>'
-        + '<div class="sw-ws-prose">Appears <strong>' + freq + '</strong> time'
-        + (freq === 1 ? '' : 's') + ' in the ' + freqLabel + '</div>';
-    }
-    // Cognate family from cached data even for Strongs-only entries
-    var cognateFamily = _getCognateFamily(code, lang);
-    if (cognateFamily && cognateFamily.members && cognateFamily.members.length > 1) {
-      leftHtml += '<div class="sw-ws-section-head">Word Family</div><div>';
-      cognateFamily.members.slice(0, 8).forEach(function(m) {
-        if (m.code === code) return;
-        leftHtml += '<span class="sw-xref-chip" style="margin-bottom:0.3rem" data-code="' + _esc(m.code) + '">'
-          + _esc(m.lemma || m.code) + ' <em style="font-style:normal;opacity:0.7">' + _esc(m.gloss || '') + '</em></span> ';
-      });
-      leftHtml += '</div>';
-    }
-    leftHtml += '<p class="ws-placeholder" style="font-size:.8rem;margin-top:1rem">'
-      + 'Full dossier unavailable — word is outside the curated vocabulary set.</p>';
+  if (sEntry.def) {
+    leftHtml += '<div class="sw-ws-section-head">Definition (Strong’s)</div>'
+      + '<div class="sw-ws-prose">' + _esc(sEntry.def) + '</div>';
   }
+  if (sEntry.deriv) {
+    leftHtml += '<div class="sw-ws-section-head">Origin</div>'
+      + '<div class="sw-ws-prose">' + _esc(sEntry.deriv.replace(/;\s*$/, '')) + '</div>';
+  }
+  leftHtml += _renderGrammarSection(code, lang)
+    + _renderDebateSection(code)
+    + _renderIdiomAlertSection(code)
+    + _renderAuthorFreqSection(code, lang)
+    + _renderCognateSection(code)
+    + _renderSemanticSection(code, lang, dict)
+    + _renderSTContext(code)
+    + _renderLxxBridge(bridge);
 
-  leftHtml += lexSlot(code);  // full Thayer / BDB entry
+  leftHtml += lexSlot(code);   // the real Thayer or Brown-Driver-Briggs entry
 
-  // ── Right column: concordance from loaded interlinear book ────────────
-  var rightHtml = '<div class="sw-ws-section-head">Usage in Scripture</div>';
-  if (_interData && _passageRef) {
-    var matches = [];
-    Object.keys(_interData).forEach(function(ch) {
-      var chData = _interData[ch];
-      if (!chData || !chData.verses) return;
-      Object.keys(chData.verses).forEach(function(v) {
-        var verseWords = chData.verses[v];
-        if (!Array.isArray(verseWords)) return;
-        var hasCode = verseWords.some(function(w) {
-          return w.strongs === code || (Array.isArray(w.strongs) && w.strongs.includes(code));
-        });
-        if (hasCode) {
-          var ref = _passageRef.bookId + ' ' + ch + ':' + v;
-          matches.push({ ch: parseInt(ch), v: parseInt(v), ref: ref, allWords: verseWords });
-        }
-      });
-    });
-
-    if (matches.length) {
-      rightHtml += '<div style="font-size:0.78rem;color:var(--color-text-muted,#7a6a4a);margin-bottom:0.5rem">'
-        + matches.length + ' occurrence' + (matches.length === 1 ? '' : 's') + ' in current book</div>';
-      matches.slice(0, 20).forEach(function(m) {
-        var verseGloss = m.allWords.map(function(w) {
-          var g = w.gloss || '';
-          return (w.strongs === code || (Array.isArray(w.strongs) && w.strongs.includes(code)))
-            ? '<em>' + _esc(g) + '</em>' : _esc(g);
-        }).join(' ');
-        rightHtml += '<div class="sw-ws-usage-verse" data-ref="' + _esc(m.ref) + '">'
-          + '<span class="sw-ws-usage-ref">' + _esc(m.ref.replace(/^\S+ /, '')) + '</span>'
-          + '<span class="sw-ws-usage-text">' + verseGloss + '</span>'
-          + '</div>';
-      });
-      if (matches.length > 20) {
-        rightHtml += '<p style="font-size:0.78rem;color:var(--color-text-muted,#7a6a4a);margin-top:0.5rem">… and ' + (matches.length - 20) + ' more</p>';
-      }
-    } else {
-      rightHtml += '<p style="font-size:0.87rem;color:var(--color-text-muted,#7a6a4a)">Not found in the currently loaded book.</p>';
-    }
+  // ── Right column: where it occurs ─────────────────────────────────────
+  var total = refsData.count || refs.length;
+  var rightHtml = '<div class="sw-ws-section-head">Where it occurs</div>';
+  if (refs.length) {
+    rightHtml += '<p class="sw-ws-prose">' + total.toLocaleString() + (total === 1 ? ' time' : ' times') + ' in the '
+      + (lang === 'greek' ? 'New Testament' : 'Old Testament') + '</p>'
+      + _renderBookDistribution(_bookFreqFromRefs(refs), lang)
+      + '<div class="sw-ws-refs" id="sw-ws-refs">' + refs.slice(0, _WORD_REFS_SHOWN).map(_wordRefLink).join('') + '</div>'
+      + (refs.length > _WORD_REFS_SHOWN
+          ? '<button type="button" class="ws-btn ws-btn--sm" id="sw-ws-refs-more">Show all ' + refs.length.toLocaleString() + ' references</button>' : '');
   } else {
-    // INTENT: No passage loaded — show where the word appears across the Bible so
-    //   the user has immediate value before loading a specific passage.
-    // CHANGE? If _renderBookDistribution signature changes, update call below.
-    var distEntry = _getEntry(code);
-    if (distEntry && Object.keys(distEntry._bookFreq || {}).length) {
-      rightHtml += '<div style="font-size:0.82rem;color:var(--color-text-muted,#7a6a4a);margin-bottom:0.5rem">'
-        + 'Bible distribution (study a passage to see verse occurrences)</div>';
-      rightHtml += _renderBookDistribution(distEntry._bookFreq, distEntry._lang);
-    } else {
-      rightHtml += '<p style="font-size:0.87rem;color:var(--color-text-muted,#7a6a4a)">'
-        + 'Study a passage first — occurrences from that book will appear here.</p>';
-    }
+    rightHtml += '<p class="sw-ws-prose">No references are listed for this word.</p>';
   }
 
   bodyEl.innerHTML = '<div class="sw-ws-detail"><div class="sw-ws-detail-left">' + leftHtml + '</div>'
     + '<div class="sw-ws-detail-right">' + rightHtml + '</div></div>';
   fillLexicon(bodyEl);
 
-  // Wire deck toggle
+  // On its own page a reference opens the verse like anywhere else on the site; inside the full
+  // workshop it opens that passage in the workshop (the override set in initWorkshopPage).
+  function wire() {
+    var root = bodyEl.querySelector('.sw-ws-detail');
+    if (_solo === 'word') wireRefLinks(root);
+    else if (window.wireRefLinks) window.wireRefLinks(root);
+  }
+  wire();
+  var moreBtn = document.getElementById('sw-ws-refs-more');
+  if (moreBtn) moreBtn.addEventListener('click', function () {
+    document.getElementById('sw-ws-refs').innerHTML = refs.map(_wordRefLink).join('');
+    moreBtn.remove();
+    wire();
+  });
+
   var deckBtn = bodyEl.querySelector('.sw-add-deck-btn[data-code]');
-  if (deckBtn) deckBtn.addEventListener('click', function() {
+  if (deckBtn) deckBtn.addEventListener('click', function () {
     _fcToggleDeck(deckBtn.dataset.code);
     deckBtn.textContent = _isInDeck(deckBtn.dataset.code) ? '★ In Your Deck' : '☆ Add to Deck';
   });
 
-  // Wire cognate/family/semantic chips to navigate within word study
-  bodyEl.querySelectorAll('[data-code]').forEach(function(chip) {
-    chip.addEventListener('click', function(e) {
+  // Word-family and neighbour chips open that word here
+  bodyEl.querySelectorAll('[data-code]').forEach(function (chip) {
+    if (chip === deckBtn) return;
+    function go(e) {
       var c = chip.dataset.code;
-      if (c && c !== code) { e.stopPropagation(); _renderWordStudyPanel(c); }
-    });
-  });
-
-  // Wire verse usage rows to switch to verse study
-  bodyEl.querySelectorAll('.sw-ws-usage-verse[data-ref]').forEach(function(row) {
-    row.addEventListener('click', function() {
-      _setStudyMode('verse');
-      _studyPassage(row.dataset.ref);
-    });
+      if (c && c !== code) { e.preventDefault(); e.stopPropagation(); _renderWordStudyPanel(c); }
+    }
+    chip.addEventListener('click', go);
+    chip.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') go(e); });
   });
 }
 
-// INTENT: Render the Lexical Sources section (Strong's) for the word study panel.
-//   Pulls from src.source_data directly without <details> wrapping since the panel is full-width.
-// CHANGE? If source_data field names change in seed-glossary.py, update the keys below.
-// VERIFY: Word Study → type G26 (ἀγάπη) → Lexical Sources section shows one Strong's (1890) card.
-function _renderLexicalSourcesSection(src) {
-  if (!src.source_data) return '';
-  var sd = src.source_data;
-  var isGreek = (src._lang === 'greek');
-  var manifest = isGreek ? [
-    { label: "Strong's (1890)",     gloss: sd.dodson?.gloss,   def: sd.dodson?.def,   extra: sd.dodson?.deriv },
-    { label: 'Abbott-Smith (1922)', gloss: sd.abbott?.gloss,   def: sd.abbott?.def,   extra: sd.abbott?.classical_note || '' },
-  ] : [
-    { label: "Strong's (1890)",     gloss: sd.hebrew?.gloss,   def: sd.hebrew?.def,   extra: sd.hebrew?.deriv },
-    { label: 'Gesenius (1857)',     gloss: sd.gesenius?.gloss, def: sd.gesenius?.def, extra: sd.gesenius?.cognates || '' },
-  ];
-  var active = manifest.filter(function(m) { return m.gloss || m.def; });
-  if (!active.length) return '';
-  var out = '<div class="sw-ws-section-head">Lexical Sources</div>';
-  active.forEach(function(m) { out += _sourceCard(m.label, m.gloss, m.def, m.extra); });
-  return out;
-}
-
-// _getCognateFamily: pull the current word's cognate family from the cached data.
-function _getCognateFamily(code, lang) {
-  var prefix = lang === 'greek' ? 'G' : 'H';
-  var idx = _cognatesIndex[prefix];
-  var families = _cognatesFamilies[prefix];
-  if (!idx || !families) return null;
-  var root = idx[code];
-  if (!root) return null;
-  return families.find(function(f) { return f.root === root; }) || null;
-}
+function _wordRefLink(r) { return '<a class="ref" data-ref="' + _esc(r) + '">' + _esc(r) + '</a>'; }
 
 /* ── Book Study Panel ──────────────────────────────────────── */
 // INTENT: Initialize the book selector dropdown once on first entry into book study mode.

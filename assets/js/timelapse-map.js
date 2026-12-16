@@ -13,11 +13,10 @@
 
 import { _resolve, escHtml } from './core.js';
 import { wireRefLinks } from './wire.js';
+import { addBaseMap } from './base-map.js';
 
 var _DATA_URL    = _resolve('../../data/maps/timelapse.json');
 var _REGIONS_URL = _resolve('../../data/maps/regions.json');
-var TILE_URL   = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-var TILE_ATTR  = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
 var TOTAL_TIME = 1080;   /* time units (0 = 2100 BC, 1080 = AD 100) */
 var SPEED_MAP  = { slow: 5, normal: 12, fast: 30 }; /* time units / second */
@@ -88,7 +87,7 @@ export function initTimelapsePage() {
   if (!window.L) { document.getElementById('tl-map').textContent = 'Map library failed to load.'; return; }
 
   _map = L.map('tl-map', { zoomControl: true, attributionControl: true });
-  L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_ATTR }).addTo(_map);
+  addBaseMap(_map);
   _map.setView([33, 38], 5);
 
   // INTENT: Load the animation data plus the canonical region geometry. regions.json is the

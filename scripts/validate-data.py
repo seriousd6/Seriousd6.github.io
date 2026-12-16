@@ -61,6 +61,21 @@ for speaker, books in rl.items():
                 if not (isinstance(r, list) and len(r) == 2 and 1 <= r[0] <= r[1] <= maxv):
                     bad.append(f'{speaker} {book} {ch} {r}')
 check(not bad, f'{sum(len(c) for b in rl.values() for c in b.values())} ranges; bad: {bad[:8]}')
+# The phrase files count characters in a version's verse text, so a text update needs a rebuild
+# (scripts/build-red-letter.py); this catches offsets that no longer fit.
+for rlp in sorted((ROOT / 'data/red-letter').glob('*.json')):
+    bad, n = [], 0
+    for book, chapters in json.loads(rlp.read_text(encoding='utf-8')).items():
+        text = json.loads((ROOT / 'data/bible' / rlp.stem / f'{book}.json').read_text(encoding='utf-8'))['chapters']
+        for ch, verses in chapters.items():
+            for v, spans in verses.items():
+                n += 1
+                got = text.get(ch, {}).get(v)
+                if got is None:
+                    bad.append(f'{book} {ch}:{v} is not in this version')
+                elif spans != 1 and any(not 0 <= a < b <= len(got) for a, b in spans):
+                    bad.append(f'{book} {ch}:{v} {spans}')
+    check(not bad, f'red-letter phrases {rlp.stem}: {n} verses; bad: {bad[:5]}')
 
 
 # 4 — Offline manifest points only at files that exist (sample-safe: checks all paths).

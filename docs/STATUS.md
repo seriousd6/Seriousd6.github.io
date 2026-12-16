@@ -2,7 +2,9 @@
 
 > Update this file in the same commit as the work it describes.
 > Last updated: **2026-12-15** (whole site evaluated aspect by aspect, with a plan that improves one at a time:
-> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md); nothing changed on the site yet).
+> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md); the eight repairs that open it are done: our own map
+> background, red letters by phrase, a word page with real content for every word, the real Thayer and Brown-Driver-Briggs,
+> right speakers and places, readable colours, word families rebuilt, and a browser check in the Validate workflow).
 > Earlier the same day (Psalms expositions: 1,419 paragraphs with two or more stock phrases edited in plain
 > English, each checked for quotations, references, numbers, negations and who said what; adjectives the earlier
 > plain cleanup had wrongly removed put back. The Second Council of Orange (529) newly translated from the Latin,

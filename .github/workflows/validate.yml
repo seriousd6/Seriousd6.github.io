@@ -62,3 +62,8 @@ jobs:
         run: |
           npm ci
           npm run build
+
+      # Opens key pages in the runner's own Chrome: maps draw, the word page has content,
+      # red letters are right, nothing asks another server.
+      - name: Page check
+        run: node tools/check-pages.mjs

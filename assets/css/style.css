@@ -121,6 +121,17 @@
   --color-surface-alt:    #e9ecdf;
   --color-text-soft:      #6f7765;
 
+  /* Older names still used in page stylesheets and scripts. Each points at a colour above, so it
+     follows the theme; before, they were undefined and fell back to fixed light-mode colours. */
+  --color-fg:            var(--color-text);
+  --color-body:          var(--color-text);
+  --color-text-muted:    var(--color-muted);
+  --color-hover:         var(--color-surface-subtle);
+  --color-surface-hover: var(--color-surface-subtle);
+  --color-primary-dark:  var(--color-primary);
+  --color-primary-muted: var(--color-primary);
+  --color-primary-light: var(--color-surface-alt);
+
   /* Card treatment — hairline border + soft cool-green shadow. */
   --shadow-card:     0 1px 3px rgba(32, 36, 30, 0.06), 0 6px 18px rgba(32, 36, 30, 0.05);
   --radius-card:     10px;
@@ -129,7 +140,7 @@
      blocks below restore the deep green-ink treatment. */
   --sb-bg:           #eef0e5;
   --sb-text:         #454d3b;
-  --sb-muted:        #79816c;
+  --sb-muted:        #626a56;
   --sb-hover:        rgba(0,0,0,0.05);
   --sb-active-bg:    #dfe4cf;
   --sb-active-fg:    #232a1a;
@@ -1351,3 +1362,19 @@ blockquote.scripture,
 .lex-stem { font-variant: small-caps; }
 .lex-gap { color: var(--color-muted); }
 .lex__about { font-size: 0.78rem; color: var(--color-muted); margin: 0.8rem 0 0; }
+
+/* ── Map background (assets/js/base-map.js) ──────────────────────────────────
+   Every Leaflet map on the site draws this background, so its rules live here and
+   not in maps.css, which only some pages load. The colour is the sea of the drawn
+   picture, so the ground outside the picture still reads as water. */
+.kbs-base-map.leaflet-container { background: #bed3db; }
+.kbs-map-name {
+  color: #5a4a30;
+  font: italic 500 12px/1.2 var(--font-body, Georgia, serif);
+  letter-spacing: 0.03em;
+  text-align: center;
+  text-shadow: 0 0 3px #f6efdf, 0 0 3px #f6efdf;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.kbs-map-name--water { color: #2f5f78; text-shadow: 0 0 3px #dbe8ec, 0 0 3px #dbe8ec; }
