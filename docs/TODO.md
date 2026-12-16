@@ -20,6 +20,11 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 
+- [x] **Biblepedia subject list** (section J, point 1; 2026-12-16): `data/biblepedia/subjects.json`, read in
+  [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md). It replaces `gaps.json`.
+- [ ] **Biblepedia, from that list:** merge the doubled articles among the 117 marked `twin_of`; make a list of modern
+  questions, which the old works lack; then the owner chooses how far to write.
+
 ### Content review follow-ups (2026-12-15)
 
 - [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,

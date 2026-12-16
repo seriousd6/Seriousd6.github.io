@@ -1,7 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-16** (the Bible in Hebrew, Aramaic and Greek is a version in the reader, HEB-GRK: every word opens its
+> Last updated: **2026-12-16** (Biblepedia's subject list: every headword on the site joined into 43,266 subjects, each marked
+> good, thin or missing; [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md), `scripts/build-biblepedia-subjects.py`).
+> Earlier the same day (the Bible in Hebrew, Aramaic and Greek is a version in the reader, HEB-GRK: every word opens its
 > meaning and form, vowel points and accents can be hidden; `scripts/build-original-bible.py`).
 > On 2026-12-15 (whole site evaluated aspect by aspect, with a plan that improves one at a time:
 > [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md); the eight repairs that open it are done: our own map
