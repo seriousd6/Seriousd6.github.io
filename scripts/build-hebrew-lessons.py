@@ -122,7 +122,12 @@ def verb(v):
 def gloss(key, code, form):
     w = ALL[key]
     for pat, en in w.get('tr', {}).items():
-        if norm(pat) == norm(form) if re.match('[א-ת]', pat) else fnmatch.fnmatchcase(code, pat): return en
+        if norm(pat) == norm(form) if re.match('[א-ת]', pat) else fnmatch.fnmatchcase(code, pat):
+            if pat[0] == '*' and len(pat) > 1:                     # a pattern that skips the joined words must not lose them
+                ps = split(code)[0]
+                if 'Prep' not in pat and 'Art' not in pat: en = ' '.join([PRE.get(p, '') for p in ps if p != 'Conj-w' and not (p == 'Art' and en.startswith('the '))] + [en])
+                if 'Conj' not in pat and 'Conj-w' in ps and not en.startswith('and '): en = 'and ' + en
+            return en.strip()
     pre, core, suf = split(code)
     head = [PRE.get(p, '') for p in pre]
     if suf == 'Pn': suf = ''
@@ -130,6 +135,8 @@ def gloss(key, code, form):
     if core.startswith('V') and (w.get('v') or w.get('stems')):
         m = core.split('-'); stem, tense, who = m[1], (m + ['', ''])[2], (m + ['', '', ''])[3]
         vv = w.get('stems', {}).get(stem, w.get('v'))
+        if stem == 'Nifal' and 'Nifal' not in w.get('stems', {}) and vv and w.get('stems', {}) is not None and not key.startswith('נִ') and not re.match('be_|.*self', vv if isinstance(vv, str) else ' '.join(vv)): p = verb(vv)[3].replace(' ', '_'); vv = f'be_{p} was_{p} been_{p} being_{p}'
+        if tense == 'Imp' and suf == '3fs' and who == 'ms' and not norm(form).endswith('הּ'): suf = ''      # הַגִּידָה: the long command, not "tell her"
         if vv is None: bad('gloss', f'{key} has no English for {stem}'); return '?'
         v = verb(vv); he = WHO.get(who, ''); obj = ' ' + ME[suf] if suf in ME else ''
         be = v[0] == 'be' or v[0].startswith('be ')
@@ -155,7 +162,9 @@ def gloss(key, code, form):
         if 'Interrog' in pre: return ' '.join(h for h in head if h) + f' {x}{obj}?'.strip()
         return ' '.join([h for h in head if h] + [x + obj]).strip()
     en = w['en'].split(';')[0]
+    if 'Art' in pre and en.startswith('the '): en = en[4:]
     t = core.split('-')[-1]
+    if suf == '3fs' and core.startswith(('N-', 'Adv')) and not (len(t) > 2 and t.endswith('c')) and not norm(form).endswith('הּ'): suf = ''; head = ['to'] + head if core.startswith('N-') else head     # -ָה, 'towards'
     num = t[1:2] if core.startswith('N-') and not core.startswith('N-proper') else ''
     if num in ('p', 'd') and not w.get('one'): en = w.get('pl') or en.split(',')[0] + 's'
     en = en.split(', ')[0] if suf or pre else en
@@ -174,7 +183,7 @@ def options(form, known=None, tag=None):
     for (s, code), n in T.get(f, {}).items(): out[(s, code)] += n
     for s, code in RULED.get(f, ()): out[(s, code)] += 1
     got = [(n, key_of(s, c, form), s, c) for (s, c), n in out.items()]
-    got = [g for g in got if g[1] and (known is None or g[1] in known)]
+    got = [g for g in got if g[1] and (known is None or g[1] in known) and not (g[1] == 'שָׁנָה' and f.endswith(norm('שְׁנֵי')))]      # "two", not "years of"
     if tag: got = [g for g in got if fit(tag, g[3])]
     src = 'table'
     if got and f in RULED and f not in T: src = 'rule'
@@ -324,7 +333,7 @@ def bible_words(ws, known, where, new=None):
 def card(key, en=None, show=None):
     w = ALL[key]; sh = show or w['show']
     g = w['g'] if isinstance(w['g'], str) else w['g'][0]
-    return {'k': key, 'show': sh, 'en': en or w['en'], 'g': g, 'say': w.get('say') or H.say(hard(sh), SAY.get(norm(sh)))} if not w.get('pre') else {'k': key, 'show': sh, 'en': en or w['en'], 'g': '', 'say': w['say']}
+    return {'k': key, 'show': sh, 'en': en or w['en'], 'g': g, 'say': w.get('say') or ', '.join(H.say(hard(x), SAY.get(norm(x))) for x in sh.split(', '))} if not w.get('pre') else {'k': key, 'show': sh, 'en': en or w['en'], 'g': '', 'say': w['say'] if sh == w['show'] else H.say(sh, SAY.get(norm(sh)))}
 
 
 def table_check(t, where):

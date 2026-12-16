@@ -88,7 +88,10 @@ def stress_of(raw):
 
 
 _T = None
+LAST = re.compile('\u05B8[\u05D0-\u05EA][\u05C1\u05C2\u05BC]*[\u05B7\u05B8][\u05BC]?[\u05D0-\u05EA]$')
+METEG_A = re.compile('\u05B8[\u0591-\u05AF]*\u05BD[\u0591-\u05AF]*[\u05D0-\u05EA][^\u05D0-\u05EA]*\u05B0')
 PAUSE, STRESS, LEMMA = set(), {}, {}
+LONG = set()                                                  # forms whose \u05B8 before a sheva is a long "a": a past-tense verb, or the Bible marks it with a meteg
 
 
 def books():
@@ -117,12 +120,14 @@ def table():
                     f = norm(w['w'])
                     if not f: continue
                     _T[f][(w.get('s') or '', w['p'])] += 1
+                    if '-Perf-3fs' in w['p'] or '-Perf-3cp' in w['p'] or '-ConjPerf-3cp' in w['p'] or '-ConjPerf-3fs' in w['p'] or METEG_A.search(unicodedata.normalize('NFD', w['w'])): LONG.add(f)
                     st = stress_of(w['w'])
                     if st: votes[f][st] += 1
                     if not (set(w['w']) & {'\u0591', '\u05C3'}): plain.add(f)
     for f in _T:
         if f not in plain: PAUSE.add(f)
         if votes[f]: STRESS[f] = votes[f].most_common(1)[0][0]
+        if LAST.search(f) and any('Perf-3ms' in c and 'V-Qal' in c for _, c in _T[f]): STRESS[f] = 1       # ילָד, שָׁתָה: the accent goes back only before a short word
     return _T
 
 
@@ -251,7 +256,7 @@ def prefixed(form):
 # ── sound ────────────────────────────────────────────────────────────────────
 CONS = {'א': '', 'ב': 'v', 'ג': 'g', 'ד': 'd', 'ה': 'h', 'ו': 'v', 'ז': 'z', 'ח': 'ch', 'ט': 't', 'י': 'y', 'כ': 'ch', 'ך': 'ch', 'ל': 'l', 'מ': 'm', 'ם': 'm', 'נ': 'n', 'ן': 'n', 'ס': 's', 'ע': '', 'פ': 'f', 'ף': 'f', 'צ': 'ts', 'ץ': 'ts', 'ק': 'k', 'ר': 'r', 'ש': 'sh', 'ת': 't'}
 VOW = {HIRIQ: 'ee', TSERE: 'e', SEGOL: 'e', PATAH: 'a', QAMATS: 'a', HOLAM: 'o', QUBUTS: 'oo', '\u05B1': 'e', '\u05B2': 'a', '\u05B3': 'o', '\u05C7': 'o'}
-LONG_A = ('בָּתִּ', 'בָתִּ')                                        # houses: "ba-TEEM", though the letter after it is doubled
+LONG_A = ('בָּתִּ', 'בָתִּ', 'אָנָּה', 'שִׁפְחָתְ', 'תִּוָּדְעִי')                                        # houses: "ba-TEEM", though the letter after it is doubled
 SHORT_O = set()                                               # words whose first \u05B8 is "o": filled by the course file
 
 
@@ -267,7 +272,7 @@ def say(form, stress=None):
         c, m = ls[k]
         if c == 'ש': return 's' if SIN in m else 'sh'
         if DAG in m and c in 'בכךפ': return {'ב': 'b', 'כ': 'k', 'ך': 'k', 'פ': 'p'}[c]
-        if c == 'ה' and k == n - 1 and DAG not in m: return ''
+        if c == 'ה' and k == n - 1 and not m: return ''
         return CONS[c]
     prev_sheva = False
     while i < n:
@@ -287,7 +292,8 @@ def say(form, stress=None):
         k = cons(i, not syl)
         if v:
             snd = VOW[v]
-            if v == QAMATS and not any(norm(x) in key for x in LONG_A) and (key in SHORT_O and not syl or (i + 1 < n and _closed(ls, i) and not _stressed(form, ls, i, stress))): snd = 'o'
+            if v == QAMATS and not any(norm(x) in key for x in LONG_A) and (key in SHORT_O and QAMATS not in ''.join(x[1] for x in ls[:i]) or (i + 1 < n and _closed(ls, i) and key not in LONG and not _stressed(form, ls, i, stress))
+                                                                                  or (i == n - 2 and syl and not ls[n - 1][1].replace(SHIN, '').replace(SIN, '') and ls[n - 1][0] not in 'אהיו' and not _stressed(form, ls, i, stress))): snd = 'o'
             if i == n - 1 and v == PATAH and c in 'חעה' and syl:                 # רוּחַ: the a comes first
                 syl.append(['', 'a', k]); i += 1; continue
             syl.append([onset + k, snd, '']); onset = ''; prev_sheva = False
@@ -306,7 +312,7 @@ def say(form, stress=None):
     real = [x for x in range(len(syl)) if len(syl[x]) == 3]
     st = stress or STRESS.get(key) or default_stress(form)
     hit = real[-st] if real and st <= len(real) else (real[-1] if real else 0)
-    if syl and syl[-1][0] == '' and syl[-1][1] == 'a' and syl[-1][2] == 'ch' and hit == len(syl) - 1: hit = max(0, hit - 1)
+    if syl and syl[-1][0] == '' and syl[-1][1] == 'a' and syl[-1][2] == 'ch' and ls[-1][0] == 'ח' and PATAH in ls[-1][1] and hit == len(syl) - 1: hit = max(0, hit - 1)
     if len(syl) > 1 and ls[-1][0] in 'עה' and PATAH in ls[-1][1] and hit == len(syl) - 1: hit -= 1
     if len(syl) == 1: return ''.join(syl[0][:3])
     return '-'.join(''.join(x[:3]).upper() if k == hit else ''.join(x[:3]) for k, x in enumerate(syl))

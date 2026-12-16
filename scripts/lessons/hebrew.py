@@ -16,8 +16,8 @@ Grammar follows A. B. Davidson, An Introductory Hebrew Grammar (public domain).
 BY_RULE = [['לֹקְחִים', 'H3947', 'V-Qal-Prtcpl-mp', 'as לֹקֵחַ and לֹקְחֵי; the pattern of אֹכְלִים, שֹׁמְעִים']]
 NEW = {}
 PAUSE_OK = {'רֹאָה'}
-SAY = {}                                                      # form → stressed syllable, counted from the end, where no accent tells
-SHORT_O = {'כָּל', 'וְכָל', 'בְּכָל', 'לְכָל', 'מִכָּל', 'כְּכָל', 'וּבְכָל'}                # ָ said "o"
+SAY = {'יוֹרְדֵי': 1, 'פְּלִשְׁתִּי': 1, 'הַפְּלִשְׁתִּי': 1, 'וְהַפְּלִשְׁתִּי': 1, 'הַשֵּׁנִי': 1, 'וְהַשֵּׁנִי': 1, 'וְשֹׁתֶה': 1, 'חָסָה': 1, 'מָחֳרָת': 1}                                                      # form → stressed syllable, counted from the end, where no accent tells
+SHORT_O = {'מְלָךְ', 'מָחֳרָת', 'מִמָּחֳרָת', 'לַמָּחֳרָת', 'כָּל', 'וְכָל', 'בְּכָל', 'לְכָל', 'מִכָּל', 'כְּכָל', 'וּבְכָל'}                # ָ said "o"
 GENDER = {'אִישׁ': 'm', 'אָב': 'm', 'מָקוֹם': 'm', 'שֵׁם': 'm', 'לַיְלָה': 'm', 'פָּנִים': 'c', 'רוּחַ': 'c', 'דֶּרֶךְ': 'c', 'שָׂדֶה': 'm', 'אֲרִי': 'm'}
 OBJECT_OK = {'חֵן', 'נֵר', 'אֶרֶץ', 'יִרְאָה', 'שְׂעֹרָה', 'לֶחֶם', 'מַיִם', 'שֵׁם', 'בֵּן', 'בַּת', 'בַּיִת'}                                             # nouns that may follow a verb as its object without a check
 READ = [('jonah', 1), ('jonah', 2), ('jonah', 3), ('jonah', 4), ('ruth', 1), ('ruth', 2), ('ruth', 3), ('ruth', 4)]
@@ -35,10 +35,10 @@ WORDS = {
     'אַיֵּה': {'g': 'H346', 'en': 'where is?'},
     'הִנֵּה': {'g': ['H2009', 'H2005'], 'en': 'look!', 'tr': {'Interjection | 1cs': 'here I am'}},
     'שָׁם': {'g': 'H8033', 'en': 'there'},
-    'אֵלֶּה': {'g': 'H428', 'en': 'these'},
+    'אֵלֶּה': {'g': 'H428', 'en': 'these', 'tr': {'Art*': 'these'}},
     # people and things
     'אִישׁ': {'g': ['H376', 'H582'], 'en': 'man', 'pl': 'men'},
-    'אִשָּׁה': {'g': 'H802', 'en': 'woman; wife', 'pl': 'women', 'tr': {'*N-fsc | 3ms': 'his wife', '*N-fsc': 'wife of'}},
+    'אִשָּׁה': {'g': 'H802', 'en': 'woman; wife', 'pl': 'women', 'tr': {'*N-fsc | 3ms': 'his wife', '*N-fsc': 'wife, woman of'}},
     'מֶלֶךְ': {'g': 'H4428', 'en': 'king'},
     'כֶּלֶב': {'g': 'H3611', 'en': 'dog'},
     'בַּיִת': {'g': 'H1004', 'en': 'house', 'pl': 'houses'},
@@ -52,7 +52,7 @@ WORDS = {
     'סוּס': {'g': 'H5483', 'en': 'horse'},
     'נַעַר': {'g': 'H5288', 'en': 'boy, young man; servant', 'pl': 'young men'},
     'בֵּן': {'g': 'H1121', 'en': 'son'},
-    'בַּת': {'g': 'H1323', 'en': 'daughter'},
+    'בַּת': {'g': 'H1323', 'en': 'daughter', 'tr': {'כְּבַת': 'like a daughter'}},
     'אָב': {'g': 'H1', 'en': 'father'},
     'אֵם': {'g': 'H517', 'en': 'mother'},
     'יֶלֶד': {'g': 'H3206', 'en': 'child', 'pl': 'children'},
@@ -65,11 +65,11 @@ WORDS = {
     'שֵׁם': {'g': 'H8034', 'en': 'name'},
     'עַם': {'g': 'H5971', 'en': 'people', 'pl': 'peoples'},
     'שַׁעַר': {'g': 'H8179', 'en': 'gate'},
-    'אֶרֶץ': {'g': 'H776', 'en': 'land, earth'},
+    'אֶרֶץ': {'g': 'H776', 'en': 'land, earth', 'tr': {'N-fs | 3fs': 'to the ground'}},
     'שָׁמַיִם': {'g': 'H8064', 'en': 'heavens, sky', 'one': 1},
     'אֱלֹהִים': {'g': 'H430', 'en': 'God', 'one': 1},
     'רֵאשִׁית': {'g': 'H7225', 'en': 'beginning', 'tr': {'בְּרֵאשִׁית': 'in the beginning'}},
-    'חַיָּה': {'g': 'H2416', 'en': 'living thing, animal', 'pl': 'living things', 'show': 'חַיָּה', 'tr': {'Adj-*': 'living, alive', 'Adj-ms': 'alive', '*N-m*': 'life'}},
+    'חַיָּה': {'g': 'H2416', 'en': 'living thing, animal', 'pl': 'living things', 'show': 'חַיָּה', 'tr': {'חַי': 'alive; as … lives', 'הֶחָי': 'the living one', 'Adj-ms': 'alive', 'Art | Adj-*': 'the living', 'Adj-*': 'living, alive', '*Prep-m | N-mpc | 1cs': 'than my life', '*N-mpc | 1cs': 'my life', '*N-mpc | 3ms': 'his life', '*N-m*': 'life'}},
     'כֹּל': {'g': 'H3605', 'en': 'all, every', 'bare': 1, 'show': 'כֹּל, כָּל', 'say': 'kol', 'one': 1},
     # names
     'רוּת': {'g': 'H7327', 'en': 'Ruth'},
@@ -94,11 +94,11 @@ WORDS = {
     'לֹא': {'g': 'H3808', 'en': 'not, no'},
     'עַל': {'g': 'H5921', 'en': 'on, over, beside'},
     'תַּחַת': {'g': 'H8478', 'en': 'under'},
-    'אֵת': {'g': 'H853', 'en': '–; marks what is seen, taken, loved …', 'show': 'אֵת, אֶת', 'say': 'et', 'tr': {'*DirObjM | 3ms': 'him', '*DirObjM | 3fs': 'her', '*DirObjM | 1cs': 'me', '*DirObjM | 2?s': 'you', '*DirObjM | 3?p': 'them', '*DirObjM | 2mp': 'you (all)', '*DirObjM | 1cp': 'us', 'Conj-w | DirObjM': 'and'}},
+    'אֵת': {'g': 'H853', 'en': '–; marks what is seen, taken, loved …', 'show': 'אֵת, אֶת', 'say': 'et', 'tr': {'Prep': 'with', '*DirObjM | 3ms': 'him', '*DirObjM | 3fs': 'her', '*DirObjM | 1cs': 'me', '*DirObjM | 2?s': 'you', '*DirObjM | 3?p': 'them', '*DirObjM | 2mp': 'you (all)', '*DirObjM | 1cp': 'us', 'Conj-w | DirObjM': 'and'}},
     'עִם': {'g': 'H5973', 'en': 'with'},
     'יֵשׁ': {'g': 'H3426', 'en': 'there is'},
-    'אֵין': {'g': 'H369', 'en': 'there is no'},
-    'גַּם': {'g': 'H1571', 'en': 'also, too'},
+    'אֵין': {'g': 'H369', 'en': 'there is no', 'tr': {'*Adv | 3ms': 'he is not', '*Adv | 2ms': 'you are not'}},
+    'גַּם': {'g': 'H1571', 'en': 'also, too', 'tr': {'וְגַם': 'and also'}},
     # doing
     'אָכַל': {'g': 'H398', 'en': 'eats, eating', 'show': 'אֹכֵל', 'v': 'eat ate eaten eating'},
     'הָלַךְ': {'g': 'H1980', 'en': 'walks, goes', 'show': 'הֹלֵךְ', 'v': 'go went gone going', 'stems': {'Hitpael': 'walk_about walked_about walked_about walking_about'}, 'tr': {'V-Qal-Prtcpl-*': 'walking'}},
@@ -112,7 +112,7 @@ WORDS = {
     'נָשָׂא': {'g': 'H5375', 'en': 'carries, lifts', 'show': 'נֹשֵׂא', 'v': 'carry'},
     'נָפַל': {'g': 'H5307', 'en': 'falls', 'show': 'נֹפֵל', 'v': 'fall fell fallen falling', 'stems': {'Hifil': 'make_fall made_fall made_fall making_fall'}},
     'לָקַח': {'g': 'H3947', 'en': 'takes', 'show': 'לֹקֵחַ', 'v': 'take took taken taking'},
-    'בָּרָא': {'g': 'H1254', 'en': 'creates', 'show': 'בָּרָא', 'v': 'create'},
+    'בָּרָא': {'g': 'H1254', 'en': 'created', 'show': 'בָּרָא', 'v': 'create'},
 }
 
 PARTS = [['letters-1', 'First steps', 'The letters, the vowels, and nine picture stories']]
@@ -122,7 +122,7 @@ LESSONS = [
         'id': 'letters-1', 'title': 'The letters, part one', 'sub': 'Eight letters, two vowels, and you are reading',
         'idea': ['Hebrew is read from **right to left**. It has 22 letters, all of them consonants, and no capitals.',
                  'The vowels are small marks, mostly under the letters. Say the letter first, then the mark: **שָׁ** is “sha”.',
-                 '**א** and **ה** are the lightest letters there are. **א** makes no sound of its own; it carries a vowel. **ה** is “h”, and silent at the end of a word.',
+                 '**א** and **ה** are the lightest letters there are. **א** makes no sound of its own; it carries a vowel. **ה** is “h”, and silent at the end of a word unless it has a vowel or a dot of its own.',
                  'A dot inside **בּ** makes it “b”. Without the dot, **ב** is “v”.',
                  'Five letters change shape at the end of a word. **מ** becomes **ם**.'],
         'letters': [['א', '', 'alef', 'silent', 'the start of “apple”'], ['בּ ב', '', 'bet', 'b, v', 'boy, very'], ['ד', '', 'dalet', 'd', 'door'], ['ה', '', 'he', 'h', 'house'],
@@ -151,7 +151,7 @@ LESSONS = [
                  'One letter has two sounds, told apart by its dot: on the right, **שׁ** is “sh”; on the left, **שׂ** is “s”.',
                  'Two dots under a letter, **ְ**, say “there is no real vowel here”. At the start of a word say a quick “e”; inside a word, usually nothing.',
                  'The same two dots beside a vowel, as in **אֱ**, **אֲ** and **אֳ**, make that vowel quick and light.',
-                 'A dot inside any other letter means: lean on it, as if it were written twice. **שַׁבָּת** is “shab-bat”.'],
+                 'A dot inside a letter in the middle of a word, after a vowel, means: lean on it, as if it were written twice. **שַׁבָּת** is “shab-bat”. At the start of a word the dot in גּ, דּ and תּ changes nothing today.'],
         'letters': [['ז', '', 'zayin', 'z', 'zoo'], ['ט', '', 'tet', 't', 'tree'], ['ע', '', 'ayin', 'silent', 'a catch in the throat, long ago'], ['פּ פ', 'ף', 'pe', 'p, f', 'Peter, fish'],
                     ['צ', 'ץ', 'tsade', 'ts', 'cats'], ['ק', '', 'qof', 'k', 'king'], ['שׂ', '', 'sin', 's', 'sun']],
         'pairsTitle': 'Short marks', 'pairs': [['אְ', 'a quick e, or nothing', 'the “e” in “the”'], ['אֲ', 'a', 'about'], ['אֱ', 'e', 'elect'], ['אֳ', 'o', 'obey']],
@@ -165,8 +165,8 @@ LESSONS = [
         'source': 'sections 11 and 12',
         'idea': ['Hebrew has no word for “is” here. **זֶה כֶּלֶב**, “this a dog”, is a whole sentence: “This is a dog.”',
                  'It has no word for “a” either. **כֶּלֶב** is “dog” or “a dog”.',
-                 '“The” is **הַ**, joined to the front of its word, and the next letter is doubled with a dot: **הַ**מֶּלֶךְ, “the king”. Before א, ע and ר, which cannot be doubled, it is **הָ**: **הָ**אִישׁ, “the man”.',
-                 '“And” is **וְ**, joined on in front of everything else: **וְהַ**כֶּלֶב, “and the dog”.'],
+                 '“The” is **הַ**, joined to the front of its word, and the next letter is doubled with a dot: **הַ**מֶּלֶךְ, “the king”. Before א, ע and ר, which cannot be doubled, it is **הָ**: **הָ**אִישׁ, “the man”. Before ה it may be הָ too, and before a few words **הֶ**; you need not learn when.',
+                 '“And” is **וְ**, joined on in front of everything else: **וְהַ**כֶּלֶב, “and the dog”. Before ב, מ and פ, and before a letter with two dots under it, it is **וּ**, “oo”: **וּ**מַה, “and what”.'],
         'table': {'title': 'A thing, and the thing', 'cols': ['', 'a …', 'the …'], 'rows': [['king', 'מֶלֶךְ', 'הַמֶּלֶךְ'], ['dog', 'כֶּלֶב', 'הַכֶּלֶב'], ['house', 'בַּיִת', 'הַבַּיִת'], ['man', 'אִישׁ', 'הָאִישׁ']], 'fill': True},
         'story': {'title': 'מַה־זֶּה?', 'en': 'What is this?', 'note': 'Written for this course.', 'frames': [
             ['field dog@160,155*1.7', 'מַה־זֶּה? זֶה כֶּלֶב.', 'What is this? This is a dog.'],
@@ -184,7 +184,7 @@ LESSONS = [
             ['gap', 'הַמֶּלֶךְ ___.', ['וְהַכֶּלֶב', 'הַכֶּלֶב', 'כֶּלֶב'], 'The king and the dog.', '“And” is **וְ**, in front of “the”.'],
         ],
         'bible': {'words': ['יוֹם'], 'lines': [['psalms', 118, 24, 'זֶה הַיּוֹם', 'This is the day']],
-                  'note': 'Two words, and a whole thought: “This (is) the day”. The line under a word, **־**, joins it to the next; you say the two as one.'},
+                  'note': 'Two words, and a whole thought: “This (is) the day”. The short line between two words, **־**, joins them; you say the two as one.'},
     },
     {
         'id': 'where-is-the-lamb', 'title': 'Where is the lamb?', 'sub': 'In, on, under',
@@ -193,7 +193,7 @@ LESSONS = [
         'idea': ['“In” is **בְּ**, joined to the front of its word: **בְּ**בַיִת, “in a house”.',
                  '“In the” melts into one: the ה of “the” drops out and its vowel stays. **בַּ**בַּיִת is “in the house”; **בָּ**הָר is “on the mountain”, for Hebrew is “in” a mountain.',
                  '**עַל** “on” and **תַּחַת** “under” stand as words of their own.',
-                 'The lines begin with **הִנֵּה**, “look!”. The Bible uses it hundreds of times, to make you see what the speaker sees.'],
+                 'Two of the lines begin with **הִנֵּה**, “look!”. The Bible uses it hundreds of times, to make you see what the speaker sees.'],
         'table': {'title': 'In the …', 'cols': ['', 'the …', 'in the …'], 'rows': [['house', 'הַבַּיִת', 'בַּבַּיִת'], ['sea', 'הַיָּם', 'בַּיָּם'], ['mountain', 'הָהָר', 'בָּהָר'], ['tree', 'הָעֵץ', 'בָּעֵץ']], 'fill': True},
         'story': {'title': 'אַיֵּה הַשֶּׂה?', 'en': 'Where is the lamb?', 'note': 'Written for this course.', 'frames': [
             ['field man@110,158*1.3 ask@185,60', 'אַיֵּה הַשֶּׂה?', 'Where is the lamb?'],
@@ -266,7 +266,7 @@ LESSONS = [
             ['gap', 'אֲנִי הָאָב, ___ הַבֵּן.', ['וְאַתָּה', 'וְהִיא', 'וְאַתְּ'], 'I am the father, and you are the son.', 'A son is spoken to with **אַתָּה**.'],
         ],
         'bible': {'words': ['רוּת'], 'lines': [['ruth', 3, 9, 'מִי אָתְּ', 'Who are you?'], ['ruth', 3, 9, 'אָנֹכִי רוּת', 'I am Ruth']],
-                  'note': 'A question and its answer, in the dark of a threshing floor. Boaz says אָתְּ, because it is a woman’s feet he has felt. At a stop in the sentence a vowel may lengthen, so אַתְּ is written אָתְּ here.'},
+                  'note': 'A question and its answer, in the dark of a threshing floor. Boaz says “you” as to a woman, for he has found a woman lying at his feet. At a stop in the sentence a vowel may lengthen, so אַתְּ has a long “a” here.'},
     },
     {
         'id': 'the-child-eats', 'title': 'The child under the tree', 'sub': 'What someone is doing now',
@@ -290,7 +290,7 @@ LESSONS = [
         'practice': [
             ['gap', 'הַמֶּלֶךְ ___ בַּבַּיִת.', ['יֹשֵׁב', 'יֹשֶׁבֶת', 'יָם'], 'The king is sitting in the house.', 'A man: **יֹשֵׁב**.'],
             ['gap', 'הָאִשָּׁה ___ לֶחֶם.', ['אֹכֶלֶת', 'אֹכֵל', 'עֹמֶדֶת'], 'The woman is eating bread.', 'A woman: **אֹכֶלֶת**.'],
-            ['mean', 'הָאָב קֹרֵא, וְהַבֵּן לֹא שֹׁמֵעַ.', ['The father is calling, and the son does not hear.', 'The son is calling, and the father hears.', 'The father hears the son calling.'], '', '**קֹרֵא** is calling, **שֹׁמֵעַ** hearing.'],
+            ['mean', 'הָאָב קֹרֵא, וְהַבֵּן שֹׁמֵעַ.', ['The father is calling, and the son hears.', 'The son is calling, and the father hears.', 'The father hears the son calling.'], '', '**קֹרֵא** is calling, **שֹׁמֵעַ** hearing.'],
             ['gap', 'הַסּוּס שֹׁתֶה ___.', ['מַיִם', 'לֶחֶם', 'שָׁמַיִם'], 'The horse is drinking water.', '**מַיִם** is water.'],
         ],
         'bible': {'words': [], 'lines': [['genesis', 18, 8, 'וְהוּא עֹמֵד עֲלֵיהֶם תַּחַת הָעֵץ', 'And he stood by them under the tree']],
@@ -306,12 +306,12 @@ LESSONS = [
         'table': {'title': 'A dog, or the dog', 'cols': ['', 'a …', 'the …'], 'rows': [['he sees … dog', 'רֹאֶה כֶּלֶב', 'רֹאֶה אֶת־הַכֶּלֶב'], ['he loves … woman', 'אֹהֵב אִשָּׁה', 'אֹהֵב אֶת־הָאִשָּׁה'], ['he carries … bread', 'נֹשֵׂא לֶחֶם', 'נֹשֵׂא אֶת־הַלֶּחֶם']]},
         'story': {'title': 'הַכֶּלֶב וְהַלֶּחֶם', 'en': 'The dog and the bread', 'note': 'One of Aesop’s fables (Perry 133), retold in easy Hebrew. In the old telling the dog carries meat. Jews have told it in Hebrew since the Middle Ages.', 'frames': [
             ['field dog@150,155*1.6 bread@216,128*0.8', 'הַכֶּלֶב נֹשֵׂא לֶחֶם.', 'The dog is carrying bread.'],
-            ['pond dog@75,104*1.2 bread@125,85*0.6', 'הוּא הֹלֵךְ עַל־הַמַּיִם.', 'He is walking beside the water.'],
+            ['pond dog@75,104*1.2 bread@125,85*0.6', 'הוּא עֹמֵד עַל־הַמַּיִם.', 'He is standing by the water.'],
             ['pond dog@75,104*1.2 bread@125,85*0.6 mirror@170,84*1', 'הַכֶּלֶב רֹאֶה כֶּלֶב בַּמַּיִם.', 'The dog sees a dog in the water.'],
             ['pond mirror@160,76*1.25', 'גַּם הַכֶּלֶב בַּמַּיִם נֹשֵׂא לֶחֶם, לֶחֶם גָּדוֹל!', 'The dog in the water is carrying bread too, a big loaf!'],
             ['pond dog@80,104*1.3 think@215,60 bread@215,66*1.2', 'הַכֶּלֶב אֹהֵב אֶת־הַלֶּחֶם הַגָּדוֹל.', 'The dog loves the big loaf.'],
             ['pond dog@80,104*1.3 splash@190,140 bread@190,126*0.7', 'הוּא קֹרֵא, וְהַלֶּחֶם נֹפֵל בַּמַּיִם.', 'He calls out, and the bread falls into the water.'],
-            ['pond dog@90,104*1.3 ask@180,50', 'אַיֵּה הַלֶּחֶם? הַכֶּלֶב לֹא רֹאֶה אֶת־הַלֶּחֶם.', 'Where is the bread? The dog does not see the bread.'],
+            ['pond dog@90,104*1.3 ask@180,50', 'אַיֵּה הַלֶּחֶם? הַכֶּלֶב רֹאֶה אֶת־הַמַּיִם.', 'Where is the bread? The dog sees only the water.'],
         ]},
         'practice': [
             ['gap', 'הַיֶּלֶד אֹהֵב ___־הַכֶּלֶב.', ['אֶת', 'עַל', 'תַּחַת'], 'The child loves the dog.', 'What is loved is “the dog”, definite: **אֶת־**.'],
@@ -320,7 +320,7 @@ LESSONS = [
             ['gap', 'הָאֵם ___ אֶת־הַבֵּן.', ['אֹהֶבֶת', 'אֹהֵב', 'עֹמֶדֶת'], 'The mother loves the son.', 'A woman: **אֹהֶבֶת**.'],
         ],
         'bible': {'words': ['רֵאשִׁית', 'בָּרָא', 'אֱלֹהִים', 'שָׁמַיִם', 'אֶרֶץ'], 'lines': [['genesis', 1, 1, '*', 'In the beginning God created the heavens and the earth.']],
-                  'note': 'The first verse of the Bible, whole. Twice you meet **אֵת**, once before each thing that was made. The verb **בָּרָא**, “created”, comes before “God”: in Hebrew the deed often comes first. The tops of the letters are the same as in your story; only the last word has its vowel drawn out, because the verse stops there.'},
+                  'note': 'The first verse of the Bible, whole. Twice you meet **אֵת**, once before each thing that was made. The verb **בָּרָא**, “created”, comes before “God”: in Hebrew the deed often comes first. **אֶרֶץ** changes its first vowel when it has “the”: it is always הָאָרֶץ.'},
     },
     {
         'id': 'two-men-fishing', 'title': 'Two men and many fish', 'sub': 'More than one',
@@ -330,10 +330,10 @@ LESSONS = [
         'idea': ['More than one is **-ִים** for the family of אִישׁ, and **-וֹת** for the family of אִשָּׁה: דָּג, דָּג**ִים**; בַּת, בָּנ**וֹת**.',
                  'The describing word and the doing word take the ending too: דָּגִים גְּדוֹל**ִים**, “big fish”; הָאֲנָשִׁים אֹכְל**ִים**, “the men are eating”.',
                  'Some of the commonest words do it in their own way. “Men” is **אֲנָשִׁים**; “women” is **נָשִׁים**; “houses” is **בָּתִּים**.',
-                 '“Two” before a noun is **שְׁנֵי**: שְׁנֵי אֲנָשִׁים. “One” comes after, like a describing word: דָּג אֶחָד.'],
+                 '“Two” before a noun is **שְׁנֵי** with the family of אִישׁ, שְׁנֵי אֲנָשִׁים, and **שְׁתֵּי** with the family of אִשָּׁה. “One” comes after, like a describing word: דָּג אֶחָד.'],
         'table': {'title': 'One and many', 'cols': ['', 'one', 'many'], 'rows': [['fish', 'דָּג', 'דָּגִים'], ['dog', 'כֶּלֶב', 'כְּלָבִים'], ['child', 'יֶלֶד', 'יְלָדִים'], ['man', 'אִישׁ', 'אֲנָשִׁים'], ['woman', 'אִשָּׁה', 'נָשִׁים'], ['city', 'עִיר', 'עָרִים']], 'fill': True},
         'story': {'title': 'שְׁנֵי אֲנָשִׁים וְדָגִים רַבִּים', 'en': 'Two men and many fish', 'note': 'Written for this course.', 'frames': [
-            ['shore man@90,158*1.2 manb@140,158*1.2 goright@205,110', 'שְׁנֵי אֲנָשִׁים הֹלְכִים עַל־הַיָּם.', 'Two men are walking beside the sea.'],
+            ['shore man@90,158*1.2 manb@140,158*1.2', 'שְׁנֵי אֲנָשִׁים עֹמְדִים עַל־הַיָּם.', 'Two men are standing by the sea.'],
             ['under fish@80,70 fish@170,60*1.2 fish@240,100*-1 fish@110,120*-1.1 fish@210,140*0.8', 'דָּגִים רַבִּים בַּיָּם.', 'There are many fish in the sea.'],
             ['shore man@70,158*1.2 manb@120,158*1.2 net@220,145*1.5 fish@215,145*0.7 fish@235,150*0.6', 'הָאֲנָשִׁים לֹקְחִים דָּגִים גְּדֹלִים.', 'The men take big fish.'],
             ['shore man@60,158*1.1 manb@105,158*1.1 fish@170,158*0.8 dog@230,158*1 dog@275,150*0.9', 'שְׁנֵי כְלָבִים עֹמְדִים שָׁם. גַּם הֵם אֹהֲבִים דָּגִים.', 'Two dogs are standing there. They love fish too.'],
@@ -345,10 +345,10 @@ LESSONS = [
             ['gap', 'הַיְלָדִים ___ לֶחֶם.', ['אֹכְלִים', 'אֹכֵל', 'אֹכֶלֶת'], 'The children are eating bread.', 'More than one: **-ִים**.'],
             ['gap', 'סוּסִים ___ בַּשָּׂדֶה.', ['רַבִּים', 'רַב', 'גָּדוֹל'], 'Many horses are in the field.', 'The describing word takes **-ִים** as well.'],
             ['gap', 'אֲנִי רֹאֶה אִשָּׁה ___.', ['אַחַת', 'אֶחָד', 'שְׁנֵי'], 'I see one woman.', '“One” has two families: **אֶחָד**, and **אַחַת** with a woman.'],
-            ['mean', 'אֵלֶּה הָאֲנָשִׁים הַטּוֹבִים.', ['These are the good men.', 'These men are good.', 'The good men are these dogs.'], '', '“The men, the good ones”: both have **הַ**.'],
+            ['mean', 'אֵלֶּה הָאֲנָשִׁים הַטּוֹבִים.', ['These are the good men.', 'These men are good.', 'The men are good to these.'], '', '“The men, the good ones”: both have **הַ**.'],
         ],
         'bible': {'words': ['חַיָּה', 'עִם'], 'lines': [['psalms', 104, 25, 'חַיּוֹת קְטַנּוֹת עִם גְּדֹלוֹת', 'living things small and great']],
-                  'note': 'The psalm is speaking of the sea. Every word ends in **-וֹת**, for חַיָּה belongs with אִשָּׁה. “With” is **עִם**.'},
+                  'note': 'The psalm is speaking of the sea. Every word but **עִם**, “with”, ends in **-וֹת**, for חַיָּה belongs with אִשָּׁה.'},
     },
     {
         'id': 'what-have-you', 'title': 'The king and the poor woman', 'sub': '“There is to me”: how Hebrew says “I have”',
@@ -372,7 +372,7 @@ LESSONS = [
         'practice': [
             ['gap', 'יֵשׁ ___ כֶּלֶב טוֹב.', ['לִי', 'לוֹ', 'לְךָ'], 'I have a good dog.', '“To me”: **לִי**.'],
             ['gap', '___ לָנוּ מַיִם.', ['אֵין', 'יֵשׁ', 'לֹא'], 'We have no water.', '“There is no”: **אֵין**.'],
-            ['mean', 'לָאִישׁ שְׁנֵי בָנִים.', ['The man has two sons.', 'The man is two sons’ father’s dog.', 'The two sons see the man.'], '', '“To the man (are) two sons.”'],
+            ['mean', 'לָאִישׁ שְׁנֵי בָנִים.', ['The man has two sons.', 'The man is one of two sons.', 'The two sons see the man.'], '', '“To the man (are) two sons.”'],
             ['gap', 'לֶחֶם ___ לַיְלָדִים?', ['יֵשׁ', 'מִי', 'אֵלֶּה'], 'Have the children bread?', '**יֵשׁ**, “is there”. The voice makes it a question.'],
         ],
         'bible': {'words': [], 'lines': [['haggai', 2, 8, 'לִי הַכֶּסֶף וְלִי הַזָּהָב', 'The silver is Mine, and the gold is Mine'], ['genesis', 33, 9, 'יֶשׁ לִי רָב', 'I have plenty']],
@@ -393,7 +393,7 @@ LESSONS = [
             ['room king@90,160*1.3 man@210,160*1.2 bowl@240,115*1.1', 'הוּא עֹמֵד בְּבֵית הַמֶּלֶךְ.', 'He stands in the king’s house.'],
             ['room youth@110,160*1.2 bread@150,120*0.8 man@220,160*1.2', 'בֶּן־הַמֶּלֶךְ אֹכֵל אֶת־לֶחֶם הַמֶּלֶךְ.', 'The king’s son eats the king’s bread.'],
             ['room woman@120,160*1.2 table@210,160*1.4 coin@195,112 coin@210,112 coin@225,112', 'אֵשֶׁת הָעֶבֶד רֹאָה אֶת־כֶּסֶף הַמֶּלֶךְ.', 'The servant’s wife sees the king’s silver.'],
-            ['room man@110,160*1.2 woman@200,160*1.2 knock@155,70', 'הָעֶבֶד לֹא לֹקֵחַ אֶת־הַכֶּסֶף. אִישׁ טוֹב הוּא.', 'The servant does not take the silver. He is a good man.'],
+            ['room man@110,160*1.2 woman@200,160*1.2 knock@155,70', 'אֵין הָעֶבֶד לֹקֵחַ אֶת־הַכֶּסֶף. אִישׁ טוֹב הוּא.', 'The servant does not take the silver. He is a good man.'],
             ['city manb@70,160*1.1 manc@115,160*1.1 woman@160,160*1.1 king@240,160*1.2', 'כָּל־עַם הָעִיר עֹמֵד בְּשַׁעַר הַמֶּלֶךְ.', 'All the people of the city are standing in the king’s gate.'],
             ['city king@110,160*1.3 man@200,160*1.3', 'הַמֶּלֶךְ קֹרֵא: הִנֵּה עֶבֶד טוֹב! הוּא בֵן לִי!', 'The king calls, “Here is a good servant! He is a son to me!”'],
         ]},

@@ -107,6 +107,14 @@ const CHECKS = [
         await new Promise(d => setTimeout(d, 300)); const b = r.getBoundingClientRect(); document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2).dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
         await new Promise(d => setTimeout(d, 2500)); return document.querySelector('.bsw-wordtap')?.innerHTML || ''; } return ''; };
       const html = await tap(/\\bSo\\b/i); if (!html) bad.push('tapping "so" opens nothing'); if (/biblepedia\\/so\\//.test(html) !== true) bad.push('King So no longer opens his article'); return bad; })()` },
+  { name: 'Hebrew lessons, Jonah 1', url: '/learn/hebrew/#read-jonah-1', ready: `document.querySelectorAll('.ll-verses li').length === 17`,
+    test: `(() => { const bad = [], a = document.querySelectorAll('.ll-verses li:first-child .ll-w'); if (!/^וַיְהִי/.test(a[0].textContent.normalize('NFC')) || a[0].getBoundingClientRect().left < a[1].getBoundingClientRect().left) bad.push('Jonah 1 does not start at the right');
+      if (document.querySelectorAll('.ll-verses .ll-w.is-new').length < 6) bad.push('the words not taught are not marked'); return bad; })()` },
+  { name: 'Hebrew lessons, the dog and the bread', url: '/learn/hebrew/#dog-and-bread', ready: `document.querySelectorAll('.ll-story .ll-pic').length === 7`,
+    test: `(async () => { const bad = [], miss = document.querySelector('[data-missing]'); if (miss) bad.push('a picture has a thing it cannot draw: ' + miss.dataset.missing);
+      for (let i = 0; i < 20 && !document.querySelector('.ll-tip__form'); i++) { document.querySelector('.ll-w.is-on')?.click(); document.querySelectorAll('.ll-story .ll-w')[0].click(); await new Promise(r => setTimeout(r, 200)); }
+      if (!/dog[^]*masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping the first word does not explain it');
+      if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
   { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
       if (document.querySelector('.reader-interlinear-row')?.querySelectorAll('.ri-tile').length > 4) return true;   // the first row is verse 1's; a closed connections panel may stand before it
       if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
@@ -219,7 +227,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
   test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
+  '/studies/', '/answers/sabbath/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
