@@ -25,12 +25,13 @@ OLD = (('easton', 'dictionary'), ('smith', 'smith'), ('isbe', 'isbe'))
 REF = re.compile(r'\[((?:[123] )?[A-Z][A-Za-z ]+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?\]')
 TAG = 'add-biblepedia-articles'
 # Meanings of words, put in quotation marks but not quoted from the Bible.
-GLOSS = {'love of strangers', 'praise the lord', 'the one near'}
+GLOSS = {'love of strangers', 'praise the lord', 'the one near', 'the separated ones', 'house of david', 'the way out', 'sea of reeds',
+         'like a bird in a cage'}
 # Words of creeds and catechisms, quoted in full knowledge that they are not in the Bible.
 CREEDS = {'any want of conformity unto or transgression of the law of god', 'one holy catholic and apostolic', 'maker of heaven and earth', 'god alone is lord of the conscience',
           'take up and read'}
 # What somebody says, not a quotation.
-SAID = {'i followed my conscience', 'follow your heart'}
+SAID = {'i followed my conscience', 'follow your heart', 'come to the altar', 'but i tell you'}
 LINK = re.compile(r'\[([^\]]+)\]\((/[a-z0-9/-]+/)\)')
 
 
