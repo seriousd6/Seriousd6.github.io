@@ -5,6 +5,7 @@
  *
  * Run after `npm run build`:   node tools/check-pages.mjs
  * Just serve the built site:   node tools/check-pages.mjs --serve [port]
+ * Measure the search:          node tools/check-pages.mjs --search [--all]   (tools/search-questions.json)
  * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
  *
  * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
@@ -157,6 +158,45 @@ await send('Page.enable'); await send('Runtime.enable'); await send('Network.ena
 await send('Network.setBypassServiceWorker', { bypass: true });
 await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
 await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
+
+/* ── --search: how many real questions find a right answer in the first three results ──
+   Every link in the results counts as one result, from the top. A verse is right when it falls inside a passage
+   the list expects. A page is right when the list names it; a topic page must also show a right verse beside it.
+   The "held-back" questions are never used to tune the search, so their score shows whether a change is general. */
+const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-output'), h = []; if (!out) return null;
+  const top = out.getBoundingClientRect().top;
+  for (const e of out.querySelectorAll('a[data-ref], a[href]')) { if (e.closest('[hidden]') || !e.getClientRects().length || e.closest('.bsw-search-result__text, blockquote, .search-answers-more')) continue;
+    if (e.dataset.ref) h.push({ ref: e.dataset.ref }); else { const u = new URL(e.href), q = u.searchParams;
+      const id = q.get('entry') || q.get('strongs') || q.get('s') || q.get('doc') || u.pathname.split('/').filter(Boolean).pop();
+      h.push({ page: id, topic: u.pathname.startsWith('/answers/') }); }
+    if (h.length >= 12) break; }
+  return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
+if (process.argv.includes('--search')) {
+  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions.json'), 'utf8'));
+  const span = (r) => { const m = /^(.+) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(r.replace(/[\u2013\u2014]/g, '-').replace(/^Psalm /, 'Psalms ')); return m && { b: m[1], c: +m[2], a: +(m[3] || 1), z: +(m[4] || m[3] || 999) }; };
+  const meets = (x, y) => x && y && x.b === y.b && x.c === y.c && x.a <= y.z && y.a <= x.z;
+  await send('Page.navigate', { url: SITE + '/search/' });
+  for (let i = 0; i < 40; i++) { await sleep(250); if (await run("document.readyState === 'complete' && !!document.getElementById('bsw-search-go')")) break; }
+  await sleep(1000);
+  const score = {}, lines = [];
+  for (const q of questions) {
+    await run(`(() => { document.getElementById('bsw-search-output').innerHTML = '<p class="omni-loading"></p>'; document.getElementById('bsw-search-input').value = ${JSON.stringify(q.q)}; document.getElementById('bsw-search-go').click(); })()`);
+    let last = '', still = 0, r = null;
+    for (let i = 0; i < 100 && still < 4; i++) { await sleep(150); r = await run(SEARCH_READ); const now = JSON.stringify(r); still = r && !r.busy && now === last ? still + 1 : 0; last = now; }
+    const want = q.verses.map(span), hits = r?.hits || [];
+    const okVerse = (h) => h.ref && want.some((w) => meets(w, span(h.ref)));
+    const good = hits.map((h) => okVerse(h) || (!!h.page && q.pages.includes(h.page) && (!h.topic || hits.slice(0, 6).some(okVerse))));
+    const at = good.indexOf(true) + 1;
+    const s = (score[q.set] ||= { n: 0, top3: 0, verse5: 0, nothing: 0 });
+    s.n++; s.top3 += at > 0 && at <= 3; s.verse5 += hits.slice(0, 8).filter((h) => h.ref).slice(0, 5).some(okVerse); s.nothing += !hits.length;
+    if (process.argv.includes('--all') || !(at > 0 && at <= 3)) lines.push(`${at || '-'}\t${q.set}\t${q.q}\t${hits.slice(0, 5).map((h) => h.ref || '[' + h.page + ']').join(', ')}`);
+  }
+  console.log(lines.join('\n'));
+  for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
+  const total = Object.values(score).reduce((a, s) => a + s.top3, 0), least = Number((process.argv.find((a) => a.startsWith('--least=')) || '').slice(8)) || 0;
+  console.log(`Total: ${total} of ${questions.length}`);
+  ws.close(); chrome.kill(); server.close(); process.exit(total < least ? 1 : 0);
+}
 
 let failed = 0;
 for (const c of CHECKS) {
