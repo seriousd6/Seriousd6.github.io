@@ -31,7 +31,7 @@ Eight faults should be repaired before anything is improved (Step 0):
 | # | Fault | Evidence |
 |---|---|---|
 | 1 | **Every map background reads "API KEY REQUIRED".** CARTO stopped serving its raster map tiles without a key on 25 September 2026. | Seen on Maps, Time-Lapse and Passage Study → Places. Biblepedia's and the reader's place maps use the same address *(read from code)*. |
-| 2 | **Word Dossier says "Full dossier unavailable"** for words we do have. The page never loads the curated word file. | *agapaō* G25, *pistis* G4102, *chesed* H2617, each opened by link; all three are in `data/translation/phase1.json` or `phase2.json`. |
+| 2 | **Word Dossier says "Full dossier unavailable"** for words we do have. The page never loads the curated word file. | *agapaō* G25, *pistis* G4102, *chesed* H2617, each opened by link; all three were in `data/translation/phase1.json` or `phase2.json`, which nothing loaded; those files were removed on 2026-12-19. |
 | 3 | **"Thayer (1889)" and "BDB (1906)" are not those lexicons.** They hold Strong's short definitions. | `thayer.json`: 5,428 of 5,489 entries repeat Strong's wording. `bdb.json`: 8,564 of 8,674. The About page and `provenance.json` name them as Thayer and BDB too. |
 | 4 | **Other people's words are printed in red as Jesus' words.** Red ranges run across whole conversations. | John 3:3–21 is one red range, so Nicodemus's questions in vv. 4 and 9 are red. 48 such places found, mostly in John. |
 | 5 | **John the Baptist is identified as the apostle John**, and vv. 14–21 of John 3 as the apostle's narration. | Passage Study, John 3, Speakers. The key `john` always links to the apostle; 135 paragraph rows that only mean "no break here" are read as narrator. |
