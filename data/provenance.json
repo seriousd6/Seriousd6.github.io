@@ -44,7 +44,6 @@
   "lexicons/bdb": { "name": "Brown-Driver-Briggs Hebrew and English Lexicon", "author": "F. Brown, S.R. Driver, C.A. Briggs", "type": "external", "license": "CC BY", "year": "1906", "url": "https://github.com/unfoldingWord/Brown-Driver-Briggs-Enhanced" },
   "lexicons/thayer": { "name": "Thayer's Greek-English Lexicon", "author": "Joseph H. Thayer", "type": "external", "license": "CC0", "year": "1889", "url": "https://github.com/nigelmsipa/thayers-greek-lexicon-dataset" },
 
-  "translation/glossary":  { "name": "MKT Lemma Glossary", "type": "ai_assisted", "model": "claude-sonnet-4-6", "year": "2026", "reviewer": "David Seis", "about_url": "/about/", "note": "5,523 Greek + 8,674 Hebrew lemma entries with three-tier gloss decisions reviewed in the Translation Workshop" },
   "translation/draft":     { "name": "Modern Kingdom Translation (MKT)", "type": "ai_assisted", "model": "claude-sonnet-4-6", "year": "2026", "reviewer": "David Seis", "about_url": "/about/", "note": "Three-tier Bible translation (Literal / Mediating / Thought) produced from Hebrew/Greek interlinear by agent-authored static Python scripts" },
 
   "strongs/studies":       { "name": "Key-Word Studies", "type": "ai_assisted", "model": "claude-opus-5-5", "year": "2026", "about_url": "/about/", "note": "What 161 key Greek and Hebrew words mean and what to watch for; every verse offered is checked to contain the word" },
