@@ -67,6 +67,13 @@ const CHECKS = [
     test: `[...(document.querySelector('.search-lead a[href="/ol/word/?s=G26"]') ? [] : ['agape does not lead with the Greek word']), ...(/Exodus/.test(document.getElementById('bsw-search-output').textContent) ? ['agape was corrected to agate'] : [])]` },
   { name: 'Search, a modern question', url: '/search/?q=can+women+be+pastors', ready: `!!document.querySelector('.search-lead')`,
     test: `document.querySelector('.search-lead a[href="/answers/women-pastors/"]') ? [] : ['the written answer does not lead']` },
+  { name: 'Search, a question after another tab was used', url: '/search/?q=what+happens+when+we+die',
+    ready: `(() => { if (localStorage.getItem('bsw_explore_tab') !== 'topics') { localStorage.setItem('bsw_explore_tab', 'topics'); location.reload(); return false; }
+      return !!document.querySelector('.bsw-search-result, .search-lead'); })()`,
+    test: `(() => { const bad = [], on = document.querySelector('[data-search-tab][aria-selected="true"]');
+      if (!on || on.dataset.searchTab !== 'verse') bad.push('a question in the address opened the ' + (on ? on.dataset.searchTab : 'no') + ' tab');
+      if (document.getElementById('bsw-search-input').value !== 'what happens when we die') bad.push('the question is not in the search box');
+      localStorage.removeItem('bsw_explore_tab'); return bad; })()` },
   { name: 'A written answer', url: '/answers/suicide/', ready: `document.readyState === 'complete'`,
     test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
   { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
