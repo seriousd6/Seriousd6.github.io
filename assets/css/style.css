@@ -614,10 +614,11 @@ body.sb-open .sidebar-backdrop { display: block; }
   /* Sidebar always operates as overlay on mobile */
   .site-sidebar {
     transform: translateX(calc(-1 * var(--sidebar-w))) !important;
-    box-shadow: 4px 0 24px rgba(0,0,0,0.3);
   }
+  /* The shadow only while open: closed, it spilled from the left edge onto every page. */
   body.sb-open .site-sidebar {
     transform: translateX(0) !important;
+    box-shadow: 4px 0 24px rgba(0,0,0,0.3);
   }
 
   .sidebar-tab { display: none !important; }

@@ -220,6 +220,15 @@ const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundi
 for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
+// Passage Study scrolls up and down only: the closed side panel must not add a sideways scrollbar.
+for (const phone of [false, true])
+  CHECKS.push({ name: 'Passage Study, no sideways scrollbar' + (phone ? ' (phone)' : ''), url: '/study/passage/?ref=John+3', phone, wide: !phone,
+    ready: `!!document.querySelector('.study-desk__main') && document.querySelector('.study-desk__main').scrollHeight > 1000`,
+    test: `(() => { const bad = [], m = document.querySelector('.study-desk__main'), p = document.querySelector('.study-panel-main').getBoundingClientRect(), d = document.querySelector('.reader-study-desk').getBoundingClientRect();
+      if (m.scrollWidth > m.clientWidth + 1 && !/hidden|clip/.test(getComputedStyle(m).overflowX)) bad.push('the study area scrolls sideways: ' + m.scrollWidth + ' of ' + m.clientWidth);
+      if (d.top - p.top > 2 || p.bottom - d.bottom > 2 || Math.abs(p.bottom - innerHeight) > 2) bad.push('empty space around the panel: ' + Math.round(d.top - p.top) + 'px above, ' + Math.round(innerHeight - d.bottom) + 'px below');
+      ${phone ? "if (getComputedStyle(document.querySelector('.site-sidebar')).boxShadow !== 'none') bad.push('the closed menu casts a shadow on the page');" : ''}
+      return bad; })()` });
 // The word tooltip on the verse page: hidden until a word is pointed at, then just above that word.
 CHECKS.push({ name: 'Verse page, word tooltip', url: '/ol/verse/?ref=John+1:1', phone: true, ready: `document.querySelectorAll('.sw-ptile[data-strongs]').length > 4`,
   test: `(async () => { const bad = [], tip = () => document.getElementById('sw-tile-tooltip'), shown = () => !!tip() && tip().getBoundingClientRect().width > 0;
