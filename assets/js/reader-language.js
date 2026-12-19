@@ -80,6 +80,14 @@ function _translate(s, bare) {
 
 function _visit(node) {
   var en = node.nodeValue, s = en.trim();
+  // A chapter button's arrow is its own text beside the word: in a right-to-left language it points the other way.
+  if (_pack.dir === 'rtl' && /^[←→]$/.test(s) && node.parentElement && node.parentElement.closest('.reader-nav-btn')) {
+    if (_done.has(node) && _done.get(node).now === en) return;
+    var flipped = en.replace(s, s === '←' ? '→' : '←');
+    _done.set(node, { en: en, now: flipped });
+    node.nodeValue = flipped;
+    return;
+  }
   if (!s || s.length > 60 || !/[A-Za-z]/.test(s)) return;
   var was = _done.get(node);
   if (was && was.now === en) return;
