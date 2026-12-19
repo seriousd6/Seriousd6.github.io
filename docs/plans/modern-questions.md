@@ -3,7 +3,7 @@
 > **All 88 are written and published (2026-12-16).** They stand at [/answers/](https://kingdombiblestudy.com/answers/); the text is in
 > [answers/](answers/), and `scripts/add-answers.py` checks every reference, quotation and link before it builds them.
 > The owner, 2026-12-16: "for now this is a good start, write them and i will review later once they are live". This replaced, for these 88,
-> the rule that the owner reads the first ones before the rest are written. **Open: the owner's review of the live pages.**
+> the rule that the owner reads the first ones before the rest are written. **The owner, 2026-12-19: "the answers articles have a great voice."**
 > To correct one, edit its text file and run `python scripts/add-answers.py --write`.
 
 The old works behind Biblepedia know little of these subjects ([biblepedia-subjects.md](biblepedia-subjects.md)), so the list is

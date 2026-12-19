@@ -420,7 +420,7 @@ One system for the Bible reader and the Library, and later for Biblepedia and th
 | **2** | **B. Search and finding your way** | Opens up everything already built. **Built 2026-12-16** | A target set from what the site can answer today is met; the 90-in-100 goal is measured after Step 5, when the answers exist |
 | **3** | **C. Reader, K. Library, O. Notes** | The pages used most, and one notes system serves both | See 3a–3d below |
 | **4** | **D. Passage Study and Desk** | Turns tools into a way of studying | A beginner can take John 3 from reading to a saved page in the notebook along one path; the Desk's linked panels tested |
-| **5** | **E. Answers** | Most visitors come with a question. **88 of about 150 written and live 2026-12-16 (the modern questions); waiting for the owner's review** | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
+| **5** | **E. Answers** | Most visitors come with a question. **88 of about 150 written and live 2026-12-16 (the modern questions). The owner, 2026-12-19: "a great voice"** | 150 real answers written and checked; 90 of the 100 test questions put a right passage, answer or study in the first three results |
 | **6** | **H. Studies** | Needs 1–5; depth for groups | John and five more books, each with questions and a print version |
 | **7** | **J. Biblepedia** | The owner wants articles on nearly everything | The subject list is true; the first 200 articles are enriched; every subject on it from the Bible, church history and modern questions has a sourced article |
 | **8** | **F. Commentary** | Already strong; refresh is under way | Labels true, voices filterable, synthesis refreshed |
