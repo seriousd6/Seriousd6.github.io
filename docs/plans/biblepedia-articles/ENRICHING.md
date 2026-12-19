@@ -1,0 +1,48 @@
+# Enriching the thin Biblepedia articles
+
+The owner approved the first 50 (2026-12-19, "the 50 articles look good, continue with the rest"). They are the model:
+read two of them before writing, for example `enrich-01.txt` (Prayer, Faith) and `enrich-04.txt` (David, Jerusalem).
+The order of work is `enrich-queue.json`, most important first. Batch *n* becomes `enrich-NN.txt`, where NN = *n* + 5.
+
+## Steps
+
+1. `python scripts/enrich-brief.py N` prints each subject's present article and its old dictionary entries.
+2. Write `docs/plans/biblepedia-articles/enrich-NN.txt` in the batch format at the top of `scripts/add-biblepedia-articles.py`.
+   One block per article: `# id | Title | Key Ref 1:1; Key Ref 2:3-4`, keeping the id and title from the brief.
+3. `python scripts/add-biblepedia-articles.py docs/plans/biblepedia-articles/enrich-NN.txt --enrich` and fix every fault until
+   there are none. Never pass `--write`: whoever publishes does that, after reading.
+
+## What an article is
+
+- **Length.** At least the batch's `aim` for that subject, counting references. Not padded: if there is not that much worth
+  saying, say so in the report.
+- **Shape.** The first sentence says plainly what the subject is; it becomes the summary shown in search and hover cards. Over
+  about 400 words, use `## Headings`, short ones, three to six of them. A list (`- `) only for real lists.
+- **Plain English.** Short sentences, common words, active verbs. No stock phrases ("rich tapestry", "plays a pivotal role",
+  "it is worth noting", "serves as a reminder", "profound"), no dashes between clauses, no rhetorical questions in a row.
+  Explain any Hebrew or Greek word you use.
+- **The Bible's words are the BSB's, exactly.** Quote short pieces in curly quotes, “like this”, followed by the reference in
+  square brackets: [John 3:16]. The checker compares every quotation with the BSB at the next reference and refuses any
+  difference. Never quote the ESV, KJV or NIV from memory. If unsure of the wording, say it without quotation marks.
+- **Other quotations.** Words from a creed or a Father may be quoted only when certain; the checker refuses them until their
+  wording is added to CREEDS in the script, so prefer to say it in your own words. A book of the Apocrypha is given in round
+  brackets, (1 Maccabees 4:46), not square ones.
+- **Links.** `[words](/answers/slug/)` to a written answer when the subject touches it (list: `data/answers/written.json`).
+
+## What it says
+
+- **Scripture first**, then how the church has read it. Facts about places, dates and customs come from the old dictionaries in the
+  brief or from what is well established. Where scholars disagree, say so briefly, and give the traditional view fairly.
+  Do not invent finds, numbers, inscriptions or quotations. Leave a doubtful fact out rather than guess.
+- **The historic Christian teaching**, stated plainly. "Where Christians differ" is only for real disputes among those who hold to
+  Scripture (Catholic, Orthodox, Protestant): baptism, the Supper, church order, the millennium.
+- **The owner's rule (2026-12-16):** a group that approves, practices or celebrates what Scripture calls sin is never shown as a
+  Christian option. Firm about sin, merciful to sinners; any article on a sin ends with the way back. Pastors and elders are men.
+- **People of other faiths** are described fairly and without contempt; Jews are never blamed for what Christians did to them.
+- **Keep what the old article got right**, drop what it got wrong. Old articles were often in ESV wording, with errors such as
+  "sixty gerahs to the shekel" (it is twenty).
+
+## The report
+
+When a batch passes the checker, list in a few lines: anything you were unsure of, anything in the old article you found wrong,
+and any article you could not bring to its aim honestly.
