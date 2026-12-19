@@ -7,7 +7,7 @@ The order of work is `enrich-queue.json`, most important first. Batch *n* become
 ## Steps
 
 1. `python scripts/enrich-brief.py N` prints each subject's present article and its old dictionary entries.
-2. Write `docs/plans/biblepedia-articles/enrich-NN.txt` in the batch format at the top of `scripts/add-biblepedia-articles.py`.
+2. Read the old dictionary entries in the brief before writing each article, and take facts from them. Then write `docs/plans/biblepedia-articles/enrich-NN.txt` in the batch format at the top of `scripts/add-biblepedia-articles.py`.
    One block per article: `# id | Title | Key Ref 1:1; Key Ref 2:3-4`, keeping the id and title from the brief.
 3. `python scripts/add-biblepedia-articles.py docs/plans/biblepedia-articles/enrich-NN.txt --enrich` and fix every fault until
    there are none. Never pass `--write`: whoever publishes does that, after reading.
