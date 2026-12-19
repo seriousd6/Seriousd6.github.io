@@ -915,6 +915,8 @@ body.is-embedded .sidebar-backdrop,
 body.is-embedded .skip-link {
   display: none !important;
 }
+/* A narrow Desk panel is under 1024px wide, but it has no top bar to make room for. */
+body.is-embedded { padding-top: 0; }
 
 /* Translation Workshop — pinned footer inside sidebar */
 .sb-footer {

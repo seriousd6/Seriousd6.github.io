@@ -2586,7 +2586,6 @@ var _solo = location.pathname.indexOf('/ol/word') === 0 ? 'word'
 export async function initWorkshopPage() {
   if (_solo) document.body.classList.add('sw-solo', 'sw-solo-' + _solo);
   $layout = document.getElementById('ws-layout');
-  document.getElementById('sw-home').hidden = window.top !== window;   // inside the Desk the site is already around it
   if (_solo === 'word') _setStudyMode('word');
 
   // Wire word study search input

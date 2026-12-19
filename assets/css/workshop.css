@@ -6,7 +6,8 @@
   color: var(--color-text);
   font-family: var(--font-ui, system-ui, sans-serif);
   margin: 0;
-  padding-left: 0 !important;  /* override sidebar padding from style.css */
+  /* The site menu's padding (left on a computer, the top bar's on a phone) is inside the screen's height. */
+  box-sizing: border-box;
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -17,7 +18,7 @@
 @keyframes ws-bar { to { width: 85%; } }
 
 /* ── Main layout ────────────────────────────────────────────────── */
-.ws-page { display: flex; flex-direction: column; height: 100vh; overflow: hidden; position: relative; }
+.ws-page { display: flex; flex-direction: column; flex: 1; min-height: 0; overflow: hidden; position: relative; }
 /* Default (study mode): no nav column — just center + dossier */
 .ws-layout {
   display: grid;
@@ -2451,8 +2452,6 @@ details[open] > .sw-tradition-era::before { content: '▼ '; }
 /* The word page inside the verse page's Word tab: one column, the tab is narrow */
 .sw-tab-content .sw-ws-detail { grid-template-columns: minmax(0, 1fr); }
 .sw-depth { display: inline-flex; gap: 0.25rem; margin-left: 0.75rem; }
-.sw-home { display: inline-block; padding: 0.5rem 1rem; font: 600 0.85rem var(--font-ui, system-ui, sans-serif); color: var(--color-primary); text-decoration: none; }
-.sw-home[hidden] { display: none; }
 
 /* On a phone the passage comes first and the study of it below, in one page that scrolls */
 @media (max-width: 760px) {
