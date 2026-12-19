@@ -1,27 +1,34 @@
 {
  "1": {
   "voices": [
+   "A.T. Robertson",
    "Augustine",
    "Augustine of Hippo",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate, wishing to save Jesus, orders the scourging (causative — he did not do it himself) hoping to satisfy the mob with a punishment short of death (Mt 27:26; Isa 53:5)."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says Pilate wished the Jews, glutted with blood, to cool to a milder mood, and sees the kingdom not of this world conquering by the humility of suffering."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Augustine: Pilate scourged to cool the Jews to a milder mood; Calvin: a light chastisement to placate them, but overruled by the decree of Heaven."
+    "summary": "Calvin sees a light chastisement meant to placate the Jews, overruled by the decree of Heaven by which Christ was appointed to suffer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the scourging was the Roman custom before crucifixion but that Pilate ordered it hoping to satisfy them, lacking the courage to do what he thought just."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Pilate orders the scourging, which is causative, hoping to satisfy the mob; Vincent says it was the usual prelude to crucifixion but here illegal, and severe enough to leave Jesus unable to bear his cross; Poole adds Pilate's lack of courage; Gill calls it unjust and an emblem of divine justice borne for others."
    }
   ],
   "debates": [],
@@ -29,13 +36,13 @@
   "themes": [
    "Pilate scourges Jesus",
    "punishment short of death",
-   "‘with his stripes we are healed’",
+   "an illegal scourging",
    "the decree of Heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -54,42 +61,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.04
+    "expansion": 0.05
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The mock investiture: Herod’s purple robe (Lk 23:11) with the soldiers’ crown; Lightfoot on thorns and briers as the curse of the earth (Gen 3:18); Gill’s fourfold emblem; Ellicott on the sentence to scourge distinguished from the sentence to crucify."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the mockery was by Pilate's authority, the soldiers exceeded the order, the crowd's hardness was terrible, and God directed it all to reconcile the world to himself."
    },
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Calvin: done by Pilate’s authority to mark the Son of God with infamy, the soldiers’ licence going beyond the order given, and all of it directed by God to reconcile the world to himself."
+    "summary": "Clarke refers the plaiting of the crown to the parallel account in the first Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the crown, robe and reed are royal emblems given in mockery that unwittingly proclaim a kingdom not of this world."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot takes the robe to be Herod's, Gill a soldier's coat, Jamieson, Fausset and Brown possibly Herod's; Lightfoot and Poole read the thorns as showing a kingdom not of this world; Gill gives a fourfold emblem; Ellicott distinguishes the sentence to scourge from the sentence to crucify; Vincent doubts the botanical identification."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Whose was the purple robe?",
+    "sides": [
+     {
+      "position": "It was Herod's robe, put on again by the soldiers",
+      "holders": [
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "It was very probably a soldier's red coat",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "It may have been Herod's, but only as a possibility",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the crown of thorns",
-   "mock-royal robe",
+   "the purple robe",
    "bearing the curse (Gen 3:18)",
    "kingdom not of this world"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -108,35 +152,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.0
+    "expansion": 0.34
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill describes the mock prostration and buffeting, says Pilate indulged the soldiers in vain hope of moving the Jews, and applies the scene to those who reject Christ or own him only in words."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Repeated mock homage (imperfects): the soldiers come bowing and saluting ‘Hail, King of the Jews!’ as if to Caesar, while striking him — a bitter parody of a king’s court, which the patient Christ bears in royal silence."
+    "prevalence": "several",
+    "summary": "Robertson and Gill read the soldiers' repeated mock homage and blows as a parody of a court; Gill adds that Pilate indulged it and that nominal believers who disregard Christ's commands are no better; Jamieson, Fausset and Brown say the best comment is silence."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘Hail, King of the Jews!’",
+   "'Hail, King of the Jews!'",
    "mock homage and blows",
-   "Christ’s patience",
-   "the King truly revealed"
+   "Christ's patience",
+   "the soldiers as a warning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -155,42 +204,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.32
+    "expansion": 0.77
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate again declares ‘I find no fault in him’ (18:38) even as he produces the scourged Jesus, hoping the pitiable sight will move the mob — punishing one he repeatedly pronounces guiltless."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says Pilate showed Jesus thorn-crowned so that his enemies might satisfy their thirst for blood, but their heat only grew."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom praises Pilate's prudence in acquitting Jesus before asking pardon; Cyril of Jerusalem bids believers glory in the Cross, a stumbling-block to Jews and folly to Gentiles but salvation to us."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Cyril: let us not be ashamed of the Cross but glory in it — a stumbling-block to Jews, foolishness to Gentiles, but to us salvation."
+    "summary": "Gill argues that the sight of the scourged Jesus proved Pilate's conviction of his innocence, yet calls it great injustice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Pilate as convinced in conscience of Jesus' innocence and long resisting the temptation to please the people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson say Pilate again declares Jesus without fault while producing him scourged; Gill argues the sight proves his innocence yet is gross injustice; Jamieson, Fausset and Brown say Pilate had gone as far as a judge could; Poole says he resisted the temptation long."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘I find no fault in him’",
-   "Pilate’s repeated avowal",
+   "'I find no fault in him'",
+   "Pilate's repeated avowal",
    "the guiltless punished",
    "the spotless Lamb"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -209,37 +276,66 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.66
+    "expansion": 0.4
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "A.T. Robertson",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Marvin Vincent"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Pilate said 'the man' and not 'your king' to move compassion and to argue that so poor a figure threatened no change in government."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke paraphrases the words as a taunt, behold the man whom you call an enemy of Caesar, is he not beneath contempt?"
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate brings out the scourged, thorn-crowned, purple-robed Jesus and cries ‘Behold the man!’ (Ecce Homo) — to move the mob to pity or contempt; Christ bears the mockery with kingly dignity (Heb 12:2)."
+    "prevalence": "several",
+    "summary": "Pilate brings out the scourged and mocked Jesus to move compassion and show his innocence; Robertson sees kingly dignity, Vincent a continuous wearing; Clarke hears contempt in the words, Jamieson, Fausset and Brown a struggle of conscience, Gill a plea for pity that also dismisses him as a threat."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Did contempt dictate Pilate's 'Behold the man'?",
+    "sides": [
+     {
+      "position": "It was a taunt: a man beneath contempt, no rival to Caesar",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "There was no contempt, but a struggle of conscience and an aim to move pity",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘Behold the man!’ (Ecce Homo)",
+   "'Behold the man!' (Ecce Homo)",
    "the marks of scourging",
-   "Pilate’s appeal to pity",
+   "contempt or pity",
    "the Man of Sorrows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -258,47 +354,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.96
+    "expansion": 0.57
    }
   }
  },
  "6": {
   "voices": [
-   "Augustine",
-   "Chrysostom",
-   "Origen",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Albert Barnes",
+   "Augustine",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "Cyril of Jerusalem"
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The sight inflames rather than softens the rulers — ‘Crucify him, crucify him’ (urgent imperative, Mt 27:22); Pilate’s ‘Take ye him’ is an ironic refusal, not permission — he will not be their executioner, ‘I find no fault in him.’"
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the envy of the Jews rises rather than subsides at Christ's disgraces."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Augustine: their envy rises rather than subsides at his disgrace; Chrysostom: Pilate speaks as one abhorring the deed they demand."
+    "summary": "Calvin says 'Take ye him' is not permission but a refusal to be their executioner."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Jesus found more compassion in a heathen than in his own nation, and that Pilate at last acted against his conscience while disclaiming the guilt."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson say the sight exasperated the rulers; Gill reads 'Take ye him' as ironical indignation and Jamieson, Fausset and Brown as an empty pretence of escaping responsibility; Poole says Jesus found more pity in a heathen than in his own nation."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does Pilate mean by 'Take ye him, and crucify him'?",
+    "sides": [
+     {
+      "position": "A refusal to be their executioner, spoken as a man abhorring the deed, or in ironical indignation",
+      "holders": [
+       "Calvin",
+       "Chrysostom",
+       "Gill"
+      ]
+     },
+     {
+      "position": "An empty pretence of relieving himself of responsibility",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘Crucify him, crucify him’",
-   "Pilate’s ironic refusal",
+   "'Crucify him, crucify him'",
+   "Pilate's ironic refusal",
    "third avowal of innocence",
-   "relentless hatred vs. weak judge"
+   "relentless hatred and a weak judge"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -317,43 +441,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.12
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Failing with sedition (Lk 23:2), the rulers name the real ground — blasphemy (Lev 24:16): ‘he made himself the Son of God,’ the long-standing charge (5:18) on which they condemned him (Mk 14:61-64)."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: they pretend to act righteously, not from hatred, stung by Pilate’s reproof — yet the charge is in truth the confession of who he is."
+    "summary": "Calvin says the rulers pretend that they act rightly and not from hatred, stung by Pilate's reproof."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Jews meant by Son of God the eternal Son, equal with the Father, so that a false claim was blasphemy and made him a false prophet."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says the Sanhedrin here give the real ground, blasphemy; Gill takes it as a fallback they would have hidden, noting the craft of calling for crucifixion not stoning; Poole says they meant the eternal Son; Vincent, and Jamieson, Fausset and Brown, read the appeal to their law as pressure on Pilate; Ellicott prefers 'by the law'."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Was blasphemy the real ground of their hostility?",
+    "sides": [
+     {
+      "position": "Here at last they give the real ground",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "It was a second charge taken up after sedition failed, which they would otherwise have concealed",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘he made himself the Son of God’",
+   "'he made himself the Son of God'",
    "charge of blasphemy (Lev 24:16)",
-   "the real ground of hostility",
+   "the rulers' craft",
    "condemned for the truth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -372,44 +521,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.25
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The charge that Jesus ‘made himself the Son of God’ deepens Pilate’s fear — superstitious dread (with his wife’s warning, Mt 27:19) and wonder who Jesus really is; the capital charge from their law changes his footing."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: he dreaded blame from a tumult, or more likely his mind was moved by religion at the name ‘Son of God’; Wesley: already afraid of shedding innocent blood, now the more."
+    "summary": "Calvin allows that Pilate feared a tumult but thinks it more likely that religion moved his mind at the name of the Son of God; Wesley says he was now the more afraid of shedding innocent blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the capital charge from their own law changed Pilate's footing; Wesley says he was already afraid of shedding innocent blood and was now the more afraid."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole offers, tentatively, only legal or political reasons for the fear, either the Jews' law or an outbreak of the rabble."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Clarke say the charge showed their malice and changed Pilate's legal footing; Robertson and Ellicott read his fear as superstitious dread and wonder; Gill, and Vincent reporting Godet, add the pagan idea of a god come down; Poole, tentatively, suggests only legal duty or fear of a riot."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Was Pilate's fear religious or political?",
+    "sides": [
+     {
+      "position": "Religious dread at the name of the Son of God, in pagan form",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Concern with the Jews' law or fear of a riot",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "He alone mentions no religious dread, only the Jews' own law or fear of an outbreak."
+   }
+  ],
   "themes": [
-   "‘he was the more afraid’",
+   "'he was the more afraid'",
    "fear at the claim of deity",
-   "conscience and superstition",
-   "the title that terrifies the heathen"
+   "pagan presentiment",
+   "conscience and superstition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -428,45 +615,84 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.52
+    "expansion": 0.33
    }
   }
  },
  "9": {
   "voices": [
-   "Chrysostom",
-   "Augustine",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Albert Barnes",
+   "Augustine",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘Whence art thou?’ asks not his country (a Galilean, Lk 23:6) but his nature — man or divine; the alarmed Pilate gets no answer, Jesus having already spoken enough (18:36-37) to one who would not act."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the silence, kept before the high priest, Herod and Pilate, fulfils Isaiah's picture of the sheep dumb before her shearers."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Pilate, who should have resisted and rescued Jesus, is owed no further answer."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Augustine: the silence (before high priest, Herod, Pilate) fulfils Isa 53:7, ‘as a sheep dumb before her shearers’; Chrysostom: Pilate, who should have rescued him, is owed no more."
+    "summary": "Calvin says Pilate asked whether Jesus was a man born on the earth or some god."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Jesus, knowing Pilate would yield and that he himself was ready to die, judged his defence sufficient and said no more."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Robertson, and Jamieson, Fausset and Brown say the question concerned Jesus' nature or personal origin; Gill and Poole give differing reasons for his silence, Gill that the question was frivolous and an answer might hinder his dying, Poole that his defence was already sufficient."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why did Jesus not answer?",
+    "sides": [
+     {
+      "position": "Pilate, having heard and not acted, was owed no more",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The question was frivolous, and an answer might hinder his dying",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "His defence was sufficient and he was ready to die",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘Whence art thou?’",
+   "'Whence art thou?'",
    "the silence of Christ",
    "Isa 53:7 fulfilled",
-   "the Lamb dumb before his shearers"
+   "light refused is light withdrawn"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -491,28 +717,41 @@
  },
  "10": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Wounded pride: ‘To me dost thou not speak?’ — Pilate, resenting the silence as contempt, boasts of his twofold ‘authority’ (exousia) to crucify or release, wavering between fearing and bullying Jesus."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says Jesus' silences were those of a lamb, not a guilty man, and where he answered he taught as the Shepherd."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: his sudden dread (v.8) was transitory and rootless — he now breaks into haughty contempt of God, as irreligious men shake off conviction once it passes."
+    "summary": "Calvin says Pilate's sudden dread was transitory and rootless, giving way to haughty contempt of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Pilate was displeased that Jesus would not be more free with him, and that men in worldly power forget whence they have it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Robertson read Pilate's words as wounded pride and an emphatic claim of authority; Poole and Jamieson, Fausset and Brown add that worldly power and pride of office dulled his conscience; Gill calls the boast false."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘knowest thou not that I have power?’",
+   "'knowest thou not that I have power?'",
    "wounded pride",
    "the boast of authority",
    "fickle conscience"
@@ -520,7 +759,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -539,46 +778,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.63
+    "expansion": 0.34
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate’s authority is no possession of his own but ‘given from above’ (anōthen, God; Rom 13:1) — the doctrine of ordained government; the ‘greater sin’ is that of the one who delivered him (Caiaphas/the Jews/Judas), whose malice outweighs Pilate’s ignorance."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: God’s overruling providence (Pilate does no more than God permits) joined to real human guilt — permission does not excuse the actors."
+    "summary": "Calvin says Pilate, who thinks he can do all things, will do only what God permits."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley names Caiaphas as more blamable than Pilate; Clarke names the Jews and Judas."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Pilate's power came from God's eternal counsels, which cannot excuse him, and that the Jews who procured false witness sinned against more light."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Robertson say Pilate's authority was given by God as ordained government; Gill says it was God's particular counsel for this very crucifixion, and with Poole that the decree excuses no one; Jamieson, Fausset and Brown and Clarke differ on who delivered him."
    }
   ],
   "debates": [
    {
-    "question": "Who is ‘he that delivered me’ with the greater sin?",
+    "question": "Who is 'he that delivered me', who has the greater sin?",
     "sides": [
      {
-      "position": "Caiaphas / the high priest",
+      "position": "Caiaphas, the high priest",
       "holders": [
-       "John Wesley"
+       "Wesley"
       ]
      },
      {
-      "position": "the Jews and Judas together",
+      "position": "Caiaphas only as representing the Jewish authorities as a body",
       "holders": [
-       "Adam Clarke"
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Jews and Judas together, with the priests and people",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the power from above a general providence or a particular decree?",
+    "sides": [
+     {
+      "position": "Ordained government under God",
+      "holders": [
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "God's determinate counsel for this very crucifixion",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -586,15 +862,15 @@
   ],
   "outliers": [],
   "themes": [
-   "‘no power… except… from above’",
+   "'no power except from above'",
    "providence over earthly power",
-   "‘the greater sin’",
+   "'the greater sin'",
    "Christ the Judge of his judges"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -613,44 +889,252 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.16
    }
   }
  },
  "12": {
   "voices": [
-   "Augustine",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Adam Clarke",
+   "Augustine",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Moved by Christ’s words, Pilate ‘kept seeking’ to release him (one of five attempts, Lk 23), but the threat ‘thou art not Caesar’s friend’ — a danger of denunciation to a jealous emperor — breaks his resolve."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says 'from thenceforth' marks no new resolve, since Pilate had long sought release, and that the Jews knew the name of Caesar would alarm him more than their law."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Augustine: the Jews alarm him more by Caesar than by their law; Calvin: Pilate, irresolute and ruled by ambition rather than justice, yields to the fear of man."
+    "summary": "Calvin judges Pilate irresolute and moved more by ambition than by justice."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke counts this among Pilate's five attempts to release Jesus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Jews dropped the religious charge, though it was the real cause, and pressed the political charge proper to a Roman governor."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent say Pilate made repeated attempts; Jamieson, Fausset and Brown say he sought the Jews' consent when he could have released Jesus himself; Gill adds God's secret providence; Poole says the Jews dropped the religious charge for the political one; Ellicott and Robertson see a direct threat."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Pilate's seeking release begin with Christ's words?",
+    "sides": [
+     {
+      "position": "It began upon, or from the time of, Christ's words, or because of them",
+      "holders": [
+       "Vincent",
+       "Gill"
+      ]
+     },
+     {
+      "position": "It was no new resolve; he had sought release from the beginning",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "'not Caesar's friend'",
+   "Pilate seeks to release him",
+   "the Jews' shrewd charge",
+   "the fear of man"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Pilate, like a stage-player acting two characters, solemnly sentences Christ while openly declaring his reluctance."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes Gabbatha as the high place, an eminence where the judge could be seen."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Pilate loved the honour of men more than the praise of God and feared to lose his place more than his soul."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says Pilate sits on the bema, the examination over; Vincent suggests an improvised tribunal; Gill says he came to pass sentence; Poole says he feared losing his place more than his soul; Wesley, Lightfoot and Gill differ on the name Gabbatha."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘not Caesar’s friend’",
-   "Pilate seeks to release him",
-   "the fear of man",
-   "political menace overpowers conscience"
+   "the judgment seat (bema)",
+   "the Pavement and Gabbatha",
+   "the forms of justice in injustice",
+   "the Judge judged"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.22
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin acknowledges that the Evangelists appear to differ on the hour and offers the usual reconciliations."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole thinks the passover meant the great festival of the fifteenth day, and reconciles the hours by the Jewish division of the day into four parts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson takes the preparation as Friday of passover week; Gill and Poole deny that it concerns the paschal lamb; Ellicott, Barnes, Poole, Gill and Jamieson, Fausset and Brown differ on reconciling the sixth hour with Mark's third; Ellicott and Jamieson, Fausset and Brown hear irony in 'Behold your King', Gill an appeal to pity."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How are John's sixth hour and Mark's third to be reconciled?",
+    "sides": [
+     {
+      "position": "The true reading here is probably the third hour",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Jewish third hour ran to near noon, or Mark means only that it was the third hour when they began to press",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Ancient time was reckoned loosely",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was 'Behold your King' irony?",
+    "sides": [
+     {
+      "position": "Bitter irony, or a quiet revenge",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "An appeal to shame them and move their pity, not irony",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "'Behold your King!'",
+   "the sixth-hour chronology",
+   "the preparation of the passover",
+   "irony or appeal"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -673,213 +1157,57 @@
    }
   }
  },
- "13": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate takes his seat on the judgment platform (bēma) at ‘the Pavement’ (Lithostrōton, coloured stones; Esther 1:6), Hebrew ‘Gabbatha’ (the high place); the examination over, he hesitates no longer."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: Pilate ‘like a stage-player acting two characters’ ascends to sentence Christ solemnly yet openly declares he does so reluctantly."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the judgment seat (bēma)",
-   "the Pavement / Gabbatha",
-   "the forms of justice in injustice",
-   "the Judge judged"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘Preparation of the passover’ = Friday of passover week (Mk 15:42); John’s ‘sixth hour’ vs Mark’s ‘third’ (15:25) reconciled by the looseness of ancient time-reckoning; ‘Behold your King!’ is Pilate’s bitter irony."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: acknowledges the apparent difference among the Evangelists on the hour and offers the usual reconciliation."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘Behold your King!’",
-   "the sixth-hour chronology",
-   "preparation of the passover",
-   "the Lamb in the hour of sacrifice"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.39
-   }
-  }
- },
  "15": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "A.T. Robertson",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "Cyril of Jerusalem"
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The frenzied ‘Away with him’ (aron, aron = kill him; Isa 57:1); Pilate’s taunt ‘Shall I crucify your King?’; and the climactic apostasy: ‘We have no king but Caesar.’"
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem bids us look with awe at the Redeemer shouted against by the people he redeemed."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: ‘shocking madness’ — the priests reject Christ, in whom all the promises were contained, depriving themselves; Cyril: awe that the redeemed people shout against their Redeemer."
+    "summary": "Calvin calls it shocking madness, the priests rejecting the Christ in whom all the promises were contained."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes 'Away with him' to mean 'kill him'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the more Pilate tried to quiet them the more they raged, and that when God has determined a thing all things concur to bring it about."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Clarke read the cry as a frenzied demand for death; Ellicott notes the emphatic 'your King'; Gill reads the priests' words as spite against Jesus and a denial of God as King; Vincent says they renounced the theocracy and the Messianic hope; Poole sees God's determination working through all."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘Away with him… crucify him’",
-   "‘We have no king but Caesar’",
-   "the nation’s self-condemnation",
+   "'Away with him... crucify him'",
+   "'We have no king but Caesar'",
+   "renouncing the theocracy",
    "Caesar chosen over Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Graded B. The closing paragraph extends the sentence of “We have no king but Caesar” from the priests to “a people”; the witnesses here speak of the chief priests and Sadducees (Robertson, Calvin) and of those who gloried in the Theocracy (Ellicott), not of the nation at large.",
-    "expansion": 0.54
-   }
-  }
- },
- "16": {
-  "voices": [
-   "Augustine",
-   "Chrysostom",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate ‘delivered’ (paredōken) Jesus to their will for crucifixion (carried out by the soldiers), having washed his hands (Mt 27:24) — a hand-washing that cannot cleanse the guilt he disowns."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: Pilate’s convictions yielded and his corruptions prevailed, the fear of man outweighing the fear of God; behind it, the Son is ‘delivered up’ by the Father (Rom 8:32)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Pilate delivers Jesus",
-   "the fear of man prevails",
-   "the hand-washing that cannot cleanse",
-   "‘delivered up’ by the Father"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -898,37 +1226,152 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.31
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the Jews, refusing Christ's kingdom, invited Caesar's, and Pilate gave sentence through fear alone, though his wife's dream should have warned him."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Pilate passed sentence and gave Jesus up in a judicial way, by divine appointment, and that Jesus was led like a lamb in utmost patience."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke recalls the detail John omits, that Pilate first washed his hands to protest his innocence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Pilate's convictions yielded and his corruptions prevailed, the fear of man outweighing the fear of God; Poole says he condemned Jesus and delivered him to the executioner."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Gill and Poole say Pilate passed sentence and delivered Jesus to the executioner; Vincent says he pronounced none but disclaimed responsibility; Robertson notes the verb 'delivered' as the Sanhedrin's own; Ellicott and Robertson say the soldiers carried it out; Clarke recalls the hand-washing."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Pilate pronounce a sentence?",
+    "sides": [
+     {
+      "position": "He passed sentence and delivered Jesus to the executioner",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "He pronounced none, but disclaimed responsibility and handed Jesus over",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Pilate delivers Jesus",
+   "the fear of man prevails",
+   "the hand-washing that cannot cleanse",
+   "'delivered up' by the Father"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "17": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
-   "Adam Clarke",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Augustine of Hippo",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Wesley and Robertson on the transverse beam carried by the condemned (Bernard: Roman custom), Clarke on Simon the Cyrenian taking it up when his strength failed, Gill on the custom from Artemidorus and Plutarch."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine harmonises the hours — crucified at the third hour by the tongues of the Jews, at the sixth by the hands of the soldiers."
+    "summary": "Augustine harmonises the hours in two ways and sees in the bearing of the cross an ignominy to impiety and a bulwark to piety."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: led out of the city and hanged on a tree, fulfilling the sin-offering burned outside the camp (Lev 6:30; 16:27) and the curse on him that hangeth on a tree (Dt 21:23; Gal 3:13)."
+    "prevalence": "several",
+    "summary": "Calvin: led out of the city and hanged on a tree, fulfilling the sin-offering carried out of the camp and the curse on him that hangs on a tree."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says it was the transverse beam that Jesus carried; Clarke says Simon the Cyrenian was pressed in when Jesus' strength failed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Wesley and Robertson on the transverse beam carried by the condemned; Clarke says Simon took over, Gill that he bore one part while Christ still bore a part; Vincent notes that John omits Simon; Gill reports the traditions behind the name Golgotha."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who carried the cross after Simon was pressed in?",
+    "sides": [
+     {
+      "position": "Simon took it over when Jesus' strength failed",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Simon bore one part, and Christ still bore a part himself",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "bearing his cross",
@@ -939,7 +1382,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -958,41 +1401,48 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.53
+    "expansion": 0.22
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Robertson on the soldiers as executioners and the two as brigands rather than thieves (Luke’s “malefactors”); Clarke on their likely place in the gang of Barabbas; Gill on Golgotha, “and so had what they were so desirous of.”"
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: hanged between two robbers as the worst of them all, yet the executioners doing nothing undecreed; a mirror of God's abhorrence of sin and of his goodness in not sparing his Son."
    },
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Calvin: hanged between two robbers as the worst of them all, yet the executioners doing nothing undecreed — a mirror of God’s abhorrence of sin and of his goodness in not sparing his Son; with Schleusner on the name Golgotha."
+    "summary": "Clarke says the first two Gospels call the two robbers or murderers, probably of the gang of Barabbas."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Clarke say the soldiers crucified him between two brigands, likely of Barabbas's band; Vincent says John gives no character to the two; Gill notes Golgotha and the surety standing in his people's place; Jamieson, Fausset and Brown call the arrangement a hellish expedient that nevertheless fulfilled Isaiah 53:12."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘they crucified him’",
+   "'they crucified him'",
    "two robbers, Jesus in the midst",
    "numbered with transgressors (Isa 53:12)",
-   "the sinner’s place"
+   "the sinner's place"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1011,46 +1461,81 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.74
+    "expansion": 0.54
    }
   }
  },
  "19": {
   "voices": [
-   "Chrysostom",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Augustine of Hippo",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate himself (John alone says so) wrote the ‘title’ (titlos, the technical Latin term) naming the charge — ‘JESUS OF NAZARETH THE KING OF THE JEWS’ (Mt 27:37; Mk 15:26)."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine gives the three languages their reasons: Hebrew for the Jews, Greek for the wise Gentiles, Latin for the Romans."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the title is a trophy proclaiming the victory, marking the Lord's cross among the thieves', and written in three tongues to show the Jews' madness; Calvin notes that this title proclaims a truth, not a crime."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Chrysostom: like letters on a victory-trophy, distinguishing Christ from the thieves and exposing the Jews’ malice against their King; Calvin: the ‘extraordinary’ thing — a title that proclaims a truth, not a crime."
+    "summary": "Gill says Pilate drew up the title but had servants write it, and sees in it the rise of Christ's kingdom from above; Calvin marks that this title proclaimed a truth, not a crime."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes John's wording as undoubtedly the very words, the other Evangelists abridging."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says Pilate himself wrote the title and Gill that he had it done by servants; Wesley takes John's wording as the very words, Vincent notes the Evangelists differ; Jamieson, Fausset and Brown say Pilate meant it to insult the Jews; Gill sees the kingdom's rise from above in it."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who wrote the title, and in what words?",
+    "sides": [
+     {
+      "position": "Pilate himself wrote it, and John gives the very words",
+      "holders": [
+       "Robertson",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Pilate drew up the form but servants wrote it, and each Evangelist words it differently",
+      "holders": [
+       "Gill",
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the title on the cross",
-   "‘THE KING OF THE JEWS’",
-   "Pilate’s unintended proclamation",
+   "'THE KING OF THE JEWS'",
+   "three languages",
    "reigning from the tree"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1069,39 +1554,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.06
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
+   "A.T. Robertson",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the readers were crowds insulting him at the roadside, and that the three tongues show Christ Saviour of some of all nations and King over all."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke prints the wording in three characters from the Codex Bezae; Wesley ranks the three tongues by dignity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the three languages let all the strangers come up to the feast read the title."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Gill on the crowds insulting him; Ellicott on “many of the Jews” as the hierarchical party, his proposed repunctuation, and the detail as peculiar to John; Lightfoot, Ellicott, Robertson and Wesley on the three tongues; Clarke printing the wording from the Codex Bezae types."
+    "prevalence": "several",
+    "summary": "Gill and Robertson say the readers were crowds mocking at the roadside; Ellicott takes 'many of the Jews' as the hierarchical party and proposes a repunctuation; Lightfoot, Ellicott, Robertson, Wesley and Poole explain the languages by audience or rank; Gill and Vincent find a meaning in them; Clarke prints the wording from the Codex Bezae."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the title read by many",
-   "Hebrew, Greek, and Latin",
-   "universal proclamation",
+   "Hebrew, Greek and Latin",
+   "the cross at the centre of history",
    "the cross near the city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-15",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1119,41 +1621,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.72
+    "expansion": 0.38
    }
   }
  },
  "21": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The chief priests, alarmed that ‘King of the Jews’ honours Christ and shames the nation, ask Pilate to change it to a mere claim (‘he said, I am King’) — ‘right in their fear’ that the mockery was on them."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says their demand cannot make it less true that Jesus said it, and that Christ is king of the Jews who are such in heart, and of the Gentiles too."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: stung by the rebuke, they would shift the blame to Christ alone, yet betray their hatred of a truth even a spark of which they cannot endure."
+    "summary": "Calvin says they were stung by the rebuke and wished to throw the blame on Christ alone, yet betrayed their hatred of the truth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Jews thought it a disgrace that Christ should be reported abroad as their king."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson say the priests feared the title honoured Jesus and shamed the nation, and the joke was on them; Gill adds that they wished him to seem a convicted rebel; Poole says they thought it a disgrace to be reported as having him for king."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘Write not, The King of the Jews’",
-   "the rulers’ alarm",
+   "'Write not, The King of the Jews'",
+   "the rulers' alarm",
    "the joke is on them",
-   "hatred of the truth"
+   "what the truth has uttered cannot be changed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1172,271 +1686,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.1
+    "expansion": 0.42
    }
   }
  },
  "22": {
   "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Calvin",
    "John Gill",
    "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Pilate’s curt, final ‘What I have written I have written’ (perfect tenses, permanence) — a sudden stubbornness, partly impatience, partly Roman law forbidding alteration of a pronounced sentence."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: his firmness is the providence of God, holding him unmoved against the priests’ pressure, so the testimony to Christ’s kingship stands beyond recall."
+    "summary": "Calvin and Gill say Pilate's firmness was the work of God's providence, holding him unmoved so that the title stands beyond recall."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the Roman laws forbade a pronounced sentence to be altered."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Pilate would not be directed by the priests what to write."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Barnes read Pilate's reply as sudden stubbornness and impatience; Clarke adds the Roman law against altering a sentence and Lightfoot a rabbinic idiom; Poole says he would not be directed by the priests; Gill reports Maimonides on the prophecy of no other Messiah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘What I have written I have written’",
-   "Pilate’s sudden firmness",
+   "'What I have written I have written'",
+   "Pilate's sudden firmness",
    "providence over the judge",
    "the title fixed beyond recall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.46
-   }
-  }
- },
- "23": {
-  "voices": [
-   "Theophylact",
-   "Augustine of Hippo",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The four soldiers (a quaternion, Acts 12:4) divide the outer garments and treat apart the ‘coat without seam, woven from the top’ — the criminal’s clothes their perquisite; John’s account fullest."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine and the fathers find in the seamless coat an emblem (the unity of the church / Christ’s whole righteousness); Calvin notes the indignity — soldiers gambling as the Saviour dies."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the parted garments",
-   "the seamless coat",
-   "the gambling soldiers",
-   "emblem of unity"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Augustine of Hippo",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The soldiers’ choice — divide the garments but cast lots for the seamless coat — fulfils Ps 22:18 exactly (the two clauses distinguished in the event); Wesley: David’s life gave no parallel, so it is bare prophecy."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine dwells on the precise fulfilment; Cyril appeals to it as an exact sign of the foretold Passion."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘cast lots for it’",
-   "Psalm 22:18 fulfilled",
-   "prophecy in the smallest detail",
-   "the cross foretold"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.46
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The faithful women (three or four named, incl. Mary of Cleophas = wife of Alphaeus, Mt 27:56) stand near the cross — a vivid contrast to the gambling soldiers; foremost his mother, the sword piercing her soul (Lk 2:35)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: even in agony Christ performs the duty of a son; the women’s devotion, braving shame when the apostles fled, is a pattern of cleaving love."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the women at the cross",
-   "Mary his mother",
-   "the sword piercing her soul (Lk 2:35)",
-   "faithful love amid horror"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.24
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘Woman’ is a title of honour, not disrespect (2:4); ‘Behold thy son’ means John, who will be a son to her — the dying Saviour providing for his mother, Joseph being dead."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: ‘I put this man in my room to perform my office’ — Christ, bearing the world’s sin, yet honours his mother to the last, fulfilling the fifth commandment."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘Woman, behold thy son!’",
-   "provision for his mother",
-   "filial love at the cross",
-   "honouring father and mother"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1459,38 +1755,89 @@
    }
   }
  },
- "27": {
+ "23": {
   "voices": [
-   "Albert Barnes",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Barnes on the double claim the charge rests on and the tradition of Mary’s later years; Ellicott on the mutual committal and on the eye-witness still present (v.35); Robertson on the lodging in Jerusalem; Wesley on the peculiar honour conferred."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine finds in the parted garments the Church over the four quarters of the world, in the seamless coat the unity of charity, defends such readings, and reconciles the lots with the other Gospels."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin warns against fanciful allegory and sees the indignity of soldiers gambling as the Saviour dies."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Calvin: the ready obedience proves the reverence due to a master, and the house proves that the apostles kept their property — against those who make perfection consist in beggary."
+    "summary": "Poole says the parting concerned the inward garments, easily divided in four, while the outer coat was all of one piece."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says four soldiers divided the garments; Barnes and Ellicott take the coat as the inner tunic, Vincent as a tunic like the high priest's, Poole as the outer garment, Gill as an upper garment like the high priest's robe; Jamieson, Fausset and Brown note the skill of its weaving."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Was the seamless coat the inner tunic or the outer garment?",
+    "sides": [
+     {
+      "position": "The inner tunic",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The outward garment, of one piece",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the seamless coat a symbol?",
+    "sides": [
+     {
+      "position": "It signifies the unity of the Church, and wicked men's acts may still signify good",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Beware fanciful allegory",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘Behold thy mother!’",
-   "the disciple takes her home",
-   "love in the family of Christ",
-   "Mary cared for, not worshipped"
+   "the parted garments",
+   "the seamless coat",
+   "the gambling soldiers",
+   "emblem of unity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1509,44 +1856,229 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.97
+    "expansion": 0.09
    }
   }
  },
- "28": {
+ "24": {
   "voices": [
-   "Augustine",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Christ, fully conscious that all was ‘finished’ (tetelestai; 13:1), cries ‘I thirst’ — a real thirst (the proof of his true humanity) that also fulfils Scripture (Ps 69:21)."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine dwells on the precise fulfilment."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem appeals to it as an exact sign of the foretold Passion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the whole of Psalm 22 speaks of the Messiah and not of David, that the soldiers acted by providence and freely, and that heretics rend the Scriptures as the soldiers would have rent the coat."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says no circumstance of David's life resembled this, so the psalmist spoke bare prophecy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the words were figurative of David but literally true of Christ, his antitype."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Augustine: more than bodily craving — ‘give me yourselves,’ a thirst for the salvation of those who gave him vinegar; the Giver of living water thirsts that his people might never thirst."
+    "summary": "Ellicott and Robertson say the quotation follows the Greek and the two clauses fit the event; Wesley and Gill take the whole psalm as bare prophecy of the Messiah; Poole as figurative of David and literal of Christ; Jamieson, Fausset and Brown wonder at the exactness of the heathen soldiers' fulfilment; Gill adds that heretics rend the Scriptures."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does Psalm 22:18 speak of David or of Christ alone?",
+    "sides": [
+     {
+      "position": "Of the Messiah alone, since nothing in David's life matches",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Figuratively of David, but literally of Christ his antitype",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "'cast lots for it'",
+   "Psalm 22:18 fulfilled",
+   "prophecy in the smallest detail",
+   "the cross foretold"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says even in agony Christ performed the duty of a son."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke identifies Mary of Cleophas as the mother of James the Less."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says it is doubtful whether this Mary was the wife, mother or daughter of Cleophas."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Gill say the women stand near, in contrast to the soldiers; Gill, Poole, Clarke, Ellicott and Jamieson, Fausset and Brown differ on whether Mary of Cleophas was the mother's sister and on the form of the name."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who was Mary the wife of Cleophas, and how many women stand there?",
+    "sides": [
+     {
+      "position": "The mother's sister is the same as Mary the wife of Cleophas: three women, she being Joseph's sister",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Whether she was wife, mother or daughter of Cleophas is doubtful",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the women at the cross",
+   "Mary his mother",
+   "the sword piercing her soul (Lk 2:35)",
+   "faithful love amid horror"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Christ, leaving the earth, puts John in his own place to do a son's office, fulfilling the fifth commandment to the last."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole infers from Mary's being commended to John that Joseph was dead."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says 'Woman' is a title of honour and 'thy son' means John; Gill gives reasons for the word, Robertson and Lightfoot say he provides for her; Poole infers that Joseph was dead; Vincent reports Westcott on the four 'Behold' cries."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘I thirst’",
-   "true humanity",
-   "Psalm 69:21 fulfilled",
-   "conscious obedience"
+   "'Woman, behold thy son!'",
+   "provision for his mother",
+   "filial love at the cross",
+   "the four 'Behold' cries"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1569,35 +2101,50 @@
    }
   }
  },
- "29": {
+ "27": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Albert Barnes",
+   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the ready obedience shows a disciple's reverence, and the home shows that the apostles kept their property."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the words as an appointment of John to perform a son's part, a peculiar honour from Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Mary went home and lived with John from that time."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The ‘vinegar’ (oxous, the soldiers’ common sour wine) — distinct from the drugged wine Jesus refused (Mk 15:23; Mt 27:34) — is raised on a sponge fixed to hyssop (which grows shrub-like there) to his mouth, fulfilling Ps 69:21."
+    "prevalence": "several",
+    "summary": "Barnes and Robertson say the disciple was comparatively well off and housed her, Barnes reporting fifteen years of her later life; Ellicott says the committal runs both ways; Gill notes Christ's poverty and is uncertain of the home and the years; Poole says she went to live with John."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the vinegar / sour wine",
-   "refused the drugged, took the plain",
-   "hyssop (Exod 12:22)",
-   "Psalm 69:21"
+   "'Behold thy mother!'",
+   "the disciple takes her home",
+   "love in the family of Christ",
+   "the apostles' homes and property"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1614,39 +2161,201 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Graded B. The closing sentence links the hyssop to the passover sprinkling of the doorposts. That typology is not in this verse’s sources, which treat the hyssop only as a textual and botanical difficulty (Clarke: “a great variety of conjectures”).",
-    "expansion": 0.38
+    "expansion": 0.64
    }
   }
  },
- "30": {
+ "28": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘It is finished’ (tetelestai) — a cry of victory, not defeat (cf. 16:33): the work the Father gave (17:4), the demands of justice satisfied, the way to the holiest opened; he ‘gave up his spirit’ voluntarily (10:18)."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears in 'I thirst' a longing for the salvation of those who gave him vinegar."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the bystanders grew more savage and that Jesus' death was wholly in his own power."
    },
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the thirst was literal and spiritual, a longing for the salvation of his people."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke lists the natural causes of the thirst and takes it as the fullest proof of his true humanity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the vinegar fulfilled Psalm 69:21 literally, and is unsure whether it was to stupefy, prolong life or quench thirst."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Calvin/Barnes: the work long promised and expected is done, man redeemed — the price paid in full; the believer’s whole hope rests on the finished work."
+    "summary": "Robertson says Jesus is conscious that all is accomplished; Clarke gives the natural causes of the thirst; Barnes and Clarke identify Psalm 69:21; Poole is unsure why the vinegar was given; Gill dates the thirst and calls it also spiritual; Jamieson, Fausset and Brown call it the last small particular of fulfilment."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "‘It is finished’",
+   "'I thirst'",
+   "true humanity",
+   "Psalm 69:21 fulfilled",
+   "a death in his own power"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin notes that hyssop grows as large as small shrubs there."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley notes that hyssop grows large enough to reach his mouth."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Clarke, Gill and Ellicott say the vinegar was the soldiers' own drink, Gill that it was not meant to prolong his misery; Robertson distinguishes it from the drugged wine; Gill doubts whether he drank and defends 'hyssop'; Vincent, and Jamieson, Fausset and Brown, infer a low cross; Lightfoot notes that vinegar was at hand."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the vinegar and the sponge",
+   "refused the drugged, took the plain",
+   "hyssop (Exod 12:22)",
+   "a low cross"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "30": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says Jesus died when he pleased."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the head bowed before he expired proves him Lord of all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Barnes say the long-promised work is done and man redeemed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke expands 'It is finished' as the great designs of the Almighty executed and justice satisfied."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says it means all he had to do and suffer in this life, with the bowing of the head a free surrender."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Clarke and Barnes read 'It is finished' as a victor's cry over the work the Father gave; Gill and Jamieson, Fausset and Brown list what was finished; Vincent notes John's word for his death; Poole says it expresses his free surrender."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "'It is finished'",
    "the cry of victory",
    "redemption accomplished",
    "voluntary death"
@@ -1654,7 +2363,874 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.24
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says they asked that the crucified men be taken away so that their torment should not defile the feast."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says they strain at a gnat having swallowed a camel; Theophylact says their own devices fulfil prophecy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds in the narrative a mystery of no ordinary value."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the preparation was of the weekly sabbath, the high day being the second day of unleavened bread, and that the legs were broken lest life remaining the victims should revive."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Robertson and Lightfoot say the rulers wished to avoid the defilement of a high-day sabbath and asked for the legs to be broken; Gill and Poole add their reasons; Poole and Jamieson, Fausset and Brown differ on whether the high day was the second or first day of unleavened bread; Vincent notes the irony after their loyalty to Caesar."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which day of unleavened bread was the high-day sabbath?",
+    "sides": [
+     {
+      "position": "The second day of unleavened bread",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The first day of unleavened bread",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the breaking of the legs",
+   "scruple over the high day",
+   "strain at a gnat",
+   "enemies fulfilling prophecy"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Gill",
+   "Marvin Vincent",
+   "Origen"
+  ],
+  "schools": [
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads the scene in the passover typology, as material things typical of spiritual and historical of intellectual, and the unbroken bone as the unity of Scripture."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill allows that the soldiers may have been a fresh company and sees in the thieves an emblem of sheep on the right and goats on the left."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says the same quaternion came forward to finish; Gill allows a fresh company and sees an emblem of sheep and goats in the thieves; Robertson notes 'crucified with him'; Vincent explains the crurifragium as a mallet blow."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Were these the same soldiers or a fresh company?",
+    "sides": [
+     {
+      "position": "The same quaternion, come forward to finish",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Either those who crucified him or a fresh company sent from the city",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the soldiers break the robbers' legs",
+   "the same soldiers or a fresh company",
+   "the crurifragium",
+   "passover typology"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees in the omission a very extraordinary work of God's providence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says Jesus died of a broken heart, Barnes that his agony hastened death, Jamieson, Fausset and Brown that unseen sufferings did; Ellicott says the leg-breaking was needless; Gill says the soldiers reserved him for greater cruelty but providence prevented them."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "'they brake not his legs'",
+   "already dead",
+   "providence over the Passion",
+   "the unbroken bone"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.78
+   }
+  }
+ },
+ "34": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says no miracle need be sought, yet the Evangelist stressed it to show that Christ came with water and blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley marvels that blood and water came out immediately and distinctly from a dead man."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives a natural account of the blood and water and reports that most divines see a mystery in it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the thrust proved death against the Gnostics, Ellicott lists physiological accounts and Robertson reports Stroud; Barnes, Poole and Jamieson, Fausset and Brown give natural accounts of the flow, Vincent and Gill a marvellous one; Gill takes the flow to mean sanctification and justification; Lightfoot sees the covenant ratified by blood and water; Clarke catalogues readings."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the flow of blood and water a natural result?",
+    "sides": [
+     {
+      "position": "Strictly natural, with no design behind it",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Unexpected and marvellous, and symbolic for the Evangelist",
+      "holders": [
+       "Vincent",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the blood and water signify?",
+    "sides": [
+     {
+      "position": "Atonement and washing, with the sacraments flowing from them",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Justification and sanctification, not the sacraments",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The old covenant ratified by blood and water",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the pierced side",
+   "blood and water",
+   "proof of death",
+   "atonement and cleansing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Gill",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says John is trustworthy because he relates an insult done, not something great and admirable."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the witness is John himself, assured that he was under no deception, and links the verse with the water and blood of the first epistle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says John must have been near the cross to distinguish the blood from the water."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Gill and Ellicott say John speaks of himself modestly in the third person; Vincent rejects the view that another witness is meant; Jamieson, Fausset and Brown deny a link with the epistle's water and blood; Robertson says the testimony disproves Docetism, Clarke that John stood near the cross."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the solemn witness refer to the water and blood of the first epistle?",
+    "sides": [
+     {
+      "position": "It is bound up with Christ's coming by water and blood",
+      "holders": [
+       "Gill",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "It has no such reference but points to the fulfilment of Scripture and the reality of his death",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the eyewitness testimony",
+   "'his record is true'",
+   "against Docetism",
+   "'that ye might believe'"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.35
+   }
+  }
+ },
+ "36": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the type preceded for the sake of the reality, which in Christ was more fully accomplished."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Moses assumes the lamb a figure of the only sacrifice, so that faith sees in every ceremony the salvation manifested in Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley calls the paschal lamb an eminent type of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot, Barnes and Wesley refer the words to the paschal lamb as type; Ellicott judges the psalm less apposite and widens the witness of the previous verse; Gill rejects the psalm's general sense and finds lessons in the unbroken bones; Jamieson, Fausset and Brown add a divine interposition beyond the type."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which text does John cite?",
+    "sides": [
+     {
+      "position": "The paschal law of Exodus, the lamb as type",
+      "holders": [
+       "Lightfoot",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The psalm, as speaking of Christ himself, or else of the lamb",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "'a bone of him shall not be broken'",
+   "the paschal lamb (Exod 12:46)",
+   "Christ our passover (1 Cor 5:7)",
+   "providence and prophecy"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "37": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the passage shows Christ to be the God who complained of being pierced."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says men will look on him with penitence now or with terror at his coming."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the sight of the pierced side should have taught the onlookers that Christ was the person of Zechariah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, and Jamieson, Fausset and Brown, say John renders the Hebrew directly, not the Septuagint; Lightfoot and Ellicott discuss the textual form; Barnes marvels at the providence of so many fulfilments; Gill and Poole add that the Jews pierced him through others, that the looking awaits their conversion, and that the sight should have taught the onlookers."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "'they shall look on him whom they pierced'",
+   "Zechariah 12:10",
+   "the deity of the pierced One",
+   "penitence or terror"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.26
+   }
+  }
+ },
+ "38": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Chrysostom",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom suggests Joseph thought the Jews' hatred would be appeased by the crucifixion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the body was rescued from the soldiers' violence for an honourable burial."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says that in that extremity Joseph was no longer afraid and Nicodemus no longer ashamed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Barnes say Joseph, a secret disciple, now begs the body openly; Jamieson, Fausset and Brown marvel at his courage and name two ends secured; Vincent reports Roman law on burial; Gill weighs the identity of Arimathea."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Joseph of Arimathea",
+   "the secret disciple grown bold",
+   "with the rich in his death (Isa 53:9)",
+   "permission to bury"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "39": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Cyril of Jerusalem",
+   "John Gill",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem hears in the garden of the tomb an echo of the Song of Songs and the curse rooted out where the true Vine was planted."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin finds in the lavish spices a love that, however late, spares no expense to honour the body of the Lord."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says myrrh and aloes were used to preserve bodies from putrefaction."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson says Nicodemus now takes an open stand; Clarke says the spices were to preserve the body, Gill that they were to perfume it in honour; Gill reports he was Nicodemus ben Gorion and Vincent explains the great quantity."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Were the spices meant to preserve the body?",
+    "sides": [
+     {
+      "position": "They were used to preserve bodies from putrefaction",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "They were not for embalming, since he was not embalmed, but for perfuming the body in honour",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Nicodemus",
+   "the night-disciple in the open",
+   "costly myrrh and aloes",
+   "love set free from fear"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "40": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the honourable burial as divine compensation and preparation for the resurrection, not a precedent, and condemns costly funerals."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke points to the earlier illustration of Jewish burial in this Gospel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Gill follows the movement of Joseph and Nicodemus; Robertson works over the vocabulary; Vincent contrasts the Jewish manner with the Egyptian; Gill reads the linen as his purity; Jamieson, Fausset and Brown say the swathing proves he was truly dead, and that this was probably his only anointing."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "wound in linen with spices",
+   "Jewish burial custom",
+   "honourable burial after shame",
+   "the burial proves the death"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
+   }
+  }
+ },
+ "41": {
+  "voices": [
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says that as no one was conceived before or after him in the Virgin's womb, so none was buried before or after him in the tomb."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem hears the Song of Songs in the garden and joins it to the myrrh and the finished work."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the tomb was no accident but providence, giving an unused grave that served also to prove the resurrection."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the garden was in the same tract of land but the cross did not stand in it; Clarke says families kept their burying places in gardens."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Gill and Wesley say the cross did not stand in the garden; Clarke on gardens as family burying places and Robertson on the rock tomb; Ellicott reconciles nearness with Joseph's ownership; Jamieson, Fausset and Brown and Gill read the newness of the tomb as a mark of his separateness and of the certainty of his rising."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the garden tomb",
+   "new sepulchre, never used",
+   "providence in every detail",
+   "separate from sinners"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -1677,643 +3253,37 @@
    }
   }
  },
- "31": {
-  "voices": [
-   "Chrysostom",
-   "Theophylact",
-   "Bede",
-   "Augustine of Hippo",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "To avoid bodies remaining over the sabbath (Deut 21:22-23), an ‘high day’ (sabbath + passover + firstfruits), the rulers ask Pilate for the crurifragium (breaking the legs) to hasten death and removal."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: they strain at a gnat (the day) having swallowed the camel (his murder); Theophylact: their own devices fulfil prophecy; Calvin: the narrative holds a great mystery."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the breaking of the legs",
-   "scruple over the high day",
-   "strain at a gnat",
-   "enemies fulfilling prophecy"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.08
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Origen",
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The same quaternion (v.23), come forward to finish, break the legs of the two robbers ‘crucified with him’ (synstaurōthentos; cf. Gal 2:19) to hasten death before the sabbath."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen: reads the scene within the passover typology that fills the chapter — the law of the true Paschal Lamb working out."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the soldiers break the robbers’ legs",
-   "the same quaternion",
-   "setting for the unbroken bone",
-   "passover typology"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.05
-   }
-  }
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Coming to Jesus, the soldiers find him ‘already dead’ (his death hastened by his agony and atoning suffering) and so do not break his legs — the crurifragium being unnecessary."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: ‘a very extraordinary work of the providence of God’ — ordering even the soldiers’ omission so not a bone of the Lamb should be broken (v.36)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘they brake not his legs’",
-   "already dead",
-   "providence over the Passion",
-   "the unbroken bone"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.17
-   }
-  }
- },
- "34": {
-  "voices": [
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Barnes’ case that the wound was necessarily mortal and his answer to the Gnostics who held Christ died in appearance only; Ellicott’s three physiological accounts; Robertson on Stroud; Lightfoot and Clarke on which side, and Clarke on the Longinus legend and Cranache’s unwounded crucifixion."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: no miracle need be sought in the flow, yet the Evangelist laboured it to accommodate the Scriptures he subjoins — Christ came with water and blood (1 Jn 5:6), the true atonement and the true washing."
-   }
-  ],
-  "debates": [
-   "Whether the blood and water signify anything: Barnes denies any design (“strictly a natural result”) and Calvin denies a miracle, against Lightfoot’s covenant antitype (Heb 9:19) and the sacramental readings Clarke catalogues from Ambrose, Augustine and Chrysostom.",
-   "Which side was pierced: the Erpenian Arabic adds “right”; Barnes (with Gruner) and Robertson (with Stroud) argue the left; Clarke holds the question of no importance."
-  ],
-  "outliers": [],
-  "themes": [
-   "the pierced side",
-   "blood and water",
-   "proof of death",
-   "the double cure (atonement and cleansing)"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  }
- },
- "35": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "John, the modest eyewitness (speaking in the third person, 1:7), solemnly swears to the piercing and the blood and water — a personal witness disproving the Docetic denial of Christ’s real body — ‘that ye might believe.’"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the eyewitness testimony",
-   "‘his record is true’",
-   "against Docetism",
-   "‘that ye might believe’"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.6
-   }
-  }
- },
- "36": {
-  "voices": [
-   "John Lightfoot",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Lightfoot on the paschal law (Ex 12:46) with its rabbinic sanction and the sabbath ruling of that very year; Barnes and Wesley on the lamb as type; Ellicott extending the sworn witness of v.35 to all the facts of fulfilment and judging Ps 34:20 less apposite; Robertson on the free quotation."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: Moses assumes the lamb a figure of the only sacrifice, memorial and prefiguring at once, so that Paul applies the rule to Christ — keep the feast with the unleavened bread of sincerity and truth."
-   }
-  ],
-  "debates": [
-   "Which text is cited: most refer it to the paschal law (Ex 12:46), Lightfoot allows a reference to Ps 34:20, and Ellicott judges the psalm less apposite since its thought is preservation in life."
-  ],
-  "outliers": [],
-  "themes": [
-   "‘a bone of him shall not be broken’",
-   "the paschal lamb (Exod 12:46)",
-   "Christ our passover (1 Cor 5:7)",
-   "providence and prophecy"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.71
-   }
-  }
- },
- "37": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The spear-thrust fulfils Zech 12:10 (‘pierced,’ exekentēsan; cf. Rev 1:7) — so many Scriptures fulfilled without the actors’ design; the prophecy’s ‘me’ is the Lord himself."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: it shows Christ is the God who complained by Zechariah of being pierced; Wesley: men shall look with penitence now or terror at his coming (Rev 1:7)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘they shall look on him whom they pierced’",
-   "Zechariah 12:10",
-   "the deity of the pierced One",
-   "penitence or terror"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.37
-   }
-  }
- },
- "38": {
-  "voices": [
-   "Chrysostom",
-   "Bede",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Joseph, a disciple ‘secretly for fear of the Jews’ (cf. 12:42-43), now grows bold when the apostles have fled, begging Pilate for the body (Mt 27:57) — to his credit, an open stand at last."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: the body, else exposed to the soldiers, is rescued for honourable burial (cf. Isa 53:9); Wesley: ‘Joseph no longer afraid, Nicodemus no longer ashamed.’"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Joseph of Arimathaea",
-   "the secret disciple grown bold",
-   "with the rich in his death (Isa 53:9)",
-   "hidden faith confessed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.08
-   }
-  }
- },
- "39": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Nicodemus, who first came ‘by night’ (3:1-2; 7:50), now takes an open stand, bringing a princely hundred pounds of myrrh and aloes to embalm the body — a king’s burial."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril: the garden of the tomb echoes the Canticles (‘I am come into my garden’) where the true Vine was planted to root out the curse."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Nicodemus",
-   "the night-disciple in the open",
-   "costly myrrh and aloes",
-   "love brought to the light"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.49
-   }
-  }
- },
- "40": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Gill on Joseph and Nicodemus taking the body; Robertson on the linen strips, the spices and the verb covering the whole apparatus of interment; Clarke and Ellicott on the Jewish manner of burying."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: after extreme ignominy God determined an honourable burial as preparation for the resurrection — but not as precedent; whence his attack on costly funerals, since immoderate expense quenches the sweet savour of Christ’s resurrection."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "wound in linen with spices",
-   "Jewish burial custom",
-   "honourable burial after shame",
-   "prelude to the resurrection"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.77
-   }
-  }
- },
- "41": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Gill and Wesley guarding that the cross did not stand in the garden; Clarke on family burying-places in gardens (2 Kgs 21:18); Robertson on the fresh rock tomb and royal graves in gardens (Neh 3:16); Ellicott reconciling nearness with Joseph’s ownership."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: no accident but providence — the mourners looked to convenience for the Sabbath’s sake, and God gave them an unused grave that served also to prove the resurrection."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem hears the Canticles in the garden — “I am come into My garden” — and joins it to the myrrh and the finished work."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the garden tomb",
-   "new sepulchre, never used",
-   "providence in every detail",
-   "garden of the new creation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.65
-   }
-  }
- },
  "42": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
    "A.T. Robertson",
-   "John Wesley"
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says a ready-made tomb was used because digging a grave was forbidden on a feast day, and that the tomb was near the cross."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says they had no time to carry the body far; Clarke conjectures a grander tomb had been intended, and notes that none hoped for the resurrection."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the whole day was called the preparation, so the burial was immediate."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Wesley and Gill on the pressure of the hour and the new tomb; Robertson on the site outside the city; Clarke’s conjectures about the grander tomb they had intended, his inference from the embalming that none of them expected a resurrection, the prophecy of a rich man’s tomb (Is 53:9, after Lowth), and his account of the 1808 fire and the Easter-eve ceremony Maundrell witnessed."
+    "prevalence": "single",
+    "summary": "Wesley and Poole say the hour dictated the nearby tomb; Gill adds that digging a grave was forbidden on a feast day and gives the distance of the tomb; Robertson places it outside the city in a garden; Clarke conjectures a grander tomb was intended, infers that none hoped for the resurrection, notes the prophecy of Isaiah 53:9 and the fire of 1808."
    }
   ],
-  "debates": [
-   "Clarke conjectures that a more magnificent tomb had been intended and was given up for want of time."
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
    "the hasty burial",
@@ -2324,7 +3294,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -2343,7 +3313,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.5
    }
   }
  }

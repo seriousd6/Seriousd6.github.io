@@ -524,7 +524,7 @@ export function renderModal(parsed, versionId) {
       }
 
       body.innerHTML = html;
-      body.querySelectorAll('.bsw-modal__verse').forEach(function (el) { markVersionLang(el, versionId); });
+      body.querySelectorAll('.bsw-modal__verse').forEach(function (el) { markVersionLang(el, versionId, parsed.bookId); });
       attr.innerHTML = ATTRIBUTION[versionId] || '';
       applyModalHighlights(body, parsed);
       _maybeAutoTag(body);

@@ -30,7 +30,7 @@
 
 .bsw-tooltip__ref {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -214,7 +214,7 @@
   height: 15px;
   padding: 0 3px;
   margin-left: 5px;
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-on-primary);
   background: var(--color-primary);
@@ -252,7 +252,7 @@
 
 .bsw-modal__xref-verse-label {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -312,7 +312,7 @@
 }
 
 .bsw-modal__verse-num {
-  font-size: 0.62rem;
+  font-size: var(--type-mark);
   font-family: var(--font-ui, system-ui, sans-serif);
   font-weight: 700;
   color: var(--color-accent);
@@ -372,7 +372,7 @@
 
 /* Superscript verse number inside a .bsw-verse element */
 .bsw-verse__num {
-  font-size: 0.6em;
+  font-size: max(0.6em, var(--type-mark));
   font-family: var(--font-ui, system-ui, sans-serif);
   font-weight: 700;
   vertical-align: super;
@@ -538,7 +538,7 @@
 
 .bsw-search-result__ref {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -584,14 +584,14 @@
 }
 
 .search-input-row .search-page-input {
-  flex: 1;
-  width: auto;
+  width: 100%;
+  height: 100%;
 }
 
 .search-go-btn {
   padding: 0 1.2rem;
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
   font-family: var(--font-ui, system-ui, sans-serif);
@@ -738,70 +738,36 @@
   margin: 0 0 0.6rem;
 }
 
-/* Topical answer-page card offered above raw verse results */
-.search-answers-card {
-  display: block;
-  font-family: var(--font-ui);
-  font-size: 0.95rem;
-  background: color-mix(in srgb, var(--color-primary, #55682f) 8%, var(--color-surface, #fff));
-  border: 1px solid var(--color-primary, #55682f);
-  border-radius: 10px;
-  padding: 0.7rem 0.95rem;
-  margin: 0 0 0.8rem;
-  color: var(--color-text);
-}
-.search-answers-card b { color: var(--color-primary, #55682f); }
+/* Where to start: the word, topic, book or study that answers the query, above the verses */
+.search-leads { border: 1px solid var(--color-border, #e0d5c4); border-left: 3px solid var(--color-primary, #55682f); border-radius: 6px; background: var(--color-surface, #fff); margin: 0 0 1.1rem; }
+.search-lead { display: grid; grid-template-columns: 6.5rem 1fr auto; align-items: baseline; gap: 0.2rem 0.9rem; padding: 0.7rem 1rem; font-family: var(--font-ui); }
+.search-lead + .search-lead { border-top: 1px solid var(--color-border, #e0d5c4); }
+.search-lead__kind { font-size: 0.8rem; color: var(--color-muted, #7a6a55); }
+.search-lead__title { font-size: 1.02rem; font-weight: 650; color: var(--color-text); }
+.search-lead__sub { font-family: var(--font-body); font-weight: 400; color: var(--color-muted, #7a6a55); margin-left: 0.35rem; }
+.search-lead__links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-size: 0.9rem; font-weight: 600; }
+@media (max-width: 640px) { .search-lead { grid-template-columns: 1fr; padding: 0.65rem 0.85rem; } .search-lead__links a { padding: 0.3rem 0; } }
+.search-page-results mark, #bsw-explore-output mark { background: color-mix(in srgb, var(--color-accent) 22%, transparent); color: inherit; border-radius: 2px; }
+.search-verses-head { font-family: var(--font-ui); font-size: 1.05rem; font-weight: 700; margin: 0 0 0.6rem; color: var(--color-text); }
+.search-verses-head span { font-weight: 400; font-size: 0.85rem; color: var(--color-muted, #7a6a55); margin-left: 0.3rem; }
+.bsw-search-result__title { font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-muted, #7a6a55); }
+.search-page-results .bsw-search-result__ref, .omni-note .bsw-search-result__ref { margin-right: 0.6rem; }
+.search-page-results .bsw-search-result__text { margin: 0; }
+#bsw-explore-filters { margin: 1.4rem 0 1.2rem; }
+.omni-note__text { margin: 0.2rem 0 0; font-family: var(--font-body); font-size: 0.98rem; line-height: 1.65; }
+.omni-section .omni-note { padding: 0.6rem 0 0.75rem; cursor: auto; }
+.omni-section .omni-note:hover { background: none; }
+.omni-sec-list { margin: 0.4rem 0 0; padding-left: 1.1rem; font-family: var(--font-ui); font-size: 0.9rem; line-height: 1.8; }
 
 /* P20: curated topic verses boosted into the raw result list */
 .bsw-search-result--curated { border-left: 3px solid var(--color-primary, #55682f); }
 .bsw-search-result__key {
   font-family: var(--font-ui);
-  font-size: 0.66rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-primary, #55682f);
-  margin-left: 0.5rem;
-}
-.search-answers-card span { color: var(--color-muted, #7a6a55); font-size: 0.86rem; }
-.search-answers-card:hover { text-decoration: none; border-color: var(--color-accent, #7a6222); }
-
-/* P8: inline key verses under the answers card (search integration) */
-.search-answers-panel { margin: 0 0 0.8rem; }
-.search-answers-panel .search-answers-card { margin: 0; }
-.search-answers-panel:has(.search-answers-verses) .search-answers-card {
-  border-radius: 10px 10px 0 0;
-  border-bottom: none;
-}
-.search-answers-verses {
-  border: 1px solid var(--color-primary, #55682f);
-  border-top: 1px dashed var(--color-border, #e0d5c4);
-  border-radius: 0 0 10px 10px;
-  background: var(--color-surface, #fff);
-  padding: 0.15rem 0.95rem 0.7rem;
-}
-.search-answers-verse {
-  padding: 0.55rem 0 0.4rem;
-  border-bottom: 1px dashed var(--color-border, #e0d5c4);
-}
-.search-answers-verse:last-of-type { border-bottom: none; }
-.search-answers-verse blockquote {
-  margin: 0 0 0.25rem;
-  font-family: var(--font-body);
-  font-size: 0.98rem;
-  line-height: 1.65;
-}
-.search-answers-verse cite {
-  font-style: normal;
-  font-family: var(--font-ui);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-.search-answers-more {
-  display: inline-block;
-  margin-top: 0.4rem;
-  font-family: var(--font-ui);
-  font-size: 0.84rem;
 }
 
 .omni-none {
@@ -814,13 +780,13 @@
 .omni-sec { margin-bottom: 0.75rem; }
 .omni-sec__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; }
 .omni-sec__group {
-  font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em;
+  font-size: var(--type-min); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--color-muted, #7a6a55); background: var(--color-surface-alt, rgba(200,169,110,.12));
   padding: 0.05rem 0.4rem; border-radius: 999px;
 }
 .omni-sec__group--body { background: transparent; border: 1px solid var(--color-border, #d8c9ad); color: var(--color-muted, #7a6a55); font-style: italic; }
 .omni-sec__verses { margin: 0.25rem 0 0; font-size: 0.92rem; line-height: 1.65; color: var(--color-text, #2c2416); }
-.omni-sec__v sup { color: var(--color-muted, #7a6a55); font-size: 0.7rem; margin-right: 0.1rem; }
+.omni-sec__v sup { color: var(--color-muted, #7a6a55); font-size: var(--type-mark); margin-right: 0.1rem; }
 .omni-sec__more { color: var(--color-muted, #7a6a55); }
 
 .omni-see-all {
@@ -970,7 +936,7 @@
 }
 
 .omni-topic-chip__count {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #7a6a55);
   margin-left: 0.25rem;
 }
@@ -1441,7 +1407,7 @@
   justify-content: space-between;
   gap: 0.5rem;
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -1450,7 +1416,7 @@
 }
 
 .bsw-modal__chapter-read {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   font-style: normal;
   letter-spacing: 0;
@@ -1645,7 +1611,7 @@
 
 /* VM-H: muted notice when commentary is a nearest-section match, not exact */
 .bsw-modal__comm-section-note {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #7a6a55);
   font-style: italic;
   margin: 0 0 0.5rem;
@@ -1702,7 +1668,7 @@
   height: 14px;
   padding: 0 2px;
   margin: 0 1px;
-  font-size: 0.55rem;
+  font-size: var(--type-mark);
   font-family: var(--font-ui, system-ui, sans-serif);
   font-weight: 700;
   color: var(--color-accent);
@@ -1788,7 +1754,7 @@
 .bsw-modal__commentary-section p.mhcc-heading strong,
 .bsw-modal__commentary-section p.comm-heading strong {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -1800,7 +1766,7 @@
   padding-top: 0.5rem;
   border-top: 1px solid var(--color-border, #e0d5c4);
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #7a6a55);
 }
 
@@ -1876,7 +1842,7 @@
 
 .bsw-ws-attr {
   margin-top: 0.75rem;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #7a6a55);
   border-top: 1px solid var(--color-border, #e0d5c4);
   padding-top: 0.5rem;
@@ -1906,7 +1872,7 @@
 .bsw-note-body { font-size: 0.88rem; line-height: 1.55; white-space: pre-wrap; margin-bottom: 0.35rem; }
 
 .bsw-note-meta {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   margin-bottom: 0.35rem;
 }
@@ -1917,7 +1883,7 @@
 
 .bsw-note-actions { display: flex; gap: 0.4rem; }
 .bsw-note-action-btn {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   border: 1px solid var(--color-border);
   border-radius: 4px;
   background: none;
@@ -1968,14 +1934,14 @@
   margin-top: 0.4rem;
 }
 .bsw-note-ref-tag {
-  font-size: 0.72rem;
+  font-size: var(--type-mark);
   color: var(--color-primary);
   font-weight: 600;
 }
 
 .bsw-notes-viewall {
   display: block;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-primary);
   text-align: right;
   margin-top: 0.6rem;
@@ -2052,7 +2018,7 @@
   box-shadow: 0 2px 8px color-mix(in srgb, var(--color-primary) 30%, transparent);
 }
 .bsw-modal__conn-cat {
-  font-size: .62rem;
+  font-size: var(--type-min);
   text-transform: uppercase;
   letter-spacing: .04em;
   opacity: .7;
@@ -2106,7 +2072,7 @@
 }
 
 .topical-modal-chip__count {
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 500;
   opacity: .65;
   background: color-mix(in srgb, currentColor 12%, transparent);
@@ -2134,7 +2100,7 @@
 }
 .topical-dict-block__label {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: .65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .07em;
@@ -2160,7 +2126,7 @@
 .bsw-modal-confessions { padding: .25rem 0; }
 .bsw-conf-group { margin-bottom: 1rem; }
 .bsw-conf-group__doc {
-  font-size: .7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -2199,7 +2165,7 @@
 .bsw-modal-fathers { padding: .25rem 0; }
 .bsw-father-group { margin-bottom: 1rem; }
 .bsw-father-group__name {
-  font-size: .7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -2285,7 +2251,7 @@
 }
 
 .vs-topical-count {
-  font-size: .68rem;
+  font-size: var(--type-min);
   font-weight: 500;
   opacity: .65;
   background: color-mix(in srgb, currentColor 12%, transparent);
@@ -2505,7 +2471,7 @@
 }
 .reader-bookinfo-kv-label {
   font-family: var(--font-ui);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -2649,7 +2615,7 @@
   color: var(--color-primary);
 }
 .bsw-term-tooltip__src {
-  font-size: .65rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #9a8a72);
   font-style: italic;
 }
@@ -2678,7 +2644,7 @@
 }
 .bsw-term-tooltip__nave-label {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: .65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .06em;
@@ -2691,7 +2657,7 @@
   gap: .2rem;
 }
 .bsw-term-tooltip__nave-chip {
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 500;
   padding: .15rem .5rem;
   border-radius: 999px;
@@ -2718,7 +2684,7 @@
 }
 .bsw-term-tooltip__link {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-primary);
   text-decoration: none;
@@ -2762,7 +2728,7 @@
 .sdr-term:hover { text-decoration: underline; }
 .sdr-source {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #7a6a55);
   border: 1px solid var(--color-border, #e0d5c4);
   border-radius: 10px;
@@ -2880,7 +2846,7 @@
 .bsw-shortcuts-group:last-child { margin-bottom: 0; }
 .bsw-shortcuts-group-label {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -2908,7 +2874,7 @@ kbd {
   display: inline-block;
   padding: 0.1em 0.4em;
   font-family: var(--font-mono, monospace);
-  font-size: 0.78em;
+  font-size: max(0.78em, var(--type-min));
   background: var(--color-bg, #faf8f4);
   border: 1px solid var(--color-border, #e0d5c4);
   border-radius: 3px;
@@ -2950,7 +2916,7 @@ kbd {
 }
 /* Labels in the compact panel need smaller text to fit three items */
 .reader-bookinfo-timeline .ri-tl-label {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   line-height: 1.3;
 }
 .reader-bookinfo-timeline .ri-tl-label--current {
@@ -3042,7 +3008,7 @@ kbd {
 .bsw-hl-swatch--mint     { background: rgba(100, 210, 190, 0.80); }
 .bsw-hl-swatch--off {
   background: var(--color-border);
-  font-size: 10px;
+  font-size: var(--type-min);
   line-height: 20px;
   text-align: center;
   color: var(--color-muted);
@@ -3245,7 +3211,7 @@ kbd {
   border-radius: 12px;
   padding: 0.12rem 0.35rem 0.12rem 0.55rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 500;
   line-height: 1.3;
   white-space: nowrap;
@@ -3269,7 +3235,7 @@ kbd {
   border-radius: 12px;
   padding: 0.15rem 0.65rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   background: transparent;
   color: var(--color-text);
   width: 90px;
@@ -3330,7 +3296,7 @@ kbd {
 
 .bsw-share-section-label {
   font-family: var(--font-ui, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -3352,7 +3318,7 @@ kbd {
 .bsw-share-bg-gallery::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 2px; }
 
 .bsw-share-gallery-sep {
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: var(--color-muted);
@@ -3396,7 +3362,7 @@ kbd {
 }
 
 .bsw-share-bg-label {
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   text-align: center;
   margin-top: 0.25rem;
@@ -3463,7 +3429,7 @@ kbd {
 }
 
 .bsw-share-font-label {
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   text-align: center;
   margin-top: 0.25rem;
@@ -3502,7 +3468,7 @@ kbd {
 
 .bsw-modal__xref-tab-hdr {
   font-family: var(--font-ui);
-  font-size: 0.74rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -3559,109 +3525,6 @@ kbd {
   font-size: 0.92rem;
   line-height: 1.65;
   color: var(--color-text);
-}
-
-/* ── First-visit onboarding overlay (N4) ──────────────────────────────────── */
-.bsw-onboard-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 9700;
-  background: rgba(0, 0, 0, 0.65);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-}
-.bsw-onboard-card {
-  background: var(--color-bg);
-  border-radius: 12px;
-  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.45);
-  max-width: 560px;
-  width: 100%;
-  padding: 2rem 2rem 1.5rem;
-  font-family: var(--font-ui, system-ui, sans-serif);
-}
-.bsw-onboard-title {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: var(--color-primary);
-  margin: 0 0 0.4rem;
-}
-.bsw-onboard-sub {
-  font-size: 0.9rem;
-  color: var(--color-muted);
-  margin: 0 0 1.5rem;
-  line-height: 1.55;
-}
-.bsw-onboard-features {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-  margin-bottom: 1.5rem;
-}
-.bsw-onboard-feature {
-  display: flex;
-  gap: 0.7rem;
-  align-items: flex-start;
-  padding: 0.75rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-  text-decoration: none;
-  color: var(--color-text);
-  transition: border-color 0.12s;
-}
-.bsw-onboard-feature:hover {
-  border-color: var(--color-primary);
-  text-decoration: none;
-}
-.bsw-onboard-icon {
-  font-size: 1.4rem;
-  flex-shrink: 0;
-  line-height: 1;
-}
-.bsw-onboard-feature strong {
-  display: block;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 0.2rem;
-}
-.bsw-onboard-feature p {
-  font-size: 0.78rem;
-  color: var(--color-muted);
-  margin: 0;
-  line-height: 1.45;
-}
-.bsw-onboard-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-.bsw-onboard-tour {
-  font-family: var(--font-ui);
-  font-size: 0.88rem;
-  font-weight: 650;
-  color: var(--color-primary);
-}
-.bsw-onboard-btn {
-  font-family: var(--font-ui);
-  font-size: 0.9rem;
-  font-weight: 700;
-  padding: 0.55rem 1.5rem;
-  background: var(--color-primary);
-  color: var(--color-on-primary);
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: opacity 0.15s;
-}
-.bsw-onboard-btn:hover { opacity: 0.85; }
-@media (max-width: 480px) {
-  .bsw-onboard-features { grid-template-columns: 1fr; }
-  .bsw-onboard-card { padding: 1.5rem 1.25rem 1.25rem; }
 }
 
 /* ── Mobile: bottom-sheet modal + touch targets ──────────────────────────────
@@ -3810,7 +3673,7 @@ kbd {
   .bsw-modal__tab {
     flex: 1 0 30%;          /* ~3 per row; flex-grow fills any remainder */
     padding: 0.55rem 0.35rem;
-    font-size: 0.74rem;
+    font-size: var(--type-min);
     min-height: 40px;
     display: inline-flex;
     align-items: center;
@@ -3914,7 +3777,7 @@ kbd {
   .bsw-modal__xref-note {
     min-width: 20px;
     height: 18px;
-    font-size: 0.65rem;
+    font-size: var(--type-mark);
     padding: 0 4px;
     position: relative;
   }
@@ -4001,7 +3864,7 @@ kbd {
 
 .bsw-place-tip__link {
   display: inline-block;
-  font-size: .74rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-primary, #4a7fcb);
   text-decoration: none;

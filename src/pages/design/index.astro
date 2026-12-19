@@ -16,12 +16,12 @@ import Base from '../../layouts/Base.astro';
   .dg-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .dg-sw { border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden; background: var(--color-surface); }
   .dg-sw i { display: block; height: 52px; }
-  .dg-sw b { display: block; font-family: var(--font-ui); font-size: 0.72rem; font-weight: 650; padding: 7px 10px 1px; }
-  .dg-sw span { display: block; font-family: var(--font-mono); font-size: 0.66rem; color: var(--color-muted); padding: 0 10px 8px; }
+  .dg-sw b { display: block; font-family: var(--font-ui); font-size: var(--type-min); font-weight: 650; padding: 7px 10px 1px; }
+  .dg-sw span { display: block; font-family: var(--font-mono); font-size: var(--type-min); color: var(--color-muted); padding: 0 10px 8px; }
   .dg-type p { margin: 0.4rem 0; }
   .dg-scripture { font-family: var(--font-body); font-size: 1.1rem; line-height: 1.85; max-width: 62ch; }
   .dg-scripture .rl { color: var(--color-ember); }
-  .dg-scripture .vn { font-family: var(--font-ui); font-size: 0.62em; vertical-align: super; font-weight: 700; color: var(--color-accent); padding-right: 0.25em; }
+  .dg-scripture .vn { font-family: var(--font-ui); font-size: max(0.62em, var(--type-mark)); vertical-align: super; font-weight: 700; color: var(--color-accent); padding-right: 0.25em; }
   .dg-scripture .tl { border-bottom: 1px dotted color-mix(in srgb, var(--color-muted) 55%, transparent); }
   .dg-ui-sample { font-family: var(--font-ui); }
   .dg-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0.6rem 0; }
@@ -32,10 +32,10 @@ import Base from '../../layouts/Base.astro';
   .dg-tabs { display: flex; gap: 2px; border-bottom: 2px solid var(--color-border); font-family: var(--font-ui); }
   .dg-tab { font-size: 0.85rem; font-weight: 600; color: var(--color-muted); padding: 0.45rem 0.85rem 0.55rem; margin-bottom: -2px; border-bottom: 2px solid transparent; }
   .dg-tab--on { color: var(--color-primary); border-bottom-color: var(--color-primary); }
-  .dg-badge { font-family: var(--font-ui); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 9px; border-radius: 6px; color: #fff; }
+  .dg-badge { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 9px; border-radius: 6px; color: #fff; }
   .dg-note { font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-muted); max-width: 70ch; }
   .dg-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: 1.1rem 1.3rem; max-width: 420px; }
-  .dg-card h3 { font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); margin: 0 0 0.6rem; }
+  .dg-card h3 { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); margin: 0 0 0.6rem; }
   .dg-card p { margin: 0; font-size: 0.95rem; }
   .dg-illum { border: 1px solid var(--color-border); border-radius: 10px; padding: 1.3rem 1.5rem; background: var(--color-surface); max-width: 640px; }
   .dg-illum-rule { display: flex; align-items: center; gap: 0.9rem; margin: 0 0 1rem; }
@@ -47,10 +47,10 @@ import Base from '../../layouts/Base.astro';
   .dg-illum-expo { font-family: var(--font-body); font-size: 1.05rem; line-height: 1.85; color: var(--color-text); }
   .dg-illum-expo > p:first-of-type::first-letter { float: left; font-family: var(--font-body); font-weight: 900; font-size: 3.4em; line-height: 0.72; margin: 0.04em 0.09em 0 0; color: var(--color-accent); text-shadow: 0 1px 0 color-mix(in srgb, var(--ill-gild) 55%, transparent); }
   .dg-illum-voices { margin-top: 1rem; padding: 0.9rem 1.1rem; border-radius: 8px; background: color-mix(in srgb, var(--ill-gild) 8%, var(--color-surface)); border: 1px solid color-mix(in srgb, var(--ill-gild) 34%, transparent); }
-  .dg-illum-voices .h { font-family: var(--font-ui); font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 0.5rem; }
+  .dg-illum-voices .h { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 0.5rem; }
   .dg-illum-voices .v { font-family: var(--font-body); font-size: 0.92rem; line-height: 1.6; color: var(--color-text); }
   .dg-illum-voices .n { font-family: var(--font-ui); font-weight: 700; color: var(--color-heading); }
-  .dg-illum-voices .t { font-family: var(--font-ui); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-on-primary); background: var(--color-accent); border-radius: 999px; padding: 0.07rem 0.48rem; vertical-align: 0.08em; }
+  .dg-illum-voices .t { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-on-primary); background: var(--color-accent); border-radius: 999px; padding: 0.07rem 0.48rem; vertical-align: 0.08em; }
 </style>
 </Fragment>
 <main>

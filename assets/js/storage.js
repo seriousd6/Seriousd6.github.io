@@ -1,26 +1,21 @@
 /* storage.js — Notes, highlights, bookmarks, history, streak, reading plans state */
 'use strict';
 
-import { NOTES_KEY, BOOKMARKS_KEY, parseRef } from './core.js';
+import { BOOKMARKS_KEY, parseRef } from './core.js';
+import * as db from './notes-db.js';   // where notes are kept; this file only gives them their old names
 
 // ── Notes & highlights (legacy v1) ────────────────────────────────────────
 export var _HL_COLORS = ['yellow','orange','pink','red','purple','lavender','green','teal','blue','mint'];
 
 export function getNotes() {
-  try { return JSON.parse(localStorage.getItem(NOTES_KEY) || '{}'); }
-  catch (e) { return {}; }
+  return db.verses();
 }
 export function getNote(refStr) {
-  return getNotes()[refStr] || null;
+  var n = db.verse(refStr);
+  return n ? JSON.parse(JSON.stringify(n)) : null;   // a copy: callers change it before saving
 }
 export function saveNote(refStr, data) {
-  var all = getNotes();
-  if (data === null || (!data.highlight && !data.note && !(data.tags && data.tags.length))) {
-    delete all[refStr];
-  } else {
-    all[refStr] = data;
-  }
-  localStorage.setItem(NOTES_KEY, JSON.stringify(all));
+  return db.saveVerse(refStr, data);
 }
 export function toggleHighlight(refStr, color) {
   color = color || 'yellow';
@@ -54,10 +49,8 @@ var NOTES_V2_KEY    = 'bsw_notes_v2';
 var _notesV2Counter = 0;
 
 function _getNotesV2() {
-  try { return JSON.parse(localStorage.getItem(NOTES_V2_KEY) || '[]'); }
-  catch (e) { return []; }
+  return db.notes();
 }
-function _saveNotesV2(arr) { localStorage.setItem(NOTES_V2_KEY, JSON.stringify(arr)); }
 
 // INTENT: One-shot v1→v2 note migration: converts flat { [refStr]: { note } } entries
 //   in the legacy NOTES_KEY into the v2 array format under NOTES_V2_KEY. Guarded by a
@@ -70,14 +63,13 @@ function _saveNotesV2(arr) { localStorage.setItem(NOTES_V2_KEY, JSON.stringify(a
 function _migrateOldNotes() {
   if (localStorage.getItem(NOTES_V2_KEY + '_migrated')) return;
   var old      = getNotes();
-  var migrated = _getNotesV2();
   var now      = Date.now();
   Object.keys(old).forEach(function (refStr) {
     var d = old[refStr];
     if (!d || !d.note) return;
     var p = parseRef(refStr);
     if (!p) return;
-    migrated.push({
+    db.save({
       id: 'n_' + now + '_' + (_notesV2Counter++),
       bookId: p.bookId, ch: +p.ch, v: +p.v,
       endCh: null, endV: null,
@@ -85,30 +77,26 @@ function _migrateOldNotes() {
       text: d.note, created: now, updated: now
     });
   });
-  _saveNotesV2(migrated);
   localStorage.setItem(NOTES_V2_KEY + '_migrated', '1');
 }
 
 export function createNoteV2(parsed, text) {
-  var arr  = _getNotesV2();
   var note = {
-    id: 'n_' + Date.now() + '_' + (_notesV2Counter++),
+    id: db.newId('n_'),
     bookId: parsed.bookId, ch: +parsed.ch, v: +parsed.v,
     endCh: parsed.endCh ? +parsed.endCh : null, endV: parsed.endV ? +parsed.endV : null,
     display: parsed.display || (parsed.bookName + ' ' + parsed.ch + ':' + parsed.v),
     text: text, created: Date.now(), updated: Date.now()
   };
-  arr.push(note);
-  _saveNotesV2(arr);
+  db.save(note);
   return note;
 }
 export function updateNoteV2(id, text) {
-  var arr = _getNotesV2();
-  arr.forEach(function (n) { if (n.id === id) { n.text = text; n.updated = Date.now(); } });
-  _saveNotesV2(arr);
+  var n = db.item(id);
+  if (n) db.save(Object.assign({}, n, { text: text }));
 }
 export function deleteNoteV2(id) {
-  _saveNotesV2(_getNotesV2().filter(function (n) { return n.id !== id; }));
+  db.remove(id);
 }
 export function getNotesForVerse(bookId, ch, v) {
   return _getNotesV2().filter(function (note) {
@@ -123,7 +111,12 @@ export function getNotesForVerse(bookId, ch, v) {
 export function getNotesForChapter(bookId, ch) {
   return _getNotesV2().filter(function (note) {
     return note.bookId === bookId && note.ch === +ch;
-  });
+  }).concat(db.marks().filter(function (m) {      // words marked in this chapter: the note on them, or the words
+    return m.src && m.src.t === 'b' && m.src.book === bookId && m.src.ch === +ch;
+  }).map(function (m) {
+    var s = m.src, words = '\u201c' + m.quote.replace(/\s+/g, ' ') + '\u201d';
+    return { id: m.id, bookId: bookId, ch: s.ch, v: s.v, display: s.name + ' ' + s.ch + ':' + s.v + (s.endV > s.v ? '\u2013' + s.endV : ''), text: m.note ? words + '\n' + m.note : words, created: m.created };
+  })).sort(function (a, b) { return a.v - b.v; });
 }
 export function hasNotesForVerse(bookId, ch, v) {
   return getNotesForVerse(bookId, ch, v).length > 0;
@@ -152,6 +145,7 @@ var BSW_STORAGE_V_KEY = 'bsw_storage_v';
 //   equal BSW_STORAGE_V ("1"). Existing notes in the v1 format should appear in
 //   the Notes panel (migration ran exactly once).
 export function _runStorageMigrations() {
+  db.ready();   // open the note store; it joins what localStorage holds with the database
   try {
     var storedV = parseInt(localStorage.getItem(BSW_STORAGE_V_KEY) || '0', 10);
     if (storedV >= BSW_STORAGE_V) return;

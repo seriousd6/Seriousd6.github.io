@@ -1,0 +1,57 @@
+---
+// /library/subjects/<id>/ — one reading path: a few works on one subject, easiest first, each
+// with the reason to read it and a link straight to the right chapter. Data: data/library/paths.json.
+import fs from 'node:fs';
+import Base from '../../../../layouts/Base.astro';
+import { TRADITION, LEVEL, year, readingTime } from '../../../../lib/library-labels.mjs';
+
+export function getStaticPaths() {
+  const { subjects } = JSON.parse(fs.readFileSync('./data/library/paths.json', 'utf8'));
+  return subjects.map((s, i) => ({
+    params: { subject: s.id },
+    props: { s, prev: subjects[i - 1] || null, next: subjects[i + 1] || null },
+  }));
+}
+const { s, prev, next } = Astro.props;
+const index = Object.fromEntries(JSON.parse(fs.readFileSync('./data/library/index.json', 'utf8')).map(e => [e.id, e]));
+const works = s.works.map(w => ({ ...w, e: index[w.id],
+  href: `/library/read/${w.id}/` + (w.section != null ? `?section=${w.section}` : '') }));
+---
+
+<Base title={`${s.title} — Library — Kingdom Bible Study`} description={`${s.intro} ${works.length} readings from the Christian library, easiest first.`} bodyAttrs={{ class: 'lib-home-page' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/library-home.css">
+</Fragment>
+<main>
+  <div class="container lh">
+    <p class="lh-crumb"><a href="/library/">Library</a></p>
+    <h1 class="lh-title">{s.title}</h1>
+    <p class="lh-sub">{s.intro}{!s.note && ' Start at the top: the readings go from the easiest to the hardest.'}</p>
+    {s.note && <p class="lh-note">{s.note}</p>}
+    <ol class="lh-path">
+      {works.map(w => (
+        <li class="lh-work">
+          <h2 class="lh-work__title"><a href={w.href}>{w.part || w.e.title}</a></h2>
+          <p class="lh-work__meta">
+            {w.part && <span>from <cite>{w.e.title}</cite></span>}
+            {w.e.author && <span>{w.e.author}</span>}
+            <span>{year(w.e.year)}</span>
+            <span>{TRADITION[w.e.tradition] || w.e.tradition}</span>
+          </p>
+          <p class="lh-work__why">{w.why}</p>
+          <p class="lh-work__foot">
+            <span>{readingTime(w.minutes)}</span>
+            {LEVEL[w.e.readingLevel] && <span>{LEVEL[w.e.readingLevel]}</span>}
+            {w.section != null && w.e.totalSections > 1 && <a href={`/library/read/${w.id}/?section=0`}>Whole work</a>}
+          </p>
+        </li>
+      ))}
+    </ol>
+    <nav class="lh-next" aria-label="Other subjects">
+      {prev && <a href={`/library/subjects/${prev.id}/`}>← {prev.title}</a>}
+      <a href="/library/">All subjects</a>
+      {next && <a href={`/library/subjects/${next.id}/`}>{next.title} →</a>}
+    </nav>
+  </div>
+</main>
+</Base>

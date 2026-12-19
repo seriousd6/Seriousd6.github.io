@@ -1,4 +1,6 @@
-/* build-search-index.mjs — build-time inverted index for verse search (H5).
+/* build-search-index.mjs — the files the search reads: verses (below), and then how well known each verse is,
+ * the commentary sections, and the Greek and Hebrew words (second half of this file; assets/js/search-index.js
+ * says what each file holds).
  *
  * The runtime verse search used to fetch all 66 books of the current version
  * (several MB) and scan linearly on every query — fine on broadband, sluggish
@@ -18,6 +20,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { verseData } from '../src/lib/verse-weight.mjs';
+import { stemWord, wordsOf, fold } from '../assets/js/search-index.js';
+import { STOP, TRANSLIT } from '../assets/js/search-words.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -73,3 +78,97 @@ for (const [key, tokens] of chunks) {
   total += json.length;
 }
 console.log(`[search-index] ${VERSION}: ${postings.size} tokens, ${chunks.size} chunks, ${(total / 1024 / 1024).toFixed(1)} MB raw`);
+
+/* ── How well known each verse is ──────────────────────────── */
+const base = path.join(DIST, 'assets/search-index');
+const write = (name, data) => { const j = JSON.stringify(data); fs.mkdirSync(path.dirname(path.join(base, name)), { recursive: true }); fs.writeFileSync(path.join(base, name), j); return j.length; };
+const vd = verseData();
+const fameOf = (ref) => vd.fame[vd.num.get(ref)] || 0;
+write('fame.json', books.map((b) => {
+  const ch = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/bible', VERSION, `${b.id}.json`), 'utf8')).chapters;
+  return Object.keys(ch).map((c) => { const last = Math.max(...Object.keys(ch[c]).map(Number)); let s = '';
+    for (let v = 1; v <= last; v++) s += Math.round(fameOf(`${b.name} ${c}:${v}`) * 35).toString(36); return s; });
+}));
+
+/* ── Passage headings, and the names people know passages by ─ */
+{
+  const at = new Map(books.map((b, i) => [b.id, i])), byName = new Map(books.map((b, i) => [b.name, i]));
+  const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
+  const heads = J('sections-index.json').sections.filter((s) => at.has(s.book) && s.startV).map((s) => [s.title, at.get(s.book), s.ch, s.startV, s.endV]);
+  for (const [known, a] of Object.entries(J('sections-aliases.json').aliases)) for (const ref of a.refs) {
+    const m = /^(.+?) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(ref); if (!m || !byName.has(m[1])) continue;
+    heads.push([a.title, byName.get(m[1]), +m[2], +(m[3] || 1), +(m[4] || m[3] || 0), known]);
+  }
+  console.log(`[search-index] headings: ${heads.length}, ${(write('headings.json', heads) / 1024).toFixed(0)} KB`);
+}
+
+/* ── Biblepedia articles, by every name they answer to ─────── */
+{
+  const list = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8')).filter((e) => e.has_article && !e.redirect);
+  write('articles.json', Object.fromEntries(list.map((e) => [e.id, e.term])));
+}
+
+/* ── Commentary sections ───────────────────────────────────────
+ * Two bodies of text: the site's own commentary (data/synthesis) and the digest of the historical commentators
+ * (data/commentary/cow-synthesis). The commentators' full text is 296 MB and is not indexed; the digest covers the same
+ * sections and names the voices. A section is scored for each stem once, here (BM25), as a digit from 1 to 9. */
+const sections = [], bags = [];
+const plain = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;|&#\d+;/g, ' ');
+books.forEach((book, b) => {
+  for (const [kind, dir] of [['s', 'data/synthesis'], ['c', 'data/commentary/cow-synthesis']]) {
+    for (let c = 1; c <= book.chapters; c++) {
+      const f = path.join(ROOT, dir, book.id, `${c}.json`);
+      if (!fs.existsSync(f)) continue;
+      const d = JSON.parse(fs.readFileSync(f, 'utf8')), keys = Object.keys(d).map(Number).filter(Boolean).sort((x, y) => x - y);
+      keys.forEach((v, i) => {
+        const e = d[v], own = typeof e === 'object';
+        const m = own && /^(\d+)(?:\D+(\d+))?/.exec(e.range || '');
+        const end = m ? +(m[2] || m[1]) : keys[i + 1] ? keys[i + 1] - 1 : vd.num.has(`${book.name} ${c}:${v}`) ? lastVerse(book.name, c, v) : v;
+        sections.push(own ? [kind, b, c, v, end, e.pericope_label || ''] : [kind, b, c, v, end]);
+        const bag = new Map(), add = (t, w) => { for (const x of wordsOf(plain(t))) { if (x.length < 3 || STOP.has(x)) continue; const s = stemWord(x); if (s.length > 1) bag.set(s, (bag.get(s) || 0) + w); } };
+        if (own) { add(e.pericope_label, 4); for (const k of ['synthesis', 'theological_application', 'christology', 'literary_structure', 'historical_context']) add(e[k], 1); } else add(e, 1);
+        bags.push(bag);
+      });
+    }
+  }
+});
+function lastVerse(name, c, v) { while (vd.num.has(`${name} ${c}:${v + 1}`)) v++; return v; }
+const df = new Map(), size = bags.map((b) => { let n = 0; for (const [s, w] of b) { df.set(s, (df.get(s) || 0) + 1); n += w; } return n; });
+const mean = size.reduce((a, x) => a + x, 0) / size.length, post = new Map();
+bags.forEach((bag, i) => {
+  for (const [s, tf] of bag) {
+    const n = df.get(s); if (n < 2 || n > bags.length * 0.35) continue;      // a slip, or a word that is everywhere
+    const x = tf / (tf + 1.2 * (0.35 + 0.65 * size[i] / mean));               // 0–1; the reader's side adds the word's rarity
+    if (!post.has(s)) post.set(s, []);
+    post.get(s).push([i, x]);
+  }
+});
+const files = new Map();
+for (const [s, list] of post) {
+  const keep = list.sort((a, b) => b[1] - a[1]).slice(0, 500).sort((a, b) => a[0] - b[0]);
+  let prev = 0;
+  const k = s.slice(0, 2); if (!/^[a-z0-9]{2}$/.test(k)) continue;
+  if (!files.has(k)) files.set(k, {});
+  files.get(k)[s] = keep.map(([i, x]) => { const d = i - prev; prev = i; return d * 10 + Math.max(1, Math.min(9, Math.round(x * 9))); });
+}
+let noteBytes = write('notes-list.json', sections), biggest = 0;
+for (const [k, d] of files) { const n = write(`notes/${k}.json`, d); noteBytes += n; biggest = Math.max(biggest, n); }
+console.log(`[search-index] commentary: ${sections.length} sections, ${post.size} words, ${files.size} files, ${(noteBytes / 1048576).toFixed(1)} MB, largest ${(biggest / 1024).toFixed(0)} KB`);
+
+/* ── Greek and Hebrew words, by the letters people type ────── */
+const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/strongs', f), 'utf8'));
+const dict = { G: J('greek.json'), H: J('hebrew.json') }, spelled = { G: J('greek.json'), H: J('hebrew-extra.json') }, studies = J('studies.json');
+const key = {}, rest = {};
+for (const [w, code] of Object.entries(TRANSLIT)) {
+  const e = dict[code[0]][code]; if (!e) throw new Error(`search-words.js: ${w} → ${code} is not in Strong's`);
+  let r = studies[code]?.see || [];
+  if (r.length < 5) { const f = path.join(ROOT, 'data/strongs/refs', `${code.toLowerCase()}.json`);
+    if (fs.existsSync(f)) r = [...r, ...JSON.parse(fs.readFileSync(f, 'utf8')).refs.filter((x) => !r.includes(x)).sort((a, b) => fameOf(b) - fameOf(a))].slice(0, 8); }
+  key[w] = { c: code, l: e.lemma, m: e.short || e.gloss || '', r };
+}
+for (const L of ['G', 'H']) for (const [code, e] of Object.entries(spelled[L])) {
+  const w = fold(e.translit || ''); if (!/^[a-z]{3,}$/.test(w) || key[w]) continue;
+  (rest[w] ||= []).push(code);
+}
+for (const w of Object.keys(rest)) rest[w] = rest[w].slice(0, 6);
+console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more, ${(write('words.json', { key, all: rest }) / 1024).toFixed(0)} KB`);

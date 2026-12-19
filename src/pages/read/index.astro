@@ -7,9 +7,10 @@ import Base from '../../layouts/Base.astro';
 <meta property="og:type" content="website"><meta property="og:title" id="bsw-og-title" content="The Holy Bible — Kingdom Bible Study"><meta property="og:description" id="bsw-og-desc" content="Read the Bible by reference with version switching."><meta name="twitter:card" content="summary"><meta name="twitter:title" id="bsw-tw-title" content="The Holy Bible — Kingdom Bible Study"><meta name="twitter:description" id="bsw-tw-desc" content="Read the Bible by reference with version switching.">
 </Fragment>
 <Fragment slot="head-end">
-<link rel="stylesheet" href="../assets/css/reader.css">
+<link rel="stylesheet" href="../assets/css/reader.css"><link rel="stylesheet" href="../assets/css/notes.css">
 </Fragment>
 <main>
+    <h1 class="sr-only">The Holy Bible</h1>
     <div class="container">
       <div class="reader-layout">
 
@@ -20,9 +21,14 @@ import Base from '../../layouts/Base.astro';
             <div class="reader-lookup-bar">
               <input id="reader-lookup-input" class="reader-lookup-input" type="search" placeholder="John 3:16 · Romans 8 · parables · the beatitudes" autocomplete="off" spellcheck="false" aria-label="Go to a passage, or search topics and sections">
               <button id="reader-lookup-btn" class="reader-lookup-btn">Go</button>
+              <span class="reader-ver">
+                <span class="reader-ver__id" id="reader-ver-id" aria-hidden="true"></span>
+                <select id="reader-ver-select" class="reader-browse-select reader-browse-select--ver" aria-label="Select translation"></select>
+              </span>
+              <button id="reader-tools-btn" class="reader-tools-btn" type="button" aria-expanded="false" aria-controls="reader-browse-bar">Tools</button>
               <span id="reader-lookup-status" class="reader-lookup-status" aria-live="polite"></span>
             </div>
-            <div class="reader-browse-bar">
+            <div class="reader-browse-bar" id="reader-browse-bar">
               <label class="reader-browse-label" for="reader-book-select">Browse:</label>
               <select id="reader-book-select" class="reader-browse-select" aria-label="Select book">
                 <option value="">Book…</option>
@@ -30,7 +36,6 @@ import Base from '../../layouts/Base.astro';
               <select id="reader-ch-select" class="reader-browse-select" aria-label="Select chapter" disabled="">
                 <option value="">Ch…</option>
               </select>
-              <select id="reader-ver-select" class="reader-browse-select reader-browse-select--ver" aria-label="Select translation"></select>
               <span class="reader-browse-hint">j / → next chapter &nbsp;·&nbsp; k / ← prev</span>
             </div>
           </div>

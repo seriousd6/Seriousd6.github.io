@@ -2,10 +2,11 @@
 'use strict';
 
 import {
-  _resolve, getVersion, loadBook, loadInterlinear, loadStrongs, loadLexicon,
+  _resolve, getVersion, loadBook, loadInterlinear, loadAlign, loadStrongs, loadLexicon,
   metaBooks, metaVersions, bookOrder, READER_URL, WORD_URL, escHtml, parseRef
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
+import { loadParsing, explainParsing } from './parsing.js';
 
 export var INTERLINEAR_KEY = 'bsw_interlinear';
 var _riPopoverEl     = null;
@@ -441,19 +442,6 @@ function _injectInterlinearForVerse(verseEl) {
   }).catch(function () { row.remove(); });
 }
 
-var ALIGN_ROOT  = _resolve('../../data/interlinear/align/');
-var _alignCache = {};   // bookId → alignment data (null = attempted but 404'd)
-
-function _loadAlign(bookId) {
-  if (Object.prototype.hasOwnProperty.call(_alignCache, bookId)) {
-    return Promise.resolve(_alignCache[bookId]);
-  }
-  return fetch(ALIGN_ROOT + bookId + '.json')
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (d) { _alignCache[bookId] = d; return d; })
-    .catch(function ()  { _alignCache[bookId] = null; return null; });
-}
-
 // Code to highlight in strongs-search mode — set by reader.js via setRiHighlightCode()
 var _riSearchCode = null;
 export function setRiHighlightCode(code) { _riSearchCode = code || null; }
@@ -586,9 +574,10 @@ function _riApplyWordHl(verseEl, engText) {
 export function renderReaderInterlinearRow(container, tokens, bookId) {
   var isNT = _isNTBook(bookId);
   var lang = isNT ? 'greek' : 'hebrew';
-  Promise.all([loadStrongs(lang), _loadAlign(bookId)]).then(function (results) {
+  Promise.all([loadStrongs(lang), loadAlign(bookId), loadParsing()]).then(function (results) {
     var strongsDict = results[0];
     var alignData   = results[1];   // {ch: {v: {trans: [[start,len]|null, ...]}}}
+    var parsing     = results[2];
 
     var verseEl   = container.previousElementSibling;
     var isVerseEl = verseEl && verseEl.classList.contains('reader-verse');
@@ -596,18 +585,21 @@ export function renderReaderInterlinearRow(container, tokens, bookId) {
     var v         = isVerseEl ? verseEl.getAttribute('data-v')  : null;
     var verseAlign = alignData && ch && v && alignData[ch] && alignData[ch][v];
 
-    // ri-grid--rtl reverses word order for Hebrew (OT books).
+    // Words stand in the order of the original; ri-grid--rtl lays Hebrew out from right to left.
+    // "–" = a word English does not translate, "…" = translated together with the word beside it.
     var html = '<div class="ri-grid' + (!isNT ? ' ri-grid--rtl' : '') + '">';
     tokens.forEach(function (tok, i) {
       var entry    = strongsDict && tok.s && strongsDict[tok.s];
       var engText  = tok.text || (entry && entry.gloss) || '';
+      var parse    = explainParsing(tok.p, parsing, !isNT);
       var isSearch = _riSearchCode && tok.s === _riSearchCode;
       html += '<span class="ri-tile' + (isSearch ? ' ri-tile--search-match' : '') + '"' +
         ' data-strongs="'    + escHtml(tok.s || '') + '"' +
         ' data-token-idx="'  + i + '"' +
-        ' data-token-text="' + escHtml(engText) + '">' +
-        '<span class="ri-tile__lemma">'   + escHtml((entry && entry.lemma)   || '') + '</span>' +
-        '<span class="ri-tile__translit">' + escHtml((entry && entry.translit) || '') + '</span>' +
+        (parse ? ' title="' + escHtml(parse.line) + '"' : '') +
+        ' data-token-text="' + escHtml((verseAlign && verseAlign.K && verseAlign.K[i]) || engText) + '">' +
+        '<span class="ri-tile__lemma"' + (isNT ? ' lang="grc"' : ' lang="he"') + '>' + escHtml(tok.w || (entry && entry.lemma) || '') + '</span>' +
+        '<span class="ri-tile__translit">' + escHtml(tok.t || (entry && entry.translit) || '') + '</span>' +
         '<span class="ri-tile__eng">'     + escHtml(engText) + '</span>' +
         (tok.s ? '<span class="ri-tile__s">' + escHtml(tok.s) + '</span>' : '') +
       '</span>';
@@ -625,15 +617,16 @@ export function renderReaderInterlinearRow(container, tokens, bookId) {
           window.bswStudyDesk.showWord(code);
           return;
         }
-        _riShowPopover(tile, strongsDict);
+        var tok = tokens[parseInt(tile.dataset.tokenIdx, 10)];
+        _riShowPopover(tile, strongsDict, tok, explainParsing(tok.p, parsing, !isNT));
       });
       if (isVerseEl) {
         tile.addEventListener('mouseenter', function () {
           var tokIdx = parseInt(tile.dataset.tokenIdx, 10);
           var trans  = getVersion();
-          var span   = verseAlign && verseAlign[trans] && verseAlign[trans][tokIdx];
-          if (span) {
-            _riApplyWordHlByOffset(verseEl, span[0], span[1]);
+          var known  = verseAlign && verseAlign[trans];
+          if (known) {           // we know this version's wording: mark the right words or none
+            if (known[tokIdx]) _riApplyWordHlByOffset(verseEl, known[tokIdx][0], known[tokIdx][1]);
           } else {
             _riApplyWordHl(verseEl, tile.dataset.tokenText);
           }
@@ -654,7 +647,7 @@ function _isNTBook(bookId) {
   return idx >= ntIdx;
 }
 
-function _riShowPopover(tile, strongsDict) {
+function _riShowPopover(tile, strongsDict, tok, parse) {
   // INTENT: Renders a lexicon card for the clicked tile's Strong's entry; positions it
   //   within viewport bounds (fixed element — scroll offsets must NOT be added to
   //   getBoundingClientRect coords); closes on scroll so it never floats adrift.
@@ -682,13 +675,17 @@ function _riShowPopover(tile, strongsDict) {
   pop.innerHTML =
     '<button class="ri-popover__close" type="button" aria-label="Close">&#x2715;</button>' +
     '<div class="ri-popover__header">' +
-      (entry.gloss ? '<span class="ri-popover__eng">' + escHtml(entry.gloss) + '</span>' : '') +
+      '<span class="ri-popover__eng">' + escHtml(/[A-Za-z]/.test(tok.text || '') ? tok.text : entry.gloss || '') + '</span>' +
       '<span class="ri-popover__s">' + escHtml(strongs) + '</span>' +
     '</div>' +
     '<div class="ri-popover__orig">' +
-      '<span class="ri-popover__lemma">' + escHtml(entry.lemma || '') + '</span>' +
-      (entry.translit ? '<span class="ri-popover__translit">' + escHtml(entry.translit) + '</span>' : '') +
+      '<span class="ri-popover__lemma">' + escHtml(tok.w || entry.lemma || '') + '</span>' +
+      (tok.t || entry.translit ? '<span class="ri-popover__translit">' + escHtml(tok.t || entry.translit) + '</span>' : '') +
     '</div>' +
+    (parse ? '<p class="ri-popover__morph">' + (tok.a ? 'Aramaic · ' : '') + escHtml(parse.line) + '</p>' : '') +
+    (parse && parse.notes.length
+      ? '<ul class="ri-popover__notes">' + parse.notes.map(function (n) { return '<li><b>' + escHtml(n[0]) + '</b>: ' + escHtml(n[1]) + '</li>'; }).join('') + '</ul>' : '') +
+    (tok.w ? '<p class="ri-popover__from">From <b>' + escHtml(entry.lemma || '') + '</b>' + (entry.gloss ? ': ' + escHtml(entry.gloss) : '') + '</p>' : '') +
     (entry.def   ? '<p class="ri-popover__def">'   + escHtml(entry.def)   + '</p>' : '') +
     (entry.deriv ? '<p class="ri-popover__deriv">' + escHtml(entry.deriv) + '</p>' : '') +
     '<div class="ri-popover__links">' +
@@ -767,11 +764,4 @@ function _riShowPopover(tile, strongsDict) {
       _riPopoverEl = null;
     }
   });
-}
-
-// ── expandMorphCode (exposed for verse-study.js) ──────────────────────────
-export function expandMorphCode(code) {
-  if (!code) return '';
-  // Simple expansion — full morphology parsing would be very large
-  return code;
 }

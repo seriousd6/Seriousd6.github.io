@@ -41,7 +41,7 @@ const SRC_JS = path.join(ROOT, 'assets', 'js');
 
 // Modules that must keep their stable URL because inline page scripts import
 // them directly. Bundles reference them as externals at these exact URLs.
-const EXTERNAL_STABLE = ['core.js', 'tracker.js', 'version-languages.js'];  // the last is imported by core.js
+const EXTERNAL_STABLE = ['core.js', 'tracker.js', 'notes-db.js', 'version-languages.js']  // the last is imported by core.js;
 // Stable files never reachable from bundles: classic scripts + inline-only leaves.
 const COPY_STABLE = ['main.js', 'settings.js', 'store.js', 'sg-progress.js'];
 
@@ -170,6 +170,23 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
 // biblepedia index; assets/js/bp-lite.js fetches this instead.
 {
   const full = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8'));
+  // A merged article keeps its old address: /biblepedia/calvary/ forwards to /biblepedia/golgotha/.
+  const byId = new Map(full.map(e => [e.id, e]));
+  let forwards = 0;
+  for (const e of full) {
+    let to = e, anchor = '';
+    for (let hop = 0; hop < 6 && to?.redirect; hop++) { anchor = to.anchor || anchor; to = byId.get(to.redirect); }
+    if (to === e || !to?.has_article || !/^[a-z0-9.-]+$/.test(e.id + to.id)) continue;
+    const dir = path.join(DIST, 'biblepedia', e.id);
+    if (fs.existsSync(path.join(dir, 'index.html'))) continue;
+    const url = `/biblepedia/${to.id}/${anchor ? '#' + anchor : ''}`;
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), '<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title>' +
+      `<meta name="robots" content="noindex"><link rel="canonical" href="https://kingdombiblestudy.com/biblepedia/${to.id}/">` +
+      `<meta http-equiv="refresh" content="0;url=${url}"><p>This article is now at <a href="${url}">${url}</a>.</p></html>`);
+    forwards++;
+  }
+  console.log(`[build-assets] ${forwards} merged Biblepedia addresses forward to their article`);
   const lite = full.map(e => {
     const o = { id: e.id, term: e.term, category: e.category };
     if (e.brief) o.brief = e.brief;
@@ -219,6 +236,19 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
       if (have.has(slug) || !fs.statSync(path.join(ansDir, slug)).isDirectory()) continue;
       lite.push({ s: slug, t: slug.replace(/-/g, ' ').toUpperCase() });
     }
+  }
+  // bp-answers.json: for each Biblepedia article, the written answers that send the reader to it.
+  const written = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/answers/written.json'), 'utf8')).answers, asked = {};
+  for (const a of written) for (const [, href] of a.read || []) {
+    const id = /^\/biblepedia\/([^/]+)\//.exec(href)?.[1];
+    if (id) (asked[id] ||= []).push([a.slug, a.question]);
+  }
+  fs.writeFileSync(path.join(DIST, 'assets', 'bp-answers.json'), JSON.stringify(asked));
+  // A written answer: its question, the short answer and the words that lead to it (assets/js/search-index.js).
+  const bySlug = new Map(lite.map(e => [e.s, e]));
+  for (const a of written) {
+    const e = bySlug.get(a.slug);
+    if (e) Object.assign(e, { t: a.title.toUpperCase(), q: a.question, a: a.short, k: a.asked });
   }
   const json = JSON.stringify(lite);
   fs.writeFileSync(path.join(DIST, 'assets', 'topics-lite.json'), json);

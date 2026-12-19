@@ -16,7 +16,8 @@ import {
 } from './library.js';
 import { wireRefLinks } from './wire.js';
 import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
-import { ensureLeaflet as _ensureLeaflet, CARTO_TILES, CARTO_ATTR } from './leaflet-loader.js';
+import { ensureLeaflet as _ensureLeaflet } from './leaflet-loader.js';
+import { addBaseMap } from './base-map.js';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
@@ -27,6 +28,7 @@ var BP_STRONGS_URL    = _resolve('../../data/biblepedia/strongs/');
 var BP_LINKS_URL      = _resolve('../../data/biblepedia/links.json');
 // Reader page for full library texts; article JSONs carry library_refs:[{id,title,author,type}]
 // for works/authors that exist in the Library (creeds, councils, church-father writings).
+var BP_ANSWERS_URL    = _resolve('../bp-answers.json');
 var LIBRARY_READ_URL  = _resolve('../../library/read/');
 // Group registry: {groups:[{id,name,members:[articleId…]}]}. One source of truth for the
 // bidirectional group↔member relationship — the group article authors a link_table, while each
@@ -882,6 +884,15 @@ function _showArticle(container, slug) {
     var hitch      = _hitchMap && (_hitchMap[slug] || _findHitchByTitle(slug));
     var bpIdx      = _bpIdxMap && _bpIdxMap[slug];
 
+    // The dictionaries know a merged subject by its other name: Easton has "Prophet", our article is "Prophets".
+    var titleMeta = eastonMeta || smithMeta || isbeMeta;
+    if (bpIdx) (_bpIdxData || []).forEach(function (e) {
+      if (e.redirect !== slug || e.anchor) return;
+      eastonMeta = eastonMeta || (_dictMap  && _dictMap[e.id])  || _findByTitle(_dictData,  e.id);
+      smithMeta  = smithMeta  || (_smithMap && _smithMap[e.id]) || _findByTitle(_smithData, e.id);
+      isbeMeta   = isbeMeta   || (_isbeMap  && _isbeMap[e.id])  || _findByTitle(_isbeData,  e.id);
+    });
+
     // Render if ANY source has the term — including a Biblepedia-only article (bpIdx),
     // e.g. Cloud of Witnesses church fathers, which are absent from the biblical
     // dictionaries Easton/Smith/ISBE. Without the bpIdx check those fall through to
@@ -891,11 +902,7 @@ function _showArticle(container, slug) {
       return;
     }
 
-    var displayTerm = (eastonMeta && eastonMeta.term) ||
-                      (smithMeta  && smithMeta.term)  ||
-                      (isbeMeta   && isbeMeta.term)   ||
-                      (bpIdx      && bpIdx.term)      ||
-                      slug;
+    var displayTerm = (titleMeta && titleMeta.term) || (bpIdx && bpIdx.term) || slug;
 
     _addRecent(slug, displayTerm);
     _renderArticleShell(container, slug, displayTerm, hitch, eastonMeta, smithMeta, isbeMeta, bpIdx);
@@ -938,7 +945,7 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
     '<nav class="bp-breadcrumb">' +
       '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
-      '<span class="bp-cat-badge ' + _catClass(cat) + '" style="font-size:.72rem">' +
+      '<span class="bp-cat-badge ' + _catClass(cat) + '" style="font-size:var(--type-min)">' +
         escHtml(cat.charAt(0).toUpperCase() + cat.slice(1)) + '</span>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
       '<span>' + escHtml(term) + '</span>' +
@@ -964,6 +971,10 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
         '<div class="bp-sidebar-panel" id="bp-library-panel" style="display:none">' +
           '<div class="bp-sidebar-panel__head">In the Library</div>' +
           '<div class="bp-sidebar-panel__body" id="bp-library-body"></div>' +
+        '</div>' +
+        '<div class="bp-sidebar-panel" id="bp-asked-panel" style="display:none">' +
+          '<div class="bp-sidebar-panel__head">Questions people ask</div>' +
+          '<div class="bp-sidebar-panel__body" id="bp-asked-body"></div>' +
         '</div>' +
         '<div class="bp-sidebar-panel" id="bp-related-panel">' +
           '<div class="bp-sidebar-panel__head">Connections</div>' +
@@ -993,6 +1004,7 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   // "In the Library" panel — surfaces full-text Library docs for articles that ARE a Library
   // work (e.g. a creed) or are a church father whose writings are in the Library.
   _renderLibraryPanel(container, bpArticle);
+  _renderAskedPanel(container, slug);
 
   // "Location" panel — interactive mini-map for place articles (coords from place-coords.json).
   _renderLocationPanel(container, slug, cat, term);
@@ -1439,8 +1451,19 @@ function _renderLibraryPanel(container, bpArticle) {
   panel.style.display = '';
 }
 
+// "Questions people ask": the written answers (/answers/) that send the reader to this article.
+function _renderAskedPanel(container, slug) {
+  fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var list = all[slug], panel = container.querySelector('#bp-asked-panel'), body = container.querySelector('#bp-asked-body');
+    if (!list || !panel || !body) return;
+    body.innerHTML = '<div class="bp-lib-refs">' + list.map(function (a) {
+      return '<a class="bp-lib-ref bp-asked" href="' + escHtml(_resolve('../../answers/' + a[0] + '/')) + '"><span class="bp-lib-ref__title">' + escHtml(a[1]) + '</span></a>';
+    }).join('') + '</div>';
+    panel.style.display = '';
+  }).catch(function () {});
+}
+
 // ── Location mini-map panel (place articles only) ─────────────────────────────
-// (CARTO_TILES / CARTO_ATTR come from leaflet-loader.js)
 
 function _locNorm(s) { return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ''); }
 
@@ -1496,7 +1519,7 @@ function _renderLocationPanel(container, slug, cat, term) {
       var mapEl = panel.querySelector('.bp-loc-map');
       // scrollWheelZoom off so the map doesn't trap page scroll on a long article
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-      L.tileLayer(CARTO_TILES, { maxZoom: 19, attribution: CARTO_ATTR }).addTo(map);
+      addBaseMap(map);
       map.setView([e.lat, e.lon], zoom);
       // Use circleMarkers (not L.marker) — the Biblepedia page doesn't ship Leaflet's default
       // marker icon images, so a plain marker would render broken.
@@ -1602,7 +1625,7 @@ function _renderRegionMap(container, slug, term) {
       var mapsDoc = r2[1];
       var mapEl = mount.querySelector('.bp-region-map');
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-      L.tileLayer(CARTO_TILES, { maxZoom: 19, attribution: CARTO_ATTR }).addTo(map);
+      addBaseMap(map);
 
       var bounds = [];
 

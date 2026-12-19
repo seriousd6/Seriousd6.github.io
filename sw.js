@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v194';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v210';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -41,12 +41,12 @@ var APP_CACHE_V  = 'bsw-app-v194';  // bump when HTML/CSS/JS/icon changes
 //   download / precacheBible funcs — keep them consistent.
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
-  bible: 'v1', commentary: 'v2', interlinear: 'v1', strongs: 'v1',
-  crossrefs: 'v1', echoes: 'v1', parallels: 'v1', 'red-letter': 'v1',
-  library: 'v24', biblepedia: 'v20', maps: 'v4', timeline: 'v1', study: 'v1',
-  books: 'v1', dictionary: 'v1', smith: 'v1', hitchcock: 'v1', torrey: 'v1',
-  grammar: 'v1', plans: 'v1', devotionals: 'v1', translation: 'v1', synthesis: 'v1',
-  encyclopedia: 'v5'
+  bible: 'v2', commentary: 'v11', interlinear: 'v3', strongs: 'v5',
+  crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
+  library: 'v27', biblepedia: 'v22', maps: 'v5', timeline: 'v2', study: 'v1',
+  books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
+  grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v1', synthesis: 'v2',
+  encyclopedia: 'v5', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2'
 };
 function _dataSeg(path) {
   var m = path.match(/\/data\/([^\/?#]+)(\/|$)/);
@@ -261,8 +261,8 @@ var SHELL_URLS = [
   './data/devotionals/spurgeon-morning.json',
   './data/devotionals/spurgeon-evening.json',
   // Extended lexicons
-  './data/strongs/bdb.json',
-  './data/strongs/thayer.json',
+  './data/strongs/hebrew-extra.json',
+  './data/strongs/greek-extra.json',
   // Reference dictionaries & topical textbooks
   './data/dictionary/index.json',  // Easton's (parity with smith/index.json below)
   './data/smith/index.json',
@@ -275,7 +275,7 @@ var SHELL_URLS = [
   './library/read/constantinople-i/index.html',  // was /library/constantinople-i/ (now a redirect)
   './library/read/ephesus-431/index.html',  // was /library/ephesus-431/ (now a redirect)
   './library/read/chalcedon-451/index.html',  // was /library/chalcedon-451/ (now a redirect)
-  './library/orange-529/index.html',
+  './library/read/orange-529/index.html',  // was /library/orange-529/ (now a redirect)
   './library/read/smalcald-articles/index.html',  // was /library/smalcald-articles/ (now a redirect)
   './timeline/index.html',
   './maps/index.html',

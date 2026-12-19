@@ -155,7 +155,7 @@
 }
 
 .topical-item__count {
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted, #aaa);
   white-space: nowrap;
   flex-shrink: 0;

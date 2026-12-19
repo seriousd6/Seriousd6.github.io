@@ -115,11 +115,22 @@
   --color-ember:     #8c3f22;   /* words of Christ (red letter) and warm emphasis */
   --color-text:      #20241e;
   --color-heading:   var(--color-text); /* inherits text color so dark mode adapts automatically */
-  --color-muted:     #666d5e;
+  --color-muted:     #5b6253;   /* 4.5:1 also on tinted chips and on the border colour */
   --color-border:    #dde0d4;
   --color-surface-subtle: #f1f3ea;
   --color-surface-alt:    #e9ecdf;
-  --color-text-soft:      #6f7765;
+  --color-text-soft:      #646c5a;
+
+  /* Older names still used in page stylesheets and scripts. Each points at a colour above, so it
+     follows the theme; before, they were undefined and fell back to fixed light-mode colours. */
+  --color-fg:            var(--color-text);
+  --color-body:          var(--color-text);
+  --color-text-muted:    var(--color-muted);
+  --color-hover:         var(--color-surface-subtle);
+  --color-surface-hover: var(--color-surface-subtle);
+  --color-primary-dark:  var(--color-primary);
+  --color-primary-muted: var(--color-primary);
+  --color-primary-light: var(--color-surface-alt);
 
   /* Card treatment — hairline border + soft cool-green shadow. */
   --shadow-card:     0 1px 3px rgba(32, 36, 30, 0.06), 0 6px 18px rgba(32, 36, 30, 0.05);
@@ -129,7 +140,7 @@
      blocks below restore the deep green-ink treatment. */
   --sb-bg:           #eef0e5;
   --sb-text:         #454d3b;
-  --sb-muted:        #79816c;
+  --sb-muted:        #626a56;
   --sb-hover:        rgba(0,0,0,0.05);
   --sb-active-bg:    #dfe4cf;
   --sb-active-fg:    #232a1a;
@@ -163,18 +174,38 @@
   /* Reader font size — toggled by F3 controls */
   --reader-font-size: 1rem;
 
+  /* The smallest type on the site: 12px for anything to be read, 11px for marks beside the text
+     (verse numbers, counts, note signs). tools/check-pages.mjs fails a page that goes below 11px. */
+  --type-min:  0.75rem;
+  --type-mark: 0.6875rem;
+
   /* Illuminated — capstone commentary accents (see assets/css/commentary.css).
      Gilt hairline for ornaments (no text-contrast requirement); warm parchment
      tint for witness panels. Rubric heads reuse --color-ember. Keep all three
      :root blocks in sync. */
   --ill-gild:      #a9862f;
   --ill-parchment: #faf4e6;
+  --bk-ink: 100%;   /* how much of a book's own colour its headings keep; dark mode lightens them */
 }
 
 /* ── Reset ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 /* Ensure [hidden] always wins over element-level display rules (e.g. flex/block) */
 [hidden] { display: none !important; }
+
+/* Anything to tap is at least 24px each way. Links inside a sentence are inline, so this passes them by. */
+button, select, summary, a { min-height: 24px; }
+button { min-width: 24px; }
+
+/* For screen readers only: the page's name where the design shows none */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 /* ── Body — sidebar pushes content on desktop ── */
 body {
@@ -359,7 +390,7 @@ body.sb-open .site-sidebar {
 .sb-group-label { flex: 1; }
 
 .sb-group-arrow {
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   color: var(--sb-muted);
   transition: transform 0.18s ease;
   flex-shrink: 0;
@@ -374,7 +405,7 @@ body.sb-open .site-sidebar {
   display: block;
   padding: 0.6rem 1rem 0.15rem 1.5rem;
   font-family: var(--font-ui);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
@@ -428,7 +459,7 @@ body.sb-open .site-sidebar {
 .sb-subgroup-label { flex: 1; }
 
 .sb-subgroup-arrow {
-  font-size: 0.5rem;
+  font-size: var(--type-min);
   color: var(--sb-muted);
   transition: transform 0.18s ease;
   flex-shrink: 0;
@@ -506,7 +537,7 @@ body.sb-open .site-sidebar {
   align-items: center;
   justify-content: center;
   color: var(--sb-muted);
-  font-size: 0.65rem;
+  font-size: var(--type-min);
   z-index: 901;
   transition: left 0.22s cubic-bezier(0.4, 0, 0.2, 1), color 0.12s;
 }
@@ -707,7 +738,7 @@ span.term { font-weight: bold; color: var(--color-primary); }
   font-size: 0.85rem;
 }
 .site-footer a { color: var(--color-accent); }
-.small { font-size: 0.8rem; opacity: 0.75; margin-top: var(--space-xs); }
+.small { font-size: 0.8rem; color: var(--color-muted); margin-top: var(--space-xs); }
 
 /* ── Today's Reading home widget ── */
 .plans-widget {
@@ -789,7 +820,7 @@ span.term { font-weight: bold; color: var(--color-primary); }
   --color-accent:    #c0a055;
   --color-ember:     #cd8663;
   --color-text:      #e6e9df;
-  --color-muted:     #99a18c;
+  --color-muted:     #a3ab96;
   --color-border:    #2e332a;
   --color-bg-alt:    #21261e;
   --shadow-card:     0 1px 3px rgba(0, 0, 0, 0.4);
@@ -819,6 +850,7 @@ span.term { font-weight: bold; color: var(--color-primary); }
   /* Illuminated — Evening: brighter gilt, warm-dark parchment. */
   --ill-gild:      #c9a85a;
   --ill-parchment: #251f15;
+  --bk-ink: 45%;
   color-scheme: dark;
 }
 
@@ -831,7 +863,7 @@ span.term { font-weight: bold; color: var(--color-primary); }
     --color-accent:    #c0a055;
     --color-ember:     #cd8663;
     --color-text:      #e6e9df;
-    --color-muted:     #99a18c;
+    --color-muted:     #a3ab96;
     --color-border:    #2e332a;
     --color-bg-alt:    #21261e;
     --shadow-card:     0 1px 3px rgba(0, 0, 0, 0.4);
@@ -854,6 +886,7 @@ span.term { font-weight: bold; color: var(--color-primary); }
     --color-btn-bg-hover: #364031;
     --ill-gild:      #c9a85a;
     --ill-parchment: #251f15;
+    --bk-ink: 45%;
     color-scheme: dark;
   }
 }
@@ -897,12 +930,11 @@ body.is-embedded .skip-link {
   font-family: var(--font-ui, system-ui, sans-serif);
   color: var(--sb-muted, #9a8060);
   text-decoration: none;
-  opacity: 0.7;
-  transition: opacity 0.15s, color 0.15s;
+  transition: color 0.15s;
   box-sizing: border-box;
 }
-.sb-workshop-link:hover { opacity: 1; color: var(--sb-text); }
-.sb-workshop-link[aria-current="page"] { color: var(--color-primary, #c8a96e); opacity: 1; }
+.sb-workshop-link:hover { color: var(--sb-text); }
+.sb-workshop-link[aria-current="page"] { color: var(--color-primary, #c8a96e); }
 
 /* Dark mode toggle button (injected into sidebar footer by main.js) */
 #bsw-theme-btn {
@@ -918,10 +950,8 @@ body.is-embedded .skip-link {
   color: var(--sb-text);
   cursor: pointer;
   text-align: left;
-  opacity: 0.75;
-  transition: opacity 0.15s;
 }
-#bsw-theme-btn:hover { opacity: 1; }
+#bsw-theme-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Modal scroll lock — overflow:hidden on html+body prevents scroll on Chrome/Android.
    iOS scroll-through is blocked by a touchmove.preventDefault on the backdrop (see modal.js). */
@@ -949,7 +979,7 @@ body.bsw-modal-open {
 /* Inline chip shown next to section headers to identify data origin */
 .src-badge {
   display: inline-block;
-  font: 0.68rem/1.4 var(--font-ui);
+  font: var(--type-min)/1.4 var(--font-ui);
   color: var(--color-muted);
   border: 1px solid var(--color-border);
   border-radius: 3px;
@@ -1011,7 +1041,7 @@ a.cv-name { text-decoration: none; cursor: pointer; border-bottom: 1px dotted va
 a.cv-name:hover { color: var(--color-accent); border-bottom-color: var(--color-accent); }
 a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 2px; }
 .cv-badge {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-family: var(--font-ui);
   line-height: 1.2;
   padding: 0.18rem 0.5rem;
@@ -1055,7 +1085,16 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
   overflow-y: auto;
 }
 .cv-body > p { margin: 0; }
+.cv-body > .cv-work { margin-top: 0.5rem; font-size: 0.8rem; color: var(--color-muted); }
 .catena-voice--hidden { display: none; }
+.catena-era__head {                     /* Early Church / Medieval / Reformation and later */
+  margin: var(--space-sm) 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+.catena-era:not(:has(> .catena-voice:not(.catena-voice--hidden))) { display: none; }
 
 /* ── Catena voice filter — chips appear above voices when ≥2 voices are present ── */
 /* INTENT: buildCatenaFilter() (core.js) inserts this bar before the first voice; chips
@@ -1071,7 +1110,7 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
   border-bottom: 1px solid var(--color-border);
 }
 .catena-filter__chip {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-family: var(--font-ui);
   padding: 0.2rem 0.55rem;
   border-radius: 999px;
@@ -1084,12 +1123,12 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 }
 .catena-filter__chip:hover { background: var(--color-bg-alt); }
 .catena-filter__chip--off {
-  opacity: 0.45;
+  color: var(--color-muted);
   text-decoration: line-through;
   background: transparent;
 }
 .catena-filter__toggle {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-family: var(--font-ui);
   padding: 0.2rem 0.55rem;
   border-radius: 999px;
@@ -1241,7 +1280,7 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 .sb-section-label {
   padding: 0.35rem 1rem 0.3rem;
   font-family: var(--font-ui);
-  font-size: 0.62rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.17em;
   text-transform: uppercase;
@@ -1265,7 +1304,7 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 .sb-version label {
   display: block;
   font-family: var(--font-ui);
-  font-size: 0.62rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.17em;
   text-transform: uppercase;
@@ -1300,8 +1339,6 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 /* Mobile topbar picks up the UI face + green panel automatically via tokens */
 .mobile-topbar__logo { font-family: var(--font-ui); font-weight: 700; }
 
-/* Daylight: onboarding feature icons as stroke SVGs */
-.bsw-onboard-svg { width: 24px; height: 24px; color: var(--color-primary); }
 
 
 /* ══════════════════════════════════════════════════════════════════════════
@@ -1378,3 +1415,36 @@ blockquote.scripture,
 .version-langs__ver:focus-visible, .version-langs__close:focus-visible { outline: 2px solid var(--color-primary); outline-offset: -2px; }
 .version-langs__ver[aria-current] { font-weight: 700; background: var(--color-surface-alt); }
 .version-langs__ver[aria-current]::after { content: " ✓"; }
+/* ── Full lexicon entries (lexicon.js: Thayer, Brown-Driver-Briggs) ── */
+.lex { margin: 0.9rem 0; border: 1px solid var(--color-border); border-radius: 6px; padding: 0.55rem 0.8rem; }
+.lex summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+.lex summary span { font-weight: 400; color: var(--color-muted); }
+.lex__entry { font-size: 0.92rem; line-height: 1.65; margin-top: 0.7rem; overflow-wrap: anywhere; }
+.lex__entry + .lex__entry { border-top: 1px solid var(--color-border); padding-top: 0.7rem; }
+.lex__entry div { margin: 0.35rem 0; }
+.lex__entry div div { margin-left: 0.8rem; }
+.lex__head { font-weight: 600; margin: 0 0 0.2rem; }
+.lex-he { font-size: 1.15em; }
+.lex-stem { font-variant: small-caps; }
+.lex-gap { color: var(--color-muted); }
+.lex__caution { font-size: 0.85rem; line-height: 1.5; margin: 0.7rem 0; padding: 0.5rem 0.7rem; border-left: 3px solid var(--color-accent); }
+.lex__about { font-size: 0.78rem; color: var(--color-muted); margin: 0.8rem 0 0; }
+
+/* ── Map background (assets/js/base-map.js) ──────────────────────────────────
+   Every Leaflet map on the site draws this background, so its rules live here and
+   not in maps.css, which only some pages load. The colour is the sea of the drawn
+   picture, so the ground outside the picture still reads as water. */
+.kbs-base-map.leaflet-container { background: #bed3db; }
+.kbs-map-name {
+  color: #5a4a30;
+  font: italic 500 12px/1.2 var(--font-body, Georgia, serif);
+  letter-spacing: 0.03em;
+  text-align: center;
+  text-shadow: 0 0 3px #f6efdf, 0 0 3px #f6efdf;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.kbs-map-name--water { color: #2f5f78; text-shadow: 0 0 3px #dbe8ec, 0 0 3px #dbe8ec; }
+
+/* What a menu entry is for, beside the four that list subjects */
+.sb-hint { display: block; font-size: var(--type-min); font-weight: 400; line-height: 1.3; color: var(--color-muted); }

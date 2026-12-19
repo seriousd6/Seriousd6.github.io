@@ -1,0 +1,19 @@
+---
+// /learn/hebrew/ — the Hebrew course: the letters, picture stories, then the whole of Jonah and Ruth.
+// One page: the list of lessons, and each lesson at #its-id. Drawn by assets/js/entries/learn.js
+// from data/lessons/hebrew.json (built and checked by scripts/build-hebrew-lessons.py).
+import Base from '../../../layouts/Base.astro';
+---
+
+<Base entry="learn" title={"Learn Hebrew — Kingdom Bible Study"} description={"Learn to read Biblical Hebrew from the beginning: the letters, short picture stories, real verses, and then the whole of Jonah and Ruth."}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/learn.css">
+</Fragment>
+<main>
+  <div class="container ll" id="ll-root" data-lang="hebrew">
+    <p class="ll-wait">Opening the lessons…</p>
+    <noscript><p>The lessons need JavaScript turned on.</p></noscript>
+  </div>
+  <div id="ll-tip" class="ll-tip" role="status" aria-live="polite" hidden></div>
+</main>
+</Base>

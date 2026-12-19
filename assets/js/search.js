@@ -25,7 +25,7 @@
 'use strict';
 
 import {
-  getVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
+  englishVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
   READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL,
   escHtml, computeTextSimilarity, _scoreResult,
   _loadLibIndex, _loadLibSearch, libIndexCache, bookCache,
@@ -35,8 +35,8 @@ import {
 
 var _LIBRARY_ROOT = _resolve('../../library/');
 import { _naveLoad, _naveData, DICT_PAGE_URL } from './library.js';
-import { searchIndexLookup } from './search-index.js';
-import { SYNONYMS } from './search-synonyms.js';
+import { createSearch, decodeVerseId, phraseScore, stemWord } from './search-index.js';
+import { STOP, WEAK } from './search-words.js';
 
 // Lazy list of built /answers/ pages (emitted by tools/build-assets.mjs) so
 // topical queries can surface their answer page without risking a 404.
@@ -58,15 +58,6 @@ function _loadTopicsLite() {
   return _topicsLite;
 }
 
-var _answersSlugs = null;
-function _loadAnswersSlugs() {
-  if (_answersSlugs) return _answersSlugs;
-  _answersSlugs = fetch(_resolve('../answers-index.json'))
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (list) { return list ? new Set(list) : null; })
-    .catch(function () { return null; });
-  return _answersSlugs;
-}
 import { loadSectionBody, searchSectionsFull } from './sections.js';
 import { wireRefLinks, wireRefEl } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
@@ -88,6 +79,7 @@ var _searchGeneration  = 0;
 // Cached so re-sort and re-filter can re-render without refetching.
 var _lastSearchResults = [];
 var _lastSearchQuery   = '';
+var _lastWords         = [];   // stems to mark in the verses
 // "relevance" = score desc; "canonical" = Bible book order (Genesis → Revelation).
 var _searchSortMode    = 'relevance';
 try { _searchSortMode = localStorage.getItem('bsw_search_sort') || 'relevance'; } catch (e) {}
@@ -208,7 +200,8 @@ export function initSearchPage(input) {
       testamentBtns.forEach(function (b) {
         b.classList.toggle('search-mode-btn--active', b === btn);
       });
-      if (_lastSearchResults.length) renderSearchResults(_lastSearchResults, _lastSearchQuery);
+      _filterBook = ''; if (bookSelect) bookSelect.value = '';
+      if (_fireSearch) _fireSearch();
     });
   });
 
@@ -223,7 +216,7 @@ export function initSearchPage(input) {
     });
     bookSelect.addEventListener('change', function () {
       _filterBook = bookSelect.value;
-      if (_lastSearchResults.length) renderSearchResults(_lastSearchResults, _lastSearchQuery);
+      if (_fireSearch) _fireSearch();
     });
   }
 
@@ -240,7 +233,7 @@ export function initSearchPage(input) {
     clearTimeout(_searchDebounce);
     var q = input.value.trim();
     if (!q) { _clearResults(); return; }
-    if (_searchPageTab === 'verse') { handleSearchInput(q); handleExploreSearch(q); }
+    if (_searchPageTab === 'verse') { handleSearchInput(q); }
   };
 
   // Search button — forces an immediate re-run on click.
@@ -259,7 +252,7 @@ export function initSearchPage(input) {
     _toggleRecentSearches(input, !q);
     if (!q) { _clearResults(); return; }
     _searchDebounce = setTimeout(function () {
-      if (_searchPageTab === 'verse') { handleSearchInput(q); handleExploreSearch(q); }
+      if (_searchPageTab === 'verse') { handleSearchInput(q); }
     }, 250);
   });
 
@@ -296,13 +289,18 @@ export function initSearchPage(input) {
   } else if (qParam) {
     input.value = qParam;
     handleSearchInput(qParam);
-    handleExploreSearch(qParam);
   }
 }
 
 function _clearResults() {
+  _searchGeneration++;
+  history.replaceState(null, '', location.pathname);
   var out = document.getElementById('bsw-search-output');
   if (out) out.innerHTML = '';
+  _clearExplore();
+}
+function _clearExplore() {
+  var row = document.getElementById('bsw-explore-filters'); if (row) row.hidden = true;
   var ex = document.getElementById('bsw-explore-output');
   if (ex) ex.innerHTML = '';
 }
@@ -318,7 +316,7 @@ function _injectRecentSearchesDropdown(input) {
   if (document.getElementById('bsw-history-dropdown')) return;
 
   var wrapper       = document.createElement('div');
-  wrapper.style.cssText = 'position:relative;';
+  wrapper.style.cssText = 'position:relative;flex:1;min-width:0;';
   input.parentNode.insertBefore(wrapper, input);
   wrapper.appendChild(input);
 
@@ -365,405 +363,197 @@ function _toggleRecentSearches(input, show) {
 }
 
 // ── handleSearchInput ─────────────────────────────────────────────────────
-// Main verse search handler. Fires after the 250 ms debounce.
-// Two code paths:
-//   1. If the query parses as a Bible reference, fetch that verse directly.
-//   2. Otherwise do a full-text scan across all qualifying books.
-//
-// Quoted phrases ("the word was God") are supported: the quotes are stripped and
-// the inner phrase is used verbatim as the search string, bypassing fuzzy matching.
-// ── Query understanding (Heights H1a) ─────────────────────────────────────
-// Newcomers type questions, not keywords: "what does the bible say about
-// anxiety". Strip the question boilerplate down to the topic kernel so the
-// pipeline searches "anxiety". Bounded, conservative patterns — a query that
-// doesn't match them passes through untouched.
-var _KERNEL_PATTERNS = [
-  /^what\s+does\s+(the\s+)?(bible|scripture|word)\s+say\s+(about|on|regarding)\s+/i,
-  /^what\s+(is|was|are|were)\s+/i,
-  /^who\s+(is|was|were)\s+/i,
-  /^where\s+in\s+the\s+bible\s+(is|does|can\s+i\s+find)\s*/i,
-  /^(bible\s+)?(verses?|scriptures?|passages?)\s+(about|on|for|regarding)\s+/i,
-  /^(tell\s+me\s+about|meaning\s+of|definition\s+of)\s+/i,
-  /^(how\s+to|how\s+do\s+i|how\s+can\s+i)\s+/i
-];
-export function _topicKernel(query) {
-  var q = String(query || '').trim().replace(/[?!.]+$/, '');
-  for (var i = 0; i < _KERNEL_PATTERNS.length; i++) {
-    if (_KERNEL_PATTERNS[i].test(q)) {
-      q = q.replace(_KERNEL_PATTERNS[i], '');
-      break;   // one layer of boilerplate is the realistic case
-    }
-  }
-  q = q.replace(/^(the|a|an)\s+/i, '').trim();
-  return q.length >= 3 ? q : String(query || '').trim();
+// One search for everything on the page. search-index.js decides which verses, topics, words and commentary answer the
+// query; this part shows them, in this order: where to start, the verses, then the other groups that found something.
+// A reference ("John 3:16", "Romans 8") goes straight to the passage. "Quoted words" must stand in the verse as typed.
+var _search = createSearch(function (path) {
+  return fetch(_resolve('../' + path)).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+});
+var WORD_PAGE = '/ol/word/?s=';
+
+function _parseForIndex(ref) {
+  var p = parseRef(ref); if (!p || !p.bookId) return null;
+  return { b: bookOrder[p.bookId], ch: p.ch, v: p.wholeChapter ? 1 : p.v, v2: p.wholeChapter || p.endCh !== p.ch ? 0 : p.endV };
 }
+function _allowedBooks() {
+  if (_filterBook) return new Set([bookOrder[_filterBook]]);
+  if (_filterTestament === 'all') return null;
+  return new Set((metaBooks || []).filter(function (b) { return b.testament.toLowerCase() === _filterTestament; }).map(function (b) { return bookOrder[b.id]; }));
+}
+// Straight quotes and single spaces, so a phrase matches however it was typed or printed.
+function _even(t) { return String(t).toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' '); }
 
 export function handleSearchInput(query) {
-  if (!query) return;
-  // "anxiety?" is "anxiety" — trailing question/exclamation punctuation is
-  // part of how people type, not of any word or reference.
-  query = query.replace(/[\s?!.]+$/, '');
-  if (query.length < 3) return;
-  // Question-shaped queries search by their topic kernel.
-  var _kernel = _topicKernel(query);
-  if (_kernel !== query) query = _kernel;
-  var gen = ++_searchGeneration;
-  var version = getVersion();
+  query = String(query || '').replace(/[\s?!.]+$/, '').replace(/[“”]/g, '"').trim();
+  if (query.length < 2) return;
+  var gen = ++_searchGeneration, version = englishVersion(), books = metaBooks || [];
+  var out = document.getElementById('bsw-search-output'), sortRow = document.getElementById('bsw-search-sort-row');
+  if (!out) return;
+  if (query.length > 2) _saveSearchHistory(query);
+  // The address keeps the query, so a search can be shared and the Back button returns to it.
+  history.replaceState(null, '', '?q=' + encodeURIComponent(query));
+  if (sortRow) sortRow.hidden = true;
 
-  _saveSearchHistory(query);
-
-  // Direct reference lookup — skip full-text scan for "Book Ch:V" queries.
-  // INTENT: Fast path for verse references; bypasses the full-text scan and loading bar,
-  //   so we show a brief "Looking up…" indicator and surface any fetch error explicitly.
-  // CHANGE? The element ID 'bsw-search-output' is also used by the full-text path below;
-  //   if renamed, update both this block and the _searchOut assignment at line ~443.
-  // VERIFY: Block *.json in DevTools Network, type "John 3:16" — output should show
-  //   "Could not load…" rather than staying blank or stuck on a previous result.
   var parsed = parseRef(query);
   if (parsed) {
-    var _refOut = document.getElementById('bsw-search-output');
-    if (_refOut) _refOut.innerHTML = '<p class="omni-loading">Looking up ' + escHtml(parsed.display) + '…</p>';
+    out.innerHTML = '<p class="omni-loading">Looking up ' + escHtml(parsed.display) + '…</p>';
+    _clearExplore();
     loadBook(version, parsed.bookId).then(function (chapters) {
       if (gen !== _searchGeneration) return;
-      var ch   = chapters && chapters[String(parsed.ch)];
-      var text = ch && ch[String(parsed.v)];
-      if (text) {
-        var results = [{ ref: parsed.display, bookId: parsed.bookId,
-                         ch: parsed.ch, v: parsed.v, text: text }];
-        _lastSearchResults = results;
-        _lastSearchQuery   = query;
-        renderSearchResults(results, query);
-      }
+      var ch = chapters && chapters[String(parsed.ch)], text = ch && ch[String(parsed.v)];
+      if (!text) { out.innerHTML = '<p class="search-page-none">There is no ' + escHtml(parsed.display) + ' in the Bible. Check the chapter and verse.</p>'; return; }
+      _lastSearchResults = [{ ref: parsed.display, bookId: parsed.bookId, ch: parsed.ch, v: parsed.v, text: text, whole: !!parsed.wholeChapter || parsed.endV > parsed.v }];
+      _lastSearchQuery = query; _lastWords = [];
+      renderSearchResults(_lastSearchResults, query);
+      _leadPanel(out, [{ kind: 'Passage', title: parsed.display, links: [['Read it', READER_URL + '?ref=' + encodeURIComponent(parsed.display)], ['Study it', '/study/passage/?ref=' + encodeURIComponent(parsed.display)]] }]);
     }).catch(function () {
-      var out = document.getElementById('bsw-search-output');
-      if (out) out.innerHTML = '<p class="search-page-none">Could not load “' + escHtml(query) + '”. Check your connection and try again.</p>';
+      if (gen === _searchGeneration) out.innerHTML = '<p class="search-page-none">Could not load “' + escHtml(query) + '”. Check your connection and try again.</p>';
     });
     return;
   }
 
-  // Extract the literal phrase if the query is quoted ("like this").
-  // The bare `q` is used for the indexOf scan; the original `query` is kept for
-  // score-ranking and history — so "love" and `"love"` produce identical ranked results.
-  var literal = extractLiteral(query);
-  var q = (literal || query).toLowerCase();
-  // AND logic: split unquoted multi-word queries so every word must appear in the verse.
-  var andWords = (!literal && q.indexOf(' ') !== -1) ? q.split(/\s+/).filter(Boolean) : null;
-
-  var books = metaBooks || [];
-
-  var booksToSearch = _filterBook
-    ? books.filter(function (b) { return b.id === _filterBook; })
-    : (_filterTestament === 'ot' ? books.filter(function (b) { return b.testament === 'OT'; })
-       : _filterTestament === 'nt' ? books.filter(function (b) { return b.testament === 'NT'; })
-       : books);
-  if (booksToSearch.length === 0) { renderSearchResults([], query); return; }
-
-  var _searchOut = document.getElementById('bsw-search-output');
-  var _sortRow   = document.getElementById('bsw-search-sort-row');
-  if (_searchOut) _searchOut.innerHTML = '<p class="omni-loading">Searching…</p>';
-  if (_sortRow) _sortRow.hidden = true;
-
-  // ── H5: indexed path ─────────────────────────────────────────────────────
-  // The build-time token index (search-index.js) answers "which verses" from
-  // one small chunk per query word; only the books needed to DISPLAY the top
-  // matches are fetched for their text. Falls back to the legacy 66-book scan
-  // whenever the index can't serve (non-indexed version, offline, dev).
-  var idxWords = (literal || query).toLowerCase().replace(/[‘’]/g, "'")
-    .split(/[^a-z']+/)
-    .map(function (w) { return w.replace(/^'+|'+$/g, ''); })
-    .filter(function (w) { return w.length >= 2; });
-
-  // A3: curated synonym expansions (assets/js/search-synonyms.js — shared
-  // with the build-time answers-page generator). Applied as OR-alternatives
-  // (half weight) within each word's group; skipped for quoted-phrase
-  // queries. Surfaced to the user in a note under the results.
-  var synUsed = [];
-  var idxGroups = idxWords.map(function (w) {
-    var group = [{ w: w, syn: false }];
-    if (!literal && SYNONYMS[w]) {
-      SYNONYMS[w].forEach(function (s) { group.push({ w: s, syn: true }); });
-      synUsed.push(w + ' → ' + SYNONYMS[w].join(', '));
-    }
-    return group;
-  });
-
-  var allowed = booksToSearch.length === books.length
-    ? null
-    : new Set(booksToSearch.map(function (b) { return bookOrder[b.id]; }));
-  var INDEX_CAP = 400;
-
-  searchIndexLookup(version, idxGroups, allowed).then(function (matches) {
+  out.innerHTML = '<p class="omni-loading">Searching…</p>';
+  var literal = extractLiteral(query), allowed = _allowedBooks();
+  _search.findAnswers(literal || query, { allowed: allowed, parse: _parseForIndex, books: new Set(books.map(function (b) { return b.name.toLowerCase(); })) }).then(function (res) {
     if (gen !== _searchGeneration) return;
-    if (!matches) { _legacyScan(); return; }
-    if (!matches.length) {
-      _lastSearchResults = [];
-      _lastSearchQuery   = query;
-      renderSearchResults([], query);
-      return;
-    }
-    // Cap results AND distinct books: a broad word's top 400 can span 50+
-    // books, and fetching each one's text defeats the point on a phone. The
-    // strongest matches always survive (matches arrive weight-sorted); later
-    // ones only join from books already being fetched.
-    var MAX_BOOKS = 24;
-    var byBook = {};
-    var taken = 0;
-    for (var mi = 0; mi < matches.length && taken < INDEX_CAP; mi++) {
-      var m = matches[mi];
-      if (!byBook[m.bookIdx] && Object.keys(byBook).length >= MAX_BOOKS) continue;
-      (byBook[m.bookIdx] = byBook[m.bookIdx] || []).push(m);
-      taken++;
-    }
-    Promise.all(Object.keys(byBook).map(function (bi) {
-      return loadBook(version, books[bi].id)
-        .then(function (chapters) { return { bi: bi, chapters: chapters }; })
-        .catch(function () { return null; });
-    })).then(function (loaded) {
+    if (!res) { _scanAll(query, literal, allowed, version, gen); return; }
+    return _fillVerses(res, literal, version).then(function (r) { return Promise.all([r, literal ? [] : _leads(query, res, r)]); }).then(function (d) {
       if (gen !== _searchGeneration) return;
-      var qNorm = q.replace(/[‘’]/g, "'");
-      var results = [];
-      loaded.forEach(function (entry) {
-        if (!entry || !entry.chapters) return;
-        byBook[entry.bi].forEach(function (m) {
-          var chObj = entry.chapters[String(m.ch)];
-          var text  = chObj && chObj[String(m.v)];
-          if (!text) return;
-          // Quoted phrases: the index only supplies candidates (verses with
-          // every word); the exact phrase is verified against the text.
-          if (literal && text.toLowerCase().replace(/[‘’]/g, "'").indexOf(qNorm) === -1) return;
-          results.push({
-            ref:    books[entry.bi].name + ' ' + m.ch + ':' + m.v,
-            bookId: books[entry.bi].id,
-            ch:     m.ch,
-            v:      m.v,
-            text:   text,
-            score:  _scoreResult(text, literal || query)
-          });
-        });
-      });
-      return _applyCuratedBoost(results, query).then(function (boosted) {
-      if (gen !== _searchGeneration) return;
-      results = boosted;
-      _lastSearchResults = results;
-      _lastSearchQuery   = query;
+      var results = d[0], notes = [];
+      _lastSearchResults = results; _lastSearchQuery = query;
+      _lastWords = literal ? [] : [].concat.apply(res.words, res.related.map(function (x) { return x.to; })).map(stemWord);
       renderSearchResults(results, query);
-      var out = document.getElementById('bsw-search-output');
-      if (out && results.length) {
-        var noteBits = [];
-        if (matches.length > taken) {
-          noteBits.push('Showing the strongest ' + results.length + ' of ' +
-            matches.length + ' matching verses — use the OT / NT / Book filters to narrow the rest.');
-        }
-        if (matches.corrections && matches.corrections.length) {
-          noteBits.push('Showing results for ' + matches.corrections.map(function (c) {
-            return '“' + c.to + '” (you typed “' + c.from + '”)';
-          }).join(', ') + '.');
-        }
-        if (synUsed.length) {
-          noteBits.push('Also searched related words: ' + synUsed.join(' · ') + '.');
-        }
-        if (noteBits.length) {
-          var note = document.createElement('p');
-          note.className = 'search-index-note';
-          note.textContent = noteBits.join(' ');
-          out.insertBefore(note, out.firstChild);
-        }
-      }
-      _maybeAnswersCard(query, gen);
-      });
+      if (res.corrections.length) notes.push('Showing results for ' + res.corrections.map(function (c) { return '“' + c.to + '” (you typed “' + c.from + '”)'; }).join(', ') + '.');
+      if (!literal && res.related.length) notes.push('Related words were searched too: ' + res.related.map(function (x) { return x.to.join(', '); }).join('; ') + '.');
+      if (notes.length) out.insertAdjacentHTML('afterbegin', '<p class="search-index-note">' + escHtml(notes.join(' ')) + '</p>');
+      _leadPanel(out, d[1]);
+      handleExploreSearch(query, res);
+      // The index holds the BSB's wording. In another version the same words may stand elsewhere, so its own text is read too.
+      var phrase = literal || query;
+      if (version !== 'BSB' && phrase.indexOf(' ') > 0 && (literal || !results.some(function (r) { return r.phrase; }))) _scanPhrase(phrase, allowed, version, gen, query);
     });
-  }).catch(function () { if (gen === _searchGeneration) _legacyScan(); });
-
-  // ── Legacy path: fetch every book in scope and scan linearly ─────────────
-  function _legacyScan() {
-    var results = [];
-    var pending = 0;
-    // INTENT: When no filter narrows the search, append a filter tip so users know they can
-    //   reduce the 66-book concurrent fetch by selecting OT / NT / Book first.
-    var _tipHtml = (booksToSearch.length === 66)
-      ? ' <span class="omni-filter-tip">Tip: use OT / NT / Book filters to search faster.</span>'
-      : '';
-    var out = document.getElementById('bsw-search-output');
-    if (out) out.innerHTML = '<p class="omni-loading">Searching ' + booksToSearch.length + ' books…' + _tipHtml + '</p>';
-    var _partialDone = false;
-
-    booksToSearch.forEach(function (book) {
-      pending++;
-      loadBook(version, book.id).then(function (chapters) {
-        if (gen !== _searchGeneration) { pending--; return; }
-        if (chapters) {
-          Object.keys(chapters).forEach(function (chStr) {
-            Object.keys(chapters[chStr]).forEach(function (vStr) {
-              var text = chapters[chStr][vStr];
-              var tl   = text && text.toLowerCase();
-              var matches = tl && (andWords
-                ? andWords.every(function (w) { return tl.indexOf(w) !== -1; })
-                : tl.indexOf(q) !== -1);
-              if (matches) {
-                results.push({
-                  ref:    book.name + ' ' + chStr + ':' + vStr,
-                  bookId: book.id,
-                  ch:     parseInt(chStr, 10),
-                  v:      parseInt(vStr, 10),
-                  text:   text,
-                  // Score with the original (possibly multi-word) query, not the literal,
-                  // so that "love one another" ranks verses with all three words higher.
-                  score:  _scoreResult(text, literal || query)
-                });
-              }
-            });
-          });
-        }
-        pending--;
-        // Render a first-pass preview as soon as 20+ results accumulate so the user
-        // sees something while the remaining books still load.
-        if (!_partialDone && results.length >= 20 && gen === _searchGeneration) {
-          _partialDone = true;
-          renderSearchResults(results.slice(), query);
-        }
-        if (pending === 0 && gen === _searchGeneration) {
-          _applyCuratedBoost(results, query).then(function (boosted) {
-            if (gen !== _searchGeneration) return;
-            _lastSearchResults = boosted;
-            _lastSearchQuery   = query;
-            renderSearchResults(boosted, query);
-            _maybeAnswersCard(query, gen);
-          });
-        }
-      }).catch(function () { pending--; });
-    });
-  }
+  }).catch(function (e) { console.warn('[search]', e); if (gen === _searchGeneration) _scanAll(query, literal, allowed, version, gen); });
 }
 
-// ── Curated relevance boost (P20) ─────────────────────────────────────────
-// "Relevant" = the word is in the verse OR the verse is conceptually close
-// (casting cares → anxiety). The topic pages already encode the conceptual
-// side (pinned + ranked refs); when a query matches a topic, its curated
-// refs get a large score boost so they LEAD the raw list — and curated refs
-// the text scan missed entirely are injected with their text.
-function _applyCuratedBoost(results, query) {
-  var slug = query.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-  if (!slug || slug.length < 3 || /^\d/.test(slug)) return Promise.resolve(results);
-  return _loadAnswersSlugs().then(function (slugs) {
-    if (!slugs || !slugs.has(slug)) return results;
-    return _loadAnswersKey(slug).then(function (key) {
-      if (!key || !key.refs || !key.refs.length) return results;
-      var version = getVersion();
-      var byKey = {};
-      results.forEach(function (r) { byKey[r.bookId + '|' + r.ch + '|' + r.v] = r; });
-      var missing = [];
-      key.refs.forEach(function (ref, i) {
-        var pr = parseRef(ref);
-        if (!pr || !pr.v) return;
-        // 250-point base: any curated verse outranks any pure text match
-        // (_scoreResult caps at 100); among curated, curation order + text
-        // score combine — a curated verse containing the word ranks highest.
-        var boost = 250 - i * 10;
-        var hit = byKey[pr.bookId + '|' + pr.ch + '|' + pr.v];
-        // Damped text contribution: curation rank dominates among curated
-        // verses, but containing the word still lifts (1 Peter 5:7 over
-        // equal-rank concept-only refs) — "curation and signal combined".
-        if (hit) { hit.score = boost + Math.round((hit.score || 0) * 0.3); hit._curated = true; }
-        else missing.push({ pr: pr, boost: boost });
-      });
-      if (!missing.length) return results;
-      var books = {};
-      missing.forEach(function (m) { books[m.pr.bookId] = null; });
-      return Promise.all(Object.keys(books).map(function (id) {
-        return loadBook(version, id)
-          .then(function (ch) { books[id] = ch; })
-          .catch(function () {});
-      })).then(function () {
-        missing.forEach(function (m) {
-          var chData = books[m.pr.bookId];
-          var text = chData && chData[String(m.pr.ch)] && chData[String(m.pr.ch)][String(m.pr.v)];
-          if (!text) return;
-          results.push({ ref: m.pr.display, bookId: m.pr.bookId, ch: m.pr.ch, v: m.pr.v,
-                         text: text, score: m.boost, _curated: true });
-        });
-        return results;
-      });
-    });
-  }).catch(function () { return results; });
+// Puts the verse texts to the index's answers, moves a verse that holds the query as a phrase to the front, and drops the tail.
+function _fillVerses(res, literal, version) {
+  var books = metaBooks || [], need = {}, taken = [];
+  res.verses.forEach(function (m) {
+    var d = decodeVerseId(m.id);
+    // Each book is a download: past 18 books, only verses from books already wanted are taken.
+    if (!need[d.bookIdx] && Object.keys(need).length >= 18) return;
+    need[d.bookIdx] = true; taken.push({ m: m, d: d });
+  });
+  return Promise.all(Object.keys(need).map(function (bi) {
+    return loadBook(version, books[bi].id).then(function (c) { need[bi] = c; }).catch(function () { need[bi] = null; });
+  })).then(function () {
+    var want = literal && _even(literal);
+    var list = taken.map(function (t) {
+      var d = t.d, ch = need[d.bookIdx] && need[d.bookIdx][String(d.ch)], text = ch && ch[String(d.v)];
+      if (!text || (literal && _even(text).indexOf(want) === -1)) return null;
+      var ph = literal ? 0 : phraseScore(text, res.query, res.words), b = books[d.bookIdx], head = literal ? null : t.m.head;
+      var ref = b.name + ' ' + d.ch + ':' + d.v, whole = !!head && head.to > d.v;
+      return { ref: whole ? ref + '-' + head.to : ref, bookId: b.id, ch: d.ch, v: d.v, text: text, title: head && head.title, whole: whole,
+        _curated: t.m.key && !literal, phrase: ph === 1, all: t.m.all, base: t.m.score, score: t.m.score + (ph === 1 ? 3 : ph ? 0.8 : 0) };
+    }).filter(Boolean).sort(function (a, b) { return b.score - a.score; });
+    if (literal) return list;
+    var top = list.reduce(function (a, x) { return Math.max(a, x.base); }, 0), least = 0.2 * Math.min(top, 3);
+    return list.filter(function (x) { return x.phrase || x.all || x.base >= least; });
+  });
 }
 
-// ── Answers panel ─────────────────────────────────────────────────────────
-// A topical query whose /answers/ page exists gets its curated key verses
-// rendered INLINE above the raw verse list (P8) — the answer comes to the
-// search instead of sending the user away. The header links to the full
-// topic page; each verse is a live .ref (verse modal on tap). The ranked ref
-// list comes from the per-topic key.json; text resolves from the client's
-// cached BSB books.
-var _answersKeyCache = Object.create(null);
-function _loadAnswersKey(slug) {
-  if (_answersKeyCache[slug]) return _answersKeyCache[slug];
-  _answersKeyCache[slug] = fetch('/answers/' + slug + '/key.json')
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .catch(function () { return null; });
-  return _answersKeyCache[slug];
+// ── Where to start ────────────────────────────────────────────────────────
+// Up to three lines above the verses: the Greek or Hebrew word typed, the book, topic or article, and a study.
+var _articles = null;
+function _loadArticles() {
+  if (!_articles) _articles = fetch(_resolve('../search-index/articles.json')).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { _articles = null; return {}; });
+  return _articles;
+}
+var _SMALL = new Set(['of', 'the', 'and', 'in', 'to', 'for', 'a', 'an', 'or', 'with', 'by', 'on']);
+function _niceTitle(t) {
+  return String(t).toLowerCase().split(/(\s+|-|\()/).map(function (w, i) { return i && _SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join('');
+}
+function _leads(query, res, results) {
+  return Promise.all([_loadArticles(), _buildTopicsIndex()]).then(function (d) {
+    var articles = d[0] || {}, guides = d[1] || [], leads = [], typed = res.query.join(' '), topic = res.topics[0];
+    // One word of a phrase is not its subject: "mark of the beast" is not about marks, and the verses already answer it.
+    if (topic && !topic.sure && results.slice(0, 3).some(function (v) { return v.phrase || v.title; })) topic = null;
+    // A book: its name alone, or its name in a question about a book ("who wrote the book of Hebrews").
+    var bookId = normalizeBook(typed), asks = /\b(book|letter|epistle|gospel|wrote|written|author|study|read)\b/i.test(query);
+    if (!bookId && asks) bookId = res.words.map(function (w) { return w.length > 3 && normalizeBook(w); }).filter(Boolean)[0];
+    var book = bookId && (metaBooks || []).filter(function (b) { return b.id === bookId; })[0];
+    if (res.word) leads.push({ kind: res.word.codes[0][0] === 'G' ? 'Greek word' : 'Hebrew word', title: res.word.typed,
+      sub: [res.word.lemma, res.word.mean].filter(Boolean).join(' · '), links: [['Study this word', WORD_PAGE + res.word.codes[0]]] });
+    // The article: the name typed, then the topic found, then the only word that matters.
+    var names = [res.query.join('-'), res.words.join('-')].concat(book ? [bookId, book.name.toLowerCase().replace(/\s+/g, '-')] : [], topic ? [topic.slug] : [],
+      res.words.length === 1 ? [res.words[0].replace(/s$/, '')] : []);
+    var id = names.filter(function (n) { return n && articles[n]; })[0], article = id && ['Article', '/biblepedia/?a=' + encodeURIComponent(id)];
+    if (book) leads.push({ kind: 'Book', title: book.name, links: [['Read it', READER_URL + '?ref=' + encodeURIComponent(book.name + ' 1')]].concat(article ? [article] : []) });
+    else if (topic && topic.question) leads.push({ kind: 'Answer', title: topic.question, sub: topic.short, links: [['Read the answer', '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
+    else if (topic && !(res.word && topic.n < 5)) leads.push({ kind: 'Topic', title: _niceTitle(topic.title), links: [[topic.n + (topic.n === 1 ? ' verse' : ' verses'), '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
+    else if (article) leads.push({ kind: 'Article', title: articles[id], links: [['Read it', article[1]]] });
+    // A study, when every word that names it is in the query or its topics.
+    var about = new Set([].concat.apply(res.words, res.topics.map(function (t) { return t.slug.split('-'); })).concat(book ? [bookId] : []).map(stemWord));
+    var guide = guides.filter(function (g) {
+      var ws = g.slug.replace(/-guide$/, '').split('-').filter(function (w) { return !STOP.has(w) && !/^\d+$/.test(w); });
+      return ws.length && ws.every(function (w) { return about.has(stemWord(w)); });
+    })[0];
+    if (guide) leads.push({ kind: 'Study', title: guide.title, links: [['Open the study', _guideHref(guide)]] });
+    return leads;
+  }).catch(function () { return []; });
+}
+function _leadPanel(out, leads) {
+  if (!leads || !leads.length) return;
+  var el = document.createElement('div'), note = out.querySelector('.search-index-note');
+  el.className = 'search-leads';
+  el.innerHTML = leads.map(function (l) {
+    return '<div class="search-lead"><span class="search-lead__kind">' + escHtml(l.kind) + '</span>' +
+      '<span class="search-lead__title">' + escHtml(l.title) + (l.sub ? ' <span class="search-lead__sub">' + escHtml(l.sub) + '</span>' : '') + '</span>' +
+      '<span class="search-lead__links">' + l.links.map(function (a) { return '<a href="' + escHtml(a[1]) + '">' + escHtml(a[0]) + '</a>'; }).join('') + '</span></div>';
+  }).join('');
+  out.insertBefore(el, note ? note.nextSibling : out.firstChild);
 }
 
-function _maybeAnswersCard(query, gen) {
-  var slug = query.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-  if (!slug || slug.length < 3) return;
-  _loadAnswersSlugs().then(function (slugs) {
-    if (!slugs || !slugs.has(slug)) return;
+// ── Without the index ─────────────────────────────────────────────────────
+// Reads every book of the version in use: when the index is out of reach (offline), and for a phrase in a version whose
+// wording differs from the BSB's.
+function _scan(fits, allowed, version, gen) {
+  var results = [];
+  return Promise.all((metaBooks || []).filter(function (b) { return !allowed || allowed.has(bookOrder[b.id]); }).map(function (book) {
+    return loadBook(version, book.id).then(function (chapters) {
+      if (gen !== _searchGeneration || !chapters) return;
+      Object.keys(chapters).forEach(function (c) { Object.keys(chapters[c]).forEach(function (v) {
+        var text = chapters[c][v];
+        if (text && fits(_even(text))) results.push({ ref: book.name + ' ' + c + ':' + v, bookId: book.id, ch: +c, v: +v, text: text });
+      }); });
+    }).catch(function () {});
+  })).then(function () { return results; });
+}
+function _scanPhrase(phrase, allowed, version, gen, query) {
+  var p = _even(phrase);
+  _scan(function (t) { return t.indexOf(p) !== -1; }, allowed, version, gen).then(function (found) {
     if (gen !== _searchGeneration) return;
-    var out = document.getElementById('bsw-search-output');
-    if (!out || out.querySelector('.search-answers-panel')) return;
-
-    // Shell first: the link card works even if key.json can't be fetched.
-    var panel = document.createElement('div');
-    panel.className = 'search-answers-panel';
-    panel.innerHTML =
-      '<a class="search-answers-card" href="/answers/' + slug + '/">' +
-        'What does the Bible say about <b>' + escHtml(query.toLowerCase()) + '</b>?' +
-        ' <span>— full topic page →</span></a>';
-    out.insertBefore(panel, out.firstChild);
-
-    _loadAnswersKey(slug).then(function (key) {
-      if (!key || !key.refs || !key.refs.length) return;
-      if (gen !== _searchGeneration || !panel.isConnected) return;
-      // Resolve up to 4 single-verse refs against the current version.
-      var version = getVersion();
-      var parsed = [];
-      key.refs.forEach(function (ref) {
-        if (parsed.length >= 8) return;
-        var pr = parseRef(ref);
-        if (pr && pr.v) parsed.push({ ref: ref, pr: pr });
-      });
-      if (!parsed.length) return;
-      var books = {};
-      parsed.forEach(function (it) { books[it.pr.bookId] = true; });
-      Promise.all(Object.keys(books).map(function (id) {
-        return loadBook(version, id)
-          .then(function (ch) { books[id] = ch; })
-          .catch(function () { books[id] = null; });
-      })).then(function () {
-        if (gen !== _searchGeneration || !panel.isConnected) return;
-        var cards = [];
-        parsed.forEach(function (it) {
-          if (cards.length >= 4) return;
-          var ch = books[it.pr.bookId];
-          var text = ch && ch[String(it.pr.ch)] && ch[String(it.pr.ch)][String(it.pr.v)];
-          if (!text) return;
-          cards.push(
-            '<div class="search-answers-verse">' +
-              '<blockquote>“' + escHtml(text) + '”</blockquote>' +
-              '<cite>— <a class="ref" data-ref="' + escHtml(it.ref) + '">' + escHtml(it.ref) + '</a></cite>' +
-            '</div>');
-        });
-        if (!cards.length) return;
-        var wrap = document.createElement('div');
-        wrap.className = 'search-answers-verses';
-        wrap.innerHTML = cards.join('') +
-          (key.n > cards.length
-            ? '<a class="search-answers-more" href="/answers/' + slug + '/">All ' + key.n + ' references →</a>'
-            : '');
-        panel.appendChild(wrap);
-        wireRefLinks(wrap);
-      });
-    });
+    var have = new Set(_lastSearchResults.map(function (r) { return r.bookId + r.ch + ':' + r.v; }));
+    found = found.filter(function (r) { return !have.has(r.bookId + r.ch + ':' + r.v); });
+    if (!found.length) return;
+    found.forEach(function (r) { r.score = 20; r.phrase = true; });
+    var out = document.getElementById('bsw-search-output'), keep = [].slice.call(out.querySelectorAll('.search-index-note, .search-leads'));
+    _lastSearchResults = found.concat(_lastSearchResults);
+    renderSearchResults(_lastSearchResults, query);
+    keep.reverse().forEach(function (k) { out.insertBefore(k, out.firstChild); });
+  });
+}
+function _scanAll(query, literal, allowed, version, gen) {
+  var words = literal ? [_even(literal)] : _even(query).split(' ').filter(function (w) { return !STOP.has(w); });
+  if (!words.length) words = [_even(query)];
+  var out = document.getElementById('bsw-search-output');
+  if (out) out.innerHTML = '<p class="omni-loading">Reading every book. This is slower than usual, because the search index could not be loaded…</p>';
+  _scan(function (t) { return words.every(function (w) { return t.indexOf(w) !== -1; }); }, allowed, version, gen).then(function (found) {
+    if (gen !== _searchGeneration) return;
+    found.forEach(function (r) { r.score = _scoreResult(r.text, literal || query); });
+    _lastSearchResults = found; _lastSearchQuery = query; _lastWords = literal ? [] : words.map(stemWord);
+    renderSearchResults(found, query);
+    handleExploreSearch(query, null);
   });
 }
 
@@ -771,7 +561,7 @@ function _maybeAnswersCard(query, gen) {
 // Renders verse search results into #bsw-search-output.
 // Sort modes: "relevance" (score desc) or "canonical" (Genesis → Revelation).
 //
-// Pagination: shows the first BATCH (50) results, then appends on "Load more" clicks.
+// Pagination: shows the first BATCH (10) results, then appends on "Load more" clicks.
 // Each "Load more" call closes over the already-sorted array and the current offset,
 // so no module-level pagination state is needed.
 export function renderSearchResults(results, query) {
@@ -783,8 +573,7 @@ export function renderSearchResults(results, query) {
   if (!results || !results.length) {
     // P15: no dead-end and no tab switch — the omni sections render below
     // this message for every query.
-    out.innerHTML = '<p class="search-page-none">No exact verse matches for "' + escHtml(query) +
-      '" — related results below.</p>';
+    out.innerHTML = '<p class="search-page-none">No verse was found for “' + escHtml(query) + '”. Try fewer words, or one word that names the subject.</p>';
     if (sortRow) sortRow.hidden = true;
     return;
   }
@@ -828,29 +617,25 @@ export function renderSearchResults(results, query) {
     return;
   }
 
-  out.innerHTML = '<p class="omni-none">' + sorted.length + ' result' +
-    (sorted.length !== 1 ? 's' : '') + '</p>';
+  out.innerHTML = '<h2 class="search-verses-head">Verses <span>' + sorted.length + '</span></h2>';
 
   _appendVerseResultBatch(sorted, query, 0, out);
 }
 
-// Appends one batch of 50 results to the container, then attaches a "Load more"
+// Appends one batch of results to the container, then attaches a "Load more"
 // button if there are still results beyond this batch.
-var _VERSE_BATCH = 50;
+var _VERSE_BATCH = 10;   // the other groups follow the verses, so a long list would bury them
 
 function _appendVerseResultBatch(sorted, query, offset, container) {
-  var batch     = sorted.slice(offset, offset + _VERSE_BATCH);
+  var batch     = sorted.slice(offset, offset + (offset ? 40 : _VERSE_BATCH));
   var remaining = sorted.length - offset - batch.length;
 
   var literal    = extractLiteral(query);
   var effectiveQ = literal || query;
   var ql         = effectiveQ.toLowerCase();
-  // AND queries highlight each word separately; phrase and single-word queries use one mark.
-  var andWords   = (!literal && ql.indexOf(' ') !== -1) ? ql.split(/\s+/).filter(Boolean) : null;
-
   var html = batch.map(function (r) {
     var text    = r.text || '';
-    var display = andWords ? _highlightMulti(text, andWords) : (function () {
+    var display = !literal && _lastWords.length ? _markWords(text, _lastWords) : (function () {
       var idx = text.toLowerCase().indexOf(ql);
       return idx >= 0
         ? escHtml(text.slice(0, idx)) +
@@ -860,9 +645,10 @@ function _appendVerseResultBatch(sorted, query, offset, container) {
     })();
     return '<div class="bsw-search-result' + (r._curated ? ' bsw-search-result--curated' : '') + '">' +
       '<a class="bsw-search-result__ref ref" data-ref="' + escHtml(r.ref) + '">' +
-        escHtml(r.ref) + '</a>' +
-      (r._curated ? '<span class="bsw-search-result__key">key verse</span>' : '') +
-      '<p class="bsw-search-result__text">' + display + '</p>' +
+        escHtml(r.ref.replace(/(\d)-(\d)/, '$1–$2')) + '</a>' +
+      (r.title ? '<span class="bsw-search-result__title">' + escHtml(r.title) + '</span>' : '') +
+      (r._curated && !r.title ? '<span class="bsw-search-result__key">key verse</span>' : '') +
+      '<p class="bsw-search-result__text">' + display + (r.whole ? ' …' : '') + '</p>' +
       '</div>';
   }).join('');
 
@@ -875,13 +661,12 @@ function _appendVerseResultBatch(sorted, query, offset, container) {
   container.querySelectorAll('.bsw-search-result__text').forEach(autoTagTermsWhenReady);
 
   if (remaining > 0) {
-    var btnLabel = 'Load ' + Math.min(_VERSE_BATCH, remaining) + ' more' +
-      ' (' + remaining + ' remaining)';
+    var btnLabel = 'More verses (' + remaining + ')';
     var moreBtn = document.createElement('button');
     moreBtn.className   = 'omni-see-all search-load-more-btn';
     moreBtn.textContent = btnLabel;
     moreBtn.addEventListener('click', function () {
-      _appendVerseResultBatch(sorted, query, offset + _VERSE_BATCH, container);
+      _appendVerseResultBatch(sorted, query, offset + batch.length, container);
     });
     container.appendChild(moreBtn);
   }
@@ -911,34 +696,12 @@ export function highlightMatch(text, query) {
     escHtml(text.slice(idx + q.length));
 }
 
-// _highlightMulti: marks every occurrence of each word in `words` within `text`.
-// Ranges are merged so overlapping matches don't produce nested <mark> tags.
-function _highlightMulti(text, words) {
-  if (!words || !words.length) return escHtml(text);
-  var tl = text.toLowerCase();
-  var ranges = [];
-  words.forEach(function (w) {
-    var i = 0, found;
-    while ((found = tl.indexOf(w, i)) !== -1) {
-      ranges.push([found, found + w.length]);
-      i = found + w.length;
-    }
-  });
-  if (!ranges.length) return escHtml(text);
-  ranges.sort(function (a, b) { return a[0] - b[0]; });
-  var merged = [ranges[0].slice()];
-  for (var i = 1; i < ranges.length; i++) {
-    var last = merged[merged.length - 1];
-    if (ranges[i][0] <= last[1]) last[1] = Math.max(last[1], ranges[i][1]);
-    else merged.push(ranges[i].slice());
-  }
-  var out = '', pos = 0;
-  merged.forEach(function (r) {
-    out += escHtml(text.slice(pos, r[0]));
-    out += '<mark>' + escHtml(text.slice(r[0], r[1])) + '</mark>';
-    pos = r[1];
-  });
-  return out + escHtml(text.slice(pos));
+// Marks each word of the text whose stem is one of `stems` ("forgiven" for "forgive").
+function _markWords(text, stems) {
+  var has = new Set(stems);
+  return String(text).split(/([A-Za-z][A-Za-z'’]*)/).map(function (part, i) {
+    return i % 2 && has.has(stemWord(part.toLowerCase().replace(/’/g, "'"))) ? '<mark>' + escHtml(part) + '</mark>' : escHtml(part);
+  }).join('');
 }
 
 // ── handleExploreSearch ───────────────────────────────────────────────────
@@ -946,27 +709,37 @@ function _highlightMulti(text, words) {
 // #bsw-explore-output: Verses, Word Studies, Topics (Nave's), Dictionary, Library.
 // Each section fills itself asynchronously; the explore filter is re-applied
 // after each section updates so the show/hide state is always correct.
-export function handleExploreSearch(query) {
+export function handleExploreSearch(query, res) {
   var out = document.getElementById('bsw-explore-output');
   if (!out) return;
 
   var q = query.trim();
   if (!q || q.length < 2) { out.innerHTML = ''; return; }
 
-  // Build the five section skeletons in one pass.
+  // `about`: what each group looks for, best first. The query as typed, then its words without the question, then the
+  // topics found, then each word. A group shows what the first of these finds.
+  var about = [q.toLowerCase().replace(/^["']+|["']+$/g, '')];
+  if (res) {
+    var add = function (w) { if (w && w.length > 2 && about.indexOf(w) === -1) about.push(w); };
+    add(res.words.join(' '));
+    res.topics.forEach(function (t) { add(t.slug.replace(/-/g, ' ')); });
+    res.words.filter(function (w) { return !WEAK.has(w) || res.words.length === 1; }).forEach(add);
+  }
+  var gen = _searchGeneration;
   var SECTIONS = [
-    { key: 'sections',   title: 'Sections' },
-    { key: 'words',      title: 'Word Studies' },
-    { key: 'topics',     title: "Topics (Nave's)" },
-    { key: 'torrey',     title: 'Torrey Topics' },
+    { key: 'notes',      title: 'Commentary' },
+    { key: 'voices',     title: 'Earlier commentators, summarized' },
+    { key: 'sections',   title: 'Passages' },
+    { key: 'topics',     title: 'Topics' },
+    { key: 'words',      title: 'Greek and Hebrew words' },
+    { key: 'guides',     title: 'Studies' },
     { key: 'dictionary', title: 'Dictionary' },
-    { key: 'names',      title: 'Bible Names' },
-    { key: 'library',    title: 'Library' },
-    { key: 'guides',     title: 'Study Guides' }
+    { key: 'names',      title: 'Meaning of names' },
+    { key: 'library',    title: 'Library' }
   ];
 
   out.innerHTML = SECTIONS.map(function (s) {
-    return '<section class="omni-section" data-explore-section="' + s.key + '">' +
+    return '<section class="omni-section" data-explore-section="' + s.key + '" hidden>' +
       '<div class="omni-section__head">' +
         '<h3 class="omni-section__title">' + escHtml(s.title) + '</h3>' +
         '<span class="omni-section__count" data-explore-count="' + s.key + '"></span>' +
@@ -977,30 +750,74 @@ export function handleExploreSearch(query) {
     '</section>';
   }).join('');
 
-  // Re-apply the active filter so already-selected sections hide correctly.
-  _applyExploreFilter(_exploreFilter);
+  _applyExploreFilter('all');
 
   function body(key) {
     return out.querySelector('[data-explore-body="' + key + '"]');
   }
 
-  var scb = body('sections');
-  var wb  = body('words');
-  var tb  = body('topics');
-  var rrb = body('torrey');
-  var db  = body('dictionary');
-  var nb  = body('names');
-  var lb  = body('library');
-  var gb  = body('guides');
+  var run = { notes: function (b) { _exploreNotes(res, 's', b, gen); }, voices: function (b) { _exploreNotes(res, 'c', b, gen); },
+    sections: function (b) { _exploreSections(about, b); }, words: function (b) { _exploreWords(about, b, res); }, topics: function (b) { _exploreTopics(about, b); },
+    dictionary: function (b) { _exploreDict(about, b); }, names: function (b) { _exploreNames(about, b); }, library: function (b) { _exploreLibrary(about, b); },
+    guides: function (b) { _exploreGuides(about, b); } };
+  SECTIONS.forEach(function (s) { run[s.key](body(s.key)); });
+}
 
-  if (scb) _exploreSections(q, scb);
-  if (wb)  _exploreWords(q, wb);
-  if (tb)  _exploreTopics(q, tb);
-  if (rrb) _exploreTorrey(q, rrb);
-  if (db)  _exploreDict(q, db);
-  if (nb)  _exploreNames(q, nb);
-  if (lb)  _exploreLibrary(q, lb);
-  if (gb)  _exploreGuides(q, gb);
+// The first of `about` that finds something in `list`, and what it finds. `fits(item, re)` tests for the word, whole,
+// with or without its plural "s".
+function _firstHits(about, list, fits) {
+  for (var i = 0; i < about.length; i++) {
+    var re = new RegExp('\\b' + about[i].replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/s$/, '') + "s?(?![a-z'’])", 'i');
+    var hits = list.filter(function (x) { return fits(x, re); });
+    if (hits.length) return { word: about[i], hits: hits, re: re };
+  }
+  return { word: about[0], hits: [], re: null };
+}
+
+// ── Commentary ────────────────────────────────────────────────────────────
+// The site's own commentary ('s') and the digest of the historical commentators ('c'): the sections that say most about
+// the query, each with the sentences that speak of it. Only the chapters shown are fetched.
+var _NOTE_AT = { s: '../../data/synthesis/', c: '../../data/commentary/cow-synthesis/' };
+function _exploreNotes(res, kind, container, gen) {
+  var key = kind === 's' ? 'notes' : 'voices', books = metaBooks || [];
+  var list = res ? res.notes.filter(function (n) { return n.kind === kind && n.score > 0.25; }) : [];
+  list = list.filter(function (n) { return n.score >= 0.6 * list[0].score; });   // the tail has one word of several
+  if (!list.length) { _setExploreCount(key, 0); return; }
+  var main = new Set(res.words.map(stemWord)), also = new Set([].concat.apply([], res.related.map(function (x) { return x.to; })).map(stemWord));
+  function card(n) {
+    var b = books[n.bookIdx];
+    return fetch(_resolve(_NOTE_AT[kind] + b.id + '/' + n.ch + '.json')).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var e = d && d[String(n.from)]; if (!e) return '';
+      var html = typeof e === 'string' ? e : [e.synthesis, e.theological_application, e.christology, e.historical_context, e.literary_structure].filter(Boolean).join(' ');
+      var doc = new DOMParser().parseFromString(html.replace(/<\/p>/g, ' </p>'), 'text/html');
+      var said = doc.body.textContent.replace(/\s+/g, ' ').trim().match(/[^.!?]+[.!?]+[”’"']*\s*|[^.!?]+$/g) || [], best = 0, at = 0;
+      said.forEach(function (t, i) {
+        var got = new Set((t + (said[i + 1] || '')).toLowerCase().split(/[^a-z']+/).map(stemWord)), x = 0;
+        got.forEach(function (s) { x += main.has(s) ? 2 : also.has(s) ? 1 : 0; });
+        if (x > best) { best = x; at = i; }
+      });
+      if (!best) return '';
+      var part = (said[at] + (said[at].length < 260 ? said[at + 1] || '' : '')).trim();
+      if (part.length > 420) part = part.slice(0, 420).replace(/\s\S*$/, '') + '…';
+      var place = b.name + ' ' + n.ch + ':' + n.from;
+      return '<div class="bsw-search-result omni-note"><a class="bsw-search-result__ref" href="/study/passage/?ref=' + encodeURIComponent(place) + '&open=' + (kind === 's' ? 'synthesis' : 'digest') + '&to=' + n.to + '">' + escHtml(place + (n.to > n.from ? '–' + n.to : '')) + '</a>' +
+        (n.label ? '<span class="bsw-search-result__title">' + escHtml(n.label) + '</span>' : '') +
+        '<p class="omni-note__text">' + _markWords(part, Array.from(main).concat(Array.from(also))) + '</p></div>';
+    }).catch(function () { return ''; });
+  }
+  var next = 0;
+  function more(count) {
+    var part = list.slice(next, next + count); next += part.length;
+    Promise.all(part.map(card)).then(function (cards) {
+      if (gen !== _searchGeneration) return;
+      var btn = container.querySelector('.omni-see-all--btn'), first = !btn;
+      if (first) container.innerHTML = ''; else btn.remove();
+      container.insertAdjacentHTML('beforeend', cards.join('') + (next < list.length ? '<button type="button" class="omni-see-all omni-see-all--btn">More</button>' : ''));
+      btn = container.querySelector('.omni-see-all--btn'); if (btn) btn.addEventListener('click', function () { more(8); });
+      if (first) _setExploreCount(key, container.querySelector('.omni-note') ? list.length : 0);
+    });
+  }
+  more(3);
 }
 
 // ── Explore: Sections (topical) ───────────────────────────────────────────
@@ -1012,17 +829,20 @@ export function handleExploreSearch(query) {
 //   If the sections-index schema (book/ch/startV/endV/ref/group) changes, update here.
 // VERIFY: Explore-search "parable of the sower" → a Sections group lists Matthew 13 / Mark 4 /
 //   Luke 8 each with the passage text shown beneath the heading.
-function _exploreSections(q, container) {
-  var SEC_MAX = 12, VERSE_MAX = 16;
+function _exploreSections(about, container) {
+  var SEC_MAX = 4, VERSE_MAX = 16;
   loadSectionBody().then(function () {
-    var res   = searchSectionsFull(q);            // { title:[…], body:[…] }
-    var total = res.title.length + res.body.length;
+    var res = null, total = 0;
+    for (var i = 0; i < about.length && !total; i++) {
+      res = searchSectionsFull(about[i]);            // { title:[…], body:[…] }
+      if (i) res.body = [];                            // one word of a question is in too many passages' text
+      total = res.title.length + res.body.length;
+    }
     _setExploreCount('sections', total);
     if (!total) {
-      container.innerHTML = '<p class="omni-none">No sections match. Try “parables”, “beatitudes”, “sower”, “David and Goliath”.</p>';
       return;
     }
-    var version = getVersion();
+    var version = englishVersion();
     // Title matches first, then fuzzy body-text matches; tag each so the UI can label body hits.
     var show = res.title.slice(0, SEC_MAX).map(function (s) { return { s: s, via: 'title' }; });
     if (show.length < SEC_MAX) {
@@ -1062,10 +882,15 @@ function _exploreSections(q, container) {
         '</div>';
       }).join('');
       if (total > show.length) {
-        html += '<p class="omni-none" style="margin-top:.5rem">+' + (total - show.length) +
-          ' more — refine your search.</p>';
+        html += '<button type="button" class="omni-see-all omni-see-all--btn">' + (total - show.length) + ' more passages</button>';
       }
       container.innerHTML = html;
+      var allBtn = container.querySelector('.omni-see-all--btn');
+      if (allBtn) allBtn.addEventListener('click', function () {
+        allBtn.outerHTML = '<ul class="omni-sec-list">' + res.title.concat(res.body).slice(show.length).map(function (s) {
+          return '<li><a class="ref" data-ref="' + escHtml(s.ref) + '">' + escHtml(s.title) + ' · ' + escHtml(s.ref) + '</a></li>'; }).join('') + '</ul>';
+        wireRefLinks(container);
+      });
       wireRefLinks(container);
       container.querySelectorAll('.omni-sec__verses').forEach(autoTagTermsWhenReady);
     });
@@ -1078,7 +903,7 @@ function _foldDiacritics(s) {
 
 function _strongsCardHtml(r) {
   var e    = r.entry;
-  var href = escHtml(READER_URL + '?strongs=' + encodeURIComponent(r.key));
+  var href = escHtml(WORD_PAGE + encodeURIComponent(r.key));
   return '<div class="omni-strongs-card">' +
     '<span class="omni-strongs-card__code">' + escHtml(r.key) + '</span>' +
     '<span class="omni-strongs-card__lemma">' + escHtml(e.lemma || '') + '</span>' +
@@ -1086,7 +911,7 @@ function _strongsCardHtml(r) {
       ? '<span class="omni-strongs-card__translit">(' + escHtml(e.translit) + ')</span>'
       : '') +
     '<span class="omni-strongs-card__gloss">' +
-      escHtml((e.def || '').slice(0, 100)) + '</span>' +
+      escHtml((e.short || e.def || '').slice(0, 100)) + '</span>' +
     '<a class="omni-strongs-card__link" href="' + href + '">Study →</a>' +
   '</div>';
 }
@@ -1095,11 +920,13 @@ function _strongsCardHtml(r) {
 // If the query is a Strong's number (G/H + digits), link directly to the word study page.
 // Otherwise search both Greek and Hebrew Strong's dictionaries for matching
 // lemma or transliteration and show up to 4 results as cards.
-function _exploreWords(q, container) {
+function _exploreWords(about, container, found) {
+  var q = about[0];
   // Direct Strong's number — skip the dictionary scan entirely.
   if (/^[GgHh]\d+$/.test(q.trim())) {
     var id   = q.trim().toUpperCase();
-    var href = escHtml(READER_URL + '?strongs=' + encodeURIComponent(id));
+    var href = escHtml(WORD_PAGE + encodeURIComponent(id));
+    _setExploreCount('words', 1);
     container.innerHTML =
       '<a class="omni-see-all" href="' + href + '">' +
         'Open word study for ' + escHtml(id) + ' →</a>';
@@ -1108,27 +935,20 @@ function _exploreWords(q, container) {
 
   container.innerHTML = '<p class="omni-loading">Loading…</p>';
 
-  var ql = q.toLowerCase();
-  var qf = _foldDiacritics(ql);
-  // Whole-word boundary check so "love" doesn't match "beloved" as a primary hit.
-  var wordRe = new RegExp('\\b' + ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
   Promise.all([loadStrongs('greek'), loadStrongs('hebrew')]).then(function (dicts) {
-    var primary = [];   // lemma / translit / number matches
-    var byDefn  = [];   // definition contains the query as a whole word
-    dicts.forEach(function (dict) {
-      if (!dict) return;
-      Object.keys(dict).forEach(function (key) {
-        var e     = dict[key];
-        var lemma = (e.lemma || '').toLowerCase();
-        var trans = _foldDiacritics((e.translit || '').toLowerCase());
-        var defn  = e.def || '';
-        if (lemma.indexOf(ql) >= 0 || trans.indexOf(qf) >= 0 || key.toLowerCase() === ql) {
-          primary.push({ key: key, entry: e });
-        } else if (wordRe.test(defn)) {
-          byDefn.push({ key: key, entry: e });
-        }
+    var primary = [], byDefn = [], codes = new Set((found && found.word && found.word.codes) || []);
+    for (var i = 0; i < about.length && !primary.length && !byDefn.length; i++) {
+      var ql = about[i], qf = _foldDiacritics(ql), re = new RegExp('\\b' + ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+      dicts.forEach(function (dict) {
+        Object.keys(dict || {}).forEach(function (key) {
+          var e = dict[key], hit = { key: key, entry: e };
+          // The word itself, or what it usually means; then words whose dictionary entry mentions it.
+          if (codes.has(key) || (e.lemma || '').toLowerCase() === ql || _foldDiacritics((e.translit || '').toLowerCase()) === qf ||
+              (e.short || '').toLowerCase().split(/,\s*/)[0] === ql) primary.push(hit);
+          else if (re.test(e.short || '') || re.test(e.def || '')) byDefn.push(hit);
+        });
       });
-    });
+    }
 
     // Primary matches first, then definition matches; cap display at 8.
     var results = primary.concat(byDefn);
@@ -1139,8 +959,8 @@ function _exploreWords(q, container) {
     }
 
     _setExploreCount('words', results.length);
-    container.innerHTML = results.slice(0, 8).map(_strongsCardHtml).join('') +
-    (results.length > 8
+    container.innerHTML = results.slice(0, 4).map(_strongsCardHtml).join('') +
+    (results.length > 4
       ? '<button type="button" class="omni-see-all omni-see-all--btn">Show all ' + results.length + " matches</button>"
       : '');
     var moreBtn = container.querySelector('.omni-see-all--btn');
@@ -1152,56 +972,37 @@ function _exploreWords(q, container) {
   });
 }
 
-// ── Explore: Topics (Nave's) ──────────────────────────────────────────────
-// Shows up to 20 Nave's topic chips whose title contains the query string.
-function _exploreTopics(q, container) {
-  _loadTopicsLite().then(function (topics) {
-    if (!topics) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-    var ql  = q.toLowerCase();
-    var res = topics.filter(function (t) { return t.t.toLowerCase().indexOf(ql) >= 0; });
+// ── Explore: Topics ───────────────────────────────────────────────────────
+// Nave's topics (each has an Answers page) and Torrey's in one row. A subject that both have is shown once.
+function _exploreTopics(about, container) {
+  Promise.all([_loadTopicsLite(), _torreyLoad()]).then(function (d) {
+    var list = (d[0] || []).map(function (t) { return { t: t.t, n: t.n, href: '/answers/' + t.s + '/' }; });
+    var have = new Set(list.map(function (t) { return t.t.toLowerCase(); })), seen = new Set(), res = [];
+    (_torreyData || []).forEach(function (t) {
+      if (!have.has(t.title.toLowerCase())) list.push({ t: t.title, n: t.verses.length, href: DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=torrey' });
+    });
+    about.forEach(function (w) {
+      _firstHits([w], list, function (t, re) { return re.test(t.t); }).hits.forEach(function (t) { if (!seen.has(t.href)) { seen.add(t.href); res.push(t); } });
+    });
     _setExploreCount('topics', res.length);
-    if (!res.length) { container.innerHTML = '<p class="omni-none">No topics found.</p>'; return; }
-    container.innerHTML = '<div class="omni-topics-row">' +
-      res.slice(0, 20).map(function (t) {
-        return '<a class="omni-topic-chip" href="' +
-          escHtml('/answers/' + t.s + '/') + '">' +
-          escHtml(t.t) +
-          ' <span class="omni-topic-chip__count">(' + (t.n || '·') + ')</span></a>';
-      }).join('') +
-    '</div>';
-  });
-}
-
-// ── Explore: Torrey Topics ────────────────────────────────────────────────
-// OS-G: Torrey's New Topical Textbook — same pattern as Nave's topics.
-function _exploreTorrey(q, container) {
-  _torreyLoad().then(function () {
-    if (!_torreyData) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-    var ql  = q.toLowerCase();
-    var res = _torreyData.filter(function (t) { return t.title.toLowerCase().indexOf(ql) >= 0; });
-    _setExploreCount('torrey', res.length);
-    if (!res.length) { container.innerHTML = '<p class="omni-none">No Torrey topics found.</p>'; return; }
-    container.innerHTML = '<div class="omni-topics-row">' +
-      res.slice(0, 20).map(function (t) {
-        return '<a class="omni-topic-chip" href="' +
-          escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=torrey') + '">' +
-          escHtml(t.title) +
-          ' <span class="omni-topic-chip__count">(' + t.verses.length + ')</span></a>';
-      }).join('') +
-    '</div>';
-  });
+    function chips(n) {
+      return '<div class="omni-topics-row">' + res.slice(0, n).map(function (t) {
+        return '<a class="omni-topic-chip" href="' + escHtml(t.href) + '">' + escHtml(_niceTitle(t.t)) +
+          (t.n ? ' <span class="omni-topic-chip__count">(' + t.n + ')</span>' : '') + '</a>';
+      }).join('') + '</div>';
+    }
+    container.innerHTML = chips(12) + (res.length > 12 ? '<button type="button" class="omni-see-all omni-see-all--btn">All ' + res.length + ' topics</button>' : '');
+    var btn = container.querySelector('button');
+    if (btn) btn.addEventListener('click', function () { container.innerHTML = chips(res.length); });
+  }).catch(function () { _setExploreCount('topics', 0); });
 }
 
 // ── Explore: Bible Names (Hitchcock) ──────────────────────────────────────
 // OS-H: Hitchcock's Bible Names dictionary — useful for proper-noun queries.
-function _exploreNames(q, container) {
+function _exploreNames(about, container) {
   _hitchLoad().then(function () {
     if (!_hitchData) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-    var ql  = q.toLowerCase();
-    var res = _hitchData.filter(function (e) {
-      return e.term.toLowerCase().indexOf(ql) >= 0 ||
-             e.meaning.toLowerCase().indexOf(ql) >= 0;
-    });
+    var res = _firstHits(about, _hitchData, function (e, re) { return re.test(e.term); }).hits;
     _setExploreCount('names', res.length);
     if (!res.length) { container.innerHTML = '<p class="omni-none">No name entries found.</p>'; return; }
     container.innerHTML = res.slice(0, 10).map(function (e) {
@@ -1220,11 +1021,10 @@ function _exploreNames(q, container) {
 // ── Explore: Dictionary ───────────────────────────────────────────────────
 // Searches Smith's Bible Dictionary index for terms containing the query.
 // Shows up to 5 entries with brief descriptions and links to the dictionary page.
-function _exploreDict(q, container) {
+function _exploreDict(about, container) {
   _smithLoad().then(function () {
     if (!_smithData) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-    var ql  = q.toLowerCase();
-    var res = _smithData.filter(function (e) { return e.term.toLowerCase().indexOf(ql) >= 0; });
+    var res = _firstHits(about, _smithData, function (e, re) { return re.test(e.term); }).hits;
     _setExploreCount('dictionary', res.length);
     if (!res.length) {
       container.innerHTML = '<p class="omni-none">No dictionary entries found.</p>';
@@ -1252,7 +1052,7 @@ function _exploreDict(q, container) {
 // Full-text search across all library documents using the passage-level search
 // index (data/library/search-index.json). Falls back to title matching via the
 // manifest when a doc has no entries in the search index.
-function _exploreLibrary(q, container) {
+function _exploreLibrary(about, container) {
   Promise.all([
     _loadLibIndex().catch(function () { return null; }),
     _loadLibSearch().catch(function () { return null; })
@@ -1262,43 +1062,28 @@ function _exploreLibrary(q, container) {
 
     if (!index && !searchIdx) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
 
-    var ql = q.toLowerCase();
-
     // Build docId → index entry map for title/year/abbrev lookup.
     var indexMap = Object.create(null);
     if (index) index.forEach(function (d) { indexMap[d.id] = d; });
 
-    // Full-text scan: first matching passage per document wins; store snippet + section ref.
+    // The first passage of each work that has the words, with what stands around them.
     var hits = Object.create(null);
-    if (searchIdx) {
-      searchIdx.forEach(function (entry) {
-        if (hits[entry.docId]) return;
-        var textL = (entry.text || '').toLowerCase();
-        var headL = (entry.heading || '').toLowerCase();
-        if (textL.indexOf(ql) !== -1 || headL.indexOf(ql) !== -1) {
-          var idx     = textL.indexOf(ql);
-          var snippet = '';
-          if (idx !== -1) {
-            var s = Math.max(0, idx - 60);
-            var e = Math.min(entry.text.length, idx + ql.length + 80);
-            snippet = (s > 0 ? '…' : '') + entry.text.slice(s, e).trim() +
-                      (e < entry.text.length ? '…' : '');
-          }
-          hits[entry.docId] = { docId: entry.docId, snippet: snippet, ref: entry.ref };
-        }
-      });
-    }
+    var f = _firstHits(about, searchIdx || [], function (e, re) { return re.test(e.heading || '') || re.test(e.text || ''); }), q = f.word;
+    f.hits.forEach(function (entry) {
+      if (hits[entry.docId]) return;
+      var idx = (entry.text || '').search(f.re), snippet = '';
+      if (idx !== -1) {
+        var s = Math.max(0, idx - 60), e = Math.min(entry.text.length, idx + q.length + 80);
+        snippet = (s > 0 ? '…' : '') + entry.text.slice(s, e).trim() + (e < entry.text.length ? '…' : '');
+      }
+      hits[entry.docId] = { docId: entry.docId, snippet: snippet, ref: entry.ref };
+    });
 
-    // Fallback: title match for docs not represented in the search index.
-    if (index) {
-      index.forEach(function (doc) {
-        if (!hits[doc.id] && doc.title.toLowerCase().indexOf(ql) !== -1) {
-          hits[doc.id] = { docId: doc.id, snippet: doc.desc || '', ref: null };
-        }
-      });
-    }
-
-    var results = Object.keys(hits).map(function (k) { return hits[k]; });
+    // A work named for the subject comes first, also when no passage of it is in the search index.
+    var titled = _firstHits(about, index || [], function (d, re) { return re.test(d.title); }).hits, inTitle = new Set(titled.map(function (d) { return d.id; }));
+    titled.forEach(function (doc) { if (!hits[doc.id]) hits[doc.id] = { docId: doc.id, snippet: doc.desc || '', ref: null }; });
+    var results = Object.keys(hits).map(function (k) { return hits[k]; })
+      .sort(function (a, b) { return inTitle.has(b.docId) - inTitle.has(a.docId); });
     _setExploreCount('library', results.length);
     if (!results.length) {
       container.innerHTML = '<p class="omni-none">No library documents found.</p>';
@@ -1316,7 +1101,7 @@ function _exploreLibrary(q, container) {
         (doc.abbrev ? '<span class="omni-lib-card__abbrev">' + escHtml(doc.abbrev) + '</span>' : '') +
         '<span class="omni-lib-card__title">' + escHtml(doc.title || hit.docId) + '</span>' +
         (doc.year ? '<span class="omni-lib-card__year">' + doc.year + '</span>' : '') +
-        (hit.snippet ? '<span class="omni-lib-card__snippet">' + highlightMatch(hit.snippet, q) + '</span>' : '') +
+        (hit.snippet ? '<span class="omni-lib-card__snippet">' + _markWords(hit.snippet, q.split(' ').map(stemWord)) + '</span>' : '') +
       '</a>';
     }).join('');
   }).catch(function () {
@@ -1325,29 +1110,31 @@ function _exploreLibrary(q, container) {
 }
 
 // ── _applyExploreFilter ───────────────────────────────────────────────────
-// Shows/hides explore sections based on the active filter button.
-// "all" shows everything; any other value shows only the matching section.
+// Shows the groups: all of them, or the one chosen. A group that found nothing is never shown, and neither is its button.
 function _applyExploreFilter(filter) {
   _exploreFilter = filter;
+  var any = 0;
   document.querySelectorAll('[data-explore-filter]').forEach(function (btn) {
-    var on = btn.getAttribute('data-explore-filter') === filter;
-    // CSS-42: the styled class is `search-explore-filter--active` (matches the HTML's
-    // initial class + bible-ui.css); the old `explore-filter--active` had no CSS, so the
-    // active highlight never moved off "All".
+    var key = btn.getAttribute('data-explore-filter'), on = key === filter;
     btn.classList.toggle('search-explore-filter--active', on);
-    // AUD-25: expose toggle state to assistive tech.
-    btn.setAttribute('aria-pressed', String(on));
+    btn.setAttribute('aria-pressed', String(on));   // AUD-25: expose toggle state to assistive tech.
+    if (key === 'all') return;
+    var sec = document.querySelector('[data-explore-section="' + key + '"]'), n = sec ? +(sec.getAttribute('data-n') || 0) : 0;
+    btn.hidden = !n; if (n) any++;
   });
   document.querySelectorAll('[data-explore-section]').forEach(function (sec) {
-    var show = filter === 'all' || sec.getAttribute('data-explore-section') === filter;
-    sec.hidden = !show;
+    var key = sec.getAttribute('data-explore-section');
+    sec.hidden = !+(sec.getAttribute('data-n') || 0) || !(filter === 'all' || key === filter);
   });
+  var row = document.getElementById('bsw-explore-filters'); if (row) row.hidden = any < 2;
 }
 
-// OS-F: updates the count badge in a section header
+// Each group calls this when it knows how much it found.
 function _setExploreCount(key, count) {
-  var el = document.querySelector('[data-explore-count="' + key + '"]');
+  var sec = document.querySelector('[data-explore-section="' + key + '"]'), el = document.querySelector('[data-explore-count="' + key + '"]');
+  if (sec) sec.setAttribute('data-n', count);
   if (el) el.textContent = count > 0 ? String(count) : '';
+  _applyExploreFilter(_exploreFilter);
 }
 
 // ── Topics index for search (site-wide topic pages) ───────────────────────
@@ -1362,6 +1149,8 @@ function _buildTopicsIndex() {
     .catch(function () { return []; });
 }
 
+function _guideHref(g) { return g.href ? _resolve('../../' + g.href) : TOPICS_ROOT + g.slug + '/'; }
+
 // ── Explore: Study Guides ─────────────────────────────────────────────────
 // INTENT: Searches site study-guide pages using TOPICS_INDEX_URL (data/topics-index.json).
 //   When a guide entry has an explicit `href` field, that path is used directly
@@ -1371,17 +1160,13 @@ function _buildTopicsIndex() {
 //   fallback path here and the `href` field generation in topics-index.json.
 // VERIFY: Search "hebrews" in Explore; the result link should go to
 //   study-guides/hebrews/, not topics/hebrews/.
-function _exploreGuides(q, container) {
+function _exploreGuides(about, container) {
   _buildTopicsIndex().then(function (guides) {
     if (!guides || !guides.length) {
       container.innerHTML = '<p class="omni-none">No study guides found.</p>';
       return;
     }
-    var ql  = q.toLowerCase();
-    var res = guides.filter(function (g) {
-      return g.title.toLowerCase().indexOf(ql) !== -1 ||
-             (g.desc && g.desc.toLowerCase().indexOf(ql) !== -1);
-    });
+    var res = _firstHits(about, guides, function (g, re) { return re.test(g.title) || re.test(g.desc || ''); }).hits;
     _setExploreCount('guides', res.length);
     if (!res.length) {
       container.innerHTML = '<p class="omni-none">No study guides match.</p>';
@@ -1389,7 +1174,7 @@ function _exploreGuides(q, container) {
     }
     container.innerHTML = res.map(function (g) {
       // Use explicit href when present (e.g. study-guides/), fall back to topics/ path
-      var href = g.href ? escHtml(_resolve('../../' + g.href)) : escHtml(TOPICS_ROOT + g.slug + '/');
+      var href = escHtml(_guideHref(g));
       return '<a class="omni-lib-card" href="' + href + '">' +
         '<span class="omni-lib-card__title">' + escHtml(g.title) + '</span>' +
         (g.desc ? '<span class="omni-lib-card__snippet">' + escHtml(g.desc) + '</span>' : '') +

@@ -1,13 +1,10 @@
-/* maps.js — Biblical Maps page (Leaflet.js + CartoDB Voyager tiles) */
+/* maps.js — Biblical Maps page (Leaflet.js over our own map background) */
 'use strict';
 
 import { _resolve, escHtml, READER_URL } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { loadPlaces, getPlace } from './places.js';
-
-/* ── Tile layer ──────────────────────────────────────────────────────────── */
-var TILE_URL  = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+import { addBaseMap } from './base-map.js';
 
 /* ── Canonical region geometry (single source shared with the timelapse) ────── */
 // INTENT: data/maps/regions.json is the canonical, era-scoped source for region/empire/tribe
@@ -559,7 +556,7 @@ function _selectMap(map) {
   var container = document.getElementById('maps-map');
   if (!_leaflet) {
     _leaflet = L.map(container, { zoomControl: true, attributionControl: true });
-    L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_ATTR }).addTo(_leaflet);
+    addBaseMap(_leaflet);
     /* Create the legend overlay control once and keep it across map switches */
     _legendControl = _createLegendControl();
     _legendControl.addTo(_leaflet);
@@ -1966,7 +1963,7 @@ function _renderTwelveTribes(map) {
     var center = poly.getBounds().getCenter();
     var labelIcon = L.divIcon({
       className: 'maps-tribe-label',
-      html:      '<span style="color:' + escHtml(t.color) + '">' + escHtml(t.name) + '</span>',
+      html:      '<span style="color:color-mix(in srgb, ' + escHtml(t.color) + ' 55%, #000)">' + escHtml(t.name) + '</span>',
       iconSize:  [1, 1],
       iconAnchor:[0, 0]
     });

@@ -22,6 +22,7 @@ import { _injectShortcutsBtn } from '../modal.js';
 import { initReaderRail } from '../reader-rail.js';
 import { initWordTap } from '../reader-wordtap.js';
 import { initPlacePopup } from '../reader-place.js';
+import { initBibleNotes } from '../bible-notes.js';
 
 boot(function () {
   initReaderPage();
@@ -49,4 +50,5 @@ boot(function () {
   initReaderRail();
   initWordTap();
   initPlacePopup();
+  initBibleNotes();
 }, { early: true });

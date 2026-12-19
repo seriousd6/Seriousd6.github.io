@@ -3,65 +3,137 @@
   "voices": [
    "Albert Barnes",
    "Charles Ellicott",
+   "Matthew Poole",
    "John Calvin",
+   "Marvin Vincent",
    "Adam Clarke",
-   "Lightfoot",
-   "Robertson",
-   "Chrysostom",
+   "John Lightfoot",
+   "A.T. Robertson",
    "Augustine of Hippo",
-   "Bede",
+   "Chrysostom",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes identifies Cana with Kefr Kenna where the relics are shown, Ellicott rejects that site for one whose name matches the original exactly, and Robertson dates the arrival to a Wednesday from the marriage custom."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin canvasses the rival sites and leaves the question undetermined, and doubts the mother expected a miracle at all, reading her words as earnest compassion and wanting only some pious exhortation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls it probably the first Christian wedding in the world and reports the supposition that the third day means the third day of the feast; Wesley leaves open whether the mother asked a miracle or hinted they should leave."
+    "summary": "Barnes identifies Cana with Kefr Kenna and Ellicott rejects it for a site whose name matches exactly; Vincent hears a request for help and not necessarily for a miracle, where Ellicott and Jamieson, Fausset and Brown find the expectation of supernatural power; Lightfoot supplies the rule that a virgin married on the fourth day of the week and a widow on the fifth."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot supplies the rule that a virgin married on the fourth day of the week and a widow on the fifth, then raises an objection against his own reason for it."
+    "summary": "Poole thinks the couple probably Mary's kindred and weighs a miracle against pious discourse, judging the miracle likelier."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin leaves the site undetermined and doubts the mother expected a miracle at all; Gill traces her confidence to the angel, the shepherds, Simeon and Anna rather than to miracles at home."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom observes that he was invited not as a great person but as one they knew, and that he who did not disdain the form of a servant did not disdain the marriage of servants."
+    "summary": "Chrysostom observes that Christ was invited as one they knew and did not disdain the marriage of servants, and holds that the mother wished to make herself more conspicuous through her Son."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine finds in the visit both a testimony that marriage is Christ's own institution and the mystery of one who came into the world to a marriage with the Church."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Augustine bids the proud man blush at the humility of God, who instituted marriage and now attends one; Bede turns the visit into polemic against those who detract from marriage's honour."
+    "summary": "Clarke reports the supposition that the third day means the third day of the feast; Wesley leaves open whether the mother asked a miracle or hinted they should leave."
    }
   ],
   "debates": [
-   "Where Cana stood, Barnes settling on Kefr Kenna while Ellicott rejects a tradition untraceable before the seventeenth century in favour of a ruined village preserving the name, and notes the relics have migrated between the rival sites.",
-   "What the third day counts from, most reckoning it from the preceding narrative while Clarke reports the view that it means the third day of the marriage feast.",
-   "What the mother meant by saying they had no wine, Ellicott finding the expectation of supernatural power, Barnes and Clarke something extraordinary, Calvin only a wish for pious exhortation, and Wesley either a miracle or a hint to depart."
+   {
+    "question": "Where did Cana stand?",
+    "sides": [
+     {
+      "position": "Kefr Kenna, north-east of Nazareth",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "a ruined village that keeps the original name",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "undetermined",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did his mother mean by saying they had no wine?",
+    "sides": [
+     {
+      "position": "she looked for a display of supernatural power",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Poole (as the likelier sense)"
+      ]
+     },
+     {
+      "position": "a request for help, not necessarily for a miracle",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "she wanted some pious exhortation for the guests",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was there any self-regard in her request?",
+    "sides": [
+     {
+      "position": "she wished to be more conspicuous through her Son",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "the suspicion has no argument behind it; she spoke from compassion",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin names Chrysostom's suspicion that she sought some favour for herself and her Son and dismisses it as unsupported by argument, setting one voice of this catena against another."
+   {
+    "voice": "Matthew Poole",
+    "note": "Adds that we cannot tell what Mary may have seen in thirty years while her Son lived at home with her."
+   }
   ],
   "themes": [
    "the marriage at Cana",
    "the site and the day",
-   "Christ's condescension in attending",
+   "Christ's presence at a marriage",
    "the failure of the wine"
   ],
+  "range": "1-3",
+  "pericope_label": "The marriage in Cana: they have no wine",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -80,64 +152,157 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.06
+    "expansion": 0.02
    }
-  },
-  "range": "1-3",
-  "pericope_label": "The marriage in Cana: they have no wine"
+  }
  },
  "4": {
   "voices": [
    "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Matthew Poole",
    "John Gill",
-   "Robertson",
+   "Jamieson, Fausset and Brown",
    "Chrysostom",
+   "John Chrysostom",
    "John Calvin",
-   "John Wesley",
+   "Augustine of Hippo",
    "Bede",
-   "Lightfoot",
-   "Adam Clarke",
-   "Albert Barnes"
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott calls the address an old battle-ground between Protestant and Romanist expositors and hopes the title can now be heard as reverence; Robertson finds no censure but a lesson in letting go, and reports Burkitt's rendering."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill makes the address a usual Jewish form of respect, and Calvin holds she did go beyond her bounds yet that the words were spoken for the onlookers, lest the miracle be thought done at her command."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom states the real difficulty, that having said his hour was not come he then did what was asked, and answers that the deed proves him not subject to the hour."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke insists we need seek no mystery in the number of the pots, and Wesley hears in the hour either the miracle or his going away."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede puts the mother's thought as though she had said he would do it even while appearing to refuse."
+    "summary": "Ellicott hears only reverence in the title and Vincent a highly respectful and affectionate address; Robertson reports Burkitt's rendering as a shared concern, while Jamieson, Fausset and Brown still find a gentle rebuke."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot holds the number of the waterpots owes nothing to custom but answers the multitude present, vessels and water being proportioned to the guests."
+    "summary": "Poole takes the title as declining to own her authority in this matter and the question as displeasure at an unseasonable interruption, and thinks the vessels' contents past certain judgment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill finds a reproof of the timing rather than the request; Calvin holds she went beyond her bounds, yet that the words were spoken for the onlookers."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says she claimed to direct him in all things because she had borne him, and that the deed proves him not subject to the hour."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the hour as the cross, where Christ will acknowledge the mother of his weakness, and the six pots as six ages of prophecy; Bede hears the mother expect him to act even while he appears to refuse."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says no mystery need be sought in the number of the pots."
    }
   ],
   "debates": [
-   "Whether the address carries a rebuke, Ellicott and Robertson finding no censure in the word itself while Calvin holds she did overstep and Wesley calls it a mild reproof of untimely interposal.",
-   "What the second clause means, Robertson recording Burkitt's what is it to us, which turns a rebuff into a shared concern, against the usual reading of divergence.",
-   "How large the waterpots were, Barnes giving about seven gallons and a half to the measure, Robertson eight and a half, and Ellicott nearly nine with a hundred to a hundred and fifty gallons in all."
+   {
+    "question": "Does the answer to his mother carry a rebuke?",
+    "sides": [
+     {
+      "position": "the title is reverent and carries no censure",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "she is reproved for interfering or for her timing",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Chrysostom",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "she overstepped, but the words were for the onlookers",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the hour that had not come?",
+    "sides": [
+     {
+      "position": "the hour of the cross",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "the time of his public ministry and manifestation",
+      "holders": [
+       "Gill",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "no hour to which he was subject, as the deed proves",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is there a meaning in the number of the waterpots?",
+    "sides": [
+     {
+      "position": "none",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "six ages of the world, filled with prophecy",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How much did the pots hold?",
+    "sides": [
+     {
+      "position": "eighteen to twenty-seven gallons each",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "nine or thirteen and a half gallons each",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "no certain judgment is possible",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Ellicott both refuse allegory in the number and size of the vessels, Ellicott holding that hidden meanings there are brought to the text and not derived from it."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Answers astrologers who found fate in the words about the hour: the Maker of the stars could not be subject to them."
+   }
   ],
   "themes": [
    "what have I to do with thee",
@@ -145,250 +310,12 @@
    "whatsoever he saith unto you",
    "the six waterpots"
   ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
-   }
-  },
   "range": "4-6",
   "pericope_label": "Woman, what have I to do with thee? mine hour is not yet come",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "7": {
-  "voices": [
-   "Albert Barnes",
-   "John Calvin",
-   "Lightfoot",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the whole procedure as a guard against fraud, Ellicott concludes that only the portion drawn and needed was changed, and Robertson reaches the same result independently."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin notes the order must have seemed absurd to men who already had water in abundance, and meets the objection that a teacher of sobriety furnished so much and so good wine."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot supposes the exchange with the mother was private rather than before the company, which takes much of its harshness away, and makes the ruler of the feast a kind of chaplain who blessed the cup."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke derives the ruler's title from the three couches set in a crescent and makes him a guest appointed to take charge, crowned by the company if he managed well."
-   }
-  ],
-  "debates": [
-   "What office the ruler of the feast held, Clarke making him an appointed guest, Lightfoot a chaplain who pronounced the blessings, Ellicott a head-waiter against Alford, Wordsworth and Trench, and Robertson a superintendent of the dining-room rather than a toast-master.",
-   "How much of the water became wine, Ellicott and Robertson holding that only the drawn portion changed and the jars remained water, which sits awkwardly with Calvin's reckoning of a supply for a hundred and fifty."
-  ],
-  "outliers": [
-   "Lightfoot alone solves the harshness of the earlier exchange by staging, supposing it private and guessing at some further word or token the Evangelist does not record."
-  ],
-  "themes": [
-   "filling the pots to the brim",
-   "the ruler of the feast",
-   "the moment of the change",
-   "abundance and sobriety"
-  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  },
-  "range": "7-9",
-  "pericope_label": "Fill the waterpots: the governor of the feast tasted the water made wine"
- },
- "10": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes argues at length that the word need not mean intoxication and would not endorse it if it did, Ellicott insists it does and calls the remark a coarse jest, and Robertson counts the eight signs John selects."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls what was made perfectly pure and highly nutritive and hedges on whether it was absolutely the first miracle, while Wesley allows the ruler's phrase to mean no more than that the feast was closing."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill dismisses the miracles ascribed to Christ's infancy as having no claim on belief, and Calvin calls the reading that makes this only the first at Cana frivolous and absurd."
-   }
-  ],
-  "debates": [
-   "Whether the ruler's words imply drunkenness, Barnes, Clarke and Wesley all softening them while Ellicott holds the word's invariable New Testament sense against them and notes Tyndall and Cranmer had already rendered it so.",
-   "Whether this was the first miracle absolutely or the first at Cana, Ellicott and Calvin settling for the absolute sense while Clarke hedges at probably the first he ever wrought."
-  ],
-  "outliers": [
-   "Ellicott argues that for this Evangelist no display of power can startle, since water becoming wine at Christ's will is as natural as rain becoming wine through vine and grape by the same will, both equally explicable from his standpoint and equally inexplicable from any other."
-  ],
-  "themes": [
-   "the good wine kept till last",
-   "the beginning of signs",
-   "manifesting his glory",
-   "the disciples' faith confirmed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  },
-  "range": "10-11",
-  "pericope_label": "Thou hast kept the good wine until now: this beginning of miracles",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "12": {
-  "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "Charles Ellicott",
-   "Augustine of Hippo",
-   "Alcuin",
-   "Robertson",
-   "Origen",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Calvin",
-   "Chrysostom",
-   "Bede"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls Capernaum a place of concourse chosen so that his fame might spread the further, and adds that the company followed because they liked the sweetness either of his doctrine or of his wine."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill marks Capernaum as his usual residence from this point and distinguishes this journey from the later one in Matthew; Calvin argues for two cleansings, the difference of time proving a similar and not an identical event."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott doubts they went straight from Cana and supplies the unexpected argument that every householder was then collecting leaven for a general cleansing; Robertson notes the brethren were apparently friendly at first."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine answers that Scripture calls men brethren who are only of the same generation, and that such sacrifices were prescribed in condescension to carnal minds; Bede explains the trade as a convenience turned to profit, and Alcuin presses that the brethren were relations and not sons."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen asks what the addition of the Jews to the passover can mean, and finds a distinction between the human passover kept otherwise than Scripture intended and the divine passover observed in spirit and truth."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke sets out the division of scholars by name on whether the temple was cleansed once or twice, and with Barnes counts four passovers to a ministry of three years and a half."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom argues two occasions from the language, since the harsher charge of a den of thieves suits words spoken before the Passion where a milder answer suits a beginning."
-   }
-  ],
-  "debates": [
-   "Whether the temple was cleansed once or twice, Clarke citing Mann, Priestley and Pearce for one and Calvin, Mede, Lardner, Hurd and Newcome for two, with Chrysostom and Ellicott each supplying an independent argument for repetition and Robertson alone leaving it open.",
-   "What the phrase the passover of the Jews signifies, Origen reading a distinction between the human and divine passovers where Gill and Robertson make it simply a marker for Gentile readers.",
-   "How long the ministry ran, Barnes and Clarke counting four passovers to three years and a half while Robertson allows only this feast and one other with a third merely possible."
-  ],
-  "outliers": [
-   "Ellicott's leaven argument, that Christ may have been doing in his Father's house what every household in Jerusalem was then doing, which he says bears on the question of repetition."
-  ],
-  "themes": [
-   "the stay at Capernaum",
-   "the brethren of the Lord",
-   "the passover and the ministry's length",
-   "the traders in the court"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -409,308 +336,141 @@
     "checked_by": "self",
     "expansion": 0.05
    }
-  },
-  "range": "12-14",
-  "pericope_label": "He went up to Jerusalem and found those that sold oxen and sheep"
+  }
  },
- "15": {
+ "7": {
   "voices": [
-   "Charles Ellicott",
    "Albert Barnes",
-   "Robertson",
    "John Gill",
-   "Lightfoot",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott settles the question of whom the scourge drove out by a single word and renders the quotation as a future, candidly allowing the psalm was not historically Messianic; Barnes and Robertson agree the traders were not struck."
+    "summary": "Barnes reads the procedure as a guard against fraud and Jamieson, Fausset and Brown note that Jesus touched nothing himself; Ellicott and Robertson hold that only the drawn portion changed, and Vincent reports Westcott's view that it came from the well; Lightfoot makes the ruler of the feast a kind of chaplain who blessed the cup."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies the passage came to the disciples' minds at the moment, holding they were led to it afterwards by the Spirit, and turns the delay into a bridle on presumption."
+    "summary": "Gill argues that this water truly ceased to be water, unlike the elements of the Supper; Calvin makes the abundance a trial of moderation and not a licence."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot supplies from a Jewish canon the reason a whip was used rather than a staff, since none might enter the temple mount staff in hand."
-   }
-  ],
-  "debates": [
-   "Whether the scourge fell on men or only on the animals, Ellicott settling it by reading both the sheep and the oxen, with Barnes and Robertson reaching the same conclusion on other grounds.",
-   "When the disciples remembered the psalm, Calvin placing it long afterwards under the Spirit's direction, where the plain sense of the verse suggests they remembered at the time."
-  ],
-  "outliers": [
-   "Ellicott allows that the psalm cited cannot have been Messianic in its historic meaning, and makes the disciples' use of it a window onto their typological method, every human life being typical."
-  ],
-  "themes": [
-   "the scourge of cords",
-   "my Father's house",
-   "the zeal of thine house",
-   "the disciples' remembering"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  },
-  "range": "15-17",
-  "pericope_label": "He drove them all out: the zeal of thine house hath eaten me up",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "18": {
-  "voices": [
-   "Chrysostom",
-   "Charles Ellicott",
-   "Robertson",
-   "John Calvin",
-   "John Gill",
-   "Lightfoot",
-   "Albert Barnes",
-   "Origen",
-   "Adam Clarke"
-  ],
-  "schools": [
+    "summary": "Poole calls the change a transformation and not a creation, and rejects an argument from it for transubstantiation."
+   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom asks whether signs were needed to stop evil practices, since such zeal for the house of God was itself the greatest sign of his virtue."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the Law itself warned against the test by signs and speaks of bigots of incredulity, and converges two independent datings on the Passover of A.D. 28; Barnes reads the imperative as a future and Robertson as permissive."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill is surprised they did not destroy him on the spot and notes they neither deny the charge nor defend the profanation; Calvin reaches for Daniel's weeks and the shorter account in Ezra, and states the questioners' case fairly."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot argues the forty-six years must be Herod's temple and not Zerubbabel's, and explains the refusal on principle, that Christ never gave a sign which was a mere sign."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen works from the building of Solomon's temple in Kings, reckons it at less than eleven years, and confesses he cannot tell how the Jews arrive at forty-six."
+    "summary": "Chrysostom rests the proof on a sober ruler who had tasted nothing yet, and applies the change to weak and unsettled wills."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke does the arithmetic from Josephus, Herod beginning sixteen years before the Nativity and these events falling in our Lord's thirtieth year; Wesley notes the work continued thirty-six years longer."
+    "summary": "Clarke makes the ruler a guest appointed to take charge of the feast."
    }
   ],
   "debates": [
-   "How the forty-six years are to be computed, Origen failing from Solomon's temple and Calvin reaching for Daniel while Lightfoot, Clarke, Ellicott, Robertson and Wesley all take Herod's, Ellicott fixing the Passover of A.D. 28.",
-   "What force the imperative carries, Barnes giving it the force of a future and expanding it into a prediction of his death, where Robertson calls it permissive and not a command."
+   {
+    "question": "What office did the ruler of the feast hold?",
+    "sides": [
+     {
+      "position": "a guest chosen to preside",
+      "holders": [
+       "Clarke",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "a head-waiter or superintendent",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "something like a chaplain, who blessed the cup",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which water became wine?",
+    "sides": [
+     {
+      "position": "only the portion drawn and needed",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "water drawn afterwards from the well, not the pots",
+      "holders": [
+       "Westcott (as reported by Vincent)"
+      ]
+     },
+     {
+      "position": "the whole supply, enough for a hundred and fifty",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does water still called water after the change support transubstantiation?",
+    "sides": [
+     {
+      "position": "it does, by analogy with the sacramental bread",
+      "holders": [
+       "Roman Catholic writers (as reported by Poole)"
+      ]
+     },
+     {
+      "position": "it does not, since the text adds that it was made wine",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "it does not, since this water really ceased to be water",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues that the restraint of the crowd was itself sign enough, one unarmed and unknown man prevailing against rulers because their hands were loosened and as it were broken.",
-   "Robertson hears a class sneer in the pronoun, aimed at an unknown upstart from Galilee of the peasant class, and notes the traders had bought their concession from the Sanhedrin."
+   {
+    "voice": "Marvin Vincent",
+    "note": "Reports Westcott's view that the changed water never came from the pots, the servants being told to go on drawing from the well."
+   }
   ],
   "themes": [
-   "the demand for a sign",
-   "destroy this temple",
-   "the forty-six years",
-   "the enigma and the resurrection"
+   "filling the pots to the brim",
+   "the ruler of the feast",
+   "the moment of the change",
+   "abundance and sobriety"
   ],
+  "range": "7-9",
+  "pericope_label": "Fill the waterpots: the governor of the feast tasted the water made wine",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
-   }
-  },
-  "range": "18-20",
-  "pericope_label": "Destroy this temple, and in three days I will raise it up"
- },
- "21": {
-  "voices": [
-   "Lightfoot",
-   "John Gill",
-   "Adam Clarke",
-   "Origen",
-   "Robertson",
-   "Charles Ellicott",
-   "Albert Barnes"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot explains the title from the seven things the second temple lacked which Solomon's had possessed, so that the body supplied what the building could no longer represent."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the human nature the place where the fulness of the Godhead dwelt bodily and calls Christ the true Urim and Thummim."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke corrects the phrase, since the body had no temple but was itself the temple of his divinity, and holds some prophecies can be understood only by their accomplishment."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen asks whether the body meant is the one received from the Virgin or that body which the Church is said to be, and observes they are not said to have believed before this."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott traces how the saying became in hostile mouths the accusation by which its meaning was accomplished; Robertson reads the comment as the Evangelist's retrospect and defends him against his critics; Barnes draws the use of treasuring truths not yet understood."
-   }
-  ],
-  "debates": [
-   "What body the temple denotes, Origen weighing the body received from the Virgin against the Church as his body, where the others keep to the natural body alone.",
-   "When belief followed, Origen and Robertson holding it came only after and slowly, with Ellicott noting that weeks and months and years threw no light on the saying until the Resurrection."
-  ],
-  "outliers": [
-   "Robertson takes on the critics directly, answering those who say the Evangelist was mistaken, and Bernard who thought it hardly possible he interprets rightly, that we have no ground for assuming Christ wished to be understood clearly then."
-  ],
-  "themes": [
-   "the temple of his body",
-   "the second temple's lack",
-   "the saying at the trial",
-   "belief after the Resurrection"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  },
-  "range": "21-22",
-  "pericope_label": "He spake of the temple of his body: they believed the scripture"
- },
- "23": {
-  "voices": [
-   "Chrysostom",
-   "Charles Ellicott",
-   "John Calvin",
-   "Adam Clarke",
-   "Origen",
-   "Albert Barnes",
-   "Robertson",
-   "Augustine of Hippo",
-   "John Gill",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom ranks the faith low, the grosser sort being drawn by miracles where the better reasoners are convinced by doctrine, and likens these believers to seed sown shallow."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes holds there can be no higher evidence of omniscience, since searching the heart is God's prerogative alone; Ellicott grades this faith between the disciples' and the scribes' and finds an unbroken ledge of rock beneath a shallow surface; Robertson guards the claim from naturalistic reduction."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supplies the rabbinic parallel that Bar Cozba was rejected as Messiah because he could not discern a bad man from a good one; Calvin calls their faith a shadow while refusing to call it hypocrisy, and holds the passage gives us no warrant to suspect men unknown to us."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke prefers the reading all things rather than all men and grounds the knowledge in creation; Wesley draws the practical lesson of a wise medium between universal suspiciousness and an easiness that makes us every pretender's property."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen asks what miracles were seen at Jerusalem at all and suggests the cleansing itself was the sign, then distinguishes believing in him from believing in his name."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine's explanation of the refusal, by reference to recent converts, is reported and rejected by Calvin."
-   }
-  ],
-  "debates": [
-   "What grade of faith this was, Chrysostom ranking it with shallow-rooted seed, Ellicott placing it between the disciples and the scribes, Calvin calling it a cold shadow of faith, and Clarke a belief in the Messiah that did not save.",
-   "How he can decline to trust those said to believe, Origen answering by the distinction between believing in him and believing in his name, where Barnes and Robertson rest on the single Greek word doing both duties.",
-   "Whether Christ's caution may be copied, Calvin holding the question has nothing to do with the passage since we see only fruits and not roots, while Wesley draws exactly that lesson from it."
-  ],
-  "outliers": [
-   "Calvin rejects Augustine by name on this verse, as he rejects Chrysostom earlier in the chapter, so that the catena contains two direct refusals of one voice by another.",
-   "Origen notices that no miracle is recorded at Jerusalem and proposes that the making of the scourge and the driving out was itself the miracle seen."
-  ],
-  "themes": [
-   "many believed on his name",
-   "he did not commit himself",
-   "he knew all men",
-   "what was in man"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-15",
    "grade": "A",
    "checks": [
     "length",
@@ -731,8 +491,934 @@
     "checked_by": "self",
     "expansion": 0.1
    }
-  },
+  }
+ },
+ "10": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Calvin",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "A.T. Robertson",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent and Ellicott hold the word to its sense of intoxication where Barnes softens it; Vincent distinguishes sign from prodigy, and Jamieson, Fausset and Brown see good made better and marriage honoured."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill compares the good wine kept till last with the gospel and gives no credit to miracles of the infancy; Calvin calls the reading that makes this only the first at Cana frivolous."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole finds a milder sense for the word in the Greek Genesis, and calls this the first miracle wrought by Christ as God and man."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom holds that no sign came before the baptism, but will not assert which came first after it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says that he who made wine in the water-pots does the same every year in the vines, and that it seems less wonderful only because it is constant."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke calls it probably the first miracle Christ ever wrought; Wesley has the disciples believe more steadfastly."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Do the ruler's words imply drunkenness?",
+    "sides": [
+     {
+      "position": "the word need not mean it",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "it means intoxication wherever the New Testament uses it",
+      "holders": [
+       "Vincent",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was this the first miracle absolutely?",
+    "sides": [
+     {
+      "position": "yes, and not merely the first at Cana",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "probably, or not to be asserted",
+      "holders": [
+       "Clarke",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Compares the sign with the yearly turning of rain into wine in the vine, a comparison Ellicott also makes."
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Reports the answer that the wonders at the birth belong more properly to the Father and the Spirit, so that this is the first miracle of Christ as God and man."
+   }
+  ],
+  "themes": [
+   "the good wine kept till last",
+   "the beginning of signs",
+   "manifesting his glory",
+   "the disciples' faith confirmed"
+  ],
+  "range": "10-11",
+  "pericope_label": "Thou hast kept the good wine until now: this beginning of miracles",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Chrysostom",
+   "Chrysostom",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "John Gill",
+   "A.T. Robertson",
+   "Origen",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Bede",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole argues two cleansings from differences of detail and says Christ blamed the covetousness of the priests, not the service; Henry calls Capernaum a place of concourse from which his fame would spread."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent hears in the Jews' passover a hint of religion become mere ceremony; Ellicott compares the cleansing with the household search for leaven; Barnes counts three years and a half, where Robertson is far more cautious."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill makes the brethren sons of Alphaeus and places the trade in the court of the Gentiles; Calvin states the traders' case at its strongest and owns that we are apt to wonder."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine makes the brethren Mary's kinsmen and the sellers of doves those who claim to give the Holy Ghost; Bede explains the trade as a convenience for those who came from a distance."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen thinks the accounts cannot be made to agree by those who admit only the history, and reads the expulsion as the end of animal sacrifice."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues two occasions from the language, the harsher charge suiting the Passion and the milder a beginning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke sets out by name the scholars who hold to one cleansing and those who hold to two."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the temple cleansed once or twice?",
+    "sides": [
+     {
+      "position": "twice",
+      "holders": [
+       "Chrysostom",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "once",
+      "holders": [
+       "Mann, Priestley and Pearce (as reported by Clarke)"
+      ]
+     },
+     {
+      "position": "left open",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "the accounts cannot agree as bare history",
+      "holders": [
+       "Origen"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the passover of the Jews signify?",
+    "sides": [
+     {
+      "position": "a human passover as against the divine",
+      "holders": [
+       "Origen"
+      ]
+     },
+     {
+      "position": "a religion become mere ceremony",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "an explanation suited to Gentile readers",
+      "holders": [
+       "Gill",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who were the Lord's brethren?",
+    "sides": [
+     {
+      "position": "kinsmen in a wide sense",
+      "holders": [
+       "Augustine",
+       "Poole"
+      ]
+     },
+     {
+      "position": "sons of Alphaeus and of his mother's sister",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests that Christ may have been doing in his Father's house what every householder in Jerusalem was then doing in clearing out leaven."
+   }
+  ],
+  "themes": [
+   "the stay at Capernaum",
+   "the brethren of the Lord",
+   "the passover and the ministry's length",
+   "the traders in the court"
+  ],
+  "range": "12-14",
+  "pericope_label": "He went up to Jerusalem and found those that sold oxen and sheep",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.02
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "John Calvin",
+   "A.T. Robertson"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Vincent make the animals the thing driven out, and Barnes finds no violence used on the traders; Jamieson, Fausset and Brown quote Grotius that divine majesty and not the whip did the work."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole denies that the act justifies private persons in pulling down images but urges it as the duty of magistrates, and inclines to a remembering after the resurrection."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill holds that the psalm belongs to the Messiah and that the sonship claimed is unlike any other; Calvin has the Spirit lead the disciples to the words afterwards."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine applies the zeal to every Christian, who must try to have what is wrong in God's house corrected, and endure and lament what he cannot mend."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did the scourge drive out?",
+    "sides": [
+     {
+      "position": "the animals, not the traders",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "the traders, by divine power rather than by the whip",
+      "holders": [
+       "Grotius (as quoted by Jamieson, Fausset and Brown)",
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "May others follow the example?",
+    "sides": [
+     {
+      "position": "private persons may not, magistrates should",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "every Christian may, by seeking correction and lamenting what remains",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How does the psalm speak of Christ?",
+    "sides": [
+     {
+      "position": "directly, as belonging to the Messiah",
+      "holders": [
+       "Gill",
+       "some Lutherans (as reported by Poole)"
+      ]
+     },
+     {
+      "position": "through David as a figure",
+      "holders": [
+       "Calvin (as reported by Poole)"
+      ]
+     },
+     {
+      "position": "not in its historic meaning, but as typical",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When did the disciples remember it?",
+    "sides": [
+     {
+      "position": "afterwards",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "at the time",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Having set out the dispute over the psalm, judges that the matter is not much."
+   }
+  ],
+  "themes": [
+   "the scourge of cords",
+   "my Father's house",
+   "the zeal of thine house",
+   "the disciples' remembering"
+  ],
+  "range": "15-17",
+  "pericope_label": "He drove them all out: the zeal of thine house hath eaten me up",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Origen",
+   "John Lightfoot",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom calls such zeal for the house the greatest sign, and thinks the saying was left dark so that Christ would be seen to have foreknown its fulfilment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott finds the enigma in the word for the inner shrine and dates the scene to A.D. 28; Vincent hears a challenge where Barnes reads a prediction; Jamieson, Fausset and Brown count from Herod's eighteenth year, and Lightfoot argues that the temple must be Herod's."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds a sign in the restraint of the crowd; Gill takes the saying as a prophecy and the temple as Herod's."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole states the questioners' principle, makes the resurrection the work of all three Persons and takes the temple as that of Ezra and Zerubbabel."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine argues that the Son raises when the Father raises, and finds forty-six in the Greek letters of Adam."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen cannot square the forty-six years with Solomon's temple, and carries the raising on to the whole body of the Church."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reckons the forty-six years from Herod."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which temple was forty-six years in building?",
+    "sides": [
+     {
+      "position": "Herod's",
+      "holders": [
+       "Lightfoot",
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "Robertson",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "that of Ezra and Zerubbabel",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "not to be squared with Solomon's",
+      "holders": [
+       "Origen"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What force has the word destroy?",
+    "sides": [
+     {
+      "position": "a prediction of what they would do",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "permissive",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "a challenge",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the demand for a sign fair?",
+    "sides": [
+     {
+      "position": "no, the act was sign enough",
+      "holders": [
+       "Chrysostom",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "it lay within their rights or their principle",
+      "holders": [
+       "Robertson",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the forty-six years from the Greek letters of Adam's name, since the flesh of Christ was of Adam."
+   }
+  ],
+  "themes": [
+   "the demand for a sign",
+   "destroy this temple",
+   "the forty-six years",
+   "the enigma and the resurrection"
+  ],
+  "range": "18-20",
+  "pericope_label": "Destroy this temple, and in three days I will raise it up",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Lightfoot",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "Origen",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues from believers' bodies to Christ's, and takes the Scripture believed as the Old Testament at large."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill rests the title on the fulness of the Godhead and calls Christ the true Urim and Thummim."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke corrects the phrase, since the body had no temple but was the temple of his divinity."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen asks whether the body is the one received from the Virgin or the Church, and builds the second of living stones made ready in silence."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the hearers could not have received the meaning, and that the Spirit afterwards called to mind what Christ had said."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot explains the title from what the second temple lacked; Jamieson, Fausset and Brown let the allusion take in believers; Vincent narrows the Scripture believed to Psalm 16; Robertson defends the Evangelist's reading and Ellicott follows the saying to the trial."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the temple of his body include the Church?",
+    "sides": [
+     {
+      "position": "yes, the Church is his body, built of living stones",
+      "holders": [
+       "Origen"
+      ]
+     },
+     {
+      "position": "not quite exclusively himself, but believers too",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the natural body",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which Scripture did they believe?",
+    "sides": [
+     {
+      "position": "the psalm on the resurrection",
+      "holders": [
+       "Vincent",
+       "Barnes",
+       "Clarke",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "the Old Testament Scriptures at large",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Takes the silence of hammer and axe at the building of Solomon's temple as a sign that its stones are living ones."
+   }
+  ],
+  "themes": [
+   "the temple of his body",
+   "the second temple's lack",
+   "the saying at the trial",
+   "belief after the Resurrection"
+  ],
+  "range": "21-22",
+  "pericope_label": "He spake of the temple of his body: they believed the scripture",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Chrysostom",
+   "John Calvin",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "Origen",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom ranks the faith low, the grosser sort being drawn by miracles, and says these were not real disciples."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin calls their faith a shadow but not hypocrisy, and rejects Augustine's account of recent converts; Gill says they meant to make Christ a temporal prince."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott grades the faith between the disciples' and the scribes'; Vincent finds recognition rather than appropriation and quotes Godet that he had no faith in their faith; Barnes and Jamieson, Fausset and Brown find here a proof of deity."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine holds the belief real and not feigned, and compares these believers with catechumens who still bear their sins."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole makes believing in the name and in Christ the same thing, and calls this an assent true in its kind but short of saving faith."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen distinguishes believing in Christ from believing in his name, and says it was the second sort whom Jesus did not trust."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley urges a middle course between suspicion and credulity."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is believing in his name less than believing in him?",
+    "sides": [
+     {
+      "position": "yes",
+      "holders": [
+       "Origen",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "no, they are one and the same",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did Jesus not commit himself to them?",
+    "sides": [
+     {
+      "position": "they were like catechumens, still bearing their sins",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "they were not genuine disciples at all",
+      "holders": [
+       "Calvin",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "they meant to make him a temporal prince",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Christ as man know all things?",
+    "sides": [
+     {
+      "position": "yes, through the union of his natures",
+      "holders": [
+       "Lutherans (as reported by Poole)"
+      ]
+     },
+     {
+      "position": "no, each nature keeps its own properties",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "May we copy his caution?",
+    "sides": [
+     {
+      "position": "no, charity forbids suspecting men unknown to us",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "yes, between suspicion and credulity",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Marvin Vincent",
+    "note": "Observes that John's word here is the one for knowledge gained by discernment, not the one for absolute knowledge."
+   }
+  ],
+  "themes": [
+   "many believed on his name",
+   "he did not commit himself",
+   "he knew all men",
+   "what was in man"
+  ],
   "range": "23-25",
-  "pericope_label": "He knew all men, and needed not that any should testify of man"
+  "pericope_label": "He knew all men, and needed not that any should testify of man",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
  }
 }

@@ -1,44 +1,72 @@
 {
   "1": {
     "voices": [
-      "Augustine",
-      "Chrysostom",
+      "Augustine of Hippo",
+      "John Chrysostom",
       "Charles Ellicott",
       "Albert Barnes",
       "A.T. Robertson",
       "John Lightfoot",
       "John Gill",
       "Matthew Henry",
-      "John Calvin"
+      "John Calvin",
+      "Marvin Vincent",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Augustine"
     ],
     "schools": [
       {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Augustine turns the closing phrase over carefully, since it will bear two senses"
+        "summary": "Augustine reads the love as reaching unto death and leading Christ's own to himself, and notes that pascha is Hebrew for passover."
       },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom goes straight to the consequence rather than the construction, setting beside it Paul’s charge to be imitators of him as he is of Christ (…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott marks the change in the Gospel’s own language about timing; Barnes reads the final clause of constancy, that he continued the proofs of his love until he was taken away by death; Robertson and most place it at the Last Supper, on our Thursday evening, the night before the crucifixion;…"
+        "summary": "Chrysostom reads the love as unceasing, notes the patriarchs were also his own, and sees in the washing an example and a restraint on Judas."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill and Lightfoot set it earlier, at Bethany; Calvin explains why John opens here rather than with the institution the other Evangelists record"
+        "summary": "Gill makes the love last for ever and for the elect, and sets the scene at Bethany; Calvin sees a lasting love proved by a visible sign."
       },
       {
         "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry grants that the chronology is debated and holds the substance plain regardless, which is the sensible verdict: nothing in the verse depends on which evening…"
+        "prevalence": "several",
+        "summary": "Henry and Poole hold that the debated chronology touches nothing needed for salvation."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, Barnes, Robertson, Vincent and Jamieson, Fausset and Brown weigh the reach of the love, the hour, the Passover and the evening of the scene."
       }
     ],
     "debates": [
+      {
+        "question": "How far does the love of 'unto the end' reach?",
+        "sides": [
+          {
+            "position": "to his death",
+            "holders": [
+              "Augustine of Hippo",
+              "Albert Barnes"
+            ]
+          },
+          {
+            "position": "at last, as the final proof of his love",
+            "holders": [
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "for ever, beyond death",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      },
       {
         "question": "When did the foot-washing occur?",
         "sides": [
@@ -51,7 +79,7 @@
             ]
           },
           {
-            "position": "earlier, at Bethany (Simon’s house)",
+            "position": "earlier, at Bethany",
             "holders": [
               "John Gill",
               "John Lightfoot"
@@ -62,15 +90,15 @@
     ],
     "outliers": [],
     "themes": [
-      "‘loved them unto the end’",
+      "'loved them unto the end'",
       "the hour come",
-      "love that leads to death",
-      "overture to the Passion"
+      "who are his own",
+      "the Passover and the scene's date"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -89,7 +117,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.03
+        "expansion": 0.04
       }
     }
   },
@@ -102,665 +130,92 @@
       "Origen",
       "John Lightfoot",
       "John Wesley",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson reads the participle as a genitive absolute meaning during supper, and gives his reason from the narrative itself, that the fourth verse shows plainly the…; Ellicott prefers it now becoming supper time, observing that the supper was not ended but that the company had already reclined…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke goes further and proposes while supper was preparing, arguing that the meal was probably not then begun, since the washing of feet was usually practised…; Wesley reads the adverb as marking a first occasion, that the suggestion was probably now made for the first time"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Clarke goes further and proposes while supper was preparing, arguing that the meal was probably not then begun, since the washing of feet was usually practised…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin asks why the Evangelist mentions the betrayal at this exact point, and gives two answers"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘during supper’ not ‘ended’",
-      "the devil and Judas",
-      "Christ’s patience with the traitor",
-      "setting of the foot-washing"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.28
-      }
-    }
-  },
-  "3": {
-    "voices": [
-      "Charles Ellicott",
-      "Albert Barnes",
-      "A.T. Robertson",
-      "Adam Clarke",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Ellicott states the paradox the verse is built on, that it is with the full consciousness of his supreme power and divine origin that Jesus stoops…; Barnes puts the same measurement the other way round, that the dignity of his nature shows how low he would stoop to teach and save his…; Robertson…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke supplies the pastoral occasion. Knowing himself almost at the end of his race, Christ thought it necessary to leave the disciples a lesson of humility…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin and the rest find in this the logic of the whole gospel, that it is not in ignorance of his greatness but in full knowledge…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "supreme dignity",
-      "‘all things into his hands’",
-      "kenosis (Phil 2)",
-      "height measuring the stoop"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.39
-      }
-    }
-  },
-  "4": {
-    "voices": [
-      "Adam Clarke",
-      "A.T. Robertson",
       "John Calvin",
-      "John Wesley",
-      "Albert Barnes",
+      "Marvin Vincent",
+      "Matthew Poole",
       "John Gill",
-      "Charles Ellicott"
+      "Jamieson, Fausset and Brown",
+      "John Chrysostom"
     ],
     "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke corrects a small misreading in the first clause, that he rose not from eating but from his place at table, the dishes probably not yet…; Wesley reduces it to the practical reason, that he laid aside the part of his clothing which would have hindered him"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson marks the tense, a vivid dramatic present, and describes what was removed: the outer robe, leaving him in only the tunic, as one that serveth…; Barnes adds that it was customary to lay the mantle aside when working or running or in the heat of summer, and that girding oneself with…;…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin makes the same point about the garment, that he laid aside the outer and not the inner, the people of Eastern countries wearing long robes; Gill fills in what else was happening at that table, and the contrast is his point"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "laying aside the garments",
-      "girded with a towel",
-      "the servant’s part",
-      "acted parable of the kenosis"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.5
-      }
-    }
-  },
-  "5": {
-    "voices": [
-      "John Gill",
-      "John Lightfoot",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill notes that pouring the water was itself a servile work, properly belonging to servants, and he can even specify the vessel, since the rabbis had…; Calvin reads the verse as stating a design rather than narrating the sequence, since the Evangelist adds that he began with Peter"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Lightfoot supplies the ruling behind that, from the day they made Rabbi Eleazar ben Azariah president of the council, when the votes were numbered and they…; Ellicott and Robertson both note the definite article, that it was the basin in the room, commonly used and already standing ready, with…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke cites the same precedent, Abigail answering David’s message by asking that her handmaid might be a servant to wash the feet of the servants of…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "washing the disciples’ feet",
-      "the lowest servile office",
-      "lesson in humility",
-      "picture of cleansing"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.5
-      }
-    }
-  },
-  "6": {
-    "voices": [
-      "A.T. Robertson",
-      "Charles Ellicott",
-      "Origen",
-      "Chrysostom",
-      "Augustine",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson catches the word order in Peter’s question, where the pronouns stand emphatically: dost thou my feet wash; Ellicott calls it a point of no importance, while allowing that the natural impression of the narrative is that Peter’s turn came after that of at…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen pictures Christ as a physician who begins with those who want his attention most, washing the most unclean first and coming last to Peter, who…"
-      },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Theophylact and Chrysostom suggest instead that he washed the traitor first and came next to Peter, and they account for the silence of the rest by…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine enters into the feeling behind the protest and does not treat it as mere impulse"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Augustine and Calvin name both halves of what Peter is doing"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘Lord, dost thou wash my feet?’",
-      "order of washing",
-      "reverence vs. obedience",
-      "unsubmissive humility"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.13
-      }
-    }
-  },
-  "7": {
-    "voices": [
-      "Charles Ellicott",
-      "Albert Barnes",
-      "A.T. Robertson",
-      "Adam Clarke",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott notices that the pronouns are picked up from Peter’s protest and turned back on him, so that the answer is a gentle rebuke: Peter’s words…; Barnes and Ellicott agree about the reference of the promised knowing, taking it chiefly of the explanation Christ gives within a few minutes (…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke renders the sense as a request rather than a reproof: permit me to do it now, and I will shortly explain; Wesley applies the same thought to the believer’s whole walk rather than to this moment only"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin draws out the principle he finds enshrined in the sentence, that we ought simply to obey Christ even though we should not perceive the reason…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘thou shalt know hereafter’",
-      "obedience before understanding",
-      "faith’s submission",
-      "the act then explained"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.41
-      }
-    }
-  },
-  "8": {
-    "voices": [
-      "A.T. Robertson",
-      "Charles Ellicott",
-      "Albert Barnes",
-      "John Gill",
-      "Adam Clarke",
-      "John Wesley",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson marks the force of the refusal, a strong double negative amounting to never, and quotes Westcott’s judgment on what is at stake, that the first…; Ellicott hears in the vehemence the very voice of the loving, impulsive but self-confident Peter of the earlier Gospels; Barnes draws the…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill traces the change in Peter’s bearing, that before he had behaved with modesty and now with obstinacy and perverseness;; Calvin is sharp with Peter here, and distinguishes this refusal from the first"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke enters one limit on the severity of the threat, holding it certain that Christ did not mean to exclude him from the apostolic office should…; Clarke and Wesley find the deeper sense in the answer, since the washing is emblematical of something spiritual"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘thou shalt never wash my feet’",
-      "‘no part with me’",
-      "self-surrender",
-      "cleansing by Christ alone"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.22
-      }
-    }
-  },
-  "9": {
-    "voices": [
-      "Charles Ellicott",
-      "John Gill",
-      "A.T. Robertson",
-      "Albert Barnes",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott puts it as asking not for the feet only but for the whole man; Robertson quotes Dods’ summary of the reversal, that a moment ago Peter told his Master he was doing too much and now tells him he is…; Barnes reads the ardour as a half-grasp of the spiritual meaning, since Peter now sees…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill explains the reasoning behind the swing, that Peter, convinced everything depended on this washing and fearing to be deprived of communion with Christ, wishes to…; Calvin credits the yielding before faulting the excess"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley puts the whole of it more tenderly, that one would think man would be wiser than God, and yet this was well meant, being an…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘not my feet only’",
-      "from refusal to excess",
-      "overcorrection",
-      "prelude to v.10"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.59
-      }
-    }
-  },
-  "10": {
-    "voices": [
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "Adam Clarke",
-      "John Gill",
-      "Albert Barnes",
-      "John Calvin",
-      "John Wesley",
-      "Augustine"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson and Ellicott both point out that everything turns on two different verbs; Barnes calls the passage a difficult one and still arrives at the same distinction, between the man already cleansed and the daily renewal he requires"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke supplies the practical background, taking the bathing literally, as something all the apostles had probably done recently in order to prepare themselves for the paschal…; Wesley puts the practical upshot in half a line, that having been already cleansed they need only to wash their feet,…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill reads the bath as regeneration and justification, the man washed in the blood of Christ being clean every whit and justified from all things, and…; Calvin adds the qualification that keeps the word clean from being overstated, that believers are not called pure as though no stain at all…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine fastens instead on the exception at the end of the sentence, and notes that the Evangelist himself supplies the explanation in the verse following, that…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "bathed vs. washing the feet",
-      "once-for-all and daily cleansing",
-      "‘clean every whit’",
-      "‘but not all’ (the betrayer)"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.2
-      }
-    }
-  },
-  "11": {
-    "voices": [
-      "Albert Barnes",
-      "John Gill",
-      "A.T. Robertson",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Barnes observes the exact distinction: Judas, though his feet were washed, was not clean in heart, the outward washing reaching the body but not the soul; Robertson observes what that knowledge did not alter, that Jesus had known for a year at least and yet treated Judas with his usual courtesy,…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill presses it further back, reading the want as a want of regeneration, since Judas was never truly washed in the deeper sense, never born again…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the betrayer unclean",
-      "outward washing not enough",
-      "Christ knew the traitor",
-      "warning to the church"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 1.5
-      }
-    }
-  },
-  "12": {
-    "voices": [
-      "A.T. Robertson",
-      "Adam Clarke",
-      "Origen",
-      "Charles Ellicott",
-      "John Gill",
-      "Augustine",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson notes the verb for taking his place again, that he reclined, and calls the question that follows a searching one, particularly as it reaches Simon…; Ellicott agrees about the function either way, that the question is asked not to be answered but to direct their attention to the…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke and Origen observe that the Greek may be read as an imperative as well as a question, so that it would run consider what I…"
+        "summary": "Chrysostom reads the notice as John's amazement that salt shared with the Master did not restrain Judas."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Clarke and Origen observe that the Greek may be read as an imperative as well as a question, so that it would run consider what I…"
+        "summary": "Origen holds that Satan enters one who gives him place, and Judas gave it."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill marks the completeness of the service in the opening clause, that the washing was performed to each of the twelve, Judas included; Calvin explains why an explanation is needed at all, since what Christ had said about the spiritual washing was a sort of digression from his main…"
+        "summary": "Calvin gives two reasons for the notice; Gill argues for the supper at Bethany and an occasion in Judas's anger at the ointment."
       },
       {
-        "school": "latin-fathers",
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke proposes while supper was preparing; Wesley takes the suggestion as probably first made now."
+      },
+      {
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Augustine sees Christ mindful of his promise to Peter and now beginning to teach him, so that the question is the first instalment of the explanation…"
+        "summary": "Poole holds it a common supper before the Passover, not that in Simon's house."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Ellicott, Barnes, Lightfoot and Vincent read the participle as during supper, reject the devil's own heart, and date the plot; Jamieson, Fausset and Brown point back to the bargain with the priests."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Which supper was it?",
+        "sides": [
+          {
+            "position": "the supper at Bethany two days earlier",
+            "holders": [
+              "John Gill"
+            ]
+          },
+          {
+            "position": "a common supper before the Passover, not in Simon's house",
+            "holders": [
+              "Matthew Poole"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Was the plot first suggested now?",
+        "sides": [
+          {
+            "position": "probably for the first time now",
+            "holders": [
+              "John Wesley"
+            ]
+          },
+          {
+            "position": "no, already planned with the chief priests",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘Know ye what I have done?’",
-      "act explained",
-      "Christ resumes his garments",
-      "pattern of humble service"
+      "'during supper' not 'ended'",
+      "the devil and Judas",
+      "Christ's patience with the traitor",
+      "which supper"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -783,102 +238,65 @@
       }
     }
   },
-  "13": {
+  "3": {
     "voices": [
       "Charles Ellicott",
       "Albert Barnes",
-      "John Lightfoot",
-      "John Gill",
-      "Adam Clarke",
-      "A.T. Robertson"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Ellicott distinguishes the two titles, taking the first for Teacher rather than the Hebrew Rabbi in this place, and Barnes takes the second of the reverence…; Barnes takes the second of the reverence due to a sovereign and ruler (compare Matthew 23:8–10 ); Gill and Lightfoot note that Rabbi and…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill and Lightfoot note that Rabbi and Mar were the honoured titles Jewish pupils gave their doctors, and that the disciples gave them to Christ not…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke recalls the double title reserved for the most accredited teachers"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘Master and Lord’",
-      "Christ accepts the titles",
-      "‘so I am’",
-      "premise of the exhortation"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.52
-      }
-    }
-  },
-  "14": {
-    "voices": [
-      "Charles Ellicott",
-      "John Calvin",
       "A.T. Robertson",
-      "Albert Barnes",
-      "John Wesley",
-      "Adam Clarke"
+      "Adam Clarke",
+      "John Calvin",
+      "Matthew Poole",
+      "Augustine of Hippo",
+      "John Chrysostom",
+      "John Gill",
+      "Marvin Vincent"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott spells out the inference: if the Lord himself stoops so low, much more must the disciples humble themselves for one another; Robertson notes the first-class condition, which concedes the fact rather than supposing it, and glosses the verb rendered ought as owing a debt, so that the…;…"
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine includes the traitor in all things and holds that nothing was laid down in the self-emptying."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom tentatively reads the giving over as the salvation of the faithful or as proving nothing lessened."
       },
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin identifies the form of the argument as one from the greater to the less, and Ellicott spells out the inference: if the Lord himself stoops…"
+        "prevalence": "several",
+        "summary": "Calvin finds the gospel's logic in humility with full knowledge; Gill reads all things as the elect, their blessings and authority over everything else."
       },
       {
         "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke finds the lesson aimed at the disciples' worldly ambition."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole reads knowing as though he knew, a contrast and not a motive."
+      },
+      {
+        "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Wesley presses the same case with an argument from silence that is hard to answer: why do we never read of any one apostle washing the…; Clarke spells out what that means in practice: they should be ready, after his example, to condescend to all the weakness of their brethren, to be…"
+        "summary": "Ellicott, Barnes, Robertson and Vincent weigh the full consciousness of Jesus, and Vincent notes the tense of gave."
       }
     ],
     "debates": [
       {
-        "question": "Does this institute a literal foot-washing ordinance?",
+        "question": "Is Christ's knowledge the ground of his humility?",
         "sides": [
           {
-            "position": "no — it commands humble mutual service, of which the act is a parable",
+            "position": "yes, it is the ground and the outcome of love",
             "holders": [
-              "Albert Barnes",
-              "John Wesley",
-              "John Calvin"
+              "Charles Ellicott"
+            ]
+          },
+          {
+            "position": "no, it means though he knew, a contrast",
+            "holders": [
+              "Matthew Poole"
             ]
           }
         ]
@@ -886,15 +304,15 @@
     ],
     "outliers": [],
     "themes": [
-      "‘wash one another’s feet’",
-      "greater to less",
-      "literal rite or humility?",
-      "mutual lowly service"
+      "supreme dignity",
+      "'all things into his hands'",
+      "the self-emptying (Philippians 2)",
+      "height measuring the stoop"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -913,541 +331,80 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.58
+        "expansion": 0.21
       }
     }
   },
-  "15": {
+  "4": {
     "voices": [
+      "Adam Clarke",
+      "Matthew Poole",
+      "John Gill",
       "Charles Ellicott",
       "A.T. Robertson",
-      "John Gill",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott locates the example in the principle and not in the specific act, and rests the distinction on the grammar: the clause does not say that…; Robertson glosses the noun as an illustration set before the eyes, and notes that Peter, with this incident evidently in mind, calls Christ a pattern (…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill marks out which of Christ’s acts are imitable and which are not; Calvin guards the same point and then gives it an edge, holding that we are not at liberty to take all Christ’s actions without reserve as…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘I have given you an example’",
-      "principle not the act",
-      "Christ the pattern",
-      "discriminating imitation"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.61
-      }
-    }
-  },
-  "16": {
-    "voices": [
-      "A.T. Robertson",
-      "Adam Clarke",
-      "Albert Barnes",
-      "John Gill",
-      "Augustine",
       "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson sets out the two comparisons it draws, slave against lord and the one sent against the one who sent him; Barnes draws a different consequence from the same words, that the disciples were to manifest the same spirit their Master did and to expect the same…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke would render the second term as apostle, and takes the whole saying as aimed at the suppression of all worldly ambition and lordly conduct in…; Wesley applies it to both halves of discipleship, that a servant not greater than his lord ought therefore to think much neither of doing nor of…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill marks the weight of the opening formula, the doubled asseveration being used when something of moment and importance, worthy of attention, is about to be…; Calvin enters one caution about how far to press the saying: these are proverbial sayings which admit of a far more extensive…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine sums the scene in a phrase, that Christ said this because he had washed the disciples’ feet, as the Master of humility both by word…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "servant not greater than lord",
-      "against lordly ambition",
-      "greater has served",
-      "humility not optional"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.52
-      }
-    }
-  },
-  "17": {
-    "voices": [
-      "Charles Ellicott",
-      "Albert Barnes",
-      "John Gill",
-      "Adam Clarke",
-      "John Calvin",
-      "A.T. Robertson",
-      "Augustine"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott locates the blessing precisely: it lies in the doing and not in the knowing; Barnes and Gill draw the practical consequence, that to understand Christ’s teaching about humility and not practise it is to forfeit the happiness the teaching promises…; Robertson notes that both clauses are…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Barnes and Gill draw the practical consequence, that to understand Christ’s teaching about humility and not practise it is to forfeit the happiness the teaching promises…; Calvin presses the same distinction into a definition, holding that knowledge is not entitled to be called true unless it…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke states where happiness actually lies, that it consists in the knowledge of God and in obedience to him, and that a man is not happy…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine states the pronouncement in its plainest form, that blessed they shall be if they do them"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "knowing vs. doing",
-      "‘happy are ye if ye do them’",
-      "blessing on obedience",
-      "against mere profession"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.93
-      }
-    }
-  },
-  "18": {
-    "voices": [
-      "Albert Barnes",
-      "Charles Ellicott",
-      "Chrysostom",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes takes the clause about choosing of the choice to apostleship (compare John 6:70 ;; Ellicott notes the emphatic I know, and the consequence that nothing in what follows takes Christ by surprise"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom dwells on the fall itself rather than the prophecy, observing that it is a grievous thing to come to the depths of wickedness, for then…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin explains why the warning is spoken aloud at all, and finds two purposes in it"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘I speak not of you all’",
-      "Ps 41:9 fulfilled",
-      "Judas chosen to office",
-      "betrayal foreseen"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.05
-      }
-    }
-  },
-  "19": {
-    "voices": [
-      "A.T. Robertson",
-      "John Gill",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson renders the opening adverb as from now on, and parses the three clauses in order: before it comes to pass, whenever it does come to…; Barnes explains the evidential force the fulfilment would have; Ellicott adds the consideration that makes the forewarning necessary rather than merely…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill reduces the clause to its plain content, that Christ gave them notice beforehand that one of them should betray him; Calvin generalises the comfort beyond this one event"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke agrees that the frequent predictions of his death, so circumstantial as they were, tended to confirm the disciples not only in the belief that he…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "foretold to confirm faith",
-      "‘that I am he’",
-      "Christ’s foreknowledge",
-      "betrayal a buttress of belief"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.62
-      }
-    }
-  },
-  "20": {
-    "voices": [
-      "Charles Ellicott",
-      "Chrysostom",
-      "Adam Clarke",
       "John Wesley",
       "Albert Barnes",
-      "John Calvin"
+      "John Chrysostom"
     ],
     "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott traces the connection to the disciples’ commission: having spoken of their being sent as his servants, of the betrayal by one of their number, and…; Barnes is franker about the difficulty, saying that why Christ repeats the saying at this time cannot now be known, and that it is not…"
-      },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom marvels at the dignity being conferred and puts it as a question, asking what can be equal to the receiving of Christ and his Father"
+        "summary": "Chrysostom finds humility in each step, especially in Jesus filling the basin himself."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin takes the outer garment only; Gill sees amazing humility, the murmuring at the ointment, and an emblem of laying aside his glory."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke reads the same words as encouragement about the mission’s prospects, that though the disciples should be rejected by many they would be received by several…; Wesley compresses the whole into one clause, that Christ puts his own honour upon them as his ambassadors"
+        "summary": "Clarke corrects the first clause, and Wesley gives the practical reason for laying aside the garment."
       },
       {
-        "school": "reformed",
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Calvin judges that Christ intended by this to provide against a particular scandal, the stumbling that Judas’s crime might cause among the rest"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "‘he that receiveth you receiveth me’",
-      "dignity of the apostleship",
-      "union with the Sender",
-      "guard against the scandal of Judas"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.34
-      }
-    }
-  },
-  "21": {
-    "voices": [
-      "Augustine",
-      "Chrysostom",
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine raises the obvious question about the trouble and dismisses the obvious answer"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom supplies another occasion for it, that having twice promised help to the apostles in their future labours, Christ remembers that the traitor is cut off…"
+        "summary": "Poole holds that Christ rose from a common supper that preceded the Passover supper."
       },
       {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Barnes grounds the agitation in Christ’s true humanity, saying he was deeply affected with the ingratitude and wickedness of a professed friend, his tender sensibilities being…"
-      },
-      {
-        "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke attends to the verb for testifying, which means that he spoke with great earnestness, and raises the question whether even now Christ sought Judas’s benefit…; Wesley notes the advantage of that reticence, that speaking thus indefinitely at first was profitable to them all, since it set…"
+        "summary": "Ellicott and Robertson link the act to the strife for precedence; Robertson and Barnes explain the garments and the towel."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What occasioned the act?",
+        "sides": [
+          {
+            "position": "the strife among the disciples over precedence",
+            "holders": [
+              "Charles Ellicott",
+              "A.T. Robertson"
+            ]
+          },
+          {
+            "position": "their murmuring at the waste of the ointment",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘troubled in spirit’",
-      "‘one of you shall betray me’",
-      "Christ’s true humanity",
-      "wound of betrayal"
+      "laying aside the garments",
+      "girded with a towel",
+      "the servant's part",
+      "an acted parable of the self-emptying"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.13
-      }
-    }
-  },
-  "22": {
-    "voices": [
-      "John Gill",
-      "Albert Barnes",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill describes the look as that of men surprised and astonished, scarcely crediting what was said, having had no suspicion of anyone among them capable of…; Calvin reads the distribution of unease as the point of the scene"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Barnes glosses the word for doubting as that kind of anxiety a man feels when he is in perplexity and knows not what to say or…; Ellicott notes why John would remember it, since he was nearest to our Lord and knew what the others may not have known, how Peter beckoned…; Robertson observes that…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the disciples’ bewilderment",
-      "‘doubting of whom he spake’",
-      "hidden hypocrisy",
-      "self-suspicion of tender consciences"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.49
-      }
-    }
-  },
-  "23": {
-    "voices": [
-      "A.T. Robertson",
-      "John Lightfoot",
-      "John Gill",
-      "Albert Barnes",
-      "John Wesley",
-      "Adam Clarke",
-      "Bede",
-      "Augustine"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Gill, Lightfoot and Robertson explain the posture before the intimacy; Lightfoot and Robertson explain the posture before the intimacy; Barnes guards against a misunderstanding of the English, that John was not actually lying on Christ’s bosom at that moment but occupied the place next to…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill, Lightfoot and Robertson explain the posture before the intimacy"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke and Wesley describe the same arrangement, and Wesley suggests that Christ may now have given John the first proof of his peculiar love by disclosing…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Bede reads the posture as a sign as well as a fact; Augustine presses the figure through the word itself, asking what else is signified by bosom but secret, and calling it the hollow of the breast, the…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the beloved disciple (John)",
-      "reclining on Jesus’ bosom",
-      "modest self-designation",
-      "nearness of love"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1470,42 +427,64 @@
       }
     }
   },
-  "24": {
+  "5": {
     "voices": [
       "John Gill",
+      "John Lightfoot",
       "Charles Ellicott",
       "A.T. Robertson",
-      "Chrysostom"
+      "Albert Barnes",
+      "Adam Clarke",
+      "John Calvin",
+      "Jamieson, Fausset and Brown"
     ],
     "schools": [
       {
         "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill gives the vessel and says the washing was for travellers, not Passover; Calvin reads a design, not the sequence."
+      },
+      {
+        "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Gill reconstructs the difficulty Peter was in. He perhaps lay at some distance from Christ, or in such a position that he could not whisper to…"
+        "summary": "Clarke cites the precedent of Abigail and records the old suggestion that Judas was washed first."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Ellicott notes that the Greek is present tense, so that Peter beckons or makes a sign, and he reads the appeal as resting on an assumption…; Robertson glosses the verb as nodding and reads Peter’s character out of the gesture, that he was cautious but could not contain his curiosity;"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom names the reason John held that place, and will not look for a subtler one: others were loved, but he was loved more than any…"
+        "summary": "Lightfoot gives the rabbinic basin and the rule for superiors; Ellicott, Robertson, Barnes, and Jamieson, Fausset and Brown explain the setting and affirm that Judas was washed."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Was foot-washing usual before meals?",
+        "sides": [
+          {
+            "position": "usual before meals",
+            "holders": [
+              "Adam Clarke"
+            ]
+          },
+          {
+            "position": "not at the Passover or ordinary meals, only for travellers",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "Peter beckons to John",
-      "silent signs at table",
-      "the two apostles’ temperaments",
-      "access through nearness"
+      "washing the disciples' feet",
+      "the lowest servile office",
+      "lesson in humility",
+      "picture of cleansing"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1524,7 +503,1596 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.93
+        "expansion": 0.37
+      }
+    }
+  },
+  "6": {
+    "voices": [
+      "A.T. Robertson",
+      "Charles Ellicott",
+      "Origen",
+      "John Chrysostom",
+      "Theophylact",
+      "Augustine of Hippo",
+      "John Calvin",
+      "Matthew Poole"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine holds that Jesus began with Peter, and feels the fear behind the protest."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "several",
+        "summary": "Chrysostom and Theophylact think the traitor was washed first; Chrysostom hears in 'Thou' and 'my' the hands that raised the dead."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen pictures Christ as a physician who washes the most unclean first and Peter last."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Calvin finds the question a dislike of the act as unsuitable, praiseworthy modesty that forgets obedience."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole denies that the text says Peter was first or last, and calls his reverence a sinful, superstitious modesty."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson notes the emphatic pronouns and Peter's drawn-up feet; Ellicott holds the order of no importance."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Was Peter washed first?",
+        "sides": [
+          {
+            "position": "Peter was first",
+            "holders": [
+              "Augustine of Hippo"
+            ]
+          },
+          {
+            "position": "after others, the traitor or the most unclean",
+            "holders": [
+              "Origen",
+              "John Chrysostom",
+              "Theophylact"
+            ]
+          },
+          {
+            "position": "the text does not say",
+            "holders": [
+              "Matthew Poole",
+              "Charles Ellicott"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'Lord, dost thou wash my feet?'",
+      "the order of washing",
+      "reverence against obedience",
+      "humility that is pride"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.09
+      }
+    }
+  },
+  "7": {
+    "voices": [
+      "Charles Ellicott",
+      "Marvin Vincent",
+      "A.T. Robertson",
+      "Albert Barnes",
+      "Adam Clarke",
+      "John Chrysostom",
+      "John Calvin",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom takes what Peter will learn to be the gain and the lesson in humility."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Calvin finds the duty of obeying Christ without knowing his reason."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads a request to permit the act now and have it explained; Wesley applies it to the whole Christian walk."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott takes the answer as a gentle rebuke; Vincent separates full knowledge from learning by experience; Robertson and Barnes look to the explanation given within minutes."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "'thou shalt know hereafter'",
+      "obedience before understanding",
+      "two kinds of knowing",
+      "the act then explained"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.34
+      }
+    }
+  },
+  "8": {
+    "voices": [
+      "A.T. Robertson",
+      "Charles Ellicott",
+      "John Gill",
+      "John Calvin",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "John Chrysostom",
+      "Adam Clarke",
+      "John Wesley",
+      "Albert Barnes"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom reads the refusal as coming from exceeding love and overcome by the same love."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill finds modesty turned to obstinacy and reads 'with me' as fellowship now and inheritance later; Calvin finds a graver error after correction."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke limits the threat so that the apostolic office is not lost; Clarke and Wesley find the washing emblematic of spiritual cleansing."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole likens Peter's reverence to the Jews' zeal without knowledge and takes the threat as exclusion from salvation."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Ellicott, Barnes and Jamieson, Fausset and Brown read the refusal as self-surrender withheld, presumption and not humility."
+      }
+    ],
+    "debates": [
+      {
+        "question": "How severe is the threat 'no part with me'?",
+        "sides": [
+          {
+            "position": "it does not shut Peter out of the apostolic office",
+            "holders": [
+              "Adam Clarke"
+            ]
+          },
+          {
+            "position": "it means he would not be saved, since the least unrepented disobedience excludes",
+            "holders": [
+              "Matthew Poole"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Was Peter's refusal blameworthy?",
+        "sides": [
+          {
+            "position": "yes, an error and presumption",
+            "holders": [
+              "John Calvin",
+              "John Gill",
+              "Jamieson, Fausset and Brown",
+              "Matthew Poole"
+            ]
+          },
+          {
+            "position": "it came from exceeding love",
+            "holders": [
+              "John Chrysostom"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'thou shalt never wash my feet'",
+      "'no part with me'",
+      "self-surrender",
+      "cleansing by Christ alone"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.21
+      }
+    }
+  },
+  "9": {
+    "voices": [
+      "John Chrysostom",
+      "Jamieson, Fausset and Brown",
+      "John Gill",
+      "Charles Ellicott",
+      "A.T. Robertson",
+      "Albert Barnes",
+      "John Calvin",
+      "John Wesley",
+      "Matthew Poole"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom takes the threat to touch Peter's fear of separation and the 'hereafter' as a later insight."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill gives Peter's fear of lost communion and an allegory of feet, hands and head; Calvin credits the yielding but faults a thoughtless excess."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Wesley calls it a well-meant, ignorant earnestness."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds that Peter now understands and submits wholly, owning himself defiled all over."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Jamieson, Fausset and Brown hear life-and-death attachment; Ellicott, Robertson and Barnes read the swing as asking for the whole man."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Does Peter err in asking for more?",
+        "sides": [
+          {
+            "position": "yes, through thoughtlessness or ignorant earnestness",
+            "holders": [
+              "John Calvin",
+              "John Wesley"
+            ]
+          },
+          {
+            "position": "no, he understands and submits wholly",
+            "holders": [
+              "Matthew Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'not my feet only'",
+      "from refusal to excess",
+      "clinging attachment",
+      "the meaning of hands and head"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.38
+      }
+    }
+  },
+  "10": {
+    "voices": [
+      "A.T. Robertson",
+      "Charles Ellicott",
+      "Adam Clarke",
+      "John Gill",
+      "Albert Barnes",
+      "C.I. Scofield",
+      "Jamieson, Fausset and Brown",
+      "John Chrysostom",
+      "John Wesley",
+      "John Calvin",
+      "Augustine of Hippo"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine takes the bath as baptism of the whole man, the feet as the feelings cleansed daily by intercession, and the exception as pointed at the betrayer."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom denies that the disciples were delivered from sin, and holds Judas hardened despite warnings."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads justification with an allusion to the priests; Calvin keeps 'clean' from being overstated."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads a literal bathing before the Passover; Wesley reads the feet as walking holy and undefiled."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Scofield sets once-for-all cleansing beside daily confession, as altar and laver."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Ellicott and Barnes distinguish the bath from the partial washing; Jamieson, Fausset and Brown note Jesus refused to extend the washing and that Judas was never cleansed at all."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What does 'clean' mean here?",
+        "sides": [
+          {
+            "position": "justified and regenerate already",
+            "holders": [
+              "John Gill",
+              "John Wesley",
+              "John Calvin"
+            ]
+          },
+          {
+            "position": "clean in knowledge and conscience, not yet delivered from sin",
+            "holders": [
+              "John Chrysostom"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Was Judas ever cleansed?",
+        "sides": [
+          {
+            "position": "never, he was no true-hearted disciple who later fell",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the bath and the washing of the feet",
+      "'clean every whit'",
+      "once-for-all cleansing and daily confession",
+      "'but not all'"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.13
+      }
+    }
+  },
+  "11": {
+    "voices": [
+      "Albert Barnes",
+      "John Gill",
+      "A.T. Robertson",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "Marvin Vincent"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill reads the want as lack of regeneration, known from eternity, and the name withheld until the plot was ripe."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole takes the Evangelist as explaining Christ's 'not all', now beginning to disclose the design."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Barnes, Robertson, Ellicott and Vincent distinguish outward washing from the clean heart, and note that John draws back the veil and that the act of betrayal is already in train."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the betrayer unclean",
+      "outward washing not enough",
+      "Christ knew the traitor",
+      "a veiled warning"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.83
+      }
+    }
+  },
+  "12": {
+    "voices": [
+      "A.T. Robertson",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Gill",
+      "Augustine of Hippo",
+      "John Calvin",
+      "Augustine"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine sees the promise to Peter now beginning to be kept, and reads the washing as forgiving, praying for and humbly serving one another."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill sees the service done to all twelve and Christ reassuming his authority as Lord; Calvin explains why the explanation is needed and its purpose."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke takes the Greek as more likely an imperative, consider what I have done."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson and Ellicott read the question as searching or as directing attention to the explanation, and Ellicott fixes the posture."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "'Know ye what I have done?'",
+      "the act explained",
+      "Christ resumes his garments",
+      "a pattern of humble service"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.13
+      }
+    }
+  },
+  "13": {
+    "voices": [
+      "Charles Ellicott",
+      "Albert Barnes",
+      "John Lightfoot",
+      "John Gill",
+      "Adam Clarke",
+      "A.T. Robertson",
+      "John Chrysostom",
+      "Jamieson, Fausset and Brown"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom finds Jesus taking up their own word, and reads 'one is your guide' as spoken also of Christ."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill notes that the disciples gave the titles out of reverence."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke recalls the double title reserved for accredited teachers."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, Barnes, Lightfoot, Robertson and Jamieson, Fausset and Brown explain the two titles and mark the dignity of the claim just after the towel."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "'Master and Lord'",
+      "Christ accepts the titles",
+      "'so I am'",
+      "the premise of the exhortation"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.16
+      }
+    }
+  },
+  "14": {
+    "voices": [
+      "John Calvin",
+      "Charles Ellicott",
+      "A.T. Robertson",
+      "Marvin Vincent",
+      "John Chrysostom",
+      "Albert Barnes",
+      "John Wesley",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "Adam Clarke"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom measures the debt by the washing of the traitor and reads 'as' as the same zeal, treating literal washing as no great matter."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Calvin reads an argument from the greater to the less, aimed at pride."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley argues from the silence of Acts that no literal rite was meant; Clarke spells out the meanest offices of love."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole reports the ancients' sacrament view and takes foot-washing as standing for all service."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, Robertson and Vincent read an inference from the Lord's stooping and a debt owed; Barnes and Jamieson, Fausset and Brown deny a literal ordinance."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Does the verse institute a literal foot-washing?",
+        "sides": [
+          {
+            "position": "no, it commands humble mutual service of which the act is a parable",
+            "holders": [
+              "Albert Barnes",
+              "John Wesley",
+              "Jamieson, Fausset and Brown",
+              "Matthew Poole"
+            ]
+          },
+          {
+            "position": "the literal washing of servants is itself a small matter beside what Christ did",
+            "holders": [
+              "John Chrysostom"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'wash one another's feet'",
+      "from the greater to the less",
+      "literal rite or humility",
+      "mutual lowly service"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.3
+      }
+    }
+  },
+  "15": {
+    "voices": [
+      "Charles Ellicott",
+      "A.T. Robertson",
+      "John Gill",
+      "John Calvin",
+      "Matthew Poole"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill draws the line between imitable and inimitable acts and rejects the literal rite; Calvin warns against taking all Christ's actions as models, as in Lent."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds that the example was aimed at the apostles' danger of pride."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Robertson find the example in a principle applied in varying circumstances, and Robertson notes the word's common sense as an illustration."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "an example, not a ceremony",
+      "what is imitable",
+      "the literal rite in history",
+      "pride of office"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.46
+      }
+    }
+  },
+  "16": {
+    "voices": [
+      "A.T. Robertson",
+      "John Gill",
+      "Augustine of Hippo",
+      "Albert Barnes",
+      "Adam Clarke",
+      "John Calvin",
+      "John Wesley",
+      "John Chrysostom"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine sums the scene as the Master of humility teaching by word and example."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom adds that it consoles disciples harmed by inferiors, as Judas repaid his benefactor."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads the proverb as humility, since the Sender washed their feet; Calvin cautions against reading it of bearing the cross."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke aims it at worldly ambition in ministers and sees humility ennobled; Wesley applies it to both doing and suffering."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson sets out the two comparisons and the dignity of service; Barnes expects the same treatment from the world."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Is the saying about suffering as well as service?",
+        "sides": [
+          {
+            "position": "humility is the lesson here",
+            "holders": [
+              "John Gill",
+              "Adam Clarke"
+            ]
+          },
+          {
+            "position": "it applies to doing and suffering, and warns against offence at harm from inferiors",
+            "holders": [
+              "John Wesley",
+              "John Chrysostom",
+              "Albert Barnes"
+            ]
+          },
+          {
+            "position": "it should not be taken generally as bearing the cross",
+            "holders": [
+              "John Calvin"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the servant not above his lord",
+      "dignity of service",
+      "humility, not persecution",
+      "pride of office"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.15
+      }
+    }
+  },
+  "17": {
+    "voices": [
+      "Charles Ellicott",
+      "A.T. Robertson",
+      "John Gill",
+      "Adam Clarke",
+      "John Calvin",
+      "Matthew Poole"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill holds that happiness follows on doing though it is not earned by it; Calvin defines true knowledge as conforming believers to their Head."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke finds happiness in the knowledge of God and obedience to him."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds that knowledge unobeyed only exposes us to many stripes."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Robertson place the blessing in a continued doing, not in knowing."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "'happy are ye if ye do them'",
+      "knowing and doing",
+      "happiness that follows obedience",
+      "self-deception about duty"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.61
+      }
+    }
+  },
+  "18": {
+    "voices": [
+      "Albert Barnes",
+      "Charles Ellicott",
+      "John Calvin",
+      "Marvin Vincent",
+      "Matthew Poole",
+      "John Gill",
+      "Jamieson, Fausset and Brown"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill takes it of grace and glory, explains the heel as a horse's kick and a wrestler's trip, and reads the psalm of the Messiah; Calvin gives two purposes for the warning."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole takes the choosing as to eternal life, as the best interpreters do."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Barnes and Vincent read the choosing of the apostleship; Vincent explains the heel as a kick; Jamieson, Fausset and Brown point to Ahithophel and a Judas who shared the Lord's Supper."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What does 'I know whom I have chosen' mean?",
+        "sides": [
+          {
+            "position": "the choice to apostleship",
+            "holders": [
+              "Albert Barnes",
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "the choice to eternal life",
+            "holders": [
+              "Matthew Poole",
+              "John Gill"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "What does the lifted heel picture?",
+        "sides": [
+          {
+            "position": "a kick",
+            "holders": [
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "a horse's kick and a wrestler's trip",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Of whom does Psalm 41 speak?",
+        "sides": [
+          {
+            "position": "the Messiah, not David",
+            "holders": [
+              "John Gill"
+            ]
+          },
+          {
+            "position": "Ahithophel as the immediate reference",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the exception to the beatitude",
+      "'whom I have chosen'",
+      "the lifted heel",
+      "a betrayal foreseen"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.06
+      }
+    }
+  },
+  "19": {
+    "voices": [
+      "A.T. Robertson",
+      "John Gill",
+      "Albert Barnes",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Calvin"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill takes 'I am he' as the claim to be the omniscient God and Messiah; Calvin finds a comfort and a growth in faith from the foretold treachery."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke holds that circumstantial predictions confirmed belief in his omniscience."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson parses the clauses; Barnes and Ellicott say fulfilment shows divine sending and answers the doubt whether Judas's choice fitted the Messiah."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What does 'I am he' claim?",
+        "sides": [
+          {
+            "position": "that he is sent by God, a prophet of the heart",
+            "holders": [
+              "Albert Barnes"
+            ]
+          },
+          {
+            "position": "that he is the omniscient God and the Messiah",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'I tell you before it come'",
+      "fulfilment as a ground of faith",
+      "'I am he'",
+      "comfort when one falls away"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.42
+      }
+    }
+  },
+  "20": {
+    "voices": [
+      "Charles Ellicott",
+      "John Chrysostom",
+      "Albert Barnes",
+      "John Calvin",
+      "Matthew Poole",
+      "John Gill",
+      "Adam Clarke",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom finds a harmonious connection, a comfort to the apostles, and marvels at the dignity conferred."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin guards against a stumbling at the fall of Judas; Gill cites the rabbinic rule that a messenger is as the sender."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads encouragement about the mission's reception; Wesley sees Christ's honour put on his ambassadors."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole tentatively offers brotherly love, comfort against the world's odium, or the aggravation of Judas's sin."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott links the saying to the disciples' commission; Barnes confesses the connection is unknown and conjectures a union of Christ, the Father and the apostles."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "why the saying stands here",
+      "the dignity of the sent",
+      "comfort against scandal",
+      "the messenger as the sender"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.27
+      }
+    }
+  },
+  "21": {
+    "voices": [
+      "Augustine of Hippo",
+      "Marvin Vincent",
+      "John Chrysostom",
+      "Matthew Poole",
+      "John Gill",
+      "Albert Barnes",
+      "Jamieson, Fausset and Brown",
+      "Adam Clarke",
+      "John Wesley",
+      "Chrysostom"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine holds the trouble to be of the spirit and willed, from pity for others, and not a Stoic calm; 'one of you' is true in number, not in merit."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom finds the trouble in the traitor's being cut off from the promises."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill finds the trouble proves a real human soul, felt for the crime and its vengeance."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke asks whether Christ still sought Judas's repentance; Wesley finds the indefinite words profitable to all."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole takes the trouble as grief at the villainy and not fear of death."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Vincent places the agitation in the highest region of the spirit; Barnes grounds it in true humanity; Jamieson, Fausset and Brown read the plain speech as a cost."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What troubled him?",
+        "sides": [
+          {
+            "position": "grief at the treachery, not fear of death",
+            "holders": [
+              "Matthew Poole",
+              "John Gill"
+            ]
+          },
+          {
+            "position": "also the nearness of his Passion and the dangers to his followers",
+            "holders": [
+              "Augustine of Hippo"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "'troubled in spirit'",
+      "the Stoics and Christian feeling",
+      "'one of you shall betray me'",
+      "the open door of repentance"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.11
+      }
+    }
+  },
+  "22": {
+    "voices": [
+      "John Gill",
+      "Albert Barnes",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "Augustine of Hippo",
+      "John Chrysostom",
+      "John Calvin",
+      "A.T. Robertson"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine holds that each knew only his own conscience and was uncertain of the others."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom holds that 'one of you' troubled all, who trusted Christ over their consciences."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads astonishment, detestation or watchfulness; Calvin finds the innocent uneasy through reverence, Judas hardened, and the anxiety profitable."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Barnes reads perplexity; Ellicott gathers the other Gospels; Jamieson, Fausset and Brown harmonise the questions, with Judas asking last; Robertson recalls Leonardo."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "each looks to himself",
+      "'Is it I?'",
+      "the reverence of the innocent",
+      "hardness of Judas"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.27
+      }
+    }
+  },
+  "23": {
+    "voices": [
+      "A.T. Robertson",
+      "John Lightfoot",
+      "John Gill",
+      "Albert Barnes",
+      "John Wesley",
+      "Adam Clarke",
+      "Augustine of Hippo",
+      "Matthew Poole",
+      "Marvin Vincent",
+      "Jamieson, Fausset and Brown"
+    ],
+    "schools": [
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine reads bosom as the secret chamber of wisdom and denies that the others were unloved."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill explains the posture and distinguishes Christ's equal love as Son from his particular affection as man."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke and Wesley describe the arrangement; Wesley suggests John's first proof of peculiar love."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole infers from the leaning posture that the supper was the Passover or next to it."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson and Lightfoot explain the reclining posture and rabbinic seating; Barnes guards the English; Vincent and Jamieson, Fausset and Brown differ on where Peter lay."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Where did Peter lie?",
+        "sides": [
+          {
+            "position": "behind John, with Jesus in the middle",
+            "holders": [
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "on the other side of Jesus",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "reclining on Jesus' bosom",
+      "the place of intimacy",
+      "'whom Jesus loved'",
+      "the secret chamber of wisdom"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.19
+      }
+    }
+  },
+  "24": {
+    "voices": [
+      "John Gill",
+      "Charles Ellicott",
+      "A.T. Robertson"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill reconstructs Peter's difficulty and takes his beckoning as honest zeal against the traitor."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott reads the present tense and Peter's assumption about John; Robertson reads Peter's character as cautious but curious."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Why did Peter beckon?",
+        "sides": [
+          {
+            "position": "curiosity he could not contain",
+            "holders": [
+              "A.T. Robertson"
+            ]
+          },
+          {
+            "position": "honest zeal to show abhorrence of the traitor and avoid him",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "Peter beckons John",
+      "two temperaments",
+      "the nearest to the Master's heart",
+      "curiosity or zeal"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-15",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.78
       }
     }
   },
@@ -1535,37 +2103,56 @@
       "Adam Clarke",
       "John Wesley",
       "John Gill",
-      "Charles Ellicott"
+      "Charles Ellicott",
+      "Marvin Vincent"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson marks the participle for falling back and adds that it was easily done from where he lay; Barnes explains that it means falling back, or laying his head back on the bosom of Jesus, so that he could speak to him privately without…; Ellicott notes that several good authorities, including…"
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill pictures John bending back from in front of Jesus to whisper in his ear."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke infers the same from the secrecy of what follows, that John altered his position at table in order to ask, and that he asked by…; Wesley puts it in a phrase, leaning down and so asking him privately"
+        "summary": "Clarke infers a whispered question and answer; Wesley says leaning down to ask privately."
       },
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill pictures the movement exactly: lying on the couch just in front of Jesus with his back toward him, John bends backwards, falls on his breast…"
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Barnes, Robertson, Ellicott and Vincent read the word as leaning back; Ellicott and Vincent differ on whether the best text adds 'thus'."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Does the best text add 'thus'?",
+        "sides": [
+          {
+            "position": "the balance of authority is against it",
+            "holders": [
+              "Charles Ellicott"
+            ]
+          },
+          {
+            "position": "the best texts have it, John kept reclining and leaned back",
+            "holders": [
+              "Marvin Vincent"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘Lord, who is it?’",
-      "the whispered question",
-      "intimacy and reverence",
-      "private inquiry of Christ"
+      "leaning back on the breast",
+      "a whispered question",
+      "'Lord'",
+      "reverence inside closeness"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1584,7 +2171,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 1.23
+        "expansion": 0.64
       }
     }
   },
@@ -1594,43 +2181,70 @@
       "John Lightfoot",
       "Adam Clarke",
       "John Wesley",
-      "Augustine",
-      "John Calvin"
+      "Augustine of Hippo",
+      "John Calvin",
+      "Matthew Poole",
+      "John Gill",
+      "Marvin Vincent"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine holds the sop a sign, not poison and not the sacrament, and that Christ's 'do quickly' was haste to save."
+      },
+      {
+        "school": "reformed",
         "prevalence": "several",
-        "summary": "Robertson explains the morsel, a word found only here in the New Testament, and the custom behind it, since it was a token of intimacy to…; Lightfoot and Clarke note that for the host to dip and then hand the sop to a particular guest was a very unusual thing, which is…"
+        "summary": "Calvin holds the sign revealed Judas to John only; Gill denies this was the Passover sop."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Lightfoot and Clarke note that for the host to dip and then hand the sop to a particular guest was a very unusual thing, which is…; Wesley draws out the care in it, that Jesus answered John in his ear, so careful was he not to offend, if it had been possible…"
+        "summary": "Clarke and Wesley find the act misread by the rest, and Wesley notes Jesus's care in whispering."
       },
       {
-        "school": "latin-fathers",
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Augustine meets the objection the next verse will raise, that Satan entered Judas after he had received bread from Christ’s hand, and asks whether this was…"
+        "summary": "Poole holds the supper was the Passover and that the washing belongs to a common supper before it."
       },
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin asks why a sign was used at all, when Christ might simply have named the man"
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson and Lightfoot explain the sop as intimacy and an unusual act; Vincent takes it as the Passover sop and as an appeal to Judas's conscience."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Was this the Passover sop?",
+        "sides": [
+          {
+            "position": "yes, the Passover supper",
+            "holders": [
+              "Matthew Poole",
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "no, a common supper two days before the feast",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "the sop",
-      "token of intimacy",
-      "revealed to one only",
-      "love’s last gift to the traitor"
+      "the sop as a sign",
+      "the Passover or a common supper",
+      "forbearance toward Judas",
+      "a love that feeds the betrayer"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1649,7 +2263,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.25
+        "expansion": 0.17
       }
     }
   },
@@ -1657,35 +2271,80 @@
     "voices": [
       "A.T. Robertson",
       "Charles Ellicott",
+      "Marvin Vincent",
+      "John Gill",
+      "Matthew Poole",
+      "John Chrysostom",
       "Albert Barnes",
       "John Lightfoot",
       "John Wesley",
+      "Jamieson, Fausset and Brown",
       "Adam Clarke"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Robertson notes that this is the only place in the Gospel where the name Satan occurs, and the sequence matters: the devil had before this put…; Ellicott fixes the instant precisely, that it was then, when the heart hardened itself to receive from Jesus the sacred pledge of love while it was…;…"
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom holds that Satan could attack from outside only until Christ separated Judas."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill holds that Satan possessed body and mind, and that 'do quickly' was derision and upbraiding."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley insists it is not a permission, much less a command, but as if he had said that if Judas is determined to do it, why…; Clarke agrees, judging Judas past all counsel by this point, and reading the words as those of a master of his own hour who would not…"
+        "summary": "Wesley and Clarke read 'do quickly' as neither permission nor command but Christ's own hour."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds that 'entered' means free surrender and not demonic possession."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Ellicott, Barnes, Vincent and Jamieson, Fausset and Brown read the entering as a hardening and trace Judas's last steps; Lightfoot draws the typology of the serpent."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What does 'Satan entered into him' mean?",
+        "sides": [
+          {
+            "position": "a possession of body and mind",
+            "holders": [
+              "John Gill"
+            ]
+          },
+          {
+            "position": "a free surrender, not possession as of demoniacs",
+            "holders": [
+              "Matthew Poole"
+            ]
+          },
+          {
+            "position": "a hardening at the sop, the devil's attack made without fear once Judas was separated",
+            "holders": [
+              "Marvin Vincent",
+              "John Chrysostom"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘Satan entered into him’",
-      "grace refused, the door to Satan",
-      "‘that thou doest, do quickly’",
-      "Christ master of his hour"
+      "Satan entered",
+      "the sop that hardens",
+      "'do quickly'",
+      "the point of no return"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1710,36 +2369,68 @@
   },
   "28": {
     "voices": [
-      "Albert Barnes",
-      "John Gill",
       "Charles Ellicott",
       "A.T. Robertson",
-      "John Calvin"
+      "Jamieson, Fausset and Brown",
+      "John Gill",
+      "Albert Barnes",
+      "John Chrysostom",
+      "John Calvin",
+      "Augustine of Hippo"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Gill and Barnes note the ignorance as a simple fact of the scene; Ellicott reads the sentence as a comment of the Apostle’s own, written in remembrance of the impression made at the time: they heard the words spoken…; Robertson states it plainly, that the disciples had not yet perceived the…"
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine finds in the money-box the origin of church funds."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom holds that not even John knew, and that Jesus spared Judas exposure and spoke 'do quickly' as reproach."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill and Barnes note the ignorance as a simple fact of the scene; Calvin asks the harder question, why the knowledge John now possessed did not spread at once, and offers two answers"
+        "summary": "Gill holds that none knew except John; Calvin asks why the knowledge did not spread and finds a lesson about hypocrites in the church."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Robertson read the ignorance as the disciples' at the time; Barnes holds John alone was told; Jamieson, Fausset and Brown see the secret kept to the last."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Did John know who the traitor was?",
+        "sides": [
+          {
+            "position": "yes, the signal was given to John",
+            "holders": [
+              "John Gill",
+              "Albert Barnes"
+            ]
+          },
+          {
+            "position": "no, not even John knew",
+            "holders": [
+              "John Chrysostom"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "the company’s ignorance",
-      "traitor still hidden",
-      "want of discernment",
-      "hypocrites undetected"
+      "none at the table knew",
+      "did John know",
+      "Jesus spares Judas",
+      "the hypocrite undetected in the church"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1758,48 +2449,72 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 1.45
+        "expansion": 0.34
       }
     }
   },
   "29": {
     "voices": [
-      "Albert Barnes",
       "John Gill",
       "Charles Ellicott",
       "A.T. Robertson",
       "John Calvin",
-      "Adam Clarke"
+      "Adam Clarke",
+      "Marvin Vincent"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Gill and Barnes recall that Judas had the bag, the common purse of the company (compare John 12:6 ), so that when Christ told him to…; Ellicott and Robertson note how exactly the guess fits the office he held, and the irony follows from that fit, since the very trust that made…"
-      },
-      {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill and Barnes recall that Judas had the bag, the common purse of the company (compare John 12:6 ), so that when Christ told him to…; Calvin draws a small but telling inference from the guess itself: it is plain from other passages how great Christ’s poverty was, and yet out of…"
+        "summary": "Gill takes the feast as the Passover still two days off, showing this was not the Passover, and that Judas cared little for the poor; Calvin infers Christ's habit of almsgiving."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke adds a chronological observation he takes from Calmet, and it bears on the harmony of the Gospels"
+        "summary": "Clarke, after Calmet, argues from the guess that this was the evening before the Passover."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, Robertson and Vincent explain the guess from Judas's office; Vincent argues from it that this was the Passover evening."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Was this the evening of the Passover meal?",
+        "sides": [
+          {
+            "position": "the evening before the Passover",
+            "holders": [
+              "Adam Clarke"
+            ]
+          },
+          {
+            "position": "the evening of the Passover meal itself",
+            "holders": [
+              "Marvin Vincent"
+            ]
+          },
+          {
+            "position": "a common supper two days before the Passover",
+            "holders": [
+              "John Gill"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "Judas had the bag",
-      "innocent misreading",
-      "errand of charity imagined",
-      "treachery under a servant’s guise"
+      "Judas and the bag",
+      "buying for the feast or giving to the poor",
+      "which evening",
+      "the irony of trust"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1818,7 +2533,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.78
+        "expansion": 0.51
       }
     }
   },
@@ -1828,32 +2543,50 @@
       "John Lightfoot",
       "John Wesley",
       "Charles Ellicott",
-      "Adam Clarke"
+      "Adam Clarke",
+      "Matthew Poole",
+      "John Gill",
+      "Augustine of Hippo"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Robertson marks the haste in the adverb, that Judas went out immediately, the deed now set in motion and the supper left behind; Lightfoot reckons what the errand involved, since the man had two miles to go from Bethany to Jerusalem, and then had to seek out the chief…; Robertson and Ellicott…"
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine takes Judas himself to be the night."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill sees eagerness in the night walk and an emblem of the crime's blackness."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley adds what became of him afterwards, that he went out to the chief priests and returned, being with them when they ate the passover though…; Clarke puts the two senses together in one clause, that under the conduct of the prince of darkness, and in the time of darkness, Judas went…"
+        "summary": "Wesley says Judas returned with the priests but was not at the Lord's Supper; Clarke joins the literal and symbolic darkness."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole cautions that Judas at the Lord's Supper is no licence to admit scandalous sinners."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Lightfoot and Ellicott note the haste and the symbolic darkness, with Ellicott careful of how much to claim."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "Judas departs immediately",
-      "‘and it was night’",
-      "symbolic darkness",
-      "apostasy as going into the night"
+      "'and it was night'",
+      "the symbolic darkness",
+      "what Judas's presence does and does not license",
+      "the room cleared for the new commandment"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -1872,7 +2605,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.69
+        "expansion": 0.4
       }
     }
   },
@@ -1885,48 +2618,81 @@
       "Origen",
       "John Calvin",
       "Matthew Henry",
-      "John Gill"
+      "John Gill",
+      "Augustine of Hippo",
+      "Jamieson, Fausset and Brown",
+      "John Chrysostom"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson reads it as now at last, the crisis having come, with a sense of deliverance from the presence of Judas and of surrender to the…; Barnes explains what has just been completed: the last deed is done that was necessary to secure the death of the Son of man, and with…; Ellicott explains…"
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Augustine takes 'now' as the final separation of the wicked, or tentatively the resurrection."
       },
       {
-        "school": "wesleyan-arminian",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Clarke paraphrases the claim being made, that now it fully appears he is the person appointed to redeem a lost world by his blood, having been…"
+        "summary": "Chrysostom hears an encouragement: to overcome death is great glory."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen dates the moment the same way, that after the glory of the miracles and the transfiguration, the next glorifying of the Son of man began…"
+        "summary": "Origen holds the glory is that of the Man of David's seed, a triumph over principalities."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Calvin explains the pastoral need the saying met; Gill reads the same freedom in it, that Christ and his true disciples being now alone, he used a greater liberty of conversation with them"
+        "summary": "Calvin finds a support for weak disciples; Gill offers three meanings of 'glorified' and notes the freer talk."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke paraphrases the claim: he is now shown to be the appointed Redeemer."
       },
       {
         "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Henry notices the change of register the departure allows, that what follows was Christ’s table-talk with his disciples, who applied themselves to profitable discourse once the…"
+        "summary": "Henry draws a lesson for table conversation."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Barnes and Ellicott read 'now' of the death and its glory already realised; Jamieson, Fausset and Brown hear the break of a restraint."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What does 'now' point to?",
+        "sides": [
+          {
+            "position": "the death, already being realised",
+            "holders": [
+              "A.T. Robertson",
+              "Albert Barnes",
+              "Charles Ellicott"
+            ]
+          },
+          {
+            "position": "the final separation of the wicked, or tentatively the resurrection",
+            "holders": [
+              "Augustine of Hippo"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘now is the Son of man glorified’",
+      "'now is the Son of man glorified'",
       "glory in the cross",
-      "Judas gone, discourse begins",
-      "victory through death"
+      "the traitor gone",
+      "freer table-talk"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
-      "grade": "A",
+      "generated": "2026-12-15",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -1952,39 +2718,74 @@
     "voices": [
       "Charles Ellicott",
       "A.T. Robertson",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Marvin Vincent",
+      "John Gill",
+      "John Chrysostom",
       "Albert Barnes",
       "Adam Clarke",
       "John Calvin"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "Ellicott’s formulation is careful: a humiliation by which God stands manifested to the world constitutes God’s honour in the person of the Son of man, and…; Robertson concurs that God is both the fountain of such glory ( John 17:5 ) and the one who bestows it after Calvary; Barnes reads the…"
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom takes 'straightway' as on the cross itself and 'in himself' as by himself."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill tentatively reads 'in himself' as with himself or by himself; Calvin finds the Father's glory and the Son's inseparable."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke looks for an earnest of it even within the Passion, finding one in the moment when the band that came to seize him fell to…"
+        "summary": "Clarke finds an earnest in the fall of the band at his word."
       },
       {
-        "school": "reformed",
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Calvin draws out the reciprocity the verse states"
+        "summary": "Poole holds Father and Son mutually glorified in each other."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, Robertson, Barnes, Vincent and Jamieson, Fausset and Brown read a mutual glorifying and a reward, and Vincent takes 'in himself' as unity of being."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What does 'straightway' mean?",
+        "sides": [
+          {
+            "position": "on the cross itself",
+            "holders": [
+              "John Chrysostom"
+            ]
+          },
+          {
+            "position": "the resurrection and exaltation soon to follow",
+            "holders": [
+              "A.T. Robertson",
+              "Jamieson, Fausset and Brown",
+              "Albert Barnes"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "mutual glory of Father and Son",
-      "‘glorify him in himself’",
-      "‘straightway’",
-      "cross then exaltation"
+      "mutual glorifying",
+      "'in himself'",
+      "'straightway'",
+      "the cross as glory"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2003,7 +2804,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.47
+        "expansion": 0.42
       }
     }
   },
@@ -2013,50 +2814,57 @@
       "Adam Clarke",
       "Albert Barnes",
       "John Lightfoot",
-      "Augustine",
-      "Origen",
+      "John Chrysostom",
+      "Augustine of Hippo",
+      "Matthew Poole",
+      "Marvin Vincent",
       "John Wesley",
       "John Calvin"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson calls it an affectionate diminutive used by Jesus only here in this Gospel, though common in the First Epistle ( 1 John 2:1 ), as…; Barnes explains why the term fits here, as denoting both their need of teaching and guidance and the deep interest in their welfare that a parent…;…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke renders it beloved children, such as a fond mother uses to her most beloved babes, and adds the circumstance that made it possible, that now…; Wesley supplies the qualification that makes the difference, that they cannot come not yet, being not yet ripe for it"
-      },
-      {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Augustine guards the saying against a misunderstanding the previous verse invites"
+        "summary": "Augustine reads the little while as forty days and the disciples as unready for martyrdom."
       },
       {
-        "school": "eastern-alexandrian",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Origen reads the diminutive as a comment on their condition, that he calls them little children because their souls were yet in infancy"
+        "summary": "Chrysostom reads the words as meant differently to the Jews and the disciples."
       },
       {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Calvin reads the verse as warning and comfort held together"
+        "summary": "Calvin reads warning and comfort held together."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke renders beloved children and takes the seeking as short distress; Wesley says they are not yet ripe."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds the death was the next day and that their work remained."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Barnes, Lightfoot and Vincent read the affectionate address and the new announcement of departure."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "‘little children’",
-      "a little while",
-      "‘ye cannot come’ in love",
-      "weaning from his presence"
+      "'little children'",
+      "the little while",
+      "'whither I go ye cannot come'",
+      "warning and comfort"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2075,15 +2883,19 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.17
+        "expansion": 0.15
       }
     }
   },
   "34": {
     "voices": [
-      "Augustine",
+      "Augustine of Hippo",
+      "John Gill",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
       "A.T. Robertson",
       "Adam Clarke",
+      "Marvin Vincent",
       "Albert Barnes",
       "Charles Ellicott",
       "John Calvin"
@@ -2092,40 +2904,57 @@
       {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Augustine raises the obvious objection against himself. Had Moses not required as much already, writing that a man shall love his neighbour as himself?"
+        "summary": "Augustine holds the love renews, loving God in the neighbour, and that love is the mark of discipleship."
       },
       {
-        "school": "grammatical-historical",
+        "school": "reformed",
         "prevalence": "several",
-        "summary": "Robertson locates the newness elsewhere, in the practice and the measure; Barnes finds the newness in its function, the commandment being given as a badge of discipleship by which they should be distinguished from all others; Ellicott sets the contrast differently again, not against the…"
+        "summary": "Gill finds the command newer in clarity, pattern and reach beyond the Jews; Calvin sees the exhortation crowning the consolation."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke presses that standard to its conclusion. Under Moses a man should love his neighbour as himself; Christ more than fulfilled the Mosaic precept, since he…"
+        "summary": "Clarke holds Christ loved his neighbour more than himself."
       },
       {
-        "school": "reformed",
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Calvin reads it as the exhortation that crowns the consolation, and makes it the proof the absence will demand: while he is absent from them in…"
+        "summary": "Poole tentatively holds it not strictly new but excellent and freshly expounded."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson, Barnes, Ellicott, Vincent and Jamieson, Fausset and Brown find the newness in the pattern, the practice, the badge, or the ground."
       }
     ],
     "debates": [
       {
-        "question": "Why is the commandment to love called ‘new’?",
+        "question": "In what is the commandment new?",
         "sides": [
           {
-            "position": "new in standard/degree — ‘as I have loved you’ (the cross)",
+            "position": "in its effect, renewing us",
             "holders": [
-              "Adam Clarke",
-              "A.T. Robertson",
-              "Albert Barnes"
+              "Augustine of Hippo"
             ]
           },
           {
-            "position": "new because it renews us / belongs to the new covenant",
+            "position": "in its reach beyond the Jews and its clearer pattern",
             "holders": [
-              "Augustine of Hippo"
+              "John Gill"
+            ]
+          },
+          {
+            "position": "in its measure and practice, as I have loved you",
+            "holders": [
+              "A.T. Robertson",
+              "Adam Clarke",
+              "Jamieson, Fausset and Brown"
+            ]
+          },
+          {
+            "position": "not strictly new, but excellent and freshly expounded",
+            "holders": [
+              "Matthew Poole"
             ]
           }
         ]
@@ -2133,15 +2962,15 @@
     ],
     "outliers": [],
     "themes": [
-      "the new commandment",
-      "‘as I have loved you’",
-      "love measured by the cross",
-      "law of the new covenant"
+      "'a new commandment'",
+      "old in substance, new in measure",
+      "the badge of discipleship",
+      "'as I have loved you'"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2168,40 +2997,47 @@
     "voices": [
       "Albert Barnes",
       "Adam Clarke",
+      "John Gill",
+      "John Chrysostom",
       "Charles Ellicott",
       "A.T. Robertson",
-      "John Gill",
+      "Jamieson, Fausset and Brown",
       "John Calvin"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes states the mark negatively before he states it positively, and the negatives are the point; Ellicott finds the choice remarkable in itself. The followers of great Teachers and Rabbis had their distinctive marks, and here is the distinctive Christian mark which…; Robertson adds the test…"
-      },
-      {
-        "school": "wesleyan-arminian",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Clarke cites Tertullian’s Apology for the very words, and makes the same contrast, that the followers of other teachers were known by their habits or some…"
+        "summary": "Chrysostom holds that love, more than miracles, wins the heathen."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill distinguishes three things the mark establishes, which are not the same; Calvin makes the mark a test that can fail in two directions"
+        "summary": "Gill holds that neither austerities nor the gifts of the Spirit mark a disciple, and distinguishes three things love shows; Calvin finds that self-love must give way before the mark appears."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke cites Tertullian and sets Christ's disciples against the other teachers' marks."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown set love against rites and habits, recall John's repeated command, and note the world sees it lacking."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "love the badge of discipleship",
-      "‘by this shall all men know’",
-      "public testimony",
-      "seal of the new commandment"
+      "'by this shall all men know'",
+      "love as the mark, not rites or gifts",
+      "the world's reading of love",
+      "self-love displaced"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2220,7 +3056,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.38
+        "expansion": 0.24
       }
     }
   },
@@ -2228,56 +3064,75 @@
     "voices": [
       "John Gill",
       "Matthew Henry",
-      "Chrysostom",
-      "Augustine",
+      "John Chrysostom",
+      "Augustine of Hippo",
       "Adam Clarke",
       "Charles Ellicott",
       "John Calvin"
     ],
     "schools": [
       {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill notices what Peter does not respond to, and finds it telling rather than blameworthy; Calvin uses the exchange as a mirror: it shows how ignorant Peter was, who after so many warnings about Christ’s departure was as perplexed as if…"
-      },
-      {
-        "school": "puritan-evangelical",
+        "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Henry is less indulgent and turns it into a general fault, that it is common among us to be more inquisitive about things secret, which belong…"
+        "summary": "Augustine finds the consolation in 'now' and 'afterwards' and the fall a real denial."
       },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom reads the question as love rather than curiosity"
+        "summary": "Chrysostom reads the question as love that desires to follow."
       },
       {
-        "school": "latin-fathers",
-        "prevalence": "single",
-        "summary": "Augustine agrees that the disciple asks as one ready to follow, and notes that Christ saw his heart"
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads Peter's uneasiness and 'whither I go' as death, ascension and the kingdom, and promises all given to Christ will follow; Calvin finds in Peter a mirror of our ignorance."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke identifies both reasons for the delay, that Peter had not yet faith strong enough to die for him and that his work was not yet…"
+        "summary": "Clarke finds two reasons for the delay: weak faith and unfinished work."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry charges us with curiosity about secret things over things revealed."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "single",
-        "summary": "Ellicott puts the same thought in terms of order, that for Peter as for the others the place must be prepared and the way opened before…"
+        "summary": "Ellicott reads the delay as the way needing to be opened."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Why did Peter ask?",
+        "sides": [
+          {
+            "position": "from curiosity about secret things",
+            "holders": [
+              "Matthew Henry"
+            ]
+          },
+          {
+            "position": "from love and a desire to follow",
+            "holders": [
+              "John Chrysostom",
+              "Augustine of Hippo"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘Lord, whither goest thou?’",
-      "‘follow afterwards’ (martyrdom)",
-      "Peter’s love",
-      "not yet ready"
+      "'whither goest thou?'",
+      "'now' and 'afterwards'",
+      "love or curiosity",
+      "the consolation of delay"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2296,47 +3151,91 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.1
+        "expansion": 0.11
       }
     }
   },
   "37": {
     "voices": [
       "A.T. Robertson",
-      "Charles Ellicott",
       "John Gill",
+      "Charles Ellicott",
       "Adam Clarke",
-      "John Calvin"
+      "Jamieson, Fausset and Brown",
+      "John Calvin",
+      "John Chrysostom"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson marks the impatience in the adverb, since Peter asks why he cannot follow this very minute rather than at this time, a sharper word than…; Ellicott as entirely in character, Peter being impulsive and self-confident and impatient of the delay imposed on him, ready in the fulness of his…"
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom holds that the denial came from lost aid from above, not cooled love."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill reads the question as dissatisfaction with the answer given, and Ellicott as entirely in character, Peter being impulsive and self-confident and impatient of the delay…; Calvin names the fault precisely and generalises it"
+        "summary": "Gill reads dissatisfaction with the answer; Calvin finds the fault in natural self-confidence."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke supplies a guess at what Peter imagined was meant"
+        "summary": "Clarke supposes Peter imagined a long journey and finds him sincere but ignorant of his strength."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Robertson and Ellicott read the impatience of an impulsive, confident Peter; Jamieson, Fausset and Brown think he now sees death is meant."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What did Peter understand Christ to mean?",
+        "sides": [
+          {
+            "position": "some long journey",
+            "holders": [
+              "Adam Clarke",
+              "John Gill"
+            ]
+          },
+          {
+            "position": "that death was meant, and he was not staggered",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Why did Peter fall?",
+        "sides": [
+          {
+            "position": "self-confidence in his own strength",
+            "holders": [
+              "John Calvin",
+              "Adam Clarke"
+            ]
+          },
+          {
+            "position": "the withdrawal of help from above, not cooled love",
+            "holders": [
+              "John Chrysostom"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘I will lay down my life’",
-      "presumptuous self-confidence",
-      "overrating one’s strength",
-      "prelude to the denial"
+      "'why cannot I follow thee now?'",
+      "Peter's self-confidence",
+      "a journey or death",
+      "help from above"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2355,40 +3254,89 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.75
+        "expansion": 0.4
       }
     }
   },
   "38": {
     "voices": [
       "John Gill",
+      "Jamieson, Fausset and Brown",
+      "John Chrysostom",
       "John Lightfoot",
+      "Matthew Poole",
       "John Calvin"
     ],
     "schools": [
       {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom reads the reply as showing that such promises belong to Christ alone."
+      },
+      {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill reads the tone of the reply with some care, and rules out one possibility; Calvin draws the lesson against presumption and is careful about its purpose"
+        "summary": "Gill reads pity and not derision, a denial within the time of cock-crowing, and a boast made twice; Calvin finds the lesson against presumption and a mercy in plain prediction."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole holds that Mark's 'twice' governs the other Gospels."
       },
       {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Lightfoot is precise about the prophecy, and corrects a reading that would make it fail"
+        "prevalence": "several",
+        "summary": "Jamieson, Fausset and Brown hear affectionate irony; Lightfoot reads the crowing as a period of three, not yet half over."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Is the reply pity or irony?",
+        "sides": [
+          {
+            "position": "pity, not derision",
+            "holders": [
+              "John Gill"
+            ]
+          },
+          {
+            "position": "deep though affectionate irony",
+            "holders": [
+              "Jamieson, Fausset and Brown"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "How are the cock-crowings counted?",
+        "sides": [
+          {
+            "position": "within the period of the crowing, not half over",
+            "holders": [
+              "John Lightfoot",
+              "John Gill"
+            ]
+          },
+          {
+            "position": "before the second crowing, by Mark",
+            "holders": [
+              "Matthew Poole"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "‘the cock shall not crow’",
-      "denial foretold",
-      "rebuke of presumption",
-      "the denier to become the martyr"
+      "'wilt thou lay down thy life?'",
+      "pity or irony",
+      "the cock-crowing",
+      "a love that restores the denier"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-15",
       "grade": "A",
       "checks": [
         "length",
@@ -2407,7 +3355,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.14
+        "expansion": 0.24
       }
     }
   }

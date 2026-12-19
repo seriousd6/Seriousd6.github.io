@@ -1,13 +1,9 @@
-/* leaflet-loader.js — one lazy Leaflet CDN load, shared by every surface that
+/* leaflet-loader.js — one lazy load of our Leaflet copy, shared by every surface that
  * renders a map outside /maps/ (biblepedia Location panels, the reader's
- * place popup). Rejects when the CDN is unreachable (offline PWA) — callers
+ * place popup). Rejects when the file cannot be loaded — callers
  * degrade to a text note and keep their "open in map explorer" links.
  */
 'use strict';
-
-export var CARTO_TILES = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-export var CARTO_ATTR  = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' +
-                         ' &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
 var _leafletReady = null;
 
@@ -17,7 +13,7 @@ export function ensureLeaflet() {
   _leafletReady = new Promise(function (resolve, reject) {
     // Self-hosted (P16): unpkg was a single point of failure — blocked CDNs
     // and flaky mobile connections left the maps pages dead. The vendored
-    // copy also precaches, so map chrome works offline (tiles still can't).
+    // copy also precaches, and base-map.js draws the background from our own files.
     var css = document.createElement('link');
     css.rel = 'stylesheet';
     css.href = '/assets/vendor/leaflet/leaflet.css';

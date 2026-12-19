@@ -459,7 +459,7 @@ function _renderAuthors() {
         if (doc.type !== _filters.type) return false;
       }
     }
-    if (q) return (doc.title.toLowerCase().indexOf(q) !== -1) ||
+    if (q) return (doc.title.toLowerCase().indexOf(q) !== -1) || (doc.author && doc.author.toLowerCase().indexOf(q) !== -1) ||
                   (doc.desc  && doc.desc.toLowerCase().indexOf(q)  !== -1);
     return true;
   });
@@ -651,7 +651,7 @@ function _applyFilters() {
     }
 
     if (q) {
-      return (doc.title.toLowerCase().indexOf(q) !== -1) ||
+      return (doc.title.toLowerCase().indexOf(q) !== -1) || (doc.author && doc.author.toLowerCase().indexOf(q) !== -1) ||
              (doc.desc && doc.desc.toLowerCase().indexOf(q) !== -1);
     }
     return true;

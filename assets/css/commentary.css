@@ -21,7 +21,7 @@
 }
 .commentary-page .bkc-hero__eyebrow {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.26em;
   text-transform: uppercase;
@@ -36,7 +36,7 @@
   align-items: center;
   gap: 0.35rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-accent);
   background: color-mix(in srgb, var(--ill-gild) 12%, var(--color-surface));
@@ -58,7 +58,7 @@
 }
 .commentary-page .bkc-fact { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
 .commentary-page .bkc-fact dt {
-  font-family: var(--font-ui); font-size: 0.62rem; font-weight: 700;
+  font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700;
   letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted);
 }
 .commentary-page .bkc-fact dd {
@@ -93,7 +93,7 @@
 .commentary-page .bkc-od__label {
   display: block;
   font-family: var(--font-ui);
-  font-size: 0.66rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -132,7 +132,7 @@
 }
 .commentary-page .bkc-structure__range {
   font-family: var(--font-ui);
-  font-size: 0.74rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-accent);
 }
@@ -168,11 +168,11 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--bk-accent, var(--color-primary));
+  color: color-mix(in srgb, var(--bk-accent, var(--color-primary)) var(--bk-ink), #fff);
 }
 .commentary-page .bkc-chapter__read {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   text-decoration: none;
   white-space: nowrap;
@@ -250,7 +250,7 @@
 .commentary-page .bkc-lens__label {
   display: block;
   font-family: var(--font-ui);
-  font-size: 0.62rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -304,7 +304,7 @@
 }
 .commentary-page .bkc-voices__head {
   font-family: var(--font-ui);
-  font-size: 0.64rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -329,7 +329,7 @@
 .commentary-page .bkc-voice__trad {
   display: inline-block;
   font-family: var(--font-ui);
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -354,7 +354,7 @@
 .commentary-page .bkc-application__label {
   display: block;
   font-family: var(--font-ui);
-  font-size: 0.64rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -384,7 +384,7 @@
 .commentary-page .bkc-sources__group { font-size: 0.9rem; line-height: 1.7; color: var(--color-text); margin: 0 0 0.6rem; }
 .commentary-page .bkc-sources__label {
   font-family: var(--font-ui);
-  font-size: 0.64rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -403,13 +403,13 @@
 
 /* ── Full-treatment intro consolidation ────────────────────── */
 .treatment-page .bkc-treatment-tag {
-  font-family: var(--font-ui); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.14em;
+  font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--color-on-primary, #fff);
   background: var(--color-accent); border-radius: 999px; padding: 0.12rem 0.55rem; white-space: nowrap;
 }
 .treatment-page .bkc-intro-block { margin: var(--space-lg) 0; }
 .treatment-page .bkc-intro-head {
-  font-family: var(--font-ui); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em;
+  font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--color-accent);
   margin: 0 0 0.7rem; padding-bottom: 0.35rem;
   border-bottom: 1px solid color-mix(in srgb, var(--ill-gild) 30%, transparent);
@@ -426,7 +426,7 @@
   background: var(--ill-gild); box-shadow: 0 0 0 3px var(--color-bg);
 }
 .treatment-page .bkc-tl__item--after::before { background: var(--color-primary); }
-.treatment-page .bkc-tl__year { font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; color: var(--color-accent); margin-right: 0.5rem; }
+.treatment-page .bkc-tl__year { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; color: var(--color-accent); margin-right: 0.5rem; }
 .treatment-page .bkc-tl__label { color: var(--color-text); }
 
 /* Key people */
@@ -458,7 +458,7 @@
 .commentary-page .bkc-rule--major .bkc-rule__mark { font-size: 1.3rem; }
 .commentary-page .bkc-commentary-head {
   font-family: var(--font-body); font-size: 1.7rem; font-weight: 900; text-align: center;
-  color: var(--bk-accent, var(--color-primary)); margin: 0 0 var(--space-md); letter-spacing: 0.01em;
+  color: color-mix(in srgb, var(--bk-accent, var(--color-primary)) var(--bk-ink), #fff); margin: 0 0 var(--space-md); letter-spacing: 0.01em;
 }
 .commentary-page .bkc-chapter__title { font-family: var(--font-body); font-style: italic; color: var(--color-text-soft, var(--color-muted)); font-size: 0.95rem; }
 
@@ -469,7 +469,7 @@
   padding: 0.55rem 0; margin: 0 0 var(--space-md);
   background: var(--color-bg); border-bottom: 1px solid color-mix(in srgb, var(--ill-gild) 30%, transparent);
 }
-.commentary-page .bkc-chapternav__label { font-family: var(--font-ui); font-size: 0.64rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); flex-shrink: 0; }
+.commentary-page .bkc-chapternav__label { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); flex-shrink: 0; }
 .commentary-page .bkc-chapternav__grid { display: flex; flex-wrap: wrap; gap: 0.3rem; overflow-x: auto; }
 .commentary-page .bkc-chapternav__btn {
   font-family: var(--font-ui); font-size: 0.8rem; font-weight: 600; min-width: 1.9rem; text-align: center;
@@ -494,7 +494,7 @@
 .commentary-page .bkc-bignav__toggle[aria-expanded="true"] { border-color: var(--color-accent); color: var(--color-accent); }
 .commentary-page .bkc-bignav__current {
   font-family: var(--font-ui); font-weight: 800; font-size: 0.95rem; min-width: 2.2rem; text-align: center;
-  color: var(--bk-accent, var(--color-primary));
+  color: color-mix(in srgb, var(--bk-accent, var(--color-primary)) var(--bk-ink), #fff);
 }
 .commentary-page .bkc-bignav__find {
   flex: 1 1 12rem; min-width: 0; font: inherit; font-size: 0.85rem;
@@ -542,7 +542,7 @@
   background: color-mix(in srgb, var(--color-primary) 5%, var(--color-surface));
   border: 1px solid color-mix(in srgb, var(--color-primary) 22%, transparent);
 }
-.commentary-page .bkc-reflection__label { display: block; font-family: var(--font-ui); font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 0.5rem; }
+.commentary-page .bkc-reflection__label { display: block; font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 0.5rem; }
 .commentary-page .bkc-reflection__list { margin: 0 0 0 1.2rem; padding: 0; font-size: 0.94rem; line-height: 1.6; }
 .commentary-page .bkc-reflection__list li { margin-bottom: 0.45rem; }
 .commentary-page .bkc-reflection__list li:last-child { margin-bottom: 0; }

@@ -114,7 +114,7 @@ export function showTooltip(anchorEl, parsed) {
         if (preview.length > 120) preview = preview.slice(0, 117) + '…';
       }
       _tooltipEl.querySelector('.bsw-tooltip__text').textContent = preview;
-      markVersionLang(_tooltipEl.querySelector('.bsw-tooltip__text'), version);
+      markVersionLang(_tooltipEl.querySelector('.bsw-tooltip__text'), version, parsed.bookId);
       // Re-position after content change in case height shifted.
       positionTooltip(anchorEl);
     })

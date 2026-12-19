@@ -266,11 +266,11 @@ MODERN_NAMES = ['Gunkel', 'Brueggemann', 'Westermann', 'Kidner', 'Mowinckel', 'D
 _LEX = {}
 DIVINE_NAMES = {'H3068', 'H3069', 'H3050', 'H136', 'H430', 'H410'}   # always "the LORD"/"God" in English
 def lexicon_for(book, ch, vkeys):
-    """Each verse's original words from the site's interlinear + BDB: 'KJV phrase = lemma (translit, H1234):
+    """Each verse's original words from the site's interlinear + Strong's: 'KJV phrase = lemma (translit, H1234):
     short definition'. Returns (text for the prompt, set of allowed transliterations). Hebrew only for now:
     the NT interlinear's Greek lexicon has no transliterations, so a NT book gets an empty list."""
     if 'il' not in _LEX:
-        _LEX['bdb'] = load(os.path.join(ROOT, 'data/strongs/bdb.json'))
+        _LEX['bdb'] = load(os.path.join(ROOT, 'data/strongs/hebrew-extra.json'))
         _LEX['il'] = {}
     if book not in _LEX['il']:
         try:

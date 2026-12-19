@@ -63,7 +63,7 @@
   border-radius: 20px;
   background: var(--color-primary);
   color: var(--color-on-primary);
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
 }
 
@@ -263,7 +263,7 @@
 }
 
 .mem-card__label {
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-muted, #aaa);
   letter-spacing: .1em;
@@ -351,7 +351,7 @@
   padding: 0 .3em;
   border-radius: 3px;
   border: 1px solid rgba(255,255,255,.45);
-  font-size: .72em;
+  font-size: max(.72em, var(--type-mark));
   line-height: 1.4;
   font-family: var(--font-ui, system-ui);
   opacity: .75;
@@ -364,7 +364,7 @@
   margin: 1.5rem auto 0;
   padding: .55rem 1.5rem;
   background: var(--color-primary, #c8a96e);
-  color: #fff;
+  color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
   font-size: .9rem;
@@ -525,7 +525,7 @@
   border: 1px solid color-mix(in srgb, var(--color-primary) 30%, transparent);
   border-radius: 12px;
   padding: .1rem .5rem;
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-family: var(--font-ui, system-ui, sans-serif);
 }
 .mem-tag-chip__rm {
@@ -544,7 +544,7 @@
   border: 1px dashed var(--color-border, #ccc);
   border-radius: 12px;
   padding: .1rem .5rem;
-  font-size: .72rem;
+  font-size: var(--type-min);
   background: transparent;
   color: var(--color-text);
   width: 60px;

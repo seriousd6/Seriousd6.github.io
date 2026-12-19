@@ -159,7 +159,7 @@ body.sidebar-open .study-main {
 /* ── Section group labels ────────────────────────────────── */
 .nav-section-label,
 .study-nav .nav-section {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--sn-gold-dim);
@@ -191,7 +191,7 @@ body.sidebar-open .study-main {
 
 .study-nav a.navlink::before {
   content: counter(nav, upper-roman) ".";
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   color: var(--sn-gold-dim);
   letter-spacing: 0.04em;
   min-width: 26px;
@@ -216,7 +216,7 @@ body.sidebar-open .study-main {
 }
 
 .nav-item .nav-num {
-  font-size: 9px;
+  font-size: var(--type-min);
   color: var(--sn-gold-muted);
   min-width: 16px;
   font-weight: 600;
@@ -227,7 +227,7 @@ body.sidebar-open .study-main {
   margin-top: auto;
   padding: 1rem 1.25rem;
   border-top: 1px solid var(--sn-border);
-  font-size: 10px;
+  font-size: var(--type-min);
   color: var(--sn-text-muted);
   letter-spacing: 0.15em;
   line-height: 1.6;

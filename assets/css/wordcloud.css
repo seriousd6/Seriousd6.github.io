@@ -229,7 +229,7 @@
 @media (max-width: 600px) {
   .wc-h1 { font-size: 1.4rem; }
   .wc-scope-bar { gap: 0.25rem; }
-  .wc-scope-btn { font-size: 0.72rem; padding: 0.25rem 0.55rem; }
+  .wc-scope-btn { font-size: var(--type-min); padding: 0.25rem 0.55rem; }
   .wc-proper-toggle { margin-left: 0; }
   .wc-detail { padding: 1rem; }
   .wc-detail-gloss { font-size: 1.3rem; }

@@ -375,7 +375,7 @@ function _loadEchoText(ref, version, container, page) {
     }
 
     container.innerHTML = textHtml + navHtml;
-    markVersionLang(container.querySelector('.reader-parallel-text'), version);
+    markVersionLang(container.querySelector('.reader-parallel-text'), version, parsed.bookId);
     if (parts.length) autoTagTermsWhenReady(container);
 
     container.querySelectorAll('.reader-parallel-pager__btn').forEach(function (btn) {

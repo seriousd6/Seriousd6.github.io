@@ -38,12 +38,15 @@
 
 import { _resolve,
   loadInterlinear, loadStrongs, loadCrossRefs, loadEchoes, loadLexicon, loadCommentary, parseRef, WORD_URL,
-  COMMENTARY_SOURCES, getCommentarySource, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
-  getVersion
+  COMMENTARY_SOURCES, getCommentarySource, CATENA_FATHERS, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
+  englishVersion
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
+import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
+import { illustratorButton } from './illustrator.js';
+import { addBaseMap } from './base-map.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
 var _PLACES_URL = _resolve('../../data/maps/places.json');
@@ -60,9 +63,6 @@ var _BP_URL      = _resolve('../../biblepedia/');            // article reader p
 var _BP_IDX_URL  = _resolve('../../data/biblepedia/index.json');
 var _BP_ART_URL  = _resolve('../../data/biblepedia/articles/');
 
-// Leaflet basemap config — mirrors maps.js so the desk map looks like the maps page.
-var _TILE_URL  = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-var _TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
 var _btn = null, _deskEl = null, _bodyEl = null, _observer = null;
 var _open = false;
@@ -83,7 +83,9 @@ var _lastData = { ref: '', outline: [], speakers: [], keywords: [], places: [], 
 var _COLLAPSE_KEY = 'bsw_study_collapsed';
 
 var _SPEAKER_LABELS = {
-  narrative: 'Narrator', jesus: 'Jesus', god: 'God', john: 'John', peter: 'Peter',
+  narrative: 'Narrator', jesus: 'Jesus', god: 'God', baptist: 'John the Baptist', peter: 'Peter',
+  zion: 'Daughter Zion', bride: 'The Bride', beloved: 'The Beloved', friends: 'The Friends',
+  folly: 'Lady Folly', interlocutor: 'An Objector', rabshakeh: 'The Rabshakeh', shunammite: 'The Shunammite',
   paul: 'Paul', crowd: 'The Crowd', disciples: 'Disciples', pharisees: 'Pharisees',
   scribes: 'Scribes', sadducees: 'Sadducees', pilate: 'Pilate', herod: 'Herod',
   angels: 'Angels', questioner: 'Questioner', mary: 'Mary', martha: 'Martha',
@@ -289,12 +291,13 @@ function _fillOutline(headings, maxV) {
 // speaker key falls back to its own slug (covers Moses/David/etc.) and simply stays un-linked if
 // no such article exists. Narration/role voices have no person article.
 var _SPEAKER_BP = {
-  jesus: 'jesus-christ', god: 'god', john: 'john', peter: 'peter', paul: 'paul',
+  jesus: 'jesus-christ', god: 'god', baptist: 'john-the-baptist', peter: 'peter', paul: 'paul',
   pharisees: 'pharisees', scribes: 'scribes', sadducees: 'sadducees',
   pilate: 'pilate', herod: 'herod', angels: 'angel', disciples: 'apostles',
   mary: 'mary', martha: 'martha', satan: 'satan', serpent: 'serpent', job: 'job'
 };
-var _SPEAKER_NOART = { narrative: 1, crowd: 1, questioner: 1, psalmist: 1, teacher: 1, wisdom: 1 };
+var _SPEAKER_NOART = { narrative: 1, crowd: 1, questioner: 1, psalmist: 1, teacher: 1, wisdom: 1,
+  zion: 1, bride: 1, beloved: 1, friends: 1, folly: 1, interlocutor: 1 };
 function _speakerBpId(spk) {
   if (_SPEAKER_NOART[spk]) return null;
   if (_SPEAKER_BP[spk]) return _SPEAKER_BP[spk];
@@ -344,6 +347,8 @@ function _fillSpeakers(breaks, maxV, bookId) {
   _lastData.speakers = [];
   if (!host) return;
   if (!breaks || !breaks.length) { host.innerHTML = '<p class="study-empty">No speaker data.</p>'; return; }
+  // A `break: false` row is only a pause in what is already being said: the speaker does not change.
+  breaks = breaks.filter(function (b) { return b.break !== false; });
   var bySpeaker = Object.create(null), order = [];
   breaks.forEach(function (b, i) {
     var spk = b.speaker || 'narrative';
@@ -405,14 +410,14 @@ function _fillSpeakers(breaks, maxV, bookId) {
 //   definite article", "a primary particle/preposition", "relative pronoun"); _KW_EXCLUDE
 //   catches the high-frequency ones whose deriv carries no such marker (e.g. G3756 οὐ, H3588 כִּי).
 // CHANGE? If new function words slip through, add their codes to _KW_EXCLUDE or a phrase to
-//   _KW_FN_RX. Keeping the copula (εἰμί/הָיָה) is deliberate — it is a verb.
+//   _KW_FN_RX. "To be" (εἰμί/הָיָה) is left out: it heads every list and says little.
 // VERIFY: John 1 key words → λόγος/word, φῶς/light, etc. — no "the/and/in".
 var _KW_EXCLUDE = new Set([
   // Greek articles, particles, conjunctions, prepositions, pronouns, negatives
   'G3588', 'G2532', 'G1161', 'G1063', 'G3756', 'G3361', 'G1722', 'G1519', 'G1537', 'G1909',
   'G4314', 'G2596', 'G3326', 'G575', 'G1223', 'G3767', 'G3754', 'G5613', 'G235', 'G3739',
   'G846', 'G3778', 'G1565', 'G2228', 'G3303', 'G5037', 'G4771', 'G1473', 'G2249', 'G5210',
-  'G5100', 'G5101', 'G1487', 'G1437', 'G302', 'G1438', 'G3588',
+  'G2443', 'G1510', 'G5100', 'G5101', 'G1487', 'G1437', 'G302', 'G1438', 'G3588',
   // Hebrew object marker, particles, prepositions, pronouns, quantifiers
   'H853', 'H834', 'H3605', 'H4480', 'H5921', 'H413', 'H3588', 'H518', 'H3808', 'H1571',
   'H3651', 'H2088', 'H1931', 'H859', 'H589', 'H5704', 'H5973', 'H4994', 'H6258', 'H3651',
@@ -765,7 +770,7 @@ function _buildPeriodMap(L, idx, period, ctx, detected, landmarks, byId, powers,
   var container = document.getElementById('sd-map-' + idx);
   if (!container) return;
   var map = L.map(container, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-  L.tileLayer(_TILE_URL, { maxZoom: 19, attribution: _TILE_ATTR }).addTo(map);
+  addBaseMap(map);
 
   var powersAtT = (period.t != null) ? _powersAt(powers, period.t) : [];
   // Regional-power polygons (shaded "spheres of influence"), with a centred label.
@@ -1293,7 +1298,7 @@ var _TOOLS = [
     defaultParams: function () { return _sectionToolParams({ source: _commDefaultSource() }); } },
   { type: 'witnesses', label: 'Voices', icon: '☁️', scope: 'section',
     from: 'the Outline section',
-    defaultParams: function () { return _sectionToolParams({ source: 'cow' }); } },   // locked to Cloud of Witnesses — Church Fathers
+    defaultParams: function () { return _sectionToolParams({ source: 'cow' }); } },   // locked to Cloud of Witnesses
   { type: 'word-study', label: 'Word', icon: '🔤', scope: 'word',
     from: 'the Key words section (or tap a word in the passage)',
     defaultParams: function () {
@@ -1557,7 +1562,7 @@ function _renderWordStudyBlade(params, body) {
 
 function _fillWordDetail(code, lang, host) {
   if (!host) return;
-  var lexType = (lang === 'hebrew') ? 'bdb' : 'thayer';
+  var lexType = (lang === 'hebrew') ? 'hebrew' : 'greek';
   Promise.all([
     loadStrongs(lang).catch(function () { return {}; }),
     loadLexicon(lexType).catch(function () { return {}; }),
@@ -1569,7 +1574,7 @@ function _fillWordDetail(code, lang, host) {
     var lemma = s.lemma || lx.lemma || refsData.lemma || code;
     var translit = s.translit || lx.translit || refsData.translit || '';
     var gloss = s.gloss || refsData.gloss || '';
-    var def = lx.long_def || lx.short_def || s.def || '';
+    var def = s.def || lx.long_def || lx.short_def || '';
     var refs = refsData.refs || [];
     var nav = window._readerNavState || {};
     var here = refs.filter(function (r) { var p = parseRef(r); return p && p.bookId === nav.bookId && String(p.ch) === String(nav.ch); });
@@ -1583,6 +1588,7 @@ function _fillWordDetail(code, lang, host) {
       (gloss ? '<p class="study-word__gloss">' + _esc(gloss) + '</p>' : '') +
       (def ? '<div class="study-word__block"><h4>Definition</h4><p>' + _esc(def) + '</p></div>' : '') +
       (s.deriv ? '<p class="study-word__deriv">' + _esc(s.deriv) + '</p>' : '') +
+      lexSlot(code) +
       '</div>';
 
     html += '<div class="study-word__block"><h4>In this passage' + (here.length ? ' (' + here.length + ')' : '') + '</h4>' +
@@ -1604,6 +1610,7 @@ function _fillWordDetail(code, lang, host) {
       wireRefLinks(host);
     });
     wireRefLinks(host);
+    fillLexicon(host);
   }).catch(function () { host.innerHTML = '<p class="study-empty">Could not load this word.</p>'; });
 }
 
@@ -1787,7 +1794,7 @@ function _fillSynthVoices(bookId, ch, range) {
       var h = chData[String(v)];
       if (!h) continue;
       var rx = /<strong>([^:<]+):<\/strong>/g, mm;
-      while ((mm = rx.exec(h))) names[mm[1]] = 1;
+      while ((mm = rx.exec(h))) names[(CATENA_FATHERS[mm[1].trim().toLowerCase()] || { display: mm[1] }).display] = 1;
     }
     var list = Object.keys(names);
     host.innerHTML = list.length
@@ -1954,7 +1961,7 @@ function _fillBPCard(id, host, brief) {
 
 // ── Commentary / Voices blade (section-scoped) ──────────────────────────────
 // INTENT: Read the historic-church commentary for a pericope WITHOUT leaving the desk. One
-//   renderer backs two binder tabs: "Voices" is LOCKED to Cloud of Witnesses — Church Fathers
+//   renderer backs two binder tabs: "Voices" is LOCKED to Cloud of Witnesses
 //   (the raw multi-voice catena, no picker); "Commentary" offers the rest of COMMENTARY_SOURCES
 //   (the COW synthesis, MKT cards) via a source selector — the raw 'cow' is intentionally absent
 //   there because it has its own Voices tab. Both share the SD-T2 section chips. The full text
@@ -1964,7 +1971,7 @@ function _fillBPCard(id, host, brief) {
 //   Commentary picker = _commSources() (COMMENTARY_SOURCES minus 'cow'). Data via
 //   loadCommentary/loadMktAll (per-chapter {ch:{v:html}}); range parsed from params.range.
 // VERIFY: Study desk → Voices tab → collapsible Father voices per verse, NO source dropdown;
-//   Commentary tab → dropdown lists Synthesis + MKT only (no "Church Fathers"); section chips
+//   Commentary tab → dropdown lists Synthesis + MKT only (not the raw voices); section chips
 //   swap the pericope without a Back trip.
 function _commSrcMeta(id) { for (var i = 0; i < COMMENTARY_SOURCES.length; i++) if (COMMENTARY_SOURCES[i].id === id) return COMMENTARY_SOURCES[i]; return null; }
 function _commSourceRow(source) {
@@ -1982,7 +1989,7 @@ function _renderCommentaryBlade(params, body) {
   var source = isVoices ? 'cow' : (params.source || _commDefaultSource());
   // Section switcher pinned at the top (SD-T2); Commentary also gets a source selector; content below.
   body.innerHTML = _sectionChips(startV) +
-    (isVoices ? '<p class="study-sec-note study-comm-locked">Cloud of Witnesses — Church Fathers</p>' : _commSourceRow(source)) +
+    (isVoices ? '<p class="study-sec-note study-comm-locked">' + _esc(_commSrcMeta('cow').label) + '</p>' : _commSourceRow(source)) +
     '<div class="study-comm-content"><p class="study-empty">Loading…</p></div>';
   _wireSectionChips(body, function (sec) {
     _bladeCtx.section = sec;
@@ -1993,6 +2000,9 @@ function _renderCommentaryBlade(params, body) {
     }
     _renderTopBlade();   // re-render chips (new active) + source row + content in place
   });
+  // Its own button, not a source in the list: the Biblical Illustrator is an anthology.
+  var row = body.querySelector('.study-comm-srcrow');
+  if (row) row.appendChild(illustratorButton(function () { return { bookId: params.bookId, ch: params.ch, v: startV }; }));
   var sel = body.querySelector('.study-comm-src');
   if (sel) sel.addEventListener('change', function () {
     var t = _bladeStack[_bladeStack.length - 1];
@@ -2246,10 +2256,12 @@ export function initStudyPanelPage() {
   host.appendChild(_deskEl);
   document.addEventListener('keydown', _onKeydown);   // Escape pops blades
 
-  function go(ref) {
+  // ?open=synthesis|digest&to=N (from a commentary result in the search): opens that commentary at the section from
+  // the reference's verse to N, instead of the outline.
+  function go(ref, open, to) {
     var p = parseRef(ref);
     if (!p) return;
-    loadBook(getVersion(), p.bookId).then(function (chapters) {
+    loadBook(englishVersion(), p.bookId).then(function (chapters) {
       var ch = chapters && chapters[String(p.ch)];
       _soloVerses = ch
         ? Object.keys(ch).map(function (v) { return { v: parseInt(v, 10), text: String(ch[v]) }; })
@@ -2259,6 +2271,11 @@ export function initStudyPanelPage() {
       _ensureStudyCss().then(function () {
         _open = true;
         _render();
+        if (open !== 'synthesis' && open !== 'digest') return;
+        var end = parseInt(to, 10) || p.v, range = p.v + (end > p.v ? '-' + end : '');
+        _bladeCtx.section = { startV: p.v, range: range, label: 'Verse' + (end > p.v ? 's ' : ' ') + range.replace('-', '–') };
+        if (open === 'synthesis') openTool('section-synthesis');
+        else openBlade('commentary', _sectionToolParams({ source: 'cow-synthesis' }), _commTitle('commentary', _bladeCtx.section.label));
       });
     }).catch(function () {
       if (_bodyEl) _bodyEl.innerHTML = '<p class="study-empty">Could not load that passage.</p>';
@@ -2266,7 +2283,7 @@ export function initStudyPanelPage() {
   }
 
   var params = new URLSearchParams(location.search);
-  go(params.get('ref') || 'John 1');
+  go(params.get('ref') || 'John 1', params.get('open'), params.get('to'));
 
   // Verse lock: follow a linked reader's navigation.
   window.addEventListener('bsw:desk-goto', function (e) {

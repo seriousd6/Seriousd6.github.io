@@ -16,7 +16,7 @@ import Base from '../../../layouts/Base.astro';
   --pr-surface:    rgba(255,250,232,0.85);
   --pr-surface2:   rgba(240,228,200,0.75);
   --pr-gold:       #a48330;
-  --pr-gold-dim:   #826625;
+  --pr-gold-dim:   #73591c;
   --pr-gold-muted: #c9a85a;
   --pr-red:        #6e1e22;
   --pr-teal:       #2d4030;
@@ -57,14 +57,14 @@ html { scroll-behavior: smooth; }
 .hero-meta { margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap; position: relative; z-index: 1; }
 .hero-stat  { display: flex; flex-direction: column; gap: 2px; }
 .hero-stat .num   { font-family: var(--font-display); font-size: 22px; color: rgba(255,255,255,0.9); font-weight: 500; }
-.hero-stat .label { font-size: 11px; letter-spacing: 0.08em; color: rgba(255,255,255,0.65); font-family: var(--font-display); text-transform: uppercase; }
+.hero-stat .label { font-size: var(--type-min); letter-spacing: 0.08em; color: rgba(255,255,255,0.65); font-family: var(--font-display); text-transform: uppercase; }
 
 /* ── Section layout ─────────────────────────────────── */
 .study-section { padding: 70px 80px 90px; border-bottom: 1px solid var(--pr-border-f); max-width: 1100px; }
 .section-header { margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--pr-border); position: relative; }
 .section-header::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 60px; height: 1px; background: var(--pr-gold); }
-.section-eyebrow { font-family: var(--font-display); font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 10px; }
-.section-eyebrow .num { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border: 1px solid var(--pr-gold-muted); border-radius: 50%; font-size: 9px; color: var(--pr-gold); }
+.section-eyebrow { font-family: var(--font-display); font-size: var(--type-min); letter-spacing: 0.22em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 10px; }
+.section-eyebrow .num { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border: 1px solid var(--pr-gold-muted); border-radius: 50%; font-size: var(--type-min); color: var(--pr-gold-dim); }
 .section-header h2 { font-family: var(--font-display); font-size: 22px; font-weight: 600; color: var(--pr-red); line-height: 1.2; letter-spacing: 0.16em; text-transform: uppercase; margin: 48px 0 16px; }
 .section-header h2::after { content: ""; display: block; width: 60px; height: 1px; background: var(--pr-gold); margin-top: 10px; }
 .section-intro { font-size: 21px; color: var(--pr-text-dim); font-style: italic; line-height: 1.55; border-left: 3px double var(--pr-gold); padding-left: 22px; margin: 22px 0 30px; max-width: 800px; }
@@ -86,14 +86,14 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 .callout.gold { border-left: 3px solid var(--pr-gold); }
 .callout.red  { border-left: 3px solid var(--pr-red); }
 .callout.teal { border-left: 3px solid var(--pr-teal); }
-.callout-label { font-family: var(--font-alt); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 6px; }
+.callout-label { font-family: var(--font-alt); font-size: var(--type-min); letter-spacing: 0.22em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 6px; }
 
 /* ── Card grid ──────────────────────────────────────── */
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 20px 0; }
 .card { background: linear-gradient(180deg, rgba(255,250,232,0.7), rgba(245,232,200,0.5)); border: 1px solid var(--pr-border); border-radius: 4px; padding: 22px 24px; transition: transform 0.18s, box-shadow 0.18s; }
 .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px -10px rgba(74,18,22,0.25); }
 .card-icon  { font-size: 20px; color: var(--pr-gold-dim); margin-bottom: 8px; }
-.card-title { font-family: var(--font-alt); font-size: 11px; letter-spacing: 0.22em; color: var(--pr-gold-dim); margin-bottom: 6px; text-transform: uppercase; }
+.card-title { font-family: var(--font-alt); font-size: var(--type-min); letter-spacing: 0.22em; color: var(--pr-gold-dim); margin-bottom: 6px; text-transform: uppercase; }
 .card-body  { font-size: 15px; color: var(--pr-text-dim); line-height: 1.65; }
 
 /* ── Accordion ──────────────────────────────────────── */
@@ -103,7 +103,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 .accordion-trigger:hover { background: rgba(255,245,210,0.7); }
 .accordion-item.open .accordion-trigger { background: rgba(255,245,210,0.7); border-bottom: 1px solid var(--pr-border); }
 .acc-title   { font-family: var(--font-alt); font-size: 13.5px; color: var(--pr-text-dim); flex: 1; letter-spacing: 0.06em; }
-.acc-ref     { font-family: var(--font-alt); font-size: 11px; color: var(--pr-gold-dim); letter-spacing: 0.1em; }
+.acc-ref     { font-family: var(--font-alt); font-size: var(--type-min); color: var(--pr-gold-dim); letter-spacing: 0.1em; }
 .acc-chevron { color: var(--pr-gold-dim); font-size: 12px; transition: transform 0.25s; }
 .accordion-item.open .acc-chevron  { transform: rotate(180deg); }
 .accordion-body { display: none; padding: 1.25rem 1.5rem; background: rgba(255,250,232,0.5); }
@@ -112,7 +112,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
 /* ── Tags ───────────────────────────────────────────── */
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
-.tag  { font-family: var(--font-display); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; border: 1px solid; }
+.tag  { font-family: var(--font-display); font-size: var(--type-min); letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; border: 1px solid; }
 .tag.gold { color: var(--pr-gold-dim); border-color: var(--pr-gold); background: rgba(164,131,48,0.08); }
 .tag.red  { color: var(--pr-red);      border-color: rgba(110,30,34,0.4);  background: rgba(110,30,34,0.06); }
 .tag.teal { color: var(--pr-teal);     border-color: rgba(45,64,48,0.4);   background: rgba(45,64,48,0.06); }
@@ -139,14 +139,14 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 .tl-content { flex: 1; padding-top: 6px; }
 .tl-content h3 { margin-top: 0; font-size: 14px; }
 .tl-content p  { font-size: 14px; }
-.tl-ref    { font-family: var(--font-display); font-size: 10px; color: var(--pr-gold-dim); letter-spacing: 0.08em; margin-top: 6px; font-style: italic; }
+.tl-ref    { font-family: var(--font-display); font-size: var(--type-min); color: var(--pr-gold-dim); letter-spacing: 0.08em; margin-top: 6px; font-style: italic; }
 
 /* ── Model row ──────────────────────────────────────── */
 .model-row    { display: grid; grid-template-columns: 110px 1fr; border: 1px solid var(--pr-border-f); border-radius: 4px; overflow: hidden; margin-bottom: 8px; transition: border-color 0.2s; }
 .model-row:hover { border-color: var(--pr-border); }
 .model-letter { background: var(--pr-surface2); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem 0.75rem; border-right: 1px solid var(--pr-border-f); text-align: center; }
 .model-big    { font-family: var(--font-display); font-size: 26px; color: var(--pr-gold); line-height: 1; font-weight: 500; }
-.model-word   { font-family: var(--font-display); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pr-text-muted); margin-top: 4px; }
+.model-word   { font-family: var(--font-display); font-size: var(--type-min); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pr-text-muted); margin-top: 4px; }
 .model-content   { padding: 1rem 1.25rem; background: var(--pr-surface); }
 .model-content h3 { font-size: 13px; margin-top: 0; margin-bottom: 4px; }
 .model-content p  { font-size: 13px; line-height: 1.7; color: var(--pr-text-muted); margin: 0; }
@@ -161,7 +161,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
 /* ── Word table ─────────────────────────────────────── */
 .word-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 14px; }
-.word-table th   { text-align: left; padding: 8px 12px; font-family: var(--font-alt); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pr-gold-dim); border-bottom: 1px solid var(--pr-border-s); background: rgba(240,228,200,0.6); }
+.word-table th   { text-align: left; padding: 8px 12px; font-family: var(--font-alt); font-size: var(--type-min); letter-spacing: 0.14em; text-transform: uppercase; color: var(--pr-gold-dim); border-bottom: 1px solid var(--pr-border-s); background: rgba(240,228,200,0.6); }
 .word-table td   { padding: 10px 12px; border-bottom: 1px solid var(--pr-border-f); color: var(--pr-text-dim); vertical-align: top; }
 .word-table tr:last-child td { border-bottom: none; }
 .word-table .term { font-style: italic; color: var(--pr-text-dim); }
@@ -174,15 +174,15 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
 /* ── Divider ────────────────────────────────────────── */
 .divider { border: none; border-top: 1px solid var(--pr-border-f); margin: 2.5rem 0; position: relative; }
-.divider::after { content: '✦'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--pr-bg); padding: 0 12px; color: var(--pr-gold-muted); font-size: 10px; }
+.divider::after { content: '✦'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--pr-bg); padding: 0 12px; color: var(--pr-gold-muted); font-size: var(--type-min); }
 
 /* ── Section jump pills ─────────────────────────────── */
 .section-jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 1.25rem 0 2rem; }
-.section-jump a { font-family: var(--font-display); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pr-text-muted); padding: 5px 12px; border: 1px solid var(--pr-border-f); border-radius: 20px; text-decoration: none; transition: all 0.15s; }
+.section-jump a { font-family: var(--font-display); font-size: var(--type-min); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pr-text-muted); padding: 5px 12px; border: 1px solid var(--pr-border-f); border-radius: 20px; text-decoration: none; transition: all 0.15s; }
 .section-jump a:hover { color: var(--pr-gold); border-color: var(--pr-gold-muted); }
 
 /* ── Reading time ───────────────────────────────────── */
-.reading-time { font-family: var(--font-display); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
+.reading-time { font-family: var(--font-display); font-size: var(--type-min); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pr-gold-dim); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
 
 /* ── Search highlight ───────────────────────────────── */
 .highlight { background: rgba(201,162,74,0.25); border-radius: 2px; }
@@ -382,7 +382,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <div class="tl-left"><div class="tl-dot">IV</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Monarchy and Temple Prayer (Sam–Chr)</h3>
-          <p>Prayer becomes architecturally anchored with Solomon's Temple. The Temple functions as the "house of prayer for all nations" (<a class="ref" data-ref="Isaiah 56:7">Isaiah 56:7</a>). Hannah, Samuel, David, and Solomon model different dimensions of prayer. The Psalter — largely Davidic — becomes Israel's canonical prayer book. The prophets emerge as intercessors alongside priests.</p>
+          <p>Prayer becomes architecturally anchored with Solomon's Temple. The Temple functions as the "house of prayer for all the nations" (<a class="ref" data-ref="Isaiah 56:7">Isaiah 56:7</a>). Hannah, Samuel, David, and Solomon model different dimensions of prayer. The Psalter — largely Davidic — becomes Israel's canonical prayer book. The prophets emerge as intercessors alongside priests.</p>
           <div class="tl-ref">1 Sam 1–2; 2 Sam 7; 1 Kings 8; Ps 72</div>
         </div>
       </div>
@@ -462,15 +462,15 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
     <div class="scripture">
       <div class="ref"><a class="ref" data-ref="Genesis 32:28">Genesis 32:28</a> — Jacob at Peniel</div>
-      <div class="text">"Your name shall no longer be called Jacob, but Israel, for you have striven with God and with men, and have prevailed."</div>
+      <div class="text">"Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed."</div>
     </div>
 
     <div class="divider"></div>
 
     <h3>Moses and Prophetic Intercession</h3>
-    <p>Moses represents the pinnacle of OT prophetic prayer — and the model against which all subsequent intercession is measured. His access to God is unique: "with him I speak mouth to mouth, clearly, and not in riddles, and he beholds the form of the Lord" (<a class="ref" data-ref="Numbers 12:8">Numbers 12:8</a>). But this access is granted for a purpose: intercession for an often-faithless people.</p>
+    <p>Moses represents the pinnacle of OT prophetic prayer — and the model against which all subsequent intercession is measured. His access to God is unique: "I speak with him face to face, clearly and not in riddles; he sees the form of the LORD" (<a class="ref" data-ref="Numbers 12:8">Numbers 12:8</a>). But this access is granted for a purpose: intercession for an often-faithless people.</p>
 
-    <p><strong>The Golden Calf (Ex 32–34)</strong> is the crucible of Mosaic intercession. Israel has broken covenant at the very moment it was being established. God threatens to destroy Israel and start again with Moses. Moses refuses the offer with three arguments: God's reputation among the nations, God's own covenant love (hesed), and the patriarchal promises. Scripture records that "the Lord relented from the disaster that he had spoken of bringing on his people" (Ex 32:14). In Ex 32:32, Moses goes further — offering to be "blotted out of your book" in place of Israel. This is the OT's closest approach to vicarious intercession.</p>
+    <p><strong>The Golden Calf (Ex 32–34)</strong> is the crucible of Mosaic intercession. Israel has broken covenant at the very moment it was being established. God threatens to destroy Israel and start again with Moses. Moses refuses the offer with three arguments: God's reputation among the nations, God's own covenant love (hesed), and the patriarchal promises. Scripture records that "the LORD relented from the calamity He had threatened to bring on His people" (Ex 32:14). In Ex 32:32, Moses goes further — offering to be "blotted out of your book" in place of Israel. This is the OT's closest approach to vicarious intercession.</p>
 
     <div class="callout teal">
       <div class="callout-label">Theological Note</div>
@@ -549,7 +549,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>Often embedded within the lament, the psalmist turns to recall past faithfulness: "Our ancestors cried to you and were saved" (<a class="ref" data-ref="Psalms 22:5">Psalms 22:5</a>). Memory of God's past acts becomes the reason to hope in the present. This is not blind optimism but grounded trust — if God has acted before, he can act again. Psalm 77 is almost entirely this movement: "I will remember the deeds of the Lord; yes, I will remember your wonders of old" (77:11).</p>
+        <p>Often embedded within the lament, the psalmist turns to recall past faithfulness: "Our ancestors cried to you and were saved" (<a class="ref" data-ref="Psalms 22:5">Psalms 22:5</a>). Memory of God's past acts becomes the reason to hope in the present. This is not blind optimism but grounded trust — if God has acted before, he can act again. Psalm 77 is almost entirely this movement: "I will remember the works of the LORD; yes, I will remember Your wonders of old" (77:11).</p>
       </div>
     </div>
     <div class="accordion-item">
@@ -559,7 +559,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>The lament frequently concludes with a vow to praise God when the deliverance comes — "I will tell of your name to my brothers" (<a class="ref" data-ref="Psalms 22:22">Psalms 22:22</a>), "I will pay my vows to the Lord" (<a class="ref" data-ref="Psalms 116:14">Psalms 116:14</a>). This is not a transaction ("I'll praise if you rescue") but eschatological confidence that resolution is coming. The vow transforms the whole lament retroactively: the complaint was uttered in the confidence that it would one day become praise.</p>
+        <p>The lament frequently concludes with a vow to praise God when the deliverance comes — "I will proclaim Your name to my brothers" (<a class="ref" data-ref="Psalms 22:22">Psalms 22:22</a>), "I will fulfill my vows to the LORD" (<a class="ref" data-ref="Psalms 116:14">Psalms 116:14</a>). This is not a transaction ("I'll praise if you rescue") but eschatological confidence that resolution is coming. The vow transforms the whole lament retroactively: the complaint was uttered in the confidence that it would one day become praise.</p>
       </div>
     </div>
 
@@ -570,10 +570,10 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
     <div class="callout red">
       <div class="callout-label">Prophetic Critique of False Prayer</div>
-      <a class="ref" data-ref="Isaiah 1:10">Isaiah 1:10</a>–17 and <a class="ref" data-ref="Amos 5:21">Amos 5:21</a>–24 are among Scripture's most searching critiques: God "cannot endure iniquity and solemn assembly" together. Worship offered while oppressing the poor is not prayer but offense. Amos records God saying "I hate, I despise your religious festivals… even though you bring me burnt offerings and grain offerings, I will not accept them." Prayer without justice is an insult to the God who hears the cry of the poor.
+      <a class="ref" data-ref="Isaiah 1:10">Isaiah 1:10</a>–17 and <a class="ref" data-ref="Amos 5:21">Amos 5:21</a>–24 are among Scripture's most searching critiques: God "cannot endure iniquity in a solemn assembly" together. Worship offered while oppressing the poor is not prayer but offense. Amos records God saying "I hate, I despise your feasts… even though you offer Me burnt offerings and grain offerings, I will not accept them." Prayer without justice is an insult to the God who hears the cry of the poor.
     </div>
 
-    <p><strong>Jeremiah's Confessions</strong> (<a class="ref" data-ref="Jeremiah 11:18">Jeremiah 11:18</a>–12:6; 15:10–21; 17:14–18; 18:18–23; 20:7–18) are a unique form of prophetic prayer — raw, accusatory, even violent in their honesty. Jeremiah accuses God of deception ("you deceived me, Lord, and I was deceived," 20:7), laments his prophetic calling, and in 20:14–18 curses the day of his birth in language that parallels Job 3. These are not model prayers to imitate but testimony that God can receive the full weight of human anguish.</p>
+    <p><strong>Jeremiah's Confessions</strong> (<a class="ref" data-ref="Jeremiah 11:18">Jeremiah 11:18</a>–12:6; 15:10–21; 17:14–18; 18:18–23; 20:7–18) are a unique form of prophetic prayer — raw, accusatory, even violent in their honesty. Jeremiah accuses God of deception ("You have deceived me, O LORD, and I was deceived," 20:7), laments his prophetic calling, and in 20:14–18 curses the day of his birth in language that parallels Job 3. These are not model prayers to imitate but testimony that God can receive the full weight of human anguish.</p>
 
     <p><strong>Daniel 9</strong> is the supreme example of corporate penitential prayer — Daniel, reading Jeremiah's prophecy of 70 years, responds not with passive waiting but with active, corporate confession and appeal. He identifies fully with his sinful people ("we have sinned") and bases his appeal entirely on God's mercy and reputation, not Israel's righteousness.</p>
 
@@ -599,7 +599,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
     <div class="timeline">
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:11px">Bap</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Bap</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>At His Baptism (<a class="ref" data-ref="Luke 3:21">Luke 3:21</a>)</h3>
           <p>"When all the people were being baptized, Jesus was baptized too. And as he was praying, heaven was opened and the Holy Spirit descended on him." Luke alone notes that the divine affirmation and Spirit's coming occur while Jesus prays — prayer is the occasion for the Father's declaration and the Spirit's anointing.</p>
@@ -607,7 +607,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:11px">12</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">12</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Before Choosing the Twelve (<a class="ref" data-ref="Luke 6:12">Luke 6:12</a>)</h3>
           <p>"One of those days Jesus went out to a mountainside to pray, and spent the night praying to God. When morning came, he called his disciples to him and chose twelve of them." The most consequential decision of his earthly ministry is preceded by an all-night prayer vigil — establishing the pattern that major decisions flow from extended prayer.</p>
@@ -615,15 +615,15 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:11px">Pet</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Pet</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Before Peter's Confession (<a class="ref" data-ref="Luke 9:18">Luke 9:18</a>)</h3>
-          <p>"Once when Jesus was praying in private and his disciples were with him, he asked them, 'Who do the crowds say I am?'" Only Luke notes that the watershed question "Who do you say I am?" — and Peter's confession of Jesus as the Christ — occurs in a prayer context. Revelation flows from communion with the Father.</p>
+          <p>"One day as Jesus was praying in private and the disciples were with Him, He questioned them: 'Who do the crowds say I am" Only Luke notes that the watershed question "Who do you say I am?" — and Peter's confession of Jesus as the Christ — occurs in a prayer context. Revelation flows from communion with the Father.</p>
           <div class="tl-ref"><a class="ref" data-ref="Luke 9:18">Luke 9:18</a>–20</div>
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:11px">Trn</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Trn</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>At the Transfiguration (<a class="ref" data-ref="Luke 9:28">Luke 9:28</a>–29)</h3>
           <p>"About eight days after Jesus said this, he took Peter, John and James with him and went up onto a mountain to pray. As he was praying, the appearance of his face changed, and his clothes became as bright as a flash of lightning." The Transfiguration — the clearest earthly glimpse of Jesus' divine glory — occurs as he prays. His appearance transforms in the act of communion with the Father.</p>
@@ -648,7 +648,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>Jesus identifies two prayer pathologies: ostentation ("they love to pray standing in the synagogues and on the street corners to be seen by others") and vain repetition ("they think they will be heard because of their many words"). The first is about audience — prayer directed at human observers rather than God. The second may target pagan magical incantation practices (multiplying divine names to compel the deity). Against both, Jesus prescribes: enter your inner room, close the door, pray to "your Father who is in secret." This does not prohibit corporate prayer (Jesus does both) but reorients all prayer: its audience is God alone, its foundation is already-existing relationship ("your Father knows what you need before you ask him").</p>
+        <p>Jesus identifies two prayer pathologies: ostentation ("they love to pray standing in the synagogues and on the street corners to be seen by men") and vain repetition ("they think that by their many words they will be heard"). The first is about audience — prayer directed at human observers rather than God. The second may target pagan magical incantation practices (multiplying divine names to compel the deity). Against both, Jesus prescribes: enter your inner room, close the door, pray to "your Father who is in secret." This does not prohibit corporate prayer (Jesus does both) but reorients all prayer: its audience is God alone, its foundation is already-existing relationship ("your Father knows what you need before you ask him").</p>
       </div>
     </div>
 
@@ -659,7 +659,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>The Lord's Prayer is given in two forms: Matthew's (in the Sermon on the Mount, as one of three piety acts with fasting and almsgiving) and Luke's (in response to a disciple's direct request: "Lord, teach us to pray, as John taught his disciples"). The differences are minor but suggestive — Luke's is shorter, with "sins" (hamartias) rather than "debts" (opheilemata), reflecting different communities. Tertullian called it "a summary of the whole gospel" (breviarium totius evangelii). Its six petitions move from cosmic to personal: God's name, kingdom, and will; then bread, forgiveness, and deliverance. The Matthean version includes a doxology ("for yours is the kingdom, the power and the glory") found in the Didache (early 2nd century), suggesting early liturgical use.</p>
+        <p>The Lord's Prayer is given in two forms: Matthew's (in the Sermon on the Mount, as one of three piety acts with fasting and almsgiving) and Luke's (in response to a disciple's direct request: "Lord, teach us to pray, just as John taught his disciples"). The differences are minor but suggestive — Luke's is shorter, with "sins" (hamartias) rather than "debts" (opheilemata), reflecting different communities. Tertullian called it "a summary of the whole gospel" (breviarium totius evangelii). Its six petitions move from cosmic to personal: God's name, kingdom, and will; then bread, forgiveness, and deliverance. The Matthean version includes a doxology ("for yours is the kingdom, the power and the glory") found in the Didache (early 2nd century), suggesting early liturgical use.</p>
       </div>
     </div>
 
@@ -670,7 +670,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>Luke introduces this parable with its purpose: Jesus "told them a parable to show them that they should always pray and not give up" (18:1). The widow's persistent appeals to an unjust judge are contrasted with God — if even an unjust judge yields to persistence, how much more will the just God respond to his elect "who cry out to him day and night"? The parable ends with a haunting eschatological question: "when the Son of Man comes, will he find faith on the earth?" — suggesting that persistent prayer is the form faith takes while awaiting the parousia. The point is not that God needs to be overcome by our nagging, but that persistent prayer expresses genuine trust that God is the one who can and will act.</p>
+        <p>Luke introduces this parable with its purpose: Jesus "told them a parable about their need to pray at all times and not lose heart" (18:1). The widow's persistent appeals to an unjust judge are contrasted with God — if even an unjust judge yields to persistence, how much more will the just God respond to his elect "who cry out to him day and night"? The parable ends with a haunting eschatological question: "when the Son of Man comes, will he find faith on the earth?" — suggesting that persistent prayer is the form faith takes while awaiting the parousia. The point is not that God needs to be overcome by our nagging, but that persistent prayer expresses genuine trust that God is the one who can and will act.</p>
       </div>
     </div>
 
@@ -692,7 +692,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
     <div class="scripture">
       <div class="ref"><a class="ref" data-ref="John 16:23">John 16:23</a>–24 — The New Era of Prayer</div>
-      <div class="text">"In that day you will no longer ask me anything. Very truly I tell you, my Father will give you whatever you ask in my name. Until now you have not asked for anything in my name. Ask and you will receive, and your joy will be complete."</div>
+      <div class="text">"In that day you will no longer ask Me anything. Truly, truly, I tell you, whatever you ask the Father in My name, He will give you. Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete."</div>
     </div>
 
     <p>The phrase "in my name" (en tō onomati mou) appears six times in John 14–16 in connection with prayer. This is not a verbal formula but a covenantal concept: to pray "in Jesus' name" is to pray as one who belongs to him, who acts in accordance with his character and mission, who stands in his accomplished work. It is therefore both permission (Jesus authorizes access to the Father) and constraint (prayer must align with his purposes).</p>
@@ -725,7 +725,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>Paul prays that the Ephesians receive "the Spirit of wisdom and of revelation in the knowledge of him" and that "the eyes of your heart may be enlightened" (1:18). Three specific objects: knowing the hope of God's calling, knowing the riches of the inheritance in the saints, and knowing the immeasurable greatness of God's power available to believers — the same power that raised Christ from the dead. This is a prayer for theological comprehension, not merely academic knowledge but transformative, spirit-given understanding of the gospel's implications.</p>
+        <p>Paul prays that the Ephesians receive "a spirit of wisdom and revelation in your knowledge of Him" and that "the eyes of your heart may be enlightened" (1:18). Three specific objects: knowing the hope of God's calling, knowing the riches of the inheritance in the saints, and knowing the immeasurable greatness of God's power available to believers — the same power that raised Christ from the dead. This is a prayer for theological comprehension, not merely academic knowledge but transformative, spirit-given understanding of the gospel's implications.</p>
       </div>
     </div>
 
@@ -747,7 +747,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <span class="acc-chevron">▾</span>
       </button>
       <div class="accordion-body">
-        <p>Paul prays for the Colossians to be "filled with the knowledge of his will through all the wisdom and understanding that the Spirit gives" — specifically so that they may live worthy of the Lord. The prayer is explicitly ethical: knowledge leading to conduct ("bearing fruit in every good work"), endurance ("strengthened with all power"), and joy ("giving joyful thanks to the Father"). Paul's intercession is always oriented toward the community's maturity and mission, not merely their comfort.</p>
+        <p>Paul prays for the Colossians to be "filled with the knowledge of his will in all wisdom and spiritual understanding" — specifically so that they may live worthy of the Lord. The prayer is explicitly ethical: knowledge leading to conduct ("bearing fruit in every good work"), endurance ("strengthened with all power"), and joy ("giving thanks to the Father"). Paul's intercession is always oriented toward the community's maturity and mission, not merely their comfort.</p>
       </div>
     </div>
 
@@ -771,7 +771,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </div>
       <div class="card">
         <div class="card-title"><a class="ref" data-ref="Acts 6:4">Acts 6:4</a>–6</div>
-        <div class="card-body">Apostles delegate practical ministry to preserve their priority of "prayer and the ministry of the word." Deacons ordained with laying on of hands and prayer.</div>
+        <div class="card-body">Apostles delegate practical ministry to preserve their priority of "prayer and to the ministry of the word." Deacons ordained with laying on of hands and prayer.</div>
       </div>
       <div class="card">
         <div class="card-title"><a class="ref" data-ref="Acts 12:5">Acts 12:5</a>, 12</div>
@@ -802,7 +802,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body open">
         <div class="tags"><span class="tag gold">Intercession</span><span class="tag dim">Covenant Appeal</span><span class="tag dim">OT Patriarchal</span></div>
         <p>Abraham's bold negotiation with God is one of Scripture's most theologically rich prayer texts. The occasion: God reveals his intention to investigate Sodom's sin. Abraham "stood before the Lord" (a phrase suggesting the posture of a servant before a superior, or an intercessor before a judge) and begins an extraordinary negotiation, pressing from fifty righteous people down to ten.</p>
-        <p>What is theologically significant is the basis of Abraham's appeal: "Will not the Judge of all the earth do right?" (18:25). He does not ask God to abandon justice but to act consistently with his own character as the one who is just. This is the grammar of all biblical intercession — appealing to God's own nature, not arguing against it. Abraham is not manipulating an arbitrary deity; he is reasoning covenantally with a God whose character is his anchor.</p>
+        <p>What is theologically significant is the basis of Abraham's appeal: "Will not the Judge of all the earth do what is right?" (18:25). He does not ask God to abandon justice but to act consistently with his own character as the one who is just. This is the grammar of all biblical intercession — appealing to God's own nature, not arguing against it. Abraham is not manipulating an arbitrary deity; he is reasoning covenantally with a God whose character is his anchor.</p>
         <p>The text records that "the Lord relented" (or: God departed). Whether God was moved by the prayer or simply revealed his intentions progressively remains debated — but the text presents Abraham's intercession as genuinely shaping the divine response. This prayer establishes that intercession is not impertinence but the fulfillment of what it means to "walk with God."</p>
         <div class="callout gold" style="margin-top:1rem">
           <div class="callout-label">Key Theological Point</div>
@@ -820,9 +820,9 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Intercession</span><span class="tag red">Penitential</span><span class="tag dim">Mosaic</span></div>
         <p>The golden calf episode is the greatest crisis in Israel's early history — covenant broken at the very moment of its establishment. God declares his intention to destroy Israel and start fresh with Moses alone. Moses' response is one of the most striking in all Scripture: he refuses the offer.</p>
-        <p>His arguments follow a recognizable pattern of covenantal logic: (1) <strong>God's investment</strong> — "your people, whom you brought up out of Egypt with great power and a mighty hand" (32:11). They belong to God; destroying them is self-defeating. (2) <strong>God's reputation</strong> — what will Egypt say? That God brought them out to kill them in the mountains? God's honor among the nations is at stake. (3) <strong>God's covenant with the patriarchs</strong> — "Remember Abraham, Isaac, and Israel, your servants, to whom you swore by your own self" (32:13). Appeal to the ancient covenant that predates Israel's failure.</p>
-        <p>The climax comes in 32:32 — "But now, if you will forgive their sin — but if not, please blot me out of your book that you have written." Moses offers himself as substitute. This is the Old Testament's closest approach to vicarious atonement — a prophet identifying so completely with his people that he will share their fate. The NT reads this through Christ: where Moses could only offer, Christ actually accomplished.</p>
-        <p><a class="ref" data-ref="Numbers 14:13">Numbers 14:13</a>–19 provides a second great Mosaic intercession, again using the threefold argument — this time drawing on God's own self-description from <a class="ref" data-ref="Exodus 34:6">Exodus 34:6</a>–7 ("the Lord, slow to anger, abounding in love"). Moses quotes God's character back to him as the basis for mercy.</p>
+        <p>His arguments follow a recognizable pattern of covenantal logic: (1) <strong>God's investment</strong> — "Your people, whom You brought out of the land of Egypt with great power and a mighty hand" (32:11). They belong to God; destroying them is self-defeating. (2) <strong>God's reputation</strong> — what will Egypt say? That God brought them out to kill them in the mountains? God's honor among the nations is at stake. (3) <strong>God's covenant with the patriarchs</strong> — "Remember Abraham, Isaac, and Israel, your servants, to whom you swore by your own self" (32:13). Appeal to the ancient covenant that predates Israel's failure.</p>
+        <p>The climax comes in 32:32 — "Yet now, if You would only forgive their sin — but if not, please blot me out of the book that You have written." Moses offers himself as substitute. This is the Old Testament's closest approach to vicarious atonement — a prophet identifying so completely with his people that he will share their fate. The NT reads this through Christ: where Moses could only offer, Christ actually accomplished.</p>
+        <p><a class="ref" data-ref="Numbers 14:13">Numbers 14:13</a>–19 provides a second great Mosaic intercession, again using the threefold argument — this time drawing on God's own self-description from <a class="ref" data-ref="Exodus 34:6">Exodus 34:6</a>–7 ("the LORD is slow to anger and abounding in"). Moses quotes God's character back to him as the basis for mercy.</p>
       </div>
     </div>
 
@@ -848,9 +848,9 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Adoration</span><span class="tag gold">Intercession</span><span class="tag dim">Royal / Temple</span></div>
-        <p>This prayer is the theological charter of the Jerusalem Temple as a house of prayer. Solomon opens with an acknowledgment of God's transcendence that qualifies everything that follows: "But will God really dwell on earth? The heavens, even the highest heaven, cannot contain you. How much less this temple I have built!" (8:27). This is crucial — the Temple does not localize or contain God, but provides an appointed place where human attention and divine presence can meet.</p>
+        <p>This prayer is the theological charter of the Jerusalem Temple as a house of prayer. Solomon opens with an acknowledgment of God's transcendence that qualifies everything that follows: "But will God indeed dwell upon the earth? Even heaven, the highest heaven, cannot contain You, much less this temple I have built!" (8:27). This is crucial — the Temple does not localize or contain God, but provides an appointed place where human attention and divine presence can meet.</p>
         <p>The prayer envisions seven scenarios in which people will pray "toward this place": defeat in battle, drought, famine, plague, prayer by foreigners, war, and exile. Each scenario models the same movement: sin acknowledged, prayer directed toward the Temple, God hearing from heaven and forgiving. The Temple is a mediating symbol — not a place where God lives, but a place that orients the praying heart toward the God who dwells in heaven.</p>
-        <p>Strikingly, Solomon includes foreigners in the prayer's scope: "As for the foreigner who does not belong to your people Israel but has come from a distant land because of your name — when they come and pray toward this temple, then hear from heaven, your dwelling place" (8:41–43). This is prophetic universalism embedded in the Temple's very dedication — the house of prayer "for all nations" (<a class="ref" data-ref="Isaiah 56:7">Isaiah 56:7</a>) is anticipated here.</p>
+        <p>Strikingly, Solomon includes foreigners in the prayer's scope: "As for the foreigner who is not of Your people Israel but has come from a distant land because of Your name — when he comes and prays toward this temple, then may You hear from heaven, Your dwelling place" (8:41–43). This is prophetic universalism embedded in the Temple's very dedication — the house of prayer "for all nations" (<a class="ref" data-ref="Isaiah 56:7">Isaiah 56:7</a>) is anticipated here.</p>
       </div>
     </div>
 
@@ -862,8 +862,8 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Petition</span><span class="tag red">Lament</span><span class="tag dim">Prophetic</span></div>
-        <p>Elijah presents two faces of prophetic prayer. On Carmel, his prayer at the altar is bold and public: "Lord, the God of Abraham, Isaac and Israel, let it be known today that you are God in Israel and that I am your servant and have done all these things at your command" (18:36). The prayer is answered with fire from heaven — spectacular, theophanic, public vindication. <a class="ref" data-ref="James 5:17">James 5:17</a>–18 cites this as an example of the power of "a righteous person's prayer."</p>
-        <p>In the wilderness, the same prophet prays "I have had enough, Lord. Take my life" (19:4) — a prayer of utter exhaustion and despair, identical in structure to Moses' prayer in <a class="ref" data-ref="Numbers 11:15">Numbers 11:15</a> ("if this is how you are going to treat me, please go ahead and kill me"). God does not rebuke this prayer but meets Elijah with food, rest, and gentle companionship. The contrast with Carmel is intentional: God receives both the triumphant prayer of power and the desperate prayer of exhaustion. The "still small voice" (19:12, KJV) — literally "the sound of gentle stillness" — suggests that God often comes most intimately not in spectacular answers but in quiet presence.</p>
+        <p>Elijah presents two faces of prophetic prayer. On Carmel, his prayer at the altar is bold and public: "LORD, God of Abraham, Isaac, and Israel, let it be known this day that You are God in Israel and that I am Your servant and have done all these things at Your command" (18:36). The prayer is answered with fire from heaven — spectacular, theophanic, public vindication. <a class="ref" data-ref="James 5:17">James 5:17</a>–18 cites this as an example of the power of "a righteous person's prayer."</p>
+        <p>In the wilderness, the same prophet prays "I have had enough, LORD … Take my life" (19:4) — a prayer of utter exhaustion and despair, identical in structure to Moses' prayer in <a class="ref" data-ref="Numbers 11:15">Numbers 11:15</a> ("if this is how You are going to treat me, please kill me"). God does not rebuke this prayer but meets Elijah with food, rest, and gentle companionship. The contrast with Carmel is intentional: God receives both the triumphant prayer of power and the desperate prayer of exhaustion. The "still small voice" (19:12, KJV) — literally "the sound of gentle stillness" — suggests that God often comes most intimately not in spectacular answers but in quiet presence.</p>
       </div>
     </div>
 
@@ -875,7 +875,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag red">Confession</span><span class="tag gold">Intercession</span><span class="tag dim">Exilic</span></div>
-        <p>Daniel 9 is perhaps the most perfectly constructed penitential prayer in Scripture. Daniel, reading Jeremiah's prophecy of the 70 years of desolation, responds not with passive waiting but with active, corporate prayer. His preparation is deliberate: "I turned to the Lord God and pleaded with him in prayer and petition, in fasting, and in sackcloth and ashes" (9:3).</p>
+        <p>Daniel 9 is perhaps the most perfectly constructed penitential prayer in Scripture. Daniel, reading Jeremiah's prophecy of the 70 years of desolation, responds not with passive waiting but with active, corporate prayer. His preparation is deliberate: "I turned my attention to the Lord God to seek Him by prayer and petition, with fasting, sackcloth, and ashes" (9:3).</p>
         <p>The prayer's structure is classic penitential: an extended confession covering disobedience, rejection of the prophets, and breach of the Mosaic covenant, followed by appeal to God's character and reputation. The repeated "we" is significant — Daniel, a man of exemplary personal righteousness, identifies fully with his people's collective sin. He does not say "they sinned" but "we have sinned… we have been wicked" (9:5). This corporate identification — the righteous bearing the burden of communal guilt — is the prophetic posture that the NT reads as fulfilled in Christ.</p>
         <p>The basis of Daniel's appeal is striking: "We do not make requests of you because we are righteous, but because of your great mercy" (9:18). The prayer is entirely grace-based. And it is answered while he is still speaking (9:21) — Gabriel arrives "in swift flight" with revelation. The prayer is prophetically generative: it opens the next great eschatological disclosure.</p>
       </div>
@@ -907,9 +907,9 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag red">Lament</span><span class="tag gold">Submission</span><span class="tag dim">Christological</span></div>
-        <p>Gethsemane is the most agonized prayer in Scripture — and the most theologically significant. Jesus approaches it with language of extreme distress: "My soul is overwhelmed with sorrow to the point of death" (<a class="ref" data-ref="Matthew 26:38">Matthew 26:38</a> — the same language as <a class="ref" data-ref="Psalms 42:6">Psalms 42:6</a>). Luke records that "his sweat was like drops of blood falling to the ground" (22:44) — hematidrosis, a documented physiological response to extreme psychological stress.</p>
-        <p>The prayer itself: "My Father, if it is possible, may this cup be taken from me. Yet not as I will, but as you will" (<a class="ref" data-ref="Matthew 26:39">Matthew 26:39</a>). This is a genuine human petition for a different way — not theatrical. The "cup" in OT symbolism is the cup of divine wrath (<a class="ref" data-ref="Isaiah 51:17">Isaiah 51:17</a>; <a class="ref" data-ref="Jeremiah 25:15">Jeremiah 25:15</a>–16) — Jesus is asking, in his human nature, whether the cup of bearing the Father's judgment on sin can pass. The Father's answer is "no," and Jesus returns twice more with the same prayer, ultimately moving to full submission: "not as I will, but as you will."</p>
-        <p>Gethsemane establishes that honest petition — including asking for a different way — is fully compatible with radical submission to God's will. Jesus does not suppress the human request; he holds it in tension with trust in the Father's wisdom. The disciples sleep while Jesus prays — they fail the very thing he warned them about ("watch and pray so that you will not fall into temptation," 26:41). Their failure contrasts with his prayer as the source of his courage in the arrest that follows immediately.</p>
+        <p>Gethsemane is the most agonized prayer in Scripture — and the most theologically significant. Jesus approaches it with language of extreme distress: "My soul is consumed with sorrow to the point of death" (<a class="ref" data-ref="Matthew 26:38">Matthew 26:38</a> — the same language as <a class="ref" data-ref="Psalms 42:6">Psalms 42:6</a>). Luke records that "His sweat became like drops of blood falling to the ground" (22:44) — hematidrosis, a documented physiological response to extreme psychological stress.</p>
+        <p>The prayer itself: "My Father, if it is possible, let this cup pass from Me. Yet not as I will, but as You will" (<a class="ref" data-ref="Matthew 26:39">Matthew 26:39</a>). This is a genuine human petition for a different way — not theatrical. The "cup" in OT symbolism is the cup of divine wrath (<a class="ref" data-ref="Isaiah 51:17">Isaiah 51:17</a>; <a class="ref" data-ref="Jeremiah 25:15">Jeremiah 25:15</a>–16) — Jesus is asking, in his human nature, whether the cup of bearing the Father's judgment on sin can pass. The Father's answer is "no," and Jesus returns twice more with the same prayer, ultimately moving to full submission: "not as I will, but as you will."</p>
+        <p>Gethsemane establishes that honest petition — including asking for a different way — is fully compatible with radical submission to God's will. Jesus does not suppress the human request; he holds it in tension with trust in the Father's wisdom. The disciples sleep while Jesus prays — they fail the very thing he warned them about ("watch and pray so that you will not enter into temptation," 26:41). Their failure contrasts with his prayer as the source of his courage in the arrest that follows immediately.</p>
       </div>
     </div>
 
@@ -922,9 +922,9 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Intercession</span><span class="tag gold">Adoration</span><span class="tag dim">Priestly / Trinitarian</span></div>
         <p>John 17 is often called "the real Lord's Prayer" — the longest recorded prayer of Jesus, prayed on the night of his betrayal as a high priest preparing to offer himself. It has three movements: Jesus prays for himself (1–5), for his immediate disciples (6–19), and for all future believers (20–26).</p>
-        <p><strong>For himself (vv.1–5):</strong> "Father, the hour has come. Glorify your Son, that your Son may glorify you." The mutual glorification of Father and Son through the cross is the theological center. Jesus prays to be restored to "the glory I had with you before the world began" (17:5) — one of the clearest NT affirmations of pre-existent divine glory being temporarily veiled in incarnation.</p>
+        <p><strong>For himself (vv.1–5):</strong> "Father, the hour has come. Glorify your Son, that your Son may glorify you." The mutual glorification of Father and Son through the cross is the theological center. Jesus prays to be restored to "the glory I had with You before the world existed" (17:5) — one of the clearest NT affirmations of pre-existent divine glory being temporarily veiled in incarnation.</p>
         <p><strong>For the disciples (vv.6–19):</strong> Three petitions: protection ("keep them… by the power of your name," 17:11), joy ("that they may have the full measure of my joy," 17:13), and sanctification ("sanctify them by the truth; your word is truth," 17:17). The disciples are to remain in the world but not belong to it — prayer is the means of sustaining this tension.</p>
-        <p><strong>For all believers (vv.20–26):</strong> The great petition is unity — "that all of them may be one, Father, just as you are in me and I am in you… May they be brought to complete unity to let the world know that you sent me" (17:21–23). Christian unity is rooted in Trinitarian unity; and its purpose is missional — the world believes through the church's unity. The prayer connects intercession directly to evangelism.</p>
+        <p><strong>For all believers (vv.20–26):</strong> The great petition is unity — "that all of them may be one, Father, just as you are in me and I am in you… that they may be perfectly united, so that the world may know that You sent Me" (17:21–23). Christian unity is rooted in Trinitarian unity; and its purpose is missional — the world believes through the church's unity. The prayer connects intercession directly to evangelism.</p>
       </div>
     </div>
 
@@ -937,9 +937,9 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Petition</span><span class="tag dim">Corporate</span><span class="tag teal">Scriptural Prayer</span></div>
         <p>After Peter and John are released from custody with threats, the entire community gathers and prays. This prayer is a masterclass in Christian corporate prayer and deserves close attention.</p>
-        <p><strong>Opening with sovereignty (v.24):</strong> "Sovereign Lord, you made the heavens and the earth and the sea, and everything in them." Before addressing their crisis, the church anchors itself in God's cosmic sovereignty. The word "Sovereign" is despotēs — the absolute master and owner of all things. The implicit logic: if God made everything, he is not threatened by the Sanhedrin's threats.</p>
-        <p><strong>Praying Scripture (vv.25–28):</strong> They pray Psalm 2 — "Why do the nations rage and the peoples plot in vain? The kings of the earth rise up and the rulers band together against the Lord and against his anointed one." And they apply it directly to their situation: Herod, Pilate, the Gentiles and people of Israel conspired against Jesus — "doing what your power and will had decided beforehand should happen" (4:28). They embed their present crisis in the larger scriptural narrative of God's sovereign purpose. Persecution is not an interruption to God's plan but an instance of the pattern Psalm 2 describes.</p>
-        <p><strong>The request (v.29–30):</strong> Not "Lord, protect us" or "make them stop." Instead: "Now, Lord, consider their threats and enable your servants to speak your word with great boldness." They ask for boldness, not safety. The result: "After they prayed, the place where they were meeting was shaken. And they were all filled with the Holy Spirit and spoke the word of God boldly" (4:31).</p>
+        <p><strong>Opening with sovereignty (v.24):</strong> "Sovereign Lord … You made the heaven and the earth and the sea and everything in them." Before addressing their crisis, the church anchors itself in God's cosmic sovereignty. The word "Sovereign" is despotēs — the absolute master and owner of all things. The implicit logic: if God made everything, he is not threatened by the Sanhedrin's threats.</p>
+        <p><strong>Praying Scripture (vv.25–28):</strong> They pray Psalm 2 — "Why do the nations rage and the peoples plot in vain? The kings of the earth rise up and the rulers band together against the Lord and against his anointed one." And they apply it directly to their situation: Herod, Pilate, the Gentiles and people of Israel conspired against Jesus — "what Your hand and will had decided beforehand would happen" (4:28). They embed their present crisis in the larger scriptural narrative of God's sovereign purpose. Persecution is not an interruption to God's plan but an instance of the pattern Psalm 2 describes.</p>
+        <p><strong>The request (v.29–30):</strong> Not "Lord, protect us" or "make them stop." Instead: "Now, Lord, consider their threats, and enable Your servants to speak Your word with complete boldness." They ask for boldness, not safety. The result: "After they had prayed, their meeting place was shaken, and they were all filled with the Holy Spirit and spoke the word of God boldly" (4:31).</p>
       </div>
     </div>
 
@@ -967,21 +967,21 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="model-letter"><div class="model-big">C</div><div class="model-word">Confession</div></div>
       <div class="model-content">
         <h3>Honest acknowledgment of sin and failure</h3>
-        <p>Individual and corporate acknowledgment of sin, followed by the assurance of forgiveness. Not self-flagellation but realistic self-knowledge before God's holiness and grace. Psalm 51 (individual) and Daniel 9 (corporate) are the supreme models. <a class="ref" data-ref="1 John 1:9">1 John 1:9</a> grounds confession in promise: "If we confess our sins, he is faithful and just and will forgive us our sins." Confession "clears the channel" — not because God withdraws from sinners, but because honesty is the basis of genuine relationship.</p>
+        <p>Individual and corporate acknowledgment of sin, followed by the assurance of forgiveness. Not self-flagellation but realistic self-knowledge before God's holiness and grace. Psalm 51 (individual) and Daniel 9 (corporate) are the supreme models. <a class="ref" data-ref="1 John 1:9">1 John 1:9</a> grounds confession in promise: "If we confess our sins, He is faithful and just to forgive us our sins." Confession "clears the channel" — not because God withdraws from sinners, but because honesty is the basis of genuine relationship.</p>
       </div>
     </div>
     <div class="model-row">
       <div class="model-letter"><div class="model-big">T</div><div class="model-word">Thanksgiving</div></div>
       <div class="model-content">
         <h3>Gratitude for what God has done</h3>
-        <p>"Give thanks in all circumstances; for this is God's will for you in Christ Jesus" (<a class="ref" data-ref="1 Thessalonians 5:18">1 Thessalonians 5:18</a>). Thanksgiving is distinct from adoration in being retrospective (responding to specific acts) rather than ontological (responding to God's being). Paul opens almost every letter with thanksgiving. Scientific research confirms that gratitude practices reorient attention toward what is good and away from anxious rumination — what Paul promises in <a class="ref" data-ref="Philippians 4:6">Philippians 4:6</a>–7. Biblical models: Pss 30, 34, 107, 116; <a class="ref" data-ref="Ephesians 1:15">Ephesians 1:15</a>–16.</p>
+        <p>"Give thanks in every circumstance, for this is God's will for you in Christ Jesus" (<a class="ref" data-ref="1 Thessalonians 5:18">1 Thessalonians 5:18</a>). Thanksgiving is distinct from adoration in being retrospective (responding to specific acts) rather than ontological (responding to God's being). Paul opens almost every letter with thanksgiving. Scientific research confirms that gratitude practices reorient attention toward what is good and away from anxious rumination — what Paul promises in <a class="ref" data-ref="Philippians 4:6">Philippians 4:6</a>–7. Biblical models: Pss 30, 34, 107, 116; <a class="ref" data-ref="Ephesians 1:15">Ephesians 1:15</a>–16.</p>
       </div>
     </div>
     <div class="model-row">
       <div class="model-letter"><div class="model-big">S</div><div class="model-word">Supplication</div></div>
       <div class="model-content">
         <h3>Bringing requests to God</h3>
-        <p>Petition (personal needs) and intercession (the needs of others). "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God" (<a class="ref" data-ref="Philippians 4:6">Philippians 4:6</a>). Specific, persistent, aligned with God's will as revealed in Scripture. The promise: "Ask and it will be given to you" (<a class="ref" data-ref="Matthew 7:7">Matthew 7:7</a>), understood within "if we ask anything according to his will" (<a class="ref" data-ref="1 John 5:14">1 John 5:14</a>). Intercession models: John 17; Eph 1; 3; Col 1.</p>
+        <p>Petition (personal needs) and intercession (the needs of others). "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God" (<a class="ref" data-ref="Philippians 4:6">Philippians 4:6</a>). Specific, persistent, aligned with God's will as revealed in Scripture. The promise: "Ask and it will be given to you" (<a class="ref" data-ref="Matthew 7:7">Matthew 7:7</a>), understood within "if we ask anything according to his will" (<a class="ref" data-ref="1 John 5:14">1 John 5:14</a>). Intercession models: John 17; Eph 1; 3; Col 1.</p>
       </div>
     </div>
 
@@ -1012,7 +1012,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
     </div>
     <div class="model-row">
       <div class="model-letter"><div class="model-big" style="font-size:14px">Deliver</div><div class="model-word">Protection</div></div>
-      <div class="model-content"><h3>Deliverance from temptation and evil</h3><p>Pray for specific areas of temptation and weakness. Ask for strength and guidance away from situations that exceed your strength. Pray against spiritual opposition (<a class="ref" data-ref="Ephesians 6:12">Ephesians 6:12</a>–18). "The one who is in you is greater than the one who is in the world" (<a class="ref" data-ref="1 John 4:4">1 John 4:4</a>).</p></div>
+      <div class="model-content"><h3>Deliverance from temptation and evil</h3><p>Pray for specific areas of temptation and weakness. Ask for strength and guidance away from situations that exceed your strength. Pray against spiritual opposition (<a class="ref" data-ref="Ephesians 6:12">Ephesians 6:12</a>–18). "Greater is He who is in you than he who is in the world" (<a class="ref" data-ref="1 John 4:4">1 John 4:4</a>).</p></div>
     </div>
 
     <div class="divider"></div>
@@ -1039,11 +1039,11 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </div>
       <div class="info-box">
         <h3>5. Trust</h3>
-        <p>Confession of confidence in God — memory of his past acts as ground for present hope. "I will remember the deeds of the Lord" (<a class="ref" data-ref="Psalms 77:11">Psalms 77:11</a>). Memory serves faith.</p>
+        <p>Confession of confidence in God — memory of his past acts as ground for present hope. "I will remember the works of the LORD" (<a class="ref" data-ref="Psalms 77:11">Psalms 77:11</a>). Memory serves faith.</p>
       </div>
       <div class="info-box">
         <h3>6. Praise / Vow</h3>
-        <p>Most laments end in anticipatory praise — "I will tell of your name to my brothers." The vow of praise transforms the whole lament: complaint is penultimate; praise is the final word.</p>
+        <p>Most laments end in anticipatory praise — "I will proclaim Your name to my brothers." The vow of praise transforms the whole lament: complaint is penultimate; praise is the final word.</p>
       </div>
     </div>
 
@@ -1055,7 +1055,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
     <div class="divider"></div>
 
     <h3>Origen's Four Types (<a class="ref" data-ref="1 Timothy 2:1">1 Timothy 2:1</a>)</h3>
-    <p>Origen of Alexandria (c. 185–253) built his treatise on prayer around <a class="ref" data-ref="1 Timothy 2:1">1 Timothy 2:1</a> — "I urge, then, first of all, that petitions (deēseis), prayers (proseuchas), intercession (enteuxeis) and thanksgiving (eucharistias) be made for all people." He distinguished these as four distinct acts:</p>
+    <p>Origen of Alexandria (c. 185–253) built his treatise on prayer around <a class="ref" data-ref="1 Timothy 2:1">1 Timothy 2:1</a> — "First of all, then, I urge that petitions (deēseis), prayers (proseuchas), intercessions (enteuxeis), and thanksgiving (eucharistias) be offered for everyone." He distinguished these as four distinct acts:</p>
 
     <div class="two-col">
       <div class="info-box">
@@ -1108,7 +1108,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Praise</span><span class="tag red">Lament</span><span class="tag dim">Penitential</span></div>
         <p>David is the biblical figure most closely associated with prayer — the Psalter attributes 73 psalms to him, covering the full range from adoration to lament, penitence to thanksgiving. What characterizes his prayer life is raw honesty: he brings his military victories (Ps 18), his terror at enemies (Ps 56–57), his sense of divine abandonment (Ps 22), his adultery and murder (Ps 51), and his wonder at creation (Ps 8) all before God without pretension.</p>
-        <p>After Nathan's confrontation over Bathsheba and Uriah, Psalm 51 is his penitential prayer — one of the most penetrating confessional prayers in Scripture. "Create in me a pure heart, O God" (51:10) moves beyond seeking forgiveness to seeking transformation. His prayer over his dying infant child (<a class="ref" data-ref="2 Samuel 12:16">2 Samuel 12:16</a>–23) shows that prayer can be bold and urgent and still accepted — even when the answer is no. David's life models that prayer is not for the morally perfect but for those who persistently return to God through failure.</p>
+        <p>After Nathan's confrontation over Bathsheba and Uriah, Psalm 51 is his penitential prayer — one of the most penetrating confessional prayers in Scripture. "Create in me a clean heart, O God" (51:10) moves beyond seeking forgiveness to seeking transformation. His prayer over his dying infant child (<a class="ref" data-ref="2 Samuel 12:16">2 Samuel 12:16</a>–23) shows that prayer can be bold and urgent and still accepted — even when the answer is no. David's life models that prayer is not for the morally perfect but for those who persistently return to God through failure.</p>
       </div>
     </div>
 
@@ -1120,7 +1120,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Petition</span><span class="tag red">Lament</span><span class="tag dim">Prophetic Power</span></div>
-        <p>Elijah is presented as the prototype of prophetic prayer's power. <a class="ref" data-ref="James 5:17">James 5:17</a>–18 explicitly cites him: "Elijah was a human being, even as we are. He prayed earnestly that it would not rain, and it did not rain on the land for three and a half years. Again he prayed, and the heavens gave rain, and the earth produced its crops." The emphasis on his humanity ("even as we are") is deliberate — to encourage ordinary believers that they too can pray with kingdom effect.</p>
+        <p>Elijah is presented as the prototype of prophetic prayer's power. <a class="ref" data-ref="James 5:17">James 5:17</a>–18 explicitly cites him: "Elijah was a man just like us. He prayed earnestly that it would not rain, and it did not rain on the land for three and a half years. Again he prayed, and the heavens gave rain, and the earth yielded its crops." The emphasis on his humanity ("a man just like us") is deliberate — to encourage ordinary believers that they too can pray with kingdom effect.</p>
         <p>The contrast between his Mount Carmel prayer (triumphant, public, answered with fire) and his wilderness prayer ("take my life") shows the full range of prophetic experience. God's response to the wilderness lament is noteworthy: before giving spiritual renewal, God provides physical rest and food. The "still small voice" (literally: a sound of gentle stillness, qol demamah daqah) teaches that God often meets the depleted soul not in spectacular revival but in quiet presence. Elijah's translation to heaven (2 Kings 2) connects him to the eschatological fulfillment of his intercessions — the prophetic prayer life has ultimate, not merely temporal, significance.</p>
       </div>
     </div>
@@ -1134,7 +1134,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       <div class="accordion-body">
         <div class="tags"><span class="tag teal">Leadership</span><span class="tag dim">Crisis Prayer</span><span class="tag dim">Post-Exilic</span></div>
         <p>Nehemiah's prayer life is distinctive for integrating sustained prayer with immediate prayer in the flow of daily life. He receives devastating news about Jerusalem (<a class="ref" data-ref="Nehemiah 1:3">Nehemiah 1:3</a>) and responds with fasting and extended intercessory prayer over days (1:4–11). His prayer follows classic patterns: acknowledgment of God's greatness, confession of corporate sin, appeal to the Mosaic covenant, and specific request for success in his mission.</p>
-        <p>Then, when the king questions him in the palace and Nehemiah needs an answer immediately, we read: "the king granted my requests. For the gracious hand of my God was on me… I prayed to the God of heaven, and I answered the king" (2:8–9). The note "I prayed to the God of heaven" is an instant, silent prayer in the middle of a high-stakes conversation — what medieval mystics would call "arrow prayers" or "aspirations." Nehemiah models a life in which extended set-apart prayer (ch. 1) and instant crisis prayer (2:4) are both natural. Throughout the rebuilding project, prayer and action are interwoven: "We prayed to our God and posted a guard day and night" (4:9).</p>
+        <p>Then, when the king questions him in the palace and Nehemiah needs an answer immediately, we read: "because the gracious hand of my God was upon me, the king granted my requests… I prayed to the God of heaven and answered the king" (2:8–9). The note "I prayed to the God of heaven" is an instant, silent prayer in the middle of a high-stakes conversation — what medieval mystics would call "arrow prayers" or "aspirations." Nehemiah models a life in which extended set-apart prayer (ch. 1) and instant crisis prayer (2:4) are both natural. Throughout the rebuilding project, prayer and action are interwoven: "We prayed to our God and posted a guard day and night" (4:9).</p>
       </div>
     </div>
 
@@ -1159,7 +1159,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </button>
       <div class="accordion-body">
         <div class="tags"><span class="tag gold">Praise</span><span class="tag dim">Receptive</span><span class="tag dim">Prophetic</span></div>
-        <p>Mary's prayer life is characterized above all by receptivity. Her response to the annunciation — "I am the Lord's servant. May your word to me be fulfilled" (<a class="ref" data-ref="Luke 1:38">Luke 1:38</a>) — is the perfect model of prayer as surrender to divine initiative. Her Magnificat (<a class="ref" data-ref="Luke 1:46">Luke 1:46</a>–55) is one of Scripture's great prophetic prayers — saturated with echoes of Hannah's Song, the Psalms, and the prophets, weaving together personal gratitude with cosmic vision of God's reversal of power structures.</p>
+        <p>Mary's prayer life is characterized above all by receptivity. Her response to the annunciation — "I am the Lord's servant … May it happen to me according to your word" (<a class="ref" data-ref="Luke 1:38">Luke 1:38</a>) — is the perfect model of prayer as surrender to divine initiative. Her Magnificat (<a class="ref" data-ref="Luke 1:46">Luke 1:46</a>–55) is one of Scripture's great prophetic prayers — saturated with echoes of Hannah's Song, the Psalms, and the prophets, weaving together personal gratitude with cosmic vision of God's reversal of power structures.</p>
         <p>"Mary treasured up all these things and pondered them in her heart" (<a class="ref" data-ref="Luke 2:19">Luke 2:19</a>, 51) describes a contemplative posture — the practice of holding experience in the presence of God for meditation and meaning. She appears at <a class="ref" data-ref="Acts 1:14">Acts 1:14</a> among the disciples devoting themselves to prayer before Pentecost — quietly persistent in the upper room. The Eastern tradition's veneration of Mary as Theotokos (God-bearer) and her role in intercession grows from this portrait of a woman whose entire life was oriented in receptive, pondering, persistent prayer.</p>
       </div>
     </div>
@@ -1386,11 +1386,11 @@ em     { color: var(--pr-text-dim); font-style: italic; }
       </div>
       <div class="info-box">
         <h3>Moses Denied the Promised Land</h3>
-        <p>"But the Lord was angry with me because of you, and he would not listen to me. 'That is enough,' the Lord said. 'Do not speak to me anymore about this matter'" (<a class="ref" data-ref="Deuteronomy 3:26">Deuteronomy 3:26</a>). Moses' request to enter Canaan is refused — and the refusal is embedded in a larger story about leadership failure and its consequences. Even the greatest intercessor in the OT received "no" answers. The denied prayer becomes part of the narrative of how God's purposes work through human limitation.</p>
+        <p>"But the LORD was angry with me on account of you, and He would not listen to me. 'That is enough,' the LORD said to me. 'Do not speak to Me again about this matter" (<a class="ref" data-ref="Deuteronomy 3:26">Deuteronomy 3:26</a>). Moses' request to enter Canaan is refused — and the refusal is embedded in a larger story about leadership failure and its consequences. Even the greatest intercessor in the OT received "no" answers. The denied prayer becomes part of the narrative of how God's purposes work through human limitation.</p>
       </div>
       <div class="info-box">
         <h3>Sin as Hindrance</h3>
-        <p>"If I had cherished iniquity in my heart, the Lord would not have listened" (<a class="ref" data-ref="Psalms 66:18">Psalms 66:18</a>). <a class="ref" data-ref="Isaiah 59:1">Isaiah 59:1</a>–2: "Your iniquities have separated you from your God; your sins have hidden his face from you, so that he will not hear." <a class="ref" data-ref="1 Peter 3:7">1 Peter 3:7</a> warns husbands that mistreatment of their wives will "hinder your prayers." <a class="ref" data-ref="James 4:3">James 4:3</a>: "When you ask, you do not receive, because you ask with wrong motives." Sin, injustice, and wrong motivation can disrupt prayer — not because God abandons sinners, but because relational honesty is necessary for genuine prayer.</p>
+        <p>"If I had cherished iniquity in my heart, the Lord would not have listened" (<a class="ref" data-ref="Psalms 66:18">Psalms 66:18</a>). <a class="ref" data-ref="Isaiah 59:1">Isaiah 59:1</a>–2: "Your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear." <a class="ref" data-ref="1 Peter 3:7">1 Peter 3:7</a> warns husbands that mistreatment of their wives will "hinder your prayers." <a class="ref" data-ref="James 4:3">James 4:3</a>: "When you ask, you do not receive, because you ask with wrong motives." Sin, injustice, and wrong motivation can disrupt prayer — not because God abandons sinners, but because relational honesty is necessary for genuine prayer.</p>
       </div>
       <div class="info-box">
         <h3>Delay and Eschatological Timing</h3>
@@ -1429,7 +1429,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
 
     <div class="timeline">
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Vigil</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Vigil</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Vigils / Matins (Midnight–3am)</h3>
           <p>The night watch — roots in the monastic practice of rising in the middle of the night for prayer, following the pattern of the desert fathers. <a class="ref" data-ref="Psalms 119:62">Psalms 119:62</a>: "At midnight I rise to give you thanks." The symbolism: keeping watch in darkness, holding vigil for the coming dawn of resurrection. In cathedral practice, Vigils on major feast days were nightlong services. The night is not dead time but the hour of encounter for many biblical figures: Jacob wrestles at night, Jesus prays at Gethsemane in the night, the women come to the tomb "while it was still dark."</p>
@@ -1437,7 +1437,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Lauds</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Lauds</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Lauds / Morning Prayer (Sunrise)</h3>
           <p>The first prayer of the waking day — the great hymn to light and resurrection. The name "Lauds" comes from the "praise" psalms (148–150) always included. The Benedictus (<a class="ref" data-ref="Luke 1:68">Luke 1:68</a>–79 — Zechariah's song at John the Baptist's birth) is the traditional canticle: "Blessed is the Lord, the God of Israel, who has visited and redeemed his people." Morning prayer greets the new day as an act of faith — consecrating the hours ahead, orienting the mind toward God before the distractions of the day accumulate. <a class="ref" data-ref="Mark 1:35">Mark 1:35</a> records Jesus rising "very early, while it was still dark" to pray.</p>
@@ -1445,15 +1445,15 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Terce</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Terce</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Terce / Third Hour (9am)</h3>
-          <p>The hour of the Spirit's descent at Pentecost (<a class="ref" data-ref="Acts 2:15">Acts 2:15</a>: "it is only nine in the morning"). A midmorning pause recalling the Spirit's coming and the beginning of the church's mission. Cyprian connected this to the beginning of Christ's passion (the hearing before Pilate begins mid-morning). The third hour punctuates the working day — a reminder that the Spirit accompanies ordinary labor. Brief, focused, connected to mission: "Fill me with your Spirit for the work of this day."</p>
+          <p>The hour of the Spirit's descent at Pentecost (<a class="ref" data-ref="Acts 2:15">Acts 2:15</a>: "It is only the third hour of the day!" — about nine in the morning). A midmorning pause recalling the Spirit's coming and the beginning of the church's mission. Cyprian connected this to the beginning of Christ's passion (the hearing before Pilate begins mid-morning). The third hour punctuates the working day — a reminder that the Spirit accompanies ordinary labor. Brief, focused, connected to mission: "Fill me with your Spirit for the work of this day."</p>
           <div class="tl-ref"><a class="ref" data-ref="Acts 2:15">Acts 2:15</a>; <a class="ref" data-ref="Mark 15:25">Mark 15:25</a></div>
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Sext</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Sext</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Sext / Sixth Hour (Noon)</h3>
           <p>The hour of the crucifixion — "from the sixth hour there was darkness over all the land until the ninth hour" (<a class="ref" data-ref="Matthew 27:45">Matthew 27:45</a>). Also the hour of Peter's vision (<a class="ref" data-ref="Acts 10:9">Acts 10:9</a>). Noon prayer holds the darkness of the cross in the midst of the day's busiest hours. It is a memento mori — a remembrance that the world's activity takes place under the shadow and light of Christ's sacrifice. "At midday, turn your heart to God."</p>
@@ -1461,7 +1461,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">None</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">None</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>None / Ninth Hour (3pm)</h3>
           <p>The "hour of prayer" par excellence in Acts (3:1: "Peter and John were going up to the temple at the hour of prayer, the ninth hour"). The hour Christ cried "It is finished" and breathed his last (<a class="ref" data-ref="Matthew 27:50">Matthew 27:50</a>; <a class="ref" data-ref="John 19:30">John 19:30</a>). The hour the Roman centurion makes his confession. The thief on the cross prays at this hour and hears "today you will be with me in paradise." None is the hour of death and deathless promise — the two held together in the cry of the dying Savior.</p>
@@ -1469,7 +1469,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Vespers</div><div class="tl-line"></div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Vespers</div><div class="tl-line"></div></div>
         <div class="tl-content">
           <h3>Vespers / Evening Prayer (Sunset)</h3>
           <p>The great evening office — structurally parallel to Lauds. Opening with the ancient hymn "O Gladsome Light" (Phos Hilaron — possibly 3rd century, the oldest Christian hymn outside Scripture): "O gladsome light of the holy glory of the immortal Father, heavenly, holy, blessed Jesus Christ. Now that we have come to the setting of the sun and behold the evening light, we praise God: Father, Son, and Holy Spirit." The Magnificat (<a class="ref" data-ref="Luke 1:46">Luke 1:46</a>–55 — Mary's song) is the traditional canticle. Vespers reviews the day in gratitude and confession.</p>
@@ -1477,7 +1477,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         </div>
       </div>
       <div class="tl-item">
-        <div class="tl-left"><div class="tl-dot" style="font-size:10px">Compline</div></div>
+        <div class="tl-left"><div class="tl-dot" style="font-size:var(--type-min)">Compline</div></div>
         <div class="tl-content">
           <h3>Compline / Night Prayer (Bedtime)</h3>
           <p>The final prayer of the day — an act of surrender. "Into your hands I commit my spirit" (<a class="ref" data-ref="Psalms 31:5">Psalms 31:5</a>) — Jesus' last words from the cross, prayed nightly as the believer entrusts body and soul to God through the "little death" of sleep. The Nunc Dimittis (<a class="ref" data-ref="Luke 2:29">Luke 2:29</a>–32 — Simeon's song: "Lord, now you let your servant depart in peace") is the traditional canticle. Compline is characterized by tranquility and trust: the day is done, its work and failures released to God, the night committed to his keeping. "He grants sleep to those he loves" (<a class="ref" data-ref="Psalms 127:2">Psalms 127:2</a>).</p>
@@ -1567,7 +1567,7 @@ em     { color: var(--pr-text-dim); font-style: italic; }
     <div class="divider"></div>
 
     <h3>Corporate Prayer</h3>
-    <p>Throughout Scripture, communal prayer is not merely the aggregate of individual prayers but has its own distinctive character. Jesus promises a specific presence for gathered prayer: "Where two or three gather in my name, there am I with them" (<a class="ref" data-ref="Matthew 18:20">Matthew 18:20</a>). The early church's prayer was robustly corporate — they prayed together in times of crisis (Acts 4), sent missionaries with prayer (Acts 13), and gathered specifically to pray for imprisoned members (Acts 12).</p>
+    <p>Throughout Scripture, communal prayer is not merely the aggregate of individual prayers but has its own distinctive character. Jesus promises a specific presence for gathered prayer: "Where two or three gather together in My name, there am I with them" (<a class="ref" data-ref="Matthew 18:20">Matthew 18:20</a>). The early church's prayer was robustly corporate — they prayed together in times of crisis (Acts 4), sent missionaries with prayer (Acts 13), and gathered specifically to pray for imprisoned members (Acts 12).</p>
 
     <div class="callout teal">
       <div class="callout-label">Why Corporate Prayer Matters</div>
@@ -1676,6 +1676,12 @@ em     { color: var(--pr-text-dim); font-style: italic; }
         <li><a class="tg-related__link" href="../justification/">Justification by Faith</a></li>
         <li><a class="tg-related__link" href="../../study-guides/psalms/">The Psalms Devotional</a></li>
       </ul>
+      <div class="tg-note">
+        <span class="tg-note__label">Translation</span>
+        Scripture is quoted mainly from the Berean Standard Bible (BSB). A few passages follow the King James
+        Version or the World English Bible, where their wording brings out the point. All three are in the public domain.
+      </div>
+
     </div>
 
   </div><!-- end content-area -->

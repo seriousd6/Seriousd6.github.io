@@ -9,6 +9,7 @@ import { escHtml, _resolve } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { BIBLEPEDIA_URL } from './library.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
+import { mayBeName } from './name-words.js';
 
 var _termTipEl     = null;
 var _termTipTimer  = null;
@@ -291,7 +292,7 @@ export function autoTagTerms(root) {
       if (!p) return NodeFilter.FILTER_REJECT;
       var tag = p.tagName.toLowerCase();
       if (skipTags.has(tag)) return NodeFilter.FILTER_REJECT;
-      if (p.closest('a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer')) {
+      if (p.closest('a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer, .bsw-reader-mode #reader-results')) {   // last one: "Just read"
         return NodeFilter.FILTER_REJECT;
       }
       if (!node.textContent.trim()) return NodeFilter.FILTER_REJECT;
@@ -314,6 +315,8 @@ function _tagTextNode(textNode) {
   var text = textNode.textContent;
   if (text.length < 3) return;
 
+  var verseEl  = textNode.parentElement && textNode.parentElement.closest('[data-book][data-ch][data-v]');
+  var verseRef = verseEl ? verseEl.dataset.book + ' ' + verseEl.dataset.ch + ':' + verseEl.dataset.v : '';
   var modified = false;
   var html     = '';
   var last     = 0;
@@ -353,6 +356,7 @@ function _tagTextNode(textNode) {
     if (!_termSingleSet.has(key2)) continue;
 
     var absPos  = remaining_offset + wpos;
+    if (!mayBeName(word, verseRef, text.slice(0, absPos))) continue;
     var pre     = absPos > 0 ? text.charAt(absPos - 1) : '';
     if (absPos > 0 && /[.!?\n\r]/.test(pre)) continue;
     if (/["'"''""—]/.test(pre)) {

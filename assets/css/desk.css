@@ -101,7 +101,7 @@
 }
 .desk-panel__btn:hover { background: var(--color-border); color: var(--color-text); }
 .desk-panel__btn--back { font-size: 0.85rem; padding: 0.28rem 0.4rem; }
-.desk-panel__btn--link { font-size: 0.68rem; opacity: 0.55; }
+.desk-panel__btn--link { font-size: var(--type-min); opacity: 0.55; }
 .desk-panel__btn--link[aria-pressed="true"] {
   opacity: 1;
   background: color-mix(in srgb, var(--color-accent) 18%, transparent);
@@ -167,7 +167,7 @@
   border-radius: 999px;
   padding: 0.25rem 0.7rem;
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   cursor: pointer;
 }
 
@@ -179,7 +179,7 @@
   font-family: var(--font-ui);
 }
 .desk-chooser__head {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -228,7 +228,7 @@
   border: none;
   border-radius: 8px;
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   cursor: pointer;
 }
 
@@ -357,7 +357,7 @@
 /* P19: desk-wide text size */
 .desk-toolbar__zoom {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   min-width: 2.2em;
   text-align: center;
@@ -366,7 +366,7 @@
 /* P27: chooser groups */
 .desk-chooser__group {
   font-family: var(--font-ui);
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;

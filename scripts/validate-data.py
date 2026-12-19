@@ -45,6 +45,19 @@ slug = lambda n: re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')
 art = ROOT / 'data/biblepedia/articles'
 missing = [d for d in displays if not (art / f'{slug(d)}.json').exists()]
 check(not missing, f'{len(displays)} fathers, missing articles: {missing}')
+# A voice whose name is not in _CATENA_ROWS shows with no date or tradition and no era heading.
+known = {n for row in re.findall(r",\[([^\]]+)\]\]", block) for n in re.findall(r"'([^']+)'", row)}
+unknown = {n for f in (ROOT / 'data/commentary/cow').glob('*/*.json')
+           for n in re.findall(r'<p><strong>([^:<]+):</strong>', f.read_text(encoding='utf-8')) if n.strip().lower() not in known}
+check(not unknown, f'every voice in the data has a date and tradition; unknown: {sorted(unknown)}')
+# The Church Fathers source (scripts/import-fathers.py): every writer has a row, every pointer an entry.
+rows = {n.lower() for n in displays + re.findall(r"\['([^']+)','[^']*','[^']*'\]", core[core.find('var _FATHER_ROWS'):core.find('_FATHER_ROWS.forEach')])}
+bad, n_f = set(), 0
+for f in (ROOT / 'data/commentary/fathers').glob('*/*.json'):
+    d = json.loads(f.read_text(encoding='utf-8')); n_f += 1
+    bad |= {e[0] for e in d['n'] if e[0].lower() not in rows or len(e) != 4 or not e[1] or not e[2]}
+    if any(not 1 <= int(v) <= d['c'] or not ix or max(ix) >= len(d['n']) for v, ix in d['v'].items()): bad.add(str(f))
+check(n_f > 400 and not bad, f'{n_f} Church Fathers chapters; bad: {sorted(bad)[:8]}')
 
 
 # 3 — Red-letter ranges are well-formed and within each chapter's verse count.
@@ -61,6 +74,28 @@ for speaker, books in rl.items():
                 if not (isinstance(r, list) and len(r) == 2 and 1 <= r[0] <= r[1] <= maxv):
                     bad.append(f'{speaker} {book} {ch} {r}')
 check(not bad, f'{sum(len(c) for b in rl.values() for c in b.values())} ranges; bad: {bad[:8]}')
+# The phrase files count characters in a version's verse text, so a text update needs a rebuild
+# (scripts/build-red-letter.py); this catches offsets that no longer fit.
+for rlp in sorted((ROOT / 'data/red-letter').glob('*.json')):
+    bad, n = [], 0
+    for book, chapters in json.loads(rlp.read_text(encoding='utf-8')).items():
+        text = json.loads((ROOT / 'data/bible' / rlp.stem / f'{book}.json').read_text(encoding='utf-8'))['chapters']
+        for ch, verses in chapters.items():
+            for v, spans in verses.items():
+                n += 1
+                got = text.get(ch, {}).get(v)
+                if got is None:
+                    bad.append(f'{book} {ch}:{v} is not in this version')
+                elif spans != 1 and any(not 0 <= a < b <= len(got) for a, b in spans):
+                    bad.append(f'{book} {ch}:{v} {spans}')
+    check(not bad, f'red-letter phrases {rlp.stem}: {n} verses; bad: {bad[:5]}')
+
+
+# 3b — Every Biblepedia merge is applied: an unapplied one shows readers the same subject twice, or loses it.
+print('\n[3b] Biblepedia merges applied')
+import subprocess
+res = subprocess.run([sys.executable, str(ROOT / 'scripts/apply-biblepedia-merges.py'), '--check'], capture_output=True, text=True)
+check(res.returncode == 0, 'merges.json and umbrellas.json match the index' if res.returncode == 0 else (res.stdout + res.stderr)[:400])
 
 
 # 4 — Offline manifest points only at files that exist (sample-safe: checks all paths).
@@ -94,6 +129,77 @@ for book in ['matthew', 'mark', 'luke', 'john']:
     check(ok, f'{book}: {len(chfiles)} chapter files, {nverses} verse keys, all str')
 
 
+# The Hebrew and Greek Bible is built from the interlinear; a tapped word is found by looking for its words in order.
+print('\n[original] every interlinear word stands in the Hebrew or Greek text, in order')
+import importlib.util
+_spec = importlib.util.spec_from_file_location('original', ROOT / 'scripts/build-original-bible.py')
+_orig = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_orig)
+bad, n = [], 0
+for p in sorted((ROOT / 'data/interlinear').glob('*.json')):
+    text = load(f'data/bible/HEB-GRK/{p.name}')['chapters']
+    for ch, verses in json.loads(p.read_text(encoding='utf-8')).items():
+        for v, tokens in verses.items():
+            got, pos = text.get(ch, {}).get(v, ''), 0
+            if not got:
+                bad.append(f'{p.stem} {ch}:{v} is missing')
+            for t in tokens:
+                if t.get('w'):
+                    w = _orig.clean(t['w'])
+                    at = got.find(w, pos)
+                    n += 1
+                    if at < 0:
+                        bad.append(f'{p.stem} {ch}:{v} {t["s"]}')
+                    else:
+                        pos = at + len(w)
+check(not bad, f'{n} words; bad: {bad[:5]}')
+
+
+# The interlinear: every word has its form and parsing, and every place it points to is inside the verse.
+print('\n[interlinear] words, parsing and places in each version')
+parsing = {k: set(v) for k, v in load('data/grammar/parsing.json').items()}
+strongs = set(load('data/strongs/greek.json')) | set(load('data/strongs/hebrew.json'))
+bad, total, unparsed = [], 0, 0
+for p in sorted((ROOT / 'data/interlinear').glob('*.json')):
+    words, align = json.loads(p.read_text(encoding='utf-8')), load(f'data/interlinear/align/{p.name}')
+    bibles = {}
+    for v in ('BSB', 'MSB', 'LSV', 'WEB', 'KJV', 'ASV'):
+        b = ROOT / f'data/bible/{v}/{p.name}'
+        bibles[v] = json.loads(b.read_text(encoding='utf-8'))['chapters'] if b.exists() else {}
+    for ch, verses in words.items():
+        for v, tokens in verses.items():
+            at = f'{p.stem} {ch}:{v}'
+            total += len(tokens)
+            for t in tokens:
+                if t['s'] and t['s'] not in strongs:
+                    bad.append(f'{at}: unknown number {t["s"]}')
+                if 'w' not in t:
+                    unparsed += 1
+                elif any(c not in parsing['hebrew' if t['s'][:1] == 'H' or re.search('[\u0590-\u05ff]', t['w']) else 'greek'] for c in t['p'].split(' | ') if c):
+                    bad.append(f'{at}: parsing {t["p"]} not explained')
+            for ver, spans in align.get(ch, {}).get(v, {}).items():
+                if len(spans) != len(tokens):
+                    bad.append(f'{at}: {ver} has {len(spans)} places for {len(tokens)} words')
+                if ver != 'K':
+                    size = len(bibles[ver].get(ch, {}).get(v, ''))
+                    if any(s and (s[0] < 0 or s[1] < 1 or s[0] + s[1] > size) for s in spans):
+                        bad.append(f'{at}: a place outside the {ver} text')
+check(not bad and total > 440000 and unparsed < 600, f'{total} words, {unparsed} without a parsed form, {len(bad)} faults {bad[:5]}')
+
+# Key-word studies: every verse offered really has the word, and every verse mentioned exists.
+print('\n[studies] key-word studies')
+studies, bad, bsb = load('data/strongs/studies.json'), [], {}
+for code, s in studies.items():
+    have = set(load(f'data/strongs/refs/{code.lower()}.json')['refs'])
+    bad += [f'{code}: {r} does not have the word' for r in s['see'] if r not in have]
+    for book, ch, v in re.findall(r'((?:[123] )?[A-Z][a-z]+) (\d+):(\d+)', s['mean'] + ' ' + s['note']):
+        b = 'psalms' if book == 'Psalm' else book.lower().replace(' ', '')
+        if b not in bsb:
+            bsb[b] = load(f'data/bible/BSB/{b}.json')['chapters']
+        if v not in bsb[b].get(ch, {}):
+            bad.append(f'{code}: no such verse {book} {ch}:{v}')
+check(not bad, f'{len(studies)} words, {len(bad)} faults {bad[:5]}')
+
 # Christian responses (plan 7.1): every quotation stands in its polemic, every note and panel is in place.
 print('\n[responses] Christian response layer')
 import subprocess
@@ -110,6 +216,20 @@ got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'impo
 for line in (got.stdout + got.stderr).splitlines():
     print('      ' + line)
 check(got.returncode == 0, 'import-encyclopedias.py check')
+
+# The Biblical Illustrator: index and chapter files agree, every tag closes.
+print('\n[illustrator] The Biblical Illustrator')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-illustrator.py'), 'check'],
+                     capture_output=True, text=True, encoding='utf-8')
+for line in (got.stdout + got.stderr).splitlines():
+    print('      ' + line)
+check(got.returncode == 0, 'import-illustrator.py check')
+
+print('\n[lexicons] Thayer and Brown-Driver-Briggs')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-lexicons.py'), 'check'],
+                     capture_output=True, text=True, encoding='utf-8')
+print('      ' + got.stdout.strip().replace('\n', '\n      '))
+check(got.returncode == 0, 'import-lexicons.py check')
 
 print()
 if fails:

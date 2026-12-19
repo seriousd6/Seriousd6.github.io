@@ -59,7 +59,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.15
    }
   }
  },
@@ -143,7 +143,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.64
+    "expansion": 0.33
    }
   }
  },
@@ -214,7 +214,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.41
    }
   }
  },
@@ -272,7 +272,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.59
    }
   }
  },
@@ -330,7 +330,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.6
+    "expansion": 0.34
    }
   }
  },
@@ -407,7 +407,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.81
+    "expansion": 0.61
    }
   }
  },
@@ -465,7 +465,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.29
    }
   }
  },
@@ -542,7 +542,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.45
+    "expansion": 0.18
    }
   }
  },
@@ -614,7 +614,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.2
    }
   }
  },
@@ -673,7 +673,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.52
+    "expansion": 0.36
    }
   }
  },
@@ -725,7 +725,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.64
+    "expansion": 0.51
    }
   }
  },
@@ -784,7 +784,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.53
    }
   }
  },
@@ -836,7 +836,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.47
+    "expansion": 0.49
    }
   }
  },
@@ -888,7 +888,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.35
    }
   }
  },
@@ -975,7 +975,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.62
+    "expansion": 0.54
+   }
+  }
+ },
+ "41": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "C.I. Scofield"
+  ],
+  "range": "41",
+  "pericope_label": "The house of Saul, a second time",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke objects to the translators' insertion of the words and Ahaz, which he thinks will in time be taken for part of the text."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott compares the list with its first form, noting the contracted name Rapha and arguing that the omission of two families is deliberate or inherited from the source."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield notes that the words and Ahaz are added from 1 Chronicles 8:35."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Warns that words printed in italics will in time be absorbed into the text of Scripture."
+   }
+  ],
+  "themes": [
+   "The house of Saul, a second time"
+  ],
+  "excluded_voices": [],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.54
    }
   }
  }

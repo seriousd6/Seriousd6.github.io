@@ -84,7 +84,7 @@
   padding: .22rem 1rem .28rem;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
-  font-size: .72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   min-height: 0;
 }
@@ -259,7 +259,7 @@
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 1.35rem; height: 1.35rem; padding: 0 .35rem;
   border-radius: 999px; background: #c0783c; color: #fff;
-  font-size: .74rem; font-weight: 700;
+  font-size: var(--type-min); font-weight: 700;
 }
 .plan-catchup__chev { color: var(--color-muted); font-size: .75rem; }
 .plan-catchup__body { margin-top: .55rem; }
@@ -276,7 +276,7 @@
 .plan-catchup__tick:hover  { border-color: #4caf50; background: #e8f5e9; }
 .plan-catchup__tick:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 .plan-catchup__day  { min-width: 68px; color: var(--color-muted); flex-shrink: 0; }
-.plan-catchup__date { display: block; font-size: .7rem; opacity: .8; }
+.plan-catchup__date { display: block; font-size: var(--type-min); opacity: .8; }
 .plan-catchup__passages { flex: 1; display: flex; flex-wrap: wrap; gap: .35rem; }
 .plan-catchup__passage {
   padding: .1rem .4rem; border: 1px solid var(--color-border); border-radius: 4px;
@@ -388,7 +388,7 @@
 .journal-entry-tags { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .3rem; }
 .journal-tag {
   display: inline-flex; align-items: center; gap: .2rem;
-  font-size: .7rem; padding: .1rem .45rem; border-radius: 999px; border: 1px solid;
+  font-size: var(--type-min); padding: .1rem .45rem; border-radius: 999px; border: 1px solid;
   font-family: var(--font-ui); font-weight: 500; white-space: nowrap; cursor: pointer;
 }
 .journal-tag--people  { background: #dbeafe; color: #1e40af; border-color: #93c5fd; }
@@ -440,7 +440,7 @@
 }
 .journal-tag-category-btns { display: flex; gap: .3rem; margin-top: .3rem; }
 .journal-cat-btn {
-  font-size: .7rem; padding: .1rem .45rem; border-radius: 999px;
+  font-size: var(--type-min); padding: .1rem .45rem; border-radius: 999px;
   border: 1px solid var(--color-border); cursor: pointer;
   background: var(--color-surface); font-family: var(--font-ui); color: var(--color-muted);
 }
@@ -461,7 +461,7 @@
 .journal-entry__head:hover { background: var(--color-bg); }
 .journal-entry__meta { flex: 1; min-width: 0; }
 .journal-entry__date {
-  font-size: .72rem; font-weight: 700; text-transform: uppercase;
+  font-size: var(--type-min); font-weight: 700; text-transform: uppercase;
   letter-spacing: .06em; color: var(--color-accent); margin-bottom: .15rem;
 }
 .journal-entry__title { font-size: .97rem; font-weight: 700; color: var(--color-text); margin: 0; }
@@ -472,15 +472,15 @@
 .journal-entry__actions { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; flex-shrink: 0; }
 .journal-entry__btns { display: flex; gap: .3rem; }
 .journal-entry__btn {
-  font-size: .72rem; padding: .18rem .5rem; border: 1px solid var(--color-border);
+  font-size: var(--type-min); padding: .18rem .5rem; border: 1px solid var(--color-border);
   border-radius: 4px; background: var(--color-surface); color: var(--color-muted);
   cursor: pointer; white-space: nowrap; font-family: var(--font-ui);
 }
 .journal-entry__btn:hover { border-color: var(--color-primary); color: var(--color-primary); }
 .journal-entry__btn--del:hover { border-color: #c0392b; color: #c0392b; }
-.journal-answered-badge { font-size: .72rem; font-weight: 700; color: #2e7d32; font-family: var(--font-ui); white-space: nowrap; }
+.journal-answered-badge { font-size: var(--type-min); font-weight: 700; color: #2e7d32; font-family: var(--font-ui); white-space: nowrap; }
 [data-theme="dark"] .journal-answered-badge { color: #66bb6a; }
-.journal-update-badge { font-size: .68rem; color: var(--color-accent); font-family: var(--font-ui); white-space: nowrap; }
+.journal-update-badge { font-size: var(--type-min); color: var(--color-accent); font-family: var(--font-ui); white-space: nowrap; }
 
 /* conversation thread */
 .journal-entry__body { display: none; border-top: 1px solid var(--color-border); }
@@ -490,8 +490,8 @@
 .journal-thread-item:last-of-type { border-bottom: none; }
 .journal-thread-item--original { background: var(--color-bg); }
 .journal-thread-header { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .45rem; }
-.journal-thread-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--color-primary); }
-.journal-thread-date  { font-size: .72rem; color: var(--color-muted); }
+.journal-thread-label { font-size: var(--type-min); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--color-primary); }
+.journal-thread-date  { font-size: var(--type-min); color: var(--color-muted); }
 .journal-thread-del {
   background: none; border: none; cursor: pointer; font-size: .78rem;
   color: var(--color-muted); padding: 0 .2rem; opacity: 0; transition: opacity .1s;
@@ -599,7 +599,7 @@
 .worship-entry__head:hover { background: var(--color-bg); }
 .worship-entry__meta { flex: 1; min-width: 0; }
 .worship-entry__date {
-  font-size: .72rem; font-weight: 700; text-transform: uppercase;
+  font-size: var(--type-min); font-weight: 700; text-transform: uppercase;
   letter-spacing: .06em; color: var(--color-accent); margin-bottom: .12rem;
 }
 .worship-entry__title { font-size: .97rem; font-weight: 700; color: var(--color-text); }
@@ -610,7 +610,7 @@
 .worship-body-section { margin-bottom: .7rem; }
 .worship-body-section:last-child { margin-bottom: 0; }
 .worship-body-label {
-  font-size: .7rem; font-weight: 700; text-transform: uppercase;
+  font-size: var(--type-min); font-weight: 700; text-transform: uppercase;
   letter-spacing: .07em; color: var(--color-muted); margin-bottom: .25rem;
 }
 .worship-body-text {
@@ -621,7 +621,7 @@
 .worship-passage-link:hover { text-decoration: underline; }
 .worship-badges { display: flex; gap: .35rem; flex-wrap: wrap; margin-top: .3rem; }
 .worship-badge {
-  font-size: .7rem; padding: .08rem .42rem; border-radius: 10px;
+  font-size: var(--type-min); padding: .08rem .42rem; border-radius: 10px;
   border: 1px solid var(--color-border); background: var(--color-bg); color: var(--color-muted);
   font-family: var(--font-ui);
 }

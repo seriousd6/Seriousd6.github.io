@@ -98,7 +98,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.17
    }
   }
  },
@@ -201,7 +201,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.18
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole"
+  ],
+  "range": "17",
+  "pericope_label": "The pillars and hangings of the court",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott sees Moses going beyond his written instructions, probably from memory of the pattern shown on the mount. Jamieson, Fausset and Brown explain the chapiters and the height of the gate hangings."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke identifies the fillets as silver bands."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains how height and breadth are used of the hanging."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests that Moses supplied unwritten details from his memory of the heavenly pattern."
+   }
+  ],
+  "themes": [
+   "The pillars and hangings of the court"
+  ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-15",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.77
    }
   }
  },
@@ -367,7 +433,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.07
    }
   },
   "excluded_voices": [

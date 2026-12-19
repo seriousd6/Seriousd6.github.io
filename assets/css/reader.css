@@ -77,7 +77,7 @@
 
 .reader-xref-panel__heading {
   font-family: var(--font-ui);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -97,7 +97,7 @@
 
 .reader-xref-group__title {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-primary);
   margin: 0 0 0.4rem;
@@ -122,7 +122,7 @@
 
 .reader-xref-group__num {
   color: var(--color-accent);
-  font-size: 0.65rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   flex-shrink: 0;
   min-width: 1rem;
@@ -153,7 +153,7 @@
 }
 
 .reader-xref-row__label {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-primary);
   flex-shrink: 0;
@@ -174,7 +174,7 @@
 }
 
 .reader-xref-toggle {
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-muted);
   background: none;
@@ -217,7 +217,7 @@
 }
 .reader-xref-chip {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   padding: 0.15rem 0.5rem;
   border: 1px solid var(--color-border);
   border-radius: 4px;
@@ -233,13 +233,13 @@
 .reader-xref-chip--active {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   font-weight: 600;
 }
 
 .reader-sidebar__book {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -301,7 +301,7 @@
   border-radius: 4px;
   padding: 0.22rem 0.4rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-muted);
   cursor: pointer;
@@ -518,7 +518,7 @@
 .reader-lookup-status {
   font-family: var(--font-ui);
   font-size: 0.82rem;
-  color: #b03a2e;
+  color: var(--color-ember);
   flex-shrink: 0;
 }
 
@@ -613,7 +613,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 
 .reader-verse__num {
   font-family: var(--font-ui);
-  font-size: 0.62rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   color: var(--color-accent);
   vertical-align: super;
@@ -658,7 +658,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 }
 .reader-verse__num--bookmarked::before {
   content: '★';
-  font-size: 0.5rem;
+  font-size: var(--type-mark);
   vertical-align: super;
   margin-right: 1px;
 }
@@ -666,7 +666,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 /* Small dot indicator when a verse has a note */
 .reader-verse--has-note .reader-verse__num::after {
   content: '●';
-  font-size: 0.45rem;
+  font-size: var(--type-mark);
   vertical-align: super;
   margin-left: 1px;
   color: var(--color-primary);
@@ -774,7 +774,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 
 .reader-intro-kv-label {
   font-family: var(--font-ui);
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -815,7 +815,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 
 .ri-section__heading {
   font-family: var(--font-ui);
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -965,7 +965,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 }
 .ri-tl-arc-lbl {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
 }
 .ri-tl-arc-lbl strong {
@@ -1040,7 +1040,7 @@ body.bsw-font-xl  { --reader-font-size: 1.42rem; }
 /* Year / date label — appears below the event label now that dot comes first */
 .ri-tl-year {
   font-family: var(--font-ui);
-  font-size: 0.64rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-muted);
   letter-spacing: 0.02em;
@@ -1074,7 +1074,7 @@ a.ri-tl-label:hover { color: var(--color-primary); }
 /* Deliberately different from verse numbers (gold accent) — use teal-blue */
 .reader-xref-note {
   font-family: var(--font-ui);
-  font-size: 0.56rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   color: #4a85a3;
   vertical-align: super;
@@ -1213,7 +1213,7 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
 
 .reader-strongs-banner__code {
   font-family: var(--font-mono, monospace);
-  font-size: .72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   padding: .15rem .4rem;
   border-radius: 4px;
@@ -1261,7 +1261,7 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
 .reader-strongs-nav-btn:hover:not(:disabled) {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 .reader-strongs-nav-btn:disabled {
   opacity: .35;
@@ -1293,39 +1293,20 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
 }
 .reader-qs-chip:hover {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 
 /* ── Mobile ──────────────────────────────────────────────── */
 @media (max-width: 640px) {
-  /* ── Lookup bar ──────────────────────────────── */
-  .reader-lookup-bar {
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
-  }
-  /* Input spans full width; Go button fills remaining row */
-  .reader-lookup-input {
-    width: 100%;
-    flex: none;
-    font-size: 1rem;   /* prevents iOS auto-zoom */
-    min-height: 44px;
-  }
-  .reader-lookup-btn {
-    flex: 1;
-    min-height: 44px;
-  }
-  .reader-lookup-status { flex-basis: 100%; }
-
   /* ── Browse bar: two rows ────────────────────── */
   /* Row 1: "Browse:" label + book select + chapter select  */
   /* Row 2: feature toggle buttons (Parallels, Compare, etc.) */
   .reader-browse-bar {
     gap: 0.4rem;
     row-gap: 0.5rem;
-    padding-top: 0.4rem;
+    padding-top: 0.1rem;
     padding-bottom: 0.65rem;
+    border-bottom: 0;
     align-items: center;
   }
 
@@ -1537,7 +1518,7 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
   cursor: pointer;
 }
 .reader-audio-bar__status { color: var(--color-muted); min-width: 4.5rem; }
-.reader-audio-bar__hint { color: var(--color-muted); font-size: 0.72rem; font-style: italic; }
+.reader-audio-bar__hint { color: var(--color-muted); font-size: var(--type-min); font-style: italic; }
 /* While reading, verses are click-to-jump targets */
 body.bsw-reader-audio-active #reader-results .reader-verse { cursor: pointer; }
 @media (max-width: 540px) { .reader-audio-bar__hint { display: none; } }
@@ -1563,9 +1544,35 @@ body.bsw-columns-on .reader-layout--comm-mode .reader-result-group__text {
 }
 
 /* ── Reader mode (no verse numbers, no chapter markers) ────── */
-body.bsw-reader-mode .reader-verse__num       { display: none; }
-body.bsw-reader-mode .reader-chapter-break    { display: none; }
-body.bsw-reader-mode .reader-result-group__title { display: none; }
+body.bsw-reader-mode .reader-verse__num,
+body.bsw-reader-mode .reader-speaker-chip,
+body.bsw-reader-mode .reader-xref-panel,
+body.bsw-reader-mode #reader-compare-btn,
+body.bsw-reader-mode #reader-notes-panel-btn,
+body.bsw-reader-mode .reader-studytools-wrap { display: none; }
+body.bsw-reader-mode .reader-layout { grid-template-columns: minmax(0, 1fr); }
+body.bsw-reader-mode .reader-main { max-width: 46rem; width: 100%; margin: 0 auto; }
+body.bsw-reader-mode .reader-speaker-block { border: 0; padding: 0; margin: 0; background: none; }
+body.bsw-reader-mode .reader-para:not(.reader-para--poetry):not(.reader-para--list) { margin: 0 0 0.9em; padding: 0; border: 0; background: none; font-style: inherit; }
+.reader-plain-bar { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.6rem; }
+.reader-plain-bar button:last-child { margin-left: auto; }
+.reader-plain-bar button,
+.reader-lookup-other {
+  border: 0;
+  background: none;
+  padding: 0.3rem 0;
+  font: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.reader-lookup-other { font-size: inherit; font-weight: 600; }
+.reader-lookup-status:empty { display: none; }
+.reader-tools-btn,
+.reader-ver__id { display: none; }
 
 /* ── Xref footnotes toggle button ────────────────────────── */
 .reader-xref-notes-btn {
@@ -1687,7 +1694,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
   background: color-mix(in srgb, var(--color-text) 6%, var(--color-surface));
   padding: 0.4rem 0.75rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1701,7 +1708,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 .reader-synoptic-label:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
 .reader-synoptic-chevron {
   flex-shrink: 0;
-  font-size: 0.7em;
+  font-size: max(0.7em, var(--type-mark));
   transition: transform 0.15s ease;
 }
 .reader-synoptic-panel--collapsed .reader-synoptic-chevron { transform: rotate(-90deg); }
@@ -1787,7 +1794,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 }
 .reader-synoptic-text { margin: 0; }
 .reader-synoptic-vnum {
-  font-size: 0.68rem;
+  font-size: var(--type-mark);
   color: var(--color-muted);
   vertical-align: super;
   line-height: 0;
@@ -1872,7 +1879,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 
 .reader-parallel-badge {
   font-family: var(--font-ui);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.04em;
   padding: 0.15rem 0.45rem;
@@ -2011,7 +2018,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 
 .reader-parallel-pager__btn {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-accent);
   background: none;
@@ -2029,7 +2036,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 
 .reader-parallel-pager__info {
   font-family: var(--font-ui);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   flex: 1;
   text-align: center;
@@ -2116,7 +2123,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 .reader-compare-unavail { color: var(--color-muted); font-style: italic; font-size: 0.85rem; }
 .reader-compare-vnum {
   color: var(--color-muted);
-  font-size: 0.72em;
+  font-size: max(0.72em, var(--type-mark));
   margin-right: 0.2em;
   vertical-align: super;
   font-style: normal;
@@ -2167,7 +2174,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
 
 /* ── Column header label / version selector ─────────────────── */
 .reader-compare-panel__label {
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -2303,7 +2310,7 @@ body.bsw-reader-mode .reader-result-group__title { display: none; }
   border: 1px solid var(--color-border);
   background: none;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   cursor: pointer;
   transition: background 0.12s, color 0.12s;
@@ -2475,7 +2482,7 @@ mark.ri-word-hl {
   font-style: italic;
 }
 .ri-tile__translit {
-  font-size: 0.68rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   font-style: italic;
   line-height: 1.2;
@@ -2489,7 +2496,7 @@ mark.ri-word-hl {
   margin-bottom: 0.2rem;
 }
 .ri-tile__s {
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   color: var(--color-accent);
   letter-spacing: 0.03em;
   padding: 0.08rem 0.25rem;
@@ -2550,7 +2557,7 @@ mark.ri-word-hl {
   font-family: var(--font-body, Georgia, serif);
 }
 .ri-popover__s {
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-accent);
   letter-spacing: 0.05em;
@@ -2588,7 +2595,7 @@ mark.ri-word-hl {
   margin-bottom: 0.4rem;
 }
 .ri-popover__deriv {
-  font-size: 0.73rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   font-style: italic;
   margin-bottom: 0.4rem;
@@ -2600,13 +2607,15 @@ mark.ri-word-hl {
   margin-bottom: 0.4rem;
 }
 .ri-popover__morph {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-primary);
   font-style: normal;
   font-family: var(--font-ui, system-ui, sans-serif);
   letter-spacing: 0.01em;
   margin-bottom: 0.4rem;
 }
+.ri-popover__notes { margin: 0 0 0.4rem; padding-left: 1rem; font-size: 0.76rem; line-height: 1.45; color: var(--color-text); }
+.ri-popover__from { margin: 0 0 0.4rem; font-size: 0.82rem; color: var(--color-text); }
 .ri-popover__links {
   display: flex;
   flex-wrap: wrap;
@@ -2615,9 +2624,19 @@ mark.ri-word-hl {
   border-top: 1px solid var(--color-border);
   margin-top: 0.3rem;
 }
-.ri-popover__links .vs-context-btn {
+.ri-popover__links .vs-context-btn,
+.ri-popover__desk {
   text-decoration: none;
+  font: 600 0.78rem var(--font-ui, system-ui, sans-serif);
+  color: var(--color-accent);
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
 }
+.ri-popover__links .vs-context-btn:hover,
+.ri-popover__desk:hover { border-color: var(--color-primary); }
 
 /* ── Reader side panel: Notes / Cross-refs / Commentary switcher ─────────── */
 
@@ -2635,7 +2654,7 @@ mark.ri-word-hl {
   border: none;
   border-bottom: 2px solid transparent;
   background: none;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -2681,7 +2700,7 @@ mark.ri-word-hl {
 /* Notes groups inside reader panel */
 .reader-notes-group { margin-bottom: 0.75rem; }
 .reader-notes-group__heading {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   color: var(--color-primary);
   text-transform: uppercase;
@@ -2694,11 +2713,11 @@ mark.ri-word-hl {
 }
 .reader-notes-item:last-child { border-bottom: none; }
 .reader-notes-item__text { font-size: 0.82rem; line-height: 1.5; white-space: pre-wrap; }
-.reader-notes-item__meta { font-size: 0.68rem; color: var(--color-muted); margin-top: 0.15rem; }
+.reader-notes-item__meta { font-size: var(--type-min); color: var(--color-muted); margin-top: 0.15rem; }
 
 .reader-bm-viewall {
   display: block;
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   color: var(--color-primary);
   text-align: right;
   margin-top: 0.6rem;
@@ -2756,7 +2775,7 @@ mark.ri-word-hl {
 .reader-lib-content .lib-qa { margin-bottom: 1rem; }
 
 .reader-lib-content .lib-qa__num {
-  font-size: 0.72rem;
+  font-size: var(--type-mark);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -3171,7 +3190,7 @@ mark.ri-word-hl {
 }
 .reader-comm-picker-label {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -3212,7 +3231,7 @@ mark.ri-word-hl {
 .reader-comm-cell--comm p { margin: 0 0 .6rem; }
 .reader-comm-cell--comm p:last-child { margin-bottom: 0; }
 .reader-comm-span-note {
-  font-size: .7rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   font-style: italic;
   margin: 0 0 .4rem;
@@ -3260,7 +3279,7 @@ mark.ri-word-hl {
   grid-row: 1;
   grid-column: 1 / -1;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -3353,7 +3372,7 @@ mark.ri-word-hl {
   display: inline-block;
   padding: 0.1em 0.45em;
   border-radius: 3px;
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 600;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -3367,7 +3386,7 @@ mark.ri-word-hl {
 .reader-echo-card__badge--fulfillment{ background: rgba(40,160,80,0.15);  color: #1a7a3a; }
 .reader-echo-card__badge--type       { background: rgba(140,50,200,0.13); color: #7a1abf; }
 .reader-echo-card__badge--shadow     { background: rgba(140,50,200,0.13); color: #7a1abf; }
-.reader-echo-card__badge--theme      { background: rgba(20,150,180,0.13); color: #0e7a9a; }
+.reader-echo-card__badge--theme      { background: rgba(20,150,180,0.13); color: #0b6682; }
 .reader-echo-card__badge--parallel   { background: rgba(100,100,100,0.12);color: #555; }
 
 .reader-echo-card__target {
@@ -3380,7 +3399,7 @@ mark.ri-word-hl {
 }
 
 .reader-echo-card__chevron {
-  font-size: 0.6rem;
+  font-size: var(--type-min);
   color: var(--color-muted);
   transition: transform 0.15s;
   flex-shrink: 0;
@@ -3462,8 +3481,11 @@ mark.ri-word-hl {
   margin-left: 4px;
   margin-right: 5px;
   vertical-align: super;
-  font-size: 0.6em;
+  font-size: max(0.6em, var(--type-mark));
   font-weight: 700;
+  /* A mark inside the verse: the tap area is the ::after below, not the box. */
+  min-width: 0;
+  min-height: 0;
   background: var(--color-accent);
   color: #fff;
   border: none;
@@ -3630,7 +3652,7 @@ mark.ri-word-hl {
 /* ── Section heading ─────────────────────────────────────── */
 .reader-section-heading {
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -3768,7 +3790,7 @@ mark.ri-word-hl {
 .reader-speaker-chip {
   display: inline-block;
   font-family: var(--font-ui);
-  font-size: 0.62rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -3809,24 +3831,25 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 }
 
 /* Red letter (Words of Jesus) and Purple letter (Words of God) */
-.reader-verse--jesus { color: var(--color-ember, #8c3f22); }
+.reader-verse--jesus,
+.reader-words--jesus { color: var(--color-ember, #8c3f22); }
 .reader-verse--god   { color: #59617e; }
 /* Verse numbers keep their accent gold regardless of speaker colour */
-.reader-verse--jesus .reader-verse__num,
+[class*="reader-verse--jesus"] .reader-verse__num,
 .reader-verse--god   .reader-verse__num { color: var(--color-accent); }
 
 /* AUD-21: non-colour speaker cue — a small distinct glyph after the verse number, so
    red-letter speakers are distinguishable without relying on text colour (cross = Jesus,
    star = God). Pairs with the title attribute set in applyRedLetter for hover / screen
    readers. Kept small and muted to preserve the reading experience. */
-.reader-verse--jesus .reader-verse__num::after,
+[class*="reader-verse--jesus"] .reader-verse__num::after,
 .reader-verse--god   .reader-verse__num::after {
-  font-size: 0.66em;
+  font-size: max(0.66em, var(--type-mark));
   vertical-align: super;
   margin-left: 1px;
   opacity: 0.75;
 }
-.reader-verse--jesus .reader-verse__num::after { content: '\271D'; }  /* ✝ Jesus */
+[class*="reader-verse--jesus"] .reader-verse__num::after { content: '\271D'; }  /* ✝ Jesus */
 .reader-verse--god   .reader-verse__num::after { content: '\2736'; }  /* ✶ God */
 
 /* CSS-40: a verse can be both red-letter and highlighted; a same-hue highlight (red
@@ -3834,6 +3857,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
    highlight own the verse and revert the text to the normal high-contrast colour — the
    speaker is still shown by the verse-number glyph and title (AUD-21). */
 [class*="reader-verse--hl-"].reader-verse--jesus,
+[class*="reader-verse--hl-"] .reader-words--jesus,
 [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 
 /* Dark-mode heading colour */
@@ -3842,14 +3866,17 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 }
 
 /* Dark mode: soften red/purple letter to avoid harshness on dark backgrounds */
-[data-theme="dark"] .reader-verse--jesus { color: #e07060; }
+[data-theme="dark"] .reader-verse--jesus,
+[data-theme="dark"] .reader-words--jesus { color: #e07060; }
 [data-theme="dark"] .reader-verse--god   { color: #a070e0; }
 /* CSS-40 (dark): highlighted red-letter verses revert to normal text colour here too
    (higher specificity than the dark colour rules above, so it wins). */
 [data-theme="dark"] [class*="reader-verse--hl-"].reader-verse--jesus,
+[data-theme="dark"] [class*="reader-verse--hl-"] .reader-words--jesus,
 [data-theme="dark"] [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) [class*="reader-verse--hl-"].reader-verse--jesus,
+  :root:not([data-theme="light"]) [class*="reader-verse--hl-"] .reader-words--jesus,
   :root:not([data-theme="light"]) [class*="reader-verse--hl-"].reader-verse--god { color: var(--color-text); }
 }
 
@@ -3923,7 +3950,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 .reader-sec-item:focus-visible { outline: 2px solid var(--color-accent, #c8a84b); outline-offset: 1px; }
 .reader-sec-item__title { font-size: .95rem; }
 .reader-sec-item__ref { font-size: .8rem; color: var(--color-muted, #888); white-space: nowrap; flex-shrink: 0; }
-.reader-sec-note { font-size: .72rem; font-style: italic; color: var(--color-muted, #888); margin: .5rem 0 0; }
+.reader-sec-note { font-size: var(--type-min); font-style: italic; color: var(--color-muted, #888); margin: .5rem 0 0; }
 .reader-sec-suggest-label { font-size: .85rem; color: var(--color-muted, #888); margin: .5rem 0 .4rem; }
 .reader-sec-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 .reader-sec-chip {
@@ -3955,7 +3982,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 .reader-echo-marker__count {
   color: var(--color-accent);
   font-family: var(--font-ui);
-  font-size: 0.66em;
+  font-size: max(0.66em, var(--type-mark));
   font-weight: 700;
 }
 
@@ -4006,7 +4033,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   align-items: center;
   gap: 0.35rem;
   font-family: var(--font-ui);
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 600;
   color: var(--color-muted);
   background: var(--color-surface-subtle, #f1f3ea);
@@ -4052,8 +4079,9 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 .bsw-wordtap__lex { font-size: 0.85rem; line-height: 1.5; }
 .bsw-wordtap__lemma { font-size: 1.02rem; font-weight: 600; }
 .bsw-wordtap__translit { font-style: italic; color: var(--color-muted); }
-.bsw-wordtap__code { font-size: 0.72rem; font-weight: 700; color: var(--color-accent); letter-spacing: 0.03em; }
+.bsw-wordtap__code { font-size: var(--type-min); font-weight: 700; color: var(--color-accent); letter-spacing: 0.03em; }
 .bsw-wordtap__gloss { color: var(--color-muted); margin-top: 0.15rem; }
+.bsw-wordtap__parse { font-family: var(--font-ui); font-size: 0.78rem; color: var(--color-primary); margin-top: 0.15rem; }
 .bsw-wordtap__dim { color: var(--color-muted); font-size: 0.82rem; }
 .bsw-wordtap__actions { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
 .bsw-wordtap__action {
@@ -4157,4 +4185,165 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   .bsw-placepop-backdrop { padding: 0; align-items: flex-end; }
   .bsw-placepop { max-width: none; border-radius: 14px 14px 0 0; max-height: 92vh; }
   .bsw-placepop__map { height: 220px; }
+}
+
+/* ── The Biblical Illustrator: its button and drawer (assets/js/illustrator.js) ── */
+.ill-open {
+  flex: 0 0 auto;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: none;
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ill-open:hover { background: color-mix(in srgb, var(--color-primary) 7%, transparent); }
+.ill-open:focus-visible,
+.ill button:focus-visible,
+.ill select:focus-visible,
+.ill input:focus-visible,
+.ill summary:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.reader-panel-comm-picker,
+.reader-comm-picker-row,
+.study-comm-srcrow { flex-wrap: wrap; }
+.reader-panel-comm-picker { gap: 0.4rem; }
+.reader-panel-comm-picker .reader-panel-comm-select { flex: 1 1 9rem; width: auto; min-width: 0; }
+
+.ill-lock { overflow: hidden; }
+.ill-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9050;          /* under the verse modal (9100), so a verse link opens on top */
+  background: rgba(0, 0, 0, 0.4);
+}
+.ill {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(44rem, 100%);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  color: var(--color-text);
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.25);
+}
+.ill__head { display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1rem 0.4rem; }
+.ill__title { flex: 1; margin: 0; padding: 0; border: 0; font-size: 1.15rem; }
+.ill__close {
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  cursor: pointer;
+}
+.ill__bar { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0 1rem; }
+.ill__bar select,
+.ill__bar input {
+  padding: 0.35rem 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+.ill__filter { flex: 1 1 12rem; min-width: 0; }
+.ill__count { margin: 0.5rem 1rem 0.35rem; font-family: var(--font-ui); font-size: 0.78rem; color: var(--color-muted); }
+.ill__body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 1rem 1rem; border-top: 1px solid var(--color-border); }
+.ill__note { color: var(--color-muted); padding: 1rem 0; }
+.ill__ref { margin: 1.1rem 0 0.15rem; font-size: 1rem; color: var(--color-primary); }
+.ill__quote { margin: 0 0 0.5rem; font-style: italic; color: var(--color-muted); }
+.ill__sub { margin: 0.9rem 0 0.2rem; font-size: 0.9rem; }
+.ill__x { border-bottom: 1px solid var(--color-border); }
+.ill__x summary { margin-left: 1.2rem; padding: 0.5rem 0; cursor: pointer; line-height: 1.35; list-style-position: outside; }
+.ill__xt { font-weight: 600; }
+.ill__xa { display: block; font-family: var(--font-ui); font-size: 0.78rem; color: var(--color-muted); }
+.ill__text { padding: 0.1rem 0 0.9rem 1.2rem; font-size: 0.95rem; line-height: 1.65; }
+.ill__text p { margin: 0 0 0.6rem; }
+.ill__text .il1 { margin-left: 1rem; }
+.ill__text .il2 { margin-left: 2rem; }
+.ill__text .il3 { margin-left: 3rem; }
+.ill__credit { margin: 0; padding: 0.5rem 1rem; border-top: 1px solid var(--color-border); font-size: var(--type-min); color: var(--color-muted); }
+@media (max-width: 600px) {
+  .ill__text { padding-left: 0; }
+  .ill__text .il1 { margin-left: 0.6rem; }
+  .ill__text .il2 { margin-left: 1.2rem; }
+  .ill__text .il3 { margin-left: 1.8rem; }
+}
+
+/* ── The Bible in its original languages (HEB-GRK) ─────────────────────────
+   markVersionLang() in core.js sets lang and dir on the text only. */
+[lang="hbo"] { font-family: "SBL Hebrew", "Ezra SIL", "Noto Serif Hebrew", "New Peninim MT", "Times New Roman", serif; font-size: 1.3em; line-height: 1.9; text-align: start; }
+[lang="hbo"] sup { font-size: max(.5em, var(--type-mark)); }
+/* Capitals with a breathing mark hang to the left; kerning pulls them onto the word before. */
+[lang="grc"] { font-family: var(--font-body); line-height: 1.95; font-kerning: none; word-spacing: .18em; }
+[lang="grc"] sup { margin-inline-end: .7em; }
+.reader-original-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; margin: 0 0 .8rem; font-family: var(--font-ui); font-size: .85rem; color: var(--color-muted); }
+.reader-original-bar select { min-height: 2rem; font: inherit; color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 6px; padding: 0 .4rem; }
+.reader-original-bar__note:empty { display: none; }
+.reader-original-bar__note { color: var(--color-text); }
+
+/* ── The reader on a phone ────────────────────────────────────────────────────
+   Last in the file on purpose: it changes rules from every part above. The aim is that the first
+   verse stands in the top third of the screen (tools/check-pages.mjs holds it there). */
+@media (max-width: 640px) {
+  .reader-page .container { padding: 0 16px; }
+  .reader-page main { padding-top: 8px; }
+  .reader-controls { margin-bottom: 0.4rem; border-bottom: 1px solid var(--color-border); }
+
+  /* ── One slim bar: passage, Go, version, Tools ─ */
+  .reader-lookup-bar {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0.25rem 0 0.5rem;
+  }
+  .reader-controls .reader-lookup-bar { padding-bottom: 0.5rem; }
+  .reader-lookup-input {
+    flex: 1 1 0;
+    min-width: 0;
+    font-size: 1rem;   /* prevents iOS auto-zoom */
+    min-height: 44px;
+    padding-left: 0.6rem;
+    padding-right: 0.3rem;
+  }
+  .reader-lookup-btn { min-height: 44px; padding: 0 0.7rem; }
+  .reader-lookup-status { flex-basis: 100%; }
+  .reader-tools-btn,
+  .reader-ver__id {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.65rem;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    background: var(--color-surface);
+    font-family: var(--font-ui);
+    font-size: 0.88rem;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+  .reader-tools-btn[aria-expanded="true"] { background: var(--color-surface-alt); border-color: var(--color-primary); }
+  /* The list lies unseen over its short name, so the bar shows "BSB" and not "BSB — Ber". */
+  .reader-ver { position: relative; }
+  .reader-ver .reader-browse-select { position: absolute; inset: 0; width: 100%; opacity: 0; }
+  .reader-ver:focus-within .reader-ver__id { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+  .reader-controls:not(.reader-controls--open) .reader-browse-bar,
+  body:not(:has(.reader-controls--open)) .reader-study-banner { display: none; }
+
+  /* ── The study chips keep to one line ────────── */
+  .reader-rail { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 0.5rem; }
+  .reader-rail__chip { flex-shrink: 0; min-height: 32px; }
+  .reader-result-group { padding-top: 0.5rem; }
+  /* Previous, the chapter and Next share one line. */
+  .reader-chapter-nav--top { margin-bottom: -2.75rem; min-height: 2.75rem; align-items: center; }
+  .reader-chapter-nav--top .reader-nav-btn { min-width: 44px; min-height: 44px; }
+  .reader-chapter-nav--top .reader-nav-btn__label { display: none; }
+  .reader-chapter-nav--top + .reader-result-group__title { text-align: center; padding: 0 3.2rem; min-height: 2.75rem; line-height: 2.7rem; margin-bottom: 0.3rem; }
+
+  /* ── Notes open below the text ───────────────── */
+  .reader-layout--notes-open .reader-xref-panel { display: block; }
 }

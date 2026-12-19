@@ -6,6 +6,45 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 ## Now
 
+### Site evaluation and improvement plan (2026-12-15)
+
+> Whole-site evaluation, thirteen aspects, worked one at a time:
+> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). **Step 0 is done and Step 1 is under way; each later step waits for the owner's go-ahead. Revised 2026-12-16.**
+
+- [x] **Step 0, repairs** (done 2026-12-15): what was done for each fault is in section 1 of the plan.
+- [ ] Left over from Step 0: eight wrong Hebrew headwords remain in `data/strongs/hebrew.json` (H1288, H1494, H2617,
+  H3276, H3389, H4397, H5420, H7376); the word page now reads the right spelling from `data/strongs/refs/`,
+  other pages still show the wrong one.
+- [ ] **Steps 1-12**, in order: original languages, search, reader with Library and notes (3a-3d), Passage Study and
+  Desk, Answers, Studies, Biblepedia, commentary, maps and timeline, connections, personal tools, foundations.
+- [x] **Step 3a, the reader** (2026-12-16). Phone bar, "Just read", notes closed at first, short names that fit two books, Apocrypha,
+  Compare's menu; and on every page one smallest type size, readable contrast, a main heading and buttons of at least 24px.
+  `tools/check-pages.mjs` holds each of these.
+  The site menu is on Time-lapse and the study guides too.
+- [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
+  place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
+- [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
+  Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
+
+- [x] **Biblepedia subject list** (section J, point 1; 2026-12-16): `data/biblepedia/subjects.json`, read in
+  [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md). It replaces `gaps.json`.
+- [x] **Biblepedia merges** (2026-12-16): 33 doubled articles merged, 137 left-over files removed, 32 lost subjects findable again,
+  old addresses forward (`scripts/apply-biblepedia-merges.py`).
+- [x] **Missing Bible subjects** (2026-12-16): the 950 sorted by hand; 194 articles written, 185 titles forward to the article that covers them.
+  To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
+- [x] **Thin Bible articles, the first 50** (2026-12-16): Jerusalem, Prayer, Faith, Sin, Salvation, David, Paul and 43 more written afresh at about 770 words
+  each, with BSB quotations in place of uncredited ESV wording.
+- [ ] **Thin Bible articles, the rest**: 1,474 are still short for their subject. **Waits for the owner to judge the first 50.** To go on, write a batch in
+  `docs/plans/biblepedia-articles/` and run `scripts/add-biblepedia-articles.py BATCH.txt --enrich --write`.
+- [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
+  correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
+- [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
+
+### Content review follow-ups (2026-12-15)
+
+- [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
+  Mark 3 and 15; needs a better edition.
+
 ### Library — quality fixes, then expansion
 
 > Plan and audit: [plans/library-quality-and-expansion.md](plans/library-quality-and-expansion.md).
@@ -13,6 +52,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 > the catalog; non-Christian scriptures go only to the NOMAD box for now; the reference
 > encyclopedias go both into the site's dictionary layer and onto the box.
 
+- [x] **Step 3c: subjects, reading paths and the damaged texts** *(2026-12-16)*. See the 3c row in
+  [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). After any
+  change to a text run `scripts/update-library-paths.py` and `scripts/update-library-search-index.py`.
+- [ ] **Works with no recorded edition** (about 170 in `data/library/index.json`) came from the first
+  importer, which dropped chapters from at least twelve works. Compare each with its source, and
+  record the edition as it is checked.
+- [ ] **Works we hold only in part** (`textType: selections`): the Westminster Directory and Form of
+  Government, Luther's German Mass, Lateran IV, Vatican I, the 1662 Ordinal, Francis of Assisi,
+  Jerusalem 1672, the Book of Common Prayer. Replace with whole texts where a free one exists.
 - [x] **Butler and the confessions replaced with complete texts** *(2026-12-13)*. `butler-analogy`
   held another book (Howells' *The Garroters*); now Butler's *Analogy* (Malcolm ed., 303 notes).
   Westminster Confession and Larger Catechism (1647, with proof texts), 1689, Belgic, Dort,

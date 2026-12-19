@@ -58,6 +58,7 @@ var _lastTagKey = null;
 function _buildRail(results) {
   var old = results.querySelector('.reader-rail');
   if (old) old.remove();
+  if (document.body.classList.contains('bsw-reader-mode')) { _lastTagKey = null; return; }   // "Just read"
 
   // Heights audit fix G: the place layer never tagged scripture (places.js
   // _TARGETS covers intros/timelines/maps/topics only). Tag each freshly

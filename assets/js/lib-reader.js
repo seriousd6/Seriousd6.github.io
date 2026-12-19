@@ -1,6 +1,7 @@
 /* lib-reader.js — Unified library document reader (library/read/index.html) */
 'use strict';
 
+import { locate } from './anchor.js';
 import { _resolve, escHtml } from './core.js';
 import { wireRefLinks, autoTagRefs } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
@@ -333,8 +334,9 @@ function _render(doc, docId, content, entry) {
     var sidebar = document.getElementById('lib-reader-toc');
     if (sidebar) { var sb = sidebar.closest('.lr-sidebar'); if (sb) sb.hidden = true; }
     // URL section param takes priority over localStorage position (enables deep links)
+    // A link to a mark (#m_…) names its section even when that is the first one.
     var urlSec = parseInt(new URLSearchParams(window.location.search).get('section') || '0', 10) || 0;
-    var idx = urlSec > 0 ? urlSec : _loadPos(docId);
+    var idx = urlSec > 0 || window.location.hash.indexOf('#m_') === 0 ? urlSec : _loadPos(docId);
     idx = Math.max(0, Math.min(idx, sections.length - 1));
     _renderPaged(doc, docId, sections, idx, content, entry);
   } else {
@@ -343,6 +345,21 @@ function _render(doc, docId, content, entry) {
   }
 
   _saveLibProgress(docId, doc.title, sections.length, (entry && entry.tradition) || '');
+
+  // What lib-notes.js needs to know to keep a reader's marks in this work.
+  _sections = sections;
+  content.dataset.doc = docId; content.dataset.title = doc.title; content.dataset.author = author || '';
+  document.dispatchEvent(new CustomEvent('kbs:work-open'));
+}
+
+// Turn to the section, and the page of it, that holds a reader's mark.
+var _sections = [], _goSection = null;
+export function showMark(m) {
+  var want = m.src.sec, same = function(i) { return _sections[i] && (!m.src.heading || _sections[i].heading === m.src.heading); };
+  if (!same(want)) { var at = _sections.findIndex(function(s, i) { return same(i); }); if (at !== -1) want = at; }
+  var now = document.querySelector('#lib-reader-content .lr-section');
+  if (_goSection && now && +now.dataset.sec !== want) _goSection(want);
+  if (_subPageState) { var page = _subPageState.find(m); if (page !== -1 && page !== _subPageState.current) _subPageState.goTo(page); }
 }
 
 /* ── Text highlighting helpers (mirrors lib-browser.js) ─────────────────── */
@@ -575,7 +592,7 @@ function _renderScroll(doc, docId, sections, content, entry) {
   sections.forEach(function(s, i) {
     // Apply sub-pagination to long single sections in scroll mode
     var body = (sections.length === 1) ? _buildSectionBody(s, 0, 0) : s.html;
-    html += '<section class="lr-section" id="lrs-' + i + '">' + body + '</section>';
+    html += '<section class="lr-section" id="lrs-' + i + '" data-sec="' + i + '" data-heading="' + escHtml(s.heading || '') + '">' + body + '</section>';
   });
   html += _buildMarkRow(docId, doc, entry);
   content.innerHTML = html;
@@ -646,7 +663,7 @@ function _renderPaged(doc, docId, sections, idx, content, entry) {
   content.innerHTML =
     navHtml +
     progressHtml +
-    '<section class="lr-section" id="lrs-0"' + (useTabBar ? ' role="tabpanel"' : '') +
+    '<section class="lr-section" id="lrs-0" data-sec="' + idx + '" data-heading="' + escHtml(s.heading || '') + '"' + (useTabBar ? ' role="tabpanel"' : '') +
       ' aria-label="' + escHtml(s.heading || ('Section ' + (idx + 1))) + '">' + sectionBody + '</section>' +
     (isLast ? _buildMarkRow(docId, doc, entry) : '');
 
@@ -662,6 +679,8 @@ function _renderPaged(doc, docId, sections, idx, content, entry) {
     history.replaceState(null, '', '?' + p.toString());
     _renderPaged(doc, docId, sections, newIdx, content, entry);
   }
+
+  _goSection = goTo;
 
   // Wire tab bar buttons
   content.querySelectorAll('.lr-tab').forEach(function(btn) {
@@ -836,7 +855,17 @@ function _wireSubPager(container, section, secIdx) {
   }
 
   // Register in module state so the arrow-key listener can call this
-  _subPageState = { goTo: goSubPage, current: current, total: numPages };
+  _subPageState = { goTo: goSubPage, current: current, total: numPages, find: function(m) {
+    var maybe = -1;
+    for (var p = 0; p < numPages; p++) {
+      var d = document.createElement('div');
+      d.innerHTML = _buildSectionBody(section, secIdx, p).replace(/<\/(p|li|h\d|blockquote|td)>/g, '$& ');
+      var got = locate(d.textContent, m);
+      if (got && got.sure) return p;
+      if (got && maybe === -1) maybe = p;
+    }
+    return maybe;
+  } };
 
   // Wire all sub-pager instances in the container (top + bottom)
   container.querySelectorAll('.lr-subpager').forEach(function(el) {

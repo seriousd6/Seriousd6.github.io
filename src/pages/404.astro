@@ -1,0 +1,42 @@
+---
+// 404.html — GitHub Pages serves this for any address that does not exist. The words of the address are put in the
+// search box, so a mistyped or old link is one press from what it meant.
+import Base from '../layouts/Base.astro';
+---
+
+<Base entry="generic" title={"Page not found — Kingdom Bible Study"} description={"This page does not exist. Search the site, or start again from here."}>
+<Fragment slot="head">
+<meta name="robots" content="noindex">
+</Fragment>
+<Fragment slot="head-end">
+<style is:inline>
+  .lost { max-width: 640px; margin: 0 auto; padding: 2.4rem 1.2rem 4rem; }
+  .lost h1 { font-family: var(--font-ui); font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.1rem); margin: 0 0 0.5rem; }
+  .lost p { line-height: 1.6; }
+  .lost form { display: flex; gap: 0.5rem; margin: 1.1rem 0 1.4rem; }
+  .lost input { flex: 1; min-width: 0; font: inherit; font-family: var(--font-ui); font-size: 1rem; padding: 0.65rem 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface); color: var(--color-text); }
+  .lost button { font-family: var(--font-ui); font-size: 1rem; font-weight: 650; padding: 0.65rem 1.2rem; border: 0; border-radius: 8px; background: var(--color-primary); color: var(--color-on-primary, #fff); cursor: pointer; }
+  .lost-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-family: var(--font-ui); }
+</style>
+</Fragment>
+<main>
+  <div class="lost">
+    <h1>This page does not exist</h1>
+    <p>The address may be mistyped, or the page may have moved. Search for what you wanted:</p>
+    <form action="/search/" method="get">
+      <input id="lost-q" name="q" type="search" aria-label="Search the site" placeholder="A word, a verse or a question" required>
+      <button type="submit">Search</button>
+    </form>
+    <div class="lost-links"><a href="/start/">Start here</a><a href="/read/">The Bible</a><a href="/answers/">Topics A to Z</a><a href="/library/">Library</a></div>
+  </div>
+</main>
+<Fragment slot="after-scripts">
+<script is:inline>
+  (function () {
+    var last = location.pathname.split('/').filter(Boolean).pop() || '';
+    try { last = decodeURIComponent(last); } catch (e) {}
+    document.getElementById('lost-q').value = last.replace(/\.[a-z]+$/, '').replace(/[-_+]+/g, ' ').slice(0, 60);
+  })();
+</script>
+</Fragment>
+</Base>

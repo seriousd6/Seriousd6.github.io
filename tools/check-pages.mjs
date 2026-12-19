@@ -1,0 +1,526 @@
+#!/usr/bin/env node
+/**
+ * Page check — opens key pages of the built site in a real browser and fails on faults that the
+ * data and HTML checks cannot see: a map with no background, an empty word page, black words in red.
+ *
+ * Run after `npm run build`:   node tools/check-pages.mjs
+ * Just serve the built site:   node tools/check-pages.mjs --serve [port]
+ * Measure the search:          node tools/check-pages.mjs --search [--all]   (tools/search-questions.json)
+ * Only the notes check:        node tools/check-pages.mjs --notes
+ * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
+ *
+ * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
+ *   empty list of complaints. `phone: true` opens the page at phone size. Both run inside the page. Keep them about what a reader would notice.
+ * VERIFY: block data/maps/base/base.json (rename it) and the map checks fail by name.
+ */
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import http from 'node:http';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json',
+  svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', woff2: 'font/woff2', webmanifest: 'application/manifest+json', xml: 'application/xml', txt: 'text/plain' };
+
+if (!fs.existsSync(DIST)) { console.error('dist/ not found — run `npm run build` first.'); process.exit(1); }
+
+// dist/ holds the pages; data/ is deployed beside it and is read straight from the repository here.
+const server = http.createServer((req, res) => {
+  let p; try { p = path.posix.normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)); } catch { res.writeHead(400).end(); return; }
+  if (p.includes('..')) { res.writeHead(400).end(); return; }
+  for (const base of [DIST, ROOT]) {
+    if (base === ROOT && !p.startsWith('/data/')) continue;
+    let f = path.join(base, p);
+    if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
+    if (fs.existsSync(f)) {
+      res.writeHead(200, { 'content-type': TYPES[path.extname(f).slice(1)] || 'application/octet-stream', 'cache-control': 'no-store' });
+      fs.createReadStream(f).pipe(res); return;
+    }
+  }
+  res.writeHead(404, { 'content-type': TYPES.html }).end(p.endsWith('.json') ? '' : fs.readFileSync(path.join(DIST, '404.html')));   // as GitHub Pages does
+});
+const serveOnly = process.argv.includes('--serve');
+await new Promise((r) => server.listen(serveOnly ? Number(process.argv[process.argv.indexOf('--serve') + 1]) || 4400 : 0, '127.0.0.1', r));
+const SITE = `http://127.0.0.1:${server.address().port}`;
+if (serveOnly) { console.log(SITE); await new Promise(() => {}); }
+
+/* ── What is checked ───────────────────────────────────────── */
+// A map is right when its picture has loaded and its coastline canvas has ink on it.
+const MAP_READY = `(() => { const i = document.querySelector('.kbs-base-map .leaflet-kbsPaper-pane img'); return !!(i && i.complete && i.naturalWidth); })()`;
+const MAP_TEST = `(() => { const bad = [];
+  if ([...document.querySelectorAll('.leaflet-container')].some(m => !m.classList.contains('kbs-base-map'))) bad.push('a map without our background');
+  if (!document.querySelector('.kbs-base-map .leaflet-control-attribution')?.textContent.includes('Natural Earth')) bad.push('map credit missing');
+  return bad; })()`;
+
+const SEARCH_LEAST = 86;   // raise it when the search improves; never lower it to let a change through
+const CHECKS = [
+  { name: 'Search, a question', url: '/search/?q=should+christians+keep+the+sabbath', ready: `document.querySelectorAll('[data-explore-section="notes"] .omni-note').length > 0`,
+    test: `(() => { const bad = [], open = [...document.querySelectorAll('[data-explore-section]')].filter(s => !s.hidden);
+      if (!document.querySelector('.search-lead a[href="/answers/sabbath/"]')) bad.push('the Sabbath topic does not lead');
+      if (open.some(s => !+s.dataset.n)) bad.push('a group that found nothing is shown');
+      if (document.getElementById('bsw-search-input').clientWidth < 400) bad.push('the search box is too narrow for a question');
+      return bad; })()` },
+  { name: 'Search, a Greek word', url: '/search/?q=agape', ready: `!!document.querySelector('.bsw-search-result')`,
+    test: `[...(document.querySelector('.search-lead a[href="/ol/word/?s=G26"]') ? [] : ['agape does not lead with the Greek word']), ...(/Exodus/.test(document.getElementById('bsw-search-output').textContent) ? ['agape was corrected to agate'] : [])]` },
+  { name: 'Search, a modern question', url: '/search/?q=can+women+be+pastors', ready: `!!document.querySelector('.search-lead')`,
+    test: `document.querySelector('.search-lead a[href="/answers/women-pastors/"]') ? [] : ['the written answer does not lead']` },
+  { name: 'A written answer', url: '/answers/suicide/', ready: `document.readyState === 'complete'`,
+    test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
+  { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
+    test: `[...([...document.querySelectorAll('.bp-synthesis h3')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
+  { name: 'Biblepedia points to the answer', url: '/biblepedia/marriage/', ready: `!!document.querySelector('#bp-asked-body a')`,
+    test: `document.querySelector('#bp-asked-body a[href$="/answers/divorce/"]') ? [] : ['Marriage does not point to the answer']` },
+  { name: 'Start here', url: '/start/', ready: `document.readyState === 'complete'`, test: `document.querySelectorAll('.start-form').length === 3 && document.getElementById('start-book').value === 'John 1' ? [] : ['the three doors are not all there']` },
+  { name: 'Maps page', url: '/maps/', ready: MAP_READY, test: MAP_TEST },
+  { name: 'Jerusalem map', url: '/maps/#jerusalem', ready: MAP_READY, test: MAP_TEST },
+  { name: 'Timelapse map', url: '/maps/timelapse/', ready: MAP_READY, test: MAP_TEST },
+  { name: 'Red letters, John 3 (BSB)', url: '/read/?ref=John+3&v=BSB', ready: `!!document.querySelector('.reader-words--jesus')`,
+    test: `(() => { const bad = [];
+      const red = n => { const v = document.querySelector('.reader-verse[data-ch="3"][data-v="' + n + '"]');
+        return !v ? 'verse not found' : v.classList.contains('reader-verse--jesus') ? v.textContent : [...v.querySelectorAll('.reader-words--jesus')].map(e => e.textContent).join(' '); };
+      for (const n of [4, 9]) if (red(n) !== '') bad.push('John 3:' + n + ' (Nicodemus) has red words: ' + red(n));
+      if (!/born again/.test(red(3) || '')) bad.push('John 3:3 is not red');
+      if (!red(10) || /Jesus/.test(red(10))) bad.push('John 3:10: the narrator is red');
+      return bad; })()` },
+  { name: 'Hebrew Bible, Genesis 1', url: '/read/?ref=Genesis+1', ready: `(() => { if (localStorage.getItem('bsw_version') !== 'HEB-GRK') { localStorage.setItem('bsw_version', 'HEB-GRK'); location.reload(); return false; }
+      return !!document.querySelector('.reader-original-bar'); })()`,
+    test: `(async () => { const bad = [], t = document.querySelector('.reader-result-group__text'), v = t.querySelector('.reader-verse'), n = [...v.childNodes].find(x => x.nodeType === 3 || x.className === 'term-link');
+      if (getComputedStyle(t).direction !== 'rtl') bad.push('Hebrew does not run from right to left');
+      if (v.textContent.replace(/[^\u05d0-\u05ea ]/g, '').trim().split(' ').length !== 7) bad.push('Genesis 1:1 does not have 7 words: ' + v.textContent);
+      const r = document.createRange(); r.setStart(n, 1); r.setEnd(n, 2); const b = r.getBoundingClientRect();
+      n.parentElement.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+      for (let i = 0; i < 20 && !document.querySelector('.bsw-wordtap__parse'); i++) await new Promise(r => setTimeout(r, 200));
+      if (!/H7225/.test(document.querySelector('.bsw-wordtap')?.innerText || '')) bad.push('tapping the first word does not explain it');
+      localStorage.removeItem('bsw_version'); return bad; })()` },
+  { name: 'Greek lessons, 1 John 1', url: '/learn/greek/#read-1john-1', ready: `document.querySelectorAll('.ll-verses li').length === 10`,
+    test: `(() => { const bad = []; if (document.querySelectorAll('.ll-verses .ll-w').length !== 207) bad.push('1 John 1 does not have 207 words');
+      if (document.querySelectorAll('.ll-verses .ll-w.is-new').length < 6) bad.push('the words not taught are not marked'); return bad; })()` },
+  { name: 'Greek lessons, the dog and the bread', url: '/learn/greek/#dog-and-bread', ready: `document.querySelectorAll('.ll-story .ll-pic').length === 7`,
+    test: `(async () => { const bad = [], miss = document.querySelector('[data-missing]'); if (miss) bad.push('a picture has a thing it cannot draw: ' + miss.dataset.missing);
+      for (let i = 0; i < 20 && !document.querySelector('.ll-tip__form'); i++) { document.querySelector('.ll-w.is-on')?.click(); document.querySelectorAll('.ll-story .ll-w')[1].click(); await new Promise(r => setTimeout(r, 200)); }
+      if (!/dog[^]*nominative masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping κύων does not explain it');
+      if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
+  { name: 'The word so, John 3:16', url: '/read/?ref=John+3', ready: `!!document.querySelector('.reader-verse[data-ch="3"][data-v="16"]') && performance.now() > 3000`,
+    test: `(async () => { const bad = [], tap = async (re) => { const v = document.querySelector('.reader-verse[data-ch="3"][data-v="16"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { const m = re.exec(w.currentNode.data); if (!m) continue; const r = document.createRange(); r.setStart(w.currentNode, m.index); r.setEnd(w.currentNode, m.index + 2); v.scrollIntoView({ block: 'center' });
+        await new Promise(d => setTimeout(d, 300)); const b = r.getBoundingClientRect(); document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2).dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+        await new Promise(d => setTimeout(d, 2500)); return document.querySelector('.bsw-wordtap')?.innerHTML || ''; } return ''; };
+      const html = await tap(/\\bSo\\b/i); if (!html) bad.push('tapping "so" opens nothing'); if (/biblepedia\\/so\\//.test(html) !== false) bad.push('the ordinary word so opens the article on King So'); return bad; })()` },
+  { name: 'King So, 2 Kings 17:4', url: '/read/?ref=2+Kings+17', ready: `!!document.querySelector('.reader-verse[data-ch="17"][data-v="4"]') && performance.now() > 3000`,
+    test: `(async () => { const bad = [], tap = async (re) => { const v = document.querySelector('.reader-verse[data-ch="17"][data-v="4"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { const m = re.exec(w.currentNode.data); if (!m) continue; const r = document.createRange(); r.setStart(w.currentNode, m.index); r.setEnd(w.currentNode, m.index + 2); v.scrollIntoView({ block: 'center' });
+        await new Promise(d => setTimeout(d, 300)); const b = r.getBoundingClientRect(); document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2).dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
+        await new Promise(d => setTimeout(d, 2500)); return document.querySelector('.bsw-wordtap')?.innerHTML || ''; } return ''; };
+      const html = await tap(/\\bSo\\b/i); if (!html) bad.push('tapping "so" opens nothing'); if (/biblepedia\\/so\\//.test(html) !== true) bad.push('King So no longer opens his article'); return bad; })()` },
+  { name: 'Hebrew lessons, Jonah 1', url: '/learn/hebrew/#read-jonah-1', ready: `document.querySelectorAll('.ll-verses li').length === 17`,
+    test: `(() => { const bad = [], a = document.querySelectorAll('.ll-verses li:first-child .ll-w'); if (!/^וַיְהִי/.test(a[0].textContent.normalize('NFC')) || a[0].getBoundingClientRect().left < a[1].getBoundingClientRect().left) bad.push('Jonah 1 does not start at the right');
+      if (document.querySelectorAll('.ll-verses .ll-w.is-new').length < 6) bad.push('the words not taught are not marked'); return bad; })()` },
+  { name: 'Hebrew lessons, the dog and the bread', url: '/learn/hebrew/#dog-and-bread', ready: `document.querySelectorAll('.ll-story .ll-pic').length === 7`,
+    test: `(async () => { const bad = [], miss = document.querySelector('[data-missing]'); if (miss) bad.push('a picture has a thing it cannot draw: ' + miss.dataset.missing);
+      for (let i = 0; i < 20 && !document.querySelector('.ll-tip__form'); i++) { document.querySelector('.ll-w.is-on')?.click(); document.querySelectorAll('.ll-story .ll-w')[0].click(); await new Promise(r => setTimeout(r, 200)); }
+      if (!/dog[^]*masculine singular/.test(document.getElementById('ll-tip').innerText)) bad.push('tapping the first word does not explain it');
+      if (!document.querySelector('#ll-quiz .ll-q__opts button')) bad.push('no practice'); return bad; })()` },
+  { name: 'Interlinear, John 1', url: '/read/?ref=John+1', ready: `(() => { const v = document.querySelector('.reader-verse[data-ch="1"][data-v="1"]'), b = document.getElementById('reader-interlinear-btn');
+      if (document.querySelector('.reader-interlinear-row')?.querySelectorAll('.ri-tile').length > 4) return true;   // the first row is verse 1's; a closed connections panel may stand before it
+      if (b && v && !window.__on) { window.__on = 1; if (b.getAttribute('aria-pressed') !== 'true') b.click(); } return false; })()`,
+    test: `(async () => { const bad = [], row = document.querySelector('.reader-interlinear-row'), tiles = [...row.querySelectorAll('.ri-tile')];
+      const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
+      if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
+      let lit;   // the file that matches Greek to English words may arrive just after the row
+      for (let i = 0; i < 20 && !lit; i++) { tiles[2].dispatchEvent(new MouseEvent('mouseenter')); lit = document.querySelector('.ri-word-hl')?.textContent; if (!lit) await new Promise(r => setTimeout(r, 200)); }
+      if (lit !== 'was') bad.push('ἦν lights up "' + lit + '", not "was"');
+      tiles[2].click();
+      if (!/imperfect indicative active/.test(document.querySelector('.ri-popover')?.innerText || '')) bad.push('the form of ἦν is not explained');
+      return bad; })()` },
+  { name: 'Word page, Greek', url: '/ol/word/?s=G26', ready: `!!document.querySelector('.sw-ws-detail')`,
+    test: `(() => { const b = document.getElementById('sw-ws-body'), bad = [];
+      if (!b.textContent.includes('ἀγάπη')) bad.push('headword missing');
+      if (!/gives itself/.test(b.querySelector('.sw-ws-study')?.textContent || '')) bad.push('the word study is missing');
+      if (b.querySelectorAll('#sw-ws-refs .ref').length < 40) bad.push('occurrences missing');
+      if (!b.querySelector('.sw-author-freq-section')) bad.push('author section missing');
+      if (!b.querySelector('.sw-cognate-section')) bad.push('word family missing');
+      return bad; })()` },
+  { name: 'Word page, Hebrew', url: '/ol/word/?s=H2617', ready: `!!document.querySelector('.sw-ws-detail')`,
+    test: `(() => { const b = document.getElementById('sw-ws-body'), bad = [];
+      if (!b.textContent.includes('חֶסֶד')) bad.push('headword missing or wrongly pointed');
+      if (b.querySelectorAll('#sw-ws-refs .ref').length < 40) bad.push('occurrences missing');
+      return bad; })()` },
+  { name: 'Verse page, idle', url: '/ol/verse/', ready: `/Enter a verse reference/.test(document.getElementById('sw-verse-empty')?.textContent || '')`,
+    test: `/python3|localStorage|git |scripts\\//.test(document.body.innerText) ? ['developer text is showing'] : []` },
+  { name: 'Verse page, Genesis 1:1', url: '/ol/verse/?ref=Genesis+1:1', ready: `(() => { if (document.querySelector('#sw-tab-content .sw-ws-study')) return true;
+      const t = document.querySelectorAll('.sw-ptile')[1]; if (t && !window.__on) { window.__on = 1; t.click(); } return false; })()`,
+    test: `(() => { const bad = [], t = [...document.querySelectorAll('.sw-ptile')];
+      if (t.length !== 7) bad.push('Genesis 1:1 has ' + t.length + ' words, not 7');
+      if (t[0].getBoundingClientRect().left < t[1].getBoundingClientRect().left) bad.push('Hebrew is not laid out from right to left');
+      if (!/feminine singular/.test(t[0].title)) bad.push('the form of the first word is not given');
+      return bad; })()` },
+  { name: 'Passage Study, John 3', url: '/study/passage/?ref=John+3', ready: `document.querySelectorAll('.study-speaker').length > 1`,
+    test: `(() => { const s = [...document.querySelectorAll('.study-speaker')].map(e => e.innerText.replace(/\\s+/g, ' ')).join(' | '), bad = [];
+      if (!/John the Baptist/.test(s)) bad.push('John the Baptist is not named as a speaker: ' + s.slice(0, 200));
+      if (/Memphis/.test(document.body.innerText)) bad.push('Memphis is listed as a place in John 3');
+      return bad; })()` },
+  { name: 'Biblepedia, a merged article by its old address', url: '/biblepedia/prophet/', ready: `location.pathname === '/biblepedia/prophets/' && /Easton/.test(document.getElementById('bp-article-body')?.textContent || '')`,
+    test: `(() => { const bad = []; if (document.querySelector('.bp-article__title')?.textContent !== 'Prophets') bad.push('the title is ' + document.querySelector('.bp-article__title')?.textContent);
+      if (!/called and commissioned by God/.test(document.getElementById('bp-article-body').textContent)) bad.push('our own article is missing'); return bad; })()` },
+  { name: 'Biblepedia, a subject inside a larger article', url: '/biblepedia/?a=pentecost', ready: `!!document.querySelector('#bp-article-body details[open]')`,
+    test: `/Pentecost/.test(document.querySelector('#bp-article-body details[open]').textContent) ? [] : ['the Pentecost section did not open']` },
+  { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (${MAP_READY})`, test: MAP_TEST },
+  { name: 'Apocrypha', url: '/apocrypha/', ready: `!!document.querySelector('.apoc-chapter-title')`,
+    test: `(() => { const t = document.querySelector('.apoc-chapter-title').textContent; return t === 'Tobit 1' ? [] : ['opens at ' + t + ', not at Tobit']; })()` },
+  { name: 'Compare, John 3:16', url: '/compare/?ref=John+3:16', ready: `document.querySelectorAll('.cmp-row').length > 3`,
+    test: `document.getElementById('site-sidebar')?.offsetWidth ? [] : ['the site menu is missing']` },
+  { name: 'Reader on a phone', phone: true, url: '/read/?ref=Romans+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail') && !!document.querySelector('.reader-study-banner')`,
+    test: `(() => { const bad = [], top = document.querySelector('.reader-verse').getBoundingClientRect().top;
+      if (top > innerHeight / 3) bad.push('the first verse is below the top third of the screen: ' + Math.round(top) + ' of ' + innerHeight);
+      if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the phone: ' + document.documentElement.scrollWidth);
+      const bar = document.getElementById('reader-browse-bar'); document.getElementById('reader-tools-btn').click();
+      if (!bar.offsetHeight) bad.push('Tools does not open the rest of the controls');
+      document.getElementById('reader-notes-panel-btn').click();
+      if (!document.getElementById('reader-xref-panel').offsetHeight) bad.push('Notes does not open');
+      localStorage.removeItem('bsw_reader_notes_panel'); return bad; })()` },
+  { name: 'Reader, two versions beside notes', url: '/read/?ref=Jon+3', ready: `(() => { const b = document.getElementById('reader-compare-btn'); if (!document.querySelector('.reader-verse, .reader-compare-cell') || !b) return false;
+      if (!window.__on) { window.__on = 1; b.click(); document.getElementById('reader-notes-panel-btn').click(); } return !!document.querySelector('.reader-compare-cell'); })()`,
+    test: `(() => { const bad = [];
+      if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the window');
+      if (document.querySelector('.reader-lookup-other')?.textContent !== 'John 3') bad.push('"Jon 3" does not offer John 3');
+      document.getElementById('reader-compare-btn').click(); localStorage.removeItem('bsw_reader_notes_panel'); return bad; })()` },
+  { name: 'Reader, Just read', url: '/read/?ref=John+3', ready: `(() => { const b = document.getElementById('reader-mode-btn'); if (!b || !document.querySelector('.reader-verse')) return false;
+      if (!window.__on) { window.__on = 1; b.click(); } return !!document.querySelector('.reader-plain-bar'); })()`,
+    test: `(async () => { const bad = [], n = () => document.querySelectorAll('#reader-results :is(.term-link, .map-place, .reader-echo-marker, .reader-rail, .reader-xref-note)').length;
+      await new Promise(r => setTimeout(r, 3000)); if (n()) bad.push(n() + ' study marks are left in the plain text');
+      document.querySelector('.reader-plain-bar button').click(); await new Promise(r => setTimeout(r, 3000));
+      if (document.querySelectorAll('.reader-chapter-break').length !== 20) bad.push('the whole book of John does not open');
+      localStorage.removeItem('bsw_reader_mode'); return bad; })()` },
+];
+
+// The standard for every page: nothing smaller than 11px, text dark enough to read (4.5:1, large text 3:1), one main
+// heading, and buttons of at least 24px. Ornaments, text over pictures and the chips inside a verse are left out.
+const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 1 && r.height > 1 && s.visibility !== 'hidden'; };
+  const pen = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const rgba = (c) => { pen.clearRect(0, 0, 1, 1); pen.fillStyle = c; pen.fillRect(0, 0, 1, 1); const d = pen.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
+  const over = (c, b) => b.map((v, i) => c[i] * c[3] + v * (1 - c[3]));
+  const light = (c) => { const a = c.map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * a[0] + .7152 * a[1] + .0722 * a[2]; };
+  const ground = (e) => { const st = []; for (; e; e = e.parentElement) { const s = getComputedStyle(e); if (s.backgroundImage !== 'none') return null; const c = rgba(s.backgroundColor); if (c[3]) st.push(c); if (c[3] > .99) break; }
+    return st.reverse().reduce((b, c) => over(c, b), [255, 255, 255]); };
+  const name = (e) => (typeof e.className === 'string' && e.className ? '.' + e.className.split(' ')[0] : e.tagName.toLowerCase()), small = new Set(), faint = new Set();
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
+  while ((n = walk.nextNode())) { const e = n.parentElement; if (!/[\\p{L}\\p{N}]/u.test(n.data) || e.closest('script, style, noscript, option, svg, [aria-hidden="true"], .leaflet-container, :disabled') || !seen(e)) continue;
+    const s = getComputedStyle(e), size = parseFloat(s.fontSize); if (size < 10.9) small.add(name(e) + ' ' + size.toFixed(1) + 'px');
+    const b = ground(e); if (!b) continue; const ink = rgba(s.color); for (let p = e; p; p = p.parentElement) ink[3] *= +getComputedStyle(p).opacity; const x = light(over(ink, b)), y = light(b), c = (Math.max(x, y) + .05) / (Math.min(x, y) + .05);
+    if (c < (size >= 24 || (size >= 18.6 && +s.fontWeight >= 700) ? 3 : 4.5) - .05) faint.add(name(e) + ' ' + c.toFixed(1) + ':1'); }
+  if (small.size) bad.push('type below 11px: ' + [...small].slice(0, 6).join(', '));
+  if (faint.size) bad.push('faint text: ' + [...faint].slice(0, 6).join(', '));
+  if (!document.querySelector('h1')) bad.push('no main heading'); if (!document.querySelector('main')) bad.push('no main landmark');
+  const tiny = [...document.querySelectorAll('button, select, summary')].filter((e) => seen(e) && !e.matches('.reader-echo-marker, .ll-w') && (e.getBoundingClientRect().height < 23.5 || e.getBoundingClientRect().width < 23.5)).map(name);
+  if (tiny.length) bad.push('too small to tap: ' + [...new Set(tiny)].slice(0, 6).join(', '));
+  return bad; })()`;
+for (const url of ['/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
+  CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
+    test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
+// The Library opens by subject: prayer is one tap away and each reading leads to its chapter; the search and the old addresses work.
+CHECKS.push({ name: 'Library: subjects and search', url: '/library/', ready: `document.readyState === 'complete' && !!window.BibleUI && performance.now() > 1500`,
+  test: `(async () => { const bad = [], wait = (ms) => new Promise((r) => setTimeout(r, ms)), q = document.getElementById('lh-q'), ask = async (w) => { q.value = w; q.dispatchEvent(new Event('input')); for (let i = 0; i < 40 && !document.querySelector('#lh-found li, #lh-found > p:not(.sr-only)'); i++) await wait(100); await wait(400); return [...document.querySelectorAll('#lh-found li')].map((l) => l.textContent); };
+    if (document.querySelectorAll('.lh-subject').length < 14) bad.push('fewer than 14 subjects');
+    if (document.getElementById('browse').open) bad.push('the full list is open at the start');
+    if (!/^Prayer/.test((await ask('prayer'))[0] || '')) bad.push('a search for prayer does not give the subject first');
+    if (!(await ask('bunyan')).some((t) => /Pilgrim/.test(t))) bad.push('a search for bunyan does not give the Pilgrim');
+    const page = new DOMParser().parseFromString(await (await fetch('/library/subjects/prayer/')).text(), 'text/html'), links = [...page.querySelectorAll('.lh-work__title a')];
+    if (links.length < 4) bad.push('the prayer path has fewer than 4 readings');
+    for (const a of links) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
+    return bad; })()` });
+CHECKS.push({ name: 'Library: an old address opens the full list', url: '/library/?author=John+Bunyan', ready: `document.readyState === 'complete' && performance.now() > 2500`,
+  test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
+// Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
+for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
+  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
+  CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
+
+/* ── Browser ───────────────────────────────────────────────── */
+const exe = [process.env.CHROME_PATH, '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
+  'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find((p) => p && fs.existsSync(p));
+if (!exe) { console.error('No Chrome found. Set CHROME_PATH.'); process.exit(1); }
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// The test browser's folder is about 100 MB. Chrome goes on writing for a moment after it is told to stop, so wait for it, then try again.
+const tidy = async () => {
+  if (chrome.exitCode === null && chrome.signalCode === null) await Promise.race([new Promise((r) => chrome.once('exit', r)), sleep(5000)]);
+  for (let i = 0; i < 20; i++) { try { fs.rmSync(profile, { recursive: true, force: true }); return; } catch { await sleep(500); } }
+  console.log('The test browser\'s folder could not be removed: ' + profile);
+};
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
+const chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', '--disable-extensions', '--disable-component-update', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
+const portFile = path.join(profile, 'DevToolsActivePort');
+let port = 0;
+for (let i = 0; i < 120 && !port; i++) { await sleep(250); try { port = Number(fs.readFileSync(portFile, 'utf8').split('\n')[0]); } catch { /* not started yet */ } }
+if (!port) { console.error('Chrome did not start.'); chrome.kill(); process.exit(1); }
+const page = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((t) => t.type === 'page');
+const ws = new WebSocket(page.webSocketDebuggerUrl);
+await new Promise((r) => { ws.onopen = r; });
+
+let seq = 0, errors = [], outside = [], missing = [];
+const waiting = new Map();
+ws.onmessage = (e) => {
+  const m = JSON.parse(e.data), p = m.params;
+  if (m.id) { waiting.get(m.id)?.(m.result || {}); waiting.delete(m.id); return; }
+  if (m.method === 'Runtime.exceptionThrown') errors.push(p.exceptionDetails.exception?.description?.split('\n')[0] || p.exceptionDetails.text);
+  if (m.method === 'Runtime.consoleAPICalled' && p.type === 'error') errors.push(p.args.map((a) => a.value || a.description || '').join(' '));
+  if (m.method === 'Network.requestWillBeSent' && /^https?:/.test(p.request.url) && !p.request.url.startsWith(SITE)) outside.push(new URL(p.request.url).host);
+  if (m.method === 'Network.responseReceived' && p.response.status >= 400 && p.response.url.startsWith(SITE)) missing.push(p.response.status + ' ' + p.response.url.slice(SITE.length));
+};
+// A reply can be lost when the page changes under a question, so each one waits five seconds at most.
+const send = (method, params = {}) => new Promise((r) => {
+  const id = ++seq, late = setTimeout(() => { waiting.delete(id); r({}); }, 5000);
+  waiting.set(id, (v) => { clearTimeout(late); r(v); });
+  ws.send(JSON.stringify({ id, method, params }));
+});
+const run = async (expression) => {
+  const r = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+  if (r.exceptionDetails) return ['the check itself failed: ' + (r.exceptionDetails.exception?.description || r.exceptionDetails.text).split('\n')[0]];
+  return r.result?.value;
+};
+await send('Page.enable'); await send('Runtime.enable'); await send('Network.enable');
+await send('Network.setBypassServiceWorker', { bypass: true });
+await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
+await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
+
+/* ── The search: how many real questions find a right answer in the first three results ──
+   Every link in the results counts as one result, from the top. A verse is right when it falls inside a passage
+   the list expects. A page is right when the list names it; a topic page must also show a right verse beside it.
+   The "held-back" questions are never used to tune the search, so their score shows whether a change is general. */
+const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-output'), h = []; if (!out) return null;
+  const top = out.getBoundingClientRect().top;
+  for (const e of out.querySelectorAll('a[data-ref], a[href]')) { if (e.closest('[hidden]') || !e.getClientRects().length || e.closest('.bsw-search-result__text, blockquote, .search-answers-more')) continue;
+    if (e.dataset.ref) h.push({ ref: e.dataset.ref }); else { const u = new URL(e.href), q = u.searchParams;
+      const id = q.get('entry') || q.get('strongs') || q.get('s') || q.get('doc') || u.pathname.split('/').filter(Boolean).pop();
+      h.push({ page: id, topic: u.pathname.startsWith('/answers/') }); }
+    if (h.length >= 12) break; }
+  return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
+async function measureSearch() {
+  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions.json'), 'utf8'));
+  const span = (r) => { const m = /^(.+) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(r.replace(/[\u2013\u2014]/g, '-').replace(/^Psalm /, 'Psalms ')); return m && { b: m[1], c: +m[2], a: +(m[3] || 1), z: +(m[4] || m[3] || 999) }; };
+  const meets = (x, y) => x && y && x.b === y.b && x.c === y.c && x.a <= y.z && y.a <= x.z;
+  await send('Page.navigate', { url: SITE + '/search/' });
+  for (let i = 0; i < 40; i++) { await sleep(250); if (await run("document.readyState === 'complete' && !!document.getElementById('bsw-search-go')")) break; }
+  await sleep(1000);
+  const score = {}, lines = [];
+  for (const q of questions) {
+    await run(`(() => { document.getElementById('bsw-search-output').innerHTML = '<p class="omni-loading"></p>'; document.getElementById('bsw-search-input').value = ${JSON.stringify(q.q)}; document.getElementById('bsw-search-go').click(); })()`);
+    let last = '', still = 0, r = null;
+    for (let i = 0; i < 100 && still < 4; i++) { await sleep(150); r = await run(SEARCH_READ); const now = JSON.stringify(r); still = r && !r.busy && now === last ? still + 1 : 0; last = now; }
+    const want = q.verses.map(span), hits = r?.hits || [];
+    const okVerse = (h) => h.ref && want.some((w) => meets(w, span(h.ref)));
+    const good = hits.map((h) => okVerse(h) || (!!h.page && q.pages.includes(h.page) && (!h.topic || hits.slice(0, 6).some(okVerse))));
+    const at = good.indexOf(true) + 1;
+    const s = (score[q.set] ||= { n: 0, top3: 0, verse5: 0, nothing: 0 });
+    s.n++; s.top3 += at > 0 && at <= 3; s.verse5 += hits.slice(0, 8).filter((h) => h.ref).slice(0, 5).some(okVerse); s.nothing += !hits.length;
+    if (process.argv.includes('--all') || !(at > 0 && at <= 3)) lines.push(`${at || '-'}\t${q.set}\t${q.q}\t${hits.slice(0, 5).map((h) => h.ref || '[' + h.page + ']').join(', ')}`);
+  }
+  console.log(lines.join('\n'));
+  for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
+  return Object.values(score).reduce((a, s) => a + s.top3, 0);
+}
+if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
+
+/* ── No note may be lost ──────────────────────────────────────
+   Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
+   a cleared localStorage, a full one, a backup and restore, Google Drive (a stand-in for it) and a browser with no database. */
+async function checkMarks() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + ': ' + JSON.stringify(ok ?? null).slice(0, 300)); };
+  const go = async (url, until) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
+    for (let i = 0; i < 80; i++) { await sleep(200); if (await run(until) === true) return; } bad.push('never ready: ' + url); };
+  const pickWords = (sel) => `(() => { const p = ${sel}, w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t = []; while (w.nextNode()) t.push(w.currentNode);
+    const r = document.createRange(), a = t.find(n => n.nodeValue.trim().length > 12), z = t.filter(n => n.nodeValue.trim()).pop(); r.setStart(a, a.nodeValue.search(/\\S/)); r.setEnd(z, Math.min(z.nodeValue.length, 60)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return s.toString(); })()`;
+  const plainly = "const plain = s => s.replace(/\\s+/g, ' ').trim();";
+  const IDLE = "!!document.querySelector('.nb-menu') && !!document.querySelector('.lr-section')";
+  const paras = "[...document.querySelectorAll('.lr-section p, .lr-section div')].filter(p => !p.querySelector('p, div') && p.textContent.trim().length > 80)";
+
+  // the Bible: part of two verses, in one version; another version keeps its own words; "Just read" shows none
+  const V = "document.querySelectorAll('.reader-verse').length > 10 && !!document.querySelector('.nb-menu')";
+  await go('/read/?ref=John+3&v=BSB', V); await run("localStorage.setItem('bsw_version', 'BSB')"); await go('/read/?ref=John+3&v=BSB', V); await sleep(800);
+  await run(`(() => { const t = n => { const v = document.querySelector('.reader-verse[data-v="' + n + '"]'), w = document.createTreeWalker(v, NodeFilter.SHOW_TEXT); let x; while ((x = w.nextNode())) if (!x.parentElement.closest('sup') && x.nodeValue.trim().length > 6) return x; };
+    const r = document.createRange(), a = t(16), z = t(17); r.setStart(a, 8); r.setEnd(z, 5); const s = getSelection(); s.removeAllRanges(); s.addRange(r); })()`); await sleep(500);
+  await run("document.querySelector('.nb-dot--pink').click()"); await sleep(400);
+  need(await run("(() => { const v = new Set([...document.querySelectorAll('mark.nb--pink')].map(m => m.closest('.reader-verse').dataset.v)); return [...v].join() === '16,17' || [...v]; })()"), 'Bible: words of John 3:16-17 are not marked');
+  need(await run("(() => { const g = window.__m = document.querySelector('mark.nb--pink').dataset.nb; return /John 3:16.17/.test(document.getElementById('reader-panel-notes').textContent); })()"), 'Bible: the mark is not in the notes panel');
+  const bibleMark = await run('window.__m');
+  await go('/read/?ref=John+3&v=BSB#' + bibleMark, "!!document.querySelector('mark.nb--pink')"); await sleep(900);
+  need(await run("(() => { const m = document.querySelector('mark.nb--pink').getBoundingClientRect(); return m.top > 0 && m.bottom < innerHeight; })()"), 'Bible: a link to a mark does not bring it into view');
+  await run("localStorage.setItem('bsw_version', 'KJV')"); await go('/read/?ref=John+3&v=KJV', V); await sleep(900);
+  need(await run("!document.querySelector('mark.nb') && !!document.querySelector('.reader-verse[data-v=\"16\"] .nb-elsewhere')"), 'Bible: in another version the verse number alone should show the mark');
+  await run("localStorage.setItem('bsw_version', 'BSB'); localStorage.setItem('bsw_reader_mode', '1')"); await go('/read/?ref=John+3&v=BSB', V); await sleep(900);
+  need(await run("document.body.classList.contains('bsw-reader-mode') && !document.querySelector('mark.nb')"), 'Bible: marks show in Just read'); await run("localStorage.removeItem('bsw_reader_mode')");
+
+  // a work of many sections: mark words in the third section's second paragraph
+  await go('/library/read/?doc=westminster-confession&section=2', IDLE);
+  const said = await run(pickWords(paras + '[0]')); await sleep(500);
+  need(await run("!document.querySelector('.nb-menu').hidden"), 'the menu does not open on a selection');
+  await run("document.querySelector('.nb-dot--green').click()"); await sleep(300);
+  need(await run(`(() => { ${plainly} const m = [...document.querySelectorAll('mark.nb--green')]; const got = plain(m.map(x => x.textContent).join('')), said = plain(${JSON.stringify(said)}); return got.length > 60 && got.slice(0, 40) === said.slice(0, 40) && said.length - got.length < 12 && got.includes(said.slice(-15).split(' ').slice(1, -1).join(' ')) || m.map(x => x.textContent); })()`), 'the marked words are not the chosen words');
+  await run("document.querySelector('mark.nb').click()"); await sleep(200);
+  await run("(() => { const t = document.querySelector('.nb-ed textarea'); t.value = 'a note from the check'; t.dispatchEvent(new Event('input')); document.querySelector('.nb-ed__x').click(); })()"); await sleep(400);
+  need(await run("document.querySelector('#nb-here')?.textContent.includes('a note from the check')"), 'the note is not in the list beside the text');
+  await run("document.getElementById('nb-place').click()"); await sleep(300);
+
+  // the Bible's own notes beside it, then the notebook
+  await go('/about/', "!!window.BibleUI");
+  await run("localStorage.setItem('bsw_notes', JSON.stringify({ 'John 3:16': { highlight: 'yellow', note: '', tags: ['love'] } }))");
+  await go('/notes/', "document.getElementById('nb-page')?.dataset.ready === '1'");
+  const cards = "[...document.querySelectorAll('.nb-card')]";
+  need(await run(cards + ".length === 4 || document.getElementById('nb-list').innerText"), 'My Study does not show the four things saved');
+  need(await run(cards + ".some(c => /John 3:16/.test(c.textContent) && /#love/.test(c.textContent)) && " + cards + ".some(c => /Westminster/.test(c.textContent) && /a note from the check/.test(c.textContent))"), 'My Study lacks the verse in John or the words in the Library work');
+  await run("(() => { const q = document.getElementById('nb-q'); q.value = 'note check'; q.dispatchEvent(new Event('input')); })()"); await sleep(400);
+  need(await run(cards + ".length === 1"), 'searching the notes'); await run("document.getElementById('nb-clear').click()");
+  await run("window.prompt = () => 'Lesson one'; document.querySelectorAll('.nb-card input[type=checkbox]').forEach(c => c.click()); (() => { const s = document.querySelector('.nb-pick select'); s.value = '+'; s.dispatchEvent(new Event('change')); })()"); await sleep(400);
+  await run("(() => { const s = document.getElementById('nb-study'); s.selectedIndex = 1; s.dispatchEvent(new Event('change')); })()"); await sleep(300);
+  const first = await run(cards + "[0].dataset.key"); await run("document.querySelector('.nb-card [aria-label=\"Move down\"]').click()"); await sleep(400);
+  need(await run(`document.querySelector('.nb-study h2')?.textContent === 'Lesson one' && ${cards}.length === 4 && ${cards}[1].dataset.key === ${JSON.stringify(first)}`), 'a study, and moving a card in it');
+
+  // the link in the notebook opens the work at the words, on another page of it
+  const link = await run(cards + ".find(c => /a note from the check/.test(c.textContent)).querySelector('a').getAttribute('href')");
+  await run("localStorage.setItem('bsw_lib_pos_westminster-confession', '5')");
+  await go(link, "!!document.querySelector('mark.nb--green')"); await sleep(600);
+  need(await run("(() => { const m = document.querySelector('mark.nb--green').getBoundingClientRect(); return m.top > 0 && m.bottom < innerHeight; })()"), 'the link does not bring the words into view');
+  await run("document.querySelector('mark.nb--green').click()"); await sleep(200); await run("[...document.querySelectorAll('.nb-ed .nb-menu__btn')].find(b => b.textContent === 'Remove').click()"); await sleep(300);
+  need(await run("!document.querySelector('mark.nb--green')"), 'removing a mark'); await run("document.querySelector('.nb-toast__btn').click()"); await sleep(300);
+  need(await run("!!document.querySelector('mark.nb--green')"), 'undoing the removal');
+  await run("new Promise(r => { localStorage.clear(); localStorage.setItem('bsw_onboarded', '1'); const q = indexedDB.deleteDatabase('kbs-notes'); q.onsuccess = q.onerror = q.onblocked = () => r(1); })");
+  return bad;
+}
+async function checkNotes() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
+  const open = async (url) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
+    for (let i = 0; i < 60; i++) { await sleep(150); if (await run("document.readyState === 'complete' && !!window.BibleUI") === true) break; } await sleep(500); };
+  const DBJS = "const db = await import('/assets/js/notes-db.js'); const store = await import('/assets/js/store.js'); await db.ready();";
+  const at = (body) => run(`(async () => { ${DBJS} ${body} })()`);
+  const OLD1 = { 'John 3:16': { highlight: 'green', note: 'first note', tags: ['love'] }, 'Psalms 23:1': { highlight: true }, 'Romans 8:28': { tags: ['hope'] } };
+  const OLD2 = [{ id: 'n_1_0', bookId: 'john', ch: 1, v: 1, endCh: null, endV: null, display: 'John 1:1', text: 'in the beginning', created: 5, updated: 9 },
+    { bookId: 'john', ch: 1, v: 14, endCh: 1, endV: 18, display: 'John 1:14–18', text: 'a note with no id', created: 5, updated: 5 }];
+  const ALL = `const has = () => { const v = db.verses(), n = db.notes(), t = n.map(x => x.text); return (v['John 3:16']?.note === 'first note' && v['John 3:16'].highlight === 'green' && v['John 3:16'].tags[0] === 'love' && v['Psalms 23:1']?.highlight === true && v['Romans 8:28']?.tags[0] === 'hope'
+    && ['in the beginning', 'a note with no id'].every(x => t.filter(y => y === x).length === 1) && n.length === 2) || { v, t }; };`;
+  const MARK = `{ id: 'm_test1', what: 'highlight', src: { t: 'l', work: 'x', sec: 0 }, quote: 'some words', color: 'blue', note: 'on a work', tags: ['t'] }`;
+  const wipe = `await new Promise(r => { const q = indexedDB.deleteDatabase('kbs-notes'); q.onsuccess = q.onerror = q.onblocked = r; }); localStorage.clear(); localStorage.setItem('bsw_onboarded', '1');`;
+
+  await open('/about/');
+  await run(`(async () => { ${wipe} localStorage.setItem('bsw_notes', ${JSON.stringify(JSON.stringify(OLD1))}); localStorage.setItem('bsw_notes_v2', ${JSON.stringify(JSON.stringify(OLD2))});
+    localStorage.setItem('bsw_gratitude_test', '[{"id":"g1"}]'); })()`);
+  await open('/about/');
+  need(await at(ALL + 'return has();'), 'old notes are not all there after the first load');
+  need(await at(`return JSON.stringify(JSON.parse(localStorage.getItem('bsw_notes'))) === ${JSON.stringify(JSON.stringify(OLD1))} || localStorage.getItem('bsw_notes');`), 'the old copy was changed by loading');
+  need(await at(`return (await db.save(${MARK})) === true;`), 'a mark was not saved');
+  await at(`localStorage.removeItem('bsw_notes'); localStorage.removeItem('bsw_notes_v2');`);
+  await open('/about/');
+  need(await at(ALL + `return has() === true && db.marks().length === 1 && !!localStorage.getItem('bsw_notes') && !localStorage.getItem('bsw_marks') || has();`), 'notes did not come back from the database after localStorage was cleared');
+
+  // a full localStorage
+  need(await at(`let s = 'x'.repeat(1 << 20), i = 0; for (; s.length > 8;) { try { localStorage.setItem('zz' + i++, s); } catch { s = s.slice(s.length / 2); } }
+    const a = await db.save({ id: 'n_1_0', bookId: 'john', ch: 1, v: 1, display: 'John 1:1', text: 'longer '.repeat(3000) }), b = await db.save({ ...${MARK}, id: 'm_test2' }); return a === true && b === true;`), 'saving failed when localStorage was full');
+  await open('/about/');
+  need(await at(`return db.item('n_1_0').text.length === 21000 && db.marks().length === 2 && db.notes().length === 2 || { n: db.notes().length, m: db.marks().length, l: db.item('n_1_0').text.length };`), 'what was saved with localStorage full is gone after a reload');
+  await at(`Object.keys(localStorage).filter(k => k.startsWith('zz')).forEach(k => localStorage.removeItem(k)); await db.save({ ...db.item('n_1_0'), text: 'in the beginning' }); await db.remove('m_test2');`);
+
+  // backup, empty browser, restore, restore again, an older backup over a newer note
+  need(await at(`window.name = JSON.stringify(await store.exportAll()); const b = JSON.parse(window.name); return b.marks.length === 1 && b.notes_v2.length === 2 && !!b.other.bsw_gratitude_test;`), 'the backup does not hold everything');
+  const back = await run('window.name');
+  await run(`(async () => { ${wipe} })()`); await open('/about/');
+  need(await at(`return !db.notes().length && !db.marks().length && !Object.keys(db.verses()).length;`), 'the test browser was not empty before the restore');
+  need(await at(ALL + `const b = ${back}; await store.importAll(b, { mode: 'merge' }); await store.importAll(b, { mode: 'merge' }); return has() === true && db.marks().length === 1 && localStorage.getItem('bsw_gratitude_test') === '[{"id":"g1"}]' || has();`), 'restoring a backup lost or doubled something');
+  need(await at(`const b = ${back}; await new Promise(r => setTimeout(r, 5)); await db.save({ ...db.item('n_1_0'), text: 'newer words' }); await store.importAll(b, { mode: 'merge' }); const n = db.item('n_1_0');
+    const ok = n.text === 'newer words' && n.earlier.join() === 'in the beginning'; await store.importAll(b, { mode: 'replace' }); return ok && db.item('n_1_0').text === 'in the beginning' && db.notes().length === 2 || n;`), 'an older backup over a newer note');
+  await open('/about/');
+  need(await at(ALL + 'return has() === true && db.marks().length === 1 || has();'), 'the restored notes are gone after a reload');
+  need(await at(`await db.remove('m_test1'); return true;`), 'removing');
+  await open('/about/');
+  need(await at(`return db.marks().length === 0 || db.marks();`), 'a removed mark came back');
+  await at(`await db.save(${MARK});`);
+
+  // another tab
+  need(await at(`const f = document.createElement('iframe'); f.src = '/about/?tab=2'; document.body.append(f); await new Promise(r => { f.onload = r; });
+    f.contentWindow.eval("import('/assets/js/notes-db.js').then(d => d.save({ id: 'm_tab', what: 'snippet', quote: 'from the other tab' }))");
+    for (let i = 0; i < 30 && !db.item('m_tab'); i++) await new Promise(r => setTimeout(r, 100)); const ok = db.item('m_tab')?.quote === 'from the other tab'; await db.remove('m_tab'); f.remove(); return ok;`), 'a note saved in another tab does not arrive');
+
+  // Google Drive: a stand-in that keeps one file
+  const DRIVE = `(() => { const real = window.fetch; window.confirm = () => true;
+    window.google = { accounts: { oauth2: { revoke() {}, initTokenClient: (c) => ({ requestAccessToken() { setTimeout(() => c.callback({ access_token: 'test', expires_in: 3600 }), 10); } }) } } };
+    window.fetch = async (u, o = {}) => { u = String(u); if (!u.includes('googleapis.com')) return real(u, o);
+      const file = sessionStorage.getItem('drive'), json = (x) => new Response(JSON.stringify(x));
+      if (u.includes('/upload/')) { const part = o.body.split('\\r\\n\\r\\n')[2]; sessionStorage.setItem('drive', part.slice(0, part.lastIndexOf('\\r\\n--'))); return json({ id: 'f1' }); }
+      if (u.includes('alt=media')) return new Response(file); return json({ files: file ? [{ id: 'f1', modifiedTime: new Date().toISOString() }] : [] }); }; })()`;
+  const fake = await send('Page.addScriptToEvaluateOnNewDocument', { source: DRIVE });
+  const click = async (id, until) => { await run(`document.getElementById('${id}')?.click()`); for (let i = 0; i < 50; i++) { await sleep(200); if (await run(until) === true) return true; } return String(await run("document.getElementById('sync-status')?.textContent || 'no status'")); };
+  await open('/settings/');
+  need(await click('sync-connect', "!!document.getElementById('sync-backup') && /Connected/.test(document.getElementById('sync-status').textContent)"), 'Drive: connecting');
+  need(await click('sync-backup', "/omplete/.test(document.getElementById('sync-status').textContent)"), 'Drive: backing up');
+  await at(`const keep = sessionStorage.getItem('drive'); ${wipe}`);
+  await open('/settings/');
+  await at(`await db.save({ id: 'm_local', what: 'snippet', quote: 'written here since', note: '' });`);
+  await click('sync-connect', "!!document.getElementById('sync-restore') && /Connected/.test(document.getElementById('sync-status').textContent)");
+  await run("window.notYet = 1; document.getElementById('sync-restore').click()");
+  for (let i = 0; i < 50; i++) { await sleep(200); if (await run("window.notYet !== 1 && document.readyState === 'complete' && !!window.BibleUI") === true) break; }
+  await sleep(500);
+  need(await at(ALL + `return has() === true && !!db.item('m_test1') && !!db.item('m_local') || { h: has(), m: db.marks(), s: document.getElementById('sync-status')?.textContent };`), 'Drive: restoring lost something');
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: fake.identifier });
+
+  // a browser that has no database, then has one again
+  const none = await send('Page.addScriptToEvaluateOnNewDocument', { source: "Object.defineProperty(window, 'indexedDB', { value: undefined })" });
+  await open('/about/');
+  need(await at(ALL + `const ok = await db.save({ ...${MARK}, id: 'm_nodb' }); return has() === true && ok === true || has();`), 'without a database, notes are missing or a mark cannot be saved');
+  await open('/about/');
+  need(await at(`return db.item('m_nodb')?.quote === 'some words';`), 'without a database, a mark is gone after a reload');
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: none.identifier });
+  await open('/about/');
+  need(await at(ALL + `return has() === true && !!db.item('m_nodb') && !!db.item('m_test1') && !localStorage.getItem('bsw_marks') || { h: has(), m: db.marks() };`), 'a mark saved without the database did not move into it');
+  await run(`(async () => { ${wipe} })()`);
+  return bad;
+}
+async function reportNotes() {
+  let n = 0;
+  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, Drive, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks]]) {
+    errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
+    console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
+  }
+  return n;
+}
+if (process.argv.includes('--notes')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
+
+let failed = 0;
+// The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more
+// and the line says so. A real fault fails both times.
+for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
+  await send('Page.navigate', { url: 'about:blank' });
+  await sleep(300);
+  errors = []; outside = []; missing = [];
+  await send(c.phone || c.wide ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : c.wide ? { width: 1366, height: 850, deviceScaleFactor: 1, mobile: false } : {});
+  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
+  await send('Page.navigate', { url: SITE + c.url });
+  let ok = false;
+  for (let i = 0; i < 80 && !ok; i++) { await sleep(250);
+    if (i % 12 === 11 && (await run('location.protocol')) === 'about:') await send('Page.navigate', { url: SITE + c.url });   // the browser dropped the request
+    ok = (await run(c.ready)) === true;
+  }
+  const seen = ok ? '' : String(await run("location.pathname + location.search + ' · ' + document.readyState + ' · ' + document.body.innerText.slice(0, 160).replace(/\\s+/g, ' ')"));
+  await sleep(600);
+  const bad = ok ? [...(await run(STANDARD)) || [], ...(await run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
+  if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
+  if (outside.length) bad.push('asks another server: ' + [...new Set(outside)].join(', '));
+  if (missing.length) bad.push('missing files: ' + [...new Set(missing)].slice(0, 5).join(', '));
+  if (bad.length && attempt === 1) { console.log('again ' + c.name + ': ' + bad.join(' | ').slice(0, 200)); continue; }
+  console.log((bad.length ? 'FAIL  ' : 'ok    ') + c.name + (attempt === 2 ? ' (second try)' : ''));
+  bad.forEach((b) => console.log('        ' + b));
+  failed += bad.length ? 1 : 0;
+  break;
+}
+await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmulatedMedia', { features: [] });
+{
+  const found = await measureSearch(), good = found >= SEARCH_LEAST;
+  console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
+  failed += good ? 0 : 1;
+}
+failed += await reportNotes();
+ws.close(); chrome.kill(); server.close();
+await tidy();
+console.log(failed ? `\n${failed} of ${CHECKS.length} pages failed` : `\nAll ${CHECKS.length} pages pass`);
+process.exit(failed ? 1 : 0);

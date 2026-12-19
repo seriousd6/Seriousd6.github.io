@@ -6,7 +6,7 @@ import {
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
   ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
-  onVersionChange, markVersionLang, _resolve, BOOKMARKS_URL, NOTES_URL,
+  onVersionChange, markVersionLang, ORIGINAL, originalMarks, setOriginalMarks, _resolve, BOOKMARKS_URL, NOTES_URL,
   BOOK_MAP_LINKS, MAP_LABELS, commSpan
 } from './core.js';
 import { addOtherLanguages, showVersion } from './version-languages.js';
@@ -23,6 +23,7 @@ import {
   autoTagBareRefs, autoTagBareChapters
 } from './wire.js';
 import { markEchoVerses } from './parallels.js';
+import { illustratorButton } from './illustrator.js';
 import { emitDeskNav } from './desk-frame.js';
 import { isParallelsEnabled, setParallelsEnabled, injectParallelPanels } from './synoptic.js';
 import {
@@ -115,8 +116,8 @@ export function initCompareToggle() {
           if (!mv.stub && !mv.lang && mv.id !== primary) { def = mv.id; break; }
         }
       }
-      // A Bible in another language is set beside the default English one.
-      if (metaVersions && metaVersions.some(function (v) { return v.id === primary && v.lang; })) def = 'BSB';
+      // The original-language text, or a Bible in another language, is set beside English.
+      if (primary === ORIGINAL || (metaVersions && metaVersions.some(function (v) { return v.id === primary && v.lang; }))) def = 'BSB';
       setCompareVersion(def || 'KJV');
     } else {
       setCompareVersion('');
@@ -162,7 +163,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellA = document.createElement('div');
       cellA.className = 'reader-compare-cell reader-compare-cell--a';
       cellA.dataset.verse = key;
-      markVersionLang(cellA, primaryVer);
+      markVersionLang(cellA, primaryVer, g.ref.bookId);
       cellA.setAttribute('data-book', g.ref.bookName);
       cellA.setAttribute('data-ch', String(vObj.chapter));
       cellA.setAttribute('data-v', String(vObj.verse));
@@ -175,7 +176,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellB = document.createElement('div');
       cellB.className = 'reader-compare-cell reader-compare-cell--b reader-compare-cell--loading';
       cellB.dataset.verse = key;
-      markVersionLang(cellB, cmpVer);
+      markVersionLang(cellB, cmpVer, g.ref.bookId);
       cellB.innerHTML = '<span class="reader-compare-loading">…</span>';
 
       grid.appendChild(cellA);
@@ -467,6 +468,8 @@ function _initStrongsMode(code, input, doLookup, resultsEl) {
 }
 
 // ── initReaderLookup ──────────────────────────────────────────────────────
+var _OTHER_BOOK = { jon: 'john', jud: 'judges', ph: 'philippians' };
+
 export function initReaderLookup() {
   var input    = document.getElementById('reader-lookup-input');
   var btn      = document.getElementById('reader-lookup-btn');
@@ -474,6 +477,21 @@ export function initReaderLookup() {
   if (!input) return;
 
   function setStatus(msg) { if (statusEl) statusEl.textContent = msg; }
+
+  // A short name that fits two books opens the one books.json gives it, and offers the other.
+  function offerOtherBook(q, ref) {
+    var m  = q.match(/^\s*([A-Za-z]+)\.?\s+(\d+)/);
+    var id = m && _OTHER_BOOK[m[1].toLowerCase()];
+    var bk = id && metaBooks && metaBooks.find(function (b) { return b.id === id; });
+    if (!bk || !statusEl || +m[2] > bk.chapters) return;
+    var other = q.trim().replace(/^[A-Za-z]+\.?/, bk.name), link = document.createElement('button');
+    link.type = 'button';
+    link.className = 'reader-lookup-other';
+    link.textContent = other;
+    link.addEventListener('click', function () { input.value = other; doLookup(); });
+    statusEl.textContent = 'This is ' + ref.bookName + '. Did you mean ';
+    statusEl.append(link, '?');
+  }
 
   // INTENT: Single entry point for all in-page navigation. Parses the input,
   //   fetches verses, updates history.replaceState, writes bsw_history, and
@@ -528,6 +546,9 @@ export function initReaderLookup() {
     }
     setStatus('');
     if (!_strongsModeCode) input.value = localizeRef(q);
+    if (!_strongsModeCode && refs.length === 1) offerOtherBook(q, refs[0]);
+    var plain = isPlainMode();
+    document.body.classList.toggle('bsw-reader-mode', plain);
 
     // URL is already ?strongs=CODE during Strongs mode; skip the ref update
     if (!_strongsModeCode) {
@@ -579,7 +600,9 @@ export function initReaderLookup() {
         // Use a <div> container for whole-book so chapter-break <div>s are valid children.
         var textEl = document.createElement(g.ref.wholeBook ? 'div' : 'p');
         textEl.className = 'reader-result-group__text';
-        markVersionLang(textEl, ver);
+        markVersionLang(textEl, ver, g.ref.bookId);
+        if (ver === ORIGINAL) groupEl.appendChild(_buildOriginalBar(g));
+        if (plain && g.ref.bookId && idx === 0) groupEl.insertBefore(_buildPlainBar(g.ref), groupEl.firstChild);
         var _prevCh = null;
         g.verses.forEach(function (vObj) {
           // Insert a chapter-break divider whenever the chapter number advances.
@@ -672,10 +695,11 @@ export function initReaderLookup() {
       function _finalizeLookup() {
         applyHighlights(resultsEl);
         applyBookmarks(resultsEl);
-        applyRedLetter(resultsEl);
+        applyRedLetter(resultsEl, ver);
         wireVerseNumberPopup(resultsEl);
         wireVerseTextHighlight(resultsEl);
 
+        if (!plain) {
         if (isCompareEnabled()) injectComparePanel(window._readerGroups, getCompareVersion(), resultsEl);
         if (isParallelsEnabled()) injectParallelPanels(window._readerGroups, resultsEl);
         if (getInterlinearEnabled()) injectAllInterlinearRows(resultsEl);
@@ -687,16 +711,17 @@ export function initReaderLookup() {
           injectReaderFootnotes(resultsEl);
           markEchoVerses();
         }, { timeout: 2500 });
+        }
 
         if (_strongsBanner && resultsEl) resultsEl.prepend(_strongsBanner);
 
         if (!_strongsModeCode) _historyPush(q, ver);
         if (!_strongsModeCode) _recordReadingDay();
 
-        resultsEl.querySelectorAll('.reader-result-group__text').forEach(autoTagTermsWhenReady);
+        if (!plain) resultsEl.querySelectorAll('.reader-result-group__text').forEach(autoTagTermsWhenReady);
 
         // Last: Commentary / Cross Refs grids consume the text elements above.
-        if (!_strippedMode) _applyInlineGridModes();
+        if (!_strippedMode && !plain) _applyInlineGridModes();
 
         // ?study=1 deep link: now that the passage is on the page, open the full study view.
         // Cleared first (and undefined means "not pending") so chapter nav doesn't re-fire it.
@@ -707,7 +732,7 @@ export function initReaderLookup() {
         }
       }
 
-      if (isParaViewEnabled()) {
+      if (isParaViewEnabled() || plain) {
         applyParagraphFormatting(resultsEl, window._readerGroups).then(_finalizeLookup).catch(_finalizeLookup);
       } else {
         _finalizeLookup();
@@ -750,6 +775,7 @@ export function initReaderLookup() {
     // NOTE: these toggles persist (sticky) like any manual toggle — subsequent chapters stay
     // in study mode until the user turns them off.
     if (params.get('study') === '1') {
+      setPlainMode(false);
       setInterlinearEnabled(true);
       setParallelsEnabled(true);
       try { localStorage.setItem('bsw_reader_comm_mode', '1'); } catch (e) {}
@@ -821,12 +847,14 @@ function _buildNavButtons(parsedRef, pos) {
 
   var prevBtn = document.createElement('button');
   prevBtn.className  = 'reader-nav-btn reader-nav-btn--prev';
-  prevBtn.textContent = '← Previous';
+  prevBtn.innerHTML = '← <span class="reader-nav-btn__label">Previous</span>';
+  prevBtn.setAttribute('aria-label', 'Previous chapter');
   prevBtn.addEventListener('click', function () { _navigateChapter(parsedRef, -1); });
 
   var nextBtn = document.createElement('button');
   nextBtn.className  = 'reader-nav-btn reader-nav-btn--next';
-  nextBtn.textContent = 'Next →';
+  nextBtn.innerHTML = '<span class="reader-nav-btn__label">Next</span> →';
+  nextBtn.setAttribute('aria-label', 'Next chapter');
   nextBtn.addEventListener('click', function () { _navigateChapter(parsedRef, 1); });
 
   nav.appendChild(prevBtn);
@@ -875,6 +903,27 @@ function _navigateChapter(parsedRef, delta) {
   }).catch(function () {});
 }
 
+// The line above a passage in the original languages: how many marks to show, and which verses are Aramaic.
+function _buildOriginalBar(g) {
+  var bar = document.createElement('div'), ot = bookOrder[g.ref.bookId] < 39;
+  bar.className = 'reader-original-bar';
+  bar.innerHTML = '<label>' + (ot ? 'Vowels and marks' : 'Accents') + ' <select>' +
+    (ot ? '<option value="all">All marks</option><option value="vowels">Vowels</option><option value="none">Letters only</option>'
+        : '<option value="vowels">Shown</option><option value="none">Hidden</option>') + '</select></label>' +
+    '<span class="reader-original-bar__note"></span><span class="reader-original-bar__hint">Tap a word for its meaning</span>';
+  var sel = bar.querySelector('select');
+  sel.value = !ot && originalMarks() === 'all' ? 'vowels' : originalMarks();
+  sel.addEventListener('change', function () { setOriginalMarks(sel.value); if (window._readerLookupFn) window._readerLookupFn(); });
+  loadBook(ORIGINAL, g.ref.bookId).then(function (chapters) {
+    var last = g.verses[g.verses.length - 1].chapter, parts = [];
+    for (var c = g.verses[0].chapter; c <= last; c++) {
+      if (chapters.aramaic[c]) parts.push(c + ':' + chapters.aramaic[c]);
+    }
+    if (parts.length) bar.querySelector('.reader-original-bar__note').textContent = 'Aramaic: ' + parts.join('; ');
+  }).catch(function () {});
+  return bar;
+}
+
 // ── initReaderBrowse ──────────────────────────────────────────────────────
 export function initReaderBrowse() {
   var bookSel = document.getElementById('reader-book-select');
@@ -882,10 +931,21 @@ export function initReaderBrowse() {
   var verSel  = document.getElementById('reader-ver-select');
   if (!bookSel || !chSel || !metaBooks) return;
 
+  // On a phone everything but the passage and the version waits behind "Tools".
+  var toolsBtn = document.getElementById('reader-tools-btn');
+  function openTools(on) {
+    if (!toolsBtn) return;
+    toolsBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    toolsBtn.closest('.reader-controls').classList.toggle('reader-controls--open', on);
+  }
+  if (toolsBtn) toolsBtn.addEventListener('click', function () { openTools(toolsBtn.getAttribute('aria-expanded') !== 'true'); });
+
   // ── Translation picker ─────────────────────────────────────────────────────
   if (verSel && metaVersions) {
     var curVer = getVersion();
-    var tierLabels = { 1: 'Common', 2: 'Literal', 3: 'Other' };
+    var verId  = document.getElementById('reader-ver-id');   // the short name a phone shows
+    if (verId) verId.textContent = curVer;
+    var tierLabels = { 1: 'Common', 2: 'Literal', 3: 'Other', 4: 'Original languages' };
     var groups = {};
     metaVersions.forEach(function (v) {
       if (v.group === 'apocrypha') return;  // apocrypha-only versions live in the separate reader
@@ -917,6 +977,7 @@ export function initReaderBrowse() {
     // Keep in sync if version changes from the global sidebar picker
     onVersionChange(function (newId) {
       showVersion(verSel, metaVersions, newId);
+      if (verId) verId.textContent = newId;
     });
   }
 
@@ -965,6 +1026,7 @@ export function initReaderBrowse() {
     if (!bk) return;
     var ref = bk.name + ' ' + chSel.value;
     if (lookupInput) lookupInput.value = ref;
+    openTools(false);
     if (window._readerLookupFn) window._readerLookupFn();
   });
 }
@@ -1249,7 +1311,7 @@ export function initNotesPanelToggle() {
   var browseBar = document.querySelector('.reader-browse-bar');
   if (!browseBar || document.getElementById('reader-notes-panel-btn')) return;
 
-  var on = localStorage.getItem(_NOTES_PANEL_KEY) !== '0'; // default open
+  var on = localStorage.getItem(_NOTES_PANEL_KEY) === '1'; // closed until the reader opens it
   var layout = document.querySelector('.reader-layout');
   if (layout) layout.classList.toggle('reader-layout--notes-open', on);
 
@@ -1268,6 +1330,9 @@ export function initNotesPanelToggle() {
     try { localStorage.setItem(_NOTES_PANEL_KEY, on ? '1' : '0'); } catch (e) {}
     if (layout) layout.classList.toggle('reader-layout--notes-open', on);
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    // On a phone the panel sits below the text, so go to it.
+    var panel = document.getElementById('reader-xref-panel');
+    if (on && panel && panel.offsetTop > window.innerHeight) panel.scrollIntoView({ block: 'start' });
   });
 }
 
@@ -1319,6 +1384,8 @@ function _loadReaderBookmarks(container) {
 
 function _loadReaderNotes(parsed, container) {
   var notes = getNotesForChapter(parsed.bookId, parsed.ch);
+  var notesBtn = document.getElementById('reader-notes-panel-btn');
+  if (notesBtn) notesBtn.textContent = notes.length ? 'Notes (' + notes.length + ')' : 'Notes';
   var bk    = metaBooks && metaBooks.find(function (b) { return b.id === parsed.bookId; });
   var chLabel = (bk ? bk.name : parsed.bookId) + ' ' + parsed.ch;
 
@@ -1341,7 +1408,7 @@ function _loadReaderNotes(parsed, container) {
   // Compose form
   html += '<div class="reader-panel-compose">' +
     '<textarea class="bsw-note-textarea" placeholder="Add a chapter note for ' + escHtml(chLabel) + ' (click a verse number to note a specific verse)…" rows="3"></textarea>' +
-    '<p class="reader-hint" style="font-size:.72rem;margin:.15rem 0 .3rem;">Verse-specific notes: click the verse number ↑</p>' +
+    '<p class="reader-hint" style="font-size:var(--type-min);margin:.15rem 0 .3rem;">Verse-specific notes: click the verse number ↑</p>' +
     '<div style="margin-top:0.3rem;display:flex;gap:.4rem;justify-content:flex-end;">' +
       '<button class="bsw-note-action-btn reader-panel-note-save">Save</button>' +
     '</div>' +
@@ -1393,6 +1460,10 @@ function _loadReaderCommentary(parsed, container) {
       '<select class="reader-panel-comm-select">' + opts + '</select>' +
     '</div>' +
     '<div class="reader-panel-comm-body"><p class="reader-hint">Loading commentary…</p></div>';
+
+  // The Biblical Illustrator is an anthology, not a source in the list: it has its own button.
+  container.querySelector('.reader-panel-comm-picker').appendChild(
+    illustratorButton(function () { return parsed; }));
 
   var sel    = container.querySelector('.reader-panel-comm-select');
   var bodyEl = container.querySelector('.reader-panel-comm-body');
@@ -1457,7 +1528,7 @@ function _loadReaderCommentary(parsed, container) {
       var src2 = COMMENTARY_SOURCES.find(function (s) { return s.id === source; });
       html += '<p class="reader-hint" style="margin-top:1rem;font-style:italic">' + escHtml((src2 && src2.attr) || '') + '</p>';
       bodyEl.innerHTML = html;
-      if (source === 'cow') buildCatenaFilter(bodyEl);
+      if (source === 'cow' || source === 'fathers') buildCatenaFilter(bodyEl);
       wireRefLinks(bodyEl);
     }).catch(function () {
       bodyEl.innerHTML = '<p class="reader-hint">Could not load commentary.</p>';
@@ -2119,6 +2190,11 @@ export function initCommModeToggle() {
   if (stPop) stPop.appendChild(xrefBtn);
   else       browseBar.insertBefore(xrefBtn, hint || null);
 
+  var illBtn = illustratorButton(_illustratorPlace, 'reader-comm-toggle');
+  illBtn.id = 'reader-illustrator-open';
+  if (stPop) stPop.appendChild(illBtn);
+  else       browseBar.insertBefore(illBtn, hint || null);
+
   xrefBtn.addEventListener('click', function () {
     if (xrefBtn.getAttribute('aria-pressed') === 'true') {
       _deactivateXrefMode();
@@ -2402,6 +2478,11 @@ function _buildCommGrid() {
   });
 }
 
+// Where the Biblical Illustrator opens: the passage looked up, else the first chapter on the page.
+function _illustratorPlace() {
+  return _readerPanelParsed && _readerPanelParsed.bookId ? _readerPanelParsed : _readerPassages()[0];
+}
+
 function _buildCommGlobalPicker() {
   var curSrc = getCommentarySource();
   var wrap   = document.createElement('div');
@@ -2423,6 +2504,7 @@ function _buildCommGlobalPicker() {
     sel.appendChild(opt);
   });
   wrap.appendChild(sel);
+  wrap.appendChild(illustratorButton(_illustratorPlace));
 
   sel.addEventListener('change', function () {
     setCommentarySource(sel.value);
@@ -2539,7 +2621,7 @@ function _rebuildCommCells(grid) {
       }
       if (srcId === 'cow') html = decorateCatena(html); // collapsible voices + Father badges
       cell.innerHTML = html;
-      if (srcId === 'cow') buildCatenaFilter(cell);
+      if (srcId === 'cow' || srcId === 'fathers') buildCatenaFilter(cell);
       wireRefLinks(cell);
     } else {
       cell.innerHTML = '<p class="reader-hint">No commentary available.</p>';
@@ -2601,26 +2683,49 @@ export function initReaderModeToggle() {
   btn.id        = 'reader-mode-btn';
   btn.className = 'reader-mode-btn' + (on ? ' reader-mode-btn--on' : '');
   btn.type      = 'button';
-  btn.textContent = 'Reader';
+  btn.textContent = 'Just read';
   btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-  btn.title = 'Toggle reader mode (hides verse numbers and chapter markers)';
-  if (on) document.body.classList.add('bsw-reader-mode');
-
-  var viewPopoverR = document.getElementById('reader-view-popover');
-  if (viewPopoverR) {
-    viewPopoverR.appendChild(btn);
-  } else {
-    var hint = browseBar.querySelector('.reader-browse-hint');
-    browseBar.insertBefore(btn, hint || null);
-  }
+  btn.title = 'The text alone, without verse numbers, links or study tools';
+  browseBar.insertBefore(btn, browseBar.querySelector('.reader-view-wrap') || browseBar.querySelector('.reader-browse-hint'));
 
   btn.addEventListener('click', function () {
-    on = !on;
-    try { localStorage.setItem(_READER_MODE_KEY, on ? '1' : '0'); } catch (e) {}
-    btn.classList.toggle('reader-mode-btn--on', on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    document.body.classList.toggle('bsw-reader-mode', on);
+    setPlainMode(localStorage.getItem(_READER_MODE_KEY) !== '1');
+    if (window._readerLookupFn) window._readerLookupFn();
   });
+}
+
+// "Just read": the passage is rendered again without the study layers, so nothing has to be taken
+// back out of the text. A list of verses for one word (Strong's mode) always keeps its tools.
+export function isPlainMode() { return !_strongsModeCode && localStorage.getItem(_READER_MODE_KEY) === '1'; }
+
+export function setPlainMode(on) {
+  try { localStorage.setItem(_READER_MODE_KEY, on ? '1' : '0'); } catch (e) {}
+  var btn = document.getElementById('reader-mode-btn');
+  if (!btn) return;
+  btn.classList.toggle('reader-mode-btn--on', on);
+  btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+
+// The line above a passage in "Just read": one chapter or the whole book, and the way back.
+function _buildPlainBar(ref) {
+  var bar = document.createElement('div');
+  bar.className = 'reader-plain-bar';
+  var bk = metaBooks.find(function (b) { return b.id === ref.bookId; });
+  function add(label, fn) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    b.addEventListener('click', fn);
+    bar.appendChild(b);
+  }
+  function go(q) {
+    document.getElementById('reader-lookup-input').value = q;
+    window.scrollTo(0, 0);
+    window._readerLookupFn();
+  }
+  if (ref.wholeBook) add('One chapter at a time', function () { go(bk.name + ' 1'); });
+  else if (bk && bk.chapters > 1) add('Whole book', function () { go(bk.name); });
+  add('Back to study view', function () { setPlainMode(false); window._readerLookupFn(); });
+  return bar;
 }
 
 // ── Paragraph View — RD-PARA ─────────────────────────────────────────────
@@ -2674,7 +2779,7 @@ function _formatSpeakerLabel(s) {
     disciples:'Disciples', pharisees:'Pharisees', scribes:'Scribes',
     sadducees:'Sadducees', pilate:'Pilate', herod:'Herod', angels:'Angels',
     questioner:'Questioner', peter:'Peter', paul:'Paul', stephen:'Stephen',
-    nicodemus:'Nicodemus', eliphaz:'Eliphaz', bildad:'Bildad',
+    nicodemus:'Nicodemus', baptist:'John the Baptist', interlocutor:'An Objector', eliphaz:'Eliphaz', bildad:'Bildad',
     zophar:'Zophar', elihu:'Elihu', job:'Job', mary:'Mary', martha:'Martha',
     gabriel:'Gabriel', satan:'Satan', serpent:'The Serpent',
     // Literary/symbolic speakers where the fallback (simple capitalize) is misleading
@@ -2861,61 +2966,88 @@ export function applyParagraphFormatting(resultsEl, groups) {
 }
 
 // ── Red / Purple letter ──────────────────────────────────────────────────────
-// INTENT: Colours verse spans by speaker — red for Jesus, purple for God — using
-//   pre-built verse-range data from data/red-letter.json. Ranges are inclusive
-//   [start, end] pairs per chapter; a verse matches if it falls inside any pair.
-// CHANGE? red-letter.json format change requires updating _isRedLetterVerse.
-//   If the post-render chain changes, update the _applyRedLetter call site in
-//   _finalizeLookup (or applyParagraphFormatting .then()) in initReaderLookup.
-// VERIFY: Load John 3 — verses 3-21 should render in red. Load Matt 3 — v17
-//   "This is my beloved Son" should render in purple. Verse numbers stay gold.
+// INTENT: Colours the words of Jesus red, phrase by phrase, and verses in which God speaks purple.
+//   data/red-letter/<VERSION>.json holds { book: { ch: { v: 1 | [[start, end], ...] } } }: 1 = the whole
+//   verse, otherwise character offsets into that version's verse text. A version without a file there
+//   falls back to the whole-verse ranges in data/red-letter.json, which also hold God's words.
+// CHANGE? Both files come from scripts/build-red-letter.py; rerun it when a version's text changes,
+//   because the offsets count characters. Add a new version to _RED_PHRASES once its file exists.
+//   Anything that adds text inside a verse span must match _NOT_VERSE_TEXT or offsets will slip.
+// VERIFY: John 3 — Nicodemus's questions (vv. 4, 9) stay black; in v. 10 "said Jesus" is black between
+//   two red phrases. Matt 3 — v17 "This is My beloved Son" is purple. Verse numbers stay gold.
 
 var _RED_LETTER_URL   = _resolve('../../data/red-letter.json');
-var _redLetterData    = null;   // null = not yet loaded; false = failed
-var _redLetterPromise = null;
+var _RED_PHRASES      = { BSB: 1, MSB: 1, LSV: 1, WEB: 1, KJV: 1, ASV: 1, 'HEB-GRK': 1 };
+var _RED_PHRASES_URL  = _resolve('../../data/red-letter/');
+var _NOT_VERSE_TEXT   = 'sup, button, .reader-verse__num, .reader-xref-note, .reader-echo-marker, .reader-interlinear-row';
+var _redLetterFiles   = Object.create(null);   // url → Promise of the data, or of false when it failed
 
-function _loadRedLetterData() {
-  if (_redLetterData !== null) return Promise.resolve(_redLetterData);
-  if (_redLetterPromise)       return _redLetterPromise;
-  _redLetterPromise = fetch(_RED_LETTER_URL)
-    .then(function (r) { if (!r.ok) throw new Error('no red-letter data'); return r.json(); })
-    .then(function (data) { _redLetterData = data; return data; })
-    .catch(function () { _redLetterData = false; return false; });
-  return _redLetterPromise;
-}
-
-// Returns 'jesus', 'god', or null for a given book/chapter/verse.
-function _redLetterSpeaker(bookId, ch, v) {
-  if (!_redLetterData) return null;
-  var speakers = ['jesus', 'god'];
-  for (var s = 0; s < speakers.length; s++) {
-    var spk = speakers[s];
-    var bookData = _redLetterData[spk] && _redLetterData[spk][bookId];
-    if (!bookData) continue;
-    var ranges = bookData[String(ch)];
-    if (!ranges) continue;
-    for (var r = 0; r < ranges.length; r++) {
-      if (v >= ranges[r][0] && v <= ranges[r][1]) return spk;
-    }
+function _loadRedLetterFile(url) {
+  if (!_redLetterFiles[url]) {
+    _redLetterFiles[url] = fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error('no red-letter data'); return r.json(); })
+      .catch(function () { delete _redLetterFiles[url]; return false; });
   }
-  return null;
+  return _redLetterFiles[url];
 }
 
-// Adds reader-verse--jesus / reader-verse--god classes to matching verse spans.
-export function applyRedLetter(resultsEl) {
-  return _loadRedLetterData().then(function (data) {
-    if (!data || !resultsEl) return;
-    var verses = resultsEl.querySelectorAll('.reader-verse[data-book]');
-    verses.forEach(function (span) {
+function _inRedRanges(books, bookId, ch, v) {
+  var ranges = books && books[bookId] && books[bookId][String(ch)];
+  return !!ranges && ranges.some(function (r) { return v >= r[0] && v <= r[1]; });
+}
+
+// Wraps characters start–end of a verse's own text in <span class="reader-words--jesus">.
+function _markWords(verseEl, spans) {
+  var tw = document.createTreeWalker(verseEl, NodeFilter.SHOW_TEXT, null), nodes = [], pos = 0, n;
+  while ((n = tw.nextNode())) {
+    if (n.parentElement.closest(_NOT_VERSE_TEXT)) continue;
+    nodes.push({ node: n, from: pos, to: pos + n.nodeValue.length });
+    pos += n.nodeValue.length;
+  }
+  nodes.forEach(function (x) {
+    // right to left, so the offsets of what is still to come stay true after each split
+    spans.slice().reverse().forEach(function (s) {
+      var a = Math.max(s[0], x.from) - x.from, b = Math.min(s[1], x.to) - x.from;
+      if (a >= b) return;
+      var part = x.node;
+      if (b < part.nodeValue.length) part.splitText(b);
+      if (a > 0) part = part.splitText(a);
+      var w = document.createElement('span');
+      w.className = 'reader-words--jesus';
+      w.title = 'Words of Jesus';
+      part.parentNode.insertBefore(w, part);
+      w.appendChild(part);
+    });
+  });
+}
+
+// Adds reader-verse--jesus / --god to whole verses and marks the phrases of partly red ones.
+export function applyRedLetter(resultsEl, version) {
+  return Promise.all([
+    _loadRedLetterFile(_RED_LETTER_URL),
+    _RED_PHRASES[version] ? _loadRedLetterFile(_RED_PHRASES_URL + version + '.json') : false
+  ]).then(function (res) {
+    var ranges = res[0] || {}, phrases = res[1];
+    if (!resultsEl) return;
+    resultsEl.querySelectorAll('.reader-verse[data-book]').forEach(function (span) {
+      if (span.hasAttribute('data-red')) return;
+      span.setAttribute('data-red', '');
       var bookId = span.getAttribute('data-book').toLowerCase().replace(/\s+/g, '');
       var ch = parseInt(span.getAttribute('data-ch'), 10);
       var v  = parseInt(span.getAttribute('data-v'),  10);
-      var spk = _redLetterSpeaker(bookId, ch, v);
-      if (spk) {
-        span.classList.add('reader-verse--' + spk);
-        // AUD-21: non-colour cue for screen readers / hover (the visual non-colour
-        // marker is the verse-number glyph in reader.css).
-        span.setAttribute('title', spk === 'jesus' ? 'Words of Jesus' : 'Words of God');
+      var red = phrases ? (((phrases[bookId] || {})[ch] || {})[v] || 0)
+                        : (_inRedRanges(ranges.jesus, bookId, ch, v) ? 1 : 0);
+      // AUD-21: the title is a non-colour cue for screen readers / hover (the visual non-colour
+      // marker is the verse-number glyph in reader.css).
+      if (red === 1) {
+        span.classList.add('reader-verse--jesus');
+        span.setAttribute('title', 'Words of Jesus');
+      } else if (red) {
+        span.classList.add('reader-verse--jesus-part');
+        _markWords(span, red);
+      } else if (_inRedRanges(ranges.god, bookId, ch, v)) {
+        span.classList.add('reader-verse--god');
+        span.setAttribute('title', 'Words of God');
       }
     });
   });

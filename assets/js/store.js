@@ -1,17 +1,20 @@
 /* store.js — Unified user-data read/write, export/import.
  *
  * Single source of truth for every localStorage key belonging to the user.
- * Reads localStorage directly so this module stays free of circular imports;
+ * Reads localStorage directly so this module stays free of circular imports (notes come from
+ * notes-db.js, which imports nothing);
  * all other modules keep their own accessor helpers unchanged.
  *
  * Public API:
- *   exportAll()              → plain object with all user data (schema v2)
+ *   exportAll()              → Promise of a plain object with all user data (schema v2)
  *   downloadBackup()         → triggers a .json file download
- *   importAll(data, opts)    → restores data; opts.mode = 'merge' (default) | 'replace'
+ *   importAll(data, opts)    → restores data, returns a Promise; opts.mode = 'merge' (default) | 'replace'
  *   readBackupFile(file)     → Promise<object>  (parses the file, does NOT import)
  *   summarise(data)          → human-readable summary string for confirm dialogs
  */
 'use strict';
+
+import * as db from './notes-db.js';
 
 // ── Key registry ──────────────────────────────────────────────────────────────
 // Every localStorage key that stores user-authored content or meaningful state.
@@ -21,6 +24,7 @@ export var STORE_KEYS = {
   journal:     'bsw_journal',
   notes:       'bsw_notes',       // v1: { [ref]: { highlight, note, tags } }
   notes_v2:    'bsw_notes_v2',   // v2: [ { id, bookId, ch, v, text, … } ]
+  marks:       'bsw_marks',      // words marked in the Bible or a Library work, snippets, saved places
   bookmarks:   'bsw_bookmarks',
   history:     'bsw_history',
   streak:      'bsw_streak',
@@ -41,6 +45,7 @@ export var STORE_KEYS = {
   ws_decisions:  'bsw_ws_decisions',  // translation workshop decisions
   ws_fc_deck:    'bsw_ws_fc_deck',    // workshop flashcard deck { greek:[…], hebrew:[…] }
   ws_fc_progress:'bsw_ws_fc_progress',// workshop flashcard SRS progress { code:{…} }
+  lessons:       'bsw_lessons',       // language lessons: finished lessons and word review (entries/learn.js)
 };
 
 // DATA-16: per-item content stored under one key *per item* can't be enumerated by a fixed
@@ -50,6 +55,9 @@ var STORE_PREFIXES = [
   'bsw_ws_notes_',     // workshop per-word/passage notes
   'bsw_map_note_',     // maps per-place notes
 ];
+
+// Kept out of backups: what one device did last, not what the reader wrote.
+var NOT_BACKED_UP = ['bsw_sync_state', 'bsw_storage_v', 'bsw_notes_v2_migrated'];
 
 var SCHEMA = 2;
 
@@ -86,6 +94,22 @@ function _exportPrefixed() {
   return out;
 }
 
+// Every other bsw_ key, raw. A page that starts keeping something new is then in the backup at once,
+// even if nobody adds it to STORE_KEYS (the gratitude journal was missing for that reason until 2026-12).
+function _exportOther() {
+  var known = {}, out = {};
+  Object.keys(STORE_KEYS).forEach(function (k) { known[STORE_KEYS[k]] = true; });
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (!k || k.indexOf('bsw_') !== 0 || known[k] || NOT_BACKED_UP.indexOf(k) !== -1) continue;
+      if (STORE_PREFIXES.some(function (p) { return k.indexOf(p) === 0; })) continue;
+      out[k] = localStorage.getItem(k);
+    }
+  } catch (e) {}
+  return out;
+}
+
 // Merge two stored values without losing data: arrays union (deduped by JSON identity),
 // plain objects shallow-merge with incoming winning per key, primitives → incoming wins.
 function _mergeValue(existing, incoming) {
@@ -112,15 +136,18 @@ function _mergeValue(existing, incoming) {
 //   drops that field from backups or skips it during restore.
 // VERIFY: Open the progress page → Download backup → inspect JSON; all fields
 //   (plans, notes_v2, bookmarks, memory, etc.) should be present and non-null.
-export function exportAll() {
+export function exportAll() { return db.ready().then(_exportAll); }
+function _exportAll() {
+  var kept = db.exportNotes();
   return {
     _schema:   SCHEMA,
     _exported: new Date().toISOString(),
     plans:     _get(STORE_KEYS.plans,     {}),
     memory:    _get(STORE_KEYS.memory,    {}),
     journal:   _get(STORE_KEYS.journal,   []),
-    notes:     _get(STORE_KEYS.notes,     {}),
-    notes_v2:  _get(STORE_KEYS.notes_v2,  []),
+    notes:     kept.notes,
+    notes_v2:  kept.notes_v2,
+    marks:     kept.marks,
     bookmarks: _get(STORE_KEYS.bookmarks, []),
     history:   _get(STORE_KEYS.history,   []),
     streak:    _get(STORE_KEYS.streak,    { days: [] }),
@@ -136,7 +163,9 @@ export function exportAll() {
     ws_decisions:   _get(STORE_KEYS.ws_decisions,   {}),
     ws_fc_deck:     _get(STORE_KEYS.ws_fc_deck,     {}),
     ws_fc_progress: _get(STORE_KEYS.ws_fc_progress, {}),
+    lessons:        _get(STORE_KEYS.lessons,        {}),
     prefixed: _exportPrefixed(),
+    other:    _exportOther(),
     prefs: {
       version:      localStorage.getItem(STORE_KEYS.ver)         || null,
       theme:        localStorage.getItem(STORE_KEYS.theme)       || null,
@@ -148,7 +177,9 @@ export function exportAll() {
 }
 
 export function downloadBackup() {
-  var data    = exportAll();
+  return exportAll().then(_download);
+}
+function _download(data) {
   var blob    = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
   var url     = URL.createObjectURL(blob);
   var a       = document.createElement('a');
@@ -171,8 +202,8 @@ export function downloadBackup() {
 //   plans      object-level merge: backup plan IDs win over existing for same key
 //   memory     object-level merge: backup refs win
 //   journal    append-by-id: entries whose id is not already present are added
-//   notes      object-level merge: backup refs win
-//   notes_v2   append-by-id: entries whose id is not already present are added
+//   notes, notes_v2, marks   by id, the newer wins and the older text stays under `earlier` (notes-db.js)
+//   other      raw keys: lists and objects are joined, anything else is added only if absent
 //   bookmarks  union, capped at 200
 //   history    union, capped at 100 (backup entries added to the end)
 //   streak     union of day strings, sorted
@@ -193,13 +224,12 @@ export function importAll(data, opts) {
   var mode = opts.mode || 'merge';
 
   if (!data || typeof data !== 'object') throw new Error('Invalid backup: not a JSON object');
+  var notesDone = db.importNotes({ notes: data.notes, notes_v2: data.notes_v2, marks: data.marks }, mode);
 
   if (mode === 'replace') {
     if (data.plans    !== undefined) _set(STORE_KEYS.plans,    data.plans);
     if (data.memory   !== undefined) _set(STORE_KEYS.memory,   data.memory);
     if (data.journal  !== undefined) _set(STORE_KEYS.journal,  data.journal);
-    if (data.notes    !== undefined) _set(STORE_KEYS.notes,    data.notes);
-    if (data.notes_v2 !== undefined) _set(STORE_KEYS.notes_v2, data.notes_v2);
     if (data.bookmarks !== undefined) _set(STORE_KEYS.bookmarks, data.bookmarks);
     if (data.history  !== undefined) _set(STORE_KEYS.history,  data.history);
     if (data.streak   !== undefined) _set(STORE_KEYS.streak,   data.streak);
@@ -215,6 +245,7 @@ export function importAll(data, opts) {
     if (data.ws_decisions   !== undefined) _set(STORE_KEYS.ws_decisions,   data.ws_decisions);
     if (data.ws_fc_deck     !== undefined) _set(STORE_KEYS.ws_fc_deck,     data.ws_fc_deck);
     if (data.ws_fc_progress !== undefined) _set(STORE_KEYS.ws_fc_progress, data.ws_fc_progress);
+    if (data.lessons !== undefined) _set(STORE_KEYS.lessons, data.lessons);
   } else {
     // plans — object merge
     if (data.plans && typeof data.plans === 'object') {
@@ -231,18 +262,6 @@ export function importAll(data, opts) {
       journal.forEach(function (e) { if (e.id) jIds[e.id] = true; });
       data.journal.forEach(function (e) { if (e.id && !jIds[e.id]) journal.push(e); });
       _set(STORE_KEYS.journal, journal);
-    }
-    // notes v1 — object merge
-    if (data.notes && typeof data.notes === 'object') {
-      _set(STORE_KEYS.notes, Object.assign(_get(STORE_KEYS.notes, {}), data.notes));
-    }
-    // notes v2 — append by id
-    if (Array.isArray(data.notes_v2)) {
-      var nv2  = _get(STORE_KEYS.notes_v2, []);
-      var nIds = {};
-      nv2.forEach(function (n) { if (n.id) nIds[n.id] = true; });
-      data.notes_v2.forEach(function (n) { if (n.id && !nIds[n.id]) nv2.push(n); });
-      _set(STORE_KEYS.notes_v2, nv2);
     }
     // bookmarks — union
     if (Array.isArray(data.bookmarks)) {
@@ -301,7 +320,7 @@ export function importAll(data, opts) {
       _set(STORE_KEYS.streak, streak);
     }
     // DATA-16 — new content stores: shape-aware merge (object/array union, incoming wins)
-    ['lib_complete', 'sg_progress', 'ws_decisions', 'ws_fc_deck', 'ws_fc_progress'].forEach(function (k) {
+    ['lib_complete', 'sg_progress', 'ws_decisions', 'ws_fc_deck', 'ws_fc_progress', 'lessons'].forEach(function (k) {
       if (data[k] === undefined || data[k] === null) return;
       _set(STORE_KEYS[k], _mergeValue(_get(STORE_KEYS[k], Array.isArray(data[k]) ? [] : {}), data[k]));
     });
@@ -319,6 +338,22 @@ export function importAll(data, opts) {
     });
   }
 
+  if (data.other && typeof data.other === 'object') {
+    Object.keys(data.other).forEach(function (k) {
+      var val = data.other[k];
+      if (typeof val !== 'string' || k.indexOf('bsw_') !== 0 || NOT_BACKED_UP.indexOf(k) !== -1) return;
+      var mine = localStorage.getItem(k), next = val;
+      if (mode !== 'replace' && mine !== null) {
+        next = mine;
+        try {
+          var a = JSON.parse(mine), b = JSON.parse(val);
+          if (a && b && typeof a === 'object' && typeof b === 'object' && Array.isArray(a) === Array.isArray(b)) next = JSON.stringify(_mergeValue(b, a));
+        } catch (e) { /* plain text: keep what is here */ }
+      }
+      if (next !== mine) try { localStorage.setItem(k, next); } catch (e) {}
+    });
+  }
+
   // Prefs always merge per-key (non-null values in backup win)
   if (data.prefs && typeof data.prefs === 'object') {
     var p = data.prefs;
@@ -328,6 +363,7 @@ export function importAll(data, opts) {
     if (p.sidebar      != null) localStorage.setItem(STORE_KEYS.sidebar,     p.sidebar);
     if (p.memory_mode  != null) localStorage.setItem(STORE_KEYS.memory_mode, p.memory_mode);
   }
+  return notesDone;
 }
 
 // ── File helpers ──────────────────────────────────────────────────────────────
@@ -366,6 +402,10 @@ export function summarise(data) {
   if (data.notes && typeof data.notes === 'object') nNotes += Object.keys(data.notes).length;
   if (Array.isArray(data.notes_v2)) nNotes += data.notes_v2.length;
   if (nNotes) lines.push(nNotes + ' verse annotation' + (nNotes !== 1 ? 's' : ''));
+
+  if (Array.isArray(data.marks) && data.marks.length) {
+    lines.push(data.marks.length + ' highlight' + (data.marks.length !== 1 ? 's' : '') + ' and saved passage' + (data.marks.length !== 1 ? 's' : ''));
+  }
 
   if (Array.isArray(data.bookmarks) && data.bookmarks.length) {
     lines.push(data.bookmarks.length + ' bookmark' + (data.bookmarks.length !== 1 ? 's' : ''));

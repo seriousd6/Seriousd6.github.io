@@ -1,10 +1,46 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
-> Last updated: **2026-12-15** (C. I. Scofield's *Reference Notes* (1917) added to the Cloud of
+> Last updated: **2026-12-16** (Biblepedia: 50 of the largest subjects that had short articles, from Abraham to the Tabernacle, written afresh in plain
+> English with headings, BSB quotations and the history; `docs/plans/biblepedia-articles/enrich-*.txt`, checked and applied by
+> `scripts/add-biblepedia-articles.py --enrich`).
+> Earlier the same day (Answers: 88 modern questions, from abortion to women as pastors, each with a short answer, the passages, the historic
+> teaching and its sources, and help first where a reader may be in danger. Search leads with them, and Biblepedia articles list the "Questions people
+> ask"; `docs/plans/answers/`, `scripts/add-answers.py`).
+> Earlier the same day (the Bible reader, Step 3a: one slim bar on a phone, so the first verse stands in the top third of
+> the screen; "Just read", the text alone by chapter or whole book; notes closed until opened; "Jon 3" offers John 3; the Apocrypha
+> opens at Tobit and says who receives these books; Compare has the site menu. And a standard for every page, held by
+> `tools/check-pages.mjs`: no text under 12px except small marks at 11px (`--type-min`, `--type-mark`), contrast of 4.5:1, a main
+> heading, and buttons of at least 24px. Time-lapse and the study guides have the site menu; "so", "on" and "no" no longer open the
+> articles on King So and the cities On and No).
+> Earlier the same day (Biblepedia: the missing Bible subjects are finished. 194 articles written, every quotation checked against the BSB by
+> `scripts/add-biblepedia-articles.py`; 185 more titles forward to the article that covers them. Pastor and Ordination give the historic teaching: the office is for men).
+>
+> Earlier the same day (Biblepedia's subject list: every headword on the site joined into 43,097 subjects, each marked
+> good, thin or missing; [plans/biblepedia-subjects.md](plans/biblepedia-subjects.md), `scripts/build-biblepedia-subjects.py`. 33 doubled
+> articles merged, 32 lost subjects findable again, and merged addresses forward; `scripts/apply-biblepedia-merges.py`).
+> Earlier the same day (the Bible in Hebrew, Aramaic and Greek is a version in the reader, HEB-GRK: every word opens its
+> meaning and form, vowel points and accents can be hidden; `scripts/build-original-bible.py`).
+> On 2026-12-15 (whole site evaluated aspect by aspect, with a plan that improves one at a time:
+> [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md); the eight repairs that open it are done: our own map
+> background, red letters by phrase, a word page with real content for every word, the real Thayer and Brown-Driver-Briggs,
+> right speakers and places, readable colours, word families rebuilt, and a browser check in the Validate workflow).
+> Earlier the same day (Psalms expositions: 1,419 paragraphs with two or more stock phrases edited in plain
+> English, each checked for quotations, references, numbers, negations and who said what; adjectives the earlier
+> plain cleanup had wrongly removed put back. The Second Council of Orange (529) newly translated from the Latin,
+> complete, in place of an abridged modern translation wrongly marked public domain; `scripts/build-orange-529.py`).
+> Earlier the same day (content review, all fixes but one in: studies and study guides quote the
+> BSB instead of uncredited ESV wording, with a Translation note; 83 BSB/WEB verses with lost spaces
+> repaired; 30 JFB comments filed under the wrong chapters removed and 12 synthesis notes written;
+> in the Psalms expositions about 25 misquotes corrected, 28 stray "christ:" labels and broken
+> paragraphs repaired, and fixed stock phrases cut from some 3,100 paragraphs without a model).
+> Earlier the same day (the *Biblical Illustrator* behind its own button: 71,335 titled
+> extracts in `data/illustrator/`, opened in a drawer from the reader's commentary view, the
+> study desk and Study Tools; `scripts/import-illustrator.py`, `assets/js/illustrator.js`).
+> Earlier the same day (C. I. Scofield's *Reference Notes* (1917) added to the Cloud of
 > Witnesses, 3,202 verse notes with the digital text's false Greek set back to the printed wording;
 > the `commentary` cache version raised, so readers also get the repaired Calvin, Keil & Delitzsch,
-> Gill, JFB, Barnes and Spurgeon). *Next:* the *Biblical Illustrator* behind its own button.
+> Gill, JFB, Barnes and Spurgeon).
 > Earlier the same day (library wave 5: Hastings' *Encyclopaedia of Religion and Ethics*
 > in Biblepedia, 4,078 articles from the Internet Archive's OCR; the reader now keeps
 > composite articles' qualifiers and ERE's numbered parts; NSH and JE rebuilt with it,

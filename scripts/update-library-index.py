@@ -108,11 +108,11 @@ NEW = [
          html=True,
          desc="The Antiochene reading of Romans, plain and historical, by the bishop of Cyrrhus "
               "(English translation of 1839)."),
-    dict(id="gregory-morals-job", abbrev="GrMJ", title="Morals on the Book of Job (Selections)",
+    dict(id="gregory-morals-job", abbrev="GrMJ", title="Morals on the Book of Job",
          year=595, type="commentary", tradition="patristic", era="patristic",
-         author="Gregory the Great", html=True, textType="selections",
-         desc="From Gregory's vast commentary reading Job in its historical, allegorical and moral "
-              "senses (Library of the Fathers, 1844–50); about a fifth of the whole."),
+         author="Gregory the Great", html=True,
+         desc="Gregory's vast commentary, complete in 35 books, reading Job in its historical, allegorical and moral "
+              "senses (Library of the Fathers, 1844–50)."),
     dict(id="pascal-pensees", abbrev="PasP", title="Pensées", year=1670, type="apologetics",
          tradition="roman-catholic", era="post-reformation", author="Blaise Pascal", html=True,
          desc="The notes for Pascal's unfinished apology for Christianity: the wager, the misery and "

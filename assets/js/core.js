@@ -160,8 +160,8 @@ export var SW_URL           = _resolve('../../sw.js');             // service wo
 export var MANIFEST_URL     = _resolve('../../manifest.json');
 export var SITE_ROOT        = _resolve('../../');
 export var INTERLINEAR_ROOT = _resolve('../../data/interlinear'); // interlinear text per book
-export var BDB_URL          = _resolve('../../data/strongs/bdb.json');    // Brown-Driver-Briggs Hebrew lexicon
-export var THAYER_URL       = _resolve('../../data/strongs/thayer.json'); // Thayer's Greek lexicon
+export var HEBREW_EXTRA_URL = _resolve('../../data/strongs/hebrew-extra.json'); // Strong's Hebrew: transliteration + full entry
+export var GREEK_EXTRA_URL  = _resolve('../../data/strongs/greek-extra.json');  // Strong's Greek: transliteration, pronunciation + full entry
 export var SMITH_IDX_URL    = _resolve('../../data/smith/index.json');    // Smith's Bible Dictionary index
 export var SMITH_ENTRY_URL  = _resolve('../../data/smith/');              // individual entry JSON files
 export var ISBE_IDX_URL     = _resolve('../../data/isbe/index.json');     // ISBE index
@@ -232,7 +232,7 @@ export var strongsCache     = Object.create(null); // key: "greek"|"hebrew" → 
 export var interlinearCache = Object.create(null); // key: bookId → interlinear object
 export var libDocCache      = Object.create(null); // key: docId → document object
 export var libIndexCache    = null;                // single library manifest object
-export var _lexCache        = Object.create(null); // key: "bdb"|"thayer" → lexicon object
+export var _lexCache        = Object.create(null); // key: "hebrew"|"greek" → lexicon object
 
 // Smith's Bible Dictionary — split into index (terms list) and per-slug entry files.
 export var _smithData = null; export var _smithMap = null; export var _smithByLetter = null;
@@ -413,15 +413,6 @@ export function loadBooks() {
       bookLookup = Object.create(null);
       return [];
     });
-}
-
-// markVersionLang: labels an element holding Bible text with its language and direction, so the
-// browser picks the right font, line breaks, voice and (Arabic, Urdu) right-to-left layout.
-export function markVersionLang(el, id) {
-  if (!el) return;
-  var v = (metaVersions || []).filter(function (x) { return x.id === id; })[0] || {};
-  if (v.lang) { el.lang = v.lang; el.dir = v.dir || 'ltr'; }
-  else { el.removeAttribute('lang'); el.removeAttribute('dir'); }
 }
 
 // populateVersionPicker: fills the #bible-version <select> with options from metaVersions.
@@ -614,6 +605,11 @@ export function parseMultiRef(str, defaultBookId) {
       if (!bid2) continue;
       bk   = metaBooks.find(function (b) { return b.id === bid2; });
       ch   = parseInt(m2[2], 10);
+      if (bk && bk.chapters === 1 && ch > 1) {   // "Jude 3" is a verse, as in parseRef
+        curBookId = bid2; curBookName = bk.name; curCh = 1;
+        results.push({ bookId: bid2, bookName: bk.name, ch: 1, v: ch, endCh: 1, endV: ch, display: bk.name + ' 1:' + ch });
+        continue;
+      }
       disp = (bk ? bk.name : m2[1]) + ' ' + ch;
       curBookId = bid2; curBookName = bk ? bk.name : m2[1]; curCh = ch;
       results.push({ bookId: curBookId, bookName: curBookName, ch: ch, v: 1, endCh: ch, endV: 9999, display: disp, wholeChapter: true });
@@ -650,6 +646,60 @@ export function parseMultiRef(str, defaultBookId) {
   return results;
 }
 
+// ── The Bible in its original languages ───────────────────────────────────
+// INTENT: HEB-GRK (scripts/build-original-bible.py) is one version holding the Hebrew, Aramaic and Greek.
+//   A reader can thin its marks: 'all' (as written), 'vowels' (no chant marks in the Hebrew, the usual
+//   way to study it) or 'none' (letters only). loadBook applies the choice, so every view agrees.
+// CHANGE? cleanOriginalWord() must match clean() in that script: the word popover finds a tapped word by
+//   looking for the interlinear's words in the verse, in order.
+// VERIFY: /read/?ref=Genesis+1 in HEB-GRK reads right to left; John 1 left to right; tap a word in each.
+export var ORIGINAL = 'HEB-GRK';
+var _MARKS_KEY = 'bsw_original_marks';
+export function originalMarks() {
+  var m = null;
+  try { m = localStorage.getItem(_MARKS_KEY); } catch (e) {}
+  return m === 'all' || m === 'none' ? m : 'vowels';
+}
+export function setOriginalMarks(m) {
+  try { localStorage.setItem(_MARKS_KEY, m); } catch (e) {}
+}
+export function thinMarks(text, marks) {
+  if (marks === 'all') return text;
+  if (/[\u0590-\u05ff]/.test(text)) {
+    text = text.replace(/[\u0591-\u05af\u05bd\u05c0\u05c4\u05c5\u034f\u200c\u200d]/g, '');
+    return marks === 'none' ? text.replace(/[\u05b0-\u05bc\u05bf\u05c1\u05c2\u05c7]/g, '') : text;
+  }
+  return marks === 'none' ? text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC') : text;
+}
+export function cleanOriginalWord(w) {
+  w = w.replace(/(?: |([\u05c3\u05c6]) ?)[\u05e4\u05e1]$/, '$1');
+  if (/^(\u1f45|\u1f4d|\u03ba\u03ac\u03c4\u03c9|\u1f00\u03b3\u03b1\u03b8\u1f78\u03bd)\u00a6/.test(w.normalize('NFC'))) w = w.replace('\u00a6', ' ');
+  return w.replace(/\u00a6(.)/g, function (m, c) { return c.toLowerCase(); }).replace(/\u203f/g, '');
+}
+
+// englishVersion: the version for pages that need English text (search, memory, plans, studies). Reading in
+// Hebrew or Greek should not turn those into Hebrew or Greek.
+export function englishVersion() {
+  var v = getVersion();
+  return v === ORIGINAL ? 'BSB' : v;
+}
+
+// markVersionLang: labels an element holding Bible text with its language and direction, so the browser
+// picks the right font, the right voice and right-to-left layout. English text has no label.
+export function markVersionLang(el, versionId, bookId) {
+  if (!el) return;
+  if (versionId === ORIGINAL) {
+    var ot = bookOrder && bookOrder[bookId] < 39;
+    el.lang = ot ? 'hbo' : 'grc';
+    el.dir  = ot ? 'rtl' : 'ltr';
+    return;
+  }
+  // A Bible in another language (local preview) carries its language in versions.json.
+  var v = (metaVersions || []).filter(function (x) { return x.id === versionId; })[0] || {};
+  if (v.lang) { el.lang = v.lang; el.dir = v.dir || 'ltr'; }
+  else { el.removeAttribute('lang'); el.removeAttribute('dir'); }
+}
+
 // ── loadBook ──────────────────────────────────────────────────────────────
 // Fetches a single book's text for the given version from data/bible/<VERSION>/<bookId>.json.
 // Returns a promise resolving to the chapters object ({ "1": { "1": "text", … }, … }).
@@ -662,7 +712,8 @@ var _MKT_TIER = { 'MKT-L': 'literal', 'MKT-M': 'mediating', 'MKT-T': 'thought' }
 var _MKT_ROOT = _resolve('../../data/translation/draft');
 
 export function loadBook(version, bookId) {
-  var key = version + ':' + bookId;
+  var marks = version === ORIGINAL ? originalMarks() : 'all';
+  var key = version + ':' + bookId + (marks === 'all' ? '' : ':' + marks);
   if (key in bookCache) {
     return bookCache[key]
       ? Promise.resolve(bookCache[key])
@@ -680,6 +731,14 @@ export function loadBook(version, bookId) {
     .then(function (data) {
       // MKT files are raw {ch:{v:text}}; standard files wrap chapters under data.chapters
       bookCache[key] = tier ? data : (data.chapters || null);
+      if (version === ORIGINAL && bookCache[key]) {
+        var chapters = bookCache[key];
+        Object.keys(chapters).forEach(function (c) {
+          Object.keys(chapters[c]).forEach(function (v) { chapters[c][v] = thinMarks(chapters[c][v], marks); });
+        });
+        // Not enumerable: callers walk the chapters object by its keys.
+        Object.defineProperty(chapters, 'aramaic', { value: data.aramaic || {} });
+      }
       return bookCache[key];
     })
     .catch(function (err) {
@@ -772,21 +831,39 @@ export var ATTRIBUTION = {
   'ASV':   'American Standard Version (1901) — Public Domain',
   'MSB':   'Majority Standard Bible — Public Domain. <a href="https://majoritybible.com/">majoritybible.com</a>',
   'LSV':   'The Holy Bible, Literal Standard Version. © 2020 Covenant Press and the Covenant Christian Coalition. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://www.lsvbible.com/">lsvbible.com</a>. Text unchanged.',
+  'HEB-GRK': 'Hebrew and Aramaic: Westminster Leningrad Codex. Greek: Nestle 1904 base, with its punctuation. Words and parsing from the <a href="https://berean.bible/downloads.htm">BSB Translation Tables</a>. All public domain. Verse numbers follow English Bibles. ⟦ ⟧ marks a verse that is not in these texts; the Greek shown there is the Textus Receptus.',
   'MKT-L': 'Modern Kingdom Translation — Literal Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-M': 'Modern Kingdom Translation — Mediating Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.',
   'MKT-T': 'Modern Kingdom Translation — Thought Tier. AI-assisted from Hebrew/Greek interlinear; overseen by David Seis. See <a href="/about/">About</a> for methods.'
 };
+
+// readGzJson: one .json.gz data file (encyclopedia shards, Biblical Illustrator chapters) → object.
+// The body is gzip unless the server already decoded it: the first two bytes tell.
+export function readGzJson(resp) {
+  return resp.arrayBuffer().then(function (buf) {
+    var b = new Uint8Array(buf);
+    if (b[0] === 0x1f && b[1] === 0x8b) {
+      if (typeof DecompressionStream === 'undefined') return Promise.reject('no gzip support');
+      return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }
+    return new TextDecoder('utf-8').decode(b);
+  }).then(function (t) { return JSON.parse(t); });
+}
 
 // ── COMMENTARY_SOURCES / loadCommentary ──────────────────────────────────
 // Defines the available commentary sources. The default source (mhcc) lives at
 // data/commentary/<bookId>.json; all others live at data/commentary/<source>/<bookId>.json.
 // Users can switch sources via the verse modal.
 export var COMMENTARY_SOURCES = [
-  // 'Cloud of Witnesses' is the project name for this patristic layer; the internal
+  // 'Cloud of Witnesses' is the project name for this layer of historic voices. It was labelled
+  // "Church Fathers" until 2026-12-16, but about 95% of its comments are later Protestant ones. The internal
   // id is 'cow' (data path data/commentary/cow/, decorateCatena guard). The attr
   // keeps honest credit to the underlying texts — Catena Aurea for the Gospels,
   // plus Church Fathers and Reformers covering the full Bible.
-  { id: 'cow',  label: 'Cloud of Witnesses — Church Fathers', attr: "Cloud of Witnesses — a great cloud of witnesses (Heb 12:1), the historic church on every verse across the whole Bible. Primary text: Catena Aurea, Thomas Aquinas's chain of patristic comment (tr. J.H. Newman, 1841); supplemented by Chrysostom, Augustine, Calvin, Wesley, and many others. Public Domain." },
+  { id: 'cow',  label: 'Cloud of Witnesses — Voices Across the Centuries', attr: "Cloud of Witnesses (Heb 12:1): how the church has read each verse, from the early Fathers to the early twentieth century. Most comments are by later Protestant writers such as Gill, Poole, Ellicott and Clarke. The early and medieval voices come from Thomas Aquinas's Catena Aurea on the four Gospels (tr. J.H. Newman, 1841) and from works by Chrysostom, Augustine and others, mainly on the Psalms and the New Testament. Public Domain." },
+  // Only the Fathers, only human translations, with the work named. Compact files, expanded by
+  // _loadFathers() into ready-made cards, so no render site decorates it. Built by scripts/import-fathers.py.
+  { id: 'fathers', label: 'Church Fathers', attr: 'Church Fathers: writers from the first century to Bede (d. 735), translated by people, not by AI; chiefly the Ante-Nicene and Nicene and Post-Nicene Fathers (1885–1900), Newman’s Catena Aurea (1841) and Gregory on Job (1844–50). Covers the New Testament, Psalms, Job, Genesis, Exodus, Proverbs, Ecclesiastes, Song of Solomon, Isaiah, Ezekiel, Daniel, Joel, Amos, Jonah, Micah, Habakkuk, Haggai, Zechariah and Malachi. Each comment was checked by program against the edition named. Where a work is not about the passage, its comment is listed under “Quoted in other works”. Public Domain, except Origen on Ezekiel (tr. M. Hooker, © Roger Pearse 2014), free for non-commercial use.' },
   // 'cow-synthesis' distils ALL the Cloud-of-Witnesses voices on a verse into one ~500-word
   // grounded summary (one HTML blob per verse, NOT the multi-voice format — so it renders plain,
   // not via decorateCatena, whose guard is `=== 'cow'`). Data: data/commentary/cow-synthesis/{book}/{ch}.json.
@@ -831,6 +908,7 @@ export function loadCommentary(bookId, source, ch) {
     : COMMENTARY_ROOT + '/' + source + '/' + bookId;
   var key = source + ':' + bookId + (ch != null ? ':' + ch : '');
   if (key in commentaryCache) return Promise.resolve(commentaryCache[key]);
+  if (source === 'fathers') return ch == null ? Promise.resolve(null) : _loadFathers(bookId, ch, key);
 
   function fetchWholeBook() {
     return fetch(base + '.json')
@@ -921,13 +999,13 @@ export function commSpan(chd, key, lastV) {
 // Rows: [displayName, tradition, period, [raw variant tags, lowercased]]
 var _CATENA_ROWS = [
   // Greek (Eastern) Fathers
-  ['John Chrysostom','Greek','c. 349–407',['chrysostom']],
+  ['John Chrysostom','Greek','c. 349–407',['chrysostom','john chrysostom']],
   ['Pseudo-Chrysostom','Greek','5th c.',['pseudo-chrysostom','pseudo-chys']],
   ['Origen','Greek','c. 185–253',['origen']],
   ['Pseudo-Origen','Greek','',['pseudo-origen']],
   ['Cyril of Jerusalem','Greek','c. 313–386',['cyril of jerusalem']],
   ['Cyril of Alexandria','Greek','c. 376–444',['cyril','cyril of alexandria']],
-  ['Basil the Great','Greek','c. 330–379',['basil']],
+  ['Basil the Great','Greek','c. 330–379',['basil','basil the great']],
   ['Pseudo-Basil','Greek','',['pseudo-basil']],
   ['Eusebius of Caesarea','Greek','c. 263–339',['eusebius']],
   ['Gregory of Nyssa','Greek','c. 335–395',['gregory of nyssa']],
@@ -938,7 +1016,7 @@ var _CATENA_ROWS = [
   ['John of Damascus','Greek','c. 675–749',['damascene']],
   ['Theodotus of Ancyra','Greek','d. c. 446',['theodotus']],
   ['Theodoret of Cyrrhus','Greek','c. 393–457',['theodoret','theodoret of cyrrhus']],
-  ['Dionysius the Areopagite','Greek','c. 500',['dionys','dionysius ar']],
+  ['Dionysius the Areopagite','Greek','c. 500',['dionys','dionysius ar','pseudo-']],
   ['Epiphanius','Greek','c. 310–403',['epiphan']],
   ['Gennadius','Greek','d. 471',['gennadius']],
   ['Nemesius of Emesa','Greek','fl. c. 390',['nemesius']],
@@ -946,17 +1024,17 @@ var _CATENA_ROWS = [
   ['Isidore of Pelusium','Greek','d. c. 450',['isidore peleus']],
   ['Greek Exposition','Greek','',['greek ex']],
   // Latin (Western) Fathers
-  ['Augustine of Hippo','Latin','354–430',['augustine']],
+  ['Augustine of Hippo','Latin','354–430',['augustine','augustine of hippo']],
   ['Pseudo-Augustine','Latin','',['pseudo-augustine']],
   ['Jerome','Latin','c. 347–420',['jerome']],
   ['Pseudo-Jerome','Latin','',['pseudo-jerome']],
   ['Hilary of Poitiers','Latin','c. 310–367',['hilary','hil']],
-  ['Gregory the Great','Latin','c. 540–604',['gregory']],
+  ['Gregory the Great','Latin','c. 540–604',['gregory','gregory the great']],
   ['Ambrose of Milan','Latin','c. 339–397',['ambrose']],
   ['Leo the Great','Latin','c. 400–461',['leo']],
   ['Tertullian','Latin','c. 155–220',['tertullian']],
   ['Cyprian of Carthage','Latin','c. 210–258',['cyprian']],
-  ['Victorinus of Pettau','Latin','d. c. 304',['victorinus']],
+  ['Victorinus of Pettau','Latin','d. c. 304',['victorinus','victorinus of pettau']],
   ['Peter Chrysologus','Latin','c. 380–450',['chrysol','chrysologus']],
   ['Isidore of Seville','Latin','c. 560–636',['isidore']],
   // Medieval (Western) compilers
@@ -990,7 +1068,7 @@ var _CATENA_ROWS = [
 export var CATENA_FATHERS = (function () {
   var m = Object.create(null);
   _CATENA_ROWS.forEach(function (r) {
-    r[3].forEach(function (v) { m[v] = { display: r[0], tradition: r[1], period: r[2] }; });
+    r[3].concat(r[0].toLowerCase()).forEach(function (v) { m[v] = { display: r[0], tradition: r[1], period: r[2] }; });
   });
   return m;
 })();
@@ -1006,6 +1084,24 @@ function _catenaTradClass(t) {
   if (t === 'Baptist') return 'baptist';
   return 'other';
 }
+// Writers who appear only in the 'fathers' source. They have no Biblepedia article, so no link.
+// Every writer in data/commentary/fathers/ needs a row here or above (validate-data.py checks).
+var _FATHER_ROWS = [
+  ['Alexander of Alexandria','Greek','d. 328'], ['Aphrahat','Syriac','c. 280–345'], ['Apostolic Constitutions','Greek','c. 380'],
+  ['Arnobius of Sicca','Latin','d. c. 330'], ['Athenagoras of Athens','Greek','c. 133–190'], ['Clement of Alexandria','Greek','c. 150–215'],
+  ['Clement of Rome','Greek','d. c. 99'], ['Didache','Greek','c. 100'], ['Didymus the Blind','Greek','c. 313–398'],
+  ['Dionysius of Alexandria','Greek','d. 264'], ['Ephrem the Syrian','Syriac','c. 306–373'], ['Epistle of Barnabas','Greek','c. 100'],
+  ['Hegesippus','Greek','c. 110–180'], ['Hippolytus of Rome','Greek','c. 170–235'], ['Ignatius of Antioch','Greek','d. c. 110'],
+  ['Irenaeus','Greek','c. 130–202'], ['John Cassian','Latin','c. 360–435'], ['Julius Africanus','Greek','c. 160–240'],
+  ['Justin Martyr','Greek','c. 100–165'], ['Lactantius','Latin','c. 250–325'], ['Methodius of Olympus','Greek','d. c. 311'],
+  ['Papias of Hierapolis','Greek','c. 60–130'], ['Peter of Alexandria','Greek','d. 311'], ['Polycarp of Smyrna','Greek','69–155'],
+  ['Rufinus of Aquileia','Latin','c. 344–411'], ['Shepherd of Hermas','Greek','2nd c.'], ['Theonas of Alexandria','Greek','d. 300'],
+  ['Theophilus of Antioch','Greek','d. c. 183']
+];
+_FATHER_ROWS.forEach(function (r) {
+  CATENA_FATHERS[r[0].toLowerCase()] = { display: r[0], tradition: r[1], period: r[2], noArticle: true };
+});
+
 // Each known Father's name links to their Biblepedia article at {biblepedia}?a={slug}.
 // The slug must match the article filename produced by scripts/cow-father-articles.py
 // — keep _cowSlug identical to that script's slugify (lowercase, non-alnum→'-').
@@ -1014,21 +1110,31 @@ export function cowSlug(name) {
   return String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 var _CATENA_VOICE_RE = /<p><strong>([^:<]+):<\/strong>\s*([\s\S]*?)<\/p>/g;
+// The era a voice is listed under, and its first year for ordering within the era.
+var _CATENA_ERAS = [['early', 'Early Church'], ['medieval', 'Medieval'], ['later', 'Reformation and later'], ['other', 'Other voices']];
+function _catenaEra(meta) {
+  if (!meta) return 'other';
+  if (meta.tradition === 'Medieval' || meta.tradition === 'Greek (Byzantine)') return 'medieval';
+  return /^(Greek|Latin|Syriac|Council)$/.test(meta.tradition) ? 'early' : 'later';
+}
+function _catenaYear(meta) {
+  var m = /(\d{1,2})(?:th|nd) c|(\d{2,4})/.exec(meta ? meta.period : '');
+  return !m ? 9999 : m[1] ? m[1] * 100 - 50 : +m[2];
+}
 // INTENT: Rewrite each "<p><strong>Name:</strong> body</p>" voice into a collapsible
 //   <details> carrying tradition/period badges. data-voice holds the cowSlug so the
 //   voice filter (buildCatenaFilter) can show/hide by slug without re-parsing HTML.
+//   Voices are grouped under era headings, oldest first; text that is not a voice stays on top.
 // CHANGE? If voice HTML structure changes here, update buildCatenaFilter's querySelector
 //   and the .catena-voice[data-voice] CSS rule in style.css.
 // VERIFY: Open any verse with Cloud of Witnesses ('cow') → voices show collapsible cards with name + badges.
-export function decorateCatena(html) {
-  if (!html || html.indexOf('<strong>') < 0) return html;
-  return html.replace(_CATENA_VOICE_RE, function (_m, name, body) {
+function _voiceCard(name, body) {
     var meta = CATENA_FATHERS[name.trim().toLowerCase()];
     var display = meta ? meta.display : name.trim();
     var slug = cowSlug(display);
     // Known Fathers get a clickable name → their Biblepedia entry; unknown raw tags
     // (e.g. a malformed "Pseudo-") render as plain text since they have no article.
-    var head = meta
+    var head = meta && !meta.noArticle
       ? '<a class="cv-name" target="_blank" rel="noopener" href="' + _COW_BP_URL +
         '?a=' + cowSlug(meta.display) + '">' + escHtml(display) + '</a>'
       : '<span class="cv-name">' + escHtml(display) + '</span>';
@@ -1037,9 +1143,46 @@ export function decorateCatena(html) {
               escHtml(meta.tradition) + '</span>';
     if (meta && meta.period)
       head += '<span class="cv-badge cv-period">' + escHtml(meta.period) + '</span>';
-    return '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
-           '</summary><div class="cv-body"><p>' + body + '</p></div></details>';
-  });
+    return { era: _catenaEra(meta), year: _catenaYear(meta), html:
+      '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
+      '</summary><div class="cv-body"><p>' + body + '</p></div></details>' };
+}
+// One headed group of cards, oldest writer first.
+function _voiceGroup(title, cards) {
+  return cards.length ? '<section class="catena-era"><h4 class="catena-era__head">' + title + '</h4>' +
+    cards.sort(function (a, b) { return a.year - b.year; }).map(function (c) { return c.html; }).join('') + '</section>' : '';
+}
+export function decorateCatena(html) {
+  if (!html || html.indexOf('<strong>') < 0) return html;
+  var found = [];
+  var rest = html.replace(_CATENA_VOICE_RE, function (_m, name, body) { found.push(_voiceCard(name, body)); return ''; });
+  return rest + _CATENA_ERAS.map(function (era) {
+    return _voiceGroup(era[1], found.filter(function (f) { return f.era === era[0]; }));
+  }).join('');
+}
+
+// INTENT: Fetch one chapter of the Church Fathers source and expand it to the {ch:{v:html}} shape every
+//   commentary reader expects. The file lists each comment once (n) and points to it from each verse (v).
+//   A verse with no comment says so, or the readers would show an earlier verse's comment in its place.
+// VERIFY: /read/?ref=John 3:16 → source "Church Fathers" → "On this passage", "Quoted in other works".
+function _loadFathers(bookId, ch, key) {
+  return fetch(COMMENTARY_ROOT + '/fathers/' + bookId + '/' + ch + '.json')
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (d) {
+      var verses = {}, out = {};
+      for (var v = 1; v <= d.c; v++) {
+        var groups = [[], []];
+        (d.v[v] || []).forEach(function (i) {
+          var e = d.n[i];
+          groups[e[3]].push(_voiceCard(e[0], e[1] + '</p><p class="cv-work">' + escHtml(e[2])));
+        });
+        verses[v] = _voiceGroup('On this passage', groups[1]) + _voiceGroup('Quoted in other works', groups[0]) ||
+          '<p class="reader-hint">No comment by a Church Father on this verse in this collection.</p>';
+      }
+      out[String(ch)] = verses;
+      return (commentaryCache[key] = out);
+    })
+    .catch(function () { return (commentaryCache[key] = null); });
 }
 
 // INTENT: Build a voice-filter chip bar above a rendered catena block. Voices toggled
@@ -1142,7 +1285,7 @@ export function buildCatenaFilter(container) {
     });
   });
 
-  var first = container.querySelector('.catena-voice');
+  var first = container.querySelector('.catena-era');
   if (first) container.insertBefore(bar, first);
 }
 
@@ -1306,14 +1449,24 @@ export function loadStrongs(testament) {
   var url = STRONGS_ROOT + '/' + testament + '.json';
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-    .then(function (data) { strongsCache[testament] = data; return data; });
+    .then(function (data) {
+      // Every page shows `gloss`. Strong's own is shorthand for the King James ("X exceeding, God,
+      // god(-ly, -ward)"), so the clean meaning from scripts/build-short-meanings.py takes its place;
+      // Strong's list stays available as `kjv`.
+      Object.keys(data).forEach(function (k) {
+        var e = data[k];
+        if (e.short) { e.kjv = e.gloss; e.gloss = e.short; }
+      });
+      strongsCache[testament] = data;
+      return data;
+    });
 }
 
-// loadLexicon: fetches BDB (Hebrew) or Thayer (Greek) extended lexicon entries.
-// type must be 'bdb' or 'thayer'.
+// loadLexicon: fetches the extra Strong's fields (transliteration, pronunciation, full entry).
+// type must be 'hebrew' or 'greek'. These files were once misnamed bdb.json and thayer.json.
 export function loadLexicon(type) {
   if (_lexCache[type]) return Promise.resolve(_lexCache[type]);
-  var url = type === 'bdb' ? BDB_URL : THAYER_URL;
+  var url = type === 'hebrew' ? HEBREW_EXTRA_URL : GREEK_EXTRA_URL;
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) { _lexCache[type] = data; return data; });
@@ -1335,6 +1488,19 @@ export function loadInterlinear(bookId) {
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (data) { interlinearCache[bookId] = data; return data; })
     .catch(function () { interlinearCache[bookId] = null; return null; }));
+}
+
+// loadAlign: where each interlinear word stands in each version's verse text.
+// { ch: { v: { BSB: [[start, length] | null, …], …, K: [KJV phrase | 0, …] } } }, one entry per word of
+// loadInterlinear's verse. Built by scripts/build-interlinear.py; null when the book has no file.
+var _alignCache = {};
+export function loadAlign(bookId) {
+  if (!_alignCache[bookId]) {
+    _alignCache[bookId] = fetch(INTERLINEAR_ROOT + '/align/' + bookId + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { delete _alignCache[bookId]; return null; });
+  }
+  return _alignCache[bookId];
 }
 
 // ── Smith's Bible Dictionary loaders ─────────────────────────────────────

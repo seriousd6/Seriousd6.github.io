@@ -16,7 +16,7 @@
 .sg-session-num {
   background: var(--color-primary);
   color: var(--color-on-primary);
-  font-size: 0.7rem;
+  font-size: var(--type-min);
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -53,7 +53,7 @@
 }
 
 .sg-questions__heading {
-  font-size: 0.72rem;
+  font-size: var(--type-min);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -194,19 +194,23 @@
 }
 /* Tab completion dot */
 .sg-tab-dot {
-  font-size: 0.45em;
+  font-size: max(0.45em, var(--type-mark));
   color: var(--color-primary);
   margin-left: 0.3em;
   vertical-align: middle;
   opacity: 0.85;
 }
 
+/* The session tabs stay in view while reading; the book bar scrolls away, or it would cover them. */
+.bk-tier-nav { position: static; }
+
+/* Under 1024px the tabs stand below the site's top bar. */
+@media (max-width: 1023px) {
+  .sg-tabs { top: var(--topbar-h, 48px); }
+}
+
 /* ── Mobile ──────────────────────────────────────────────── */
 @media (max-width: 640px) {
-  /* Tab bar must clear the mobile topbar when sticky */
-  .sg-tabs {
-    top: var(--topbar-h, 48px);
-  }
 
   /* Session tab buttons: 44px touch target */
   .sg-tab-btn {

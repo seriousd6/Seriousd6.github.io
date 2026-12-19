@@ -10,7 +10,7 @@
 // VERIFY: /biblepedia/?enc=dcb&e=abercius-bp-of-hierapolis opens Wace's article; its
 //   cross-references open the named article; /biblepedia/?q=origen lists Wace's "Origenes".
 
-import { escHtml, _resolve } from './core.js';
+import { escHtml, _resolve, readGzJson } from './core.js';
 import { BIBLEPEDIA_URL } from './library.js';
 import { wireRefLinks } from './wire.js';
 
@@ -54,25 +54,13 @@ export function encLoad(code) {
   return st.loading;
 }
 
-// A shard is gzip unless the server already decoded it: the first two bytes tell.
-function _readShard(resp) {
-  return resp.arrayBuffer().then(function (buf) {
-    var b = new Uint8Array(buf);
-    if (b[0] === 0x1f && b[1] === 0x8b) {
-      if (typeof DecompressionStream === 'undefined') return Promise.reject('no gzip support');
-      return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
-    }
-    return new TextDecoder('utf-8').decode(b);
-  }).then(function (t) { return JSON.parse(t); });
-}
-
 export function encLoadEntry(code, id) {
   return encLoad(code).then(function (st) {
     var e = st.map[id];
     if (!e) return null;
     if (!st.shards[e.s]) {
       st.shards[e.s] = fetch(ENC_URL + code + '/s/' + e.s + '.json.gz')
-        .then(function (r) { return r.ok ? _readShard(r) : Promise.reject(r.status); })
+        .then(function (r) { return r.ok ? readGzJson(r) : Promise.reject(r.status); })
         .catch(function (err) { delete st.shards[e.s]; return Promise.reject(err); });
     }
     return st.shards[e.s].then(function (sh) { return { id: id, term: e.term, html: sh[id] || '' }; });

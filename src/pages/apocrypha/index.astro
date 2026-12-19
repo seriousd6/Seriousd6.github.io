@@ -10,6 +10,7 @@ import Base from '../../layouts/Base.astro';
 <link rel="stylesheet" href="../assets/css/reader.css"><link rel="stylesheet" href="../assets/css/apocrypha.css">
 </Fragment>
 <main>
+    <h1 class="sr-only">Apocrypha</h1>
     <div class="container">
       <div class="apoc-layout">
 
@@ -31,6 +32,8 @@ import Base from '../../layouts/Base.astro';
               <select id="apoc-ver-select" class="apoc-select apoc-select--ver" aria-label="Select translation"></select>
             </div>
           </div>
+
+          <p class="apoc-about">Catholic and Orthodox churches receive Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees, and additions to Esther and Daniel as Scripture. Orthodox churches add a few more, such as 3 Maccabees and Psalm 151. Protestant churches do not count these books as Scripture, though many have read them for history and instruction.</p>
 
           <!-- Chapter text -->
           <div id="apoc-reader-results" class="apoc-results">

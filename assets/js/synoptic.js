@@ -162,7 +162,7 @@ function _buildPanel(pericope, g, ver) {
            vObj.verse >= pericope.startV &&
            vObj.verse <= pericope.endV;
   });
-  _fillColText(colPrimary.textEl, primaryVerses);
+  _fillColText(colPrimary.textEl, primaryVerses, g.ref);
   grid.appendChild(colPrimary.colEl);
 
   // Columns 1..N: parallel passages (async)
@@ -183,7 +183,7 @@ function _buildPanel(pericope, g, ver) {
     resolveVerses(parsed, ver)
       .then(function (verses) {
         col.colEl.classList.remove('reader-synoptic-col--loading');
-        _fillColText(col.textEl, verses || []);
+        _fillColText(col.textEl, verses || [], parsed);
       })
       .catch(function () {
         col.colEl.classList.remove('reader-synoptic-col--loading');
@@ -233,7 +233,7 @@ function _buildCol(refStr, isPrimary) {
 }
 
 // Render verses as flowing text with superscript verse numbers.
-function _fillColText(textEl, verses) {
+function _fillColText(textEl, verses, parsed) {
   textEl.innerHTML = '';
   if (!verses || !verses.length) {
     var miss = document.createElement('span');
@@ -244,7 +244,7 @@ function _fillColText(textEl, verses) {
   }
   var p = document.createElement('p');
   p.className = 'reader-synoptic-text';
-  markVersionLang(p, getVersion());
+  if (parsed) markVersionLang(p, getVersion(), parsed.bookId);
   verses.forEach(function (vObj) {
     var sup = document.createElement('sup');
     sup.className = 'reader-synoptic-vnum';

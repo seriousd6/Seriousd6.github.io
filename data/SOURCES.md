@@ -28,6 +28,15 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Notes:** Words unchanged; word tags and extra spaces removed. `||` marks the LSV's poetry lines, `[ ]` supplied words and
   `[[ ]]` alternate or disputed readings. Psalm titles are part of verse 1, as published.
 
+### HEB-GRK (the Bible in Hebrew, Aramaic and Greek)
+- **Sources (all public domain):** words from the BSB Translation Tables by way of `data/interlinear/` (Westminster Leningrad
+  Codex; Nestle 1904 base); Greek punctuation from https://github.com/biblicalhumanities/Nestle1904 (`morph/Nestle1904.csv`,
+  CC0; base text by Diego Santos, public domain); 16 verses that the base text leaves out from the Textus Receptus,
+  https://ebible.org/find/details.php?id=grctr. Pulled 2026-12-16.
+- **Build:** `python scripts/build-original-bible.py Nestle1904.csv grctr_vpl.txt --write`; rerun it after `build-interlinear.py`
+- **Notes:** Verse numbers follow English Bibles. Nehemiah 7:68 is not in the Leningrad Codex and is shown as a dash. 99.5% of the
+  Greek words match Nestle 1904 in order; the rest keep their own spelling. Words of Jesus are carried over from the BSB's.
+
 ### YLT, DBY, GNV, AKJV, WEBBE (public domain versions)
 - **Source:** https://github.com/wldeh/bible-api
 - **Fetch script:** `scripts/fetch-versions.py`
@@ -84,6 +93,42 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
   on 2 Corinthians 9:7 ("cheerful") is left out: its Greek could not be read in the scans. Some
   unmatched parentheses and small typing errors of the digital text remain.
 
+### Church Fathers (New Testament, Psalms and 17 other Old Testament books)
+- **Data path:** `data/commentary/fathers/` (one file per chapter; each comment once, pointed to by verse)
+- **Import scripts:** `scripts/import-fathers.py` (its header lists inputs, the 95% rule and what is left out) and
+  `scripts/fathers_direct.py` (commentaries read whole, verse by verse)
+- **Read whole:** Gregory the Great on Job (Library of Fathers, 1844–50; lectionarycentral.com), Bede on Revelation
+  (tr. E. Marshall, 1878; ecatholic2000.com), Origen's homilies on Ezekiel (tr. Mischa Hooker, © Roger Pearse 2014:
+  "do whatever you like with them", but ask before commercial use), Eusebius on Luke, authorship doubtful
+  (tr. A. Poulos, 2017, public domain); the last two from roger-pearse.com
+- **Other text:** Ante-Nicene Fathers and Nicene and Post-Nicene Fathers (CCEL ThML, 38 volumes, 1885–1900), Catena Aurea
+  (Newman, 1841), Theodoret on Romans, Victorinus on Revelation; from tertullian.org, Cyril of Alexandria on John
+  (1874/1885), on Luke (Payne Smith, 1859) and *Scholia* (1881), Ambrose's letters (1881), Eusebius *Proof of the Gospel*
+  (Ferrar, 1920), *Theophania* (Lee, 1843) and *On Easter* (Eastbourne, 2010), Irenaeus *Demonstration* (Robinson, 1920),
+  Origen *Philocalia* (Lewis, 1911), Chrysostom *Four Discourses* (Allen, 1869). All public domain.
+- **Verse alignment:** github.com/HistoricalChristianFaith/Commentaries-Database (compilation dedicated to the public
+  domain). It also holds AI translations and modern excerpts; the script keeps only what matches the editions above.
+- **Coverage:** New Testament and Psalms about 97% of verses (gaps: 2–3 John, James, 2 Peter, Jude); Job 92%, Jonah 90%; the other
+  Old Testament books 27–72%, mostly verses quoted in works on something else. Other books had too little to show.
+- **Library:** `scripts/import-fathers-library.py` puts the complete Gregory and Bede in `data/library/html/`.
+- **Imported:** 2026-12-16
+
+### The Biblical Illustrator (Exell, 1887–1905)
+- **Source:** MySword module `biblical_illustrator.cmt.mybible` (mysword.info), 203,825,152 bytes.
+  Joseph S. Exell's anthology of sermon extracts, anecdotes and illustrations on the whole Bible.
+- **Import script:** `scripts/import-illustrator.py build FILE` (`check` runs inside
+  `scripts/validate-data.py`)
+- **Data path:** `data/illustrator/{bookId}/{chapter}.json.gz` and `index.json`; chapter 0 is a
+  book's introduction
+- **Shown by:** `assets/js/illustrator.js`, a drawer behind its own button. It is an anthology of
+  thousands of voices, not a commentator, so it is not in the Cloud of Witnesses or its sources.
+- **License:** Public domain
+- **Last pulled:** 2026-12-15
+- **Coverage:** 71,335 extracts in 1,240 chapter files, all 66 books. 3,709 extracts name nobody
+  in the source. 310 had no title, and take their first words as one.
+- **Known limits:** preachers' names stand as the digital text has them, so one man can appear in
+  several forms, and scanning errors in the text remain ("Nod" for "God").
+
 ### Ellicott's Commentary for English Readers
 - **Source:** StudyLight.org (https://www.studylight.org/commentaries/eng/ebc/) — text is public domain
 - **Fetch script:** `scripts/fetch-ellicott.py`
@@ -137,9 +182,23 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Source:** https://github.com/openscriptures/strongs
 - **Fetch script:** `scripts/fetch-strongs.py`
 - **Data path:** `data/strongs/greek.json`, `data/strongs/hebrew.json`
-- **License:** Public domain (Dodson Greek Lexicon: CC0; BDB Hebrew: public domain)
+- **License:** Public domain (James Strong, 1890)
+- **Also:** `data/strongs/greek-extra.json` and `hebrew-extra.json` hold Strong's again, with transliteration and
+  pronunciation. Until 2026-12-15 they were misnamed `thayer.json` and `bdb.json` and shown as those lexicons.
 - **Last pulled:** 2026
 - **Commit/version:** unknown — record hash on next pull
+
+### Brown-Driver-Briggs (1906) and Thayer (1889), full entries
+- **Data path:** `data/lexicons/bdb/`, `data/lexicons/thayer/` (one file per hundred Strong's numbers)
+- **Import script:** `scripts/import-lexicons.py` (its header explains sources, matching and checks)
+- **BDB:** github.com/unfoldingWord/Brown-Driver-Briggs-Enhanced, CC BY, link required; 8,612 words. Hebrew-to-English
+  verse numbers from openscriptures/morphhb `wlc/VerseMap.xml` (CC BY 4.0).
+- **Thayer:** github.com/nigelmsipa/thayers-greek-lexicon-dataset, CC0; 5,443 words. An unproofread machine reading,
+  checked against archive.org `greekenglishlexi00grimuoft`. Where it was empty, had lost text or skipped pages, 478 entries
+  were copied from the page images by Claude Sonnet into `scripts/thayer-readings.json`; each was checked against the same
+  scan's text, 13 of them by comparing with the page picture. The other 80 words are nearly all word forms with no entry of
+  their own in Thayer. Verse links are added by the script; Apocrypha and unclear references stay unlinked.
+- **Imported:** 2026-12-15, gaps and verse links 2026-12-16
 
 ### Gesenius' Hebrew-Chaldee Lexicon to the Old Testament (Tregelles tr., 1857)
 - **Source:** archive.org — public domain (pre-1923); preferred item: `geseniushebrew00geseuoft`
@@ -161,8 +220,7 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **License:** Public domain (published 1922, pre-1928)
 - **Last pulled:** (not yet run — run fetch-abbott-smith.py to populate)
 - **Why:** NT-specific lexicon with classical usage notes and LXX cross-references;
-  provides an independent third witness for Greek semantic range alongside Dodson (CC0)
-  and Thayer (1889). Cited as the compact scholarly standard for NT Greek.
+  provides an independent witness for Greek semantic range alongside Strong's. Cited as the compact scholarly standard for NT Greek.
 - **Workshop UI:** Shown as "Abbott-Smith (1922)" source card in the Lexical Sources section
   of the dossier. Injected into entries via `seed-glossary.py` (source_data.abbott).
 
@@ -759,6 +817,28 @@ New liturgical documents added from Wikisource:
 ### Biblical Geography
 - **Source:** OpenBible.info geography data
 - **Data path:** embedded in `assets/js/maps.js`
+- **License:** Public domain
+
+### Map background
+- **Source:** Coast, lakes and rivers from Natural Earth (naturalearthdata.com); height of the land from NOAA
+  (ETOPO1) and the US Geological Survey (GMTED2010, SRTM), read from the Terrain Tiles open data set
+- **Build script:** `scripts/build-map-base.py` (stops if a height tile comes from any other source)
+- **Data path:** `data/maps/base/`
+- **License:** Public domain
+
+## Red letters
+
+- **Source:** The words-of-Jesus markup in the World English Bible and King James Version files at eBible.org,
+  matched to the wording of the other versions; God's words are the project's own list
+- **Build script:** `scripts/build-red-letter.py`. Run it again whenever a version's text changes
+- **Data path:** `data/red-letter/` by phrase; `data/red-letter.json` by verse, for versions without a file there
+- **License:** Public domain
+
+## Word families
+
+- **Source:** The derivations in Strong's dictionary (`data/strongs/`)
+- **Build script:** `scripts/build-cognate-families.py`
+- **Data path:** `data/grammar/cognate-families-*.json`, `data/grammar/cognate-index-*.json`
 - **License:** Public domain
 
 ---

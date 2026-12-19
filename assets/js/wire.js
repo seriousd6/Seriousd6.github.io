@@ -18,7 +18,7 @@
 'use strict';
 
 import {
-  getVersion, parseRef, resolveVerses, normalizeBook, metaBooks, bookLookup, bookOrder,
+  getVersion, englishVersion, ORIGINAL, parseRef, resolveVerses, normalizeBook, metaBooks, bookLookup, bookOrder,
   escHtml, callScheduleShow, callOpenModal, markVersionLang
 } from './core.js';
 import { getNotes, getNote, saveNote, getBookmarks, isBookmarked, toggleBookmark } from './storage.js';
@@ -468,8 +468,7 @@ export function autoTagBareChapters(bookId, bookName) {
 export function wireInlineVerses() {
   var els = document.querySelectorAll('.bsw-verse[data-ref]');
   if (!els.length) return;
-  var version = getVersion();
-  els.forEach(function (el) { populateInlineVerse(el, version); });
+  els.forEach(function (el) { populateInlineVerse(el, englishVersion()); });
 }
 
 // populateInlineVerse: fetches and renders the verse text into a single .bsw-verse element.
@@ -485,7 +484,7 @@ export function populateInlineVerse(el, versionId) {
       return '<sup class="bsw-verse__num">' + vr.verse + '</sup>' +
              '<span class="bsw-verse__text">' + escHtml(vr.text) + '</span>';
     }).join(' ');
-    markVersionLang(el, versionId);
+    markVersionLang(el, versionId, parsed.bookId);
   }).catch(function () { el.classList.remove('bsw-verse--loading'); });
 }
 
@@ -497,6 +496,7 @@ export function populateInlineVerse(el, versionId) {
 //   changes in core.js, cached responses will serve stale content until sw.js is rebumped.
 // Called by the version-change callback in app.js whenever the user switches translations.
 export function updateInlineVerses(versionId) {
+  if (versionId === ORIGINAL) versionId = englishVersion();
   document.querySelectorAll('.bsw-verse[data-ref]').forEach(function (el) {
     populateInlineVerse(el, versionId);
   });
