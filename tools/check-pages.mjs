@@ -220,6 +220,14 @@ const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundi
 for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
+// The word tooltip on the verse page: hidden until a word is pointed at, then just above that word.
+CHECKS.push({ name: 'Verse page, word tooltip', url: '/ol/verse/?ref=John+1:1', phone: true, ready: `document.querySelectorAll('.sw-ptile[data-strongs]').length > 4`,
+  test: `(async () => { const bad = [], tip = () => document.getElementById('sw-tile-tooltip'), shown = () => !!tip() && tip().getBoundingClientRect().width > 0;
+    if (shown()) bad.push('an empty word tooltip shows before any word is pointed at');
+    const tile = document.querySelectorAll('.sw-ptile[data-strongs]')[2]; tile.dispatchEvent(new MouseEvent('mouseenter')); await new Promise(d => setTimeout(d, 700));
+    const t = tip()?.getBoundingClientRect(), w = tile.getBoundingClientRect();
+    if (!shown()) bad.push('pointing at a word shows no tooltip'); else if (t.bottom > w.top + 1 || w.top - t.bottom > 30) bad.push('the tooltip is not just above the word: ' + Math.round(t.bottom) + ' / ' + Math.round(w.top));
+    tile.dispatchEvent(new MouseEvent('mouseleave')); if (shown()) bad.push('the tooltip stays after the pointer leaves'); return bad; })()` });
 // The Library opens by subject: prayer is one tap away and each reading leads to its chapter; the search and the old addresses work.
 CHECKS.push({ name: 'Library: subjects and search', url: '/library/', ready: `document.readyState === 'complete' && !!window.BibleUI && performance.now() > 1500`,
   test: `(async () => { const bad = [], wait = (ms) => new Promise((r) => setTimeout(r, ms)), q = document.getElementById('lh-q'), ask = async (w) => { q.value = w; q.dispatchEvent(new Event('input')); for (let i = 0; i < 40 && !document.querySelector('#lh-found li, #lh-found > p:not(.sr-only)'); i++) await wait(100); await wait(400); return [...document.querySelectorAll('#lh-found li')].map((l) => l.textContent); };
