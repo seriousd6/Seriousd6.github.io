@@ -57,7 +57,7 @@ var STORE_PREFIXES = [
 ];
 
 // Kept out of backups: what one device did last, not what the reader wrote.
-var NOT_BACKED_UP = ['bsw_sync_state', 'bsw_storage_v', 'bsw_notes_v2_migrated'];
+var NOT_BACKED_UP = ['bsw_sync_state', 'bsw_sync_folder', 'bsw_storage_v', 'bsw_notes_v2_migrated'];
 
 var SCHEMA = 2;
 

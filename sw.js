@@ -230,7 +230,7 @@ var SHELL_URLS = [
   './assets/js/places.js',
   './assets/js/sg-progress.js',
   './assets/js/store.js',
-  './assets/js/sync.js',
+  './assets/js/folder-sync.js',
   './assets/js/timelapse-map.js',
   './assets/js/tracker.js',
   './assets/css/workshop.css',

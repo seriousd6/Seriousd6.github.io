@@ -351,7 +351,7 @@ if (process.argv.includes('--search')) { console.log(`Total: ${await measureSear
 
 /* ── No note may be lost ──────────────────────────────────────
    Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
-   a cleared localStorage, a full one, a backup and restore, Google Drive (a stand-in for it) and a browser with no database. */
+   a cleared localStorage, a full one, a backup and restore, a sync folder (a stand-in for it) and a browser with no database. */
 async function checkMarks() {
   const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + ': ' + JSON.stringify(ok ?? null).slice(0, 300)); };
   const go = async (url, until) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
@@ -466,26 +466,36 @@ async function checkNotes() {
     f.contentWindow.eval("import('/assets/js/notes-db.js').then(d => d.save({ id: 'm_tab', what: 'snippet', quote: 'from the other tab' }))");
     for (let i = 0; i < 30 && !db.item('m_tab'); i++) await new Promise(r => setTimeout(r, 100)); const ok = db.item('m_tab')?.quote === 'from the other tab'; await db.remove('m_tab'); f.remove(); return ok;`), 'a note saved in another tab does not arrive');
 
-  // Google Drive: a stand-in that keeps one file
-  const DRIVE = `(() => { const real = window.fetch; window.confirm = () => true;
-    window.google = { accounts: { oauth2: { revoke() {}, initTokenClient: (c) => ({ requestAccessToken() { setTimeout(() => c.callback({ access_token: 'test', expires_in: 3600 }), 10); } }) } } };
-    window.fetch = async (u, o = {}) => { u = String(u); if (!u.includes('googleapis.com')) return real(u, o);
-      const file = sessionStorage.getItem('drive'), json = (x) => new Response(JSON.stringify(x));
-      if (u.includes('/upload/')) { const part = o.body.split('\\r\\n\\r\\n')[2]; sessionStorage.setItem('drive', part.slice(0, part.lastIndexOf('\\r\\n--'))); return json({ id: 'f1' }); }
-      if (u.includes('alt=media')) return new Response(file); return json({ files: file ? [{ id: 'f1', modifiedTime: new Date().toISOString() }] : [] }); }; })()`;
-  const fake = await send('Page.addScriptToEvaluateOnNewDocument', { source: DRIVE });
-  const click = async (id, until) => { await run(`document.getElementById('${id}')?.click()`); for (let i = 0; i < 50; i++) { await sleep(200); if (await run(until) === true) return true; } return String(await run("document.getElementById('sync-status')?.textContent || 'no status'")); };
+  // A sync folder: a stand-in that keeps its one file in sessionStorage, like a folder another computer also writes to.
+  const FOLDER = `(() => { const file = { name: 'kbs-study.json', getFile: async () => ({ text: async () => sessionStorage.getItem('folder') }),
+      createWritable: async () => { let t = ''; return { write: async (x) => { t += x; }, close: async () => { sessionStorage.setItem('folder', t); } }; } };
+    window.__kbsSyncFolder = { name: 'Test folder', queryPermission: async () => 'granted',
+      getFileHandle: async (n, o) => { if (sessionStorage.getItem('folder') === null && !(o && o.create)) throw new DOMException('none', 'NotFoundError'); return file; } }; })()`;
+  const fake = await send('Page.addScriptToEvaluateOnNewDocument', { source: FOLDER });
+  const click = async (id, until) => { await run(`document.getElementById('${id}')?.click()`); for (let i = 0; i < 50; i++) { await sleep(200); if (await run(until) === true) return true; } return String(await run("document.getElementById('sync-status')?.textContent || document.getElementById('sync-body')?.textContent || 'no status'")); };
+  const synced = "/^Synced/.test(document.getElementById('sync-status')?.textContent || '')";
+  const inFile = (what) => run(`(sessionStorage.getItem('folder') || '').includes(${JSON.stringify(what)})`);
   await open('/settings/');
-  need(await click('sync-connect', "!!document.getElementById('sync-backup') && /Connected/.test(document.getElementById('sync-status').textContent)"), 'Drive: connecting');
-  need(await click('sync-backup', "/omplete/.test(document.getElementById('sync-status').textContent)"), 'Drive: backing up');
-  await at(`const keep = sessionStorage.getItem('drive'); ${wipe}`);
+  await at(`localStorage.setItem('bsw_test_plan', 'kept here');`);
+  need(await click('fs-choose', synced), 'sync folder: choosing a folder');
+  need(await inFile('m_test1') && await inFile('kept here'), 'sync folder: the file lacks the mark or a plan');
+  // another computer: its own browser, the same folder
+  await at(wipe);
   await open('/settings/');
-  await at(`await db.save({ id: 'm_local', what: 'snippet', quote: 'written here since', note: '' });`);
-  await click('sync-connect', "!!document.getElementById('sync-restore') && /Connected/.test(document.getElementById('sync-status').textContent)");
-  await run("window.notYet = 1; document.getElementById('sync-restore').click()");
-  for (let i = 0; i < 50; i++) { await sleep(200); if (await run("window.notYet !== 1 && document.readyState === 'complete' && !!window.BibleUI") === true) break; }
+  await at(`await db.save({ id: 'm_local', what: 'snippet', quote: 'written here since', note: '' }); localStorage.setItem('bsw_theme_test', 'here');`);
+  need(await click('fs-choose', "/^Synced/.test(document.getElementById('sync-status')?.textContent || '') || document.readyState !== 'complete'"), 'sync folder: choosing it on the other computer');
+  for (let i = 0; i < 50; i++) { await sleep(200); if (await run("document.readyState === 'complete' && !!window.BibleUI && !!document.getElementById('fs-now')") === true) break; }
   await sleep(500);
-  need(await at(ALL + `return has() === true && !!db.item('m_test1') && !!db.item('m_local') || { h: has(), m: db.marks(), s: document.getElementById('sync-status')?.textContent };`), 'Drive: restoring lost something');
+  need(await at(ALL + `return has() === true && !!db.item('m_test1') && !!db.item('m_local') && localStorage.getItem('bsw_test_plan') === 'kept here' || { h: has(), m: db.marks().length, p: localStorage.getItem('bsw_test_plan') };`), 'sync folder: joining lost something');
+  need(await inFile('written here since'), 'sync folder: the other computer\'s note is not in the file');
+  // the first computer changes a plan in the file; this one changed nothing there, so it takes it
+  await run(`(() => { const f = JSON.parse(sessionStorage.getItem('folder')); f.data.bsw_test_plan = 'changed there'; f.data.bsw_theme_test = 'there'; sessionStorage.setItem('folder', JSON.stringify(f)); })()`);
+  await at(`localStorage.setItem('bsw_theme_test', 'changed here');`);
+  await click('fs-now', "document.readyState !== 'complete' || " + synced);
+  for (let i = 0; i < 50; i++) { await sleep(200); if (await run("document.readyState === 'complete' && !!window.BibleUI") === true) break; }
+  await sleep(500);
+  need(await run("localStorage.getItem('bsw_test_plan') === 'changed there' && localStorage.getItem('bsw_theme_test') === 'changed here' || [localStorage.getItem('bsw_test_plan'), localStorage.getItem('bsw_theme_test')]"), 'sync folder: a change on one side was lost');
+  await at(`localStorage.removeItem('bsw_test_plan'); localStorage.removeItem('bsw_theme_test'); localStorage.removeItem('bsw_sync_folder'); sessionStorage.removeItem('folder');`);
   await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: fake.identifier });
 
   // a browser that has no database, then has one again
@@ -502,7 +512,7 @@ async function checkNotes() {
 }
 async function reportNotes() {
   let n = 0;
-  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, Drive, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks]]) {
+  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, sync folder, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks]]) {
     errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
     console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
   }
