@@ -244,7 +244,29 @@ const STANDARD = `(() => { const bad = [], seen = (e) => { const r = e.getBoundi
   const tiny = [...document.querySelectorAll('button, select, summary')].filter((e) => seen(e) && !e.matches('.reader-echo-marker, .ll-w') && (e.getBoundingClientRect().height < 23.5 || e.getBoundingClientRect().width < 23.5)).map(name);
   if (tiny.length) bad.push('too small to tap: ' + [...new Set(tiny)].slice(0, 6).join(', '));
   return bad; })()`;
-for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
+// Studies (Step 6): books by kind, topical studies in groups; a group guide has its leader's page and prints; a Full Treatment prints its key verse.
+CHECKS.push({ name: 'Studies: books by kind, topical studies in numbered groups', url: '/studies/', ready: `document.querySelectorAll('.stx-group').length > 0`,
+  test: `(async () => { const bad = [], g = document.querySelectorAll('.stx-group');
+    if (g.length !== 6 || [...g].some((x) => !x.querySelector('p') || x.querySelectorAll('a').length < 2)) bad.push('the six topical groups, each with a line and its studies, are not all there');
+    if (document.querySelectorAll('.stx-group a').length !== 18) bad.push(document.querySelectorAll('.stx-group a').length + ' topical studies, not 18');
+    if (!document.querySelector('.stx-book a[href="/study-guides/john/"]')) bad.push('John has no group guide card');
+    for (const a of document.querySelectorAll('.stx-book a, .stx-group a')) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
+    return bad; })()` });
+CHECKS.push({ name: 'Group guide: John, with its leader\'s page and print version', url: '/study-guides/john/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
+  test: `(async () => { const bad = [], s = document.querySelectorAll('.sg-questions__list');
+    if (s.length !== 10) bad.push(s.length + ' sessions with questions, not 10');
+    if ([...s].some((l) => l.children.length < 4)) bad.push('a session has fewer than 4 questions');
+    if ([...document.querySelectorAll('blockquote.scripture')].filter((b) => b.textContent.trim().length > 20).length < 10) bad.push('a session has no Bible text printed');
+    if (!document.querySelector('button.sg-print')) bad.push('no print button');
+    const css = [...document.styleSheets].find((x) => /study-print/.test(x.href || ''));
+    if (!css || ![...css.cssRules].some((r) => r.media && /print/.test(r.media.mediaText))) bad.push('no print style');
+    const ldr = new DOMParser().parseFromString(await (await fetch('leader/')).text(), 'text/html'), ses = ldr.querySelectorAll('.ldr-session');
+    if (ses.length !== 10) bad.push('the leader\\'s page has ' + ses.length + ' sessions');
+    [...ses].forEach((x, i) => { if (x.querySelectorAll('.ldr-qs li').length !== s[i]?.children.length) bad.push('leader notes for session ' + (i + 1) + ' do not match its questions'); });
+    return bad; })()` });
+CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
+  test: `[...(/not ashamed of the gospel/.test(document.querySelector('.bk-hero__key-verse').textContent) ? [] : ['the key verse text is missing']), ...(document.querySelector('button.sg-print') ? [] : ['no print button'])]` });
+for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
 // Passage Study scrolls up and down only: the closed side panel must not add a sideways scrollbar.
@@ -279,7 +301,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
   test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/'])
+  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */

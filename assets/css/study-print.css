@@ -1,0 +1,57 @@
+/* study-print.css — group guides and Full Treatments on paper (Step 6, 2026-12-20).
+ *
+ * INTENT: a group leader prints a guide and hands it round. On paper: the text only, black on white, no menus,
+ *   tabs or buttons; each session starts on a new page; every discussion question is followed by ruled space to
+ *   write in. Screen styles are untouched apart from the Print button.
+ * CHANGE? Linked from the study-guides pages and topics/[book]/commentary.astro. A new kind of control on those
+ *   pages that means nothing on paper goes in the first rule.
+ * VERIFY: /study-guides/ephesians/ → Print this guide (or Ctrl+P) → six sessions, each on its own page, lines
+ *   under every question, no sidebar.
+ */
+@media print {
+  .site-sidebar, .mobile-topbar, .site-footer, .sidebar-toggle, .sg-tabs, .bk-tier-nav, .sg-print,
+  .sg-print-note, .sg-leader-link, .sg-progress, .sg-mark-btn, button, .bkc-chapter-nav, .bkc-picker, .bkc-aibadge a,
+  .bsw-wordtap, .bsw-modal, .toast, nav { display: none !important; }
+
+  html, body { background: #fff !important; color: #000 !important; }
+  body { font: 11.5pt/1.5 Georgia, 'Times New Roman', serif; }
+  main, .container, .tg-main, .tg-section, .bkc-main { margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; }
+  * { box-shadow: none !important; text-shadow: none !important; }
+
+  /* the hero becomes a plain title block */
+  .tg-hero, .bk-hero { background: none !important; color: #000 !important; padding: 0 0 10pt !important; margin: 0 !important; min-height: 0 !important; }
+  .tg-hero *, .bk-hero * { color: #000 !important; }
+  .tg-hero__title, .bk-hero__title { font-size: 22pt !important; margin: 0 0 6pt !important; }
+  .tg-hero__key-verse, .bk-hero__key-verse { border-left: 2pt solid #000 !important; background: none !important; padding: 2pt 0 2pt 9pt !important; }
+
+  h1, h2, h3 { color: #000 !important; break-after: avoid; }
+  a { color: #000 !important; text-decoration: none !important; }
+  blockquote, .sg-wave, table, figure { break-inside: avoid; }
+  .sg-wave { border: 1pt solid #000 !important; background: none !important; padding: 6pt 8pt !important; }
+  blockquote.scripture { border-left: 2pt solid #000 !important; background: none !important; }
+
+  /* one session to a page */
+  section.tg-section[id^="s-"] { break-before: page; }
+  hr.sg-divider { display: none; }
+
+  /* room to write under each question */
+  .sg-questions { border: 0 !important; background: none !important; padding: 0 !important; margin-top: 10pt !important; }
+  .sg-questions__list li { break-inside: avoid; margin-bottom: 4pt !important; }
+  .sg-questions__list li::after {
+    content: ''; display: block; height: 58pt; margin-top: 3pt;
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 18.5pt, #999 18.5pt, #999 19.3pt);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .bkc-reflection li::after, .bk-reflection li::after {
+    content: ''; display: block; height: 40pt;
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 18.5pt, #999 18.5pt, #999 19.3pt);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+
+  @page { margin: 16mm 15mm; }
+}
+
+/* the Print button on screen */
+.sg-print { font-family: var(--font-ui); font-size: 0.85rem; font-weight: 650; padding: 0.4rem 0.85rem; min-height: 32px; border-radius: 6px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); cursor: pointer; }
+.sg-print:hover { border-color: var(--color-primary); }
+.sg-print-note { font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-muted); margin-left: 0.5rem; }

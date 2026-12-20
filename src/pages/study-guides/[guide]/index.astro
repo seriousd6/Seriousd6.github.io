@@ -1,0 +1,116 @@
+---
+// /study-guides/<slug>/ — a group study guide drawn from data/study-guides/<slug>.json (src/lib/study-guides.mjs).
+// The hand-built guides in their own folders (ephesians, romans-1-8, …) are static pages and take precedence.
+import Base from '../../../layouts/Base.astro';
+import { allGuides, rich, nice, bsbText, readerHref } from '../../../lib/study-guides.mjs';
+
+export function getStaticPaths() {
+  return allGuides().map(g => ({ params: { guide: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const keyText = bsbText(g.key_verse);
+const sessions = g.sessions.map((s, i) => ({ ...s, n: i + 1, text: bsbText(s.scripture) }));
+const desc = `${g.title}: a ${sessions.length}-session group study with teaching, the passages and questions to talk over, a leader's page and a print version.`;
+---
+
+<Base title={`${g.title} — Study Guide — Kingdom Bible Study`} description={desc} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/book-study.css"><link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css">
+<style is:inline>
+  .sg-leader-link { font-family: var(--font-ui); font-size: 0.85rem; font-weight: 650; margin-left: 0.6rem; }
+  .sg-plan { font-family: var(--font-ui); font-size: 0.92rem; }
+</style>
+</Fragment>
+<nav class="bk-tier-nav" aria-label="Study guide">
+  <div class="bk-tier-nav__inner">
+    <a class="bk-tier-nav__book" href=".">{g.title.split(':')[0]}</a>
+    <ol class="bk-tier-nav__list">
+      <li><a class="bk-tier-nav__link" href="." aria-current="page"><span class="bk-tier-nav__label">Group guide</span><span class="bk-tier-nav__sub">{g.sessions_line}</span></a></li>
+      <li><a class="bk-tier-nav__link" href="leader/"><span class="bk-tier-nav__label">Leader's page</span><span class="bk-tier-nav__sub">aims and notes</span></a></li>
+    </ol>
+    <a class="bk-tier-nav__back" href="/studies/">← All Studies</a>
+  </div>
+</nav>
+<header class="tg-hero tg-hero--cross" style="--tg-accent: #2a4f3a">
+  <div class="tg-hero__inner">
+    <span class="tg-hero__type">Study Guide · {g.sessions_line}</span>
+    <h1 class="tg-hero__title">{g.title}</h1>
+    <p class="tg-hero__intro">{g.intro}</p>
+    {keyText && (
+      <blockquote class="tg-hero__key-verse">
+        <p>{keyText}</p>
+        <cite><a class="ref" data-ref={g.key_verse} href={readerHref(g.key_verse)}>{g.key_verse}</a></cite>
+      </blockquote>
+    )}
+  </div>
+</header>
+<nav class="sg-tabs" aria-label="Session navigation">
+  <div class="sg-tabs__inner">
+    <button class="sg-tab-btn" data-target="overview">Overview</button>
+    {sessions.map(s => <button class="sg-tab-btn" data-target={`s-${s.n}`} title={s.title}>{s.n}</button>)}
+  </div>
+</nav>
+<main>
+  <div class="container">
+    <section class="tg-section" id="overview">
+      <h2 class="tg-section__heading">Overview</h2>
+      <p><button type="button" class="sg-print" onclick="window.print()">Print this guide</button><a class="sg-leader-link" href="leader/">Leading a group? The leader's page →</a></p>
+      {g.overview.map(p => <p set:html={rich(p)} />)}
+      <table class="sg-overview-table">
+        <thead><tr><th>Session</th><th>Title</th><th>Passage</th></tr></thead>
+        <tbody>{sessions.map(s => <tr><td><a href={`#s-${s.n}`}>{s.n}</a></td><td>{s.title}</td><td><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a></td></tr>)}</tbody>
+      </table>
+    </section>
+
+    {sessions.map(s => (
+      <>
+        <hr class="sg-divider" />
+        <section class="tg-section" id={`s-${s.n}`}>
+          <div class="sg-session-header">
+            <span class="sg-session-num">Session {s.n}</span>
+            <span class="sg-session-ref"><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a></span>
+          </div>
+          <h2 class="tg-section__heading">{s.title}</h2>
+          <div class="sg-wave"><strong>Key idea:</strong> <span set:html={rich(s.key_idea)} /></div>
+          <p>Read <a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a> first.</p>
+          {s.teaching.map(p => <p set:html={rich(p)} />)}
+          {s.text && (
+            <blockquote class="scripture">
+              {s.text}
+              <cite><a class="ref" data-ref={s.scripture} href={readerHref(s.scripture)}>{nice(s.scripture)}</a></cite>
+            </blockquote>
+          )}
+          <div class="sg-questions">
+            <p class="sg-questions__heading">Discussion Questions</p>
+            <ol class="sg-questions__list">{s.questions.map(q => <li set:html={rich(q)} />)}</ol>
+          </div>
+        </section>
+      </>
+    ))}
+
+    <div class="tg-note">
+      <span class="tg-note__label">Translation</span>
+      Scripture is quoted from the Berean Standard Bible (BSB), which is in the public domain.
+    </div>
+    {g.related && g.related.length > 0 && (
+      <div class="tg-related">
+        <h2 class="tg-related__title">Related Studies</h2>
+        <ul class="tg-related__list">{g.related.map(([t, h]) => <li><a class="tg-related__link" href={h}>{t}</a></li>)}</ul>
+      </div>
+    )}
+  </div>
+</main>
+<script is:inline>
+  (function () {
+    var tabs = document.querySelectorAll('.sg-tab-btn'), active = null;
+    function on(btn) { if (active) active.classList.remove('is-active'); btn.classList.add('is-active'); active = btn; }
+    tabs.forEach(function (btn) { btn.addEventListener('click', function () { on(btn); var t = document.getElementById(btn.dataset.target); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var b = document.querySelector('.sg-tab-btn[data-target="' + e.target.id + '"]'); if (b) on(b); } }); }, { rootMargin: '-30% 0px -60% 0px' });
+    document.querySelectorAll('.tg-section[id]').forEach(function (s) { io.observe(s); });
+    if (tabs.length) on(tabs[0]);
+  }());
+</script>
+<Fragment slot="after-scripts">
+<script type="module" is:inline set:html={`import('/assets/js/sg-progress.js').then(function (m) { m.initSgProgress(${JSON.stringify(g.slug)}, ${sessions.length + 1}); });`} />
+</Fragment>
+</Base>

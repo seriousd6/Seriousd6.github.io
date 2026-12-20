@@ -28,6 +28,10 @@ jobs:
       - name: Library format (v2 standard)
         run: python3 scripts/validate-library-format.py --all
 
+      # Group study guides quote the BSB truly, name real passages, and have a leader's note for every question.
+      - name: Study guides
+        run: python3 scripts/check-study-guides.py
+
       # Reading paths point at the right chapters, and the search has the texts as they are now.
       - name: Library reading paths and search index
         run: |
