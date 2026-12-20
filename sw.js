@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v212';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v213';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -41,11 +41,12 @@ var APP_CACHE_V  = 'bsw-app-v212';  // bump when HTML/CSS/JS/icon changes
 //   download / precacheBible funcs — keep them consistent.
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
+  workshop: 'v2',
   bible: 'v2', commentary: 'v11', interlinear: 'v3', strongs: 'v5',
   crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
   library: 'v29', biblepedia: 'v68', maps: 'v6', timeline: 'v2', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
-  grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v1', synthesis: 'v2',
+  grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v2', synthesis: 'v2',
   encyclopedia: 'v5', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2'
 };
 function _dataSeg(path) {
