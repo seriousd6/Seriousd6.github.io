@@ -81,8 +81,9 @@ def check(art, faults):
         if re.search(r'[\[\]*#]|\n', re.sub(r'<[^>]+>', '', h)) or h.startswith('<h3>') and len(h) > 80:
             faults.append(f"{art['id']}: marks left in the text, or a heading too long: {p[:70]}")
         for m in LINK.finditer(p):
-            kind, slug = m.group(2).strip('/').split('/')[-2:]
-            if not ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers()):
+            kind, slug = ([''] + m.group(2).strip('/').split('/'))[-2:]
+            site_page = (ROOT / 'src/pages' / m.group(2).strip('/')).is_dir() and kind not in ('biblepedia', 'answers')
+            if not (site_page or ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers())):
                 faults.append(f"{art['id']}: {m.group(2)} is not a page")
         p = LINK.sub(r'\1', p)
         for b in re.findall(r'\[[^\]]*\]', p):
