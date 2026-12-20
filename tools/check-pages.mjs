@@ -667,6 +667,10 @@ async function checkOffline() {
   if (!(await wait(`${kept} && (window._kc || []).includes('/discipline/index.html')`, 120))) bad.push('the pages kept for offline were not saved within 30 seconds');
   if (!(await wait(`${kept} && (window._kc || []).includes('/data/bible/BSB/john.json')`, 480))) bad.push('John in the BSB, the reader\'s Bible, was not in the background download within 2 minutes: ' + String(await run(`(window._kc || []).filter(p => p.startsWith('/data/bible/')).slice(0, 5).join(' ')`)));
   await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article did not open online');
+  // the offline helper saves a page and its data after handing them over, and the heading is there before the script asks
+  // for the article: go offline only once the page and every data file it read are saved (N - Bible Study saw a race, 2026-12-20)
+  const saved = `${kept} && (window._kc || []).includes('/biblepedia/paul/') && performance.getEntriesByType('resource').filter((e) => e.name.includes('/data/') && e.responseStatus === 200).every((e) => window._kc.includes(new URL(e.name).pathname))`;
+  if (!(await wait(`document.querySelectorAll('#bp-strongs, .bp-src-section').length > 0`, 80) && await wait(saved, 80))) bad.push('the article and its data were not saved for offline within 20 seconds');
   // the Settings page downloads a category, its pages too: the lessons, three pages never opened here
   await send('Page.navigate', { url: SITE + '/settings/' });
   if (!(await wait(`!!document.getElementById('grp-dl-lessons') && /page/.test(document.getElementById('grp-dl-lessons').closest('.set-grp').textContent)`, 60))) bad.push('the Settings page does not offer the lessons with their pages');
