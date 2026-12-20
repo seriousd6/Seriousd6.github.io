@@ -442,6 +442,9 @@ function _makeController(cfg) {
           '</div>' +
           '<h2 class="tl-detail-title">' + escHtml(ev.label) + '</h2>' +
         '</div>' +
+        (era.dating
+          ? '<details class="tl-dating"><summary>About these dates</summary><p>' + escHtml(era.dating) + '</p></details>'
+          : '') +
         '<div class="tl-detail-body">' + bodyHtml + '</div>' +
       '</div>'
     );

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build our own map background: data/maps/base/{world,levant,jerusalem}.webp and base.json.
+"""Build our own map background: data/maps/base/{globe,world,levant,jerusalem}.webp and base.json.
 
 Why: CARTO stopped serving its free tiles without a key on 2026-09-25 and every map on the site broke.
 This background needs no key, no server but ours, works offline, and shows no modern roads or borders.
@@ -26,7 +26,8 @@ OUT = ROOT / 'data/maps/base'
 TILES = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'
 ALLOWED = ('etopo1/', 'gmted/', 'srtm/')
 #        name        west   south  east   north  zoom  vertical exaggeration
-SHEETS = [('world',     -12.0,  8.0, 75.0, 50.0,  6, 9.0),
+SHEETS = [('globe',   -180.0, -58.0, 180.0, 75.0,  3, 14.0),  # under the others, for maps beyond the Bible lands
+          ('world',     -12.0,  8.0, 75.0, 50.0,  6, 9.0),
           ('levant',     33.8, 29.3, 36.8, 34.2, 10, 2.6),
           ('jerusalem',  35.17, 31.73, 35.30, 31.82, 13, 1.5)]
 SEA = (190, 211, 219)
@@ -176,11 +177,11 @@ def main():
         im = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))
         west, north = unpx(x0, y0, z); east, south = unpx(x0 + im.width, y0 + im.height, z)
         sheets.append({'file': f'{name}.webp', 'bounds': [[round(south, 5), round(west, 5)], [round(north, 5), round(east, 5)]],
-                       'from': {'world': 0, 'levant': 7, 'jerusalem': 12}[name]})
+                       'from': {'globe': 0, 'world': 0, 'levant': 7, 'jerusalem': 12}[name]})
         if write:
             im.save(OUT / f'{name}.webp', quality=72, method=6)
             print(f'  {im.width}x{im.height}, {(OUT / (name + ".webp")).stat().st_size // 1024} KB')
-    W = SHEETS[0]; box = (W[1], W[2], W[3], W[4])
+    W = next(x for x in SHEETS if x[0] == 'world'); box = (W[1], W[2], W[3], W[4])
     coast = [q for p in land for ring in p for c in clip(ring, box) if (q := pack(c))]
     lakes = []
     for f in ne('lakes'):

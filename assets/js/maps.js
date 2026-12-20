@@ -311,6 +311,45 @@ var MAPS = [
       { type: 'swatch', color: 'rgba(80,120,200,0.12)', label: 'First-century city walls (approx.)' }
     ],
     render: _renderJerusalem
+  },
+  {
+    id:       'church-history-map',
+    label:    'Church History',
+    icon:     '⛪',
+    title:    'Church History: Where It Happened',
+    sub:      'From Pentecost to the worldwide church — AD 30 to today',
+    overview: "The church began in Jerusalem and, within three centuries, had spread east to Persia and India, south to Egypt and Ethiopia, and west to Rome and Gaul. Each point on this map is a place where something on the church-history timeline happened: a martyrdom, a council, a translation, a mission or a revival.\n\nThe colour of a point shows the earliest era of the events there. Click a point to read what happened, with the Scripture behind it, and follow the link into the church-history timeline for the full story. The map opens on the lands around the Mediterranean; zoom out to see the points in Asia, Africa and the Americas.\n\nThe map is a reminder that the church has never belonged to one people or one continent. Christ's command to make disciples of all nations (Matthew 28:19) has been carried out by Syrians, Africans, Armenians, Greeks, Latins, Slavs, Koreans and many more, often at great cost.",
+    center:   [36.0, 22.0],
+    zoom:     3,
+    legend: [
+      { type: 'dot', color: '#2d6e9e', label: 'Apostolic Age (to c. 100)' },
+      { type: 'dot', color: '#7c4fa0', label: 'Before Nicaea (100–325)' },
+      { type: 'dot', color: '#9b2335', label: 'The Nicene Era (325–500)' },
+      { type: 'dot', color: '#4a8a5a', label: 'Early Medieval (500–1000)' },
+      { type: 'dot', color: '#9b7a1e', label: 'High Medieval (1000–1500)' },
+      { type: 'dot', color: '#c44d29', label: 'The Reformation (1500–1650)' },
+      { type: 'dot', color: '#2a6b6b', label: 'After the Reformation (1650–1900)' },
+      { type: 'dot', color: '#1a5fa8', label: 'Modern Era (1900– )' }
+    ],
+    render: _renderChurchHistory
+  },
+  {
+    id:       'churches-today',
+    label:    'The Churches Today',
+    icon:     '🕊',
+    title:    'The Churches Today: Where They Are Led From',
+    sub:      'The seats of the great Christian communions',
+    overview: "About two and a half billion people today call themselves Christians. Most belong to a few great families of churches, and this map shows where each is led from.\n\nThe Catholic Church, the largest, is led by the pope, the bishop of Rome. The Eastern Orthodox churches are a communion of self-governing churches; the Ecumenical Patriarch of Constantinople is honoured as first among equals, and the largest is the Russian church. The Oriental Orthodox churches (Coptic, Ethiopian, Eritrean, Armenian, Syriac and Malankara) parted from the other churches over the Council of Chalcedon in 451. The Church of the East is the ancient church of Persia.\n\nProtestant churches have no single head. Most are self-governing national churches, denominations or congregations. Most of the points shown for them are the offices of world fellowships, which serve their member churches but do not rule them.\n\nThe map shows only churches that confess the historic creeds: one God in three persons, and Jesus Christ truly God and truly man. Beneath every difference of government, Christians confess one Lord, one faith, one baptism (Ephesians 4:5), and look to Christ as the head of the church (Colossians 1:18).",
+    center:   [35.0, 15.0],
+    zoom:     2,
+    legend: [
+      { type: 'dot', color: '#b8860b', label: 'Catholic' },
+      { type: 'dot', color: '#1a5fa8', label: 'Eastern Orthodox' },
+      { type: 'dot', color: '#9b2335', label: 'Oriental Orthodox' },
+      { type: 'dot', color: '#7c4fa0', label: 'Church of the East' },
+      { type: 'dot', color: '#2a7a3a', label: 'Protestant and Anglican fellowships' }
+    ],
+    render: _renderChurchesToday
   }
 ];
 
@@ -353,7 +392,8 @@ var GROUPS = [
   { label: 'The Monarchy',          ids: ['david-kingdom', 'solomon-kingdom', 'divided-kingdom', 'invasions'] },
   { label: 'Exile & Return',        ids: ['return-exile'] },
   { label: 'Intertestamental',      ids: ['intertestamental'] },
-  { label: 'New Testament',         ids: ['holy-land', 'paul-journeys', 'seven-churches'] }
+  { label: 'New Testament',         ids: ['holy-land', 'paul-journeys', 'seven-churches'] },
+  { label: 'The Church',            ids: ['church-history-map', 'churches-today'] }
 ];
 
 /* ── Init ────────────────────────────────────────────────────────────────── */
@@ -827,7 +867,7 @@ function _showCityDetail(city) {
   if (!panel) return;
 
   if (nameEl) nameEl.textContent = city.name;
-  if (descEl) descEl.textContent = city.desc || '';
+  if (descEl) descEl.textContent = city.desc || '';   /* a blank line between events shows (CSS pre-line) */
   if (sigEl) {
     if (city.significance) {
       sigEl.textContent = city.significance;
@@ -858,6 +898,25 @@ function _showCityDetail(city) {
     });
     /* Wire hover-preview tooltip + modal; leaves target="_blank" intact as fallback */
     wireRefLinks(refsEl);
+  }
+  /* Optional "read more" links (church-history map): one per event, under the references */
+  var linksEl = document.getElementById('maps-city-links');
+  if (!linksEl && refsEl && refsEl.parentNode) {
+    linksEl = document.createElement('div');
+    linksEl.id = 'maps-city-links';
+    linksEl.className = 'maps-city-links';
+    refsEl.parentNode.insertBefore(linksEl, refsEl.nextSibling);
+  }
+  if (linksEl) {
+    linksEl.innerHTML = '';
+    (city.links || []).forEach(function (l) {
+      var a = document.createElement('a');
+      a.className = 'maps-city-link';
+      a.href = l.href;
+      a.textContent = l.text;
+      linksEl.appendChild(a);
+    });
+    linksEl.hidden = !(city.links && city.links.length);
   }
 
   /* Find city in _markerIndex for prev/next navigation */
@@ -2565,6 +2624,182 @@ function _renderSevenChurches(map) {
   ];
 
   cities.forEach(function (c) { _addLayer(_cityMarker(c)); });
+}
+
+/* ── 17. Church history: where it happened ──────────────────────────────── */
+/* Points name places; the words come from data/timeline/church-events.json, so the map and
+   the church-history timeline always agree. A place with several events lists them all; its
+   colour is the era of the earliest. Check: /maps/#church-history-map → every point opens
+   its events and a link into /church-history/. */
+var CHURCH_PLACES = [
+  { name: 'Jerusalem',           lat: 31.778, lon: 35.230, ev: ['pentecost', 'stephen-martyred', 'jerusalem-council', 'destruction-jerusalem'] },
+  { name: 'Damascus',            lat: 33.511, lon: 36.306, ev: ['pauls-conversion'] },
+  { name: 'Patmos',              lat: 37.310, lon: 26.547, ev: ['canon-completed'] },
+  { name: 'Smyrna (İzmir)',      lat: 38.420, lon: 27.140, ev: ['polycarp-martyred'] },
+  { name: 'Rome',                lat: 41.902, lon: 12.454, ev: ['justin-martyr', 'gregory-great', 'charlemagne', 'vatican-ii'] },
+  { name: 'Lyon',                lat: 45.760, lon: 4.830,  ev: ['irenaeus'] },
+  { name: 'Carthage',            lat: 36.853, lon: 10.323, ev: ['perpetua', 'tertullian'] },
+  { name: 'Alexandria',          lat: 31.200, lon: 29.920, ev: ['origen', 'athanasius'] },
+  { name: 'Edessa (Urfa)',       lat: 37.159, lon: 38.791, ev: ['edessa'] },
+  { name: 'Monastery of St Antony', lat: 28.924, lon: 32.349, ev: ['antony'] },
+  { name: 'Nicomedia (İzmit)',   lat: 40.765, lon: 29.940, ev: ['diocletian-persecution'] },
+  { name: 'Vagharshapat (Etchmiadzin)', lat: 40.162, lon: 44.291, ev: ['armenia'] },
+  { name: 'Nicaea (İznik)',      lat: 40.429, lon: 29.721, ev: ['nicaea-i'] },
+  { name: 'Constantinople (Istanbul)', lat: 41.009, lon: 28.980, ev: ['constantinople-i', 'filioque', 'great-schism', 'constantinople-falls'] },
+  { name: 'Aksum',               lat: 14.130, lon: 38.720, ev: ['aksum'] },
+  { name: 'Bethlehem',           lat: 31.704, lon: 35.207, ev: ['jerome-vulgate'] },
+  { name: 'Hippo Regius (Annaba)', lat: 36.884, lon: 7.750, ev: ['augustine'] },
+  { name: 'Ephesus',             lat: 37.940, lon: 27.341, ev: ['council-of-ephesus'] },
+  { name: 'Chalcedon (Kadıköy)', lat: 40.990, lon: 29.027, ev: ['chalcedon'] },
+  { name: 'Orange',              lat: 44.138, lon: 4.807,  ev: ['council-orange'] },
+  { name: 'Monte Cassino',       lat: 41.490, lon: 13.814, ev: ['benedictine-rule'] },
+  { name: 'Old Dongola (Makuria)', lat: 18.223, lon: 30.743, ev: ['nubia'] },
+  { name: "Chang'an (Xi'an)",    lat: 34.265, lon: 108.954, ev: ['alopen'] },
+  { name: 'Moravia (Velehrad)',  lat: 49.105, lon: 17.394, ev: ['cyril-methodius'] },
+  { name: 'Kyiv',                lat: 50.450, lon: 30.524, ev: ['rus'] },
+  { name: 'Canterbury',          lat: 51.280, lon: 1.083,  ev: ['anselm'] },
+  { name: 'Clermont',            lat: 45.778, lon: 3.087,  ev: ['crusades'] },
+  { name: 'Paris',               lat: 48.853, lon: 2.349,  ev: ['aquinas'] },
+  { name: 'Lutterworth',         lat: 52.455, lon: -1.200, ev: ['wycliffe'] },
+  { name: 'Constance',           lat: 47.660, lon: 9.175,  ev: ['hus-martyred'] },
+  { name: 'Mainz',               lat: 49.993, lon: 8.247,  ev: ['gutenberg-bible'] },
+  { name: 'Lalibela',            lat: 12.032, lon: 39.041, ev: ['lalibela'] },
+  { name: 'Khanbaliq (Beijing)', lat: 39.904, lon: 116.407, ev: ['church-of-the-east', 'church-in-china'] },
+  { name: 'Wittenberg',          lat: 51.866, lon: 12.646, ev: ['luther-95-theses'] },
+  { name: 'Worms',               lat: 49.632, lon: 8.359,  ev: ['diet-of-worms'] },
+  { name: 'Zurich',              lat: 47.370, lon: 8.540,  ev: ['anabaptists'] },
+  { name: 'Geneva',              lat: 46.204, lon: 6.143,  ev: ['calvin-geneva'] },
+  { name: 'Trent',               lat: 46.067, lon: 11.121, ev: ['council-of-trent'] },
+  { name: 'London',              lat: 51.507, lon: -0.128, ev: ['westminster', 'wesley-methodism', 'spurgeon'] },
+  { name: 'Mbanza Kongo',        lat: -6.267, lon: 14.240, ev: ['kongo'] },
+  { name: 'Kagoshima',           lat: 31.597, lon: 130.557, ev: ['jesuits-asia'] },
+  { name: 'Northampton, Massachusetts', lat: 42.325, lon: -72.641, ev: ['great-awakening'] },
+  { name: 'Serampore',           lat: 22.750, lon: 88.340, ev: ['william-carey'] },
+  { name: 'Seoul',               lat: 37.566, lon: 126.978, ev: ['korea'] },
+  { name: 'Abeokuta',            lat: 7.160,  lon: 3.350,  ev: ['crowther'] },
+  { name: 'Kedgaon (Mukti Mission)', lat: 18.430, lon: 74.330, ev: ['ramabai'] },
+  { name: 'Los Angeles',         lat: 34.052, lon: -118.244, ev: ['azusa-street'] },
+  { name: 'Pyongyang',           lat: 39.019, lon: 125.738, ev: ['pyongyang-revival'] },
+  { name: 'Gahini, Rwanda',      lat: -1.843, lon: 30.477, ev: ['east-african-revival'] },
+  { name: 'Lausanne',            lat: 46.520, lon: 6.633,  ev: ['lausanne'] }
+];
+var _CHURCH_EVENTS_URL = _resolve('../../data/timeline/church-events.json');
+var _BIBLE_REF = /^(?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)? \d+:\d+/;
+
+function _colorMarker(city, color, big) {
+  var m = L.circleMarker([city.lat, city.lon], {
+    radius: big ? 7 : 5.5, fillColor: color, color: '#fff', weight: 2, fillOpacity: 0.95
+  });
+  m.bindTooltip(city.name, { permanent: false, direction: 'top', offset: [0, -6] });
+  m.on('click', function () { _showCityDetail(city); });
+  _markerIndex.push({ city: city, marker: m });
+  return m;
+}
+
+function _renderChurchHistory(map) {
+  var def = _currentMapDef;
+  fetch(_CHURCH_EVENTS_URL).then(function (r) { return r.json(); }).then(function (data) {
+    if (_currentMapDef !== def) return;           /* the reader moved to another map meanwhile */
+    var byId = {}, eraColor = {}, order = {};
+    data.events.forEach(function (e) { byId[e.id] = e; });
+    data.eras.forEach(function (e, i) { eraColor[e.id] = e.color; order[e.id] = i; });
+    CHURCH_PLACES.forEach(function (p) {
+      var evs = p.ev.map(function (id) { return byId[id]; }).filter(Boolean);
+      if (!evs.length) return;
+      evs.sort(function (a, b) { return a.yearNum - b.yearNum; });
+      var first = evs[0];
+      var city = {
+        name: p.name, lat: p.lat, lon: p.lon,
+        desc: evs.map(function (e) { return e.label + ' (' + e.yearDisplay + '). ' + e.desc; }).join('\n\n'),
+        refs: evs.map(function (e) { return e.ref; }).filter(function (r) { return r && _BIBLE_REF.test(r); }),
+        links: evs.map(function (e) {
+          return { href: '../church-history/?era=' + encodeURIComponent(e.era) + '&event=' + encodeURIComponent(e.id),
+                   text: e.label + ' in the church-history timeline →' };
+        })
+      };
+      _addLayer(_colorMarker(city, eraColor[first.era] || '#333', evs.length > 1));
+    });
+    _buildSiteList();                             /* the points arrived after the first build */
+  }).catch(function () {});
+}
+
+/* ── 18. The churches today: where they are led from ────────────────────── */
+var CHURCH_FAMILY = { catholic: '#b8860b', orthodox: '#1a5fa8', oriental: '#9b2335', east: '#7c4fa0', protestant: '#2a7a3a' };
+var CHURCH_SEATS = [
+  { f: 'catholic', name: 'Vatican City, Rome', lat: 41.9022, lon: 12.4539, big: true,
+    desc: "Seat of the pope, the bishop of Rome, who leads the Catholic Church, the largest Christian body (about 1.4 billion members). St Peter's Basilica stands over the traditional site of the apostle Peter's grave.",
+    refs: ['Matthew 16:18', 'Romans 1:7'] },
+  { f: 'catholic', name: 'Bkerke, Lebanon', lat: 33.9498, lon: 35.6326,
+    desc: 'Seat of the Maronite Patriarch of Antioch. The Maronite Church, rooted in fifth-century Syria, is an Eastern church in full communion with Rome, and Lebanon\'s largest Christian community.' },
+  { f: 'catholic', name: 'Baghdad', lat: 33.3152, lon: 44.3661,
+    desc: 'Seat of the Chaldean Catholic Patriarch of Babylon. The Chaldean Church came out of the ancient Church of the East and is in communion with Rome; most of its people live in Iraq or have fled abroad.' },
+  { f: 'orthodox', name: 'The Phanar, Istanbul', lat: 41.0293, lon: 28.9515, big: true,
+    desc: 'Seat of the Ecumenical Patriarch of Constantinople, honoured as "first among equals" among the Orthodox bishops of the world. The patriarchate has stood in the Phanar district since 1601, around the Church of St George.' },
+  { f: 'orthodox', name: 'Moscow', lat: 55.7112, lon: 37.6291, big: true,
+    desc: "Seat of the Patriarch of Moscow and All Rus', at the Danilov Monastery. The Russian Orthodox Church is the largest of the Orthodox churches." },
+  { f: 'orthodox', name: 'Alexandria', lat: 31.1975, lon: 29.8925,
+    desc: 'Seat of the Greek Orthodox Patriarch of Alexandria and All Africa, whose church now has growing dioceses across sub-Saharan Africa.', refs: ['Acts 18:24'] },
+  { f: 'orthodox', name: 'Damascus (Antioch)', lat: 33.5110, lon: 36.3075,
+    desc: 'Seat of the Greek Orthodox Patriarch of Antioch. The see is named for Antioch, where the disciples were first called Christians; its patriarchs have lived in Damascus since the 1300s.', refs: ['Acts 11:26'] },
+  { f: 'orthodox', name: 'Jerusalem', lat: 31.7780, lon: 35.2290,
+    desc: 'Seat of the Greek Orthodox Patriarch of Jerusalem, guardian with the Armenians and Catholics of the Church of the Holy Sepulchre. The Armenian Patriarch and the Latin (Catholic) Patriarch of Jerusalem also have their seats in the Old City.', refs: ['Luke 24:47'] },
+  { f: 'orthodox', name: 'Athens', lat: 37.9763, lon: 23.7313,
+    desc: 'Seat of the Archbishop of Athens and All Greece, head of the Church of Greece.', refs: ['Acts 17:22'] },
+  { f: 'orthodox', name: 'Bucharest', lat: 44.4247, lon: 26.0973,
+    desc: 'Seat of the Patriarch of Romania. The Romanian Orthodox Church is the second largest of the Orthodox churches.' },
+  { f: 'orthodox', name: 'Belgrade', lat: 44.8176, lon: 20.4569,
+    desc: 'Seat of the Serbian Patriarch.' },
+  { f: 'orthodox', name: 'Sofia', lat: 42.6966, lon: 23.3328,
+    desc: 'Seat of the Bulgarian Patriarch. Bulgaria received the Slavonic books of the disciples of Cyril and Methodius in the 880s.' },
+  { f: 'orthodox', name: 'Tbilisi', lat: 41.6939, lon: 44.8073,
+    desc: 'Seat of the Catholicos-Patriarch of All Georgia. Georgia became Christian in the 330s through the witness of Nino, a captive woman.' },
+  { f: 'orthodox', name: 'Kyiv', lat: 50.4528, lon: 30.5143,
+    desc: "Kyiv, where Rus' was baptised in 988, is the seat of the Metropolitan of the Orthodox Church of Ukraine, recognised as self-governing by Constantinople in 2019 and by a few other Orthodox churches, but not by Moscow. The Ukrainian Orthodox Church, long part of the Moscow Patriarchate, also has its seat in Kyiv; in 2022 it declared its full independence from Moscow, which still counts it as its own." },
+  { f: 'oriental', name: 'Cairo', lat: 30.0724, lon: 31.2763, big: true,
+    desc: "Seat of the Coptic Orthodox Pope of Alexandria, at St Mark's Cathedral. The Coptic Church is the largest Christian community in the Middle East and traces its founding to Mark the evangelist.", refs: ['Matthew 2:15'] },
+  { f: 'oriental', name: 'Addis Ababa', lat: 9.0306, lon: 38.7637, big: true,
+    desc: 'Seat of the Patriarch of the Ethiopian Orthodox Tewahedo Church, one of the largest churches in Africa, with its own ancient Bible in Ge\'ez.', refs: ['Acts 8:27'] },
+  { f: 'oriental', name: 'Asmara', lat: 15.3389, lon: 38.9327,
+    desc: 'Seat of the Patriarch of the Eritrean Orthodox Tewahedo Church, self-governing since 1993.' },
+  { f: 'oriental', name: 'Etchmiadzin, Armenia', lat: 40.1621, lon: 44.2910,
+    desc: 'Seat of the Catholicos of All Armenians, beside a cathedral first built in the early 300s, soon after Armenia became the first Christian kingdom.' },
+  { f: 'oriental', name: 'Antelias, Lebanon', lat: 33.9137, lon: 35.5934,
+    desc: 'Seat of the Armenian Catholicos of the Great House of Cilicia, which serves Armenians in Lebanon, Syria, Cyprus and beyond.' },
+  { f: 'oriental', name: 'Damascus (Syriac Orthodox)', lat: 33.5180, lon: 36.3180,
+    desc: 'Seat of the Syriac Orthodox Patriarch of Antioch, in Damascus since 1959. Its worship is in Syriac, a form of the Aramaic language Jesus spoke.' },
+  { f: 'oriental', name: 'Kottayam, India', lat: 9.5833, lon: 76.5440,
+    desc: 'Seat of the Catholicos of the East, head of the Malankara Orthodox Syrian Church. Christians of Kerala trace their faith to the apostle Thomas.', refs: ['John 20:28'] },
+  { f: 'east', name: 'Erbil, Iraq', lat: 36.1911, lon: 44.0092,
+    desc: 'Seat of the Catholicos-Patriarch of the Assyrian Church of the East, the ancient church of Persia, which once had bishops from Syria to China. The patriarch returned here from Chicago in 2015. A smaller body, the Ancient Church of the East, has its patriarch in Baghdad.' },
+  { f: 'protestant', name: 'Canterbury', lat: 51.2798, lon: 1.0828, big: true,
+    desc: 'The Archbishop of Canterbury is the senior bishop of the Church of England and the traditional focus of unity of the worldwide Anglican Communion, most of whose members now live in Africa. Since 2023 many of the largest provinces, in Africa and elsewhere, have refused to accept that role, after the Church of England approved prayers of blessing for same-sex couples, which they hold to be contrary to Scripture.' },
+  { f: 'protestant', name: 'Geneva', lat: 46.2176, lon: 6.1342,
+    desc: 'The Ecumenical Centre houses the Lutheran World Federation (about 150 member churches) and the World Council of Churches, founded in 1948. Geneva was Calvin\'s city in the Reformation.' },
+  { f: 'protestant', name: 'Hanover', lat: 52.3759, lon: 9.7320,
+    desc: 'Office of the World Communion of Reformed Churches, a fellowship of Presbyterian, Reformed and United churches.' },
+  { f: 'protestant', name: 'London', lat: 51.5113, lon: -0.0985,
+    desc: 'International headquarters of the Salvation Army, founded in London by William and Catherine Booth in 1865.' },
+  { f: 'protestant', name: 'Lake Junaluska, North Carolina', lat: 35.5276, lon: -82.9590,
+    desc: 'Office of the World Methodist Council, a fellowship of the churches that grew from the ministry of John and Charles Wesley.' },
+  { f: 'protestant', name: 'Falls Church, Virginia', lat: 38.8823, lon: -77.1711,
+    desc: 'Office of the Baptist World Alliance, a fellowship of Baptist conventions and unions around the world. Baptist congregations govern themselves.' },
+  { f: 'protestant', name: 'Nashville, Tennessee', lat: 36.1627, lon: -86.7816,
+    desc: 'Offices of the Southern Baptist Convention, the largest Protestant denomination in the United States. Its churches cooperate in missions while each governs itself.' },
+  { f: 'protestant', name: 'Springfield, Missouri', lat: 37.2090, lon: -93.2923,
+    desc: 'Headquarters of the Assemblies of God in the United States, a founding member of the World Assemblies of God Fellowship, one of the largest Pentecostal bodies in the world.' }
+];
+
+function _renderChurchesToday(map) {
+  CHURCH_SEATS.forEach(function (c) {
+    _addLayer(_colorMarker(c, CHURCH_FAMILY[c.f], c.big));
+  });
+  _fitPlaces(CHURCH_SEATS);
+}
+
+/* Fit a world-wide map to its points, so seats in the Americas or East Asia show on any screen. */
+function _fitPlaces(list) {
+  if (!_leaflet || !list.length) return;
+  _leaflet.fitBounds(list.map(function (c) { return [c.lat, c.lon]; }), { padding: [24, 24], maxZoom: 5 });
 }
 
 /* ── 16. Jerusalem — The Holy City ──────────────────────────────────────── */
