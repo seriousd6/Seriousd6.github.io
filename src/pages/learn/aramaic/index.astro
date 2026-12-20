@@ -1,0 +1,19 @@
+---
+// /learn/aramaic/ — the Aramaic course: picture stories that retell Daniel, then Daniel 2 to 7 themselves.
+// One page: the list of lessons, and each lesson at #its-id. Drawn by assets/js/entries/learn.js
+// from data/lessons/aramaic.json (built and checked by scripts/build-aramaic-lessons.py).
+import Base from '../../../layouts/Base.astro';
+---
+
+<Base entry="learn" title={"Learn Aramaic — Kingdom Bible Study"} description={"Learn to read Biblical Aramaic: short picture stories that retell Daniel, real verses, and then Daniel 2 to 7 as they were written."}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/learn.css">
+</Fragment>
+<main>
+  <div class="container ll" id="ll-root" data-lang="aramaic">
+    <p class="ll-wait">Opening the lessons…</p>
+    <noscript><p>The lessons need JavaScript turned on.</p></noscript>
+  </div>
+  <div id="ll-tip" class="ll-tip" role="status" aria-live="polite" hidden></div>
+</main>
+</Base>

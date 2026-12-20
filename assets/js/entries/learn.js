@@ -1,4 +1,4 @@
-/* entries/learn.js — the language lessons at /learn/greek/ and /learn/hebrew/ (data-lang on #ll-root says which).
+/* entries/learn.js — the language lessons at /learn/greek/, /learn/hebrew/ and /learn/aramaic/ (data-lang on #ll-root says which).
  *
  * Home (no #): the lessons in order, what is due for review. #<lesson id>: one lesson on one page, in the
  * order words → idea → story → practice → Bible; the last ones are Bible chapters to read, each fetched when
@@ -9,7 +9,8 @@
  * A word known goes one step on (1, 3, 7, 16, 35, 90 days); a word missed starts again tomorrow.
  *
  * CHANGE? The lesson text is in scripts/lessons/greek*.py (then scripts/build-lessons.py --write) and hebrew*.py
- *   (then scripts/build-hebrew-lessons.py --write). What differs between the languages on the page is in LANGS below.
+ *   (then scripts/build-hebrew-lessons.py --write), aramaic*.py (scripts/build-aramaic-lessons.py --write).
+ *   What differs between the languages on the page is in LANGS below.
  *   Keep the key in STORE_KEYS (store.js), or backups and Drive sync lose it.
  * VERIFY: /learn/greek/#dog-and-bread → tap κύων in the story: a card says "dog", KÜ-ohn, nominative.
  *   /learn/hebrew/#dog-and-bread → the same story runs right to left, and כֶּלֶב says "dog", KE-lev.
@@ -37,6 +38,13 @@ var LANGS = {
     foot: 'Pronunciation is the one used in Israel today; the syllable to lean on is in capitals. The stories are written for this course unless one says otherwise: many retell a Bible story or one of Aesop’s fables in easy Hebrew. Nearly every Hebrew form in them is in the Old Testament; the few that are not are made by the regular rules. Every Bible line is word for word. Grammar follows A. B. Davidson, <i>An Introductory Hebrew Grammar</i>. Your progress is kept with your other notes, on this device.',
     alphabet: 'All 22 letters, in order, and the vowel signs. Hebrew runs from right to left and has no capitals.', pairs: '',
     bible: 'From the Old Testament', grammar: 'Davidson, ', keep: 'The books of Jonah and Ruth use each of these more than once.'
+  },
+  aramaic: {
+    name: 'Aramaic', code: 'arc', dir: 'rtl', letters: '\u0590-\u05ff', joins: ' ', order: 'אבגדהוזחטיכלמנסעפצקרשת',
+    lead: 'Read the Aramaic chapters of the Bible, Daniel 2 to 7, in the language they were written in. Aramaic uses the Hebrew letters: learn them first in <a href="/learn/hebrew/">the first three Hebrew lessons</a>. The stories retell Daniel, and by the end you read the six chapters themselves.',
+    foot: 'Pronunciation is the one the Hebrew course uses; the syllable to lean on is in capitals. The stories are written for this course: they retell Daniel 2 to 7 in easy Aramaic. Every Aramaic form in them is in the Aramaic chapters of the Old Testament, or made by the regular rules. Every Bible line is word for word. The grammar is drawn from Daniel and Ezra themselves; for more, W. Riggs, <i>A Manual of the Chaldee Language</i> (1858), is free to read. Your progress is kept with your other notes, on this device.',
+    alphabet: '', pairs: '',
+    bible: 'From Daniel', grammar: 'Riggs, ', keep: 'Daniel 2 to 7 use each of these more than once.'
   }
 };
 
@@ -91,7 +99,7 @@ function wordButtons(words, skip) {
 
 // ── the card under a tapped word ─────────────────────────────────────────────
 function showTip(btn) {
-  var w = JSON.parse(btn.dataset.w), g = w[1] in data.dict ? data.dict[w[1]] : w[1], x = explainParsing(w[2], names, lang === 'hebrew');
+  var w = JSON.parse(btn.dataset.w), g = w[1] in data.dict ? data.dict[w[1]] : w[1], x = explainParsing(w[2], names, lang === 'greek' ? false : lang);
   document.querySelectorAll('.ll-w.is-on').forEach(function (b) { b.classList.remove('is-on'); });
   btn.classList.add('is-on');
   var line = x ? x.line : '';
@@ -114,7 +122,7 @@ function home() {
     '<div class="ll-now">' +
       (next ? '<a class="ll-btn" href="#' + next.id + '">' + (learnt || isDone(data.lessons[0].id) ? 'Go on: ' : 'Start: ') + esc(next.title) + '</a>' : '<p class="ll-fin">You have finished every lesson.</p>') +
       (learnt ? (n ? '<a class="ll-btn ll-btn--2" href="#review">Review ' + n + (n === 1 ? ' word' : ' words') + '</a>' : '<span class="ll-quiet">No words to review today.</span>') : '') +
-      '<a class="ll-link" href="#letters">The alphabet</a><a class="ll-link" href="#tables">All the tables</a>' +
+      '<a class="ll-link" href="' + (L.alphabet ? '#letters' : '/learn/hebrew/#letters') + '">The alphabet</a><a class="ll-link" href="#tables">All the tables</a>' +
     '</div>' + parts(next ? next.n : 1) +
     '<p class="ll-small">' + L.foot + '</p>';
 }

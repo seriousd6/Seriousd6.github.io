@@ -2,17 +2,17 @@
 .ll { padding-top: 1.2rem; padding-bottom: 9rem; }
 .ll [lang="grc"] { font-family: var(--font-body); font-kerning: none; word-spacing: .12em; }
 /* Hebrew: vowel signs need a face that places them, more size and more air between lines. */
-.ll [lang="he"], .ll-tip [lang="he"] { font-family: "SBL Hebrew", "Ezra SIL", "Times New Roman", "Noto Serif Hebrew", serif; font-style: normal; }
-.ll [lang="he"] b { font-weight: 400; color: var(--color-primary); }
-.ll .ll-line[lang="he"] { font-size: 1.95rem; line-height: 1.9; text-align: right; }
-.ll section > p [lang="he"], .ll li [lang="he"], .ll-story-en [lang="he"] { font-size: 1.4em; line-height: 1.2; }
-.ll .ll-words__g [lang="he"], .ll .ll-letter__g [lang="he"], .ll .ll-read [lang="he"], .ll .ll-line [lang="he"] { font-size: 1.2em; }
-.ll h2 [lang="he"] { font-size: 1.2em; }
-.ll-table td[lang="he"] { font-size: 1.35em; text-align: right; padding: .35rem .9rem; }
-.ll-q__big[lang="he"] { font-size: 2.8rem; text-align: left; }
-.ll-q__opts button[lang="he"] { font-size: 1.6rem; line-height: 1.4; }
-.ll-tip__top [lang="he"] { font-size: 2rem; }
-.ll-line[lang="he"] .ll-v { margin-left: .3rem; }
+.ll :is([lang="he"],[lang="arc"]), .ll-tip :is([lang="he"],[lang="arc"]) { font-family: "SBL Hebrew", "Ezra SIL", "Times New Roman", "Noto Serif Hebrew", serif; font-style: normal; }
+.ll :is([lang="he"],[lang="arc"]) b { font-weight: 400; color: var(--color-primary); }
+.ll .ll-line:is([lang="he"],[lang="arc"]) { font-size: 1.95rem; line-height: 1.9; text-align: right; }
+.ll section > p :is([lang="he"],[lang="arc"]), .ll li :is([lang="he"],[lang="arc"]), .ll-story-en :is([lang="he"],[lang="arc"]) { font-size: 1.4em; line-height: 1.2; }
+.ll .ll-words__g :is([lang="he"],[lang="arc"]), .ll .ll-letter__g :is([lang="he"],[lang="arc"]), .ll .ll-read :is([lang="he"],[lang="arc"]), .ll .ll-line :is([lang="he"],[lang="arc"]) { font-size: 1.2em; }
+.ll h2 :is([lang="he"],[lang="arc"]) { font-size: 1.2em; }
+.ll-table td:is([lang="he"],[lang="arc"]) { font-size: 1.35em; text-align: right; padding: .35rem .9rem; }
+.ll-q__big:is([lang="he"],[lang="arc"]) { font-size: 2.8rem; text-align: left; }
+.ll-q__opts button:is([lang="he"],[lang="arc"]) { font-size: 1.6rem; line-height: 1.4; }
+.ll-tip__top :is([lang="he"],[lang="arc"]) { font-size: 2rem; }
+.ll-line:is([lang="he"],[lang="arc"]) .ll-v { margin-left: .3rem; }
 .ll h1 { margin: .2rem 0 .3rem; }
 .ll section { margin-top: 2.4rem; }
 .ll h3 { font-size: 1.05rem; margin: 1.4rem 0 .6rem; }
