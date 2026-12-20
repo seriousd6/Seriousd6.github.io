@@ -24,6 +24,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -999,6 +1000,11 @@ def main(argv):
             fetch(code)
             arts = {"ccel": build_ccel, "wikisource": build_wikisource, "ocr": build_ocr}[WORKS[code]["kind"]](code)
             write(code, arts)
+            if code == "ere":                  # Scripture links where the run-together digits read one way
+                subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "link-ere-scripture.py"), "--write"], check=True)
+            if WORKS[code]["kind"] == "ocr":   # OCR letter confusions ("tlie", "jiroposed"), logged
+                subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "fix-encyclopedia-ocr.py"), code, "--write"],
+                               check=True)
             if respond(code):
                 return 1
         elif cmd == "respond":

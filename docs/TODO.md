@@ -222,7 +222,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion); Hastings'
   *ERE* (4,078 articles, archive.org OCR). *Next:* Kiwix packs for the box (through the
   manager). *Later:* ~~link ERE's Scripture citations~~ (done 2026-12-20, `scripts/link-ere-scripture.py`: 4,978 linked where the digits can be read only one way; 3,514 left); proofread
-  the NSH, JE and ERE OCR's worst pages *(in progress — 2026-12-20)*; ~~recover the ~5% of headwords the OCR pass misses~~ (done 2026-12-20: 33 NSH and 38 ERE articles recovered, 81 junk NSH running-head articles and the ERE's parts-list stubs removed; catchword coverage NSH 95.5%, JE 92.3%, ERE 95.9%, most remaining misses being misread catchwords; JE IX's misread headwords belong to proofreading).
+  the NSH, JE and ERE OCR's worst pages *(in progress — 2026-12-20; phase A done: 8,742 letter confusions corrected by `scripts/fix-encyclopedia-ocr.py`, logged in plans/encyclopedia-ocr-fixes.tsv; phase B, Greek and Hebrew read as letters, needs the page images re-read: trial and GPU estimate through B - Mgr)*; ~~recover the ~5% of headwords the OCR pass misses~~ (done 2026-12-20: 33 NSH and 38 ERE articles recovered, 81 junk NSH running-head articles and the ERE's parts-list stubs removed; catchword coverage NSH 95.5%, JE 92.3%, ERE 95.9%, most remaining misses being misread catchwords; JE IX's misread headwords belong to proofreading).
 
 ### Looping work — fills the Studies tool (`/studies/`)
 
