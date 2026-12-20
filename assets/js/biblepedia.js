@@ -1029,6 +1029,9 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   if (cat === 'regions') {
     html += '<div id="bp-region-map" class="bp-region-map-wrap"></div>';
   }
+  // Diagrams (family trees, reign lanes, plans): a mount filled by biblepedia-diagrams.js when
+  // data/biblepedia/diagrams/index.json lists this article; it stays empty for every other one.
+  html += '<div class="bp-diagrams"></div>';
   // Link tables: curated, in-body grids that link to each member article (e.g. the Twelve
   // Apostles). Unlike the graph-based Connections sidebar these are hand-authored and exhaustive,
   // so an enumerable set ("the Twelve", "the judges") is navigable directly from the prose.
@@ -1082,6 +1085,9 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   bodyEl.parentNode.appendChild(encAlso);
   encycLookup(encAlso, term);
   if (cat === 'regions') _renderRegionMap(container, slug, term);
+  import('./biblepedia-diagrams.js').then(function (m) {
+    m.renderDiagrams(bodyEl.querySelector('.bp-diagrams'), slug);
+  }).catch(function () { /* offline without the module: the article reads fine without it */ });
   wireRefLinks(bodyEl);
   bodyEl.querySelectorAll('[data-wikilink-src]').forEach(function (srcBody) {
     _wikifyLinks(srcBody, slug);

@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v217';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v218';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -44,7 +44,7 @@ var DATA_VERSIONS = {
   workshop: 'v2',
   bible: 'v2', commentary: 'v12', interlinear: 'v3', strongs: 'v5',
   crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
-  library: 'v29', biblepedia: 'v69', maps: 'v9', timeline: 'v3', study: 'v1',
+  library: 'v29', biblepedia: 'v70', maps: 'v9', timeline: 'v3', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v2', synthesis: 'v2',
   encyclopedia: 'v8', versions: 'v2', provenance: 'v2', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2'
@@ -204,6 +204,7 @@ var SHELL_URLS = [
   './assets/js/parallels.js',
   './assets/js/synoptic.js',
   './assets/js/biblepedia.js',
+  './assets/js/biblepedia-diagrams.js',
   './assets/js/interlinear.js',
   './assets/js/daily.js',
   './assets/js/library.js',

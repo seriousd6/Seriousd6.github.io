@@ -1,0 +1,248 @@
+{
+ "id": "tabernacle",
+ "kind": "plan",
+ "title": "The tabernacle and its court",
+ "caption": "Seen from above, to scale in cubits (a cubit is about 18 inches, or 45 cm): the court was about 150 by 75 feet. North is at the top; the only gate faces east. Below the court, the tent is drawn larger, with its furniture to the same scale as the tent. Choose any part to read about it. Where the tent stood inside the court is the usual reconstruction; Exodus gives the sizes, not the spacing.",
+ "w": 100,
+ "h": 50,
+ "shapes": [
+  {
+   "k": "court",
+   "shape": "court",
+   "x": 0,
+   "y": 0,
+   "w": 100,
+   "h": 50,
+   "label": "The court",
+   "a": "court",
+   "ref": "Exodus 27:9-19",
+   "note": "A fence of fine linen hangings, 100 cubits by 50 and 5 cubits high, on posts of bronze. Anyone of Israel could come into the court with an offering."
+  },
+  {
+   "k": "gate",
+   "shape": "gate",
+   "x": 99,
+   "y": 15,
+   "w": 2,
+   "h": 20,
+   "label": "The gate",
+   "a": "gate",
+   "ref": "Exodus 27:16",
+   "note": "One way in, on the east side: a screen 20 cubits wide, of blue, purple and scarlet yarn and fine linen.",
+   "label_at": [
+    97.5,
+    25.6,
+    "end"
+   ]
+  },
+  {
+   "k": "altar",
+   "shape": "rect",
+   "x": 75.5,
+   "y": 22.5,
+   "w": 5,
+   "h": 5,
+   "label": "Altar of burnt offering",
+   "a": "altar",
+   "ref": "Exodus 27:1-8",
+   "note": "Acacia wood covered with bronze, 5 cubits square and 3 high, with a horn at each corner. The first thing met inside the gate: no one came near God without a sacrifice (Leviticus 1:3-9; Hebrews 9:22).",
+   "label_at": [
+    78,
+    21,
+    "middle"
+   ]
+  },
+  {
+   "k": "laver",
+   "shape": "circle",
+   "x": 62,
+   "y": 25,
+   "r": 2,
+   "label": "Laver",
+   "a": "laver",
+   "ref": "Exodus 30:17-21",
+   "note": "A bronze basin, made from the women's bronze mirrors (Exodus 38:8), between the altar and the tent. The priests washed their hands and feet before they served, \"so that they will not die\".",
+   "label_at": [
+    62,
+    22,
+    "middle"
+   ]
+  },
+  {
+   "k": "holy-place",
+   "shape": "room",
+   "x": 30,
+   "y": 20,
+   "w": 20,
+   "h": 10,
+   "label": "Holy Place",
+   "a": "holy-place",
+   "ref": "Exodus 26:33-35",
+   "note": "The first room, 20 cubits by 10, entered only by the priests, every day, to tend the lamps, the bread and the incense (Hebrews 9:6).",
+   "label_at": [
+    40,
+    20.8,
+    "middle"
+   ]
+  },
+  {
+   "k": "holy-of-holies",
+   "shape": "room",
+   "x": 20,
+   "y": 20,
+   "w": 10,
+   "h": 10,
+   "label": "Most Holy Place",
+   "a": "holy-of-holies",
+   "ref": "Exodus 26:33-34",
+   "note": "The inner room, a cube of 10 cubits, where God's presence dwelt above the ark. Only the high priest entered, once a year on the Day of Atonement, and not without blood (Leviticus 16; Hebrews 9:7).",
+   "label_at": [
+    25,
+    20.8,
+    "middle"
+   ]
+  },
+  {
+   "k": "table",
+   "shape": "rect",
+   "x": 39,
+   "y": 21.2,
+   "w": 2,
+   "h": 1,
+   "label": "Table of the bread",
+   "a": "shewbread",
+   "ref": "Exodus 25:23-30",
+   "note": "On the north side: a table of acacia covered with gold, holding twelve loaves, one for each tribe, set out fresh every Sabbath (Leviticus 24:5-9).",
+   "label_at": [
+    40,
+    23.3,
+    "middle"
+   ]
+  },
+  {
+   "k": "lampstand",
+   "shape": "lamp",
+   "x": 40,
+   "y": 28.2,
+   "r": 0.9,
+   "label": "Lampstand",
+   "a": "lampstand",
+   "ref": "Exodus 25:31-40",
+   "note": "On the south side, opposite the table: beaten from one talent of pure gold, with seven lamps of olive oil kept burning before the LORD (Exodus 27:20-21).",
+   "label_at": [
+    40,
+    26.85,
+    "middle"
+   ]
+  },
+  {
+   "k": "incense",
+   "shape": "rect",
+   "x": 31.5,
+   "y": 24.5,
+   "w": 1,
+   "h": 1,
+   "label": "Altar of incense",
+   "a": "incense",
+   "ref": "Exodus 30:1-10",
+   "note": "A small altar of gold, 1 cubit square and 2 high, right before the veil. Incense burned on it every morning and evening, a picture of prayer rising to God (Psalm 141:2; Revelation 8:3-4).",
+   "label_at": [
+    33,
+    25.3,
+    "start"
+   ]
+  },
+  {
+   "k": "veil",
+   "shape": "veil",
+   "x": 30,
+   "y": 20,
+   "w": 0,
+   "h": 10,
+   "label": "The veil",
+   "a": "veil",
+   "ref": "Exodus 26:31-33",
+   "note": "A curtain of blue, purple and scarlet with cherubim worked into it, dividing the two rooms. At Christ's death the temple's veil was torn from top to bottom (Matthew 27:51); Hebrews speaks of the new way opened \"through the curtain of His body\" (Hebrews 10:19-20).",
+   "label_at": [
+    30,
+    31.1,
+    "middle"
+   ]
+  },
+  {
+   "k": "ark",
+   "shape": "rect",
+   "x": 23.75,
+   "y": 24.25,
+   "w": 2.5,
+   "h": 1.5,
+   "label": "Ark and mercy seat",
+   "a": "ark",
+   "ref": "Exodus 25:10-22",
+   "note": "A chest of acacia covered with gold, 2½ by 1½ cubits, holding the tablets of the covenant (Hebrews 9:4 adds the manna and Aaron's rod). Its lid, the mercy seat with two cherubim, is where the high priest sprinkled the blood of atonement (Leviticus 16:14-15). Paul uses the same Greek word of Christ: \"God presented Him as the atoning sacrifice\" (Romans 3:25).",
+   "label_at": [
+    25,
+    23.75,
+    "middle"
+   ]
+  }
+ ],
+ "inset": {
+  "x": 20,
+  "y": 20,
+  "w": 30,
+  "h": 10,
+  "scale": 22,
+  "label": "The tent, drawn larger",
+  "keys": [
+   "holy-place",
+   "holy-of-holies",
+   "veil",
+   "table",
+   "lampstand",
+   "incense",
+   "ark"
+  ]
+ },
+ "main": [
+  "court",
+  "gate",
+  "altar",
+  "laver",
+  "holy-place",
+  "holy-of-holies"
+ ],
+ "order": [
+  "gate",
+  "altar",
+  "laver",
+  "holy-place",
+  "lampstand",
+  "table",
+  "incense",
+  "veil",
+  "holy-of-holies",
+  "ark"
+ ],
+ "refs": [
+  "Exodus 25-27",
+  "Exodus 30",
+  "Exodus 36-40",
+  "Hebrews 9:1-14"
+ ],
+ "articles": [
+  "tabernacle",
+  "ark",
+  "mercy-seat",
+  "altar",
+  "laver",
+  "shewbread",
+  "lampstand",
+  "candlestick",
+  "incense",
+  "veil",
+  "holy-place",
+  "holy-of-holies",
+  "cherubim"
+ ]
+}
