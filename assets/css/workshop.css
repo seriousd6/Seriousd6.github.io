@@ -876,9 +876,17 @@ em.sw-dict-hi { font-style: normal; background: rgba(200,169,110,0.3); border-ra
   border-radius: 3px;
   white-space: nowrap;
 }
-.sw-debate-status--major    { background: #c038201a; color: #c03820; }
-.sw-debate-status--moderate { background: #b07d1a1a; color: #b07d1a; }
-.sw-debate-status--settled  { background: #1a80601a; color: #1a8060; }
+.sw-debate-status--major    { background: #c038201a; color: #a82f1a; }
+.sw-debate-status--moderate { background: #b07d1a1a; color: #8a5f0a; }
+.sw-debate-status--settled  { background: #1a80601a; color: #136b4f; }
+[data-theme="dark"] .sw-debate-status--major    { color: #ec7a63; }
+[data-theme="dark"] .sw-debate-status--moderate { color: #dcaa45; }
+[data-theme="dark"] .sw-debate-status--settled  { color: #4cc29a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sw-debate-status--major    { color: #ec7a63; }
+  :root:not([data-theme="light"]) .sw-debate-status--moderate { color: #dcaa45; }
+  :root:not([data-theme="light"]) .sw-debate-status--settled  { color: #4cc29a; }
+}
 
 .sw-debate-card__construction {
   padding: 0.25rem 0.65rem;

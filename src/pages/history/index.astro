@@ -46,6 +46,8 @@ import Base from '../../layouts/Base.astro';
       border-bottom-color: var(--color-primary);
     }
 
+    main.hist-main { padding: 0; }
+
     /* ── Iframe panel ────────────────────────────────────────── */
     .hist-panel { display: none; }
     .hist-panel.hist-panel--active { display: block; }
@@ -62,6 +64,8 @@ import Base from '../../layouts/Base.astro';
     }
   </style>
 </Fragment>
+<main class="hist-main">
+  <h1 class="sr-only">History</h1>
 <!-- ── Sticky tab bar ────────────────────────────────────────────────────── --><div class="hist-tabbar" role="tablist" aria-label="History tabs">
     <button class="hist-tab hist-tab--active" data-tab="timeline" role="tab" aria-selected="true">Biblical Timeline</button>
     <button class="hist-tab" data-tab="church" role="tab" aria-selected="false">Church History</button>
@@ -76,6 +80,7 @@ import Base from '../../layouts/Base.astro';
   </div><div id="hist-timelapse" class="hist-panel">
     <iframe class="hist-iframe" data-src="../maps/timelapse/?minimal=1" title="Biblical History Time-Lapse"></iframe>
   </div>
+</main>
 <Fragment slot="after-scripts">
 <script is:inline="">
     (function () {

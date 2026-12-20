@@ -343,7 +343,7 @@ function _renderAlphaStrip(wrapper, container) {
     '<div class="bp-alpha" id="bp-alpha">' +
     letters.map(function (l) {
       var has = byl[l] && byl[l].length > 0;
-      return '<button type="button" class="bp-alpha-btn' + (!has ? ' bp-alpha-btn--empty' : '') +
+      return '<button type="button" class="bp-alpha-btn' + (!has ? ' bp-alpha-btn--empty" disabled aria-disabled="true' : '') +
         '" data-letter="' + l + '">' + l + '</button>';
     }).join('') +
     '</div>' +
@@ -1117,8 +1117,11 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
       wireRefLinks(naveEl);
     }
 
-    // Fetch and append Original Language Connections section
-    fetch(BP_STRONGS_URL + slug + '.json')
+    // Fetch and append Original Language Connections section. The built article page says whether this
+    // article has word data (data-bp-words); then the request is skipped when it has none.
+    var _bpMain = document.querySelector('main[data-bp-slug]');
+    var _noWords = _bpMain && _bpMain.getAttribute('data-bp-slug') === slug && _bpMain.getAttribute('data-bp-words') === '0';
+    (_noWords ? Promise.resolve({ ok: false }) : fetch(BP_STRONGS_URL + slug + '.json'))
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (data && data.connections && data.connections.length) {

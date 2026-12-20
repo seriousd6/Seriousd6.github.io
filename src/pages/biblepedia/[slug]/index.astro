@@ -60,13 +60,16 @@ const sources = Object.keys(article.source_ids || {}).map(k => SOURCE_NAMES[k] |
 const brief = (meta.brief || '').slice(0, 158);
 const description = brief || `${term} — Biblepedia article on Kingdom Bible Study.`;
 const readerHref = (ref) => `/read/?ref=${encodeURIComponent(ref)}`;
+// Only about half the articles have original-language word data; the page says which, so the script asks only for files that exist.
+const slug = Astro.params.slug;
+const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug}.json`));
 ---
 
 <Base entry="biblepedia" title={`${term} — Biblepedia — Kingdom Bible Study`} description={description} footer={false}>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="/assets/css/dictionary.css"><link rel="stylesheet" href="/assets/css/biblepedia.css">
 </Fragment>
-<main>
+<main data-bp-slug={slug} data-bp-words={hasWords ? '1' : '0'}>
     <div id="bp-container" class="container bp-page">
       <nav class="bp-breadcrumb">
         <a href="/biblepedia/">Biblepedia</a>

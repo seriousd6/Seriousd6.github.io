@@ -27,6 +27,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   owner chose box only (2026-12-20): the box's private Bible folder, re-applied by every refresh.
 - [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
   place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
+- [ ] **Step 12, foundations** *(in progress — 2026-12-20)*. Every page meets the standard (type, contrast, a main heading, a main
+  landmark, 24px buttons) and the site works offline. First piece done: 173 pages of every kind measured in four views and fixed; the
+  offline test (`check-pages.mjs`, "Offline") opens pages read, pages kept and a page never seen with the server cut off. Next: more pages
+  of the big kinds (Answers, Library works, Biblepedia) and the tools' opened states (menus, dialogs, panels), and offline on a phone.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

@@ -1,6 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-20 (Step 12, foundations, first piece: 173 pages of every kind measured against the standard in light and dark, on a computer
+> and a phone; what failed is fixed: Compare and History have a main heading, the old /settings/read/ copy of the reader forwards to /read/,
+> faint labels made readable (Library badges in dark, topic-guide part labels in dark, the Prayer page, the word page's debate labels,
+> Biblepedia's empty letters), and Biblepedia no longer asks for word files that do not exist. Offline: pages kept for offline never opened
+> offline, because they were kept as /x/index.html and asked for as /x/; `sw.js` now finds them, and nine pages that no longer exist left its
+> list. `tools/check-pages.mjs` now tests offline use on every run, with the server cut off, and holds the fixed pages to the standard).
 > Last updated: **2026-12-16** (Biblepedia: 50 of the largest subjects that had short articles, from Abraham to the Tabernacle, written afresh in plain
 > English with headings, BSB quotations and the history; `docs/plans/biblepedia-articles/enrich-*.txt`, checked and applied by
 > `scripts/add-biblepedia-articles.py --enrich`).

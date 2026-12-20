@@ -68,12 +68,10 @@ var SHELL_URLS = [
   './index.html',
   './read/index.html',
   './search/index.html',
-  './verse-study/index.html',
   './notes/index.html',
   './settings/index.html',
   './bookmarks/index.html',
   './compare/index.html',
-  './topics/index.html',
   './topics/prayer/index.html',
   './topics/revelation/index.html',
   './topics/justification/index.html',
@@ -100,8 +98,6 @@ var SHELL_URLS = [
   './data/library/docs/chrysostom.json',
   './data/library/docs/augustine.json',
   './data/library/docs/gregory-nazianzus.json',
-  './plans/index.html',
-  './devotionals/index.html',
   './library/index.html',
   './library/progress/index.html',
   './data/library/index.json',
@@ -129,7 +125,6 @@ var SHELL_URLS = [
   './library/read/london-baptist-confession/index.html',  // was /library/london-baptist-confession/ (now a redirect)
   './library/read/augsburg-confession/index.html',  // was /library/augsburg-confession/ (now a redirect)
   './library/read/39-articles/index.html',  // was /library/39-articles/ (now a redirect)
-  './word/index.html',
   './dictionary/index.html',
   './apocrypha/index.html',
   './church-history/index.html',
@@ -137,13 +132,9 @@ var SHELL_URLS = [
   './history/index.html',
   './maps/timelapse/index.html',
   './progress/index.html',
-  './reflections/index.html',
   './studies/index.html',
   './tracker/index.html',
-  './worship/index.html',
   './offline.html',
-  './memorize/index.html',
-  './journal/index.html',
   './study-guides/index.html',
   './study-guides/hebrews/index.html',
   './study-guides/ephesians/index.html',
@@ -161,7 +152,6 @@ var SHELL_URLS = [
   './assets/css/daily.css',
   './assets/css/memorize.css',
   './assets/css/reader.css',
-  './assets/css/verse-study.css',
   './assets/css/book-study.css',
   './assets/css/library.css',
   './assets/css/topic-guide.css',
@@ -215,7 +205,6 @@ var SHELL_URLS = [
   './assets/js/synoptic.js',
   './assets/js/biblepedia.js',
   './assets/js/interlinear.js',
-  './assets/js/verse-study.js',
   './assets/js/daily.js',
   './assets/js/library.js',
   './assets/js/terms.js',
@@ -229,7 +218,6 @@ var SHELL_URLS = [
   './assets/js/lib-browser.js',
   './assets/js/lib-progress.js',
   './assets/js/lib-reader.js',
-  './assets/js/ol-companion.js',
   './assets/js/places.js',
   './assets/js/sg-progress.js',
   './assets/js/store.js',
@@ -397,8 +385,10 @@ self.addEventListener('fetch', function (e) {
 });
 
 // INTENT: Network-first with cache fallback; serves offline.html if both fail.
-//   ignoreSearch:true allows cached base URLs (e.g. /discipline/index.html) to match
-//   navigations with query params (/discipline/?tab=journal) so SPA pages load offline.
+//   ignoreSearch:true lets a page cached once serve the same page with other query params
+//   (/read/?ref=John+3 cached, /read/?ref=John+4 asked). SHELL_URLS keeps pages as
+//   /x/index.html but the browser asks for /x/, so a folder address also tries its
+//   index.html (without this, no page kept for offline ever opened offline; found 2026-12-20).
 // CHANGE? If a page needs distinct caches per query string (not this site's model), remove
 //   ignoreSearch and cache the parameterized URL directly in SHELL_URLS instead.
 // VERIFY: In DevTools Network → Offline, navigate to /discipline/?tab=journal — the
@@ -412,6 +402,10 @@ function networkFirst(req, cacheName) {
     return response;
   }).catch(function () {
     return caches.match(req, { ignoreSearch: true }).then(function (cached) {
+      if (cached) return cached;
+      var u = new URL(req.url);
+      return u.pathname.slice(-1) === '/' ? caches.match(u.origin + u.pathname + 'index.html') : null;
+    }).then(function (cached) {
       if (cached) return cached;
       return caches.match('./offline.html').then(function (offlinePage) {
         return offlinePage || new Response('<h1>Offline</h1>', {

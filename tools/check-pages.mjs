@@ -29,7 +29,9 @@ const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 't
 if (!fs.existsSync(DIST)) { console.error('dist/ not found — run `npm run build` first.'); process.exit(1); }
 
 // dist/ holds the pages; data/ is deployed beside it and is read straight from the repository here.
+let offline = false;   // checkOffline() sets it: the server then drops every request, as a lost connection does
 const server = http.createServer((req, res) => {
+  if (offline) { req.socket.destroy(); return; }
   let p; try { p = path.posix.normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)); } catch { res.writeHead(400).end(); return; }
   if (p.includes('..')) { res.writeHead(400).end(); return; }
   for (const base of [DIST, ROOT]) {
@@ -285,6 +287,9 @@ for (const phone of [false, true])
       if (d.top - p.top > 2 || p.bottom - d.bottom > 2 || Math.abs(p.bottom - innerHeight) > 2) bad.push('empty space around the panel: ' + Math.round(d.top - p.top) + 'px above, ' + Math.round(innerHeight - d.bottom) + 'px below');
       ${phone ? "if (getComputedStyle(document.querySelector('.site-sidebar')).boxShadow !== 'none') bad.push('the closed menu casts a shadow on the page');" : ''}
       return bad; })()` });
+// Step 12: the same pages in light at computer size, where some failed only there.
+for (const url of ['/compare/', '/history/', '/biblepedia/', '/library/read/acts-of-archelaus/', '/topics/prayer/', '/ol/word/?s=H430'])
+  CHECKS.push({ name: 'Standard, light: ' + url, url, wide: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 // The word tooltip on the verse page: hidden until a word is pointed at, then just above that word.
 CHECKS.push({ name: 'Verse page, word tooltip', url: '/ol/verse/?ref=John+1:1', phone: true, ready: `document.querySelectorAll('.sw-ptile[data-strongs]').length > 4`,
   test: `(async () => { const bad = [], tip = () => document.getElementById('sw-tile-tooltip'), shown = () => !!tip() && tip().getBoundingClientRect().width > 0;
@@ -307,7 +312,8 @@ CHECKS.push({ name: 'Library: subjects and search', url: '/library/', ready: `do
 CHECKS.push({ name: 'Library: an old address opens the full list', url: '/library/?author=John+Bunyan', ready: `document.readyState === 'complete' && performance.now() > 2500`,
   test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
-for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
+// Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
+for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
   '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/mark/', '/study-guides/james/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
@@ -642,6 +648,38 @@ async function checkDesk() {
   return bad;
 }
 
+// Offline (Step 12): once the site has been opened, pages already visited and the pages kept for offline open without a
+// connection, a Bible chapter not yet read opens from the background download, and a page never seen shows the offline page.
+async function checkOffline() {
+  const shell = fs.readFileSync(path.join(DIST, 'sw.js'), 'utf8').match(/var SHELL_URLS = \[([\s\S]*?)\];/)[1].match(/'\.\/[^']*'/g).map((u) => u.slice(3, -1)).filter(Boolean);
+  const gone = shell.filter((u) => !fs.existsSync(path.join(u.startsWith('data/') ? ROOT : DIST, u)));
+  const bad = gone.length ? ['the offline list names files that do not exist: ' + gone.slice(0, 6).join(', ')] : [], wait = async (until, n = 100) => { for (let i = 0; i < n; i++) { await sleep(250); if (await run(`(() => { try { return ${until}; } catch (e) { return false; } })()`) === true) return true; } return false; };
+  const open = async (url, until, what) => { errors = []; await send('Page.navigate', { url: SITE + url }); if (!(await wait(`${until} && (${/answers\/prayer/.test(url)} || !/^Offline/.test(document.title))`, 60))) bad.push(what + ' (' + url + '): ' + String(await run("document.title + ' · ' + document.body.innerText.slice(0, 120).replace(/\\s+/g, ' ')")) + (errors.length ? ' · errors: ' + [...new Set(errors)].slice(0, 3).join(' | ') : '')); };
+  await send('Emulation.clearDeviceMetricsOverride', {});
+  await send('Network.setBypassServiceWorker', { bypass: false });   // the other checks skip the offline helper; this one is about it
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200);
+  await run(`Promise.all([navigator.serviceWorker.getRegistrations().then(r => Promise.all(r.map(x => x.unregister()))), caches.keys().then(k => Promise.all(k.map(x => caches.delete(x))))])`);
+  await run(clearAll);
+  await send('Page.navigate', { url: SITE + '/read/?ref=John+3' });
+  if (!(await wait(`!!navigator.serviceWorker.controller && document.querySelectorAll('.reader-verse').length > 10`))) bad.push('the offline helper never took charge of the page');
+  const kept = `caches.keys().then(k => Promise.all(k.map(x => caches.open(x).then(c => c.keys())))).then(a => { window._kc = a.flat().map(r => new URL(r.url).pathname); })`;
+  if (!(await wait(`${kept} && (window._kc || []).includes('/discipline/index.html')`, 120))) bad.push('the pages kept for offline were not saved within 30 seconds');
+  if (!(await wait(`${kept} && (window._kc || []).includes('/data/bible/BSB/john.json')`, 480))) bad.push('John in the BSB, the reader\'s Bible, was not in the background download within 2 minutes: ' + String(await run(`(window._kc || []).filter(p => p.startsWith('/data/bible/')).slice(0, 5).join(' ')`)));
+  await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article did not open online');
+  offline = true;
+  try {
+    await open('/read/?ref=John+3', `document.querySelectorAll('.reader-verse').length > 10`, 'a chapter already read did not open offline');
+    await open('/read/?ref=John+4', `document.querySelectorAll('.reader-verse').length > 10`, 'a chapter not yet read did not open offline');
+    await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article already read did not open offline');
+    await open('/discipline/?tab=journal', `!!document.querySelector('main h1')`, 'a page kept for offline did not open offline');
+    await open('/answers/prayer/', `/offline/i.test(document.body.innerText)`, 'a page never seen did not show the offline page');
+  } finally { offline = false; }
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200);
+  await run(`Promise.all([navigator.serviceWorker.getRegistrations().then(r => Promise.all(r.map(x => x.unregister()))), caches.keys().then(k => Promise.all(k.map(x => caches.delete(x))))])`);
+  await send('Network.setBypassServiceWorker', { bypass: true });
+  return bad;
+}
+
 async function reportNotes() {
   let n = 0;
   const only = process.argv.includes('--study');
@@ -652,6 +690,8 @@ async function reportNotes() {
   }
   return n;
 }
+async function reportOffline() { errors = []; const bad = await checkOffline(); console.log((bad.length ? 'FAIL  ' : 'ok    ') + 'Offline: pages read and pages kept open without a connection; a page never seen shows the offline page'); bad.forEach((b) => console.log('        ' + b)); return bad.length ? 1 : 0; }
+if (process.argv.includes('--offline')) { const r = await reportOffline(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 if (process.argv.includes('--notes') || process.argv.includes('--study')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 
 let failed = 0;
@@ -688,6 +728,7 @@ await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmu
   failed += good ? 0 : 1;
 }
 failed += await reportNotes();
+failed += await reportOffline();
 ws.close(); chrome.kill(); server.close();
 await tidy();
 console.log(failed ? `\n${failed} of ${CHECKS.length} pages failed` : `\nAll ${CHECKS.length} pages pass`);

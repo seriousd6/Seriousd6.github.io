@@ -1,4 +1,4 @@
-/* entries/reader.js — Bible reader entry (read/ and settings/read/).
+/* entries/reader.js — Bible reader entry (read/).
  *
  * The heaviest page family: chapter rendering, compare, study desk, audio,
  * interlinear, parallels, and the full toggle set. Uses boot()'s `early`

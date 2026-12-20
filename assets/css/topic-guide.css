@@ -650,6 +650,11 @@
   font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--tg-accent, var(--color-primary)); margin-bottom: 0.4rem;
 }
+/* Each guide's accent is dark, chosen for the light page; on a dark page the label takes a light tint of it. */
+[data-theme="dark"] .tg-part__kicker { color: color-mix(in srgb, var(--tg-accent, var(--color-primary)) 40%, var(--color-text)); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tg-part__kicker { color: color-mix(in srgb, var(--tg-accent, var(--color-primary)) 40%, var(--color-text)); }
+}
 .tg-part__title {
   font-family: var(--font-body); font-size: 1.55rem; line-height: 1.2;
   color: var(--color-primary); margin: 0 0 0.5rem;

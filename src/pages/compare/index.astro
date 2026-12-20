@@ -179,6 +179,7 @@ import Base from '../../layouts/Base.astro';
   </style>
 </Fragment>
 <main>
+    <h1 class="sr-only">Compare translations</h1>
     <div class="container cmp-page">
 
       <nav class="cmp-nav">
@@ -319,7 +320,7 @@ import Base from '../../layouts/Base.astro';
 
         // Build output HTML
         var html =
-          '<h1 class="cmp-heading">' + _esc(parsed.display) + '</h1>' +
+          '<h2 class="cmp-heading">' + _esc(parsed.display) + '</h2>' +
           '<p class="cmp-subhead">' + versions.length + ' translations · <a href="' +
             VS_URL + '?ref=' + encodeURIComponent(parsed.bookName + ' ' + parsed.ch + ':' + parsed.v) + '&study=1' +
             '" style="color:var(--color-accent);text-decoration:none;">Word Study ↗</a>' +
