@@ -77,6 +77,21 @@ def _page_lines(body, W):
             else:
                 cur.append(w)
         raw.append(cur)
+    # a heading centered across the gutter that the OCR read as two lines ("HEROD AND" | "HIS FAMILY.")
+    raw.sort(key=lambda ws: statistics.median(w[1] for w in ws))
+    k = 0
+    while k + 1 < len(raw):
+        a, b = raw[k], raw[k + 1]
+        if a[0][0] > b[0][0]:
+            a, b = b, a
+        ta, tb = " ".join(w[4] for w in a), " ".join(w[4] for w in b)
+        ha = statistics.median(w[3] - w[1] for w in a)
+        if abs(statistics.median(w[1] for w in a) - statistics.median(w[1] for w in b)) < 0.5 * ha \
+                and a[0][0] > 0.25 * W and a[-1][2] < mid and b[0][0] > mid and b[-1][2] < mid + 0.25 * W \
+                and 0 < b[0][0] - a[-1][2] < 0.12 * W and len(ta) + len(tb) < 60 \
+                and min(_caps_share(ta), _caps_share(tb)) > 0.8 and re.search(r"[A-Z]{2}", ta) and re.search(r"[A-Z]{2}", tb):
+            raw[k:k + 2] = [a + b]
+        k += 1
     out = []
     for ws in raw:
         x1, x2 = ws[0][0], ws[-1][2]
@@ -132,6 +147,14 @@ def lines(path, bands=True):
         # the first word after a hyphenated line a start too far right
         pairs = [(a, b) for l in body for a, b in zip(l["ws"], l["ws"][1:])]
         abut = bool(pairs) and sum(1 for a, b in pairs if b[0] - a[2] <= 1) > 0.5 * len(pairs)
+        # the page's head: running head and catchwords, the lines at the top of the page that
+        # stand together before the first gap of a line or more
+        ys = sorted(l["y"] for l in ls)
+        head_y = ys[0]
+        for y in ys[1:]:
+            if y - head_y > 1.8 * hmed:
+                break
+            head_y = y
         cols = {}
         for col in (0, 1):
             cl = sorted((l for l in body if l["col"] == col), key=lambda l: l["y"])
@@ -150,7 +173,9 @@ def lines(path, bands=True):
                 continue
             gaps = [b["y"] - a["y"] for a, b in zip(wide, wide[1:]) if 0 < b["y"] - a["y"] < 4 * hmed]
             sp = statistics.median(gaps) if gaps else 2 * hmed
-            cl = [l for l in cl if l["y"] >= wide[0]["y"] - 1.6 * sp]     # catchwords and running head off
+            # catchwords and running head off; a heading and its outline set at the top of the
+            # column, below the page's head, stay ("CHARLES V." over "Charles's Policy (§ 1).")
+            cl = [l for l in cl if l["y"] >= wide[0]["y"] - 1.6 * sp or l["y"] > head_y + 1.5 * hmed]
             cols[col] = (cl, left, right, cw, sp, _boxes(cl, left, right, cw, sp, hmed))
         if not cols:
             continue
@@ -239,7 +264,7 @@ def _qualifier(q):
         and not re.fullmatch(r"[A-Z][a-z]{0,4}\.", words[0])
 
 
-def _headword(l, nxt=None, loose=False, qual=False):
+def _headword(l, nxt=None, loose=False, qual=False, runon=False):
     """(title, printed heading, rest of line) if this line opens an article, else None.
     loose (the JE): also capitals before a parenthesis that runs on ("ESSENES (etymology..."),
     and a place qualifier after the capitals ("GALICIA, Austria:")."""
@@ -268,6 +293,11 @@ def _headword(l, nxt=None, loose=False, qual=False):
                 end = k; break
     if end is None:
         m = loose and re.match(rf"([{CAPS}][{CAPS}\s,'’.-]{{2,80}}?),?\s*\((?![^)]*\)\s*$)", t)
+        if qual and runon:                             # the ERE, last resort: "CHERUB, CHERUBIM (Heb. ...", "DOUKHOBORS [in ..."
+            m = re.match(rf"([{CAPS}][{CAPS}\s,'’.-]{{3,80}}?),?\s*[(\[](?=[a-z]|[A-Z][a-z]{{0,5}}\.\s)(?![^)\]]*[)\]]\s*$)", t)
+            if m and (len(re.findall(rf"[{CAPS}]", m.group(1))) < 4 or l["h"] < 0.95       # an etymology opens it:
+                      or re.match(r"(?:[IVXL]+|[A-H])[.,]\s|AND\s|OR\s", m.group(1))):          # "(Heb. ...", "[in ..."
+                m = None
         if not m or not 0.012 < l["ind"] < 0.08 or l["h"] < 0.88:
             return None
         head = m.group(1).strip(" ,")
@@ -295,6 +325,8 @@ def _headword(l, nxt=None, loose=False, qual=False):
         return None
     if not re.match(rf"[{CAPS}]", test) or not re.search(rf"[{CAPS}]{{2}}", test) or l["h"] < 0.88:
         return None
+    if loose and l["h"] > 2.0:
+        return None                                    # Hebrew type in a facsimile read as capitals ("WINDY :")
     if l["ind"] > 0.12 and not centered:
         return None                                    # a signature, a table, a side heading
     if len(re.findall(rf"(?:^|\s)[{CAPS}]{{1,2}}\.", test)) >= max(2, len(test.split()) / 2) \
@@ -349,15 +381,27 @@ def _running_head(ls, i, qual):
     """The running head read as a full-width heading: the first line of its page. The ERE's own
     full-width titles end in a period ("CELIBACY."); its running heads do not."""
     l = ls[i]
+    t = l["text"].strip()
+    if _running_head_words(t):
+        return True                                    # wherever it was read on the page
     if l["col"] != -1 or (i and ls[i - 1]["page"] == l["page"]):
         return False
-    t = l["text"].strip()
     if i + 1 < len(ls) and PARTS.search(ls[i + 1]["text"]):
         return False
     if re.search(r"ENCYCLOP|RELIGION AND ETHICS", t):
         return True
     return qual and (not t.endswith((".", ":")) or "continued" in t
                      or bool(i + 1 < len(ls) and re.match(rf"[{LOWER}]", ls[i + 1]["text"])))
+
+
+RUNNING_HEADS = ("RELIGIOUS ENCYCLOPEDIA", "THE NEW SCHAFF-HERZOG", "THE JEWISH ENCYCLOPEDIA")
+
+
+def _running_head_words(t):
+    """'15 RELIGIOUS ENCYCLOPEDIA', 'THE NEW SCHAFF-HERZOG i': a running head read lower on the
+    page than its first line (a speck above it), so taken for an article's heading."""
+    t = re.sub(r"[^A-Z -]", "", t.upper()).strip(" -")
+    return 12 <= len(t) <= 30 and any(difflib.SequenceMatcher(None, t, h).ratio() > 0.85 for h in RUNNING_HEADS)
 
 
 def articles(path, first=None, last_page=None, bands=True, stop=None, qual=False):
@@ -408,6 +452,8 @@ def articles(path, first=None, last_page=None, bands=True, stop=None, qual=False
                     break
             if hw:
                 i += k + 1
+        if not hw and qual:                            # a heading whose etymology runs on: "DOUKHOBORS [in pro-"
+            hw = _headword(l, ls[i] if i < len(ls) else None, not bands, qual, runon=True)
         if hw:
             flush()
             side_block, side_wait = None, False
@@ -497,9 +543,14 @@ def articles(path, first=None, last_page=None, bands=True, stop=None, qual=False
                 whole.append(a)
         arts = whole
     if qual:                                           # a composite title with its parts following: nothing of its own
-        arts = [a for a in arts if any(t.strip() for _, ls in a["blocks"] for t in ls)]
+        def own(a):                                    # but the list of its parts: "Introductory (A. E. CRAWLEY), p. 474."
+            text = " ".join(t for _, ls in a["blocks"] for t in ls)
+            parts = len(re.findall(r"\),?\s*p{1,2}\.\s?\d", text))
+            return text.strip() and not (parts >= 2 and len(text.split()) < 12 * parts)
+        arts = [a for a in arts if own(a)]
     if first:
-        k = next((n for n, a in enumerate(arts) if a["head"].startswith(first)), 0)
+        k = next((n for n, a in enumerate(arts)          # not the title page: "TALMUD—ZWEIFEL"
+                  if a["head"].startswith(first) and not re.match(r"[—–-]", a["head"][len(first):])), 0)
         arts = arts[k:]
     k = next((n for n, a in enumerate(arts) if (a["head"].startswith(stop) if stop else re.search(r"E?ND OF VOL", a["head"]))),
              len(arts))

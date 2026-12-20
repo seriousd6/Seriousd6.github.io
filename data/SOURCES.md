@@ -342,8 +342,11 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     so full-width and centred capitals are captions and running heads and are dropped; its
     sub-headings ("——In Rabbinical Literature:", "1.—Biblical Data:") become headings. The older
     scans' OCR gives each word a box running up to the next word; the reader allows for that.
-  - 14,896 articles, 8.0 million words, 249 shards; about 4,970 links between articles. Headwords
-    found: about 95% in the clean scans, checked against the printed catchwords (fewer in IX).
+  - 14,920 articles, 8.0 million words, 251 shards; about 4,980 links between articles. Headwords
+    found: about 95% in the clean scans, checked against the printed catchwords (fewer in IX,
+    where Cornell's OCR also misreads many headwords). Headword pass of 2026-12-20: the volume
+    title page no longer counts as XII's first article, Hebrew type in facsimiles read as capitals
+    is not taken for a heading, and five junk titles ("Cen Phot", "Popp O") are gone.
     OCR misreadings stay, and the Hebrew is lost; the credit line says so.
   - Christian response (plan §7.1): `data/encyclopedia/responses/je.json`, applied to the built
     shards by `import-encyclopedias.py respond je` (and on every build): a panel and passage
@@ -364,9 +367,15 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     FRANCE.—") become headings inside the article; a composite title with nothing of its own is
     dropped (its parts stand as articles). A running head read as a title is dropped: it is the
     first line of its page and has no closing period, as the ERE's own full-width titles do.
-  - 4,078 articles, 14.7 million words, 237 shards; about 2,000 links between articles.
-    Scripture citations are not linked: ERE prints them as "Is 49<sup>14</sup>", and the OCR runs
-    the verse into the chapter. A few plate captions in the architecture articles stand as
+  - 4,066 articles, 14.7 million words, 237 shards; about 1,900 links between articles. Headword
+    pass of 2026-12-20: headings whose etymology runs over the line ("CHERUB, CHERUBIM (Heb. ...",
+    "DOUKHOBORS [in pronunciation ...") are found, and a composite title followed only by the
+    list of its parts ("CHASTITY. Introductory (A. E. CRAWLEY), p. 474. ...") is dropped, so the
+    full article takes the plain id. 38 articles were recovered, among them Accommodation,
+    Biology, Blasphemy, Casuistry, Cherub, Doukhobors and Drama.
+  - Scripture citations: ERE prints them as "Is 49<sup>14</sup>", and the OCR runs the verse into
+    the chapter ("Lv 1918"). `scripts/link-ere-scripture.py` (run after every build) links the
+    4,978 that can be read only one way; about 3,500 are left as text. A few plate captions in the architecture articles stand as
     articles. OCR misreadings stay and the non-Latin scripts are garbled; the credit line says so.
 - ***The New Schaff-Herzog Encyclopedia of Religious Knowledge*** (New York: Funk and Wagnalls,
   1908–12; S. M. Jackson, ed.), code `nsh`. Public domain (1908–12).
@@ -383,9 +392,15 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     lines beside them (shown as sub-headings), headwords, paragraphs, bibliographies,
     signatures and foot-notes; "See X" and "(q.v.)" become links where the title is certain,
     and Authorized Version citations ("I Cor. vi. 19, xii. 4") become verse links.
-  - 9,434 articles (about 2,400 from CCEL, 7,000 from OCR), 6.45 million words, 166 shards. Checked
-    against the catchwords printed at each page head, about 95% of headwords are found; an
-    article whose headword was missed stays inside the one before it. The OCR text keeps
+  - 9,391 articles (about 2,400 from CCEL, 7,000 from OCR), 6.45 million words, 164 shards. Checked
+    against the catchwords printed at each page head, about 95–96% of headwords are found; an
+    article whose headword was missed stays inside the one before it. Headword pass of
+    2026-12-20: a heading set at the top of a column, above its outline, is kept ("CHARLES V."); a
+    heading centred across the gutter is read as one line ("HEROD AND HIS FAMILY."); a running
+    head read lower on the page is dropped wherever it falls. That recovered 33 articles
+    (Eastern Church, Pastoral Theology, Pantheism, Logos, Zionism, Charles V, Herod
+    and His Family, Chronicles) and removed 81 junk "The New Schaff-Herzog" articles that had held
+    their text. The OCR text keeps
     misreadings and has no italics; the credit line says so.
 
 ---
