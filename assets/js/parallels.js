@@ -2,8 +2,9 @@
 'use strict';
 
 import {
-  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes
+  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes, _canonicalKey
 } from './core.js';
+import { wireRefLinks } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
 
 // ── Echo toggle ──────────────────────────────────────────────────────────────
@@ -65,26 +66,47 @@ export function initEchoToggle() {
   });
 }
 
+// The six connection types (Step 10). Older type names still map, so a stray entry renders.
 // Map echo type → badge CSS modifier (controls colour).
 var _ECHO_BADGE_CLASS = {
-  'quote': 'quotation', 'citation': 'quotation', 'quotation': 'quotation', 'quotation-source': 'quotation',
-  'allusion': 'allusion', 'allusion-source': 'allusion',
-  'fulfillment': 'fulfillment', 'prophecy-source': 'fulfillment',
-  'type': 'type', 'typology': 'type',
-  'shadow': 'shadow',
-  'theme': 'theme',
-  'parallel': 'parallel',
+  'quote': 'quotation', 'allusion': 'allusion', 'fulfillment': 'fulfillment',
+  'type': 'type', 'theme': 'theme', 'parallel': 'parallel',
+  'citation': 'quotation', 'quotation': 'quotation', 'quotation-source': 'quotation',
+  'allusion-source': 'allusion', 'prophecy-source': 'fulfillment',
+  'typology': 'type', 'shadow': 'type', 'foreshadow': 'type', 'echo': 'theme', 'contrast': 'theme',
 };
-// Human-readable verb phrase shown in the badge.
+// INTENT: The badge names the link from the reader's verse to the target, so it depends on
+//   which comes first in the Bible: Matthew 2:15 "Fulfills" Hosea 11:1, while Hosea 11:1 is
+//   "Fulfilled in" Matthew 2:15. [label when the target comes earlier, when it comes later].
+// VERIFY: Matthew 2 → v.15 chip shows "Fulfills Hosea 11:1"; Hosea 11 → v.1 shows "Fulfilled in".
 var _ECHO_BADGE_LABEL = {
-  'quote': 'Quotes', 'citation': 'Cites', 'quotation': 'Quotes', 'quotation-source': 'Cited in',
-  'allusion': 'Alludes to', 'allusion-source': 'Cited in',
-  'fulfillment': 'Fulfilled in', 'prophecy-source': 'Fulfills',
-  'type': 'Prefigures', 'typology': 'Prefigures',
-  'shadow': 'Foreshadows',
-  'theme': 'Theme in',
-  'parallel': 'Parallel',
+  quotation:   ['Quotes', 'Quoted in'],
+  allusion:    ['Alludes to', 'Echoed in'],
+  fulfillment: ['Fulfills', 'Fulfilled in'],
+  type:        ['Foreshadowed in', 'Foreshadows'],
+  theme:       ['Shares a theme with', 'Shares a theme with'],
+  parallel:    ['Parallel', 'Parallel'],
 };
+function _echoLabel(bClass, fromRef, target) {
+  var pair = _ECHO_BADGE_LABEL[bClass] || _ECHO_BADGE_LABEL.allusion;
+  var a = fromRef ? _canonicalKey(fromRef) : null, b = _canonicalKey(target);
+  if (!a || a[0] === 999 || b[0] === 999) return pair[1];
+  var later = (b[0] - a[0]) || (b[1] - a[1]) || (b[2] - a[2]);
+  return later < 0 ? pair[0] : pair[1];
+}
+// Notes are our own data and carry <a class="ref" data-ref> and <em>; keep only those tags.
+function _noteHtml(note) {
+  var keep = [];
+  var safe = String(note).replace(/<a class="ref" data-ref="([^"<>]*)">([^<]*)<\/a>|<em>([^<]*)<\/em>/g,
+    function (m, ref, text, em) {
+      keep.push(ref != null
+        ? '<a class="ref" data-ref="' + escHtml(ref) + '">' + escHtml(text) + '</a>'
+        : '<em>' + escHtml(em) + '</em>');
+      return '\u0000' + (keep.length - 1) + '\u0000';
+    });
+  safe = escHtml(safe.replace(/<[^>]*>/g, ''));
+  return safe.replace(/\u0000(\d+)\u0000/g, function (m, i) { return keep[+i]; });
+}
 
 // INTENT: Fetch echoes for the current passage and mark verses with inline dot
 //   markers. Called from reader.js doLookup on every navigation. Reads
@@ -231,7 +253,7 @@ function _buildInlineCards(items, container, verseRef) {
     var entry  = item.entry;
     var type   = entry.type || 'allusion';
     var bClass = _ECHO_BADGE_CLASS[type] || 'allusion';
-    var bLabel = _ECHO_BADGE_LABEL[type] || type;
+    var bLabel = _echoLabel(bClass, verseRef || item.ref || '', entry.target || '');
     var note   = entry.note   || '';
     var target = entry.target || '';
     var bodyId = 'echo-il-' + item.ch + '-' + item.v + '-' + idx;
@@ -260,13 +282,14 @@ function _buildInlineCards(items, container, verseRef) {
     verseBlock.className = 'reader-echo-card__verse';
     body.appendChild(verseBlock);
 
-    if (note) {
+    String(note).split(/\n\n+/).forEach(function (para) {
+      if (!para.trim()) return;
       var noteEl = document.createElement('p');
       noteEl.className = 'reader-echo-card__note';
       noteEl.lang = 'en'; noteEl.dir = 'ltr';   // the note is English even beside an Arabic verse
-      noteEl.textContent = note;
+      noteEl.innerHTML = _noteHtml(para);
       body.appendChild(noteEl);
-    }
+    });
 
     var readLink = document.createElement('a');
     readLink.className = 'reader-echo-card__read';
@@ -291,6 +314,7 @@ function _buildInlineCards(items, container, verseRef) {
     frag.appendChild(card);
   });
   container.appendChild(frag);
+  wireRefLinks(container);
 }
 
 // INTENT: Render echo "connection" cards grouped by verse into an arbitrary container,

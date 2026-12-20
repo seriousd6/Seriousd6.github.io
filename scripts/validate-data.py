@@ -241,6 +241,26 @@ for a in wa['ages']:
             if not re.fullmatch(r'(?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)? \d+:\d+(?:-\d+)?', r): bad.append(f"{a['id']}/{it['name']}: ref {r}")
 check(not bad, f"{len(wa['ages'])} ages; problems: {bad[:8]}")
 
+# Connections (Step 10): echoes use the six types, one entry per verse and target, real targets.
+print('\n[echoes] connections')
+_SIX = {'quote', 'allusion', 'fulfillment', 'type', 'theme', 'parallel'}
+_bnames = {b['name'] for b in (lambda x: x if isinstance(x, list) else x['books'])(load('data/bible/books.json'))} | {'Psalm', '1 Enoch'} | {b['name'] for b in (lambda x: x if isinstance(x, list) else x.get('books', x))(load('data/apocrypha-books.json'))}
+bad, n = [], 0
+for f in sorted((ROOT / 'data' / 'echoes').glob('*.json')):
+    for ch, vs in json.loads(f.read_text(encoding='utf-8')).items():
+        for v, items in vs.items():
+            seen = set()
+            for it in items:
+                n += 1
+                where = f'{f.stem} {ch}:{v}'
+                if it.get('type') not in _SIX: bad.append(f'{where}: type {it.get("type")}')
+                if it.get('target') in seen: bad.append(f'{where}: twice {it.get("target")}')
+                seen.add(it.get('target'))
+                m = re.match(r'(.+?) \d+(?::\d+)?', it.get('target') or '')
+                if not m or m.group(1) not in _bnames: bad.append(f'{where}: target {it.get("target")}')
+                if not (it.get('note') or '').strip(): bad.append(f'{where}: no note')
+check(not bad, f'{n} echoes; problems ({len(bad)}): {bad[:8]}')
+
 # Reference encyclopedias (plan §5, wave 5): registry, term indexes and gzip shards agree.
 print('\n[encyclopedia] reference encyclopedias')
 got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-encyclopedias.py'), 'check'],
