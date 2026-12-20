@@ -75,6 +75,26 @@ var HEBREW = [
   [/^(?:Noun|Adjective|Number|Verb).*construct/, 'Construct', 'tied to the next word: “… of”'],
   [/determinate/, 'Determinate', '“the” (Aramaic puts it at the end of the word)']
 ];
+// Aramaic (Daniel 2-7, Ezra 4-7): the data tags its stems with the Hebrew names; the lessons write the Aramaic ones.
+var ARAMAIC_TAG = { Peal: 'Qal', Peil: 'Nifal', Pael: 'Piel', Pual: 'Pual', Haphel: 'Hifil', Aphel: 'Hifil', Shaphel: 'Hifil', Hithpeel: 'Hitpael', Hithpaal: 'Hitpael', Hophal: 'Hofal' };
+var ARAMAIC = [
+  [/ Peal /, 'Peal', 'the simple form of the verb'],
+  [/ Peil /, 'Peil', 'the old passive of the simple verb: “was revealed”, “was given”'],
+  [/ Pael /, 'Pael', 'the middle letter doubled: often stronger, or simply this verb’s own form: “praised”, “blessed”'],
+  [/ Pual /, 'Passive of the Pael', 'the subject receives the action'],
+  [/ (?:Haphel|Aphel) /, 'Haphel', 'causes the action: “made known”, “set up”'],
+  [/ Shaphel /, 'Shaphel', 'causes the action, with sh- in front: “rescued”, “finished”'],
+  [/ Hithpeel /, 'Hithpeel', 'passive of the simple verb, or done to oneself: “will be thrown”, “was found”'],
+  [/ Hithpaal /, 'Hithpaal', 'passive of the Pael, or done to oneself or one another'],
+  [/ Hophal /, 'Hophal', 'the passive of the Haphel: “was brought”']
+];
+function _aramaicName(part, table) {
+  var m = /^V-([A-Za-z]+)-/.exec(part), tag = m && ARAMAIC_TAG[m[1]];
+  if (!tag) return table[part];
+  var name = table[part.replace(m[1], tag)];
+  return name && name.replace(' - ' + tag + ' - ', ' - ' + m[1] + ' - ');
+}
+
 var ENDINGS = [
   [/^first person common singular/, 'me, my'], [/^first person common plural/, 'us, our'],
   [/^second person .* singular/, 'you, your (one person)'], [/^second person .* plural/, 'you, your (more than one)'],
@@ -89,24 +109,26 @@ function _tidy(name) {
     .split(' - ').map(function (p, i) {
       p = p.trim();
       if (p === 'proper') return 'name';
-      return i && !/^(Qal|Nifal|Piel|Pual|Hifil|Hofal|Hit|Nit)/.test(p) ? p.charAt(0).toLowerCase() + p.slice(1).replace(/\b(Indicative|Subjunctive|Imperative|Optative|Infinitive|Participle|Active|Middle|Passive|Masculine|Feminine|Neuter|Singular|Plural|Person|Jussive|Cohortative|Nominative|Genitive|Dative|Accusative|Vocative)\b/g, function (w) { return w.toLowerCase(); }) : p;
+      return i && !/^(Qal|Nifal|Piel|Pual|Hifil|Hofal|Hit|Nit|Peal|Peil|Pael|Haphel|Aphel|Shaphel|Hophal)/.test(p) ? p.charAt(0).toLowerCase() + p.slice(1).replace(/\b(Indicative|Subjunctive|Imperative|Optative|Infinitive|Participle|Active|Middle|Passive|Masculine|Feminine|Neuter|Singular|Plural|Person|Jussive|Cohortative|Nominative|Genitive|Dative|Accusative|Vocative)\b/g, function (w) { return w.toLowerCase(); }) : p;
     }).join(' · ');
 }
 
-/* names = the result of loadParsing(). Returns { line, notes: [[name, meaning], …] } or null. */
-export function explainParsing(code, names, isHebrew) {
+/* names = the result of loadParsing(). lang: true or 'hebrew' for Hebrew, 'aramaic' for Aramaic with its own stem names,
+   anything else for Greek. Returns { line, notes: [[name, meaning], …] } or null. */
+export function explainParsing(code, names, lang) {
+  var aramaic = lang === 'aramaic', isHebrew = lang === true || lang === 'hebrew' || aramaic;
   var table = names && names[isHebrew ? 'hebrew' : 'greek'];
   if (!code || !table) return null;
   var parts = code.split(' | '), lines = [], notes = [], seen = {};
   parts.forEach(function (part, i) {
-    var name = table[part];
+    var name = aramaic ? _aramaicName(part, table) : table[part];
     if (!name) return;
     var ending = isHebrew && i > 0 && /person/.test(name) && !/^(Verb|Pronoun)/.test(name) &&
       ENDINGS.filter(function (e) { return e[0].test(name); })[0];
     if (ending) { lines.push('ending “' + ending[1] + '”'); return; }
     lines.push(_tidy(name));
     var tense = false, hasEnding = isHebrew && i < parts.length - 1 && /person/.test(table[parts[i + 1]] || '');
-    (isHebrew ? HEBREW : GREEK).forEach(function (f) {
+    (aramaic ? ARAMAIC.concat(HEBREW) : isHebrew ? HEBREW : GREEK).forEach(function (f) {
       if (!f[0].test(name) || seen[f[1]]) return;
       if (f[1] === 'Construct' && hasEnding) return;      // tied to its own ending, which is named
       // one tense per word: "Consecutive imperfect" must not also be explained as "Imperfect"

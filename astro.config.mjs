@@ -2,6 +2,10 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import rootStatics from './tools/root-statics.mjs';
+import { handedToBiblepedia } from './src/lib/answers-handover.mjs';
+
+// One-verse name pages under /answers/ point to Biblepedia (answers-handover.mjs) and stay out of the sitemap.
+const _handed = handedToBiblepedia();
 
 // The runtime data tree (data/, fonts, icons) stays at the repo root so the
 // hourly data auto-sync keeps working untouched; rootStatics() serves those
@@ -23,6 +27,6 @@ export default defineConfig({
     rootStatics(),
     // ~4.6k static pages (biblepedia articles, library docs) are worth
     // surfacing to crawlers; robots.txt at the repo root points here.
-    sitemap(),
+    sitemap({ filter: (page) => { const m = /\/answers\/([^/]+)\/?$/.exec(page); return !(m && _handed.has(m[1])); } }),
   ],
 });

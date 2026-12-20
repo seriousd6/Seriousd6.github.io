@@ -12,7 +12,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 > [plans/site-evaluation-and-improvement.md](plans/site-evaluation-and-improvement.md). **Step 0 is done and Step 1 is under way; each later step waits for the owner's go-ahead. Revised 2026-12-16.**
 
 - [x] **Step 0, repairs** (done 2026-12-15): what was done for each fault is in section 1 of the plan.
-- [ ] Left over from Step 0: eight wrong Hebrew headwords remain in `data/strongs/hebrew.json` (H1288, H1494, H2617,
+- [x] Left over from Step 0 (fixed in hebrew.json 2026-12-15; the old spellings swapped out of translation notes, word cloud and book studies 2026-12-20): eight wrong Hebrew headwords remain in `data/strongs/hebrew.json` (H1288, H1494, H2617,
   H3276, H3389, H4397, H5420, H7376); the word page now reads the right spelling from `data/strongs/refs/`,
   other pages still show the wrong one.
 - [ ] **Steps 1-12**, in order: original languages, search, reader with Library and notes (3a-3d), Passage Study and
@@ -20,7 +20,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [x] **Step 3a, the reader** (2026-12-16). Phone bar, "Just read", notes closed at first, short names that fit two books, Apocrypha,
   Compare's menu; and on every page one smallest type size, readable contrast, a main heading and buttons of at least 24px.
   `tools/check-pages.mjs` holds each of these.
-  The site menu is on Time-lapse and the study guides too.
+  The site menu is on Time-lapse, the study guides, the original-language verse and word pages and the Translation Workshop too
+  (not inside the Desk).
 - [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
   place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
@@ -34,15 +35,40 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
 - [x] **Thin Bible articles, the first 50** (2026-12-16): Jerusalem, Prayer, Faith, Sin, Salvation, David, Paul and 43 more written afresh at about 770 words
   each, with BSB quotations in place of uncredited ESV wording.
-- [ ] **Thin Bible articles, the rest**: 1,474 are still short for their subject. **Waits for the owner to judge the first 50.** To go on, write a batch in
+- [x] **Thin Bible articles, the rest** (approved 2026-12-19, first pass finished 2026-12-20; isidore-of-pelusium left short for want of sources): 1 still short; 1,474 more done in batches 0-55 of `enrich-queue.json`. To go on, write a batch in
   `docs/plans/biblepedia-articles/` and run `scripts/add-biblepedia-articles.py BATCH.txt --enrich --write`.
+- [x] **Tables in Biblepedia articles, a sweep after the first pass** (David, 2026-12-19: "surprised that the 10 commandments
+  article didn't include a table ... search for similar improvements in other articles after the first pass"). Articles can now
+  hold tables (`|` rows, see ENRICHING.md); Ten Commandments has one, and batches from 19 on add them as they go. When every
+  short article is done, go back through the subjects that are a set of things readers look up and add a table where a study
+  Bible would print a chart. Found so far: apostles, twelve, twelve-tribes-of-israel, jacob, judges, kings-of-israel,
+  kings-of-judah, high-priest, herod, maccabees, feast, passover, sabbath, jubilee, year, month, calendar, plagues-of-egypt,
+  plagues-the-ten, sacrifices, offering, tithe, tabernacle, levites, priest, weights-and-measures, weights, money, coin, shekel,
+  seven-churches-of-revelation, seven-deacons, seventy-weeks, lords-prayer, miracles, parables, pentateuch, old-testament,
+  new-testament, major-prophets, minor-prophets, prophets, psalms, canon, genealogy-of-jesus-christ. Also look for the same kind
+  of gap beyond tables: a map-worthy journey with no route, a timeline with no dates in order, a family with no tree.
+  Progress (2026-12-20): the first pass is done. The older articles on the apostles, tribes, judges, kings, seven churches and
+  prophets already list theirs as linked tables. tables-01.txt added nine: sacrifices, tabernacle, psalms, jacob, levites,
+  pentateuch, old-testament, new-testament, herod. The older feast, offering, jubilee, weights and shekel articles got
+  linked tables (link_tables) the same day. tables-02.txt (2026-12-20) closed the map, timeline and family-tree gaps: routes for Paul,
+  Abraham and the Exodus (with links to the time-lapse map), Noah's sons, David's sons, and a timeline of the captivity and return.
+- [ ] **Visualizations on article pages** *(in progress — 2026-12-20)* (David, 2026-12-20: "identify articles, concepts,
+  family trees, series of events, etc. that would qualify to be a good target for an improved visualization, diagram, etc.
+  on the article page. I want impactful visualizations. Do a survey of the most common Christian visualizations, tools etc
+  to communicate concepts as a starting ground, and we can build from there"). Steps: (1) survey the charts and diagrams
+  study Bibles, Bible atlases, Bible software and teaching resources use most, and what makes them work; (2) list Biblepedia
+  articles, concepts, family trees and series of events that would gain most from a diagram beyond the tables they now
+  hold, ranked by impact; (3) show David the survey and the ranked list, then build the ones he picks, reusing the site's
+  maps and timeline where they fit. Survey and list in [plans/article-visualizations.md](plans/article-visualizations.md).
+  Progress (2026-12-20): steps 1 and 2 done (survey, 50 ranked candidates, overlap with N's maps and timeline agreed: link, never
+  rebuild); waiting on David's picks (step 3).
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
 
 ### Content review follow-ups (2026-12-15)
 
-- [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
+- [x] **JFB source gaps** (2026-12-20: no better edition needed. The printed 1878 JFB, read from archive.org, has only a short introduction for these chapters, mostly a cross-reference. Each introduction had been filed under the next chapter; it now sits in its own chapter): no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
   Mark 3 and 15; needs a better edition.
 
 ### Library — quality fixes, then expansion
@@ -192,7 +218,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Encyclopedia* (14,896, archive.org OCR, with Christian response panels and notes on its articles
   on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion); Hastings'
   *ERE* (4,078 articles, archive.org OCR). *Next:* Kiwix packs for the box (through the
-  manager). *Later:* link ERE's Scripture citations (verse runs into chapter in the OCR); proofread
+  manager). *Later:* ~~link ERE's Scripture citations~~ (done 2026-12-20, `scripts/link-ere-scripture.py`: 4,978 linked where the digits can be read only one way; 3,514 left); proofread
   the NSH, JE and ERE OCR's worst pages; recover the ~5% of headwords the OCR pass misses (more in JE vol. IX, Cornell's scan).
 
 ### Looping work — fills the Studies tool (`/studies/`)

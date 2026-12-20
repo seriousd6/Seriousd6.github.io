@@ -86,6 +86,17 @@ const title = `${book.name} — Full Treatment — Kingdom Bible Study`;
 const description = `The fullest study of ${book.name} on the site — intro, timeline, and a verse-by-verse synthesized commentary drawing on the Cloud of Witnesses and attributed scholarship. AI-assisted.`;
 
 const keyVerse = (intro && (intro.key_verse || (intro.key_verses && intro.key_verses[0] && intro.key_verses[0].ref))) || null;
+// The key verse in words (BSB), not a bare reference (Step 6, 2026-12-20). "Romans 1:16" or "Philemon 1:16-17".
+const keyText = (() => {
+  const m = keyVerse && /^(.+?) (\d+):(\d+)(?:-(\d+))?$/.exec(keyVerse);
+  if (!m) return null;
+  try {
+    const bsb = JSON.parse(fs.readFileSync(path.resolve('./data/bible/BSB', `${book.id}.json`), 'utf8'));
+    const ch = (bsb.chapters || {})[m[2]] || {}, out = [];
+    for (let v = +m[3]; v <= +(m[4] || m[3]); v++) if (ch[v]) out.push(String(ch[v]).replace(/<[^>]+>/g, '').trim());
+    return out.length ? out.join(' ') : null;
+  } catch (e) { return null; }
+})();
 const timeline = (intro && intro.timeline) || null;
 const tlEvents = timeline ? [
   ...(timeline.before || []).map(e => ({ ...e, phase: 'before' })),
@@ -129,7 +140,7 @@ if (big) {
 
 <Base entry="commentary" title={title} description={description} bodyAttrs={{ class: bodyClass }} footer={false}>
 <Fragment slot="head-end">
-<link rel="stylesheet" href="../../assets/css/book-study.css"><link rel="stylesheet" href="../../assets/css/commentary.css">
+<link rel="stylesheet" href="../../assets/css/book-study.css"><link rel="stylesheet" href="../../assets/css/commentary.css"><link rel="stylesheet" href="../../assets/css/study-print.css">
 </Fragment>
 <main>
   <nav class="bk-tier-nav" aria-label="Book" data-tier="commentary">
@@ -156,7 +167,8 @@ if (big) {
         {intro && intro.purpose && <p class="bk-hero__subtitle">{intro.purpose}</p>}
         {keyVerse && (
           <blockquote class="bk-hero__key-verse">
-            <p><a class="ref" data-ref={keyVerse} href={readerHref(keyVerse)}>{keyVerse}</a></p>
+            {keyText ? (<><p>“{keyText}”</p><cite><a class="ref" data-ref={keyVerse} href={readerHref(keyVerse)}>{keyVerse}</a> BSB</cite></>)
+              : <p><a class="ref" data-ref={keyVerse} href={readerHref(keyVerse)}>{keyVerse}</a></p>}
           </blockquote>
         )}
       </div>
@@ -164,6 +176,7 @@ if (big) {
 
     <div class="bkc-meta-row">
       <span class="bkc-aibadge">✦ AI-assisted · attributed sources · <a href="/about/">details</a></span>
+      <button type="button" class="sg-print" onclick="window.print()">{chapters.length > LAZY_THRESHOLD ? 'Print this chapter' : 'Print'}</button>
     </div>
 
     {intro && (intro.author || intro.date || intro.setting) && (

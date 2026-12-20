@@ -1443,6 +1443,7 @@ function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBoo
     _hoverTip = document.createElement('div');
     _hoverTip.id = 'sw-tile-tooltip';
     _hoverTip.className = 'sw-tile-tooltip';
+    _hoverTip.hidden = true;   // until a word is pointed at; shown, it was an empty box in the corner
     document.body.appendChild(_hoverTip);
   }
   var _hoverTimer = null;
@@ -1479,7 +1480,7 @@ function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBoo
         var tipW = _hoverTip.offsetWidth || 120;
         var left = rect.left + rect.width / 2 - tipW / 2;
         _hoverTip.style.left = Math.max(4, Math.min(left, window.innerWidth - tipW - 4)) + 'px';
-        _hoverTip.style.top  = (rect.top + window.scrollY - _hoverTip.offsetHeight - 6) + 'px';
+        _hoverTip.style.top  = Math.max(4, rect.top - _hoverTip.offsetHeight - 6) + 'px';   // fixed: measured from the screen, not the page
       }, 380);
     });
     tile.addEventListener('mouseleave', function () {
@@ -2586,7 +2587,6 @@ var _solo = location.pathname.indexOf('/ol/word') === 0 ? 'word'
 export async function initWorkshopPage() {
   if (_solo) document.body.classList.add('sw-solo', 'sw-solo-' + _solo);
   $layout = document.getElementById('ws-layout');
-  document.getElementById('sw-home').hidden = window.top !== window;   // inside the Desk the site is already around it
   if (_solo === 'word') _setStudyMode('word');
 
   // Wire word study search input

@@ -56,7 +56,7 @@ export async function getStaticPaths() {
     if (w) for (const o of written) if (o.group === w.group && o.slug !== w.slug) related.push({ slug: o.slug, title: o.title });
     for (let d = 1; !w && related.length < 6 && d < 40; d++) {
       for (const j of [i - d, i + d]) {
-        if (related.length < 6 && entries[j]) related.push({ slug: entries[j].slug, title: titleCase(entries[j].title) });
+        if (related.length < 6 && entries[j] && !entries[j].bp) related.push({ slug: entries[j].slug, title: titleCase(entries[j].title) });
       }
     }
     return {
@@ -68,13 +68,14 @@ export async function getStaticPaths() {
         preview,
         generated: e.generated,
         bpLink: bpIds.has(e.slug) ? `/biblepedia/${e.slug}/` : null,
+        handed: e.bp,
         related,
       },
     };
   });
 }
 
-const { title, verses, preview, generated, bpLink, related, w, own, groupName } = Astro.props;
+const { title, verses, preview, generated, bpLink, handed, related, w, own, groupName } = Astro.props;
 const source = generated
   ? 'matched from the Berean Standard Bible text'
   : "Nave's Topical Bible (1896)";
@@ -90,7 +91,9 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
 
 <Base entry="generic" title={`${pageTitle} — Kingdom Bible Study`} description={pageDesc.length > 158 ? pageDesc.slice(0, 155).replace(/\s+\S*$/, '') + '…' : pageDesc}>
 <Fragment slot="head-end">
+{handed && <><meta name="robots" content="noindex, follow" /><link rel="canonical" href={`https://kingdombiblestudy.com${handed}`} /></>}
 <style is:inline>
+  .ans-go { display: inline-block; margin-top: 0.6rem; font-family: var(--font-ui); font-weight: 700; font-size: 1rem; padding: 0.55rem 1rem; border-radius: 8px; background: var(--color-primary); color: var(--color-on-primary); text-decoration: none; }
   .ans { max-width: 780px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
   .ans-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.3rem; }
   .ans h1 { font-family: var(--font-ui); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 0.35rem; }
@@ -131,13 +134,21 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
         {w.differ && <section class="ans-note"><h2>Where Christians who hold to Scripture differ</h2><Fragment set:html={w.differ} /></section>}
         <h2 class="ans-h">The passages</h2>
       </>
+    ) : handed ? (
+      <>
+        <p class="ans-eyebrow"><a href="/answers/">Answers</a> · a name in the Bible</p>
+        <h1>{title}</h1>
+        <p class="ans-src">Named in one place. Who or what this was, with the other places that tell of it, is in Biblepedia.</p>
+        <a class="ans-go" href={handed}>Read about {title} in Biblepedia →</a>
+        <h2 class="ans-h">The verse</h2>
+      </>
     ) : (
       <>
         <p class="ans-eyebrow">What the Bible says about</p>
         <h1>{title}</h1>
       </>
     )}
-    <p class="ans-src">{w ? (own ? 'Berean Standard Bible' : `The main passages, then all ${verses.length} in ${source}`) : <>{verses.length} reference{verses.length === 1 ? '' : 's'} · {source}</>} · tap any verse for study tools</p>
+    {!handed && <p class="ans-src">{w ? (own ? 'Berean Standard Bible' : `The main passages, then all ${verses.length} in ${source}`) : <>{verses.length} reference{verses.length === 1 ? '' : 's'} · {source}</>} · tap any verse for study tools</p>}
 
     {preview.map(v => (
       <div class="ans-verse">
@@ -146,7 +157,7 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
       </div>
     ))}
 
-    {!own && <details class="ans-all" open={preview.length === 0}>
+    {!own && !handed && <details class="ans-all" open={preview.length === 0}>
       <summary>All {listed.length}{verses.length > MAX_LIST ? ` of ${verses.length}` : ''} references</summary>
       <div class="ans-reflist">
         {listed.map(r => <a class="ref" data-ref={r} href={`/read/?ref=${encodeURIComponent(r)}`}>{r}</a>)}
@@ -156,7 +167,7 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
 
     <div class="ans-links">
       {w && w.read.map(([t, h]) => <a href={h}>{t} →</a>)}
-      {bpLink && !(w && w.read.some(r => r[1] === bpLink)) && <a href={bpLink}>Read the {title} encyclopedia article →</a>}
+      {bpLink && !handed && !(w && w.read.some(r => r[1] === bpLink)) && <a href={bpLink}>Read the {title} encyclopedia article →</a>}
       <a href={exploreHref}>Search the whole site for “{title}” →</a>
     </div>
 

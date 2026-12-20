@@ -205,6 +205,13 @@ export function boot(pageInit, opts) {
         setTimeout(_runTag, 1200);
       }
 
+      /* Sync folder (folder-sync.js): only for a reader who has chosen one, so nobody else loads it. */
+      try {
+        if (localStorage.getItem('bsw_sync_folder')) {
+          setTimeout(function () { import('./folder-sync.js').then(function (m) { m.startFolderSync(); }); }, 800);
+        }
+      } catch (e) {}
+
       /* Place-name auto-tagging — deferred to a second idle slot so it doesn't
          compete with term tagging for the same idle window.                   */
       var _runPlaces = function () {

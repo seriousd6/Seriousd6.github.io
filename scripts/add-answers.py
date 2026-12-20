@@ -30,9 +30,11 @@ bp = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bp)
 REF, verses, norm, load = bp.REF, bp.verses, bp.norm, bp.load
 
-GROUPS = {'life': 'Life and death', 'body': 'Body, sex and marriage', 'mind': 'Mind and habits', 'science': 'Science and technology',
+GROUPS = {'god': 'God and his word', 'jesus': 'Jesus Christ', 'salvation': 'Salvation', 'walk': 'The Christian life',
+          'suffering': 'Suffering and grief', 'last': 'Death and the last things', 'family': 'Marriage and family',
+          'life': 'Life and death', 'body': 'Body, sex and marriage', 'mind': 'Mind and habits', 'science': 'Science and technology',
           'society': 'Society and public life', 'money': 'Money and work', 'belief': 'Belief and doubt', 'unseen': 'The unseen world',
-          'church': 'Church today'}
+          'church': 'The church'}
 FIELDS = ('Group', 'Asked', 'Keys', 'Short', 'Differ', 'Help', 'Read')
 CITE = re.compile(r'\{([a-z0-9-]+)\|([^}]+)\}')
 LIB = {x['id']: x for x in load(ROOT / 'data/library/index.json')}

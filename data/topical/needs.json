@@ -1,0 +1,13 @@
+{
+  "_doc": "The Answers index by need (Step 5, 2026-12-19): the topic pages someone in a given need opens first, ahead of the A to Z. Each slug must be a page that /answers/ builds (src/lib/answers-topics.mjs); the build stops on one that is not. A topic with a written answer shows its question.",
+  "groups": [
+    { "name": "God", "topics": ["god", "trinity", "holy-spirit", "grace-of-god", "word-of-god", "holiness"] },
+    { "name": "Jesus", "topics": ["jesus-the-christ", "deity-of-christ", "atonement", "intercession", "resurrection"] },
+    { "name": "Being saved", "topics": ["salvation", "faith", "repentance", "forgiveness", "justification", "regeneration", "adoption", "sanctification", "assurance", "election", "redemption"] },
+    { "name": "Living as a Christian", "topics": ["prayer", "worship", "obedience", "love", "humility", "patience", "self-denial", "temptation", "praise", "thankfulness"] },
+    { "name": "Suffering and hard times", "topics": ["afflictions-and-adversities", "suffering", "sorrow", "comfort", "fear", "anxiety", "depression", "trust", "hope", "persecution", "sickness", "death"] },
+    { "name": "Family, money and work", "topics": ["marriage", "husband", "wife", "children", "parents", "family", "divorce", "widow", "friendship", "work", "money", "riches", "poor"] },
+    { "name": "The church", "topics": ["church", "eucharist-the-lords-supper", "baptism", "elder", "minister-christian", "fellowship", "unity", "missions", "church-and-state"] },
+    { "name": "Last things", "topics": ["second-coming", "judgment", "heaven", "hell", "eternal-life", "kingdom-of-heaven"] }
+  ]
+}

@@ -31,8 +31,8 @@ import Base from '../../layouts/Base.astro';
 
     <div class="policy-summary">
       <strong>The short version:</strong> your study data lives in your browser.
-      If you connect Google Drive sync, a backup of that data is stored in
-      <em>your own</em> Google Drive so you can continue on another device.
+      If you choose a sync folder, a copy of that data is kept in a file in
+      <em>that folder</em>, on your own computer, so you can continue on another one.
       This site has no servers, no accounts, no analytics, and no access to your
       data. Nothing is ever evaluated, shared, or sold — by anyone, for anything.
     </div>
@@ -47,41 +47,36 @@ import Base from '../../layouts/Base.astro';
       default it never leaves your device.
     </p>
 
-    <h2>Google Drive sync (optional)</h2>
+    <h2>Sync folder (optional)</h2>
     <p>
-      If you choose to connect Google Drive in <a href="/settings/">Settings →
-      Sync &amp; Backup</a>, the site stores a single backup file of the data
-      listed above in the <strong>private application-data area of your own
-      Google Drive</strong>, and retrieves it to bring another device up to
-      date. That is the sync feature's only purpose:
-      <strong>cross-device continuation of your own progress, prayers, notes,
-      and study data</strong>.
+      If you choose a folder in <a href="/settings/">Settings → Sync folder</a>,
+      your browser keeps one file, <code>kbs-study.json</code>, in that folder
+      with the data listed above, and reads it to bring this computer up to date.
+      If a sync app such as OneDrive or Dropbox copies the folder, the file goes
+      wherever that app takes it, under that app's own terms.
     </p>
     <ul>
-      <li>The backup travels <strong>directly from your browser to Google</strong>.
-        This site is statically hosted and has no servers of its own — there is
-        no intermediary that could see, copy, or retain your data.</li>
-      <li>The site requests only the <code>drive.appdata</code> permission: a
-        hidden app-specific area of your Drive. It <strong>cannot</strong> see,
-        read, or touch any of your other Drive files.</li>
-      <li>The site operator has <strong>no access</strong> to your Google
-        account, your Drive, or your backups.</li>
+      <li>The file is written <strong>by your browser, on your computer</strong>.
+        This site is statically hosted and has no servers of its own; nothing is
+        sent to it or to anyone else.</li>
+      <li>The browser lets the site use <strong>only the folder you chose</strong>,
+        and asks you before it does.</li>
+      <li>The site operator has <strong>no access</strong> to the folder or the file.</li>
       <li>Your data is <strong>never evaluated, analyzed, profiled, shared,
         rented, or sold</strong>. There is no advertising and no analytics.</li>
-      <li>Kingdom Bible Study's use of information received from Google APIs
-        adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
-        API Services User Data Policy</a>, including the Limited Use
-        requirements.</li>
     </ul>
+    <p>
+      Earlier versions of the site could back up to Google Drive. That has been
+      removed. If you used it, the old backup can be deleted in Google Drive:
+      Settings → Manage apps → Kingdom Bible Study → delete hidden app data, and
+      the site's access can be removed at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    </p>
 
     <h2>Your controls</h2>
     <ul>
-      <li><strong>Disconnect</strong> at any time in Settings → Sync &amp; Backup
-        — the site loses all access to your Drive immediately.</li>
-      <li><strong>Revoke access</strong> from Google's side at
-        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-      <li><strong>Delete the backup</strong> in Google Drive: Settings (in Drive)
-        → Manage apps → Kingdom Bible Study → delete hidden app data.</li>
+      <li><strong>Stop syncing</strong> at any time in Settings → Sync folder:
+        the site forgets the folder at once. The file stays there until you delete it.</li>
       <li><strong>Delete local data</strong> by clearing this site's storage in
         your browser settings.</li>
     </ul>

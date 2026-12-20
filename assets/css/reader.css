@@ -4055,6 +4055,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
 
 /* Heights H2: feature chips on the apparatus rail */
 .reader-rail__chip--tool { background: transparent; }
+.reader-rail__chip--study { display: none; }   /* phones only: wider screens show the Study this chapter button */
 .reader-rail__chip--on {
   background: var(--color-primary);
   border-color: var(--color-primary);
@@ -4337,6 +4338,7 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   /* ── The study chips keep to one line ────────── */
   .reader-rail { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 0.5rem; }
   .reader-rail__chip { flex-shrink: 0; min-height: 32px; }
+  .reader-rail .reader-rail__chip--study { display: inline-flex; }
   .reader-result-group { padding-top: 0.5rem; }
   /* Previous, the chapter and Next share one line. */
   .reader-chapter-nav--top { margin-bottom: -2.75rem; min-height: 2.75rem; align-items: center; }

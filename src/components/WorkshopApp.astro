@@ -5,14 +5,13 @@ import Base from '../layouts/Base.astro';
 const { title } = Astro.props;
 ---
 
-<Base title={title} bodyAttrs={{"class":"ws-body"}} bibleUi={false} mainJs={false} appJs={false} footer={false}>
+<Base title={title} bodyAttrs={{"class":"ws-body"}} bibleUi={false} appJs={false} footer={false}>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="../../assets/css/workshop.css">
 </Fragment>
 <main id="workshop-container" class="ws-page">
     <h1 class="sr-only">{title.split(' — ')[0]}</h1>
 
-    <a class="sw-home" id="sw-home" href="../../" hidden>← Kingdom Bible Study</a>
     <div class="ws-layout" id="ws-layout">
 
       <div class="ws-col ws-col--queue" id="ws-col-queue">

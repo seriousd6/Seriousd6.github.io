@@ -1,0 +1,68 @@
+---
+// /study-guides/<slug>/leader/ — the leader's page of a group study guide (src/lib/study-guides.mjs).
+// For each session: what it is for, a way to open, a note on every question (in the order the group sees them)
+// and a way to close. It prints like the guide (study-print.css).
+import Base from '../../../../layouts/Base.astro';
+import { allGuides, leaderOnlyGuides, rich, nice, readerHref, PLAN } from '../../../../lib/study-guides.mjs';
+
+export function getStaticPaths() {
+  return [...allGuides(), ...leaderOnlyGuides()].map(g => ({ params: { guide: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const sessions = g.sessions.map((s, i) => ({ ...s, n: i + 1 }));
+const minutes = PLAN.reduce((t, p) => t + p[1], 0);
+---
+
+<Base title={`Leader's page: ${g.title} — Kingdom Bible Study`} description={`How to lead ${g.title} with a group: the aim of each session, a plan for the time and notes on every question.`} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/book-study.css"><link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css">
+<style is:inline>
+  .ldr { max-width: 780px; margin: 0 auto; padding: 1.6rem 1.2rem 4rem; }
+  .ldr h1 { font-family: var(--font-ui); font-weight: 800; font-size: clamp(1.5rem, 4vw, 2rem); margin: 0.2rem 0 0.5rem; }
+  .ldr-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-muted); margin: 0; }
+  .ldr p, .ldr li { font-family: var(--font-body); font-size: 1.04rem; line-height: 1.65; }
+  .ldr-plan { border-collapse: collapse; margin: 0.4rem 0 1rem; font-family: var(--font-ui); font-size: 0.92rem; }
+  .ldr-plan td { padding: 0.3rem 1.2rem 0.3rem 0; border-bottom: 1px solid var(--color-border); }
+  .ldr-session { border-top: 1px solid var(--color-border); margin-top: 1.8rem; padding-top: 1.2rem; }
+  .ldr-session h2 { font-family: var(--font-ui); font-size: 1.2rem; font-weight: 750; margin: 0 0 0.2rem; }
+  .ldr-ref { font-family: var(--font-ui); font-size: 0.88rem; color: var(--color-muted); margin: 0 0 0.6rem; }
+  .ldr dt { font-family: var(--font-ui); font-weight: 750; font-size: 0.92rem; margin-top: 0.7rem; }
+  .ldr dd { margin: 0.15rem 0 0; }
+  .ldr-qs { padding-left: 1.3rem; }
+  .ldr-qs li { margin-bottom: 0.7rem; }
+  .ldr-qs .q { font-weight: 650; }
+  .ldr-qs .n { display: block; color: var(--color-muted); margin-top: 0.15rem; }
+  @media print { .ldr-session { break-before: page; } .ldr-qs .n { color: #000; } }
+</style>
+</Fragment>
+<main>
+  <div class="ldr">
+    <p class="ldr-eyebrow"><a href="../">{g.title}</a> · Leader's page</p>
+    <h1>Leading this study</h1>
+    <p><button type="button" class="sg-print" onclick="window.print()">Print the leader's page</button></p>
+    <p>Each session below gives you its aim, a way to open, a note on every question in the order your group sees them,
+    and a way to close. Read the passage and the session yourself during the week before; the notes are there to
+    help you guide the talk, not to be read out.</p>
+    <p>A meeting of about {Math.round(minutes / 5) * 5} minutes might run like this:</p>
+    <table class="ldr-plan"><tbody>{PLAN.map(([t, m]) => <tr><td>{t}</td><td>{m} min</td></tr>)}</tbody></table>
+    <p>Let everyone speak, and don't fear a silence after a question; people are thinking. When the talk wanders, bring it
+    back to the passage. Where Christians who hold to Scripture differ, the notes say so: name the difference kindly and
+    keep to what the passage plainly says.</p>
+
+    {sessions.map(s => (
+      <section class="ldr-session" id={`s-${s.n}`}>
+        <h2>Session {s.n}: {s.title}</h2>
+        <p class="ldr-ref"><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{s.label || nice(s.ref)}</a> · <a href={`../#s-${s.n}`}>the session in the guide</a></p>
+        <dl>
+          <dt>Aim</dt><dd set:html={rich(s.leader.aim)} />
+          <dt>To open</dt><dd set:html={rich(s.leader.open)} />
+        </dl>
+        <ol class="ldr-qs">
+          {s.questions.map((q, i) => <li><span class="q" set:html={rich(q)} /><span class="n" set:html={rich(s.leader.notes[i])} /></li>)}
+        </ol>
+        <dl><dt>To close</dt><dd set:html={rich(s.leader.close)} /></dl>
+      </section>
+    ))}
+  </div>
+</main>
+</Base>

@@ -123,7 +123,10 @@ function _buildRail(results) {
   // Feature chips (Heights H2): the depth that used to hide inside the Study
   // Tools popover advertises itself at the chapter head. Each chip mirrors and
   // drives its existing toggle button, so the popover controls stay in sync.
+  // INTENT (Step 4): 'study this chapter' leads on phones, where the reader's bar (and its Study this chapter
+  //   button) is folded under Tools; reader.css hides this chip on wider screens, which show the button.
   [
+    { id: 'reader-study-btn',        label: 'study this chapter', title: 'Passage Study: the outline, key words and your notes on this chapter', cls: 'reader-rail__chip--study' },
     { id: 'reader-comm-toggle',      label: 'commentary',  title: 'Toggle inline commentary (Matthew Henry, Barnes, JFB)' },
     { id: 'reader-interlinear-btn',  label: 'interlinear', title: 'Toggle the Greek/Hebrew interlinear view' },
     { id: 'reader-parallels-btn',    label: 'parallels',   title: 'Toggle synoptic parallel passages' }
@@ -132,7 +135,7 @@ function _buildRail(results) {
     if (!target) return;
     var on = target.getAttribute('aria-pressed') === 'true';
     var chip = document.createElement('button');
-    chip.className = 'reader-rail__chip reader-rail__chip--tool' + (on ? ' reader-rail__chip--on' : '');
+    chip.className = 'reader-rail__chip reader-rail__chip--tool' + (f.cls ? ' ' + f.cls : '') + (on ? ' reader-rail__chip--on' : '');
     chip.type = 'button';
     chip.title = f.title;
     chip.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -143,7 +146,8 @@ function _buildRail(results) {
       chip.classList.toggle('reader-rail__chip--on', nowOn);
       chip.setAttribute('aria-pressed', nowOn ? 'true' : 'false');
     });
-    rail.appendChild(chip);
+    if (f.cls) rail.insertBefore(chip, rail.firstChild);   // the way into Passage Study leads the row
+    else rail.appendChild(chip);
   });
 
   // Ahead of the chapter heading if we can find it, else prepend.

@@ -178,7 +178,7 @@ def build(wid):
             blocks += [f"<h3>{esc(kid_head)}</h3>"] + b
             asides += a
         if cfg.get("fix"):
-            blocks = [cfg["fix"](b) for b in blocks]
+            blocks = [x for x in (cfg["fix"](b) for b in blocks) if x]
         body = "\n".join("  " + x for x in blocks + asides)
         out.append(f'<section data-heading="{esc(head).replace(chr(34), "&quot;")}">\n'
                    f'  <h2 class="lib-section__title">{esc(head)}</h2>\n{body}\n</section>')
@@ -188,6 +188,8 @@ def build(wid):
             raise SystemExit(f"{wid}: the part '{head}' does not start once with: {first}")
         text = text.replace(f"  <p>{first}", f'</section>\n\n<section data-heading="{esc(head)}">\n'
                             f'  <h2 class="lib-section__title">{esc(head)}</h2>\n  <p>{first}')
+    if cfg.get("post"):
+        text = cfg["post"](text)
     out = re.findall(r"<section ", text)
     open(os.path.join(LIB, "html", f"{wid}.html"), "w", encoding="utf-8", newline="\n").write(text)
     words = len(plain(re.sub(r'<aside class="lib-fn">.*?</aside>', "", text, flags=S)).split())
@@ -274,7 +276,84 @@ def trent_sections():
     return out
 
 
+TRIGLOT_SC = "Concordia Triglotta/The Small Catechism"
+VATICAN = "The Decrees of the Vatican Council"
+_CAT_SKIP = {"V.", "Enchiridion.", "ENCHIRIDION.", "Der Kleine Katechismus", "D. Martini Lutheri",
+             "für die gemeinen Pfarrherren und Prediger.", "CATECHISMUS MINOR",
+             "pro Parochis et Concionatoribus.", "THE SMALL CATECHISM", "of Dr. Martin Luther",
+             "for Ordinary Pastors and Preachers.", "Preface of Dr. Martin Luther.", "Layout 2"}
+
+
+def catechism_fix(b):
+    """The Triglot page's trilingual title lines are dropped, the appendix titles joined into one
+    heading, and two slips of the transcription put right against the printed book."""
+    t = re.sub(r"\[ (.*?) \]", r"[\1]", plain(b).strip())
+    if t in _CAT_SKIP or t == "HOW THE HEAD OF THE FAMILY":
+        return ""
+    if t.startswith("Should Teach His Household"):
+        return f"<h4>How the Head of the Family {esc(t.replace('Ask a. Blessing', 'Ask a Blessing'))}</h4>"
+    if re.fullmatch(r"(?:[IVX]+\. [A-Z' ]+[,.]|\[Appendix I+\.\]|TABLE OF DUTIES,)", t):
+        return f"<p>{esc(t)}</p>"            # a part's title: the split below finds it
+    for a, z in (("Whhat is the benefit", "What is the benefit"), ("cross and Bay:", "cross and say:"),
+                 ("all ani mals", "all animals"), ("Thy hountiful", "Thy bountiful"),
+                 ("inculeates", "inculcates"), ("the Tord's", "the Lord's"), ("hegotten", "begotten"),
+                 ("no baptiam", "no baptism"), ("helieves", "believes"), ("Wicked Foc", "Wicked Foe"),
+                 ("is tanght", "is taught"), ("trihute", "tribute")):
+        b = b.replace(a, z)
+    return b
+
+
+def catechism_post(text):
+    """Each part's title, now its section heading, is taken out of the text below it."""
+    title = r"  <p>(?:[IVX]+\. [A-Z' ]+[,.]|\[Appendix I+\.\]|TABLE OF DUTIES,)</p>\n"
+    text = re.sub(rf'(<h2 class="lib-section__title">[^<]*</h2>\n)(?:{title})+', r"\1", text)
+    salute = ("<p><em>Martin Luther</em> to All Faithful and Godly Pastors and Preachers: Grace, Mercy, "
+              "and Peace in Jesus Christ, our Lord.</p>")    # a <div> on the page, which blocks_of skips
+    return text.replace('Preface of Dr. Martin Luther</h2>\n', f'Preface of Dr. Martin Luther</h2>\n  {salute}\n', 1)
+
+
+def vatican_sections():
+    v = VATICAN
+    return [("Dogmatic Constitution on the Catholic Faith (Dei Filius)", f"{v}/Part 1/Prologue",
+             [(f"Chapter {r}. {t}", f"{v}/Part 1/Chapter {n}") for n, r, t in VAT_CH1]),
+            ("Canons of the Constitution on the Catholic Faith", None,
+             [(f"{r}. {t}", f"{v}/Part 2/Chapter {n}") for n, r, t in VAT_CH1]),
+            ("First Dogmatic Constitution on the Church of Christ (Pastor Aeternus)",
+             f"{v}/Part 3/Prologue",
+             [(f"Chapter {r}. {t}", f"{v}/Part 3/Chapter {n}") for n, r, t in VAT_CH3])]
+
+
+VAT_CH1 = [(1, "I", "Of God the Creator of All Things"), (2, "II", "Of Revelation"),
+           (3, "III", "Of Faith"), (4, "IV", "Of Faith and Reason")]
+VAT_CH3 = [(1, "I", "Of the Institution of the Apostolic Primacy in Blessed Peter"),
+           (2, "II", "Of the Perpetuity of the Primacy of Blessed Peter in the Roman Pontiffs"),
+           (3, "III", "Of the Power and Nature of the Primacy of the Roman Pontiff"),
+           (4, "IV", "Concerning the Infallible Teaching of the Roman Pontiff")]
+
+
 WORKS = {
+    # 2026-12-19: the CCEL text was Smith's 1994 translation (under copyright, and without the
+    # Preface and the Table of Duties); the Triglot is complete and public domain.
+    "luther-small-catechism": dict(
+        sections=lambda: [("Preface of Dr. Martin Luther", TRIGLOT_SC, [])],
+        fix=catechism_fix, drop=["The Small Catechism"],
+        post=catechism_post,
+        split=[("I. The Ten Commandments", "I. THE TEN COMMANDMENTS,"),
+               ("II. The Creed", "II. THE CREED,"),
+               ("III. The Lord’s Prayer", "III. THE LORD'S PRAYER,"),
+               ("IV. The Sacrament of Holy Baptism", "IV. THE SACRAMENT OF HOLY BAPTISM,"),
+               ("V. How the Unlearned Should Be Taught to Confess", "V. HOW THE UNLEARNED"),
+               ("VI. The Sacrament of the Altar", "VI. THE SACRAMENT OF THE ALTAR,"),
+               ("Appendix I. Morning and Evening Prayers; Grace at Table", "[Appendix I.]"),
+               ("Appendix II. The Table of Duties", "[Appendix II.]")],
+        edition="Concordia Triglotta (Concordia, 1921), English text, complete with the Preface "
+                "and the Table of Duties", source="Wikisource, Concordia Triglotta"),
+    # 2026-12-19: the old file quoted Tanner's 1990 translation (under copyright) and was partial.
+    "vatican-i": dict(
+        sections=vatican_sections, drop=[VATICAN] + [t for _, _, t in VAT_CH1 + VAT_CH3],
+        edition="Ed. Vincent McNabb (Benziger, 1907), both dogmatic constitutions with their "
+                "canons; the editor's introduction and chronology left out",
+        source="Wikisource, The Decrees of the Vatican Council"),
     "trent-council": dict(
         sections=trent_sections, drop=[TRENT],
         edition="Tr. Theodore Alois Buckley (Routledge, 1851), the summons and all twenty-five "

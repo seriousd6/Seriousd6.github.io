@@ -81,8 +81,9 @@ def check(art, faults):
         if re.search(r'[\[\]*#]|\n', re.sub(r'<[^>]+>', '', h)) or h.startswith('<h3>') and len(h) > 80:
             faults.append(f"{art['id']}: marks left in the text, or a heading too long: {p[:70]}")
         for m in LINK.finditer(p):
-            kind, slug = m.group(2).strip('/').split('/')[-2:]
-            if not ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers()):
+            kind, slug = ([''] + m.group(2).strip('/').split('/'))[-2:]
+            site_page = (ROOT / 'src/pages' / m.group(2).strip('/')).is_dir() and kind not in ('biblepedia', 'answers')
+            if not (site_page or ((BP / f'articles/{slug}.json').exists() if kind == 'biblepedia' else slug in answers())):
                 faults.append(f"{art['id']}: {m.group(2)} is not a page")
         p = LINK.sub(r'\1', p)
         for b in re.findall(r'\[[^\]]*\]', p):
@@ -108,6 +109,15 @@ def to_html(p):
         return f'<h3>{html.escape(p[3:], quote=False)}</h3>'
     if p.startswith('- '):
         return '<ul>' + ''.join(f'<li>{to_html(x[2:])[3:-4]}</li>' for x in p.split('\n')) + '</ul>'
+    if p.startswith('|'):
+        # A table: a header row, a |---| row, then body rows. Each cell is inline text.
+        rows = [[c.strip() for c in x.strip().strip('|').split('|')] for x in p.split('\n')]
+        if len(rows) < 3 or not all(re.fullmatch(r':?-{3,}:?', c) for c in rows[1]) or len({len(r) for r in rows}) > 1:
+            return '<p>[a table needs a header row, a |---| row and rows of the same width]</p>'
+        cell = lambda tag, c: f'<{tag}>{to_html(c)[3:-4]}</{tag}>'
+        head = ''.join(cell('th', c) for c in rows[0])
+        body = ''.join('<tr>' + ''.join(cell('td', c) for c in r) + '</tr>' for r in rows[2:])
+        return f'<div class="bp-table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
     p = html.escape(p, quote=False)
     p = LINK.sub(r'<a href="\2">\1</a>', p)
     p = REF.sub(lambda m: '<a class="ref" data-ref="{0}">{0}</a>'.format(m.group(0)[1:-1]), p)
@@ -118,6 +128,8 @@ def to_html(p):
     link = r'<a class="ref"[^>]*>[^<]*</a>'
     def bracket(m):
         before = p[:m.start()]
+        if not before:      # a table cell that is only a reference
+            return m.group(0)
         inside = re.search(r'(\b(in|at|after|of|to|from|with) |</a> and )$', before, re.I)
         verb = re.search(r'\b(brought in|joins? in|were in|came from) $', before)   # here the sentence is already complete
         return m.group(0) if inside and not verb else f'({m.group(0)})'

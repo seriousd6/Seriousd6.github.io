@@ -30,6 +30,8 @@
   flex: 1 1 auto; min-width: 0; min-height: 0;
   display: flex; flex-direction: column; position: relative;
   overflow-y: auto; -webkit-overflow-scrolling: touch;
+  /* Up and down only: the closed blade waits just off the right edge, and would otherwise give a sideways scrollbar. */
+  overflow-x: hidden;
 }
 /* While a blade overlay is open, lock the section body behind it. */
 .reader-study-desk--blade .study-desk__main { overflow: hidden; }
@@ -592,7 +594,11 @@
   background: var(--color-bg); color: var(--color-text); box-sizing: border-box;
 }
 .study-notes:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
-.study-export-row { margin-top: 0.55rem; }
+.study-export-row { margin-top: 0.55rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.study-notes-said { font-size: 0.85rem; color: var(--color-muted); }
+.study-notes-said a { color: var(--color-accent); }
+.study-howto { font-size: 0.9rem; color: var(--color-text); margin: 0.2rem 0 0.8rem; line-height: 1.5; }
+.study-howto__go { font: inherit; color: var(--color-accent); background: none; border: 0; padding: 0; min-height: 24px; text-decoration: underline; cursor: pointer; }
 .study-export-btn {
   font-family: var(--font-ui); font-size: 0.82rem; font-weight: 600; cursor: pointer;
   background: var(--color-primary); color: var(--color-on-primary);
@@ -605,7 +611,8 @@
    The drawer element becomes the page: in-flow, full width, no slide-in,
    no close affordance. Blades keep their absolute overlay behavior because
    the container stays a positioned box. */
-body.study-solo .study-panel-main { height: calc(100vh - var(--topbar-h, 0px)); }
+/* The panel is the whole page: no site padding above or below it (it showed as empty bands). */
+body.study-solo .study-panel-main { height: calc(100vh - var(--topbar-h, 0px)); padding: 0; }
 body.study-solo #study-panel-root { height: 100%; }
 body.study-solo .reader-study-desk {
   display: flex;   /* beat the ≥700px "hidden unless open" rule above: solo is always open */

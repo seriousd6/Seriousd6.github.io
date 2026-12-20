@@ -598,6 +598,39 @@
   margin-bottom: 0;
 }
 
+/* A table written into an article (e.g. the Ten Commandments, the kings, the feasts) */
+.bp-table {
+  overflow-x: auto;
+  margin: 0 0 1rem;
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 8px;
+}
+.bp-table table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.bp-table th {
+  text-align: left;
+  padding: .45rem .7rem;
+  background: var(--color-surface-subtle, #f5f5f5);
+  border-bottom: 1px solid var(--color-border, #e0e0e0);
+  font-weight: 700;
+  color: var(--color-text, #1a1a1a);
+}
+.bp-table td {
+  padding: .45rem .7rem;
+  border-bottom: 1px solid var(--color-border, #ededed);
+  vertical-align: top;
+}
+.bp-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.bp-table a.ref {
+  white-space: nowrap;
+}
+
 /* Facet sections — folded sub-topics as collapsible anchored panels (e.g. Wrath of God under God) */
 .bp-facets {
   margin: 1.5rem 0;

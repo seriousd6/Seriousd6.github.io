@@ -857,3 +857,8 @@
   .maps-tab            { min-height: 2.75rem; }
   .maps-city-nav-btn   { min-height: 2.75rem; }
 }
+
+/* Step 9: several events at one place, and links into the church-history timeline */
+.maps-city-desc { white-space: pre-line; }
+.maps-city-links { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.75rem; }
+.maps-city-link { font-size: 0.9rem; color: var(--color-primary, #6b4f1d); text-decoration: underline; text-underline-offset: 2px; }

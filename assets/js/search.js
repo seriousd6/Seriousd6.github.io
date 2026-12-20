@@ -279,9 +279,10 @@ export function initSearchPage(input) {
   // Support ?q= and ?tab= URL parameters; also restore from localStorage.
   var params = new URLSearchParams(window.location.search);
   var qParam   = params.get('q');
-  var tabParam = params.get('tab') || (function () {
+  // A question in the address always opens Search: the remembered tab is only for a bare /search/.
+  var tabParam = params.get('tab') || (qParam ? null : (function () {
     try { return localStorage.getItem('bsw_explore_tab'); } catch (e) { return null; }
-  }());
+  }()));
 
   if (tabParam === 'explore') tabParam = 'verse';   // merged tab (P15)
   if (tabParam && tabParam !== 'verse') {
