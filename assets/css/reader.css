@@ -3421,6 +3421,14 @@ mark.ri-word-hl {
 }
 
 /* Verse text fetched from the target reference — reuses parallel panel text styles */
+.reader-echo-quote { margin: 0.4rem 0 0.6rem; padding: 0.5rem 0.7rem; border: 1px solid var(--color-border); border-radius: 6px; font-size: 0.85rem; line-height: 1.55; }
+.reader-echo-quote__head { font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600; color: var(--color-heading); margin-bottom: 0.3rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.reader-echo-quote__kind { font-weight: 500; color: var(--color-accent); }
+.reader-echo-quote__label, .reader-echo-quote__orig dt { font-family: var(--font-ui); font-size: 0.75rem; color: var(--color-muted); }
+.reader-echo-quote__lxx, .reader-echo-quote__diff, .reader-echo-quote__note { margin: 0.3rem 0; }
+.reader-echo-quote__orig { margin: 0.3rem 0; }
+.reader-echo-quote__orig dd { margin: 0 0 0.25rem; font-size: 1rem; }
+.reader-echo-quote__word { font-weight: 600; }
 .reader-echo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
 .reader-echo-pair__col + .reader-echo-pair__col { border-left: 1px solid var(--color-border); padding-left: 1rem; }
 .reader-echo-pair__ref { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600; color: var(--color-muted); margin: 0.2rem 0 0.1rem; }

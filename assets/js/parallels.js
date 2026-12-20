@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes, _canonicalKey
+  READER_URL, getVersion, markVersionLang, loadBook, parseRef, escHtml, loadEchoes, _canonicalKey, _resolve
 } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
@@ -94,6 +94,70 @@ function _echoLabel(bClass, fromRef, target) {
   var later = (b[0] - a[0]) || (b[1] - a[1]) || (b[2] - a[2]);
   return later < 0 ? pair[0] : pair[1];
 }
+// INTENT (Step 10): New Testament quotations of the Old Testament, explained. data/ot-in-nt/
+//   quotations.json is loaded once, the first time a quotation or fulfilment card opens, and
+//   indexed by the New Testament verse; a card matches when its two passages are that entry's
+//   New Testament verse and Old Testament chapter, whichever side the reader is on.
+// VERIFY: Matthew 2 → v.6 chip → open the Micah 5:2 card: "How the New Testament uses this",
+//   "Prophecy fulfilled", the Greek Old Testament line and the note.
+var _QUOTE_KINDS = {
+  'direct-predictive': 'Prophecy fulfilled', 'typological': 'Pattern fulfilled',
+  'typological-predictive': 'Prophecy and pattern', 'applicational': 'Applied to a new situation',
+  'scriptural-proof': 'Cited as Scripture'
+};
+var _quotes = null;
+function _loadQuotes() {
+  if (!_quotes) {
+    _quotes = fetch(_resolve('../../data/ot-in-nt/quotations.json'))
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (arr) {
+        var idx = Object.create(null);
+        (arr || []).forEach(function (q) {
+          var n = parseRef(q.nt_ref), o = parseRef(q.ot_ref);
+          if (!n || !o) return;
+          var k = n.bookId + ':' + n.ch + ':' + n.v;
+          (idx[k] = idx[k] || []).push({ q: q, ot: o.bookId + ':' + o.ch });
+        });
+        return idx;
+      })
+      .catch(function () { return Object.create(null); });
+  }
+  return _quotes;
+}
+function _findQuote(idx, a, b) {
+  var pa = parseRef(a), pb = parseRef(b);
+  if (!pa || !pb) return null;
+  var pairs = [[pa, pb], [pb, pa]];
+  for (var i = 0; i < pairs.length; i++) {
+    var nt = pairs[i][0], ot = pairs[i][1];
+    var list = idx[nt.bookId + ':' + nt.ch + ':' + nt.v] || [];
+    for (var j = 0; j < list.length; j++) if (list[j].ot === ot.bookId + ':' + ot.ch) return list[j].q;
+  }
+  return null;
+}
+function _quoteHtml(q) {
+  var kind = _QUOTE_KINDS[q.fulfillment_type] || '';
+  var h = '<div class="reader-echo-quote"><div class="reader-echo-quote__head">How the New Testament uses this' +
+    (kind ? ' <span class="reader-echo-quote__kind">' + escHtml(kind) + '</span>' : '') +
+    (q.drafted ? ' <span class="src-badge src-badge--ai" title="Drafted with a local AI model, then checked">AI-assisted</span>' : '') +
+    '</div>';
+  if (q.lxx_english) {
+    h += '<p class="reader-echo-quote__lxx"><span class="reader-echo-quote__label">The Greek Old Testament' +
+      (q.lxx_ref ? ' (' + escHtml(q.lxx_ref) + ')' : '') + ', Brenton\u2019s English:</span> ' + escHtml(q.lxx_english) + '</p>';
+  }
+  if (q.mt_hebrew || q.lxx_greek || q.nt_greek) {
+    h += '<dl class="reader-echo-quote__orig">' +
+      (q.mt_hebrew ? '<dt>Hebrew</dt><dd lang="he" dir="rtl">' + escHtml(q.mt_hebrew) + '</dd>' : '') +
+      (q.lxx_greek ? '<dt>Greek Old Testament</dt><dd lang="grc">' + escHtml(q.lxx_greek) + '</dd>' : '') +
+      (q.nt_greek ? '<dt>New Testament Greek</dt><dd lang="grc">' + escHtml(q.nt_greek) + '</dd>' : '') + '</dl>';
+  }
+  (q.key_differences || []).forEach(function (d) {
+    h += '<p class="reader-echo-quote__diff"><span class="reader-echo-quote__word">' + escHtml(d.word || '') + '</span> ' + escHtml(d.note || '') + '</p>';
+  });
+  if (q.interpretation_note) h += '<p class="reader-echo-quote__note">' + escHtml(q.interpretation_note) + '</p>';
+  return h + '</div>';
+}
+
 // Notes are our own data and carry <a class="ref" data-ref> and <em>; keep only those tags.
 function _noteHtml(note) {
   var keep = [];
@@ -327,6 +391,15 @@ function _buildInlineCards(items, container, verseRef) {
         textLoaded = true;
         _loadEchoText(target, getVersion(), verseBlock);
         if (fromBlock) _loadEchoText(verseRef, getVersion(), fromBlock);
+        if (verseRef && (bClass === 'quotation' || bClass === 'fulfillment')) {
+          _loadQuotes().then(function (idx) {
+            var q = _findQuote(idx, verseRef, target);
+            if (!q || body.querySelector('.reader-echo-quote')) return;
+            var wrap = document.createElement('div');
+            wrap.innerHTML = _quoteHtml(q);
+            body.insertBefore(wrap.firstChild, pair.nextSibling);
+          });
+        }
       }
     });
 

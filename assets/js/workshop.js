@@ -297,6 +297,7 @@ function _renderOTinNTPanel(quotations) {
     'typological':           { label: 'Typological',        cls: 'sw-nt-type--typology' },
     'typological-predictive':{ label: 'Typological + predictive', cls: 'sw-nt-type--both' },
     'applicational':         { label: 'Applicational',      cls: 'sw-nt-type--apply' },
+    'scriptural-proof':      { label: 'Cited as Scripture', cls: 'sw-nt-type--apply' },
   };
 
   var html = '<div class="sw-ot-in-nt-panel">';
@@ -314,8 +315,11 @@ function _renderOTinNTPanel(quotations) {
       + '<span class="sw-ot-type-badge ' + typeInfo.cls + '">' + typeInfo.label + '</span>'
       + '</div>';
 
-    // Three-column compare
-    html += '<div class="sw-triple-compare">'
+    // Three-column compare (only entries that carry the original texts; Step 10's drafted
+    // entries carry Brenton's English of the Greek Old Testament instead)
+    if (q.lxx_english && !q.lxx_greek) html += '<div class="sw-ot-block__note"><strong>Greek OT' +
+      (q.lxx_ref ? ' (' + _esc(q.lxx_ref) + ')' : '') + ', Brenton:</strong> ' + _esc(q.lxx_english) + '</div>';
+    if (q.mt_hebrew || q.lxx_greek || q.nt_greek) html += '<div class="sw-triple-compare">'
       + '<div class="sw-triple-col sw-triple-col--mt"><div class="sw-triple-col__header">Hebrew MT</div>'
       + '<div class="sw-triple-col__text sw-triple-col__text--heb">' + _esc(q.mt_hebrew || '—') + '</div></div>'
       + '<div class="sw-triple-col sw-triple-col--lxx"><div class="sw-triple-col__header">Greek LXX</div>'
