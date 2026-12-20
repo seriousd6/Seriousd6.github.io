@@ -14,6 +14,7 @@ beside. The assembly step finds headwords (indented capitals before a colon, or 
 heading over a "(§ 1)" outline), paragraphs (first-line indent), bibliographies (small type,
 hanging indent), signatures (capitals set right) and foot-notes.
 """
+import os
 import collections
 import difflib
 import html
@@ -37,7 +38,26 @@ def _caps_share(s):
 
 
 # ── layout ───────────────────────────────────────────────────────────────────────────────────
-def _page_lines(body, W):
+OVERRIDE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "plans", "encyclopedia-ocr-lines.tsv")
+_overrides = None
+
+
+def _load_overrides():
+    """Line readings that replace the OCR (Greek and Hebrew set in their own type, which the OCR
+    read as Latin letters). Tab-separated: ident, page, x1, y1, script, ocr, reading; keyed on
+    the first word's corner of the line as _page_lines builds it."""
+    global _overrides
+    if _overrides is None:
+        _overrides = {}
+        if os.path.exists(OVERRIDE_FILE):
+            for row in open(OVERRIDE_FILE, encoding="utf8").read().splitlines()[1:]:
+                f = row.split("\t")
+                if len(f) >= 7 and f[6].strip():
+                    _overrides.setdefault((f[0], int(f[1])), {})[(int(f[2]), int(f[3]))] = f[6].strip()
+    return _overrides
+
+
+def _page_lines(body, W, ov=None):
     lines_ = []
     for lm in LINE.finditer(body):
         ws = [(int(a), int(d), int(c), int(b), _unesc(t)) for a, b, c, d, t in WORD.findall(lm.group(1))]
@@ -94,6 +114,8 @@ def _page_lines(body, W):
         k += 1
     out = []
     for ws in raw:
+        if ov and (ws[0][0], ws[0][1]) in ov:         # a corrected reading: one word over the line's box
+            ws = [(ws[0][0], min(w[1] for w in ws), ws[-1][2], max(w[3] for w in ws), ov[(ws[0][0], ws[0][1])])]
         x1, x2 = ws[0][0], ws[-1][2]
         col = -1 if x1 < mid - 0.02 * W and x2 > mid + 0.02 * W else (0 if (x1 + x2) / 2 < mid else 1)
         out.append({"ws": ws, "x1": x1, "x2": x2, "y": statistics.median(w[1] for w in ws),
@@ -136,9 +158,11 @@ def lines(path, bands=True):
     bands=False: no full-width headings (the Jewish Encyclopedia sets none; its full-width
     capitals are captions and running heads), so those lines are dropped."""
     xml = open(path, encoding="utf8").read()
+    ident = os.path.basename(path).replace("_djvu.xml", "")
+    ovs = _load_overrides()
     for pno, m in enumerate(OBJ.finditer(xml)):
         W = int(m.group(1))
-        ls = _page_lines(m.group(3), W)
+        ls = _page_lines(m.group(3), W, ovs.get((ident, pno)))
         body = [l for l in ls if l["col"] >= 0]
         if len(body) < 12:
             continue                                   # a plate, a blank or a title page
