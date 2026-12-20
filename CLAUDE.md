@@ -23,7 +23,7 @@ branches are a scratch convenience only; master is the deliverable.
 
 ## Architecture in 30 seconds
 
-- **Pages**: `src/pages/*.astro` (~86 authored) + build-time content pages
+- **Pages**: `src/pages/*.astro` + build-time content pages
   (biblepedia, library, answers). Layout: `src/layouts/Base.astro`; nav lives in
   `src/components/Sidebar.astro` (edit links THERE, `assets/js/main.js` only wires it).
 - **Overlay**: `assets/`, `data/`, `sw.js` live at the repo ROOT. The owner's
