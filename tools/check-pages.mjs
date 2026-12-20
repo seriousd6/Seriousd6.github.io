@@ -7,6 +7,7 @@
  * Just serve the built site:   node tools/check-pages.mjs --serve [port]
  * Measure the search:          node tools/check-pages.mjs --search [--all]   (tools/search-questions.json)
  * Only the notes check:        node tools/check-pages.mjs --notes
+ * Only the study path and Desk: node tools/check-pages.mjs --study
  * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
  *
  * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
@@ -97,6 +98,7 @@ const CHECKS = [
     test: `(async () => { const bad = [], t = document.querySelector('.reader-result-group__text'), v = t.querySelector('.reader-verse'), n = [...v.childNodes].find(x => x.nodeType === 3 || x.className === 'term-link');
       if (getComputedStyle(t).direction !== 'rtl') bad.push('Hebrew does not run from right to left');
       if (v.textContent.replace(/[^\u05d0-\u05ea ]/g, '').trim().split(' ').length !== 7) bad.push('Genesis 1:1 does not have 7 words: ' + v.textContent);
+      v.scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 300));   // a reader taps a word on screen; the bar may push verse 1 below a short window
       const r = document.createRange(); r.setStart(n, 1); r.setEnd(n, 2); const b = r.getBoundingClientRect();
       n.parentElement.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 }));
       for (let i = 0; i < 20 && !document.querySelector('.bsw-wordtap__parse'); i++) await new Promise(r => setTimeout(r, 200));
@@ -519,15 +521,100 @@ async function checkNotes() {
   await run(`(async () => { ${wipe} })()`);
   return bad;
 }
+
+/* ── Step 4: from reading John 3 to a note in My Study, and the Desk's linked panels ─────────── */
+const clearAll = "new Promise(r => { localStorage.clear(); localStorage.setItem('bsw_onboarded', '1'); sessionStorage.clear(); const q = indexedDB.deleteDatabase('kbs-notes'); q.onsuccess = q.onerror = q.onblocked = () => r(1); })";
+async function checkStudyPath() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
+  const go = async (url, until) => { await send('Page.navigate', { url: 'about:blank' }); await sleep(200); await send('Page.navigate', { url: SITE + url });
+    for (let i = 0; i < 80; i++) { await sleep(200); if (await run(until) === true) return true; } bad.push('never ready: ' + url); return false; };
+  const wait = async (until) => { for (let i = 0; i < 50; i++) { await sleep(200); if (await run(until) === true) return true; } return String(await run(`(() => { try { return ${until}; } catch (e) { return e.message; } })()`)); };
+  await go('/about/', '!!window.BibleUI'); await run(clearAll);
+  await run("localStorage.setItem('bsw_study_notes_john_3', 'an old passage note')");     // as an earlier version kept it
+  const BTN = "document.getElementById('reader-study-btn')";
+  await go('/read/?ref=John+3', `!!${BTN} && document.querySelectorAll('.reader-verse').length > 10`);
+  need(await run(`(() => { const b = ${BTN}, r = b.getBoundingClientRect(); return !b.closest('.reader-studytools-popover') && r.width > 0 && r.height >= 24 && /Study this chapter/.test(b.textContent) || b.outerHTML.slice(0, 120); })()`), 'the way to study the chapter is not a button in sight');
+  await run(`${BTN}.click()`);
+  need(await wait("!!document.getElementById('sd-notes-ta') && !document.getElementById('sd-notes-ta').disabled && document.getElementById('sd-notes-ta').value.includes('an old passage note')"), 'the old passage note is not in the notes box');
+  need(await wait("localStorage.getItem('bsw_study_notes_john_3') === null"), 'the old copy of the note was not moved in');
+  await run("document.getElementById('sd-to-notes').click()");
+  need(await wait("document.activeElement && document.activeElement.id === 'sd-notes-ta'"), '"your notes" does not take the reader to the notes box');
+  await run("(() => { const t = document.getElementById('sd-notes-ta'); t.value += '\\nBorn from above.'; t.dispatchEvent(new Event('input')); })()");
+  need(await wait("/Saved in/.test(document.getElementById('sd-notes-said').textContent)"), 'writing a note does not say it was saved');
+  await go('/notes/', "document.getElementById('nb-page')?.dataset.ready === '1'");
+  const card = "[...document.querySelectorAll('.nb-card')].find(c => /Born from above/.test(c.textContent))";
+  need(await run(`!!${card} && /John 3/.test(${card}.textContent) && /panel=study/.test(${card}.querySelector('a[href*="/read/"]')?.getAttribute('href') || '') || document.getElementById('nb-list').innerText.slice(0, 300)`), 'the note is not in My Study as John 3, with a way back to the study panel');
+  const back = await run(`${card}.querySelector('a[href*="/read/"]').getAttribute('href')`);
+  await go(back, "!!document.getElementById('sd-notes-ta') && !document.getElementById('sd-notes-ta').disabled");
+  need(await run("document.getElementById('sd-notes-ta').value.includes('Born from above') && localStorage.getItem('bsw_reader_comm_mode') !== '1' || document.getElementById('sd-notes-ta').value"), 'back from My Study: the note is not there, or the reader turned on other tools');
+  // a phone: the button is there and the notes box can be reached
+  await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+  // the reader's bar is folded under Tools on a phone; the chip row at the chapter's head carries the way in
+  const CHIP = "document.querySelector('.reader-rail__chip--study')";
+  await go('/read/?ref=John+3', `!!${CHIP} && document.querySelectorAll('.reader-verse').length > 10`);
+  need(await run(`(() => { const b = ${CHIP}, r = b.getBoundingClientRect(); return r.width > 0 && r.height >= 24 && r.right <= innerWidth && r.top < innerHeight || [r.width, r.height, r.right, r.top]; })()`), 'phone: the study chip is not in sight');
+  await run(`${CHIP}.click()`); await sleep(400);
+  need(await run(`${BTN}.getAttribute('aria-pressed') === 'true'`), 'phone: the study chip did not open Passage Study');
+  await run("document.getElementById('sd-to-notes')?.click()");
+  need(await wait("(() => { const t = document.getElementById('sd-notes-ta'), r = t && t.getBoundingClientRect(); return !!r && r.width > 200 && r.top >= 0 && r.bottom <= innerHeight; })()"), 'phone: the notes box cannot be reached');
+  await send('Emulation.clearDeviceMetricsOverride', {});
+  await go('/about/', '!!window.BibleUI'); await run(clearAll);
+  return bad;
+}
+
+async function checkDesk() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
+  const P = (url, link) => ({ t: 'p', id: 'x', url, title: '', link });
+  const tree = { t: 's', id: 'x', d: 'row', r: 0.5,
+    a: { t: 's', id: 'x', d: 'col', r: 0.5, a: P('/read/?ref=John+3', true), b: P('/read/?ref=Genesis+1', true) },
+    b: { t: 's', id: 'x', d: 'col', r: 0.4, a: P('/study/passage/?ref=Genesis+1', true),
+         b: { t: 's', id: 'x', d: 'row', r: 0.5, a: P('/ol/word/', true), b: P('/maps/', true) } } };
+  // the Desk shows one panel at a time below 900px wide, so this check runs on a computer-sized window
+  await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1500); await run(clearAll);
+  await run(`localStorage.setItem('bsw_desk_layout_v1', ${JSON.stringify(JSON.stringify(tree))}); localStorage.setItem('bsw_desk_linkhint', '1')`);
+  await send('Page.navigate', { url: SITE + '/desk/' });
+  const F = (path) => `[...document.querySelectorAll('iframe')].find(f => { try { return f.contentWindow.location.pathname.startsWith('${path}'); } catch (e) { return false; } })`;
+  const W = (path) => `${F(path)}.contentWindow`;
+  const two = `[...document.querySelectorAll('iframe')].filter(f => { try { return f.contentWindow.location.pathname === '/read/'; } catch (e) { return false; } }).map(f => f.contentWindow)`;
+  const wait = async (until, n = 75) => { for (let i = 0; i < n; i++) { await sleep(200); if (await run(`(() => { try { return ${until}; } catch (e) { return false; } })()`) === true) return true; }
+    return String(await run(`(() => { try { return JSON.stringify(${until}); } catch (e) { return e.message; } })()`)); };
+  need(await wait(`document.querySelectorAll('iframe').length === 5 && [...document.querySelectorAll('iframe')].every(f => f.contentDocument && f.contentDocument.readyState === 'complete' && (!['/read/', '/study/'].some(p => f.contentWindow.location.pathname.startsWith(p)) || !!f.contentWindow.BibleUI))`, 150), 'the Desk did not open its five panels');
+  await sleep(2500);
+  need(await wait(`${two}.every(w => w.document.querySelectorAll('.reader-verse').length > 10)`), 'a Bible panel on the Desk is empty');
+  // linked Bible panels agree as the Desk opens, so either may lead. One goes to John 4: the other Bible panel,
+  // Passage Study and the map follow
+  await run(`(() => { const w = ${two}[0], i = w.document.getElementById('reader-lookup-input'); i.value = 'John 4'; w.document.getElementById('reader-lookup-btn').click(); })()`);
+  need(await wait(`${two}.every(w => w._readerNavState && w._readerNavState.bookId === 'john' && w._readerNavState.ch === 4)`), 'a linked Bible panel did not follow to John 4');
+  need(await wait(`/John 4/.test(${W('/study/')}.document.querySelector('.study-desk__ref')?.textContent || '') && /About John/.test(${W('/study/')}.document.getElementById('sd-book-btn')?.textContent || '')`), 'Passage Study did not follow the linked Bible to John 4');
+  need(await wait(`${W('/maps/')}.document.querySelectorAll('path.leaflet-interactive[stroke="#c0392b"]').length > 0`), 'the linked map did not show the places of John 4');
+  // a word from a linked panel opens in the linked Word Dossier
+  // the message a word tap in a reader panel sends (desk-frame.js emitDeskWord; the built site renames that module)
+  await run(`${two}[0].eval("parent.postMessage({ type: 'bsw-desk-word', code: 'G4102', lang: 'greek' }, location.origin)")`);
+  need(await wait(`/πίστις/.test(${W('/ol/')}.document.body.innerText)`), 'the linked Word Dossier did not show the word sent to it');
+  // a panel whose link is off does not follow
+  await run(`(() => { const b = [...document.querySelectorAll('.desk-panel')].find(p => { const f = p.querySelector('iframe'); try { return f.contentWindow.location.pathname.startsWith('/study/'); } catch (e) { return false; } }).querySelector('.desk-panel__btn--link'); b.click(); })()`);
+  await sleep(400);
+  await run(`(() => { const w = ${two}[0], i = w.document.getElementById('reader-lookup-input'); i.value = 'John 5'; w.document.getElementById('reader-lookup-btn').click(); })()`);
+  need(await wait(`${two}.every(w => w._readerNavState && w._readerNavState.ch === 5)`), 'the linked Bible panels did not go to John 5');
+  await sleep(1500);
+  need(await run(`/John 4/.test(${W('/study/')}.document.querySelector('.study-desk__ref')?.textContent || '') || ${W('/study/')}.document.querySelector('.study-desk__ref')?.textContent`), 'a panel whose link is off still followed');
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200); await run(clearAll);
+  await send('Emulation.clearDeviceMetricsOverride', {});
+  return bad;
+}
+
 async function reportNotes() {
   let n = 0;
-  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, sync folder, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks]]) {
+  const only = process.argv.includes('--study');
+  for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, sync folder, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks],
+    ['From reading John 3 to a note in My Study, on a computer and a phone', checkStudyPath], ['The Desk: linked Bible panels, Passage Study, map and Word Dossier follow; an unlinked one does not', checkDesk]].slice(only ? 2 : 0)) {
     errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
     console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
   }
   return n;
 }
-if (process.argv.includes('--notes')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
+if (process.argv.includes('--notes') || process.argv.includes('--study')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 
 let failed = 0;
 // The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more

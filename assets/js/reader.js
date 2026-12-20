@@ -775,12 +775,20 @@ export function initReaderLookup() {
       try { localStorage.setItem('bsw_reader_comm_mode', '1'); } catch (e) {}
       var _sm = refStr.match(/:(\d+)/);
       _pendingStudyVerse = _sm ? parseInt(_sm[1], 10) : null;
+    } else if (params.get('panel') === 'study') {
+      _pendingStudyVerse = null;   // only the study panel, beside the chapter (links from My Study)
     }
     doLookup();
   } else {
     var hist = _historyGet();
     var lastRef = hist[0];
-    if (lastRef && !sessionStorage.getItem('bsw_reader_resume_dismissed') && resultsEl) {
+    var framed = false;
+    try { framed = window.self !== window.top; } catch (e) { framed = true; }
+    if (lastRef && framed) {
+      // A Bible panel on the Desk opens at the last passage read, not at a link to it (Step 4, 2026-12-19).
+      input.value = lastRef;
+      doLookup();
+    } else if (lastRef && !sessionStorage.getItem('bsw_reader_resume_dismissed') && resultsEl) {
       // RD-C: returning user — show dismissable resume banner
       var banner = document.createElement('div');
       banner.className = 'reader-resume-banner';

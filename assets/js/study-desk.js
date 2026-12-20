@@ -47,6 +47,7 @@ import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
 import { illustratorButton } from './illustrator.js';
 import { addBaseMap } from './base-map.js';
+import * as db from './notes-db.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
 var _PLACES_URL = _resolve('../../data/maps/places.json');
@@ -997,17 +998,58 @@ function _bpLoad(bookId, ch, key) {
 }
 
 // ── Notes + export ─────────────────────────────────────────────────────────
+// INTENT: the notes written here are a note in My Study (notes-db.js), one for each chapter, id n_ch_<book>_<ch>,
+//   covering the whole chapter; so they show in the notebook, its search and its studies, and in the reader's notes.
+//   Earlier versions kept them in localStorage under bsw_study_notes_<book>_<ch>: such a note is moved in the first time
+//   its chapter is opened, and the old copy is removed only once the note store has kept it.
+// VERIFY: /read/?ref=John+3 → Study this chapter → write in Your notes → "Saved in My Study" → /notes/ shows "John 3".
 function _notesKey(bookId, ch) { return 'bsw_study_notes_' + bookId + '_' + ch; }
+function _passageNoteId(bookId, ch) { return 'n_ch_' + bookId + '_' + ch; }
+function _savePassageNote(bookId, ch, ref, text) {
+  var id = _passageNoteId(bookId, ch), had = db.item(id);
+  if (!String(text).trim()) return had ? db.remove(id) : Promise.resolve(true);
+  var d = {};
+  if (had) Object.keys(had).forEach(function (k) { d[k] = had[k]; });
+  d.id = id; d.bookId = bookId; d.ch = ch; d.v = 1; d.endCh = ch; d.endV = _maxV || 1;
+  d.display = ref; d.text = text; d.passage = true;
+  return db.save(d);
+}
+// Words typed in the last 600 ms are saved when the chapter changes or the page is left (notes-db writes its
+// localStorage copy at once, so a save made on pagehide is kept).
+var _notesFlush = null;
+window.addEventListener('pagehide', function () { if (_notesFlush) _notesFlush(); });
 function _fillNotes(bookId, ch) {
   var host = document.getElementById('sd-notes');
   if (!host) return;
-  var k = _notesKey(bookId, ch), saved = '';
-  try { saved = localStorage.getItem(k) || ''; } catch (e) {}
-  host.innerHTML = '<textarea class="study-notes" id="sd-notes-ta" placeholder="Your notes on this passage…"></textarea>' +
-    '<div class="study-export-row"><button type="button" class="study-export-btn" id="sd-export-btn">⬇ Export study sheet</button></div>';
-  var ta = document.getElementById('sd-notes-ta');
-  ta.value = saved;
-  ta.addEventListener('input', function () { try { localStorage.setItem(k, ta.value); } catch (e) {} });
+  if (_notesFlush) _notesFlush();
+  var ref = _lastData.ref || (bookId + ' ' + ch);
+  host.innerHTML = '<p class="study-sec-note">What do you notice? What will you do about it? Your notes are kept in My Study.</p>' +
+    '<textarea class="study-notes" id="sd-notes-ta" aria-label="Your notes on ' + _esc(ref) + '" placeholder="Your notes on ' + _esc(ref) + '…" disabled></textarea>' +
+    '<div class="study-export-row"><span class="study-notes-said" id="sd-notes-said" role="status"></span>' +
+    '<button type="button" class="study-export-btn" id="sd-export-btn">⬇ Export study sheet</button></div>';
+  var ta = document.getElementById('sd-notes-ta'), said = document.getElementById('sd-notes-said'), wait = 0, pending = false;
+  db.ready().then(function () {
+    if (!ta.isConnected) return;
+    var mine = db.item(_passageNoteId(bookId, ch)), text = (mine && mine.text) || '', k = _notesKey(bookId, ch), old = '';
+    try { old = localStorage.getItem(k) || ''; } catch (e) {}
+    var drop = function () { try { localStorage.removeItem(k); } catch (e) {} };
+    if (old.trim() && text.indexOf(old.trim()) === -1) {
+      text = text.trim() ? text + '\n\n' + old : old;
+      _savePassageNote(bookId, ch, ref, text).then(function (ok) { if (ok) drop(); });
+    } else if (old) drop();
+    ta.value = text; ta.disabled = false;
+  });
+  var save = function () {
+    if (!pending) return;
+    pending = false; clearTimeout(wait);
+    _savePassageNote(bookId, ch, ref, ta.value).then(function (ok) {
+      if (!said.isConnected) return;
+      said.innerHTML = ok ? 'Saved in <a href="/notes/">My Study</a>' : 'Not saved: this browser has no room left. Download a backup in My Study.';
+    });
+  };
+  ta.addEventListener('input', function () { pending = true; said.textContent = ''; clearTimeout(wait); wait = setTimeout(save, 600); });
+  ta.addEventListener('blur', save);
+  _notesFlush = save;
   var exp = document.getElementById('sd-export-btn');
   if (exp) exp.addEventListener('click', function () { _exportSheet(ta.value); });
 }
@@ -1103,6 +1145,9 @@ function _render() {
   var ref = bookName + ' ' + nav.ch;
   _lastData.ref = ref;
   _setHeader(ref);
+  // the last chapter's outline must not sit under the new heading while this one's data loads
+  if (_notesFlush) { _notesFlush(); _notesFlush = null; }
+  _bodyEl.innerHTML = '<p class="study-empty">Loading ' + _esc(ref) + '…</p>';
 
   _maxV = _maxVerse() || 1;
   _rangeFrom = 1; _rangeTo = _maxV;
@@ -1114,17 +1159,26 @@ function _render() {
     _bodyEl.innerHTML =
       '<button type="button" class="study-bookbtn" id="sd-book-btn">📖 About ' + _esc(bookName) + ' — book details →</button>' +
       (_maxV > 1 ? _buildRangeControl() : '') +
+      '<p class="study-howto">Read the outline, look at the key words, then write what you notice in ' +
+        '<button type="button" class="study-howto__go" id="sd-to-notes">your notes</button>.</p>' +
       _sectionShell('sd-outline', 'Outline') +
       _sectionShell('sd-speakers', 'Speakers') +
       _sectionShell('sd-keywords', 'Key words') +
+      _sectionShell('sd-notes', 'Your notes') +
       // "Where & when" map now lives in the Places binder tab (_renderPlaceTimeBlade), not here.
       _sectionShell('sd-connections', 'Connections') +
-      _sectionShell('sd-biblepedia', 'Biblepedia', true) +   // default-collapsed: defer the heavy index
-      _sectionShell('sd-notes', 'Notes');
+      _sectionShell('sd-biblepedia', 'Biblepedia', true);   // default-collapsed: defer the heavy index
 
     var bookBtn = document.getElementById('sd-book-btn');
     if (bookBtn) bookBtn.addEventListener('click', function () {
       openBlade('book-details', { bookId: nav.bookId, bookName: bookName }, bookName);
+    });
+    var toNotes = document.getElementById('sd-to-notes');
+    if (toNotes) toNotes.addEventListener('click', function () {
+      var sec = document.getElementById('sd-notes');
+      if (sec && sec.hidden) { var t = sec.parentNode.querySelector('.study-sec-toggle'); if (t) t.click(); }
+      var ta = document.getElementById('sd-notes-ta');
+      if (ta) { ta.scrollIntoView({ block: 'center' }); ta.focus({ preventScroll: true }); }
     });
     _wireToggles();
     _wireRange(nav.bookId, bookName, nav.ch, key);
@@ -2215,14 +2269,14 @@ export function initStudyDesk() {
   _btn.id = 'reader-study-btn';
   _btn.className = 'reader-study-btn';
   _btn.type = 'button';
-  _btn.textContent = 'Study';
-  _btn.title = 'Open the passage study desk';
+  _btn.textContent = 'Study this chapter';
+  _btn.title = 'Outline, key words and your own notes, beside the text';
   _btn.setAttribute('aria-pressed', 'false');
-  // The Study Desk opener lives in the 📖 Study Tools popover (fall back to inline).
+  // Step 4 (2026-12-19): the way from reading to studying is a button of its own in the reader's bar, before
+  // Study Tools, so that a beginner finds it; it used to be the last line of the Study Tools menu.
   var hint  = browseBar.querySelector('.reader-browse-hint');
-  var stPop = document.getElementById('reader-studytools-popover');
-  if (stPop) stPop.appendChild(_btn);
-  else       browseBar.insertBefore(_btn, hint || null);
+  var stWrap = browseBar.querySelector('.reader-studytools-wrap');
+  browseBar.insertBefore(_btn, stWrap || hint || null);
   _btn.addEventListener('click', function () { _setOpen(!_open); });
   document.addEventListener('keydown', _onKeydown);
 

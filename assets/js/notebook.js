@@ -42,6 +42,7 @@ function build() {
   db.notes().forEach(function (n) {
     var b = bookOf(n.bookId), c = at(n.display || (b ? b.name + ' ' + n.ch + ':' + n.v : 'Note'));
     c.keys.push(String(n.id)); c.kinds.note = 1; c.notes.push({ id: String(n.id), text: n.text || '', earlier: n.earlier });
+    if (n.passage) { c.link = '/read/?ref=' + encodeURIComponent(c.title) + '&panel=study'; c.linkText = 'Open with the study panel'; }
     c.time = Math.max(c.time, n.updated || n.created || 0); addTags(c, n.tags);
   });
   var vs = db.verses();
@@ -73,7 +74,7 @@ function build() {
   for (var i = 0; i < localStorage.length; i++) {
     var k = localStorage.key(i), m = /^bsw_study_notes_(.+)_(\d+)$/.exec(k);
     if (m) { var bk = bookOf(m[1]), nm = (bk ? bk.name : m[1]) + ' ' + m[2];
-      page(k, nm + ' (study panel)', bk ? bk.name : 'Other', localStorage.getItem(k), '/read/?ref=' + encodeURIComponent(nm) + '&study=1', 'Open the study panel', 0, [], bk && bk.bookNumber * 1e6 + m[2] * 1e3); }
+      page(k, nm + ' (study panel)', bk ? bk.name : 'Other', localStorage.getItem(k), '/read/?ref=' + encodeURIComponent(nm) + '&panel=study', 'Open the study panel', 0, [], bk && bk.bookNumber * 1e6 + m[2] * 1e3); }
     else if (k.indexOf('bsw_ws_notes_') === 0) page(k, 'Translation workshop: ' + k.slice(13).replace(/_/g, ' '), 'Translation workshop', localStorage.getItem(k), '/ol/word/', 'Open word study');
     else if (k.indexOf('bsw_map_note_') === 0) page(k, 'Map: ' + k.slice(13).replace(/[_-]/g, ' '), 'Maps', localStorage.getItem(k), '/maps/', 'Open the maps');
   }
