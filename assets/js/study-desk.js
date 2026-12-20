@@ -54,6 +54,7 @@ var _PLACES_URL = _resolve('../../data/maps/places.json');
 var _CTX_URL    = _resolve('../../data/study/book-context.json');
 var _BPLACE_URL = _resolve('../../data/study/book-places.json');
 var _POWERS_URL = _resolve('../../data/study/era-powers.json');
+var _REGIONS_URL = _resolve('../../data/maps/regions.json');   // canonical shapes, shared with the Maps page
 var _JOURNEY_URL = _resolve('../../data/study/journeys.json');
 var _REFS_URL    = _resolve('../../data/strongs/refs/');
 var _INTRO_URL   = _resolve('../../data/books/introductions/');
@@ -120,7 +121,44 @@ function _loadPlaces()    { return _loadJSON(_PLACES_URL, function(){return _pla
 function _loadCtx()       { return _loadJSON(_CTX_URL,    function(){return _ctxCache;},    function(v){_ctxCache=v;}); }
 function _loadTheo()      { return _loadJSON(_THEO_URL,   function(){return _theoCache;},   function(v){_theoCache=v;}); }
 function _loadBookPlaces(){ return _loadJSON(_BPLACE_URL, function(){return _bplaceCache;}, function(v){_bplaceCache=v;}); }
-function _loadPowers()    { return _loadJSON(_POWERS_URL, function(){return _powersCache;}, function(v){_powersCache=v;}); }
+// era-powers.json gives each power's timing (stages) and an old box outline; the shape itself now
+// comes from data/maps/regions.json (id 'empire-<id>'), the same geometry the Maps page draws.
+// The box stays as the fallback when regions.json is missing or offline.
+function _loadPowers() {
+  if (_powersCache) return Promise.resolve(_powersCache);
+  return Promise.all([
+    fetch(_POWERS_URL).then(function (r) { return r.ok ? r.json() : null; }),
+    fetch(_REGIONS_URL).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  ]).then(function (res) {
+    var powers = res[0], regions = res[1];
+    if (!powers) return null;
+    if (regions && regions.regions) {
+      var byId = Object.create(null);
+      regions.regions.forEach(function (rg) { byId[rg.id] = rg; });
+      (powers.empires || []).forEach(function (emp) {
+        var rg = byId['empire-' + emp.id];
+        var c = rg && rg.periods && rg.periods[0] && rg.periods[0].coords;
+        if (c && c.length >= 4) emp.coords = c;
+      });
+    }
+    _powersCache = powers;
+    return powers;
+  }).catch(function () { return null; });
+}
+// Round a polygon's corners (Chaikin), as the Maps page does: detailed shapes once, bare boxes twice.
+function _smoothShape(coords) {
+  var pts = coords.slice(), iters = coords.length >= 8 ? 1 : 2;
+  for (var k = 0; k < iters; k++) {
+    var out = [];
+    for (var i = 0; i < pts.length; i++) {
+      var a = pts[i], b = pts[(i + 1) % pts.length];
+      out.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25]);
+      out.push([a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75]);
+    }
+    pts = out;
+  }
+  return pts;
+}
 function _loadJourneys()  { return _loadJSON(_JOURNEY_URL, function(){return _journeyCache;}, function(v){_journeyCache=v;}); }
 
 var _refsCache = Object.create(null), _introCache = Object.create(null);
@@ -777,7 +815,7 @@ function _buildPeriodMap(L, idx, period, ctx, detected, landmarks, byId, powers,
   // Regional-power polygons (shaded "spheres of influence"), with a centred label.
   powersAtT.forEach(function (pw) {
     var fo = Math.min(pw.o, 0.4);
-    L.polygon(pw.coords, {
+    L.polygon(_smoothShape(pw.coords), {
       color: pw.color, weight: 1, fillColor: pw.color, fillOpacity: fo,
       opacity: Math.min(fo + 0.1, 0.5), dashArray: '5 4', interactive: false
     }).addTo(map);
