@@ -1048,21 +1048,21 @@ var _CATENA_ROWS = [
   // Conciliar
   ['Council of Ephesus','Council','431',['the council of ephesus']],
   // Post-Reformation commentators
-  ['John Gill','Reformed','1697–1771',['john gill','gill']],
+  ['John Gill','Baptist','1697–1771',['john gill','gill']],
   ['Keil and Delitzsch','Lutheran','1866–1891',['keil','keil and delitzsch','kd','keil-delitzsch']],
-  ['John Lightfoot','Reformed','1602–1675',['john lightfoot','lightfoot']],
+  ['John Lightfoot','Anglican','1602–1675',['john lightfoot','lightfoot']],
   ['Matthew Henry','Reformed','1662–1714',['matthew henry']],
   ['Matthew Poole','Reformed','1624–1679',['matthew poole','poole']],
   ['Albert Barnes','Reformed','1798–1870',['albert barnes','barnes']],
   ['Adam Clarke','Methodist','1762–1832',['adam clarke','clarke']],
   ['Charles Ellicott','Anglican','1819–1905',['charles ellicott','ellicott']],
-  ['Jamieson, Fausset and Brown','Reformed','1871',['jamieson, fausset and brown','jfb','jamieson']],
+  ['Jamieson, Fausset and Brown','Reformed and Anglican','1871',['jamieson, fausset and brown','jfb','jamieson']],
   ['A.T. Robertson','Baptist','1863–1934',['a.t. robertson','robertson']],
   ['Marvin Vincent','Reformed','1834–1922',['marvin vincent','vincent']],
   ['C.I. Scofield','Dispensationalist','1843–1921',['c.i. scofield','scofield']],
   ['John Calvin','Reformed','1509–1564',['john calvin','calvin']],
   ['John Wesley','Methodist','1703–1791',['john wesley','wesley']],
-  ['C.H. Spurgeon','Reformed','1834–1892',['c.h. spurgeon','spurgeon']],
+  ['C.H. Spurgeon','Baptist','1834–1892',['c.h. spurgeon','spurgeon']],
   ['Martin Luther','Lutheran','1483–1546',['martin luther','luther']]
 ];
 export var CATENA_FATHERS = (function () {
@@ -1077,7 +1077,7 @@ function _catenaTradClass(t) {
   if (t === 'Latin') return 'latin';
   if (t === 'Medieval') return 'medieval';
   if (t === 'Council') return 'ecumenical';
-  if (t === 'Reformed') return 'reformed';
+  if (t === 'Reformed' || t === 'Reformed and Anglican') return 'reformed';
   if (t === 'Lutheran') return 'lutheran';
   if (t === 'Methodist') return 'methodist';
   if (t === 'Anglican') return 'anglican';
