@@ -52,6 +52,14 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   pentateuch, old-testament, new-testament, herod. The older feast, offering, jubilee, weights and shekel articles got
   linked tables (link_tables) the same day. tables-02.txt (2026-12-20) closed the map, timeline and family-tree gaps: routes for Paul,
   Abraham and the Exodus (with links to the time-lapse map), Noah's sons, David's sons, and a timeline of the captivity and return.
+- [ ] **Visualizations on article pages** *(in progress — 2026-12-20)* (David, 2026-12-20: "identify articles, concepts,
+  family trees, series of events, etc. that would qualify to be a good target for an improved visualization, diagram, etc.
+  on the article page. I want impactful visualizations. Do a survey of the most common Christian visualizations, tools etc
+  to communicate concepts as a starting ground, and we can build from there"). Steps: (1) survey the charts and diagrams
+  study Bibles, Bible atlases, Bible software and teaching resources use most, and what makes them work; (2) list Biblepedia
+  articles, concepts, family trees and series of events that would gain most from a diagram beyond the tables they now
+  hold, ranked by impact; (3) show David the survey and the ranked list, then build the ones he picks, reusing the site's
+  maps and timeline where they fit. Survey and list in [plans/article-visualizations.md](plans/article-visualizations.md).
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
