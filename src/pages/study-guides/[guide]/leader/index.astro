@@ -3,10 +3,10 @@
 // For each session: what it is for, a way to open, a note on every question (in the order the group sees them)
 // and a way to close. It prints like the guide (study-print.css).
 import Base from '../../../../layouts/Base.astro';
-import { allGuides, rich, nice, readerHref, PLAN } from '../../../../lib/study-guides.mjs';
+import { allGuides, leaderOnlyGuides, rich, nice, readerHref, PLAN } from '../../../../lib/study-guides.mjs';
 
 export function getStaticPaths() {
-  return allGuides().map(g => ({ params: { guide: g.slug }, props: { g } }));
+  return [...allGuides(), ...leaderOnlyGuides()].map(g => ({ params: { guide: g.slug }, props: { g } }));
 }
 const { g } = Astro.props;
 const sessions = g.sessions.map((s, i) => ({ ...s, n: i + 1 }));
@@ -52,7 +52,7 @@ const minutes = PLAN.reduce((t, p) => t + p[1], 0);
     {sessions.map(s => (
       <section class="ldr-session" id={`s-${s.n}`}>
         <h2>Session {s.n}: {s.title}</h2>
-        <p class="ldr-ref"><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a> · <a href={`../#s-${s.n}`}>the session in the guide</a></p>
+        <p class="ldr-ref"><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{s.label || nice(s.ref)}</a> · <a href={`../#s-${s.n}`}>the session in the guide</a></p>
         <dl>
           <dt>Aim</dt><dd set:html={rich(s.leader.aim)} />
           <dt>To open</dt><dd set:html={rich(s.leader.open)} />

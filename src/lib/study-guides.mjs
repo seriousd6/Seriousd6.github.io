@@ -19,6 +19,15 @@ export function allGuides() {
     .map(f => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')));
 }
 
+// Leader notes for the guides whose pages are written by hand (src/pages/study-guides/<slug>/): only the
+// leader's page is drawn from data, from data/study-guides/leader/<slug>.json.
+export function leaderOnlyGuides() {
+  const dir = path.join(DIR, 'leader');
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()
+    .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+}
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const readerHref = (r) => `/read/?ref=${encodeURIComponent(r)}`;
 

@@ -88,6 +88,61 @@ def texts(g):
             yield f'session {n} leader note {i + 1}', q
 
 
+def page_questions(slug):
+    """The questions of a hand-built guide page, session by session, as plain text."""
+    s = open(os.path.join(ROOT, 'src/pages/study-guides', slug, 'index.astro'), encoding='utf-8').read()
+    out = []
+    for part in s.split('class="sg-session-header"')[1:]:
+        ol = re.search(r'sg-questions__list">(.*?)</ol>', part, re.S)
+        out.append([re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', q)).strip() for q in re.findall(r'<li>(.*?)</li>', ol.group(1), re.S)] if ol else [])
+    return out
+
+
+def check_leader(path):
+    g = json.load(open(path, encoding='utf-8'))
+    name = 'leader/' + os.path.basename(path)
+    for k in ('slug', 'title', 'sessions'):
+        if not g.get(k):
+            fail(f'{name}: no {k}')
+    try:
+        page = page_questions(g.get('slug', ''))
+    except OSError:
+        fail(f'{name}: no hand-built guide page for {g.get("slug")}')
+        page = []
+    if len(page) != len(g.get('sessions', [])):
+        fail(f'{name}: {len(g.get("sessions", []))} sessions, but the guide page has {len(page)}')
+    for n, s in enumerate(g.get('sessions', []), 1):
+        for k in ('title', 'ref', 'questions', 'leader'):
+            if not s.get(k):
+                fail(f'{name}: session {n} has no {k}')
+        if s.get('ref') and not ref_ok(s['ref']):
+            fail(f'{name}: session {n} ref {s["ref"]} is not in the BSB')
+        if n <= len(page) and s.get('questions') != page[n - 1]:
+            fail(f'{name}: session {n} questions no longer match the guide page; copy them again')
+        L = s.get('leader') or {}
+        for k in ('aim', 'open', 'close'):
+            if not L.get(k):
+                fail(f'{name}: session {n} leader has no {k}')
+        if len(L.get('notes', [])) != len(s.get('questions', [])):
+            fail(f'{name}: session {n} has {len(s.get("questions", []))} questions but {len(L.get("notes", []))} leader notes')
+    quotes = refs = 0
+    for where, t in texts(g):
+        if ' question ' in where:
+            continue                                    # the page's own wording, checked on the page
+        for r in re.findall(r'\{([^}|]+)(?:\|[^}]*)?\}', t):
+            refs += 1
+            if not ref_ok(r):
+                fail(f'{name}: {where}: {{{r}}} is not a passage in the BSB')
+        for q in re.findall(r'“([^”]+)”', t):
+            quotes += 1
+            for part in re.split(r'…|\.\.\.', q):
+                nq = norm(part)
+                if nq and nq not in WHOLE:
+                    fail(f'{name}: {where}: “{q}” is not the BSB\'s wording')
+                    break
+    print(f'  ok  {name}: {len(g.get("sessions", []))} sessions, {quotes} quotations and {refs} references checked')
+
+
 def check(path):
     g = json.load(open(path, encoding='utf-8'))
     name = os.path.basename(path)
@@ -133,6 +188,9 @@ if len(sys.argv) > 1:
     paths = [p for p in paths if os.path.basename(p)[:-5] in sys.argv[1:]] or [os.path.abspath(a) for a in sys.argv[1:] if a.endswith('.json')]
 for p in paths:
     check(p)
+if len(sys.argv) == 1:
+    for p in sorted(glob.glob(os.path.join(ROOT, 'data/study-guides/leader/*.json'))):
+        check_leader(p)
 print()
 print(f'{len(fails)} FAILURE(S)' if fails else 'study guides are true to the text')
 sys.exit(1 if fails else 0)

@@ -264,6 +264,13 @@ for (const [slug, n] of [['john', 10], ['mark', 11], ['james', 6], ['genesis', 1
     if (ses.length !== ${n}) bad.push('the leader\\'s page has ' + ses.length + ' sessions');
     [...ses].forEach((x, i) => { if (x.querySelectorAll('.ldr-qs li').length !== s[i]?.children.length) bad.push('leader notes for session ' + (i + 1) + ' do not match its questions'); });
     return bad; })()` });
+for (const slug of ['ephesians', 'romans-1-8', 'sermon-on-the-mount', 'psalms']) CHECKS.push({ name: 'Leader\'s page for the hand-built guide ' + slug, url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
+  test: `(async () => { const bad = [], s = document.querySelectorAll('.sg-questions__list');
+    if (!document.querySelector('a.sg-leader-link[href="leader/"]')) bad.push('no link to the leader\\'s page');
+    const ldr = new DOMParser().parseFromString(await (await fetch('leader/')).text(), 'text/html'), ses = ldr.querySelectorAll('.ldr-session');
+    if (ses.length !== s.length) bad.push('the leader\\'s page has ' + ses.length + ' sessions, the guide ' + s.length);
+    [...ses].forEach((x, i) => { if (x.querySelectorAll('.ldr-qs li').length !== s[i]?.children.length) bad.push('leader notes for session ' + (i + 1) + ' do not match its questions'); });
+    return bad; })()` });
 CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
   test: `[...(/not ashamed of the gospel/.test(document.querySelector('.bk-hero__key-verse').textContent) ? [] : ['the key verse text is missing']), ...(document.querySelector('button.sg-print') ? [] : ['no print button'])]` });
 for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
