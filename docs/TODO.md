@@ -60,6 +60,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   articles, concepts, family trees and series of events that would gain most from a diagram beyond the tables they now
   hold, ranked by impact; (3) show David the survey and the ranked list, then build the ones he picks, reusing the site's
   maps and timeline where they fit. Survey and list in [plans/article-visualizations.md](plans/article-visualizations.md).
+  Progress (2026-12-20): steps 1 and 2 done (survey, 50 ranked candidates, overlap with N's maps and timeline agreed: link, never
+  rebuild); waiting on David's picks (step 3).
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
