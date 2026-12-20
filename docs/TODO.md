@@ -208,7 +208,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Encyclopedia* (14,896, archive.org OCR, with Christian response panels and notes on its articles
   on Jesus, Paul, the New Testament, Christianity, the Messiah and the Crucifixion); Hastings'
   *ERE* (4,078 articles, archive.org OCR). *Next:* Kiwix packs for the box (through the
-  manager). *Later:* link ERE's Scripture citations (verse runs into chapter in the OCR); proofread
+  manager). *Later:* ~~link ERE's Scripture citations~~ (done 2026-12-20, `scripts/link-ere-scripture.py`: 4,978 linked where the digits can be read only one way; 3,514 left); proofread
   the NSH, JE and ERE OCR's worst pages; recover the ~5% of headwords the OCR pass misses (more in JE vol. IX, Cornell's scan).
 
 ### Looping work — fills the Studies tool (`/studies/`)
