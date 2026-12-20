@@ -1117,6 +1117,16 @@ function _catenaEra(meta) {
   if (meta.tradition === 'Medieval' || meta.tradition === 'Greek (Byzantine)') return 'medieval';
   return /^(Greek|Latin|Syriac|Council)$/.test(meta.tradition) ? 'early' : 'later';
 }
+// The tradition group a voice is filtered under (the Tradition row of the voice filter).
+var _CATENA_TRAD_GROUPS = ['Greek', 'Latin', 'Syriac', 'Medieval', 'Lutheran', 'Reformed', 'Anglican',
+  'Methodist', 'Baptist', 'Dispensational', 'Other'];
+function _catenaTradGroup(meta) {
+  var t = meta ? meta.tradition : '';
+  if (t === 'Greek (Byzantine)') return 'Greek';
+  if (t === 'Reformed and Anglican') return 'Reformed';
+  if (t === 'Dispensationalist') return 'Dispensational';
+  return _CATENA_TRAD_GROUPS.indexOf(t) >= 0 ? t : 'Other';
+}
 function _catenaYear(meta) {
   var m = /(\d{1,2})(?:th|nd) c|(\d{2,4})/.exec(meta ? meta.period : '');
   return !m ? 9999 : m[1] ? m[1] * 100 - 50 : +m[2];
@@ -1144,7 +1154,8 @@ function _voiceCard(name, body) {
     if (meta && meta.period)
       head += '<span class="cv-badge cv-period">' + escHtml(meta.period) + '</span>';
     return { era: _catenaEra(meta), year: _catenaYear(meta), html:
-      '<details class="catena-voice" data-voice="' + escHtml(slug) + '"><summary class="cv-head">' + head +
+      '<details class="catena-voice" data-voice="' + escHtml(slug) + '" data-era="' + _catenaEra(meta) +
+      '" data-trad="' + escHtml(_catenaTradGroup(meta)) + '"><summary class="cv-head">' + head +
       '</summary><div class="cv-body"><p>' + body + '</p></div></details>' };
 }
 // One headed group of cards, oldest writer first.
@@ -1214,6 +1225,58 @@ function _applyCatenaHiddenGlobally() {
     chip.classList.toggle('catena-filter__chip--off', hidden);
     chip.setAttribute('aria-pressed', String(!hidden));
   });
+  document.querySelectorAll('.catena-filter__chip[data-group]').forEach(function (chip) {
+    var hidden = _catenaGroupSlugs(chip.dataset.group).every(function (s) { return _hiddenCatenaVoices.has(s); });
+    chip.classList.toggle('catena-filter__chip--off', hidden);
+    chip.setAttribute('aria-pressed', String(!hidden));
+  });
+}
+// Every known voice in a group ("era:early", "trad:Greek"), so hiding a group holds on every verse.
+function _catenaGroupSlugs(group) {
+  var kind = group.slice(0, group.indexOf(':')), val = group.slice(group.indexOf(':') + 1), out = [];
+  Object.keys(CATENA_FATHERS).forEach(function (k) {
+    var meta = CATENA_FATHERS[k], slug = cowSlug(meta.display);
+    var hit = kind === 'era' ? _catenaEra(meta) === val : _catenaTradGroup(meta) === val;
+    if (hit && out.indexOf(slug) < 0) out.push(slug);
+  });
+  return out;
+}
+// INTENT (Step 8, item 1): rows of group chips, Era and Tradition, above the per-voice chips.
+//   A group chip hides or shows every voice in it, through the same persisted hidden set as the
+//   voice chips; a row lists only the groups present on this verse and appears when it has two.
+// VERIFY: John 1:1 → Cloud of Witnesses → "Tradition: Greek" off hides Chrysostom, Origen …;
+//   next verse keeps them hidden; the Greek chip and each Greek voice chip read as off.
+function _catenaGroupRow(container, kind, label, order, names) {
+  var present = [];
+  container.querySelectorAll('.catena-voice[data-' + kind + ']').forEach(function (el) {
+    var g = el.getAttribute('data-' + kind);
+    if (present.indexOf(g) < 0) present.push(g);
+  });
+  if (present.length < 2) return null;
+  present.sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
+  var row = document.createElement('div');
+  row.className = 'catena-filter catena-filter--groups';
+  row.setAttribute('aria-label', 'Show or hide voices by ' + label.toLowerCase());
+  var lab = document.createElement('span');
+  lab.className = 'catena-filter__label';
+  lab.textContent = label;
+  row.appendChild(lab);
+  present.forEach(function (g) {
+    var key = kind + ':' + g, slugs = _catenaGroupSlugs(key);
+    var chip = document.createElement('button');
+    chip.type = 'button';
+    chip.textContent = names[g] || g;
+    chip.dataset.group = key;
+    chip.className = 'catena-filter__chip';
+    chip.addEventListener('click', function () {
+      var allHidden = slugs.every(function (s) { return _hiddenCatenaVoices.has(s); });
+      slugs.forEach(function (s) { if (allHidden) _hiddenCatenaVoices.delete(s); else _hiddenCatenaVoices.add(s); });
+      _saveHiddenCatena();
+      _applyCatenaHiddenGlobally();
+    });
+    row.appendChild(chip);
+  });
+  return row;
 }
 export function buildCatenaFilter(container) {
   if (!container) return;
@@ -1286,7 +1349,16 @@ export function buildCatenaFilter(container) {
   });
 
   var first = container.querySelector('.catena-era');
-  if (first) container.insertBefore(bar, first);
+  if (first) {
+    var eraNames = {};
+    _CATENA_ERAS.forEach(function (e) { eraNames[e[0]] = e[1]; });
+    var eraRow = _catenaGroupRow(container, 'era', 'Era', _CATENA_ERAS.map(function (e) { return e[0]; }), eraNames);
+    var tradRow = _catenaGroupRow(container, 'trad', 'Tradition', _CATENA_TRAD_GROUPS, {});
+    if (eraRow) container.insertBefore(eraRow, first);
+    if (tradRow) container.insertBefore(tradRow, first);
+    container.insertBefore(bar, first);
+    _applyCatenaHiddenGlobally();
+  }
 }
 
 // UX-16: the .cv-name link lives inside the voice's <summary>, so a plain click would

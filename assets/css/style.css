@@ -1112,6 +1112,8 @@ a.cv-name:focus-visible { outline: 2px solid var(--color-accent); outline-offset
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--color-border);
 }
+.catena-filter--groups { margin-bottom: 0.35rem; padding-bottom: 0.35rem; align-items: center; }
+.catena-filter__label { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600; color: var(--color-muted); margin-right: 0.2rem; }
 .catena-filter__chip {
   font-size: var(--type-min);
   font-family: var(--font-ui);
