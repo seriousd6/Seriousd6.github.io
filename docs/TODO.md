@@ -35,7 +35,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
 - [x] **Thin Bible articles, the first 50** (2026-12-16): Jerusalem, Prayer, Faith, Sin, Salvation, David, Paul and 43 more written afresh at about 770 words
   each, with BSB quotations in place of uncredited ESV wording.
-- [ ] **Thin Bible articles, the rest** (approved 2026-12-19, in progress): 352 still short; 1,122 more done in batches 0-42 of `enrich-queue.json`. To go on, write a batch in
+- [ ] **Thin Bible articles, the rest** (approved 2026-12-19, in progress): 320 still short; 1,154 more done in batches 0-43 of `enrich-queue.json`. To go on, write a batch in
   `docs/plans/biblepedia-articles/` and run `scripts/add-biblepedia-articles.py BATCH.txt --enrich --write`.
 - [ ] **Tables in Biblepedia articles, a sweep after the first pass** (David, 2026-12-19: "surprised that the 10 commandments
   article didn't include a table ... search for similar improvements in other articles after the first pass"). Articles can now
