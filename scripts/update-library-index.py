@@ -146,8 +146,8 @@ TRADITION_FIX = {"boethius-consolation": "patristic", "benedict-rule": "patristi
                  "chesterton-orthodoxy": "anglican", "chesterton-heretics": "anglican",
                  "fox-book-of-martyrs": "anglican"}
 # Entries that are not the complete work (shown as a label in the reader).
-TEXT_TYPE = {"kuyper-calvinism": "overview", "calvin-institutes-book1": "selections",
-             "watson-body-of-divinity-vol1": "selections"}
+# (Kuyper and Calvin's Book I were made whole on 2026-12-19.)
+TEXT_TYPE = {"watson-body-of-divinity-vol1": "selections"}
 KEY_ORDER = ["id", "abbrev", "title", "year", "type", "tradition", "era", "author", "series",
              "series_title", "volume", "volume_label", "totalSections", "desc", "textType",
              "edition", "source", "html_url"]

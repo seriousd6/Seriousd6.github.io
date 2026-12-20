@@ -35,7 +35,9 @@ SOURCES = {f: f"https://ccel.org/ccel/{p}.xml" for f, p in {
     "schaff_npnf102.xml": "s/schaff/npnf102", "schaff_npnf103.xml": "s/schaff/npnf103",
     "schaff_npnf107.xml": "s/schaff/npnf107", "schaff_npnf201.xml": "s/schaff/npnf201",
     "schaff_npnf204.xml": "s/schaff/npnf204", "schaff_npnf207.xml": "s/schaff/npnf207",
-    "schaff_npnf209.xml": "s/schaff/npnf209", "schaff_npnf212.xml": "s/schaff/npnf212", "schaff_npnf214.xml": "s/schaff/npnf214",
+    "schaff_npnf209.xml": "s/schaff/npnf209", "schaff_npnf212.xml": "s/schaff/npnf212", "schaff_npnf110.xml": "s/schaff/npnf110",
+    "schaff_npnf211.xml": "s/schaff/npnf211", "schaff_npnf210.xml": "s/schaff/npnf210",
+    "schaff_creeds2.xml": "s/schaff/creeds2", "schaff_npnf214.xml": "s/schaff/npnf214",
     "luther_bondage.xml": "l/luther/bondage", "catherine_dialog.xml": "c/catherine/dialog",
     "dionysius_works.xml": "d/dionysius/works", "john_cross_dark_night.xml": "j/john_cross/dark_night",
     "teresa_castle2.xml": "t/teresa/castle2", "owen_mort.xml": "o/owen/mort",
@@ -47,6 +49,11 @@ SOURCES = {f: f"https://ccel.org/ccel/{p}.xml" for f, p in {
     "benedict_rule.xml": "b/benedict/rule", "murray_deeper.xml": "m/murray/deeper",
     "ignatius_exercises.xml": "i/ignatius/exercises", "taylor_holy_living.xml": "t/taylor/holy_living",
 }.items()}
+
+
+NAZ_ORATIONS = ["I", "II", "III", "VII", "VIII", "XII", "XVI", "XVIII", "XXI", "XXVII", "XXVIII",
+                "XXIX", "XXX", "XXXI", "XXXIII", "XXXIV", "XXXVII", "XXXVIII", "XXXIX", "XL", "XLI",
+                "XLII", "XLIII", "XLV"]
 
 
 def book(prefix="Book"):
@@ -141,10 +148,52 @@ WORKS = {
         src="anselm_basic_works.xml", parts=["vi.i", ("vi.ii", 3), ("vi.iii", 3)], head=anselm_head,
         edition="Tr. Sidney Norton Deane (Open Court, 1903), both books",
         source="CCEL, Anselm, Basic Works"),
-    "luther-small-catechism": dict(
-        src="luther_smallcat.xml", parts=("text", 2), skip=["Copyright"], head=titled,
-        edition="Luther\u2019s Little Instruction Book, tr. Robert E. Smith (Project Wittenberg, 1994, rev. 2002)",
-        source="CCEL, Luther, The Small Catechism"),
+    # 2026-12-19: the file had 43 of NPNF's 48 sermons (I, XL, LXII, LXXI and LXXXVIII were lost).
+    "leo-sermons": dict(
+        src="schaff_npnf212.xml", parts=("ii.v", 3),
+        head=lambda i, a: f"Sermon {a['n']} \u2014 " + re.sub(r"\s+", " ", a["title"]).strip().rstrip(".:"),
+        edition="Tr. Charles Lett Feltoe (NPNF II.12, 1895), all forty-eight sermons that volume "
+                "gives, of the ninety-six that survive", source="CCEL, NPNF II.12"),
+    # 2026-12-19: the old file was a raw Wikisource scrape (parser reports, a list of chapter
+    # links, chapters missing); the six sections keep Augustine's own plan: faith, hope, love.
+    "augustine-enchiridion": dict(
+        src="schaff_npnf103.xml", parts=("iv.ii", 3), skip=["Introductory Notice", "Argument"],
+        head=lambda i, a: f"Chapter {i} \u2014 " + a["title"].strip().rstrip("."),
+        group=[("Introduction \u2014 What Is Wisdom?", 8), ("Faith: God, Creation, Evil and the Fall", 25),
+               ("Faith: The Incarnation and Redemption", 22),
+               ("Faith: The Spirit, the Church, the Resurrection and the Last Things", 58),
+               ("Hope: The Lord\u2019s Prayer", 3), ("Love: The End of the Commandment", 6)],
+        edition="Tr. J. F. Shaw (NPNF I.3, 1887), all 122 chapters", source="CCEL, NPNF I.3"),
+    # 2026-12-19: the old file carried ~1,280 fragments of Wikisource's style sheet, and had lost
+    # Gregory's preface. Four sections still, Part III third: data/library/paths.json links it.
+    "gregory-great-pastoral-rule": dict(
+        src="schaff_npnf212.xml", parts=("iii.iv", 3), head=lambda i, a: a["title"].strip().rstrip("."),
+        group=[("Part I \u2014 Who Ought and Who Ought Not to Undertake Pastoral Rule", 2),
+               ("Part II \u2014 The Life of the Shepherd", 1),
+               ("Part III \u2014 How the Shepherd Should Teach and Admonish", 1),
+               ("Part IV \u2014 How the Shepherd Must Return to Himself", 1)],
+        edition="Tr. James Barmby (NPNF II.12, 1895), complete with Gregory\u2019s preface",
+        source="CCEL, NPNF II.12"),
+    # 2026-12-19: the old file repeated Chapter L of Book I and Chapter XXX of Book II, gave every
+    # chapter title twice, and did not say which book a chapter belonged to.
+    "ambrose-on-duties": dict(
+        src="schaff_npnf210.xml", parts=[("iv.i.ii", 4), ("iv.i.iii", 4), ("iv.i.iv", 4)],
+        prefix_parent=True, summary=True,
+        head=lambda i, a: re.match(r"Chapter [IVXLC]+", a["title"]).group(0),
+        edition="Tr. H. de Romestin (NPNF II.10, 1896), all three books",
+        source="CCEL, NPNF II.10"),
+    # 2026-12-19: the old file had 16 of the volume's 24 orations, gave Oration XXXI the heading "I.",
+    # and printed every title twice. NPNF's own numbering (the div attributes are unreliable); the
+    # editors' introduction to the Theological Orations is left out, like the other prefaces.
+    "gregory-nazianzus-orations": dict(
+        src="schaff_npnf207.xml", parts=("iii", 2), skip=["Title Page", "Prolegomena", "Introduction"],
+        head=lambda i, a: f"Oration {NAZ_ORATIONS[i - 1]} \u2014 "
+        + re.sub(r"(^|\s)'", "\\1\u2018", re.sub(r"\s+", " ", a["title"]).strip().rstrip("."))
+        .replace("'", "\u2019").replace("--", "\u2014"),
+        edition="Tr. Charles Gordon Browne and James Edward Swallow (NPNF II.7, 1894), all the "
+                "orations that volume gives", source="CCEL, NPNF II.7"),
+    # (luther-small-catechism moved to import-wikisource-works.py on 2026-12-19: the CCEL text
+    # was Smith's 1994 translation, under copyright, without the Preface or the Table of Duties.)
     # The Apology had lost its first chapter, and Part III of the Affections was buried in Part II.
     "tertullian-apology": dict(
         src="schaff_anf03.xml", parts=("iv.iii", 3), skip=["Elucidations"], head=titled,
@@ -314,6 +363,9 @@ def convert(inner, sec_level, drop_titles, extra_drop=(), council=False):
         return f"\x03{len(notes) - 1}\x04"
     inner = re.sub(r"<(\w+)\b[^>]*/>", lambda m: "" if m.group(1) != "pb" else m.group(0), inner)  # <p … />
     s = re.sub(r"<note\b([^>]*)>(.*?)</note>", nt, inner, flags=re.S)
+    # a quotation that holds bare text, with no <p> of its own
+    s = re.sub(r"(<blockquote\b[^>]*>)(.*?)(</blockquote>)", lambda m: m.group(0) if re.search(r"<p\b", m.group(2))
+               else f"{m.group(1)}<p>{m.group(2)}</p>{m.group(3)}", s, flags=re.S)
     s = re.sub(r"<pb\b[^>]*/?>|<img\b[^>]*>|<hr\b[^>]*>|<a\b[^>]*>|</a>|<br\s*/?>", " ", s)
     s = re.sub(r"<div(\d)\b([^>]*)>",
                lambda m: f"\x05{int(m.group(1)) - sec_level}\x07{attrs(m.group(2)).get('title', '')}\x06", s)
@@ -411,21 +463,29 @@ def build(wid):
     for i, (a, inner, lvl, ptitle) in enumerate(parts, 1):
         head = clean_head(cfg["head"](i, a))
         if cfg.get("prefix_parent") and ptitle:
-            head = f"{clean_head(ptitle)}, {head}"
+            head = f"{clean_head(ptitle).rstrip('.')}, {head}"
         drop = {norm(head), norm(a.get("title", "")), norm(a.get("shorttitle", "")),
                 norm(ptitle)} - {""}
         blocks, asides = convert(inner, lvl, drop, [norm(d) for d in cfg.get("drop", [])],
                                  council=cfg.get("council", False))
+        if cfg.get("summary"):        # the chapter's argument, printed under its title
+            arg = re.sub(r"^Chapter [IVXLC]+\.\s*", "", a.get("title", "").strip())
+            if arg:
+                blocks.insert(0, f"<p><em>{esc(arg)}</em></p>")
         sections.append([head, blocks, asides])
-    if cfg.get("group"):              # many short parts: join every N into one section
-        g, joined = cfg["group"], []
-        for k in range(0, len(sections), g):
-            chunk = sections[k:k + g]
+    if cfg.get("group"):              # many short parts: join every N into one section,
+        g, joined, k = cfg["group"], [], 0   # or into named sections of the sizes given
+        named = g if isinstance(g, list) else None
+        while k < len(sections):
+            title, n = named.pop(0) if named else (None, g)
+            chunk = sections[k:k + n]
             first, last = k + 1, k + len(chunk)
             blocks = []
             for h, b, _ in chunk:
                 blocks += [f"<h3>{esc(h)}</h3>"] + b
-            joined.append([f"§§ {first}–{last}", blocks, [x for _, _, a in chunk for x in a]])
+            blocks = [x for x in blocks if not (title and x == f"<h3>{esc(title.split(' \u2014 ')[0])}</h3>")]
+            joined.append([title or f"§§ {first}–{last}", blocks, [x for _, _, a in chunk for x in a]])
+            k += n
         sections = joined
     out = []
     for head, blocks, asides in sections:
