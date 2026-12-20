@@ -18,6 +18,17 @@ The order of work is `enrich-queue.json`, most important first. Batch *n* become
   saying, say so in the report.
 - **Shape.** The first sentence says plainly what the subject is; it becomes the summary shown in search and hover cards. Over
   about 400 words, use `## Headings`, short ones, three to six of them. A list (`- `) only for real lists.
+- **Tables, where a reader expects one** (the owner, 2026-12-19: "surprised that the 10 commandments article didn't include a
+  table"). When a subject IS a set of things that readers look up, give it as a table, not as a run of sentences: the Ten
+  Commandments, the Beatitudes, the twelve tribes or apostles, the kings of a line, the feasts, the plagues, the sacrifices, the
+  months, weights and measures, the books of a section, the judges. Ask: "would a study Bible print a chart here?" Write it as
+  a block of lines starting with `|`: a header row, a `|---|---|` row, then rows of the same width. Cells are inline text, so
+  quotations and references work in them (a cell that is only a reference shows as a bare link). Keep it to the facts the
+  reader wants side by side (name, verse, meaning, date); the prose around it still explains. See ten-commandments in
+  enrich-20.txt. **Sparingly**: most articles have none, about one in five or six does. A table needs four or more parallel
+  items that are the subject itself, or men and places of the same name, or the parallel accounts of one event. Never a table
+  for an argument or doctrine (assurance, mediator), a person's life (Thomas), a list of verses that mention a place
+  (Alexandria, Cyrene), or "what X stands for" (lamp, oil): batch 20 tried those, and they read worse than prose.
 - **Plain English.** Short sentences, common words, active verbs. No stock phrases ("rich tapestry", "plays a pivotal role",
   "it is worth noting", "serves as a reminder", "profound"), no dashes between clauses, no rhetorical questions in a row.
   Explain any Hebrew or Greek word you use.
