@@ -40,7 +40,10 @@ The order of work is `enrich-queue.json`, most important first. Batch *n* become
   Christian option. Firm about sin, merciful to sinners; any article on a sin ends with the way back. Pastors and elders are men.
 - **People of other faiths** are described fairly and without contempt; Jews are never blamed for what Christians did to them.
 - **Keep what the old article got right**, drop what it got wrong. Old articles were often in ESV wording, with errors such as
-  "sixty gerahs to the shekel" (it is twenty).
+  "sixty gerahs to the shekel" (it is twenty). Never mention "the old article" in the text: readers never see it. State the
+  right fact, and put the old error in your report.
+- **"Where Christians differ"**: never open with "all churches agree" if a view you then list does not, and do not state one
+  tradition's position as plain fact just before listing the others.
 
 ## The report
 
