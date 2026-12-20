@@ -252,16 +252,16 @@ CHECKS.push({ name: 'Studies: books by kind, topical studies in numbered groups'
     if (!document.querySelector('.stx-book a[href="/study-guides/john/"]')) bad.push('John has no group guide card');
     for (const a of document.querySelectorAll('.stx-book a, .stx-group a')) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
     return bad; })()` });
-CHECKS.push({ name: 'Group guide: John, with its leader\'s page and print version', url: '/study-guides/john/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
+for (const [slug, n] of [['john', 10], ['mark', 11], ['james', 6], ['genesis', 13], ['isaiah', 12]]) CHECKS.push({ name: 'Group guide: ' + slug + ', with its leader\'s page and print version', url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
   test: `(async () => { const bad = [], s = document.querySelectorAll('.sg-questions__list');
-    if (s.length !== 10) bad.push(s.length + ' sessions with questions, not 10');
+    if (s.length !== ${n}) bad.push(s.length + ' sessions with questions, not ${n}');
     if ([...s].some((l) => l.children.length < 4)) bad.push('a session has fewer than 4 questions');
-    if ([...document.querySelectorAll('blockquote.scripture')].filter((b) => b.textContent.trim().length > 20).length < 10) bad.push('a session has no Bible text printed');
+    if ([...document.querySelectorAll('blockquote.scripture')].filter((b) => b.textContent.trim().length > 20).length < ${n}) bad.push('a session has no Bible text printed');
     if (!document.querySelector('button.sg-print')) bad.push('no print button');
     const css = [...document.styleSheets].find((x) => /study-print/.test(x.href || ''));
     if (!css || ![...css.cssRules].some((r) => r.media && /print/.test(r.media.mediaText))) bad.push('no print style');
     const ldr = new DOMParser().parseFromString(await (await fetch('leader/')).text(), 'text/html'), ses = ldr.querySelectorAll('.ldr-session');
-    if (ses.length !== 10) bad.push('the leader\\'s page has ' + ses.length + ' sessions');
+    if (ses.length !== ${n}) bad.push('the leader\\'s page has ' + ses.length + ' sessions');
     [...ses].forEach((x, i) => { if (x.querySelectorAll('.ldr-qs li').length !== s[i]?.children.length) bad.push('leader notes for session ' + (i + 1) + ' do not match its questions'); });
     return bad; })()` });
 CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
@@ -301,7 +301,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
   test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 for (const url of ['/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/'])
+  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/mark/', '/study-guides/james/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
