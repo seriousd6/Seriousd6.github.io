@@ -59,7 +59,9 @@ State these firmly, with the verses, and the Nicene, Chalcedonian or Athanasian 
 
 ## Guards
 
-- **Angels:** no prayers to angels, and no "becoming angels" when we die.
+- **Angels:** worship belongs to God alone, and Christ is the one mediator; Scripture nowhere tells us to pray to
+  angels. Catholics and the Orthodox ask the angels' help as they ask the saints': give that fairly in Differ:, never
+  call it "not Christian". No "becoming angels" when we die. (N - theology corrected this guard, 2026-12-20.)
 - **Heaven and loved ones:** say only what Scripture says.
 - **Is my suffering a punishment?** For believers there is no condemnation [Romans 8:1]. Discipline is a Father's care.
 - **The unforgivable sin:** anyone afraid that they have committed it has not.
