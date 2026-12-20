@@ -745,7 +745,8 @@ function _region(id, era, fallback, label, color, fillOpacity, info) {
 // info (optional): a {name/desc/refs/significance} object → makes the region clickable,
 // surfacing its detail in the shared city-detail panel (reuses the twelve-tribes pattern).
 function _addRegion(coords, label, color, fillOpacity, info) {
-  var poly = L.polygon(_smoothRing(coords, 2), {
+  /* Detailed shapes (8+ points, from regions.json) are rounded once; bare boxes twice. */
+  var poly = L.polygon(_smoothRing(coords, coords.length >= 8 ? 1 : 2), {
     color:       color,
     weight:      1,
     fillColor:   color,
@@ -1180,11 +1181,11 @@ function _renderHolyLand(map) {
   _region('empire-rome', 30, [[30.00,33.50],[30.00,37.50],[34.00,37.50],[34.00,33.50]], 'Roman Empire', '#8b0000', 0.04);
 
   /* Roman administrative provinces / regions c. AD 27–30 */
-  _addRegion([[33.30,34.70],[33.30,35.70],[32.55,35.70],[32.55,34.70]], 'Galilee',   '#4a8c3f', 0.09);
-  _addRegion([[32.55,34.70],[32.55,35.70],[31.88,35.70],[31.88,34.70]], 'Samaria',   '#9b7000', 0.08);
-  _addRegion([[31.88,34.50],[31.88,35.60],[31.00,35.60],[31.00,34.50]], 'Judea',     '#b33c3c', 0.08);
-  _addRegion([[31.50,35.60],[31.50,36.40],[32.55,36.40],[32.55,35.60]], 'Perea',     '#5c3d9e', 0.08);
-  _addRegion([[32.55,35.60],[32.55,36.60],[33.30,36.60],[33.30,35.60]], 'Decapolis', '#2255aa', 0.07);
+  _region('region-galilee', 30, [[33.30,34.70],[33.30,35.70],[32.55,35.70],[32.55,34.70]], 'Galilee',   '#4a8c3f', 0.09);
+  _region('region-samaria', 30, [[32.55,34.70],[32.55,35.70],[31.88,35.70],[31.88,34.70]], 'Samaria',   '#9b7000', 0.08);
+  _region('region-judea', 30, [[31.88,34.50],[31.88,35.60],[31.00,35.60],[31.00,34.50]], 'Judea',     '#b33c3c', 0.08);
+  _region('region-perea', 30, [[31.50,35.60],[31.50,36.40],[32.55,36.40],[32.55,35.60]], 'Perea',     '#5c3d9e', 0.08);
+  _region('region-decapolis', 30, [[32.55,35.60],[32.55,36.60],[33.30,36.60],[33.30,35.60]], 'Decapolis', '#2255aa', 0.07);
 
   var cities = [
     { name: 'Jerusalem',         lat: COORDS.jerusalem[0], lon: COORDS.jerusalem[1], capital: true,
@@ -1253,16 +1254,18 @@ function _renderHolyLand(map) {
 /* ── 2. Paul's Missionary Journeys ──────────────────────────────────────── */
 function _renderPaulJourneys(map) {
   /* Roman Empire — the single political world Paul travels through */
-  _addRegion([
+  _region('empire-rome', 50, [
     [34.00,11.50],[34.00,42.00],[43.00,42.00],[43.00,11.50],[34.00,11.50]
   ], 'Roman Empire', '#8b0000', 0.04);
 
   /* Roman provinces — subdivisions of imperial territory c. AD 46–60 */
-  _addRegion([[36.00,36.00],[36.00,42.00],[38.50,42.00],[38.50,36.00]], 'Syria & Cilicia', '#9b7000', 0.07);
-  _addRegion([[36.00,25.00],[36.00,36.00],[40.50,36.00],[40.50,25.00]], 'Asia & Galatia',  '#2255aa', 0.07);
-  _addRegion([[40.50,22.00],[40.50,26.50],[43.00,26.50],[43.00,22.00]], 'Macedonia',        '#b33c3c', 0.07);
-  _addRegion([[37.00,21.50],[37.00,23.50],[40.50,23.50],[40.50,21.50]], 'Achaia',           '#4a8c3f', 0.07);
-  _addRegion([[34.50,33.00],[34.50,37.00],[36.00,37.00],[36.00,33.00]], 'Syria & Judea',    '#5c3d9e', 0.07);
+  _region('region-syria',     50, [[34.50,35.50],[34.50,38.00],[36.80,38.00],[36.80,35.50]], 'Syria',     '#9b7000', 0.07);
+  _region('region-cilicia',   50, [[36.40,33.80],[36.40,36.30],[37.40,36.30],[37.40,33.80]], 'Cilicia',   '#9b7000', 0.07);
+  _region('region-galatia',   50, [[37.20,31.20],[37.20,34.50],[40.00,34.50],[40.00,31.20]], 'Galatia',   '#2255aa', 0.07);
+  _region('region-asia',      50, [[37.00,26.70],[37.00,30.00],[39.90,30.00],[39.90,26.70]], 'Asia',      '#2255aa', 0.07);
+  _region('region-macedonia', 50, [[39.90,21.10],[39.90,24.80],[41.50,24.80],[41.50,21.10]], 'Macedonia', '#b33c3c', 0.07);
+  _region('region-achaia',    50, [[36.70,21.30],[36.70,23.70],[38.50,23.70],[38.50,21.30]], 'Achaia',    '#4a8c3f', 0.07);
+  _region('region-judea',     50, [[31.55,34.64],[31.55,35.55],[32.08,35.55],[32.08,34.64]], 'Judea',     '#5c3d9e', 0.07);
 
   /* Routes — lat/lon waypoints */
   var journey1 = [
@@ -1450,7 +1453,7 @@ function _renderExodus(map) {
 /* ── 4. The Divided Kingdom ──────────────────────────────────────────────── */
 function _renderDividedKingdom(map) {
   /* Rising Assyrian power in the north — the eventual destroyer of both kingdoms */
-  _addRegion([[34.50,36.00],[34.50,46.00],[38.00,46.00],[38.00,36.00]], 'Assyrian Empire (rising power)', '#8b1a1a', 0.05);
+  _region('empire-assyria-core', -750, [[34.50,36.00],[34.50,46.00],[38.00,46.00],[38.00,36.00]], 'Assyrian Empire (rising power)', '#8b1a1a', 0.05);
   /* Egypt — the other great power dominating the south */
   _region('empire-egypt-core', -700, [[23.00,26.00],[23.00,36.00],[30.50,36.00],[30.50,26.00]], 'Egypt', '#9b7000', 0.06);
 
@@ -1458,12 +1461,12 @@ function _renderDividedKingdom(map) {
   _region('empire-phoenicia', -700, [[33.20,34.60],[33.20,35.55],[34.60,35.55],[34.60,34.60]], 'Phoenicia',    '#1a5fa8', 0.08);
   _region('empire-philistia', -700, [[31.50,34.40],[31.50,34.90],[31.88,34.90],[31.88,34.40]], 'Philistia',    '#7b5ea7', 0.09);
   _region('empire-aram-damascus', -800, [[33.20,35.55],[33.20,37.00],[34.60,37.00],[34.60,35.55]], 'Aram-Damascus','#c44d29', 0.08);
-  _addRegion([[31.00,35.55],[31.00,36.40],[31.88,36.40],[31.88,35.55]], 'Moab',         '#9b7000', 0.09);
-  _addRegion([[29.80,35.00],[29.80,36.40],[31.00,36.40],[31.00,35.00]], 'Edom',         '#8b1a1a', 0.08);
-  _addRegion([[31.88,35.55],[31.88,36.40],[32.55,36.40],[32.55,35.55]], 'Ammon',        '#3d7a4a', 0.08);
+  _region('region-moab', -800, [[31.00,35.55],[31.00,36.40],[31.88,36.40],[31.88,35.55]], 'Moab',         '#9b7000', 0.09);
+  _region('region-edom', -800, [[29.80,35.00],[29.80,36.40],[31.00,36.40],[31.00,35.00]], 'Edom',         '#8b1a1a', 0.08);
+  _region('region-ammon', -800, [[31.88,35.55],[31.88,36.40],[32.55,36.40],[32.55,35.55]], 'Ammon',        '#3d7a4a', 0.08);
 
-  /* Approximate polygon for northern Israel */
-  var israelPolygon = [
+  /* Northern Israel and Judah: shared shapes from regions.json, inline outlines as fallback */
+  var israelPolygon = _regionCoords('empire-israel-north', -800) || [
     [33.25, 35.20],
     [33.20, 36.00],
     [32.55, 36.45],
@@ -1476,7 +1479,7 @@ function _renderDividedKingdom(map) {
   ];
 
   /* Approximate polygon for southern Judah */
-  var judahPolygon = [
+  var judahPolygon = _regionCoords('empire-judah', -800) || [
     [31.88, 35.40],
     [32.00, 35.72],
     [31.55, 35.55],
@@ -1678,10 +1681,10 @@ function _renderConquest(map) {
   _region('empire-canaan-states', -1400, [[30.50,34.20],[30.50,36.00],[33.30,36.00],[33.30,34.20]], 'Land of Canaan', '#9b7000', 0.05);
 
   /* Canaanite city-state regions and neighbours before the conquest */
-  _addRegion([[31.50,34.40],[31.50,34.90],[32.55,34.90],[32.55,34.40]], 'Philistine plain',  '#7b5ea7', 0.08);
-  _addRegion([[31.88,35.40],[31.88,36.00],[32.55,36.00],[32.55,35.40]], 'Jordan Valley',     '#2255aa', 0.07);
-  _addRegion([[32.55,35.00],[32.55,36.00],[33.20,36.00],[33.20,35.00]], "Hazor's domain",    '#b33c3c', 0.07);
-  _addRegion([[31.00,35.00],[31.00,35.55],[31.88,35.55],[31.88,35.00]], 'Jebusite highlands','#9b7000', 0.08);
+  _region('empire-philistia', -1175, [[31.50,34.40],[31.50,34.90],[32.55,34.90],[32.55,34.40]], 'Philistine plain',  '#7b5ea7', 0.08);
+  _region('region-jordan-valley', -1400, [[31.88,35.40],[31.88,36.00],[32.55,36.00],[32.55,35.40]], 'Jordan Valley',     '#2255aa', 0.07);
+  _region('region-hazor', -1400, [[32.55,35.00],[32.55,36.00],[33.20,36.00],[33.20,35.00]], 'Hazor\'s domain',    '#b33c3c', 0.07);
+  _region('region-jebusite-highlands', -1400, [[31.00,35.00],[31.00,35.55],[31.88,35.55],[31.88,35.00]], 'Jebusite highlands','#9b7000', 0.08);
 
   /* Southern campaign: base at Gilgal → sweeping south through Canaanite cities */
   var southernCampaign = [
@@ -1998,13 +2001,13 @@ function _renderTwelveTribes(map) {
 /* ── 9. Time of the Judges ───────────────────────────────────────────────── */
 function _renderJudges(map) {
   /* Israel (tribal confederacy) — no king, no central power */
-  _addRegion([[30.75,34.65],[30.75,35.55],[33.30,35.55],[33.30,34.65]], 'Israelite tribal territories', '#3d7a4a', 0.05);
+  _region('empire-israel-united', -1000, [[30.75,34.65],[30.75,35.55],[33.30,35.55],[33.30,34.65]], 'Israelite tribal territories', '#3d7a4a', 0.05);
 
   /* Surrounding peoples who oppressed and threatened Israel during the Judges period */
   _region('empire-philistia', -1000, [[31.50,34.40],[31.50,34.90],[31.88,34.90],[31.88,34.40]], 'Philistia',    '#7b5ea7', 0.10);
-  _addRegion([[31.00,34.60],[31.00,35.00],[31.50,35.00],[31.50,34.60]], 'Shephelah',    '#9b7000', 0.07);
-  _addRegion([[31.88,35.55],[31.88,36.20],[32.55,36.20],[32.55,35.55]], 'Ammon/Gilead', '#3d7a4a', 0.07);
-  _addRegion([[31.00,35.55],[31.00,36.20],[31.88,36.20],[31.88,35.55]], 'Moab',         '#c44d29', 0.07);
+  _region('region-shephelah', -1100, [[31.00,34.60],[31.00,35.00],[31.50,35.00],[31.50,34.60]], 'Shephelah',    '#9b7000', 0.07);
+  _region('region-gilead', -1100, [[31.88,35.55],[31.88,36.20],[32.55,36.20],[32.55,35.55]], 'Ammon/Gilead', '#3d7a4a', 0.07);
+  _region('region-moab', -1100, [[31.00,35.55],[31.00,36.20],[31.88,36.20],[31.88,35.55]], 'Moab',         '#c44d29', 0.07);
 
   /* Key battles, judge homelands, and Philistine cities — c. 1380–1050 BC */
 
@@ -2085,8 +2088,8 @@ function _renderDavidKingdom(map) {
   /* Egypt — the great southern empire David maintained relations with */
   _region('empire-egypt-core', -1000, [[23.00,28.00],[23.00,36.00],[30.00,36.00],[30.00,28.00]], 'Egypt', '#9b7000', 0.06);
   /* Neighbours outside David's direct control */
-  _addRegion([[33.20,34.60],[33.20,35.55],[34.60,35.55],[34.60,34.60]], 'Phoenicia (allied)', '#1a5fa8', 0.07);
-  _addRegion([[31.00,34.30],[31.00,34.80],[31.88,34.80],[31.88,34.30]], 'Philistia (subdued)','#7b5ea7', 0.08);
+  _region('empire-phoenicia', -1000, [[33.20,34.60],[33.20,35.55],[34.60,35.55],[34.60,34.60]], 'Phoenicia (allied)', '#1a5fa8', 0.07);
+  _region('empire-philistia', -1000, [[31.00,34.30],[31.00,34.80],[31.88,34.80],[31.88,34.30]], 'Philistia (subdued)','#7b5ea7', 0.08);
 
   /* Approximate extent of David's domain including conquered and vassal states.
      The precise borders of his influence are uncertain; based on 2 Sam 8.   */
@@ -2187,7 +2190,8 @@ function _renderInvasions(map) {
   _region('empire-assyria-core', -700, [[35.00,37.00],[35.00,48.00],[38.00,48.00],[38.00,37.00]], 'Assyrian Empire',  '#8b1a1a', 0.07);
   _region('empire-babylon-core', -590, [[30.00,38.00],[30.00,50.00],[35.00,50.00],[35.00,38.00]], 'Babylonian Empire','#1a3a6b', 0.07);
   _region('empire-egypt-core', -600, [[22.00,26.00],[22.00,36.00],[30.00,36.00],[30.00,26.00]], 'Egypt',            '#9b7000', 0.07);
-  _addRegion([[31.00,34.40],[31.00,36.00],[33.30,36.00],[33.30,34.40]], 'Israel / Judah',   '#3d7a4a', 0.06);
+  _region('empire-israel-north', -750, [[31.90,34.90],[31.90,36.00],[33.30,36.00],[33.30,34.90]], 'Israel', '#3d7a4a', 0.06);
+  _region('empire-judah',        -750, [[30.60,34.70],[30.60,35.50],[31.90,35.50],[31.90,34.70]], 'Judah',  '#3d7a4a', 0.06);
 
   /* ── Assyrian conquest of northern Israel, 722 BC (Sargon II) ── */
   var assyrianRoute = [
@@ -2357,8 +2361,8 @@ function _renderReturnExile(map) {
   _addRegion([
     [23.00,25.00],[23.00,60.00],[39.00,60.00],[39.00,42.00],[37.00,36.00],[31.00,25.00],[23.00,25.00]
   ], 'Achaemenid Persian Empire', '#9b7000', 0.06);
-  _addRegion([[31.00,34.40],[31.00,36.00],[33.30,36.00],[33.30,34.40]], 'Judea / Yehud province', '#3d7a4a', 0.09);
-  _addRegion([[32.00,35.55],[32.00,36.50],[33.00,36.50],[33.00,35.55]], 'Samaria province', '#b33c3c', 0.07);
+  _region('region-yehud', -450, [[31.00,34.40],[31.00,36.00],[33.30,36.00],[33.30,34.40]], 'Yehud (Judah) province', '#3d7a4a', 0.09);
+  _region('region-samaria-province', -450, [[32.00,35.55],[32.00,36.50],[33.00,36.50],[33.00,35.55]], 'Samaria province', '#b33c3c', 0.07);
 
   /* Return route: Babylon → northwest along the Fertile Crescent → Damascus → Jerusalem.
      A direct desert crossing was impractical; all traffic followed the river valley north
@@ -2420,13 +2424,13 @@ function _renderReturnExile(map) {
 /* ── 14. Between the Testaments ─────────────────────────────────────────── */
 function _renderIntertestamental(map) {
   /* Ptolemaic sphere — Egypt and southern Palestine c. 323–198 BC */
-  _addRegion([[22.00,24.00],[22.00,37.50],[34.50,37.50],[34.50,24.00]], 'Ptolemaic Sphere', '#9b7000', 0.07);
+  _region('region-ptolemaic', -250, [[22.00,24.00],[22.00,37.50],[34.50,37.50],[34.50,24.00]], 'Ptolemaic kingdom (to 198 BC)', '#9b7000', 0.07);
   /* Seleucid Empire — Syria, Mesopotamia c. 312–64 BC */
   _region('empire-seleucid', -200, [[34.50,34.00],[34.50,50.00],[42.00,50.00],[42.00,34.00]], 'Seleucid Empire',  '#7b5ea7', 0.07);
   /* Hasmonean kingdom at greatest extent c. 100 BC — roughly all of Palestine */
-  _addRegion([[30.50,34.20],[30.50,36.50],[33.30,36.50],[33.30,34.20]], 'Hasmonean Kingdom', '#b33c3c', 0.10);
+  _region('region-hasmonean', -90, [[30.50,34.20],[30.50,36.50],[33.30,36.50],[33.30,34.20]], 'Hasmonean kingdom (c. 90 BC)', '#b33c3c', 0.10);
   /* Nabataean kingdom — controls trade routes south and east of Judea */
-  _addRegion([[27.50,34.50],[27.50,38.50],[31.00,38.50],[31.00,34.50]], 'Nabataean Kingdom', '#c44d29', 0.08);
+  _region('region-arabia', -90, [[27.50,34.50],[27.50,38.50],[31.00,38.50],[31.00,34.50]], 'Nabataean Kingdom', '#c44d29', 0.08);
 
   /* Alexander's conquest march through the Levant, 334–323 BC */
   var alexanderRoute = [
@@ -2504,11 +2508,11 @@ function _renderIntertestamental(map) {
 /* ── 15. The Seven Churches of Revelation ───────────────────────────────── */
 function _renderSevenChurches(map) {
   /* Roman Empire — the imperial framework in which all seven churches existed */
-  _addRegion([
+  _region('empire-rome', 95, [
     [35.00,24.00],[35.00,32.00],[42.00,32.00],[42.00,24.00],[35.00,24.00]
   ], 'Roman Empire', '#8b0000', 0.04);
   /* Roman Province of Asia — the specific administrative province of the seven letters */
-  _addRegion([
+  _region('region-asia', 95, [
     [36.70,26.00],[36.70,30.50],[40.50,30.50],[40.50,26.00],[36.70,26.00]
   ], 'Province of Asia', '#7b5ea7', 0.08);
 
