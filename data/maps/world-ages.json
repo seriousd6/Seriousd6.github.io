@@ -1,0 +1,1181 @@
+{
+  "_meta": {
+    "purpose": "The wider world in each age of the Bible timeline: the great powers, major events and places of interest. Read by the Maps page (map 'world-ages', assets/js/maps.js) and the timeline's 'Meanwhile in the world' note (assets/js/timeline.js).",
+    "coordOrder": "[lat, lon]",
+    "dates": "World dates are those historians commonly give. Early ones (before about 1000 BC) are approximate and are not always easy to fit to the Bible timeline's own dates; each age's note says where.",
+    "shapes": "Power shapes are rough teaching outlines of the land a power held at its height within the age, not borders. 'region' names a shape in data/maps/regions.json; otherwise 'coords' gives one.",
+    "schema": "ages[] {id = a timeline era id, label, span, center, zoom, summary, note?, powers[] {name, years, color, region|coords, desc, refs?, short? (map label), labelAt? [lat, lon]}, events[] {name, year, lat, lon, desc, refs?}, places[] {name, lat, lon, desc, refs?}}"
+  },
+  "ages": [
+    {
+      "id": "creation",
+      "label": "Before Abraham",
+      "span": "before about 2100 BC",
+      "center": [30, 45],
+      "zoom": 2,
+      "summary": "Genesis 10 and 11 describe the spread of the nations after the Flood and name the first great cities of Shinar (southern Mesopotamia): Babel, Erech and Accad, and, to the north, Nineveh. These are among the oldest cities known. Alongside them stood the kingdoms of Egypt on the Nile, the cities of the Indus valley, and the builders of great stone monuments in Europe and the first towns of the Americas.",
+      "note": "Historians date this early world from king lists, the layers of ruined cities and radiocarbon, and the dates shown are the ones they commonly give. Several of them, such as the first writing, the Great Pyramid, Stonehenge and Caral, come before about 2350 BC, the date for the Flood that this timeline reaches by adding up the Hebrew genealogies of Genesis 5 and 11. Christians who read those genealogies as complete usually hold that the conventional dates for this early period are too long; others read the genealogies as selective, or follow the longer figures of the Greek Old Testament, which put the Flood nearer 3000 BC. See 'About these dates' on the timeline.",
+      "powers": [
+        {
+          "name": "Sumer and Akkad",
+          "years": "city-states; Akkadian empire c. 2334–2154 BC",
+          "color": "#9b2335",
+          "coords": [[37.0, 38.0], [37.3, 41.5], [36.4, 44.5], [34.5, 46.5], [32.0, 48.3], [30.0, 48.4], [30.6, 46.0], [32.6, 44.0], [34.5, 41.0], [35.8, 38.0]],
+          "desc": "The cities of Sumer in southern Mesopotamia, among them Uruk (Erech), Ur and Kish, were among the first in the world to have writing, schools and written law. Sargon of Akkad united them with northern Mesopotamia about 2334 BC in what is often called the first empire. Genesis names Erech and Accad among the cities of Nimrod's kingdom in the land of Shinar.",
+          "refs": ["Genesis 10:10", "Genesis 11:2"],
+          "labelAt": [34.5, 42.0]
+        },
+        {
+          "name": "Egypt: the Old Kingdom",
+          "years": "c. 2700–2200 BC",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "A united kingdom along the Nile ruled by pharaohs regarded as gods, the age of the great pyramids. Genesis counts Egypt (Mizraim) among the sons of Ham.",
+          "refs": ["Genesis 10:6"]
+        },
+        {
+          "name": "Elam",
+          "years": "from before 2500 BC",
+          "color": "#7c4fa0",
+          "coords": [[33.5, 46.5], [33.2, 49.5], [31.5, 51.5], [29.6, 52.0], [29.6, 49.6], [30.5, 48.0], [32.0, 47.0]],
+          "desc": "A kingdom in the hills and plain east of the Tigris, with its capital at Susa, often at war with the cities of Sumer. Genesis names Elam as a son of Shem.",
+          "refs": ["Genesis 10:22"]
+        },
+        {
+          "name": "The Indus valley cities",
+          "years": "c. 2600–1900 BC",
+          "color": "#2a6b6b",
+          "coords": [[33.5, 72.5], [32.0, 75.5], [29.5, 74.5], [26.5, 71.5], [24.0, 71.5], [22.5, 72.8], [22.5, 69.0], [24.5, 67.0], [27.5, 67.5], [30.5, 69.5]],
+          "desc": "Carefully planned brick cities such as Mohenjo-daro and Harappa, with drains, granaries and standard weights, spread over the valley of the Indus in what is now Pakistan and India. Their writing has never been read."
+        }
+      ],
+      "events": [
+        {
+          "name": "Writing begins in Sumer",
+          "year": "c. 3200 BC",
+          "lat": 31.322,
+          "lon": 45.636,
+          "desc": "At Uruk, the Erech of Genesis, scribes began to keep accounts by pressing signs into clay, the start of cuneiform writing. Egypt's hieroglyphs appeared about the same time.",
+          "refs": ["Genesis 10:10"]
+        },
+        {
+          "name": "The Great Pyramid built",
+          "year": "c. 2560 BC",
+          "lat": 29.979,
+          "lon": 31.134,
+          "desc": "Pharaoh Khufu's tomb at Giza, about 146 metres high, remained the tallest building in the world for almost four thousand years."
+        },
+        {
+          "name": "The great stones of Stonehenge raised",
+          "year": "c. 2500 BC",
+          "lat": 51.179,
+          "lon": -1.826,
+          "desc": "On Salisbury Plain in Britain, farmers raised a circle of huge stones lined up with the midsummer sunrise and midwinter sunset, a gathering place for ceremonies and burials."
+        },
+        {
+          "name": "Sargon of Akkad builds an empire",
+          "year": "c. 2334 BC",
+          "lat": 33.1,
+          "lon": 44.1,
+          "desc": "Sargon conquered the cities of Sumer and ruled from Akkad (the Accad of Genesis 10:10, whose ruins have not yet been found) to the Mediterranean, the first ruler known to have joined many peoples into one realm.",
+          "refs": ["Genesis 10:10"]
+        },
+        {
+          "name": "Ur-Nammu's ziggurat and laws",
+          "year": "c. 2100 BC",
+          "lat": 30.962,
+          "lon": 46.103,
+          "desc": "Ur-Nammu, king of Ur, built the great stepped temple tower whose core still stands, and issued the oldest law code yet found. This was Ur at the height of its glory, the city Abraham's family left.",
+          "refs": ["Genesis 11:31"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Mountains of Ararat",
+          "lat": 39.7,
+          "lon": 44.3,
+          "desc": "The ark came to rest 'upon the mountains of Ararat', the land later called Urartu, in the highlands where Turkey, Armenia and Iran now meet.",
+          "refs": ["Genesis 8:4"]
+        },
+        {
+          "name": "Babylon (Babel)",
+          "lat": 32.536,
+          "lon": 44.421,
+          "desc": "Genesis places the tower of Babel in the plain of Shinar. Mesopotamian cities were built around stepped temple towers (ziggurats), and Babylon's later tower, Etemenanki, was one of the largest.",
+          "refs": ["Genesis 11:4", "Genesis 11:9"]
+        },
+        {
+          "name": "Nineveh",
+          "lat": 36.359,
+          "lon": 43.153,
+          "desc": "Already an old city in this age, Nineveh on the Tigris is named in Genesis among the cities built in Assyria. It later became the capital of the Assyrian empire.",
+          "refs": ["Genesis 10:11"]
+        },
+        {
+          "name": "Mohenjo-daro",
+          "lat": 27.329,
+          "lon": 68.139,
+          "desc": "One of the largest Indus valley cities, with a great bath, grid streets and covered drains, home to perhaps 40,000 people."
+        },
+        {
+          "name": "Caral, Peru",
+          "lat": -10.893,
+          "lon": -77.52,
+          "desc": "The oldest known city in the Americas, with stepped platform mounds and sunken plazas built in a desert valley near the Pacific coast about 2600 BC."
+        }
+      ]
+    },
+    {
+      "id": "patriarchs",
+      "label": "The world of the patriarchs",
+      "span": "about 2100–1800 BC",
+      "center": [33, 40],
+      "zoom": 3,
+      "summary": "Abraham left Ur at the end of its great age, when the cities of Mesopotamia traded across the whole Near East. Egypt was strong and united again under the pharaohs of the Middle Kingdom, merchants from Assur carried tin and cloth to Anatolia, and the first palaces were rising on Crete. The kings who fought in Genesis 14 belong to this world of small, shifting kingdoms.",
+      "note": "On the dating used in this timeline Abraham is called about 2091 BC; those who count the 430 years of Exodus 12:40 from God's promise to Abraham place the patriarchs some two centuries later, alongside Hammurabi of Babylon (shown in the next age).",
+      "powers": [
+        {
+          "name": "Ur and the cities of Sumer",
+          "years": "Third Dynasty of Ur c. 2112–2004 BC",
+          "color": "#9b2335",
+          "coords": [[35.5, 42.5], [35.3, 45.0], [33.0, 47.0], [30.5, 48.0], [30.0, 46.0], [32.0, 44.0], [34.0, 42.0]],
+          "desc": "Under the kings of Ur's Third Dynasty, Sumer had a final flowering: a large state run by scribes with detailed records of farms, workshops and taxes. It fell to the Elamites about 2004 BC, and the region broke into rival kingdoms led by Amorites, people from the west.",
+          "refs": ["Genesis 11:28"]
+        },
+        {
+          "name": "Egypt: the Middle Kingdom",
+          "years": "c. 2050–1710 BC",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "After a time of division, the kings of Thebes reunited Egypt about 2050 BC. It was a classic age of Egyptian writing, and the kingdom drained marshes, built forts in Nubia and traded with Canaan. Abraham went down to Egypt in a famine.",
+          "refs": ["Genesis 12:10"]
+        },
+        {
+          "name": "Elam",
+          "years": "c. 2000–1750 BC at its height",
+          "color": "#7c4fa0",
+          "coords": [[33.5, 46.5], [33.2, 49.5], [31.5, 51.5], [29.6, 52.0], [29.6, 49.6], [30.5, 48.0], [32.0, 47.0]],
+          "desc": "Elam overthrew Ur and for a time held sway over Mesopotamian cities. Genesis 14 names Chedorlaomer, king of Elam, as leader of the eastern kings whom Abraham pursued; the name is Elamite in form.",
+          "refs": ["Genesis 14:1", "Genesis 14:15"]
+        },
+        {
+          "name": "Minoan Crete",
+          "years": "c. 2000–1450 BC",
+          "color": "#1a5fa8",
+          "coords": [[35.65, 23.5], [35.6, 26.3], [34.9, 26.3], [34.9, 23.5]],
+          "desc": "A sea-trading people on the island of Crete who built great palaces with storerooms, frescoes and drains. Many scholars link Crete with Caphtor, the homeland of the Philistines in the Old Testament.",
+          "refs": ["Amos 9:7"]
+        },
+        {
+          "name": "Erlitou, China",
+          "years": "c. 1900–1500 BC",
+          "color": "#2a7a3a",
+          "coords": [[36.0, 110.0], [36.0, 114.5], [34.5, 115.5], [33.3, 114.0], [33.5, 110.5], [34.8, 109.5]],
+          "desc": "The first Chinese state with palaces and bronze workshops grew up in the middle Yellow River valley. Many Chinese historians identify it with the Xia, the first dynasty of the Chinese histories."
+        }
+      ],
+      "events": [
+        {
+          "name": "Ur falls to the Elamites",
+          "year": "c. 2004 BC",
+          "lat": 30.962,
+          "lon": 46.103,
+          "desc": "Elamite armies sacked Ur and carried off its last king. Sumerian poets mourned the city in the 'Lament for Ur'. Abraham's family had left for Haran (Genesis 11:31), and the old order they knew came to an end.",
+          "refs": ["Genesis 11:31"]
+        },
+        {
+          "name": "Assyrian merchants at Kanesh",
+          "year": "c. 1950–1750 BC",
+          "lat": 38.85,
+          "lon": 35.635,
+          "desc": "Traders from Assur lived in a merchant quarter at Kanesh in central Anatolia, sending tin and woollen cloth by donkey caravan. Over 20,000 of their clay letters and contracts have been found, a window on business and family life in Abraham's century."
+        },
+        {
+          "name": "The first palace at Knossos",
+          "year": "c. 1950 BC",
+          "lat": 35.298,
+          "lon": 25.163,
+          "desc": "The Minoans built a great palace at Knossos on Crete, a maze of rooms, courtyards and storerooms that later Greeks remembered in the legend of the labyrinth."
+        },
+        {
+          "name": "The earliest alphabet",
+          "year": "c. 1850–1500 BC",
+          "lat": 29.037,
+          "lon": 33.459,
+          "desc": "At the turquoise mines of Serabit el-Khadim in Sinai, Semitic workers scratched short inscriptions using a few dozen signs for sounds, adapted from Egyptian pictures. From this alphabet came the Hebrew, Phoenician, Greek and Latin letters."
+        },
+        {
+          "name": "The Indus cities decline",
+          "year": "c. 1900 BC",
+          "lat": 30.631,
+          "lon": 72.864,
+          "desc": "As rivers shifted and the climate dried, the great cities of the Indus valley, such as Harappa, emptied, and people moved into smaller villages to the east."
+        }
+      ],
+      "places": [
+        {
+          "name": "Mari",
+          "lat": 34.55,
+          "lon": 40.889,
+          "desc": "A city on the Euphrates whose royal archive of some 20,000 tablets (c. 1800 BC) describes tent-dwelling herdsmen, treaties sealed by sacrifice and prophets who brought messages to the king, a world much like that of the patriarchs."
+        },
+        {
+          "name": "Ebla",
+          "lat": 35.798,
+          "lon": 36.798,
+          "desc": "A great Syrian city whose palace library of about 17,000 tablets (c. 2400–2300 BC) is one of the oldest archives found; the city flourished again in the patriarchs' time."
+        },
+        {
+          "name": "Byblos",
+          "lat": 34.119,
+          "lon": 35.646,
+          "desc": "An ancient port on the coast of Lebanon that shipped cedar to Egypt for centuries. The Greek word for book, biblos, from which 'Bible' comes, is named after the papyrus traded through it."
+        },
+        {
+          "name": "Haran",
+          "lat": 36.865,
+          "lon": 39.031,
+          "desc": "A caravan city on the trade road between Mesopotamia and Syria, and like Ur a centre of the moon-god's worship. Abraham's family settled here, and Jacob later found his wives among his relatives here.",
+          "refs": ["Genesis 11:31", "Genesis 29:4"]
+        }
+      ]
+    },
+    {
+      "id": "exodus",
+      "label": "The world of Israel in Egypt and the Exodus",
+      "span": "about 1800–1400 BC",
+      "center": [33, 32],
+      "zoom": 3,
+      "summary": "While Israel grew into a people in Egypt, the great powers of the ancient world took shape. Hammurabi made Babylon a kingdom, the Hittites rose in Anatolia, foreign kings called the Hyksos ruled northern Egypt and were driven out, and Egypt became an empire reaching into Canaan and Syria. Far to the east the Shang kings ruled northern China.",
+      "note": "This timeline places the Exodus about 1446 BC, under the warrior pharaohs of Egypt's 18th dynasty. Those who prefer about 1270–1260 BC place it under Ramesses II, shown in the next age.",
+      "powers": [
+        {
+          "name": "Egypt: the New Kingdom",
+          "years": "c. 1550–1070 BC",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "After the Hyksos were expelled about 1550 BC, pharaohs such as Thutmose III built Egypt into an empire stretching from Nubia to the Euphrates. Exodus describes a king 'who knew not Joseph' who forced Israel into slave labour on his store cities.",
+          "refs": ["Exodus 1:8", "Exodus 1:11"]
+        },
+        {
+          "name": "Babylon under Hammurabi",
+          "years": "1792–1750 BC",
+          "color": "#9b2335",
+          "coords": [[36.5, 40.5], [36.2, 44.5], [33.0, 47.0], [30.5, 48.0], [30.0, 46.0], [32.0, 44.0], [34.5, 40.5]],
+          "desc": "Hammurabi turned Babylon from a small city into the capital of all southern Mesopotamia. The city kept its prestige for over a thousand years.",
+          "short": "Babylon",
+          "labelAt": [32.0, 45.0]
+        },
+        {
+          "name": "The Hittites",
+          "years": "Old Kingdom c. 1650–1500 BC",
+          "color": "#5a6b2a",
+          "coords": [[41.5, 31.5], [41.6, 35.5], [40.0, 38.0], [38.0, 37.5], [37.0, 35.0], [37.5, 32.5], [39.5, 30.5]],
+          "desc": "An Indo-European people who built a kingdom in central Anatolia with its capital at Hattusa. The Old Testament mentions Hittites living in Canaan (how they relate to the Anatolian kingdom is debated), such as Ephron, from whom Abraham bought the cave of Machpelah.",
+          "refs": ["Genesis 23:10"]
+        },
+        {
+          "name": "Mitanni",
+          "years": "c. 1550–1300 BC",
+          "color": "#7c4fa0",
+          "coords": [[37.8, 38.0], [37.8, 43.5], [35.8, 44.0], [35.0, 41.5], [35.5, 38.5], [36.5, 37.0]],
+          "desc": "A kingdom of horse-breeding chariot warriors in northern Mesopotamia and Syria, Egypt's main rival in the north until the Hittites destroyed it.",
+          "labelAt": [37.2, 40.5]
+        },
+        {
+          "name": "Shang China",
+          "years": "c. 1600–1046 BC",
+          "color": "#2a7a3a",
+          "coords": [[37.5, 111.5], [37.5, 117.0], [35.5, 118.5], [33.5, 117.5], [33.0, 113.5], [34.5, 110.5]],
+          "desc": "The first Chinese dynasty known from its own writings, ruling the North China Plain with bronze-armed chariot armies and walled cities."
+        }
+      ],
+      "events": [
+        {
+          "name": "Hammurabi's laws",
+          "year": "c. 1754 BC",
+          "lat": 32.536,
+          "lon": 44.421,
+          "desc": "Hammurabi set up stone pillars inscribed with 282 laws. Many deal with the same matters as the laws of Moses, such as an ox that gores or an eye for an eye, which makes the differences between them all the clearer. Hammurabi says the gods called him to give justice, but the laws are his own; Israel's law came as the covenant word of the LORD to his people. It also set a higher value on human life: no one was put to death for stealing goods, children were not put to death for their parents' crimes (in Hammurabi's laws a builder's son could be), and penalties did not change with the rank of the victim.",
+          "refs": ["Exodus 21:24", "Exodus 21:28", "Deuteronomy 24:16"]
+        },
+        {
+          "name": "The Hyksos rule from Avaris",
+          "year": "c. 1650–1550 BC",
+          "lat": 30.787,
+          "lon": 31.821,
+          "desc": "Kings of Semitic, Canaanite origin ruled northern Egypt from Avaris in the eastern Delta, close to the region the Bible calls Goshen. Ramesses II later built his city Pi-Ramesse beside it, and many identify that city with the store city Raamses of Exodus 1:11.",
+          "refs": ["Genesis 47:27", "Exodus 1:11"]
+        },
+        {
+          "name": "Thera erupts",
+          "year": "c. 1600 BC",
+          "lat": 36.404,
+          "lon": 25.396,
+          "desc": "One of the largest volcanic eruptions in human history blew apart the island of Thera (Santorini) and buried the town of Akrotiri in ash, damaging Minoan Crete."
+        },
+        {
+          "name": "The Hittites sack Babylon",
+          "year": "1595 BC",
+          "lat": 32.536,
+          "lon": 44.421,
+          "desc": "The Hittite king Mursili I marched more than a thousand kilometres to plunder Babylon, ending Hammurabi's dynasty. The Kassites then ruled Babylon for four centuries."
+        },
+        {
+          "name": "Thutmose III wins at Megiddo",
+          "year": "c. 1457 BC",
+          "lat": 32.585,
+          "lon": 35.185,
+          "desc": "Pharaoh Thutmose III defeated a league of Canaanite kings at Megiddo, the first battle in history described in detail, and made Canaan part of Egypt's empire. The name Armageddon in Revelation is usually taken to mean 'mountain of Megiddo'.",
+          "refs": ["Revelation 16:16"]
+        },
+        {
+          "name": "Hatshepsut's temple",
+          "year": "c. 1470 BC",
+          "lat": 25.738,
+          "lon": 32.607,
+          "desc": "Queen Hatshepsut, one of Egypt's few women pharaohs, built her terraced temple into the cliffs at Deir el-Bahri across the Nile from Thebes."
+        }
+      ],
+      "places": [
+        {
+          "name": "Karnak, Thebes",
+          "lat": 25.719,
+          "lon": 32.657,
+          "desc": "The vast temple of the god Amun at Thebes, Egypt's religious capital, enlarged by pharaoh after pharaoh for two thousand years. The LORD's plagues were judgments 'against all the gods of Egypt'.",
+          "refs": ["Exodus 12:12"]
+        },
+        {
+          "name": "Hattusa",
+          "lat": 40.019,
+          "lon": 34.615,
+          "desc": "The Hittite capital in central Anatolia, whose archive of some 30,000 tablets includes treaties laid out much like the covenant in Deuteronomy: history, terms, witnesses, blessings and curses."
+        },
+        {
+          "name": "Mycenae",
+          "lat": 37.731,
+          "lon": 22.756,
+          "desc": "A fortress-palace in southern Greece whose rich shaft graves (c. 1600 BC) mark the rise of the first Greek civilization, later remembered in Homer's poems."
+        },
+        {
+          "name": "Serabit el-Khadim",
+          "lat": 29.037,
+          "lon": 33.459,
+          "desc": "Egypt's turquoise mines and temple to Hathor in the mountains of Sinai, worked by Semitic labourers, where the earliest alphabetic writing has been found."
+        }
+      ]
+    },
+    {
+      "id": "conquest",
+      "label": "The world of the conquest and the judges",
+      "span": "about 1400–1050 BC",
+      "center": [35, 30],
+      "zoom": 3,
+      "summary": "While Israel settled in Canaan and was ruled by judges, the great powers fought over Syria and then collapsed. Egypt and the Hittites met at Kadesh and made peace. About 1200 BC a wave of destruction swept the eastern Mediterranean: cities burned, the Hittite empire fell and the Sea Peoples, among them the Philistines, settled on the coast of Canaan. In the Americas the Olmec built the first great centres of Mexico.",
+      "note": "On the early date of the Exodus these centuries are the time of the judges; on the late date the conquest falls about 1230–1200 BC, at the very end of the Bronze Age.",
+      "powers": [
+        {
+          "name": "Egypt: the New Kingdom",
+          "years": "c. 1550–1070 BC",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "Egypt was at the height of its wealth under Amenhotep III and Ramesses II, and still claimed Canaan, though its hold there weakened. After about 1150 BC it lost its Asian empire for good."
+        },
+        {
+          "name": "The Hittite empire",
+          "years": "c. 1400–1180 BC",
+          "color": "#5a6b2a",
+          "coords": [[41.5, 31.0], [41.8, 36.0], [40.5, 39.5], [38.5, 40.0], [36.5, 38.5], [35.5, 37.0], [36.5, 35.5], [37.0, 33.0], [38.5, 30.0], [40.0, 29.5]],
+          "desc": "Under Suppiluliuma I the Hittites destroyed Mitanni and took over northern Syria. Their empire fell suddenly about 1180 BC, though Hittite kingdoms lived on in Syria, and the 'kings of the Hittites' still appear in the days of Solomon.",
+          "refs": ["1 Kings 10:29"]
+        },
+        {
+          "name": "Assyria",
+          "years": "Middle Assyrian kingdom c. 1365–1050 BC",
+          "color": "#9b2335",
+          "region": "empire-assyria-core",
+          "desc": "From its home on the upper Tigris, Assyria became a great power and under Tiglath-Pileser I (c. 1114–1076 BC) reached the Mediterranean."
+        },
+        {
+          "name": "Mycenaean Greece",
+          "years": "c. 1450–1150 BC",
+          "color": "#1a5fa8",
+          "coords": [[40.0, 21.5], [40.0, 23.5], [38.0, 24.2], [36.5, 23.2], [36.6, 21.6], [38.3, 21.0]],
+          "desc": "Warrior kingdoms ruled from fortified palaces such as Mycenae and Pylos, which also took over Crete. They wrote an early form of Greek, and their world was remembered in the stories of the Trojan War."
+        },
+        {
+          "name": "The Philistines",
+          "years": "from c. 1175 BC",
+          "color": "#c44d29",
+          "region": "empire-philistia",
+          "desc": "One of the Sea Peoples, who came from the Aegean ('Caphtor') and settled five cities on the coast of Canaan: Gaza, Ashkelon, Ashdod, Gath and Ekron. They were Israel's chief enemy from Samson to David.",
+          "refs": ["Judges 13:1", "Amos 9:7"]
+        },
+        {
+          "name": "The Olmec",
+          "years": "c. 1200–400 BC",
+          "color": "#2a6b6b",
+          "coords": [[19.0, -96.5], [18.8, -94.0], [18.2, -92.5], [17.5, -93.5], [17.8, -95.5], [18.3, -96.8]],
+          "desc": "The first great civilization of Mexico, on the hot lowlands of the Gulf coast, known for colossal stone heads of their rulers."
+        }
+      ],
+      "events": [
+        {
+          "name": "The Amarna letters",
+          "year": "c. 1350 BC",
+          "lat": 27.645,
+          "lon": 30.896,
+          "desc": "Clay letters found at Akhenaten's capital, Amarna, include pleas from the kings of Canaanite cities, among them Jerusalem, Megiddo and Shechem, asking Pharaoh for help against raiders they call the Habiru. They show Canaan as a patchwork of small city-states, as Joshua describes it.",
+          "refs": ["Joshua 10:1", "Joshua 12:7"]
+        },
+        {
+          "name": "The battle of Kadesh",
+          "year": "c. 1274 BC",
+          "lat": 34.557,
+          "lon": 36.519,
+          "desc": "Ramesses II and the Hittite king fought a great chariot battle at Kadesh on the Orontes. Both claimed victory, and about 1259 BC they signed the oldest peace treaty whose text survives."
+        },
+        {
+          "name": "Tutankhamun buried",
+          "year": "c. 1323 BC",
+          "lat": 25.74,
+          "lon": 32.602,
+          "desc": "The young pharaoh was buried in the Valley of the Kings, the royal burial ground of the New Kingdom, with treasures found almost intact in 1922."
+        },
+        {
+          "name": "Israel named in Egypt",
+          "year": "c. 1208 BC",
+          "lat": 25.72,
+          "lon": 32.61,
+          "desc": "Pharaoh Merneptah's victory stone lists the peoples he claimed to have beaten in Canaan and says 'Israel is laid waste, his seed is not'. It is the oldest mention of Israel outside the Bible, and it shows Israel already settled as a people in Canaan."
+        },
+        {
+          "name": "Ugarit destroyed",
+          "year": "c. 1185 BC",
+          "lat": 35.602,
+          "lon": 35.782,
+          "desc": "The rich port city of Ugarit in Syria was burned and never rebuilt. Its tablets, in a language close to Hebrew, describe the worship of Baal, El and Asherah that the Israelites were drawn into in the days of the judges.",
+          "refs": ["Judges 2:13"]
+        },
+        {
+          "name": "Egypt fights the Sea Peoples",
+          "year": "c. 1177 BC",
+          "lat": 25.719,
+          "lon": 32.601,
+          "desc": "Ramesses III's temple at Medinet Habu shows his battles by land and sea against the Sea Peoples, including the Peleset, the Philistines, who soon afterwards settled on the coast of Canaan."
+        },
+        {
+          "name": "Writing on Shang oracle bones",
+          "year": "c. 1250 BC",
+          "lat": 36.126,
+          "lon": 114.316,
+          "desc": "At Anyang, the last Shang capital, kings asked questions of their ancestors by cracking ox bones and turtle shells and wrote the answers on them, the earliest Chinese writing."
+        }
+      ],
+      "places": [
+        {
+          "name": "Troy",
+          "lat": 39.957,
+          "lon": 26.239,
+          "desc": "A fortified city near the Dardanelles destroyed about 1180 BC, often linked with the Trojan War of Homer's Iliad."
+        },
+        {
+          "name": "Abu Simbel",
+          "lat": 22.337,
+          "lon": 31.626,
+          "desc": "Ramesses II carved two temples into the cliffs of Nubia, fronted by four seated statues of himself twenty metres high, a show of Egypt's power to the south."
+        },
+        {
+          "name": "San Lorenzo",
+          "lat": 17.76,
+          "lon": -94.76,
+          "desc": "The first Olmec centre (c. 1200–900 BC), on a raised plateau where several of the colossal stone heads were found."
+        }
+      ]
+    },
+    {
+      "id": "monarchy",
+      "label": "The world of the kings",
+      "span": "about 1050–600 BC",
+      "center": [34, 30],
+      "zoom": 3,
+      "summary": "David and Solomon reigned while the great empires were weak, and the Phoenicians of Tyre traded across the whole Mediterranean. Then Assyria rose to rule the Near East, destroyed the northern kingdom of Israel and besieged Jerusalem, before falling itself. Far away, Greek cities held the first Olympic Games, Rome was founded, and in China the Zhou kings ruled a land of many states.",
+      "powers": [
+        {
+          "name": "The Assyrian empire",
+          "years": "c. 911–609 BC",
+          "color": "#9b2335",
+          "region": "empire-assyria-core",
+          "desc": "Assyria's armies conquered from Iran to Egypt, deporting whole peoples to break resistance. Its kings Shalmaneser, Tiglath-pileser, Sargon and Sennacherib are all named in Kings and Isaiah, and their own records mention Omri, Ahab, Jehu and Hezekiah.",
+          "refs": ["2 Kings 17:6", "Isaiah 10:5", "2 Kings 18:13"],
+          "short": "Assyria"
+        },
+        {
+          "name": "Egypt and Kush",
+          "years": "Kushite pharaohs c. 747–656 BC",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "Egypt was divided and weak for long stretches. Pharaoh Shishak plundered Jerusalem about 925 BC, and later the kings of Kush (Nubia) ruled Egypt; one of them, Tirhakah, marched against Sennacherib.",
+          "refs": ["1 Kings 14:25", "2 Kings 19:9"]
+        },
+        {
+          "name": "Phoenicia",
+          "years": "the great age of Tyre c. 1000–600 BC",
+          "color": "#7c4fa0",
+          "region": "empire-phoenicia",
+          "desc": "The merchant cities of Tyre and Sidon sent ships as far as Spain and spread the alphabet around the Mediterranean. Hiram of Tyre supplied cedar and craftsmen for Solomon's temple, and Jezebel, daughter of the king of Sidon, brought Baal worship to Israel.",
+          "refs": ["1 Kings 5:1", "1 Kings 16:31", "Ezekiel 27:3"],
+          "labelAt": [34.6, 33.0]
+        },
+        {
+          "name": "The Greek city-states",
+          "years": "from c. 800 BC",
+          "color": "#1a5fa8",
+          "coords": [[40.6, 21.0], [40.5, 24.0], [38.8, 26.8], [37.0, 27.5], [36.4, 23.2], [36.7, 21.6], [38.4, 20.7]],
+          "desc": "After centuries of decline, Greece revived as many independent cities such as Athens, Sparta and Corinth, which founded colonies from the Black Sea to southern France."
+        },
+        {
+          "name": "Zhou China",
+          "years": "1046–256 BC",
+          "color": "#2a7a3a",
+          "coords": [[38.5, 108.0], [39.0, 117.0], [37.0, 120.5], [34.0, 120.0], [31.5, 118.5], [31.5, 112.0], [33.0, 106.5], [35.5, 105.5]],
+          "desc": "The Zhou overthrew the Shang and taught that Heaven gives the right to rule to a just king and takes it away from a wicked one. After 771 BC real power passed to many rival states."
+        },
+        {
+          "name": "The Olmec",
+          "years": "c. 1200–400 BC",
+          "color": "#2a6b6b",
+          "coords": [[19.0, -96.5], [18.8, -94.0], [18.2, -92.5], [17.5, -93.5], [17.8, -95.5], [18.3, -96.8]],
+          "desc": "From about 900 BC the Olmec centre at La Venta, with its great clay pyramid, was the leading city of Mesoamerica."
+        }
+      ],
+      "events": [
+        {
+          "name": "Carthage founded",
+          "year": "traditionally 814 BC",
+          "lat": 36.853,
+          "lon": 10.323,
+          "desc": "Settlers from Tyre founded Carthage in North Africa, which grew into a sea power that later fought Rome for the western Mediterranean."
+        },
+        {
+          "name": "The first Olympic Games",
+          "year": "776 BC",
+          "lat": 37.638,
+          "lon": 21.63,
+          "desc": "The Greeks counted their history from the first games held at Olympia in honour of Zeus, in the days of Uzziah of Judah and Jeroboam II of Israel. Paul later drew on the athletes' training and the victor's wreath.",
+          "refs": ["1 Corinthians 9:25"]
+        },
+        {
+          "name": "Rome founded",
+          "year": "traditionally 753 BC",
+          "lat": 41.891,
+          "lon": 12.486,
+          "desc": "By Roman tradition Romulus founded the city on the Palatine Hill. In this age it was a small kingdom among the hills of Latium."
+        },
+        {
+          "name": "The Zhou move east",
+          "year": "771 BC",
+          "lat": 34.62,
+          "lon": 112.454,
+          "desc": "After invaders killed King You, the Zhou court moved east to Luoyang. The kings kept their title, but power passed to the great lords of the Spring and Autumn period."
+        },
+        {
+          "name": "A Kushite pharaoh conquers Egypt",
+          "year": "c. 728 BC",
+          "lat": 18.535,
+          "lon": 31.85,
+          "desc": "Piye, king of Kush, set out from Napata beside the sacred mountain of Jebel Barkal and conquered all Egypt. His dynasty ruled until the Assyrians drove it out. Isaiah 18 speaks to this land 'beyond the rivers of Ethiopia' and the ambassadors it sent by sea.",
+          "refs": ["Isaiah 18:1-2"]
+        },
+        {
+          "name": "Nineveh: a royal library, then ruin",
+          "year": "c. 650–612 BC",
+          "lat": 36.359,
+          "lon": 43.153,
+          "desc": "Ashurbanipal gathered a library of thousands of tablets at Nineveh, including the Babylonian flood story. Only decades later, in 612 BC, the Babylonians and Medes destroyed the city, as Nahum and Zephaniah had foretold.",
+          "refs": ["Nahum 3:7", "Zephaniah 2:13"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Tyre",
+          "lat": 33.271,
+          "lon": 35.196,
+          "desc": "The island city of the Phoenicians, queen of the Mediterranean trade, whose pride and fall Ezekiel lamented.",
+          "refs": ["Ezekiel 27:3", "Ezekiel 28:2"]
+        },
+        {
+          "name": "Dhiban (the Mesha Stone)",
+          "lat": 31.501,
+          "lon": 35.777,
+          "desc": "At Dibon, capital of Moab, a stone (c. 840 BC) records King Mesha's revolt against Israel, naming Omri, Israel and the LORD, the other side of the story in 2 Kings 3.",
+          "refs": ["2 Kings 3:4-5"]
+        },
+        {
+          "name": "Delphi",
+          "lat": 38.482,
+          "lon": 22.501,
+          "desc": "The Greeks' most famous oracle, where a priestess of Apollo gave answers to cities and kings for over a thousand years."
+        },
+        {
+          "name": "Chavín de Huántar, Peru",
+          "lat": -9.593,
+          "lon": -77.177,
+          "desc": "A temple centre high in the Andes (c. 900–200 BC), with stone galleries and carved heads, the heart of the first civilization spread across much of Peru."
+        }
+      ]
+    },
+    {
+      "id": "exile",
+      "label": "The world of the exile and return",
+      "span": "about 605–430 BC",
+      "center": [34, 40],
+      "zoom": 3,
+      "summary": "Babylon under Nebuchadnezzar destroyed Jerusalem and carried Judah into exile. Then Cyrus of Persia took Babylon and let the Jews go home, and the Persian empire became the largest the world had yet seen. In these same years Athens beat back the Persians and built the Parthenon, Rome became a republic, and in the east Confucius taught in China and the Buddha in India.",
+      "powers": [
+        {
+          "name": "The Babylonian empire",
+          "years": "626–539 BC",
+          "color": "#9b2335",
+          "region": "empire-babylon-core",
+          "desc": "Nebuchadnezzar II (605–562 BC) took over Assyria's empire, captured Jerusalem in 597 and destroyed it in 586, and rebuilt Babylon as the greatest city of its day. Daniel served at his court.",
+          "refs": ["2 Kings 25:8-9", "Daniel 4:30"],
+          "short": "Babylon",
+          "labelAt": [32.5, 43.0]
+        },
+        {
+          "name": "The Persian empire",
+          "years": "550–330 BC",
+          "color": "#7c4fa0",
+          "region": "empire-persia-core",
+          "desc": "Cyrus the Great united the Medes and Persians, took Babylon in 539 BC and let the exiles return to rebuild the temple. His successors, Darius and Xerxes (Ahasuerus of Esther), ruled from India to Egypt and the edge of Greece.",
+          "refs": ["Isaiah 45:1", "Ezra 1:1-2", "Esther 1:1"],
+          "short": "Persia",
+          "labelAt": [33.0, 56.0]
+        },
+        {
+          "name": "Egypt",
+          "years": "26th dynasty 664–525 BC, then Persian",
+          "color": "#b8860b",
+          "region": "empire-egypt-core",
+          "desc": "Egypt revived under the kings of Sais; Pharaoh Neco killed Josiah at Megiddo and was beaten by Nebuchadnezzar at Carchemish. Many Judeans fled to Egypt, taking Jeremiah with them. Persia conquered Egypt in 525 BC.",
+          "refs": ["2 Kings 23:29", "Jeremiah 43:7"]
+        },
+        {
+          "name": "The Greek cities",
+          "years": "Athens' golden age c. 480–430 BC",
+          "color": "#1a5fa8",
+          "coords": [[40.6, 21.0], [40.5, 24.0], [38.8, 26.8], [37.0, 27.5], [36.4, 23.2], [36.7, 21.6], [38.4, 20.7]],
+          "desc": "Athens and Sparta led the Greeks against Persia. Athens then reached its golden age of democracy, drama, history writing and philosophy."
+        },
+        {
+          "name": "The Roman Republic",
+          "years": "from 509 BC",
+          "color": "#c44d29",
+          "coords": [[42.3, 11.5], [42.1, 13.2], [41.3, 13.8], [41.1, 12.6], [41.7, 12.0]],
+          "desc": "The Romans drove out their last king and set up a republic led by two elected consuls and the Senate. In this age Rome held only a small part of central Italy.",
+          "short": "Rome",
+          "labelAt": [43.0, 12.5]
+        },
+        {
+          "name": "Eastern Zhou China",
+          "years": "Spring and Autumn period 771–476 BC",
+          "color": "#2a7a3a",
+          "coords": [[38.5, 108.0], [39.0, 117.0], [37.0, 120.5], [34.0, 120.0], [31.5, 118.5], [31.5, 112.0], [33.0, 106.5], [35.5, 105.5]],
+          "desc": "China was divided among rival states that paid only lip service to the Zhou king, an age of war that set many thinkers looking for the secret of good order."
+        }
+      ],
+      "events": [
+        {
+          "name": "The battle of Carchemish",
+          "year": "605 BC",
+          "lat": 36.83,
+          "lon": 38.015,
+          "desc": "Nebuchadnezzar crushed Pharaoh Neco's army on the Euphrates, deciding that Babylon, not Egypt, would rule Syria and Judah. Jeremiah's oracle against Egypt is dated to this battle.",
+          "refs": ["Jeremiah 46:2"]
+        },
+        {
+          "name": "Cyrus takes Babylon",
+          "year": "539 BC",
+          "lat": 32.536,
+          "lon": 44.421,
+          "desc": "Babylon fell to Cyrus almost without a fight. His clay cylinder tells how he returned captive peoples and their gods to their homes, the same policy under which he decreed the rebuilding of the temple in Jerusalem.",
+          "refs": ["Daniel 5:30-31", "Ezra 1:1-3"]
+        },
+        {
+          "name": "Confucius teaches",
+          "year": "551–479 BC",
+          "lat": 35.596,
+          "lon": 116.991,
+          "desc": "In the state of Lu, Confucius taught that order comes from virtue, right relationships and respect for tradition. His sayings shaped Chinese government and family life for over two thousand years."
+        },
+        {
+          "name": "The Buddha in India",
+          "year": "about the 5th century BC",
+          "lat": 24.696,
+          "lon": 84.991,
+          "desc": "Siddhartha Gautama, a prince of the Himalayan foothills, reached what his followers call his awakening at Bodh Gaya and taught along the Ganges a way of escape from suffering through ending craving, the beginning of Buddhism."
+        },
+        {
+          "name": "The Persians beaten at Marathon and Salamis",
+          "year": "490 and 480 BC",
+          "lat": 38.118,
+          "lon": 23.978,
+          "desc": "Darius's army was defeated at Marathon, and ten years later the fleet of Xerxes, the Ahasuerus of Esther, was destroyed at Salamis. Xerxes' great feast in Esther 1 is often linked with his planning for this war.",
+          "refs": ["Esther 1:3"]
+        },
+        {
+          "name": "The Parthenon built",
+          "year": "447–432 BC",
+          "lat": 37.972,
+          "lon": 23.727,
+          "desc": "Athens built the marble temple of Athena on its Acropolis while Nehemiah was rebuilding the walls of Jerusalem. Paul later preached nearby on the Areopagus that God 'dwelleth not in temples made with hands'.",
+          "refs": ["Nehemiah 6:15", "Acts 17:24"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lat": 32.19,
+          "lon": 48.258,
+          "desc": "Shushan the palace, the Persian winter capital, where Nehemiah served as cupbearer, Esther became queen and Daniel saw himself in a vision.",
+          "refs": ["Nehemiah 1:1", "Esther 2:8", "Daniel 8:2"]
+        },
+        {
+          "name": "Persepolis",
+          "lat": 29.935,
+          "lon": 52.891,
+          "desc": "The ceremonial capital of the Persian kings, begun by Darius about 518 BC, where carvings show the peoples of the empire bringing tribute."
+        },
+        {
+          "name": "Elephantine",
+          "lat": 24.085,
+          "lon": 32.887,
+          "desc": "An island on the Nile where Jewish soldiers served the Persians and had their own temple. Their papyrus letters (c. 410 BC) mention Sanballat of Samaria and the high priest Johanan, known from Nehemiah.",
+          "refs": ["Nehemiah 2:19", "Nehemiah 12:22"]
+        },
+        {
+          "name": "Babylon's Ishtar Gate",
+          "lat": 32.543,
+          "lon": 44.421,
+          "desc": "Nebuchadnezzar's blue-glazed gate with its bulls and dragons, on the processional way into Babylon, which the exiles from Judah would have seen.",
+          "refs": ["Psalm 137:1"]
+        }
+      ]
+    },
+    {
+      "id": "intertestamental",
+      "label": "The world between the Testaments",
+      "span": "about 430–63 BC",
+      "center": [36, 40],
+      "zoom": 2,
+      "summary": "Alexander the Great conquered the Persian empire and spread Greek language and culture across the East, so that the New Testament would later be written in Greek. His generals' kingdoms, the Ptolemies and the Seleucids, fought over Judea. In the west Rome defeated Carthage and grew into the master of the Mediterranean, while India was united by the Mauryan kings and China by the Qin and Han.",
+      "powers": [
+        {
+          "name": "Alexander's empire",
+          "years": "334–323 BC",
+          "color": "#1a5fa8",
+          "region": "empire-macedon-empire",
+          "desc": "In eleven years Alexander of Macedon conquered everything from Greece to Egypt and the Indus. Daniel's vision of the swift he-goat that broke the ram's two horns is explained as the king of Greece overthrowing Media and Persia.",
+          "refs": ["Daniel 8:5-8", "Daniel 8:21"],
+          "labelAt": [36.5, 58.0]
+        },
+        {
+          "name": "The Ptolemaic kingdom",
+          "years": "305–30 BC",
+          "color": "#b8860b",
+          "region": "region-ptolemaic",
+          "desc": "The Greek kings of Egypt ruled Judea for about a century. Under them the Jews of Alexandria translated the Scriptures into Greek, the Septuagint.",
+          "short": "Ptolemies",
+          "labelAt": [26.0, 30.5]
+        },
+        {
+          "name": "The Seleucid kingdom",
+          "years": "312–63 BC",
+          "color": "#7c4fa0",
+          "region": "empire-seleucid",
+          "desc": "The Greek kings of Syria and Babylonia took Judea in 198 BC. Antiochus IV tried to stamp out the Jewish faith, provoking the revolt of the Maccabees.",
+          "refs": ["Daniel 11:31"],
+          "short": "Seleucids",
+          "labelAt": [33.0, 45.5]
+        },
+        {
+          "name": "The Roman Republic",
+          "years": "Italy by 264 BC; Greece and Africa by 146 BC",
+          "color": "#c44d29",
+          "coords": [[46.0, 7.0], [46.5, 13.5], [42.0, 15.0], [40.0, 18.5], [38.0, 16.5], [37.0, 15.0], [38.0, 12.5], [39.0, 9.5], [41.0, 8.5], [44.0, 7.5]],
+          "desc": "Rome conquered Italy, beat Carthage in three wars and took Macedonia and Greece. In 63 BC Pompey entered Jerusalem and Judea came under Roman power.",
+          "short": "Rome",
+          "labelAt": [43.5, 12.0]
+        },
+        {
+          "name": "Carthage",
+          "years": "to 146 BC",
+          "color": "#9b2335",
+          "coords": [[37.3, 10.2], [35.5, 11.1], [33.5, 10.5], [32.8, 13.0], [31.0, 15.5], [30.5, 14.5], [32.5, 9.0], [34.0, 3.0], [34.5, -2.0], [35.2, -6.0], [35.8, -5.6], [35.3, -1.0], [36.7, 3.0], [37.0, 8.0]],
+          "desc": "The Phoenician city of Carthage ruled the coasts of North Africa, southern Spain and the western islands until Rome destroyed it.",
+          "labelAt": [33.0, 4.0]
+        },
+        {
+          "name": "The Mauryan empire",
+          "years": "c. 322–185 BC",
+          "color": "#2a6b6b",
+          "coords": [[35.0, 70.0], [34.5, 75.0], [30.0, 79.5], [27.5, 85.0], [26.5, 88.5], [23.0, 90.0], [21.0, 87.0], [17.5, 83.0], [14.0, 80.2], [13.0, 77.0], [15.0, 74.0], [20.0, 72.8], [23.0, 68.5], [25.5, 66.5], [30.0, 64.5], [33.5, 65.5]],
+          "desc": "Chandragupta Maurya united northern India soon after Alexander's raid, and his grandson Ashoka ruled almost the whole subcontinent."
+        },
+        {
+          "name": "Qin and Han China",
+          "years": "Qin 221–206 BC; Han 202 BC–AD 220",
+          "color": "#2a7a3a",
+          "coords": [[40.5, 105.0], [41.0, 112.0], [40.5, 120.0], [38.5, 122.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.0], [22.0, 113.0], [21.0, 108.5], [23.0, 105.0], [26.5, 102.0], [30.5, 102.0], [34.5, 101.5], [38.0, 98.5], [40.0, 94.0], [40.8, 98.5]],
+          "desc": "The king of Qin conquered the warring states and made himself First Emperor in 221 BC. The Han dynasty that followed ruled a united China for four centuries.",
+          "short": "Qin and Han"
+        }
+      ],
+      "events": [
+        {
+          "name": "Alexandria founded; the Septuagint",
+          "year": "331 BC; c. 250 BC",
+          "lat": 31.2,
+          "lon": 29.918,
+          "desc": "Alexander founded Alexandria in Egypt, which became the greatest city of the Greek world, with its lighthouse and famous library. Here, about 250 BC, the Law was translated into Greek, the start of the Greek Old Testament the apostles most often quoted.",
+          "refs": ["Acts 18:24"]
+        },
+        {
+          "name": "Alexander dies in Babylon",
+          "year": "323 BC",
+          "lat": 32.536,
+          "lon": 44.421,
+          "desc": "Alexander died at 32 without an heir, and his empire was divided among his generals, 'toward the four winds of heaven'.",
+          "refs": ["Daniel 11:3-4"]
+        },
+        {
+          "name": "Ashoka's edicts",
+          "year": "c. 260 BC",
+          "lat": 25.612,
+          "lon": 85.144,
+          "desc": "After a bloody war, the Mauryan emperor Ashoka turned to Buddhism and had his rules for just rule carved on rocks and pillars across India, from his capital at Pataliputra."
+        },
+        {
+          "name": "China united; the terracotta army",
+          "year": "221–210 BC",
+          "lat": 34.385,
+          "lon": 109.273,
+          "desc": "The First Emperor of Qin standardized writing, coins and measures, joined earlier walls into a great northern wall, and was buried near Xi'an with an army of some 8,000 clay soldiers."
+        },
+        {
+          "name": "Hannibal crosses the Alps",
+          "year": "218 BC",
+          "lat": 45.2,
+          "lon": 6.9,
+          "desc": "The Carthaginian general led an army with war elephants over the Alps into Italy and won great victories, but Rome survived and won the war."
+        },
+        {
+          "name": "Rome destroys Carthage and Corinth",
+          "year": "146 BC",
+          "lat": 37.906,
+          "lon": 22.879,
+          "desc": "In one year Rome razed both Carthage and Corinth. Julius Caesar refounded Corinth a century later as a Roman colony, the city to which Paul wrote two letters.",
+          "refs": ["1 Corinthians 1:2"]
+        },
+        {
+          "name": "The Silk Road opens",
+          "year": "c. 130 BC",
+          "lat": 40.142,
+          "lon": 94.662,
+          "desc": "The Han envoy Zhang Qian's journeys to Central Asia opened regular trade routes linking China, through oases such as Dunhuang, with Persia and the Mediterranean."
+        }
+      ],
+      "places": [
+        {
+          "name": "Petra",
+          "lat": 30.329,
+          "lon": 35.444,
+          "desc": "The rock-cut capital of the Nabataean Arabs, who grew rich on the incense trade and held the lands of old Edom. An official of their king Aretas IV held Damascus when Paul escaped it.",
+          "refs": ["2 Corinthians 11:32"]
+        },
+        {
+          "name": "Pergamum",
+          "lat": 39.132,
+          "lon": 27.184,
+          "desc": "A Greek kingdom's capital with a library second only to Alexandria's (parchment, 'pergamene', is named after it) and a great altar of Zeus. Revelation calls Pergamum the place 'where Satan's seat is': some see the altar in that phrase, others the city's temple of the emperor cult, the first in Asia.",
+          "refs": ["Revelation 2:13"]
+        },
+        {
+          "name": "Rhodes",
+          "lat": 36.451,
+          "lon": 28.227,
+          "desc": "A great trading island whose bronze Colossus (c. 280 BC) was one of the seven wonders of the world. Paul's ship called there on his last journey to Jerusalem.",
+          "refs": ["Acts 21:1"]
+        },
+        {
+          "name": "Meroë",
+          "lat": 16.938,
+          "lon": 33.749,
+          "desc": "Capital of the kingdom of Kush on the upper Nile, with hundreds of steep pyramids, a centre of iron-working. Its queens bore the title Kandake, the 'Candace' of Acts 8.",
+          "refs": ["Acts 8:27"]
+        },
+        {
+          "name": "Monte Albán, Mexico",
+          "lat": 17.044,
+          "lon": -96.768,
+          "desc": "A Zapotec city built on a levelled mountaintop in Oaxaca from about 500 BC, one of the first cities of Mesoamerica."
+        }
+      ]
+    },
+    {
+      "id": "gospels",
+      "label": "The world in the days of Jesus",
+      "span": "about 6 BC–AD 30",
+      "center": [35, 40],
+      "zoom": 2,
+      "summary": "Jesus was born in the reign of Augustus, the first Roman emperor, when the Roman peace and Roman roads joined the Mediterranean world as never before, 'when the fulness of the time was come'. East of the Euphrates stood Rome's great rival, Parthia, in whose lands many think the magi lived (Justin Martyr, the earliest writer to say, named Arabia). China under the Han was as large and populous as Rome, and the two empires traded silk and silver through the merchants between them.",
+      "powers": [
+        {
+          "name": "The Roman empire",
+          "years": "Augustus 27 BC–AD 14; Tiberius AD 14–37",
+          "color": "#c44d29",
+          "desc": "Augustus ended a century of civil wars and ruled as emperor. Luke dates the birth of Jesus by his decree and the ministry of John the Baptist by the fifteenth year of Tiberius.",
+          "refs": ["Luke 2:1", "Luke 3:1", "Galatians 4:4"],
+          "short": "Rome",
+          "labelAt": [46.5, 3.0],
+          "coords": [[43.4, -8.6], [43.5, -1.6], [46.2, -1.3], [48.4, -4.7], [49.7, -1.3], [51.0, 1.8], [51.8, 4.0], [51.8, 6.0], [50.0, 7.6], [47.6, 7.8], [48.0, 10.0], [48.7, 12.5], [48.2, 16.4], [47.8, 18.8], [45.3, 19.6], [44.8, 20.5], [43.8, 24.5], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.6, 33.5], [40.2, 36.5], [38.5, 38.5], [37.0, 38.2], [35.2, 40.5], [33.0, 38.0], [30.8, 35.6], [29.6, 34.9], [29.9, 32.6], [24.0, 33.0], [24.0, 32.6], [29.0, 30.0], [30.8, 28.5], [30.8, 25.0], [31.8, 23.0], [30.3, 19.5], [31.2, 15.5], [32.5, 12.0], [34.0, 9.5], [35.4, 8.2], [36.9, 8.6], [36.7, -2.0], [36.0, -5.6], [37.0, -8.9], [38.7, -9.4], [41.5, -8.8]]
+        },
+        {
+          "name": "The Parthian empire",
+          "years": "c. 247 BC–AD 224",
+          "color": "#7c4fa0",
+          "coords": [[38.5, 44.0], [40.0, 49.0], [39.0, 54.0], [38.0, 58.0], [37.5, 62.0], [35.0, 63.5], [31.0, 63.0], [27.0, 62.0], [25.5, 58.5], [27.0, 54.0], [29.5, 50.0], [31.5, 47.5], [33.5, 44.0], [36.0, 42.5]],
+          "desc": "An Iranian kingdom ruling from Mesopotamia to Afghanistan, which defeated Roman armies more than once. Many Jews lived in its lands, and 'Parthians, and Medes, and Elamites' heard the apostles at Pentecost.",
+          "refs": ["Acts 2:9"],
+          "short": "Parthia",
+          "labelAt": [33.0, 55.0]
+        },
+        {
+          "name": "The Nabataean kingdom",
+          "years": "Aretas IV 9 BC–AD 40",
+          "color": "#9b7a1e",
+          "region": "region-arabia",
+          "desc": "The Arab kingdom of Petra, at its richest under Aretas IV. Herod Antipas divorced Aretas's daughter to marry Herodias, whose marriage John the Baptist condemned.",
+          "refs": ["Mark 6:17-18"],
+          "short": "Nabataeans",
+          "labelAt": [27.0, 39.0]
+        },
+        {
+          "name": "Kush (Meroë)",
+          "years": "c. 300 BC–AD 350",
+          "color": "#9b2335",
+          "region": "region-cush",
+          "desc": "The African kingdom of Kush, ruled by queens called Kandake, fought Rome to a truce in 22 BC and traded with Egypt.",
+          "refs": ["Acts 8:27"]
+        },
+        {
+          "name": "Han China",
+          "years": "202 BC–AD 220",
+          "color": "#2a7a3a",
+          "coords": [[40.5, 105.0], [41.0, 112.0], [40.5, 120.0], [38.5, 122.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.0], [22.0, 113.0], [21.0, 108.5], [23.0, 105.0], [26.5, 102.0], [30.5, 102.0], [34.5, 101.5], [38.0, 98.5], [40.0, 94.0], [40.8, 98.5]],
+          "desc": "Roughly as large and populous as Rome's empire. Its census of AD 2 counted about 57 million people. Wang Mang seized the throne in AD 9, and the Han were restored in AD 25."
+        }
+      ],
+      "events": [
+        {
+          "name": "Augustus rules from Rome",
+          "year": "27 BC–AD 14",
+          "lat": 41.891,
+          "lon": 12.486,
+          "desc": "Augustus boasted that he found Rome a city of brick and left it a city of marble. His Altar of Peace (9 BC) celebrated the Roman peace, but it was in his reign that the Prince of Peace was born.",
+          "refs": ["Luke 2:1", "Isaiah 9:6"]
+        },
+        {
+          "name": "China counts its people",
+          "year": "AD 2",
+          "lat": 34.27,
+          "lon": 108.9,
+          "desc": "The Han government's census, recorded at the capital Chang'an, counted about 57.7 million people, one of the earliest full censuses whose figures survive, taken within a few years of the census of Luke 2."
+        },
+        {
+          "name": "Rome's legions destroyed in Germany",
+          "year": "AD 9",
+          "lat": 52.408,
+          "lon": 8.129,
+          "desc": "Germanic tribes destroyed three Roman legions in the Teutoburg Forest, and Rome gave up trying to conquer the lands beyond the Rhine."
+        },
+        {
+          "name": "Tiberius on Capri",
+          "year": "AD 26–37",
+          "lat": 40.551,
+          "lon": 14.262,
+          "desc": "In the years of Jesus' ministry the emperor Tiberius ruled from his villas on the island of Capri, leaving Rome to his prefect Sejanus. Jesus' answer about tribute, 'Render to Caesar', concerned a coin that was most likely a denarius of Tiberius.",
+          "refs": ["Mark 12:16-17"]
+        },
+        {
+          "name": "Teotihuacan grows",
+          "year": "from c. AD 1",
+          "lat": 19.692,
+          "lon": -98.844,
+          "desc": "In the Valley of Mexico, Teotihuacan began to grow into one of the largest cities in the world, laid out around a great avenue; its Pyramid of the Sun was built about AD 200."
+        }
+      ],
+      "places": [
+        {
+          "name": "Alexandria",
+          "lat": 31.2,
+          "lon": 29.918,
+          "desc": "The second city of the empire, home of the largest Jewish community outside Judea and of the Jewish philosopher Philo. The holy family's flight into Egypt would have taken them toward its many Jewish settlements.",
+          "refs": ["Matthew 2:14"]
+        },
+        {
+          "name": "Petra's Treasury",
+          "lat": 30.322,
+          "lon": 35.451,
+          "desc": "The great rock-cut tomb front at Petra known as the Treasury is often dated to the reign of Aretas IV, in the lifetime of Jesus."
+        },
+        {
+          "name": "Ctesiphon",
+          "lat": 33.094,
+          "lon": 44.581,
+          "desc": "The Parthian winter capital on the Tigris near old Babylon, at the heart of the lands from which many think the magi came.",
+          "refs": ["Matthew 2:1"]
+        },
+        {
+          "name": "Taxila",
+          "lat": 33.746,
+          "lon": 72.828,
+          "desc": "A city of north-west India (now Pakistan) where Greek, Persian and Indian ways met. The Indo-Parthian king Gondophares, who ruled here from about AD 19, appears in the Acts of Thomas, a third-century writing that is not Scripture, as the king Thomas served in India; his coins show he was a real king of the right time."
+        }
+      ]
+    },
+    {
+      "id": "church",
+      "label": "The world of the apostles",
+      "span": "about AD 30–100",
+      "center": [35, 40],
+      "zoom": 2,
+      "summary": "The gospel spread along Rome's roads and sea lanes, from Jerusalem to Rome within thirty years. These were the years of Nero's persecution, the Jewish war and the destruction of the temple, the burial of Pompeii and the building of the Colosseum. Beyond Rome's borders the Parthians, the new Kushan empire in Afghanistan and India, the rising kingdom of Aksum in Ethiopia and Han China were all great powers, and Roman ships sailed to India for pepper.",
+      "powers": [
+        {
+          "name": "The Roman empire",
+          "years": "Caligula, Claudius, Nero, the Flavians, Trajan",
+          "color": "#c44d29",
+          "desc": "Paul used his Roman citizenship and appealed to Caesar. Claudius expelled the Jews from Rome; Nero blamed the Christians for the fire of AD 64; Titus destroyed Jerusalem in AD 70; Domitian's reign is often taken as the setting of Revelation.",
+          "refs": ["Acts 18:2", "Acts 25:11"],
+          "short": "Rome",
+          "labelAt": [46.5, 3.0],
+          "coords": [[43.4, -8.6], [43.5, -1.6], [46.2, -1.3], [48.4, -4.7], [50.1, -5.7], [51.6, -5.2], [53.3, -4.7], [54.8, -3.6], [55.0, -1.6], [53.6, 0.2], [52.9, 1.7], [51.3, 1.5], [51.0, 2.0], [51.8, 4.0], [51.8, 6.0], [50.0, 7.6], [48.8, 8.9], [48.3, 10.9], [48.7, 12.5], [48.2, 16.4], [47.8, 18.8], [45.3, 19.6], [44.8, 20.5], [43.8, 24.5], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.9, 33.5], [41.3, 36.3], [41.0, 40.5], [39.8, 39.8], [38.0, 38.8], [37.0, 38.2], [35.2, 40.5], [33.0, 38.2], [31.0, 36.5], [29.6, 34.9], [29.9, 32.6], [24.0, 33.0], [24.0, 32.6], [29.0, 30.0], [30.8, 28.5], [30.8, 25.0], [31.8, 23.0], [30.3, 19.5], [31.2, 15.5], [32.5, 12.0], [33.5, 10.0], [34.5, 6.0], [35.0, 1.0], [34.3, -4.0], [34.0, -6.8], [35.8, -6.0], [36.1, -5.5], [37.0, -8.9], [38.7, -9.4], [41.5, -8.8]]
+        },
+        {
+          "name": "The Parthian empire",
+          "years": "c. 247 BC–AD 224",
+          "color": "#7c4fa0",
+          "coords": [[38.5, 44.0], [40.0, 49.0], [39.0, 54.0], [38.0, 58.0], [37.5, 62.0], [35.0, 63.5], [31.0, 63.0], [27.0, 62.0], [25.5, 58.5], [27.0, 54.0], [29.5, 50.0], [31.5, 47.5], [33.5, 44.0], [36.0, 42.5]],
+          "desc": "Rome's rival in the east, where large Jewish communities in Babylonia and Adiabene became some of the first homes of the gospel beyond the empire.",
+          "short": "Parthia",
+          "labelAt": [33.0, 55.0]
+        },
+        {
+          "name": "The Kushan empire",
+          "years": "c. AD 30–375",
+          "color": "#2a6b6b",
+          "coords": [[38.0, 66.0], [37.0, 71.0], [35.0, 75.0], [31.0, 77.5], [28.0, 79.5], [25.5, 83.0], [25.0, 78.0], [27.0, 72.0], [28.5, 69.0], [31.0, 66.5], [34.5, 64.0], [36.5, 64.5]],
+          "desc": "Nomads from Central Asia built an empire across Afghanistan, Pakistan and northern India that controlled the Silk Road between Rome, Parthia and China.",
+          "short": "Kushans"
+        },
+        {
+          "name": "Aksum",
+          "years": "rising from the 1st century AD",
+          "color": "#9b2335",
+          "coords": [[16.5, 36.5], [16.0, 39.5], [14.5, 41.0], [13.0, 40.5], [12.5, 38.5], [13.5, 36.5]],
+          "desc": "A trading kingdom in the highlands of Ethiopia and Eritrea with a Red Sea port at Adulis, later one of the first Christian kingdoms in the world."
+        },
+        {
+          "name": "Han China",
+          "years": "Eastern Han AD 25–220",
+          "color": "#2a7a3a",
+          "coords": [[40.5, 105.0], [41.0, 112.0], [40.5, 120.0], [38.5, 122.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.0], [22.0, 113.0], [21.0, 108.5], [23.0, 105.0], [26.5, 102.0], [30.5, 102.0], [34.5, 101.5], [38.0, 98.5], [40.0, 94.0], [40.8, 98.5]],
+          "desc": "Restored with its capital at Luoyang, Han China pushed into Central Asia; in AD 97 its envoy Gan Ying reached the Persian Gulf on the way to Rome but turned back."
+        }
+      ],
+      "events": [
+        {
+          "name": "Rome invades Britain",
+          "year": "AD 43",
+          "lat": 51.511,
+          "lon": -0.09,
+          "desc": "Claudius's army conquered southern Britain, and the Romans soon founded Londinium on the Thames. Boudica's revolt burned it in AD 60 or 61."
+        },
+        {
+          "name": "The fire of Rome and Nero's persecution",
+          "year": "AD 64",
+          "lat": 41.891,
+          "lon": 12.486,
+          "desc": "A great fire burned much of Rome. To silence the rumour that he had started it, Nero blamed the Christians and put many to death; by early tradition Peter and Paul died in Rome under Nero.",
+          "refs": ["2 Timothy 4:6"]
+        },
+        {
+          "name": "Masada falls",
+          "year": "AD 73 or 74",
+          "lat": 31.315,
+          "lon": 35.354,
+          "desc": "The last rebels of the Jewish war held Herod's desert fortress until the Romans built a siege ramp, which still stands. Jerusalem and its temple had been destroyed in AD 70, as Jesus foretold.",
+          "refs": ["Luke 19:43-44", "Luke 21:20"]
+        },
+        {
+          "name": "Vesuvius buries Pompeii",
+          "year": "AD 79",
+          "lat": 40.749,
+          "lon": 14.485,
+          "desc": "The eruption buried Pompeii and Herculaneum, preserving everyday Roman life: houses, shops, graffiti and food. Puteoli, where Paul landed in Italy and found brothers, lay on the same bay.",
+          "refs": ["Acts 28:13-14"]
+        },
+        {
+          "name": "The Colosseum opens",
+          "year": "AD 80",
+          "lat": 41.89,
+          "lon": 12.492,
+          "desc": "Built by Vespasian and Titus, partly with spoils from the Jewish war, the great amphitheatre held some 50,000 people for gladiator fights and public executions."
+        },
+        {
+          "name": "A Han envoy sets out for Rome",
+          "year": "AD 97",
+          "lat": 30.0,
+          "lon": 48.5,
+          "desc": "The Chinese general Ban Chao sent Gan Ying west to reach Rome. He came to the head of the Persian Gulf, but was told the sea voyage would take years and turned back."
+        }
+      ],
+      "places": [
+        {
+          "name": "Muziris, India",
+          "lat": 10.155,
+          "lon": 76.209,
+          "desc": "A busy port on India's Malabar coast where Roman ships, sailing with the monsoon winds from Egypt, bought pepper with Roman gold. By the tradition of the St Thomas Christians of Kerala, the apostle Thomas landed here about AD 52.",
+          "refs": ["John 20:28"]
+        },
+        {
+          "name": "Antioch",
+          "lat": 36.202,
+          "lon": 36.16,
+          "desc": "The third city of the empire after Rome and Alexandria, where the disciples were first called Christians and from which Paul set out on his journeys.",
+          "refs": ["Acts 11:26", "Acts 13:2-3"]
+        },
+        {
+          "name": "Adulis",
+          "lat": 15.263,
+          "lon": 39.658,
+          "desc": "Aksum's Red Sea port, trading ivory, gold and incense with Egypt, Arabia and India."
+        },
+        {
+          "name": "Teotihuacan",
+          "lat": 19.692,
+          "lon": -98.844,
+          "desc": "Already a great city in Mexico, it would in time be home to perhaps 100,000 people, larger than any city in Europe outside Rome."
+        },
+        {
+          "name": "Pont du Gard",
+          "lat": 43.947,
+          "lon": 4.535,
+          "desc": "A three-tiered Roman aqueduct bridge in southern France, built about the middle of the first century, part of the engineering that carried water to cities across the empire."
+        }
+      ]
+    }
+  ]
+}

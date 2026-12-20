@@ -209,6 +209,31 @@ for line in (got.stdout + got.stderr).splitlines():
     print('      ' + line)
 check(got.returncode == 0, 'build-christian-responses.py --check')
 
+# The World in Each Age (data/maps/world-ages.json): ages are timeline eras, shapes and points sane.
+print('\n[world] The World in Each Age')
+wa = load('data/maps/world-ages.json')
+eras = {e['id'] for e in load('data/timeline/events.json')['eras']}
+reg = {r['id'] for r in load('data/maps/regions.json')['regions']}
+bad = []
+for a in wa['ages']:
+    if a['id'] not in eras: bad.append(f"age {a['id']} is not a timeline era")
+    for k in ('label', 'span', 'summary', 'center', 'zoom'):
+        if not a.get(k): bad.append(f"{a['id']}: no {k}")
+    for pw in a['powers']:
+        if pw.get('region') and pw['region'] not in reg: bad.append(f"{a['id']}/{pw['name']}: region {pw['region']}")
+        if not pw.get('region') and len(pw.get('coords') or []) < 4: bad.append(f"{a['id']}/{pw['name']}: no shape")
+        pts = pw.get('coords') or []
+        if any(not (-90 <= la <= 90 and -180 <= lo <= 180) for la, lo in pts): bad.append(f"{a['id']}/{pw['name']}: coords")
+        if not (pw.get('name') and pw.get('years') and pw.get('desc') and re.fullmatch(r'#[0-9a-f]{6}', pw.get('color', ''))): bad.append(f"{a['id']}/{pw.get('name')}: fields")
+    for kind in ('events', 'places'):
+        for it in a[kind]:
+            if not (it.get('name') and it.get('desc') and -90 <= it['lat'] <= 90 and -180 <= it['lon'] <= 180): bad.append(f"{a['id']}/{it.get('name')}")
+            if kind == 'events' and not it.get('year'): bad.append(f"{a['id']}/{it['name']}: no year")
+    for it in a['powers'] + a['events'] + a['places']:
+        for r in it.get('refs', []):
+            if not re.fullmatch(r'(?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)? \d+:\d+(?:-\d+)?', r): bad.append(f"{a['id']}/{it['name']}: ref {r}")
+check(not bad, f"{len(wa['ages'])} ages; problems: {bad[:8]}")
+
 # Reference encyclopedias (plan §5, wave 5): registry, term indexes and gzip shards agree.
 print('\n[encyclopedia] reference encyclopedias')
 got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-encyclopedias.py'), 'check'],

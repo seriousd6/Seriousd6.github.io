@@ -862,3 +862,21 @@
 .maps-city-desc { white-space: pre-line; }
 .maps-city-links { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.75rem; }
 .maps-city-link { font-size: 0.9rem; color: var(--color-primary, #6b4f1d); text-decoration: underline; text-underline-offset: 2px; }
+
+/* The World in Each Age: the age picker on the map and the age heading in the overview */
+.maps-age-control {
+  display: flex; align-items: center; gap: .25rem;
+  padding: .3rem .4rem;
+  background: var(--color-surface, rgba(255,255,255,.94));
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.14);
+}
+.maps-age-select { max-width: 15rem; font: inherit; font-size: .85rem; padding: .2rem .3rem; }
+.maps-age-step {
+  border: 1px solid var(--color-border, #ccc); border-radius: 5px; background: transparent;
+  color: inherit; cursor: pointer; padding: .15rem .45rem; font-size: .8rem;
+}
+.maps-age-step:disabled { opacity: .35; cursor: default; }
+.maps-age-title { margin: 0 0 .5rem; font-size: 1.05rem; }
+.maps-age-title span { font-weight: 400; color: var(--color-muted, #777); font-size: .9rem; }

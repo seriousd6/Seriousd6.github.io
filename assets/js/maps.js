@@ -350,6 +350,22 @@ var MAPS = [
       { type: 'dot', color: '#2a7a3a', label: 'Protestant and Anglican fellowships' }
     ],
     render: _renderChurchesToday
+  },
+  {
+    id:       'world-ages',
+    label:    'The World in Each Age',
+    icon:     '🌍',
+    title:    'The World in Each Age',
+    sub:      'Great powers, world events and places of interest, from before Abraham to the apostles',
+    overview: "The Bible's story did not happen in a corner. Each age of it unfolded among the great powers and peoples of its day: Egypt and Babylon, Assyria and Persia, Greece and Rome, and beyond them India, China, Africa and the Americas.\n\nChoose an age with the picker on the map. Shaded areas are the great powers of that age, roughly at their height; red points are events happening in the world; blue points are places of interest. Click any of them to read more, and zoom out to see the Americas. World dates are those historians commonly give, and the earliest are approximate.",
+    center:   [32.0, 40.0],
+    zoom:     2,
+    legend: [
+      { type: 'swatch', color: 'rgba(124,79,160,0.25)', label: 'A great power of the age (rough extent)' },
+      { type: 'dot',    color: '#b03a2e', label: 'World event' },
+      { type: 'dot',    color: '#1f6f8b', label: 'Place of interest' }
+    ],
+    render: _renderWorldAges
   }
 ];
 
@@ -393,7 +409,8 @@ var GROUPS = [
   { label: 'Exile & Return',        ids: ['return-exile'] },
   { label: 'Intertestamental',      ids: ['intertestamental'] },
   { label: 'New Testament',         ids: ['holy-land', 'paul-journeys', 'seven-churches'] },
-  { label: 'The Church',            ids: ['church-history-map', 'churches-today'] }
+  { label: 'The Church',            ids: ['church-history-map', 'churches-today'] },
+  { label: 'The Wider World',       ids: ['world-ages'] }
 ];
 
 /* ── Init ────────────────────────────────────────────────────────────────── */
@@ -547,6 +564,11 @@ function _buildNav() {
 }
 
 function _selectMap(map) {
+  if (_ageControl && map.id !== 'world-ages') {     /* leaving the world map: drop its picker and ?age= */
+    _ageControl.remove();
+    _ageControl = null;
+    if (/[?&]age=/.test(location.search) && history.replaceState) history.replaceState(null, '', location.pathname);
+  }
   _currentMapDef = map;
   _defaultBook   = map.defaultBook || null;
 
@@ -2800,6 +2822,144 @@ function _renderChurchesToday(map) {
 function _fitPlaces(list) {
   if (!_leaflet || !list.length) return;
   _leaflet.fitBounds(list.map(function (c) { return [c.lat, c.lon]; }), { padding: [24, 24], maxZoom: 5 });
+}
+
+/* ── 19. The world in each age ──────────────────────────────────────────── */
+// INTENT: Show the wider world beside each era of the Bible timeline: great powers as rough
+//   shapes, world events and places of interest as points, chosen with an age picker.
+// CHANGE? Data is data/maps/world-ages.json (age ids = timeline era ids, also read by
+//   assets/js/timeline.js for its "Meanwhile in the world" note). Deep link: ?age=<id>#world-ages.
+// VERIFY: /maps/?age=exile#world-ages → Persia and Babylon shaded, Susa a blue point;
+//   ◀ ▶ step between ages; choosing another map removes the picker.
+var _WORLD_URL   = _resolve('../../data/maps/world-ages.json');
+var _WORLD       = null;   // the loaded file, kept across age changes
+var _worldAgeId  = null;   // the age last shown
+var _ageControl  = null;   // the picker on the map; removed when another map is chosen
+var _WORLD_EVENT = '#b03a2e', _WORLD_PLACE = '#1f6f8b';
+
+function _renderWorldAges(map) {
+  var def = _currentMapDef;
+  var load = _WORLD ? Promise.resolve(_WORLD)
+                    : fetch(_WORLD_URL).then(function (r) { return r.json(); });
+  load.then(function (data) {
+    _WORLD = data;
+    if (_currentMapDef !== def) return;
+    var m = /[?&]age=([^&#]+)/.exec(location.search);
+    _showWorldAge(m ? decodeURIComponent(m[1]) : (_worldAgeId || data.ages[0].id));
+  }).catch(function () {});
+}
+
+function _ageControlFor() {
+  if (_ageControl) return _ageControl;
+  var Picker = L.Control.extend({
+    onAdd: function () {
+      var div = L.DomUtil.create('div', 'maps-age-control');
+      L.DomEvent.disableClickPropagation(div);
+      L.DomEvent.disableScrollPropagation(div);
+      div.innerHTML =
+        '<button type="button" class="maps-age-step" data-step="-1" aria-label="Earlier age">◀</button>' +
+        '<select class="maps-age-select" aria-label="Choose an age"></select>' +
+        '<button type="button" class="maps-age-step" data-step="1" aria-label="Later age">▶</button>';
+      var sel = div.querySelector('select');
+      _WORLD.ages.forEach(function (a) {
+        var o = document.createElement('option');
+        o.value = a.id;
+        o.textContent = a.label;
+        sel.appendChild(o);
+      });
+      sel.addEventListener('change', function () { _showWorldAge(sel.value); });
+      Array.prototype.forEach.call(div.querySelectorAll('.maps-age-step'), function (b) {
+        b.addEventListener('click', function () {
+          var i = sel.selectedIndex + parseInt(b.getAttribute('data-step'), 10);
+          if (i >= 0 && i < sel.options.length) _showWorldAge(sel.options[i].value);
+        });
+      });
+      return div;
+    }
+  });
+  _ageControl = new Picker({ position: 'topleft' });
+  _ageControl.addTo(_leaflet);
+  return _ageControl;
+}
+
+/* Points of one kind closer than about 20 km become one point that tells each story. */
+function _groupNear(list) {
+  var out = [];
+  list.forEach(function (it) {
+    var g = out.filter(function (o) {
+      return Math.abs(o.lat - it.lat) < 0.2 && Math.abs(o.lon - it.lon) < 0.2;
+    })[0];
+    if (g) g.items.push(it); else out.push({ lat: it.lat, lon: it.lon, items: [it] });
+  });
+  return out;
+}
+
+function _showWorldAge(id) {
+  if (!_WORLD || !_leaflet) return;
+  var age = _WORLD.ages.filter(function (a) { return a.id === id; })[0] || _WORLD.ages[0];
+  _worldAgeId = age.id;
+  _clearOverlays();
+  _hideCityDetail();
+
+  var pts = [];
+  age.powers.forEach(function (p) {
+    var coords = (p.region && _regionCoords(p.region, null)) || p.coords;
+    if (!coords) return;
+    _addRegion(coords, null, p.color, 0.16, {
+      name: p.name, desc: p.years + '\n\n' + p.desc, refs: p.refs || []
+    });
+    pts = pts.concat(coords);
+    /* Our own label: a short name, placed by hand where shapes crowd (labelAt) */
+    _addLayer(L.marker(p.labelAt || L.latLngBounds(coords).getCenter(), {
+      icon: L.divIcon({ className: 'maps-region-label', html: '<span>' + escHtml(p.short || p.name) + '</span>',
+                        iconSize: [1, 1], iconAnchor: [0, 0] }),
+      interactive: false, keyboard: false
+    }));
+  });
+
+  function addPoints(list, color, big) {
+    _groupNear(list || []).forEach(function (g) {
+      var one = g.items.length === 1;
+      var city = {
+        name: g.items.map(function (i) { return i.name; }).join(' · '),
+        lat: g.lat, lon: g.lon,
+        desc: g.items.map(function (i) {
+          return (one ? '' : i.name + '. ') + (i.year ? i.year + ': ' : '') + i.desc;
+        }).join('\n\n'),
+        refs: [].concat.apply([], g.items.map(function (i) { return i.refs || []; }))
+      };
+      _addLayer(_colorMarker(city, color, big));
+      pts.push([g.lat, g.lon]);
+    });
+  }
+  addPoints(age.places, _WORLD_PLACE, false);
+  addPoints(age.events, _WORLD_EVENT, true);
+
+  var sel = _ageControlFor().getContainer().querySelector('select');
+  sel.value = age.id;
+  var steps = _ageControl.getContainer().querySelectorAll('.maps-age-step');
+  steps[0].disabled = sel.selectedIndex <= 0;
+  steps[1].disabled = sel.selectedIndex >= sel.options.length - 1;
+
+  var subEl = document.getElementById('maps-map-sub');
+  if (subEl) subEl.textContent = age.label + ', ' + age.span;
+  var ov = document.getElementById('maps-overview');
+  if (ov) {
+    ov.innerHTML =
+      '<h3 class="maps-age-title">' + escHtml(age.label) + ' <span>(' + escHtml(age.span) + ')</span></h3>' +
+      _overviewHtml(age.summary + (age.note ? '\n\n' + age.note : '')) +
+      '<p><a class="maps-age-link" href="../timeline/?era=' + encodeURIComponent(age.id) +
+      '">This age in the Bible timeline →</a></p>' +
+      _overviewHtml(_currentMapDef.overview);
+    wireRefLinks(ov);
+  }
+  if (history.replaceState) history.replaceState(null, '', '?age=' + encodeURIComponent(age.id) + '#world-ages');
+  /* Fit the age's powers and points in Europe, Africa and Asia; the overview says to zoom out
+     for the Americas, which would otherwise shrink the whole map to a smudge. */
+  var oldWorld = pts.filter(function (q) { return q[1] > -30; });
+  if (oldWorld.length) _leaflet.fitBounds(oldWorld, { padding: [16, 16], maxZoom: 5 });
+  else _leaflet.setView(age.center, age.zoom);
+  _buildSiteList();
 }
 
 /* ── 16. Jerusalem — The Holy City ──────────────────────────────────────── */
