@@ -43,7 +43,7 @@ var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   bible: 'v2', commentary: 'v11', interlinear: 'v3', strongs: 'v5',
   crossrefs: 'v1', echoes: 'v2', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
-  library: 'v27', biblepedia: 'v30', maps: 'v5', timeline: 'v2', study: 'v1',
+  library: 'v27', biblepedia: 'v31', maps: 'v5', timeline: 'v2', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v1', synthesis: 'v2',
   encyclopedia: 'v5', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2'
