@@ -5,7 +5,7 @@ import {
   getVersion, setVersion, loadBook, loadCrossRefs, loadCommentary, parseRef, parseMultiRef,
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
-  ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
+  ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, addCatenaStart, loadMktAll, decorateMkt,
   onVersionChange, markVersionLang, ORIGINAL, originalMarks, setOriginalMarks, _resolve, BOOKMARKS_URL, NOTES_URL,
   BOOK_MAP_LINKS, MAP_LABELS, commSpan
 } from './core.js';
@@ -1537,6 +1537,7 @@ function _loadReaderCommentary(parsed, container) {
       html += '<p class="reader-hint" style="margin-top:1rem;font-style:italic">' + escHtml((src2 && src2.attr) || '') + '</p>';
       bodyEl.innerHTML = html;
       if (source === 'cow' || source === 'fathers') buildCatenaFilter(bodyEl);
+      if (source === 'cow') addCatenaStart(bodyEl, parsed.bookId, parsed.ch, startV, endV);
       wireRefLinks(bodyEl);
     }).catch(function () {
       bodyEl.innerHTML = '<p class="reader-hint">Could not load commentary.</p>';
@@ -2637,6 +2638,7 @@ function _rebuildCommCells(grid) {
       if (srcId === 'cow') html = decorateCatena(html); // collapsible voices + Father badges
       cell.innerHTML = html;
       if (srcId === 'cow' || srcId === 'fathers') buildCatenaFilter(cell);
+      if (srcId === 'cow') addCatenaStart(cell, sec.book, sec.ch, verseData[sec.startIdx].v, verseData[sec.endIdx].v);
       wireRefLinks(cell);
     } else {
       cell.innerHTML = '<p class="reader-hint">No commentary available.</p>';

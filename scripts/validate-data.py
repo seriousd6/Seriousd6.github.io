@@ -243,6 +243,22 @@ for a in wa['ages']:
             if not re.fullmatch(r'(?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)? \d+:\d+(?:-\d+)?', r): bad.append(f"{a['id']}/{it['name']}: ref {r}")
 check(not bad, f"{len(wa['ages'])} ages; problems: {bad[:8]}")
 
+# "Start with this" (Step 8): each box names a known Cloud of Witnesses voice and quotes it.
+print('\n[cow-start] start-with-this boxes')
+_core = (ROOT / 'assets/js/core.js').read_text(encoding='utf-8')
+_voices = {m.lower() for m in re.findall(r"\['([^']+)','[^']*','[^']*',\[", _core)}
+_voices |= {v.lower() for m in re.findall(r"\[([^\]]*)\]\]", _core) for v in re.findall(r"'([^']+)'", m)}
+_voices |= {m.lower() for m in re.findall(r"\['([^']+)','[A-Z][a-z]+','[^']*'\]", _core)}
+bad, n = [], 0
+for f in sorted((ROOT / 'data/commentary/cow-start').glob('*/*.json')) if (ROOT / 'data/commentary/cow-start').exists() else []:
+    for v, e in json.loads(f.read_text(encoding='utf-8')).items():
+        n += 1
+        where = f'{f.parent.name}/{f.stem}:{v}'
+        if not v.isdigit(): bad.append(f'{where}: verse key')
+        if not isinstance(e, dict) or str(e.get('voice', '')).strip().lower() not in _voices: bad.append(f'{where}: voice {e.get("voice") if isinstance(e, dict) else e}')
+        if not isinstance(e, dict) or not isinstance(e.get('text'), str) or not e['text'].strip() or '<' in e['text']: bad.append(f'{where}: text')
+check(not bad, f'{n} boxes; problems: {bad[:8]}')
+
 # Connections (Step 10): echoes use the six types, one entry per verse and target, real targets.
 print('\n[echoes] connections')
 _SIX = {'quote', 'allusion', 'fulfillment', 'type', 'theme', 'parallel'}

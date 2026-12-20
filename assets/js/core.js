@@ -1361,6 +1361,52 @@ export function buildCatenaFilter(container) {
   }
 }
 
+// INTENT (Step 8): a "Start with this" box at the top of a Cloud of Witnesses block: one voice's
+//   own words on a verse, chosen by N - theology, for a reader who doesn't know where to begin.
+//   Data: data/commentary/cow-start/<book>/<ch>.json = { "<v>": { voice, text } }; a missing file
+//   or verse shows nothing. The box shows even when the filters hide that voice; "Read in full"
+//   un-hides that one card here, opens it and scrolls to it.
+// VERIFY: Matthew 16:18 → Cloud of Witnesses → box "Start with this · Charles Ellicott …";
+//   Read in full opens Ellicott's card.
+var _cowStartCache = Object.create(null);
+function _loadCowStart(bookId, ch) {
+  var key = bookId + '/' + ch;
+  if (!_cowStartCache[key]) {
+    _cowStartCache[key] = fetch(COMMENTARY_ROOT + '/cow-start/' + key + '.json')
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; });
+  }
+  return _cowStartCache[key];
+}
+export function addCatenaStart(container, bookId, ch, fromV, toV) {
+  if (!container || !bookId || !ch) return;
+  _loadCowStart(bookId, ch).then(function (d) {
+    if (!d || !container.isConnected || container.querySelector('.catena-start')) return;
+    var hit = null;
+    Object.keys(d).map(Number).sort(function (a, b) { return a - b; }).some(function (v) {
+      if (v >= fromV && v <= toV && d[v] && d[v].voice && d[v].text) { hit = d[v]; return true; }
+      return false;
+    });
+    if (!hit) return;
+    var meta = CATENA_FATHERS[String(hit.voice).trim().toLowerCase()];
+    var display = meta ? meta.display : String(hit.voice).trim();
+    var box = document.createElement('aside');
+    box.className = 'catena-start';
+    box.innerHTML = '<span class="catena-start__label">Start with this</span>' +
+      '<p class="catena-start__body"><strong>' + escHtml(display) + '</strong> \u201c' + escHtml(hit.text) + '\u201d ' +
+      '<a href="#" class="catena-start__read">Read in full</a></p>';
+    box.querySelector('.catena-start__read').addEventListener('click', function (e) {
+      e.preventDefault();
+      var card = container.querySelector('.catena-voice[data-voice="' + cowSlug(display) + '"]');
+      if (!card) return;
+      card.classList.remove('catena-voice--hidden');
+      card.setAttribute('open', '');
+      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    container.insertBefore(box, container.firstChild);
+  });
+}
+
 // UX-16: the .cv-name link lives inside the voice's <summary>, so a plain click would
 //   BOTH open the Biblepedia article and toggle the <details>. A delegated capture-phase
 //   listener cancels the click's default action (which includes the summary toggle) and

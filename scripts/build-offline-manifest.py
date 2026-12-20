@@ -53,7 +53,7 @@ GROUPS = [
       'data/synthesis/', 'data/illustrator/', 'data/commentary/'],
      []),
     ('commentary-cow', 'Cloud of Witnesses', 'The Church Fathers on every verse (Catena Aurea and others)',
-     ['data/commentary/cow/', 'data/commentary/fathers/'], []),
+     ['data/commentary/cow/', 'data/commentary/cow-start/', 'data/commentary/fathers/'], []),
     ('biblepedia', 'Biblepedia', 'Every Biblepedia article and the five encyclopedias behind it',
      ['data/biblepedia/', 'data/encyclopedia/'], ['biblepedia/']),
     ('answers', 'Answers', 'Written answers to questions, and every topic with its verses', ['data/answers/', 'data/topical/'],
