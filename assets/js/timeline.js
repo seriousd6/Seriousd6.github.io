@@ -9,6 +9,7 @@ import { autoTagTermsWhenReady } from './terms.js';
 
 var _BIBLICAL_EVENTS_URL = _resolve('../../data/timeline/events.json');
 var _BIBLICAL_DETAIL_URL = _resolve('../../data/timeline/detail.json');
+var _WORLD_AGES_URL      = _resolve('../../data/maps/world-ages.json');
 var _CHURCH_EVENTS_URL   = _resolve('../../data/timeline/church-events.json');
 var _CHURCH_DETAIL_URL   = _resolve('../../data/timeline/church-detail.json');
 
@@ -45,6 +46,7 @@ function _makeController(cfg) {
 
   // Instance state
   var _data        = null;
+  var _world       = null;   // { era id → age } from data/maps/world-ages.json, for the 'Meanwhile' note
   var _detailCache = null;
   var _detailProm  = null;
   var _activeEra   = null;
@@ -407,6 +409,21 @@ function _makeController(cfg) {
     }
   }
 
+  function _worldNote(era) {
+    var w = _world && _world[era.id];
+    if (!w) return '';
+    return '<details class="tl-dating tl-world"><summary>Meanwhile in the world</summary>' +
+      '<p>' + escHtml(w.summary) + '</p>' +
+      '<p><strong>Great powers:</strong> ' + w.powers.map(function (p) {
+        return escHtml(p.name) + ' (' + escHtml(p.years) + ')';
+      }).join('; ') + '</p>' +
+      '<ul class="tl-world-events">' + w.events.map(function (e) {
+        return '<li><strong>' + escHtml(e.year) + '</strong> ' + escHtml(e.name) + '</li>';
+      }).join('') + '</ul>' +
+      '<p><a href="../maps/?age=' + encodeURIComponent(w.id) + '#world-ages">See this age on the world map →</a></p>' +
+      '</details>';
+  }
+
   /* ── Detail panel HTML builders ───────────────────────────────────────── */
   function _buildDetailShell(ev, era, bodyHtml, nav) {
     // TLU-J: mobile breadcrumb
@@ -445,6 +462,7 @@ function _makeController(cfg) {
         (era.dating
           ? '<details class="tl-dating"><summary>About these dates</summary><p>' + escHtml(era.dating) + '</p></details>'
           : '') +
+        _worldNote(era) +
         '<div class="tl-detail-body">' + bodyHtml + '</div>' +
       '</div>'
     );
@@ -664,6 +682,17 @@ function _makeController(cfg) {
         });
       }
 
+      if (cfg.worldUrl) {
+        fetch(cfg.worldUrl)
+          .then(function(r) { return r.ok ? r.json() : null; })
+          .then(function(d) {
+            if (!d || !d.ages) return;
+            _world = {};
+            d.ages.forEach(function(a) { _world[a.id] = a; });
+          })
+          .catch(function() {});
+      }
+
       fetch(eventsUrl)
         .then(function(r) { return r.ok ? r.json() : Promise.reject(r.status); })
         .then(function(data) {
@@ -733,6 +762,7 @@ export function initTimelinePage() {
   _makeController({
     eventsUrl:  _BIBLICAL_EVENTS_URL,
     detailUrl:  _BIBLICAL_DETAIL_URL,
+    worldUrl:   _WORLD_AGES_URL,
     isChurch:   false,
     storageKey: 'bsw_tl',
   }).init();
