@@ -278,9 +278,29 @@ function _buildInlineCards(items, container, verseRef) {
     body.id = bodyId;
     body.hidden = true;
 
+    // INTENT (Step 10): an opened connection shows both passages side by side, this verse
+    //   on the left and the linked passage on the right (stacked on a phone).
+    // VERIFY: Matthew 2 → v.15 chip → open "Fulfills Hosea 11:1": Matthew 2:15 | Hosea 11:1.
+    var pair = document.createElement('div');
+    pair.className = 'reader-echo-pair';
+    var fromBlock = null;
+    if (verseRef) {
+      var fromCol = document.createElement('div');
+      fromCol.className = 'reader-echo-pair__col';
+      fromCol.innerHTML = '<div class="reader-echo-pair__ref">' + escHtml(verseRef) + '</div>';
+      fromBlock = document.createElement('div');
+      fromBlock.className = 'reader-echo-card__verse';
+      fromCol.appendChild(fromBlock);
+      pair.appendChild(fromCol);
+    }
+    var toCol = document.createElement('div');
+    toCol.className = 'reader-echo-pair__col';
+    toCol.innerHTML = '<div class="reader-echo-pair__ref">' + escHtml(target) + '</div>';
     var verseBlock = document.createElement('div');
     verseBlock.className = 'reader-echo-card__verse';
-    body.appendChild(verseBlock);
+    toCol.appendChild(verseBlock);
+    pair.appendChild(toCol);
+    body.appendChild(pair);
 
     String(note).split(/\n\n+/).forEach(function (para) {
       if (!para.trim()) return;
@@ -306,6 +326,7 @@ function _buildInlineCards(items, container, verseRef) {
       if (!expanded && !textLoaded) {
         textLoaded = true;
         _loadEchoText(target, getVersion(), verseBlock);
+        if (fromBlock) _loadEchoText(verseRef, getVersion(), fromBlock);
       }
     });
 

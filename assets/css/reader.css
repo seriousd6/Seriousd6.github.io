@@ -3421,6 +3421,13 @@ mark.ri-word-hl {
 }
 
 /* Verse text fetched from the target reference — reuses parallel panel text styles */
+.reader-echo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+.reader-echo-pair__col + .reader-echo-pair__col { border-left: 1px solid var(--color-border); padding-left: 1rem; }
+.reader-echo-pair__ref { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600; color: var(--color-muted); margin: 0.2rem 0 0.1rem; }
+@media (max-width: 599px) {
+  .reader-echo-pair { grid-template-columns: 1fr; }
+  .reader-echo-pair__col + .reader-echo-pair__col { border-left: 0; padding-left: 0; border-top: 1px solid var(--color-border); margin-top: 0.3rem; }
+}
 .reader-echo-card__verse {
   margin-bottom: 0.5rem;
 }
