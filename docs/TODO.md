@@ -47,6 +47,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   seven-churches-of-revelation, seven-deacons, seventy-weeks, lords-prayer, miracles, parables, pentateuch, old-testament,
   new-testament, major-prophets, minor-prophets, prophets, psalms, canon, genealogy-of-jesus-christ. Also look for the same kind
   of gap beyond tables: a map-worthy journey with no route, a timeline with no dates in order, a family with no tree.
+  Progress (2026-12-20): the first pass is done. The older articles on the apostles, tribes, judges, kings, seven churches and
+  prophets already list theirs as linked tables. tables-01.txt added nine: sacrifices, tabernacle, psalms, jacob, levites,
+  pentateuch, old-testament, new-testament, herod. Still open: the older un-rewritten feast, offering, jubilee, weights and
+  shekel articles, and the map, timeline and family-tree gaps.
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
