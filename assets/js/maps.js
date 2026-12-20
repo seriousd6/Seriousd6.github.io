@@ -356,14 +356,16 @@ var MAPS = [
     label:    'The World in Each Age',
     icon:     '🌍',
     title:    'The World in Each Age',
-    sub:      'Great powers, world events and places of interest, from before Abraham to the apostles',
-    overview: "The Bible's story did not happen in a corner. Each age of it unfolded among the great powers and peoples of its day: Egypt and Babylon, Assyria and Persia, Greece and Rome, and beyond them India, China, Africa and the Americas.\n\nChoose an age with the picker on the map. Shaded areas are the great powers of that age, roughly at their height; red points are events happening in the world; blue points are places of interest. Click any of them to read more, and zoom out to see the Americas. World dates are those historians commonly give, and the earliest are approximate.",
+    sub:      'Great powers, world events, councils and places of interest, from before Abraham to today',
+    overview: "The Bible's story did not happen in a corner. Each age of it unfolded among the great powers and peoples of its day: Egypt and Babylon, Assyria and Persia, Greece and Rome, and beyond them India, China, Africa and the Americas.\n\nChoose an age with the picker on the map: the ages of the Bible, then the ages of church history. Shaded areas are the great powers of that age, roughly at their height; red points are events happening in the world; blue points are places of interest. In the church ages, purple points are councils and synods, with links to their texts in the Library, and gold points are the seats of the leading churches and religious powers. Click any of them to read more, and zoom out to see the Americas. World dates are those historians commonly give, and the earliest are approximate.",
     center:   [32.0, 40.0],
     zoom:     2,
     legend: [
       { type: 'swatch', color: 'rgba(124,79,160,0.25)', label: 'A great power of the age (rough extent)' },
       { type: 'dot',    color: '#b03a2e', label: 'World event' },
-      { type: 'dot',    color: '#1f6f8b', label: 'Place of interest' }
+      { type: 'dot',    color: '#1f6f8b', label: 'Place of interest' },
+      { type: 'dot',    color: '#6b3fa0', label: 'Council or synod (church ages)' },
+      { type: 'dot',    color: '#b8860b', label: 'Seat of a church or religious power' }
     ],
     render: _renderWorldAges
   }
@@ -2835,12 +2837,21 @@ var _WORLD_URL   = _resolve('../../data/maps/world-ages.json');
 var _WORLD       = null;   // the loaded file, kept across age changes
 var _worldAgeId  = null;   // the age last shown
 var _ageControl  = null;   // the picker on the map; removed when another map is chosen
-var _WORLD_EVENT = '#b03a2e', _WORLD_PLACE = '#1f6f8b';
+var _WORLD_EVENT = '#b03a2e', _WORLD_PLACE = '#1f6f8b', _WORLD_COUNCIL = '#6b3fa0', _WORLD_SEAT = '#b8860b';
+var _LIBRARY_DOC = '../library/read/';   // + id + '/', the static reader page
 
+var _LIB_TITLES = {};       // library id → title, for the council and event links
 function _renderWorldAges(map) {
   var def = _currentMapDef;
   var load = _WORLD ? Promise.resolve(_WORLD)
-                    : fetch(_WORLD_URL).then(function (r) { return r.json(); });
+                    : Promise.all([
+                        fetch(_WORLD_URL).then(function (r) { return r.json(); }),
+                        fetch(_resolve('../../data/library/index.json')).then(function (r) { return r.ok ? r.json() : []; })
+                          .catch(function () { return []; })
+                      ]).then(function (res) {
+                        (res[1] || []).forEach(function (w) { _LIB_TITLES[w.id] = w.title; });
+                        return res[0];
+                      });
   load.then(function (data) {
     _WORLD = data;
     if (_currentMapDef !== def) return;
@@ -2861,11 +2872,18 @@ function _ageControlFor() {
         '<select class="maps-age-select" aria-label="Choose an age"></select>' +
         '<button type="button" class="maps-age-step" data-step="1" aria-label="Later age">▶</button>';
       var sel = div.querySelector('select');
+      var groups = {};
       _WORLD.ages.forEach(function (a) {
+        var kind = a.kind === 'church' ? 'church' : 'bible';
+        if (!groups[kind]) {
+          groups[kind] = document.createElement('optgroup');
+          groups[kind].label = kind === 'church' ? 'Church history' : 'The Bible';
+          sel.appendChild(groups[kind]);
+        }
         var o = document.createElement('option');
         o.value = a.id;
         o.textContent = a.label;
-        sel.appendChild(o);
+        groups[kind].appendChild(o);
       });
       sel.addEventListener('change', function () { _showWorldAge(sel.value); });
       Array.prototype.forEach.call(div.querySelectorAll('.maps-age-step'), function (b) {
@@ -2903,12 +2921,14 @@ function _showWorldAge(id) {
 
   var pts = [];
   age.powers.forEach(function (p) {
-    var coords = (p.region && _regionCoords(p.region, null)) || p.coords;
-    if (!coords) return;
-    _addRegion(coords, null, p.color, 0.16, {
-      name: p.name, desc: p.years + '\n\n' + p.desc, refs: p.refs || []
+    var rings = p.rings || [(p.region && _regionCoords(p.region, null)) || p.coords];
+    if (!rings[0]) return;
+    var info = { name: p.name, desc: p.years + '\n\n' + p.desc, refs: p.refs || [] };
+    rings.forEach(function (ring) {
+      _addRegion(ring, null, p.color, 0.16, info);
+      pts = pts.concat(ring);
     });
-    pts = pts.concat(coords);
+    var coords = rings[0];
     /* Our own label: a short name, placed by hand where shapes crowd (labelAt) */
     _addLayer(L.marker(p.labelAt || L.latLngBounds(coords).getCenter(), {
       icon: L.divIcon({ className: 'maps-region-label', html: '<span>' + escHtml(p.short || p.name) + '</span>',
@@ -2926,14 +2946,27 @@ function _showWorldAge(id) {
         desc: g.items.map(function (i) {
           return (one ? '' : i.name + '. ') + (i.year ? i.year + ': ' : '') + i.desc;
         }).join('\n\n'),
-        refs: [].concat.apply([], g.items.map(function (i) { return i.refs || []; }))
+        refs: [].concat.apply([], g.items.map(function (i) { return i.refs || []; })),
+        links: [].concat.apply([], g.items.map(function (i) {
+          return (i.library || []).map(function (id) {
+            return { href: _LIBRARY_DOC + encodeURIComponent(id) + '/', text: (_LIB_TITLES[id] || id) + ' in the Library →' };
+          });
+        }))
       };
       _addLayer(_colorMarker(city, color, big));
       pts.push([g.lat, g.lon]);
     });
   }
   addPoints(age.places, _WORLD_PLACE, false);
+  addPoints(age.seats, _WORLD_SEAT, false);
   addPoints(age.events, _WORLD_EVENT, true);
+  /* A council's text answers three questions: why it met, what it decided, and who receives it */
+  addPoints((age.councils || []).map(function (c) {
+    return {
+      name: c.name, lat: c.lat, lon: c.lon, refs: c.refs, library: c.library,
+      desc: c.year + '\nWhy it met: ' + c.why + '\nWhat it decided: ' + c.found + '\nStanding: ' + c.standing
+    };
+  }), _WORLD_COUNCIL, true);
 
   var sel = _ageControlFor().getContainer().querySelector('select');
   sel.value = age.id;
@@ -2948,16 +2981,22 @@ function _showWorldAge(id) {
     ov.innerHTML =
       '<h3 class="maps-age-title">' + escHtml(age.label) + ' <span>(' + escHtml(age.span) + ')</span></h3>' +
       _overviewHtml(age.summary + (age.note ? '\n\n' + age.note : '')) +
-      '<p><a class="maps-age-link" href="../timeline/?era=' + encodeURIComponent(age.id) +
-      '">This age in the Bible timeline →</a></p>' +
+      '<p><a class="maps-age-link" href="' +
+      (age.kind === 'church' ? '../church-history/?era=' : '../timeline/?era=') + encodeURIComponent(age.id) +
+      '">' + (age.kind === 'church' ? 'This age in the church-history timeline →' : 'This age in the Bible timeline →') +
+      '</a></p>' +
       _overviewHtml(_currentMapDef.overview);
     wireRefLinks(ov);
   }
   if (history.replaceState) history.replaceState(null, '', '?age=' + encodeURIComponent(age.id) + '#world-ages');
   /* Fit the age's powers and points in Europe, Africa and Asia; the overview says to zoom out
      for the Americas, which would otherwise shrink the whole map to a smudge. */
-  var oldWorld = pts.filter(function (q) { return q[1] > -30; });
-  if (oldWorld.length) _leaflet.fitBounds(oldWorld, { padding: [16, 16], maxZoom: 5 });
+  var oldWorld = age.fitWorld ? pts : pts.filter(function (q) { return q[1] > -30; });   /* fitWorld: powers in the Americas */
+  if (oldWorld.length) {
+    var bounds = L.latLngBounds(oldWorld);
+    var z = _leaflet.getBoundsZoom(bounds, false, L.point(32, 32));
+    _leaflet.setView(bounds.getCenter(), Math.max(2, Math.min(5, z)));   /* never shrink the world to a strip */
+  }
   else _leaflet.setView(age.center, age.zoom);
   _buildSiteList();
 }

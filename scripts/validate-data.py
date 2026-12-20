@@ -213,23 +213,30 @@ check(got.returncode == 0, 'build-christian-responses.py --check')
 print('\n[world] The World in Each Age')
 wa = load('data/maps/world-ages.json')
 eras = {e['id'] for e in load('data/timeline/events.json')['eras']}
+ch_eras = {e['id'] for e in load('data/timeline/church-events.json')['eras']}
+lib = {w['id'] for w in load('data/library/index.json')}
 reg = {r['id'] for r in load('data/maps/regions.json')['regions']}
 bad = []
 for a in wa['ages']:
-    if a['id'] not in eras: bad.append(f"age {a['id']} is not a timeline era")
+    if a['id'] not in (ch_eras if a.get('kind') == 'church' else eras): bad.append(f"age {a['id']} is not a timeline era")
+    for e in a.get('alsoEras', []):
+        if e not in ch_eras | eras: bad.append(f"{a['id']}: alsoEras {e}")
     for k in ('label', 'span', 'summary', 'center', 'zoom'):
         if not a.get(k): bad.append(f"{a['id']}: no {k}")
     for pw in a['powers']:
         if pw.get('region') and pw['region'] not in reg: bad.append(f"{a['id']}/{pw['name']}: region {pw['region']}")
-        if not pw.get('region') and len(pw.get('coords') or []) < 4: bad.append(f"{a['id']}/{pw['name']}: no shape")
-        pts = pw.get('coords') or []
+        rings = pw.get('rings') or [pw.get('coords') or []]
+        if not pw.get('region') and any(len(r) < 4 for r in rings): bad.append(f"{a['id']}/{pw['name']}: no shape")
+        pts = [q for r in rings for q in r]
         if any(not (-90 <= la <= 90 and -180 <= lo <= 180) for la, lo in pts): bad.append(f"{a['id']}/{pw['name']}: coords")
         if not (pw.get('name') and pw.get('years') and pw.get('desc') and re.fullmatch(r'#[0-9a-f]{6}', pw.get('color', ''))): bad.append(f"{a['id']}/{pw.get('name')}: fields")
-    for kind in ('events', 'places'):
-        for it in a[kind]:
-            if not (it.get('name') and it.get('desc') and -90 <= it['lat'] <= 90 and -180 <= it['lon'] <= 180): bad.append(f"{a['id']}/{it.get('name')}")
-            if kind == 'events' and not it.get('year'): bad.append(f"{a['id']}/{it['name']}: no year")
-    for it in a['powers'] + a['events'] + a['places']:
+    for kind in ('events', 'places', 'seats', 'councils'):
+        for it in a.get(kind, []):
+            if not (it.get('name') and (it.get('desc') or kind == 'councils') and -90 <= it['lat'] <= 90 and -180 <= it['lon'] <= 180): bad.append(f"{a['id']}/{it.get('name')}")
+            if kind in ('events', 'councils') and not it.get('year'): bad.append(f"{a['id']}/{it['name']}: no year")
+            if kind == 'councils' and not (it.get('why') and it.get('found') and it.get('standing')): bad.append(f"{a['id']}/{it['name']}: council fields")
+            bad += [f"{a['id']}/{it['name']}: library {x}" for x in it.get('library', []) if x not in lib]
+    for it in a['powers'] + a['events'] + a['places'] + a.get('seats', []) + a.get('councils', []):
         for r in it.get('refs', []):
             if not re.fullmatch(r'(?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)? \d+:\d+(?:-\d+)?', r): bad.append(f"{a['id']}/{it['name']}: ref {r}")
 check(not bad, f"{len(wa['ages'])} ages; problems: {bad[:8]}")

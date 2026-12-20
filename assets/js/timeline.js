@@ -420,6 +420,11 @@ function _makeController(cfg) {
       '<ul class="tl-world-events">' + w.events.map(function (e) {
         return '<li><strong>' + escHtml(e.year) + '</strong> ' + escHtml(e.name) + '</li>';
       }).join('') + '</ul>' +
+      ((w.councils && w.councils.length)
+        ? '<p><strong>Councils and synods:</strong> ' + w.councils.map(function (c) {
+            return escHtml(c.name) + ' (' + escHtml(c.year) + ')';
+          }).join('; ') + '</p>'
+        : '') +
       '<p><a href="../maps/?age=' + encodeURIComponent(w.id) + '#world-ages">See this age on the world map →</a></p>' +
       '</details>';
   }
@@ -688,7 +693,10 @@ function _makeController(cfg) {
           .then(function(d) {
             if (!d || !d.ages) return;
             _world = {};
-            d.ages.forEach(function(a) { _world[a.id] = a; });
+            d.ages.forEach(function(a) {
+              _world[a.id] = a;
+              (a.alsoEras || []).forEach(function(id) { _world[id] = a; });   // e.g. the church timeline's 'apostolic'
+            });
           })
           .catch(function() {});
       }
@@ -782,6 +790,7 @@ export function initChurchTimelinePage() {
   _makeController({
     eventsUrl:  _CHURCH_EVENTS_URL,
     detailUrl:  _CHURCH_DETAIL_URL,
+    worldUrl:   _WORLD_AGES_URL,
     isChurch:   true,
     storageKey: 'bsw_chtl',
   }).init();

@@ -1047,6 +1047,7 @@
     },
     {
       "id": "church",
+      "alsoEras": ["apostolic"],
       "label": "The world of the apostles",
       "span": "about AD 30–100",
       "center": [35, 40],
@@ -1174,6 +1175,1504 @@
           "lat": 43.947,
           "lon": 4.535,
           "desc": "A three-tiered Roman aqueduct bridge in southern France, built about the middle of the first century, part of the engineering that carried water to cities across the empire."
+        }
+      ]
+    },
+    {
+      "id": "ante-nicene",
+      "kind": "church",
+      "label": "The church under persecution",
+      "span": "about AD 100–325",
+      "center": [38, 30],
+      "zoom": 3,
+      "summary": "In these two centuries the church spread through the Roman empire and beyond it, though it was illegal and often persecuted. Rome reached its greatest size under Trajan, then suffered plague, invasion and civil war in the third century, until Diocletian restored order and began the last and fiercest persecution. Beyond the frontier, Persia was reborn under the Sasanian kings, Han China fell, and Armenia became the first kingdom to make Christianity its faith.",
+      "powers": [
+        {
+          "name": "The Roman empire",
+          "years": "greatest extent under Trajan, AD 117",
+          "color": "#c44d29",
+          "coords": [[43.4, -8.6], [43.5, -1.6], [46.2, -1.3], [48.4, -4.7], [50.1, -5.7], [51.6, -5.2], [53.3, -4.7], [54.8, -3.6], [55.0, -1.6], [53.6, 0.2], [52.9, 1.7], [51.3, 1.5], [51.0, 2.0], [51.8, 4.0], [51.8, 6.0], [50.0, 7.6], [48.8, 8.9], [48.3, 10.9], [48.7, 12.5], [48.2, 16.4], [47.8, 18.8], [45.3, 19.6], [44.8, 20.5], [46.5, 21.5], [47.8, 23.5], [47.5, 26.5], [45.5, 28.2], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.9, 33.5], [41.3, 36.3], [41.0, 40.5], [39.8, 39.8], [38.0, 38.8], [37.0, 38.2], [35.2, 40.5], [33.0, 38.2], [31.5, 38.5], [29.0, 37.5], [27.5, 35.6], [29.6, 34.9], [29.9, 32.6], [24.0, 33.0], [24.0, 32.6], [29.0, 30.0], [30.8, 28.5], [30.8, 25.0], [31.8, 23.0], [30.3, 19.5], [31.2, 15.5], [32.5, 12.0], [33.5, 10.0], [34.5, 6.0], [35.0, 1.0], [34.3, -4.0], [34.0, -6.8], [35.8, -6.0], [36.1, -5.5], [37.0, -8.9], [38.7, -9.4], [41.5, -8.8]],
+          "desc": "The empire stretched from Britain to the Euphrates. Christians prayed for the emperors (1 Timothy 2:1-2) but would not sacrifice to them, and so were persecuted at times, locally under Trajan and Marcus Aurelius and empire-wide under Decius (250), Valerian (257) and Diocletian (303).",
+          "refs": ["1 Timothy 2:1-2"],
+          "short": "Rome",
+          "labelAt": [46.5, 3.0]
+        },
+        {
+          "name": "Sasanian Persia",
+          "years": "from AD 224",
+          "color": "#7c4fa0",
+          "coords": [[39.5, 44.0], [41.5, 46.5], [40.5, 50.0], [38.5, 55.0], [38.5, 60.0], [37.0, 66.0], [34.0, 69.5], [30.0, 67.0], [25.3, 62.0], [25.5, 57.5], [27.0, 52.5], [29.5, 49.5], [30.5, 47.5], [33.0, 44.5], [35.5, 42.0], [37.5, 42.5]],
+          "desc": "A new Persian dynasty overthrew the Parthians in 224 and made Zoroastrianism the state religion. Christians in Persia grew in number, especially after Roman captives were settled there, but were later persecuted as friends of Rome.",
+          "short": "Persia",
+          "labelAt": [33.0, 55.0]
+        },
+        {
+          "name": "The Kushan empire",
+          "years": "c. AD 30–375",
+          "color": "#2a6b6b",
+          "coords": [[38.0, 66.0], [37.0, 71.0], [35.0, 75.0], [31.0, 77.5], [28.0, 79.5], [25.5, 83.0], [25.0, 78.0], [27.0, 72.0], [28.5, 69.0], [31.0, 66.5], [34.5, 64.0], [36.5, 64.5]],
+          "desc": "Rulers of Central Asia and northern India, through whose lands the Silk Road passed; Buddhism spread from here to China.",
+          "short": "Kushans"
+        },
+        {
+          "name": "Han China",
+          "years": "to AD 220",
+          "color": "#2a7a3a",
+          "coords": [[40.5, 105.0], [41.0, 112.0], [40.5, 120.0], [38.5, 122.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.0], [22.0, 113.0], [21.0, 108.5], [23.0, 105.0], [26.5, 102.0], [30.5, 102.0], [34.5, 101.5], [38.0, 98.5], [40.0, 94.0], [40.8, 98.5]],
+          "desc": "The Han dynasty collapsed in 220, and China split into rival kingdoms for over three centuries."
+        },
+        {
+          "name": "Armenia",
+          "years": "Christian from c. 301",
+          "color": "#9b2335",
+          "coords": [[41.2, 43.5], [41.0, 46.0], [39.5, 47.5], [38.5, 46.0], [38.3, 42.0], [39.8, 40.5], [40.8, 41.5]],
+          "desc": "Under King Tiridates III, converted through Gregory the Illuminator, Armenia became the first kingdom to adopt Christianity as its faith."
+        },
+        {
+          "name": "Aksum",
+          "years": "at its height c. 300",
+          "color": "#9b7a1e",
+          "coords": [[18.0, 36.5], [16.0, 40.0], [13.5, 42.5], [11.0, 41.5], [9.5, 39.0], [11.5, 36.5], [14.5, 35.5]],
+          "desc": "The trading kingdom of Ethiopia and Eritrea minted its own gold coins and was counted by a Persian writer among the four great powers of the world."
+        }
+      ],
+      "events": [
+        {
+          "name": "Hadrian's Wall built",
+          "year": "AD 122",
+          "lat": 55.0,
+          "lon": -2.3,
+          "desc": "Hadrian fixed the empire's frontiers, building a wall across northern Britain. Christianity had reached Britain by about 200, as Tertullian mentions."
+        },
+        {
+          "name": "The Han dynasty falls",
+          "year": "AD 220",
+          "lat": 34.62,
+          "lon": 112.454,
+          "desc": "After rebellions and warlords tore it apart, the Han dynasty ended and China divided into the Three Kingdoms."
+        },
+        {
+          "name": "The Sasanians take power",
+          "year": "AD 224",
+          "lat": 33.094,
+          "lon": 44.581,
+          "desc": "Ardashir I overthrew the last Parthian king and ruled from Ctesiphon, beginning four centuries of Roman-Persian wars."
+        },
+        {
+          "name": "The Plague of Cyprian",
+          "year": "AD 249–262",
+          "lat": 36.853,
+          "lon": 10.323,
+          "desc": "An epidemic swept the empire. Bishop Cyprian of Carthage urged Christians to nurse the sick, pagan as well as Christian, and their care won many to the faith.",
+          "refs": ["Matthew 25:36"]
+        },
+        {
+          "name": "Diocletian divides the empire",
+          "year": "AD 285–305",
+          "lat": 40.766,
+          "lon": 29.917,
+          "desc": "Diocletian shared power among four emperors and ruled the East from Nicomedia, where in 303 he began the Great Persecution by ordering churches destroyed and Scriptures burned."
+        },
+        {
+          "name": "Classic Maya cities rise",
+          "year": "from c. AD 250",
+          "lat": 17.222,
+          "lon": -89.623,
+          "desc": "In the forests of Central America, Maya cities such as Tikal raised great stone temples and kept records in their own writing and calendar."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "The church of the capital, which by tradition kept the graves of Peter and Paul, was already honoured in the West; Irenaeus pointed to its succession of bishops as a guard of the apostles' teaching."
+        },
+        {
+          "name": "Alexandria",
+          "lat": 31.2,
+          "lon": 29.918,
+          "desc": "The church of the Egyptian capital, by tradition founded by Mark, home of the catechetical school of Clement and Origen."
+        },
+        {
+          "name": "Antioch",
+          "lat": 36.202,
+          "lon": 36.16,
+          "desc": "The first church of the Gentiles, where the disciples were first called Christians, and the see of Ignatius.",
+          "refs": ["Acts 11:26"]
+        },
+        {
+          "name": "Carthage",
+          "lat": 36.853,
+          "lon": 10.323,
+          "desc": "Leading church of Latin Africa, home of Tertullian and Cyprian, where some of the first Christian writing in Latin was done."
+        },
+        {
+          "name": "Edessa",
+          "lat": 37.159,
+          "lon": 38.791,
+          "desc": "A Syriac-speaking city beyond the empire's early frontier whose king Abgar VIII may have favoured the faith, and from which the gospel went east into Persia."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Council of Carthage",
+          "year": "AD 256",
+          "lat": 36.853,
+          "lon": 10.323,
+          "why": "Cyprian gathered 87 African bishops to decide whether people baptised by heretics or schismatics should be baptised again on joining the church.",
+          "found": "They held that such baptism was not true baptism and must be given again. Bishop Stephen of Rome disagreed, and the Western church later followed Rome's view that baptism in the name of the Trinity is not repeated.",
+          "standing": "A regional council of the African church."
+        },
+        {
+          "name": "Council of Arles",
+          "year": "AD 314",
+          "lat": 43.677,
+          "lon": 4.63,
+          "why": "Called by Constantine, after his recognition of the church, to settle the Donatist dispute in Africa over clergy who had handed over Scriptures in the persecution.",
+          "found": "It ruled against the Donatists: the work of an unworthy minister does not undo a true ordination or baptism. It also set rules on keeping Easter on one day.",
+          "standing": "A council of the Western church, one of the first called by an emperor."
+        }
+      ],
+      "places": [
+        {
+          "name": "Dura-Europos",
+          "lat": 34.747,
+          "lon": 40.73,
+          "desc": "A frontier town on the Euphrates where a house church (c. 240) has been found, one of the oldest known church buildings, with wall paintings of the Good Shepherd and Christ's miracles, a short walk from a painted synagogue."
+        },
+        {
+          "name": "The catacombs of Rome",
+          "lat": 41.858,
+          "lon": 12.51,
+          "desc": "Underground burial galleries outside Rome where Christians buried their dead and painted symbols of the resurrection."
+        }
+      ]
+    },
+    {
+      "id": "nicene",
+      "kind": "church",
+      "label": "The age of the great councils",
+      "span": "about AD 325–500",
+      "center": [38, 30],
+      "zoom": 3,
+      "summary": "Constantine ended the persecutions and founded Constantinople, and by 380 Christianity was the empire's official faith. The church met in the first four great councils, received by most churches, to state the truth about the Trinity and the person of Christ. In the West, Goths and Huns broke the empire apart and the last western emperor fell in 476, while the East lived on. Persia, Gupta India and the kingdoms of China flourished beyond the Roman world.",
+      "powers": [
+        {
+          "name": "The Roman empire",
+          "years": "divided East and West from 395; the West ended 476",
+          "color": "#c44d29",
+          "coords": [[43.4, -8.6], [43.5, -1.6], [46.2, -1.3], [48.4, -4.7], [50.1, -5.7], [51.6, -5.2], [53.3, -4.7], [54.8, -3.6], [55.0, -1.6], [53.6, 0.2], [52.9, 1.7], [51.3, 1.5], [51.0, 2.0], [51.8, 4.0], [51.8, 6.0], [50.0, 7.6], [48.8, 8.9], [48.3, 10.9], [48.7, 12.5], [48.2, 16.4], [47.8, 18.8], [45.3, 19.6], [44.8, 20.5], [43.8, 24.5], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.9, 33.5], [41.3, 36.3], [41.0, 40.5], [39.8, 39.8], [38.0, 38.8], [37.0, 38.2], [35.2, 40.5], [33.0, 38.2], [31.0, 36.5], [29.6, 34.9], [29.9, 32.6], [24.0, 33.0], [24.0, 32.6], [29.0, 30.0], [30.8, 28.5], [30.8, 25.0], [31.8, 23.0], [30.3, 19.5], [31.2, 15.5], [32.5, 12.0], [33.5, 10.0], [34.5, 6.0], [35.0, 1.0], [34.3, -4.0], [34.0, -6.8], [35.8, -6.0], [36.1, -5.5], [37.0, -8.9], [38.7, -9.4], [41.5, -8.8]],
+          "desc": "Constantine (306–337) favoured the church; Theodosius I made Nicene Christianity the state religion in 380. The Western half fell to Germanic kingdoms in the fifth century; the Eastern half, ruled from Constantinople, lasted another thousand years.",
+          "short": "Rome",
+          "labelAt": [46.5, 3.0]
+        },
+        {
+          "name": "Sasanian Persia",
+          "years": "AD 224–651",
+          "color": "#7c4fa0",
+          "coords": [[39.5, 44.0], [41.5, 46.5], [40.5, 50.0], [38.5, 55.0], [38.5, 60.0], [37.0, 66.0], [34.0, 69.5], [30.0, 67.0], [25.3, 62.0], [25.5, 57.5], [27.0, 52.5], [29.5, 49.5], [30.5, 47.5], [33.0, 44.5], [35.5, 42.0], [37.5, 42.5]],
+          "desc": "Rome's great rival. Shapur II persecuted the Christians of Persia harshly from 340; in 410 the Persian church organised itself under its own catholicos at Seleucia-Ctesiphon, becoming the Church of the East.",
+          "short": "Persia",
+          "labelAt": [33.0, 55.0]
+        },
+        {
+          "name": "The Gupta empire",
+          "years": "c. AD 320–550",
+          "color": "#2a6b6b",
+          "coords": [[34.0, 73.5], [31.0, 77.5], [28.5, 83.0], [26.5, 88.0], [23.0, 89.0], [21.5, 87.0], [21.0, 80.0], [22.5, 74.0], [24.5, 70.5], [28.0, 70.5], [31.0, 72.0]],
+          "desc": "A golden age of Indian science, mathematics and literature, when the decimal place-value system with zero was developed.",
+          "short": "Guptas"
+        },
+        {
+          "name": "The Huns",
+          "years": "at their height under Attila, c. 445–453",
+          "color": "#5a6b2a",
+          "coords": [[52.0, 12.0], [53.0, 22.0], [51.5, 35.0], [49.0, 45.0], [45.0, 45.0], [44.5, 35.0], [46.0, 30.0], [45.0, 22.0], [47.0, 16.5], [49.5, 12.5]],
+          "desc": "Horsemen from the steppes whose advance drove the Goths into the Roman empire. Attila ravaged the Balkans, Gaul and Italy; his empire broke up at his death.",
+          "short": "Huns"
+        },
+        {
+          "name": "Northern Wei, China",
+          "years": "AD 386–534",
+          "color": "#2a7a3a",
+          "coords": [[42.0, 105.0], [42.0, 118.0], [40.0, 121.0], [36.5, 120.5], [33.0, 118.5], [32.5, 110.0], [34.0, 104.0], [38.0, 100.0], [40.0, 99.0]],
+          "desc": "A dynasty of steppe origin that united northern China and became a great patron of Buddhism; southern China was ruled by other dynasties.",
+          "short": "Northern Wei"
+        },
+        {
+          "name": "Aksum",
+          "years": "Christian from c. 340",
+          "color": "#9b7a1e",
+          "coords": [[18.0, 36.5], [16.0, 40.0], [13.5, 42.5], [11.0, 41.5], [9.5, 39.0], [11.5, 36.5], [14.5, 35.5]],
+          "desc": "King Ezana was converted through Frumentius, whom Athanasius made bishop of Aksum, and Ethiopia became one of the oldest Christian lands."
+        }
+      ],
+      "events": [
+        {
+          "name": "Constantinople founded",
+          "year": "AD 330",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "Constantine refounded Byzantium as his new capital, a Christian Rome on the Bosporus."
+        },
+        {
+          "name": "The Gupta golden age",
+          "year": "c. AD 320–550",
+          "lat": 25.612,
+          "lon": 85.144,
+          "desc": "From Pataliputra the Gupta kings ruled northern India in an age of learning; the astronomer Aryabhata worked out the earth's rotation about 499."
+        },
+        {
+          "name": "The Goths sack Rome",
+          "year": "AD 410",
+          "lat": 41.891,
+          "lon": 12.486,
+          "desc": "Alaric's Goths plundered Rome, the first time in 800 years that the city fell to a foreign enemy. Pagans blamed the Christians, and Augustine answered with The City of God.",
+          "library": ["augustine-city-of-god"]
+        },
+        {
+          "name": "Attila halted in Gaul",
+          "year": "AD 451",
+          "lat": 48.95,
+          "lon": 4.37,
+          "desc": "A Roman and Gothic army stopped Attila's Huns at the Catalaunian Plains. The next year, by tradition, Pope Leo I persuaded him to turn back from Rome."
+        },
+        {
+          "name": "The last western emperor deposed",
+          "year": "AD 476",
+          "lat": 44.418,
+          "lon": 12.204,
+          "desc": "At Ravenna the Germanic general Odoacer deposed the boy emperor Romulus Augustulus, the traditional end of the Western Roman empire."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "The first see in honour among the five patriarchates. Leo I (440–461) taught a strong doctrine of the pope's authority as Peter's successor, which the Eastern churches did not share in that form."
+        },
+        {
+          "name": "Constantinople",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "The 'new Rome'. The council of 381 gave its bishop second place in honour after Rome; Chalcedon in 451 gave it rights over Pontus, Asia and Thrace, which Rome would not accept."
+        },
+        {
+          "name": "Alexandria",
+          "lat": 31.2,
+          "lon": 29.918,
+          "desc": "The church of Athanasius and Cyril, the most learned see of the East, defender of Nicaea."
+        },
+        {
+          "name": "Antioch",
+          "lat": 36.202,
+          "lon": 36.16,
+          "desc": "Patriarchal see of Syria and the East, home of John Chrysostom and of the Antiochene school of plain, historical reading of Scripture."
+        },
+        {
+          "name": "Jerusalem",
+          "lat": 31.778,
+          "lon": 35.23,
+          "desc": "Recognised as a fifth patriarchate in 451. Constantine built the Church of the Holy Sepulchre here, and pilgrims came from the whole Christian world."
+        },
+        {
+          "name": "Seleucia-Ctesiphon",
+          "lat": 33.094,
+          "lon": 44.581,
+          "desc": "Seat of the catholicos of the Church of the East from 410, the church of the Persian empire, which grew outside Roman rule and later sent missions to India and China."
+        }
+      ],
+      "councils": [
+        {
+          "name": "First Council of Nicaea",
+          "year": "AD 325",
+          "lat": 40.429,
+          "lon": 29.72,
+          "why": "Called by Constantine to settle the dispute over Arius, who taught that the Son of God was created and 'there was when he was not'; also to fix the date of Easter.",
+          "found": "The council confessed the Son 'of one substance (homoousios) with the Father', true God from true God, begotten, not made, and condemned Arius. It also issued twenty canons on church order.",
+          "standing": "Ecumenical for the Eastern Orthodox, Catholic and Oriental Orthodox churches, and received by the Church of the East. Lutheran, Anglican and Reformed churches commonly receive its teaching, not as binding in itself but because it agrees with Scripture.",
+          "library": ["nicaea-i", "nicene-creed"],
+          "refs": ["John 1:1", "Colossians 1:15-17"]
+        },
+        {
+          "name": "First Council of Constantinople",
+          "year": "AD 381",
+          "lat": 41.008,
+          "lon": 28.978,
+          "why": "Called by Theodosius I to end half a century of Arian conflict and answer those who denied the full deity of the Holy Spirit.",
+          "found": "It reaffirmed Nicaea and gave the Nicene Creed its fuller form, confessing the Holy Spirit 'the Lord and Giver of life, who with the Father and the Son together is worshipped and glorified'.",
+          "standing": "Ecumenical for the Eastern Orthodox, Catholic and Oriental Orthodox churches, and received by the Church of the East. Lutheran, Anglican and Reformed churches commonly receive its teaching, not as binding in itself but because it agrees with Scripture.",
+          "library": ["constantinople-i", "nicene-creed"],
+          "refs": ["Matthew 28:19"]
+        },
+        {
+          "name": "Council of Carthage",
+          "year": "AD 397",
+          "lat": 36.853,
+          "lon": 10.323,
+          "why": "One of a series of North African councils in Augustine's day.",
+          "found": "It listed the books to be read as Scripture, the 27 books of our New Testament and an Old Testament including the books Catholics and Orthodox call deuterocanonical and Protestants call the Apocrypha, and asked the church across the sea (Rome) to confirm the list. A council at Hippo in 393 had already given the same list.",
+          "standing": "A regional council of the African church."
+        },
+        {
+          "name": "Synod of Seleucia-Ctesiphon",
+          "year": "AD 410",
+          "lat": 33.094,
+          "lon": 44.581,
+          "why": "Called by the Persian church with the leave of King Yazdegerd I, to organise the church of the Persian empire.",
+          "found": "It accepted the Creed and canons of Nicaea and set the bishop of Seleucia-Ctesiphon over the church as catholicos.",
+          "standing": "A synod of the Church of the East."
+        },
+        {
+          "name": "Council of Ephesus",
+          "year": "AD 431",
+          "lat": 37.94,
+          "lon": 27.34,
+          "why": "Called by Theodosius II over the teaching of Nestorius, patriarch of Constantinople, who refused to call Mary Theotokos, 'God-bearer', and seemed to divide Christ into two persons.",
+          "found": "Led by Cyril of Alexandria, it confessed that Christ is one person, the eternal Son who became man, so that Mary may rightly be called the mother of God; Nestorius was deposed. It also condemned Pelagianism.",
+          "standing": "Ecumenical for the Eastern Orthodox, Catholic and Oriental Orthodox churches; the Church of the East does not receive it. Lutheran, Anglican and Reformed churches commonly receive its teaching, not as binding in itself but because it agrees with Scripture.",
+          "library": ["ephesus-431"],
+          "refs": ["Luke 1:43", "John 1:14"]
+        },
+        {
+          "name": "Council of Chalcedon",
+          "year": "AD 451",
+          "lat": 40.985,
+          "lon": 29.03,
+          "why": "Called by Emperor Marcian after the disorderly 'Robber Synod' of 449 had backed Eutyches, who taught that Christ's humanity was swallowed up in his divinity.",
+          "found": "Using Pope Leo's Tome, it confessed one Christ in two natures, divine and human, 'without confusion, without change, without division, without separation', each nature keeping its own properties in one person.",
+          "standing": "Ecumenical for the Eastern Orthodox and Catholic churches. The Oriental Orthodox churches (Coptic, Ethiopian, Armenian, Syriac) do not receive it, holding to Cyril's formula 'one incarnate nature of God the Word' while rejecting Eutyches as firmly as Chalcedon did; the Church of the East does not receive it either. Lutheran, Anglican and Reformed churches commonly receive its teaching, not as binding in itself but because it agrees with Scripture.",
+          "library": ["chalcedon-451", "leo-tome"],
+          "refs": ["Philippians 2:6-7", "Hebrews 2:17"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Church of the Holy Sepulchre",
+          "lat": 31.778,
+          "lon": 35.23,
+          "desc": "Built by Constantine over the traditional site of Christ's tomb and Golgotha, dedicated in 335."
+        },
+        {
+          "name": "Ajanta caves",
+          "lat": 20.552,
+          "lon": 75.7,
+          "desc": "Buddhist cave monasteries in India with wall paintings from the Gupta age, among the finest of ancient Asia."
+        }
+      ]
+    },
+    {
+      "id": "early-medieval",
+      "kind": "church",
+      "label": "Empires of the cross and the crescent",
+      "span": "about AD 500–1000",
+      "center": [38, 30],
+      "zoom": 3,
+      "summary": "Justinian tried to restore the Roman empire and built Hagia Sophia, the last three of the seven councils received by both Catholics and Orthodox met, and missionaries carried the gospel to the English, Germans, Slavs and the peoples of the steppe. Islam arose in Arabia in the 620s and within a century the caliphs ruled from Spain to the Indus, including the ancient Christian lands of Syria, Egypt and North Africa. In the West Charlemagne built a Christian empire; in the East Tang China was the greatest power on earth.",
+      "powers": [
+        {
+          "name": "The Byzantine (East Roman) empire",
+          "years": "shown c. 900; greatest under Justinian (527–565)",
+          "color": "#c44d29",
+          "coords": [[41.0, 26.0], [41.5, 29.0], [41.9, 33.5], [41.3, 36.3], [41.0, 40.5], [39.5, 40.0], [38.0, 38.5], [37.0, 36.0], [36.5, 33.0], [36.6, 30.0], [36.8, 28.0], [38.0, 26.5], [40.0, 26.2], [40.3, 24.0], [38.0, 24.0], [36.5, 23.0], [37.0, 21.5], [39.5, 20.0], [40.8, 19.5], [41.5, 22.5], [41.0, 24.5]],
+          "desc": "Justinian won back Italy, North Africa and part of Spain, but most was lost again. After the Arab conquests the empire held Anatolia, Greece and the Balkans and remained the Christian bulwark of the East.",
+          "short": "Byzantium",
+          "labelAt": [39.0, 31.0]
+        },
+        {
+          "name": "The Caliphate",
+          "years": "Umayyad 661–750 (Damascus); Abbasid from 750 (Baghdad)",
+          "color": "#2a7a3a",
+          "coords": [[43.0, -8.5], [43.3, -2.0], [42.5, 3.0], [41.0, 1.0], [38.5, -0.5], [36.7, -2.0], [35.5, 0.0], [36.9, 8.6], [37.3, 10.2], [33.0, 11.5], [31.0, 15.5], [32.0, 20.0], [31.8, 23.0], [31.3, 30.0], [33.0, 35.0], [36.2, 36.0], [37.0, 38.0], [38.5, 43.0], [40.5, 45.5], [41.5, 48.5], [39.5, 52.0], [39.0, 60.0], [42.0, 63.0], [42.5, 69.0], [40.0, 71.5], [36.5, 71.5], [34.5, 71.0], [32.0, 70.5], [27.0, 69.5], [24.0, 67.5], [25.0, 62.0], [25.5, 57.0], [26.5, 51.5], [24.0, 51.0], [22.5, 59.5], [17.0, 54.0], [13.0, 45.0], [15.5, 42.8], [21.0, 39.0], [28.0, 35.0], [29.5, 32.5], [24.0, 33.0], [24.0, 31.0], [27.0, 25.0], [28.5, 15.0], [29.0, 5.0], [30.5, -5.0], [31.5, -9.5], [35.8, -6.0], [36.2, -5.5], [37.0, -8.9], [38.7, -9.4], [41.5, -8.8]],
+          "desc": "Muhammad's successors conquered Persia, Syria, Egypt, North Africa and Spain. Christians and Jews were allowed to keep their faith as 'protected people' (dhimmi), paying a special tax (jizya) and living under restrictions; their treatment ranged from tolerance to harsh persecution, and over centuries most of these lands became Muslim.",
+          "short": "The Caliphate",
+          "labelAt": [30.0, 45.0]
+        },
+        {
+          "name": "The Frankish empire",
+          "years": "Charlemagne, emperor 800–814",
+          "color": "#1a5fa8",
+          "coords": [[54.0, 9.5], [53.5, 14.0], [51.0, 15.0], [48.5, 16.5], [46.5, 16.0], [45.5, 14.5], [42.0, 14.5], [41.8, 12.5], [43.5, 10.3], [44.0, 8.0], [43.2, 6.0], [43.3, 3.5], [42.4, 3.2], [41.3, 1.5], [42.8, -1.5], [43.4, -1.8], [46.2, -1.3], [47.5, -2.8], [48.6, -1.5], [49.7, -1.3], [51.0, 1.8], [53.0, 4.8], [53.5, 7.5]],
+          "desc": "Charlemagne united most of western Europe, promoted schools and the copying of Scripture, and was crowned emperor by the pope in Rome on Christmas Day 800; but he also forced the conquered Saxons to be baptised.",
+          "short": "Franks"
+        },
+        {
+          "name": "Tang China",
+          "years": "AD 618–907",
+          "color": "#2a6b6b",
+          "coords": [[42.5, 80.0], [44.0, 88.0], [42.5, 96.0], [41.0, 105.0], [42.0, 112.0], [41.0, 120.0], [38.5, 122.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.0], [22.0, 113.0], [21.0, 108.5], [23.0, 105.0], [26.5, 102.0], [30.5, 102.0], [34.5, 101.5], [37.0, 96.0], [38.5, 88.0], [37.0, 79.5], [39.5, 75.5]],
+          "desc": "One of China's greatest dynasties, open to foreign trade and faiths. Church of the East missionaries reached its capital Chang'an in 635.",
+          "short": "Tang China",
+          "labelAt": [35.0, 105.0]
+        },
+        {
+          "name": "Kievan Rus",
+          "years": "Christian from 988",
+          "color": "#9b2335",
+          "coords": [[60.0, 30.0], [59.5, 38.0], [56.5, 42.0], [53.5, 39.0], [50.0, 37.0], [48.0, 33.0], [49.5, 24.5], [51.5, 24.0], [54.5, 27.0], [57.0, 28.0]],
+          "desc": "A state of East Slavs and Scandinavian rulers centred on Kyiv. Prince Vladimir was baptised in 988 and Rus received Orthodox Christianity from Constantinople.",
+          "short": "Rus"
+        },
+        {
+          "name": "Christian Nubia",
+          "years": "c. 550–1400",
+          "color": "#9b7a1e",
+          "coords": [[22.0, 30.5], [22.0, 34.0], [18.0, 34.5], [15.5, 33.5], [15.5, 31.5], [18.5, 30.5]],
+          "desc": "The Nubian kingdoms on the middle Nile received the gospel about 543–580; Makuria held off the Arab armies and remained Christian for 800 years.",
+          "short": "Nubia"
+        }
+      ],
+      "events": [
+        {
+          "name": "Hagia Sophia built",
+          "year": "AD 537",
+          "lat": 41.009,
+          "lon": 28.98,
+          "desc": "Justinian's Church of Holy Wisdom, with its vast dome, was the largest church in the world for nearly a thousand years."
+        },
+        {
+          "name": "Muhammad and the rise of Islam",
+          "year": "AD 622–632",
+          "lat": 24.467,
+          "lon": 39.611,
+          "desc": "Muhammad's move from Mecca to Medina in 622 begins the Islamic calendar. By his death in 632 he ruled most of Arabia."
+        },
+        {
+          "name": "Jerusalem taken by the Arabs",
+          "year": "AD 638",
+          "lat": 31.778,
+          "lon": 35.23,
+          "desc": "Patriarch Sophronius surrendered the city to the caliph Umar. The Dome of the Rock was built on the Temple Mount in 691."
+        },
+        {
+          "name": "Battle of Tours",
+          "year": "AD 732",
+          "lat": 47.0,
+          "lon": 0.6,
+          "desc": "The Frankish leader Charles Martel stopped an Umayyad army from Spain, ending the Muslim advance into Gaul."
+        },
+        {
+          "name": "Charlemagne crowned emperor",
+          "year": "AD 800",
+          "lat": 41.902,
+          "lon": 12.454,
+          "desc": "Pope Leo III crowned Charlemagne in St Peter's, Rome, renewing a Western empire, to the offence of Constantinople."
+        },
+        {
+          "name": "Vikings raid Lindisfarne",
+          "year": "AD 793",
+          "lat": 55.68,
+          "lon": -1.8,
+          "desc": "Norse raiders plundered the island monastery of Lindisfarne, beginning two centuries of Viking attacks; in time the Scandinavians themselves became Christian."
+        },
+        {
+          "name": "The House of Wisdom",
+          "year": "c. AD 830",
+          "lat": 33.34,
+          "lon": 44.4,
+          "desc": "In Abbasid Baghdad, scholars, many of them Syriac Christians, translated Greek science and philosophy into Arabic.",
+          "library": ["timothy-apology-al-mahdi"]
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "The popes became rulers of central Italy (the Papal States, from 756) and the spiritual centre of the Latin West."
+        },
+        {
+          "name": "Constantinople",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "The Ecumenical Patriarch led the Greek church; under Patriarch Photius, Constantinople sent Cyril and Methodius to the Slavs."
+        },
+        {
+          "name": "Baghdad",
+          "lat": 33.34,
+          "lon": 44.4,
+          "desc": "Capital of the Abbasid caliphs, rulers of the Muslim world; also, from about 780, the seat of the catholicos of the Church of the East, whose patriarch Timothy I debated the faith before the caliph."
+        },
+        {
+          "name": "Mecca",
+          "lat": 21.422,
+          "lon": 39.826,
+          "desc": "The holy city of Islam, the direction of prayer and goal of pilgrimage."
+        },
+        {
+          "name": "Alexandria",
+          "lat": 31.2,
+          "lon": 29.918,
+          "desc": "Under Muslim rule from 641, the seat of both the Coptic pope and the Greek patriarch, rival churches since Chalcedon."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Second Council of Orange",
+          "year": "AD 529",
+          "lat": 44.138,
+          "lon": 4.808,
+          "why": "Called by Caesarius of Arles to settle the dispute over 'Semi-Pelagian' teaching, that the first step of faith comes from human will before grace.",
+          "found": "It taught that even the beginning of faith is the gift of God's grace, that fallen man cannot turn to God without it, and denied that God predestines anyone to evil.",
+          "standing": "A regional synod of Gaul, not an ecumenical council; Pope Boniface II approved it in 531, its canons were little known in the Middle Ages, but were found again in the sixteenth century, and Catholics and Protestants alike now appeal to them.",
+          "library": ["orange-529"],
+          "refs": ["Ephesians 2:8-9", "Philippians 1:29"]
+        },
+        {
+          "name": "Second Council of Constantinople",
+          "year": "AD 553",
+          "lat": 41.008,
+          "lon": 28.978,
+          "why": "Called by Justinian, hoping to win back the opponents of Chalcedon by condemning writings they held to be Nestorian.",
+          "found": "It condemned the 'Three Chapters' (writings of Theodore of Mopsuestia, Theodoret and Ibas) and confirmed that the one person in Christ is the eternal Son, 'one of the Trinity'.",
+          "standing": "Ecumenical for the Eastern Orthodox and Catholic churches; the Oriental Orthodox churches and the Church of the East do not receive it. Many Protestant churches, Lutheran, Anglican and Reformed, accept its teaching on Christ as agreeing with Scripture.",
+          "library": ["constantinople-ii"]
+        },
+        {
+          "name": "Third Council of Toledo",
+          "year": "AD 589",
+          "lat": 39.857,
+          "lon": -4.024,
+          "why": "King Reccared of the Visigoths renounced Arianism and brought his kingdom into the Nicene faith.",
+          "found": "Spain's Goths became Catholic. The creed recited here included the Holy Spirit proceeding from the Father 'and the Son' (filioque), a phrase later added in the West and disputed by the East.",
+          "standing": "A regional council of the Spanish church."
+        },
+        {
+          "name": "Synod of Whitby",
+          "year": "AD 664",
+          "lat": 54.488,
+          "lon": -0.608,
+          "why": "King Oswiu of Northumbria called it to choose between Irish and Roman ways of dating Easter.",
+          "found": "The king chose the Roman reckoning, drawing the English church closer to Rome.",
+          "standing": "A regional synod of the English church.",
+          "library": ["bede-ecclesiastical-history"]
+        },
+        {
+          "name": "Third Council of Constantinople",
+          "year": "AD 680–681",
+          "lat": 41.01,
+          "lon": 28.975,
+          "why": "Called by Constantine IV over Monothelitism, the teaching that Christ has only one will.",
+          "found": "It confessed that Christ has two wills, divine and human, the human will freely obedient to the divine.",
+          "standing": "Ecumenical for the Eastern Orthodox and Catholic churches; the Oriental Orthodox churches and the Church of the East do not receive it. Many Protestant churches, Lutheran, Anglican and Reformed, accept its teaching on Christ as agreeing with Scripture.",
+          "library": ["constantinople-iii"],
+          "refs": ["Luke 22:42"]
+        },
+        {
+          "name": "Council in Trullo (Quinisext)",
+          "year": "AD 692",
+          "lat": 41.007,
+          "lon": 28.977,
+          "why": "Called by Justinian II to issue the canons on church order that the fifth and sixth councils had not made.",
+          "found": "It passed 102 canons, among them allowing married men to be ordained priests and to keep their wives, and forbidding some Roman customs such as fasting on Saturdays in Lent.",
+          "standing": "Received by the Eastern Orthodox Church as completing the fifth and sixth councils. The Catholic Church has never fully accepted its canons."
+        },
+        {
+          "name": "Second Council of Nicaea",
+          "year": "AD 787",
+          "lat": 40.429,
+          "lon": 29.72,
+          "why": "Called by Empress Irene to end Iconoclasm, the imperial policy of destroying icons.",
+          "found": "It ruled that icons of Christ, Mary and the saints may be honoured with veneration, which passes to the one shown, though worship belongs to God alone.",
+          "standing": "Ecumenical for the Eastern Orthodox and Catholic churches, the seventh. The Oriental Orthodox churches and the Church of the East did not take part. Protestant churches do not accept its ruling on venerating images. In the West, Charlemagne's Council of Frankfurt (794) at first rejected it.",
+          "library": ["nicaea-ii"],
+          "refs": ["Exodus 20:4-5", "John 4:24", "Exodus 25:18-20"]
+        },
+        {
+          "name": "Councils of Constantinople",
+          "year": "AD 869–870 and 879–880",
+          "lat": 41.006,
+          "lon": 28.976,
+          "why": "Called over the deposition of Patriarch Photius, whom Rome refused to recognise, and over the West's addition of the filioque to the creed.",
+          "found": "The council of 869–870 deposed Photius. The council of 879–880, with papal legates present, restored him, annulled the earlier council, and forbade any addition to the Nicene Creed.",
+          "standing": "The Catholic Church counts 869–870 as the eighth ecumenical council. Some Orthodox count 879–880 as the eighth; the Orthodox Church as a whole has not formally named an eighth."
+        }
+      ],
+      "places": [
+        {
+          "name": "Borobudur",
+          "lat": -7.608,
+          "lon": 110.204,
+          "desc": "A vast Buddhist monument in Java built about 800, terraced like a mountain."
+        },
+        {
+          "name": "Lindisfarne Gospels",
+          "lat": 55.68,
+          "lon": -1.8,
+          "desc": "The illuminated Gospels made on Lindisfarne about 715 are among the treasures of early English Christianity."
+        },
+        {
+          "name": "Xi'an Stele",
+          "lat": 34.258,
+          "lon": 108.946,
+          "desc": "Set up in 781 at Chang'an, it records in Chinese and Syriac the arrival of the 'Luminous Religion' (the Church of the East) in China in 635."
+        }
+      ]
+    },
+    {
+      "id": "high-medieval",
+      "kind": "church",
+      "label": "Crusade, Mongols and schism",
+      "span": "about AD 1000–1500",
+      "center": [40, 40],
+      "zoom": 3,
+      "summary": "The Latin West and Greek East separated, in a schism traditionally dated 1054. The crusades took Jerusalem in 1099 and lost it again, and Western crusaders sacked Constantinople in 1204. The Mongols built the largest land empire in history and destroyed Baghdad in 1258. The papacy reached the height of its power, then was divided by the Great Schism of 1378–1417. Ottoman Turks took Constantinople in 1453, and at the end of the age printing and the voyages of discovery opened a new world.",
+      "powers": [
+        {
+          "name": "The Holy Roman Empire",
+          "years": "c. 962–1806",
+          "color": "#1a5fa8",
+          "coords": [[54.5, 9.0], [54.0, 14.5], [51.0, 15.5], [50.0, 18.0], [48.5, 17.0], [46.5, 16.0], [45.5, 13.7], [43.5, 13.5], [42.0, 12.5], [42.5, 11.0], [44.0, 9.5], [44.2, 7.5], [45.8, 6.0], [47.5, 6.0], [49.5, 5.0], [50.8, 3.3], [51.5, 4.0], [53.0, 5.5], [53.6, 8.5]],
+          "desc": "German kings crowned emperors by the pope ruled Germany and northern Italy, often in conflict with the popes over who should appoint bishops (the Investiture Controversy).",
+          "short": "Holy Roman Empire"
+        },
+        {
+          "name": "The Byzantine empire",
+          "years": "shown c. 1150; fell 1453",
+          "color": "#c44d29",
+          "coords": [[45.0, 19.5], [44.5, 25.0], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.5, 33.0], [41.3, 36.3], [39.5, 35.0], [37.5, 32.0], [36.5, 30.0], [36.7, 28.0], [38.0, 26.5], [40.0, 26.2], [38.0, 24.0], [36.5, 23.0], [37.0, 21.5], [39.5, 20.0], [41.5, 19.4], [43.5, 18.5]],
+          "desc": "Revived under the Komnenian emperors, it was crippled by the Fourth Crusade's sack of Constantinople (1204) and finally conquered by the Ottomans.",
+          "short": "Byzantium",
+          "labelAt": [41.5, 22.0]
+        },
+        {
+          "name": "The Mongol empire",
+          "years": "c. 1206–1368",
+          "color": "#5a6b2a",
+          "coords": [[56.0, 40.0], [55.0, 60.0], [54.0, 80.0], [52.0, 100.0], [53.0, 115.0], [48.0, 130.0], [43.0, 131.0], [40.0, 124.0], [38.0, 121.0], [32.0, 122.0], [25.0, 119.5], [22.0, 113.0], [21.5, 108.0], [24.0, 98.0], [28.0, 97.0], [30.0, 90.0], [33.0, 80.0], [35.0, 72.0], [32.0, 66.0], [29.0, 60.0], [26.0, 57.0], [29.5, 50.0], [33.0, 44.0], [36.5, 37.5], [39.0, 38.0], [41.0, 40.0], [42.5, 44.0], [45.0, 37.0], [47.0, 31.0], [50.0, 32.0], [53.0, 35.0]],
+          "desc": "Genghis Khan and his heirs conquered from Korea to Hungary. They tolerated many faiths; several khans had Christian wives, and the Church of the East reached its widest spread under them, before the khans in the west turned to Islam.",
+          "short": "Mongol empire",
+          "labelAt": [48.0, 90.0]
+        },
+        {
+          "name": "The Mamluk sultanate",
+          "years": "1250–1517",
+          "color": "#2a7a3a",
+          "coords": [[37.0, 36.0], [37.0, 38.5], [35.5, 40.5], [33.0, 38.5], [29.5, 36.5], [24.5, 39.5], [21.0, 41.0], [20.5, 40.0], [24.0, 38.0], [28.0, 35.0], [27.5, 33.8], [24.0, 33.0], [22.0, 32.0], [22.0, 29.0], [25.0, 28.5], [29.5, 25.0], [31.5, 25.2], [31.3, 29.5], [31.5, 32.5], [33.5, 35.4], [36.0, 35.8]],
+          "desc": "Slave-soldiers who ruled Egypt and Syria, stopped the Mongols at Ain Jalut (1260) and drove the last crusaders from Acre (1291).",
+          "short": "Mamluks",
+          "labelAt": [27.0, 30.5]
+        },
+        {
+          "name": "The Ottoman empire",
+          "years": "shown c. 1481",
+          "color": "#9b2335",
+          "coords": [[45.0, 19.5], [44.5, 22.5], [44.1, 28.6], [42.0, 28.0], [41.2, 29.1], [41.5, 33.0], [41.3, 36.3], [40.5, 38.5], [38.0, 37.0], [36.6, 34.0], [36.4, 30.5], [36.8, 28.0], [38.0, 26.5], [40.0, 26.2], [38.0, 24.0], [36.5, 23.0], [37.0, 21.5], [39.5, 20.0], [41.8, 19.4], [43.5, 18.5]],
+          "desc": "A Turkish state in Anatolia that spread into the Balkans and took Constantinople in 1453, making it Istanbul.",
+          "short": "Ottomans",
+          "labelAt": [39.0, 31.5]
+        },
+        {
+          "name": "Song China",
+          "years": "960–1279",
+          "color": "#2a6b6b",
+          "coords": [[40.0, 111.0], [39.5, 117.0], [38.5, 118.5], [36.5, 120.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.5], [22.0, 113.0], [21.0, 108.5], [23.0, 106.0], [25.5, 103.5], [29.0, 103.0], [33.0, 104.0], [35.5, 106.0], [38.0, 110.0]],
+          "desc": "A time of great cities, paper money, printing and gunpowder, until the Mongols conquered China.",
+          "short": "Song China"
+        },
+        {
+          "name": "The Mali empire",
+          "years": "c. 1235–1600",
+          "color": "#9b7a1e",
+          "coords": [[17.0, -16.0], [18.0, -10.0], [17.5, -3.0], [16.5, 0.5], [13.5, 0.5], [11.5, -5.0], [10.5, -9.5], [11.5, -13.5], [13.5, -16.8]],
+          "desc": "A West African empire rich in gold, whose Muslim rulers made Timbuktu a centre of trade and learning.",
+          "short": "Mali"
+        }
+      ],
+      "events": [
+        {
+          "name": "The First Crusade takes Jerusalem",
+          "year": "AD 1099",
+          "lat": 31.778,
+          "lon": 35.23,
+          "desc": "Answering Pope Urban II's call, Western knights took Jerusalem with great slaughter of its Muslim and Jewish people. The crusader states lasted until 1291."
+        },
+        {
+          "name": "Magna Carta",
+          "year": "AD 1215",
+          "lat": 51.444,
+          "lon": -0.565,
+          "desc": "English barons forced King John to accept that even the king is under the law, a landmark in the history of liberty; its first clause promised the English church its freedoms."
+        },
+        {
+          "name": "The Mongols destroy Baghdad",
+          "year": "AD 1258",
+          "lat": 33.34,
+          "lon": 44.4,
+          "desc": "Hulagu Khan sacked Baghdad and killed the last Abbasid caliph; his Christian wife Doquz Khatun had the Christians of the city spared."
+        },
+        {
+          "name": "Mansa Musa's pilgrimage",
+          "year": "AD 1324",
+          "lat": 16.773,
+          "lon": -3.007,
+          "desc": "The king of Mali travelled to Mecca with so much gold that its price fell in Cairo, making Timbuktu famous throughout the Muslim world and Europe."
+        },
+        {
+          "name": "The Black Death",
+          "year": "AD 1347–1351",
+          "lat": 45.033,
+          "lon": 35.383,
+          "desc": "Plague, carried from the Crimean port of Caffa, killed perhaps a third of Europe's people and many in Asia and North Africa."
+        },
+        {
+          "name": "Zheng He's voyages",
+          "year": "AD 1405–1433",
+          "lat": 32.06,
+          "lon": 118.79,
+          "desc": "Ming China's admiral led great fleets from Nanjing to India, Arabia and East Africa, then China turned away from the sea."
+        },
+        {
+          "name": "Printing with movable type in Europe",
+          "year": "c. AD 1450",
+          "lat": 50.0,
+          "lon": 8.271,
+          "desc": "At Mainz Johannes Gutenberg printed the Latin Bible (c. 1455); printing would soon carry the Reformation across Europe."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome and Avignon",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "The papacy at its height under Innocent III (1198–1216). From 1309 to 1377 the popes lived at Avignon in France, and from 1378 to 1417 rival popes divided the West."
+        },
+        {
+          "name": "Constantinople",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "The Ecumenical Patriarch, separated from Rome since 1054. After 1453 the patriarch served under the sultan as head of all Orthodox Christians in the Ottoman empire."
+        },
+        {
+          "name": "Moscow",
+          "lat": 55.752,
+          "lon": 37.617,
+          "desc": "The metropolitan of Rus moved here in 1325; after 1453 Moscow came to see itself as the protector of Orthodoxy, the 'Third Rome'."
+        },
+        {
+          "name": "Cluny",
+          "lat": 46.434,
+          "lon": 4.659,
+          "desc": "The Burgundian abbey (founded 910) at the head of hundreds of monasteries, leader of church reform and the largest church in Christendom until St Peter's was rebuilt."
+        },
+        {
+          "name": "Cairo",
+          "lat": 30.044,
+          "lon": 31.236,
+          "desc": "Seat of the Fatimid caliphs, then under the Mamluks of a figurehead Abbasid caliph; also seat of the Coptic pope from the 11th century."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Council of Clermont",
+          "year": "AD 1095",
+          "lat": 45.778,
+          "lon": 3.082,
+          "why": "Pope Urban II held a council of French bishops on church reform.",
+          "found": "At its close he preached the First Crusade, calling knights to free the Christians of the East and Jerusalem, and promising remission of penance to those who went.",
+          "standing": "A regional council of the Western church."
+        },
+        {
+          "name": "Fourth Lateran Council",
+          "year": "AD 1215",
+          "lat": 41.886,
+          "lon": 12.506,
+          "why": "Called by Innocent III, the most powerful medieval pope, to reform the church and launch a new crusade.",
+          "found": "It defined transubstantiation, required every Christian to confess to a priest and receive communion at least once a year, condemned the Cathars, and ordered Jews and Muslims to wear distinctive dress.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the twelfth ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical.",
+          "library": ["lateran-iv"]
+        },
+        {
+          "name": "Second Council of Lyon",
+          "year": "AD 1274",
+          "lat": 45.76,
+          "lon": 4.83,
+          "why": "Called by Gregory X to reunite the Greek and Latin churches and plan a crusade.",
+          "found": "Envoys of Emperor Michael VIII accepted the pope's terms, including the filioque, but clergy and people in the East rejected the union, and it soon failed.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the fourteenth ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical."
+        },
+        {
+          "name": "Hesychast councils of Constantinople",
+          "year": "AD 1341–1351",
+          "lat": 41.012,
+          "lon": 28.982,
+          "why": "Called over the dispute between the monk Gregory Palamas and the scholar Barlaam about the prayer of the Athonite monks and how God can be known.",
+          "found": "They upheld Palamas: God's essence cannot be known by creatures, but his uncreated energies are truly God and are shared with those who are united to him.",
+          "standing": "Received by the Eastern Orthodox Church as authoritative; some Orthodox count them among its great councils. They are not received by the Catholic or Protestant churches."
+        },
+        {
+          "name": "Council of Constance",
+          "year": "AD 1414–1418",
+          "lat": 47.66,
+          "lon": 9.175,
+          "why": "Called to end the Great Schism, when three men claimed to be pope, and to deal with the teachings of Wycliffe and Hus.",
+          "found": "It deposed or accepted the resignation of the rival popes and elected Martin V. It declared that a general council holds its authority directly from Christ, a decree whose binding force Catholics have long debated, and it burned Jan Hus, who had come under a promise of safe conduct.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the sixteenth ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical.",
+          "library": ["hus-the-church"]
+        },
+        {
+          "name": "Council of Florence",
+          "year": "AD 1438–1445",
+          "lat": 43.773,
+          "lon": 11.256,
+          "why": "Called to reunite East and West while the Byzantines sought Western help against the Turks.",
+          "found": "Greek, Armenian, Coptic and other delegates signed decrees of union accepting papal primacy and the filioque, but the Orthodox churches rejected the union at home, and Constantinople fell in 1453.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the seventeenth (with Basel and Ferrara) ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical. The Orthodox churches rejected its union."
+        }
+      ],
+      "places": [
+        {
+          "name": "Angkor Wat",
+          "lat": 13.412,
+          "lon": 103.867,
+          "desc": "The great temple of the Khmer kings in Cambodia (c. 1150), the largest religious building in the world."
+        },
+        {
+          "name": "Great Zimbabwe",
+          "lat": -20.27,
+          "lon": 30.933,
+          "desc": "The stone city of a Shona kingdom (c. 1100–1450), centre of the gold trade with the Indian Ocean coast."
+        },
+        {
+          "name": "Cahokia",
+          "lat": 38.655,
+          "lon": -90.062,
+          "desc": "The largest city of North America north of Mexico (c. 1050–1200), with a great earthen pyramid, Monks Mound."
+        },
+        {
+          "name": "Chartres Cathedral",
+          "lat": 48.448,
+          "lon": 1.488,
+          "desc": "A Gothic cathedral (1194–1220) whose stained glass tells the Bible story to those who could not read."
+        }
+      ]
+    },
+    {
+      "id": "reformation",
+      "kind": "church",
+      "fitWorld": true,
+      "label": "The age of reformation and discovery",
+      "span": "about AD 1500–1650",
+      "center": [40, 10],
+      "zoom": 3,
+      "summary": "Luther's protest of 1517 began the Reformation, and within a generation much of northern Europe had become Protestant, while the Catholic Church renewed itself at the Council of Trent. Spain and Portugal built empires in the Americas, Africa and Asia, and Catholic missions followed them. The Ottoman empire reached Vienna, and the Safavids in Persia, the Mughals in India and the Ming in China were among the great powers of the world. The Thirty Years' War ended with the Peace of Westphalia in 1648.",
+      "powers": [
+        {
+          "name": "The Habsburg lands",
+          "years": "Charles V, emperor 1519–1556",
+          "color": "#b8860b",
+          "rings": [
+            [[43.4, -8.6], [43.5, -1.6], [42.5, 3.2], [41.5, 2.2], [39.5, -0.3], [36.7, -2.0], [36.0, -5.6], [37.0, -7.4], [39.5, -7.0], [42.0, -6.5], [42.0, -8.8]],
+            [[51.0, 14.5], [50.5, 16.5], [49.5, 18.5], [48.0, 17.0], [46.8, 16.5], [45.5, 15.0], [45.6, 13.7], [46.6, 12.0], [47.5, 10.0], [48.6, 13.5], [50.3, 12.1]],
+            [[53.5, 7.0], [53.2, 4.8], [51.5, 3.3], [50.7, 2.5], [49.5, 5.5], [50.3, 6.3], [51.8, 6.2]],
+            [[42.0, 13.5], [41.8, 15.8], [40.0, 18.5], [38.0, 16.0], [37.0, 15.0], [36.7, 14.5], [37.6, 12.4], [38.2, 12.7], [38.0, 15.6], [40.5, 15.0], [41.3, 13.5]]
+          ],
+          "desc": "Charles V ruled Spain, the Netherlands, much of Italy, the Austrian lands and the Spanish Americas, and as emperor tried to hold Germany to the old faith. After 1556 the lands were split between Spanish and Austrian Habsburgs.",
+          "short": "Habsburgs",
+          "labelAt": [40.0, -3.5]
+        },
+        {
+          "name": "Spanish America",
+          "years": "from 1521",
+          "color": "#c44d29",
+          "rings": [
+            [[30.0, -110.0], [30.0, -104.0], [24.0, -98.0], [21.0, -97.3], [18.5, -94.5], [18.5, -88.0], [21.5, -87.0], [15.5, -88.5], [13.0, -87.5], [11.0, -85.5], [9.0, -79.5], [8.0, -80.5], [9.6, -85.0], [14.5, -92.5], [16.0, -96.0], [19.0, -105.5], [23.0, -109.5], [26.0, -110.0]],
+            [[11.0, -74.5], [8.0, -77.0], [2.0, -78.8], [-5.0, -81.2], [-15.0, -75.5], [-18.5, -70.3], [-30.0, -71.5], [-38.0, -73.5], [-38.0, -71.0], [-30.0, -69.5], [-22.0, -65.0], [-17.0, -63.0], [-13.0, -68.5], [-6.0, -75.5], [1.0, -75.5], [6.0, -72.0], [10.5, -71.5]]
+          ],
+          "desc": "After Cortés took the Aztec capital (1521) and Pizarro the Inca empire (1532), Spain ruled from Mexico to Chile. Friars baptised millions; some, like Bartolomé de las Casas, fought the cruelty of the conquerors.",
+          "short": "Spanish America",
+          "labelAt": [-12.0, -70.0]
+        },
+        {
+          "name": "The Ottoman empire",
+          "years": "shown under Suleiman, d. 1566",
+          "color": "#9b2335",
+          "coords": [[48.0, 19.0], [48.0, 24.0], [46.5, 30.5], [41.5, 41.5], [40.5, 43.5], [37.5, 44.5], [33.5, 46.0], [30.0, 48.5], [29.0, 47.5], [30.0, 40.0], [24.0, 39.5], [17.0, 43.0], [13.0, 45.0], [12.8, 43.3], [16.0, 42.7], [21.0, 39.0], [27.5, 35.0], [22.0, 33.0], [22.0, 29.0], [25.0, 28.0], [29.5, 25.0], [29.0, 20.0], [29.5, 15.0], [32.0, 10.0], [34.0, 7.0], [35.0, 2.0], [35.0, -1.5], [35.7, -1.0], [36.8, 3.0], [37.0, 9.0], [37.3, 10.2], [35.5, 11.1], [33.0, 11.5], [32.0, 15.5], [30.5, 19.5], [32.0, 20.5], [32.5, 23.0], [31.3, 29.5], [31.5, 32.5], [33.5, 35.4], [36.5, 36.0], [36.4, 30.5], [36.8, 28.0], [38.0, 26.5], [38.0, 24.0], [36.5, 23.0], [37.0, 21.5], [39.5, 20.0], [41.8, 19.4], [43.5, 18.5], [45.0, 16.0], [45.5, 16.5], [46.5, 17.5]],
+          "desc": "At its height it ruled the Balkans, Hungary, the Middle East and North Africa, and besieged Vienna in 1529. Orthodox, Armenian and other Christians lived under the sultan in their own communities (millets).",
+          "short": "Ottomans",
+          "labelAt": [38.5, 33.0]
+        },
+        {
+          "name": "Safavid Persia",
+          "years": "1501–1736",
+          "color": "#7c4fa0",
+          "coords": [[39.5, 44.5], [41.5, 46.5], [40.5, 49.5], [37.5, 54.0], [37.5, 59.0], [35.5, 61.5], [33.0, 64.5], [31.0, 62.0], [25.3, 61.5], [25.5, 57.5], [27.0, 52.5], [29.5, 49.5], [31.0, 48.0], [33.0, 46.0], [35.5, 45.5], [37.5, 44.5]],
+          "desc": "The Safavids made Shia Islam the faith of Iran; their capital Isfahan was one of the great cities of the world.",
+          "short": "Safavids"
+        },
+        {
+          "name": "The Mughal empire",
+          "years": "1526–1857",
+          "color": "#2a6b6b",
+          "coords": [[35.5, 72.0], [34.5, 76.0], [32.0, 78.0], [30.0, 81.0], [27.0, 88.0], [25.5, 92.5], [22.0, 92.0], [21.5, 87.0], [18.0, 83.5], [16.0, 81.0], [15.0, 77.0], [16.0, 73.5], [20.5, 72.8], [23.0, 68.5], [25.5, 66.5], [30.0, 66.5], [34.0, 69.0]],
+          "desc": "Muslim emperors ruled most of India; Akbar (1556–1605) invited Jesuits to debate at his court.",
+          "short": "Mughals"
+        },
+        {
+          "name": "Ming China",
+          "years": "1368–1644",
+          "color": "#2a7a3a",
+          "coords": [[42.0, 105.0], [41.5, 112.0], [40.5, 118.0], [40.5, 122.0], [39.0, 121.5], [36.5, 120.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.5], [22.0, 113.0], [21.0, 108.5], [22.5, 104.0], [23.0, 98.5], [26.0, 98.5], [29.0, 100.0], [32.0, 102.0], [35.5, 101.5], [38.5, 99.0], [40.0, 97.5]],
+          "desc": "Rebuilt the Great Wall and the Forbidden City. The Jesuit Matteo Ricci reached Beijing in 1601 and won respect as a scholar.",
+          "short": "Ming China"
+        },
+        {
+          "name": "Muscovy",
+          "years": "tsars from 1547",
+          "color": "#1a5fa8",
+          "coords": [[69.0, 33.0], [68.0, 45.0], [67.0, 60.0], [60.0, 65.0], [55.0, 62.0], [52.0, 57.0], [47.0, 48.0], [46.0, 47.0], [50.0, 42.0], [52.0, 36.0], [54.5, 31.0], [56.0, 28.5], [59.0, 28.0], [60.5, 29.0], [64.0, 30.0]],
+          "desc": "Ivan IV took the title tsar; Moscow became a patriarchate in 1589, the fifth Orthodox patriarchate.",
+          "short": "Muscovy"
+        }
+      ],
+      "events": [
+        {
+          "name": "Columbus reaches the Americas",
+          "year": "AD 1492",
+          "lat": 24.05,
+          "lon": -74.5,
+          "desc": "Columbus landed in the Bahamas, beginning the European conquest and settlement of the Americas."
+        },
+        {
+          "name": "Tenochtitlan falls",
+          "year": "AD 1521",
+          "lat": 19.433,
+          "lon": -99.133,
+          "desc": "Cortés and his native allies took the Aztec capital, a city of perhaps 200,000. Disease and war killed most of the native peoples of Mexico within a century."
+        },
+        {
+          "name": "The Ottomans besiege Vienna",
+          "year": "AD 1529",
+          "lat": 48.208,
+          "lon": 16.373,
+          "desc": "Suleiman's army besieged Vienna and was driven off; the Turkish threat pressed the emperor to tolerate the Lutherans."
+        },
+        {
+          "name": "Akbar and the Jesuits",
+          "year": "AD 1580",
+          "lat": 27.094,
+          "lon": 77.661,
+          "desc": "At Fatehpur Sikri the Mughal emperor Akbar welcomed Jesuit missionaries and debates between the faiths."
+        },
+        {
+          "name": "The Spanish Armada defeated",
+          "year": "AD 1588",
+          "lat": 50.2,
+          "lon": -1.5,
+          "desc": "Philip II's fleet, sent to conquer Protestant England, was beaten in the Channel and wrecked by storms."
+        },
+        {
+          "name": "Japan closes to Christianity",
+          "year": "AD 1614–1639",
+          "lat": 32.75,
+          "lon": 129.877,
+          "desc": "Tokugawa Japan banned Christianity, which had won about 300,000 converts; thousands were martyred, and believers hid their faith for over two centuries."
+        },
+        {
+          "name": "The Mayflower lands",
+          "year": "AD 1620",
+          "lat": 41.958,
+          "lon": -70.667,
+          "desc": "English Puritan Separatists founded Plymouth Colony in New England, seeking freedom to worship."
+        },
+        {
+          "name": "The Peace of Westphalia",
+          "year": "AD 1648",
+          "lat": 51.962,
+          "lon": 7.626,
+          "desc": "Treaties signed at Münster and Osnabrück ended the Thirty Years' War, in which perhaps a third of Germany's people died, confirmed that each ruler decided the faith of his land, now including Reformed rulers, and protected religious minorities as they stood in 1624."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "St Peter's Basilica was rebuilt (1506–1626); the sale of indulgences for it sparked Luther's protest."
+        },
+        {
+          "name": "Wittenberg",
+          "lat": 51.866,
+          "lon": 12.646,
+          "desc": "Luther's university town, where Luther published the Ninety-Five Theses in 1517, centre of the Lutheran Reformation."
+        },
+        {
+          "name": "Geneva",
+          "lat": 46.204,
+          "lon": 6.143,
+          "desc": "Calvin's city, from which Reformed pastors were trained and sent to France, the Netherlands, Scotland and beyond."
+        },
+        {
+          "name": "Zurich",
+          "lat": 47.37,
+          "lon": 8.544,
+          "desc": "Zwingli's city, where the Swiss Reformation began in 1519 and the Anabaptists first separated in 1525."
+        },
+        {
+          "name": "Canterbury",
+          "lat": 51.28,
+          "lon": 1.083,
+          "desc": "Henry VIII broke with Rome in 1534; under Archbishop Cranmer the Church of England received its Prayer Book and articles of faith."
+        },
+        {
+          "name": "Istanbul",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "Capital of the Ottoman sultans, who claimed the caliphate after 1517, and seat of the Ecumenical Patriarch."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Diet of Worms",
+          "year": "AD 1521",
+          "lat": 49.634,
+          "lon": 8.359,
+          "why": "An imperial diet (parliament) before which Emperor Charles V summoned Luther to recant his writings.",
+          "found": "Luther refused unless convinced by Scripture and plain reason; the Edict of Worms outlawed him.",
+          "standing": "Not a church council, but a meeting of the empire's rulers.",
+          "library": ["luther-freedom-christian", "luther-95-theses"]
+        },
+        {
+          "name": "Diet of Augsburg",
+          "year": "AD 1530",
+          "lat": 48.37,
+          "lon": 10.898,
+          "why": "Charles V called the diet to settle the religious division of Germany.",
+          "found": "The Lutheran princes presented the Augsburg Confession, written by Melanchthon, the founding statement of Lutheran faith; the emperor rejected it.",
+          "standing": "Not a church council, but an imperial diet.",
+          "library": ["augsburg-confession", "apology-augsburg-confession"]
+        },
+        {
+          "name": "Council of Trent",
+          "year": "AD 1545–1563",
+          "lat": 46.067,
+          "lon": 11.121,
+          "why": "Called by Pope Paul III to answer the Protestant Reformation and reform the church.",
+          "found": "It taught that justification is God's free gift, which no one can earn, that it makes the sinner truly righteous within, and that the justified grow in it by faith and good works, and it condemned justification by faith alone (canon 9); it received Scripture and the apostolic traditions with equal reverence; set the canon including the deuterocanonical books; affirmed seven sacraments and the Mass as a sacrifice; and reformed the training of priests.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the nineteenth ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical.",
+          "library": ["trent-council", "roman-catechism"]
+        },
+        {
+          "name": "Synod of Dort",
+          "year": "AD 1618–1619",
+          "lat": 51.813,
+          "lon": 4.668,
+          "why": "Called by the Dutch Estates-General over the Remonstrants (Arminians), who taught conditional election and resistible grace.",
+          "found": "Its Canons set out the Reformed teaching later summed up as the 'five points of Calvinism': total depravity, unconditional election, definite atonement, irresistible grace and the perseverance of the saints.",
+          "standing": "A national synod of the Dutch Reformed Church, with delegates from Reformed churches abroad. Its Canons are one of the Three Forms of Unity.",
+          "library": ["canons-of-dort", "belgic-confession", "heidelberg-catechism"],
+          "refs": ["Ephesians 1:4-5", "John 6:37"]
+        },
+        {
+          "name": "Westminster Assembly",
+          "year": "AD 1643–1653",
+          "lat": 51.499,
+          "lon": -0.127,
+          "why": "Called by the English Parliament during the Civil War to reform the Church of England.",
+          "found": "It wrote the Westminster Confession of Faith, the Larger and Shorter Catechisms, a Directory for worship and a form of church government.",
+          "standing": "An assembly of divines called by Parliament, not a council of bishops. Its Confession became the standard of Presbyterian churches around the world.",
+          "library": ["westminster-confession", "westminster-shorter-catechism", "westminster-larger-catechism", "westminster-directory"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Taj Mahal",
+          "lat": 27.175,
+          "lon": 78.042,
+          "desc": "The marble tomb built at Agra (1632–1653) by the Mughal emperor Shah Jahan for his wife."
+        },
+        {
+          "name": "Machu Picchu",
+          "lat": -13.163,
+          "lon": -72.545,
+          "desc": "An Inca royal estate high in the Andes (c. 1450), never found by the Spanish."
+        },
+        {
+          "name": "The Forbidden City",
+          "lat": 39.916,
+          "lon": 116.397,
+          "desc": "The imperial palace of the Ming and Qing emperors in Beijing, built 1406–1420."
+        }
+      ]
+    },
+    {
+      "id": "post-reform",
+      "kind": "church",
+      "fitWorld": true,
+      "label": "Revival, revolution and empire",
+      "span": "about AD 1650–1900",
+      "center": [35, 20],
+      "zoom": 2,
+      "summary": "Europe's wars of religion gave way to the Enlightenment and to revolutions in America and France. Revivals stirred Britain and America, and the modern missionary movement carried the gospel to every continent, often along the routes of trade and empire. Britain and Russia built the largest empires the world had seen, Qing China grew to its greatest size, the Ottoman and Mughal empires declined, and the slave trade was at last abolished. By 1900 Europe's powers had divided nearly all of Africa among themselves.",
+      "powers": [
+        {
+          "name": "The British empire",
+          "years": "shown c. 1900",
+          "color": "#c44d29",
+          "rings": [
+            [[58.6, -3.0], [57.5, -1.8], [55.0, -1.5], [53.5, 0.2], [52.9, 1.7], [51.3, 1.5], [50.7, -1.0], [50.1, -5.7], [51.6, -5.2], [53.3, -4.7], [54.8, -3.6], [56.0, -6.0], [58.5, -5.0]],
+            [[55.3, -7.3], [54.4, -5.6], [52.2, -6.3], [51.5, -9.8], [53.5, -10.2], [54.3, -8.6]],
+            [[49.0, -123.0], [49.0, -95.0], [45.0, -82.5], [45.0, -71.5], [45.0, -67.0], [43.5, -66.0], [47.0, -60.0], [52.0, -56.0], [60.0, -64.5], [58.5, -78.0], [52.0, -80.0], [59.0, -94.0], [68.0, -110.0], [69.5, -140.0], [60.0, -141.0], [54.5, -130.5]],
+            [[35.5, 72.0], [34.5, 76.0], [32.0, 78.0], [30.0, 81.0], [27.0, 88.0], [26.5, 94.5], [22.0, 92.5], [21.5, 87.0], [18.0, 83.5], [15.5, 80.2], [10.0, 79.8], [8.1, 77.5], [10.0, 76.3], [15.0, 74.0], [20.5, 72.8], [23.0, 68.5], [25.5, 66.5], [30.0, 66.5], [34.0, 69.0]],
+            [[-11.0, 142.5], [-17.5, 141.0], [-12.5, 136.0], [-12.0, 131.0], [-14.5, 126.0], [-21.0, 116.5], [-26.0, 113.5], [-34.5, 115.0], [-35.0, 118.0], [-32.0, 127.0], [-31.5, 131.5], [-35.5, 137.5], [-38.5, 140.5], [-38.8, 146.0], [-37.5, 150.0], [-32.5, 152.5], [-28.0, 153.5], [-25.0, 152.5], [-19.0, 146.5], [-14.5, 144.5]],
+            [[-22.0, 20.0], [-22.5, 31.5], [-27.0, 32.9], [-34.0, 26.0], [-34.8, 20.0], [-34.0, 18.4], [-28.6, 16.5], [-25.0, 20.0]]
+          ],
+          "desc": "Built by trade and conquest, it covered a quarter of the world. Christians like Wilberforce led the campaign that ended the slave trade (1807) and slavery (1834) in British lands; missionaries both used the empire's routes and protested its abuses.",
+          "short": "British empire",
+          "labelAt": [56.0, -100.0]
+        },
+        {
+          "name": "The Russian empire",
+          "years": "shown c. 1900",
+          "color": "#1a5fa8",
+          "coords": [[69.5, 33.0], [68.0, 45.0], [69.0, 60.0], [73.0, 80.0], [75.0, 100.0], [72.0, 130.0], [70.0, 160.0], [65.0, 178.0], [60.0, 163.0], [51.0, 156.5], [59.0, 152.0], [54.0, 140.0], [43.0, 132.0], [48.0, 135.0], [53.5, 125.0], [49.5, 117.0], [50.0, 98.0], [49.0, 87.0], [45.0, 80.0], [42.0, 75.0], [37.5, 67.0], [36.5, 61.0], [38.0, 56.0], [38.5, 48.5], [41.5, 44.0], [42.0, 41.5], [45.0, 37.0], [46.0, 30.0], [48.0, 27.0], [50.5, 23.5], [52.5, 23.0], [54.5, 22.5], [55.5, 21.0], [57.0, 21.5], [59.5, 23.0], [60.0, 29.0], [62.0, 30.5], [65.0, 31.0]],
+          "desc": "Stretched from Poland to the Pacific. Peter the Great replaced the patriarch with a Holy Synod under the tsar (1721); Russian missionaries reached Alaska, Siberia and Japan.",
+          "short": "Russian empire",
+          "labelAt": [60.0, 95.0]
+        },
+        {
+          "name": "Qing China",
+          "years": "1644–1912",
+          "color": "#2a7a3a",
+          "coords": [[50.0, 87.0], [50.0, 98.0], [52.0, 105.0], [49.5, 117.0], [53.5, 121.0], [53.0, 127.0], [48.5, 135.0], [45.0, 134.0], [42.5, 130.5], [40.0, 124.5], [39.0, 121.5], [36.5, 120.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.5], [22.0, 113.0], [21.0, 108.5], [22.5, 104.0], [23.0, 98.5], [28.0, 97.0], [28.0, 88.0], [30.0, 81.0], [35.5, 78.0], [37.0, 75.0], [40.0, 73.5], [42.5, 80.0], [45.0, 80.5], [47.5, 85.0]],
+          "desc": "The Manchu dynasty ruled China at its largest. It banned Christian preaching in 1724, but was forced open by the Opium Wars; Hudson Taylor's China Inland Mission (1865) went inland.",
+          "short": "Qing China",
+          "labelAt": [36.0, 100.0]
+        },
+        {
+          "name": "The Ottoman empire",
+          "years": "declining",
+          "color": "#9b2335",
+          "coords": [[45.0, 19.5], [44.5, 22.5], [45.5, 28.0], [41.5, 41.5], [40.5, 43.5], [37.5, 44.5], [33.5, 46.0], [30.0, 48.5], [29.0, 47.5], [30.0, 40.0], [24.0, 39.5], [17.0, 43.0], [13.0, 45.0], [12.8, 43.3], [16.0, 42.7], [21.0, 39.0], [27.5, 35.0], [22.0, 33.0], [22.0, 29.0], [25.0, 28.0], [29.5, 25.0], [29.0, 20.0], [29.5, 15.0], [32.0, 10.0], [34.0, 7.0], [35.0, 2.0], [35.0, -1.5], [35.7, -1.0], [36.8, 3.0], [37.0, 9.0], [37.3, 10.2], [35.5, 11.1], [33.0, 11.5], [32.0, 15.5], [30.5, 19.5], [32.0, 20.5], [32.5, 23.0], [31.3, 29.5], [31.5, 32.5], [33.5, 35.4], [36.5, 36.0], [36.4, 30.5], [36.8, 28.0], [38.0, 26.5], [38.0, 24.0], [36.5, 23.0], [37.0, 21.5], [39.5, 20.0], [41.8, 19.4], [43.5, 18.5]],
+          "desc": "The 'sick man of Europe' lost Greece, Serbia, Romania and Bulgaria, whose Orthodox peoples won their independence in the 1800s.",
+          "short": "Ottomans",
+          "labelAt": [38.5, 33.0]
+        },
+        {
+          "name": "The United States",
+          "years": "from 1776",
+          "color": "#b8860b",
+          "coords": [[49.0, -123.0], [49.0, -95.0], [48.0, -89.5], [46.5, -84.5], [45.0, -82.5], [43.5, -79.0], [45.0, -74.5], [45.0, -71.5], [47.3, -68.5], [44.5, -67.0], [41.5, -70.0], [40.5, -74.0], [37.0, -76.0], [35.2, -75.5], [32.0, -81.0], [30.5, -81.4], [25.2, -80.4], [26.0, -81.8], [29.8, -83.5], [30.2, -88.0], [29.0, -89.2], [29.7, -93.8], [26.0, -97.2], [29.5, -101.0], [31.8, -106.5], [31.3, -111.0], [32.6, -117.1], [34.5, -120.6], [40.4, -124.4], [46.3, -124.0]],
+          "desc": "A new republic that guaranteed freedom of religion, shaped by the Great Awakenings, where Protestant churches grew rapidly on the frontier.",
+          "short": "United States"
+        }
+      ],
+      "events": [
+        {
+          "name": "American independence",
+          "year": "AD 1776",
+          "lat": 39.949,
+          "lon": -75.15,
+          "desc": "The thirteen colonies declared independence at Philadelphia; the First Amendment (1791) barred a national established church."
+        },
+        {
+          "name": "The French Revolution",
+          "year": "AD 1789",
+          "lat": 48.857,
+          "lon": 2.352,
+          "desc": "Revolution overthrew the monarchy; during the Terror churches were closed and thousands of priests killed or exiled."
+        },
+        {
+          "name": "The Industrial Revolution",
+          "year": "from c. AD 1760",
+          "lat": 53.48,
+          "lon": -2.242,
+          "desc": "Factories, steam power and railways transformed Britain first. Methodist and other chapels grew among the new working towns, and Christians pressed for laws to protect child workers."
+        },
+        {
+          "name": "The slave trade abolished",
+          "year": "AD 1807",
+          "lat": 51.499,
+          "lon": -0.125,
+          "desc": "After twenty years of campaigning led by William Wilberforce and others, Parliament abolished Britain's slave trade; slavery itself ended in British lands in 1834, and in the United States in 1865."
+        },
+        {
+          "name": "The Opium War",
+          "year": "AD 1839–1842",
+          "lat": 23.129,
+          "lon": 113.264,
+          "desc": "Britain went to war to force China to accept its opium trade, gaining Hong Kong and open ports; missionaries entered China under the treaties that followed."
+        },
+        {
+          "name": "The Meiji Restoration",
+          "year": "AD 1868",
+          "lat": 35.676,
+          "lon": 139.65,
+          "desc": "Japan opened to the world and modernised rapidly; the ban on Christianity was lifted in 1873."
+        },
+        {
+          "name": "The Berlin Conference",
+          "year": "AD 1884–1885",
+          "lat": 52.52,
+          "lon": 13.405,
+          "desc": "European powers met to divide Africa among themselves; by 1914 only Ethiopia and Liberia were independent."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Rome",
+          "lat": 41.902,
+          "lon": 12.457,
+          "desc": "The popes lost the Papal States to a united Italy in 1870, the year Vatican I defined papal infallibility."
+        },
+        {
+          "name": "Constantinople",
+          "lat": 41.008,
+          "lon": 28.978,
+          "desc": "The Ecumenical Patriarch, as new Orthodox nations won freedom from the Turks, saw their churches become self-governing."
+        },
+        {
+          "name": "St Petersburg",
+          "lat": 59.939,
+          "lon": 30.316,
+          "desc": "Seat of the Holy Synod that governed the Russian church under the tsar from 1721 to 1917."
+        },
+        {
+          "name": "Herrnhut",
+          "lat": 51.017,
+          "lon": 14.743,
+          "desc": "The Moravian village where a prayer watch began in 1727 that lasted a hundred years and sent some of the first Protestant missionaries, to the Caribbean, Greenland and Africa."
+        },
+        {
+          "name": "London",
+          "lat": 51.507,
+          "lon": -0.128,
+          "desc": "Base of the great missionary societies (London 1795, Church Missionary Society 1799) and the British and Foreign Bible Society (1804); the Baptist Missionary Society began at Kettering in 1792."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Savoy Assembly",
+          "year": "AD 1658",
+          "lat": 51.51,
+          "lon": -0.12,
+          "why": "Congregational ministers met at the Savoy Palace in London to state their faith.",
+          "found": "The Savoy Declaration revised the Westminster Confession for churches governed by the congregation.",
+          "standing": "An assembly of Congregational churches.",
+          "library": ["savoy-declaration"]
+        },
+        {
+          "name": "Synod of Jerusalem",
+          "year": "AD 1672",
+          "lat": 31.778,
+          "lon": 35.229,
+          "why": "Called by Patriarch Dositheus to answer the Calvinist confession published in the name of Patriarch Cyril Lucaris.",
+          "found": "Its Confession of Dositheus set out Orthodox teaching against Protestant views: on Scripture and tradition, the sacraments, the eucharist and the canon of the Old Testament.",
+          "standing": "A synod of the Eastern Orthodox Church, not an ecumenical council; widely accepted as a standard statement of Orthodox teaching.",
+          "library": ["jerusalem-1672"]
+        },
+        {
+          "name": "Particular Baptist General Assembly",
+          "year": "AD 1689",
+          "lat": 51.515,
+          "lon": -0.09,
+          "why": "Representatives of over a hundred Particular (Calvinistic) Baptist churches met in London after the Act of Toleration.",
+          "found": "They approved the Second London Baptist Confession, closely based on Westminster, with Baptist teaching on the church and baptism of believers.",
+          "standing": "An assembly of Baptist churches.",
+          "library": ["london-baptist-confession"]
+        },
+        {
+          "name": "First Vatican Council",
+          "year": "AD 1869–1870",
+          "lat": 41.902,
+          "lon": 12.453,
+          "why": "Called by Pius IX to answer rationalism, liberalism and materialism.",
+          "found": "It defined that the pope has universal jurisdiction over the church, and that when he speaks ex cathedra on faith or morals he is infallible. It also taught that God can be known by natural reason.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the twentieth ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical.",
+          "library": ["vatican-i"]
+        }
+      ],
+      "places": [
+        {
+          "name": "Versailles",
+          "lat": 48.805,
+          "lon": 2.12,
+          "desc": "The palace of Louis XIV (1661–1710), symbol of absolute monarchy; in 1685 the king revoked the Edict of Nantes and drove out the Huguenots."
+        },
+        {
+          "name": "Serampore",
+          "lat": 22.752,
+          "lon": 88.342,
+          "desc": "Mission base of William Carey (from 1800), who translated the Bible in whole or part into over thirty languages of India."
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "kind": "church",
+      "fitWorld": true,
+      "label": "World wars and the worldwide church",
+      "span": "AD 1900 to today",
+      "center": [30, 20],
+      "zoom": 2,
+      "summary": "Two world wars, the Holocaust and the rise and fall of communism marked the twentieth century, and the European empires gave way to independent nations. By many estimates more Christians were killed for their faith than in any earlier century, yet the church grew as never before in Africa, Asia and Latin America, so that most Christians today live in the global South. Pentecostal and evangelical movements spread everywhere, the Catholic Church reformed itself at Vatican II, and Christians worked together as never before.",
+      "powers": [
+        {
+          "name": "The British empire",
+          "years": "at its largest c. 1920; mostly independent by 1970",
+          "color": "#c44d29",
+          "rings": [
+            [[58.6, -3.0], [57.5, -1.8], [55.0, -1.5], [53.5, 0.2], [52.9, 1.7], [51.3, 1.5], [50.7, -1.0], [50.1, -5.7], [51.6, -5.2], [53.3, -4.7], [54.8, -3.6], [56.0, -6.0], [58.5, -5.0]],
+            [[55.3, -7.3], [54.4, -5.6], [52.2, -6.3], [51.5, -9.8], [53.5, -10.2], [54.3, -8.6]],
+            [[49.0, -123.0], [49.0, -95.0], [45.0, -82.5], [45.0, -71.5], [45.0, -67.0], [43.5, -66.0], [47.0, -60.0], [52.0, -56.0], [60.0, -64.5], [58.5, -78.0], [52.0, -80.0], [59.0, -94.0], [68.0, -110.0], [69.5, -140.0], [60.0, -141.0], [54.5, -130.5]],
+            [[35.5, 72.0], [34.5, 76.0], [32.0, 78.0], [30.0, 81.0], [27.0, 88.0], [26.5, 94.5], [22.0, 92.5], [21.5, 87.0], [18.0, 83.5], [15.5, 80.2], [10.0, 79.8], [8.1, 77.5], [10.0, 76.3], [15.0, 74.0], [20.5, 72.8], [23.0, 68.5], [25.5, 66.5], [30.0, 66.5], [34.0, 69.0]],
+            [[-11.0, 142.5], [-17.5, 141.0], [-12.5, 136.0], [-12.0, 131.0], [-14.5, 126.0], [-21.0, 116.5], [-26.0, 113.5], [-34.5, 115.0], [-35.0, 118.0], [-32.0, 127.0], [-31.5, 131.5], [-35.5, 137.5], [-38.5, 140.5], [-38.8, 146.0], [-37.5, 150.0], [-32.5, 152.5], [-28.0, 153.5], [-25.0, 152.5], [-19.0, 146.5], [-14.5, 144.5]],
+            [[-22.0, 20.0], [-22.5, 31.5], [-27.0, 32.9], [-34.0, 26.0], [-34.8, 20.0], [-34.0, 18.4], [-28.6, 16.5], [-25.0, 20.0]]
+          ],
+          "desc": "After 1945 India, Pakistan, and most of Africa and Asia became independent; many joined the Commonwealth.",
+          "short": "British empire",
+          "labelAt": [56.0, -100.0]
+        },
+        {
+          "name": "The Soviet Union",
+          "years": "1922–1991",
+          "color": "#9b2335",
+          "coords": [[69.5, 33.0], [68.0, 45.0], [69.0, 60.0], [73.0, 80.0], [75.0, 100.0], [72.0, 130.0], [70.0, 160.0], [65.0, 178.0], [60.0, 163.0], [51.0, 156.5], [59.0, 152.0], [54.0, 140.0], [43.0, 132.0], [48.0, 135.0], [53.5, 125.0], [49.5, 117.0], [50.0, 98.0], [49.0, 87.0], [45.0, 80.0], [42.0, 75.0], [37.5, 67.0], [36.5, 61.0], [38.0, 56.0], [38.5, 48.5], [41.5, 44.0], [42.0, 41.5], [45.0, 37.0], [46.0, 30.0], [48.0, 27.0], [50.5, 23.5], [52.5, 23.0], [54.5, 22.5], [55.5, 21.0], [57.0, 21.5], [59.5, 23.0], [60.0, 29.0], [62.0, 30.5], [65.0, 31.0]],
+          "desc": "An atheist state that closed or destroyed most churches and imprisoned or killed hundreds of thousands of clergy and believers. The church survived, and revived after 1991.",
+          "short": "Soviet Union",
+          "labelAt": [60.0, 95.0]
+        },
+        {
+          "name": "The United States",
+          "years": "a world power from 1917",
+          "color": "#b8860b",
+          "coords": [[49.0, -123.0], [49.0, -95.0], [48.0, -89.5], [46.5, -84.5], [45.0, -82.5], [43.5, -79.0], [45.0, -74.5], [45.0, -71.5], [47.3, -68.5], [44.5, -67.0], [41.5, -70.0], [40.5, -74.0], [37.0, -76.0], [35.2, -75.5], [32.0, -81.0], [30.5, -81.4], [25.2, -80.4], [26.0, -81.8], [29.8, -83.5], [30.2, -88.0], [29.0, -89.2], [29.7, -93.8], [26.0, -97.2], [29.5, -101.0], [31.8, -106.5], [31.3, -111.0], [32.6, -117.1], [34.5, -120.6], [40.4, -124.4], [46.3, -124.0]],
+          "desc": "After 1945 the leading Western power, and a great sending base of Protestant missions.",
+          "short": "United States"
+        },
+        {
+          "name": "The People's Republic of China",
+          "years": "from 1949",
+          "color": "#2a7a3a",
+          "coords": [[50.0, 87.0], [45.0, 90.0], [42.5, 97.0], [42.0, 105.0], [43.5, 112.0], [46.0, 119.0], [49.5, 119.0], [53.5, 121.0], [53.0, 127.0], [48.5, 135.0], [45.0, 134.0], [42.5, 130.5], [40.0, 124.5], [39.0, 121.5], [36.5, 120.5], [35.0, 120.0], [31.0, 122.0], [25.0, 119.5], [22.0, 113.0], [21.0, 108.5], [22.5, 104.0], [23.0, 98.5], [28.0, 97.0], [28.0, 88.0], [30.0, 81.0], [35.5, 78.0], [37.0, 75.0], [40.0, 73.5], [42.5, 80.0], [45.0, 80.5], [47.5, 85.0]],
+          "desc": "The Communist state expelled foreign missionaries and persecuted believers, above all in the Cultural Revolution, yet Protestants grew from about one million to tens of millions, and Catholics from about three million to perhaps ten million.",
+          "short": "China",
+          "labelAt": [34.0, 100.0]
+        }
+      ],
+      "events": [
+        {
+          "name": "The First World War",
+          "year": "AD 1914–1918",
+          "lat": 49.16,
+          "lon": 5.38,
+          "desc": "Some twenty million died; at Verdun alone 300,000. The war shook Europe's confidence in Christian civilisation."
+        },
+        {
+          "name": "The Russian Revolution",
+          "year": "AD 1917",
+          "lat": 59.939,
+          "lon": 30.316,
+          "desc": "The Bolsheviks seized power and began a campaign to wipe out religion."
+        },
+        {
+          "name": "The Holocaust",
+          "year": "AD 1941–1945",
+          "lat": 50.027,
+          "lon": 19.204,
+          "desc": "Nazi Germany murdered six million Jews; most died in camps like Auschwitz. A few Christians, such as Dietrich Bonhoeffer and Corrie ten Boom, resisted or hid Jews at great cost."
+        },
+        {
+          "name": "The United Nations founded",
+          "year": "AD 1945",
+          "lat": 40.749,
+          "lon": -73.968,
+          "desc": "Fifty nations founded the UN; its Universal Declaration of Human Rights (1948) protects freedom of religion."
+        },
+        {
+          "name": "Independence in Africa",
+          "year": "from AD 1957",
+          "lat": 5.604,
+          "lon": -0.187,
+          "desc": "Ghana led the way to independence in 1957; most of Africa was free by 1965, and the church there grew from about 10 million in 1900 to hundreds of millions today."
+        },
+        {
+          "name": "The Berlin Wall falls",
+          "year": "AD 1989",
+          "lat": 52.516,
+          "lon": 13.377,
+          "desc": "Peaceful protests, many starting in East German churches such as St Nicholas in Leipzig, helped bring down communism in Eastern Europe."
+        }
+      ],
+      "seats": [
+        {
+          "name": "Vatican City",
+          "lat": 41.902,
+          "lon": 12.454,
+          "desc": "An independent state since 1929. See the map of the churches today for where each communion is led from."
+        },
+        {
+          "name": "The Phanar, Istanbul",
+          "lat": 41.029,
+          "lon": 28.952,
+          "desc": "Seat of the Ecumenical Patriarch, first in honour among the Orthodox bishops."
+        },
+        {
+          "name": "Geneva",
+          "lat": 46.218,
+          "lon": 6.134,
+          "desc": "Home of the World Council of Churches (1948) and the Lutheran World Federation."
+        },
+        {
+          "name": "Moscow",
+          "lat": 55.711,
+          "lon": 37.629,
+          "desc": "The Moscow Patriarchate, restored in 1917, nearly destroyed in the 1920s and 1930s, allowed a patriarch again under state control in 1943, and revived after 1991 as the largest Orthodox church."
+        }
+      ],
+      "councils": [
+        {
+          "name": "Edinburgh Missionary Conference",
+          "year": "AD 1910",
+          "lat": 55.95,
+          "lon": -3.193,
+          "why": "Over a thousand delegates of Protestant missionary societies met to plan the evangelisation of the world.",
+          "found": "It encouraged cooperation between missions and gave birth to the modern ecumenical movement.",
+          "standing": "A conference of mission agencies, not a church council."
+        },
+        {
+          "name": "Second Vatican Council",
+          "year": "AD 1962–1965",
+          "lat": 41.902,
+          "lon": 12.453,
+          "why": "Called by John XXIII to renew the Catholic Church and open it to the modern world.",
+          "found": "It allowed the Mass in the people's languages, urged Catholics to read the Bible, described other Christians as 'separated brethren', and taught religious freedom.",
+          "standing": "Ecumenical for the Catholic Church, which counts it as the twenty-first ecumenical council. The Orthodox and Protestant churches do not receive it as ecumenical.",
+          "library": ["dei-verbum", "lumen-gentium", "gaudium-et-spes"]
+        },
+        {
+          "name": "Lausanne Congress",
+          "year": "AD 1974",
+          "lat": 46.52,
+          "lon": 6.633,
+          "why": "Called by Billy Graham and others, it gathered 2,700 evangelical leaders from 150 nations on world evangelisation.",
+          "found": "The Lausanne Covenant affirmed the authority of Scripture, the uniqueness of Christ and the urgency of evangelism, together with Christian social responsibility.",
+          "standing": "A congress of evangelical leaders, not a church council."
+        },
+        {
+          "name": "Holy and Great Council",
+          "year": "AD 2016",
+          "lat": 35.54,
+          "lon": 23.782,
+          "why": "Long planned as a council of all the Orthodox churches, it met on Crete.",
+          "found": "It issued statements on the church's mission, marriage and relations with other Christians, but the churches of Russia, Antioch, Georgia and Bulgaria stayed away, so its authority is disputed.",
+          "standing": "A council of ten Orthodox churches; not received by all Orthodox as binding."
+        }
+      ],
+      "places": [
+        {
+          "name": "Azusa Street",
+          "lat": 34.05,
+          "lon": -118.24,
+          "desc": "The mission in Los Angeles where the Pentecostal revival of 1906 began, now a movement of hundreds of millions."
+        },
+        {
+          "name": "Yoido Full Gospel Church, Seoul",
+          "lat": 37.528,
+          "lon": 126.917,
+          "desc": "One of the largest congregations in the world, a sign of the growth of the church in Korea."
         }
       ]
     }
