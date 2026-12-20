@@ -11,7 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TEXTS = {
-  'data/bible': ['KJV', 'BSB', 'WEB', 'ASV', 'MSB', 'LSV', 'HEB-GRK'],
+  'data/bible': ['KJV', 'BSB', 'WEB', 'ASV', 'MSB', 'LSV', 'HEB-GRK',
+    // Other languages (David approved 2026-12-20; licences in data/SOURCES.md)
+    'RV1909', 'VBL', 'CCB', 'TLULB', 'VIE1934', 'AVD', 'LSG', 'KRV', 'SYNOD', 'BSA', 'BLIVRE', 'HINIRV', 'LUT1912', 'UCV', 'JFB', 'BUNGO', 'BENIRV'],
   'data/bible-apocrypha': ['DR', 'WEB-CE', 'KJV-APO', 'BRENTON'],
 };
 const LISTED = [...Object.values(TEXTS).flat(),

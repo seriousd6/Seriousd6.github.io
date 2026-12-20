@@ -694,7 +694,7 @@ export function markVersionLang(el, versionId, bookId) {
     el.dir  = ot ? 'rtl' : 'ltr';
     return;
   }
-  // A Bible in another language (local preview) carries its language in versions.json.
+  // A Bible in another language carries its language in versions.json.
   var v = (metaVersions || []).filter(function (x) { return x.id === versionId; })[0] || {};
   if (v.lang) { el.lang = v.lang; el.dir = v.dir || 'ltr'; }
   else { el.removeAttribute('lang'); el.removeAttribute('dir'); }

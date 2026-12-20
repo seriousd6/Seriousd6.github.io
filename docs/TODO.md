@@ -22,6 +22,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   `tools/check-pages.mjs` holds each of these.
   The site menu is on Time-lapse, the study guides, the original-language verse and word pages and the Translation Workshop too
   (not inside the Desk).
+- [x] **Step 3d, the other languages** (2026-12-20, owner-approved): 17 Bibles in 15 languages in the reader, each with its
+  credit (`data/SOURCES.md`). AYT (Indonesian) is held back: eBible lists both CC BY-NC-SA and CC BY-ND 4.0 for it; the
+  text waits outside the repository in `../kbs-held/AYT`.
 - [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
   place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the

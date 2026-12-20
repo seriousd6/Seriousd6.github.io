@@ -37,6 +37,37 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Notes:** Verse numbers follow English Bibles. Nehemiah 7:68 is not in the Leningrad Codex and is shown as a dash. 99.5% of the
   Greek words match Nestle 1904 in order; the rest keep their own spelling. Words of Jesus are carried over from the BSB's.
 
+### Bibles in other languages (17 texts, 15 languages)
+- **Sources:** eBible.org USFM (`https://ebible.org/Scriptures/<id>_usfm.zip`), pulled 2026-12-15; KRV and BUNGO from
+  seven1m/open-bibles (`kor-korean.osis.xml`, `jpn-bungo.osis.xml`)
+- **Import:** `python scripts/import-bible-version.py ID --usfm DIR`, then `scripts/clean-language-bibles.py` and
+  `scripts/build-reader-languages.py` (reader labels in each language, `data/languages/`)
+- **Licences** (checked against each eBible details page on 2026-12-20; credit is shown under the text):
+
+| ID | Language | Name | Licence | Source |
+|---|---|---|---|---|
+| RV1909 | Español | Reina-Valera 1909 | Public domain | https://ebible.org/find/details.php?id=spaRV1909 |
+| VBL | Español | Versión Biblia Libre | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=spavbl |
+| CCB | 中文（简体） | 圣经当代译本 (Biblica Open) | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=cmncbs |
+| TLULB | Tagalog | Banal na Bibliya (ULB) | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=tglulb |
+| VIE1934 | Tiếng Việt | Kinh Thánh 1934 | Public domain | https://ebible.org/find/details.php?id=vie1934 |
+| AVD | العربية | الكتاب المقدس — فان دايك | Public domain | https://ebible.org/find/details.php?id=arb-vd |
+| LSG | Français | Louis Segond 1910 | Public domain | https://ebible.org/find/details.php?id=fraLSG |
+| KRV | 한국어 | 성경전서 개역한글판 | Public domain | https://github.com/seven1m/open-bibles |
+| SYNOD | Русский | Синодальный перевод | Public domain | https://ebible.org/find/details.php?id=russyn |
+| BSA | Kreyòl Ayisyen | Bib Sen An | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=hatbsa |
+| BLIVRE | Português | Bíblia Livre | CC BY 3.0 BR | https://ebible.org/find/details.php?id=porbr2018 |
+| HINIRV | हिन्दी | इंडियन रिवाइज्ड वर्जन (IRV) | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=hin2017 |
+| LUT1912 | Deutsch | Lutherbibel 1912 | Public domain | https://ebible.org/find/details.php?id=deu1912 |
+| UCV | اردو | اردو ہم عصر ترجمہ (Biblica Open) | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=urdoucv |
+| JFB | 日本語 | フリーダム・バイブル（草案 / draft） | Public domain | https://ebible.org/find/details.php?id=jpnm |
+| BUNGO | 日本語 | 文語訳聖書（明治元訳・大正改訳） | Public domain | https://github.com/seven1m/open-bibles |
+| BENIRV | বাংলা | ইন্ডিয়ান রিভাইজড ভার্সন (IRV) | CC BY-SA 4.0 | https://ebible.org/find/details.php?id=benirv |
+
+- **Notes:** Footnotes and headings were left out. KRV (Korean Revised, 1961): the Korean Bible Society states its
+  copyright term ended on 31 December 2011. **Held back:** AYT (Alkitab Yang Terbuka, Indonesian), because eBible's page
+  gives both CC BY-NC-SA and CC BY-ND 4.0, and our copy drops its footnotes; it stays off the public site.
+
 ### YLT, DBY, GNV, AKJV, WEBBE (public domain versions)
 - **Source:** https://github.com/wldeh/bible-api
 - **Fetch script:** `scripts/fetch-versions.py`
