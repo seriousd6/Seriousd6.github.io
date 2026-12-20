@@ -35,9 +35,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   To add more, write a batch as text in `docs/plans/biblepedia-articles/`; `scripts/add-biblepedia-articles.py` checks and adds it.
 - [x] **Thin Bible articles, the first 50** (2026-12-16): Jerusalem, Prayer, Faith, Sin, Salvation, David, Paul and 43 more written afresh at about 770 words
   each, with BSB quotations in place of uncredited ESV wording.
-- [ ] **Thin Bible articles, the rest** (approved 2026-12-19, in progress): 1 still short; 1,474 more done in batches 0-55 of `enrich-queue.json`. To go on, write a batch in
+- [x] **Thin Bible articles, the rest** (approved 2026-12-19, first pass finished 2026-12-20; isidore-of-pelusium left short for want of sources): 1 still short; 1,474 more done in batches 0-55 of `enrich-queue.json`. To go on, write a batch in
   `docs/plans/biblepedia-articles/` and run `scripts/add-biblepedia-articles.py BATCH.txt --enrich --write`.
-- [ ] **Tables in Biblepedia articles, a sweep after the first pass** (David, 2026-12-19: "surprised that the 10 commandments
+- [x] **Tables in Biblepedia articles, a sweep after the first pass** (David, 2026-12-19: "surprised that the 10 commandments
   article didn't include a table ... search for similar improvements in other articles after the first pass"). Articles can now
   hold tables (`|` rows, see ENRICHING.md); Ten Commandments has one, and batches from 19 on add them as they go. When every
   short article is done, go back through the subjects that are a set of things readers look up and add a table where a study
@@ -50,7 +50,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Progress (2026-12-20): the first pass is done. The older articles on the apostles, tribes, judges, kings, seven churches and
   prophets already list theirs as linked tables. tables-01.txt added nine: sacrifices, tabernacle, psalms, jacob, levites,
   pentateuch, old-testament, new-testament, herod. The older feast, offering, jubilee, weights and shekel articles got
-  linked tables (link_tables) the same day. Still open: the map, timeline and family-tree gaps.
+  linked tables (link_tables) the same day. tables-02.txt (2026-12-20) closed the map, timeline and family-tree gaps: routes for Paul,
+  Abraham and the Exodus (with links to the time-lapse map), Noah's sons, David's sons, and a timeline of the captivity and return.
 - [x] **Modern questions** (2026-12-16): 88 answered from Scripture and the historic church, in [/answers/](https://kingdombiblestudy.com/answers/). To
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
