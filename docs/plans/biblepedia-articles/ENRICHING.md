@@ -55,6 +55,9 @@ The order of work is `enrich-queue.json`, most important first. Batch *n* become
   right fact, and put the old error in your report.
 - **"Where Christians differ"**: never open with "all churches agree" if a view you then list does not, and do not state one
   tradition's position as plain fact just before listing the others.
+- **Shared historic teaching is not a "differ" point.** Where the Catholic, Orthodox and historic Protestant churches all
+  hold a teaching (everlasting punishment, for example), state it firmly as the church's teaching and name a modern
+  minority view as a departure from it, never as an equal side with "each side appeals to Scripture".
 
 ## The report
 
