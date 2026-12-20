@@ -58,7 +58,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 ### Content review follow-ups (2026-12-15)
 
-- [ ] **JFB source gaps**: no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
+- [x] **JFB source gaps** (2026-12-20: no better edition needed. The printed 1878 JFB, read from archive.org, has only a short introduction for these chapters, mostly a cross-reference. Each introduction had been filed under the next chapter; it now sits in its own chapter): no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,
   Mark 3 and 15; needs a better edition.
 
 ### Library — quality fixes, then expansion
