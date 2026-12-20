@@ -263,6 +263,13 @@ for f in sorted((ROOT / 'data' / 'echoes').glob('*.json')):
                 if not (it.get('note') or '').strip(): bad.append(f'{where}: no note')
 check(not bad, f'{n} echoes; problems ({len(bad)}): {bad[:8]}')
 
+# Cross-reference reasons (Step 10): the shared-word reasons match the word data.
+print('\n[crossrefs] reasons for the strongest links')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'build-crossref-reasons.py'), '--check'],
+                     capture_output=True, text=True, encoding='utf-8')
+print('      ' + (got.stdout + got.stderr).strip()[-300:])
+check(got.returncode == 0, 'build-crossref-reasons.py --check')
+
 # Reference encyclopedias (plan §5, wave 5): registry, term indexes and gzip shards agree.
 print('\n[encyclopedia] reference encyclopedias')
 got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'import-encyclopedias.py'), 'check'],

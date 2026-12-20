@@ -1596,6 +1596,29 @@ function _abbrevRef(ref) {
   return ref;
 }
 
+// INTENT (Step 10): a verse's five strongest cross-references come first, each with the
+//   words the two passages share; the rest wait behind "+N more". Hovering any link shows its text.
+// VERIFY: Ruth 1 → Cross References → v.1 lists Gen 12:10 "· famine, reside" first, then "+17 more".
+function _xrefRefsHtml(rawRefs) {
+  var ranked = rawRefs.map(parseCrossRefEntry)
+    .sort(function (a, b) { return b.votes - a.votes; });
+  var top = ranked.slice(0, 5), rest = ranked.slice(5).sort(_compareCanonical);
+  var link = function (e) {
+    return '<span class="reader-xref-group__link" data-ref="' + escHtml(e.ref) +
+      '" role="button" tabindex="0">' + escHtml(_abbrevRef(e.ref)) + '</span>';
+  };
+  var topHtml = top.map(function (e) {
+    return '<span class="reader-xref-top">' + link(e) +
+      (e.why ? '<span class="reader-xref-why" title="Words both passages share"> · ' + escHtml(e.why) + '</span>' : '') +
+      '</span>';
+  }).join('');
+  var restHtml = rest.length
+    ? '<details class="reader-xref-more"><summary>+' + rest.length + ' more</summary>' +
+      rest.map(link).join('<span class="reader-xref-sep">, </span>') + '</details>'
+    : '';
+  return topHtml + restHtml;
+}
+
 function _buildXrefHtml(xdata, parsed) {
   var html = '';
   // Cap to one chapter for whole-chapter views; allow up to 2 for verse ranges
@@ -1615,17 +1638,9 @@ function _buildXrefHtml(xdata, parsed) {
       .forEach(function (vNum) {
         var rawRefs = chData[String(vNum)];
         if (!rawRefs || !rawRefs.length) return;
-        var entries = rawRefs.map(parseCrossRefEntry)
-          .sort(function (a, b) { return b.votes - a.votes; })
-          .slice(0, 8)
-          .sort(_compareCanonical);
-        var refsHtml = entries.map(function (e) {
-          return '<span class="reader-xref-group__link" data-ref="' + escHtml(e.ref) +
-            '" role="button" tabindex="0">' + escHtml(_abbrevRef(e.ref)) + '</span>';
-        }).join('<span class="reader-xref-sep">, </span>');
         html += '<div class="reader-xref-row">' +
           '<span class="reader-xref-row__label">v.' + vNum + '</span>' +
-          '<span class="reader-xref-row__refs">' + refsHtml + '</span>' +
+          '<span class="reader-xref-row__refs">' + _xrefRefsHtml(rawRefs) + '</span>' +
           '</div>';
       });
   }
@@ -2390,15 +2405,7 @@ function _buildXrefGrid() {
       var chData  = bookXd && bookXd[String(vd.ch)];
       var rawRefs = chData && chData[String(vd.v)];
       if (rawRefs && rawRefs.length) {
-        var entries = rawRefs.map(parseCrossRefEntry)
-          .sort(function (a, b) { return b.votes - a.votes; })
-          .slice(0, 8)
-          .sort(_compareCanonical);
-        var refsHtml = entries.map(function (e) {
-          return '<span class="reader-xref-group__link" data-ref="' + escHtml(e.ref) +
-            '" role="button" tabindex="0">' + escHtml(_abbrevRef(e.ref)) + '</span>';
-        }).join('<span class="reader-xref-sep">, </span>');
-        xrefCell.innerHTML = refsHtml;
+        xrefCell.innerHTML = _xrefRefsHtml(rawRefs);
         wireRefLinks(xrefCell);
       }
       grid.appendChild(xrefCell);

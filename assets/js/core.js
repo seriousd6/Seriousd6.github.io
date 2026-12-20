@@ -1312,7 +1312,8 @@ if (typeof document !== 'undefined') {
 // a [ref, votes] array, or an {r, v} object into a consistent {ref, votes} shape.
 export function parseCrossRefEntry(entry) {
   if (typeof entry === 'string') return { ref: entry, votes: 1 };
-  if (Array.isArray(entry))     return { ref: entry[0] || '', votes: entry[1] || 1 };
+  // A third element is the reason for the link: the words both passages share (Step 10).
+  if (Array.isArray(entry))     return { ref: entry[0] || '', votes: entry[1] || 1, why: entry[2] || '' };
   if (entry && typeof entry === 'object') return { ref: entry.r || '', votes: entry.v || 1 };
   return { ref: String(entry), votes: 1 };
 }

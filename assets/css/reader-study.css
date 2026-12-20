@@ -532,6 +532,11 @@
 .study-conn__group { margin-bottom: 0.7rem; }
 .study-conn__head { font-size: 0.78rem; font-weight: 600; color: var(--color-heading); margin: 0 0 0.3rem; }
 .study-conn__refs { display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; }
+.study-xref-top { list-style: none; margin: 0 0 0.5rem; padding: 0; }
+.study-xref-top__item { margin: 0 0 0.55rem; font-size: 0.85rem; line-height: 1.45; }
+.study-xref-top__from { color: var(--color-muted); font-size: 0.75rem; }
+.study-xref-top__text { display: block; margin-top: 0.1rem; }
+.study-xref-top__why { display: block; color: var(--color-muted); font-size: 0.75rem; }
 .study-conn__ref { font-size: 0.85rem; }
 .study-echoes { display: flex; flex-direction: column; gap: 0.4rem; }
 .study-echo { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem; }

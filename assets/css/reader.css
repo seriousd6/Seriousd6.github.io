@@ -167,6 +167,11 @@
   word-break: break-word;
 }
 
+.reader-xref-top { display: inline-block; margin-right: 0.9rem; white-space: nowrap; }
+.reader-xref-why { color: var(--color-muted); font-size: 0.85em; }
+.reader-xref-more { display: block; margin-top: 0.15rem; }
+.reader-comm-cell--xref .reader-xref-top { display: block; margin-right: 0; }
+.reader-xref-more > summary { cursor: pointer; color: var(--color-muted); font-size: 0.85em; width: max-content; }
 .reader-xref-sep {
   color: var(--color-muted);
   user-select: none;

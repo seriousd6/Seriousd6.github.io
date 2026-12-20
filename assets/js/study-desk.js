@@ -916,20 +916,49 @@ function _fillConnections(bookId, bookName, ch, key) {
     host.innerHTML = '';
 
     // Cross-references: merge weights across the range, keep the strongest ~12.
-    var xrefWeights = Object.create(null);
+    // INTENT (Step 10): the five strongest links are shown with their text and the words both
+    //   passages share; the next seven follow as plain links.
+    // VERIFY: Study Ruth 1:1 → Connections: Genesis 12:10 with its verse and "Shared words: famine, reside".
+    var xrefWeights = Object.create(null), xrefWhy = Object.create(null), xrefFrom = Object.create(null);
     var chX = xrefData && xrefData[String(ch)];
     if (chX) Object.keys(chX).forEach(function (vKey) {
       if (!_inRange(parseInt(vKey, 10))) return;
-      (chX[vKey] || []).forEach(function (pair) { xrefWeights[pair[0]] = (xrefWeights[pair[0]] || 0) + (pair[1] || 1); });
+      (chX[vKey] || []).forEach(function (pair) {
+        xrefWeights[pair[0]] = (xrefWeights[pair[0]] || 0) + (pair[1] || 1);
+        if (pair[2] && !xrefWhy[pair[0]]) { xrefWhy[pair[0]] = pair[2]; }
+        if (!xrefFrom[pair[0]]) xrefFrom[pair[0]] = vKey;
+      });
     });
     var topX = Object.keys(xrefWeights).sort(function (a, b) { return xrefWeights[b] - xrefWeights[a]; }).slice(0, 12);
     if (topX.length) {
       _lastData.xrefs = topX.slice();
       var grp = document.createElement('div');
       grp.className = 'study-conn__group';
-      grp.innerHTML = '<h4 class="study-conn__head">Cross-references</h4><div class="study-conn__refs">' +
-        topX.map(function (t) { return '<a class="ref study-conn__ref" data-ref="' + _esc(t) + '">' + _esc(t) + '</a>'; }).join('') + '</div>';
+      var lead = topX.slice(0, 5), more = topX.slice(5);
+      grp.innerHTML = '<h4 class="study-conn__head">Cross-references</h4>' +
+        '<ol class="study-xref-top">' + lead.map(function (t) {
+          return '<li class="study-xref-top__item"><a class="ref study-conn__ref" data-ref="' + _esc(t) + '">' + _esc(t) + '</a>' +
+            '<span class="study-xref-top__from"> (from v.' + _esc(xrefFrom[t]) + ')</span>' +
+            '<span class="study-xref-top__text" data-xref-text="' + _esc(t) + '"></span>' +
+            (xrefWhy[t] ? '<span class="study-xref-top__why">Shared words: ' + _esc(xrefWhy[t]) + '</span>' : '') +
+            '</li>';
+        }).join('') + '</ol>' +
+        (more.length ? '<div class="study-conn__refs">' +
+          more.map(function (t) { return '<a class="ref study-conn__ref" data-ref="' + _esc(t) + '">' + _esc(t) + '</a>'; }).join('') + '</div>' : '');
       host.appendChild(grp);
+      lead.forEach(function (t) {
+        var p = parseRef(t), slot = grp.querySelector('[data-xref-text="' + t.replace(/"/g, '') + '"]');
+        if (!p || !slot) return;
+        loadBook(englishVersion(), p.bookId).then(function (chapters) {
+          var c = chapters && chapters[String(p.ch)];
+          if (!c || !slot.isConnected) return;
+          var last = (p.endCh && p.endCh !== p.ch) ? p.v : (p.endV || p.v);
+          var parts = [];
+          for (var n = p.v; n <= Math.min(last, p.v + 3); n++) if (c[String(n)]) parts.push(String(c[String(n)]).replace(/<[^>]*>/g, ''));
+          if (last > p.v + 3) parts.push('…');
+          slot.textContent = parts.join(' ');
+        }).catch(function () {});
+      });
     }
 
     // Echoes: the reader's exact collapsible cards, grouped + annotated per verse.
