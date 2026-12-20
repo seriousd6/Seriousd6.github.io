@@ -135,6 +135,16 @@ var SHELL_URLS = [
   './studies/index.html',
   './tracker/index.html',
   './offline.html',
+  // forwarding pages for old addresses; the deploy copies them in (deploy.yml), the build does not make them
+  './topics/index.html',
+  './verse-study/index.html',
+  './word/index.html',
+  './plans/index.html',
+  './devotionals/index.html',
+  './journal/index.html',
+  './memorize/index.html',
+  './reflections/index.html',
+  './worship/index.html',
   './study-guides/index.html',
   './study-guides/hebrews/index.html',
   './study-guides/ephesians/index.html',
@@ -491,10 +501,13 @@ function offlineDownload(data, client) {
     }
     var slice = urls.slice(i, i + CHUNK); i += CHUNK;
     Promise.all(slice.map(function (url) {
+      // A page (not under data/ or the versioned search index) is fetched again even when stored, so "Update" on the
+      // Settings page refreshes pages that changed; data files sit in versioned buckets and are kept.
+      var page = !/(^|\/)data\/|search-index\//.test(url);
       return caches.open(_cacheForUrl(url)).then(function (cache) {
-        return cache.match(url).then(function (hit) {
+        return (page ? Promise.resolve(null) : cache.match(url)).then(function (hit) {
           if (hit) return;
-          return fetch(url).then(function (r) { if (r.ok) return cache.put(url, r.clone()); }).catch(function () {});
+          return fetch(url, page ? { cache: 'no-cache' } : undefined).then(function (r) { if (r.ok) return cache.put(url, r.clone()); }).catch(function () {});
         });
       });
     })).then(function () {

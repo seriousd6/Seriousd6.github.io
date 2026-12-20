@@ -20,7 +20,8 @@
   'use strict';
 
   var MANIFEST_URL = '../data/offline-manifest.json';
-  var LS_PREFIX = 'bsw_offline_';            // bsw_offline_{group} = '1' when stored
+  var PAGES_URL = '../assets/offline-pages.json';   // each category's pages, listed by the build (tools/build-offline-pages.mjs)
+  var LS_PREFIX = 'bsw_offline_';            // bsw_offline_{group} = what was stored ('count:bytes'; '1' from before 2026-12-20)
   var manifest = null;
   var busy = {};                             // group → true while in flight
 
@@ -31,8 +32,17 @@
     if (b >= 1024) return (b / 1024).toFixed(0) + ' KB';
     return b + ' B';
   }
-  function isStored(id) { try { return localStorage.getItem(LS_PREFIX + id) === '1'; } catch (e) { return false; } }
-  function setStored(id, v) { try { v ? localStorage.setItem(LS_PREFIX + id, '1') : localStorage.removeItem(LS_PREFIX + id); } catch (e) {} }
+  function stamp(g) { return g.count + ':' + g.bytes; }
+  function storedAs(id) { try { return localStorage.getItem(LS_PREFIX + id) || ''; } catch (e) { return ''; } }
+  function isStored(id) { return !!storedAs(id); }
+  // stored, and nothing added or changed since: otherwise the category offers an update
+  function isCurrent(id) { var g = groupById(id); return !!g && storedAs(id) === stamp(g); }
+  function setStored(id, v) { try { v ? localStorage.setItem(LS_PREFIX + id, stamp(groupById(id))) : localStorage.removeItem(LS_PREFIX + id); } catch (e) {} }
+  function sizeText(g) {
+    var n = g.pageCount, f = g.files.length;
+    return fmtBytes(g.bytes) + ' · ' + (n ? n.toLocaleString() + (n === 1 ? ' page' : ' pages') + (f ? ' and ' : '') : '') +
+      (f ? f.toLocaleString() + (f === 1 ? ' file' : ' files') : '');
+  }
 
   // ── service worker plumbing ───────────────────────────────────────────────
   function swController() {
@@ -94,8 +104,8 @@
   }
   function refreshButtons(id) {
     var dl = $('grp-dl-' + id), rm = $('grp-rm-' + id);
-    var b = !!busy[id], stored = isStored(id);
-    if (dl) { dl.disabled = b || stored; dl.textContent = stored ? 'Stored' : 'Download'; }
+    var b = !!busy[id], stored = isStored(id), current = isCurrent(id);
+    if (dl) { dl.disabled = b || current; dl.textContent = current ? 'Stored' : stored ? 'Update' : 'Download'; }
     if (rm) { rm.disabled = b || !stored; }
   }
 
@@ -104,7 +114,7 @@
     if (!g || busy[id]) return;
     busy[id] = true; refreshButtons(id);
     setStatus(id, 'Downloading…', 'set-grp__status--working'); setBar(id, 0);
-    runGroup('OFFLINE_DOWNLOAD', id, g.files, function (done, total, phase) {
+    runGroup('OFFLINE_DOWNLOAD', id, g.urls, function (done, total, phase) {
       setBar(id, total ? Math.round(done / total * 100) : 100);
     }).then(function () {
       busy[id] = false; setStored(id, true);
@@ -118,7 +128,7 @@
     if (!g || busy[id]) return;
     busy[id] = true; refreshButtons(id);
     setStatus(id, 'Removing…', 'set-grp__status--working'); setBar(id, 0);
-    runGroup('OFFLINE_PURGE', id, g.files, function (done, total, phase) {
+    runGroup('OFFLINE_PURGE', id, g.urls, function (done, total, phase) {
       setBar(id, total ? Math.round(done / total * 100) : 100);
     }).then(function () {
       busy[id] = false; setStored(id, false);
@@ -132,14 +142,14 @@
     host.innerHTML = '';
     manifest.groups.forEach(function (g) {
       if (!g.count) return;
-      var stored = isStored(g.id);
+      var stored = isStored(g.id), current = isCurrent(g.id);
       var card = document.createElement('div');
       card.className = 'set-grp';
       card.innerHTML =
         '<div class="set-grp__main">' +
           '<div class="set-grp__head">' +
             '<span class="set-grp__label">' + g.label + '</span>' +
-            '<span class="set-grp__size">' + fmtBytes(g.bytes) + ' · ' + g.count + ' files</span>' +
+            '<span class="set-grp__size">' + sizeText(g) + '</span>' +
           '</div>' +
           '<div class="set-grp__desc">' + g.desc + '</div>' +
           '<div class="set-grp__barwrap" id="grp-barwrap-' + g.id + '" style="display:none">' +
@@ -147,8 +157,8 @@
           '</div>' +
         '</div>' +
         '<div class="set-grp__side">' +
-          '<span class="set-grp__status ' + (stored ? 'set-grp__status--done' : '') + '" id="grp-status-' + g.id + '">' +
-            (stored ? 'Downloaded' : 'Not stored') + '</span>' +
+          '<span class="set-grp__status ' + (current ? 'set-grp__status--done' : '') + '" id="grp-status-' + g.id + '">' +
+            (current ? 'Downloaded' : stored ? 'Update available' : 'Not stored') + '</span>' +
           '<div class="set-grp__btns">' +
             '<button class="set-btn set-btn--dl" id="grp-dl-' + g.id + '" type="button">Download</button>' +
             '<button class="set-btn set-btn--rm" id="grp-rm-' + g.id + '" type="button">Remove</button>' +
@@ -166,7 +176,7 @@
   async function downloadAll() {
     for (var i = 0; i < manifest.groups.length; i++) {
       var g = manifest.groups[i];
-      if (g.count && !isStored(g.id)) {
+      if (g.count && !isCurrent(g.id)) {
         await new Promise(function (res) {
           download(g.id);
           var iv = setInterval(function () { if (!busy[g.id]) { clearInterval(iv); res(); } }, 300);
@@ -187,13 +197,26 @@
   }
 
   // ── init ──────────────────────────────────────────────────────────────────
-  fetch(MANIFEST_URL).then(function (r) { return r.json(); }).then(function (m) {
+  // The data files come from data/offline-manifest.json, the pages from the build's list; a category is both.
+  Promise.all([
+    fetch(MANIFEST_URL).then(function (r) { return r.json(); }),
+    fetch(PAGES_URL).then(function (r) { return r.ok ? r.json() : { groups: {} }; }).catch(function () { return { groups: {} }; })
+  ]).then(function (both) {
+    var m = both[0], pg = both[1].groups || {};
+    m.groups.forEach(function (g) {
+      var p = pg[g.id] || { pages: [], bytes: 0 };
+      g.files = g.files || [];
+      g.pageCount = p.pages.length;
+      g.urls = g.files.concat(p.pages);
+      g.count = g.urls.length;
+      g.bytes = (g.bytes || 0) + (p.bytes || 0);
+    });
     manifest = m;
     $('set-total').textContent = fmtBytes(totalBytes());
     renderGroups();
     refreshStorage();
     $('set-dl-all').addEventListener('click', function () {
-      if (confirm('Download all features for offline use (' + fmtBytes(totalBytes()) + ')? This may take a while and use significant storage.')) downloadAll();
+      if (confirm('Download the whole site for offline use (' + fmtBytes(totalBytes()) + ')? This takes a while and uses a lot of storage.')) downloadAll();
     });
     $('set-purge-all').addEventListener('click', function () {
       if (confirm('Remove all downloaded offline data?')) purgeAll();

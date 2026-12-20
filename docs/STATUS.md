@@ -1,6 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-20 (Step 12, second piece: the Settings page downloads the whole site by category for offline use, each part with its pages,
+> not only its data: Bibles in English, in other languages, original languages, cross-references, study aids, commentaries, Cloud of
+> Witnesses, Biblepedia, Answers, dictionaries, Library, studies, lessons, maps, plans, the workshop and the site pages with search.
+> The list had not been rebuilt since June and offered 560 MB of files no page reads; `scripts/build-offline-manifest.py` now writes it
+> and `validate-data.py` fails when a data file is in no category. A part downloaded before says "Update available").
 > 2026-12-20 (Step 12, foundations, first piece: 173 pages of every kind measured against the standard in light and dark, on a computer
 > and a phone; what failed is fixed: Compare and History have a main heading, the old /settings/read/ copy of the reader forwards to /read/,
 > faint labels made readable (Library badges in dark, topic-guide part labels in dark, the Prayer page, the word page's debate labels,

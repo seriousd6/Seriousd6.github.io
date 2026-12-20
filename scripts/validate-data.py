@@ -109,6 +109,8 @@ for g in man['groups']:
             if len(absent) > 8:
                 break
 check(not absent, f'{sum(g["count"] for g in man["groups"])} files; absent: {absent[:8]}')
+res = subprocess.run([sys.executable, str(ROOT / 'scripts/build-offline-manifest.py'), '--check'], capture_output=True, text=True, encoding='utf-8')
+check(res.returncode == 0, (res.stdout + res.stderr).strip()[:400])   # and every data file a page reads is in its category
 
 
 # 5 — Served Cloud of Witnesses commentary is per-chapter HTML-string files {v:str}.

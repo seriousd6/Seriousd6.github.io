@@ -649,10 +649,11 @@ async function checkDesk() {
 }
 
 // Offline (Step 12): once the site has been opened, pages already visited and the pages kept for offline open without a
-// connection, a Bible chapter not yet read opens from the background download, and a page never seen shows the offline page.
+// connection, a Bible chapter not yet read opens from the background download, a page downloaded on the Settings page opens,
+// and a page never seen shows the offline page.
 async function checkOffline() {
   const shell = fs.readFileSync(path.join(DIST, 'sw.js'), 'utf8').match(/var SHELL_URLS = \[([\s\S]*?)\];/)[1].match(/'\.\/[^']*'/g).map((u) => u.slice(3, -1)).filter(Boolean);
-  const gone = shell.filter((u) => !fs.existsSync(path.join(u.startsWith('data/') ? ROOT : DIST, u)));
+  const gone = shell.filter((u) => !fs.existsSync(path.join(DIST, u)) && !fs.existsSync(path.join(ROOT, u)));   // the deploy copies data/ and a few forwarding pages in from the repository
   const bad = gone.length ? ['the offline list names files that do not exist: ' + gone.slice(0, 6).join(', ')] : [], wait = async (until, n = 100) => { for (let i = 0; i < n; i++) { await sleep(250); if (await run(`(() => { try { return ${until}; } catch (e) { return false; } })()`) === true) return true; } return false; };
   const open = async (url, until, what) => { errors = []; await send('Page.navigate', { url: SITE + url }); if (!(await wait(`${until} && (${/answers\/prayer/.test(url)} || !/^Offline/.test(document.title))`, 60))) bad.push(what + ' (' + url + '): ' + String(await run("document.title + ' · ' + document.body.innerText.slice(0, 120).replace(/\\s+/g, ' ')")) + (errors.length ? ' · errors: ' + [...new Set(errors)].slice(0, 3).join(' | ') : '')); };
   await send('Emulation.clearDeviceMetricsOverride', {});
@@ -666,8 +667,16 @@ async function checkOffline() {
   if (!(await wait(`${kept} && (window._kc || []).includes('/discipline/index.html')`, 120))) bad.push('the pages kept for offline were not saved within 30 seconds');
   if (!(await wait(`${kept} && (window._kc || []).includes('/data/bible/BSB/john.json')`, 480))) bad.push('John in the BSB, the reader\'s Bible, was not in the background download within 2 minutes: ' + String(await run(`(window._kc || []).filter(p => p.startsWith('/data/bible/')).slice(0, 5).join(' ')`)));
   await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article did not open online');
+  // the Settings page downloads a category, its pages too: the lessons, three pages never opened here
+  await send('Page.navigate', { url: SITE + '/settings/' });
+  if (!(await wait(`!!document.getElementById('grp-dl-lessons') && /page/.test(document.getElementById('grp-dl-lessons').closest('.set-grp').textContent)`, 60))) bad.push('the Settings page does not offer the lessons with their pages');
+  else {
+    await run(`document.getElementById('grp-dl-lessons').click()`);
+    if (!(await wait(`document.getElementById('grp-dl-lessons').textContent === 'Stored'`, 240))) bad.push('downloading the lessons on the Settings page did not finish within a minute');
+  }
   offline = true;
   try {
+    await open('/learn/hebrew/', `!!document.querySelector('main h1')`, 'a page downloaded on the Settings page did not open offline');
     await open('/read/?ref=John+3', `document.querySelectorAll('.reader-verse').length > 10`, 'a chapter already read did not open offline');
     await open('/read/?ref=John+4', `document.querySelectorAll('.reader-verse').length > 10`, 'a chapter not yet read did not open offline');
     await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article already read did not open offline');
