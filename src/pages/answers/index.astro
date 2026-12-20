@@ -1,7 +1,7 @@
 ---
 // /answers/ — index of the topical answer pages, grouped by letter.
 import Base from '../../layouts/Base.astro';
-import { buildAnswerTopics, writtenGroups, writtenOrder } from '../../lib/answers-topics.mjs';
+import { buildAnswerTopics, writtenGroups, writtenOrder, topicsByNeed } from '../../lib/answers-topics.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
@@ -11,7 +11,10 @@ const groups = Object.entries(writtenGroups)
   .map(([id, name]) => ({ id, name, list: topics.filter(e => e.written && e.written.group === id).map(e => e.written)
     .sort((a, b) => writtenOrder.indexOf(a.slug) - writtenOrder.indexOf(b.slug)) }))
   .filter(g => g.list.length);
-const entries = topics
+// One-verse names belong to Biblepedia (answers-handover.mjs): their pages stay, but not in this list.
+const handed = topics.filter(e => e.bp).length;
+const needs = topicsByNeed().map(g => ({ name: g.name, list: g.list.map(e => ({ slug: e.slug, title: e.written ? e.written.question : titleCase(e.title) })) }));
+const entries = topics.filter(e => !e.bp)
   .map(e => ({ slug: e.slug, title: e.written ? e.written.title : titleCase(e.title), n: e.verses.length }));
 const byLetter = {};
 for (const e of entries) {
@@ -35,6 +38,10 @@ const letters = Object.keys(byLetter).sort();
   .ansx h2 { font-family: var(--font-ui); font-weight: 750; font-size: 1.15rem; margin: 1.8rem 0 0.5rem; }
   .ansx-q { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 0.1rem 1.6rem; }
   .ansx-q a { display: block; padding: 0.4rem 0; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.45; }
+  .ansx-need { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem 1.6rem; margin: 0.2rem 0 0.6rem; }
+  .ansx-need h3 { font-family: var(--font-ui); font-weight: 700; font-size: 0.95rem; margin: 0 0 0.35rem; }
+  .ansx-need ul { list-style: none; margin: 0; padding: 0; }
+  .ansx-need li a { display: inline-block; padding: 0.22rem 0; min-height: 24px; font-family: var(--font-ui); font-size: 0.92rem; }
 </style>
 </Fragment>
 <main>
@@ -47,11 +54,22 @@ const letters = Object.keys(byLetter).sort();
         <ul class="ansx-q">{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     ))}
+    <h2 id="by-need">Topics by need</h2>
+    <p class="ansx-sub">Where to begin: what the whole Bible says on each, the main passages first.</p>
+    <div class="ansx-need">
+      {needs.map(g => (
+        <section>
+          <h3>{g.name}</h3>
+          <ul>{g.list.map(e => <li><a href={`/answers/${e.slug}/`}>{e.title}</a></li>)}</ul>
+        </section>
+      ))}
+    </div>
     <h2>What does the Bible say about…</h2>
     <p class="ansx-sub">{entries.length} topics — from Nave's Topical Bible (1896), filled out with
     text matches from the Berean Standard Bible — each with key verses, the full
     reference list, and links deeper into the site. Or just type your question into
-    <a href="/search/">Search</a>.</p>
+    <a href="/search/">Search</a>. People and places the Bible names only once ({handed} of them) are in
+    <a href="/biblepedia/">Biblepedia</a>.</p>
     {letters.map(L => (
       <details>
         <summary>{L} <span style="color:var(--color-muted); font-weight:400">· {byLetter[L].length}</span></summary>

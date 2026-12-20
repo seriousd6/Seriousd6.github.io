@@ -77,6 +77,15 @@ const CHECKS = [
       localStorage.removeItem('bsw_explore_tab'); return bad; })()` },
   { name: 'A written answer', url: '/answers/suicide/', ready: `document.readyState === 'complete'`,
     test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
+  { name: 'Answers: topics by need; names once in the Bible left to Biblepedia', url: '/answers/', ready: `!!document.getElementById('by-need')`,
+    test: `(() => { const bad = [], g = document.querySelectorAll('.ansx-need section');
+      if (g.length !== 8 || [...g].some((x) => x.querySelectorAll('a').length < 4)) bad.push('the eight groups by need are not all there');
+      if (!document.querySelector('.ansx-need a[href="/answers/prayer/"]')) bad.push('Prayer is not under a need');
+      if (document.querySelector('.ansx-list a[href="/answers/abdi/"]')) bad.push('Abdi, named once, is still in the A to Z');
+      if (!document.querySelector('.ansx-list a[href="/answers/zabdi/"]')) bad.push('the A to Z lost a name with more verses');
+      return bad; })()` },
+  { name: 'A name named once points to Biblepedia', url: '/answers/abdi/', ready: `document.readyState === 'complete'`,
+    test: `[...(document.querySelector('a.ans-go[href="/biblepedia/abdi/"]') ? [] : ['no way to the Biblepedia article']), ...(/2 Chronicles 29:12/.test(document.querySelector('main').textContent) ? [] : ['the verse is missing']), ...(document.querySelector('meta[name="robots"][content^="noindex"]') ? [] : ['search engines are not told to prefer Biblepedia'])]` },
   { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
     test: `[...([...document.querySelectorAll('.bp-synthesis h3')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
   { name: 'Biblepedia points to the answer', url: '/biblepedia/marriage/', ready: `!!document.querySelector('#bp-asked-body a')`,

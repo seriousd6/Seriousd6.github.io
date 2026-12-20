@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import { SYNONYMS } from '../../assets/js/search-synonyms.js';
 import { stemWord } from '../../assets/js/search-index.js';
 import { rankTopicRefs } from './verse-weight.mjs';
+import { handedToBiblepedia } from './answers-handover.mjs';
 
 const stem = stemWord;
 
@@ -181,8 +182,11 @@ export function buildAnswerTopics() {
   const seenSlugs = new Set();
   _cache = topics.filter(t => !seenSlugs.has(t.slug) && seenSlugs.add(t.slug));
 
+  // `bp`: a one-verse name whose page belongs to Biblepedia (answers-handover.mjs).
+  const handed = handedToBiblepedia();
   // `key`: the verses to show first. `verses` keeps the order of its source for the full list.
   for (const t of _cache) {
+    t.bp = handed.has(t.slug) ? `/biblepedia/${t.slug}/` : null;
     const pins = (PINNED[t.slug] || []).filter(r => canon.has(firstVerse(r)));
     const words = t.title.toLowerCase().split(/[^a-z]+/).filter(w => w.length >= 3 && !STOP.has(w));
     const stems = new Set(words.flatMap(w => [w, ...(SYNONYMS[w] || [])]).map(stem));
@@ -197,4 +201,17 @@ export function buildAnswerTopics() {
     }
   }
   return _cache;
+}
+
+// The index by need (data/topical/needs.json): groups of topic pages, each checked against the pages built.
+export function topicsByNeed() {
+  const all = new Map(buildAnswerTopics().map(t => [t.slug, t]));
+  return JSON.parse(fs.readFileSync('./data/topical/needs.json', 'utf8')).groups.map(g => ({
+    name: g.name,
+    list: g.topics.map(s => {
+      const t = all.get(s);
+      if (!t || t.bp) throw new Error(`data/topical/needs.json: ${g.name} lists ${s}, which has no Answers page`);
+      return t;
+    }),
+  }));
 }
