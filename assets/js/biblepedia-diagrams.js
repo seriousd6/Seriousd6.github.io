@@ -958,6 +958,107 @@ function _lifeLegend() {
     '<span class="bp-diagram__key"><i class="bp-dg-swatch is-life-g"></i>The Gospel tells this part</span></p>';
 }
 
+
+// ── Ark (Noah's ark to scale, inside, the numbers and the flood year) ──────────────────────
+function _arkCompareSvg(d, slug) {
+  var LAB = 250, K = 1.15, RH = 30, TOP = 26, W = LAB + 400 * K + 120, out = [];
+  var H = TOP + d.compare.length * RH + 6;
+  out.push('<text class="bp-dg-head is-start" x="4" y="14">Lengths to scale (heights not to scale)</text>');
+  for (var m = 0; m <= 400; m += 100) {
+    out.push('<line class="bp-dg-tick" x1="' + (LAB + m * K) + '" x2="' + (LAB + m * K) + '" y1="' + (TOP - 4) + '" y2="' + (H - 4) + '"/>');
+    out.push('<text class="bp-dg-year is-mid" x="' + (LAB + m * K) + '" y="' + (TOP - 8) + '">' + m + ' m</text>');
+  }
+  d.compare.forEach(function (c, i) {
+    var y = TOP + i * RH + 6, x = LAB, w = c[1] * K, h = 16, mid = y + h / 2, g = '';
+    if (c[2] === 'ark') g = '<rect class="bp-dg-ark-hull" x="' + x + '" y="' + (y - 2) + '" width="' + w + '" height="' + (h + 4) + '" rx="1"/>';
+    else if (c[2] === 'ship') g = '<path class="bp-dg-ship" d="M' + x + ' ' + (y + 4) + 'H' + (x + w) + 'L' + (x + w - 10) + ' ' + (y + h) + 'H' + (x + 6) + 'Z"/>' +
+      '<rect class="bp-dg-ship" x="' + (x + w * 0.2) + '" y="' + y + '" width="' + (w * 0.55) + '" height="4"/>';
+    else if (c[2] === 'sail') g = '<path class="bp-dg-ship" d="M' + x + ' ' + (y + 9) + 'H' + (x + w) + 'L' + (x + w - 4) + ' ' + (y + h) + 'H' + (x + 3) + 'Z"/>' +
+      '<path class="bp-dg-sail" d="M' + (x + w * 0.5) + ' ' + (y - 4) + 'V' + (y + 9) + 'M' + (x + w * 0.5) + ' ' + (y - 2) + 'L' + (x + w * 0.85) + ' ' + (y + 7) + 'H' + (x + w * 0.5) + '"/>';
+    else if (c[2] === 'plane') g = '<path class="bp-dg-plane" d="M' + x + ' ' + (mid - 2) + 'H' + (x + w - 6) + 'Q' + (x + w) + ' ' + mid + ' ' + (x + w - 6) + ' ' + (mid + 3) + 'H' + x + 'Z' +
+      'M' + (x + w * 0.42) + ' ' + mid + 'L' + (x + w * 0.52) + ' ' + (y + h + 2) + 'H' + (x + w * 0.58) + 'L' + (x + w * 0.55) + ' ' + mid + 'Z' +
+      'M' + (x + 2) + ' ' + (mid - 2) + 'L' + (x + 4) + ' ' + (y - 2) + 'H' + (x + 9) + 'L' + (x + 12) + ' ' + (mid - 2) + 'Z"/>';
+    else if (c[2] === 'field') {
+      g = '<rect class="bp-dg-field" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '"/>';
+      for (var k = 1; k < 12; k++) g += '<line class="bp-dg-field-line" x1="' + (x + w * k / 12) + '" x2="' + (x + w * k / 12) + '" y1="' + y + '" y2="' + (y + h) + '"/>';
+    } else if (c[2] === 'court') g = '<rect class="bp-dg-court-outline" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '"/>';
+    var label = '<text class="bp-dg-cmp-label' + (c[2] === 'ark' ? ' is-ark' : '') + '" x="' + (LAB - 10) + '" y="' + (mid + 4.5) + '">' + _e(c[0]) + '</text>';
+    out.push((c[4] ? _link(c[4], label, c[0], 'bp-dg-cmp-row') : label) + g +
+      '<text class="bp-dg-cmp-len' + (c[2] === 'ark' ? ' is-ark' : '') + '" x="' + (x + w + 8) + '" y="' + (mid + 4.5) + '">' + _e(c[3]) + '</text>');
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--arkcmp" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e('Lengths compared: ' + d.compare.map(function (c) { return c[0] + ' ' + c[3]; }).join('; ')) + '">' + out.join('') + '</svg>';
+}
+
+function _arkInsideSvg() {
+  // side view (300 x 30 cubits) and cross-section (50 x 30), to one scale per drawing, a person for scale
+  var S = 2.2, M = 30, T = 34, W = M * 2 + 300 * S, out = [];
+  var x0 = M, y0 = T, h = 30 * S, w = 300 * S;
+  out.push('<text class="bp-dg-head is-start" x="' + M + '" y="16">From the side: 300 cubits long, 30 high</text>');
+  out.push('<rect class="bp-dg-ark-hull" x="' + x0 + '" y="' + y0 + '" width="' + w + '" height="' + h + '"/>');
+  out.push('<rect class="bp-dg-ark-open" x="' + x0 + '" y="' + y0 + '" width="' + w + '" height="' + (1 * S) + '"/>');
+  [10, 20].forEach(function (dk) { out.push('<line class="bp-dg-ark-deck" x1="' + x0 + '" x2="' + (x0 + w) + '" y1="' + (y0 + dk * S) + '" y2="' + (y0 + dk * S) + '"/>'); });
+  for (var r = 15; r < 300; r += 15) out.push('<line class="bp-dg-ark-room" x1="' + (x0 + r * S) + '" x2="' + (x0 + r * S) + '" y1="' + (y0 + 1.5 * S) + '" y2="' + (y0 + h) + '"/>');
+  var dx = x0 + 120 * S;
+  out.push('<rect class="bp-dg-ark-door" x="' + dx + '" y="' + (y0 + 13 * S) + '" width="' + (5 * S) + '" height="' + (7 * S) + '"/>');
+  var person = function (px, gy, u) {
+    return '<g class="bp-dg-elev-person"><title>A person, about 6 feet tall</title><circle cx="' + px + '" cy="' + (gy - 3.55 * u) + '" r="' + (0.45 * u) + '"/>' +
+      '<path d="M' + px + ' ' + (gy - 3.1 * u) + 'V' + (gy - 1.6 * u) + 'L' + (px - 0.6 * u) + ' ' + gy + 'M' + px + ' ' + (gy - 1.6 * u) + 'L' + (px + 0.6 * u) + ' ' + gy +
+      'M' + (px - 0.8 * u) + ' ' + (gy - 2.6 * u) + 'H' + (px + 0.8 * u) + '"/></g>';
+  };
+  out.push(person(x0 + 280 * S, y0 + h, S));
+  var lab = function (x, y, t, cls) { return '<text class="bp-dg-elev-label' + (cls ? ' ' + cls : '') + '" x="' + x + '" y="' + y + '">' + _e(t) + '</text>'; };
+  out.push(lab(x0 + 60 * S, y0 + 7.6 * S, 'Upper deck'), lab(x0 + 60 * S, y0 + 17.6 * S, 'Middle deck'), lab(x0 + 60 * S, y0 + 27.6 * S, 'Lower deck'));
+  out.push(lab(dx + 2.5 * S, y0 + h + 14, 'Door in the side (6:16)'));
+  out.push(lab(x0 + 200 * S, y0 - 5, 'Opening a cubit below the roof (6:16)'));
+  out.push(lab(x0 + 280 * S, y0 + h + 14, 'A person'));
+  out.push(lab(x0 + 200 * S, y0 + 17.6 * S, 'Rooms (6:14): their layout is not told', 'is-faint'));
+  // cross-section
+  var C = 4, cy = y0 + h + 44, cx = M, cw = 50 * C, ch = 30 * C;
+  out.push('<text class="bp-dg-head is-start" x="' + cx + '" y="' + (cy - 8) + '">End on: 50 cubits wide, three decks</text>');
+  out.push('<rect class="bp-dg-ark-hull" x="' + cx + '" y="' + cy + '" width="' + cw + '" height="' + ch + '"/>');
+  out.push('<rect class="bp-dg-ark-open" x="' + cx + '" y="' + cy + '" width="' + cw + '" height="' + C + '"/>');
+  [10, 20].forEach(function (dk) { out.push('<line class="bp-dg-ark-deck" x1="' + cx + '" x2="' + (cx + cw) + '" y1="' + (cy + dk * C) + '" y2="' + (cy + dk * C) + '"/>'); });
+  out.push(person(cx + 10 * C, cy + ch, C), person(cx + 10 * C, cy + 20 * C, C), person(cx + 10 * C, cy + 10 * C, C));
+  var tx = cx + cw + 30, notes = [
+    'Each deck about 10 cubits (15 ft) high, if the three were equal;',
+    'Genesis gives only the whole height. A person is about 4 cubits.',
+    'Coated with pitch inside and out, and made of gopher wood (6:14),',
+    'a timber not certainly identified.'];
+  notes.forEach(function (t, i) { out.push('<text class="bp-dg-ark-note" x="' + tx + '" y="' + (cy + 22 + i * 18) + '">' + _e(t) + '</text>'); });
+  var H = cy + ch + 16;
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--arkin" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="Noah\'s ark from the side and end on, with its three decks">' + out.join('') + '</svg>';
+}
+
+function _arkFacts(d) {
+  return '<ul class="bp-ark-facts">' + d.facts.map(function (f) {
+    return '<li><b>' + _e(f.big) + '</b><span>' + _e(f.small) + '</span>' + _refSpan(f.ref) + '</li>';
+  }).join('') + '</ul>';
+}
+
+function _arkYearSvg(d) {
+  var M = 30, K = 1.7, W = M * 2 + 370 * K, BY = 40, out = [];
+  var X = function (day) { return M + day * K; };
+  out.push('<text class="bp-dg-head is-start" x="' + M + '" y="14">The flood year, day by day from the dates in Genesis (months of 30 days)</text>');
+  var bands = [[0, 40, 'rain', 'Rain, 40 days'], [40, 150, 'prevail', 'The waters prevail, 150 days in all'], [150, 313, 'recede', 'The waters go down'], [313, 370, 'dry', 'Drying']];
+  bands.forEach(function (b) {
+    out.push('<rect class="bp-dg-flood is-' + b[2] + '" x="' + X(b[0]) + '" y="' + BY + '" width="' + ((b[1] - b[0]) * K) + '" height="22"><title>' + _e(b[3]) + '</title></rect>');
+  });
+  out.push('<text class="bp-dg-flood-band" x="' + X(95) + '" y="' + (BY + 15) + '">The waters prevail</text>');
+  out.push('<text class="bp-dg-flood-band" x="' + X(231) + '" y="' + (BY + 15) + '">The waters go down</text>');
+  d.year.forEach(function (e, i) {
+    var x = X(e[0]), row = e[4] || 0, ly = BY + 22 + 18 + row * 34;
+    var anchor = e[0] > 330 ? 'end' : e[0] < 20 ? 'start' : 'middle';
+    out.push('<line class="bp-dg-flood-tick" x1="' + x + '" x2="' + x + '" y1="' + BY + '" y2="' + (ly - 12) + '"/>');
+    out.push('<text class="bp-dg-flood-label" x="' + x + '" y="' + ly + '" style="text-anchor:' + anchor + '"><title>' + _e(e[3]) + '</title>' + _e(e[1]) + '</text>');
+    out.push('<text class="bp-dg-flood-date" x="' + x + '" y="' + (ly + 13) + '" style="text-anchor:' + anchor + '">' + _e(e[2] + ' · ' + e[3]) + '</text>');
+  });
+  var H = BY + 22 + 18 + Math.max.apply(null, d.year.map(function (e) { return e[4] || 0; })) * 34 + 22;
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--flood" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="The flood year: ' + _e(d.year.map(function (e) { return e[1] + ', ' + e[2]; }).join('; ')) + '">' + out.join('') + '</svg>';
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -976,6 +1077,9 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'ark' ? '<div class="bp-diagram__scroll" tabindex="0">' + _arkCompareSvg(d, slug) + '</div>' + _arkFacts(d) +
+             '<div class="bp-diagram__scroll" tabindex="0">' + _arkInsideSvg() + '</div>' +
+             '<div class="bp-diagram__scroll" tabindex="0">' + _arkYearSvg(d) + '</div>'
            : d.kind === 'life' ? '<div class="bp-diagram__scroll" tabindex="0">' + _lifeSvg(d) + '</div>' + _lifeLegend() + _lifeCards(d, slug)
            : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' +
              (d.elevation ? '<div class="bp-diagram__scroll" tabindex="0">' + _elevationSvg(d) + '</div>' : '') : '';

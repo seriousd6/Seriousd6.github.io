@@ -2339,6 +2339,41 @@ a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { tex
 .bp-life__more { margin: .4rem 0 0; font-size: .85rem; }
 .bp-life__more a { color: var(--color-primary, #7a4b1e); }
 
+/* Noah's ark */
+.bp-dg-ark-hull { fill: #b07a3e; stroke: #7a4f22; stroke-width: 1.5; }
+.bp-dg-ark-open { fill: #f3e2c2; stroke: none; opacity: .9; }
+.bp-dg-ark-deck { stroke: #5c3b18; stroke-width: 1.5; }
+.bp-dg-ark-room { stroke: #5c3b18; stroke-width: .6; opacity: .45; }
+.bp-dg-ark-door { fill: #5c3b18; }
+.bp-dg-ark-note { font-size: 12.5px; }
+.bp-dg-ship { fill: var(--dg-none); stroke: none; }
+.bp-dg-sail { fill: var(--dg-none); stroke: var(--dg-none); stroke-width: 1.2; opacity: .8; }
+.bp-dg-plane { fill: var(--dg-prophet); opacity: .8; }
+.bp-dg-field { fill: var(--dg-right); opacity: .75; }
+.bp-dg-field-line { stroke: #fff; stroke-width: .8; opacity: .8; }
+.bp-dg-court-outline { fill: none; stroke: var(--color-text-muted, #666); stroke-width: 1.4; stroke-dasharray: 4 2; }
+.bp-dg-cmp-label { text-anchor: end; font-size: 12.5px; }
+.bp-dg-cmp-label.is-ark, .bp-dg-cmp-len.is-ark { font-weight: 700; fill: #8a5a24 !important; }
+[data-theme="dark"] .bp-dg-cmp-label.is-ark, [data-theme="dark"] .bp-dg-cmp-len.is-ark { fill: #e0b07a !important; }
+a.bp-dg-cmp-row:hover .bp-dg-cmp-label { text-decoration: underline; fill: var(--dg-cur); }
+.bp-dg-cmp-len { font-size: 12px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-elev-label.is-faint { font-weight: 400; font-style: italic; }
+.bp-ark-facts { list-style: none; margin: .5rem 1rem .7rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .6rem; }
+.bp-ark-facts li { border: 1px solid var(--color-border, #e0e0e0); border-radius: var(--radius-card, 8px); padding: .55rem .7rem; background: var(--color-surface, #fff); font-size: .82rem; line-height: 1.4; }
+.bp-ark-facts b { display: block; font-size: 1.15rem; color: #8a5a24; }
+[data-theme="dark"] .bp-ark-facts b { color: #e0b07a; }
+.bp-ark-facts span { display: block; margin-bottom: .2rem; }
+.bp-ark-facts .bp-diagram__ref { font-size: .78rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-dg-flood.is-rain { fill: #2f5fa8; }
+.bp-dg-flood.is-prevail { fill: #4a78c0; }
+.bp-dg-flood.is-recede { fill: #8fb0dd; }
+.bp-dg-flood.is-dry { fill: #c9a86a; }
+.bp-dg-flood-band { text-anchor: middle; font-size: 12px; font-weight: 700; fill: #fff !important; }
+.bp-dg-flood-tick { stroke: var(--color-text-muted, #666); stroke-width: 1; }
+.bp-dg-flood-label { font-size: 12.5px; font-weight: 600; }
+.bp-dg-flood-label, .bp-dg-flood-date { paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 4px; stroke-linejoin: round; }
+.bp-dg-flood-date { font-size: 11px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+
 /* ── Long browse lists: count and letter bar ─────────────────────────────── */
 .bp-browse-count {
   margin: .25rem 0 .4rem;

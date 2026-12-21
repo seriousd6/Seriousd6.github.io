@@ -1257,21 +1257,77 @@ temple = {
     "articles": ["temple-solomons", "temple", "jachin-and-boaz", "sea-the-molten"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple)
+# ── 19. Noah's ark, to scale ────────────────────────────────────────────────────────────────
+# Sizes at the common cubit of 18 inches; ship and field lengths are the usual published figures.
+noahs_ark = {
+    "id": "noahs-ark", "kind": "ark",
+    "title": "Noah's ark, to scale",
+    "caption": "\"The ark is to be 300 cubits long, 50 cubits wide, and 30 cubits high\" (Genesis 6:15). At the common cubit of about 18 inches that is "
+               "about 450 feet long, 75 wide and 45 high (137 by 23 by 14 metres). Its length is six times its breadth, within the range of modern "
+               "ocean-going cargo ships. Genesis gives only the measurements, not the shape; the ark is drawn as a box, as its Hebrew name, the word "
+               "used also for Moses' basket, suggests.",
+    "compare": [   # label, length in metres, how it is drawn, note, article
+        ["Santa María, Columbus's ship (1492)", 18, "sail", "about 58 ft", None],
+        ["Mayflower (1620)", 30, "sail", "about 100 ft", None],
+        ["The tabernacle's court", 46, "court", "100 cubits, about 150 ft", "tabernacle"],
+        ["Boeing 747 airliner", 71, "plane", "232 ft", None],
+        ["American football field, with end zones", 110, "field", "360 ft", None],
+        ["Noah's ark", 137, "ark", "300 cubits, about 450 ft", None],
+        ["Titanic (1912)", 269, "ship", "883 ft", None],
+        ["Largest container ships (2020s)", 400, "ship", "about 1,312 ft", None],
+    ],
+    "facts": [
+        {"big": "300 × 50 × 30", "small": "cubits: about 450 × 75 × 45 feet", "ref": "Genesis 6:15"},
+        {"big": "3 decks", "small": "about 101,000 square feet of floor, some 1¾ American football fields", "ref": "Genesis 6:16"},
+        {"big": "1.5 million", "small": "cubic feet inside (43,000 m³), the volume of about 17 Olympic swimming pools", "ref": "Genesis 6:15"},
+        {"big": "8 people", "small": "Noah, his wife, his three sons and their wives", "ref": "Genesis 7:13; 1 Peter 3:20"},
+        {"big": "1 year, 10 days", "small": "aboard, by the dates Genesis gives", "ref": "Genesis 7:11; 8:14"},
+    ],
+    "year": [   # day of the flood year (30-day months), label, date in Noah's life, ref, label row
+        [0, "Noah enters; the deep bursts open", "600th year, month 2, day 17", "Genesis 7:11-13", 0],
+        [40, "The rain ends", "after 40 days", "Genesis 7:12", 1],
+        [150, "The ark rests on the mountains of Ararat", "month 7, day 17", "Genesis 8:3-4", 2],
+        [224, "The mountaintops are seen", "month 10, day 1", "Genesis 8:5", 0],
+        [264, "The raven, then the dove", "40 days later", "Genesis 8:6-12", 1],
+        [313, "The covering is removed", "601st year, month 1, day 1", "Genesis 8:13", 2],
+        [370, "The earth is dry: \"Come out of the ark\"", "month 2, day 27", "Genesis 8:14-16", 3],
+    ],
+    "views": [
+        {"title": "Which cubit?",
+         "text": "Genesis does not say. The common cubit, from elbow to fingertip, was about 18 inches (45 cm), and the figures here use it. A longer "
+                 "cubit of about 20.4 inches (52 cm) was also in use (compare 2 Chronicles 3:3); on it the ark was about 510 feet long."},
+        {"title": "Room for the animals",
+         "text": "God told Noah to bring two of every kind of bird, animal and crawling creature (Genesis 6:20), and seven pairs of every kind of clean "
+                 "animal and of the birds (7:2-3), with food for them all (6:21). A kind is a wider group than a modern species. Taking it at about "
+                 "the level of the genus, John Woodmorappe (Noah's Ark: A Feasibility Study, 1996) reckoned about 16,000 animals, most of them small, "
+                 "and found the space and their care workable."},
+    ],
+    "refs": ["Genesis 6:13-22", "Genesis 7-8", "Hebrews 11:7", "1 Peter 3:20-21"],
+    "articles": ["ark", "noah", "flood", "deluge"],
+    "first_on": ["ark"],   # the ark article begins with Noah's ark, before the ark of the covenant
+    "members": ["cubit", "gopher", "ararat", "raven", "dove", "pitch", "sons-of-noah", "shem", "ham", "japheth"],
+}
+noahs_ark["members"] = [a for a in noahs_ark["members"] if has(a)]
+for c in noahs_ark["compare"]:
+    c[4] = c[4] if has(c[4]) else None
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
 idx = {}
 for d in ALL:
     d["articles"] = [a for a in d["articles"] if has(a)]
-    for a in d["articles"]: idx.setdefault(a, []).append(d["id"])
+    for a in d["articles"]:
+        ids = idx.setdefault(a, [])
+        ids.insert(0, d["id"]) if a in d.get("first_on", []) else ids.append(d["id"])
     json.dump(d, open(f"{OUT}/{d['id']}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 members = {}
 for d in ALL:
@@ -1281,8 +1337,8 @@ for d in ALL:
 # The browse page (Biblepedia > Diagrams): every diagram in story order, in three sections.
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
-              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale"}
-SECTIONS = [("Old Testament", ["patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "feasts"]),
+              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year"}
+SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "feasts"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "life-of-christ", "passion-week", "twelve-apostles", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks"])]
 _byid = {d["id"]: d for d in ALL}
@@ -1302,6 +1358,7 @@ BLURB = {
     "twelve-apostles": "The four lists of the Twelve side by side, in their three groups of four, with each apostle's other names.",
     "acts-and-letters": "Acts from Jerusalem to Rome on a timeline, with each of Paul's letters set where he wrote it.",
     "covenants": "God's covenants from Adam to the new covenant, each with its promise, its sign and its fulfilment in Christ.",
+    "noahs-ark": "Noah's ark beside ships and a football field to scale, its three decks, the space inside, and the flood year by Genesis's dates.",
     "house-of-david": "David's family from Boaz and Ruth: Jesse's sons, David's wives and sons, Saul's house joined to it, and the line to Zerubbabel.",
     "solomons-temple": "Solomon's temple from above and from the side, to scale, with the pillars, the Sea, the altar and everything inside.",
     "life-of-christ": "Jesus' life in eight parts, measured by the feasts John names, with which Gospels tell each part.",
@@ -1314,6 +1371,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

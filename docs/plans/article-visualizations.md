@@ -71,7 +71,7 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 | 19 | Grids comparing views (millennium, baptism, Lord's Supper, order of salvation) | millennium, baptism, lords-supper | comparison | 4 | S | Equal columns; only Christian traditions, as the site's doctrine rules say |
 | 20 | Life of Christ by phases and Passovers (built, 2026-12-21) | jesus-christ | lanes | 4 | M | Length of the ministry; AD 30 or 33 |
 
-Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view).
+Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view). Added at David's request: Noah's ark to scale against modern ships, with its decks, the space inside and the flood year.
 
 Later, or only if wanted: book-structure bands, filtered cross-reference arcs (for example Isaiah
 in the New Testament), networks of the people in one book, bars of contemporaries' lifespans, and
