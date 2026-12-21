@@ -2,22 +2,28 @@
  *
  * ── Cache strategy ─────────────────────────────────────────────────────────
  *   HTML pages       → network-first  (always fresh when online)
- *   CSS / JS / icons → cache-first    (APP_CACHE_V; bump to bust)
+ *   CSS / JS / icons → cache-first    (APP_CACHE_V, stamped by the build: see below)
  *   JSON data files  → cache-first    in a PER-DATASET bucket (bsw-data-{seg}-{ver}),
  *                      so each dataset busts independently (see DATA_VERSIONS below).
  *
  * ── How to invalidate on deploy ───────────────────────────────────────────
- *   • Changed HTML / CSS / JS / icons   → bump APP_CACHE_V (e.g. v19 → v20)
+ *   • Changed CSS / JS                  → nothing to do. tools/build-assets.mjs replaces APP_CACHE_V
+ *                                         with a hash of the emitted JS/CSS/fonts on every build, so a
+ *                                         number typed here never reaches a reader: do NOT hand-bump it
+ *                                         (sessions bumping it at once only made merge clashes).
+ *                                         An icon or offline.html changed with no JS/CSS change does
+ *                                         not change the hash; HTML pages are network-first anyway.
  *   • Changed ONE dataset's JSON        → bump that dataset's entry in DATA_VERSIONS
  *                                         (e.g. commentary v1 → v2); other buckets survive
  *   • Changed many / unlisted datasets  → bump DATA_DEFAULT_V (clears all unlisted ones)
- *   • Emergency full reset              → bump APP_CACHE_V + every DATA_VERSIONS entry
+ *   • Emergency full reset              → bump every DATA_VERSIONS entry and DATA_DEFAULT_V
  *   On activate, the current app shell + every still-current data bucket are kept; stale
  *   data buckets and any older bsw-* cache are deleted.
  *
  * ── Rollback procedure ────────────────────────────────────────────────────
  *   1. Revert the bad commit and redeploy.
- *   2. Bump APP_CACHE_V (and the affected DATA_VERSIONS entry if data changed).
+ *   2. Bump the affected DATA_VERSIONS entry if data changed (the build gives the
+ *      reverted JS/CSS a new APP_CACHE_V by itself).
  *   3. The F9 SW update toast prompts online users to reload; they get the
  *      reverted files immediately.  Offline users are unaffected until they
  *      come online and accept the update prompt.
