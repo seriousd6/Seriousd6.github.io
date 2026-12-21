@@ -33,8 +33,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   changes go to the owner first. Findings written 2026-12-21: [plans/study-guides-teaching.md](plans/study-guides-teaching.md);
   the owner approved changes A–F the same day. **Pilot built: John 1–12** (`data/study-guides/john-1-12.json`, twelve sessions, one
   page each, maps for John 4 and John 11, the signs-and-sayings chart, the leader's page; `check-study-guides.py` holds it to the
-  new shape). Next: the owner reads the pilot; then John 13–21 (and the old whole-book John guide retires), the other eight guides,
-  then new books (Luke).
+  new shape). The owner read it and approved the shape (2026-12-21). **John 13–21 built** (`john-13-21.json`, eleven sessions, a map of
+  Jerusalem on the last night, a chart of the last sayings and the promised Spirit); the whole-book John guide is retired and
+  /study-guides/john/ redirects, old session links to the matching new session. Next: the other seven guides (Mark, Genesis, James,
+  Isaiah, then the four hand-built ones), then new books (Luke).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

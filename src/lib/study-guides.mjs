@@ -6,7 +6,7 @@
 //   Each session's scripture is printed from the Berean Standard Bible here, at build, so it is never retyped.
 // CHANGE? The shape is checked by scripts/check-study-guides.py (quotations against the BSB, references, one leader
 //   note for each question). The older hand-built guides (ephesians, romans-1-8, …) are separate pages.
-// VERIFY: /study-guides/john/ shows ten sessions; session 3 prints John 3:16 in full; /study-guides/john/leader/
+// VERIFY: /study-guides/mark/ shows eleven sessions, each printing its key verse in full; /study-guides/mark/leader/
 //   has an aim and a note for every question.
 import fs from 'node:fs';
 import path from 'node:path';

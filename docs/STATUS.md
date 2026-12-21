@@ -1,6 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: John 13–21 in the new shape, at /study-guides/john-13-21/: eleven sessions of 13–38 verses, from the
+> foot-washing to breakfast on the shore; a map of Jerusalem on the last night under the arrest's first question (the places at
+> their traditional sites, said so); a chart of the last “I am” sayings and the promises of the Spirit. With it the ten-session John
+> guide retires: /study-guides/john/ and its leader's page redirect, and an old session link lands on the new session that begins
+> its passage. `make-guide-maps.mjs` can cut a map from any relief sheet, here the Jerusalem one.)
 > 2026-12-21 (Step 6b, the pilot of the new study-guide shape: John 1–12 at /study-guides/john-1-12/. Twelve sessions of 18–48 verses (the
 > old guide read up to 155 verses a meeting), each on its own page: Last time, Start here, Read (the passage folds open in the page),
 > Look, Think, Live with 8–9 questions pointing to verses and ● on the core ones, Pray, This week. A map of Judea, Samaria and Galilee sits
