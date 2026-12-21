@@ -7,6 +7,7 @@
    "Pseudo-Jerome",
    "Pseudo-Chrysostom",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
@@ -14,33 +15,64 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The Pharisees and scribes come far from Jerusalem to find fault, not to learn; 'common' = unclean (Jerome); the charge is transgressing the elders' tradition, not the law."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede contrasts the seeking crowds with the cavilling teachers; Pseudo-Jerome reads the unwashed disciples as the coming fellowship of the Gentiles with the apostles."
+    "summary": "Bede and Jerome see teachers who come to quarrel and a superstitious human tradition; Pseudo-Jerome reads the unwashed hands as the Gentiles' future fellowship."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Christ's design to set aside the man-made ceremonial law that was added to God's law, discharging the disciples from it."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: the charge was breach of the elders' traditions, not of the law."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry describe the hostile errand and the Pharisees' added rules; Poole and Henry apply it against Rome's traditions."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley: they came on purpose to find occasion against him."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Does the rebuke of tradition reach the church's apostolic tradition?",
+    "sides": [
+     {
+      "position": "It rebukes human additions that void God's command; apostolic tradition stands beside Scripture",
+      "holders": [
+       "Catholic and Orthodox teaching"
+      ]
+     },
+     {
+      "position": "It rebukes human additions that void God's command; Scripture alone is the final rule",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Protestant teaching"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Jerome",
+    "note": "The unwashed hands mystically signify the future fellowship of the Gentiles with the apostles."
+   }
+  ],
   "themes": [
    "Pharisees from Jerusalem",
-   "eating with unwashen hands",
-   "tradition of the elders",
-   "setting aside man-made ceremony"
+   "captious questions",
+   "traditions of the elders",
+   "washing of hands",
+   "unwashen hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -59,153 +91,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.09
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Mark explains 'common' (koinos: common > profane > ceremonially unclean; cf. Acts 10:14) for Gentile readers; the objection is ceremonial not sanitary; 'they found fault' is the spies' aim, the clause textually uncertain."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'defiled' = common/unclean",
-   "Mark explains for Gentiles",
-   "ceremonial not sanitary",
-   "the spies' fault-finding"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.13
-   }
-  }
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Mark's note that the custom spread from the Pharisees to all the Jews; the crux 'oft' (pygmē, 'with the fist'/up to the wrist/diligently); the tradition of the elders as custom handed down, not Mosaic (Gal 1:14; Col 2:8; Matt 15:2)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the elders made an indifferent custom binding on pain of excommunication, gaining authority over consciences."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a note for Gentile readers",
-   "the crux 'oft' / 'with the fist'",
-   "tradition handed down not Mosaic",
-   "authority over consciences"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.5
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jerome",
+   "John Gill",
+   "Albert Barnes",
+   "Theophylact",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Market contact risked ceremonial defilement (exclusiveness, not hygiene); 'wash' (baptisōntai) discussed — immersion of the body, or (variant) sprinkling; the washing of cups, pots (xestēs, a Latin loan), and couches multiplied endlessly (cf. Heb 9:10)."
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent: 'common' came to mean unclean, and Mark explains it for Gentile readers; the charge was ceremonial, not sanitary."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the rabbis counted unwashed hands a grave fault, the mark of a plebeian."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: common is put for unclean."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: they blamed the breach of the elders' traditions, not of the law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley/Clarke: the Greek baptism-word means washing or sprinkling indifferently — cups washed, couches sprinkled."
+    "summary": "Clarke: the clause 'they found fault' is doubtful in the manuscripts."
    }
   ],
   "debates": [
    {
-    "question": "Does the 'baptism' of vessels and couches imply immersion?",
+    "question": "Is 'they found fault' original?",
     "sides": [
      {
-      "position": "It means washing in any manner, even sprinkling (couches could not be immersed)",
+      "position": "Probably an addition; verses 3-4 are a parenthesis joining verses 2 and 5",
       "holders": [
-       "Barnes",
-       "Wesley",
-       "Adam Clarke"
+       "Clarke"
       ]
      },
      {
-      "position": "The verb properly implies immersion of the body / dipping of vessels",
+      "position": "The charge is read as part of the scene",
       "holders": [
-       "Ellicott",
-       "A.T. Robertson"
+       "Gill",
+       "Robertson"
       ]
      }
     ]
@@ -213,15 +155,16 @@
   ],
   "outliers": [],
   "themes": [
-   "defilement from the market",
-   "the verb 'wash' / baptism",
-   "washing of vessels and couches",
-   "superstition multiplied"
+   "defiled hands",
+   "unwashen hands",
+   "ceremonial not sanitary",
+   "Gentile readers",
+   "common"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -240,42 +183,244 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.64
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Charles Ellicott",
+   "John Gill",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "Adam Clarke",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent weigh the readings of pugme: with the fist, diligently, or oft; the custom had spread to all the Jews."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the rule was from the scribes, not Scripture, and was kept by nearly all but the Sadducees."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot gives the rabbinic rule of washing the fist to the joint of the arm."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: up to the wrist, or frequently; the rabbis threatened rooting out for neglect."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does pugme ('oft') mean?",
+    "sides": [
+     {
+      "position": "With the fist, rubbing hand and arm to the joint or elbow",
+      "holders": [
+       "Robertson",
+       "Lightfoot",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Frequently or diligently",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the tradition of the elders",
+   "wash their hands oft",
+   "with the fist",
+   "all the Jews",
+   "obstinate adherence"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.52
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Gill",
+   "Marvin Vincent",
+   "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Lightfoot"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent: the washing rested on ceremonial exclusiveness; the Greek verb and the manuscript readings 'wash' and 'sprinkle'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the word as immersion of persons and vessels."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: baptisms mean washing or sprinkling or dipping."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot: whole-body plunging was only for graver uncleanness."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the 'baptism' of cups and couches show about the word?",
+    "sides": [
+     {
+      "position": "Immersion; the vessels and persons were dipped",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Washing in any manner, including sprinkling",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "market",
+   "washing of cups and pots",
+   "baptizo",
+   "ceremonial exclusiveness",
+   "sprinkle themselves"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "5": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Wesley"
+   "John Wesley",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Bede",
+   "Theophylact"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "The challenge is put to Christ himself to make him enforce the tradition; framed by the human rule ('according to the tradition'), making the elders the standard; the better text reads 'defiled hands' (Ellicott)."
+    "summary": "Gill and Henry: the question was put to Christ to find fault; the tradition of the elders is the rabbis' rule, not the word of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: the better manuscripts have 'defiled' here, the stronger word the Pharisees would use."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the rule delivered down from the forefathers."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: they covet to make themselves the standard; the disciples' liberty from tradition is a truer obedience, not laxity."
+    "summary": "Scofield: the so-called oral law, really a traditional interpretation of the written law."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the scribes and Pharisees asked why the disciples do not walk after the tradition."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: the charge was of breaking the elders' traditions, not the law."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the question put to Christ",
-   "the tradition made the standard",
-   "'defiled hands' (text)",
-   "liberty as truer obedience"
+   "walk according to the tradition of the elders",
+   "the oral law",
+   "defiled hands",
+   "a question put to find fault",
+   "the rule of the word of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -294,49 +439,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.04
+    "expansion": 1.03
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
    "John Wesley",
-   "Pseudo-Chrysostom"
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Pseudo-Chrysostom",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Mark sets the Isaiah citation (29:13) first; 'Well' (kalōs) appositely here, ironic in v.9; 'you hypocrites' the pointed charge (Matt 15:7)."
+    "summary": "Robertson, Vincent and Ellicott: 'well' is apt, ironical, and the prophecy fits them."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: Isaiah's word reached the later Jews, who kept the form and lost the power of religion."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: they are hypocrites who reverence what is not worthy."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom: they are hypocrites revering the unworthy, honouring men's doctrines while their heart is far from God."
+    "summary": "Pseudo-Jerome: the Lord drives back the Pharisees with Moses and Isaiah, so we conquer opponents by Scripture."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry: lip-honour governed by ambition and covetousness is worship in vain — neither pleasing to God nor profitable to them."
+    "summary": "Wesley and Clarke: the quotation is Isaiah 29:13; some manuscripts read 'loveth me'."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Isaiah's prophecy applied",
-   "you hypocrites",
-   "lips near, heart far",
-   "worship in vain"
+   "well hath Esaias prophesied",
+   "hypocrites",
+   "lip honour",
+   "the heart far from God",
+   "Isaiah 29:13"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -355,40 +513,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.19
+    "expansion": 1.38
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Pseudo-Chrysostom",
+   "Pseudo-Jerome",
+   "Bede"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole: the traditions replaced the doctrines of the Bible and the true worship of God; worship made empty and an undue authority claimed."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Worship' here is inward devotion (Acts 18:13), pronounced empty because self-devised; 'teaching for doctrines the commandments of men' imposes human precepts as binding (Ellicott distinguishes the Greek terms for many precepts vs the one broad command)."
+    "prevalence": "single",
+    "summary": "Ellicott: the Greek word for worship expresses inward devotion; two words for commandment."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: enforcing church-canons instead of the great principles of religion, judging men by conformity to tradition, not obedience to God."
+    "summary": "Scofield: for doctrines means as authoritative; cf. Colossians 2."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: honouring the doctrines of men while neglecting the soul."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Pseudo-Jerome: tradition about washing is superstitious and to be cast away."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "worship in vain",
-   "commandments of men as doctrines",
-   "human rules for divine law",
-   "will-worship emptied of value"
+   "in vain do they worship",
+   "doctrines of men",
+   "traditions that replace God's word",
+   "vain worship",
+   "inward devotion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -407,42 +586,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.61
+    "expansion": 1.57
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
+   "A.T. Robertson",
    "Albert Barnes",
+   "Pseudo-Jerome",
+   "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Laying aside' = rejecting God's law for tradition held superior (the Pharisees' uniform doctrine); the sharp contrast of command vs tradition (Talmud-confirmed); the washing of pots a trivial example, the clause textually uncertain."
+    "prevalence": "several",
+    "summary": "Robertson, Barnes and Ellicott: the sharp contrast between God's command and the traditions of men; the second half of the verse is omitted in many manuscripts."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: the rabbis ranked their rules above the written law; superstition is endless."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: superstition is endless — one human rule admitted breeds many, crowding out God's weighty commands."
+    "summary": "Pseudo-Jerome: they make God's commands yield to men's traditions."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the omission of the clause in several manuscripts and in Matthew."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the clause 'as the washing of pots and cups' original?",
+    "sides": [
+     {
+      "position": "Probably a later addition or alteration to match Matthew",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Unlikely to have been added as a note; likelier a copyist dropped it",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What place has church tradition beside Scripture?",
+    "sides": [
+     {
+      "position": "Apostolic tradition stands alongside Scripture",
+      "holders": [
+       "Catholic and Orthodox teaching"
+      ]
+     },
+     {
+      "position": "Scripture alone is the final rule",
+      "holders": [
+       "Protestant teaching"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "laying aside God's command",
-   "tradition preferred to Scripture",
-   "the trifling washing of vessels",
-   "the essence of traditionalism"
+   "laying aside the commandment of God",
+   "tradition of men",
+   "washing of pots and cups",
+   "the oral law",
+   "many such like things"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -461,37 +688,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.15
+    "expansion": 0.64
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Gill",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Full well' (kalōs) is scathing irony, not praise; 'reject' means rescind/repeal (Gal 3:15), stronger than 'set aside' in v.8; Clarke's rabbinic quote ('observe the law, neglect the rabbins') proves the inversion Christ condemns."
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Vincent: scathing irony; the verb means rescind or repeal."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: strong irony; some witnesses read 'that ye may establish'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry, Poole: ironical or interrogative; men made God's commandment void for their traditions."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the verse irony or a question?",
+    "sides": [
+     {
+      "position": "Irony",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Robertson",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A question, as the Arabic and Ethiopic versions read it",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "biting irony 'full well'",
-   "rejecting = rescinding the command",
-   "tradition ranked above law",
-   "the absurdity exposed"
+   "full well ye reject",
+   "irony",
+   "rescind the commandment of God",
+   "that ye may keep your tradition",
+   "your own tradition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -510,17 +773,88 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.98
+    "expansion": 1.25
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "John Wesley",
+   "Adam Clarke",
+   "Marvin Vincent",
    "Cyril of Jerusalem",
+   "Bede",
+   "Matthew Henry",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: the command reaches to providing for parents in need; it is a law of nature as well as of Moses."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Cyril of Jerusalem: honour earthly parents, yet obey Christ when they oppose him; Theophylact: the Lord rebukes them for transgressing God's law for gain."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: honour means alms and gifts as much as courtesy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Vincent: Wyclif's 'worship'; 'die the death' is literal."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "honour thy father and thy mother",
+   "let him die the death",
+   "Moses said",
+   "caring for parents",
+   "the fifth commandment"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.22
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Lightfoot",
+   "John Gill",
+   "C.I. Scofield",
+   "Pseudo-Chrysostom",
+   "Theophylact",
    "Bede",
    "Matthew Henry"
   ],
@@ -528,31 +862,68 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The command God gave through Moses (Exod 20:12; Deut 5:16; Exod 21:17; Lev 20:9) — to honour parents, with death for cursing them."
+    "summary": "Ellicott, Robertson, Vincent: the word, its use for the temple treasure, and the sentence without 'he shall be free'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: a vow devoting what a man has, so his parents cannot be helped."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Lightfoot and Scofield: Corban is a gift; I have dedicated what would relieve your need."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: the Pharisees taught that a gift to God freed the son and let them devour the offerings."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Bede: 'honour' includes alms and support, not mere court; Henry: children must relieve poor parents — to starve them is worse than to curse them."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem: honour earthly parents (Eph 6:1), but obey Christ when they oppose godliness; contempt of dutiful parents falls under the curse."
+    "summary": "Bede: an ironical reading where the gift meant for God is spent on the parents."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What did the Corban formula do?",
+    "sides": [
+     {
+      "position": "Devoted the property as a gift so it could not go to the parents",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Scofield",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A gift offered to God was taken as atonement, freeing the son",
+      "holders": [
+       "Pseudo-Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the verse ironically: the parents fear to take what is given into God's hands."
+   }
+  ],
   "themes": [
-   "Honour thy father and mother",
-   "honour includes support",
-   "death for cursing parents",
-   "obey God above parents when they conflict"
+   "Corban",
+   "a gift",
+   "vow",
+   "he shall be free",
+   "honour father and mother"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -571,102 +942,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.41
-   }
-  }
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "A.T. Robertson",
-   "Theophylact"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Corban (Hebrew, preserved by Mark) = a gift/offering, applied to the Temple treasury (Lev 2:1; Num 7:3; Matt 27:6); the rabbis let the mere word free a son from supporting his parents, even reserving it for his own use."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact: the Pharisees taught the device to devour the offerings themselves, deceiving sons into neglecting parents."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Corban / a gift",
-   "the vow that freed from duty",
-   "religion as a cloak for greed",
-   "Mark preserves the Hebrew"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.8
+    "expansion": 0.76
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Pseudo-Chrysostom",
    "Theophylact",
-   "Matthew Henry"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Gill on the rabbinic canon: a vow contrary to a command must be kept and the command broken; only a 'wise man' could revoke it — setting the doctors' authority above God's law."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole: the rabbinic canon bound a man to keep a vow against the command; the scribes set up their own authority."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom and Theophylact: the device, made for gain, did not allow parents to be honoured."
+    "summary": "Ellicott: strike out the 'and' and the sentence runs on from verse 11."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: a wicked vow held to discharge a man from God's holy law — the pattern of later corruptions like monastic vows."
+    "summary": "Scofield: no longer do you permit him to use it for his father or mother."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: they transgress God's law and deceive the sons while devouring the offerings."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the tradition forbids obedience",
-   "a vow above the fifth commandment",
-   "human authority binding what God looses",
-   "wickedness sanctified"
+   "ye suffer him no more",
+   "a vow that overrides the command",
+   "the rabbinic canon",
+   "honour of parents",
+   "magisterial authority"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -685,42 +1009,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.95
+    "expansion": 2.06
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Matthew Henry",
    "Theophylact"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Making of none effect' = nullify/cancel (akyrountes, Gal 3:17), stronger than 'set aside' (v.9); the tradition the instrument of the cancelling, delivered on the scribes' own authority; 'many such like things' widens the charge with scorn (cf. v.8)."
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott and Vincent: a strong verb, making void; the tradition is the instrument; the past tense joins them to their fathers."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the oral law was received and handed down, and made the written law void."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: some witnesses add 'foolish tradition'."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact: the scribes transgress God's law for gain — a vow made binding above the divine command."
+    "summary": "Theophylact: they transgress God's commands to keep men's traditions."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What place has church tradition beside Scripture?",
+    "sides": [
+     {
+      "position": "Apostolic tradition stands alongside Scripture",
+      "holders": [
+       "Catholic and Orthodox teaching"
+      ]
+     },
+     {
+      "position": "Scripture alone is the final rule",
+      "holders": [
+       "Protestant teaching",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "making the word of God void",
-   "tradition as the instrument",
-   "a foolish vow above God's law",
-   "the whole system indicted"
+   "making the word of God of none effect",
+   "your tradition",
+   "which ye have delivered",
+   "the chain of the oral law",
+   "foolish tradition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -739,52 +1096,80 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.95
+    "expansion": 0.81
    }
   }
  },
  "14": {
   "voices": [
+   "A.T. Robertson",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
    "Pseudo-Chrysostom",
    "Theophylact",
    "Bede",
-   "Augustine of Hippo",
-   "Gloss",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Christ turns to the crowd with a pointed appeal to understand and see through the scribes' hypocrisy (Acts 8:30; Matt 15:11); corrupt customs cured by rectifying corrupt notions (Henry)."
+    "prevalence": "single",
+    "summary": "Robertson: the Lord turns the tables, exposing hollow hypocrisy to the crowd."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom: the things of Christ touch the inner man, the law's external rites soon ended by the cross; Bede: a man is clean or unclean by the state of his heart, and evil thoughts arise from his own will, not the devil as author."
+    "summary": "Gill, Poole and Henry: he turns to the common people with a point of great moment; defilement comes from within."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: 'again' for 'all' in many manuscripts."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: the law's bodily washings point to the inner man."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Theophylact: what is in a man's power is imputed to him, proceeding from the interior will."
+    "summary": "Bede: a faulty hearer mistakes the obscure for the clear."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Does the text read 'all the people' or 'the people again'?",
+    "sides": [
+     {
+      "position": "'again' in the better manuscripts",
+      "holders": [
+       "Clarke",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "'all' is the received reading",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "called the people to understand",
-   "defilement from within not without",
-   "the cross ending external rites",
-   "evil thoughts from one's own will"
+   "hearken every one of you",
+   "turns to the people",
+   "outward and inward purity",
+   "a point of great moment",
+   "hypocrisy exposed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -803,7 +1188,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.32
    }
   }
  },
@@ -811,38 +1196,47 @@
   "voices": [
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Pseudo-Chrysostom",
+   "Theophylact",
    "Bede",
-   "Pseudo-Chrysostom"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Gill: nothing from without (food, washed or not) can defile the soul; the defilement that matters comes from within."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: defilement in God's sight comes from the sinful heart and its words and deeds, not food; Poole limits the saying to disobedience of God's commands."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: excess in meat or drink is real guilt, but the pollution arises from the heart's wickedness, proportionable to it — the food itself innocent."
+    "summary": "Wesley: even harm by excess springs from the wickedness of the heart."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: bodily purity is outward; what comes from the will is imputed."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Bede/Pseudo-Chrysostom: meats reach not the soul; only an inordinate use, from a disordered mind, defiles — Christ brings in the contrary of bodily purification."
+    "summary": "Bede: food cannot defile in its own nature; disordered use of it does."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "nothing from without defiles",
-   "the heart the seat of defilement",
-   "excess a sin of the will",
-   "religion moved to the centre"
+   "nothing from without a man",
+   "the things that come out of him",
+   "defilement of heart and conscience",
+   "moral defilement",
+   "disobedience to God's commands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -861,41 +1255,226 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.88
+    "expansion": 0.74
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
    "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Pseudo-Chrysostom",
+   "Bede",
    "Cyril of Jerusalem"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Christ's customary close to a parable (Mark 4:9; Matt 13:9; 11:15), prompting the disciples to ask 'concerning the parable'; the verse omitted in many good MSS, perhaps a marginal note."
+    "prevalence": "single",
+    "summary": "Ellicott: the formula recalls the parables; the verse is omitted in many of the best manuscripts and may be a marginal note."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: a summons to attention to a truth of great moment that carnal hearts resist."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Cyril of Jerusalem: the call to hear; the unclear saying; the ears anointed for the divine mysteries."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem: the baptismal anointing of the ears to hear the divine mysteries fulfils 'he that hath ears, let him hear.'"
+    "summary": "Bede: the faulty hearer mistakes the obscure for the clear."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is verse 16 original to Mark?",
+    "sides": [
+     {
+      "position": "Omitted in many of the best manuscripts; perhaps a marginal note",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Treated as part of the text",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Applies the clause to the anointing of the ears in the baptismal rite."
+   }
+  ],
+  "themes": [
+   "ears to hear",
+   "a call to attention",
+   "parable language",
+   "omitted in many manuscripts",
+   "hearing the divine mysteries"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.4
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Pseudo-Chrysostom",
+   "Bede",
+   "Theophylact",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the house at Capernaum; Peter asked for all; custom and superstitious teaching blinded them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: a detail peculiar to Mark; Peter spoke for the band."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: the saying was not clear to the apostles; the Lord unfolds the intent of the law."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the faulty hearer mistakes the obscure for the clear."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the food teaching rule out church fasting discipline?",
+    "sides": [
+     {
+      "position": "Poole sets the Lent and fish days as an example of tradition over God's law",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Churches that keep fasts hold them as discipline, not as clean-or-unclean rules",
+      "holders": [
+       "Catholic and Orthodox teaching"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the house at Capernaum",
+   "asked concerning the parable",
+   "Peter spoke for the band",
+   "custom is a tyrant",
+   "a dark saying"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.56
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: a rebuke of stupidity; all sin is hatched in the heart and carried out by the body."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: the disciples, trained in Judaism, were still under the Pharisaic outlook."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: he chides them, then shows that the law of meats is not to be taken carnally."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "he that hath ears, let him hear",
-   "a deep saying to be pondered",
-   "textual standing of the verse",
-   "the opened ear of faith"
+   "are ye so without understanding",
+   "a rebuke of the disciples",
+   "the Pharisaic outlook",
+   "sin begins in the heart",
+   "a riddle to them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -915,112 +1494,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 1.2
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Pseudo-Chrysostom"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The private house (probably Peter's in Capernaum); the disciples ask the parable's meaning (cf. Mark 4:10; Peter the spokesman, Matt 15:15); Barnes: their Pharisaic notions of ceremonial defilement made it a riddle."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Pseudo-Chrysostom: they called it a parable because it was not clear to them."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "withdrawn into the house",
-   "the disciples ask privately",
-   "clean/unclean ingrained in them",
-   "truth unfolded to the teachable"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.91
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Theophylact"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The gentle rebuke 'are ye so without understanding also?' — the disciples, reared on clean/unclean, slow to grasp its abrogation; 'cannot defile him' = cannot pollute the soul or make a sinner needing ceremonial cleansing."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact: the Lord begins by chiding them before unfolding the meaning."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "are ye so without understanding?",
-   "the disciples' dullness",
-   "external things cannot pollute the soul",
-   "rebuke as discipline"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.14
    }
   }
  },
@@ -1148,39 +1621,42 @@
  "20": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Matthew Henry",
-   "Gloss"
+   "Matthew Poole",
+   "Bede",
+   "Theophylact",
+   "Pseudo-Chrysostom"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Barnes: what comes out — words and conduct expressing inward malice, lust, etc. — defiles, rendering the soul corrupt before God (cf. Matt 15:18)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: a corrupt heart, like a corrupt fountain, sends forth corrupt streams; our care must be to wash the heart from wickedness."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole: what defiles comes from the heart, by mouth or deed; all evil is first hatched in the heart."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gloss: evil thoughts belong to the heart/mind, by which a man is called clean or unclean."
+    "summary": "Bede: the heart is the soul's seat; meats cannot defile in their own nature."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: what is in a man's power is imputed to him; the law's washings are outward and bodily."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "what comes out defiles",
-   "the heart a fountain",
-   "cleansing must reach the source",
-   "wash the heart from wickedness"
+   "that which cometh out of the man",
+   "the heart and the mind",
+   "the will",
+   "ceremonial law and moral truth",
+   "washing the heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1199,42 +1675,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.46
+    "expansion": 5.96
    }
   }
  },
  "21": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "A.T. Robertson",
+   "Marvin Vincent",
    "Gloss",
-   "Theophylact"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Bede"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "The heart the desperately wicked source (Jer 17:9; Gen 6:5); 'evil thoughts' first as the spring of all; the police-court catalogue of fornications, thefts, murders proceeding from within (Matt 15:19)."
+    "summary": "Gill, Henry and Poole: the heart is the source; evil thoughts come first."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: ill-thinking put first as the spring of all our commissions, the corrupt fountain issuing in corrupt deeds."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: porneia and moichia are distinguished; dialogismoi means thoughts that debate or doubt."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "The Gloss and Bede: evil thoughts belong to the mind called the heart; the soul's seat is the heart according to Christ."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the heart the source",
-   "desperately wicked within",
-   "evil thoughts the spring",
-   "the native produce of the soul"
+   "evil thoughts",
+   "adulteries and fornications",
+   "murders",
+   "out of the heart",
+   "the springs of action"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1253,47 +1737,85 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.19
+    "expansion": 1.05
    }
   }
  },
  "22": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Charles Ellicott",
+   "Matthew Henry",
    "John Wesley",
-   "A.T. Robertson"
+   "Marvin Vincent",
+   "Gloss",
+   "Theophylact"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: Mark's list adds to Matthew's; each vice is defined as a form of heart wickedness."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The vices defined: covetousness/wickedness plural (manifold); deceit a baited snare; the 'evil eye' = malignant envy (Matt 20:15); pride = haughtiness (rare; Rom 1:30); foolishness = the infatuation of impiety (Prov 14:18); Mark omits false witness and adds several others."
+    "prevalence": "several",
+    "summary": "Ellicott and Vincent: plural forms, the evil eye as envy, blasphemy as railing, pride as haughtiness, foolishness as impiety."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: wickedness = ill-nature and cruelty; foolishness = wild imaginations contrary to sobriety."
+    "summary": "Wesley: wickedness is ill-nature and cruelty; foolishness is wild imaginations."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry: ill-thinking first, unthinking foolishness last — the spring of our omissions; the list's variety proves the fountain deeply corrupt."
+    "summary": "Theophylact: evil eye as hatred and flattery; blasphemy as faults against God; pride as contempt of God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "The Gloss: wickedness is calumny, deceit is overreaching, lasciviousness corrupts mind or body."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is the 'foolishness' of the list?",
+    "sides": [
+     {
+      "position": "Impiety, the absence of the fear of God",
+      "holders": [
+       "Ellicott",
+       "Gloss"
+      ]
+     },
+     {
+      "position": "Injury to a neighbour",
+      "holders": [
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "Wild imaginations and extravagant passions",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the catalogue of vices",
-   "envy, pride, foolishness defined",
-   "Mark's distinctive list",
-   "variety proving deep corruption"
+   "thefts and covetousness",
+   "wickedness and deceit",
+   "lasciviousness",
+   "the evil eye",
+   "pride and foolishness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1312,40 +1834,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.83
+    "expansion": 0.74
    }
   }
  },
  "23": {
   "voices": [
    "John Gill",
-   "Jamieson, Fausset and Brown",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Theophylact",
+   "Bede",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Gill: all evils rise from within, not from imitation (example draws out but does not produce); hence the inward part is corrupt before the act — the fruit of original sin derived from Adam (Job 14:4)."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole: evils spring from the corrupt heart, not from example; Gill traces the corruption to Adam's transgression; they defile soul and body."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry: to defile is to render unfit for communion with God and, unmortified, to shut men out of the new Jerusalem — the cleansing needed is of the heart, not the hands."
+    "summary": "Wesley: the defilement that counts before God arises from the heart's wickedness."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: sin proceeds from the will and the inner man, not from outward things."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the heart is the soul's seat; a man is clean or unclean according to its state."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is the source of the inward corruption?",
+    "sides": [
+     {
+      "position": "Original sin, Adam's transgression handing down a corrupt nature",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The will's choice, for which a man is answerable",
+      "holders": [
+       "Theophylact",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "all evil from within",
-   "not from imitation but nature",
-   "original sin from Adam",
-   "the cleansing of the heart"
+   "all these evil things come from within",
+   "not by example",
+   "defile the man",
+   "original sin",
+   "the corrupt fountain"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1370,48 +1926,84 @@
  },
  "24": {
   "voices": [
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Bede",
-   "Augustine of Hippo",
-   "Pseudo-Jerome",
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
    "Adam Clarke",
    "A.T. Robertson",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Pseudo-Augustine",
    "John Calvin",
-   "John Wesley"
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Calvin: he sought privacy; his fame could not be hidden; Calvin reads 'could not' by the ordinary perception of the flesh, with Christ foreseeing as God."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The second withdrawal from Galilee into heathen Tyre and Sidon (Matt 15:21), seeking privacy and rest; 'could not be hid' — his fame reaches even there."
+    "summary": "Robertson, Clarke, Vincent, Barnes and Jamieson, Fausset and Brown: a withdrawal into heathen borders, seeking rest and avoiding the Pharisees."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: he comes in secret so the Jews cannot blame him; the door of faith is opened to the Gentiles after the cross."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Pseudo-Augustine: the time to preach to Gentiles had not come, yet he would not grudge faith to those who sought him; Pseudo-Jerome reads the woman as the Church of the nations."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: as the Father's ambassador he kept within his calling, so that 'what he wished he was unable'; the episode condemns the Jews — the covenant-heirs deaf while a stranger comes of her own accord."
+    "summary": "Pseudo-Augustine: his will is never impotent; Pseudo-Jerome reads the woman as the church of Rome."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "How is 'he could not be hid' to be read?",
+    "sides": [
+     {
+      "position": "Humanly speaking, his fame made concealment next to impossible",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "As man he could not do what he wished within his calling, though as God he foresaw",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "His will was not weak; it was his will that others should seek him",
+      "holders": [
+       "Pseudo-Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the woman mystically as the church of Rome and her daughter as the western barbarian race."
+   }
+  ],
   "themes": [
-   "withdrawal to Gentile country",
-   "sought privacy, could not be hid",
-   "the door opened to the Gentiles",
-   "the woman as the Gentile Church"
+   "borders of Tyre and Sidon",
+   "would have no man know it",
+   "could not be hid",
+   "a withdrawal into Gentile land",
+   "the door of faith to the Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1430,42 +2022,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.16
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
    "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Matthew Henry",
-   "Theophylact"
+   "Bede",
+   "Pseudo-Augustine",
+   "Augustine"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Christ's fame had reached heathen Tyre and Sidon (Luke 6:17); the tender diminutive 'little daughter' possessed by an unclean spirit; the mother comes at once."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: a Gentile mother in distress throws herself at Christ's feet; he never refused one who did."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent and Jamieson, Fausset and Brown: 'little daughter', his fame was known in Phoenicia, distress hears quickly."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry: falling at his feet is the posture of all true suppliants; Christ never put away any who fell at his feet."
+    "summary": "Clarke: the account is explained at Matthew 15."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede, Pseudo-Augustine and Augustine: she submitted to the God of the Jews; her faith as a precedent; Matthew and Mark are harmonized."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the possessed daughter",
-   "Christ's fame in heathen land",
-   "falling at his feet",
-   "the model suppliant"
+   "a certain woman",
+   "young daughter with an unclean spirit",
+   "heard of him",
+   "fell at his feet",
+   "distress is quick of hearing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1484,43 +2091,773 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.17
+    "expansion": 2.06
    }
   }
  },
  "26": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Wesley",
    "Adam Clarke",
+   "Albert Barnes",
+   "C.I. Scofield",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Wesley"
+   "Matthew Henry",
+   "Pseudo-Chrysostom"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Greek' = Gentile (Jews so called all non-Jews, Rom 1:16); 'Syrophenician' a Latin form (Mark's Latinisms) — Greek in religion, Syrian in tongue, Phoenician in race; 'besought' an imperfect (she kept at it)."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: a Gentile of Phoenicia; her faith the more remarkable; the best thing to ask for children is freedom from Satan's power."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Greek means a Gentile; Canaan was called Syrophenicia."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Vincent, Robertson, Barnes and Jamieson, Fausset and Brown: the Palestinian sense of 'Greek', the Latin form 'Syrophenician', and the imperfect 'besought'."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry: the greatest blessing to ask for our children is that Christ break Satan's power in their souls; her Gentile faith shines against Israel's unbelief."
+    "summary": "Pseudo-Chrysostom: the nation is described to show that the door of faith opens to Gentiles."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a Greek / Gentile",
-   "Syrophenician (Mark's Latinism)",
-   "persistent beseeching",
-   "the best plea for a child"
+   "a Greek",
+   "Syrophenician by nation",
+   "a woman of Canaan",
+   "she besought him",
+   "Son of David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Theophylact",
+   "Pseudo-Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: the Jews first, the Gentiles next; 'first' implies mercy for the Gentiles; the dogs are those outside God's family."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown: the Jews' first claim; the form is peculiar to Mark; 'dogs' is a diminutive."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: the delay tests faith and avoids jealousy; Gentiles called dogs by the Jews."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "let the children first be filled",
+   "the Jew first and then the Gentile",
+   "the children's bread",
+   "dogs",
+   "a test of faith"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.68
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Pseudo-Chrysostom",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: she owned her unworthiness and asked for a crumb, not envying the Jews."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: the diminutives, the household pets, the faith and wit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield and Jamieson, Fausset and Brown: 'True, Lord'; one crumb of power and grace is enough."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: reverence in taking the dog's place; she asks only a crumb of the bread from heaven."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "yes, Lord",
+   "dogs under the table",
+   "the children's crumbs",
+   "humility and wit",
+   "faith turned into a plea"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.64
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Theophylact",
+   "Pseudo-Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: the saying is her faith; Christ as God heals from a distance."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Jamieson, Fausset and Brown: Mark omits 'great is thy faith'; Jesus marvelled at faith."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: for her saying, that is her faith; the delay shows firmness and teaches persevering prayer."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "for this saying",
+   "the devil is gone out",
+   "healing at a distance",
+   "great faith",
+   "persevering prayer"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.62
+   }
+  }
+ },
+ "30": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: the daughter found at rest, the mother trusting Christ's word; Henry reads it as mercy for humbled sinners."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent, Ellicott, Robertson and Jamieson, Fausset and Brown: 'laid' is 'thrown'; a graphic detail; the perfect participle marks completion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the daughter laid on the couch exhausted; the Ethiopic reading 'clothed, sitting'."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: a devotional reading of the woman, the daughter and the dogs."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Theophylact",
+    "note": "Reads the woman as the soul and her daughter as its evil actions."
+   }
+  ],
+  "themes": [
+   "found the devil gone out",
+   "her daughter laid upon the bed",
+   "the demon gone for good",
+   "the crumb from the table",
+   "healing at a word"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.41
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Theophylact",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Bede",
+   "Pseudo-Jerome"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Barnes and Jamieson, Fausset and Brown: a route east of the lake, through Sidon in the better text, to avoid Herod and the Pharisees."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Henry, Gill and Poole: long walks of doing good; the question of Sidon and Decapolis."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: he did not stay among Gentiles lest he give the Jews occasion to blame him."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Pseudo-Jerome: Decapolis is the region of ten cities; the names read mystically."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did he come 'through Sidon' or 'from Tyre and Sidon'?",
+    "sides": [
+     {
+      "position": "Through Sidon, the better manuscripts",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "From the coasts of Tyre and Sidon, since he did not leave Israel's land",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Jerome",
+    "note": "Reads Tyre as Judaea, Sidon as the wild human race, Decapolis as the Decalogue."
+   }
+  ],
+  "themes": [
+   "through Sidon",
+   "the midst of Decapolis",
+   "a long journey",
+   "Herod's territory",
+   "returning to the sea of Galilee"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry, Poole and Calvin: the man's condition and the laying on of hands as a sign, Christ using outward signs freely."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent, Ellicott, Robertson, Barnes and Jamieson, Fausset and Brown: mogilalos is 'speaking with difficulty'; linked to Isaiah 35:6."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: he was probably dumb because deaf."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the man wholly dumb?",
+    "sides": [
+     {
+      "position": "He could speak a little, with difficulty",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Vincent",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Probably dumb because deaf",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "one that was deaf",
+   "an impediment in his speech",
+   "put his hand upon him",
+   "Mark's dramatic present",
+   "outward signs"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.44
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Pseudo-Chrysostom",
+   "Charles Ellicott",
+   "John Wesley",
+   "Pseudo-Jerome",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the aside avoids vain glory; the signs show Christ's power; Calvin rejects allegory and the ceremony as a baptismal rite."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Robertson, Ellicott and Jamieson, Fausset and Brown: he adapted his signs to a man who could not hear; the spittle had no virtue of itself."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: we should not prescribe the means; Clarke finds the passage very difficult."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom: his body, united to Deity, is divine in all it did."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Pseudo-Jerome: the fingers are the gifts of the Holy Spirit."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did the spittle and fingers mean?",
+    "sides": [
+     {
+      "position": "Signs showing the healing power was Christ's own",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Allegories of the soul's cleansing or of the Spirit's gifts",
+      "holders": [
+       "Pseudo-Jerome",
+       "Giradeau, as Clarke reports"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "took him aside",
+   "fingers into his ears",
+   "spit and touched his tongue",
+   "signs of his power",
+   "no virtue in the spittle"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
+   }
+  }
+ },
+ "34": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Bede",
+   "Pseudo-Chrysostom",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the look is for the man's sake; the sigh is pity, not weakness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: the look is prayer or acknowledgement of the Father; the sigh is sympathy; the word is Aramaic."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: Ephphatha is a word of sovereign authority; Clarke: it was spoken with authority and kept in the original."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: his sigh is an example of grieving for our own and our neighbours' errors."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: he takes our cause upon himself; boast not in powers but in the cross."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the look to heaven a prayer for power?",
+    "sides": [
+     {
+      "position": "Yes, an attitude of prayer",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "No, he needed no power from another; it was for the man's sake or an acknowledgement of the Father",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "looking up to heaven",
+   "he sighed",
+   "Ephphatha",
+   "a word of authority",
+   "the Aramaic syllables"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.55
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Bede",
+   "Pseudo-Jerome"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the cure was instant by Christ's word, proof of the Messiah and a pattern of the gospel's opening of ears."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes and Jamieson, Fausset and Brown: 'ears' and 'bond' in the Greek; he began to speak rightly; perfect and instant."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: he spoke distinctly, without stammering."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Pseudo-Jerome: the two natures of Christ; the spittle read as heavenly wisdom that frees speech to confess the faith."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the spittle as heavenly wisdom loosening the lips to say the Creed."
+   }
+  ],
+  "themes": [
+   "straightway his ears were opened",
+   "the string of his tongue",
+   "he spake plain",
+   "the word of power",
+   "proof of the Messiah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1543,459 +2880,64 @@
    }
   }
  },
- "27": {
+ "36": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Theophylact",
+   "John Gill",
    "Pseudo-Chrysostom",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The Jews ('children') have the first claim (Matt 10:5; Rom 2:9); the Gentiles called 'dogs' as the Jews reckoned them; 'first' implies mercy in reserve for the Gentiles, not far off (Henry)."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact/Pseudo-Chrysostom: the delay is no deficiency of power but a trial of her firm faith, teaching us not to grow weary in prayer; her faith lays bare Jewish unbelief."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the children first",
-   "Gentiles as 'dogs'",
-   "mercy in reserve for the Gentiles",
-   "faith tried, not refused"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.41
-   }
-  }
- },
- "28": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Her humble, witty reply turns Christ's word to her plea (a unique combination of faith and wit); the diminutives — little dogs, little crumbs, little children — heighten the tender picture."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Pseudo-Chrysostom/Theophylact: placing herself among the dogs is reverence; she asks only the crumbs, a small portion of the children's abundance."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'Yes, Lord' — humble assent",
-   "faith and wit",
-   "the dogs and the crumbs",
-   "humility become boldness"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.61
-   }
-  }
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "A.T. Robertson",
-   "Theophylact"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'For this saying' = for the faith it revealed (not his virtue named); her bright repartee pleased Jesus; Mark omits 'great is thy faith' and states the grant more definitely; the word effects the cure."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the scene encourages persevering, importunate prayer that prevails at last."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'for this saying'",
-   "faith shown by the word",
-   "the word effects the cure",
-   "importunate faith rewarded"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.52
-   }
-  }
- },
- "30": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Matthew Henry",
+   "John Calvin",
+   "Augustine",
+   "Pseudo-Jerome",
+   "Matthew Poole",
    "Jamieson, Fausset and Brown",
    "A.T. Robertson"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "She goes home believing and finds it so; Mark's graphic detail of the daughter laid quietly on the bed (Ethiopic: 'clothed, sitting'); the perfect 'gone out' marks the demon gone for good (cf. 1 John 3:8)."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry, Calvin and Poole: the charge guards his humility and delays publicity; their zeal was unseasonable yet turned to his glory."
    },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Christ conquers Satan at a distance — the Spirit of the Lord is not bound; faith took him at his word and was not disappointed."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the word fulfilled at home",
-   "Mark's graphic detail",
-   "power at a distance",
-   "firstfruits of the nations"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.09
-   }
-  }
- },
- "31": {
-  "voices": [
-   "Theophylact",
-   "Bede",
-   "Pseudo-Chrysostom",
-   "Pseudo-Jerome",
-   "Augustine of Hippo",
-   "Gloss",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The route back from Tyre and Sidon through the region of Decapolis (ten cities east of Jordan) to the sea of Galilee; Bede maps the geography precisely."
+    "summary": "Barnes, Robertson and Jamieson, Fausset and Brown: a contrast with the Gerasene, the Pharisees' jealousy, the imperfect tense."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact: Christ returns lest the Jews charge him with communing with Gentiles; the healing fitly follows a deliverance from a devil."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Pseudo-Jerome allegorises the route — Tyre = Judaea's narrowness, Sidon = hunting, the sea = inconstancy, Decapolis = the Decalogue — figuring the deaf and dumb human race brought to Christ."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the route through Decapolis",
-   "return to avoid offence",
-   "geography of the region",
-   "the deaf race brought to Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.11
-   }
-  }
- },
- "32": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Deaf with an impediment (mogilalos, a stammerer, also 'dumb'; the deafness likely the cause), the word echoing Isaiah 35:6; his friends bring him and beg the laying on of hands; the incident only in Mark."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the laying on of hands was a known symbol of consecration and gift-bestowing, so they ask only what Christ was wont to do."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "deaf with an impediment",
-   "echo of Isaiah 35:6",
-   "brought by his friends",
-   "the spiritually deaf interceded for"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.56
-   }
-  }
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Bede",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Taking aside to shun ostentation and to reach the deaf man's attention/faith by touch (Ellicott); the fingers and spittle a sign that the healing power came from Jesus (Mark 8:23; John 9:6)."
+    "summary": "Pseudo-Chrysostom: he bade them conceal it lest the Jews kill him before his time."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom/Theophylact: the touch shows his body, united to Deity, consecrated by divine power, restoring human nature marred in Adam."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: no need of allegory — the spittle on the tongue and fingers in the ears show that speech and hearing come from Christ alone."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "taken aside privately",
-   "fingers and spittle",
-   "condescension to weakness",
-   "power from Christ alone"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.3
-   }
-  }
- },
- "34": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Bede",
-   "Pseudo-Chrysostom",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The upward look an attitude of prayer for the man's sake (John 11:41); the sigh the sadness of sympathy (John 11:33); Ephphatha the very Aramaic word preserved by Mark."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede: as man he looks up and groans, as God he heals with one word — the two natures distinct in the one Christ; Pseudo-Chrysostom: he groans pitying fallen human nature."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: 'Be opened' is a word of sovereign authority, not a prayer for power, for Christ had a perpetual fund of power in himself (John 5:21)."
+    "summary": "Augustine and Pseudo-Jerome: the command proves how eagerly the commanded should preach; a city on a hill cannot be hid."
    }
   ],
   "debates": [
    {
-    "question": "Was the upward look and sigh a prayer for power, or sympathy and example?",
+    "question": "Why did he forbid them to tell?",
     "sides": [
      {
-      "position": "Sympathy and example for the man's sake; he healed by his own authority",
+      "position": "To avoid the Pharisees' envy and popular messianic fervour, and to teach humility",
       "holders": [
-       "Wesley",
+       "Barnes",
        "Gill",
-       "Bede"
+       "Henry",
+       "Pseudo-Chrysostom"
       ]
      },
      {
-      "position": "A genuine attitude of prayer and strong feeling, the vehemence of his love",
+      "position": "Only to delay publicity; their zeal was unseasonable",
       "holders": [
-       "Calvin",
-       "Ellicott",
-       "Albert Barnes"
+       "Calvin"
+      ]
+     },
+     {
+      "position": "To prove how the commanded preach when the forbidden cannot be silent",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -2003,15 +2945,16 @@
   ],
   "outliers": [],
   "themes": [
-   "looking up to heaven",
-   "the sigh of sympathy",
-   "Ephphatha (Aramaic preserved)",
-   "two natures in the one Christ"
+   "tell no man",
+   "the more he charged them",
+   "zeal and prohibition",
+   "humility",
+   "the Messianic secret"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2030,111 +2973,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.84
-   }
-  }
- },
- "35": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The cure immediate and complete — both ears opened, the 'bond' of the tongue loosed (not anatomical; cf. Luke 13:16), he began to speak correctly (orthōs, inchoative); the visible fulfilment of Isaiah 35:5-6."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the immediate cure",
-   "ears opened, tongue loosed",
-   "he spake plain",
-   "fulfilling Isaiah 35"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.36
-   }
-  }
- },
- "36": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The charge of silence (the Messianic secret, lest the Pharisees' jealousy be roused); the double comparative shows the more he forbade, the more they published — prohibitions provoke (Robertson)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: not a covert bidding to spread it, but a real intent to delay; their zeal was unseasonable, yet Christ overruled it to his glory, leaving the district inexcusable."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the charge to tell no man",
-   "the more forbidden, the more published",
-   "unseasonable zeal",
-   "Christ overrules disobedience"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.0
+    "expansion": 0.76
    }
   }
  },
@@ -2142,33 +2981,50 @@
   "voices": [
    "John Gill",
    "Albert Barnes",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Henry",
+   "Gloss"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin and Henry: the crowd's verdict contradicts the slanderers; all he did was well, from eternity on."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Unbounded amazement ('very abundantly'); 'He hath done all things well' = perfectly effected the cure; the words echo Isaiah 35:5-6 and the Creator's prerogative (Exod 4:11); Ellicott contrasts Mark's precise diagnosis with popular amazement."
+    "prevalence": "several",
+    "summary": "Robertson, Barnes, Ellicott, Vincent and Jamieson, Fausset and Brown: the settled conviction of the crowd; the echo of Genesis 1:31 and the new creation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'all things well' is true of all Christ's conduct — in creation, providence, and redemption alike, all done well."
+    "summary": "Clarke: he has done all things well in creation, providence and redemption."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "The Gloss: the preaching of those healed increased the crowd's wonder."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "beyond measure astonished",
-   "He hath done all things well",
-   "the deaf hear, the dumb speak",
-   "grace opening the sinner's ear"
+   "he hath done all things well",
+   "a new creation",
+   "the deaf to hear and the dumb to speak",
+   "the crowd's verdict"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2187,7 +3043,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.51
    }
   }
  }

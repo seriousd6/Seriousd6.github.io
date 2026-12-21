@@ -1,116 +1,71 @@
 {
  "1": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Remigius",
-   "Raban",
-   "Gloss"
-  ],
   "range": "1",
   "pericope_label": "Jesus goes through the corn on the sabbath, and his disciples pluck the ears and eat",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Augustine",
+   "John Wesley",
+   "Jerome",
+   "Matthew Poole",
+   "John Calvin",
+   "Matthew Henry",
+   "John Chrysostom",
+   "C.I. Scofield",
+   "Hilary",
+   "Raban"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supposes them on the way to worship; Calvin charges the Pharisees with the hypocrite&rsquo;s habit of exactness in trifles and liberty in weighty things, moved more by envy than superstition."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds them erring by strictness where they usually erred by looseness, ritual zeal standing in for morals."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson denies that the opening phrase fixes any time; Ellicott despairs of a harmony and locates the offence in reaping and threshing; Lightfoot reconstructs the Passover calendar behind the second-first sabbath; Barnes adds the season of the barley harvest."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reproduces the rabbinic reckoning of the sabbath almost verbatim; Wesley notes they took only what present necessity required."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom grants that Christ meant to break the sabbath, but not absolutely and never without a sufficient reason, and admires disciples who would not leave him even under hunger."
+    "summary": "Chrysostom: Christ meant to end the law gently, using natural necessity."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine, Jerome, Hilary and Raban: the time is indefinite; the apostles broke the letter; allegories of harvest."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "The Gloss dates the scene after John&rsquo;s death; Augustine weighs order of time against order of recollection, notes that the charge was sabbath-breaking and not theft, and reads the two examples as royal and priestly; Jerome supplies the crowding that left them unfed and the priest who preferred saving men to sacrifice; Hilary allegorises field, sabbath, corn and hunger; Raban makes the plucking and rubbing the work of those who search the Scriptures; Remigius takes the title Son of man as a claim to have made the law."
+    "summary": "Calvin and Gill: Pharisees' superstition and malice; the disciples were hungry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: a perpetual one day in seven; Deuteronomy permits plucking."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: they took only what sufficed for present need."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Robertson, Lightfoot, JFB and Scofield: the date between Passover and Pentecost; plucking was reaping to the Pharisees; Scofield contrasts the sabbath and the first day."
    }
   ],
   "debates": [
    {
-    "question": "Does at that time fix the occasion?",
+    "question": "Does the sabbath commandment continue as one day in seven for Christians?",
     "sides": [
      {
-      "position": "It marks the year after John&rsquo;s death",
+      "position": "Yes: the fourth commandment's perpetual obligation, the Christian sabbath",
       "holders": [
-       "Gloss"
-      ]
-     },
-     {
-      "position": "Perhaps the true order of time, perhaps merely indefinite",
-      "holders": [
-       "Augustine"
-      ]
-     },
-     {
-      "position": "A definite word for a time we cannot fix",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The harmonies differ so widely that the phrase belongs elsewhere",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The second-first sabbath fixes it between Passover and Pentecost",
-      "holders": [
-       "Lightfoot",
-       "Barnes",
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was the sabbath broken?",
-    "sides": [
-     {
-      "position": "Yes, deliberately, but never without a sufficient cause shown",
-      "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "Only the Pharisees&rsquo; reading of it, which counted plucking as reaping",
-      "holders": [
-       "Ellicott",
-       "Augustine"
-      ]
-     },
-     {
-      "position": "Not at all; the fault lay in a superstition exact about trifles",
-      "holders": [
-       "Calvin",
        "Henry"
+      ]
+     },
+     {
+      "position": "The first day continues the principle of a seventh of time, but as a voluntary day, in contrast to the seventh-day sabbath given to Israel",
+      "holders": [
+       "Scofield"
       ]
      }
     ]
@@ -118,18 +73,16 @@
   ],
   "outliers": [],
   "themes": [
-   "the sabbath",
-   "works of necessity",
-   "allegorical reading",
-   "Pharisaic tradition"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "sabbath",
+   "plucking grain",
+   "Pharisees' strictness",
+   "hunger and necessity",
+   "the Lord's day"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -147,210 +100,176 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "2": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
   "range": "2-3",
   "pericope_label": "The Pharisees charge the disciples with what is not lawful, and Christ answers with what David did",
+  "voices": [
+   "John Lightfoot",
+   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin counts five arguments in the reply and insists that David was free from blame, since an unlawful act could not have served as a precedent; Gill turns the question back on men unfit to teach or censure if they had not read the Scriptures."
+    "summary": "Calvin and Gill: ceremonial law yields to necessity where godliness is not hurt; the Jews themselves allow it."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot supplies the rabbinic law of the thirty-nine works that made plucking a kind of reaping, and fills in the history at Nob from the Hebrew side; Robertson matches plucking to reaping and rubbing to threshing and notes that David did the very thing charged; Barnes rests the complaint wholly on the day and draws the principle that necessity suspends law; Ellicott places the accusers as watchers from Jerusalem and reads the appeal as an argument from the greater to the less."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the letter of a ritual law gives way to natural and moral duty; the sabbath is a positive law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke measures the superstition by the wars in which Jews would not defend themselves on the sabbath, and reproduces Lightfoot&rsquo;s rabbinic citations almost verbatim; Wesley grants that David transgressed the law in a higher instance and that necessity was his plea."
+    "summary": "Wesley and Clarke: necessity pleads for David; superstition is inhuman."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Lightfoot, Robertson, Vincent, Ellicott, Barnes, JFB and Scofield: the charge is that plucking was reaping and rubbing threshing; David is an argument from the greater; Scofield sees the rejected King."
    }
   ],
   "debates": [
    {
-    "question": "Did David transgress the law?",
+    "question": "What did the Pharisees object to?",
     "sides": [
      {
-      "position": "No; he was blameless, or the example would prove nothing",
+      "position": "The act on the sabbath, since plucking was reaping and rubbing threshing",
       "holders": [
-       "Calvin"
+       "Lightfoot",
+       "Vincent",
+       "Robertson",
+       "JFB"
       ]
      },
      {
-      "position": "Yes, and in a higher instance than the disciples&rsquo;",
+      "position": "Not the act itself, which was lawful on another day",
       "holders": [
-       "Wesley",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The act passed uncondemned, proving that necessity does not bind",
-      "holders": [
-       "Barnes"
+       "Barnes",
+       "Poole",
+       "Gill"
       ]
      }
     ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Pharisees' charge",
+   "David and the showbread",
+   "necessity",
+   "ritual and moral law",
+   "the rejected King"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "4": {
+  "range": "4-5",
+  "pericope_label": "David eating the shewbread, and the priests who profane the sabbath and are blameless",
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Lightfoot",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the priests' labours are free from blame; the spiritual temple is greater; Gill reasons from David's distress."
    },
    {
-    "question": "Why is the case of David chosen?",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: works of piety and preparation for piety are lawful on the sabbath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the priests do ordinary work on the sabbath; a greater than the temple is here."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Lightfoot: tabernacle at Nob; positive commands yield to human good; no sabbatism in the temple."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did David eat the bread on a sabbath?",
     "sides": [
      {
-      "position": "Because it meets the Pharisees on their strongest ground, from greater to less",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Because they must have read it, and were unfit to censure if they had not",
+      "position": "Possibly, as that was the day the loaves were changed",
       "holders": [
        "Gill"
       ]
      },
      {
-      "position": "Because the rabbis themselves allowed anything but idolatry, adultery and murder to preserve life",
+      "position": "The history does not say, and the principle holds anyway",
       "holders": [
-       "Lightfoot",
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "sabbath law",
-   "rabbinic tradition",
-   "necessity",
-   "the shewbread"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
-  "range": "4-5",
-  "pericope_label": "David eating the shewbread, and the priests who profane the sabbath and are blameless",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill locates the tabernacle at Nob and lists the servile works the priests performed; Calvin makes the argument prove that duties of piety never conflict, presses the comparison from the temple to the spiritual temple whose worshippers the disciples were serving, and cautions that the word profane is accommodated to the hearers rather than strictly accurate."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes describes the shewbread and details what the sabbath sacrifices required, including fires the Law forbade the people; Ellicott counts the loaves and draws the principle that necessity involving the good of man overrides positive command; Lightfoot supplies the rabbinic maxim that there is no sabbatism at all in the temple."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley makes the twelve loaves the twelve tribes; Clarke gives the Hebrew name and glosses profane as putting the day to common use."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the priests&rsquo; example establish?",
-    "sides": [
-     {
-      "position": "That duties of piety never conflict, and that the spiritual temple sanctifies its servants the more",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "That men did in the temple what would have profaned the day elsewhere, and were blameless",
-      "holders": [
-       "Barnes",
+       "Poole",
        "Ellicott"
       ]
-     },
-     {
-      "position": "That by the rabbis&rsquo; own maxim holy work is not servile and the temple keeps no sabbath",
-      "holders": [
-       "Lightfoot"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is profane the right word for what the priests did?",
-    "sides": [
-     {
-      "position": "Not strictly; it is accommodated to hearers who cannot judge properly",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Yes, in the sense of putting the day to a common use",
-      "holders": [
-       "Clarke"
-      ]
      }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the shewbread",
-   "temple service",
-   "works of necessity",
-   "the sabbath"
-  ],
-  "excluded_voices": [
-   "Origen"
+   "showbread",
+   "priests and the sabbath",
+   "necessity and ceremonial law",
+   "works of piety",
+   "greater than the temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -368,107 +287,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
   "range": "6-8",
   "pericope_label": "Something greater than the temple",
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Gill",
+   "John Wesley",
+   "John Calvin",
+   "John Chrysostom"
+  ],
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ leans to lenity yet shows them out of its reach."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Gill and Calvin: Christ can dispense with the sabbath and exempt his followers from it; mercy above rites."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the temple was but a type; the sabbath is a positive law made for man; 'Son of man' is Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: greater than the temple; Christ changed the day to the Lord's Day."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes: neuter 'something greater'; Hosea; JFB take the lordship as owning and ennobling the day in the Lord's Day."
    }
   ],
   "debates": [
    {
-    "q": "Who or what is greater than the temple?",
+    "question": "What does Christ's lordship do to the sabbath?",
     "sides": [
      {
-      "a": "Christ himself, a claim to deity",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "John Gill"
+      "position": "He may dispense with or abolish it, exempting his followers",
+      "holders": [
+       "Gill",
+       "Calvin"
       ]
      },
      {
-      "a": "Something neuter: the body of the Son of Man as the true temple",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Either Christ or the work and its servants",
-      "who": [
-       "A.T. Robertson"
+      "position": "He owns, interprets and ennobles it, merging it in the Lord's Day",
+      "holders": [
+       "JFB",
+       "Wesley",
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "q": "How absolute is I will have mercy and not sacrifice?",
+    "question": "Is 'Son of man' Christ himself?",
     "sides": [
      {
-      "a": "Comparative: rites are valued as directed to their object and are the lesser thing",
-      "who": [
-       "John Calvin"
+      "position": "Yes, a title always used of himself",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes"
       ]
      },
      {
-      "a": "A working rule: prefer mercy whenever the two interfere",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "One of four ways a positive law ceases to oblige",
-      "who": [
-       "Adam Clarke"
+      "position": "Humanity's representative, acting for it",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "John Wesley suspects verses 7 and 8 have been transposed in the text"
-  ],
+  "outliers": [],
   "themes": [
-   "sabbath",
-   "mercy and sacrifice",
-   "lordship of Christ",
-   "positive and natural law"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "greater than the temple",
+   "mercy not sacrifice",
+   "Lord of the sabbath",
+   "the Lord's Day",
+   "deity of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -486,108 +405,110 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "9": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Charles Ellicott",
-   "John Calvin",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Raban",
-   "Gloss"
-  ],
   "range": "9",
   "pericope_label": "Is it lawful to heal on the sabbath",
+  "voices": [
+   "Augustine",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jerome",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Henry",
+   "Hilary",
+   "Raban"
+  ],
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine, Jerome, Hilary and Raban: a different sabbath from the cornfield; the healing as a sign of the apostles' ministry and of redemption."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: the scribes watched maliciously; hypocrites stickle for form; the hand was withered and useless."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the hand is man's inability, healed by grace; Christ goes to the synagogue without fear."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Clarke: the man's feet were spared and brought him to worship."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "majority"
+    "summary": "Ellicott and JFB: Luke dates it on another sabbath; the withered hand was paralysis."
    }
   ],
   "debates": [
    {
-    "q": "Did this happen on the same sabbath as the cornfield?",
+    "question": "Was this the same sabbath as the cornfield?",
     "sides": [
      {
-      "a": "No: Luke says another sabbath, and Matthew leaves room for the interval",
-      "who": [
+      "position": "No, another sabbath, as Luke says",
+      "holders": [
        "Augustine",
-       "John Gill",
-       "Charles Ellicott"
+       "Gill",
+       "JFB",
+       "Ellicott"
       ]
      },
      {
-      "a": "Matthew and Mark leave the impression of the same day, though they do not assert it",
-      "who": [
-       "Charles Ellicott"
+      "position": "Possibly the same day, in a nearby synagogue",
+      "holders": [
+       "Gill (as allowed)"
       ]
      }
     ]
    },
    {
-    "q": "Who put the question, the Pharisees or Jesus?",
+    "question": "Where was the synagogue?",
     "sides": [
      {
-      "a": "Both, in sequence: they asked, he answered with a counter-question",
-      "who": [
-       "Augustine"
+      "position": "Probably Capernaum",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "a": "The order matters less than the motive: they asked to accuse, not to learn",
-      "who": [
-       "Chrysostom"
+      "position": "Probably not Capernaum",
+      "holders": [
+       "JFB"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Raban reads the stretching out of the withered hand as a call to almsgiving"
+   {
+    "voice": "John Gill",
+    "note": "Cites Jerome that a Gospel used by Nazarenes and Ebionites calls the man a plasterer; it is a non-canonical source."
+   }
   ],
   "themes": [
-   "sabbath",
    "withered hand",
-   "gospel harmony",
-   "figurative reading",
-   "almsgiving"
-  ],
-  "excluded_voices": [
-   "Robertson"
+   "synagogue",
+   "another sabbath",
+   "Pharisees watching",
+   "healing as a sign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -605,101 +526,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "10": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Lightfoot"
-  ],
   "range": "10-11",
   "pericope_label": "The sheep in the pit",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Chrysostom",
+   "Augustine",
+   "Matthew Henry",
+   "Gloss"
+  ],
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ varies his defences from case to case, as God and as man."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and the Gloss: they asked first, and Christ asked in turn; the servile work forbidden is sin."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: they prescribed rules for God; the sheep shows their own practice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: many ways of doing good on the sabbath; the charge was capital."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "single"
+    "prevalence": "several",
+    "summary": "Ellicott and Lightfoot: the question was an accusation; a withered hand was a permanent infirmity."
    }
   ],
   "debates": [
    {
-    "q": "Was the Pharisees&rsquo; question a genuine inquiry?",
+    "question": "Why did the Pharisees ask?",
     "sides": [
      {
-      "a": "No: the words of deniers, backed by canons against sabbath physic",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "No: a trap, with the accusation before the local court already resolved on",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "The question is malformed; they should have asked whose work it was",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the appeal to the sheep prove?",
-    "sides": [
-     {
-      "a": "An argument from the lesser to the greater that silenced them",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "That self-interest is a decisive casuist and dissolves their scruples",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "That withholding relief is itself sin, near neighbour to manslaughter",
-      "who": [
-       "John Calvin"
+      "position": "To accuse him, since their rules forbade intentional healing",
+      "holders": [
+       "Lightfoot",
+       "Gill",
+       "Poole",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "A.T. Robertson treats the verse only as a Hebraism in the interrogative particle"
-  ],
+  "outliers": [],
   "themes": [
-   "sabbath",
-   "rabbinic casuistry",
-   "mercy",
-   "self-interest"
+   "lawful to heal",
+   "the sheep in the pit",
+   "works of mercy",
+   "accusation",
+   "sabbath rest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -717,103 +617,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "12": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
   "range": "12-13",
   "pericope_label": "It is lawful to do well on the sabbath",
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Charles Ellicott"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Gill: a man is better than a sheep; the Talmud allows rescue; the man is an emblem of inability and grace."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "majority"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the hardness of the Pharisees' hearts; Christ used no medicine."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Clarke: an argument ad hominem; faith disregards apparent impossibility; the cure by a word proves Godhead."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB: the arm was not withered; the man's obedience showed faith; do good or do evil."
    }
   ],
   "debates": [
    {
-    "q": "What kind of argument is the question about the man and the sheep?",
+    "question": "Did Christ's act break even the strictest reading of the sabbath?",
     "sides": [
      {
-      "a": "A proportion from the irrational creature to the rational",
-      "who": [
-       "John Gill",
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "An argumentum ad hominem from their own maxims and conduct",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "An unanswered question that goes to the roots of things",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the command to a withered hand teach?",
-    "sides": [
-     {
-      "a": "Obey the command without first examining ability, but it proves nothing of the sinner&rsquo;s power",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "Faith disregards apparent impossibilities; the effort to believe is the healing faith",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The obedience itself proves the man had faith to be healed",
-      "who": [
-       "Charles Ellicott"
+      "position": "No, he healed by a word without labour",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Adam Clarke notes that a cure by word alone left the sabbath unbroken on the strictest reading"
-  ],
+  "outliers": [],
   "themes": [
-   "sabbath",
-   "mercy",
-   "faith and obedience",
-   "deity of Christ"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "man better than a sheep",
+   "do good on the sabbath",
+   "stretch out your hand",
+   "hardness of heart",
+   "faith and obedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -831,130 +700,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "14": {
+  "range": "14",
+  "pericope_label": "They took counsel to destroy him",
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
    "Hilary",
-   "Remigius",
-   "Raban"
+   "John Calvin",
+   "Raban",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Jerome",
+   "Remigius"
   ],
-  "range": "14",
-  "pericope_label": "They took counsel to destroy him",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Hilary, Raban, Jerome and Remigius: they did not see God in his works; he withdrew to avoid giving occasion for sin and because it was not his time."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: monstrous rage in the teachers of the Law; he withdrew from no fear; the Herodians' hypocrisy."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "majority"
+    "summary": "Henry and Poole: envy and specious pretences; Herod and Pilate agree against Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Clarke: envy leads to blindness; prudence and charity in withdrawing."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "majority"
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson and Ellicott: a crisis; the Herodians joined; envy of his popularity."
    }
   ],
   "debates": [
    {
-    "q": "Why did Jesus withdraw?",
+    "question": "Why did Jesus withdraw?",
     "sides": [
      {
-      "a": "Not from fear, but to avoid aggravating their rage before the appointed hour",
-      "who": [
-       "John Calvin"
+      "position": "Not from fear, but because his hour had not come and to avoid aggravating their rage",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes",
+       "Henry"
       ]
      },
      {
-      "a": "To take from the Pharisees every occasion of sin",
-      "who": [
+      "position": "To remove occasion of sin, or because the time and place of suffering was elsewhere",
+      "holders": [
        "Jerome",
-       "Hilary"
-      ]
-     },
-     {
-      "a": "Because a prophet cannot perish outside Jerusalem",
-      "who": [
        "Remigius"
       ]
      }
     ]
-   },
-   {
-    "q": "Who is the bruised reed and the smoking flax?",
-    "sides": [
-     {
-      "a": "The weak sinner and the little one whose spark of faith must not be despised",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "The Jews are the reed; the Gentiles the smoking flax raised to a flame",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "The reverse: the Gentiles are the reed, and the flax the Spirit not yet withdrawn from Israel",
-      "who": [
-       "Hilary"
-      ]
-     },
-     {
-      "a": "Both figure the persecutors, spared because he came to be judged and not to judge",
-      "who": [
-       "Augustine"
-      ]
-     }
-    ]
    }
   ],
-  "outliers": [
-   "Raban draws from the withdrawal a rule against seeking praise after a great work"
-  ],
+  "outliers": [],
   "themes": [
-   "conspiracy",
+   "plot to kill",
+   "Pharisees and Herodians",
    "envy",
-   "withdrawal",
-   "servant of the Lord",
-   "bruised reed"
+   "his hour not come",
+   "withdrawal"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -972,619 +801,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Lightfoot"
-  ],
-  "range": "15-17",
-  "pericope_label": "He withdrew, and charged them not to make him known",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "single"
-   }
-  ],
-  "debates": [
-   {
-    "q": "Why the charge not to make him known?",
-    "sides": [
-     {
-      "a": "To avoid the plots and save his life at this time",
-      "who": [
-       "Albert Barnes",
-       "John Gill"
-      ]
-     },
-     {
-      "a": "A general command: not yet the hour of conflict, so work while it is day",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "He would not be known by those who would not know him",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "Not repression but timing: let the report strike root and bear fruit in season",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the Isaiah citation establish?",
-    "sides": [
-     {
-      "a": "That the Messiah was predicted as retiring and peaceful, not as a conqueror",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "That power without ostentation marks the true ideal King",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "That divine glory is no less admirable under a veil of infirmity",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "A.T. Robertson notes that Matthew applies to Christ a prophecy often referred to Cyrus"
-  ],
-  "themes": [
-   "withdrawal",
-   "messianic secret",
-   "fulfilment",
-   "mildness of Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "range": "18-19",
-  "pericope_label": "Behold my servant whom I have chosen",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   }
-  ],
-  "debates": [
-   {
-    "q": "In what sense is the Messiah called servant?",
-    "sides": [
-     {
-      "a": "As mediator, employed and obedient in the work of salvation",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "a": "From the humble condition and the form of a servant",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "As rendering the perfect service sinful man could not",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Not of ordinary rank, but by eminence, as one called of God to the office",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does judgment mean in the citation?",
-    "sides": [
-     {
-      "a": "Law, precepts, a whole body of doctrine: the gospel itself",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The Hebrew allows mercy or justice; here the merciful gospel",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "Wide enough to include a king teaching righteousness, not only executing it",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "John Gill reads he shall not cry forensically, as Christ refusing the plaintiff&rsquo;s part"
-  ],
-  "themes": [
-   "servant of the Lord",
-   "Spirit",
-   "Gentiles",
-   "meekness of Christ"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
-  "range": "20-21",
-  "pericope_label": "A bruised reed shall he not break",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   }
-  ],
-  "debates": [
-   {
-    "q": "What are the bruised reed and the smoking flax?",
-    "sides": [
-     {
-      "a": "Measures of noise: Christ will make no more sound than a snapping reed or a hissing wick",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "The weak, the oppressed, the contrite soul and the languishing grace of believers",
-      "who": [
-       "Albert Barnes",
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "Reported but not adopted: the Jewish state, left to expire of itself",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Interpreters vary and no reading is settled",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is judgment unto victory?",
-    "sides": [
-     {
-      "a": "Christ breaking forth at last as judge and avenger on the nation that rejected him",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "The gospel prevailing, though not by the conquest the Jews expected",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Compassion characterising the whole work until final judgment and truth prevail",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "A word implying combat: the kingdom is won only by fighting the devil",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "A.T. Robertson treats the verse chiefly as a note on a participle and a misplaced augment"
-  ],
-  "themes": [
-   "gentleness of Christ",
-   "weak faith",
-   "judgment",
-   "Gentiles",
-   "text of the citation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Remigius",
-   "Raban",
-   "Gloss"
-  ],
-  "range": "22",
-  "pericope_label": "The blind and dumb demoniac healed",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "majority"
-   }
-  ],
-  "debates": [
-   {
-    "q": "Is this the same event as the dumb demoniac of Matthew 9?",
-    "sides": [
-     {
-      "a": "Alike in cavil and answer, but not the same: that man was only dumb",
-      "who": [
-       "John Gill",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "The charge was probably repeated whenever the occasion arose",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Luke omits the blindness but describes the same man, since the rest agrees",
-      "who": [
-       "Augustine"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Were the blindness and dumbness natural or demonic?",
-    "sides": [
-     {
-      "a": "Demonic: there was no defect in the optic nerves or the tongue",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "Demonic, and a warning about disorders now taken for natural",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "A deliberate blocking of the two inlets of faith, hearing and sight",
-      "who": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Hilary alone reads the healed man as a figure of the salvation of the Gentiles rather than of the individual believer"
-  ],
-  "themes": [
-   "exorcism",
-   "blindness",
-   "conversion",
-   "Beelzebub",
-   "gospel harmony"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.09
    }
   }
  },
- "23": {
+ "15": {
+  "range": "15-17",
+  "pericope_label": "He withdrew, and charged them not to make him known",
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Remigius",
+   "Matthew Poole",
+   "John Gill",
    "John Calvin",
-   "John Lightfoot"
+   "Hilary",
+   "Adam Clarke"
   ],
-  "range": "23-24",
-  "pericope_label": "Is not this the son of David?",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary and Remigius: silence avoided ostentation yet witnessed to him; the multitude followed from affection."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: the charge was to the healed and the demons; Christ's glory appears under a veil of lowliness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: his time was not yet come; no further account of the charge."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: as man he used human means to conceal himself."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "single"
+    "summary": "Ellicott, Robertson and JFB: a temporary retirement; the hour had not come; a free quotation of Isaiah 42."
    }
   ],
   "debates": [
    {
-    "q": "How much does the crowd&rsquo;s question concede?",
+    "question": "To whom was the charge given and why?",
     "sides": [
      {
-      "a": "Conviction, faith and confession",
-      "who": [
-       "John Gill"
+      "position": "To the healed, so they would not betray him to enemies or provoke more",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "a": "A sound inference from prophecy to the Messiah",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "To the unclean spirits, who confessed him",
+      "holders": [
+       "Calvin",
+       "Gill"
       ]
      },
      {
-      "a": "The Greek expects the answer no; it is hesitation under hostile pressure",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "a": "Not a full affirmation, but the thought that he might be the Christ",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the charge of Beelzebub concede?",
-    "sides": [
-     {
-      "a": "Superhuman power, which they could not deny, plus contempt for the worker",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "The reality of the healing, which forced them to assume demonic agency",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Nothing willingly: an open fact turned into a reproach of magic",
-      "who": [
-       "John Calvin"
+      "position": "Because the hour of conflict had not yet come",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "John Lightfoot derives the name from Zebul, a dunghill, rather than from the god of flies"
-  ],
+  "outliers": [],
   "themes": [
-   "Son of David",
-   "Beelzebub",
-   "unbelief",
-   "rabbinic usage"
+   "withdrawal",
+   "charge to silence",
+   "healing the multitudes",
+   "Isaiah 42 fulfilled",
+   "hidden glory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1602,127 +902,548 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.22
+   }
+  }
+ },
+ "18": {
+  "range": "18-19",
+  "pericope_label": "Behold my servant whom I have chosen",
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Remigius",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Remigius: servant by the flesh not the divinity; chosen as proper, not adopted Son."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: Christ chosen by grace, not to be measured by the flesh; judgment is the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: servant, chosen Redeemer, Head of the elect."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the Gospel published to the Gentiles; Christ gives the perfect service man could not."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Scofield: the Servant of Isaiah fulfilled in the Son of Man; the turn to the Gentiles."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'judgment to the Gentiles' mean?",
+    "sides": [
+     {
+      "position": "The Gospel and God's way of justifying sinners",
+      "holders": [
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "What God approves in doctrine, worship and life",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "A king's teaching and executing of righteousness",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A government rightly ordered with justice restored",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the servant of the Lord",
+   "the beloved and the Spirit",
+   "judgment to the Gentiles",
+   "meekness",
+   "no strife or cry"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "20": {
+  "range": "20-21",
+  "pericope_label": "A bruised reed shall he not break",
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Chrysostom",
+   "Augustine",
+   "Jerome",
+   "Hilary"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: mildness now, perfect vengeance on unbelievers when his work is done, and the world won."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine, Jerome and Hilary: the reed and flax are Jewish persecutors and Gentiles, or weak sinners; the last judgment is by Christ."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: believers and young converts are the reed and flax; justice is won by struggle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Christ's kindness to the weak in faith; many readings of the victory."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: the reed is one broken by sorrow, care or sin, and the flax a parable of souls."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the bruised reed and smoking flax?",
+    "sides": [
+     {
+      "position": "Young converts or weak believers",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The Jewish persecutors, spared for now",
+      "holders": [
+       "Augustine",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The Jews and the Gentiles",
+      "holders": [
+       "Jerome"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'victory' of judgment?",
+    "sides": [
+     {
+      "position": "The Gospel believed and the weak made perfect",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Perfect vengeance on unbelievers and the world won",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A hard-won struggle with the devil",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The last judgment by Christ",
+      "holders": [
+       "Augustine",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "bruised reed",
+   "smoking flax",
+   "judgment unto victory",
+   "Gentiles' hope",
+   "Christ's gentleness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "22": {
+  "range": "22",
+  "pericope_label": "The blind and dumb demoniac healed",
+  "voices": [
+   "Gloss",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Augustine",
+   "John Calvin",
+   "John Wesley",
+   "Chrysostom",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Jerome",
+   "Hilary",
+   "Remigius",
+   "Raban"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the demon obstructed both inlets of belief, hearing and sight; Christ opened both."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Jerome, Augustine and Hilary: the man as a picture of the unbeliever and the Gentiles; Remigius on the name Beelzebub."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the defects were Satan's, by God's permission; healed by a word."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: more cases in Christ's day; the man as a soul under Satan."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: many seemingly natural disorders are Satan's; Satan masters heart, eyes and tongue."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: harmonists differ on the time; the charge was repeated."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the blindness and dumbness natural?",
+    "sides": [
+     {
+      "position": "No, the work of Satan by God's permission",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is this the same man as in Luke 11:14?",
+    "sides": [
+     {
+      "position": "Probably not the same: Luke mentions no blindness",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The same case; Luke is silent about the blindness",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "blind and dumb demoniac",
+   "Satan's power",
+   "healing as spiritual",
+   "Beelzebub",
+   "Gentile salvation"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "23": {
+  "range": "23-24",
+  "pericope_label": "Is not this the son of David?",
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Lightfoot"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the people were led toward faith, the Pharisees' malice; a head of the reprobate."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the first conviction from the miracles; the Pharisees blaspheme, ascribing to the devil what is God's."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the people's title, the Messiah; the Messiah is meant by Son of David."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Ellicott and Lightfoot: the Greek question implies doubt; the enemies admit the miracles; Zebul as a name of reproach."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the people's question an affirmation?",
+    "sides": [
+     {
+      "position": "Doubtful and tentative, expecting 'no'",
+      "holders": [
+       "Calvin",
+       "Robertson",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Inclined to believe, if not certain",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Son of David",
+   "the crowd's wonder",
+   "Pharisees' slander",
+   "Beelzebub",
+   "the prince of devils"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "25": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Chrysostom",
-   "Jerome",
-   "Hilary",
-   "Gloss"
-  ],
   "range": "25",
   "pericope_label": "Every kingdom divided against itself",
+  "voices": [
+   "Jerome",
+   "John Gill",
+   "John Calvin",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Chrysostom",
+   "Gloss",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Hilary"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Chrysostom: Christ answers with gentleness, from common opinion; a demoniac would not be meek or know secrets."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Jerome, Hilary and the Gloss: he answers their thoughts; the dilemma; the divided kingdom of the Law and Jerusalem's fall."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: Christ discerns hearts; Satan's feigned discord is no match for his open attack."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the devil upholds his kingdom, so he would not really cast out his own."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: Satan wishes peace in his empire, so cannot be in league with Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and JFB: the Searcher of Hearts; logic exposes their insincerity."
    }
   ],
   "debates": [
    {
-    "q": "What follows from Christ answering their unspoken thought?",
+    "question": "What does the 'divided kingdom' refer to?",
     "sides": [
      {
-      "a": "It compelled them to reckon with one who sees the heart",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "It proves omniscience, and so deity and Messiahship",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Knowing hearts belongs to God alone",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "It meets the rabbinic test that Messiah shall smell and judge",
-      "who": [
-       "John Lightfoot"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the divided-kingdom argument conclusive?",
-    "sides": [
-     {
-      "a": "A dilemma with no third option",
-      "who": [
+      "position": "Satan's kingdom, which would be divided if he cast himself out",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Gill",
        "Gloss"
       ]
      },
      {
-      "a": "Conclusive from their own premises: Satan would show less than human prudence",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Not quite satisfactory, since Satan can feign discord to entrap by superstition",
-      "who": [
-       "John Calvin"
+      "position": "Also Israel's kingdom of the Law and Jerusalem, which fell by division",
+      "holders": [
+       "Hilary"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Chrysostom notes that Christ withheld the accusers&rsquo; words to spare them, aiming to do the sinners good rather than publish their sin"
+   {
+    "voice": "Hilary",
+    "note": "Reads the divided city also as Jerusalem and its fall, which no other voice here does."
+   }
   ],
   "themes": [
-   "omniscience of Christ",
-   "kingdom of Satan",
-   "blasphemy",
-   "Jerusalem"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jesus knew their thoughts",
+   "divided kingdom",
+   "dilemma",
+   "Satan's kingdom",
+   "meekness to enemies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1740,123 +1461,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "26": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Raban",
-   "Gloss"
-  ],
   "range": "26-27",
   "pericope_label": "By whom do your children cast them out?",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Adam Clarke",
+   "John Calvin",
+   "John Lightfoot",
+   "Jerome",
+   "Chrysostom",
+   "Hilary",
+   "Raban",
+   "Matthew Poole"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Chrysostom: 'your children' are the apostles, who cast out demons by power from Christ."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "majority"
+    "summary": "Jerome, Hilary and Raban: exorcists or apostles are the judges; the apostles' conscience was clear."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the exorcists of the day; self-love and envy in the Pharisees."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: weighs the options for the children; like cases, like judgments."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Satan would not undermine his own kingdom; their pupils convict the Pharisees."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Lightfoot: the Greek article; the pupils of the Pharisees."
    }
   ],
   "debates": [
    {
-    "q": "Who are your children?",
+    "question": "Who are 'your children'?",
     "sides": [
      {
-      "a": "Disciples of the Pharisees who practised exorcism",
-      "who": [
-       "John Lightfoot",
-       "Albert Barnes",
-       "Adam Clarke",
-       "Charles Ellicott",
-       "John Calvin"
+      "position": "Pupils of the Pharisees who practised exorcism",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "JFB",
+       "Lightfoot"
       ]
      },
      {
-      "a": "The apostles, who were of that race and will judge from twelve thrones",
-      "who": [
+      "position": "The apostles",
+      "holders": [
+       "Chrysostom",
+       "Jerome (as the likelier)"
+      ]
+     },
+     {
+      "position": "Either exorcists or apostles",
+      "holders": [
        "Jerome",
-       "Hilary"
-      ]
-     },
-     {
-      "a": "The wording matters more than the referent: not my disciples, but yours",
-      "who": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Did those exorcists really cast out demons?",
-    "sides": [
-     {
-      "a": "No: the power was claimed, the practice magic or jugglery",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "No: a delusion, Satan feigning expulsion by compact with himself",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "Yes, and not by Beelzebub, or the question would not be valid",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Jerome distinguishes three senses of the kingdom of God in this one verse"
-  ],
+  "outliers": [],
   "themes": [
-   "exorcism",
-   "kingdom of God",
-   "partiality",
-   "apostles"
+   "Satan divided",
+   "your children",
+   "exorcists",
+   "judges",
+   "self-love and envy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1874,128 +1576,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "28": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Cyril of Jerusalem",
-   "Augustine",
-   "Jerome",
-   "Raban"
-  ],
   "range": "28-29",
   "pericope_label": "Binding the strong man",
+  "voices": [
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Gill",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Marvin Vincent",
+   "John Wesley",
+   "Jerome",
+   "Augustine"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "several"
+    "prevalence": "single",
+    "summary": "Chrysostom: the kingdom has come to them, and Christ is at war with Satan."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Jerome and Augustine: the world is Satan's house; he is bound by Christ; Christ frees his own by grace."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: ungrateful Jews; all three persons act in the miracles; the strong man's strength."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: casting out devils proves the Messiah; Christ strips the strong man's armour."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Christ first bound Satan; men are Satan's dwelling until Jesus delivers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB: the finger of God and the Spirit; the kingdom came suddenly; the strong man is Satan."
    }
   ],
   "debates": [
    {
-    "q": "What are the house and the goods?",
+    "question": "What is 'the kingdom of God come upon you'?",
     "sides": [
      {
-      "a": "The region subject to Satan and the demons that maintain his dominion",
-      "who": [
-       "Charles Ellicott"
+      "position": "The Messiah himself or his kingdom, the Gospel dispensation",
+      "holders": [
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "a": "This world, and all the unbelievers",
-      "who": [
-       "Jerome",
-       "Augustine"
-      ]
-     },
-     {
-      "a": "The sinner&rsquo;s own heart, surrendered of his own accord",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The world divided among the apostles for conversion",
-      "who": [
-       "Raban"
+      "position": "A kingdom that burst on men unawares, Jesus the Head of it",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "q": "What does calling the adversary strong concede?",
+    "question": "What is the strong man's 'house'?",
     "sides": [
      {
-      "a": "His old reign, which arose out of our sloth; spoiling, not robbing, shows power",
-      "who": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "a": "A reason not to be careless, since the conqueror himself calls him strong",
-      "who": [
+      "position": "The world at large, or the spirits of individual men",
+      "holders": [
+       "Ellicott",
        "Jerome"
-      ]
-     },
-     {
-      "a": "That men cherish their slavery, so only a superior force can free them",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "That the plunder is itself the proof of the binding",
-      "who": [
-       "Albert Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Cyril of Jerusalem turns the verse against those who divide the lordship of soul and body between two gods"
-  ],
+  "outliers": [],
   "themes": [
    "Spirit of God",
-   "kingdom of God",
-   "Satan bound",
-   "deliverance"
+   "kingdom come",
+   "finger of God",
+   "binding the strong man",
+   "Christ's victory over Satan"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2013,117 +1690,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "30": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Jerome",
-   "Hilary"
-  ],
   "range": "30",
   "pericope_label": "He that is not with me is against me",
+  "voices": [
+   "Matthew Poole",
+   "John Gill",
+   "John Chrysostom",
+   "Chrysostom",
+   "Jerome",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Wesley",
+   "Adam Clarke",
+   "A.T. Robertson"
+  ],
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the saying is about the devil, and also of Christ against him; not contrary to Luke 9:50."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: the context points to the devil, not heretics; Christ and Beelzebub work opposite works."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: the scribes hinder the kingdom; Satan the wolf scatters what Christ gathers."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: best understood of the scribes and Pharisees."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: no neuters in this war; no medium between Christ and Satan."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Ellicott and Robertson: two poles of one truth with Luke 9:50; no neutrality."
    }
   ],
   "debates": [
    {
-    "q": "Who is the one who is not with Christ?",
+    "question": "Of whom does Christ speak?",
     "sides": [
      {
-      "a": "Satan, whose works are opposite at every point",
-      "who": [
-       "John Gill",
+      "position": "The devil, who is opposed to Christ",
+      "holders": [
+       "Gill",
+       "Chrysostom",
        "Jerome"
       ]
      },
      {
-      "a": "The Jews, classed with the devil; or Christ speaking of himself",
-      "who": [
-       "Chrysostom"
+      "position": "The scribes and Pharisees who hinder the kingdom",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Ellicott"
       ]
      },
      {
-      "a": "The scribes, doubly opposed because they intentionally hinder",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "Anyone at all: there are no neuters in this war",
-      "who": [
-       "John Wesley",
-       "Adam Clarke",
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How does this square with he that is not against us is for us?",
-    "sides": [
-     {
-      "a": "Different subjects: there a man on their side, here the devil",
-      "who": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "a": "Opposite poles of one truth about neutrality",
-      "who": [
-       "Charles Ellicott"
+      "position": "Neuters who would take no side",
+      "holders": [
+       "Poole (as one view)",
+       "Wesley"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Adam Clarke could find no parallel to the scattering proverb in rabbinic, Greek or Roman writers"
-  ],
+  "outliers": [],
   "themes": [
-   "neutrality",
-   "Satan",
-   "harvest",
-   "discipleship"
+   "no neutrality",
+   "gathering and scattering",
+   "Luke 9:50",
+   "the devil opposed",
+   "the Pharisees"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2141,8 +1801,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.29
    }
   }
  },
@@ -2295,246 +1955,92 @@
   }
  },
  "32": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
   "range": "32",
   "pericope_label": "Neither in this world, nor in the world to come",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
-   }
-  ],
-  "debates": [
-   {
-    "q": "What are this world and the world to come?",
-    "sides": [
-     {
-      "a": "A Jewish proverb for a thing that will never be done",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "The Jewish dispensation and the Christian",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The age before the Christ and the age after, on whose boundary he stood",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "This life and the last judgment, with no middle state between",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Does the clause imply forgiveness after death?",
-    "sides": [
-     {
-      "a": "No: it echoes a rabbinic scale of expiations, not a doctrine of later pardon",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "No, and the contrary opinion is inconsistent with its own account of guilt",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "Yes: some sins wait for their full cancelling until the age to come",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "John Gill offers Saul the Pharisee as the standing case of a blasphemer against the Son of man forgiven"
-  ],
-  "themes": [
-   "forgiveness",
-   "the age to come",
-   "rabbinic expiation",
-   "judgment"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
-   }
-  }
- },
- "33": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Raban"
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Lightfoot",
+   "John Calvin"
   ],
-  "range": "33-34",
-  "pericope_label": "The tree is known by its fruit",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: no forgiveness before or after death for this sin; guilt must be pardoned before death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: proverbial for never; the Jewish and Christian dispensations, with mercy for the soul on repentance."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "several"
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Lightfoot: the two ages; blasphemy with eyes open; death does not wipe it off; Ellicott leaves a gleam of hope for other sins."
    }
   ],
   "debates": [
    {
-    "q": "Is make the tree good a command or a test?",
+    "question": "What are 'this world' and 'the world to come'?",
     "sides": [
      {
-      "a": "The first half a precept of health, the second only a warning",
-      "who": [
-       "Augustine"
+      "position": "This life and what follows death",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Lightfoot"
       ]
      },
      {
-      "a": "Neither: make means reckon, a demand for logical consistency",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "A rhetorical form, not a grant of power over oneself",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "A rule of evidence they have inverted: the fruit proves the tree",
-      "who": [
-       "Chrysostom",
-       "Jerome"
+      "position": "The Jewish and Christian dispensations, or the age before and after the Christ",
+      "holders": [
+       "Clarke",
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "q": "What does the reproach generation of vipers establish?",
+    "question": "Does the verse imply forgiveness of other sins after death?",
     "sides": [
      {
-      "a": "Not anger, but a just declaration of character",
-      "who": [
-       "Albert Barnes"
+      "position": "No; it concerns the guilt of this sin only, not forgiven before or after death",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Lightfoot"
       ]
      },
      {
-      "a": "That nothing else could be looked for from such a brood",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "That these men had deliberately taken Satan&rsquo;s side",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "a": "That hypocrisy colouring sin deserves a more terrible rebuke than other sins",
-      "who": [
-       "John Calvin"
+      "position": "It checks a flat denial and leaves a gleam of hope for other sins",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Hilary reads the saying as convicting a later error, worshipping Christ as God while denying him the Father&rsquo;s substance"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the sin as punished by bodily death with mercy still open to the soul; the others take it as final."
+   }
   ],
   "themes": [
-   "tree and fruit",
-   "hypocrisy",
-   "speech",
-   "regeneration"
+   "the Son of man and the Holy Spirit",
+   "this world and the next",
+   "unpardonable sin",
+   "after death",
+   "blasphemy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2552,134 +2058,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.18
    }
   }
  },
- "35": {
+ "33": {
+  "range": "33-34",
+  "pericope_label": "The tree is known by its fruit",
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
    "John Wesley",
-   "Chrysostom",
    "Jerome",
-   "Remigius",
-   "Gregory"
+   "John Chrysostom",
+   "Chrysostom",
+   "John Calvin",
+   "Augustine",
+   "Adam Clarke",
+   "Hilary",
+   "A.T. Robertson",
+   "Matthew Henry"
   ],
-  "range": "35-37",
-  "pericope_label": "Every idle word",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ refutes them to amend them, not to clear himself."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Jerome, Augustine and Hilary: the unavoidable syllogism; the man must be changed; denying Christ's divinity is blasphemy against the Spirit."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: hypocrisy exposed; 'make' is rhetorical and does not teach man's power; vipers boasting of Abraham."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Henry and Poole: the heart is the fountain and words the streams; three applications."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: judge him by his fruits; the heart must be renewed by the Spirit."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "several"
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson: logical consistency; the Baptist's words; the serpent's hiss."
    }
   ],
   "debates": [
    {
-    "q": "What is an idle word?",
+    "question": "Does 'make the tree good' mean a man can make himself good?",
     "sides": [
      {
-      "a": "A false word that accuses falsely",
-      "who": [
-       "Chrysostom"
+      "position": "No: a rhetorical expression, not a claim of power",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "a": "A word that does not edify; buffoonery is worse than idle",
-      "who": [
-       "Jerome",
-       "Gregory"
+      "position": "A precept to become good, with the man changed first by grace",
+      "holders": [
+       "Augustine",
+       "Clarke"
       ]
      },
      {
-      "a": "Literally useless, but here wicked and injurious, as the context requires",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Deliberately not evil but purposeless, because random speech betrays character",
-      "who": [
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "In what sense do words justify?",
-    "sides": [
-     {
-      "a": "Justified means acquitted, as men are also justified by faith and by works",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Speech is not the ground; it only keeps a man from his own tongue&rsquo;s condemnation",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "Only if the words proceed from the inmost heart and an entire purpose",
-      "who": [
-       "Remigius"
-      ]
-     },
-     {
-      "a": "Words are a chief part of the evidence, not the whole of it",
-      "who": [
-       "Albert Barnes",
-       "John Wesley"
+      "position": "Reckon tree and fruit alike: logical consistency",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Wesley"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "John Gill notes that the closing sentence has been treated as a quotation though no such scripture exists"
+   {
+    "voice": "Hilary",
+    "note": "Reads the tree as Christ and the neutral stance as the heresy that denies his common substance with the Father; no other voice here takes it so."
+   }
   ],
   "themes": [
-   "speech",
-   "judgment",
-   "justification",
-   "the heart"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "tree and fruit",
+   "brood of vipers",
+   "abundance of the heart",
+   "hypocrisy",
+   "speech"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2697,128 +2175,229 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "35": {
+  "range": "35-37",
+  "pericope_label": "Every idle word",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Chrysostom",
+   "Jerome",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Remigius"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: an idle word is a false one; the judge goes by your own words."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Remigius: idle words must be accounted for; none justified by good words unless from the heart."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: words as evidence of justification; 'justified' means acquitted and accounted righteous."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: an argument from the less to the greater; speech is given to bless God and help others."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: words as well as works are evidence in the great day."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, JFB and Robertson: the treasure of the heart; an idle word is a non-working word; faith, works and words alike show character."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'justified by thy words' mean?",
+    "sides": [
+     {
+      "position": "Acquitted at judgment, words being evidence of the heart's state",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Words judged on their own: the judge goes by what you have said",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is an 'idle word'?",
+    "sides": [
+     {
+      "position": "A false, accusing word",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A useless or non-working word, without the ends of speech",
+      "holders": [
+       "Vincent",
+       "Robertson",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Random, spontaneous remarks that reveal character",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "treasure of the heart",
+   "idle word",
+   "day of judgment",
+   "justified by words",
+   "character"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "38": {
+  "range": "38",
+  "pericope_label": "Master, we would see a sign",
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "Jerome",
+   "Chrysostom",
    "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Raban"
+   "John Wesley"
   ],
-  "range": "38",
-  "pericope_label": "Master, we would see a sign",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: they turned from his words to his works; hypocrisy and irony; he was neither moved by abuse nor won by flattery."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: they required a sign as though what they had seen were not signs."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Gill: a sign from heaven, since they took his earthly signs as from hell."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Henry and Poole: a reasonable request in principle but unreasonable after so many signs; a challenge to prove himself no impostor."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: they would not believe without a sign; pride and incredulity are never satisfied."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "several"
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB: a challenge to his authority; a sign from above; impudent and insulting."
    }
   ],
   "debates": [
    {
-    "q": "What sign were they asking for?",
+    "question": "Why did they ask for a sign?",
     "sides": [
      {
-      "a": "Something from the sky, beyond dispute: thunder, darkness, food rained down",
-      "who": [
-       "Albert Barnes"
+      "position": "They took his earlier works as from the devil and demanded a sign from heaven",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "a": "Fire like Elijah&rsquo;s, or thunder and rain out of season like Samuel&rsquo;s",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "A warrant for the authority with which he had just spoken",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Whatever they wanted, he gave one from the deep and kept the heavenly sign for the disciples",
-      "who": [
-       "Raban"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Was the demand a fair one?",
-    "sides": [
-     {
-      "a": "Fair in principle, since miracles should prove a mission, but not after so many",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "a": "Hypocrisy and irony from men who had just called him possessed",
-      "who": [
+      "position": "To ensnare him, in hypocrisy and flattery",
+      "holders": [
        "Chrysostom",
-       "A.T. Robertson"
+       "Barnes"
       ]
      },
      {
-      "a": "Pride and incredulity never have proof enough",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "As a challenge to his authority to speak as he did",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Jerome raises against himself the objection that the magicians in Egypt also produced signs from the sky"
-  ],
+  "outliers": [],
   "themes": [
-   "sign-seeking",
-   "flattery",
-   "Jonah",
-   "resurrection"
+   "sign from heaven",
+   "scribes and Pharisees",
+   "hypocrisy",
+   "unbelief",
+   "Master"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2836,645 +2415,212 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "39": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Cyril of Jerusalem"
-  ],
   "range": "39-40",
   "pericope_label": "The sign of the prophet Jonah",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "majority"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   }
-  ],
-  "debates": [
-   {
-    "q": "How can three days and three nights cover two nights and part of three days?",
-    "sides": [
-     {
-      "a": "Eastern usage counts any part of a day as the whole",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "The silence of the Jews proves the reckoning was regular",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "It matches the rabbinic computation, as in the thirty-six hours of Joshua&rsquo;s sun",
-      "who": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "a": "Popular speech for three days, since he rose on the third and not the fourth",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the sign of Jonah?",
-    "sides": [
-     {
-      "a": "The burial and rising, not the preaching, which was no sign at all",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "The deliverance, believed by the Ninevites as the resurrection is to be believed",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "The whole resemblance, pressed detail by detail",
-      "who": [
-       "Cyril of Jerusalem"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "John Calvin objects that God granted signs to Gideon and Hezekiah and blamed Ahaz for not asking one, so the fault cannot lie in the asking itself"
-  ],
-  "themes": [
-   "sign-seeking",
-   "adultery",
-   "resurrection",
-   "Jonah",
-   "chronology"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
-   }
-  }
- },
- "41": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Jerome",
-   "Remigius",
-   "Raban"
-  ],
-  "range": "41-42",
-  "pericope_label": "The men of Nineveh and the queen of the south",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "several"
-   }
-  ],
-  "debates": [
-   {
-    "q": "In what sense will they condemn this generation?",
-    "sides": [
-     {
-      "a": "Not by a sentence, but by the comparison of their example",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "By standing up as witnesses rather than by rising from the dead",
-      "who": [
-       "Charles Ellicott",
-       "John Gill"
-      ]
-     },
-     {
-      "a": "By a single resurrection of good and bad, with judgment following at once",
-      "who": [
-       "Remigius"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Where did the queen of the south come from?",
-    "sides": [
-     {
-      "a": "Sheba in southern Arabia",
-      "who": [
-       "John Gill",
-       "Albert Barnes",
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "Ethiopia, with Meroe on the Nile for its capital",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Raban leaves the geography aside: the Ninevites figure those who cease from sin, the queen those who never learned it"
-  ],
-  "themes": [
-   "repentance",
-   "wisdom",
-   "judgment",
-   "Gentile faith",
-   "greater than Solomon"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
-   }
-  }
- },
- "43": {
-  "voices": [
+   "Matthew Poole",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
    "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Remigius",
    "Raban",
-   "Gregory"
+   "Augustine",
+   "Adam Clarke"
   ],
-  "range": "43-44",
-  "pericope_label": "The unclean spirit returns",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Chrysostom: they treated the Father as they treat him; the sign given them is their own punishment."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "majority"
-   }
-  ],
-  "debates": [
-   {
-    "q": "What are the dry places?",
-    "sides": [
-     {
-      "a": "Literal deserts, on the current belief that spirits haunt waterless regions",
-      "who": [
-       "Albert Barnes",
-       "Charles Ellicott",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The hearts of the Gentiles, dry for want of Scripture and the Spirit",
-      "who": [
-       "Remigius"
-      ]
-     },
-     {
-      "a": "The opposite: the hearts of the faithful, dried of carnal lust so no footstep holds",
-      "who": [
-       "Raban",
-       "Gregory"
-      ]
-     }
-    ]
+    "summary": "Augustine and Raban: part for the whole; Jonah as a type of Christ's death and resurrection and a call to repentance."
    },
-   {
-    "q": "Who is the man in the parable?",
-    "sides": [
-     {
-      "a": "The Jewish people, and not heretics, as the closing words compel",
-      "who": [
-       "Jerome"
-      ]
-     },
-     {
-      "a": "The Jews, and ourselves too if we relapse after being enlightened",
-      "who": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "a": "Believers who lack strength for continence and return to the world",
-      "who": [
-       "Augustine"
-      ]
-     },
-     {
-      "a": "Anyone outwardly reformed without the grace of God",
-      "who": [
-       "John Gill",
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Adam Clarke argues from the appeal itself that possession must have been real, since the scribes would have scorned an argument built on a vulgar error"
-  ],
-  "themes": [
-   "relapse",
-   "possession",
-   "hypocrisy",
-   "baptism",
-   "desolation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
-   }
-  }
- },
- "45": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
-  "range": "45",
-  "pericope_label": "The last state of that man",
-  "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
-   }
-  ],
-  "debates": [
-   {
-    "q": "What does the number seven mean here?",
-    "sides": [
-     {
-      "a": "A mocking allusion to the seven spirits before the throne, or simply completeness",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "a": "A Jewish number for a thing filled up: as many as could occupy a soul",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Intensity of possession rather than a count",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Indefinite; and the comparative implies degrees among the devils",
-      "who": [
-       "John Calvin",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the last state that is worse than the first?",
-    "sides": [
-     {
-      "a": "The return of unbelief after an outward reformation",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "A stage still future when Christ spoke, after idolatry had been expelled at the return from exile",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "The destruction that swept away the nation and its privileges",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "The doubled subjection of anyone who falls from grace, in any age",
-      "who": [
-       "John Calvin",
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "John Lightfoot doubts the usual reading, since no devil cast out by Christ ever returned, and takes the parable to allude to Jewish exorcists and their figments"
-  ],
-  "themes": [
-   "apostasy",
-   "relapse",
-   "exorcism",
-   "judgment on Israel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
-   }
-  }
- },
- "46": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Chrysostom",
-   "Augustine",
-   "Jerome",
-   "Hilary",
-   "Gregory",
-   "Ambrose"
-  ],
-  "range": "46",
-  "pericope_label": "His mother and his brethren stood without",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "single"
+    "summary": "Calvin and Gill: the fault is ingratitude, not asking for a sign; the fish and the rule that a part of a day counts as a whole."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
+    "summary": "Poole: signs enough already; no sign of that nature; two natural days of the grave count."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: a heart wandering from God; the Hebrew way of reckoning days."
    },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, JFB and Robertson: unfaithful wife of the Lord; the resurrection as the sign; Jewish idiom for the days."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is 'three days and three nights' a literal count?",
+    "sides": [
+     {
+      "position": "No, the Jewish idiom counts any part of a day as a whole",
+      "holders": [
+       "Augustine",
+       "Clarke",
+       "Gill",
+       "Poole",
+       "JFB",
+       "Ellicott",
+       "Wesley",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why refuse a sign when God gave Gideon and Hezekiah signs?",
+    "sides": [
+     {
+      "position": "Because of their ingratitude and refusal to obey after many wonders",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "evil and adulterous generation",
+   "sign of Jonah",
+   "resurrection",
+   "three days and three nights",
+   "type of Christ"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "41": {
+  "range": "41-42",
+  "pericope_label": "The men of Nineveh and the queen of the south",
+  "voices": [
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Remigius",
+   "John Calvin",
+   "Jerome",
+   "Adam Clarke",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Chrysostom: the Jews will not repent after the resurrection as Nineveh did; the queen sought Solomon herself."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "majority"
+    "summary": "Jerome and Remigius: Jonah and Solomon compared with Christ; the Gentiles' faith above Israel's; Remigius allegorizes the queen."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the scribes are worse than the Ninevites; the Messiah is wiser than Solomon."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the more light men have, the greater the condemnation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: a whole people repented at one preacher."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and JFB: 'rise' is to stand as witnesses; something greater than Jonah and Solomon."
    }
   ],
   "debates": [
    {
-    "q": "Who were the brethren of the Lord?",
+    "question": "What does 'rise in judgment' mean?",
     "sides": [
      {
-      "a": "Not sons of Mary: brother has four scriptural senses, and Scripture never names them hers",
-      "who": [
-       "Jerome",
-       "John Wesley"
+      "position": "To stand up as witnesses",
+      "holders": [
+       "Vincent",
+       "Ellicott"
       ]
      },
      {
-      "a": "Children of his mother, the natural and obvious sense",
-      "who": [
-       "Albert Barnes",
-       "A.T. Robertson",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "a": "Undecidable: no adequate evidence that the word was used of cousins as such",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Why did they call him out?",
-    "sides": [
-     {
-      "a": "Love of honour, and a claim of authority over him before the crowd",
-      "who": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "a": "Concern: friends thought him beside himself, and his mother would take him home",
-      "who": [
-       "A.T. Robertson",
-       "John Wesley",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "a": "They kept outside because his own received him not",
-      "who": [
-       "Hilary"
+      "position": "To rise at the general resurrection and by example condemn",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Remigius"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Gregory makes a man Christ&rsquo;s brother by believing and his mother by preaching, begetting the Lord in a hearer&rsquo;s heart"
+   {
+    "voice": "Remigius",
+    "note": "Takes the verse to rule out two resurrections and a thousand-year interval; no other voice here discusses the millennium."
+   }
   ],
   "themes": [
-   "brethren of the Lord",
-   "the Virgin",
-   "kinship",
-   "preaching"
+   "Nineveh",
+   "queen of the south",
+   "greater than Jonah",
+   "condemn by example",
+   "Gentile faith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -3492,109 +2638,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
- "47": {
+ "43": {
+  "range": "43-44",
+  "pericope_label": "The unclean spirit returns",
   "voices": [
+   "Chrysostom",
+   "Jerome",
+   "Remigius",
+   "Raban",
+   "Gregory",
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "A.T. Robertson"
   ],
-  "range": "47-50",
-  "pericope_label": "Behold my mother and my brethren",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: a riddle of the coming calamities on the Jews; the warning extends to us."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome, Remigius, Raban and Gregory: the spirit's wanderings read of Jews, Gentiles or the faithful; allegorized."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin and Gill: the house is empty of the Spirit; outward professors are Satan's house still."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley and Clarke: the house is swept but empty of God; the soul has lost the life of godliness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: do not press every phrase; the Jews are the persons concerned."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Robertson: popular belief about demons in deserts; the house is empty, swept and garnished."
    }
   ],
   "debates": [
    {
-    "q": "Why does the reply sound like a disregard of his mother?",
+    "question": "Who are the 'dry places'?",
     "sides": [
      {
-      "a": "It is not: the question was a device to fix attention on the answer",
-      "who": [
-       "Albert Barnes"
+      "position": "The Gentiles",
+      "holders": [
+       "Remigius",
+       "Gill"
       ]
      },
      {
-      "a": "They had come to seize him, thinking him distracted",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "The hearts of the righteous or faithful",
+      "holders": [
+       "Gregory",
+       "Raban"
       ]
      },
      {
-      "a": "It was a reproof: Mary acted improperly in interrupting his teaching",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "It states a principle: spiritual ties outrank natural ones where they clash",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is it to do the will of the Father?",
-    "sides": [
-     {
-      "a": "Not perfect obedience to the law, but the obedience of faith to the Gospel",
-      "who": [
-       "John Gill",
-       "John Calvin"
-      ]
-     },
-     {
-      "a": "Inward fellowship: not the fact of baptism but what baptism signifies",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "a": "Spiritual union, which puts any believer on a level with his nearest kin",
-      "who": [
-       "Adam Clarke"
+      "position": "Deserts and barren places in popular belief",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Poole"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "A.T. Robertson notes that verse 47 is absent from the chief early manuscripts and was probably copied into Matthew from Mark or Luke"
+   {
+    "voice": "Jerome",
+    "note": "Doubts the reading that applies the parable to heretics and refers it to the Jewish people."
+   }
   ],
   "themes": [
-   "spiritual kinship",
-   "the Virgin",
-   "faith and obedience",
-   "discipleship"
+   "unclean spirit",
+   "empty, swept, garnished",
+   "dry places",
+   "worse than the first",
+   "apostasy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -3612,8 +2756,311 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "45": {
+  "range": "45",
+  "pericope_label": "The last state of that man",
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "John Lightfoot",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the seven spirits mean doubled subjection or a swarm of lusts; the saints are kept by the Spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: seven means many or complete; the warning reaches apostates."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Lightfoot: the parable portrays the nation's relapse into a worse state."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom does the worse last state warn?",
+    "sides": [
+     {
+      "position": "Believers who fall from grace",
+      "holders": [
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The Jewish nation of that generation",
+      "holders": [
+       "Ellicott",
+       "Lightfoot"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Lightfoot",
+    "note": "Reads the parable as an allusion to Jewish exorcists, whose cures gave only short lulls."
+   }
+  ],
+  "themes": [
+   "seven spirits",
+   "last state worse",
+   "apostasy",
+   "generation"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.26
+   }
+  }
+ },
+ "46": {
+  "range": "46",
+  "pericope_label": "His mother and his brethren stood without",
+  "voices": [
+   "Hilary",
+   "Augustine",
+   "Jerome",
+   "Chrysostom",
+   "John Chrysostom",
+   "Ambrose",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: the brethren's vainglory; birth of Christ profits nothing without virtue."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary, Augustine, Jerome and Ambrose: Jesus did not think meanly of his mother; Jerome sets out four senses of 'brethren'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Joseph's sons by a former wife, or Mary's sister's sons, the cousins of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: kinsmen, sons of Mary the wife of Cleopas, though Clarke thinks the children of Joseph and Mary as likely."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: most take brethren as kindred."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson: the natural meaning is Mary's own children; Ellicott says it cannot be settled."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the brethren of the Lord?",
+    "sides": [
+     {
+      "position": "Cousins or kinsmen",
+      "holders": [
+       "Jerome",
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Joseph's sons by a former wife",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Joseph and Mary's own children",
+      "holders": [
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Cannot be settled with certainty",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "brethren of the Lord",
+   "mother of Jesus",
+   "interruption",
+   "kinsmen"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "47": {
+  "range": "47-50",
+  "pericope_label": "Behold my mother and my brethren",
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke",
+   "John Wesley",
+   "Marvin Vincent",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: believers are his nearest relatives; the will of the Father is the obedience of faith."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the question was not disregard but followed their purpose to seize him; whoever does God's will is as dear to Christ as his mother."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: he did not slight his mother or brethren."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB: spiritual family above natural relationship; all disciples included."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Jesus rebuke his mother?",
+    "sides": [
+     {
+      "position": "Yes, her eagerness was improper",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "No, he did not slight her; he was displeased at the interruption",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Notes that Aleph, B, L and the Old Syriac omit v.47, as do Westcott and Hort."
+   }
+  ],
+  "themes": [
+   "spiritual family",
+   "will of my Father",
+   "brethren",
+   "interruption",
+   "obedience of faith"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  }

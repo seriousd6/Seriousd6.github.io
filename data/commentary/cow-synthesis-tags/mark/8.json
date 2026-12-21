@@ -8,62 +8,739 @@
    "Ambrose",
    "Pseudo-Jerome",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson defends the second feeding as a distinct event, arguing from the text that both evangelists give both miracles, keep the two different words for baskets apart, and report Jesus afterwards referring to the two incidents with the same distinction preserved."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: Christ fed the crowd because it was in danger and bore patiently with the disciples' dullness."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede makes the compassion a proof of the two natures in one Redeemer and casts out the error of Eutyches by it, since the pity is the feeling of humanity while the satisfying of four thousand with seven loaves is a work of Divine virtue; Gregory turns the clause into a rule for preachers, and Ambrose presses it on the hearer who will not stretch out his hand to receive."
+    "summary": "Bede, Remigius, Gregory, Ambrose: Christ's pity and his divine power in one person; spiritual readings of the loaves and the three days."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact answers the question of motive rather than history, that the Lord did not always work miracles about feeding lest men follow him for the sake of food, and would not have worked this one had he not seen the multitude in danger."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: Christ's compassion on souls and bodies and the crowd's zeal; the miracle proves his doctrine divine."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke prefers the reading that makes this again a great multitude rather than a very great one, on the authority of many manuscripts and versions and with Griesbach approving, and notes that such a multitude had been gathered once before."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: two real feedings, and the word for compassion."
    }
   ],
-  "debates": [
-   {
-    "question": "Did a second feeding so like the first really happen?",
-    "positions": "Robertson meets the objection head on and holds it easier to conceive that two such miracles were wrought than that the evangelists made a jumble of the whole business, the preserved distinction between the two words for baskets being his evidence; Theophylact does not argue the history but supplies a motive that would explain why such miracles were rare, that men should not follow him for the sake of food."
-   },
-   {
-    "question": "What does the compassion prove?",
-    "positions": "Bede takes it doctrinally, as a distinct operation of Divinity and of Manhood in one and the same Redeemer; Gregory takes it homiletically, that preachers must give the word of consolation lest men sink under the toil of this life for want of the food of truth; Ambrose takes it pastorally, that the good Lord will not dismiss men fasting but the hand must be stretched out to receive."
-   }
-  ],
+  "debates": [],
   "outliers": [
    {
-    "voice": "Ambrose",
-    "view": "Lays the failure on the receiver rather than the giver: whoever refuses to stretch forth his hand cannot find fault with him who pities and divides."
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the seven loaves as the gifts of the Spirit and the seven baskets as the seven churches."
    }
   ],
   "themes": [
-   "I have compassion on the multitude",
-   "three days and have nothing to eat",
-   "a distinct operation of Divinity and of Manhood",
-   "the word of consolation"
+   "compassion of Christ",
+   "three days in the wilderness",
+   "second feeding",
+   "two natures one person"
   ],
   "range": "1-2",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Theophylact",
+   "Remigius",
+   "Gregory",
+   "Ambrose",
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: the disciples did not yet believe in his power; the Lord bears with ignorance and sends none away fasting."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius, Gregory, Ambrose: no one is sent away unfed; the faintness on the way is the failing of this life."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: Christ considers our frame and acts at the last extremity; the doubts of the disciples magnify his power."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown on the wording, the remark peculiar to Mark and the sense of the disciples' question."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the disciples' question a lapse of faith or modest deference?",
+    "sides": [
+     {
+      "position": "They had forgotten the earlier miracle and did not rise to faith",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "They only said they had no means, leaving the Lord to decide",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "fasting crowd",
+   "Christ's foresight",
+   "disciples' question",
+   "wilderness"
+  ],
+  "range": "3-4",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.79
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Remigius",
+   "Bede",
+   "Theophylact",
+   "Pseudo-Jerome",
+   "Cyril of Jerusalem",
+   "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius, Bede and Pseudo-Jerome: thanks as an example; the apostles distribute; spiritual readings of loaves and ground."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Cyril of Jerusalem: seven as the Spirit's number; Cyril on the words of institution."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: obedience despite dullness; Christ used all he had."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown on posture, tenses and the two distinct miracles."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the seven loaves as the gifts of the Holy Spirit."
+   }
+  ],
+  "themes": [
+   "seven loaves",
+   "giving thanks",
+   "the disciples distribute",
+   "reclining on the ground"
+  ],
+  "range": "5-6",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.37
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Bede",
+   "Theophylact",
+   "Pseudo-Jerome",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Pseudo-Jerome: spiritual readings of the baskets and the leftovers."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: Christ sends no one away fasting; four thousand as men perfect in the virtues."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Jamieson, Fausset and Brown: a full meal and abundance; the two miracles are distinct."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Christ the true bread from heaven; Mark's detail on the fishes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott and Vincent on the wording of the fishes, fragments and numbers."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Theophylact",
+    "note": "Reads the four thousand as men perfect in the four virtues."
+   }
+  ],
+  "themes": [
+   "small fishes",
+   "seven baskets",
+   "four thousand",
+   "two distinct miracles",
+   "Christ the bread of life"
+  ],
+  "range": "7-9",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.63
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Theophylact",
+   "Augustine",
+   "Bede",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Bede: one place under two names; the Pharisees wanted a heavenly manna."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: he withdrew so as not to be made king; the heavenly signs belong to the second Advent."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: they came in bad faith and the Lord gave no sign to curiosity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown on Dalmanutha, the dispute and the meaning of sign."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What kind of sign from heaven did the Pharisees want?",
+    "sides": [
+     {
+      "position": "Manna from heaven like Moses",
+      "holders": [
+       "Bede"
+      ]
+     },
+     {
+      "position": "Wonders in the sky, since they thought his earthly miracles came from Beelzebub",
+      "holders": [
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "A sign such as Moses, Joshua and Elijah gave, as a test of his power",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Dalmanutha",
+   "Pharisees tempting",
+   "sign from heaven",
+   "unbelief"
+  ],
+  "range": "10-11",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Augustine",
+   "Bede",
+   "Theophylact",
+   "John Calvin",
+   "John Gill",
+   "Matthew Henry",
+   "John Lightfoot",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Bede: Mark and Matthew agree; the sign from heaven was withheld from tempters and given to seekers at the Ascension; Christ grieves over error as a man."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: he leaves the incurable."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill and Henry: the Lord's real grief in his human spirit, and the sin of prescribing signs to God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the groan for their obstinacy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown on the Hebrew oath form and the omission of Jonah."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "John Lightfoot",
+    "note": "Gives a rabbinic story of refused signs in place of a comment."
+   }
+  ],
+  "themes": [
+   "the Lord's groan",
+   "no sign to this generation",
+   "sign of Jonah omitted",
+   "he left them"
+  ],
+  "range": "12-13",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.45
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Bede",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the leaven is Pharisaic tradition above God's law and Herodian vice; they forgot bread in their eagerness to follow."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: the leaven is corrupt doctrine; the forgetting was providential; the disciples missed his power."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: what the leaven means, the disciples' quarrel and the duty to remember God's past works."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: Pharisees and Sadducees as opposite extremes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown on the one loaf, the imperfect tense and leaven's spreading quality."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the Herod whose leaven is named?",
+    "sides": [
+     {
+      "position": "Herod and his courtiers were Sadducees or sided with them, so the leaven is the same",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Herod's party differs from both and stands for political error or longing for a sign of his own choosing",
+      "holders": [
+       "Robertson",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "one loaf",
+   "leaven of the Pharisees and Herod",
+   "disciples' misunderstanding",
+   "remembering God's works"
+  ],
+  "range": "14-16",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Matthew Henry",
+   "John Wesley",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Henry: Christ's omniscience, the exact recall of the baskets, and distrust aggravated by past mercies."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the apostles were hardened only in present want of understanding, not judicially."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott and Jamieson, Fausset and Brown on the six questions, the two kinds of basket and the Lord's hurt."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "hardened heart",
+   "six questions",
+   "twelve and seven baskets",
+   "remembering the miracles"
+  ],
+  "range": "17-21",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.5
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Bede",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Pseudo-Jerome",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Wesley",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Pseudo-Jerome: the leading out as an example of avoiding favour; the spittle as the Spirit's grace."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom: the town's unbelief; hand as working, spittle as the word."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the town was unworthy; the means as signs; condescension of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley: the town's obstinacy and the zeal to do good."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott, Barnes and Jamieson, Fausset and Brown on the place, the tenses and the secrecy."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Jesus lead the man out of town?",
+    "sides": [
+     {
+      "position": "Because Bethsaida was unworthy of any further miracle",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Henry",
+       "Theophylact",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "To avoid applause and the Pharisees' hostility, a season of withdrawal",
+      "holders": [
+       "Barnes",
+       "Robertson",
+       "Bede"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Bethsaida",
+   "blind man brought by friends",
+   "led by the hand",
+   "spittle as sign"
+  ],
+  "range": "22-23",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -86,735 +763,90 @@
    }
   }
  },
- "3": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Albert Barnes"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes who followed and what it cost them, that the common people had more honesty and therefore more true wisdom than their leaders, that they were generally of the meaner sort with whom Christ was familiar because he had made himself of no reputation, and that true zeal makes nothing of hardships in the way of duty."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill states the disciples failure plainly, that they had forgotten the late feeding of five thousand though they now had a smaller number and more provisions, and reads the clause about sending them away fasting as evidence that they had eaten nothing that whole day."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson keep to small words, Ellicott noting that the clause about coming from afar is spoken by our Lord and stands in the perfect tense and that the term for the desert place is abstract and suggests loneliness, Robertson that the detail of their coming from far is in this Gospel alone and that the disciples do not rise to faith in the unlimited power of Jesus after all they have seen."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact agrees that they neither understood nor believed in his virtue notwithstanding former miracles, but makes the response the lesson, that the Lord does not blame them and so teaches us to bear with the ignorance of ignorant men."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke measures the danger in the verse, that divers of them could not possibly reach their respective homes without perishing unless they got food."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How is the disciples question to be judged?",
-    "positions": "Gill and Robertson both state the failure without excuse, that they had forgotten the greater miracle and feel as helpless as before; Theophylact grants the same fact but shifts the weight to Christ response, that he does not blame them, and makes the forbearance the thing to be learned."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "view": "Turns the three days without food into an answer to a charge, that after this no Pharisee should say Christ disciples do not fast, and recalls an old saying among the Puritans that bread and the gospel are good fare."
-   }
-  ],
-  "themes": [
-   "whence can a man satisfy these men",
-   "divers of them came from far",
-   "here in the wilderness",
-   "bread and the gospel are good fare"
-  ],
-  "range": "3-4",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.23
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Remigius denies that ignorance prompted the question about the loaves, holding that from their answering seven the miracle might be noised abroad and become better known in proportion to the smallness of the number, and draws from the thanksgiving an example for all gifts conferred from heaven; Bede reads the whole distribution allegorically, the breaking as the opening of mysteries and the handing of the loaves to the disciples as the assigning of the spiritual gifts of knowledge to the Apostles."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott corrects the posture, noting that the Greek implies the usual Eastern reclining rather than our sitting; Robertson watches the tenses, a single act of breaking followed by an imperfect that keeps the giving going."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem reads the gesture eucharistically, setting beside it the Apostle account of the night of the betrayal and asking who shall dare doubt after the words spoken over the bread and the cup."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley draws the plainest doctrine, that the miracle was intended to demonstrate that Christ is the true bread which comes down from heaven, since he who was almighty to create bread without means to support natural life could not want power to do the same for spiritual life."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did he ask how many loaves they had?",
-    "positions": "Remigius denies ignorance and makes the question a means of publicity, that the answer seven might fix the smallness of the means in the memory of the witnesses; Bede does not treat the question as needing a motive at all and reads the sequence that follows as a figure of the two Testaments."
-   },
-   {
-    "question": "What does the breaking of the bread signify?",
-    "positions": "Bede reads it as the opening of mysteries and the commissioning of the Apostles to distribute the food of life by their ministry; Cyril of Jerusalem reads it as the institution of the Eucharist, appealing to the words over the bread and the cup; Wesley reads it as a demonstration that Christ is the true bread from heaven; Ellicott and Robertson read only the posture and the tenses."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Bede",
-    "view": "Marks the difference from the earlier feeding as a difference of covenants, the grass there signifying the letter of the Old Testament full of spiritual grace and the bare ground here the truth and grace of the New, which bids us leave even the earth itself and our temporal goods."
-   }
-  ],
-  "themes": [
-   "how many loaves have ye",
-   "he gave thanks and brake",
-   "set before the people",
-   "the true bread from heaven"
-  ],
-  "range": "5-6",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.66
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact allegorises the numbers throughout, the three days for the baptized since baptism is called illumination, the seven loaves for spiritual discourses since seven points to the Holy Ghost who perfects all things, and the four thousand for men perfect in the four virtues who being more advanced ate more and left fewer fragments; he also notes that the disciples and not the multitude gathered the remains, and makes it a lesson in contentment."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Pseudo-Jerome makes the seven loaves the gifts of the Holy Spirit and the seven baskets the seven Churches, reads the four thousand as the year of the new dispensation with its four seasons, and takes the small fishes for the books of the New Testament or else for the saints snatched from the troubled waves of this world; Bede reads the distance travelled morally, that those who return to repentance after crimes of the flesh come to the Lord from afar in proportion as they have wandered."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson insists the term for what was left means an overplus or abundance, the remains of broken pieces not used and not merely scraps or crumbs, and notes that this Gospel mentions the fishes last as though they were served after the food; Ellicott renders the word simply as fragments."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distinguishes what is merely surprising from what is astonishing, that the food should divide so far that every one had a piece is surprising, but that all should be satisfied to the full is the amazing thing."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What do the numbers stand for?",
-    "positions": "Theophylact assigns the seven to the Holy Ghost who perfects all things and the four thousand to men perfect in the four virtues; Pseudo-Jerome assigns the seven loaves to the gifts of the Spirit and the seven baskets to the seven Churches, and the four thousand to the four seasons of the new dispensation; Bede leaves the numbers and reads the distance travelled instead, of the Gentiles who came from afar while the Jews came from near."
-   },
-   {
-    "question": "How much was left over?",
-    "positions": "Robertson presses the word as meaning an overplus, an abundance of broken pieces not used; Ellicott renders it flatly as fragments; Theophylact takes the smaller quantity than at the earlier feeding as proof that these hearers were the more advanced."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Theophylact",
-    "view": "Draws a rule of life from who picked up the remains, that since the disciples and not the multitude took them up we should be content with what is sufficient and look for nothing beyond."
-   }
-  ],
-  "themes": [
-   "they did eat and were filled",
-   "seven baskets",
-   "four thousand",
-   "a few small fishes"
-  ],
-  "range": "7-9",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.28
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Theophylact",
-   "Augustine",
-   "Bede",
-   "Pseudo-Chrysostom",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine holds it beyond doubt that the place is the same under another name, and notes that several manuscripts even of this Gospel have only the other form; Bede reads the demand for a sign as an appeal to precedent, that he who had twice fed thousands with a few loaves should now, after the example of Moses, refresh the whole nation with manna sent down from heaven."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes the divergence of names as an instance of Mark independence, since he uses a name mentioned by no other writer; Robertson agrees both names are unknown elsewhere while placing them in the same region on the western side of the lake, notes that this Gospel alone says the disciples were with him, and observes that the Pharisees have now been joined by the Sadducees for the first time and began a dispute rather than an inquiry."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact supplies the motive for the crossing rather than the geography, that after the miracle of the loaves he retires at once lest the multitudes take him to make him a king, describes the sign demanded as the sun and moon made to stand still or hail brought down since they supposed he could do signs on earth only by Beelzebub, and explains the refusal by the calendar of providence, that the time of signs from heaven belongs to the second Advent when the powers of heaven shall be shaken, whereas in the first Advent all things are full of mercy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the manner rather than the content, that they came forth on purpose to question with him, not to propose questions that they might learn but to cross question him that they might ensnare, observes that a sign from heaven had already been given at the baptism in the descent of the dove and the voice, and doubts that another would have helped, since obstinate unbelief will have something to say however unreasonable and they that will not be convinced shall not."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why do the Gospels name the place differently?",
-    "positions": "Augustine says we cannot doubt it is the same place under another name and cites manuscripts; Ellicott takes the divergence as evidence of this evangelist independence; Robertson leaves both names unidentified and settles only for the same region."
-   },
-   {
-    "question": "What sign were they asking for?",
-    "positions": "Theophylact describes something spectacular in the sky, the sun and moon stayed or the atmosphere changed, on the assumption that his earthly works were credited to Beelzebub; Bede makes it a demand for manna after the example of Moses; Henry denies it was a request at all and calls it a cross examination meant to ensnare."
-   },
-   {
-    "question": "Why was such a sign withheld?",
-    "positions": "Theophylact answers by the season of providence, that signs from heaven belong to the second Advent and not to the first, which is full of mercy; Bede answers by the audience, that the sign is withheld from a generation that tempts and granted to a generation that seeks, and finds it given in the Ascension; Henry answers by the futility, that obstinate unbelief would have found something to say in any case."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "view": "Observes that the sign from heaven they demanded had already been given at the baptism, in the descent of the dove and the voice, and that they might have seen it had they attended."
-   }
-  ],
-  "themes": [
-   "the parts of Dalmanutha",
-   "seeking of him a sign from heaven",
-   "tempting him",
-   "signs from heaven belong to the second Advent"
-  ],
-  "range": "10-11",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes the verb for the sigh is the only instance of its compound in the New Testament with the preposition intensifying it, and identifies the form of the refusal as a conditional clause with the conclusion unexpressed, an aposiopesis imitating the Hebrew and the only such construction in the New Testament outside quotations; Barnes holds that a sign was promised but not the one demanded and not because they demanded it."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede sets the groan against the thanksgiving of the previous scene and makes the pair a portrait of one nature, that bearing about with him the feelings of human nature he grieves over errors as he rejoices over salvation, and reads the clause as an oath with its conclusion left unspoken, comparing the Psalm in which God swears by his holiness; Augustine insists the two accounts do not conflict, since the blank refusal here must be understood of such a sign as they asked."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill locates the cause of the groan in the hardness of their hearts, the malignity of their minds and the insincerity of their intentions, since they had no view to come at truth by the enquiry; Calvin presses the same point against an imagined objector, that the words are added emphatically so that no sophist might allege that Christ resorted to outward attitudes to express a grief he did not inwardly feel."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry generalises the grief, that the infidelity of those who have long enjoyed the means of conviction troubles the Lord Jesus, since sinners stand in their own light and put a bar in their own door."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact draws the practical rule from the leaving, that where there is hope of correction it is right to remain but where the evil is incorrigible we should go away."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the sigh show?",
-    "positions": "Robertson takes it lexically, that the intensified compound shows a sigh from the bottom of his heart and a human spirit stirred to its depths; Gill and Henry locate the cause in the hearers, their insincerity and their long-resisted means of conviction; Bede pairs it with the earlier thanksgiving as evidence of one and the same human nature; Calvin argues from the wording that the grief was inward and not a gesture."
-   },
-   {
-    "question": "Was the refusal of a sign absolute?",
-    "positions": "Augustine and Barnes hold that it was not, the refusal being of the sign they asked for while another was promised, which this evangelist simply omits; Robertson reports the contrary judgement that the mention of the prophet was itself an absolute refusal of signs in their sense; Ellicott records only the omission."
-   },
-   {
-    "question": "Was it worth staying to argue?",
-    "positions": "Theophylact makes the departure a rule, that where there is hope of correction it is right to remain but where the evil is incorrigible we should go away; Gill says the same of the leaving, that these were men with whom it was not worth while to discourse; Robertson notes drily that the rabbis were splitting hairs over the miracles as having a possible natural explanation, and that when he did rise on the third day the council refused to be convinced."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "view": "Reads the emphatic wording as a guard against sophistry, lest anyone allege that Christ resorted to outward attitudes to express a grief he did not inwardly feel."
-   },
-   {
-    "voice": "John Lightfoot",
-    "view": "Meets the demand with a story instead of a comment, of a teacher who summoned a tree, a river and the walls of the school to witness for his tradition and received each sign in turn, only to be told that a proof is not to be fetched from such things."
-   }
-  ],
-  "themes": [
-   "he sighed deeply in his spirit",
-   "there shall no sign be given",
-   "he left them",
-   "an oath with the conclusion unspoken"
-  ],
-  "range": "12-13",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.56
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede raises the oddity as a question, how they could have no bread when they had filled seven baskets before embarking, and treats the forgetfulness as a credit to them, a proof how little care they had for the flesh; he also supplies a catalogue of what each leaven means, the traditions of men set above the divine law on one side and adultery, murder, rash swearing and a pretence of religion on the other, and completes the figure by making the true doctrine the food with which the people of God was nourished."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact makes the same forgetfulness a discipline rather than a virtue, holding that by a special providence they forgot so that being blamed by Christ they might become better and arrive at a knowledge of his power, and reads the leaven as hurtful and corrupt doctrine full of the old malice, identifying the Herodians as teachers who said that Herod was the Christ; Pseudo-Chrysostom squares the Gospels by counting, that all three name the Pharisees as the chief party while two each mention one secondary sect."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the verse as continuous with what precedes rather than as a new section, notes the single loaf as another item peculiar to this Gospel, and infers from the phrase that others besides Pharisees were among the earlier questioners; Robertson supplies the arithmetic that makes it vivid, one loaf for thirteen hungry men, divides the two parties as bad politics and bad theology, and notes from the imperfect tense that the warning was repeated; Barnes holds that Christ probably cautioned them against all three parties and that the evangelists therefore speak the same thing."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley describes the pair as two opposite extremes."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why had the disciples forgotten the bread?",
-    "positions": "Bede credits it to their unworldliness, that in their eagerness to follow the Lord even the necessity of refreshing their bodies had escaped their minds; Theophylact credits it to providence arranging their correction, that they might be blamed and so become better; Robertson and Ellicott read it as a plain circumstance and count the loaf."
-   },
-   {
-    "question": "Why does this Gospel name Herod where the other names the Sadducees?",
-    "positions": "Barnes holds that all three parties were probably included and that each evangelist recorded part; Pseudo-Chrysostom reaches the same result by counting the accounts and calls this a supplement to the other narrative; Robertson does not harmonise but divides them by kind, bad politics against bad theology; Wesley calls them two opposite extremes."
-   },
-   {
-    "question": "What is the leaven?",
-    "positions": "Theophylact makes it corrupt doctrine full of the old malice; Bede itemises it as tradition set above the law and as a catalogue of moral crimes, and completes the figure by making true doctrine the food; Robertson and Ellicott attend to the repetition of the warning rather than its content."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Bede",
-    "view": "Turns the empty bag into praise, taking the forgotten bread as a proof how little care the disciples had for the flesh."
-   }
-  ],
-  "themes": [
-   "neither had they in the ship more than one loaf",
-   "the leaven of the Pharisees",
-   "the leaven of Herod",
-   "they reasoned among themselves"
-  ],
-  "range": "14-16",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.84
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson counts six keen questions here against four in the parallel, sets out what each touches from the intellect to the memory of both feedings with the two words for baskets kept apart, quotes two harsh judgements that the Twelve are for the time wayside hearers with hearts like a beaten path, and reads the final question as the measure of the failure while noting from the parallel that they did understand in the end; Ellicott notes that the question about the hardened heart is peculiar to this Gospel and that the expression of indignant astonishment is characteristically more vivid here."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley grants that our Lord affirms of all the apostles that their hearts were hardened and that having eyes they saw not, in the very same expressions used elsewhere of outsiders, and then draws the line, that it is certain they were not judicially hardened, so that these strong expressions need not import anything more than a present want of spiritual understanding."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the eyes and ears both ways, of the body and of the understanding, since they had seen the miracles with bodily eyes and taken little notice while the eyes of their understanding, though enlightened by Christ, still saw things very darkly; and he marks the sequence, that since they remembered the miracles and their circumstances so well the question that follows is the one they could not answer."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How severe is the diagnosis of the disciples meant to be?",
-    "positions": "Wesley guards it explicitly, conceding the words are the same used of outsiders but insisting the apostles were not judicially hardened and that nothing more than a present want of spiritual understanding need be meant; Robertson lets the severity stand and quotes judgements sharper still, that they are for the time wayside hearers into whose beaten path the higher truths cannot sink; Gill sits between, allowing enlightenment and dimness together."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Notes that the disciples had once claimed to understand the parables, but that was a long time ago, and that the teacher must have patience if his pupils are to understand."
-   }
-  ],
-  "themes": [
-   "have ye your heart yet hardened",
-   "having eyes see ye not",
-   "how many baskets full of fragments",
-   "how is it that ye do not understand"
-  ],
-  "range": "17-21",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.82
-   }
-  }
- },
- "22": {
-  "voices": [
-   "Gloss",
-   "Bede",
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Pseudo-Jerome",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the cure as recorded by this evangelist only, judges from the places named before and after which town is meant, and adds that this and the cure of the deaf man are the only instances of the gesture in the first three Gospels and one of the links connecting this Gospel with the fourth; Robertson notices the dramatic present tenses, observes that Jesus keeps the utmost secrecy here as in the other cure this Gospel alone records, and declines to say why; Barnes denies any natural efficacy in the spittle and makes it a sign, and proposes that Christ wished to avoid a multitude and the designs of the Pharisees."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry argues from what was not done, that had privacy alone been wanted a house or an inner chamber would have served, so the leading out was meant to upbraid the town with the mighty works done there in vain, telling her she was unworthy to have more done within her walls, though he allows also that the open fields gave a larger prospect on which to try the recovered sight."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the same view of the reproach and adds that when a people do not improve the light they receive their candlestick is removed, and turns the spittle into a rule about miracles, that true miracles never effect by power what could be done by natural means while false ones are wrought without reason or necessity and are detected by it; Wesley agrees that the leading out was a reproach."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact locates the fault in the bystanders instead, that the faith of those who brought the man was not true faith, so that he was led away lest he take hurt in his soul from them."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede takes the spittle, as proceeding from the Head, to point out the grace of the Holy Ghost, and the taking of the hand as a strengthening for the practice of good works."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies the local colour, a fishing town and the city of Andrew and Peter and Philip, and dismisses a variant reading that gives another name altogether."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did he lead the man out of the town?",
-    "positions": "Henry makes it a reproach to the town, since privacy could have been had indoors; Clarke and Wesley agree and Clarke generalises that an unimproved light has its candlestick removed; Theophylact blames the bystanders and their imperfect faith, from whom the man might take hurt in his soul; Barnes proposes avoidance of the crowd and of the designs of the Pharisees; Robertson declines to choose and calls it a season of retirement."
-   },
-   {
-    "question": "What was the spittle for?",
-    "positions": "Barnes makes it a sign accompanying rather than effecting the cure, the eyes being probably gummed shut; Clarke makes it a natural means used precisely because it needed no miracle, and builds a test for true miracles on the distinction; Pseudo-Chrysostom makes both gestures symbols, the hand for working and the spittle for the word proceeding out of the mouth; Bede makes it the grace of the Holy Ghost as proceeding from the Head."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "view": "Builds a general test for miracles out of the spittle, that true miracles never effect by power what could be done by natural means, whereas false ones are wrought without reason or necessity and are detected by that."
-   }
-  ],
-  "themes": [
-   "he cometh to Bethsaida",
-   "led him out of the town",
-   "when he had spit on his eyes",
-   "put his hands upon him"
-  ],
-  "range": "22-23",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
  "24": {
   "voices": [
+   "Bede",
+   "Pseudo-Chrysostom",
+   "Theophylact",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact says the man did not see perfectly at once because he had not perfect faith, since healing is bestowed in proportion to faith; Pseudo-Chrysostom says the same of the weak faith both of the man and of those who brought him, and notes that the question whether he could see anything was put to no one else Christ healed."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Bede makes the gradualness a demonstration rather than a limitation, that though by one word he could have cured the man wholly and at once he cures by degrees to show the greatness of human blindness, and supplies the comparison from ordinary experience that trees standing thick together look so to men who see them from afar or by the dim light of night, then reads it morally of one who cannot distinguish good from evil."
+    "summary": "Bede: the gradual cure shows the depth of human blindness and the steps of grace."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom and Theophylact: the partial cure matched weak faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill, Poole and Henry: Christ's liberty of method; the picture of spiritual enlightenment by degrees."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: men told from trees only by their motion."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes makes it pedagogy, that a partial restoration was evidence Christ could restore wholly and so drew the man to exercise faith anew; Robertson records that this is the single case of a gradual cure among the healings and that the reason for the method is not given, and calls the verse a vivid description of dawning sight; Ellicott reports that the better manuscripts give two different words for two forms of perception and extends the figure to a stage of spiritual growth that needs a second touch."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin refuses every reason drawn from the patient and locates it entirely in the physician, holding that Christ proceeded so to prove he had full liberty as to his method and was not restricted to a fixed rule, so that the grace poured out suddenly on others flowed by drops on this man; and he presses the logic of the man answer, that he speaks only by conjecture, inferring from the motion that what he perceives in an erect posture must be men."
+    "summary": "Robertson, Ellicott, Vincent, Barnes and Jamieson, Fausset and Brown on the reading, dawning sight and the faith strengthened."
    }
   ],
   "debates": [
    {
     "question": "Why was the cure gradual?",
-    "positions": "Theophylact and Pseudo-Chrysostom answer from the man imperfect faith and from the faith of those who brought him, healing being bestowed in proportion to faith; Bede answers that it is a demonstration of how great human blindness is, since by one word he could have cured wholly; Barnes answers that a partial cure was evidence drawing the man to exercise faith anew; Calvin rejects every reason drawn from the patient and locates it in Christ liberty of method; Robertson declines to give a reason at all and notes only that this is the single gradual cure."
+    "sides": [
+     {
+      "position": "To show Christ's freedom of method",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Because of the weak faith of the man and his friends",
+      "holders": [
+       "Pseudo-Chrysostom",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "To strengthen the man's faith and show the stages of grace",
+      "holders": [
+       "Barnes",
+       "Bede"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "view": "Denies that anything in the blind man explains the method, and reads the two stages as a proof that Christ was not restricted to a fixed rule, the grace that elsewhere was poured out suddenly here flowing by drops."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "I see men as trees walking",
-   "he had not perfect faith",
-   "the greatness of human blindness",
-   "a second touch of the divine hand"
+   "men as trees walking",
+   "gradual healing",
+   "dawning sight",
+   "spiritual illumination by degrees"
   ],
   "range": "24",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -833,7 +865,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.82
+    "expansion": 0.59
    }
   }
  },
@@ -842,50 +874,62 @@
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the miracle as a picture of enlightening grace; Bethsaida's contempt of the gospel; the miracle hidden until Christ's death and glory."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reports that the better copies read that he saw all things rather than all men since his earlier view had been confused, reads the prohibition geographically as showing the man did not live in the village, notes that a miracle recorded by no other evangelist is one more proof that this Gospel did not abridge the first, and turns the gradualness into an address to the reader, that however insignificant means may appear they are divinely efficacious when Christ chooses to work by them."
+    "summary": "Clarke: Christ is sovereign of his graces and small means are efficacious."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott agrees on the reading and adds that the received text uses a word implying he was far-sighted as well as clear-sighted, and reads the prohibition as spiritual discipline prescribed after the cure as well as before, partly because the restored power called for prayer over its right use and partly because Christ would not seem to court publicity; Robertson parses the verse as a sequence of an effective aorist, a double compound and an imperfect, and derives the adverb from words meaning afar and radiance; Barnes takes the prohibition as prudence, lest the jealousy of the Pharisees be excited."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill draws one small conclusion from the second laying on of hands, that it settles what the earlier verse left vague, since the hands were evidently placed on the eyes after the spittle; Calvin reports the conjecture that the town was being punished and declines to rest on it, holding instead that no miracle was performed in order to remain perpetually buried and that this one was to be concealed only until, having expiated the sins of the world by his death, he should ascend to the glory of the Father."
+    "summary": "Robertson, Ellicott, Vincent, Barnes and Jamieson, Fausset and Brown on the reading, the tenses and the command of silence."
    }
   ],
   "debates": [
    {
-    "question": "Why was the man forbidden to go into the town?",
-    "positions": "Barnes makes it prudence against the jealousy of the Pharisees; Clarke makes it geography, since the man was sent home and told not to enter the village; Ellicott makes it spiritual discipline, a caution against the hasty utterances of a new-born excitement; Calvin reports and declines the conjecture that the town was under punishment, and sets a time limit on the concealment instead."
+    "question": "Why did he forbid the man to enter the town?",
+    "sides": [
+     {
+      "position": "Judgment on Bethsaida's unbelief",
+      "holders": [
+       "Gill",
+       "Calvin (as one conjecture)"
+      ]
+     },
+     {
+      "position": "To avoid commotion and the Pharisees' jealousy and as a spiritual discipline",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "Draws a pastoral application from the prohibition, that a first clear apprehension of spiritual truth is not well followed by the hasty utterances of a new-born excitement."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "he saw every man clearly",
-   "made him look up",
-   "neither go into the town",
-   "concealed until he should ascend"
+   "second touch",
+   "seeing clearly",
+   "sent home",
+   "silence about the miracle"
   ],
   "range": "25-26",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -904,7 +948,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.24
    }
   }
  },
@@ -915,59 +959,47 @@
    "Pseudo-Chrysostom",
    "Chrysostom",
    "Origen",
+   "Cyril of Jerusalem",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "A.T. Robertson"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Robertson explains why the district mattered, that it lies on a spur of a mountain in territory ruled by Philip so that Jesus was safe from Herod Antipas and from the Pharisees and Sadducees and would have his best opportunity to teach the disciples about the crucifixion, and puts the question in historical terms, that the disciples had confessed him as Messiah before but Jesus had ceased to use the word to avoid political complications, so that the question is whether they still believed it after the defections they had seen."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede identifies the town and its renaming in honour of the emperor, and explains the order of the two questions, that he asks the opinion of men first in order to try the faith of the disciples lest their confession should appear to be founded on common opinion."
+    "prevalence": "several",
+    "summary": "Bede and Origen: the question tests the disciples against common opinion; Mark omits Matthew's blessing."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom says the manner of the question was itself designed to lead them to higher thoughts, that they might not agree with the multitude; Theophylact gives the same reason in his own terms, that having taken them far from the Jews he asks about himself so that they might speak the truth without fear; Cyril of Jerusalem gives the fullest account, that our Lord had lately become Man and was by the many unknown, and wishing to teach what was not known he asked them, not from vain-glory but lest, dwelling with the Only-begotten of God, they should think lightly of him as of some mere man."
+    "prevalence": "majority",
+    "summary": "Theophylact, Chrysostom, Pseudo-Chrysostom and Cyril of Jerusalem: the question lifts the disciples above the crowd's view; the apostles should know him."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the crowd's high but short opinions and the expectation of Elijah."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry draws the human lesson, that although it is a small thing to be judged of men it may sometimes do us good to know what is said of us, not that we may seek our own glory but that we may hear our faults."
+    "summary": "Robertson: the region of Caesarea Philippi as a safe place for teaching."
    }
   ],
-  "debates": [
-   {
-    "question": "Why did he ask what men said of him?",
-    "positions": "Bede makes it a test of the disciples, the common opinion being asked first so that their confession should not appear founded on it; Chrysostom and Theophylact make it a lifting of their thoughts above the multitude and a removal of their fear; Cyril of Jerusalem denies vain-glory outright and makes it instruction, lest those who dwelt with him should think lightly of him as a mere man; Robertson makes it a test of whether the earlier confession had survived the defections."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "view": "Holds that those outside might be excused their ignorance, but that Apostles who in his name cleansed lepers and cast out devils ought not to have been ignorant of him through whom they did those works."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "whom do men say that I am",
-   "John the Baptist",
-   "Elias, or one of the prophets",
-   "the towns of Caesarea Philippi"
+   "Caesarea Philippi",
+   "Whom do men say",
+   "John, Elijah, a prophet",
+   "testing the disciples"
   ],
   "range": "27-28",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -986,7 +1018,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.13
    }
   }
  },
@@ -1125,58 +1157,70 @@
  },
  "31": {
   "voices": [
-   "John Gill",
-   "A.T. Robertson",
-   "John Wesley",
+   "Theophylact",
    "Cyril of Jerusalem",
-   "Albert Barnes",
-   "Adam Clarke"
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Cyril of Jerusalem: the passion is the mystery of salvation and willingly undertaken."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the cross is determined by God and foretold; the disciples' hopes of a temporal kingdom."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Gill says that until this point he had said nothing of his sufferings in express terms, but that now, they being firmly established in the faith of him as the Messiah, he thought it proper to inform them, and that it was spoken before them all in plain words without a figure, freely and boldly and with an undaunted courage."
+    "summary": "Wesley: spoken in express terms."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson dates the teaching from the confession, notes that the death is to come at the hands of a council in which the two parties had about equal strength, remarks that the resurrection on the third day made no impression on their minds, and takes on the dispute over the phrase about three days, holding that it must have the same sense as the third day in the other Gospels or the accounts are hopelessly contradictory; Barnes says the saying was without parables so that there could be no possibility of misunderstanding."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact orders the two events the same way, that only after the Lord had accepted the confession of disciples who called him true God did he reveal to them the mystery of the Cross."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke notes that the disciples now began fully to understand him and that the observation about the plainness is this evangelist own addition; Wesley adds that till now he had only intimated it."
+    "summary": "Robertson and Vincent on the new stage of teaching and its plainness."
    }
   ],
   "debates": [
    {
-    "question": "Does after three days mean the third day or the fourth?",
-    "positions": "Robertson reports that some stickle for a strict reading that would put the rising on the fourth day, and answers that the phrase must have the same sense as the third day in the other two Gospels or the accounts are hopelessly contradictory, since in popular language after three days can and often does mean on the third day while the fourth day is impossible."
+    "question": "What does 'after three days' mean?",
+    "sides": [
+     {
+      "position": "Within the third day, as in Matthew, with the Greek word read as 'in'",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Counted from his betrayal and arrest",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Observes that although the resurrection on the third day was mentioned it made no impression on their minds, this rainbow on the cloud not being seen."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "he began to teach them",
-   "the Son of man must suffer many things",
-   "after three days rise again",
-   "he spake that saying openly"
+   "first plain prediction of the passion",
+   "rejected by the Sanhedrin",
+   "resurrection on the third day",
+   "spoken openly",
+   "Peter's rebuke"
   ],
   "range": "31-32",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1195,67 +1239,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.47
+    "expansion": 0.37
    }
   }
  },
  "33": {
   "voices": [
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Chrysostom",
+   "Cyril of Jerusalem",
    "John Gill",
-   "Albert Barnes",
-   "A.T. Robertson",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "A.T. Robertson",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede excuses Peter furthest, saying he speaks with the feelings of a man who loves and desires, as if to say that this cannot be, and that his ears cannot receive that the Son of God is to be slain."
-   },
-   {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom explains rather than excuses, asking how one gifted with a revelation from the Father could so soon fall, and answering that he had learnt by revelation that Jesus was the Christ but the mystery of the cross and resurrection had not yet been revealed to him, and noting that Peter alone from the fervour of his disposition had the boldness to dispute; Theophylact gives the harshest reading, that Satan alone was unwilling Christ should suffer and the race of man be saved, so that Peter, savouring the things of Satan, is called by the adversary name; Pseudo-Chrysostom draws the finest distinction, that Christ did not say get thee behind me to the devil when he was tempted but says it to Peter, so that to Peter it means follow me and resist not the design of my voluntary Passion; Cyril of Jerusalem reads the exchange as proof of willingness, that he spoke of his passion beforehand and came to it not unwillingly but willing."
+    "prevalence": "majority",
+    "summary": "Theophylact, Chrysostom, Pseudo-Chrysostom and Cyril of Jerusalem: Satan means adversary; Peter resisted the voluntary passion but did not yet know the mystery."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Robertson agrees it was more than mere officiousness, that Peter had not risen above the level of ordinary men and deserves the name whose role he was acting, and that the temptation offered on the mountain was here offered again; he supplies the staging that makes the rebuke public, that Peter had drawn Jesus aside privately but Jesus wheeled round on him and so brought the other disciples into plain view, a touch only in this Gospel, and suspects the others may have shared Peter mind."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry: the things of God are the sufferings; Peter's affection was mistaken."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads the look the same way, that they might the more observe what was said."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How culpable was Peter?",
-    "positions": "Bede excuses him as speaking from love and from ears that could not receive the news; Chrysostom explains the fall from what had and had not yet been revealed to him; Theophylact gives the harshest reading, that he savoured the things of Satan and is therefore called by the adversary name; Robertson calls it more than mere officiousness and holds he deserved the name whose role he was acting."
+    "summary": "Wesley: the disciples were to observe the rebuke."
    },
    {
-    "question": "What does get thee behind me mean?",
-    "positions": "Pseudo-Chrysostom points out that the same words were not used to the devil in the temptation, and takes the difference to be the whole point, that to Peter it means follow me rather than depart; Theophylact takes the naming at full strength as an identification with the adversary; Cyril of Jerusalem reads the whole exchange as proof that Christ came to his passion willingly and would answer any dissuader in the same way."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Scofield on the rebuke before the group and the meaning of 'savourest'."
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Recovers the staging from a detail only this Gospel keeps, that Peter had drawn Jesus aside privately and Jesus wheeled round on him, bringing the other disciples into plain view so that the rebuke fell in the full presence of the group."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "get thee behind me, Satan",
-   "thou savourest not the things that be of God",
-   "he turned about and looked on his disciples",
-   "he rebuked Peter"
+   "Get thee behind me, Satan",
+   "things of God and things of men",
+   "rebuke before the disciples",
+   "the passion willingly accepted"
   ],
   "range": "33",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1274,7 +1309,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.07
+    "expansion": 0.79
    }
   }
  },
@@ -1390,67 +1425,38 @@
  "35": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Chrysostom",
-   "Remigius",
-   "Matthew Henry"
+   "Marvin Vincent"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Gill, Poole and Henry: confessing Christ at the cost of life; the soul outweighs the world; eternal life against everlasting ruin."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott stops on the surplus wording, that where the other evangelist has simply for my sake this Gospel adds for the gospel sake, and calls the addition significant as showing that though our Lord demanded entire personal devotion it was for himself as identified with the cause of the good news of which he was to be the martyr; Robertson notes the phrase stands in this Gospel alone, that two senses of life and of save are at work, and that the final verb here is save where the other Gospel has find."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Remigius settles briefly which life is meant, that it is to be taken in this place for the present life and not for the substance itself of the soul."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grants the instinct its due before taking it away, that life is a valuable thing and all a man has he will give for it, self preservation being a principle in nature, so that the loss described is the particular case of a man who, when his life is called for, will rather deny Christ and give up a profession of him than lay it down."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom reads the command as mercy rather than severity, since whoever spares his son brings him to destruction, argues the readiness from ordinary courage, that if a man prepared for death fights better in the battles of this world much more in spiritual battle where so great a hope of resurrection is set before him, and presses the question about profit as chosen on purpose, since a man can give the price of his house in exchange for the house but has no second soul to give for his soul."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the balance plainly, that as the happiness of heaven with Christ is enough to make up for the loss of life itself for him, so the gain of all the world in sin will not make up for the ruin of the soul by sin."
+    "summary": "Ellicott, Robertson and Vincent on 'the gospel's' and the two senses of life."
    }
   ],
-  "debates": [
-   {
-    "question": "Which life is meant by the word?",
-    "positions": "Remigius restricts it to the present life and not the substance of the soul; Robertson leaves both senses in play and says the paradox turns on the two; Gill reads it as bodily life laid down or preserved at the price of a profession of Christ."
-   },
-   {
-    "question": "Why does this Gospel add for the gospel sake?",
-    "positions": "Ellicott takes the addition as significant, showing that the personal devotion demanded was for Christ as identified with the cause of the good news of which he was to be the martyr; Robertson notes only that the phrase is peculiar to this Gospel."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Chrysostom",
-    "view": "Reads the whole demand as an act of sparing rather than severity, on the rule that whoever spares his son brings him to destruction while whoever does not spare him saves him."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "whosoever will save his life shall lose it",
-   "for my sake and the gospel",
+   "losing life to save it",
+   "for the gospel's sake",
    "gain the whole world",
-   "what shall a man give in exchange for his soul"
+   "the value of the soul"
   ],
   "range": "35-37",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1468,61 +1474,51 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Repaired 2026-10-25. The voices list was wrong in both directions and is corrected. It had declared Albert Barnes, Adam Clarke, John Wesley and Cyril of Jerusalem, none of whom the prose reports and none of whom has usable material here: Barnes's and Wesley's blocks at this key are pure cross-reference lists, Clarke's is a see-also referral to his notes on Matthew, and the 203-word Cyril block is off-topic residue on the Passion (the high priest, the smiting and spitting, I gave my back to the scourges) with no bearing on these verses. It had omitted Chrysostom, Remigius and Matthew Henry, who carry two paragraphs of the prose and are grounded at key 34, where the Catena's exposition of take up his cross runs on into these verses - every distinctive phrase used (whosoever spares his son, the substance itself of the soul, the price of his house, in exchange for our salvation) is found there. The schools, debates and outliers were already written for the correct six voices, so only the list was out. Metric repair: soul ran twelve times and life nine in 610 tokens; Chrysostom and Gill were given the same arithmetic twice over, so Gill now carries only his distinctive ransom language and the day of wrath, and his unused comment on the profit clause is added. 610w/ttr 0.5524 to 572w/0.5934, compress 0.4325 to 0.4441.",
-    "expansion": 0.95
+    "expansion": 0.53
    }
   }
  },
  "38": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the object of the shame from what has just been said, Christ as suffering and crucified and put to death, and describes the man who through scandal of the cross and fear of men dare not profess faith in him but conceals it and keeps it to himself."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes reads the reluctance as embarrassment at a lowly appearance and at poverty, contempt and sufferings, glosses the words as the doctrines and instructions and the generation as an age given to wickedness, and states the conclusion as a series of reversals, that they who would not acknowledge him here must be rejected by him there; Ellicott makes the sting immediate rather than general, noting the special bearing on those who like Peter had just shown they were ashamed of what had been said, and finds the force of the phrase in a contrast between those from whose scorn the disciples were shrinking and the bright hosts before whom the faithless should be put to shame; Robertson corrects the tense, insisting it is not a statement about future conduct but about present attitude, so that the conduct of men toward Christ now determines Christ conduct then, and adds that the saying and the one the chapter division puts after it form a single paragraph."
+    "summary": "Gill, Poole and Henry: shame at the cross and fear of men; Christ comes in glory; those ashamed are disowned."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the reluctance to a disappointed expectation, that the Jews saw nothing in the person of Jesus corresponding to the pompous notions they had formed of the Messiah and that had he come as a mighty and opulent man he would have had a multitude of partisans, most of them hypocrites, and states the reciprocity without softening, that as he refused to acknowledge me before men so will I refuse to acknowledge him before God and his angels; Wesley makes the confession wider than speech, as avowing what Christ has said both by word and by action."
-   }
-  ],
-  "debates": [
+    "summary": "Clarke and Wesley: the Jews' offence at a suffering Messiah; avowing all his words by word and deed."
+   },
    {
-    "question": "Who is the warning aimed at?",
-    "positions": "Ellicott narrows it to those who had just shown themselves ashamed, Peter and probably the other disciples, general as the words are in themselves; Robertson narrows it by grammar instead, to present attitude rather than future conduct; Clarke widens it to the Jews at large and their expectation of a different kind of Messiah, and then to the world, which is to this day ashamed of him and of his words."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent on the application to the disciples, the present attitude and the final coming."
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Notes against the chapter division that this saying and the one that follows it form a single paragraph and should be read together."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "ashamed of me and of my words",
-   "this adulterous and sinful generation",
-   "the glory of his Father",
-   "with the holy angels"
+   "ashamed of Christ and his words",
+   "adulterous and sinful generation",
+   "the Son of man comes in glory",
+   "being disowned"
   ],
   "range": "38",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1541,7 +1537,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.37
    }
   }
  }

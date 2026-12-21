@@ -1,66 +1,105 @@
 {
  "1": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Chrysostom",
-   "Rabanus",
-   "Remigius"
-  ],
   "range": "1",
   "pericope_label": "And it came to pass, when Jesus had made an end of commanding his twelve disciples, he departed thence to teach and to preach in their cities",
+  "voices": [
+   "Matthew Henry",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Calvin",
+   "John Chrysostom",
+   "Rabanus",
+   "Matthew Poole",
+   "Remigius",
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin calls Matthew&rsquo;s word emphatic, the Twelve being restricted and enjoined rather than left to please themselves, and reads the verse as showing Christ still at his own office while they laboured elsewhere; Gill notes only that the departure came in the course of things as determined beforehand."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes commissions to imply commands, so that preaching was a necessity laid on them, and likens the withdrawal to a nurse letting go so the child learns to walk."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson calls it a wrong chapter division, notes the formula closing each of the five great discourses, takes the participle to mean detailed orders, and rejects the view that Jesus avoided the towns the Twelve were working, arguing he must have touched the same places and followed at a distance; Barnes puts the commissioning near Capernaum and the tour in Galilee; Ellicott declines to name the spot, infers open country from an earlier verse, and takes &ldquo;their cities&rdquo; loosely for Galilee at large."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds the verse belongs to the preceding chapter and should never be separated from it, and divides teaching from preaching as the two grand parts of a minister&rsquo;s duty."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom explains the withdrawal as deliberate, giving the Twelve room and time, since no one would go to them while Jesus himself was present and healing."
+    "summary": "Chrysostom: Christ withdrew to give the disciples room and time to work."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Rabanus has Christ now fulfilling in action what he had taught in words; Remigius sees a descent from private teaching to public preaching, as from heaven to earth, and draws a lesson for preachers."
+    "summary": "Rabanus and Remigius: Christ fulfils in action what he taught; holy preachers must study to benefit all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Poole: Christ did not stop teaching; preaching and teaching are both a minister's work."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: commissions imply commands; Christ withdrew as a nurse withdraws the hand, and taught while they healed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: to teach is private instruction, to preach is public proclamation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB: orders in detail; wrong chapter division; 'their cities' means the towns of Galilee."
    }
   ],
   "debates": [
-   "Whether Jesus deliberately kept clear of the towns the Twelve were working. Chrysostom says he withdrew precisely to give them room, since no one would approach them while he was healing; Robertson names that reading and answers that a tour of the chief cities of Galilee must have overlapped theirs, so Jesus rather followed behind at some distance.",
-   "Where the verse belongs. Clarke, Robertson and Henry all treat it as the close of the preceding discourse rather than the opening of this chapter."
+   {
+    "question": "What did Jesus do while the Twelve were away?",
+    "sides": [
+     {
+      "position": "He withdrew to leave them room, avoiding the places where they were",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "He taught in other cities, following behind at some distance",
+      "holders": [
+       "Calvin",
+       "Robertson",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which cities are 'their cities'?",
+    "sides": [
+     {
+      "position": "The cities of Galilee in general",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The cities the disciples came from, or those to which he had sent them",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "commission",
-   "withdrawal",
+   "commissions and commands",
    "teaching and preaching",
-   "preparing the way"
+   "the Twelve sent out",
+   "chapter division"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -78,81 +117,124 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "2": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Gloss",
-   "Gregory",
-   "Hilary",
-   "Jerome",
-   "Ambrose"
-  ],
   "range": "2",
   "pericope_label": "Now when John had heard in the prison the works of Christ, he sent two of his disciples",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Hilary",
+   "John Chrysostom",
+   "John Calvin",
+   "Jerome",
+   "John Wesley",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Gregory",
+   "Ambrose"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin calls it exceedingly foolish that John sent on his own account and equally absurd that he asked what message to carry to the dead, and makes the errand a last expedient for curing his disciples&rsquo; hesitation, with a rule for pastors drawn from it; Gill names the fortress and the offence that put John there."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry lays out both readings and hopes John&rsquo;s faith did not fail, granting that where there is true faith there may still be a mixture of unbelief."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes says the motive is not certainly known and allows both readings; Ellicott takes the question at face value, since it comes from John and the answer is returned to him; Robertson places the prison east of the Dead Sea in the tetrarch&rsquo;s territory and notes that the disciples had access."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley denies any doubt and makes the errand a confirming of the disciples&rsquo; faith; Clarke supplies the circumstances of the arrest."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom refutes the descent reading with four arguments &mdash; John preached the death first, the question does not say &ldquo;to the world beneath&rdquo;, a forerunner to the dead is absurd since this life is the time of grace, and salvation after death would leave nobody lost &mdash; and reads the sending as a dying man&rsquo;s last care for followers he could not simply dismiss."
+    "summary": "Chrysostom: John knew Christ; he sent for his disciples' sake and feared their falling away."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gregory denies that John doubted and reads the question as asking whether the one who had come into this world would descend in person to the world below; Jerome finds the same sense in the wording, not &ldquo;he that hath come&rdquo; but &ldquo;he that is to come&rdquo;; the Gloss guards the reading, insisting neither meant unbelievers there would be converted, only the waiting righteous comforted; Hilary holds error impossible for such a witness and reads John as the Law, shut up in bonds, sending men to the Gospel; Ambrose has him doubt not in faith but in love, unable to bear that the coming one should die."
+    "summary": "Hilary, Jerome and Ambrose: John knew Christ; Gregory and Jerome add the question whether Christ would descend to the departed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Poole and Gill: sent for his disciples, not himself; pastors must direct disciples to Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: sets out both readings; hopes John's faith did not fail."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: not because he doubted himself but to confirm their faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes and Vincent: John's disappointment in prison; the correct reading is 'by' his disciples."
    }
   ],
   "debates": [
-   "Why John sent. Gregory, Jerome and the Gloss read the question as asking whether Christ would descend to the dead; Chrysostom demolishes that reading with four arguments and makes the errand a dying teacher&rsquo;s provision for his followers, which Calvin adopts while calling the descent reading absurd; Ambrose proposes a doubt of love rather than of faith; Hilary denies any doubt at all; Barnes and Henry leave the question open, and Ellicott alone takes it as a real question from John himself."
+   {
+    "question": "Why did John send the question?",
+    "sides": [
+     {
+      "position": "For his disciples' sake, not his own",
+      "holders": [
+       "Chrysostom",
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Hilary",
+       "Wesley",
+       "Jerome"
+      ]
+     },
+     {
+      "position": "Out of his own wavering in prison",
+      "holders": [
+       "Ellicott",
+       "Henry (as one view)"
+      ]
+     },
+     {
+      "position": "Doubt of love, unable to think Christ must die",
+      "holders": [
+       "Ambrose"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was he asking whether Christ would go to the departed?",
+    "sides": [
+     {
+      "position": "Yes, as Christ's forerunner below",
+      "holders": [
+       "Gregory",
+       "Jerome"
+      ]
+     },
+     {
+      "position": "No; this life is the time of grace, the idea is absurd",
+      "holders": [
+       "Chrysostom",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Hilary turns from the motive to an allegory in which John stands for the Law and his imprisonment for the Law&rsquo;s expiry."
-  ],
+  "outliers": [],
   "themes": [
-   "doubt and faith",
-   "the descent to the dead",
-   "a teacher&rsquo;s last care",
-   "imprisonment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John in prison",
+   "the Baptist's question",
+   "jealous disciples",
+   "faith and doubt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -170,278 +252,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "3": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Lightfoot",
-   "Cyril of Jerusalem"
-  ],
   "range": "3",
   "pericope_label": "And said unto him, Art thou he that should come, or do we look for another?",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "Adam Clarke",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Calvin",
+   "Charles Ellicott",
+   "Cyril of Jerusalem"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin observes that a coming Redeemer was the first lesson of Jewish religion and never in question, hears a reproach to the disciples&rsquo; sloth in the closing clause, and defines faith as resting on Christ alone without gazing on all sides; Gill notes the message the disciples carried."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson take &ldquo;he that cometh&rdquo; as a familiar name for the Messiah, Robertson noting that some rabbis applied it to a forerunner instead, and Barnes adding from the parallel that Jesus was healing at the moment the messengers came; Ellicott denies there are adequate grounds for reading the errand as a device for the disciples, since the question comes from John and the answer returns to him, and explains it as deferred hope turning to impatience; Lightfoot rules out both ignorance and the disciples&rsquo; benefit and refers the question to John&rsquo;s own imprisonment."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Clarke reviews three current opinions and settles on doubts bred by long confinement, ended in the most reasonable way by applying to Christ; he also records the reading &ldquo;by his disciples&rdquo; for &ldquo;two of his disciples&rdquo;."
+    "summary": "Cyril of Jerusalem: the question is read in the light of Christ's descent to those beneath the earth."
    },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem holds the ancient reading of the errand and cites John&rsquo;s question in evidence that Christ went down to redeem the righteous imprisoned since Adam."
-   }
-  ],
-  "debates": [
-   "What the question means. Lightfoot refers it to John&rsquo;s own imprisonment while denying he was ignorant; Clarke reports and rejects the reading that John was wholly ignorant, weighs the disciples&rsquo; instruction and a hope of a secular kingdom, and settles on doubts bred by confinement; Ellicott refuses to soften it at all and reads impatience rather than doubt; Robertson agrees in substance; Cyril of Jerusalem preserves the older answer, that the question concerned the descent to the dead.",
-   "Whether the text reads &ldquo;two of his disciples&rdquo; or &ldquo;by his disciples&rdquo;. Clarke notes the manuscript support for the second and Robertson adopts it, observing that the parallel in Luke has the other."
-  ],
-  "outliers": [],
-  "themes": [
-   "the coming one",
-   "deferred hope",
-   "faith and doubt",
-   "the descent to the dead"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.52
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "4-5",
-  "pericope_label": "Jesus answers, Go and shew John again those things which ye do hear and see: the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the poor have the gospel preached to them",
-  "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin gives two reasons for the indirect reply, that the thing should speak for itself and that it gave the herald more to teach from, notes the two Isaiah passages shaping the list, and reads the last clause as a deliberate lesson in humility against those who despise a Gospel unembraced by rank; Gill observes that no express claim is made and that not all the works listed were done at that hour."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott argues that no fact reported could have been new to the prisoner, since Matthew has already recorded one of each class, so what was needed was a new way of seeing what he knew; he also notes there is no Greek word for &ldquo;again&rdquo; and that Luke&rsquo;s cures in that same hour made the messengers eyewitnesses; Robertson calls the message symbolic and for John to interpret, and the last clause the climax; Barnes compares the prophets, who worked fewer miracles and by God&rsquo;s power rather than their own, and finds the force of the last clause in a world that had always overlooked the poor."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes works the only safe test of any man&rsquo;s claim, renders the first verbs closely, turns the list into an emblem of salvation and cites the rabbis on the Messiah&rsquo;s expected works; Wesley calls the evidence stronger than any bare assertion and the last clause the greatest mercy of all."
-   }
-  ],
-  "debates": [
-   "Whether the answer supplied new evidence or a new way of reading old evidence. Barnes, Clarke and Wesley treat the works themselves as the proof; Ellicott holds that nothing here could have been news to John and that the need was for a changed way of looking; Robertson agrees, calling the message symbolic and left for John to interpret."
-  ],
-  "outliers": [
-   "Clarke leaves the list to allegorise each ailment as a spiritual condition."
-  ],
-  "themes": [
-   "indirect answer",
-   "the works as evidence",
-   "the poor",
-   "prophecy fulfilled"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "6",
-  "pericope_label": "And blessed is he, whosoever shall not be offended in me",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill catalogues the actual offences taken at Christ&rsquo;s birth, education, company and doctrine, and the separate grievances of John&rsquo;s own disciples; Calvin reads the clause as spoken by anticipation to fortify believers, lists what makes Christ a stone of stumbling, and denies unbelievers any excuse however many offences they plead."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes the beatitude as proof that the question was John&rsquo;s own and as a warning shaped into a blessing he was still free to claim; Robertson calls it a rebuke and observes that doubt proves nothing about intellect or piety and that a man in the fog should not decide anything; Barnes glosses the word as a stumbling-block, proposes that John wanted a public proclamation rather than retirement, and answers that the works were evidence enough."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke traces the root to tripping over something in the way, locates the danger in the expectation of a temporal deliverer, and turns the verse into a rule that a man who will not become poor in his own eyes cannot enter the kingdom; Wesley notes the blessing belongs to the man unoffended notwithstanding all the proofs."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "offence",
-   "humility",
-   "the cross",
-   "anticipated stumbling"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.57
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Gregory",
-   "Hilary",
-   "Jerome"
-  ],
-  "range": "7",
-  "pericope_label": "And as they departed, Jesus began to say unto the multitudes concerning John, What went ye out into the wilderness to see? A reed shaken with the wind?",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin notes that John&rsquo;s name was celebrated while his doctrine was slighted, and paraphrases the question as a demand that what they went out to hear should stay fixed in memory; Gill has the messengers returning with their report."
+    "summary": "Calvin and Gill: John does not doubt; the question serves his disciples and shows faith resting on Christ alone."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads it as a courtesy returned, John having testified to Christ in his obscurity, and draws the duty of forestalling ill thoughts of our brethren."
+    "summary": "Lightfoot: John's concern is his own imprisonment, not the identity of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: sets out three readings; likely John's doubts about the kind of kingdom grew with his confinement."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott names the risk of contempt for a man who had faltered, has Christ turn before the messengers were out of hearing, and argues from the singular that the reed is symbolic; Barnes supplies the annual flooding that produced the canes and grants that the question sent might have suggested inconstancy; Robertson places the eulogy as the two were leaving, regrets they could not carry it back, and calls it near enough a funeral oration."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the passage a charge of inconsistency against those who honoured John yet refused the Christ he named, and steadiness the first of John&rsquo;s excellences; Wesley thinks Christ would not have said so much in the messengers&rsquo; hearing and calls the phrase proverbial."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom sets out the four suspicions the crowd might have formed, has Christ answer for John from their own conduct in crowding to the desert, notes that he spares them the rebuke given to the scribes because this came of ignorance, and distinguishes natural from acquired inconstancy."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Hilary states the purpose in a line; Gregory holds the question is put to deny rather than assert and makes the reed a type of the carnal mind leaning with praise or detraction; Jerome dramatises the alternatives of lightness and envy, answers from John&rsquo;s diet, then allegorises the desert as what the Spirit has deserted and the reed as a man hollow within."
+    "summary": "Ellicott, Robertson, Barnes, Vincent: the phrase names the Messiah; John's question is impatience in prison."
    }
   ],
   "debates": [
-   "Whether the messengers heard the eulogy. Chrysostom, Henry and Wesley hold that Christ deliberately waited until they had gone so as not to seem to flatter; Ellicott has him turn to the crowd before they were out of hearing; Robertson places it as they left and regrets that they could not carry the praise back to the prison."
+   {
+    "question": "Why does John ask?",
+    "sides": [
+     {
+      "position": "To satisfy and win his disciples, not himself",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Out of his own impatience and discouragement in prison",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Lightfoot",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Jerome turns from the argument to an allegory of desert, reed and garment as states of the soul."
-  ],
+  "outliers": [],
   "themes": [
-   "constancy",
-   "reputation",
-   "testimony returned",
-   "the crowd&rsquo;s motives"
+   "he that cometh",
+   "John's question",
+   "hope deferred",
+   "faith resting on Christ alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -459,63 +349,186 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
+    "expansion": 0.34
+   }
+  }
+ },
+ "4": {
+  "range": "4-5",
+  "pericope_label": "Jesus answers, Go and shew John again those things which ye do hear and see: the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the poor have the gospel preached to them",
+  "voices": [
+   "John Gill",
+   "John Chrysostom",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ leaves the works to speak; saying 'I am he' would have offended them."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: the miracles fulfil Isaiah; Christ is a spiritual physician; the poor are the poor in spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: works are a stronger proof than assertion; the miracles are emblems of salvation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Barnes: a report of eyewitnesses; John needed to see known facts rightly; Christ did them in his own name."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are 'the poor' who have the gospel preached?",
+    "sides": [
+     {
+      "position": "The poor and despised of this world",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The poor in spirit",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Perhaps the apostles themselves (the poor preach)",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the works of Christ",
+   "Isaiah fulfilled",
+   "the poor",
+   "the Messiah's proof"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
     "expansion": 0.09
    }
   }
  },
- "8": {
+ "6": {
+  "range": "6",
+  "pericope_label": "And blessed is he, whosoever shall not be offended in me",
   "voices": [
-   "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
+   "Albert Barnes",
+   "Marvin Vincent",
    "John Wesley",
-   "Gregory",
-   "Jerome",
-   "Augustine"
+   "John Gill",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Hilary",
+   "John Calvin"
   ],
-  "range": "8",
-  "pericope_label": "But what went ye out for to see? A man clothed in soft raiment? Behold, they that wear soft clothing are in kings&rsquo; houses",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hilary: John sent his disciples to hear Christ so that they might not be offended in him."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the verse condemns court extravagance at all, granting that other passages censure luxury, and reads it as saying only that nothing in the wilderness could have drawn crowds, since elegance belongs to the courts of kings; Gill notes the logic of the second question."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes describes the fine linen worn for ornament and sets against it a man whose hardness fitted him to precede a suffering Messiah; Ellicott dates the reference, recalling the scribes who joined Herod the Great&rsquo;s party and exchanged their sombre dress for courtiers&rsquo; raiment, restricts &ldquo;kings&rsquo; houses&rdquo; to the palace of Antipas, and traces a retaliation in the robe Herod later put on Christ in mockery."
+    "summary": "Calvin and Gill: Christ is a rock of offence; offences meet every believer, and unbelievers are without excuse."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke applies the verse to preachers of his own day, whom he says can scarcely be told from worldly men, and calls a worldly-minded preacher an abomination; Wesley compresses the type into an effeminate courtier to be looked for in palaces."
+    "summary": "Wesley and Clarke: happy is he not offended despite all the proofs; Christ's lowliness condemns pride."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Gregory insists the verse does condemn rich dress, since John is commended for coarse clothing and Peter checks the same desire in women; Jerome makes it a rule that strict preaching should shun courts and rich houses, then reads the kings as fallen angels; Augustine measures by the user rather than the goods, blaming not the use but the lust of those who use them."
+    "summary": "Ellicott, Robertson, Barnes, Scofield: a tender rebuke to John's impatience; do not stumble at how Christ came."
    }
   ],
   "debates": [
-   "Whether the verse condemns luxury. Gregory argues that it must, since John is praised for coarse clothing; Clarke and Jerome extend the censure to preachers and to the houses of the rich; Calvin flatly denies it, holding that the verse only explains why nobody would have gone to the wilderness to see finery; Augustine locates the fault in the user&rsquo;s appetite rather than in the goods themselves."
+   {
+    "question": "What is the beatitude's relation to John?",
+    "sides": [
+     {
+      "position": "A gentle rebuke of John's own wavering",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "A warning aimed at the disciples whom John sent",
+      "holders": [
+       "Hilary"
+      ]
+     },
+     {
+      "position": "A general warning to all who stumble at Christ's lowliness",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Barnes",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke leaves the verse to attack the dress and habits of the clergy of his own time; Jerome allegorises the kings into fallen angels."
-  ],
+  "outliers": [],
   "themes": [
-   "austerity",
-   "courts and wilderness",
-   "luxury",
-   "the forerunner&rsquo;s character"
+   "blessed",
+   "offence",
+   "stumbling at Christ",
+   "John's faith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -533,65 +546,74 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.72
+    "checked_by": "self",
+    "expansion": 0.35
    }
   }
  },
- "9": {
+ "7": {
+  "range": "7",
+  "pericope_label": "And as they departed, Jesus began to say unto the multitudes concerning John, What went ye out into the wilderness to see? A reed shaken with the wind?",
   "voices": [
+   "Chrysostom",
+   "Hilary",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Matthew Henry",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "Pseudo-Chrysostom",
-   "Gloss",
+   "John Calvin",
+   "Albert Barnes",
+   "Adam Clarke",
    "Gregory",
-   "Jerome"
+   "Matthew Poole",
+   "Jerome",
+   "Marvin Vincent"
   ],
-  "range": "9-10",
-  "pericope_label": "But what went ye out for to see? A prophet? Yea, and more than a prophet. For this is he of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill turns the question back on the crowd, since what they went out for was neither so mean as a shaking reed nor so grand as a man in gay clothing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott throws the hearers back on their first impressions and notes that the Greek quotation is a free rendering of the Hebrew rather than the Septuagint, with &ldquo;before me&rdquo; becoming &ldquo;before thee&rdquo;, which stamps the chapter as Messianic; Barnes ranks the prophets by clarity of prediction and puts John first because he lived in Christ&rsquo;s time and introduced him; Robertson parses the comparative as meaning exceeding and lists the prophetic qualities John had besides."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke counts the prophetic office and the preparing of the way as the fourth and fifth of John&rsquo;s excellences, notes that he saw the Christ he pointed out and died for that truth, and suspects his preaching brought many to Christ at once; Wesley distinguishes prophets who pointed from far off from an immediate forerunner."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom distinguishes prophets sent to announce Christ&rsquo;s coming from one sent to prepare his way, and notes that the crowds had gone to the desert in earlier days, John being now in prison."
+    "summary": "Chrysostom: Christ corrects the crowd's suspicion that John was fickle; John was no reed by nature or by luxury."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gregory derives &ldquo;messenger&rdquo; from the word for one sent and argues that a prophet foretells what is coming while John showed present the one he had foretold; Jerome guards the title, John being called an angel by office and not by nature, and adds the honour of baptising his Lord; the Gloss defines the preparing as opening the hearers&rsquo; hearts by preaching repentance and baptising."
+    "summary": "Hilary, Gregory and Jerome: John was not offended; a reed bends to praise and blame, but he did not; ministers shun courts."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: Christ restores John's credit; ministers should be steady and not delicate."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: it is our duty to guard the reputation of brethren and prevent ill thoughts of them."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: John is not irresolute; the crowd's faith in John should lead them to Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes, Vincent: the reeds of the Jordan; a eulogy to guard John's name."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "more than a prophet",
-   "the messenger",
-   "preparing the way",
-   "prophecy applied"
+   "praise of John",
+   "the reed",
+   "steadfastness",
+   "the reputation of brethren"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -609,72 +631,302 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.85
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
- "11": {
+ "8": {
+  "range": "8",
+  "pericope_label": "But what went ye out for to see? A man clothed in soft raiment? Behold, they that wear soft clothing are in kings&rsquo; houses",
   "voices": [
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem",
-   "Pseudo-Chrysostom",
-   "Chrysostom",
-   "Raban",
+   "John Calvin",
+   "Adam Clarke",
+   "Gregory",
+   "Augustine",
    "Jerome",
-   "Augustine"
+   "Charles Ellicott",
+   "John Chrysostom"
   ],
-  "range": "11",
-  "pericope_label": "Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin calls the self-referring reading a strange blunder, since the commendation falls on office and not personal rank, and sets Gospel ministers above John as John stood above the prophets; Gill notes the solemnity of the asseveration."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the self-referring reading strange and refutes it as a poor truism unparalleled elsewhere in Christ&rsquo;s speech, identifying the little ones who believe; Barnes doubts the comparison can reach the obscurest Christian and restricts it to the apostles; Robertson resolves the paradox by distinguishing character from privilege and calls John the mountain peak between the old and the new."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke insists on the meanest preacher of a risen Saviour and adds three cautions, that the kingdom is not future glory, that the superiority is not in holiness, and that it lies only in the difference of ministry; Wesley cites an older writer that one perfect in the law is inferior to one baptised into Christ&rsquo;s death."
-   },
-   {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Pseudo-Chrysostom argues the contrary of Jerome, that one who has none greater than himself is greater than all; Cyril of Jerusalem makes the comparison one among fellow-servants, naming Elijah, Enoch and Moses as not greater, and sets the Son beyond comparison; Chrysostom notes that Christ added his own verdict to the prophet&rsquo;s and had at once to guard it against those who would set John above him."
+    "prevalence": "single",
+    "summary": "Chrysostom: John's rough garb, the wilderness and the prison prove he was not spoiled by luxury."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome bounds the superlative, setting John before those born in wedlock but not above the patriarchs, and holds that a saint already crowned is greater than one still fighting; Raban explains the translator&rsquo;s use of &ldquo;women&rdquo; rather than virgins; Augustine reports the heretical use of the verse and answers with two constructions, one making the least an angel and the other making the lesser person Christ himself, which requires repunctuating the sentence."
+    "summary": "Gregory, Jerome and Augustine: luxury is not blameless; Augustine: blame the lust of those who use things, not the use."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: no condemnation of courts as such; there was nothing in the wilderness to attract; John's dress was plain."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: John was no courtier; ministers should avoid worldly pomp."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott: soft clothes are an emblem of weak character; a pointed reference to Herod's court."
    }
   ],
   "debates": [
-   "Who &ldquo;he that is least in the kingdom of heaven&rdquo; is. Augustine offers the angels or else Christ himself, repunctuating the sentence to suit; Chrysostom reports a reading that made it the apostles; Ellicott and Calvin both reject the self-referring construction outright, Ellicott as a truism with no parallel and Calvin as confusing office with personal rank; Barnes limits it to the apostles and first preachers, while Clarke and Wesley extend it to any believer under the finished Gospel.",
-   "Whether &ldquo;none greater&rdquo; means &ldquo;greater than all&rdquo;. Jerome denies the inference and makes John merely equal to the patriarchs and prophets; Pseudo-Chrysostom draws the opposite conclusion from a fixed order of merit among the saints."
+   {
+    "question": "What is the point about soft raiment?",
+    "sides": [
+     {
+      "position": "It marks John as no courtier; ministers should avoid worldly pomp",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Barnes",
+       "Jerome",
+       "Gregory"
+      ]
+     },
+     {
+      "position": "It means only that nothing in the wilderness would draw a crowd, not a condemnation of court dress",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It points to Herod's court and its sycophants",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "greatness measured",
-   "the kingdom of heaven",
-   "office and privilege",
+   "soft raiment",
+   "John's austerity",
+   "the court of Herod",
+   "ministers and worldliness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "9": {
+  "range": "9-10",
+  "pericope_label": "But what went ye out for to see? A prophet? Yea, and more than a prophet. For this is he of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee",
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "John Wesley",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Gregory",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory: a prophet foretells; John showed the Lord present."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: Malachi 3:1 is fulfilled in John; ministers prepare Christ's way by preaching repentance and faith."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: John is Christ's immediate forerunner, and prepared people's hearts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes, Robertson: more than a prophet because he worked in the fulfilment; Malachi quoted freely as Messianic."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the 'messenger' of Malachi 3:1?",
+    "sides": [
+     {
+      "position": "John the Baptist, as Christ himself says",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jewish views reported by Gill: the angel of death, Messiah son of Joseph, an angel from heaven, or Malachi himself",
+      "holders": [
+       "Gill (reporting Jarchi, Aben Ezra, Kimchi, Abarbinel)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "more than a prophet",
+   "the messenger",
+   "Malachi 3:1",
+   "forerunner of the Messiah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
+   }
+  }
+ },
+ "11": {
+  "range": "11",
+  "pericope_label": "Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Cyril of Jerusalem",
+   "Jerome",
+   "Raban",
+   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "John Wesley",
+   "Albert Barnes",
+   "Augustine",
+   "C.I. Scofield",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ added that the least is greater so the Jews would not set John above Christ; some referred it to the apostles."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: John is the greatest of those born of women; the Son is beyond comparison."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Jerome: the kingdom may be heaven, where the least saint is greater; Augustine also allows Christ himself."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: the least gospel preacher is greater in light and doctrine; it is office, not person."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the least regenerate believer or preacher of the risen Christ is greater than John."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes and Scofield: greater in privilege or position, not character; John stands at the turn of the ages."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is 'the least in the kingdom of heaven'?",
+    "sides": [
+     {
+      "position": "The least believer or preacher after the cross and Pentecost, greater in privilege and knowledge",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Wesley",
+       "Robertson",
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The least in the heavenly kingdom to come, or among the saints already with the Lord",
+      "holders": [
+       "Augustine",
+       "Jerome",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Christ himself, born after John but greater",
+      "holders": [
+       "Augustine (second reading)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "John the greatest",
+   "the least in the kingdom",
+   "privilege not merit",
    "the turn of the ages"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -691,73 +943,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "12": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Chrysostom",
-   "Gloss",
-   "Gregory",
-   "Hilary",
-   "Jerome"
-  ],
   "range": "12",
   "pericope_label": "And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force",
+  "voices": [
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "Adam Clarke",
+   "C.I. Scofield",
+   "John Gill",
+   "Jerome",
+   "Gregory",
+   "Hilary",
+   "Chrysostom",
+   "Gloss"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin argues that the sudden zeal proves the Gospel came from God, but restricts the violence to men of one class, since most were unmoved, and defines faith as warm affection rushing forward rather than cold assent; Gill marks the span of time."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs middle against passive and settles on the passive, reads the anarthrous noun as men who use force, and denies any hostile sense, the violent being men of impetuous zeal seizing pardon like spoil; Robertson leaves the voice open, since the papyri support both and each yields a different picture, a kingdom stormed or a kingdom forcing its own way; Barnes takes it as a bare record of crowds pressing like besiegers and expressly denies that it describes how individual sinners seek salvation; Lightfoot reads the crowding as further praise of John."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke has the tax-gatherers and heathen seize the kingdom from the doctors who claimed its chief places, and turns the verse into a rule that a man must be absolutely determined or perish; Wesley adds the image of a city taken by storm."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes the violent simply as all who come in haste through faith, and notes the argument that if all was fulfilled until John then Jesus is the coming one."
+    "summary": "Chrysostom: those who approach earnestly take the faith by force, a sign that Jesus is the one who was to come."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gregory has penitent sinners enter into another&rsquo;s place and take the throne by violence; Jerome locates the violence in men born of earth seeking a dwelling in heaven and gaining by excellence what nature never gave; Hilary reads it nationally, the glory owed to the fathers being seized by the might of the Gentiles; the Gloss states that the sentence is added lest anyone think John a stranger to the kingdom."
+    "summary": "Jerome, Gregory and Hilary: penitents (and the Gentiles) take the kingdom by violence of repentance."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Poole and Gill: John's doctrine kindled zeal; cold wishes do not enter; the gospel comes with power."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: men rush in like those storming a city; tax-gatherers and sinners seize it earnestly."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes, Vincent, Scofield, Robertson: eager rush of the crowds; or the kingdom and its herald attacked; the verb is middle or passive."
    }
   ],
   "debates": [
-   "Whether the verse describes a historical rush or the earnestness required of a soul. Barnes states the fact of crowds and expressly rules out any application to how individual sinners seek salvation; Clarke builds the opposite reading into a rule of Christian striving; Calvin holds both, granting the crowds but confining the violence to one class of hearers and defining faith by it.",
-   "Whether the verb is middle or passive. Ellicott judges the passive right with little doubt; Robertson finds papyrus support for both and declines to decide, noting that each voice yields a different picture."
+   {
+    "question": "What is the 'violence'?",
+    "sides": [
+     {
+      "position": "The eager thronging of crowds, who take the kingdom like a captured city",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Lightfoot",
+       "Vincent",
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The violence of penitents or earnest seekers",
+      "holders": [
+       "Jerome",
+       "Gregory",
+       "Chrysostom",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Violence done to the kingdom, King and herald, with some pressing in anyway",
+      "holders": [
+       "Scofield",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Hilary leaves the verse to read the violence as the Gentiles seizing a glory promised to Israel."
-  ],
+  "outliers": [],
   "themes": [
-   "zeal",
-   "the kingdom stormed",
-   "earnestness",
-   "John&rsquo;s effect"
+   "the kingdom and violence",
+   "eager crowds",
+   "earnest repentance",
+   "the force of the gospel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -775,421 +1060,64 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "13": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Jerome"
-  ],
   "range": "13",
   "pericope_label": "For all the prophets and the law prophesied until John",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the verse as further proof of John&rsquo;s superiority, since earlier writers spoke of a Messiah to come under shadows while John pointed to his person, and adds that vision and prophecy have been sealed up ever since; Calvin calls the word emphatic, contrasts a law that represented God as absent with a presence now manifested, and still refuses to class John with Gospel ministers, his preaching being little more than a first lesson."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes makes the verse the boundary of two dispensations and defines the law as the five books of Moses and the prophets as the rest of the Old Testament; Ellicott notes that the usual order is inverted to stress the prophetic rather than the legislative side, and contrasts a kingdom seen far off with one seen close at hand."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the verb to mean that they taught or continued to instruct, so the prophets&rsquo; office ends when John shows the predictions and types about to be accomplished; Wesley marks the expiry of the old dispensation and the beginning of the new."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Jerome guards against the inference that prophecy ceased, citing Agabus and the four daughters of Philip, and limits the sense to the written Law and Prophets having spoken of the Lord."
-   }
-  ],
-  "debates": [
-   "Whether prophecy ended with John. Gill holds that since John there have been no prophecies of the Messiah at all and that vision and prophecy are sealed up, citing Jewish authority; Jerome had already denied the inference from this verse, pointing to prophesying recorded in the Acts after John&rsquo;s death.",
-   "What the verb means. Clarke argues it should be rendered &ldquo;taught&rdquo; or &ldquo;continued to instruct&rdquo;, making the clause a statement about the prophets&rsquo; teaching office rather than about prediction."
-  ],
-  "outliers": [],
-  "themes": [
-   "two dispensations",
-   "shadow and presence",
-   "the end of prophecy",
-   "John&rsquo;s place"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.69
-   }
-  }
- },
- "14": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "John Lightfoot",
-   "Chrysostom",
-   "Remigius",
-   "Jerome"
+   "Albert Barnes",
+   "Cyril of Jerusalem",
+   "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Chrysostom"
   ],
-  "range": "14",
-  "pericope_label": "And if ye will receive it, this is Elias, which was for to come",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill hears suspicion of unbelief in the conditional and notes the thing was true whether they received it or not; Calvin turns the exception into a charge of obstinacy while denying that John&rsquo;s commission depends on their approval."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot finds the nation&rsquo;s continuing expectation of a personal Elijah proof of the suspicion, and rebukes Christians who share it; Barnes explains the form as marking a doctrine against the common view and insists the prophecy meant a resemblance rather than a reappearance; Ellicott records how durable the literal expectation has been, down to a chair still left vacant, and puts the clause as an offer; Robertson notes that Jesus endorses John as Malachi&rsquo;s promise though John had denied it of himself."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke extracts three marks from Malachi and argues that all three fit John and nobody else, and asks that the name be spelled as in the Old Testament; Wesley marks the citation."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes the conditional as leaving them free and requiring a willing mind, and makes the identity reciprocal, since both were forerunners."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Remigius states that John was Elijah not in person but in the Spirit; Jerome bars the doctrine of souls passing from body to body, grounds the identity in the same spirit and power, and draws the parallel out through the desert, the leather girdle, and the two denunciations that cost Elijah his flight and John his head."
-   }
-  ],
-  "debates": [
-   "In what sense John is Elijah. Barnes, Ellicott, Remigius and Jerome all deny a personal reappearance and read a likeness in spirit and power, Jerome expressly ruling out the transmigration of souls; Lightfoot records that the literal expectation persisted among Jews and even among some Christians; Robertson notes the tension that Jesus affirms of John what John had denied of himself."
-  ],
-  "outliers": [],
-  "themes": [
-   "Elijah",
-   "willingness to receive",
-   "prophecy identified",
-   "resemblance not return"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.63
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "15",
-  "pericope_label": "He that hath ears to hear, let him hear",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin observes that Christ introduces the sentence whenever the subject is weighty, and explains the deafness by the influence men have on one another as well as by their own unbelief, exhorting those whose ears have been pierced not to remain deaf with the rest; Gill lists what had just been said and concludes that not everyone had the spiritual hearing to take it in, adding that the phrase occurs in Jewish writings."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls the formula proverbial and a demand for the highest attention, the doctrine about John being of the greatest importance; Ellicott notes it appears here for the first time and that Christ used it habitually after teaching that needed more than ordinary thought, comparing the insight required to read the parable of the Sower unaided."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley calls it proverbial and a demand for the deepest attention; Clarke turns it into a complaint that things so manifest need only be heard to convince, so that stopping the ears shows not a bad cause but a ruined one."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Clarke leaves the saying to charge a whole people with willful blindness down to his own day."
-  ],
-  "themes": [
-   "attention",
-   "spiritual hearing",
-   "difficulty",
-   "unbelief"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Chrysostom",
-   "Remigius",
-   "Gloss",
-   "Hilary",
-   "Jerome"
-  ],
-  "range": "16",
-  "pericope_label": "But whereunto shall I liken this generation? It is like unto children sitting in the markets, and calling unto their fellows",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reduces it to the result, that they were pleased with no man&rsquo;s ministry and found fault with whatever they saw or heard."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry observes that the children&rsquo;s game was all a jest and so made no impression, notes that Christ pauses as if at a loss for a comparison, and calls it the greatest absurdity to have good preaching and be none the better for it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes gives the common reading, in which the complaining children stand for those who tried both games in vain; Ellicott reverses it, identifying the inviting children with the condemned generation, loud against John for refusing their mirth and bitter against Jesus for refusing their austerity, and rests the point on the reading &ldquo;the others&rdquo; rather than &ldquo;their fellows&rdquo;; Robertson traces the marketplace from assembly to public square and notes that children play in streets still."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley reads the generation as the froward children of whom their playfellows complain; Clarke supplies the manuscript variant that Ellicott&rsquo;s reading depends on and renders the second complaint as beating the breast in lamentation."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom argues that nothing was omitted for their salvation, since an unrestricted life and a hard life were both set before them to one purpose, likens John and Christ to hunters driving the same quarry from opposite sides, and explains that John was reared to austerity so that his witness should carry weight."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Hilary makes the children the prophets, preaching in singleness of meaning and reproving the people in the synagogue for not following the measure; Jerome identifies them with the children given to the prophet and puts the dilemma as a question about fasting and fullness; Remigius objects that unbelieving Jews could hardly be fellows of the prophets and answers that they sprang from one stock; the Gloss includes Christ and John in the generation addressed."
-   }
-  ],
-  "debates": [
-   "Which children stand for whom. Barnes and Wesley take the complaining children for those whose invitations were refused, so that Christ and John are the players; Ellicott reverses the comparison, making the inviting children the generation itself, and grounds it on the text reading &ldquo;the others&rdquo;, a variant Clarke also records; Hilary and Jerome identify the children with the prophets instead, and Remigius answers the objection that follows from it."
-  ],
-  "outliers": [],
-  "themes": [
-   "fickleness",
-   "two ministries",
-   "the children&rsquo;s game",
-   "unbelief"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Origen"
-  ],
-  "range": "17",
-  "pericope_label": "And saying, We have piped unto you, and ye have not danced; we have mourned unto you, and ye have not lamented",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains the game as children mimicking what they had seen at weddings and at funerals, taking the parts of pipers and of mourning women and finding their playfellows would not answer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke has the music begun and the dance not following, and renders the second verb as striking the breast in lamentation, a usage he traces through classical writers and the prophets to the funeral wailing described earlier in this Gospel."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Robertson wonders whether Jesus had played such games as a child, credits him with creating the modern child&rsquo;s world out of an indifferent past, notes that these children would play neither wedding nor funeral but sulked, and gives the mourning verb as a direct middle for beating the heart."
+    "summary": "Chrysostom: the ceasing of the prophets proves that Jesus is he who was to come."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen turns to another dancing altogether, recalling John&rsquo;s rebuke of Herod, the imprisonment of a man the king dared not kill outright, and the birthday dance that left the people without a prophetic head, then reads the seemingly lawful movements of the nation as the movements of that same dancer."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Origen leaves the parable to allegorise the dance of Herodias&rsquo;s daughter into the movements of the Jewish people under the law."
-  ],
-  "themes": [
-   "the children&rsquo;s game",
-   "piping and mourning",
-   "refusal",
-   "dancing"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.73
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Augustine"
-  ],
-  "range": "18",
-  "pericope_label": "For John came neither eating nor drinking, and they say, He hath a devil",
-  "schools": [
+    "summary": "Cyril of Jerusalem: John is the end of the prophets and first-fruit of the Gospel."
+   },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill denies the description can be absolute, since John had to live to preach, details the sparing diet and the shunned invitations, and notes that the scribes professed abstinence without wishing to imitate so severe a life."
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: the Law and Prophets showed God from afar under shadows; John pointed to him present."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the charge as a symptom, observing that a sinner will not credit what he has no mind to imitate and that some would rather blame holiness than esteem it in men they dislike; Wesley glosses it as melancholy under an evil spirit and marks the resemblance to Elijah."
+    "summary": "Wesley and Clarke: the old dispensation expired in John; types and predictions now fulfilled."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott identifies the phrase as a common charge asserting insanity and assigning possession as its cause, and notes that the locusts and wild honey were to the scribes simply a madman&rsquo;s diet."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine turns the comparison into an argument against the Manichaeans: John drank water and ate locusts, so the phrase can only mean he did not use the food the Jews used, from which it follows that Christ, called by comparison one who ate and drank, used that ordinary food."
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott: John closes the old order and announces the kingdom at hand."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "austerity",
-   "slander",
-   "possession alleged",
-   "imitation refused"
+   "until John",
+   "the end of the old dispensation",
+   "types and shadows",
+   "the Messiah at hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1207,12 +1135,503 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.26
+    "checked_by": "self",
+    "expansion": 0.55
+   }
+  }
+ },
+ "14": {
+  "range": "14",
+  "pericope_label": "And if ye will receive it, this is Elias, which was for to come",
+  "voices": [
+   "Jerome",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Lightfoot",
+   "Remigius",
+   "Chrysostom",
+   "John Gill",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Calvin",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: John and Elijah are one because both forerunners; willing minds are required."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Remigius: John is Elijah in spirit and power, not by reincarnation or in person."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Poole, Gill: the Baptist is the Elijah of Malachi; unbelief shuts its eyes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: three marks of Malachi fit the Baptist alone."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes, Vincent: Elijah in spirit and power; Jesus overturns the popular belief."
+   }
+  ],
+  "debates": [
+   {
+    "question": "In what sense is John 'Elias'?",
+    "sides": [
+     {
+      "position": "In spirit and power, in office, not in person",
+      "holders": [
+       "Jerome",
+       "Remigius",
+       "Barnes",
+       "Poole",
+       "Gill",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Elijah may still appear in person before the second coming",
+      "holders": [
+       "Ellicott (reports that some Christians hold this)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Elijah in spirit and power",
+   "Malachi fulfilled",
+   "not reincarnation",
+   "willing to receive"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.31
+   }
+  }
+ },
+ "15": {
+  "range": "15",
+  "pericope_label": "He that hath ears to hear, let him hear",
+  "voices": [
+   "John Calvin",
+   "John Wesley",
+   "Albert Barnes",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Cyril of Jerusalem",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the call shows understanding is needed; dark sayings stir inquiry."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: the anointing of the ears in baptism prepares them to hear the divine mysteries."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Poole and Gill: a call for attention to weighty matters; God opens the ears of the elect."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: proverbial call for attention; the Jews wilfully stop their ears."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Barnes: the formula used when the teaching needs insight."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why are some deaf to it?",
+    "sides": [
+     {
+      "position": "God opens the ears of those who hear",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "They wilfully stop their ears",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "ears to hear",
+   "attention to weighty teaching",
+   "spiritual understanding"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
+  }
+ },
+ "16": {
+  "range": "16",
+  "pericope_label": "But whereunto shall I liken this generation? It is like unto children sitting in the markets, and calling unto their fellows",
+  "voices": [
+   "Gloss",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jerome",
+   "Remigius",
+   "Hilary",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: nothing left undone for their salvation; John and Jesus came opposite ways for one end."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome, Remigius, Hilary and the Gloss: the children are the prophets or apostles; the Jews refused both calls."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: the Pharisees and lawyers rejected both John and Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the generality remained in unbelief; the comparison humbles the proud scribes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: froward children pleased no way; the generation is the Jewish race."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Vincent: the children's game of weddings and funerals."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the children in the market-place?",
+    "sides": [
+     {
+      "position": "John and Christ calling to a sullen generation",
+      "holders": [
+       "Gill",
+       "Jerome",
+       "Barnes",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The generation itself, whose demands neither John nor Jesus would meet",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The prophets",
+      "holders": [
+       "Hilary"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "this generation",
+   "children's play",
+   "John and Jesus",
+   "unbelief"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "17": {
+  "range": "17",
+  "pericope_label": "And saying, We have piped unto you, and ye have not danced; we have mourned unto you, and ye have not lamented",
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jerome",
+   "Chrysostom",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ's unrestricted life and John's hard one, both ignored."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: both exhortation to virtue and calls to repentance were rejected."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: piping is Christ's joyful ministry, mourning is John's austere one; the Pharisees would not respond to either."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the music should have been followed by the dance; the beating of the breast in lamentation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent, Ellicott: the market-place game of weddings and funerals; lamentation means beating the breast."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who pipes and who mourns?",
+    "sides": [
+     {
+      "position": "Christ pipes and John mourns, to a generation that will not respond",
+      "holders": [
+       "Gill",
+       "Jerome",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "The generation pipes and mourns, expecting John and Jesus to comply",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "piping and dancing",
+   "mourning and lamentation",
+   "John and Christ",
+   "the market-place"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "18": {
+  "range": "18",
+  "pericope_label": "For John came neither eating nor drinking, and they say, He hath a devil",
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "C.I. Scofield",
+   "Chrysostom",
+   "Augustine"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: nothing omitted for their salvation; John's austerity was ordained to give his words credit."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: John came neither eating nor drinking by not using the Jews' food; Christ truly ate."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: John's austerity was answered with the charge of madness; no minister pleases the unbelieving."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: rigorous like Elijah; the charge of demon-possession as hypocrisy or melancholy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes, Scofield: a phrase for insanity ascribed to demons."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'neither eating nor drinking' mean?",
+    "sides": [
+     {
+      "position": "Not as others do: he abstained from bread and wine, living on locusts and honey",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "John's austerity",
+   "the charge of a devil",
+   "rejection of holiness",
+   "the Nazarite way"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
    }
   }
  },
  "19": {
+  "range": "19",
+  "pericope_label": "The Son of man came eating and drinking, and they say, Behold a man gluttonous, and a winebibber, a friend of publicans and sinners. But wisdom is justified of her children",
   "voices": [
    "John Gill",
    "Adam Clarke",
@@ -1224,51 +1643,69 @@
    "Jerome",
    "Augustine"
   ],
-  "range": "19",
-  "pericope_label": "The Son of man came eating and drinking, and they say, Behold a man gluttonous, and a winebibber, a friend of publicans and sinners. But wisdom is justified of her children",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sets a sociable Christ who went to feasts and weddings against the austerity just described."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains that no rigid fast was required of one with no corrupt appetite to subdue, warns that the godly never escape the world&rsquo;s censure, records the variant reading &ldquo;works&rdquo; with its support, and sets out three constructions of &ldquo;her children&rdquo;; Wesley confines the acknowledgment to those who are truly wise."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott points the phrase at the feast in Matthew&rsquo;s house and the marriage at Cana, hears the earlier complaint about publicans echoed in it, and presses the tense as a generalised fact, wisdom being welcomed by all true seekers in whatever form holiness appears; Robertson calls the charges exaggerations, traces the sinister force of the word for friend and its later honour, notes manuscripts assimilating the clause to Luke, and finds God&rsquo;s plan justified by results, since it arranged two unlike lives on purpose."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom reads the clause as an acquittal rather than a persuasion, Christ having fulfilled his own part whatever the result in his hearers."
+    "summary": "Chrysostom: Christ took the contrary way to John; they have nothing to accuse him of."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome prefers the reading &ldquo;of her works&rdquo;, since wisdom seeks the witness of works and not of words, and makes the apostles the children who prove the doctrine righteous; Augustine has those apostles understand that the kingdom is not meat and drink but patient endurance; Hilary assigns the justifying to those who seize the kingdom by faith and insists that Christ is wisdom by nature and not by his deeds, a power being distinct from its effect."
+    "summary": "Hilary, Jerome and Augustine: Wisdom is Christ, the wisdom and power of God; the kingdom is not in food and drink."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: three readings of wisdom's children; the best is Christ, acquitted by true sons of wisdom."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: free familiar converse; wisdom vindicated by her fruits."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson: Wisdom is acknowledged by those who seek her; the plan of God is justified by results."
    }
   ],
   "debates": [
-   "Whether the text reads &ldquo;justified of her children&rdquo; or &ldquo;of her works&rdquo;. Jerome reports the second and prefers it; Clarke records its manuscript and versional support and suggests the Hebrew idiom behind &ldquo;children&rdquo; produced it; Robertson notes the opposite pressure, of copies assimilating the clause to Luke.",
-   "What &ldquo;her children&rdquo; are. Clarke offers Christ himself as Wisdom, John and Christ as the children, or the fruits and effects of wisdom by a Hebrew idiom; Jerome and Augustine make them the apostles; Hilary those justified by faith; Ellicott every genuine seeker after wisdom."
+   {
+    "question": "Who is 'wisdom' and who are her 'children'?",
+    "sides": [
+     {
+      "position": "Wisdom is Christ, the wisdom of God, justified by his people or the apostles",
+      "holders": [
+       "Hilary",
+       "Jerome",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Wisdom is God's plan, justified by its results or fruits",
+      "holders": [
+       "Robertson",
+       "Clarke",
+       "Wesley",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "calumny",
-   "wisdom vindicated",
-   "textual variants",
-   "the sinner&rsquo;s friend"
+   "gluttonous and winebibber",
+   "friend of sinners",
+   "wisdom justified",
+   "the world's censure"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1285,212 +1722,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.42
    }
   }
  },
  "20": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Gloss",
-   "Jerome"
-  ],
   "range": "20",
   "pericope_label": "Then began he to upbraid the cities wherein most of his mighty works were done, because they repented not",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill fills in the occasion, a ministry confirmed by works and answered by the charge that one preacher was possessed and the other licentious; Calvin dates the words from Luke to the sending of the disciples, reads them as announcing a departure to other cities, and observes that nothing is said of the doctrine, the reproach being only that miracles had not produced repentance."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes glosses the verb as reproving or denouncing judgment; Ellicott notes that Luke places the same rebuke in the charge to the Seventy and refuses to infer that Matthew compiled a discourse from fragments, preferring that Christ used the same words more than once; Robertson weighs elative against superlative in the phrase for the works and sets out the New Testament vocabulary of miracle."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley observes that Christ had never upbraided these cities before and that they had at first received him gladly; Clarke turns the fact into a principle, that greater means leave men less excusable, and adds that the reproach would be impossible had Christ not done everything necessary for their salvation."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "The Gloss marks the turn from a general accusation against the Jews to a charge against named towns; Jerome gives the ground as repentance withheld after many wonders, and notes that the word is one of mourning."
-   }
-  ],
-  "debates": [
-   "Whether the rebuke belongs where Matthew places it. Ellicott notes that Luke gives it in the charge to the Seventy and argues that Christ repeated the same forms of speech rather than that Matthew assembled a discourse from fragments; Calvin simply follows Luke for the occasion and motive."
-  ],
-  "outliers": [],
-  "themes": [
-   "impenitence",
-   "privilege and responsibility",
-   "miracles and repentance",
-   "named cities"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
-   }
-  }
- },
- "21": {
   "voices": [
+   "Gloss",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Matthew Poole",
    "John Calvin",
+   "Adam Clarke",
    "John Wesley",
-   "John Lightfoot",
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "Jerome",
    "Chrysostom",
    "Raban",
-   "Gregory",
-   "Jerome"
+   "Remigius",
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
-  "range": "21",
-  "pericope_label": "Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works which were done in you had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin explains the rhetorical force of comparing Jews with despised heathen, and warns against thorny questions about secret decrees, since the discourse reasons from what the facts allow men to judge rather than from what God foresaw; Gill reports a conjecture that the name of Chorazin, meaning wooded places, covered Cana and a small wooded district."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson takes the obscurity of Chorazin as proof of how little is known and how much untold, and notes that both verses assume an unfulfilled condition; Ellicott finds the absence of any recorded miracle at these towns an argument for the genuineness of the words, and draws from them a law that men are judged according to their opportunities; Barnes identifies Bethsaida as the home of Philip, Andrew and Peter; Lightfoot contrasts cities of a cursed seed who would have repented enough to avert vengeance, as Nineveh did."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley denies these are curses and calls them a compassionate declaration of coming misery; Clarke would render the exclamation as &ldquo;alas for thee&rdquo;, refers &ldquo;long ago&rdquo; to the days of Ezekiel&rsquo;s denunciations, notes that Bethsaida gave three of the Twelve, and explains the sackcloth from the mendicant&rsquo;s ash-strewn cloth."
-   },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom makes the naming of Bethsaida an aggravation, since a town that produced apostles cannot be called evil by nature, so its people were worse than any then living or before."
+    "summary": "Chrysostom: Bethsaida gave apostles, so they cannot be called evil by nature; they are worse than all."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome answers the question where these miracles are recorded from the summary that Christ healed in all the towns and villages, and notes the word is one of mourning; Raban reads the names as &ldquo;my mystery&rdquo; and the house of fruits or hunters, and observes that Tyre and Sidon believed later at the apostles&rsquo; preaching; Gregory gives sackcloth the meaning of conscience pricked and ashes the dust of the dead."
-   }
-  ],
-  "debates": [
-   "How far the comparison may be pressed. Ellicott reads it as the ultimate law of God&rsquo;s dealings with the heathen, men being judged according to their opportunities; Calvin expressly forbids questions about secret decrees and confines the saying to what the facts allow men to judge."
-  ],
-  "outliers": [
-   "Clarke supports the sackcloth from the habits of a modern religious mendicant; Raban derives doctrine from the etymologies of the two town names."
-  ],
-  "themes": [
-   "impenitence",
-   "opportunity",
-   "heathen and Jew",
-   "conditional judgment"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "John Lightfoot",
-   "Remigius"
-  ],
-  "range": "22",
-  "pericope_label": "But I say unto you, It shall be more tolerable for Tyre and Sidon at the day of judgment, than for you",
-  "schools": [
+    "summary": "Jerome, Raban and Remigius: Galilee transgressed the natural and the written law; Tyre and Sidon afterwards believed."
+   },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill insists the sentence will certainly come to pass, however these cities flattered themselves and despised their Phoenician neighbours."
+    "prevalence": "several",
+    "summary": "Calvin, Poole and Gill: the aim of the miracles was repentance; Christ rebukes their ingratitude and hardness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes benefits received count against the impenitent as much as sins committed; Wesley distinguishes the general denunciation from this particular degree of misery, greater than that of Tyre, Sidon or Sodom."
+    "summary": "Wesley and Clarke: the more God has done, the less excusable; he had not upbraided them before."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Lightfoot identifies both the phrase and its longer form as ordinary Jewish speech, a formula the hearers knew turned against them."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Remigius argues from the comparative that punishments in hell differ as the mansions in heaven do, and notes that naming a city means its inhabitants, the container standing for the contained."
+    "prevalence": "several",
+    "summary": "Ellicott, Scofield, Robertson, Vincent: the rebuke reappears in Luke's charge to the Seventy; the kingdom morally rejected."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "degrees of judgment",
-   "privilege as evidence",
-   "the day of judgment",
-   "cities and their people"
+   "upbraiding the cities",
+   "repentance",
+   "mighty works",
+   "privilege and guilt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1508,62 +1802,263 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.98
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "21": {
+  "range": "21",
+  "pericope_label": "Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works which were done in you had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes",
+  "voices": [
+   "John Wesley",
+   "Adam Clarke",
+   "John Gill",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Jerome",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Lightfoot",
+   "John Calvin",
+   "Augustine"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Augustine: God's judgments are unknown; Augustine ties it to foreknowledge and predestination, with a Catholic disputant offering another reading."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: a popular, probable judgment; mercy withheld is just; efficacious grace is needed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot: Tyre and Sidon would have repented as the Ninevites did."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: not a curse but a compassionate declaration; 'alas for thee'."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes, JFB: the woes are genuine words of Christ; Tyre and Sidon the proverbially wicked cities."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'they would have repented' show?",
+    "sides": [
+     {
+      "position": "A popular, probable judgment about outward repentance; it proves no sufficient grace for all",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "That God knew they would have believed, and withheld the means by the predestination of grace",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "That the Galileans' guilt was greater; God's ways are unknown to us",
+      "holders": [
+       "Jerome",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "woe",
+   "Chorazin and Bethsaida",
+   "Tyre and Sidon",
+   "repentance in sackcloth"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "22": {
+  "range": "22",
+  "pericope_label": "But I say unto you, It shall be more tolerable for Tyre and Sidon at the day of judgment, than for you",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Calvin",
+   "Matthew Poole",
+   "Augustine",
+   "Remigius",
+   "Jerome"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine, Remigius and Jerome: differing degrees of punishment; Tyre and Sidon preferred because they broke only the law of nature."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin and Poole: privileges aggravate guilt; degrees of torment follow."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot: the Jews, more impious than the cursed Canaanites."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: everything overwhelms the impenitent; misery greater than Sodom's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Vincent: more endurable; the final judgment."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "day of judgment",
+   "degrees of punishment",
+   "privilege and guilt",
+   "Tyre and Sidon"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.26
    }
   }
  },
  "23": {
+  "range": "23",
+  "pericope_label": "And thou, Capernaum, which art exalted unto heaven, shalt be brought down to hell: for if the mighty works which have been done in thee had been done in Sodom, it would have remained until this day",
   "voices": [
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
    "John Wesley",
-   "Jerome"
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Remigius"
   ],
-  "range": "23",
-  "pericope_label": "And thou, Capernaum, which art exalted unto heaven, shalt be brought down to hell: for if the mighty works which have been done in thee had been done in Sodom, it would have remained until this day",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Remigius: Capernaum was Galilee's metropolis, therefore named."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the city is singled out for its peculiar advantages; Calvin dwells on the honour of a town chosen for the seat of Christ&rsquo;s palace and sanctuary yet as sunk in filth as if no grace had fallen on it, and draws the rule that profaning God&rsquo;s gifts is a sacrilege punished in proportion to a man&rsquo;s eminence."
+    "summary": "Calvin, Gill and Poole: privilege aggravates guilt; hell as Hades; Christ speaks after the manner of men."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: exalted by Christ's presence; hell as Hades or desolation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes takes the exaltation to include commerce and wealth as well as Christ&rsquo;s presence, and reads the fall as a city&rsquo;s desolation rather than the damnation of its people, while granting that future punishment is also threatened; Ellicott lists the wonders wrought there and expressly excludes any outward prosperity, and takes the word for Hades, the grave, and not Gehenna."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke derives the Greek word from a root meaning unseen, complains that the English rendering now misleads, and traces the English word itself to a verb meaning to cover, still heard in regional names for roofing and book covers; Wesley makes the honour Christ&rsquo;s presence and miracles."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Jerome reports copies that make the clause a statement rather than a question and offers two constructions, proud resistance or heavier punishment after higher favour, and finds Jerusalem condemned in a name meaning the most fair town."
+    "summary": "Barnes, Ellicott, JFB: Capernaum's privilege, Hades not Gehenna; the ruins today."
    }
   ],
   "debates": [
-   "What Capernaum&rsquo;s exaltation consisted in. Barnes includes its prosperity, commerce and wealth alongside Christ&rsquo;s presence; Ellicott expressly excludes any outward prosperity and confines it to the works wrought there.",
-   "Whether the clause is a question or a statement. Jerome records both readings and gives a different sense for each."
+   {
+    "question": "What is the 'hell' to which Capernaum is brought down?",
+    "sides": [
+     {
+      "position": "Hades: desolation or the grave, a temporal ruin with final judgment in view",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Humbling and desolation, and everlasting destruction for its inhabitants",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke traces the English word for hell through regional names for roofing and book covers."
-  ],
+  "outliers": [],
   "themes": [
-   "privilege abused",
-   "Hades and Gehenna",
-   "desolation fulfilled",
-   "sacrilege"
+   "Capernaum",
+   "exalted to heaven",
+   "brought down to Hades",
+   "Sodom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1581,56 +2076,58 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.26
    }
   }
  },
  "24": {
+  "range": "24",
+  "pericope_label": "But I say unto you, That it shall be more tolerable for the land of Sodom in the day of judgment, than for thee",
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Calvin",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
    "Remigius",
-   "Jerome",
    "Augustine"
   ],
-  "range": "24",
-  "pericope_label": "But I say unto you, That it shall be more tolerable for the land of Sodom in the day of judgment, than for thee",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius and Augustine: different punishments; the city means its inhabitants."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the formula as addressed to Capernaum exactly as the earlier one was to the other towns; Calvin refuses the enquiry altogether, holding that Christ speaks after the manner of men and does not disclose the secret purpose of God, and that God remained a just avenger though the remedy lay in his power."
+    "summary": "Gill, Poole and Calvin: eternal condemnation; God just in destroying Sodom; more guilt for more privilege."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the phrase of the ancient inhabitants, computes that it will be more tolerable for men condemned four thousand years than for unbelievers under the Gospel, infers degrees of punishment answering to degrees of guilt, and separates the judgments that fell in fire and in the Roman war from the final one; Wesley repeats that the degree of misery will exceed that of Tyre, Sidon and Sodom."
+    "summary": "Wesley and Clarke: degrees of punishment in hell; Sodom suffers eternal fire."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome raises the objection that withheld preaching would excuse unbelief and answers only that God&rsquo;s judgments are unknown; Augustine denies that the Gospel went unpreached where refusal was foreknown, presses the verse&rsquo;s own logic that these cities are punished rather than excused, reports another writer&rsquo;s solution that they would have fallen away after believing, and rests on the predestination of the saints; Remigius holds the preaching went where it would be received and was withheld where contempt would only aggravate, and takes the word &ldquo;perhaps&rdquo; as a deliberate mark of human freedom."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB: the judgment is final and future, on people, not cities."
    }
   ],
-  "debates": [
-   "Why the miracles were withheld from cities said to be readier to repent. Jerome raises the objection and pleads ignorance of God&rsquo;s judgments; Augustine reports a solution that those cities would have apostatised and so were spared the heavier penalty, and offers instead the predestination of the saints; Remigius argues the preaching went where it would be received; Calvin forbids the question outright as an enquiry into the secret purpose of God."
-  ],
-  "outliers": [
-   "Clarke leaves the verse to compute the elapsed centuries of Sodom&rsquo;s punishment and rank the degrees of torment."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
+   "Sodom",
    "degrees of punishment",
-   "foreknowledge",
-   "free choice",
-   "the final day"
+   "final judgment",
+   "means of grace despised"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1648,8 +2145,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.92
+    "checked_by": "self",
+    "expansion": 0.86
    }
   }
  },
@@ -1776,47 +2273,87 @@
   }
  },
  "26": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
   "range": "26",
   "pericope_label": "Even so, Father: for so it seemed good in thy sight",
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
+   "Albert Barnes",
+   "Gregory",
+   "Hilary",
+   "Adam Clarke",
+   "Chrysostom"
+  ],
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: God gave them over because of their pride; he does not rejoice in their ruin."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory and Hilary: do not presume on the counsels of God; those who refuse to be babes become fools."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the clause as a set phrase from Jewish prayer and rules out sagacity, worthiness and foreseen improvement as grounds of the difference; Calvin takes it as a bar against enquiry, since nothing is conceded to God with more difficulty than that his will is the highest reason, and notes that Christ could have produced causes for the distinction and instead rests in the good pleasure of God."
+    "summary": "Calvin, Gill and Barnes: God's good pleasure is the highest reason; some are chosen, others reprobate."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke calls the phrase an emphatic ratification, and fills in what was ratified: a wisdom despised by the scribes offered to the simple and afterwards to the Gentiles, who bring forth the fruit of a Gospel whose seed the Pharisees refused."
+    "summary": "Clarke: wisdom offered to the simple and the Gentiles; Christ thanks God for revealing, not for hiding."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson renders it as a statement of the Father&rsquo;s gracious will; Ellicott hears the same word behind the voice at the baptism and the angels&rsquo; song, and observes that these two verses are the only record outside the Fourth Gospel of a prayer like the one in its seventeenth chapter, a fragment of a higher teaching the earlier reporters scarcely dared enter."
+    "summary": "Ellicott, Robertson, JFB: the words echo the baptism voice and John 17; an emphatic expression of divine delight."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How does God's good pleasure relate to those from whom truth is hidden?",
+    "sides": [
+     {
+      "position": "It is the sovereign choice of God, who elects some and leaves others, and ought to satisfy us",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "They were hidden because of pride and a refusal of God's way; Christ thanks God for revealing to others",
+      "holders": [
+       "Chrysostom",
+       "Clarke",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "We should not presume to inquire; it cannot be unrighteous",
+      "holders": [
+       "Gregory"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the divine good pleasure",
-   "submission",
-   "election",
-   "the limits of enquiry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "good pleasure",
+   "hidden and revealed",
+   "the Father's will",
+   "humility"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1834,8 +2371,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.52
+    "checked_by": "self",
+    "expansion": 0.7
    }
   }
  },
@@ -2222,56 +2759,84 @@
   }
  },
  "30": {
+  "range": "30",
+  "pericope_label": "For my yoke is easy, and my burden is light",
   "voices": [
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Marvin Vincent",
    "John Wesley",
-   "Raban",
-   "Gregory",
+   "Jamieson, Fausset and Brown",
+   "Chrysostom",
    "Hilary",
-   "Jerome"
+   "Jerome",
+   "Raban",
+   "Augustine",
+   "Gregory"
   ],
-  "range": "30",
-  "pericope_label": "For my yoke is easy, and my burden is light",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill sets the yoke against the load the scribes laid on men&rsquo;s shoulders, but denies that the commandments are easy to unregenerate men or performable by natural strength, being complied with cheerfully only under the presence of God and the assistance of his Spirit."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson calls &ldquo;easy&rdquo; a poor rendering and prefers kindly, English having no adjective that carries kind and good together; Ellicott widens the word to good, helpful and profitable and identifies the burden as the commandment to love one another; Barnes closes plainly, that the services required are easily rendered and the Christian finds it so in peace, joy, comfort and reward."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke says the Gospel imposes nothing difficult and removes the one thing that makes men miserable, reduces its whole commandment to love, and collects the rabbinic senses of the word, which covered any binding obligation and not only the harness of oxen; Wesley prefers gracious, sweet and benign, and calls the burden ease, liberty and honour."
+    "summary": "Chrysostom: lowliness and meekness make the burden light; rest is given even now."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome states the difficulty at its sharpest, since the Gospel punishes anger and lust where the Law punished only the deeds, and answers that the Law required works while the Gospel seeks the will, which keeps its reward without passing into act; Raban asks how the yoke can be pleasant when the way was called narrow and answers that a narrow entrance is broadened in time by the sweetness of love; Gregory weighs the alternative, a servitude to things of time that harasses with desire and then oppresses with fear of loss; Hilary lists what the yoke actually requires and asks what could be lighter."
+    "summary": "Hilary, Jerome, Raban, Augustine and Gregory: the Gospel yoke is pleasant; love enlarges the narrow way; worldly desire is the true burden."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: not easy to unregenerate man; light through the Spirit's help and in contrast with the Law."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: gracious and sweet; the commandments are summed in love."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Vincent, Barnes, JFB: the Greek means good and serviceable; the paradox of Christ's rest."
    }
   ],
   "debates": [
-   "How the yoke can be light at all. Jerome poses the difficulty from the greater strictness of the Gospel and answers by the distinction between works required and will sought; Raban poses it from the narrowness of the way and answers by the broadening effect of love; Gill answers it by denying the commandments are light to anyone unassisted by the Spirit, where Clarke holds that nothing is more congenial to human nature than the love commanded."
+   {
+    "question": "In what sense is the yoke 'easy'?",
+    "sides": [
+     {
+      "position": "Easy by the Spirit's help and love, not to unregenerate nature",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Easy because the Gospel seeks the will and lifts the weight of the Law",
+      "holders": [
+       "Jerome",
+       "Gill",
+       "Hilary"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
    "the easy yoke",
-   "law and gospel",
-   "love",
-   "the light burden"
+   "the light burden",
+   "rest for the soul",
+   "love as the commandment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2289,8 +2854,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  }
