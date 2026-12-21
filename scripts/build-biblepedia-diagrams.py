@@ -2500,7 +2500,8 @@ st("s9", 46, 25, "He makes atonement for the Tent of Meeting", "Leviticus 16:16"
    "were cleansed with the same blood.")
 st("s10", 73.2, 25, "He puts the blood on the altar's horns", "Leviticus 16:18-19",
    "\"He is to take some of the bull's blood and some of the goat's blood and put it on all the horns of the altar\" (16:18), and sprinkle it seven times \"to cleanse it and consecrate it from "
-   "the uncleanness of the Israelites\" (16:19).")
+   "the uncleanness of the Israelites\" (16:19). Which altar is meant is disputed: Jewish tradition takes it as the golden altar of incense "
+   "(compare Exodus 30:10); many Christian commentators take it as the bronze altar in the court, where the marker is.")
 st("s11", 106, 25, "He confesses Israel's sins over the live goat, and it is sent away", "Leviticus 16:20-22",
    "\"Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites\" (16:21). A man appointed for the task "
    "leads it away: \"The goat will carry on itself all their iniquities into a solitary place\" (16:22).", a="scapegoat")
@@ -2518,7 +2519,7 @@ atonement = {
     "title": "The Day of Atonement, step by step",
     "caption": "The high priest's work on the tenth day of the seventh month (Leviticus 16:29; 23:27), traced on the tabernacle. Follow the numbers; the steps "
                "inside the tent are drawn in the enlargement below. Leviticus 16:6-10 first gives the outline and then, from verse 11, the detail; the steps follow "
-               "that order. Where Leviticus does not name the spot (the bathing, the slaughter), the marker is where it is usually placed. Only on this day, "
+               "that order, and so does Jewish tradition (Mishnah Yoma 4). Where Leviticus does not name the spot (the bathing, the slaughter), the marker is where it is usually placed. Only on this day, "
                "and only the high priest, went behind the veil, \"and never without blood\" (Hebrews 9:7). Choose a number to read the verse.",
     "w": 112, "h": 50, "shapes": AT,
     "texts": [{"x": 106, "y": 31.2, "t": "Outside"}],
@@ -2534,7 +2535,8 @@ atonement = {
         {"title": "Christ our high priest",
          "text": "Hebrews reads the day as a picture of Christ's work. The high priest went in every year \"with blood that is not his own\" (Hebrews 9:25); "
                  "Christ \"entered the Most Holy Place once for all by His own blood, thus securing eternal redemption\" (9:12), \"heaven itself, now to appear on our "
-                 "behalf in the presence of God\" (9:24). Jews keep the day as Yom Kippur, with fasting and prayer, since there has been no temple from AD 70."},
+                 "behalf in the presence of God\" (9:24). Many of the Fathers saw Christ in both goats: the one slain for sin, and the one that carried sins away. "
+                 "Jews keep the day as Yom Kippur, with fasting and prayer; since the temple fell in AD 70 there have been no sacrifices."},
     ],
     "refs": ["Leviticus 16", "Leviticus 23:26-32", "Hebrews 9:1-14", "Hebrews 9:23-28", "Hebrews 13:11-12"],
     "articles": ["day-of-atonement", "azazel", "scapegoat", "atonement", "high-priest", "mercy-seat"],
@@ -2589,7 +2591,7 @@ nehemiah_gates = {
                  "toward the Dung Gate, up the steps of the City of David by the Fountain Gate, to the Water Gate on the east (Nehemiah 12:31, 37). The other went "
                  "left past the Tower of the Ovens and the Broad Wall, over the Gate of Ephraim, the Jeshanah Gate and the Fish Gate, past the towers to the Sheep "
                  "Gate, and stopped at the Gate of the Guard (12:38-39). The two met in the house of God (12:40). The Gate of Ephraim and the Gate of the Guard "
-                 "are named only there."},
+                 "are not named in chapter 3."},
     ],
     "refs": ["Nehemiah 2:11-20", "Nehemiah 3", "Nehemiah 6:15-16", "Nehemiah 12:27-43"],
     "articles": ["gate", "nehemiah", "sheep-gate", "dung-gate", "horse-gate", "east-gate", "old-gate", "jeshanah", "wall", "eliashib"],
