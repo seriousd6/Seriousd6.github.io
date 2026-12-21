@@ -1,7 +1,7 @@
 #!/bin/bash
 # Check diagrams on the NOMAD box's copy of the site, after B - Mgr reports a refresh.
 # Runs inside the box. From the PC (Git Bash), pipe it in so no path has to cross into WSL:
-#   MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- house-of-saul five-offerings < scripts/diagrams/box-check.sh
+#   tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- house-of-saul five-offerings
 # Each id: the data file answers 200 with its title, and the diagram is in the browse catalog. Then the article pages
 # the diagrams open on answer 200, and the catalog count is printed. Exit 1 if anything fails.
 c=nomad_custom_bible_study
