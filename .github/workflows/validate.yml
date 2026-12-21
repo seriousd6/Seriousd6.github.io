@@ -80,6 +80,12 @@ jobs:
           npm ci
           npm run build
 
+      # sw.js against a stand-in cache: a new data version keeps readers' offline copies.
+      - name: Service worker data cache test
+        run: |
+          node tools/test-sw-data-cache.mjs
+          grep -q "stamped by tools/stamp-data-versions.mjs" dist/sw.js
+
       # Opens key pages in the runner's own Chrome: maps draw, the word page has content,
       # red letters are right, nothing asks another server.
       - name: Page check

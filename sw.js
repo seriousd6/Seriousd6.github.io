@@ -13,17 +13,22 @@
  *                                         (sessions bumping it at once only made merge clashes).
  *                                         An icon or offline.html changed with no JS/CSS change does
  *                                         not change the hash; HTML pages are network-first anyway.
- *   • Changed ONE dataset's JSON        → bump that dataset's entry in DATA_VERSIONS
- *                                         (e.g. commentary v1 → v2); other buckets survive
- *   • Changed many / unlisted datasets  → bump DATA_DEFAULT_V (clears all unlisted ones)
- *   • Emergency full reset              → bump every DATA_VERSIONS entry and DATA_DEFAULT_V
- *   On activate, the current app shell + every still-current data bucket are kept; stale
- *   data buckets and any older bsw-* cache are deleted.
+ *   • Changed any data under data/       → nothing to do. tools/stamp-data-versions.mjs sets
+ *                                         every DATA_VERSIONS entry from git's hash of that
+ *                                         dataset on every build: do NOT hand-bump them.
+ *   • Emergency wipe of all data caches → change the 'bsw-data-' prefix in _dataCacheName
+ *                                         and in the activate pattern together (e.g. to
+ *                                         'bsw-data2-'); the old buckets then fall to the
+ *                                         "older bsw-* cache" rule and are deleted.
+ *   On activate, the current app shell and every current data bucket are kept. A data
+ *   bucket whose version changed is KEPT as an old copy, not deleted: online, a file missing
+ *   from the new bucket is fetched fresh and its old copy removed; offline, the old copy is
+ *   served, so a reader's offline downloads survive data updates. An old copy is deleted
+ *   when it is empty, and any older bsw-* cache is deleted.
  *
  * ── Rollback procedure ────────────────────────────────────────────────────
  *   1. Revert the bad commit and redeploy.
- *   2. Bump the affected DATA_VERSIONS entry if data changed (the build gives the
- *      reverted JS/CSS a new APP_CACHE_V by itself).
+ *   2. Nothing else: the build gives the reverted data and JS/CSS new versions by itself.
  *   3. The F9 SW update toast prompts online users to reload; they get the
  *      reverted files immediately.  Offline users are unaffected until they
  *      come online and accept the update prompt.
@@ -37,14 +42,14 @@ var APP_CACHE_V  = 'bsw-app-v234';  // bump when HTML/CSS/JS/icon changes
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
 // edit) evicted ALL cached data (~800 MB), forcing users to re-download every large book.
 // Each top-level dataset under data/ now has its OWN versioned bucket: bsw-data-{seg}-{ver}.
-// Bump ONLY the dataset whose JSON changed; unlisted datasets fall back to DATA_DEFAULT_V.
-// A cached bucket is valid iff its version === the current version for its segment — the
-// activate handler deletes only the mismatched ones, so a red-letter bump never touches the
-// bible or commentary buckets. data/{dir}/… buckets by dir; root files (data/red-letter.json)
-// bucket by filename stem.
-// CHANGE? To invalidate one dataset, bump its entry below (or DATA_DEFAULT_V to clear all
-//   unlisted ones). _dataSeg / _dataCacheForPath drive the fetch routing AND the offline-
-//   download / precacheBible funcs — keep them consistent.
+// data/{dir}/… buckets by dir; root files (data/red-letter.json) bucket by filename stem;
+// everything else (saved pages, .json outside data/) is 'misc' at DATA_DEFAULT_V.
+// The build (tools/stamp-data-versions.mjs) replaces DATA_VERSIONS below in dist/sw.js with
+// a version per dataset taken from git's hash of it, so a change to one dataset gives only
+// that dataset a new version. The values typed here are only used by an unbuilt copy:
+// do NOT hand-bump them. A bucket with an old version is kept as a fallback (see _oldData).
+// CHANGE? _dataSeg / _dataCacheForPath drive the fetch routing AND the offline-download /
+//   precacheBible funcs — keep them consistent. stamp-data-versions.mjs mirrors _dataSeg.
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   workshop: 'v2',
@@ -66,6 +71,33 @@ function _dataCacheForPath(path) { return _dataCacheName(_dataSeg(path)); }
 function _cacheForUrl(url) {
   var p; try { p = new URL(url, self.location.origin).pathname; } catch (e) { p = String(url); }
   return _dataCacheForPath(p);
+}
+
+// ── Old copies of a dataset ─────────────────────────────────────────────────
+// When a dataset's version changes, its old bucket is kept (activate deletes it only once it
+// is empty). Each file then lives in at most one bucket: a fresh fetch stores it in the
+// current bucket and removes it from the old ones (_retireOld); offline, a file not yet in the
+// current bucket is answered from an old one (_oldMatch).
+var _DATA_RE = /^bsw-data-(.+)-(v[0-9a-z]+)$/;
+function _oldData(cur) {
+  // Names of the old buckets of the dataset whose current bucket is `cur` (none for app caches).
+  var m = _DATA_RE.exec(cur);
+  if (!m) return Promise.resolve([]);
+  return caches.keys().then(function (keys) {
+    return keys.filter(function (k) { var o = _DATA_RE.exec(k); return o && o[1] === m[1] && k !== cur; });
+  });
+}
+function _oldMatch(req, cur) {
+  return _oldData(cur).then(function (names) {
+    return names.reduce(function (p, n) {
+      return p.then(function (hit) { return hit || caches.open(n).then(function (c) { return c.match(req); }); });
+    }, Promise.resolve(undefined));
+  });
+}
+function _retireOld(req, cur) {
+  return _oldData(cur).then(function (names) {
+    return Promise.all(names.map(function (n) { return caches.open(n).then(function (c) { return c.delete(req); }); }));
+  });
 }
 
 // App shell: files cached immediately on install
@@ -356,14 +388,19 @@ self.addEventListener('install', function (e) {
 // ── Activate ───────────────────────────────────────────────────────────────
 self.addEventListener('activate', function (e) {
   // Keep the current app shell and every per-dataset bucket whose version is still current;
-  // delete stale-versioned data buckets and any other old bsw-* cache (incl. the pre-split
-  // single global data cache). A foreign cache (not bsw-*) is left untouched.
+  // keep an old-versioned data bucket as a fallback until it is empty (see _oldData); delete
+  // any other old bsw-* cache (incl. the pre-split single global data cache). A foreign
+  // cache (not bsw-*) is left untouched.
   e.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (k) {
         if (k === APP_CACHE_V) return null;                       // current app shell → keep
-        var m = /^bsw-data-(.+)-(v\d+)$/.exec(k);
-        if (m) return (m[2] === _dataVer(m[1])) ? null : caches.delete(k);  // data bucket: keep iff current
+        var m = _DATA_RE.exec(k);
+        if (m) {                                                  // data bucket: current → keep;
+          if (m[2] === _dataVer(m[1])) return null;               // old copy → keep until empty
+          return caches.open(k).then(function (c) { return c.keys(); })
+            .then(function (ks) { return ks.length ? null : caches.delete(k); });
+        }
         if (k.indexOf('bsw-') === 0) return caches.delete(k);     // old app/global cache → delete
         return null;                                              // foreign cache → leave
       }));
@@ -394,17 +431,23 @@ self.addEventListener('fetch', function (e) {
   // re-checked: a stale-while-revalidate here would fetch 24 MB again on every use. The
   // model and voices are kept by the libraries' own caches, so the worker leaves them alone.
   if (path.indexOf('/data/tts/runtime/') !== -1) {
-    e.respondWith(caches.open(_dataCacheName('tts')).then(function (c) {
+    var ttsCache = _dataCacheName('tts');
+    e.respondWith(caches.open(ttsCache).then(function (c) {
       return c.match(req).then(function (hit) {
-        return hit || fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+        return hit || fetch(req).then(function (r) {
+          if (r.ok) c.put(req, r.clone()).then(function () { return _retireOld(req, ttsCache); }).catch(function () {});
+          return r;
+        }).catch(function () {
+          return _oldMatch(req, ttsCache).then(function (old) { return old || Response.error(); });
+        });
       });
     }));
     return;
   }
   if (path.indexOf('/data/tts/') !== -1) return;
 
-  // JSON data files → cache-first in this dataset's own bucket (so a bump to one dataset
-  // doesn't evict the others). _dataCacheForPath maps the URL to bsw-data-{seg}-{ver}.
+  // JSON data files → cache-first in this dataset's own bucket (so a new version of one
+  // dataset doesn't touch the others). _dataCacheForPath maps the URL to bsw-data-{seg}-{ver}.
   if (path.includes('/data/') || path.endsWith('.json')) {
     e.respondWith(cacheFirst(req, _dataCacheForPath(path)));
     return;
@@ -461,9 +504,16 @@ function cacheFirst(req, cacheName) {
   return caches.open(cacheName).then(function (cache) {
     return cache.match(req).then(function (cached) {
       var networkFetch = fetch(req).then(function (response) {
-        if (response.ok) cache.put(req, response.clone());
+        if (response.ok) {
+          var stored = cache.put(req, response.clone());
+          // First copy in the current bucket: drop the dataset's old copy of it.
+          if (!cached) stored.then(function () { return _retireOld(req, cacheName); }).catch(function () {});
+        }
         return response;
-      }).catch(function () { return cached; });
+      }).catch(function () {
+        // Offline: the current copy, else a copy from the dataset's previous version.
+        return cached || _oldMatch(req, cacheName).then(function (old) { return old || Response.error(); });
+      });
 
       return cached || networkFetch;
     });
@@ -530,7 +580,9 @@ function offlineDownload(data, client) {
       return caches.open(_cacheForUrl(url)).then(function (cache) {
         return (page ? Promise.resolve(null) : cache.match(url)).then(function (hit) {
           if (hit) return;
-          return fetch(url, page ? { cache: 'no-cache' } : undefined).then(function (r) { if (r.ok) return cache.put(url, r.clone()); }).catch(function () {});
+          return fetch(url, page ? { cache: 'no-cache' } : undefined).then(function (r) {
+            if (r.ok) return cache.put(url, r.clone()).then(function () { return _retireOld(url, _cacheForUrl(url)); });
+          }).catch(function () {});
         });
       });
     })).then(function () {
@@ -554,7 +606,8 @@ function offlinePurge(data, client) {
     }
     var slice = urls.slice(i, i + CHUNK); i += CHUNK;
     Promise.all(slice.map(function (url) {
-      return caches.open(_cacheForUrl(url)).then(function (cache) { return cache.delete(url); });
+      return caches.open(_cacheForUrl(url)).then(function (cache) { return cache.delete(url); })
+        .then(function () { return _retireOld(url, _cacheForUrl(url)); });
     })).then(function () {
       done += slice.length;
       _post(client, { type: 'OFFLINE_PROGRESS', group: group, done: done, total: total, phase: 'purge' });
@@ -621,7 +674,7 @@ function precacheBible(data) {
           return cache.match(url).then(function (hit) {
             if (hit) return;
             return fetch(url).then(function (r) {
-              if (r.ok) cache.put(url, r.clone());
+              if (r.ok) return cache.put(url, r.clone()).then(function () { return _retireOld(url, _cacheForUrl(url)); });
             }).catch(function () {});
           });
         });

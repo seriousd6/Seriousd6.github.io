@@ -50,7 +50,7 @@ function _bpGroupsLoad() {
 // <Family>" badge, a Quick Info row, and (for types) a "Fulfilled in" panel. Shape: { families:{id:
 // {name,order,blurb}}, modes:{id:label}, motifs:{ articleId:{ family, modes[], gloss,
 // typology?:{shadow,fulfillment,fulfilled_in,refs[]} } } }. Built by /tmp/build_motifs.py; see
-// working/MOTIFS_DESIGN.md. Bump DATA_VERSIONS.biblepedia in sw.js when the file changes.
+// working/MOTIFS_DESIGN.md. The build versions its cache by itself.
 var BP_MOTIFS_URL   = _resolve('../../data/biblepedia/motifs.json');
 var _bpMotifsCache  = null;
 function _bpMotifsLoad() {
@@ -66,7 +66,7 @@ function _bpMotifsLoad() {
 // { regions: { <id>: { name, kind:power|land|sub-region, blurb, map_region|null, focus:[lat,lon,zoom],
 // powers[], places[], events:[{id, at|coords}], people[] } } }. Drives the Regions browse, the hero
 // map (place + event markers), and the reverse "In the region" backlink on member articles. Source of
-// truth: data/biblepedia/regions.json. Bump DATA_VERSIONS.biblepedia in sw.js when the file changes.
+// truth: data/biblepedia/regions.json. The build versions its cache by itself.
 var BP_REGIONS_URL  = _resolve('../../data/biblepedia/regions.json');
 var _bpRegionsCache = null;
 function _bpRegionsLoad() {
@@ -107,7 +107,7 @@ var BP_PLACECOORDS_URL = _resolve('../../data/maps/place-coords.json');
 // INTENT: One lazy session-cached fetch of the place→coordinate map; only requested when a
 //   place article actually renders (most articles aren't places), keeping other pages lean.
 // CHANGE? Shape is { places: {…} } produced by scripts/build-place-coords.py — re-run that and
-//   bump DATA_VERSIONS.maps in sw.js when the file changes. Resolves to the inner `places` object.
+//   the build versions its cache by itself. Resolves to the inner `places` object.
 // VERIFY: Open ?a=jerusalem → Network shows one place-coords.json fetch; ?a=jesus-christ (a
 //   concept) triggers NO such fetch.
 var _placeCoords = null;

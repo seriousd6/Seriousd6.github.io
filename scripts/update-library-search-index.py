@@ -3,7 +3,7 @@
 
 The site search uses it to find works by subject and to link to the right section. `ref` is the
 1-based number of the section, as the search page expects (it subtracts 1 for ?section=N).
-Run it after any change to the texts, then raise DATA_VERSIONS.library in sw.js.
+Run it after any change to the texts (the build versions the data cache by itself).
 
   python3 scripts/update-library-search-index.py           write the file
   python3 scripts/update-library-search-index.py --check   fail if the file is out of date

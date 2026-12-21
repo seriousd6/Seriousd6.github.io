@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "node tools/check-bible-versions.mjs && astro build && node tools/build-assets.mjs && node tools/build-offline-pages.mjs",
+    "build": "node tools/check-bible-versions.mjs && astro build && node tools/build-assets.mjs && node tools/build-offline-pages.mjs && node tools/stamp-data-versions.mjs",
     "preview": "astro preview",
     "build:assets": "node tools/build-assets.mjs"
   },
