@@ -1641,14 +1641,128 @@ shield = {
     "members": ["father", "son-of-god", "holy-spirit", "god"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield)
+# ── 24. The canon shelves ───────────────────────────────────────────────────────────────────
+Y = lambda t="": [None, "✓ " + t if t else "✓ in the Bible"]
+A = [None, "Apocrypha: read, not Scripture"]
+canon = {
+    "id": "canon-shelves", "kind": "compare", "rowhead": "Book",
+    "title": "Which books are in the Bible: Protestant, Catholic and Orthodox",
+    "caption": "All three agree on the 27 books of the New Testament and on the 39 books of the Hebrew Bible. They differ over a group of Jewish "
+               "writings from the centuries before Christ that came down in the Greek Old Testament (the Septuagint) but not in the Hebrew. "
+               "Catholics call them deuterocanonical, \"of the second canon\"; Protestants call them the Apocrypha; the Orthodox call them "
+               "the books that are \"read\" (anagignoskomena). Each column shows the books as that church receives them.",
+    "cols": [{"label": "Protestant"}, {"label": "Catholic"}, {"label": "Eastern Orthodox"}],
+    "colnote": ["66 books", "73 books", "76 or more"],
+    "groups": [
+        {"label": "Received by all", "rows": [
+            ap("The Old Testament, 39 books", "canon-of-the-old-testament", [Y(), Y(), Y()], "the Hebrew Bible, which the Jews kept (Romans 3:2)"),
+            ap("The New Testament, 27 books", "canon-of-the-new-testament", [Y(), Y(), Y()], "listed exactly by Athanasius in 367"),
+        ]},
+        {"label": "In Catholic and Orthodox Bibles", "rows": [
+            ap("Tobit", "tobit-book-of", [A, Y(), Y()]),
+            ap("Judith", "judith-the-book-of", [A, Y(), Y()]),
+            ap("Additions to Esther", "esther-book-of", [A, Y("within Esther"), Y("within Esther")], "six passages from the Greek Esther"),
+            ap("Wisdom of Solomon", "solomon-wisdom-of", [A, Y(), Y()]),
+            ap("Sirach (Ecclesiasticus)", "ecclesiasticus", [A, Y(), Y()]),
+            ap("Baruch", "baruch-book-of", [A, Y("with the Letter of Jeremiah as chapter 6"), Y("the Letter of Jeremiah apart")]),
+            ap("Additions to Daniel", "susanna", [A, Y("within Daniel"), Y("within Daniel")], "the Prayer of Azariah and Song of the Three, Susanna, Bel and the Dragon"),
+            ap("1 and 2 Maccabees", "maccabees-books-of", [A, Y(), Y()]),
+        ]},
+        {"label": "In Orthodox Bibles only", "rows": [
+            ap("1 Esdras", None, [A, [None, "appendix to the Vulgate (3 Esdras)"], Y("as Esdras A")]),
+            ap("Prayer of Manasseh", None, [A, [None, "appendix to the Vulgate"], Y("among the Odes after Psalms")], "the prayer of 2 Chronicles 33:12-13"),
+            ap("Psalm 151", None, [X, X, Y()], "David and Goliath, from the Greek Psalter"),
+            ap("3 Maccabees", None, [X, X, Y()]),
+            ap("4 Maccabees", None, [X, X, [None, "appendix in Greek Bibles"]]),
+            ap("2 Esdras", None, [A, [None, "appendix to the Vulgate (4 Esdras)"], [None, "Slavonic Bibles only"]]),
+        ]},
+    ],
+    "views": [
+        {"title": "Protestant: useful, but not Scripture",
+         "text": "The Reformers followed the Hebrew Bible that Jesus and the apostles received, and Jerome, who called these books good for the church "
+                 "to read but not for proving doctrine. Luther printed them between the Testaments in 1534 as \"books not held equal to Holy "
+                 "Scripture, yet useful and good to read.\" The Church of England reads them \"for example of life and instruction of manners\" but "
+                 "not \"to establish any doctrine\" (Article VI, 1563); the Westminster Confession gives them no authority (1.3). The King James "
+                 "Bible of 1611 printed them between the Testaments, with 1 and 2 Esdras and the Prayer of Manasseh."},
+        {"title": "Catholic: settled at Trent",
+         "text": "Councils at Hippo (393) and Carthage (397) listed these books with the rest, and Augustine received them. Against the Reformers, "
+                 "the Council of Trent (1546) defined the canon of 73 books as Scripture equal to the others. 1 and 2 Esdras and the Prayer of "
+                 "Manasseh were printed after the New Testament in the Vulgate, but not as Scripture."},
+        {"title": "Orthodox: received, with less precision",
+         "text": "The Orthodox churches read the Old Testament from the Septuagint, and the Synod of Jerusalem (1672) named Wisdom, Judith, Tobit, "
+                 "the Maccabees, Sirach and the additions to Daniel as Scripture. No council has fixed the list as tightly as Trent did, so Greek, "
+                 "Russian and other Orthodox Bibles differ a little at the edges, and some Orthodox teachers rank these books below the Hebrew ones."},
+    ],
+    "refs": ["Luke 24:44", "Romans 3:1-2", "2 Timothy 3:16", "2 Peter 1:20-21"],
+    "articles": ["canon", "canon-of-scripture-the", "apocrypha", "deutero-canonical-books", "canon-of-the-old-testament"],
+    "first_on": ["apocrypha", "deutero-canonical-books"],
+    "members": ["tobit-book-of", "judith-the-book-of", "solomon-wisdom-of", "ecclesiasticus", "baruch-book-of", "maccabees-books-of", "susanna", "bel",
+                "septuagint", "jerome", "vulgate-the", "canon-of-the-new-testament", "martin-luther"],
+}
+
+# ── 25. Money in days' wages ────────────────────────────────────────────────────────────────
+def mo(label, days, t, val, ref, a=None):
+    return {"label": label, "days": days, "t": t, "val": val, "ref": ref, **({"a": a} if a and has(a) else {})}
+money = {
+    "id": "money-in-wages", "kind": "money",
+    "title": "Money in the New Testament, in days' wages",
+    "caption": "A denarius was a labourer's pay for a day (Matthew 20:2), so the New Testament's money can be read in days of work. The scale "
+               "grows tenfold at each step, or the widow's coins and the servant's debt could not share one chart. The values are about: "
+               "coins were worth different amounts in different places, and the Greek drachma was close to the denarius, not the same.",
+    "rows": [
+        mo("Lepton (the widow's mite)", 1/128, "coin", "1/128 of a day", "Mark 12:42", "mite"),
+        mo("Quadrans, two lepta", 1/64, "coin", "1/64", "Mark 12:42", "farthing"),
+        mo("Assarion: two sparrows", 1/16, "coin", "1/16", "Matthew 10:29", "farthing"),
+        mo("Five sparrows for two assaria", 1/8, "sum", "1/8", "Luke 12:6"),
+        mo("Denarius, a day's pay", 1, "coin", "1 day", "Matthew 20:2", "denarius"),
+        mo("Drachma, the lost coin", 1, "coin", "about 1 day", "Luke 15:8", "drachma"),
+        mo("The Samaritan pays the innkeeper", 2, "sum", "2 days", "Luke 10:35"),
+        mo("The temple tax, two drachmas", 2, "sum", "2 days", "Matthew 17:24"),
+        mo("Stater, in the fish's mouth", 4, "coin", "4 days, tax for two", "Matthew 17:27", "stater"),
+        mo("The smaller debt forgiven", 50, "sum", "50 days", "Luke 7:41"),
+        mo("The fellow servant's debt", 100, "sum", "100 days", "Matthew 18:28"),
+        mo("Mina (\"pound\")", 100, "coin", "100 days", "Luke 19:13", "pound"),
+        mo("Thirty pieces of silver", 120, "sum", "about 120 days, if shekels", "Matthew 26:15"),
+        mo("Bread for the five thousand", 200, "sum", "200 days, \"not enough\"", "John 6:7"),
+        mo("Mary's perfume", 300, "sum", "over 300 days, a year's pay", "Mark 14:5"),
+        mo("The larger debt forgiven", 500, "sum", "500 days", "Luke 7:41"),
+        mo("Talent", 6000, "coin", "6,000 days, about 20 years", "Matthew 25:15", "talent"),
+        mo("Books of magic burned at Ephesus", 50000, "sum", "50,000 days", "Acts 19:19"),
+        mo("The servant's debt to the king", 60000000, "sum", "60 million days: 10,000 talents", "Matthew 18:24"),
+    ],
+    "ladder_title": "Old Testament weights: silver weighed, not counted",
+    "ladder": [
+        {"unit": "Gerah", "size": "one twentieth of a shekel", "ref": "Exodus 30:13", "a": "gerah"},
+        {"unit": "Beka", "size": "half a shekel, each man's ransom at the census", "ref": "Exodus 38:26", "a": "bekah"},
+        {"unit": "Shekel", "size": "about 11.5 grams, or 0.4 ounce", "ref": "Genesis 23:16", "a": "shekel"},
+        {"unit": "Mina", "size": "50 or 60 shekels, by the standard", "ref": "Ezekiel 45:12", "a": "maneh"},
+        {"unit": "Talent", "size": "3,000 shekels, about 34 kilograms or 75 pounds", "ref": "Exodus 38:25-26", "a": "talent"},
+    ],
+    "views": [
+        {"title": "Why the Old Testament sums are not in days",
+         "text": "Before coins, silver was weighed (Genesis 23:16), and wages were far lower than in Roman times. Micah paid his Levite \"ten shekels of "
+                 "silver per year\" with clothing and food (Judges 17:10). So Joseph sold for twenty shekels (Genesis 37:28), and thirty shekels, "
+                 "the price of a slave (Exodus 21:32), were years of a working man's pay, not weeks. Zechariah was weighed out that same price, a "
+                 "\"lordly price\" thrown to the potter (Zechariah 11:12-13), and Matthew sees it fulfilled in Judas's thirty pieces (Matthew 27:9-10)."},
+        {"title": "What the numbers teach",
+         "text": "The widow's two lepta were a sixty-fourth of a day's pay, yet Jesus said she gave more than all the rich, for she gave \"all she had "
+                 "to live on\" (Mark 12:43-44). In the parable of the unforgiving servant, one debt is a hundred days and the other sixty million: "
+                 "the distance between what others owe us and what we owe God (Matthew 18:23-35)."},
+    ],
+    "refs": ["Matthew 20:1-16", "Matthew 18:23-35", "Mark 12:41-44", "Exodus 30:11-16", "Leviticus 19:35-36"],
+    "articles": ["money", "weights-and-measures", "wages", "weights", "denarius", "talent", "shekel", "mite"],
+    "first_on": ["money", "weights-and-measures", "wages"],
+    "members": ["farthing", "penny", "drachma", "stater", "pound", "gerah", "bekah", "maneh", "tribute-money"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -1670,11 +1784,11 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared"}
 SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity"])]
+            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -1700,6 +1814,8 @@ BLURB = {
     "exile": "The three deportations to Babylon and the three returns, to scale, with the kings, the prophets and two counts of the seventy years.",
     "herods-temple": "The temple of Jesus' day from above: the courts as rings of access, the altar, the sanctuary, and where the Gospel scenes happened.",
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
+    "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
+    "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
@@ -1709,6 +1825,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "timeline") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

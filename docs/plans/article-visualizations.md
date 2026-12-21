@@ -65,13 +65,13 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 | 13 | Judges: the cycle, with a chart of their years (built, 2026-12-21) | judges, judges-book-of | cycle and bars | 4 | S | Overlapping judgeships noted |
 | 14 | Acts 1:8 rings, with Paul's letters set on his journeys (built, 2026-12-21) | acts-of-the-apostles, paul | lanes | 4 | M | Early or late Galatians; links to N's maps for the routes |
 | 15 | The twelve apostles: the four lists aligned (built, 2026-12-21) | apostles | comparison | 3 | S | Little disputed |
-| 16 | Weights and money in days' wages | weights-and-measures, money | quantities | 4 | S | Values marked "about"; they varied by period |
-| 17 | Shield of the Trinity | trinity | concept | 4 | S | Public domain; notes why the popular analogies fail |
-| 18 | Canon shelves: Protestant, Catholic, Orthodox | canon, apocrypha | comparison | 3 | S | Shown as each church receives it |
+| 16 | Weights and money in days' wages (built, 2026-12-21) | weights-and-measures, money | quantities | 4 | S | Values marked "about"; they varied by period |
+| 17 | Shield of the Trinity (built, 2026-12-21) | trinity | concept | 4 | S | Public domain; notes why the popular analogies fail |
+| 18 | Canon shelves: Protestant, Catholic, Orthodox (built, 2026-12-21) | canon, apocrypha | comparison | 3 | S | Shown as each church receives it |
 | 19 | Grids comparing views (millennium, baptism, Lord's Supper, order of salvation) | millennium, baptism, lords-supper | comparison | 4 | S | Equal columns; only Christian traditions, as the site's doctrine rules say |
 | 20 | Life of Christ by phases and Passovers (built, 2026-12-21) | jesus-christ | lanes | 4 | M | Length of the ministry; AD 30 or 33 |
 
-Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view). Added at David's request: Noah's ark to scale against modern ships, with its decks, the space inside and the flood year. Then (2026-12-21): the twelve tribes in six lists, the exile and the returns (timeline kind), Herod's temple (plan, from Mishnah Middot and Josephus) and the Shield of the Trinity (shield kind).
+Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view). Added at David's request: Noah's ark to scale against modern ships, with its decks, the space inside and the flood year. Then (2026-12-21): the twelve tribes in six lists, the exile and the returns (timeline kind), Herod's temple (plan, from Mishnah Middot and Josephus) and the Shield of the Trinity (shield kind). Then (2026-12-21, diagrams session): the canon shelves (compare kind; a column no longer needs a reference) and money in days' wages (new money kind: a log-scale chart of New Testament coins and sums, with the Old Testament weights as a ladder and not turned into days, since wages differed).
 
 Later, or only if wanted: book-structure bands, filtered cross-reference arcs (for example Isaiah
 in the New Testament), networks of the people in one book, bars of contemporaries' lifespans, and

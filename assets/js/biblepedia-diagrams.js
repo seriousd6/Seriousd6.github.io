@@ -880,7 +880,7 @@ function _compareHtml(d, slug) {
   var n = d.cols.length + 1;
   return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare"><thead><tr><th scope="col">' + _e(d.rowhead || 'Apostle') + '</th>' +
     d.cols.map(function (c, i) {
-      return '<th scope="col">' + (d.colnote ? '<span class="bp-dg-cmp-col">' + _e(c.label) + '</span>' : '') + _refSpan(c.ref) +
+      return '<th scope="col">' + (d.colnote ? '<span class="bp-dg-cmp-col">' + _e(c.label) + '</span>' : '') + (c.ref ? _refSpan(c.ref) : '') +
         (d.colnote ? '<span class="bp-dg-cmp-note">' + _e(d.colnote[i]) + '</span>' : '') + '</th>';
     }).join('') + '</tr></thead>' +
     d.groups.map(function (g, gi) {
@@ -1183,6 +1183,44 @@ function _viewsHtml(views) {
   }).join('') + '</div>';
 }
 
+// ── Money (New Testament coins and sums in days' wages, on a log scale) ────────────────────
+// d.rows: [{label, days, t: coin|sum, val, ref, a?}] in order; d.ladder: [{unit, size, ref, a?}].
+function _moneySvg(d, slug) {
+  var LAB = 300, DEC = 64, LO = -3, HI = 8, TOP = 34, RH = 24, out = [];
+  var W = LAB + (HI - LO) * DEC + 230, H = TOP + d.rows.length * RH + 8;
+  var X = function (v) { return LAB + (Math.log(v) / Math.LN10 - LO) * DEC; };
+  var TICK = { '-3': '1/1000', '-2': '1/100', '-1': '1/10', '0': '1 day', '1': '10', '2': '100', '3': '1,000', '4': '10,000', '5': '100,000', '6': '1 million', '7': '10 million', '8': '100 million' };
+  out.push('<text class="bp-dg-head is-start" x="4" y="14">Days’ wages, each step ten times the last</text>');
+  for (var e = LO; e <= HI; e++) {
+    var x = LAB + (e - LO) * DEC;
+    out.push('<line class="bp-dg-tick' + (e === 0 ? ' is-strong' : '') + '" x1="' + x + '" x2="' + x + '" y1="' + (TOP - 4) + '" y2="' + (H - 4) + '"/>');
+    out.push('<text class="bp-dg-year is-mid" x="' + x + '" y="' + (TOP - 8) + '">' + TICK[e] + '</text>');
+  }
+  d.rows.forEach(function (r, i) {
+    var y = TOP + i * RH + 4, mid = y + 8, x0 = LAB, x1 = X(r.days);
+    var label = '<text class="bp-dg-cmp-label' + (r.t === 'coin' ? ' is-coin' : '') + '" x="' + (LAB - 10) + '" y="' + (mid + 4.5) + '">' + _e(r.label) + '</text>';
+    var bar = x1 > x0 ? '<rect class="bp-dg-money is-' + r.t + '" x="' + x0 + '" y="' + y + '" width="' + (x1 - x0) + '" height="16" rx="2"/>'
+                      : '<rect class="bp-dg-money is-' + r.t + ' is-small" x="' + x1 + '" y="' + y + '" width="' + (x0 - x1) + '" height="16" rx="2"/>';
+    out.push((r.a ? _link(r.a, label, r.label, 'bp-dg-cmp-row' + (r.a === slug ? ' is-current' : '')) : label) + bar +
+      '<text class="bp-dg-cmp-len" x="' + (Math.max(x0, x1) + 8) + '" y="' + (mid + 4.5) + '">' + _e(r.val) + '</text>');
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--money" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e('In days’ wages: ' + d.rows.map(function (r) { return r.label + ' ' + r.val; }).join('; ')) + '">' + out.join('') + '</svg>';
+}
+
+function _moneyLegend() {
+  return '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch bp-dg-money is-coin"></i>A coin or unit of money</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch bp-dg-money is-sum"></i>A sum the Bible names</span></p>';
+}
+
+function _moneyLadder(d, slug) {
+  return '<ol class="bp-dg-ladder">' + d.ladder.map(function (s) {
+    var name = s.a ? '<a class="wiki-link' + (s.a === slug ? ' is-current' : '') + '" href="' + _e(_href(s.a)) + '">' + _e(s.unit) + '</a>' : _e(s.unit);
+    return '<li><b>' + name + '</b> <span>' + _e(s.size) + '</span> ' + _refSpan(s.ref) + '</li>';
+  }).join('') + '</ol>';
+}
+
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1193,6 +1231,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'money' ? '<div class="bp-diagram__scroll" tabindex="0">' + _moneySvg(d, slug) + '</div>' + _moneyLegend() + (d.ladder ? '<h4 class="bp-dg-subhead">' + _e(d.ladder_title) + '</h4>' + _moneyLadder(d, slug) : '')
            : d.kind === 'timeline' ? '<div class="bp-diagram__scroll" tabindex="0">' + _timelineSvg(d, slug) + '</div>' + _timelineLegend(d)
            : d.kind === 'shield' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shieldSvg(d, slug) + '</div>' + _shieldList(d)
            : d.kind === 'ark' ? '<div class="bp-diagram__scroll" tabindex="0">' + _arkCompareSvg(d, slug) + '</div>' + _arkFacts(d) +

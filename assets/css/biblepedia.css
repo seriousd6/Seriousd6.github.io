@@ -2506,3 +2506,14 @@ a.bp-dg-sh-person:hover .bp-dg-sh-node, a.bp-dg-sh-person:focus .bp-dg-sh-node {
 .bp-shield-lists li.is-is::marker { color: var(--dg-right); }
 .bp-shield-lists li.is-not::marker { color: var(--dg-evil); }
 .bp-shield-lists q { font-style: italic; }
+
+/* Money in days' wages */
+.bp-dg-money.is-coin { fill: #c9a227; stroke: #8a6d12; stroke-width: 1; }
+.bp-dg-money.is-sum { fill: var(--dg-none); }
+.bp-dg-money.is-small { opacity: .75; }
+i.bp-dg-money.is-coin { background: #c9a227; } i.bp-dg-money.is-sum { background: var(--dg-none); }
+.bp-dg-cmp-label.is-coin { font-weight: 700; }
+.bp-dg-tick.is-strong { stroke-width: 2; }
+.bp-dg-subhead { margin: 1rem 0 .4rem; font-size: 1rem; }
+.bp-dg-ladder { margin: 0 0 .8rem; padding-left: 1.4rem; }
+.bp-dg-ladder li { margin: .2rem 0; } .bp-dg-ladder li span { color: var(--color-text-muted, #666); }
