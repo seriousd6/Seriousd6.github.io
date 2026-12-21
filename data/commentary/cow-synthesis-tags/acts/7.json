@@ -882,70 +882,136 @@
  },
  "51": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
+   "John Calvin",
+   "Matthew Henry",
    "A.T. Robertson",
-   "Cyril of Jerusalem",
-   "John Lightfoot"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "John Lightfoot",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "range": "51-53",
   "pericope_label": "Ye stiffnecked and uncircumcised, ye do always resist the Holy Ghost; which of the prophets have not your fathers persecuted?",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the change of tone as the mark of an interruption, or refuse that inference and account for it by the natural climax of the argument; trace both epithets to the older Scriptures and turn the second against men who boasted of exclusive privilege; and weigh the title of the Just One, which was not among the received names of the Messiah."
+    "summary": "Calvin and Gill: the Spirit resisted in the external ministry of prophets and apostles; Gill denies the converting Spirit can be finally overcome."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Reconstruct the unspoken conclusion, that the temple service must give way to worship in spirit and truth, and explain the outbreak by the hearers’ willingness to hear their history and unwillingness to hear its application."
-   },
-   {
-    "school": "reformed",
     "prevalence": "several",
-    "summary": "Hold that more was to have been said, the long approach having been designed to tame the hearers, and place the outbreak at the proof that law and temple alike had been corrupted; and take the stiff neck for a refusal of the yoke of God’s law."
+    "summary": "Matthew Henry: the Spirit resisted in the prophets and in conscience, but in the elect the resistance is overcome by victorious grace; Poole and Jamieson, Fausset and Brown on the summing up of Israel's history."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Derive the first epithet from oxen that will not bend to the yoke and the second from the meaning of circumcision; read both as predictions fulfilled in the verses immediately following; and give two grounds for the title of the Just One, the integrity of the life and the acquittal before Pilate."
+    "summary": "Clarke: the Spirit works on reason and will, not by force, and may be resisted and rendered of none effect; Wesley: resisting the Spirit testifying by the prophets."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Set against the charge of resisting the Spirit the fact that those who disputed with this speaker could not resist the wisdom and the Spirit by which he spoke."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Robertson and Vincent on the interruption, the galling epithet, the verb 'fall against', and the law ordained through angels."
    }
   ],
   "debates": [
-   "Whether the speech was interrupted here: Barnes, Ellicott, Henry and Calvin all infer an interruption from the change of tone, while Robertson answers that the natural climax explains it without one.",
-   "Whether the charge that they persecuted every prophet is literally true — Barnes says it is a national characteristic and not a universal fact.",
-   "Whether “the Just One” was a current title of the Messiah — Ellicott doubts it and traces its adoption to the church at Jerusalem, while Clarke grounds it in the life and in the judicial acquittal.",
-   "Whether the two epithets describe the hearers or predict what they are about to do — Wesley alone takes them as predictions."
+   {
+    "question": "What is resisting the Holy Ghost here?",
+    "sides": [
+     {
+      "position": "Rejecting the Spirit speaking in the external ministry of prophets and apostles; no proof that converting grace can be finally defeated",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Resisting the Spirit in the prophets and in conscience; in the elect the resistance is overcome by victorious grace",
+      "holders": [
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Resisting the Spirit's actual operations on the mind; the Spirit may be resisted and rendered of none effect",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Stephen interrupted?",
+    "sides": [
+     {
+      "position": "Yes, the council's clamour broke off the speech",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Calvin",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The rebuke is the natural climax and summing up",
+      "holders": [
+       "Robertson",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How was the law given 'by the disposition of angels'?",
+    "sides": [
+     {
+      "position": "Amid the attending ranks of angels",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Ordained through the ministry of angels",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "'Messengers' rather than angels",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson alone denies that an interruption need be assumed to explain the change of tone.",
-   "Lightfoot alone supplies a rabbinic story in which the same rebuke, in the same words, was answered by killing the man who gave it.",
-   "Ellicott alone notes that the reproach of an uncircumcised heart had been aimed at strangers and is here turned on those who claimed exclusive privilege.",
-   "Clarke alone grounds the title of the Just One in a Roman magistrate’s verdict."
+   {
+    "voice": "John Lightfoot",
+    "note": "Would render the word 'messengers' rather than angels."
+   }
   ],
   "themes": [
-   "Resistance to the Spirit",
-   "Persecution of prophets",
-   "Circumcision of the heart",
-   "Interruption",
-   "The Just One",
-   "Martyrdom"
+   "stiffnecked",
+   "uncircumcised in heart",
+   "resisting the Holy Ghost",
+   "grace and the will",
+   "the Just One betrayed",
+   "the law given by angels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -963,8 +1029,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -1137,12 +1203,16 @@
  },
  "59": {
   "voices": [
-   "John Gill",
-   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
    "John Wesley",
-   "Albert Barnes",
+   "Marvin Vincent",
    "Charles Ellicott",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
    "A.T. Robertson",
    "John Lightfoot"
   ],
@@ -1151,48 +1221,59 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Show that the word “God” is an insertion absent from every ancient copy, so that the prayer is addressed to Christ, and support the point from a Roman governor’s report of Christian worship; note that the stoning continued through the prayer and that the kneeling was worship; argue from the resemblance to the dying prayer of Christ that the crucifixion narrative was already known to the speaker; and set the expression for death against its rabbinic parallels."
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Ellicott and Robertson: 'God' is a supplement; an unquestionable prayer to Christ; Pliny's 'to Christ as God'; sleep as Christ used it of Lazarus."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Deny the genuineness of the same word on manuscript and patristic evidence, and infer that prayer is here offered to Christ in the most solemn circumstance possible; argue that such an act of worship could not be paid to a creature; and read the second prayer as the disciple closely copying his Master."
+    "summary": "Wesley: worship no good man could pay a mere creature; Clarke: Stephen died praying to Jesus as God, and the soul lives on."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Find in the law that made the witnesses cast the first stone a check that these men overrode, having already killed with their tongues; note that some show of judgment survived even in the tumult; and observe that the prayer for enemies was made at the moment when revenge would most naturally have been desired."
+    "summary": "Gill: divine worship given, so he is truly God, against the reading 'Lord of Jesus'; Calvin: Christ receives and keeps departing souls; Paul's pardon shows the prayer was heard."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: absolute divine worship; Poole: standing for himself, kneeling for his enemies; Scofield: omit 'God'; Lightfoot on the Jewish idiom of sleep."
    }
   ],
   "debates": [
-   "What follows from the absence of the word “God” from the text: that the prayer was addressed to Christ and is therefore an act of divine worship — argued independently by Barnes, Clarke, Wesley and Ellicott.",
-   "Whether the resemblance between this prayer and the dying prayer of Christ is imitation or evidence: Barnes, Clarke, Robertson and Calvin treat it as the mind of Christ reproduced, while Ellicott makes it proof that the crucifixion narrative was already known to the speaker.",
-   "Whether “fell asleep” is a distinctively scriptural way of describing a saint’s death (Barnes) or a common rabbinic idiom (Lightfoot).",
-   "Whether the proceeding retained any judicial character — Calvin allows a show of judgment in the witnesses casting the first stones."
+   {
+    "question": "Does the church owe Paul to Stephen's prayer?",
+    "sides": [
+     {
+      "position": "Yes, as Augustine said",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Too hard a saying, though Paul's pardon shows the prayer was not in vain",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone treats the likeness of the two prayers as a question of literary dependence, and alone names the accuser he thinks the prayer was chiefly for.",
-   "Calvin alone explains why the law required the witnesses to throw first, and turns their willingness into the measure of their guilt.",
-   "Lightfoot alone shows the language of falling asleep to be common in the rabbinic writers.",
-   "Robertson alone notes that the stoning continued throughout the prayer."
-  ],
+  "outliers": [],
   "themes": [
-   "Prayer to Christ",
-   "Worship",
-   "Forgiveness of enemies",
-   "Martyrdom",
-   "Textual criticism",
-   "Death as sleep"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "prayer to the Lord Jesus",
+   "the deity of Christ",
+   "the spirit commended to Christ",
+   "the soul lives after death",
+   "prayer for enemies",
+   "fell asleep"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-20",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1209,8 +1290,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

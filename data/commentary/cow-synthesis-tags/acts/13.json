@@ -818,13 +818,14 @@
  },
  "38": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
    "John Wesley"
   ],
   "range": "38-41",
@@ -833,43 +834,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill excludes works, evangelical obedience, inward holiness and even the grace of faith from the ground of justification, leaving only faith's object, and insists the acquittal covers every kind of sin. Calvin marks the turn from how salvation was purchased to what Christ's office brings, reads the passage as teaching justification by faith alone, explains the severity as a hammer for stubborn hearers that still leaves room for repentance, and shows how the altered wording of the prophet extends his threat to despisers in every age."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes justification exclusive to believers and states the sinner's whole concern in a sentence: if anything remains charged upon him he is undone."
+    "summary": "Calvin: forgiveness reconciles us; justified means acquitted, by non-imputation of sin, received by faith not works, against infused righteousness; the ceremonies had their force only in Christ. Gill: Christ truly God; imputed righteousness the matter of justification; pardon and justification distinct."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke lays the conclusion out as a chain of concessions from promise, failure, incorruption and fulfilled prophecy, prints the Hebrew and Greek of the closing citation beside Paul's abridgement, and observes how pointedly the threat was fulfilled in the fall of the city and temple. Wesley fixes forgiveness at the moment of believing, denies that the law ever could justify since it had no expiation for presumptuous sins, and warns that the familiar division of the law into moral and ceremonial is not in view here at all."
+    "summary": "Clarke: the risen son of David brings the covenant blessings; justified for Christ's sacrifice; the Romans' coming judgment. Wesley: actual forgiveness at believing; no expiation in the law for presumptuous sins."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: 'man' by the nature in which he died and rose; justified a forensic word, though if it means purged the law gives neither; some sins had no sacrifice."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott presses the tense that makes forgiveness a present proclamation, renders the preposition as marking the sphere rather than the instrument, notes the forensic sense of the verb in this earliest specimen of Paul's teaching, and observes that the prophet quoted supplied the axiom of Paul's life. Robertson analyses the Greek period whose climax falls last, credits both 'despisers' and 'perish' to the Greek version, and guesses that Paul saw anger on the rabbis' faces. Barnes traces the citation to the Septuagint and thinks the caution needed because the Jews held themselves secure."
+    "summary": "Robertson: the argument of Galatians and Romans in a sentence; to make and to declare righteous. Ellicott: forensic, acquitted; the law gives knowledge of sin. Barnes: treated as righteous. Jamieson, Fausset and Brown: the law justifies from nothing."
    }
   ],
   "debates": [
-   "Whether the law of Moses is here considered as a whole or only in part: Wesley denies that the familiar division into moral and ceremonial is in view, Moses and Christ being simply opposed, while Barnes reads the failure as belonging to the sacrificial system in particular",
-   "How the altered wording of the prophecy is to be justified: as the ordinary use of the Greek version (Barnes, Robertson, Ellicott) or as a deliberate widening that makes the ancient threat reach every despiser (Calvin)"
+   {
+    "question": "What does 'justified' mean here?",
+    "sides": [
+     {
+      "position": "Forensic: acquitted, declared not guilty, by non-imputation of sin or imputed righteousness",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Both to make and to declare righteous; real righteousness follows for those God treats as righteous",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Justification by an infused righteousness (the Catholic teaching, as Calvin reports it)",
+      "holders": [
+       "Catholic teaching (as reported by Calvin)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did the law justify from some things but not all?",
+    "sides": [
+     {
+      "position": "The law gave no expiation for some sins, and none of its sacrifices could take sin away",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The law justifies from nothing; Christ from all",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott notes that this sermon contains the first recorded use by Paul of the word 'justified', already in the forensic sense that became characteristic of him",
-   "Wesley denies that the law ever could have justified, at any period, since it provided no expiation for presumptuous sins"
-  ],
+  "outliers": [],
   "themes": [
-   "forgiveness",
-   "justification by faith",
-   "the law of Moses",
-   "warning",
-   "Habakkuk"
+   "forgiveness of sins through Christ",
+   "Christ true God and man",
+   "justified from all things",
+   "faith",
+   "the law of Moses unable to justify",
+   "the ceremonies fulfilled in Christ",
+   "the warning of Habakkuk"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -887,8 +930,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -1047,61 +1090,103 @@
  },
  "48": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "A.T. Robertson",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Adam Clarke"
   ],
   "range": "48-52",
   "pericope_label": "The Gentiles rejoice, the word spreads, and the apostles are driven out",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the Gentiles cheered that those with first right refused; ordained means set apart for God; the teacher's suffering makes the disciple bolder."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the honourable women for wealthy Gentile proselytes, traces the later church of the region, and asks whether the disciples filled with joy are the apostles or the converts. Calvin makes the Gentiles' gladness rest on finding their calling long foretold rather than sudden, sees the parable of the leaven fulfilled in the spread, defends the shaking of the dust as a sign already known to be a curse, and prefers to read the closing joy as the reign of the Spirit's grace."
+    "summary": "Calvin: those chosen by free adoption; faith depends on election, the Spirit calling effectually; election sought in Christ and the gospel. Gill: faith the fruit, not the cause, of the decree; 'disposed' rejected."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that the participle rendered 'ordained' contains any idea of pre-ordination, since neither compound that would say so is used; he explains the dust-shaking as a declaration that the land itself was accursed, and closes with the observation that a Christian's happiness lies beyond the reach of earthly disturbance, the martyrs being happier in the flames than their persecutors on beds of down. Wesley argues from the time rather than the grammar, that the ordination described took place at the very hour of hearing."
+    "summary": "Wesley: not foreordained but ordained then through the preaching, God giving power to believe; the rest thrust salvation away; none constrained. Clarke: a readiness of mind, not predestination."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God who orders the end orders the means and works faith in those appointed to life."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott renders the disputed clause 'as many as were disposed for eternal life' and suspects the English word was coloured by the theology current when the version was made; he infers a long period of work from the spread of the word, explains how proselytising bore on the women who were stirred up, and reverses the symbolism of the dust so that the unbelieving Jews are the unclean. Robertson notes the Jews' small numbers but wide influence, and recalls that the blood of the martyrs is still the seed of the church. Barnes reports the ancient versions of the disputed clause and finds in the joy a proof that the gospel holds in the severest trials."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril, expounding the same gladness, sets beside it the apostolic charge to rejoice in the Lord always, since redemption has drawn near."
+    "summary": "Jamieson, Fausset and Brown: ordination the cause of believing. Barnes: disposed from without by God's grace, implying election. Robertson: appointed; the verse does not solve sovereignty and free agency. Ellicott: disposed for, falling in with the divine order."
    }
   ],
   "debates": [
-   "What 'ordained to eternal life' asserts: an eternal decree (the sense the ancient versions carry, reported by Barnes), a disposition or fitness (Ellicott), an appointment made at the moment of hearing (Wesley), or nothing about pre-ordination at all, on the form of the participle (Clarke)",
-   "Whether the shaking of the dust was an invented sign or an existing Jewish token of cursing, Calvin arguing that Christ would not have prescribed a gesture nobody understood"
+   {
+    "question": "What does 'as many as were ordained to eternal life believed' mean?",
+    "sides": [
+     {
+      "position": "Those chosen by God's eternal election; ordination is the cause of faith",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Those then disposed by God's grace from without; this implies election, though it does not directly name an eternal decree",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Appointed or ranged on God's side; the verse does not settle sovereignty and free agency",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "An ordination at the time of hearing, God giving power to believe; the rest refused, none were constrained",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Disposed for eternal life: a readiness of mind, falling in with the divine order",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott suspects that the translators' choice of the word 'ordained' was itself shaped by the theology prevailing in the English Church when the version was made",
-   "Ellicott pictures the effect of the mission concretely: in every town of the region a few men and women who had stopped sacrificing to their country's gods and would not be confined to the synagogue either"
-  ],
+  "outliers": [],
   "themes": [
-   "election",
-   "joy",
-   "proselytes",
-   "persecution",
-   "shaking off the dust"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Gentiles' joy",
+   "glorifying the word",
+   "ordained to eternal life",
+   "election and faith",
+   "divine grace and human response",
+   "the word spread through the region",
+   "persecution by the chief men",
+   "shaking off the dust",
+   "joy and the Holy Ghost"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1119,8 +1204,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  }

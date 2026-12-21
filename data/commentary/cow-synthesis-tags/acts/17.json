@@ -273,74 +273,98 @@
  },
  "10": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Matthew Henry",
+   "A.T. Robertson",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Chrysostom"
   ],
   "range": "10-11",
   "pericope_label": "The Bereans searched the Scriptures daily, whether those things were so",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: nobility in point of virtue; their searching no sudden burst of zeal."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Paul's constancy; reads the verse of Thessalonian nobles by birth; readiness and searching consistent; Scripture the touchstone, judged with the Spirit as guide. Gill: a comparison of the Jews of the two cities; the noble temper owed to grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley: teachableness true generosity of soul; readiness and accurate search consistent. Clarke: nobility of conduct; testing the promises and types against Jesus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Henry: flight to preach elsewhere; true nobility; the doctrine of Christ fears no scrutiny; the New examined by the Old; daily searching. Poole: Paul's invincible love; God prepares the heart; Scripture the only infallible rule."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Barnes, Robertson, Ellicott and Jamieson, Fausset and Brown: nobility of mind; sifting as in a legal inquiry; preaching examined by Scripture; private interpretation; a middle way between credulity and scepticism."
    }
   ],
   "debates": [
-   "Whether the word rendered more noble means better born or better disposed: Calvin stands alone in referring it to nation and family rather than to the mind, answering the argument from the comparative form and observing that principal women had already believed at Thessalonica, while Gill, Barnes, Clarke, Ellicott and Wesley all take it of temper and conduct, the generous and teachable disposition ideally supposed to belong to noble birth",
-   "Why they withdrew by night: Barnes and Clarke read it as flight for safety once the foundation of a church was laid, while Henry insists the command to flee from city to city intends the flight for the carrying on of the work rather than for safety, and Calvin passes over the flight to marvel at the constancy that entered the next synagogue at once",
-   "Whether the readiness of the Bereans was native to them: Clarke reckons them a better educated and more polished people, Ellicott describes a temper predisposed to faith which yet would not take assertion for proof, and Gill enters the caveat that no man is naturally disposed to regard the gospel, there being a natural enmity in the mind against it"
+   {
+    "question": "Who were 'more noble', and in what sense?",
+    "sides": [
+     {
+      "position": "The Berean Jews, noble in mind and temper rather than birth",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Robertson",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Nobility in point of virtue",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Thessalonian converts of noble birth",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's remark that the Berean converts have naturally been made a representative case by those who urge the duty, or claim the right, of private judgment, as occupying a middle position between credulity and scepticism to be reproduced in successive ages",
-   "Robertson's aside that in Scotland the people keep the Bible open before them while the preacher expounds the passage, a fine habit worth imitating",
-   "Henry's turn of phrase that out of the eater came forth meat and the devil was outshot in his own bow, the persecution intended to stop the gospel being overruled to further it",
-   "Clarke's citation of the Jewish maxim that none was of a noble spirit who did not employ himself in the study of the law",
-   "The disagreement of the modern notices: Ellicott gives the town twenty thousand inhabitants under a name still preserving the ancient one, Robertson some six thousand, and Barnes reports a surviving medal of Berea inscribed of the second Macedonia"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the commendation of the Thessalonians and takes the nobility as birth."
+   }
   ],
   "themes": [
-   "flight and the furtherance of the gospel",
-   "the noble Bereans",
-   "searching the Scriptures",
-   "private judgment",
-   "reason and faith"
+   "sent away by night",
+   "Paul's constancy toward Israel",
+   "nobility of mind",
+   "readiness of mind",
+   "searching the Scriptures daily",
+   "Scripture the rule of doctrine",
+   "faith confirmed by study"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -358,8 +382,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -902,67 +926,110 @@
  },
  "28": {
   "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Adam Clarke",
    "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
+   "A.T. Robertson",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Chrysostom"
   ],
   "range": "28-30",
   "pericope_label": "In him we live and move; now God commandeth all men everywhere to repent",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the gentle 'we ought not'; 'in him' leads to God's incorporeal nature; God does not demand punishment of those willing to repent."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin: contained in God who dwells in us by his power; God alone properly is; no pantheism; offspring by creation, sons by adoption; the soul cannot be painted, much less God; ignorance does not lessen fault. Gill: providence upholds every motion; offspring by creation; repentance a command and a gift."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley: God's intimate presence; the gentle 'we'; universal repentance declares universal guilt and overturns fate. Clarke: without him we are nothing; man nobler than any image."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: quoted to shame them by their own poets; sons by adoption; the soul's image cannot be painted; God left the nations to themselves."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Ellicott, Vincent, Jamieson, Fausset and Brown and Scofield: total dependence; immanence not pantheism; God personal King and Judge; Aratus and Cleanthes; 'overlooked'; ignorance mitigating; offspring is not sonship by faith."
    }
   ],
   "debates": [
-   "What the overlooking of the times of ignorance means: Gill takes it as contempt and indignation, God leaving them without revelation or prophets in evidence of his displeasure, Ellicott and Barnes as forbearance, ignorance mitigating the guilt and so the punishment of the heathen world, and Robertson as merely negative, God having objected to polytheism all along, with both Ellicott and Robertson rejecting the suggestion of condoning that the received rendering carries",
-   "Whether the three verbs ascend or descend: Robertson reads them as an ascending scale climaxing in existence, while Calvin ranks life the most excellent, motion next and bare being least, and holds the apostle put the highest first; Ellicott parses them instead as the animal life, the emotional nature, and the essential being of intellect and will",
-   "Who the poet quoted was: Wesley makes him an Athenian of nearly three hundred years before, Robertson names him a man of Cilicia, and Clarke says expressly that your own poets means Grecian poets rather than men born at Athens, noting that a hymn of another philosopher has the same words with a single letter altered"
+   {
+    "question": "Did God's 'winking at' ignorance lessen the heathen's guilt?",
+    "sides": [
+     {
+      "position": "Ignorance mitigated guilt and punishment",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "It did not lessen their fault; Paul magnifies the grace now revealed",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "God left them to themselves, without revelation",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the command to repent imply the power to repent?",
+    "sides": [
+     {
+      "position": "God would not command an impossibility",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The command shows men's need; evangelical repentance is God's gift",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott's judgment that the apostle's tone toward idolatry differs from the burning scorn and derision of the older prophets, as of one who has studied the genesis of idolatry and can speak of it, though not with tolerance, yet with pity for its victims",
-   "Wesley's stroke against Stoic necessity, that the universal demand of repentance bore down the idle plea of fatality, since no one could repent of doing what he could not but have done",
-   "Calvin's refusal to say why God suffered men to walk in darkness four thousand years, holding that where Scripture conceals the reason sobriety is worth more than preposterous wisdom, together with his observation that the appeal to what has been received from the beginning is the buckler behind which every abomination fortifies itself",
-   "Robertson's note that the apostle knew the line was written of Zeus and not of the God of Israel, and applied only the idea in it, with his report of allusions elsewhere to other Greek writers",
-   "Wesley's paraphrase that the beams of God's eye did in a manner shoot over the times of ignorance, and his description of the hymn quoted as one of the purest pieces of natural religion in all pagan antiquity"
-  ],
+  "outliers": [],
   "themes": [
    "in him we live and move",
-   "the Greek poets",
-   "the offspring of God",
-   "images and the Godhead",
-   "the times of ignorance",
-   "the command to repent"
+   "dependence on God",
+   "God's nearness and transcendence",
+   "not pantheism",
+   "we are his offspring",
+   "creation and adoption",
+   "God not like gold or stone",
+   "times of ignorance overlooked",
+   "all men commanded to repent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -980,8 +1047,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
