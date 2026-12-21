@@ -1,65 +1,64 @@
 {
  "1": {
   "voices": [
-   "Pseudo-Chrysostom",
-   "Augustine of Hippo",
-   "Bede",
+   "Augustine",
    "Jerome",
-   "Remigius",
-   "Chrysologus",
-   "Hilary",
-   "John Chrysostom",
-   "Gregory the Great",
-   "Rabanus Maurus",
+   "Bede",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Leo"
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Reconcile the four accounts of the timing — 'end of the sabbath' by Jewish reckoning, the women's burial-watch, Sabbath rest, spice-buying, and dawn visit (Mark 16:2; Luke 24:1; John 20:1); Robertson allows an extra sunset visit."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine and Bede harmonise 'evening'/'dawn' (part for whole); Bede, Chrysologus, Remigius read the night-before-day and the two Marys as the one Church of Jews and Gentiles."
+    "prevalence": "minority",
+    "summary": "Augustine: the evening names the whole night; Bede: spices prepared in the evening and taken in the morning; Jerome: the women's frequent visits; Bede on night before day."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the resurrection is the closing scene of redemption (1 Cor 15:14), revealed gradually; the women made 'apostles of the apostles' to abase the flesh."
+    "prevalence": "several",
+    "summary": "Calvin: the closing scene of redemption; Matthew names only two of many women; Gill: \"the goings out of the sabbath.\""
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the women's devotion to the grave; the weak things chosen, the Virgin Mary kept away."
+    "prevalence": "minority",
+    "summary": "Poole: the evening of the sabbaths is the whole night; Henry: the third day, witnesses see him risen but not rise; Scofield orders the four narratives."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott and Robertson set the four accounts in order; Robertson reads \"dawn\" of the Jewish day beginning at sunset."
    }
   ],
   "debates": [
    {
-    "question": "How many visits do the women make, given 'dawn' at sunset vs sunrise?",
+    "question": "What hour does \"in the end of the sabbath\" name?",
     "sides": [
      {
-      "position": "One dawn (sunrise) visit, harmonising all four Gospels",
+      "position": "After sunset, the night belonging to the first day",
       "holders": [
-       "Barnes",
-       "Ellicott",
-       "Augustine",
-       "Bede"
+       "Gill",
+       "Poole",
+       "Robertson"
       ]
      },
      {
-      "position": "An earlier sunset visit 'to see the sepulchre' plus the later spice visit",
+      "position": "The whole night, ending at the dawn visit",
       "holders": [
-       "A.T. Robertson"
+       "Augustine",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Early dawn after the Sabbath rest",
+      "holders": [
+       "Ellicott",
+       "Barnes"
       ]
      }
     ]
@@ -67,16 +66,16 @@
   ],
   "outliers": [],
   "themes": [
-   "timing of the resurrection",
-   "harmony of the Gospels",
-   "the women at the tomb",
-   "night before day / the two nations",
-   "apostles of the apostles"
+   "the end of the sabbath",
+   "the four accounts agree",
+   "the women who came",
+   "witnesses see him risen",
+   "night before day"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -95,46 +94,106 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say.",
-    "expansion": 0.03
+    "expansion": 0.04
    }
   }
  },
  "2": {
   "voices": [
+   "Augustine",
+   "Hilary",
+   "Bede",
+   "Chrysologus",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'There had been' an earthquake (before the women came), distinct from 27:51; the angel descended from heaven, rolled the stone not to free Christ but to reveal the empty tomb (Mark 16:3); the one/two angel variation harmonised."
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Bede and Chrysologus: the stone rolled back as evidence, not to let the Lord out; the angel seated as a master of the resurrection; Hilary on the quaking powers; Augustine on one angel or two."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: signs prepared the women's hearts; the one angel and the two are not a contradiction. Gill: the stone as emblem of discharge."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Calvin: the many signs of glory prepared the women to reverence the mystery of the victory over death; visible signs lead the mind to the invisible."
+    "summary": "Poole: no angel was needed; angels are witnesses and the keepers could report."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott and Robertson: the earthquake had already happened; the stone rolled back to let the women in."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the angel descended before the women came; Wesley: the angel outside then within."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why was the stone rolled back?",
+    "sides": [
+     {
+      "position": "To show the tomb empty and let the women in, not to let the Lord out",
+      "holders": [
+       "Bede",
+       "Robertson",
+       "Chrysologus"
+      ]
+     },
+     {
+      "position": "Among several reasons, a way for the risen body; chiefly an emblem of his discharge",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Fitting witness by angels and for the keepers' report",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "One angel or two?",
+    "sides": [
+     {
+      "position": "A part for the whole; or two, one within and one without",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the earthquake",
-   "the angel rolls the stone",
-   "the stone moved to reveal the empty tomb",
-   "signs of glory"
+   "the great earthquake",
+   "the angel descended",
+   "the stone rolled back",
+   "the angel seated",
+   "one angel and two"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -152,44 +211,78 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. The quoted “there had been a great earthquake” is a composite: Barnes writes “Rather, there had been” and Gill “Or ‘there had been one’,” and the rest is the verse's own wording.",
-    "expansion": 0.29
+    "expansion": 0.26
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
+   "Chrysologus",
+   "Gregory",
+   "John Chrysostom",
    "Albert Barnes",
-   "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Countenance' = whole aspect (eidea, hapax); lightning marks terrifying brightness, white raiment the dress of celestial beings (Acts 1:10; Dan 7:9) and a symbol of purity, joy, and triumph; cf. the Transfiguration (Mark 9:3) and the Ancient of Days."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Chrysologus: lightning in heaven, snow on the earth; Gregory: terror to the wicked, comfort to the good."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Clarke: the white robes befit the glad tidings — unlike the black of those who claim to succeed the risen Saviour."
+    "summary": "Chrysostom: the stone and the earthquake were for the women."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and Jamieson, Fausset and Brown: the whole appearance, glory and purity."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the white garment as purity and victory over death."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does the angel's appearance teach?",
+    "sides": [
+     {
+      "position": "Glory and purity of heaven, victory over death",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Both terror to the wicked and comfort to the good; heavenly nature and human fellowship",
+      "holders": [
+       "Gregory",
+       "Chrysologus"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "countenance like lightning",
-   "raiment white as snow",
-   "white = purity, joy, triumph",
-   "glory of the resurrection herald"
+   "lightning and snow",
+   "the angel's appearance",
+   "white raiment",
+   "the glory of heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -207,44 +300,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say.",
-    "expansion": 1.11
+    "expansion": 0.79
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
+   "Raban",
+   "Jerome",
+   "Gregory",
    "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Raban, Jerome and Gregory: unbelief shakes, the angel comforts the women and terrifies the wicked."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Hardened veterans faint with terror; the same resurrection terrifies the servants of sin and consoles the sons of God (Clarke); the women saw them prostrate."
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: sudden terror; the soldiers prostrate before the women came."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: terror forced the guards to feel God's power; Gill: veteran soldiers shook."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Calvin: two kinds of fear — the soldiers terrified but unraised (later bribed to lie), the women's dread soothed by consolation; God humbles the elect then heals the wound (cf. Ps 76:5)."
+    "summary": "Henry: the resurrection is the terror of enemies and joy of friends."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the same means comforts God's servants and terrifies his enemies."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "terror of the guard",
-   "became as dead men",
-   "terror to enemies, comfort to the godly",
-   "two kinds of fear"
+   "the guards shook",
+   "as dead men",
+   "the chief priests' watch fails",
+   "terror and consolation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -263,44 +375,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. One quotation here supplies a word the catena is missing mid-sentence; the supplied word is bracketed rather than passed off as the source's own. Calvin's block reads “The Lord struck with as if he had engraved” and “the distinction between the two kinds of between which Matthew draws a comparison”; “the soldiers with terror” and “fear” are supplied and bracketed.",
-    "expansion": 0.46
+    "expansion": 0.64
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
+   "Jerome",
    "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: comfort to the women, fear to the unbelieving guards."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'Fear not ye' answers the women's unuttered fears, set against the trembling guard; Barnes harmonises the angel/men accounts; Robertson on the perfect 'crucified' (1 Cor 2:2) and Mary Magdalene already gone (John 20:1)."
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: the emphatic ye; the women entered the tomb; Mary Magdalene had left."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the angel knew them by observation; seekers of Christ crucified need not fear."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: consolation for the women; Poole sets the Gospels together."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the women deserved to be the first witnesses; converted women are not the fickle, fearful sex of common opinion."
+    "summary": "Clarke: the women deserved to be first witnesses."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Fear not ye",
-   "I know ye seek Jesus crucified",
-   "the women's devotion rewarded",
-   "harmony of angel/men"
+   "fear not ye",
+   "women at the tomb",
+   "Jesus the Crucified",
+   "harmony of the Gospels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -319,8 +448,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Robertson's note is fully grounded though a naive grep misses it: his participle stands in Greek script (Ιησουν τον εσταυρωμενον) where the prose transliterates it, and his cross-reference is abbreviated “1Co 2:2”.",
-    "expansion": 0.37
+    "expansion": 0.3
    }
   }
  },
@@ -388,67 +516,49 @@
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Augustine",
    "John Calvin",
+   "Albert Barnes",
+   "John Gill",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The commission to tell the disciples, with the tender message to Peter the denier (Mark); the appointed Galilee meeting (Matt 26:32); 'lo, I have told you' as solemn confirmation."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: Galilee as a mystery, spiritual sense beside the plain."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: Peter singled out for consolation; the angel signs Christ's own promise; the women honoured as apostles of the apostles."
+    "prevalence": "several",
+    "summary": "Calvin: honour to the women, consolation for Peter, the Galilee meeting for many; Gill: quick news for mourners."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem: the angel's errand proves the Son's Lordship — nothing excepted from it, Gabriel himself serving him as a peculiar dignity."
-   }
-  ],
-  "debates": [
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Robertson and Jamieson, Fausset and Brown: tell Peter; the public meeting in Galilee, appearances in Jerusalem also."
+   },
    {
-    "question": "Was the first appearance to the disciples in Galilee or Jerusalem?",
-    "sides": [
-     {
-      "position": "Galilee — Matthew records only that meeting",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Jerusalem appearances came first, with a definite later appointment kept in Galilee",
-      "holders": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: the Galilee appearance to all together, with earlier appearances; Clarke: honour for the faithful."
    }
   ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "Diverts to Christ's Lordship over angels and all created things."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "go and tell the disciples",
-   "the message to Peter",
-   "meeting in Galilee",
-   "apostles of the apostles"
+   "go quickly and tell",
+   "tell Peter",
+   "Galilee appointment",
+   "women as first witnesses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -467,55 +577,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Cyril of Jerusalem is carried here for the first time; his block sits nested inside the Wesley segment, which split_voices folds together because the enum holds only a bare “Cyril”.",
-    "expansion": 0.39
+    "expansion": 0.34
    }
   }
  },
  "8": {
   "voices": [
-   "Hilary",
-   "Augustine of Hippo",
+   "John Chrysostom",
    "Jerome",
-   "Rabanus Maurus",
-   "Chrysologus",
-   "John Gill",
+   "Hilary",
+   "Augustine",
+   "John Calvin",
    "Albert Barnes",
-   "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The mingled fear and great joy (Mark's 'ecstasy and dread'); the run to the disciples; the harmony of the visits — Mary Magdalene's earlier return (John 20:2,14) and the other women (Luke 24:10)."
-   },
-   {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Calvin: the mingled feeling betrays imperfect faith; Christ meets the doubting women in compassion, manifesting his glory first to the lowly."
+    "summary": "Chrysostom: witnesses of the empty tomb and the resurrection; no man could have taken him past the soldiers."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine/Hilary read Galilee ('transmigration/revelation') as grace passing to the Gentiles and the final vision of Christ as he is."
+    "prevalence": "minority",
+    "summary": "Jerome: fear at the miracle, joy in desire; Hilary and Augustine: the Lord met them; two visits."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: opposite feelings in the godly; Mary Magdalene's first return passed by; Gill: doubt and joy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: fear and joy; Ellicott's harmony of Mary Magdalene and the others."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "fear and great joy",
-   "running with the news",
-   "harmony of the resurrection visits",
-   "glory shown first to the lowly"
+   "they ran",
+   "harmony of the women",
+   "witnesses of the empty tomb"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -534,49 +646,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Clarke's Terence tag is grounded but unfindable by name: the catena abbreviates it “Terant. Andr. v. 945”, itself a scrape corruption of “Terent.”",
-    "expansion": 0.17
+    "expansion": 0.13
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
+   "Cyril of Jerusalem",
+   "Raban",
+   "John Calvin",
    "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "'All hail' = rejoice (chairete), Christ's wonted greeting; clasping the feet is prostrate supplication (2 Kings 4:37); the worship as homage to the risen Lord (John 5:23), Ellicott cautioning it was not yet seen as worship due to God alone."
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: the women held him, Song of Songs fulfilled."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Raban: the Lord offered his feet to show real flesh."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: 'Touch me not' (John 20:17) forbade only the superstitious clinging; here touch is allowed for full conviction of the real risen body."
+    "prevalence": "several",
+    "summary": "Calvin: reconciles clasping with Touch me not; Gill: confirmed, eyewitnesses."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson, Jamieson, Fausset and Brown, and Scofield: the greeting, the clasped feet, the order of appearances."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Henry: gracious visits meet us in the way of duty; Poole sets the Gospels together."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the greeting; graces by degrees."
    }
   ],
   "debates": [
    {
-    "question": "How does the clasping of his feet square with 'Touch me not' (John 20:17)?",
+    "question": "What does \"held him by the feet\" mean?",
     "sides": [
      {
-      "position": "He permitted touch for conviction, but forbade Mary's superstitious clinging",
+      "position": "Clasped his feet in homage; Touch me not was for Mary's mistaken eagerness",
       "holders": [
        "Calvin",
-       "Chrysologus"
+       "Ellicott",
+       "Robertson"
       ]
      },
      {
-      "position": "Mary's love simply carried her beyond the earlier prohibition",
+      "position": "Only threw themselves prostrate before him",
       "holders": [
-       "Ellicott"
+       "Barnes"
       ]
      }
     ]
@@ -584,15 +721,16 @@
   ],
   "outliers": [],
   "themes": [
-   "All hail / rejoice",
-   "clasping the feet and worship",
-   "real risen flesh",
-   "reconciling 'Touch me not'"
+   "Jesus met them",
+   "all hail",
+   "held him by the feet",
+   "worshipped him",
+   "order of appearances"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -611,45 +749,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Cyril quotes “I will hold him, and will not let him go” without naming a speaker; an earlier draft called it “the Bride's word”, which the source does not say, so the gloss was cut back to the citation.",
-    "expansion": 0.29
+    "expansion": 0.2
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
+   "John Chrysostom",
+   "Jerome",
+   "Hilary",
+   "Chrysologus",
+   "John Calvin",
    "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Be not afraid' soothes holy dread (Luke 5:8); 'my brethren' is spiritual kinship (Matt 12:49; John 20:17; Heb 2:11), the first use of the endearing name, assuring the deserters of forgiveness."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: he himself casts out their fear."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Jerome: the first thing is to banish fear; Chrysologus: brethren, co-heirs; Hilary: the women first to see."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: fear opposed to faith; Gill: Christ removes the saints' fears."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: the tender word brethren; Jamieson, Fausset and Brown alone read the brethren after the flesh."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Calvin: their fear is improper, opposed to faith's tranquillity; Christ names deserters 'brethren' to soothe them and regather the scattered Church, the message reaching us too."
+    "summary": "Henry: he forgives and teaches us to forgive."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: he still owns them; all that is past is buried."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who are the \"brethren\"?",
+    "sides": [
+     {
+      "position": "The disciples, spiritual brethren",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Ellicott",
+       "Chrysologus"
+      ]
+     },
+     {
+      "position": "His brethren after the flesh",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "be not afraid",
-   "my brethren (the deserters forgiven)",
-   "the Galilee appointment",
-   "the Church regathered"
+   "my brethren",
+   "go into Galilee",
+   "forgiveness of the forsaken"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -668,58 +852,69 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. One quotation here supplies a word the catena is missing mid-sentence; the supplied word is bracketed rather than passed off as the source's own. Calvin's block reads “bestow the name of on deserters”; “brethren” is supplied and bracketed.",
-    "expansion": 0.43
+    "expansion": 0.38
    }
   }
  },
  "11": {
   "voices": [
    "John Chrysostom",
-   "Rabanus Maurus",
+   "Raban",
    "Jerome",
    "Chrysologus",
-   "Remigius",
-   "Gloss",
-   "Hilary",
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the signs were wrought for the soldiers, that even enemies might testify; the theft is refuted by the seal, guard, and myrrh-soaked grave-clothes — concealment makes the resurrection more manifest."
+    "summary": "Chrysostom: the earthquake and angels were for the soldiers' sake, truth proclaimed by adversaries."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Raban, Jerome and Chrysologus: simple minds tell the truth; the priests buy a lie; the disciples carried him away by faith."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The soldiers gave a truthful first report of all that was done; Henry contrasts the women's joy with the priests' shame; Remigius: sleeping guards could not witness a theft."
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: the guard told a truthful account; a Roman soldier asleep faced death."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the rest of the guard still at the tomb."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Calvin: the soldiers, their diligence useless, extort money by trading on the priests' hatred and evil conscience."
+    "summary": "Gill: the very persons set to prevent the report are the first to bring it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the guard as hostile eyewitnesses; why Matthew includes it."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "enemies' testimony to the resurrection",
-   "the guards' truthful report",
-   "refutation of the theft",
-   "fresh crime from a true report"
+   "the guard reports",
+   "chief priests told",
+   "eyewitnesses who were enemies",
+   "a truthful first account"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -738,38 +933,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say.",
-    "expansion": 0.11
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
+   "John Chrysostom",
+   "Jerome",
+   "Hilary",
    "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: all corrupted, Pilate, the soldiers; money prevails."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Hilary: the Temple's money spent on a lie; Christ's glory denied for gain."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "A packed Sanhedrin convenes (cf. Matt 27:1); the Sadducean priests guard their no-resurrection dogma (Acts 4:2); Barnes lays out the dilemma that left only bribery; Robertson notes the bribe parallels Judas's."
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and Jamieson, Fausset and Brown: the council, the Sadducees, the money; some members absent."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the sanhedrim bribes the soldiers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: money buys a lie while truth is starved."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the elders as senators of the Sanhedrin."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the Sanhedrin's counsel",
-   "bribery of the soldiers",
-   "the Sadducean motive",
-   "the dilemma of the empty tomb"
+   "the council meets",
+   "large money",
+   "the plot against the truth",
+   "the thirty pieces again"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -788,44 +1013,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Barnes's block reads “and been really stolen” where the sentence requires “had”; the prose corrects what is plainly a one-character scrape corruption.",
-    "expansion": 0.69
+    "expansion": 0.84
    }
   }
  },
  "13": {
   "voices": [
+   "John Chrysostom",
+   "Remigius",
+   "Cyril of Jerusalem",
+   "Chrysologus",
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The story refutes itself — sleeping men could not witness a theft (Robertson's 'Irish bull'); Clarke's heap of absurdities (all asleep, the death penalty, the noise, the time); the lie proves the resurrection it denies."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem: Isaiah had mocked the bargain beforehand, putting into the priests' mouths “tell us, and relate to us another deceit.”"
+    "summary": "Chrysostom: the disciples could not have done it, a poor few against many soldiers."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius: if asleep, how saw they? Chrysologus: the gold concealed it, faith proclaims it."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: the women were eyewitnesses while the chief priests wanted understanding."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the disciples were frightened and had no notion of a resurrection."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: if asleep how know; five absurdities."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: self-contradictory; death for sleeping; the grave-clothes."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the self-contradicting lie",
-   "Clarke's absurdities",
-   "resurrection proved from the soldiers' own story"
+   "stolen while we slept",
+   "a self-refuting lie",
+   "the empty tomb",
+   "the grave-clothes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -844,48 +1093,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Cyril of Jerusalem is carried and newly declared; his block here sits nested inside the Wesley segment and was previously neither declared nor used.",
-    "expansion": 0.63
+    "expansion": 0.51
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
+   "Cyril of Jerusalem",
+   "John Calvin",
    "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: gold persuaded the soldiers; the Church of the Resurrection stands."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Pilate's connivance; Gill: an indemnity for the soldiers."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Sleeping on watch was a capital offence (cf. Acts 12:19); the priests promise to bribe/persuade the easily-corrupted Pilate and make the soldiers 'free from care'; the lie spread (so Justin)."
+    "prevalence": "minority",
+    "summary": "Barnes, Robertson, Vincent and Jamieson, Fausset and Brown: Pilate easily bribed; the emphatic we and you."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: the priests' care for the soldiers' safety betrays the lie — true negligence they would have prosecuted; they cannot shield them from God's justice."
+    "summary": "Henry: they could not secure them from God's justice."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem: the sealed tomb against the risen Lord — the priests want understanding while the women are eye-witnesses; the soldiers surrendered truth for silver."
+    "summary": "Clarke: Pilate persuaded by his own interest."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the governor's penalty",
-   "bribing Pilate too",
-   "the cover-up betrays itself",
-   "the sword of God's justice"
+   "the governor's ears",
+   "we will persuade him",
+   "secure you",
+   "Pilate and the bribe"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -904,43 +1166,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. Cyril of Jerusalem is carried here for the first time, from the same nested block that spans this verse and the one before.",
-    "expansion": 0.79
+    "expansion": 0.66
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
+   "John Chrysostom",
+   "John Calvin",
    "Albert Barnes",
+   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The soldiers spread the bribed lie, 'until this day' marking an interval of decades (Justin found it current); Barnes marshals the cumulative case — prediction, certain death, guarded tomb, empty grave, the absurd theft-story, the disciples' martyr-testimony, and the world's belief (Acts 2:41)."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the disciples were not ashamed to record the report against them."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the story was self-refuting; Gill: the soldiers, men of no conscience, took the money."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson and Jamieson, Fausset and Brown: the evidence for the resurrection; the lie is self-contradictory."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Calvin: the believed falsehood is God's judicial blinding of the Jews (a voluntary error), yet the gospel flies victorious to the ends of the earth."
+    "summary": "Clarke: until this day as the time of writing."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Reads the false report as God's just judgement on a nation; the churches do not teach this, confess that God has not cast away his people, and attribute the lie to the chief priests and soldiers"
+   }
+  ],
   "themes": [
-   "the lie propagated 'until this day'",
-   "cumulative evidence for the resurrection",
-   "judicial blinding",
-   "the gospel's triumph"
+   "commonly reported until this day",
+   "the soldiers took the money",
+   "the evidence for the resurrection",
+   "the lie of the chief priests"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -959,8 +1238,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. One quotation here supplies a word the catena is missing mid-sentence; the supplied word is bracketed rather than passed off as the source's own. Calvin's block reads “to blind the that”; “Jews” is supplied and bracketed. Clarke's reckoning of “until this day” is folded into the existing dating sentence rather than repeated after it.",
-    "expansion": 0.26
+    "expansion": 0.24
    }
   }
  },
@@ -968,51 +1246,82 @@
   "voices": [
    "Bede",
    "Jerome",
-   "Remigius",
-   "Augustine of Hippo",
-   "Chrysologus",
-   "Hilary",
-   "Rabanus Maurus",
-   "John Chrysostom",
-   "Leo",
+   "Augustine",
+   "John Calvin",
+   "Albert Barnes",
    "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The obedient eleven keep the appointment (Matt 26:32) at the mountain (probably the Transfiguration mount), the public meeting of the five hundred (1 Cor 15:6); they see him now in his glorified body (Phil 3:21)."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede: the mountain signifies the resurrection's exaltation, Galilee ('revelation') the turn from 'Go not to the Gentiles' (Matt 10:5) to 'teach all nations'; Augustine harmonises this as the last of ten appearances (cf. Acts 1:3)."
+    "prevalence": "minority",
+    "summary": "Bede: obedience, the exalted body; Jerome: their doubting confirms our faith; Augustine: this was the last of ten appearances."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Matthew chose what mattered most for us; Gill: probably Tabor, no proof."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown: the place unknown or the Mount of the Beatitudes; the body of glory."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the most solemn appearance, attended where he appointed; Poole: not known that it was the five hundred."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Calvin: Matthew selects the chief matter — the commissioning of the apostles to carry eternal life to all the world."
+    "summary": "Wesley: probably Tabor, and the five hundred."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Which mountain, and was it the five hundred?",
+    "sides": [
+     {
+      "position": "Probably Tabor, and the five hundred",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Probably the Mount of the Beatitudes, and the five hundred",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Not known; no Scripture to say it was the five hundred",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the eleven obey the appointment",
-   "the mountain of glory",
-   "Galilee = revelation / the nations",
-   "harmony of the appearances"
+   "the eleven",
+   "Galilee mountain",
+   "the appointment kept",
+   "order of appearances"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1030,48 +1339,67 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say.",
-    "expansion": 0.05
+    "expansion": 0.06
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
+   "John Chrysostom",
+   "Jerome",
+   "John Calvin",
    "Albert Barnes",
-   "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "They worship the risen Son of God (cf. v.9; John 20:28); the doubt of 'some' shows honest, uncredulous witnesses convinced only by evidence; Ellicott explains it by the mysterious glorified body (John 21:4; Matt 14:26)."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the evangelists hide not even their own failings; the doubters were assured by sight."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome: their doubting confirms our faith."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the remains of former terror caused hesitation until Christ drew near and the divine glory was manifest."
+    "prevalence": "several",
+    "summary": "Calvin: three readings; Gill: divine adoration, some doubted what they saw."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and Jamieson, Fausset and Brown: honest doubt that proves the evidence; the eleven or the five hundred."
    }
   ],
   "debates": [
    {
-    "question": "Who were the 'some' that doubted?",
+    "question": "Who doubted?",
     "sides": [
      {
-      "position": "Others among the five hundred present, not the convinced eleven",
+      "position": "Others present, as the five hundred, not the eleven",
       "holders": [
        "Robertson",
-       "Henry"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Thomas, or the disciples not yet all believing",
+      "position": "Some of the eleven, doubting what they saw or from earlier doubt",
       "holders": [
-       "Clarke"
+       "Gill",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Thomas, at first",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
@@ -1081,13 +1409,13 @@
   "themes": [
    "they worshipped him",
    "some doubted",
-   "doubt as evidence of honesty",
+   "honest doubt",
    "the glorified body"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1106,8 +1434,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The templated header this entry carried (the whole AV verse quoted, then “The witnesses <verb>” plus a three-topic list) was replaced with a substantive opening; no content was lost with it, since it asserted nothing the body does not say. One quotation here supplies a word the catena is missing mid-sentence; the supplied word is bracketed rather than passed off as the source's own. Calvin's block reads “suddenly caused them to and afterwards led them to”; “doubt” and “worship” are supplied and bracketed.",
-    "expansion": 0.54
+    "expansion": 0.59
    }
   }
  },
