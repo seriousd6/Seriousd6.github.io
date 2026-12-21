@@ -1,0 +1,253 @@
+{
+ "id": "judea-under-rome",
+ "kind": "timeline",
+ "title": "Judea under Rome: emperors, Herods and governors",
+ "caption": "Who ruled the land of the New Testament, from Herod the Great to the fall of the temple, to scale. After Herod his kingdom was split among three sons (Luke 3:1). Judea itself came under Roman governors in AD 6, except for three years under Herod Agrippa I. Dates are about, from Josephus and the Roman historians; Pilate's and Felix's terms are uncertain by a year or two.",
+ "from": -40,
+ "to": 72,
+ "tick": 10,
+ "k": 9.2,
+ "lab": 104,
+ "rows": [
+  {
+   "label": "Emperors",
+   "bars": [
+    {
+     "from": -27,
+     "to": 14,
+     "label": "Augustus",
+     "ref": "Luke 2:1",
+     "a": "augustus",
+     "tone": "rome"
+    },
+    {
+     "from": 14,
+     "to": 37,
+     "label": "Tiberius",
+     "ref": "Luke 3:1",
+     "a": "tiberius",
+     "tone": "rome"
+    },
+    {
+     "from": 37,
+     "to": 41,
+     "label": "Caligula",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 41,
+     "to": 54,
+     "label": "Claudius",
+     "ref": "Acts 11:28; 18:2",
+     "a": "claudius",
+     "tone": "rome"
+    },
+    {
+     "from": 54,
+     "to": 68,
+     "label": "Nero",
+     "ref": "Acts 25:11",
+     "a": "nero",
+     "tone": "rome"
+    },
+    {
+     "from": 69,
+     "to": 72,
+     "label": "Vespasian",
+     "ref": "",
+     "tone": "rome"
+    }
+   ]
+  },
+  {
+   "label": "Herods",
+   "bars": [
+    {
+     "from": -37,
+     "to": -4,
+     "label": "Herod the Great",
+     "ref": "Matthew 2:1-19",
+     "a": "herod",
+     "tone": "herod"
+    },
+    {
+     "from": -4,
+     "to": 6,
+     "label": "Archelaus (Judea)",
+     "ref": "Matthew 2:22",
+     "a": "archelaus",
+     "tone": "herod"
+    },
+    {
+     "from": -4,
+     "to": 39,
+     "label": "Antipas (Galilee)",
+     "ref": "Luke 3:1; 23:7",
+     "a": "herod-antipas",
+     "tone": "herod"
+    },
+    {
+     "from": -4,
+     "to": 34,
+     "label": "Philip (the north-east)",
+     "ref": "Luke 3:1",
+     "a": "philip",
+     "tone": "herod"
+    },
+    {
+     "from": 41,
+     "to": 44,
+     "label": "Agrippa I (all the land)",
+     "ref": "Acts 12:1-23",
+     "a": "herod-agrippa-i",
+     "tone": "herod"
+    },
+    {
+     "from": 48,
+     "to": 72,
+     "label": "Agrippa II (the north)",
+     "ref": "Acts 25:13-26:32",
+     "a": "herod-arippa-ii",
+     "tone": "herod"
+    }
+   ]
+  },
+  {
+   "label": "Governors of Judea",
+   "bars": [
+    {
+     "from": 6,
+     "to": 15,
+     "label": "Coponius and others",
+     "ref": "",
+     "tone": "governor"
+    },
+    {
+     "from": 15,
+     "to": 26,
+     "label": "Gratus",
+     "ref": "",
+     "tone": "governor"
+    },
+    {
+     "from": 26,
+     "to": 36,
+     "label": "Pontius Pilate",
+     "ref": "Luke 3:1; Matthew 27:2",
+     "a": "pontius-pilate",
+     "tone": "governor"
+    },
+    {
+     "from": 36,
+     "to": 41,
+     "label": "Marcellus, Marullus",
+     "ref": "",
+     "tone": "governor"
+    },
+    {
+     "from": 44,
+     "to": 52,
+     "label": "Fadus, Alexander, Cumanus",
+     "ref": "",
+     "tone": "governor"
+    },
+    {
+     "from": 52,
+     "to": 59,
+     "label": "Felix",
+     "ref": "Acts 23:24-24:27",
+     "a": "felix",
+     "tone": "governor"
+    },
+    {
+     "from": 59,
+     "to": 62,
+     "label": "Festus",
+     "ref": "Acts 25:1-26:32",
+     "a": "porcius-festus",
+     "tone": "governor"
+    },
+    {
+     "from": 62,
+     "to": 66,
+     "label": "Albinus, Florus",
+     "ref": "",
+     "tone": "governor"
+    }
+   ]
+  },
+  {
+   "label": "Events",
+   "marks": [
+    {
+     "y": -5,
+     "label": "Jesus born",
+     "sub": "",
+     "ref": "Matthew 2:1",
+     "a": "jesus-christ"
+    },
+    {
+     "y": 29,
+     "label": "John the Baptist",
+     "sub": "Tiberius's 15th year",
+     "ref": "Luke 3:1-3",
+     "a": "john-the-baptist"
+    },
+    {
+     "y": 33,
+     "label": "The cross",
+     "sub": "AD 30 or 33",
+     "ref": "Luke 23:1-25",
+     "a": "crucifixion",
+     "tone": "governor"
+    },
+    {
+     "y": 49,
+     "label": "Jews expelled from Rome",
+     "sub": "",
+     "ref": "Acts 18:2",
+     "a": "claudius"
+    },
+    {
+     "y": 60,
+     "label": "Paul appeals to Caesar",
+     "sub": "",
+     "ref": "Acts 25:11",
+     "a": "paul",
+     "tone": "governor"
+    },
+    {
+     "y": 70,
+     "label": "The temple destroyed",
+     "sub": "",
+     "ref": "Luke 21:5-6",
+     "a": "temple-herods",
+     "tone": "rome"
+    }
+   ]
+  }
+ ],
+ "refs": [
+  "Luke 2:1-2",
+  "Luke 3:1-2",
+  "Acts 12:1-23",
+  "Acts 24-26"
+ ],
+ "links": [
+  {
+   "label": "The Herods' family tree",
+   "href": "biblepedia/?cat=diagrams#diagram-herods"
+  }
+ ],
+ "articles": [
+  "procurator",
+  "governor",
+  "herodian-dynasty",
+  "pontius-pilate"
+ ],
+ "first_on": [
+  "procurator",
+  "governor"
+ ]
+}

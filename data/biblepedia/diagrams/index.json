@@ -125,7 +125,8 @@
    "herods"
   ],
   "herodian-dynasty": [
-   "herods"
+   "herods",
+   "judea-under-rome"
   ],
   "herod-the-great": [
    "herods"
@@ -421,6 +422,36 @@
   ],
   "methuselah": [
    "lifespans-adam-to-abraham"
+  ],
+  "between-the-testaments": [
+   "between-the-testaments"
+  ],
+  "seleucid-empire": [
+   "between-the-testaments"
+  ],
+  "maccabees": [
+   "hasmoneans"
+  ],
+  "mattathias": [
+   "hasmoneans"
+  ],
+  "judas-maccabaeus": [
+   "hasmoneans"
+  ],
+  "maccabees-books-of": [
+   "hasmoneans"
+  ],
+  "aristobulus": [
+   "hasmoneans"
+  ],
+  "procurator": [
+   "judea-under-rome"
+  ],
+  "governor": [
+   "judea-under-rome"
+  ],
+  "pontius-pilate": [
+   "judea-under-rome"
   ]
  },
  "members": {
@@ -718,11 +749,13 @@
    "herods"
   ],
   "archelaus": [
-   "herods"
+   "herods",
+   "judea-under-rome"
   ],
   "herod-antipas": [
    "herods",
-   "passion-week"
+   "passion-week",
+   "judea-under-rome"
   ],
   "herod-philip-ii": [
    "herods"
@@ -861,7 +894,9 @@
    "genealogy-of-jesus"
   ],
   "jesus-christ": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "between-the-testaments",
+   "judea-under-rome"
   ],
   "gethsemane": [
    "passion-week",
@@ -1195,7 +1230,8 @@
    "twelve-apostles"
   ],
   "philip": [
-   "twelve-apostles"
+   "twelve-apostles",
+   "judea-under-rome"
   ],
   "matthew": [
    "twelve-apostles"
@@ -1246,13 +1282,15 @@
    "life-of-christ"
   ],
   "crucifixion": [
-   "life-of-christ"
+   "life-of-christ",
+   "judea-under-rome"
   ],
   "galilee-sea-of": [
    "life-of-christ"
   ],
   "john-the-baptist": [
-   "life-of-christ"
+   "life-of-christ",
+   "judea-under-rome"
   ],
   "lazarus": [
    "life-of-christ"
@@ -1456,7 +1494,8 @@
    "exile"
   ],
   "malachi": [
-   "exile"
+   "exile",
+   "between-the-testaments"
   ],
   "evil-merodach": [
    "exile"
@@ -1528,7 +1567,8 @@
    "canon-shelves"
   ],
   "septuagint": [
-   "canon-shelves"
+   "canon-shelves",
+   "between-the-testaments"
   ],
   "jerome": [
    "canon-shelves"
@@ -1649,6 +1689,57 @@
   ],
   "flood": [
    "lifespans-adam-to-abraham"
+  ],
+  "persia": [
+   "between-the-testaments"
+  ],
+  "alexander-the-great": [
+   "between-the-testaments"
+  ],
+  "ptolemaeus-or-ptolemy": [
+   "between-the-testaments"
+  ],
+  "maccabees": [
+   "between-the-testaments"
+  ],
+  "herod": [
+   "between-the-testaments",
+   "hasmoneans",
+   "judea-under-rome"
+  ],
+  "antiochus": [
+   "between-the-testaments"
+  ],
+  "temple-herods": [
+   "between-the-testaments",
+   "judea-under-rome"
+  ],
+  "augustus": [
+   "judea-under-rome"
+  ],
+  "tiberius": [
+   "judea-under-rome"
+  ],
+  "claudius": [
+   "judea-under-rome"
+  ],
+  "nero": [
+   "judea-under-rome"
+  ],
+  "herod-agrippa-i": [
+   "judea-under-rome"
+  ],
+  "herod-arippa-ii": [
+   "judea-under-rome"
+  ],
+  "felix": [
+   "judea-under-rome"
+  ],
+  "porcius-festus": [
+   "judea-under-rome"
+  ],
+  "paul": [
+   "judea-under-rome"
   ]
  },
  "catalog": [
@@ -1906,6 +1997,31 @@
    ]
   },
   {
+   "section": "Old Testament",
+   "id": "between-the-testaments",
+   "title": "Between the Testaments",
+   "kind": "Timeline to scale",
+   "blurb": "Malachi to Christ to scale: Persia, the Greek kings, the Hasmoneans and Rome, with the Septuagint, Antiochus and Herod's temple.",
+   "articles": [
+    "between-the-testaments",
+    "seleucid-empire"
+   ]
+  },
+  {
+   "section": "Old Testament",
+   "id": "hasmoneans",
+   "title": "The Hasmoneans: from the Maccabees to Herod",
+   "kind": "Family tree",
+   "blurb": "The Maccabees' family from Mattathias to Mariamne, the last princess of the line, who married Herod the Great.",
+   "articles": [
+    "maccabees",
+    "mattathias",
+    "judas-maccabaeus",
+    "maccabees-books-of",
+    "aristobulus"
+   ]
+  },
+  {
    "section": "New Testament",
    "id": "genealogy-of-jesus",
    "title": "The genealogy of Jesus in Matthew and Luke",
@@ -1926,6 +2042,19 @@
     "herodian-dynasty",
     "herod-the-great",
     "herodians"
+   ]
+  },
+  {
+   "section": "New Testament",
+   "id": "judea-under-rome",
+   "title": "Judea under Rome: emperors, Herods and governors",
+   "kind": "Timeline to scale",
+   "blurb": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
+   "articles": [
+    "procurator",
+    "governor",
+    "herodian-dynasty",
+    "pontius-pilate"
    ]
   },
   {

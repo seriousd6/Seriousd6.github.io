@@ -7,12 +7,12 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 
 | Section | Diagram | Id | Kind | Built in |
 |---|---|---|---|---|
-| Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale | this push |
+| Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale | 99a3695d5 |
 | Old Testament | Noah's ark, to scale | `noahs-ark` | To scale, with the flood year | bd9900d43 |
 | Old Testament | The patriarchs: Terah to the twelve sons of Jacob | `patriarchs` | Family tree | b05c436cc |
 | Old Testament | The twelve tribes in six lists | `twelve-tribes` | Six lists compared | 0df1bd4aa |
-| Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table | this push |
-| Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared | this push |
+| Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table | 99a3695d5 |
+| Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared | 99a3695d5 |
 | Old Testament | The camp of Israel around the tabernacle | `camp-of-israel` | Plan | 832619f97 |
 | Old Testament | The tabernacle and its court | `tabernacle` | Plan | b05c436cc |
 | Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | f08732787 |
@@ -25,8 +25,11 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | The house of Omri, and the two Jehorams | `house-of-omri` | Family tree | 832619f97 |
 | Old Testament | The exile and the returns | `exile` | Timeline to scale | 0df1bd4aa |
 | Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
+| Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale | this push |
+| Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree | this push |
 | New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side | d2cba9d4d |
 | New Testament | The Herods, and who ruled which land | `herods` | Family tree | d2cba9d4d |
+| New Testament | Judea under Rome: emperors, Herods and governors | `judea-under-rome` | Timeline to scale | this push |
 | New Testament | Herod's temple | `herods-temple` | Plan | 0df1bd4aa |
 | New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared | f08732787 |
 | New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale | eebe020d0 |
@@ -49,15 +52,15 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
 - [x] 38 The ten plagues: the 3x3+1 pattern (compare; flag plagues-of-egypt / plagues-the-ten as duplicates)
 - [x] 23 Lifespans from Genesis 5 and 11, with the Masoretic, Septuagint and Samaritan numbers (timeline)
-- [ ] 25 Between the Testaments in one bar (timeline)
-- [ ] 18 The Hasmoneans, joining the Herod tree through Mariamne (tree; 1-2 Maccabees not canonical for Protestants: say so)
-- [ ] 29 Roman governors of Judea beside the Herods (timeline, or add to `herods`)
+- [x] 25 Between the Testaments in one bar (timeline)
+- [x] 18 The Hasmoneans, joining the Herod tree through Mariamne (tree; 1-2 Maccabees not canonical for Protestants: say so)
+- [x] 29 Roman governors of Judea beside the Herods (timeline, or add to `herods`)
 - [ ] 27 The seven councils, the error each answered, and who receives them (compare or timeline)
 - [ ] 48 The five books of Psalms and their doxologies (compare)
 - [ ] 50 The 24 priestly courses, and Abijah in Luke 1 (compare or ring)

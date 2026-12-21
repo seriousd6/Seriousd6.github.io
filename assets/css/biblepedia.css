@@ -2517,3 +2517,12 @@ i.bp-dg-money.is-coin { background: #c9a227; } i.bp-dg-money.is-sum { background
 .bp-dg-subhead { margin: 1rem 0 .4rem; font-size: 1rem; }
 .bp-dg-ladder { margin: 0 0 .8rem; padding-left: 1.4rem; }
 .bp-dg-ladder li { margin: .2rem 0; } .bp-dg-ladder li span { color: var(--color-text-muted, #666); }
+
+/* Timeline tones for the intertestamental and Roman charts */
+.bp-diagram--timeline { --tl-greek: #2a7a8e; --tl-rome: #6a4c9c; --tl-herod: #a33b5f; --tl-gov: #9a86c4; }
+[data-theme="dark"] .bp-diagram--timeline { --tl-greek: #5fb3c6; --tl-rome: #a98fd6; --tl-herod: #e889a8; --tl-gov: #c2b3e6; }
+.is-greek.bp-dg-tl-bar, .is-greek.bp-dg-tl-dot, .bp-dg-swatch.is-tl-greek { fill: var(--tl-greek); background: var(--tl-greek); }
+.is-hasmonean.bp-dg-tl-bar, .is-hasmonean.bp-dg-tl-dot, .bp-dg-swatch.is-tl-hasmonean { fill: var(--dg-right); background: var(--dg-right); }
+.is-rome.bp-dg-tl-bar, .is-rome.bp-dg-tl-dot, .bp-dg-swatch.is-tl-rome { fill: var(--tl-rome); background: var(--tl-rome); }
+.is-herod.bp-dg-tl-bar, .is-herod.bp-dg-tl-dot, .bp-dg-swatch.is-tl-herod { fill: var(--tl-herod); background: var(--tl-herod); }
+.is-governor.bp-dg-tl-bar, .bp-dg-swatch.is-tl-governor { fill: var(--tl-gov); background: var(--tl-gov); }

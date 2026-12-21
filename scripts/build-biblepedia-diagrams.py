@@ -2139,8 +2139,131 @@ lifespans = {
     "first_on": ["antediluvians"],
 }
 
+# ── 36. Between the Testaments ──────────────────────────────────────────────────────────────
+# Years BC negative. Dates are the usual ones (about), from Josephus, 1 Maccabees and the Greek historians.
+between = {
+    "id": "between-the-testaments", "kind": "timeline",
+    "title": "Between the Testaments",
+    "caption": "The four hundred years between Malachi and the birth of Christ, to scale. The Bible names no prophet in these years, but Daniel "
+               "had foretold them (Daniel 8 and 11), and the world the Gospels open on was made in them: the Greek language, the Septuagint, "
+               "the synagogue, the Pharisees and Sadducees, Herod, and Rome. Dates are BC and about.",
+    "from": -540, "to": 10, "tick": 50, "k": 1.95, "lab": 104,
+    "rows": [
+        {"label": "Rulers", "bars": [br(-539, -332, "Persia", "Ezra 1:1-3", "persia", "persia"),
+                                     br(-332, -301, "Alexander and his generals", "Daniel 8:5-8, 21-22", "alexander-the-great", "greek"),
+                                     br(-301, -198, "The Ptolemies of Egypt", "Daniel 11:5-6", "ptolemaeus-or-ptolemy", "greek"),
+                                     br(-198, -142, "The Seleucids of Syria", "Daniel 11:7-35", "seleucid-empire", "greek"),
+                                     br(-142, -63, "The Hasmoneans, free", "1 Maccabees 13:41-42", "maccabees", "hasmonean"),
+                                     br(-63, 10, "Rome", "Luke 2:1", None, "rome"),
+                                     br(-37, -4, "Herod the Great", "Matthew 2:1", "herod", "herod")]},
+        {"label": "Events", "marks": [mk(-516, "Temple rebuilt", "", "Ezra 6:15", None, "persia"),
+                                      mk(-445, "Nehemiah's wall", "", "Nehemiah 6:15"),
+                                      mk(-430, "Malachi", "the last prophet (about)", "Malachi 4:5-6", "malachi"),
+                                      mk(-332, "Alexander takes Judea", "", "Daniel 8:21", "alexander-the-great", "greek"),
+                                      mk(-250, "The Septuagint begun", "the Law in Greek, at Alexandria", "Acts 15:21", "septuagint", "greek"),
+                                      mk(-167, "Antiochus defiles the temple", "", "Daniel 11:31", "antiochus", "greek"),
+                                      mk(-164, "The temple rededicated", "the Feast of Dedication (John 10:22)", "John 10:22", None, "hasmonean"),
+                                      mk(-63, "Pompey takes Jerusalem", "", "Luke 2:1", None, "rome"),
+                                      mk(-20, "Herod rebuilds the temple", "\"forty-six years\" (John 2:20)", "John 2:20", "temple-herods", "herod"),
+                                      mk(-5, "Jesus born", "before Herod died", "Matthew 2:1", "jesus-christ", "herod")]},
+    ],
+    "views": [
+        {"title": "Daniel's foresight",
+         "text": "Daniel 8 and 11 describe these centuries in detail: a goat from the west that breaks the ram of Persia, its great horn broken and "
+                 "replaced by four (8:5-8, 21-22), the kings of the south and north (11:5-35), and one who would \"desecrate the temple fortress\" "
+                 "and set up \"the abomination of desolation\" (11:31). The church fathers read these as Alexander, the Ptolemies and Seleucids, and "
+                 "Antiochus Epiphanes, whom Jesus took as a pattern of what was still to come (Matthew 24:15)."},
+        {"title": "\"When the fullness of time had come\"",
+         "text": "Paul says God sent His Son at the right moment (Galatians 4:4). These years prepared it: one language across the empire, the "
+                 "Scriptures in that language, synagogues in every city (Acts 15:21), Roman roads and peace, and a people waiting for the Messiah "
+                 "(Luke 2:25, 38)."},
+    ],
+    "refs": ["Daniel 8", "Daniel 11:1-35", "John 10:22", "Galatians 4:4"],
+    "links": [{"label": "The timeline: between the Testaments", "href": "timeline/?era=intertestamental"}],
+    "articles": ["between-the-testaments", "seleucid-empire", "intertestamental-period"],
+    "first_on": ["between-the-testaments"],
+}
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans)
+# ── 37. The Hasmoneans ──────────────────────────────────────────────────────────────────────
+N = []
+n("mattathias", "Mattathias", 4.0, 0, "1 Maccabees 2:1-70", sub=["priest of Modein;", "began the revolt"])
+n("john-gaddi", "John", 0, 1, "1 Maccabees 2:2; 9:36", a="", sub=["called Gaddi"])
+n("simon-thassi", "Simon", 1.2, 1, "1 Maccabees 13-16", a="", sub=["ruler and high", "priest, 142-135"])
+n("judas-maccabaeus", "Judas", 2.6, 1, "1 Maccabees 3:1-9:22", sub=["\"the Maccabee\";", "retook the temple"])
+n("eleazar-avaran", "Eleazar", 4.0, 1, "1 Maccabees 6:43-46", a="", sub=["crushed under", "an elephant"])
+n("jonathan-apphus", "Jonathan", 5.2, 1, "1 Maccabees 9:23-12:53", a="", sub=["high priest,", "152-143"])
+n("john-hyrcanus", "John Hyrcanus", 1.2, 2, "1 Maccabees 16:23-24; Josephus", a="", sub=["ruler and high", "priest, 135-104"])
+n("aristobulus-i", "Aristobulus I", 0.4, 3, "Josephus, Antiquities 13.11", a="", sub=["first to call", "himself king"])
+n("alexander-jannaeus", "Alexander Jannaeus", 1.8, 3, "Josephus, Antiquities 13.12-15", a="", sub=["king,", "103-76"])
+n("salome-alexandra", "Salome Alexandra", 3.1, 3, "Josephus, Antiquities 13.16", a="", sub=["his widow; queen,", "76-67"])
+n("hyrcanus-ii", "Hyrcanus II", 1.0, 4, "Josephus, Antiquities 14", a="", sub=["high priest;", "Rome's man"])
+n("aristobulus-ii", "Aristobulus II", 2.6, 4, "Josephus, Antiquities 14", a="", sub=["fought his brother;", "taken by Pompey"])
+n("alexandra-h", "Alexandra", 1.0, 5, "Josephus, Antiquities 15.2", a="", sub=["Hyrcanus's", "daughter"])
+n("alexander-h", "Alexander", 2.2, 5, "Josephus, Antiquities 14.4", a="", sub=["son of", "Aristobulus"])
+n("antigonus", "Antigonus", 3.5, 5, "Josephus, Antiquities 14.13-16", a="", sub=["last Hasmonean", "king, 40-37"])
+n("mariamne", "Mariamne", 1.6, 6, "Josephus, Antiquities 15.7", a="", sub=["married Herod;", "put to death"])
+n("herod-the-great", "Herod the Great", 3.0, 6, "Matthew 2:1", a="herod", sub=["king of Judea", "37-4 BC"])
+for x in N: x["tone"] = None if x["k"] == "herod-the-great" else "levi"
+hasmoneans = {
+    "id": "hasmoneans", "kind": "tree",
+    "title": "The Hasmoneans: from the Maccabees to Herod",
+    "caption": "The priestly family that led the revolt against Antiochus Epiphanes and then ruled Judea for about eighty years. Mattathias's five "
+               "sons are named in 1 Maccabees 2:2-5; Judas, called the Maccabee (\"the hammer\"), gave the family its popular name. Simon won "
+               "independence in 142 BC (1 Maccabees 13:41-42), and his descendants took the title of king. Their kingdom fell into civil war between "
+               "two brothers, and Pompey took Jerusalem for Rome in 63 BC. Herod the Great then married Mariamne, the last princess of the line, "
+               "to give his throne legitimacy, and later had her killed. Dates are BC and about. Beyond 1 Maccabees the source is Josephus. "
+               "1 and 2 Maccabees are Scripture for Catholics and the Orthodox, and history for Protestants.",
+    "unit": [118, 84], "box": [112, 58],
+    "nodes": N,
+    "families": [{"from": "mattathias", "to": ["john-gaddi", "simon-thassi", "judas-maccabaeus", "eleazar-avaran", "jonathan-apphus"]},
+                 {"from": "simon-thassi", "to": ["john-hyrcanus"]}, {"from": "john-hyrcanus", "to": ["aristobulus-i", "alexander-jannaeus"]},
+                 {"from": "alexander-jannaeus", "to": ["hyrcanus-ii", "aristobulus-ii"]}, {"from": "hyrcanus-ii", "to": ["alexandra-h"]},
+                 {"from": "aristobulus-ii", "to": ["alexander-h", "antigonus"]}, {"from": "alexandra-h", "to": ["mariamne"]}],
+    "marriages": [["alexander-jannaeus", "salome-alexandra"], ["alexandra-h", "alexander-h"], ["mariamne", "herod-the-great"]],
+    "refs": ["1 Maccabees 2:1-5", "1 Maccabees 13:41-42", "Daniel 11:32-35", "John 10:22"],
+    "links": [{"label": "The Herods", "href": "biblepedia/?cat=diagrams#diagram-herods"}],
+    "articles": ["maccabees", "mattathias", "judas-maccabaeus", "maccabees-books-of", "aristobulus"],
+    "first_on": ["maccabees", "mattathias", "judas-maccabaeus"],
+}
+
+# ── 38. Judea under Rome: emperors, Herods and governors ────────────────────────────────────
+rome = {
+    "id": "judea-under-rome", "kind": "timeline",
+    "title": "Judea under Rome: emperors, Herods and governors",
+    "caption": "Who ruled the land of the New Testament, from Herod the Great to the fall of the temple, to scale. After Herod his kingdom was split "
+               "among three sons (Luke 3:1). Judea itself came under Roman governors in AD 6, except for three years under Herod Agrippa I. "
+               "Dates are about, from Josephus and the Roman historians; Pilate's and Felix's terms are uncertain by a year or two.",
+    "from": -40, "to": 72, "tick": 10, "k": 9.2, "lab": 104,
+    "rows": [
+        {"label": "Emperors", "bars": [br(-27, 14, "Augustus", "Luke 2:1", "augustus", "rome"), br(14, 37, "Tiberius", "Luke 3:1", "tiberius", "rome"),
+                                       br(37, 41, "Caligula", "", None, "rome"), br(41, 54, "Claudius", "Acts 11:28; 18:2", "claudius", "rome"),
+                                       br(54, 68, "Nero", "Acts 25:11", "nero", "rome"), br(69, 72, "Vespasian", "", None, "rome")]},
+        {"label": "Herods", "bars": [br(-37, -4, "Herod the Great", "Matthew 2:1-19", "herod", "herod"),
+                                     br(-4, 6, "Archelaus (Judea)", "Matthew 2:22", "archelaus", "herod"),
+                                     br(-4, 39, "Antipas (Galilee)", "Luke 3:1; 23:7", "herod-antipas", "herod"),
+                                     br(-4, 34, "Philip (the north-east)", "Luke 3:1", "philip", "herod"),
+                                     br(41, 44, "Agrippa I (all the land)", "Acts 12:1-23", "herod-agrippa-i", "herod"),
+                                     br(48, 72, "Agrippa II (the north)", "Acts 25:13-26:32", "herod-arippa-ii", "herod")]},
+        {"label": "Governors of Judea", "bars": [br(6, 15, "Coponius and others", "", None, "governor"), br(15, 26, "Gratus", "", None, "governor"),
+                                                 br(26, 36, "Pontius Pilate", "Luke 3:1; Matthew 27:2", "pontius-pilate", "governor"),
+                                                 br(36, 41, "Marcellus, Marullus", "", None, "governor"),
+                                                 br(44, 52, "Fadus, Alexander, Cumanus", "", None, "governor"),
+                                                 br(52, 59, "Felix", "Acts 23:24-24:27", "felix", "governor"),
+                                                 br(59, 62, "Festus", "Acts 25:1-26:32", "porcius-festus", "governor"),
+                                                 br(62, 66, "Albinus, Florus", "", None, "governor")]},
+        {"label": "Events", "marks": [mk(-5, "Jesus born", "", "Matthew 2:1", "jesus-christ"), mk(29, "John the Baptist", "Tiberius's 15th year", "Luke 3:1-3", "john-the-baptist"),
+                                      mk(33, "The cross", "AD 30 or 33", "Luke 23:1-25", "crucifixion", "governor"),
+                                      mk(49, "Jews expelled from Rome", "", "Acts 18:2", "claudius"), mk(60, "Paul appeals to Caesar", "", "Acts 25:11", "paul", "governor"),
+                                      mk(70, "The temple destroyed", "", "Luke 21:5-6", "temple-herods", "rome")]},
+    ],
+    "refs": ["Luke 2:1-2", "Luke 3:1-2", "Acts 12:1-23", "Acts 24-26"],
+    "links": [{"label": "The Herods' family tree", "href": "biblepedia/?cat=diagrams#diagram-herods"}],
+    "articles": ["procurator", "governor", "herodian-dynasty", "pontius-pilate"],
+    "first_on": ["procurator", "governor"],
+}
+
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2171,8 +2294,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts", "between-the-testaments", "hasmoneans"]),
+            ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
@@ -2210,6 +2333,9 @@ BLURB = {
     "ten-commandments-numbered": "The Ten Commandments in the Jewish, Orthodox and Reformed, and Catholic and Lutheran numberings, and why they differ.",
     "ten-plagues": "The ten plagues in their three rounds of three: the warnings, the magicians, Goshen spared, and Pharaoh's answers.",
     "lifespans-adam-to-abraham": "Every man of Genesis 5 and 11 to scale, from Adam to Isaac: who lived alongside whom, and the flood year.",
+    "between-the-testaments": "Malachi to Christ to scale: Persia, the Greek kings, the Hasmoneans and Rome, with the Septuagint, Antiochus and Herod's temple.",
+    "hasmoneans": "The Maccabees' family from Mattathias to Mariamne, the last princess of the line, who married Herod the Great.",
+    "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"

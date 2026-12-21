@@ -1067,7 +1067,7 @@ function _arkYearSvg(d) {
 // d.from, d.to (years; BC negative), d.tick; d.rows: [{label, bars: [{from, to, label, ref, a, tone}],
 // marks: [{y, label, sub, ref, a, tone}]}]. Bars and mark labels are stacked so that none overlap.
 function _tw(s, px) { return String(s || '').length * px; }
-function _yr(y) { return y < 0 ? -y + ' BC' : 'AD ' + y; }
+function _yr(y) { return y < 0 ? -y + ' BC' : 'AD ' + (y || 1); }   // there is no year 0: 1 BC is followed by AD 1
 function _timelineSvg(d, slug) {
   var Yr = d.years ? function (y) { return d.years + ' ' + y; } : _yr;   // d.years: a label such as "Year" for counts from an epoch
   var LAB = d.lab || 112, K = d.k || 3.8, R = 16, W = LAB + (d.to - d.from) * K + R, TOP = 34, out = [], rows = [];
@@ -1127,7 +1127,8 @@ function _timelineSvg(d, slug) {
 }
 
 function _timelineLegend(d) {
-  var tones = {babylon: 'Babylon', persia: 'Persia', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years'};
+  var tones = {babylon: 'Babylon', persia: 'Persia', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years',
+    greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors'};
   var seen = {};
   d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; }); });
   return '<p class="bp-diagram__legend">' + Object.keys(tones).filter(function (k) { return seen[k]; }).map(function (k) {
