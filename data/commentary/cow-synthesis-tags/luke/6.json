@@ -2,81 +2,74 @@
  "1": {
   "voices": [
    "Charles Ellicott",
-   "Adam Clarke",
-   "Albert Barnes",
-   "John Calvin",
    "John Gill",
-   "A.T. Robertson",
+   "Albert Barnes",
+   "John Wesley",
    "Matthew Henry",
-   "Cyril of Alexandria",
+   "John Calvin",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Ambrose",
+   "Bede",
+   "Adam Clarke",
    "Theophylact",
-   "Tertullian",
-   "John Lightfoot"
+   "Jamieson, Fausset and Brown",
+   "Tertullian"
   ],
   "range": "1-5",
   "pericope_label": "Plucking the ears of corn: the Son of man is Lord also of the sabbath",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the meaning of the double-numbered sabbath largely conjectural, lists six proposals without choosing, and prefers the one that would explain how so peculiar a term arose; Barnes follows Scaliger to the first sabbath after the second day of unleavened bread; Robertson cuts the knot, calling the reading undoubtedly spurious and reconstructing the scribal accident that produced it, since if it were genuine we should not know what it means."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin makes the day the second of the great annual sabbaths; Gill canvasses four theories before preferring much the same result."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke concludes with Lightfoot for the first sabbath after the second day of unleavened bread, adds the practical argument that no Jew might eat green ears before then nor find any standing after Pentecost, reports the manuscripts and versions that omit the word, and preserves the saying about the man working on the sabbath that one old copy inserts here."
+    "prevalence": "majority",
+    "summary": "Ellicott, Gill, Barnes, Robertson, Vincent and Calvin weigh the date, the plucking and the rabbinic rules about rubbing grain; Ellicott lists six proposals, Gill and Barnes choose the first sabbath after Passover's second day."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry declines the enquiry outright, blessed be God we need not be critical in this matter, and takes from David's example that ceremonial appointments may be dispensed with in cases of necessity."
+    "prevalence": "several",
+    "summary": "Henry and Wesley hold that ceremonial rules yield to necessity, that Christ is the disciples' Advocate, and that the day is still Christ's."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose reads the second-first sabbath as the law loosed and grace made first; Bede reads the showbread as priestly bread coming to all the Church and the law fulfilled."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact makes Christ speak as legislator, Lord of the sabbath because he ordained it and therefore able to loose it."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria answers the objectors in the second person, asking whether they do not themselves break bread when they set out their own sabbath meal."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Tertullian argues against Marcion that in interfering with the sabbath Christ acted after the Creator's own example, the ark having been carried round Jericho for eight days running and so on a sabbath."
+    "summary": "Theophylact, with Chrysostom, takes the Son of man as the Lawgiver and the sabbath as made for man."
    }
   ],
   "debates": [
    {
-    "question": "What is the second-first sabbath?",
-    "positions": [
+    "question": "What is the 'second sabbath after the first'?",
+    "sides": [
      {
-      "view": "a real day in the calendar, variously identified",
-      "held_by": [
-       "Charles Ellicott",
-       "Adam Clarke",
-       "Albert Barnes",
-       "John Calvin",
-       "John Gill",
-       "John Lightfoot"
+      "position": "The first sabbath after the second day of Passover, counted toward Pentecost",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Wesley",
+       "Henry"
       ]
      },
      {
-      "view": "the reading is spurious and means nothing",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "The feast of first-fruits, the second great festival of the year",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "the question need not be pressed at all",
-      "held_by": [
-       "Matthew Henry"
+      "position": "The phrase is a scribal conflation and probably not original",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Uncertain among six proposals",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -84,21 +77,21 @@
   ],
   "outliers": [
    {
-    "voice": "Tertullian",
-    "claim": "the sabbath was interfered with after the Creator's own example, since the ark was carried round Jericho for eight days running"
+    "voice": "Adam Clarke",
+    "note": "Reports a Codex Bezae addition after verse 4 about a man working on the sabbath, and judges its origin hard to tell."
    }
   ],
   "themes": [
-   "And it came to pass on the second sabbath after the first, that he went through the corn fields; and his disciples plucked the ears of corn, and did eat, rubbing them in their hands.",
-   "And certain of the Pharisees said unto them, Why do ye that which is not lawful to do on the sabbath days?",
-   "And Jesus answering them said, Have ye not read so much as this, what David did, when himself was an hungred, and they which were with him;",
-   "How he went into the house of God, and did take and eat the shewbread, and gave also to them that were with him; which it is not lawful to eat but for the priests alone?",
-   "And he said unto them, That the Son of man is Lord also of the sabbath."
+   "second-first sabbath",
+   "plucking grain",
+   "David and the showbread",
+   "Lord of the sabbath",
+   "necessity and the law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -117,70 +110,76 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.06
    }
   }
  },
  "6": {
   "voices": [
+   "Ambrose",
    "Bede",
-   "Adam Clarke",
-   "A.T. Robertson",
+   "Cyril of Alexandria",
    "Augustine",
+   "Titus Bost",
+   "John Gill",
+   "John Wesley",
    "John Calvin",
-   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Albert Barnes",
-   "Matthew Henry",
-   "Cyril of Alexandria"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "6-11",
   "pericope_label": "The man whose right hand was withered: is it lawful on the sabbath to do good?",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson claims the specified right hand and the double compound verb for the physician's eye and wonders whether Luke alone notes the day from professional experience; Ellicott finds this narrative and Mark's agreeing more closely with each other than either does with Matthew; Barnes lists four causes of the fury that followed."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin lets both reports stand without a sequence, since the Pharisees may have spoken plainly and Christ still have discerned the design behind their words."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke prosecutes a running quarrel with a rationalising critic who made the withered hand a dislocated arm, first refusing refutation and four verses later granting the premise to answer it, and closes with the question why all this learned labour to leave God out."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the moral that Christ was neither ashamed nor afraid to own the purposes of his grace though he knew his enemies would take advantage of it."
+    "summary": "Ambrose, Bede and Augustine read the healing of the whole man, the trap set for Jesus, and the harmony of Matthew's account with Luke's."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria supplies the envious man's motive, that he makes the praises of others food for his own disease, and suggests the man was set in the midst to shame the unpitying into compassion."
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria argues from the sabbath's purpose of mercy; Titus of Bostra hears the Creator's command to the hand."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Clarke work from Luke's medical precision, the Greek verbs, and the omission of the Herodians; Clarke defends the miracle against a natural reading."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Bede states the dilemma the watchers set, cruelty if he did not heal and sabbath-breaking if he did; Augustine reconciles the two reports in sequence, the Pharisees asking first and Christ, perceiving they wanted a charge, setting the man in the midst and asking in turn."
+    "summary": "Gill and Calvin hold that Jesus knew their thoughts as God and harmonise Matthew with Luke."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry, Wesley and Barnes draw lessons on violence against argument and on holding to duty under opposition."
    }
   ],
   "debates": [
    {
-    "question": "Who put the question about healing on the sabbath, and in what order?",
-    "positions": [
+    "question": "How do Luke's statement that Jesus knew their thoughts and Matthew's that they asked aloud fit together?",
+    "sides": [
      {
-      "view": "the Pharisees asked first and Christ answered by asking in turn",
-      "held_by": [
-       "Augustine"
+      "position": "They asked openly, but did not avow their plot, which Jesus saw",
+      "holders": [
+       "Calvin",
+       "Augustine",
+       "JFB"
       ]
      },
      {
-      "view": "no sequence is needed; Luke records only that Christ saw through a design the words did not express",
-      "held_by": [
-       "John Calvin"
+      "position": "Jesus read the unspoken thoughts as omniscient God",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Robertson"
       ]
      }
     ]
@@ -188,22 +187,21 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Luke's omission of the Herodians may be due to his own acquaintance with people connected with the Herods, which made him reluctant to give them prominence"
+    "voice": "Adam Clarke",
+    "note": "Rejects at length the reading that the hand was only dislocated and restored by its own stretching."
    }
   ],
   "themes": [
-   "And it came to pass also on another sabbath, that he entered into the synagogue and taught: and there was a man whose right hand was withered.",
-   "And the scribes and Pharisees watched him, whether he would heal on the sabbath day; that they might find an accusation against him.",
-   "But he knew their thoughts, and said to the man which had the withered hand, Rise up, and stand forth in the midst. And he arose and stood forth.",
-   "Then said Jesus unto them, I will ask you one thing; Is it lawful on the sabbath days to do good, or to do evil? to save life, or to destroy it?",
-   "And looking round about upon them all, he said unto the man, Stretch forth thy hand. And he did so: and his hand was restored whole as the other.",
-   "And they were filled with madness; and communed one with another what they might do to Jesus."
+   "withered right hand",
+   "watching for an accusation",
+   "good or evil on the sabbath",
+   "knowing their thoughts",
+   "madness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -222,71 +220,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.09
    }
   }
  },
  "12": {
   "voices": [
+   "Ambrose",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Bede",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Matthew Henry",
+   "John Wesley",
+   "John Gill",
    "John Lightfoot",
+   "John Calvin",
    "Cyril",
-   "Adam Clarke",
-   "Ambrose",
    "Augustine"
   ],
   "range": "12-16",
   "pericope_label": "He continued all night in prayer, and chose twelve, whom also he named apostles",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott takes the phrase as the oratory of God, a place of prayer by running water, and gathers instances from Philippi to Tiberias, while admitting that a precisely harmonised arrangement of the choosing seems impossible and calling the difficulty happily unimportant; Robertson denies that sense flatly and insists on the actual night-long prayer of Jesus, noting the verb for passing the whole night occurs only here; Lightfoot brings the rabbinic tradition that God himself prays by authority and confesses he cannot but laugh at their triflings."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke lists three things that unite in a genuine apostle: knowledge of God himself, commission from the Head of the Church, and preaching accompanied by the Spirit."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry decides against the oratory because Christ sought privacy, makes the night an example of secret prayer against our half-hours in the closet, and notes that the order of the twelve differs in each of the three lists."
+    "summary": "Ambrose says Christ prays to lead us by example, not from weakness, and that fishermen were chosen so truth might prevail over oratory; Bede finds the mountain a figure of justice and Peter's name given by the Lord; Augustine says Judas was chosen knowingly."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Cyril draws the lesson of going apart in secret with worldly cares laid aside, the mind raised to divine contemplation."
+    "summary": "Cyril says the Evangelist names the twelve so that none might add others to the list."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Clarke allow an oratory; Robertson and Vincent insist on actual prayer, noting Luke's medical verb; Robertson stresses the choice was Christ's own, Judas included."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ambrose finds the significance in who was passed over, fishermen and publicans rather than the wise, the rich or the noble, so that the force of truth rather than the graces of oratory might prevail; Augustine allows a man two or three names and presses that Judas was chosen knowingly, Christ refusing not even this share of human infirmity."
+    "summary": "Henry, Poole, Barnes and JFB make the night an example of secret, prolonged prayer before great work; Barnes answers why the divine Christ prays by pointing to his manhood."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads a divine prayer and the twelve as paired messengers; Calvin explains the title apostle as given with a view to their later office."
    }
   ],
   "debates": [
    {
-    "question": "Does the phrase mean prayer to God or a house of prayer?",
-    "positions": [
+    "question": "Does 'in the prayer of God' mean prayer or a house of prayer?",
+    "sides": [
      {
-      "view": "a place set apart for prayer, the oratory of God",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A place set apart for prayer, an oratory",
+      "holders": [
+       "Clarke",
+       "Ellicott"
       ]
      },
      {
-      "view": "the actual prayer of Jesus to the Father, all night long",
-      "held_by": [
-       "A.T. Robertson",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "declines to say whether the rabbinic sense applies here",
-      "held_by": [
-       "John Lightfoot"
+      "position": "The actual night-long prayer of Jesus to the Father",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Gill"
       ]
      }
     ]
@@ -294,21 +298,124 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine",
-    "claim": "Christ was willing to be betrayed by his own apostle so that a man betrayed by his friend might bear calmly his mistaken judgment and his kindness thrown away"
+    "voice": "John Lightfoot",
+    "note": "Cites the rabbinic idea that God himself prays and confesses he cannot but laugh at it."
    }
   ],
   "themes": [
-   "And it came to pass in those days, that he went out into a mountain to pray, and continued all night in prayer to God.",
-   "And when it was day, he called unto him his disciples: and of them he chose twelve, whom also he named apostles;",
-   "Simon, (whom he also named Peter,) and Andrew his brother, James and John, Philip and Bartholomew,",
-   "Matthew and Thomas, James the son of Alpheus, and Simon called Zelotes,",
-   "And Judas the brother of James, and Judas Iscariot, which also was the traitor."
+   "night of prayer",
+   "the mountain",
+   "choosing the twelve",
+   "apostles",
+   "Judas chosen knowingly",
+   "names of the twelve"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Cyril",
+   "Cyril of Alexandria",
+   "Bede",
+   "Ambrose",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Cyril of Jerusalem"
+  ],
+  "range": "17-19",
+  "pericope_label": "The whole multitude sought to touch him: virtue went out of him, and healed them all",
+  "schools": [
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril and Cyril of Alexandria read the gathering as the apostles' commission to teach the whole world, Jew and Gentile alike, before many witnesses."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose and Bede read the descent from the mountain to the sick as Christ's lowliness, and the touch as faith that heals."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Ellicott handle the level place, the imperfect verbs and Luke's medical words; Robertson reconciles Matthew's 'sat' with Luke's 'stood'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill, Poole, Barnes, Clarke and JFB treat the crowd and healing; JFB and Clarke hold that the sermon on the plain is a distinct, shorter discourse."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the sermon on the plain the same as the Sermon on the Mount?",
+    "sides": [
+     {
+      "position": "A different, shorter discourse, spoken later and after the choice of the twelve",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The same sermon, with Matthew's 'mountain' and Luke's 'level place' reconcilable",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Arguments on both sides; harmonistic difficulty left open",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "level place",
+   "multitude from Tyre and Sidon",
+   "unclean spirits healed",
+   "power going out",
+   "the touch of the Saviour"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -328,98 +435,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.11
-   }
-  }
- },
- "17": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Cyril of Alexandria",
-   "Cyril",
-   "Ambrose"
-  ],
-  "range": "17-19",
-  "pericope_label": "The whole multitude sought to touch him: virtue went out of him, and healed them all",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes gives three reasons for identity with the other sermon and answers the objections by observing that only the healing is placed on the plain; Robertson denies there is the slightest reason for putting one sermon on the mountain and the other in the valley, and defends the reports against the charge of being assembled from isolated sayings; Ellicott is least willing to settle it, since events these two place before the choice are placed by Matthew after the mission."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke agrees with the identification and calls the whole sequence striking, the ascent, the night of prayer, the separating of the twelve, the descent, and the healing of the diseased in the plain."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Cyril of Alexandria stresses that the election was not made in a corner but before a vast concourse that included idolaters from the sea coast, teachers appointed in sight of all; and he reads the outgoing power as proof that Christ borrowed strength from no one but healed by the putting forth of his own."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Ambrose finds the antithesis in the movement, Christ ascending with the apostles and descending to the multitude, since the crowd neither follows him to the heights nor climbs them, and in high places there are no sick."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is this discourse the Sermon on the Mount?",
-    "positions": [
-     {
-      "view": "yes, one discourse; the level place lies on the mountain side",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "the resemblances are many, but the order of events resists harmonising",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "a preacher who is no vehicle of power from Christ may well ask himself why"
-   }
-  ],
-  "themes": [
-   "And he came down with them, and stood in the plain, and the company of his disciples, and a great multitude of people out of all Judea and Jerusalem, and from the sea coast of Tyre and Sidon, which came to hear him, and to be healed of their diseases;",
-   "And they that were vexed with unclean spirits: and they were healed.",
-   "And the whole multitude sought to touch him: for there went virtue out of him, and healed them all."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
    }
   }
  },

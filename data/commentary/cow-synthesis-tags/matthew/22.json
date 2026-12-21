@@ -1,71 +1,83 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Chrysostom",
+   "John Gill",
    "John Calvin",
    "John Wesley",
-   "John Chrysostom",
-   "Chrysostom",
-   "Gloss",
-   "Gregory",
-   "Augustine"
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Augustine",
+   "Gregory"
   ],
   "range": "1",
   "pericope_label": "Jesus answered and spake again by parables",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill identifies the audience as the rulers and Pharisees rather than the crowd; Calvin follows Matthew’s order while accepting Luke’s account of the occasion, and reads the guest’s exclamation there as neither pious nor mocking but idle table talk."
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry has Christ answering the thoughts of opponents already silenced, and allows the alternative that he merely continued the same discourse."
+    "summary": "Henry says Christ answers men&rsquo;s thoughts, and reads Christ as Bridegroom, the church as bride, and the gospel as a marriage covenant."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the parable as the sequel to the vineyard, with the Son and the Father one in substance, and the marriage as God&rsquo;s tenderness toward us."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott finds in the word a connection with what precedes; Robertson rejects both the view that Matthew has misplaced Luke’s parable and the view that Jesus never spoke it."
+    "summary": "Gill names the audience as the rulers and Pharisees; Calvin follows Luke&rsquo;s order and says Matthew placed it among the discourses that enraged the scribes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley refers the answer to what had just passed."
+    "summary": "Wesley says only that he spoke with reference to what had passed."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom and John Chrysostom find the connection in the promise that the kingdom would pass to a nation bringing forth its fruits, and John Chrysostom sets out what this parable adds: the difference between Son and servants, the calling of the Gentiles, the strictness required, and the fact that Christ here presses men even after his death."
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott and Robertson say Jesus answered their thoughts, and Robertson defends the placing of the parable here."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "The Gloss takes the answer to meet their unspoken design of killing him; Augustine holds the parable to be Matthew’s alone and Luke’s to be a different one; Gregory distinguishes the wedding feast as the present Church from the supper as the eternal one, while allowing a way to harmonise them."
+    "summary": "Gregory separates Matthew&rsquo;s wedding of the present church from Luke&rsquo;s eternal supper, and speaks of the incarnation as the marriage while holding two natures in one person; Augustine says it is Matthew&rsquo;s alone."
    }
   ],
   "debates": [
-   "Whether this parable and the supper in Luke are the same: Augustine says not, Gregory distinguishes them while offering a harmonisation, Robertson denies that Matthew has misplaced Luke’s version, and Calvin treats them as one discourse differently reported.",
-   "What the word \"answered\" responds to, where the Gloss, Henry and Ellicott all supply unspoken thoughts rather than words."
+   {
+    "question": "Is this Matthew&rsquo;s version of Luke&rsquo;s Great Supper?",
+    "sides": [
+     {
+      "position": "A different parable spoken on another occasion",
+      "holders": [
+       "Robertson",
+       "Augustine",
+       "Gregory"
+      ]
+     },
+     {
+      "position": "The same parable, which Matthew set among the controversies",
+      "holders": [
+       "Calvin (following Luke&rsquo;s order)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Robertson reports and dismisses the opinion that the parable was composed by the evangelist rather than spoken by Jesus.",
-   "Gregory warns that the two feasts differ in that some who enter the first will perish, while none who enters the second is ever put out."
-  ],
+  "outliers": [],
   "themes": [
-   "parables",
-   "the kingdom of heaven",
-   "rejection of Israel",
-   "gospel harmony",
-   "hidden thoughts"
+   "Jesus answered their thoughts",
+   "the king&rsquo;s son&rsquo;s marriage",
+   "Matthew and Luke compared",
+   "the casting out of the Jews and the calling of the Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -83,56 +95,54 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "2": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent"
   ],
   "range": "2-3",
   "pericope_label": "The king makes a marriage for his son and the bidden will not come",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill sees the parable framed to express the great love of the Father and takes the servants for gospel ministers beginning with the Baptist and the twelve; Calvin reads the two summonses as a double favour to Israel, chosen before other nations and then told of its adoption by the prophets."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes takes the parable for the rejection of the Jews and the calling of the Gentiles, with detail added only to fill out the story; he and Robertson read the word as a feast, Robertson supporting it from the papyri and from the Jewish custom of a second invitation, while Ellicott traces the wedding image to the prophets and cautions that the guests are collectively the bride."
+    "summary": "Ellicott roots the marriage in the prophets and in Revelation; JFB say the Lord now appears as King and King&rsquo;s Son, in a parable of grace; Robertson and Vincent give the Greek."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill takes the parable as the Father espousing sinners to his equal and only Son, and lists its lessons; Calvin compares Matthew and Luke and allows the marriage as Christ the end of the Law with the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies every term of the figure, adds the sense of an inauguration feast and notes rabbinic parallels he judges ennobled in Christ&rsquo;s hands; Wesley reduces the verse to God bringing his first-begotten into the world."
+    "summary": "Wesley says God made the feast for his Son when he brought him into the world; Clarke sets out the equations of the parable and the incarnation as the marriage."
    }
   ],
-  "debates": [
-   "Who the servants of the first summons are: gospel ministers (Gill), the Baptist and the seventy (Clarke), or the whole line of prophets down to the Baptist (Ellicott)."
-  ],
-  "outliers": [
-   "Ellicott alone presses the point that the invited guests are, in their collective unity, the bride the parable distinguishes them from."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "marriage feast",
-   "invitation and refusal",
-   "Israel and the prophets",
-   "the will as the seat of refusal"
+   "the king and his Son",
+   "the marriage and the incarnation",
+   "Isaiah&rsquo;s bridegroom",
+   "Matthew and Luke compared",
+   "the guests who are the bride"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -150,60 +160,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "4": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Albert Barnes"
   ],
   "range": "4-6",
   "pericope_label": "The second summons is slighted, and the servants are abused and killed",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill assigns the second embassy to the seventy and the later ministers and reads the imprisonment as the arrest of Peter and John; Calvin sees one nation addressed throughout, an escalation from contempt to cruelty, and takes lawful business to be the commonest and least excusable barrier to the kingdom."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson divide over whether the meal named is a noon, morning or evening one, and all three distinguish the guests who merely neglect the call from those who turn violent; Ellicott extends the persecution forward to Christian martyrs."
+    "summary": "JFB read &ldquo;all things are ready&rdquo; as the post-resurrection gospel; Ellicott, Robertson and Vincent give the meal and the verb; Barnes and JFB divide scorners from persecutors."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry grounds the feast in the sacrifice of Christ."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the second sending as the gospel&rsquo;s hour, with contempt and then cruelty; Gill takes the servants as the seventy and the apostles, and names the abuse in Acts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley confine themselves to the fatlings, Clarke making them fatted rams and Wesley fatted beasts and fowls, and Wesley draws the moral that men perish by misusing lawful things."
+    "summary": "Wesley warns that lawful things misused destroy; Clarke glosses fatlings as rams."
    }
   ],
   "debates": [
-   "What meal the king announces: Barnes takes the word as a noon meal used here of an evening one, Ellicott as a morning meal opposed to supper, Robertson insists flatly that it is breakfast and not dinner.",
-   "Whether the abuse of the servants looks only back to the prophets (Gill, reading it of the apostles) or forward to Christian martyrs as well (Ellicott)."
+   {
+    "question": "Who are the second group of servants?",
+    "sides": [
+     {
+      "position": "The seventy, the apostles and their helpers, sent to the Jews before the fall of Jerusalem",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The gospel messengers after Christ&rsquo;s resurrection and the Spirit&rsquo;s gift",
+      "holders": [
+       "JFB",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin alone treats the careless guests rather than the murderers as the chapter&rsquo;s hard case, since their excuse is drawn from things lawful in themselves."
-  ],
+  "outliers": [],
   "themes": [
-   "the repeated call",
-   "neglect and violence",
-   "worldly business as impediment",
-   "escalating guilt"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the second summons",
+   "all things are ready",
+   "the excuses of farm and merchandise",
+   "scorners and persecutors"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -221,55 +250,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "7": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Albert Barnes",
+   "C.I. Scofield"
   ],
   "range": "7-8",
   "pericope_label": "The king burns the murderers&rsquo; city and declares the bidden unworthy",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin notes that Luke reports no outrage on the servants, presses the destruction beyond the Jews to all who oppose gospel ministers and all who value earthly cares above the invitation; Gill identifies the servants now addressed as those who outlived their persecutors."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes takes the burning for Jerusalem under Roman arms and Wesley agrees; Robertson and Ellicott both shrink the word for armies to troops, and Ellicott extends the fulfilment beyond Jerusalem to every judgment that falls on unbelieving nations and churches."
+    "summary": "JFB, Barnes and Ellicott read the Roman armies as God&rsquo;s instruments, Ellicott adding later judgments on nations and churches; Robertson and Vincent give the meaning of the word."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says the Father&rsquo;s long-suffering anger fell at last, the Son having come first as the Lamb; Calvin turns the warning on all the ungodly who resist the gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports a textual variant at the king from nine ancient manuscripts and Griesbach, argues from Mohammedan and oriental custom that refusing a wedding invitation was a religious offence, and defines worthiness as coming to God in felt wretchedness by the blood of Jesus; Wesley reduces the judgment to one line."
+    "summary": "Wesley takes the Roman armies as employed of God; Clarke notes how oriental peoples counted a refused invitation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield says the burning was fulfilled as to Jerusalem in AD 70."
    }
   ],
   "debates": [
-   "How far the burning of the city reaches: Barnes and Wesley confine it to Jerusalem and the Romans, while Ellicott and Calvin extend it to every unbelieving nation, church and person."
+   {
+    "question": "Is the king&rsquo;s vengeance only the fall of Jerusalem?",
+    "sides": [
+     {
+      "position": "Yes, the Roman destruction in AD 70",
+      "holders": [
+       "Wesley",
+       "Barnes",
+       "Scofield",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "First that, and then all times of judgment on unbelieving nations and churches",
+      "holders": [
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone argues the guilt of the refusal from comparative custom, citing Mohammedan law that an unaccepted invitation disobeys God."
-  ],
+  "outliers": [],
   "themes": [
-   "destruction of Jerusalem",
-   "judgment on unbelief",
-   "worthiness as need, not desert"
+   "the king was wroth",
+   "the Romans as God&rsquo;s armies",
+   "the wedding is ready",
+   "not worthy",
+   "highways"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -287,60 +345,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.33
    }
   }
  },
  "9": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
+   "Marvin Vincent",
+   "Albert Barnes",
+   "John Lightfoot",
+   "C.I. Scofield"
   ],
   "range": "9-10",
   "pericope_label": "The highways are swept and the wedding is furnished with bad and good",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin argues the Gentile calling from the Song of Moses and the grafted olive branches and warns that the same rejection will fall on us if we do not answer, since God will simply invite other guests; Gill calls the Gentiles far off and walking in their own ways."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes, Robertson and Vincent read the calling of the Gentiles and the mixed visible church; Lightfoot cites the custom of inviting travellers."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson map the highways to the confluence of city streets and read the Gentile calling there, Ellicott illustrating it from Paul at Pisidian Antioch; Lightfoot documents the rabbinic custom of seating poor travellers; Barnes denies that any of the gathered are good by nature, and Robertson and Ellicott divide over the bride-chamber variant."
+    "summary": "Calvin ties the calling of the Gentiles to the jealousy of Israel and the olive tree of Romans 11 and warns us; Gill takes the highways as the Gentile world and the good and bad as believers and hypocrites."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the highways for by-paths where the indigent poor sat imploring relief, holds that God sends his salvation to every soul that all may believe, and lists the figures for a mixed visible Church &mdash; floor, field, net, house and fold; Wesley says it happened by preaching everywhere."
+    "prevalence": "single",
+    "summary": "Clarke lists the images of the mixed visible church and the poor sought in hedges; Wesley says they gathered all by preaching everywhere."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield calls the command the world-wide call."
    }
   ],
   "debates": [
-   "Whether the true reading at verse 10 is the wedding or the bride-chamber: Robertson takes the marriage dining hall as right, Ellicott judges the variant an explanatory note that crept in."
+   {
+    "question": "What are the “bad and good” gathered into the feast?",
+    "sides": [
+     {
+      "position": "Gentiles of every moral character, brought in without distinction",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The visible church, in which believers and hypocrites are mingled until the King comes",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin turns the Gentile calling into a threat against the Gentiles themselves, reading it as a warning rather than a consolation."
-  ],
+  "outliers": [],
   "themes": [
-   "calling of the Gentiles",
-   "the mixed visible Church",
-   "universality of the offer",
-   "provoking Israel to jealousy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the highways",
+   "the calling of the Gentiles",
+   "bad and good",
+   "the mixed visible church",
+   "go ye"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -358,55 +439,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.36
    }
   }
  },
  "11": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Jerome",
+   "Augustine",
+   "Hilary",
+   "Gregory",
+   "Origen"
   ],
   "range": "11",
   "pericope_label": "The king finds a guest without a wedding garment",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin dismisses the faith-or-holiness controversy as useless because neither can be had without the other, answers the objection that a beggar could not own such a garment by insisting the host clothes whom he invites, and reads the scene as a warning to those brought in to replace the Jews; Gill takes the inspection for God&rsquo;s omniscient notice of professors."
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "JFB read it as putting on the Lord our righteousness; Ellicott says holiness Christ imparts, calling imputed righteousness and baptism too narrow and technical; Barnes sets it against the hypocrite&rsquo;s own rags."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes and Ellicott reconstruct the custom of a host providing festal robes, so that ordinary dress is deliberate contempt; Ellicott sets aside both the baptismal and the imputed-righteousness readings of the garment as too narrow and technical and settles on holiness, while Barnes describes a garment of salvation wrought by the Saviour and dyed in his blood."
+    "summary": "Gill says the garment is the imputed righteousness of Christ, not works or graces; Calvin says faith and a holy life cannot be separated and the garment is supplied by God."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gathers Zephaniah, Homer and the Asiatic caftan to show how grave the refusal was and defines the garment as holiness of heart and life, spelling out both halves of the phrase; Wesley calls it the righteousness of Christ first imputed and then implanted, and denies any reference to the Lord&rsquo;s Supper."
+    "prevalence": "single",
+    "summary": "Clarke says holiness of heart and life, the righteousness of the saints."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Gregory says charity; Augustine, seeking the Bridegroom&rsquo;s honour not one&rsquo;s own; Hilary, the Spirit&rsquo;s grace and purity; Jerome, the Lord&rsquo;s commandments and works."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says the garment is mercy and kindness put on in place of the old behaviour."
    }
   ],
   "debates": [
-   "What the wedding garment is: Ellicott and Clarke make it holiness of heart and life, Ellicott explicitly rejecting the imputed-righteousness answer that Wesley and Barnes state in their own terms, while Calvin refuses the alternative as a false one."
+   {
+    "question": "What is the wedding garment?",
+    "sides": [
+     {
+      "position": "The imputed righteousness of Christ",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Holiness of heart and life, which Christ imparts",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Faith and a renewed life together, supplied by God",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Charity, love, or obedience and works",
+      "holders": [
+       "Gregory",
+       "Jerome",
+       "Origen",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "The Holy Spirit&rsquo;s grace and purity",
+      "holders": [
+       "Hilary"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin alone redirects the threat away from the Jews and onto those called in their place, warning that not all who enter the Church partake of everlasting life."
-  ],
+  "outliers": [],
   "themes": [
-   "inspection and judgment",
-   "the provided garment",
-   "imputed and imparted righteousness",
-   "holiness as fitness"
+   "the king comes to see the guests",
+   "the wedding garment",
+   "festival robes supplied",
+   "imputed righteousness or holiness",
+   "the hypocrite in the church"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -424,60 +559,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "12": {
   "voices": [
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "Albert Barnes"
   ],
   "range": "12-13",
   "pericope_label": "Friend, how camest thou in hither? The speechless guest is bound and cast out",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill allows the address to be ironical or a concession to the man&rsquo;s profession, and alone asks who the executing servants are, preferring the angels who sever the wicked from the just to the pastors who exclude the unworthy."
+    "summary": "Cyril of Jerusalem calls catechumens to wash their robes in repentance and to be found clean at the bride-chamber."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott render the address as companion rather than friend and read the silence as the absence of any excuse; Ellicott notes that the words take him away are missing from many of the best manuscripts, and he, Barnes and Robertson all set the outer darkness against the lit banquet hall; Robertson denies that the scene is a fragment of a separate parable and relays a rabbinic parallel."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB give the force of &ldquo;friend,&rdquo; the negative, the gag and the outer darkness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says he entered by another way, without Christ&rsquo;s imputed righteousness, and will be silenced; Gill allows the servants to be ministers or angels."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke calls the man a companion because he belongs to the visible Church and attends every ordinance, gives the literal force of the verb as muzzled, describes the illuminated Jewish night-wedding behind the image of outer darkness, and argues that a man condemned for lacking what he might have had refutes absolute reprobation."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem turns the question into an exhortation to baptismal candidates, who are to wash their robes in repentance so as to be found clean when called to the bride-chamber."
+    "prevalence": "several",
+    "summary": "Wesley says the garment is Christ&rsquo;s righteousness, first imputed then implanted, and bears on the last day, not the Lord&rsquo;s Supper; Clarke uses the man&rsquo;s inexcusable neglect against absolute reprobation."
    }
   ],
   "debates": [
-   "Whether the clause take him away belongs to the text: Ellicott judges it an insertion made to ease the difficulty of a bound man being thrust out."
+   {
+    "question": "Does the man&rsquo;s case bear on election and reprobation?",
+    "sides": [
+     {
+      "position": "It shows that he perishes by his own neglect of what was provided, against absolute reprobation",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Reformed answer: those who perish perish for their sin, while election is God&rsquo;s gracious choice in Christ",
+      "holders": [
+       "Gill (the garment as Christ&rsquo;s imputed righteousness)",
+       "Reformed churches"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone reads the man&rsquo;s silence as evidence against absolute reprobation, holding that Christ died for him, the ministers invited him and the Spirit strove with him."
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Addresses the parable to those preparing for baptism."
+   }
   ],
   "themes": [
-   "inexcusable silence",
+   "friend, how camest thou in hither",
+   "speechless",
+   "bound hand and foot",
    "outer darkness",
-   "the visible Church sifted",
-   "reprobation and responsibility"
+   "the garment as the righteousness of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -495,62 +654,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.29
    }
   }
  },
  "14": {
   "voices": [
-   "Albert Barnes",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Origen"
+   "Albert Barnes",
+   "Jerome",
+   "Hilary",
+   "Gregory"
   ],
   "range": "14",
   "pericope_label": "For many are called, but few are chosen",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes insists the maxim is drawn from the whole parable rather than from the episode of the garment, and applies it chiefly to the mass of Christ&rsquo;s contemporaries who refused the call; Ellicott makes the choice depend, so far as the parable goes, on the answer given to the calling, holds election by foreknowledge to be outside its view though implied by it, and warns against fixing time limits on the thoughts of God; Robertson notes the saying recurs elsewhere and distinguishes the chosen as called out from the called."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin takes the saying as the conclusion of the whole parable, warns against the empty title of faith, and sets aside the question of eternal election here."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the called as those brought into the outward communion of the Church and the chosen as the few who sought the marriage garment, illustrating it from the Roman levy where all were mustered and only the fit taken, and reports the verse missing from one manuscript; Wesley makes it the difference between hearing and believing, and between the visible and invisible Church."
+    "summary": "Wesley says many hear, few believe, many are in the visible church but few the invisible; Clarke says the chosen are those with the garment of holiness, as the Romans chose from the muster."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin takes the conclusion as the key to the parable and a warning against pressing every clause, observes that few of the many gathered by the gospel prove their faith by newness of life, and expressly declines to carry the saying into the question of eternal election."
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes says the saying is the inference from the whole parable; Ellicott says the chosen are those who accept and comply, with election by foreknowledge not in view; Robertson notes the called and chosen are distinct."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen uses the saying to answer those who would point to the great number of apparent believers in the churches, joining it to the narrow door and the strait gate, and denies that a soul with spot or wrinkle is any part of what Christ builds."
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Jerome says the end counts more than the beginning; Hilary says election will be by distinction of merit; Gregory says some never begin and some never continue."
    }
   ],
   "debates": [
-   "What the maxim summarises: Barnes argues it is the inference from the whole parable and not from the man without the garment, while Clarke and Wesley draw it directly from that last scene and apply it to the visible Church.",
-   "How far election is in view: Calvin refuses to go beyond external profession, Ellicott places foreknowledge outside the parable while granting that it follows, and Robertson reads the two terms as marking a real distinction."
+   {
+    "question": "What is the “choosing” in “many are called, but few chosen”?",
+    "sides": [
+     {
+      "position": "Those who accept the call and comply with its condition, the garment of holiness; election by foreknowledge follows",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "God&rsquo;s eternal election, which Calvin sets aside for the moment, holding only that outward profession does not prove it",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The election of worth from among the called, by distinction of merit",
+      "holders": [
+       "Hilary"
+      ]
+     },
+     {
+      "position": "Those who begin and persevere, against those who never begin or do not continue",
+      "holders": [
+       "Gregory",
+       "Jerome"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Origen alone turns the saying outward as an argument, using it against those who would measure the Church by the number of its members."
-  ],
+  "outliers": [],
   "themes": [
-   "called and chosen",
-   "visible and invisible Church",
-   "election and foreknowledge",
-   "self-examination"
+   "many are called, but few chosen",
+   "the called and the chosen",
+   "visible and invisible church",
+   "self-examination",
+   "election"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -568,66 +758,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.6
+    "checked_by": "self",
+    "expansion": 0.32
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
+   "Pseudo-Chrysostom",
    "Matthew Henry",
-   "Albert Barnes",
+   "John Chrysostom",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Pseudo-Chrysostom",
-   "John Chrysostom"
+   "Marvin Vincent",
+   "Albert Barnes",
+   "C.I. Scofield",
+   "Jerome",
+   "Origen"
   ],
   "range": "15",
   "pericope_label": "The Pharisees take counsel how to entangle him in his talk",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill places the retirement to the council chamber immediately after the parable of the marriage feast, which the Pharisees heard and saw themselves in; Calvin reconstructs the tribute dispute, the Roman claim on a payment the law had reserved for God, and sets out both jaws of the dilemma."
+    "summary": "John Chrysostom says they should have been moved to compunction and instead pressed on; Pseudo-Chrysostom likens malice to a dammed stream finding a new course."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the attack in the day&rsquo;s sequence, the party of learning taking over from the party of authority, and presses the deliberation itself, since the more contrivance goes into a sin the worse it is; he also warns that no integrity screens a man from the strife of tongues."
+    "prevalence": "minority",
+    "summary": "Poole says they wanted grounds to accuse him before Pilate; Scofield says Jesus meets representatives of all Israel and only woe remains; Henry sees the snare as part of Christ&rsquo;s suffering."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson converge on the image in the verb, a net sprung over birds or a trap set for a wild beast, Barnes adding that the possessive in his talk was supplied by the translators and Ellicott that the plot shows they dared not act openly while the crowd favoured him."
+    "summary": "Gill says they stayed to hear all three parables, hid their anger from the people and took counsel to entangle him; Calvin says tribute was a snare because of the Romans claiming what the Law gave to God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the phrase as by discourse and states the aim of the questions, to involve him either with the Roman government or with the great Sanhedrin."
+    "summary": "Clarke says they sought subtle questions whose answers might involve him with Rome or the Sanhedrin."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "John Chrysostom asks why this plot comes precisely when they should have been sobered by seeing the parables fulfilled, and observes that fear of the multitude drove them to seek a charge of sedition instead; Pseudo-Chrysostom likens their malevolence to a dammed stream cutting a new channel."
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and Clarke explain the snare and the Greek; Barnes sets out the Herodian view of foreign rule."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome says the tribute had been a live dispute since the census and the Pharisees thought God&rsquo;s people should not be subject to human laws."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads the tribute morally: necessaries to the body, virtue to God."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Calvin alone explains why the tribute was the natural instrument of the plot, tracing the grievance to the Roman appropriation of a tax the law had assigned to God."
-  ],
+  "outliers": [],
   "themes": [
-   "conspiracy against Christ",
-   "entrapment by question",
-   "sedition and tribute",
-   "contrivance in sin"
+   "the plot to ensnare him",
+   "tribute as a snare",
+   "hypocrites flatter to destroy",
+   "grounds before Pilate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -645,64 +848,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "16": {
   "voices": [
+   "Pseudo-Chrysostom",
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
    "John Lightfoot",
-   "Gloss",
-   "Jerome"
+   "Gloss"
   ],
   "range": "16",
   "pericope_label": "Master, we know that thou art true: the Herodians join the Pharisees",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill explains why disciples were sent rather than the Pharisees themselves; Calvin turns their flattery into a definition of the faithful teacher and sets against it Paul&rsquo;s hucksters, who corrupt the purity of doctrine without openly denying it."
+    "summary": "Pseudo-Chrysostom says hypocrites commend those they would ruin; John Chrysostom sees an allusion to Herod and Caesar."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson denies the Herodians were kinsmen or soldiers and reads the name as a Latin formation; Ellicott lays out two competing theories of the party and, with Lightfoot, traces it to Menahem&rsquo;s defection from Hillel&rsquo;s council with eighty followers; Lightfoot makes them Sadducees who leavened Herod; Barnes derives their tenets from Prideaux; Robertson also identifies the closing clause with the partiality James condemns."
+    "summary": "Gill says they chose the most artful disciples; Calvin says their words, if sincere, would define a faithful teacher."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists the theories about the Herodians and finds their exact religion not of much concern."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the Syriac reading that makes them Herod&rsquo;s domestics and argues that the truth of the compliment is what condemns it, since men praise to your face only when they hope to accomplish evil by it; Wesley ties their zeal for Rome to the Roman support of Herod&rsquo;s dignity."
+    "summary": "Wesley says the Herodians were zealous for Roman rule; Clarke lists four marks of their malice and warns against flatterers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Ellicott, Robertson and Lightfoot weigh who the Herodians were; Robertson names the pupils and the two seminaries."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome calls them Herod&rsquo;s soldiers, or else taxpayers whom the Pharisees mocked with the name, and sets the quarrel in the history of the census under Augustus, with the Pharisees arguing that a people who paid tithes owed nothing to human laws; Gloss reads the flattery as three clauses, each shutting off one way of failing to teach the truth."
+    "prevalence": "single",
+    "summary": "The Gloss says the disciples were unknown to Christ and so likelier to ensnare, and sets out three ways a teacher may fail the truth."
    }
   ],
   "debates": [
-   "Who the Herodians were: Robertson rules out both soldiers and kinsmen and leaves partisans, Jerome names them soldiers or else mocked taxpayers, Clarke cites the Syriac for household servants, Lightfoot makes them Sadducean courtiers, and Ellicott records two flatly opposed theories of their politics on the tribute itself."
+   {
+    "question": "Who were the Herodians?",
+    "sides": [
+     {
+      "position": "Partisans of the Herodian house, who held it lawful to pay tribute to Caesar",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Partisans who looked to the Herods to restore Jewish independence",
+      "holders": [
+       "Ellicott (the second theory)"
+      ]
+     },
+     {
+      "position": "Courtiers of Herod&rsquo;s faction, like Menahem and his eighty men",
+      "holders": [
+       "Lightfoot",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone entertains the possibility that the Herodians opposed the tribute, which would make the pairing natural rather than an unlikely coalition."
-  ],
+  "outliers": [],
   "themes": [
-   "the Herodian party",
-   "flattery as strategy",
-   "marks of a faithful teacher",
-   "partiality and the face of men"
+   "the Herodians",
+   "flattery to destroy",
+   "a faithful teacher defined",
+   "hypocrites commend those they would ruin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -720,58 +958,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "17": {
   "voices": [
+   "Pseudo-Chrysostom",
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
    "John Calvin",
+   "Matthew Poole",
    "John Wesley",
-   "Chrysostom"
+   "Charles Ellicott",
+   "Jerome"
   ],
   "range": "17-18",
   "pericope_label": "Is it lawful to give tribute unto Caesar? Jesus perceives their wickedness",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill gathers the three evangelists&rsquo; words for the plot and insists the mask could not screen them from one who judged not by appearances; Calvin argues that since their opening was faultless, Christ&rsquo;s exposure of their malice was itself a proof of his divinity, and turns it into a prayer for the spirit of discernment."
+    "summary": "John Chrysostom notes the wording and the anger under their respect; Pseudo-Chrysostom says God answers hearts and his rebuke saves."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes identifies the tribute as the Roman tax and Tiberius as the reigning Caesar, and argues from Christ&rsquo;s reading of their motives that he was omniscient; Ellicott gives the tax its Latin name and explains why a direct poll-tax was resented more than customs, sets out the dilemma, and defines the precise form of the hypocrisy from Luke&rsquo;s just men."
+    "summary": "Gill says the dispute was whether tribute was lawful for a free people and that Christ saw their wickedness as omniscient God; Calvin says his discernment proves his deity and prays for it for us."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole describes the Jewish and Roman coinage."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley states both horns of the dilemma in a sentence and reduces the hypocrisy to a pretended scruple of conscience."
+    "summary": "Wesley states both horns of the dilemma and says they pretended a scruple of conscience."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Chrysostom judges they would rather have had Christ offend the Herodians, since men had already been executed on a charge of refusing tribute as rebellion."
+    "summary": "Ellicott frames the question as a dilemma, explains the poll-tax and the hypocrisy of seeming just men."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome says Christ discerns the thoughts of his examiners and names them tempters."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Calvin alone treats the detection of the plot, rather than the answer to it, as the passage&rsquo;s display of Christ&rsquo;s divinity."
-  ],
+  "outliers": [],
   "themes": [
-   "the Roman poll-tax",
-   "a dilemma by design",
-   "discernment of hearts",
-   "hypocrisy named"
+   "a dilemma",
+   "tribute to Caesar",
+   "the census",
+   "Jesus sees their hearts",
+   "hypocrisy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -789,54 +1038,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.7
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "19": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Lightfoot"
+   "Marvin Vincent",
+   "John Lightfoot",
+   "Jerome",
+   "Hilary"
   ],
   "range": "19-20",
   "pericope_label": "Shew me the tribute money: whose is this image and superscription?",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill identifies the coin as Roman currency and values the penny; Calvin makes the calling for a coin the whole answer in miniature, since using it was already an acknowledgment of subjection, and holds that a nation which had given up the power of the sword had no separate question left about tribute."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says what is owed to Caesar excludes anything against religion."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Robertson supplies the Latin terms behind tribute and money and the numismatic history of portraits on Jewish coins; Barnes distinguishes the temple shekel from the Roman coin and argues that possessing it convicted the questioners of hypocrisy; Ellicott reads the circulating denarius as a standing witness that independence had gone; Lightfoot identifies the opinion of Judas of Galilee as the trap&rsquo;s real object."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the coin showed they had already acknowledged subjection; Gill says it was a Roman coin and notes the Jewish custom of inscriptions without images."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says accepting a prince&rsquo;s coin witnesses subjection and that religion does not exempt from civil duty."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke separates the Roman levy from the half-shekel of the law by its value and reads the counter-question as a deliberate turning of the snare, since he who digs a pit for his neighbour commonly falls into it."
+    "summary": "Clarke says it was the regular Roman tax and that they were ensnared in their own trap."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Vincent and Clarke give the denarius, its image and its tax; Lightfoot ties the question to the zealots of Judas of Galilee."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary sets the coin of Caesar against the image of God in body, soul and will; Jerome says the Lord himself paid tribute."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does the coin show about tribute and the state?",
+    "sides": [
+     {
+      "position": "That by using Caesar&rsquo;s money they had already accepted his government, and owe it its due, even a usurper&rsquo;s",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Ellicott",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "That what is Caesar&rsquo;s is limited by religion: if it opposes God it is the Devil&rsquo;s tribute",
+      "holders": [
+       "Chrysostom",
+       "Hilary"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Lightfoot alone frames the question as a test of whether Christ shared the zealot doctrine of Judas of Galilee, and closes with a judgment on the nation that chose Caesar and then lost both Caesar and Christ."
+   {
+    "voice": "John Lightfoot",
+    "note": "Ties the question to Judas of Galilee and the zealots who denied tribute to a heathen ruler."
+   }
   ],
   "themes": [
-   "the denarius and the shekel",
-   "coinage as submission",
-   "the counter-question",
-   "zealot refusal of tribute"
+   "the tribute money",
+   "the image and inscription",
+   "Caesar&rsquo;s coin",
+   "church and state",
+   "the zealots"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -854,8 +1148,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.71
+    "checked_by": "self",
+    "expansion": 0.5
    }
   }
  },
@@ -974,65 +1268,70 @@
  },
  "23": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Calvin",
-   "John Lightfoot",
    "Pseudo-Chrysostom",
-   "Chrysostom",
-   "Jerome"
+   "Matthew Henry",
+   "John Chrysostom",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Jerome",
+   "Origen"
   ],
   "range": "23",
   "pericope_label": "The same day came the Sadducees, which say that there is no resurrection",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill observes that the question was a stock one with which they had often puzzled the Pharisees; Calvin makes the alliance of two warring sects the point, since men who hate the gospel will take any ally that serves its destruction, and notes that the Pharisees were content to see their own doctrine attacked in Christ&rsquo;s person."
+    "summary": "Chrysostom says presumption is shameless and explains the levirate law; Pseudo-Chrysostom says the devil raised the Sadducees to break down the purpose of a righteous life."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry dates the sect from Sadoc, reports the censure of their character by their own nation&rsquo;s writers, notes that they were the fewest of the parties but generally men of rank, and likens their genius to that of the Epicureans."
+    "prevalence": "several",
+    "summary": "Poole says their fundamental error was denying spirits, and that they sought to bring Christ to an absurdity; Henry says there is no arguing from this world to the next."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes argues that they denied a future state and the soul&rsquo;s separate existence as well as the raising of the body, and judges that Christ&rsquo;s answer bears more directly on the former; Lightfoot preserves their own proverb about the cloud that does not return and compares their appeal to silence with that of opponents of infant baptism."
+    "summary": "Gill gives the Jewish account of the sect&rsquo;s rise and says they denied angels, spirits and the soul&rsquo;s immortality; Calvin says Satan unites the ungodly against Christ and that without the resurrection hope the soul&rsquo;s life is a dream."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke observes that malice however often defeated returns to the charge, because Christ and his gospel give no quarter to vice."
+    "summary": "Clarke says malice returns to the charge however often defeated."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom marvels that a second party should come forward after the first was routed and explains the purpose of the levirate law as an alleviation of death for a people who lived wholly for this life; Pseudo-Chrysostom suspects a race among them to be first to seize him, and traces the sect itself to the Devil&rsquo;s design of breaking down the motive for a righteous life."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Barnes says the answer respects both the resurrection and the soul&rsquo;s separate existence; Poole (below) and the others note the Sadducees sought to expose him to absurdity."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Jerome names both sects from their pretensions, the Pharisees called separate for their traditions and the Sadducees called righteous while passing for what they were not, and lists from the Acts everything they denied."
+    "summary": "Jerome says the Pharisees held resurrection, angel and spirit, and the Sadducees denied them all, as Acts 23:8 says."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says they denied the body&rsquo;s resurrection and took away the soul&rsquo;s immortality."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Lightfoot revises his own earlier suggestion that the Sadducees and the Herodians were the same courtly party, distinguishing the men here as of an inferior sort."
-  ],
+  "outliers": [],
   "themes": [
-   "denial of the resurrection",
-   "alliances against Christ",
+   "the Sadducees",
+   "no resurrection",
+   "no angel or spirit",
    "the levirate law",
-   "sects and their names"
+   "the hope that sustains a righteous life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1049,19 +1348,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Albert Barnes"
   ],
   "range": "24-28",
   "pericope_label": "The Sadducees put the case of the seven brothers and the one wife",
@@ -1069,35 +1369,32 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin asks why they invoke the name of Moses and answers that it was to make the marriages indisputably God&rsquo;s own appointment, so that the absurdity would fall on him; Gill fixes the terms of the levirate law, notes the ninety-day rule, and observes that one version renders the question hypothetically, which matches men who supposed a resurrection without granting it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains the purpose of the law in preserving tribal genealogy and locates the whole difficulty in the Sadducean assumption that the next world reproduces the arrangements of this one; Robertson traces the verb through the Greek Old Testament and judges the case an old conundrum aimed more at amusement than at mischief."
+    "summary": "Gill sets out the law, the case and what the Sadducees hoped to gain; Calvin says they invoke Moses to make the marriages seem God-ordained and the resurrection absurd."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes a parallel law among the Hindoos, says the number seven was inflated to harden the question, reports the rabbinic ruling that a twice-married widow recovers her first husband only, and treats the question as a libertine&rsquo;s, since a stream cannot rise higher than its spring; Wesley calls the story a stock objection produced on every occasion."
+    "summary": "Wesley calls the story a stock objection; Clarke explains the law and says the question suits a libertine mind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent and Barnes give the verb, the purpose of the law, and the aim of the question."
    }
   ],
-  "debates": [
-   "Whether the case was ever real: Gill holds it makes no difference, Barnes calls it constructed but supposable, Clarke says the number was raised to increase the difficulty, and Robertson takes it for a stock puzzle used against the Pharisees."
-  ],
-  "outliers": [
-   "Clarke alone treats the objection as evidence of the questioners&rsquo; character rather than of their reasoning, comparing the paradise such men imagine to the one Mohammed promised."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
    "the levirate law",
-   "a constructed dilemma",
-   "carnal notions of the next life",
-   "arguing from silence"
+   "the seven brothers",
+   "whose wife shall she be",
+   "the aim of the question",
+   "marriage in succession"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1115,22 +1412,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.37
    }
   }
  },
  "29": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Gregory",
-   "Augustine",
-   "Origen"
+   "C.I. Scofield"
   ],
   "range": "29",
   "pericope_label": "Ye do err, not knowing the scriptures, nor the power of God",
@@ -1138,43 +1433,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin extends the reproof to every inventor of false doctrine, since ignorance of the Scriptures is the source of all error, and explains that the resurrection stays incredible until the mind rises to the contemplation of boundless power; Gill notes the answer was given to an idle case in order to expose their ignorance, and that Mark reports the words as a question."
+    "summary": "Gill says ignorance of Scripture and of God&rsquo;s power were the source of the Sadducees&rsquo; errors, and that they accepted all the Old Testament but esteemed the law most; Calvin says want of Scripture is the cause of all error and the resurrection needs God&rsquo;s power."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott notes this as the single direct collision with the Sadducees and finds the tone milder than that used to the Pharisees, tracing the error to a partial knowledge of their own Scriptures and an advance limit set on God&rsquo;s power; Barnes observes that opponents make a doctrine absurd by first adding to it, explains why the proof is taken from Moses rather than from Daniel or Isaiah, and identifies the denial as a denial that God could regather the dust of the dead."
+    "summary": "Poole says the Sadducees assumed a resurrection of relations too; Scofield names three incapacities of the rationalist."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke locates the deception in the passions and quotes the rabbis, who ranked those denying that the resurrection can be proved from the law among men with no part in the world to come; Wesley states both causes in a line and asks how many errors flow from the same source."
+    "summary": "Wesley and Clarke say Scripture asserts the resurrection and God&rsquo;s power effects it; Clarke adds that impure passions deceived them."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Gregory describes the despair that follows the body through corruption to dust and the elements until men doubt that dry bones can live; Augustine answers that the matter of human flesh never perishes before God and is restored in a moment to the soul that first quickened it."
-   },
-   {
-    "school": "eastern-alexandrian",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Origen asks where in the Old Testament the saying about not marrying is to be found and answers that the truth is implied in its moral sense, reads the power of God they did not know as Christ himself, and observes that their denial reached past the body to the immortality of the soul."
+    "summary": "Ellicott says the tone was less stern than to the Pharisees and names two causes, imperfect knowledge and a limited view of God&rsquo;s power."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Origen alone treats the appeal to the Scriptures as raising a textual problem, since the saying Christ grounds on them is nowhere written in the Old Testament."
-  ],
+  "outliers": [],
   "themes": [
-   "two sources of error",
+   "ye do err",
+   "the Scriptures",
    "the power of God",
-   "regathering the dust of the dead",
-   "arguing on the questioner&rsquo;s ground"
+   "no marriage in the resurrection",
+   "the resurrection of the body"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1192,67 +1481,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.71
+    "checked_by": "self",
+    "expansion": 0.37
    }
   }
  },
  "30": {
   "voices": [
+   "Pseudo-Chrysostom",
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
    "John Calvin",
    "John Wesley",
-   "Hilary",
+   "Charles Ellicott",
+   "Jerome",
    "Augustine",
-   "Dionys"
+   "Hilary"
   ],
   "range": "30",
   "pericope_label": "In the resurrection they neither marry nor are given in marriage",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Calvin limits the likeness to freedom from the infirmities of this life and infers from the end of death the end of propagation, notes that only believers are in view, and explains why sonship is spoken of as future when adoption is already ours; Gill marks the reuniting of body and soul."
+    "summary": "Chrysostom says Christ removes the Sadducees&rsquo; reason by showing the risen condition altered; Pseudo-Chrysostom says marriage fills the gap death makes."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes limits the likeness to the mode of existence and denies that equality with angels means equality of intellect; Ellicott takes the denial of marriage as absolute, then asks whether recognition and love survive at all and answers from the power of God that the old relations may subsist under new conditions, distinguishing this sharply from a sensual paradise or an earthly marriage merely prolonged."
+    "summary": "Gill says the saints will be like the angels in immortality and needing no food, with spiritual bodies and no marriage; Calvin says the likeness is freedom from earthly infirmity and explains adoption delayed to the last day."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley states the likeness as incorruption and immortality and draws from it that such creatures have no need of marriage."
+    "summary": "Wesley says the risen are incorruptible and immortal, so need no marriage."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott says the relations of marriage are absent, and offers his own reflection that old bonds may subsist under new conditions."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Hilary judges that the ceasing of the function would have settled the matter and treats the question of how the female sex rises by the rule that what Scripture teaches of angels holds of women too; Augustine holds that both sexes rise with their nature preserved but not for its former use, and reads the seven brothers as the wicked, unfruitful through the seven ages of the world."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Dionys describes the risen state positively, as an impassible soul filled with chaste contemplation by the visible presence of God, which is why equality with angels is affirmed."
+    "prevalence": "minority",
+    "summary": "Jerome says our heavenly conversation will be spiritual; Hilary and Augustine say both sexes will rise, without desire."
    }
   ],
   "debates": [
-   "What likeness to the angels includes: Barnes and Calvin restrict it to the conditions of existence, Augustine insists both sexes rise with their nature intact though not for its old use, and Ellicott holds that earthly relations may persist under transformed conditions."
+   {
+    "question": "What does “as the angels” mean?",
+    "sides": [
+     {
+      "position": "Immortal and free from need of marriage and food, though not incorporeal",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Spiritual in conversation, both sexes rising without desire",
+      "holders": [
+       "Jerome",
+       "Augustine",
+       "Hilary"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone treats the verse as a pastoral difficulty about bereavement rather than only as an answer to the Sadducees."
+   {
+    "voice": "Charles Ellicott",
+    "note": "His suggestion that earthly loves may continue under new conditions is offered as his own reflection."
+   }
   ],
   "themes": [
+   "neither marry nor are given in marriage",
    "as the angels of God",
-   "marriage and the risen life",
-   "continuity of the body",
-   "adoption present and future"
+   "the children of the resurrection",
+   "both sexes rise",
+   "the power of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1270,66 +1584,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.88
+    "checked_by": "self",
+    "expansion": 0.51
    }
   }
  },
  "31": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley",
-   "John Lightfoot",
-   "Cyril of Jerusalem",
-   "Raban",
-   "Hilary"
+   "Jerome",
+   "Hilary",
+   "Origen"
   ],
   "range": "31-32",
   "pericope_label": "I am the God of Abraham: God is not the God of the dead, but of the living",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill records the Sadducean claim that the resurrection cannot be proved out of the law."
+    "summary": "Chrysostom says the dead are the Lord&rsquo;s as those who will live again."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes counts the centuries since the patriarchs died and is careful that the text proves their souls alive rather than their bodies raised, that being the point actually denied; Ellicott states the principle that joining the divine name to a man asserts a present relation, and lists the clearer passages our Lord passed by to meet them on their own ground; Lightfoot shows the rabbis arguing the resurrection from the law in the same fashion."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the words were for Israel in all ages and reconciles Luke&rsquo;s report of Moses at the bush."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives five observations making the argument prove the soul and the bodily resurrection, and reports two Roman writers who need tradition for it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains that the proof is drawn from Moses because the Sadducees allowed no other Scripture, and notes that death in their usage meant annihilation, so that the answer also overturns their denial of angel and spirit; Wesley lays the argument out as a syllogism and observes what the pronoun in thy God implies on both sides."
+    "summary": "Wesley sets out the syllogism that God is God of the living; Clarke says the Sadducees held only the books of Moses and that Christ also confutes their denial of spirit."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem uses the same verse against the Samaritans, who receive the law only, arguing that God can be called the God only of men who have being and subsistence."
+    "summary": "Ellicott says Christ meets the Sadducees on their own ground in the Law, and sets out the principle of a present relation."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Hilary argues metaphysically that what has a God must be in being, since God is eternal and the dead cannot possess what is eternal; Raban distinguishes the answer about the conditions of the resurrection from the answer against their unbelief."
+    "summary": "Hilary says the patriarchs were at rest when God spoke yet are in being; Jerome says plainer proofs might have been cited."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen stresses the repeated God of each patriarch by name."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Lightfoot and Cyril of Jerusalem independently record the identical argument being pressed against Samaritans who denied that the resurrection could be proved from the law, the one from a rabbinic tractate and the other from a catechetical lecture."
+  "debates": [
+   {
+    "question": "Does the argument prove the bodily resurrection?",
+    "sides": [
+     {
+      "position": "Yes: the persons are whole persons, body and soul, so God is God of the whole man who will rise",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "It proves chiefly that the soul lives, with the resurrection following from God&rsquo;s power",
+      "holders": [
+       "Wesley",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
-   "proof from the law alone",
-   "the living God of living men",
-   "immortality before resurrection",
-   "arguing on the questioner&rsquo;s ground"
+   "the God of Abraham, Isaac and Jacob",
+   "I am, not I was",
+   "the Sadducees&rsquo; own Scriptures",
+   "the immortality of the soul",
+   "the resurrection of the body"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1347,72 +1690,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "33": {
   "voices": [
-   "John Gill",
+   "Pseudo-Chrysostom",
    "Matthew Henry",
-   "Albert Barnes",
+   "John Chrysostom",
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "John Chrysostom",
-   "Remigius",
-   "Jerome"
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Jerome",
+   "Origen"
   ],
   "range": "33-34",
   "pericope_label": "The multitude astonished, and the Pharisees gathered when he had silenced the Sadducees",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supposes the Pharisees heard of the defeat at second hand from the scribes, having themselves withdrawn earlier with the Herodians."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says the Sadducees went away unmoved while the multitude profited; Pseudo-Chrysostom says they gathered so numbers might silence him."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry judges the party more vexed that Christ was honoured than pleased that their rivals were silenced, and makes it a standing instance of the envy that resents a confessed truth when the wrong person maintains it."
+    "summary": "Henry says Pharisaical envy resented a truth maintained by those they disliked."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott says the crowd wondered at the manner of proof rather than the doctrine, and gives the gagging force of the verb used of the Sadducees; Robertson finds continued amazement in the tense and renders the same verb as muzzled, noting the Pharisees&rsquo; glee at a defeat they were themselves working against Jesus; Barnes leaves their motive open between triumph and a fresh plot."
+    "summary": "Gill says the Pharisees were pleased at the Sadducees&rsquo; silence and galled at Christ&rsquo;s victory, and set forth their ablest doctor; Calvin harmonises the accounts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke draws the moral that God uses the infidelity of some for the edification of others, since truth always gains by being opposed, and reports a reading in which the Pharisees gather openly against him; Wesley says the crowd marvelled at the clearness and solidity of the answers."
+    "summary": "Wesley says the astonishment was at the clarity of his answers; Clarke says truth gains by opposition."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "John Chrysostom marks the boldness of men who assail him precisely when they should have held their peace, and guesses they expected him to amend the first commandment and so betray himself."
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Ellicott, Robertson, Vincent and Barnes explain the crowd&rsquo;s wonder and the gag; Vincent hears grim humour."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Remigius observes that it was the multitudes and not the Sadducees who were astonished, and sees the daily pattern of the Church in it; Jerome finds hate and jealousy the parents of the impudence that unites two hostile parties."
+    "prevalence": "single",
+    "summary": "Jerome says hate and jealousy are the parents of impudence."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says the tongue of falsehood is silenced by the brightness of truth."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Henry alone turns the regrouping into a charge against religious partisanship, that a truth defended is resented when the defender is disliked."
-  ],
+  "outliers": [],
   "themes": [
-   "silence imposed by truth",
-   "envy at a truth well defended",
-   "opposition and the proof of doctrine",
-   "the parties combine"
+   "the multitude astonished",
+   "the Sadducees silenced",
+   "the Pharisees gather",
+   "muzzled",
+   "envy of a truth maintained"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1430,20 +1780,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "35": {
   "voices": [
+   "Pseudo-Chrysostom",
    "John Gill",
-   "Albert Barnes",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Pseudo-Chrysostom",
+   "Albert Barnes",
+   "C.I. Scofield",
+   "Jerome",
    "Augustine",
    "Origen"
   ],
@@ -1451,52 +1802,78 @@
   "pericope_label": "Then one of them, a lawyer, asked him a question, tempting him",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill collects the versions of the title and concludes that lawyers and scribes were one office, this man a Pharisee by sect and a scribe by trade; Calvin compares the three accounts and finds the enquirer of Matthew and Mark teachable where Luke&rsquo;s is obstinate, concluding the narratives are probably not the same event."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom says he who asks for the greatest had not kept the least."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains that lawyer means a man learned in the law of Moses and reckons the questioner candid, an agent of the party without its malice; Ellicott traces the distinction between lawyer and scribe to technicalities now lost, notes that the word for tempting need not imply hostility, and suspects the refutation of the Sadducees had drawn sympathy from minds not hardened in hypocrisy."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the lawyer as a Pharisee by sect and scribe by office who laid a snare with a knotty question."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke prefers teacher of the law and identifies these letter-men with the Karaites, who admitted nothing but the written word and kept closer to its spiritual meaning than the Pharisees, which he thinks explains why this question is more refined than the two before it; Wesley thinks the man meant no ill design but a further trial of the wisdom that silenced the Sadducees."
+    "summary": "Wesley says it was no ill design, only a trial of his wisdom; Clarke takes the lawyer as a Karaite scribe asking a more spiritual question."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Barnes see an honest questioner and no hostile purpose, with Ellicott noting the scribes&rsquo; distinction and Titus 3:13."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom reads the meeting as an attempt to win by numbers what argument could not, one man speaking for all so that defeat would fall on him alone, and observes that whoever asks after the greatest commandment had not kept the least."
+    "summary": "Scofield says lawyer is another name for scribe, except in Titus 3:13."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reconciles Matthew&rsquo;s tempting with Mark&rsquo;s commendation of the man, either by a correction wrought in him by the answer or by taking the word for the cautious approach of one making proof of a stranger."
+    "prevalence": "several",
+    "summary": "Jerome says he asked in order to cavil whatever the answer; Augustine allows that the answer may have corrected him."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen takes the silencing of the Sadducees for a principle, that falsehood is silenced by the brightness of truth, and makes the questioner a type of everyone who calls the Word master without learning from it."
+    "summary": "Origen counts those who ask to try a teacher and not to learn as brothers of this Pharisee."
    }
   ],
   "debates": [
-   "Whether the questioner was hostile: Augustine, Ellicott, Wesley and Barnes read the tempting as testing rather than trapping, while Pseudo-Chrysostom takes him for an unqualified caviller and Calvin separates him from Luke&rsquo;s hostile enquirer by making them different men."
+   {
+    "question": "Was the lawyer&rsquo;s “tempting” hostile?",
+    "sides": [
+     {
+      "position": "Yes: a snare to entrap Jesus",
+      "holders": [
+       "Gill",
+       "Jerome",
+       "Origen",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "No, or not necessarily: he came to test or try his teaching",
+      "holders": [
+       "Wesley",
+       "Ellicott",
+       "Barnes",
+       "Augustine (allowing it)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone identifies the lawyers with the Karaites, and uses that to explain why this question is more spiritual than the two before it."
-  ],
+  "outliers": [],
   "themes": [
+   "the lawyer",
    "scribes and lawyers",
    "tempting or testing",
-   "one speaking for many",
-   "falsehood silenced by truth"
+   "a question in the schools",
+   "not far from the kingdom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1514,18 +1891,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.83
+    "checked_by": "self",
+    "expansion": 0.78
    }
   }
  },
  "36": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Augustine",
+   "Hilary"
   ],
   "range": "36",
   "pericope_label": "Master, which is the great commandment in the law?",
@@ -1533,33 +1912,37 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill narrows what is being asked, not whether the oral law outranks the written but a question about the written law of Moses, and not merely the decalogue or the precedence of one table or of affirmative precepts, but the whole body of the law, moral and ceremonial together."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Barnes reports the rabbinic division of the law into greater and smaller commandments and that which was greatest had never been settled, some naming sacrifice, some circumcision, some the washings; Robertson gives the scribal count of six hundred and thirteen precepts, two hundred and forty-eight affirmative and three hundred and sixty-five negative, and says Jesus cuts through the hair-splitting; Ellicott notes that the Greek asks of what kind, as though the commandment belonged to a class, where the answer given is definite."
+    "summary": "Gill sets out the Jewish debate over the greatest command: Sabbath, circumcision, phylacteries, fringe, and the oral against the written law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke sorts the day&rsquo;s three attacks by the ground each party chose, the Herodians on the rights of the prince, the Sadducees on articles of faith they did not credit, and the Pharisees on the practical godliness they wished to be thought to own."
+    "summary": "Clarke finds three kinds of enemies, courtiers, libertines and hypocritical pretenders to devotion."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent says the question asks what kind of command is great, and counts the 613 precepts; Robertson says Jesus cuts through the hair-splitting; Ellicott notes the answer is definite."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the answer leaves no part of life unfilled by God; Hilary says the two commands are alike in obligation and merit."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Clarke reads the question as chosen for the questioners&rsquo; own advantage, since the love of God and neighbour was the ground on which the Pharisees expected to stand strongest."
-  ],
+  "outliers": [],
   "themes": [
-   "greater and smaller commandments",
-   "the six hundred and thirteen precepts",
-   "the whole law in view",
-   "the three attacks compared"
+   "which is the great commandment",
+   "613 precepts",
+   "light and heavy commands",
+   "Sabbath, circumcision, phylacteries",
+   "three kinds of enemies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1577,8 +1960,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.45
    }
   }
  },
@@ -1704,45 +2087,62 @@
  },
  "38": {
   "voices": [
+   "Pseudo-Chrysostom",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Augustine",
+   "Origen",
+   "Gloss"
   ],
   "range": "38",
   "pericope_label": "This is the first and great commandment",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill ranks the command first in nature, time, dignity and causality, since God is the first cause of all things and love to him the spring of love to a neighbour, and presses its greatness from its object, its manner and its function as the principle from which all duty flows, and makes it a compendium not merely of the duties of the first table of the decalogue but of all others that belong to God."
+    "summary": "Pseudo-Chrysostom says to love, not to fear, is the sons&rsquo; way, since God wishes to be loved as a father."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Barnes takes first to mean first in importance rather than in time, calls the command the fountain of all others, and grounds its primacy in a rule of proportion, that beings are loved according to their excellence, so that the most excellent is loved supremely and every other affection then falls into place."
+    "summary": "Gill says it is first by object, manner, principle and order, and the whole Decalogue is comprehended in it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke sets out ten grounds for its primacy, among them its antiquity as old as the world and engraven on our nature, its justice in rendering God his due, its sufficiency to make men holy here and happy hereafter, its extent in referring every creature to the Creator, and its duration, never to be discontinued in heaven."
+    "summary": "Clarke lists ten respects in which it is first and great, from antiquity to duration."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Vincent notes the definite article."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the whole of life, thought and understanding is to be given to God, and all other love drawn into that channel; the Gloss reads heart, soul and mind as understanding, will and memory."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads heart, soul and mind as recollection and act, readiness to die for God, and thought."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Barnes alone derives the primacy from a general rule of proportion rather than from the dignity of the command itself, making supreme love to God a case of loving each being according to its excellence."
-  ],
+  "outliers": [],
   "themes": [
-   "first in importance",
-   "the fountain of all duty",
-   "proportioned love",
-   "the command that never ends",
-   "a compendium of the first table and beyond"
+   "the first and great commandment",
+   "love not fear",
+   "heart, soul and mind",
+   "the whole of life given to God",
+   "Decalogue compendium"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1759,19 +2159,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.82
+    "checked_by": "self",
+    "expansion": 1.28
    }
   }
  },
  "39": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "Raban",
+   "Marvin Vincent",
+   "Augustine",
    "Hilary"
   ],
   "range": "39",
@@ -1780,39 +2180,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill observes that there is a second and no third, and explains the likeness by the quality of love required rather than by its object, since the same sincere love must spring from love to God and be done to his glory; Calvin argues the dependence both ways, since worldly affection without the love of God is mercenary and the love of God cannot reign without producing brotherly kindness, and refuses the schoolmen&rsquo;s inference that self-love must come first because it is named as the measure."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes finds the second like the first in importance, dignity, purity and usefulness, and notes that Christ volunteered it unasked in order to give the substance of the whole law; Ellicott remarks that the sentence stands in a largely ceremonial book and credits the Pharisees with having already drawn it out of obscurity to the rank Christ now gives it."
+    "summary": "Gill says the second depends on the first, supposes a right self-love, and extends to every man; Calvin says charity to neighbours cannot exist without the love of God and brings all into one body."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke defines the second love as equity, charity, succour and benevolence measured by the golden rule, and draws from it a list of duties running from putting the best construction on a neighbour&rsquo;s words to risking life for the public good."
+    "summary": "Clarke says love of God and of neighbour are source and effect, and spells out the rule of doing as we would be done by."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott notes the verse comes from Leviticus and that the Pharisees too had given it dignity; Vincent notes the omitted article."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Hilary makes the likeness an equality of obligation and merit and adds that no love of God without Christ, or of Christ without God, profits to salvation; Raban maps the two commands onto the two tables of the decalogue."
+    "summary": "Augustine says every man is a neighbour because no man is to be harmed; Hilary says the two commands are alike in obligation and merit."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Calvin alone turns the measure in the command against a scholastic use of it, denying that a man must love himself first merely because self-love is named as the standard."
+  "debates": [
+   {
+    "question": "Who is the neighbour?",
+    "sides": [
+     {
+      "position": "Every man, as no evil is to be done to anyone",
+      "holders": [
+       "Gill",
+       "Augustine",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Jews restricted it to a friend and a fellow of their religion",
+      "holders": [
+       "Gill (reporting the Jews)"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
-   "the second like the first",
-   "love of neighbour and love of God",
-   "the golden rule",
-   "the two tables"
+   "the second is like unto it",
+   "thy neighbour as thyself",
+   "love of God and love of neighbour",
+   "613 precepts reduced to two",
+   "charity the bond of perfection"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1829,18 +2248,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.46
    }
   }
  },
  "40": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin"
+   "Raban"
   ],
   "range": "40",
   "pericope_label": "On these two commandments hang all the law and the prophets",
@@ -1848,36 +2267,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill denies that everything in Moses and the prophets reduces to these two, since much is promise and much is history, and limits the claim to the preceptive part; Calvin makes the identical restriction and warns that those who read the saying otherwise seek nothing higher in Scripture than a rule of life, when the promises must be distinguished from the commandments."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes states that love to God and man comprehends the whole of religion and was the design of Moses, the prophets, the Saviour and the apostles alike, and follows the scene to Mark&rsquo;s close where the scribe agrees that this is more than all burnt offerings and is told he is not far from the kingdom; Ellicott explains how the rest of the law expands the two, sets them forth symbolically in the ceremonial, or, as in the laws of slavery and divorce, confines their application within limits made necessary by hardness of heart."
+    "summary": "Gill says all duty in the law and prophets is comprehended in the two and inseparable from them; Calvin says they are the end of the commandments but not the whole of Scripture, since forgiveness and faith come first."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke pictures the two as the first and last links of a chain on which all the intermediate ones depend, uniting God to man, man to his fellows and men again to God, since true religion begins and ends in love."
+    "summary": "Clarke says they are the first and last links of a chain on which all depend."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott says the two lie at the root of the whole Old Testament revelation, the rest expanding, symbolising or limiting them."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Raban says the first table belongs to the love of God and the second to the love of neighbour."
    }
   ],
   "debates": [
-   "How far the summary reaches: Gill and Calvin both restrict it to the preceptive part of Scripture and exclude the promises and the history, while Barnes and Clarke state it without qualification as the whole of religion."
+   {
+    "question": "Do the two commandments contain the whole of Scripture?",
+    "sides": [
+     {
+      "position": "They contain all of duty, the end of every command, but not all of Scripture, which includes promise and history",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "They are the root of the whole revelation, the rest expanding or limiting them",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone accounts for the parts of the law that limit rather than express the two commands, treating the laws of slavery and divorce as concessions to hardness of heart."
-  ],
+  "outliers": [],
   "themes": [
-   "the law summarised",
-   "precept and promise distinguished",
-   "concessions to hardness of heart",
-   "not far from the kingdom"
+   "on these two hang all",
+   "the law and the prophets",
+   "love the fulfilling of the law",
+   "the two tables",
+   "the Decalogue"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1894,69 +2335,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.44
+    "checked_by": "self",
+    "expansion": 0.6
    }
   }
  },
  "41": {
   "voices": [
-   "John Gill",
+   "Pseudo-Chrysostom",
    "Matthew Henry",
-   "Albert Barnes",
+   "John Chrysostom",
+   "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Raban",
+   "Albert Barnes",
+   "C.I. Scofield",
+   "Jerome",
    "Origen"
   ],
   "range": "41",
   "pericope_label": "While the Pharisees were gathered together, Jesus asked them",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes the moment while the Pharisees were still gathered and their own doctor had nothing more to say."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom says Christ framed it to show who he was without inviting a charge of blasphemy; Chrysostom says the Pharisees thought him mere man."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes that Christ faced the whole party together rather than taking one apart, and takes it for God&rsquo;s manner to give his enemies every advantage they could wish and conquer them anyway."
+    "prevalence": "minority",
+    "summary": "Poole says the Pharisees expected a mere human prince; Henry says Christ asks about the promise after many questions about the law; Scofield says the question is doctrinal."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes lists three purposes in the counter-question, to expose their ignorance of the prophecies, to humble them for it, and to bring forward a Messiah higher than David; Ellicott notes that the other Gospels close the questioning here and that the opposition now abandons argument for treachery and false witness."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Christ answered the lawyer and then turned to all the Pharisees with a question about the Messiah, suggesting salvation is by the Messiah and not the law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke traces all the day&rsquo;s captious questions to the same ignorance of the prophecies about the Messiah."
+    "summary": "Clarke says it was to confound them and to show the source of their questions."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes gives three purposes, to show their ignorance, to humble them and to teach the Messiah&rsquo;s superiority to David; Ellicott says the Pharisees rested on the surface of the predictions."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Raban draws the moral that the poison of jealousy may be overcome but can hardly of itself rest at peace."
+    "summary": "Jerome says the question still serves against those who hold Christ a mere man."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen infers from the form of the question that their asking had not sprung from a desire to know, since Christ framed it so as to deter them from asking further."
+    "summary": "Origen says a questioner who truly wished to learn would not have been so deterred."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Ellicott marks this as the turning point after which the opposition gives up argument altogether, which sets the counter-question in a different light from the three that preceded it."
-  ],
+  "outliers": [],
   "themes": [
-   "the questioner questioned",
-   "ignorance of the prophecies",
-   "the party faced together",
-   "the end of argument"
+   "Jesus asks the Pharisees",
+   "what think ye of Christ",
+   "the Messiah as David&rsquo;s son",
+   "true God and true man",
+   "no one dared ask more"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1974,21 +2423,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "42": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Pseudo-Chrysostom",
-   "Chrysostom"
+   "A.T. Robertson"
   ],
   "range": "42",
   "pericope_label": "What think ye of Christ? whose son is he? They say unto him, The son of David",
@@ -1996,38 +2442,32 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill widens the question from whether a Messiah was coming, which none of them doubted, to what they thought of his nature, his work, his kingdom and his sonship; Calvin explains historically why the error took this shape, since a promise too deeply rooted to attack directly was left standing while the divinity behind it was stripped away, and heretics have worked at the same task ever since."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes insists the question asks after the Messiah&rsquo;s genealogy and not after Jesus himself, the article marking a title and not a name; Robertson agrees and observes that the question touches the problem of Christ&rsquo;s deity and humanity together, which the Pharisees had probably never faced; Ellicott notes that the crowd had shouted this same title days before, and that the traditional answer came at once from men who had never asked whether it was the whole truth."
+    "summary": "Gill says the question asks about his person, office, kingdom and sonship, and lists those with wrong thoughts of Christ, including the Arian and Socinian; Calvin says the question attests his divinity and reproves only the notion that he is a mere man."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke turns the undisputed Davidic descent into an argument, since Jewish genealogies have been untraceable for sixteen hundred years, which he takes as proof that the Messiah was meant to come while the public registers could still be inspected."
+    "summary": "Clarke says the genealogies show the Messiah was to come while the registers could be inspected."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Chrysostom observes that Christ does not ask these men what they themselves think of him, since they held the Messiah to be mere man, and brings the prophet forward as witness to his dominion and sonship; Pseudo-Chrysostom explains the indirection, that Christ would neither state his Godhead plainly and invite a charge of blasphemy nor conceal it, and notes that he was David&rsquo;s son in the flesh and David&rsquo;s Lord in his Godhead."
+    "summary": "Robertson says the question touches his Deity and Humanity; Ellicott says the Pharisees gave the traditional answer without asking whether it was the whole truth."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Clarke alone argues from the later loss of the Jewish genealogies that the Messiah must already have come, treating the destruction of the registers as evidence rather than a difficulty."
-  ],
+  "outliers": [],
   "themes": [
-   "Messiah as title, not name",
-   "son of David and Lord of David",
-   "divinity stripped from the promise",
-   "a traditional answer unexamined"
+   "what think ye of Christ",
+   "the son of David",
+   "his person, deity and humanity",
+   "a mere man",
+   "the genealogies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2045,67 +2485,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.48
+    "checked_by": "self",
+    "expansion": 0.33
    }
   }
  },
  "43": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
    "Cyril of Jerusalem",
-   "Jerome"
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "range": "43",
   "pericope_label": "How then doth David in spirit call him Lord?",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill observes that Christ grants their answer while tacitly refusing the sense they put on it; Calvin shows what the phrase in the Spirit forecloses, since it opposes a prediction of the future to testimony about the present, answers the reading that refers the psalm to David&rsquo;s own reign from the new priesthood it introduces, and states the strongest objection to his own argument."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem says the Saviour confirms that David spoke by the Holy Spirit and that Peter cited it at Pentecost."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott sets out the three assumptions of the argument, that David wrote the psalm, wrote it by a higher Spirit, and wrote it of the Christ, records the Jewish consensus behind them, and presses that scribes who never asked what the title meant convicted themselves of incompetence; Barnes limits Lord to superior rather than necessarily divine and asks how a mere descendant who did not yet exist could be so addressed."
+    "summary": "Gill says the argument supposes the Messiah is more than David&rsquo;s son, and takes &ldquo;in spirit&rdquo; with &ldquo;call&rdquo;; Calvin argues that Adonai here denotes one above angels and kings, the majesty of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the psalm is David&rsquo;s own and shows the Messiah must be more than a mere man."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley agree that in spirit means by the inspiration of the Spirit, David speaking as a prophet, and Wesley reduces the whole question to two clauses about a mere man, the son of a man."
+    "summary": "Wesley and Clarke gloss &ldquo;in spirit&rdquo; as by inspiration and put the question to those who think him a mere man."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem gathers the psalm into a chain of apostolic testimonies to the Son&rsquo;s sitting at the Father&rsquo;s right hand, beginning from Peter&rsquo;s citation at Pentecost."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Jerome reports and answers the evasion that made the psalm an address to Abraham by his steward, and grounds the title in Christ&rsquo;s eternal generation from the Father rather than in his descent."
+    "summary": "Ellicott says the question assumes Davidic authorship, inspiration and a Messianic subject, and rests on the consensus of the Jewish schools."
    }
   ],
   "debates": [
-   "What the psalm is about: Calvin and Jerome both record readings that refer it to an earthly king or a patriarch, Calvin answering from the new priesthood it introduces and Jerome from what the rest of the psalm could not mean of Abraham."
+   {
+    "question": "What does “in spirit” modify, and what does “Lord” prove?",
+    "sides": [
+     {
+      "position": "It goes with “call”: David spoke by the Spirit, and calling the Messiah Lord shows he is more than a mere son",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The word Adonai is also used of men, but one placed above kings and angels has the majesty of God",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Barnes alone declines to press Lord as far as deity, resting the argument on superiority and pre-existence rather than on the title itself."
-  ],
+  "outliers": [],
   "themes": [
-   "David in the Spirit",
-   "Lord and son of David",
-   "a Messianic consensus",
-   "evasions of the psalm"
+   "how doth David in spirit call him Lord",
+   "Psalm 110",
+   "inspiration",
+   "more than the son of David",
+   "Adonai and Jehovah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2123,72 +2580,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.44
    }
   }
  },
  "44": {
   "voices": [
+   "Cyril of Jerusalem",
+   "Matthew Henry",
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem",
+   "Adam Clarke",
+   "Jerome",
+   "Origen",
    "Remigius",
-   "Gloss",
-   "Origen"
+   "Gloss"
   ],
   "range": "44",
   "pericope_label": "Sit thou on my right hand, till I make thine enemies thy footstool",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill identifies the speaker as Jehovah the Father and the one addressed as David&rsquo;s Lord by right of creation and of redemption alike, dating the saying to the ascension; Calvin hears a song of triumph put by the Spirit into the mouth of all the godly, and takes the right hand for a metaphor of rank rather than place, denoting the highest government held in God&rsquo;s name over heaven and earth."
+    "summary": "Chrysostom says the footstool is added to gain them by terror; Cyril of Jerusalem gathers the places where Christ sits at the right hand."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Barnes explains the imagery from custom, that a seat at a king&rsquo;s right hand signified favour, trust and power, and that a footstool is whatever lies under the feet of one sitting, so that the enemies named are in subjection."
+    "summary": "Henry says he sits by covenant and commission from the Father and his enemies will be friends or footstool."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says Jehovah the Father speaks to the Messiah at his ascension, who is David&rsquo;s Lord by creation and redemption; Calvin reads the verse as a song of triumph against all assaults on Christ&rsquo;s kingdom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses both Hebrew names, the second meaning prop or stay or support, reads the invitation as the place of greatest eminence and authority, and draws two certainties from the quotation, that David wrote by inspiration and that the psalm is a prophetic declaration of the Messiah; Wesley infers from a dominion to which David himself was subject both the majesty of this king and the nature of his kingdom."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem heaps up the apostolic witnesses to the session at the right hand, from the Son of Man seen sitting on the right hand of power to the purification made before he sat down."
+    "summary": "Wesley and Clarke take the verse as the Messiah&rsquo;s sovereign dominion, with Clarke naming the Hebrew Jehovah and Adonai."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Remigius denies that the right hand implies a body in God, makes sitting there an abiding in the honour and equality of the Father&rsquo;s majesty, and reads till as indefinite time; Gloss argues that the Father&rsquo;s subduing of the enemies shows the union of the Son&rsquo;s nature with his, not weakness, since the Son puts down the Father&rsquo;s enemies whenever he glorifies that name on earth."
+    "prevalence": "minority",
+    "summary": "Remigius says the right hand is the honour and equality of the Father&rsquo;s majesty; Jerome says the Jews invent frivolous answers; the Gloss says the Father&rsquo;s putting the enemies under the Son shows union of nature."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen reads the subjection of the enemies as ordered to their salvation as well as their destruction."
+    "summary": "Origen says the footstool is for the enemies&rsquo; salvation as well as their destruction."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Origen alone finds mercy in the footstool, taking the subjection of Christ&rsquo;s enemies to be for their salvation as well as their ruin."
+  "debates": [
+   {
+    "question": "What does “till I make thine enemies thy footstool” imply?",
+    "sides": [
+     {
+      "position": "His kingdom is invincible, and his power remains for ever unimpaired once they are laid low",
+      "holders": [
+       "Calvin",
+       "Remigius",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The enemies are made either friends by conversion or a footstool by judgment",
+      "holders": [
+       "Henry",
+       "Origen"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
-   "the right hand of the Father",
-   "enemies made a footstool",
-   "rank, not place",
-   "a song of triumph for the godly"
+   "the Lord said unto my Lord",
+   "sit on my right hand",
+   "the footstool",
+   "Jehovah and Adonai",
+   "the Son equal in majesty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2205,52 +2684,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  },
  "45": {
   "voices": [
+   "Pseudo-Chrysostom",
+   "Matthew Henry",
+   "John Chrysostom",
    "John Gill",
-   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
-   "John Wesley"
+   "Albert Barnes",
+   "Jerome"
   ],
   "range": "45-46",
   "pericope_label": "If David then call him Lord, how is he his son? And no man was able to answer him a word",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill states the dilemma that closed their mouths, since they would neither acknowledge the deity of the Messiah nor confess their ignorance, and judged silence the wiser part."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom says the question was framed against the Pharisees and heretics, David&rsquo;s Son by the flesh and his Lord by his Godhead; Chrysostom says they were silent for want of an answer."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the Messiah is God and that his humanity must be read in line with his deity; Poole says they turned from disputes to plots against his life."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Barnes holds that the question can be answered only by admitting the Messiah&rsquo;s divinity and pre-existence alongside his descent, and closes the chapter with a set of lessons drawn chiefly from the marriage feast, that the lost are lost by their own refusal, that worldly business shuts many out, and that a man has no right to be damned but is under solemn obligation to be saved."
+    "summary": "Gill says the question is unanswerable on the Pharisees&rsquo; principles but easy if the Messiah is God and man, and that the silence ended their questioning until his passion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues from the absence of any denial that no denial was available, since the one escape would have been to deny that the prophecy was Messianic and that reading was universally received; he tallies the four sects silenced in a single day and observes that when their arguments were spent they turned to plotting his death; Wesley notes that what ceased was questioning meant to ensnare."
+    "summary": "Clarke says the Jews could not deny that the Messiah is Lord of David by his divine nature and says the wisdom of God triumphed; Wesley says they asked no more to ensnare him."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Barnes says the only answer is that the Messiah is both divine and human."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome says Christ is David&rsquo;s Lord by eternal generation."
    }
   ],
   "debates": [],
-  "outliers": [
-   "Clarke reads the end of the questioning as an escalation rather than a defeat, since a party whose arguments are exhausted proceeds to deliberate on murder."
-  ],
+  "outliers": [],
   "themes": [
-   "divinity and descent together",
-   "silence as defeat",
-   "the four sects answered",
-   "the chapter&rsquo;s lessons gathered"
+   "how is he his son",
+   "the Messiah is God and man",
+   "no man able to answer",
+   "no more questions",
+   "the Pharisees silenced"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2267,8 +2765,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.79
    }
   }
  }
