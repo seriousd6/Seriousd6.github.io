@@ -2517,3 +2517,42 @@ i.bp-dg-money.is-coin { background: #c9a227; } i.bp-dg-money.is-sum { background
 .bp-dg-subhead { margin: 1rem 0 .4rem; font-size: 1rem; }
 .bp-dg-ladder { margin: 0 0 .8rem; padding-left: 1.4rem; }
 .bp-dg-ladder li { margin: .2rem 0; } .bp-dg-ladder li span { color: var(--color-text-muted, #666); }
+
+/* Book posters */
+.bp-diagram--book { --bk-p0: #3d7a4a; --bk-p1: #b06b1e; --bk-a: #b7791f; --bk-b: #9b2335; --bk-c: #555b66; --bk-d: #1a5fa8; }
+[data-theme="dark"] .bp-diagram--book { --bk-p0: #6fbf7f; --bk-p1: #e0a060; --bk-a: #e0b050; --bk-b: #e07080; --bk-c: #a8aeb8; --bk-d: #6fa8e8; }
+.bp-bk-head-block { margin: .4rem 0 .8rem; }
+.bp-bk-name { font-size: 2rem; font-weight: 700; margin: 0; line-height: 1.1; }
+.bp-bk-name span { font-size: 1rem; font-weight: 400; font-style: italic; color: var(--color-text-muted, #666); margin-left: .4rem; }
+.bp-bk-summary { margin: .4rem 0; max-width: 62rem; }
+.bp-bk-key { margin: .4rem 0; padding: .3rem .8rem; border-left: 3px solid var(--bk-p1); font-style: italic; }
+.bp-bk-part { opacity: .9; } .bp-bk-part.is-p0 { fill: var(--bk-p0); } .bp-bk-part.is-p1 { fill: var(--bk-p1); }
+.bp-bk-part-label { fill: #fff !important; font-size: 12.5px; font-weight: 700; text-anchor: middle; letter-spacing: .04em; text-transform: uppercase; }
+.bp-bk-panel { fill: var(--dg-node); stroke-width: 1.5; } .bp-bk-panel.is-p0 { stroke: var(--bk-p0); } .bp-bk-panel.is-p1 { stroke: var(--bk-p1); }
+.bp-bk-icon { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bp-bk-icon.is-p0 { stroke: var(--bk-p0); } .bp-bk-icon.is-p1 { stroke: var(--bk-p1); }
+.bp-bk-icon .is-fill { stroke: none; } .bp-bk-icon.is-p0 .is-fill { fill: var(--bk-p0); } .bp-bk-icon.is-p1 .is-fill { fill: var(--bk-p1); }
+.bp-bk-title { font-size: 15px; font-weight: 700; text-anchor: middle; }
+.bp-bk-chs { font-size: 11px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-bk-text { font-size: 11.5px; }
+.bp-bk-ref { font-size: 11px; font-style: italic; fill: var(--color-text-muted, #666) !important; }
+a.bp-bk-sec:hover .bp-bk-panel { stroke-width: 3; } a.bp-bk-sec:hover .bp-bk-title { text-decoration: underline; }
+.bp-bk-funnel { opacity: .13; } .bp-bk-funnel.is-p0 { fill: var(--bk-p0); } .bp-bk-funnel.is-p1 { fill: var(--bk-p1); }
+.bp-bk-seg.is-p0 { fill: var(--bk-p0); } .bp-bk-seg.is-p1 { fill: var(--bk-p1); }
+.bp-bk-row { text-anchor: end; font-size: 12px; font-weight: 700; }
+.bp-bk-row.is-a { fill: var(--bk-a) !important; } .bp-bk-row.is-b { fill: var(--bk-b) !important; } .bp-bk-row.is-c { fill: var(--bk-c) !important; } .bp-bk-row.is-d { fill: var(--bk-d) !important; }
+.bp-bk-head path { fill: var(--bk-p1); } .bp-bk-head line { stroke: var(--dg-none); }
+.bp-bk-head text { font-size: 10.5px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-bk-thread { stroke-width: 2.5; opacity: .45; }
+.bp-bk-thread.is-a, .bp-bk-pt.is-a circle { stroke: var(--bk-a); fill: var(--bk-a); } .bp-bk-thread.is-b, .bp-bk-pt.is-b circle { stroke: var(--bk-b); fill: var(--bk-b); }
+.bp-bk-thread.is-c, .bp-bk-pt.is-c circle { stroke: var(--bk-c); fill: var(--bk-c); } .bp-bk-thread.is-d, .bp-bk-pt.is-d circle { stroke: var(--bk-d); fill: var(--bk-d); }
+.bp-bk-pt text { font-size: 10px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-bk-person { fill: var(--dg-node); stroke: var(--bk-p1); stroke-width: 1.2; }
+.bp-bk-person-label { font-size: 11.5px; font-weight: 600; }
+a.bp-bk-pers:hover .bp-bk-person { stroke-width: 2.5; }
+.bp-bk-fits { margin: .6rem 0; }
+.bp-bk-fits-label { font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+.bp-bk-fits ol { display: flex; flex-wrap: wrap; gap: 3px; list-style: none; padding: 0; margin: .3rem 0; }
+.bp-bk-fits li a { display: block; padding: .2rem .55rem; border-radius: 3px; font-size: .8rem; background: var(--dg-node); color: inherit; text-decoration: none; }
+.bp-bk-fits li.is-here a { background: var(--bk-p1); color: #fff; font-weight: 700; }
+.bp-bk-fits p { margin: .2rem 0; font-size: .9rem; color: var(--color-text-muted, #666); }

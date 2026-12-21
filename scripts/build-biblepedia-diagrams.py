@@ -1875,15 +1875,85 @@ millennium_v = {
     "first_on": ["millennium"],
     "members": ["tribulation", "dispensation"],
 }
+# ── 29. Book posters: Genesis (the first of the book kind) ───────────────────────────────────
+# Positions are chapter.verse turned into a point on a 0-50 chapter scale: chapter - 1 + verse / verses in that chapter.
+_GEN = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", "genesis.json"), encoding="utf8"))["chapters"]
+def at(c, v=1): return round(c - 1 + (v - 1) / len(_GEN[str(c)]), 3)
+def q(c, v): return _GEN[str(c)][str(v)]
+def pt(c, v, label): return {"at": at(c, v), "ref": f"Genesis {c}:{v}", "label": label}
+def _a(a): return a if has(a) else None
+genesis_book = {
+    "id": "book-genesis", "kind": "book",
+    "title": "Genesis at a glance",
+    "caption": "Each panel is one movement of the book; the shaded funnel under it shows how many chapters it really takes. The diamonds are the "
+               "ten places where Genesis heads a new part with \"This is the account of\". Hover a dot for the verse.",
+    "book": "Genesis", "chapters": 50, "tagline": "The book of beginnings",
+    "summary": "God makes a good world and blesses mankind. Sin breaks it and spreads, but God promises a seed who will crush the serpent, "
+               "and He chooses one family, Abraham's, to bring blessing back to all the families of the earth.",
+    "keyverse": {"ref": "Genesis 12:3", "q": q(12, 3)},
+    "parts": [{"label": "Beginnings of the world", "from": 0, "to": 11}, {"label": "Beginnings of Israel", "from": 11, "to": 50}],
+    "sections": [
+        {"label": "Creation", "from": 0, "to": at(2, 4), "chs": "1:1-2:3", "icon": "creation", "a": _a("creation"), "ref": "Genesis 1:31",
+         "text": "God makes everything by His word, calls it very good, and makes man in His image to rule the earth."},
+        {"label": "The fall", "from": at(2, 4), "to": 5, "chs": "2:4-5:32", "icon": "tree", "a": _a("eden"), "ref": "Genesis 3:15",
+         "text": "Adam and Eve disobey and are sent out of Eden. Sin spreads to murder, yet God promises the woman's seed."},
+        {"label": "The flood", "from": 5, "to": 9, "chs": "6-9", "icon": "ark", "a": _a("flood"), "ref": "Genesis 6:8",
+         "text": "The earth is filled with violence. God judges it with the flood, saves Noah's family, and makes a covenant."},
+        {"label": "The nations", "from": 9, "to": 11, "chs": "10-11", "icon": "tower", "a": _a("tower-of-babel") or _a("babel"), "ref": "Genesis 11:9",
+         "text": "Mankind builds Babel to make a name for itself. God scatters the nations and their languages."},
+        {"label": "Abraham", "from": 11, "to": at(25, 19), "chs": "12:1-25:18", "icon": "stars", "a": _a("abraham"), "ref": "Genesis 15:6",
+         "text": "God calls Abram, promises land, offspring and blessing, and Abram believes. Isaac is the son of promise."},
+        {"label": "Isaac and Jacob", "from": at(25, 19), "to": 36, "chs": "25:19-36:43", "icon": "ladder", "a": _a("jacob"), "ref": "Genesis 28:15",
+         "text": "The promise passes to Jacob, the younger twin. He wrestles with God and is renamed Israel."},
+        {"label": "Joseph", "from": 36, "to": 50, "chs": "37-50", "icon": "grain", "a": _a("joseph"), "ref": "Genesis 50:20",
+         "text": "Sold by his brothers, Joseph rises in Egypt and saves the world from famine. God meant it for good."},
+    ],
+    "headings": [pt(2, 4, "the heavens and the earth"), pt(5, 1, "Adam"), pt(6, 9, "Noah"), pt(10, 1, "Noah's sons"), pt(11, 10, "Shem"),
+                 pt(11, 27, "Terah"), pt(25, 12, "Ishmael"), pt(25, 19, "Isaac"), pt(36, 1, "Esau"), pt(37, 2, "Jacob")],
+    "threads": [
+        {"label": "Blessing", "tone": "a", "points": [pt(1, 28, "God blessed them"), pt(9, 1, "God blessed Noah"), pt(12, 3, "all the families of the earth"),
+            pt(22, 18, "all nations blessed"), pt(26, 4, "to Isaac"), pt(28, 14, "to Jacob"), pt(49, 28, "Jacob blesses the tribes")]},
+        {"label": "The promised seed", "tone": "b", "points": [pt(3, 15, "her seed will crush your head"), pt(4, 25, "another seed"), pt(9, 9, "your descendants"),
+            pt(15, 5, "count the stars"), pt(22, 8, "God will provide the lamb"), pt(49, 10, "the scepter of Judah")]},
+        {"label": "Sin spreads", "tone": "c", "points": [pt(3, 6, "the fruit"), pt(4, 8, "Cain kills Abel"), pt(6, 5, "every inclination evil"),
+            pt(11, 4, "a name for ourselves"), pt(37, 28, "Joseph sold")]},
+        {"label": "God with them", "tone": "d", "points": [pt(3, 21, "garments of skin"), pt(5, 24, "Enoch walked with God"), pt(6, 8, "Noah found favor"),
+            pt(17, 1, "walk before Me"), pt(28, 15, "I am with you"), pt(39, 2, "the LORD was with Joseph"), pt(50, 20, "God intended it for good")]},
+    ],
+    "people": [
+        {"label": "Adam and Eve", "from": 1, "to": 5, "a": _a("adam")}, {"label": "Noah", "from": 4.9, "to": 9.9, "a": _a("noah")},
+        {"label": "Abraham", "from": 10.9, "to": 25.1, "a": _a("abraham")}, {"label": "Isaac", "from": 20.9, "to": 35.9, "a": _a("isaac")},
+        {"label": "Jacob", "from": 24.6, "to": 50, "a": _a("jacob")}, {"label": "Joseph", "from": 29.6, "to": 50, "a": _a("joseph")},
+    ],
+    "fits": {"eras": ["creation", "patriarchs", "exodus", "conquest", "monarchy", "exile", "intertestamental", "gospels", "church", "consummation"],
+             "labels": ["Creation", "Patriarchs", "Exodus", "Judges", "Kings", "Exile", "Between", "Christ", "Church", "New creation"],
+             "here": ["creation", "patriarchs"], "next": "Exodus picks up 430 years later, when Joseph's family has become a nation in Egypt (Exodus 12:40)."},
+    "views": [
+        {"title": "Christ in Genesis",
+         "text": "The church has always read Genesis 3:15 as the first gospel: the woman's seed who crushes the serpent's head is Christ, who "
+                 "destroyed the devil's work (Hebrews 2:14; 1 John 3:8). The promise to bless all nations through Abraham's offspring is fulfilled in "
+                 "Christ (Galatians 3:8, 16). Isaac carrying the wood and Abraham's word that \"God Himself will provide the lamb\" (22:8) point to the "
+                 "cross, and the scepter of Judah (49:10) to the King from Judah's line (Revelation 5:5)."},
+        {"title": "How long ago, and how long",
+         "text": "Christians read the days of Genesis 1 and the ages in Genesis 5 and 11 in more than one way: as ordinary days and a complete "
+                 "genealogy, as days with long ages or gaps, or as a framework that teaches who made the world and why. All confess with the creeds "
+                 "that God is \"maker of heaven and earth\", and that Adam was a real man whose fall brought sin and death (Romans 5:12)."},
+    ],
+    "refs": ["Genesis 1:1", "Genesis 3:15", "Genesis 12:1-3", "Genesis 15:6", "Genesis 50:20"],
+    "articles": ["genesis"],
+    "first_on": ["genesis"],
+    "members": ["creation", "eden", "flood", "abraham", "isaac", "jacob", "joseph", "adam", "eve", "noah", "seed", "promise"],
+}
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v)
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, genesis_book)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "book"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -1905,9 +1975,9 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "book": "Book poster"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side"}
-SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
+SECTIONS = [("Books at a glance", ["book-genesis"]), ("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -1940,6 +2010,7 @@ BLURB = {
     "baptism-views": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",
     "lords-supper-views": "How Christ is present in the Lord's Supper, from transubstantiation to the memorial view, and what all hold together.",
     "millennium-views": "The four historic readings of the thousand years in Revelation 20, side by side, with what all agree on.",
+    "book-genesis": "The whole of Genesis on one page: its seven movements to scale, its own ten headings, four themes traced through it, and its people.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
@@ -1949,6 +2020,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "book", "timeline") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

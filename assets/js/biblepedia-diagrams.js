@@ -1221,6 +1221,120 @@ function _moneyLadder(d, slug) {
 }
 
 
+// ── Book poster (a whole book on one page: movements, its own headings, themes, people, where it fits) ──
+// d.sections [{label, from, to, chs, icon, a, ref, text}] on a 0..d.chapters scale; d.parts; d.headings, d.threads[].points [{at, ref, label}];
+// d.people [{label, from, to, a}]; d.fits {eras, labels, here, next}.
+var _BOOK_ICON = {
+  creation: '<circle cx="-7" cy="-7" r="6"/><path d="M-7 -17v3M-7 0v3M-17 -7h3M3 -7h-3M-14 -14l2 2M0 -14l-2 2"/><path d="M-20 10q5 -5 10 0t10 0t10 0t10 0"/>',
+  tree: '<path d="M0 18V2M0 8l-6 -5M0 6l6 -4"/><circle cx="0" cy="-7" r="11"/><circle cx="5" cy="-4" r="2.5" class="is-fill"/>',
+  ark: '<path d="M-20 4h40l-6 9h-28z"/><path d="M-10 4v-9h18v9M-12 -5l11 -7l11 7"/><path d="M-22 17q5.5 -4 11 0t11 0t11 0t11 0"/>',
+  tower: '<path d="M-18 16h36M-15 16v-7h30v7M-11 9v-7h22v7M-7 2v-7h14v7M-3 -5v-8h6v8"/>',
+  stars: '<path d="M-18 16l13 -20l13 20zM-5 -4v20"/><path d="M10 -14l1.5 3l3 .5l-2.2 2l.6 3l-2.9 -1.5l-2.9 1.5l.6 -3l-2.2 -2l3 -.5z" class="is-fill"/><circle cx="17" cy="0" r="1.6" class="is-fill"/><circle cx="2" cy="-14" r="1.6" class="is-fill"/>',
+  ladder: '<path d="M-9 18l6 -36M9 18l-6 -36M-7.7 10h14.4M-6.3 2h11.6M-5 -6h9M-3.7 -14h6.4"/><circle cx="13" cy="-12" r="2" class="is-fill"/>',
+  grain: '<path d="M0 18V-4M0 18l-8 -18M0 18l8 -18M-4 16h8"/><ellipse cx="0" cy="-9" rx="3" ry="6"/><ellipse cx="-9" cy="-5" rx="3" ry="6" transform="rotate(-24 -9 -5)"/><ellipse cx="9" cy="-5" rx="3" ry="6" transform="rotate(24 9 -5)"/>'
+};
+function _wrap(text, n) {
+  var lines = [], cur = '';
+  String(text).split(' ').forEach(function (w) { if ((cur + ' ' + w).trim().length > n && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
+  if (cur) lines.push(cur);
+  return lines;
+}
+// Greedy rows: each item [x0, x1] goes in the first row where it does not touch the last item placed there.
+function _bkRows(spans, pad) {
+  var ends = [];
+  return spans.map(function (s) {
+    for (var r = 0; r < ends.length; r++) if (s[0] >= ends[r] + pad) { ends[r] = s[1]; return r; }
+    ends.push(s[1]); return ends.length - 1;
+  });
+}
+function _bookSvg(d, slug) {
+  var W = 1180, LAB = 150, K = (W - LAB - 30) / d.chapters, X = function (c) { return LAB + c * K; };
+  var GAP = 8, PW = W - 2, PY = 34, PH = 0, out = [];
+  var weights = d.sections.map(function (s) { return (s.to - s.from) + 14; }), total = weights.reduce(function (a, b) { return a + b; }, 0);
+  var avail = PW - GAP * (d.sections.length - 1), px = 1, boxes = [];
+  d.sections.forEach(function (s, i) { var w = avail * weights[i] / total; boxes.push([px, w]); px += w + GAP; });
+  // the two parts, over the panels
+  d.parts.forEach(function (p, i) {
+    var first = d.sections.findIndex(function (s) { return s.from >= p.from - 0.01; }), last = -1;
+    d.sections.forEach(function (s, j) { if (s.to <= p.to + 0.01) last = j; });
+    var x0 = boxes[first][0], x1 = boxes[last][0] + boxes[last][1];
+    out.push('<rect class="bp-bk-part is-p' + i + '" x="' + x0 + '" y="2" width="' + (x1 - x0) + '" height="24" rx="4"/>' +
+      '<text class="bp-bk-part-label" x="' + ((x0 + x1) / 2) + '" y="19">' + _e(p.label) + '</text>');
+  });
+  // the panels, tall enough for the longest text
+  d.sections.forEach(function (s, i) { PH = Math.max(PH, 138 + _wrap(s.text, Math.max(12, Math.floor((boxes[i][1] - 16) / 6.1))).length * 15); });
+  var SY = PY + PH + 58;
+  d.sections.forEach(function (s, i) {
+    var x = boxes[i][0], w = boxes[i][1], cx = x + w / 2, n = Math.max(12, Math.floor((w - 16) / 6.1)), g = [];
+    var part = s.from < d.parts[0].to ? 0 : 1;
+    g.push('<rect class="bp-bk-panel is-p' + part + '" x="' + x + '" y="' + PY + '" width="' + w + '" height="' + PH + '" rx="6"/>');
+    g.push('<g class="bp-bk-icon is-p' + part + '" transform="translate(' + cx + ' ' + (PY + 34) + ')">' + (_BOOK_ICON[s.icon] || '') + '</g>');
+    g.push('<text class="bp-bk-title" x="' + cx + '" y="' + (PY + 76) + '">' + _e(s.label) + '</text>');
+    g.push('<text class="bp-bk-chs" x="' + cx + '" y="' + (PY + 92) + '">' + _e(s.chs) + '</text>');
+    _wrap(s.text, n).forEach(function (l, k) {
+      g.push('<text class="bp-bk-text" x="' + (x + 9) + '" y="' + (PY + 114 + k * 15) + '">' + _e(l) + '</text>');
+    });
+    g.push('<text class="bp-bk-ref" x="' + (x + 9) + '" y="' + (PY + PH - 10) + '">' + _e(s.ref) + '</text>');
+    out.push(s.a ? _link(s.a, g.join(''), s.label, 'bp-bk-sec' + (s.a === slug ? ' is-current' : '')) : '<g class="bp-bk-sec">' + g.join('') + '</g>');
+    // funnel from the panel down to its true length on the scale
+    out.push('<path class="bp-bk-funnel is-p' + part + '" d="M' + (x + 4) + ' ' + (PY + PH) + 'L' + (x + w - 4) + ' ' + (PY + PH) + 'L' + X(s.to) + ' ' + SY + 'L' + X(s.from) + ' ' + SY + 'Z"/>');
+    out.push('<rect class="bp-bk-seg is-p' + part + '" x="' + X(s.from) + '" y="' + SY + '" width="' + Math.max(1, X(s.to) - X(s.from) - 1) + '" height="12"/>');
+  });
+  // the scale
+  var y = SY + 12;
+  out.push('<text class="bp-bk-row" x="' + (LAB - 10) + '" y="' + (y + 13) + '">Chapter</text>');
+  for (var c = 0; c <= d.chapters; c += 5) {
+    out.push('<line class="bp-dg-tick" x1="' + X(c) + '" x2="' + X(c) + '" y1="' + y + '" y2="' + (y + 4) + '"/>' +
+      '<text class="bp-dg-year is-mid" x="' + X(c === 0 ? 0 : c) + '" y="' + (y + 16) + '">' + (c === 0 ? 1 : c) + '</text>');
+  }
+  // the book's own headings
+  y += 34;
+  out.push('<text class="bp-bk-row" x="' + (LAB - 10) + '" y="' + (y + 4) + '">"This is the account of"</text>');
+  var hrows = _bkRows(d.headings.map(function (h) { var w = h.label.length * 5.4 + 6; return [X(h.at) - w / 2, X(h.at) + w / 2]; }), 4);
+  d.headings.forEach(function (h, i) {
+    var hx = X(h.at), up = hrows[i] * 14;
+    out.push('<g class="bp-bk-head"><title>' + _e(h.ref + ': the account of ' + h.label) + '</title><path d="M' + hx + ' ' + (y - 5) + 'l5 5l-5 5l-5 -5z"/>' +
+      '<line x1="' + hx + '" x2="' + hx + '" y1="' + (y + 5) + '" y2="' + (y + 12 + up) + '"/>' +
+      '<text x="' + hx + '" y="' + (y + 22 + up) + '">' + _e(h.label) + '</text></g>');
+  });
+  // the themes
+  y += 40 + Math.max.apply(null, hrows) * 14 + 24;
+  d.threads.forEach(function (t) {
+    var p0 = t.points[0].at, p1 = t.points[t.points.length - 1].at;
+    out.push('<text class="bp-bk-row is-' + t.tone + '" x="' + (LAB - 10) + '" y="' + (y + 4) + '">' + _e(t.label) + '</text>' +
+      '<line class="bp-bk-thread is-' + t.tone + '" x1="' + X(p0) + '" x2="' + X(p1) + '" y1="' + y + '" y2="' + y + '"/>');
+    var prow = _bkRows(t.points.map(function (p) { var w = p.ref.replace('Genesis ', '').length * 5.5; return [X(p.at) - w / 2, X(p.at) + w / 2]; }), 3);
+    t.points.forEach(function (p, i) {
+      out.push('<g class="bp-bk-pt is-' + t.tone + '"><title>' + _e(p.ref + ': ' + p.label) + '</title><circle cx="' + X(p.at) + '" cy="' + y + '" r="5"/>' +
+        '<text x="' + X(p.at) + '" y="' + (y + (prow[i] % 2 ? 17 : -9)) + '">' + _e(p.ref.replace('Genesis ', '')) + '</text></g>');
+    });
+    y += 40;
+  });
+  // the people
+  out.push('<text class="bp-bk-row" x="' + (LAB - 10) + '" y="' + (y + 4) + '">People</text>');
+  var rows = _bkRows(d.people.map(function (p) { return [X(p.from), Math.max(X(p.to), X(p.from) + p.label.length * 6.6 + 18)]; }), 4);
+  d.people.forEach(function (p, i) {
+    var py = y - 9 + rows[i] * 22, bar = '<rect class="bp-bk-person" x="' + X(p.from) + '" y="' + py + '" width="' + Math.max(X(p.to) - X(p.from), p.label.length * 6.6 + 18) + '" height="18" rx="9"/>' +
+      '<text class="bp-bk-person-label" x="' + (X(p.from) + 9) + '" y="' + (py + 13) + '">' + _e(p.label) + '</text>';
+    out.push(p.a ? _link(p.a, bar, p.label, 'bp-bk-pers' + (p.a === slug ? ' is-current' : '')) : bar);
+  });
+  var H = y + 22 * Math.max.apply(null, rows) + 34;
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--book" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.book + ': ' + d.sections.map(function (s) { return s.label + ' (' + s.chs + ')'; }).join('; ')) + '">' + out.join('') + '</svg>';
+}
+function _bookHead(d) {
+  return '<div class="bp-bk-head-block"><p class="bp-bk-name">' + _e(d.book) + ' <span>' + _e(d.tagline) + '</span></p>' +
+    '<p class="bp-bk-summary">' + _e(d.summary) + '</p>' +
+    '<blockquote class="bp-bk-key">“' + _e(d.keyverse.q.replace(/[“”]/g, '')) + '” ' + _refSpan(d.keyverse.ref) + '</blockquote></div>';
+}
+function _bookFits(d) {
+  var f = d.fits;
+  return '<div class="bp-bk-fits"><span class="bp-bk-fits-label">Where it fits</span><ol>' + f.eras.map(function (e, i) {
+    return '<li class="' + (f.here.indexOf(e) >= 0 ? 'is-here' : '') + '"><a href="' + _e(SITE + '/timeline/?era=' + e) + '">' + _e(f.labels[i]) + '</a></li>';
+  }).join('') + '</ol><p>' + _e(f.next) + '</p></div>';
+}
+
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1231,6 +1345,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'book' ? _bookHead(d) + '<div class="bp-diagram__scroll" tabindex="0">' + _bookSvg(d, slug) + '</div>' + _bookFits(d)
            : d.kind === 'money' ? '<div class="bp-diagram__scroll" tabindex="0">' + _moneySvg(d, slug) + '</div>' + _moneyLegend() + (d.ladder ? '<h4 class="bp-dg-subhead">' + _e(d.ladder_title) + '</h4>' + _moneyLadder(d, slug) : '')
            : d.kind === 'timeline' ? '<div class="bp-diagram__scroll" tabindex="0">' + _timelineSvg(d, slug) + '</div>' + _timelineLegend(d)
            : d.kind === 'shield' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shieldSvg(d, slug) + '</div>' + _shieldList(d)
