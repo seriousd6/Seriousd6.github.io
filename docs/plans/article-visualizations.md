@@ -73,6 +73,8 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 
 Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view). Added at David's request: Noah's ark to scale against modern ships, with its decks, the space inside and the flood year. Then (2026-12-21): the twelve tribes in six lists, the exile and the returns (timeline kind), Herod's temple (plan, from Mishnah Middot and Josephus) and the Shield of the Trinity (shield kind). Then (2026-12-21, diagrams session): the canon shelves (compare kind; a column no longer needs a reference) and money in days' wages (new money kind: a log-scale chart of New Testament coins and sums, with the Old Testament weights as a ladder and not turned into days, since wages differed).
 
+Book posters (David, 2026-12-21: "definitely as a per book project down the road"; not now): a sample, Genesis at a glance, is parked on the branch `parked/book-poster` (kind "book", N - theology approved its text). Focus first on the diagrams already identified.
+
 Later, or only if wanted: book-structure bands, filtered cross-reference arcs (for example Isaiah
 in the New Testament), networks of the people in one book, bars of contemporaries' lifespans, and
 councils with which churches receive each. The full list is in inventory.md, section 3.

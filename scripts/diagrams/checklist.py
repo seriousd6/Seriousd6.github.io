@@ -1,0 +1,33 @@
+"""Rewrite the table in docs/agents/biblepedia-diagrams-checklist.md from the diagram catalog and git history.
+
+Run after building diagrams, before committing:  python -X utf8 scripts/diagrams/checklist.py
+"Built in" is the commit that first added the diagram's JSON; a diagram not yet committed shows "this push".
+Everything from "## Parked" down is kept as it is: edit that part by hand.
+"""
+import json, os, subprocess
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+DOC = os.path.join(ROOT, "docs", "agents", "biblepedia-diagrams-checklist.md")
+cat = json.load(open(os.path.join(ROOT, "data", "biblepedia", "diagrams", "index.json"), encoding="utf8"))["catalog"]
+EARLY = None  # commits before this session's first push were B - Biblepedia's
+rows = []
+for c in cat:
+    log = subprocess.run(["git", "log", "--diff-filter=A", "--format=%h %an %ad", "--date=short", "--",
+                          f"data/biblepedia/diagrams/{c['id']}.json"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n")
+    first = [l for l in log if l.strip()]
+    h = first[-1].split()[0] if first else "this push"
+    rows.append(f"| {c['section']} | {c['title']} | `{c['id']}` | {c['kind']} | {h} |")
+head = """# Biblepedia diagrams: checklist
+
+Every diagram on the browse page. Lane guide: [biblepedia-diagrams.md](biblepedia-diagrams.md). The table is written by
+`scripts/diagrams/checklist.py`; run it with every push. Held by: the Biblepedia diagrams session (all of them, since
+2026-12-21; the first 23 were built by B - Biblepedia). "Built in" is the commit that first added the diagram; later fixes
+are in git log. Live = on master; the box follows when B - Mgr refreshes.
+
+| Section | Diagram | Id | Kind | Built in |
+|---|---|---|---|---|
+"""
+old = open(DOC, encoding="utf8").read() if os.path.exists(DOC) else ""
+tail = old[old.index("## Parked"):] if "## Parked" in old else "## Parked\n\n## Picked, not built\n"
+open(DOC, "w", encoding="utf8", newline="\n").write(head + "\n".join(rows) + "\n\n" + tail)
+print(len(rows), "diagrams in", os.path.relpath(DOC, ROOT))

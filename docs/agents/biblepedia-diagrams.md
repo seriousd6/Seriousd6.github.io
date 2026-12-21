@@ -45,7 +45,7 @@ tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wh
 5. Before pushing: `npm run build`, `node tools/check-pages.mjs` (all pass), `python -X utf8 scripts/build-offline-manifest.py --check`.
 6. Commit by name and rebase on origin/master. `data/offline-manifest.json` conflicts nearly every time: take origin's, regenerate it,
    and commit it last as a separate "Offline list" commit. Push master.
-7. Update the checklist and the plan's ranked list in the same push. Send B - Mgr the commit for the box refresh.
+7. Run `python -X utf8 scripts/diagrams/checklist.py` and update the plan in the same push. Send B - Mgr the commit for the box refresh.
 
 ## Rules and gotchas
 

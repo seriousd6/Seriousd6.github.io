@@ -1875,8 +1875,131 @@ millennium_v = {
     "first_on": ["millennium"],
     "members": ["tribulation", "dispensation"],
 }
+# ── 30. The house of Saul ───────────────────────────────────────────────────────────────────
+N = []
+n("abiel", "Abiel", 5.2, 0, "1 Samuel 9:1; 14:51")
+n("kish", "Kish", 3.2, 1, "1 Samuel 9:1-3", sub=["a Benjamite of", "Gibeah"])
+n("ner", "Ner", 8.4, 1, "1 Samuel 14:50-51")
+n("ahinoam", "Ahinoam", 2.0, 2, "1 Samuel 14:50", a="", sub=["daughter of", "Ahimaaz"])
+n("saul", "Saul", 3.2, 2, "1 Samuel 9-31", sub=["first king of", "Israel"])
+n("rizpah", "Rizpah", 7.2, 2, "2 Samuel 3:7; 21:8-11", sub=["concubine; kept", "watch (21:10)"])
+n("abner", "Abner", 8.4, 2, "1 Samuel 14:50; 2 Samuel 3:27", sub=["Saul's cousin,", "army commander"])
+n("jonathan", "Jonathan", 0.4, 3, "1 Samuel 14:49; 18:1-4", sub=["David's friend;", "fell at Gilboa"])
+n("abinadab", "Abinadab", 1.5, 3, "1 Chronicles 8:33; 1 Samuel 31:2", sub=["fell at", "Gilboa"])
+n("malchi-shua", "Malchishua", 2.6, 3, "1 Samuel 14:49; 31:2", sub=["fell at", "Gilboa"])
+n("ish-bosheth", "Ish-bosheth", 3.7, 3, "2 Samuel 2:8-10; 4:5-7", sub=["Esh-baal; reigned", "two years"])
+n("merab", "Merab", 4.8, 3, "1 Samuel 18:17-19", sub=["given to", "Adriel"])
+n("michal", "Michal", 5.9, 3, "1 Samuel 18:20-27; 2 Samuel 6:20-23", sub=["David's wife;", "no child"])
+n("armoni", "Armoni", 7.0, 3, "2 Samuel 21:8-9", sub=["handed to the", "Gibeonites"])
+n("mephibosheth-r", "Mephibosheth", 8.1, 3, "2 Samuel 21:8-9", a="", sub=["Rizpah's son;", "handed over"])
+n("mephibosheth", "Mephibosheth", 0.4, 4, "2 Samuel 4:4; 9:1-13", sub=["Merib-baal; lame;", "ate at David's table"])
+n("mica", "Mica", 0.4, 5, "2 Samuel 9:12; 1 Chronicles 8:34-35", a="", sub=["the line goes on", "(1 Chr 8:35-40)"])
+for x in N: x["tone"] = "saul" if x["k"] in ("kish", "saul", "jonathan", "abinadab", "malchi-shua", "ish-bosheth", "mephibosheth", "mica") else None
+saul_house = {
+    "id": "house-of-saul", "kind": "tree",
+    "title": "The house of Saul",
+    "caption": "Saul's family, from 1 Samuel 14:49-51, 1 Chronicles 8:33-34 and 2 Samuel. Saul, Jonathan, Abinadab and Malchishua fell together on "
+               "Mount Gilboa (1 Samuel 31:2-6). Abner made Ish-bosheth king over Israel for two years (2 Samuel 2:8-10) until he was murdered (4:5-7). "
+               "David spared Jonathan's lame son Mephibosheth \"for the sake of Jonathan\" (9:1) and had him eat at his table, but handed Rizpah's two "
+               "sons and Merab's five sons to the Gibeonites (21:8-9). 1 Samuel 14:49 names a son Ishvi, usually taken to be Ish-bosheth, called "
+               "Esh-baal in Chronicles. Chronicles also calls Ner the father of Kish (8:33), where Samuel makes them brothers (14:51): the names "
+               "may skip a generation, or there may be two men called Ner. The line of Saul then runs on through Mica (1 Chronicles 8:35-40).",
+    "unit": [118, 84], "box": [110, 58],
+    "nodes": N,
+    "families": [{"from": "abiel", "to": ["kish", "ner"]}, {"from": "kish", "to": ["saul"]}, {"from": "ner", "to": ["abner"]},
+                 {"from": "saul", "to": ["jonathan", "abinadab", "malchi-shua", "ish-bosheth", "merab", "michal"]},
+                 {"from": "rizpah", "to": ["armoni", "mephibosheth-r"]}, {"from": "jonathan", "to": ["mephibosheth"]}, {"from": "mephibosheth", "to": ["mica"]}],
+    "marriages": [["ahinoam", "saul"], ["saul", "rizpah"]],
+    "refs": ["1 Samuel 14:49-51", "1 Samuel 31", "2 Samuel 2-4", "2 Samuel 9", "2 Samuel 21:1-14", "1 Chronicles 8:33-40"],
+    "links": [{"label": "The house of David", "href": "biblepedia/?cat=diagrams#diagram-house-of-david"}],
+    "articles": ["saul", "jonathan", "ish-bosheth", "mephibosheth", "rizpah", "abner"],
+    "first_on": ["saul"],
+}
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v)
+# ── 31. The offerings of Leviticus 1-7 ──────────────────────────────────────────────────────
+def of(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+offerings = {
+    "id": "five-offerings", "kind": "compare", "rowhead": "Offering",
+    "title": "The five offerings of Leviticus",
+    "caption": "Leviticus 1-7 sets out five kinds of offering. Read across a row to see what was brought, how much went up in smoke on the altar, "
+               "and who ate the rest. Read down a column and the pattern shows: the burnt offering went wholly to God, the peace offering was shared "
+               "in a meal with the worshipper, and the sin and guilt offerings dealt with sin and its debt.",
+    "cols": [{"label": "Given", "ref": "Leviticus 1-7"}, {"label": "Brought", "ref": "Leviticus 1-5"}, {"label": "On the altar", "ref": "Leviticus 3:16"},
+             {"label": "Eaten by", "ref": "Leviticus 6-7"}, {"label": "For", "ref": "Leviticus 17:11"}],
+    "colnote": ["by choice or required", "the gift", "burned to the LORD", "who shared the rest", "what it dealt with"],
+    "groups": [
+        {"label": "Pleasing aroma: offerings of devotion", "rows": [
+            of("Burnt offering", "burnt-offering", [[None, "by choice"], [None, "a male without blemish: bull, ram or goat, or doves for the poor"],
+               [None, "all of it, except the skin (1:9; 7:8)"], [None, "no one; the priest kept the skin"], [None, "atonement, and the whole self given to God (1:4)"]],
+               "Leviticus 1; 6:8-13"),
+            of("Grain offering", "meat-offering", [[None, "by choice"], [None, "fine flour with oil and frankincense, or baked cakes; no yeast or honey"],
+               [None, "a handful, the \"memorial portion\" (2:2)"], [None, "the priests (6:16)"], [None, "thanks and dedication; it went with the burnt offering"]],
+               "Leviticus 2; 6:14-23 (the KJV's \"meat offering\")"),
+            of("Peace offering", None, [[None, "by choice: thanks, a vow, or freely"], [None, "a male or female without blemish from the herd or flock"],
+               [None, "the fat and the kidneys: \"All the fat is the LORD's\" (3:16)"], [None, "the priest (breast and thigh) and the worshipper's household"],
+               [None, "fellowship with God, eaten as a meal before Him"]], "Leviticus 3; 7:11-34"),
+        ]},
+        {"label": "Atonement: offerings for sin", "rows": [
+            of("Sin offering", "sin-offering", [[None, "required"], [None, "by rank: a bull for the high priest or nation, a goat for a leader, a female goat or lamb, doves or flour"],
+               [None, "the fat; the blood put on the altar's horns"], [None, "the priests, unless its blood entered the holy place: then burned outside the camp (4:12; 6:30)"],
+               [None, "cleansing from unintentional sin"]], "Leviticus 4:1-5:13; 6:24-30"),
+            of("Guilt offering", "trespass-offering", [[None, "required"], [None, "a ram without blemish, \"of proper value\" (5:15)"],
+               [None, "the fat"], [None, "the priests (7:6)"], [None, "a wrong against the holy things or a neighbour: repay it, plus a fifth"]],
+               "Leviticus 5:14-6:7; 7:1-7 (KJV \"trespass offering\")"),
+        ]},
+    ],
+    "views": [
+        {"title": "Fulfilled in Christ",
+         "text": "Hebrews reads the whole system as \"a shadow of the good things to come\" (Hebrews 10:1): \"it is impossible for the blood of bulls "
+                 "and goats to take away sins\" (10:4). Christ \"offered for all time one sacrifice for sins\" (10:12). He gave Himself wholly, as the "
+                 "burnt offering (Ephesians 5:2); He was made sin for us, as the sin offering (2 Corinthians 5:21); He made peace through His blood "
+                 "(Colossians 1:20); and His life was given as a guilt offering (Isaiah 53:10)."},
+    ],
+    "refs": ["Leviticus 1-7", "Leviticus 17:11", "Hebrews 10:1-18"],
+    "articles": ["offering", "sacrifices", "burnt-offering", "sin-offering", "trespass-offering", "meat-offering"],
+    "first_on": ["offering", "sacrifices"],
+    "members": ["drink-offering", "heave-offering", "altar"],
+}
+
+# ── 32. The Jewish parties of Jesus' day ────────────────────────────────────────────────────
+def pa(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+parties = {
+    "id": "jewish-parties", "kind": "compare", "rowhead": "Party",
+    "title": "Pharisees, Sadducees and the other parties",
+    "caption": "The main Jewish groups of the New Testament age, side by side. The New Testament tells us most about the Pharisees and Sadducees; "
+               "Josephus, the Jewish historian of the first century, describes the Essenes and the movement behind the Zealots "
+               "(Antiquities 18.1.2-6; Jewish War 2.8.2-14).",
+    "cols": [{"label": "Resurrection", "ref": "Acts 23:8"}, {"label": "Angels and spirits", "ref": "Acts 23:8"}, {"label": "Tradition", "ref": "Mark 7:3"},
+             {"label": "Rome", "ref": "Matthew 22:17"}, {"label": "In the New Testament", "ref": "Matthew 22:15-34"}],
+    "colnote": ["of the body", "", "the elders' oral law", "toward its rule", "where they appear"],
+    "groups": [
+        {"label": "The parties", "rows": [
+            pa("Pharisees", "pharisees", [[None, "yes"], [None, "yes"], [None, "kept it as binding, with the written law"], [None, "endured it"],
+                [None, "Jesus' chief critics; Nicodemus, Gamaliel and Paul were Pharisees (Philippians 3:5)"]], "the popular teachers of the synagogues"),
+            pa("Sadducees", "sadducees", [[None, "no (Mark 12:18)"], [None, "no"], [None, "rejected it; held to the written law"], [None, "worked with it"],
+                [None, "the high priests' party; questioned Jesus on the resurrection; arrested the apostles (Acts 5:17)"]], "the priestly aristocracy of the temple"),
+            pa("Essenes", "essenes", [[None, "the soul lives on (Josephus)"], [None, "yes"], [None, "their own strict rules"], [None, "withdrew from public life"],
+                [None, "not named; many link them with the Dead Sea Scrolls"]], "communities apart, strict in purity"),
+            pa("Zealots", "zealots", [[None, "yes, as the Pharisees"], [None, "yes"], [None, "as the Pharisees"], [None, "resisted it, by force"],
+                [None, "Simon the Zealot, an apostle (Luke 6:15); compare Judas the Galilean (Acts 5:37)"]], "rebels for God's rule alone"),
+            pa("Herodians", "herodians", [[None, "—"], [None, "—"], [None, "—"], [None, "backed Herod's house under Rome"],
+                [None, "plotted with the Pharisees against Jesus (Mark 3:6; 12:13)"]], "a political party more than a school"),
+        ]},
+    ],
+    "views": [
+        {"title": "What Jesus said to them",
+         "text": "To the Sadducees: \"You are mistaken because you do not know the Scriptures or the power of God\" (Matthew 22:29). To the Pharisees, "
+                 "He rebuked them for setting aside the command of God \"to maintain your own tradition\" (Mark 7:9), yet told the crowds to do what they taught from "
+                 "Moses' seat but not what they did (Matthew 23:2-3). Paul used the divide over the resurrection in front of the Sanhedrin (Acts 23:6-9)."},
+    ],
+    "refs": ["Matthew 22:15-46", "Mark 7:1-13", "Acts 23:6-9"],
+    "articles": ["pharisees", "sadducees", "essenes", "zealots", "herodians"],
+    "first_on": ["pharisees", "sadducees", "essenes", "zealots", "herodians"],
+    "members": ["sanhedrin", "scribes", "josephus", "tradition", "resurrection"],
+}
+
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -1906,9 +2029,9 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side"}
-SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared"}
+SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
+            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
@@ -1940,6 +2063,9 @@ BLURB = {
     "baptism-views": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",
     "lords-supper-views": "How Christ is present in the Lord's Supper, from transubstantiation to the memorial view, and what all hold together.",
     "millennium-views": "The four historic readings of the thousand years in Revelation 20, side by side, with what all agree on.",
+    "house-of-saul": "Saul's family from Abiel to Mica: the sons who fell at Gilboa, Ish-bosheth's short reign, Michal and Merab, Rizpah's sons and Mephibosheth.",
+    "five-offerings": "The burnt, grain, peace, sin and guilt offerings side by side: what was brought, what was burned, who ate the rest, and what each was for.",
+    "jewish-parties": "Pharisees, Sadducees, Essenes, Zealots and Herodians compared: the resurrection, angels, tradition, Rome, and where they meet Jesus.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
