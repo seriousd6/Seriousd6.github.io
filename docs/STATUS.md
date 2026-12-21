@@ -1,6 +1,8 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 12 closed: its "done when" is met. Step 6b begins with a review of Bible-study teaching practice
+> before any more study guides are written).
 > 2026-12-20 (Step 12, third piece: 115 more pages of the big kinds (Answers, Biblepedia, Library authors and works) measured in two
 > views; Answers and Biblepedia all met the standard. Fixed: note signs under 11px in the Westminster documents (a floor for every note
 > sign), and /library/read/ with no work named now goes to the Library. The tools were then measured open: the phone menu, the

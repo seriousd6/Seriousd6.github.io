@@ -27,15 +27,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   owner chose box only (2026-12-20): the box's private Bible folder, re-applied by every refresh.
 - [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
   place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
-- [ ] **Step 12, foundations** *(in progress — 2026-12-20)*. Every page meets the standard (type, contrast, a main heading, a main
-  landmark, 24px buttons) and the site works offline. First piece done: 173 pages of every kind measured in four views and fixed; the
-  offline test (`check-pages.mjs`, "Offline") opens pages read, pages kept and a page never seen with the server cut off.
-  Second piece done: the whole site can be downloaded by category on the Settings page (David: "someone can download all of the
-  site content by desired category"). 17 categories, each with its pages and the data they read; every page no category claims is
-  in "Site pages", with the search index. `scripts/build-offline-manifest.py` writes the data list (validate-data checks it),
-  `tools/build-offline-pages.mjs` the pages at build time. Third piece done: 115 more pages of the big kinds measured (two faults
-  fixed), and the tools measured open, 24 menus, dialogs and panels in two views each (the phone Study Tools menu ran off the screen; fixed).
-  Next: what is left is checking each new kind of page as it is added; the standard and the opened checks run on every push.
+- [ ] **Step 6b, studies for every book** *(in progress — 2026-12-21)*. First, by the owner's word (2026-12-21): before any more
+  guides are written, evaluate Bible-study practice and teaching (pacing, the kinds and order of questions, diagrams, maps and charts)
+  and hold the nine existing guides to it, so a study is a useful tool and not a mountain of words. Findings and a short list of
+  changes go to the owner first.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 
