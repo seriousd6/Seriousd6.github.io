@@ -1,6 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: the first new book in the new shape. /study-guides/luke-1-9/ "Luke 1–9: Good News of Great Joy", ten
+> sessions from the promise to Zechariah to the mountain of glory, one to a page, with maps of Nazareth to Bethlehem, Nazareth
+> and Capernaum, and the lake, a chart of the good news, and a leader's page. N - theology read the doctrine; their changes,
+> on Mary as Mother of God, the Immaculate Conception and Mary's perpetual virginity, are in. Part 2, Luke 9–24, follows.)
 > 2026-12-21 (Step 6b: the last three hand-built guides in the new shape, each at its own address, in place of the hand-built
 > pages and their leader's files. Psalms "Learning to Pray", eight sessions of fourteen psalms (1–2, 42–43, 22–23, 51, 90–91,
 > 103, 110, 148–150), with a map of Hermon and the Jordan. Romans 1–8 "The Righteousness of God", nine sessions (1:18–3:20 is

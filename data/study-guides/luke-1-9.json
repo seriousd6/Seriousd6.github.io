@@ -1,0 +1,730 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Luke, part 1 of 2: a new book, the first after the rebuilds. Ten meetings on chosen passages of Luke 1–9; part 2 (luke-9-24) follows the road to Jerusalem. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "luke-1-9",
+  "book": "luke",
+  "title": "Luke 1–9: Good News of Great Joy",
+  "sessions_line": "10 sessions",
+  "part": "Part 1 of 2: chapters 1–9",
+  "intro": "Luke, a doctor and a companion of Paul, wrote an orderly account so that we may know the certainty of the gospel. Part 1 tells who Jesus is: the promised Savior, conceived by the Holy Spirit and born in Bethlehem, anointed to bring good news to the poor, who forgives sins and rules storm and death. Ten meetings take chosen passages of Luke 1–9.",
+  "key_verse": "Luke 2:11",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Luke 1–9 tells who Jesus is, from the promises of his birth to Peter's confession and the mountain where his glory shone. Part 2 follows him on the road to Jerusalem, to the cross and the empty tomb. The chart below follows part 1. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "joy",
+    "title": "Good news in Luke 1–9",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Luke shows", "What it means for me"],
+    "groups": [
+      ["The promised Savior: 1–3", [
+        ["l-nothing", "The Son of the Most High", "Luke 1:31-35"],
+        ["l-magnify", "My soul magnifies the Lord", "Luke 1:46-49"],
+        ["l-savior", "A Savior is born", "Luke 2:10-11"],
+        ["l-salvation", "My eyes have seen Your salvation", "Luke 2:30-32"],
+        ["l-beloved", "My beloved Son", "Luke 3:21-22"]
+      ]],
+      ["Jesus at work: 4–9", [
+        ["l-anointed", "Good news to the poor", "Luke 4:18-21"],
+        ["l-forgive", "Authority to forgive", "Luke 5:20-24"],
+        ["l-enemies", "Love your enemies", "Luke 6:27-36"],
+        ["l-loved", "Forgiven much", "Luke 7:47-50"],
+        ["l-who", "Who is this?", "Luke 8:24-25"],
+        ["l-christ", "The Christ of God", "Luke 9:20-23"]
+      ]]
+    ]
+  },
+  "maps": {
+    "lk-bethlehem": {
+      "title": "Nazareth to Bethlehem",
+      "box": [[31.4, 34.6], [33.0, 35.9]],
+      "regions": [
+        ["region-galilee", 32.85, 35.25, "Galilee"],
+        ["region-samaria", 32.25, 35.2, "Samaria"],
+        ["region-judea", 31.6, 34.95, "Judea"]
+      ],
+      "places": [
+        ["nazareth", "Nazareth", "left"],
+        ["jerusalem", "Jerusalem", "right"],
+        ["bethlehem", "Bethlehem", "left"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.6, "water"],
+        ["Jordan River", 32.3, 35.56, "river"],
+        ["Dead Sea", 31.6, 35.5, "water"]
+      ],
+      "caption": "Joseph went “from Nazareth in Galilee to Judea, to the city of David called Bethlehem” (2:4): about 150 kilometres by road, most of a week on foot. Bethlehem lies about 9 kilometres south of Jerusalem."
+    },
+    "lk-nazareth": {
+      "title": "Nazareth and Capernaum",
+      "box": [[32.55, 35.1], [32.98, 35.72]],
+      "places": [
+        ["nazareth", "Nazareth", "left"],
+        ["capernaum", "Capernaum", "above"],
+        ["nain", "Nain", "below"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.6, "water"]
+      ],
+      "caption": "Nazareth was a small village in the hills of Lower Galilee, where Jesus had been brought up (4:16). Capernaum, the lakeside town where he had already worked (4:23), lay about 30 kilometres to the north-east."
+    },
+    "lk-gerasenes": {
+      "title": "Across the lake",
+      "box": [[32.6, 35.4], [33.0, 35.85]],
+      "regions": [
+        ["region-galilee", 32.9, 35.47, "Galilee"],
+        ["region-decapolis", 32.7, 35.77, "Decapolis"]
+      ],
+      "places": [
+        ["capernaum", "Capernaum", "above"],
+        ["gergesa", "Kursi", "right"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.58, "water"]
+      ],
+      "caption": "The region of the Gerasenes lay “across the lake from Galilee” (8:26), in largely Gentile country, which is why pigs were kept there. The manuscripts name the region in three ways; a steep slope by Kursi, on the east shore, has long been shown as the place."
+    }
+  },
+  "related": [
+    ["Mark 1–8: Who Is This?", "/study-guides/mark-1-8/"]
+  ],
+  "sessions": [
+    {
+      "title": "Nothing Is Impossible with God",
+      "ref": "Luke 1:1-38",
+      "readings": [["Luke 1:1-25", "Zechariah in the temple"], ["Luke 1:26-38", "Gabriel comes to Mary"]],
+      "setting": "Luke was a doctor and a companion of Paul (Colossians 4:14). He wrote for Theophilus, and for us, an orderly account checked against eyewitnesses. He begins in the temple at Jerusalem, where an old priest is burning incense while the people pray outside.",
+      "start": "When have you been told something good that seemed too good to be true?",
+      "look": [
+        {
+          "q": "Why did Luke write his Gospel, and how did he go about it (1:1–4)?",
+          "core": true,
+          "note": "So that Theophilus might know the certainty of what he had been taught. Luke investigated everything carefully from the beginning, using what the eyewitnesses and servants of the word had handed down, and wrote an orderly account."
+        },
+        {
+          "q": "What were Zechariah and Elizabeth like, and what was their sorrow (1:5–7)?",
+          "note": "Both were righteous before God, walking blamelessly in his commands; but they had no children, Elizabeth was barren, and both were old."
+        },
+        {
+          "q": "What does Gabriel promise about John, and how does Zechariah respond (1:13–20)?",
+          "note": "A son, John: a joy, filled with the Spirit, who will turn many in Israel back to God and go before the Lord in the spirit and power of Elijah. Zechariah asks how he can be sure, and is made silent until it happens."
+        },
+        {
+          "q": "What does Gabriel tell Mary about her son (1:30–35)?",
+          "core": true,
+          "chart": ["l-nothing"],
+          "note": "She will conceive and bear a son named Jesus. He will be great, called the Son of the Most High; God will give him David's throne, and his kingdom will never end. The Holy Spirit will come upon her, so the child will be called holy, the Son of God."
+        }
+      ],
+      "think": [
+        {
+          "q": "Compare Zechariah's question (1:18) with Mary's (1:34) and her answer (1:38). What is the difference?",
+          "core": true,
+          "note": "Zechariah asks for proof because he doubts; Mary asks how, since she is a virgin, and then gives herself to God's word. Faith may ask questions, but it trusts.",
+          "teach": [
+            "Zechariah asked, “How can I be sure of this?” ({Luke 1:18|1:18}). Mary asked, “How can this be,” since she was a virgin ({Luke 1:34|1:34}). The angel answered, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God” ({Luke 1:35|1:35}). “For no word from God will ever fail” ({Luke 1:37|1:37}). Mary replied, “I am the Lord's servant” and “May it happen to me according to your word” ({Luke 1:38|1:38})."
+          ]
+        },
+        {
+          "q": "What does 1:32–33 say about who Jesus is and what he will do?",
+          "note": "He is the Son of the Most High and the promised king of David's line, whose kingdom will never end, as God had promised David ({2 Samuel 7:12-16})."
+        },
+        {
+          "q": "“For no word from God will ever fail” (1:37). Where in this chapter does God keep his word?",
+          "note": "To the barren Elizabeth, to Mary, to David's line and to Israel. What God says, he does, at the proper time (1:20)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Mary says, “May it happen to me according to your word” (1:38). What is God asking you to accept or do that needs that kind of yes?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for those who wait long for answers, as Zechariah and Elizabeth did. Ask God for Mary's trust in his word.",
+      "week": "Read 1:39–80 before we meet.",
+      "leader": {
+        "purpose": "That the group trusts Luke's careful account and meets the promised Son: conceived by the Holy Spirit, the Son of God and David's heir, whose kingdom will never end.",
+        "firm": "Luke wrote an orderly account from eyewitness testimony, so that readers may know the certainty of what they were taught (1:1–4). God answered the prayers of righteous Zechariah and Elizabeth with a son, John, who would prepare the people for the Lord (1:5–17). Jesus was conceived by the Holy Spirit in the virgin Mary; he is the Son of God and the heir of David, whose kingdom will never end (1:31–35). No word from God fails (1:37), and Mary received his word in faith (1:38).",
+        "misread": [
+          "The virgin conception (1:34–35) is not a symbol or a later legend. All the historic churches confess, with the creeds, that Jesus was conceived by the Holy Spirit and born of the virgin Mary. It is God's own act: the eternal Son took our nature.",
+          "All the churches honor Mary, the “highly favored” one (1:28). With the Council of Ephesus the churches call her Mother of God, because the child she bore is God the Son. Catholic and Orthodox Christians also honor her with devotion and ask her prayers; Protestants honor her as the model of faith but do not ask her prayers. All agree that her favor is God's grace, and that she points to her Son."
+        ]
+      }
+    },
+    {
+      "title": "My Soul Magnifies the Lord",
+      "ref": "Luke 1:39-80",
+      "readings": [["Luke 1:39-56", "Mary visits Elizabeth"], ["Luke 1:57-80", "John is born"]],
+      "recall": "Last time Gabriel came to Mary. How did she answer (1:38)?",
+      "setting": "Mary went from Nazareth to the hill country of Judea, a journey of several days. Her song echoes Hannah's in 1 Samuel 2, and Zechariah's echoes the prophets. Both sing as if God has already done all he promised.",
+      "start": "When has someone else's good news made you glad?",
+      "look": [
+        {
+          "q": "What happens when Mary greets Elizabeth, and what does Elizabeth say (1:41–45)?",
+          "core": true,
+          "note": "The baby leaps in Elizabeth's womb; she is filled with the Spirit and calls Mary blessed among women, the mother of her Lord, blessed because she believed."
+        },
+        {
+          "q": "What has God done, according to Mary's song (1:46–55)?",
+          "core": true,
+          "chart": ["l-magnify"],
+          "note": "He has looked on his humble servant and done great things for her; shown mercy to those who fear him; scattered the proud, brought down rulers and lifted the humble; filled the hungry and sent the rich away empty; helped Israel, remembering his promise to Abraham."
+        },
+        {
+          "q": "Why are the neighbors amazed at John's naming, and what happens to Zechariah (1:59–66)?",
+          "note": "No relative has the name, but Elizabeth and Zechariah insist on John, as the angel said. At once Zechariah can speak again, and he praises God."
+        },
+        {
+          "q": "What does Zechariah say God has done, and what will John do (1:68–79)?",
+          "note": "God has visited and redeemed his people, raised up a horn of salvation in David's house and remembered his covenant with Abraham. John will be the prophet of the Most High, going before the Lord to give knowledge of salvation through the forgiveness of sins."
+        }
+      ],
+      "think": [
+        {
+          "q": "Mary sings that God brings down the proud and lifts the humble (1:51–53). Where do you see that pattern in Luke, or in your own life?",
+          "core": true,
+          "note": "Shepherds hear first, not kings; tax collectors and sinners come to Jesus; the rich ruler goes away sad. God's kingdom turns the world's order upside down.",
+          "teach": [
+            "Elizabeth says, “Blessed is she who has believed that the Lord's word to her will be fulfilled” ({Luke 1:45|1:45}). Mary sings, “My soul magnifies the Lord” ({Luke 1:46|1:46}) “and my spirit rejoices in God my Savior!” ({Luke 1:47|1:47}). “He has brought down rulers from their thrones, but has exalted the humble” ({Luke 1:52|1:52}). “He has filled the hungry with good things, but has sent the rich away empty” ({Luke 1:53|1:53}). Zechariah sings that John will “give to His people the knowledge of salvation through the forgiveness of their sins” ({Luke 1:77|1:77})."
+          ]
+        },
+        {
+          "q": "Mary rejoices in “God my Savior” (1:47). What does her song say she rejoices in, and what does it not?",
+          "note": "In God's mercy, his great deeds and his faithfulness to his promises (1:48–50), not in her own worth. She calls herself his humble servant."
+        },
+        {
+          "q": "Zechariah says salvation comes “through the forgiveness of their sins” (1:77). Why is forgiveness at the centre of what God promised?",
+          "note": "Israel's deepest enemy was not Rome but sin. The salvation God promised frees his people to serve him without fear, in holiness and righteousness (1:74–75), and it begins with forgiveness."
+        }
+      ],
+      "live": [
+        {
+          "q": "Write a few lines of your own praise, like Mary's, for what God has done for you (1:46–49).",
+          "core": true
+        }
+      ],
+      "pray": "Read Mary's song together (1:46–55), then thank God for one thing he has done for each of you.",
+      "week": "Read 2:1–40 before we meet.",
+      "leader": {
+        "purpose": "That the group rejoices with Mary and Zechariah in the God who keeps his promises, lifts the humble and saves through the forgiveness of sins.",
+        "firm": "Filled with the Spirit, Elizabeth calls Mary blessed, the mother of her Lord, because she believed (1:41–45). Mary praises God her Savior, who has done great things for her, shows mercy to those who fear him, brings down the proud and lifts the humble, and keeps his promise to Abraham (1:46–55). God gives John his name and opens Zechariah's mouth (1:57–66). Zechariah praises God for visiting and redeeming his people through David's line, and says John will prepare the way of the Lord, giving knowledge of salvation through the forgiveness of sins (1:67–79).",
+        "misread": [
+          "All the churches keep Mary's word that “all generations will call me blessed” (1:48), in different ways. Catholic and Orthodox Christians honor her with devotion and ask her prayers. Catholic teaching holds that God kept her from all sin from her conception, by the merits of Christ, so that she too was saved by her Son, in a singular way; the Orthodox call her all-holy but do not hold this teaching. Most Protestants honor her as the model of faith, do not pray to her, and read “God my Savior” (1:47) as her need of salvation, like everyone's. All agree that she rejoices in God's grace, not in her own merit.",
+          "Mary's song (1:51–53) is not a political program, nor only about the inner life. It praises God, who humbles the proud and lifts the lowly, in his kingdom now and fully at the end."
+        ]
+      }
+    },
+    {
+      "title": "Good News of Great Joy",
+      "ref": "Luke 2:1-40",
+      "readings": [["Luke 2:1-20", "Born in Bethlehem"], ["Luke 2:21-40", "Presented in the temple"]],
+      "recall": "Last time Mary sang. Whom does God lift up, according to 1:52?",
+      "setting": "Caesar Augustus ruled the empire and was hailed as savior and bringer of peace. Luke tells of another Savior, born in Bethlehem, the city of David, as the prophet Micah had foretold (Micah 5:2). Shepherds were poor and of low standing.",
+      "start": "What is the best news you have ever received?",
+      "look": [
+        {
+          "q": "Why did Joseph and Mary go to Bethlehem, and where was the baby laid (2:1–7)?",
+          "map": "lk-bethlehem",
+          "note": "A census ordered by Caesar Augustus sent Joseph to Bethlehem, the city of David, because he was of David's line. Mary gave birth there and laid the baby in a manger, because there was no room in the inn."
+        },
+        {
+          "q": "What did the angel announce to the shepherds (2:10–14)?",
+          "core": true,
+          "chart": ["l-savior"],
+          "note": "Good news of great joy for all the people: today in the city of David a Savior is born, Christ the Lord, and the sign is a baby in a manger. The heavenly host praised God: glory in the highest, and peace on earth to those on whom his favor rests."
+        },
+        {
+          "q": "What did the shepherds do, and what did Mary do (2:15–20)?",
+          "note": "They hurried to find the baby, told everyone what they had heard, and went back glorifying God. Mary treasured these things and pondered them in her heart."
+        },
+        {
+          "q": "What did Simeon and Anna say about the child (2:25–38)?",
+          "core": true,
+          "chart": ["l-salvation"],
+          "note": "Simeon blessed God: he had seen God's salvation, a light for the Gentiles and glory for Israel. The child would cause the fall and rise of many and be a sign spoken against, and a sword would pierce Mary's soul. Anna thanked God and spoke of him to all who waited for Jerusalem's redemption."
+        }
+      ],
+      "think": [
+        {
+          "q": "The angel calls the baby “a Savior” and “Christ the Lord” (2:11). What does each name tell us?",
+          "core": true,
+          "note": "Savior: he rescues from sin and death. Christ: the Anointed King God promised. Lord: the name of God himself in Israel's Scriptures. All of it is said of a baby in a manger.",
+          "teach": [
+            "The angel said, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people” ({Luke 2:10|2:10}). “Today in the city of David a Savior has been born to you. He is Christ the Lord!” ({Luke 2:11|2:11}). The host praised God: “Glory to God in the highest, and on earth peace to men on whom His favor rests!” ({Luke 2:14|2:14}). Simeon said, “For my eyes have seen Your salvation” ({Luke 2:30|2:30}), “a light for revelation to the Gentiles, and for glory to Your people Israel” ({Luke 2:32|2:32})."
+          ]
+        },
+        {
+          "q": "Why do you think the news came first to shepherds, and to two old people in the temple (2:8, 2:25, 2:36)?",
+          "note": "God reveals himself to the humble and the waiting, as Mary sang (1:52). The good news is for all, beginning with those the world overlooks."
+        },
+        {
+          "q": "Simeon says this child is “a sign that will be spoken against” (2:34). Why would good news meet opposition?",
+          "note": "Jesus reveals hearts (2:35): he lifts up those who know their need and humbles the proud. Some receive him; many reject him, and Mary will grieve at the cross."
+        }
+      ],
+      "live": [
+        {
+          "q": "The shepherds told what they had seen (2:17). Who could you tell the good news to this week, and how?",
+          "core": true
+        }
+      ],
+      "pray": "Pray Simeon's prayer (2:29–32) together, thanking God for the salvation he has prepared for all people.",
+      "week": "Read 3:1–22 before we meet.",
+      "leader": {
+        "purpose": "That the group receives the good news of great joy: the Savior, Christ the Lord, born in humility, salvation for Israel and light for the nations.",
+        "firm": "Jesus was born in Bethlehem, the city of David, and laid in a manger (2:1–7). The angel announced good news of great joy for all people: a Savior, Christ the Lord (2:10–11). The shepherds found him and spread the news, and Mary treasured these things (2:15–20). Jesus was circumcised and presented in the temple as the Law required (2:21–24). Led by the Spirit, Simeon recognized God's salvation, a light for the Gentiles and glory for Israel, and warned of opposition and of Mary's sorrow (2:25–35). Anna spoke of him to all who waited for redemption (2:36–38).",
+        "misread": [
+          "“Firstborn” (2:7) speaks of the child's place and consecration under the Law (2:23); it does not by itself say whether Mary had other children. The Orthodox and Catholic churches, with Luther, Zwingli and many Protestants since, hold that Mary remained a virgin; many Protestants today hold that the brothers of Jesus ({Mark 6:3}) were later children of Mary and Joseph.",
+          "“On earth peace to men on whom His favor rests” (2:14) is not a promise of peace to everyone whatever they do. It is peace from God for those who receive his favor in Christ."
+        ]
+      }
+    },
+    {
+      "title": "Prepare the Way",
+      "ref": "Luke 3:1-22",
+      "recall": "Last time Simeon held the child. What had his eyes seen (2:30)?",
+      "setting": "Luke dates John's preaching carefully, around AD 28–29, naming the emperor, the governor Pontius Pilate, the Herods and the high priests. John preached by the Jordan, in the wilderness, where Israel had once crossed into the promised land.",
+      "start": "What does real change in a person look like?",
+      "look": [
+        {
+          "q": "What did John preach, and which Scripture does Luke quote about him (3:3–6)?",
+          "core": true,
+          "note": "A baptism of repentance for the forgiveness of sins. Isaiah's voice calling in the wilderness: prepare the way for the Lord, and all humanity will see God's salvation."
+        },
+        {
+          "q": "What does John tell the crowds, the tax collectors and the soldiers to do (3:7–14)?",
+          "core": true,
+          "note": "Produce fruit in keeping with repentance, and do not trust in being Abraham's children. Share clothes and food; collect no more than you are authorized; do not take money by force or false accusation, and be content with your wages."
+        },
+        {
+          "q": "What does John say about the one coming after him (3:15–17)?",
+          "note": "He is more powerful; John is not worthy to untie his sandals. He will baptize with the Holy Spirit and with fire, gather the wheat and burn up the chaff."
+        },
+        {
+          "q": "What happened when Jesus was baptized (3:21–22)?",
+          "chart": ["l-beloved"],
+          "note": "As he was praying, heaven opened, the Holy Spirit came down on him in bodily form like a dove, and a voice from heaven said, ‘You are My beloved Son; in You I am well pleased.’"
+        }
+      ],
+      "think": [
+        {
+          "q": "What does repentance look like, according to John (3:8, 3:10–14)?",
+          "core": true,
+          "note": "Not words or family background, but a changed life in ordinary places: sharing, honesty at work, no abuse of power, contentment.",
+          "teach": [
+            "John preached “a baptism of repentance for the forgiveness of sins” ({Luke 3:3|3:3}). “Produce fruit, then, in keeping with repentance” ({Luke 3:8|3:8}). To the crowds he said, “Whoever has two tunics should share with him who has none” ({Luke 3:11|3:11}). Of Jesus he said, “He will baptize you with the Holy Spirit and with fire” ({Luke 3:16|3:16}). At Jesus' baptism the voice said, “You are My beloved Son; in You I am well pleased” ({Luke 3:22|3:22})."
+          ]
+        },
+        {
+          "q": "Jesus had no sin to repent of. Why was he baptized (3:21)?",
+          "note": "He stood with sinners, as he would on the cross, and began his work in obedience to the Father. The Father's voice and the Spirit's coming show who he is and send him out. Here Father, Son and Spirit are seen together."
+        },
+        {
+          "q": "Luke notes that Jesus was praying when heaven opened (3:21). Why might he note that?",
+          "note": "Luke often shows Jesus praying at turning points (5:16; 6:12; 9:18, 28). Jesus' life and work rested on prayer to the Father."
+        }
+      ],
+      "live": [
+        {
+          "q": "If John spoke to people in your line of work, what would fruit in keeping with repentance look like (3:8)?",
+          "core": true
+        }
+      ],
+      "pray": "Ask God to show each of you one place where repentance should bear fruit. Thank him for the Son he loves.",
+      "week": "Read 4:1–30 before we meet.",
+      "leader": {
+        "purpose": "That the group hears John's call to real repentance and sees Jesus, the beloved Son, anointed with the Spirit at his baptism.",
+        "firm": "John preached a baptism of repentance for the forgiveness of sins, preparing the way of the Lord as Isaiah foretold (3:3–6). Repentance must bear fruit in daily life (3:8–14). John pointed to one mightier than he, who would baptize with the Holy Spirit and fire and bring judgment (3:15–17). When Jesus was baptized and praying, the Spirit came on him and the Father declared him his beloved Son (3:21–22).",
+        "misread": [
+          "John's baptism (3:3) was a call to repentance in preparation for Christ. It is not the same as Christian baptism in the name of Jesus, given after his death and resurrection and the coming of the Spirit ({Acts 19:4-5}).",
+          "Jesus' baptism does not mean that he became God's Son then, or that he needed forgiveness. The Father declared who he already was (1:35), and the Spirit anointed him for his work (4:18)."
+        ]
+      }
+    },
+    {
+      "title": "Good News to the Poor",
+      "ref": "Luke 4:1-30",
+      "readings": [["Luke 4:1-13", "Tempted in the wilderness"], ["Luke 4:14-30", "Rejected at Nazareth"]],
+      "recall": "Last time Jesus was baptized. What did the voice from heaven say (3:22)?",
+      "setting": "Nazareth was a small hill village in Galilee, where Jesus grew up. In the synagogue on the Sabbath a man could be invited to read Scripture and teach. Elijah and Elisha were prophets in Israel some 850 years before.",
+      "start": "What is it like to go back to your hometown?",
+      "look": [
+        {
+          "q": "How was Jesus tempted, and how did he answer each time (4:1–13)?",
+          "core": true,
+          "note": "To turn a stone to bread, to worship the devil for the world's kingdoms, to throw himself from the temple. Each time he answered from Scripture: man does not live on bread alone; worship God only; do not put God to the test."
+        },
+        {
+          "q": "Where did Jesus' strength come from, according to 4:1 and 4:14?",
+          "note": "He was full of the Holy Spirit, led by the Spirit into the wilderness, and returned to Galilee in the power of the Spirit."
+        },
+        {
+          "q": "What did Jesus read in the synagogue, and what did he say about it (4:16–21)?",
+          "core": true,
+          "chart": ["l-anointed"],
+          "map": "lk-nazareth",
+          "note": "Isaiah 61: the Spirit of the Lord is on me to preach good news to the poor, liberty to captives, sight to the blind, release to the oppressed, the year of the Lord's favor. Then: ‘Today this Scripture is fulfilled in your hearing.’"
+        },
+        {
+          "q": "How did the people react at first, and why did it change (4:22–29)?",
+          "note": "They marveled at his gracious words, but asked whether he was only Joseph's son. When Jesus reminded them that Elijah and Elisha were sent to Gentiles, a widow of Sidon and Naaman the Syrian, they were enraged and tried to throw him off a cliff."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus says Isaiah's words are fulfilled “Today” (4:21). Who are the poor, the captives and the blind he came for, then and now?",
+          "core": true,
+          "note": "The literally poor, sick and oppressed, and all held captive by sin and blind to God. Jesus' work in Luke heals bodies and forgives sins; both are good news.",
+          "teach": [
+            "Jesus answered the devil from Scripture: “Man shall not live on bread alone” ({Luke 4:4|4:4}); “Worship the Lord your God and serve Him only” ({Luke 4:8|4:8}). In Nazareth he read, “The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor” ({Luke 4:18|4:18}), “to proclaim the year of the Lord's favor” ({Luke 4:19|4:19}). Then he said, “Today this Scripture is fulfilled in your hearing” ({Luke 4:21|4:21}), and, “Truly I tell you, no prophet is accepted in his hometown” ({Luke 4:24|4:24})."
+          ]
+        },
+        {
+          "q": "Why did the widow of Sidon and Naaman make the people so angry (4:25–28)?",
+          "note": "They showed God's grace reaching outsiders, and that knowing Jesus from childhood was no guarantee of receiving him. Pride in being God's people turned to rage."
+        },
+        {
+          "q": "Jesus answered every temptation with Scripture (4:4, 4:8, 4:12). What does that teach about facing temptation?",
+          "note": "God's word, known and trusted, is the answer to the tempter's lies. Jesus met him as a man full of the Spirit and relying on Scripture, where Israel in the wilderness had failed."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which temptation of 4:1–13 is closest to yours, and which word of Scripture answers it?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the poor, the captive, the sick and the oppressed you know, and for any blind to God. Ask for strength against temptation.",
+      "week": "Read 5:1–32 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus, full of the Spirit, defeating temptation by God's word and announcing good news to the poor, even when his own town rejects him.",
+        "firm": "Full of the Spirit, Jesus was tempted by the devil for forty days and answered each temptation from Scripture (4:1–13). In the synagogue at Nazareth he read Isaiah 61 and declared it fulfilled in himself: he is anointed by the Spirit to bring good news to the poor, freedom and sight (4:16–21). When he spoke of God's grace to Gentiles, his hometown rejected him and tried to kill him, but he passed through them (4:22–30).",
+        "misread": [
+          "The good news to the poor (4:18) is neither only spiritual nor only social. Jesus feeds, heals and welcomes the poor, and he forgives sinners; Luke shows both, and the church has always cared for the poor as part of the gospel.",
+          "The devil's claim that the world's authority “has been relinquished to me” (4:6) is the father of lies speaking, and Jesus does not accept it. All authority belongs to God, and Jesus receives it by obedience, not by bowing to Satan."
+        ]
+      }
+    },
+    {
+      "title": "Your Sins Are Forgiven",
+      "ref": "Luke 5:1-32",
+      "readings": [["Luke 5:1-11", "Fishers of men"], ["Luke 5:12-26", "A leper and a paralyzed man"], ["Luke 5:27-32", "Levi's banquet"]],
+      "recall": "Last time Jesus preached at Nazareth. What had he been anointed to do (4:18)?",
+      "setting": "The Lake of Gennesaret is the Sea of Galilee; its fishermen worked at night. Leprosy made a person unclean and an outcast. Tax collectors worked for Rome or Herod and were despised as traitors and cheats.",
+      "start": "Who in your community do respectable people avoid?",
+      "look": [
+        {
+          "q": "What happened when Simon let down his nets, and how did he respond (5:4–11)?",
+          "core": true,
+          "note": "They caught so many fish that the nets began to tear and the boats to sink. Simon fell at Jesus' knees: ‘Go away from me, Lord, for I am a sinful man.’ Jesus told him not to be afraid; from now on he would catch men. They left everything and followed him."
+        },
+        {
+          "q": "How did Jesus heal the leper (5:12–14)?",
+          "note": "He reached out and touched him, saying ‘I am willing. Be clean!’, and sent him to the priest with the offering the Law required."
+        },
+        {
+          "q": "What did Jesus say to the paralyzed man first, and why did it cause offence (5:20–21)?",
+          "core": true,
+          "chart": ["l-forgive"],
+          "note": "‘Friend, your sins are forgiven.’ The scribes and Pharisees thought it blasphemy: who can forgive sins but God alone?"
+        },
+        {
+          "q": "Whom did Jesus call next, and how did the Pharisees react (5:27–30)?",
+          "note": "Levi, a tax collector, who left everything and followed him, then gave a great banquet for tax collectors and others. The Pharisees complained that Jesus' disciples ate and drank with tax collectors and sinners."
+        }
+      ],
+      "think": [
+        {
+          "q": "The scribes asked, “Who can forgive sins but God alone?” (5:21). How does Jesus answer them (5:22–24), and what does it show about him?",
+          "core": true,
+          "note": "He heals the man so that they may know that the Son of Man has authority on earth to forgive sins. The scribes were right that only God can forgive; Jesus does what only God can do.",
+          "teach": [
+            "Simon said, “Go away from me, Lord … for I am a sinful man” ({Luke 5:8|5:8}). Jesus told him, “Do not be afraid” and “From now on you will catch men” ({Luke 5:10|5:10}). To the paralyzed man he said, “Friend, your sins are forgiven” ({Luke 5:20|5:20}). The scribes asked, “Who can forgive sins but God alone?” ({Luke 5:21|5:21}). Jesus healed him “so that you may know that the Son of Man has authority on the earth to forgive sins” ({Luke 5:24|5:24}). “I have not come to call the righteous, but sinners, to repentance” ({Luke 5:32|5:32})."
+          ]
+        },
+        {
+          "q": "Simon, the leper and Levi each meet Jesus (5:8, 5:12, 5:27). What do they have in common?",
+          "note": "Each is unworthy in his own eyes or in others', and each is welcomed, cleansed or called. Jesus comes to sinners."
+        },
+        {
+          "q": "“It is not the healthy who need a doctor, but the sick” (5:31). Who are the healthy in this picture?",
+          "note": "Those who think they are well, like the Pharisees here, and so feel no need of Jesus. Only those who know they are sick go to the doctor."
+        }
+      ],
+      "live": [
+        {
+          "q": "Like Levi at his banquet (5:29), how could you welcome someone others avoid, and bring them to Jesus?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus for his authority to forgive sins. Pray for the people you named, and for courage to follow him.",
+      "week": "Read 6:20–49 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus' authority to forgive sins, and his call that welcomes sinners and outcasts to follow him.",
+        "firm": "At Jesus' word Simon made a great catch; confessing himself a sinful man, he was called to catch people, and he left everything to follow (5:1–11). Jesus touched and cleansed a leper (5:12–14). He forgave a paralyzed man's sins and healed him, to show that the Son of Man has authority on earth to forgive sins, which only God can do (5:17–26). He called Levi the tax collector and ate with sinners, for he came to call sinners to repentance (5:27–32).",
+        "misread": [
+          "Jesus' welcome of sinners (5:30–32) is not approval of sin: he calls them “to repentance” (5:32). His welcome is the doctor's, who comes to heal.",
+          "Leaving everything (5:11, 28) was Jesus' call to these disciples. It does not mean that every Christian must give up work and property; it does mean that Jesus comes first, above all we have (14:33)."
+        ]
+      }
+    },
+    {
+      "title": "Love Your Enemies",
+      "ref": "Luke 6:20-49",
+      "readings": [["Luke 6:20-26", "Blessings and woes"], ["Luke 6:27-38", "Love your enemies"], ["Luke 6:39-49", "Trees and foundations"]],
+      "recall": "Last time Jesus called Levi. Whom did he come to call (5:32)?",
+      "setting": "After a night of prayer Jesus chose the Twelve (6:12–16) and came down to a level place, with a great crowd. This teaching is close to the Sermon on the Mount (Matthew 5–7), but shorter, with woes beside the blessings.",
+      "start": "Who has shown you kindness you did not deserve?",
+      "look": [
+        {
+          "q": "Whom does Jesus bless, and whom does he warn (6:20–26)?",
+          "core": true,
+          "note": "Blessed: the poor, the hungry, those who weep, those hated because of the Son of Man. Woe: the rich, the well fed, those who laugh now, those whom everyone praises."
+        },
+        {
+          "q": "What does Jesus tell his hearers to do to their enemies (6:27–31)?",
+          "core": true,
+          "chart": ["l-enemies"],
+          "note": "Love them, do good to those who hate you, bless those who curse you, pray for those who mistreat you; turn the other cheek; give to everyone who asks; do to others as you would have them do to you."
+        },
+        {
+          "q": "Why should we love beyond those who love us (6:32–36)?",
+          "note": "Even sinners love those who love them. Loving enemies makes us sons of the Most High, who is kind to the ungrateful and wicked. Be merciful as the Father is merciful."
+        },
+        {
+          "q": "What do the pictures in 6:43–49 teach?",
+          "note": "A tree is known by its fruit, and the mouth speaks from the heart. The one who hears Jesus' words and does them builds on rock and stands in the flood; the one who does not, falls."
+        }
+      ],
+      "think": [
+        {
+          "q": "“Be merciful, just as your Father is merciful” (6:36). How does knowing the Father's mercy make it possible to love enemies?",
+          "core": true,
+          "note": "We love as we have been loved. God was kind to us while we were ungrateful; his children come to share his likeness. It is not a rule to earn his love but the family resemblance.",
+          "teach": [
+            "“Blessed are you who are poor, for yours is the kingdom of God” ({Luke 6:20|6:20}). “But woe to you who are rich, for you have already received your comfort” ({Luke 6:24|6:24}). “Love your enemies, do good to those who hate you” ({Luke 6:27|6:27}). “Do to others as you would have them do to you” ({Luke 6:31|6:31}). “Be merciful, just as your Father is merciful” ({Luke 6:36|6:36}). “Why do you call Me ‘Lord, Lord,’ but not do what I say?” ({Luke 6:46|6:46})."
+          ]
+        },
+        {
+          "q": "Why does Jesus pronounce woes on the rich and the well fed (6:24–25)?",
+          "note": "Wealth and comfort can satisfy people so that they feel no need of God. The warning is against finding our comfort in them now, instead of in God."
+        },
+        {
+          "q": "“Why do you call Me ‘Lord, Lord,’ but not do what I say?” (6:46). What does it look like to call Jesus Lord and mean it?",
+          "note": "Obeying his words, beginning with love and mercy. The house that stands is built by doing, not only hearing."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who is hard for you to love? What one good thing could you do for them this week (6:27–28)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray by name for someone who has wronged you, and ask the Father to make you merciful as he is.",
+      "week": "Read 7:36–8:3 before we meet.",
+      "leader": {
+        "purpose": "That the group hears Jesus' call to love enemies and show mercy, as children of a merciful Father, and to build on his words by doing them.",
+        "firm": "Jesus blesses the poor, hungry, grieving and persecuted, and warns the rich, the full and the praised (6:20–26). He commands love for enemies, blessing, prayer and generosity, and doing to others as we would have them do to us (6:27–31). His disciples are to be merciful as the Father is merciful, not judging or condemning, but forgiving and giving (6:32–38). The heart shows in its fruit, and whoever hears his words and does them builds on rock (6:43–49).",
+        "misread": [
+          "Turning the other cheek (6:29) is about personal revenge. It does not forbid rulers to punish wrongdoing ({Romans 13:4}), and Christians differ on the use of force in war or self-defence; all agree that disciples must not repay evil for evil ({Romans 12:17}).",
+          "“woe to you who are rich” (6:24) does not condemn every rich person; Zacchaeus and Joseph of Arimathea were rich ({Luke 19:2}; {Matthew 27:57}). It warns against trusting in riches and finding our comfort in them."
+        ]
+      }
+    },
+    {
+      "title": "Forgiven Much",
+      "ref": "Luke 7:36-8:3",
+      "readings": [["Luke 7:36-50", "At the Pharisee's table"], ["Luke 8:1-3", "The women who followed"]],
+      "recall": "Last time Jesus taught us to love our enemies. How merciful should we be (6:36)?",
+      "setting": "At a formal dinner guests reclined on couches with their feet away from the table, and others could come in to watch. A host normally gave a guest water for his feet, a kiss of greeting and oil for his head. Simon gave none of these.",
+      "start": "When have you been forgiven something big?",
+      "look": [
+        {
+          "q": "What did the woman do, and what did Simon think (7:37–39)?",
+          "core": true,
+          "note": "She wept at Jesus' feet, wiped them with her hair, kissed them and anointed them with perfume. Simon thought that if Jesus were a prophet he would know she was a sinner, and not let her touch him."
+        },
+        {
+          "q": "What story did Jesus tell Simon, and what was its point (7:41–43)?",
+          "note": "Two debtors, one owing five hundred denarii and one fifty, were both forgiven. The one forgiven more loves more."
+        },
+        {
+          "q": "How did Jesus compare Simon and the woman (7:44–47)?",
+          "core": true,
+          "chart": ["l-loved"],
+          "note": "Simon gave no water, kiss or oil; she washed his feet with her tears, kissed them and anointed them. Her many sins have been forgiven, so she has loved much; one forgiven little loves little."
+        },
+        {
+          "q": "Who traveled with Jesus, according to 8:1–3?",
+          "note": "The Twelve, and women he had healed: Mary Magdalene, Joanna, Susanna and many others, who supported them out of their own means."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus says, “Your faith has saved you; go in peace” (7:50). What saved her: her love, or her faith?",
+          "core": true,
+          "note": "Her faith received forgiveness; her love showed it. Jesus' parable makes love the result of forgiveness (7:47), not its price.",
+          "teach": [
+            "Jesus asked, “Which one, then, will love him more?” ({Luke 7:42|7:42}). “Therefore I tell you, because her many sins have been forgiven, she has loved much. But he who has been forgiven little loves little” ({Luke 7:47|7:47}). Then he said to her, “Your sins are forgiven” ({Luke 7:48|7:48}). The guests asked, “Who is this who even forgives sins?” ({Luke 7:49|7:49}). “Your faith has saved you; go in peace” ({Luke 7:50|7:50})."
+          ]
+        },
+        {
+          "q": "Simon thought he owed little. Why is that dangerous (7:47)?",
+          "note": "Those who think their debt is small love little and do not see their need. Everyone owes God more than they can pay (7:42)."
+        },
+        {
+          "q": "Why does Luke name the women who followed Jesus (8:2–3)?",
+          "note": "They were true disciples: healed, generous and faithful. They would stand by at the cross and be the first at the empty tomb (23:49; 24:10). Jesus welcomed women as his followers, against the custom of the day."
+        }
+      ],
+      "live": [
+        {
+          "q": "How does your love for Jesus show that you know how much you have been forgiven (7:47)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus, each in your own words, for forgiving your sins. Pray for anyone you know who feels too sinful to come to him.",
+      "week": "Read 8:22–56 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that those forgiven much love much, that faith receives forgiveness, and that Jesus welcomes sinners who come to him.",
+        "firm": "A sinful woman wept at Jesus' feet and anointed them, while the Pharisee judged her and him (7:36–39). Jesus taught that the one forgiven more loves more (7:40–43). Her love showed that her many sins were forgiven (7:44–47). Jesus declared her sins forgiven, and said her faith had saved her (7:48–50). Women he had healed followed him and supported his work (8:1–3).",
+        "misread": [
+          "7:47 does not mean that she earned forgiveness by her love. The parable shows love flowing from forgiveness, and Jesus says her faith saved her (7:50).",
+          "The woman is not named, and nothing in Luke says she was Mary Magdalene, who is introduced a few verses later (8:2). In the West the two were long thought to be one, a reading the Catholic Church no longer follows and the East never held."
+        ]
+      }
+    },
+    {
+      "title": "Who Is This?",
+      "ref": "Luke 8:22-56",
+      "readings": [["Luke 8:22-39", "The storm and Legion"], ["Luke 8:40-56", "A woman healed; a girl raised"]],
+      "recall": "Last time a woman was forgiven much. What did Jesus say had saved her (7:50)?",
+      "setting": "Sudden storms still sweep down onto the Sea of Galilee from the hills around it. The far shore was largely Gentile country; to Jews, pigs were unclean. Under the Law a woman with a flow of blood was unclean, and so was anyone who touched a dead body.",
+      "start": "What are you most afraid of?",
+      "look": [
+        {
+          "q": "What happened in the storm, and what did the disciples ask afterwards (8:22–25)?",
+          "core": true,
+          "chart": ["l-who"],
+          "note": "Jesus slept and the boat was swamped. They woke him; he rebuked the wind and waves, and all was calm. He asked, ‘Where is your faith?’ They asked one another, ‘Who is this? He commands even the winds and the water.’"
+        },
+        {
+          "q": "Describe the man from the tombs before Jesus came, and after (8:27–35).",
+          "map": "lk-gerasenes",
+          "note": "Before: naked, living among the tombs, chained and breaking his chains, driven by many demons. After: sitting at Jesus' feet, clothed and in his right mind."
+        },
+        {
+          "q": "How did the people of the region react, and what did Jesus tell the healed man (8:37–39)?",
+          "note": "They were afraid and asked Jesus to leave. He sent the man home to tell how much God had done for him, and the man told the whole town how much Jesus had done."
+        },
+        {
+          "q": "What happened to the woman who touched Jesus, and to Jairus's daughter (8:43–55)?",
+          "core": true,
+          "note": "The woman was healed at once; when Jesus called for her she told everything, and he called her daughter and said her faith had healed her. Jairus heard that his daughter had died; Jesus told him not to be afraid but believe, took her by the hand, and she got up."
+        }
+      ],
+      "think": [
+        {
+          "q": "In these scenes Jesus has power over nature, demons, disease and death. How do they answer the question “Who is this?” (8:25)?",
+          "core": true,
+          "note": "Only God rules the sea, defeats the powers of evil, heals and gives life. Even the demons call him Son of the Most High God (8:28).",
+          "teach": [
+            "The disciples asked, “Who is this? He commands even the winds and the water, and they obey Him!” ({Luke 8:25|8:25}). The man cried out, “What do You want with me, Jesus, Son of the Most High God?” ({Luke 8:28|8:28}). Jesus told him, “Return home and describe how much God has done for you” ({Luke 8:39|8:39}). To the woman he said, “Daughter … your faith has healed you. Go in peace” ({Luke 8:48|8:48}). To Jairus: “Do not be afraid; just believe, and she will be healed” ({Luke 8:50|8:50})."
+          ]
+        },
+        {
+          "q": "Jesus asks the disciples “Where is your faith?” (8:25) and tells Jairus “Do not be afraid” (8:50). What is the opposite of faith in these stories?",
+          "note": "Fear. Faith is not the absence of danger, but trust in Jesus in the middle of it."
+        },
+        {
+          "q": "Why did Jesus stop for the woman while Jairus's daughter was dying (8:45–48)?",
+          "note": "He wanted to meet her, not only to heal her: he called her daughter, restored her in front of everyone, and taught that faith in him heals. No one is too small for him to stop for."
+        }
+      ],
+      "live": [
+        {
+          "q": "What fear do you need to bring to Jesus this week, hearing his words to Jairus (8:50)?",
+          "core": true
+        },
+        {
+          "q": "Like the healed man (8:39), how could you tell someone how much God has done for you?"
+        }
+      ],
+      "pray": "Bring your fears to Jesus, each in a sentence. Pray for anyone you know who is sick or grieving.",
+      "week": "Read 9:1–36 before we meet.",
+      "leader": {
+        "purpose": "That the group knows Jesus as the Lord over storm, evil, sickness and death, and answers fear with faith in him.",
+        "firm": "Jesus calmed the storm with a word, showing authority that belongs to God (8:22–25). He freed a man held by many demons, who then told everyone what God had done for him (8:26–39). He healed a woman who touched him in faith, and raised Jairus's daughter from death (8:40–56). In each scene he calls for faith instead of fear (8:25, 48, 50).",
+        "misread": [
+          "“your faith has healed you” (8:48) does not mean that those who are not healed lack faith. Faith receives what Jesus gives; he heals by his own power (8:46), as and when he wills.",
+          "The demons and the pigs (8:32–33) are not a lesson about harm to animals. The point is the destructive power of evil, and Jesus' greater power, which gives a man back his life."
+        ]
+      }
+    },
+    {
+      "title": "The Christ of God",
+      "ref": "Luke 9:1-36",
+      "readings": [["Luke 9:1-17", "The Twelve sent; five thousand fed"], ["Luke 9:18-27", "Who do you say I am?"], ["Luke 9:28-36", "On the mountain"]],
+      "recall": "Last time Jesus raised Jairus's daughter. What did he tell Jairus (8:50)?",
+      "setting": "This chapter is the turning point of Luke; at 9:51 Jesus sets out for Jerusalem. Herod, who had beheaded John, wanted to see Jesus, and the crowds wondered whether he was John, Elijah or a prophet risen from the dead.",
+      "start": "If someone asked you who Jesus is, what would you say in one sentence?",
+      "look": [
+        {
+          "q": "What did Jesus send the Twelve to do, and how (9:1–6)?",
+          "note": "With power over demons and disease, to proclaim the kingdom of God and heal, taking nothing for the journey and depending on those who welcomed them."
+        },
+        {
+          "q": "How did Jesus feed the crowd (9:12–17)?",
+          "note": "He told the disciples to feed them; they had five loaves and two fish. He had the people sit in groups, blessed and broke the bread, and gave it through the disciples. All were satisfied, and twelve baskets were left over."
+        },
+        {
+          "q": "Who did Peter say Jesus is, and what did Jesus then say about himself and his followers (9:20–24)?",
+          "core": true,
+          "chart": ["l-christ"],
+          "note": "The Christ of God. The Son of Man must suffer, be rejected, be killed and be raised on the third day. Anyone who would follow him must deny himself, take up his cross daily, and lose his life for Jesus' sake to save it."
+        },
+        {
+          "q": "What did Peter, James and John see and hear on the mountain (9:28–35)?",
+          "core": true,
+          "note": "Jesus' face changed and his clothes shone; Moses and Elijah spoke with him about his departure at Jerusalem. A cloud covered them, and a voice said, ‘This is My Son, whom I have chosen. Listen to Him!’"
+        }
+      ],
+      "think": [
+        {
+          "q": "Right after Peter calls Jesus the Christ, Jesus speaks of his suffering (9:22). Why does he join the two?",
+          "core": true,
+          "note": "The Christ is not a conquering king of the world's kind; he wins by suffering, dying and rising. His followers share his way: the cross comes before glory.",
+          "teach": [
+            "Jesus asked, “But what about you? … Who do you say I am?” and Peter answered, “The Christ of God” ({Luke 9:20|9:20}). “The Son of Man must suffer many things” ({Luke 9:22|9:22}). “If anyone wants to come after Me, he must deny himself and take up his cross daily and follow Me” ({Luke 9:23|9:23}). On the mountain Moses and Elijah “spoke about His departure, which He was about to accomplish at Jerusalem” ({Luke 9:31|9:31}). The voice said, “This is My Son, whom I have chosen. Listen to Him!” ({Luke 9:35|9:35})."
+          ]
+        },
+        {
+          "q": "What does it mean to take up your cross “daily” (9:23)?",
+          "note": "To say no to running our own lives and yes to Jesus every day, in ordinary choices, ready to lose what the world values for his sake."
+        },
+        {
+          "q": "Moses and Elijah spoke with Jesus about his “departure” (9:31), and the voice said “Listen to Him!” (9:35). What does this scene teach about Jesus?",
+          "note": "The Law and the Prophets point to him; his death in Jerusalem is the new exodus they foresaw (the Greek word for departure is exodos). He is God's chosen Son, the one to listen to above all."
+        }
+      ],
+      "live": [
+        {
+          "q": "Answer Jesus' question for yourself (9:20). What would listening to him (9:35) change this week?",
+          "core": true
+        }
+      ],
+      "pray": "Confess Jesus together as the Christ of God. Ask for strength to take up your cross daily and follow him.",
+      "week": "Part 1 ends here. Before part 2, read 9:51–62: Jesus sets out for Jerusalem.",
+      "leader": {
+        "purpose": "That the group confesses Jesus as the Christ of God, who goes to the cross before glory, and hears his call to follow him daily.",
+        "firm": "Jesus gave the Twelve power and sent them to proclaim the kingdom and heal (9:1–6). He fed five thousand from five loaves and two fish (9:10–17). Peter confessed him as the Christ of God (9:18–20). Jesus said the Son of Man must suffer, be killed and rise on the third day, and that his followers must deny themselves and take up their cross daily (9:21–26). On the mountain his glory was seen, Moses and Elijah spoke of his departure at Jerusalem, and the Father said, ‘This is My Son, whom I have chosen. Listen to Him!’ (9:28–36).",
+        "misread": [
+          "“some who are standing here will not taste death before they see the kingdom of God” (9:27) has been read of the transfiguration that follows, of the resurrection and Pentecost, or of the kingdom coming in power through the church. It is not a failed prediction of the end of the world.",
+          "Taking up the cross (9:23) is not any hardship we happen to suffer. It is the cost of following Jesus: losing our life for his sake."
+        ]
+      }
+    }
+  ]
+}

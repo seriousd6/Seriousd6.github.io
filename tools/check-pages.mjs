@@ -415,6 +415,18 @@ CHECKS.push({ name: 'Group guide, second shape: Genesis 12-50, the Jabbok map an
     const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html');
     if (ldr.querySelectorAll('.sg2-lsession').length !== 10 || [...ldr.querySelectorAll('.sg2-lsession')].some((x) => !x.querySelector('.sg2-firm'))) bad.push('the leader\\'s page does not say what each of the 10 passages teaches');
     return bad; })()` });
+CHECKS.push({ name: 'Group guide, second shape: Luke 1-9, the Nazareth map and the chart row it fills', url: '/study-guides/luke-1-9/5/', ready: `!!document.querySelector('.sg2-map svg') && performance.now() > 2000`,
+  test: `(async () => { const bad = [], qs = document.querySelectorAll('.sg2-qs > li');
+    if (qs.length < 8 || qs.length > 10) bad.push(qs.length + ' questions, not 8 to 10');
+    if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Nazareth')) bad.push('Nazareth is not on the map');
+    if (!document.querySelector('.sg2-chart textarea[data-cell^="l-anointed:"]')) bad.push('the chart row for good news to the poor is not under its question');
+    if (document.querySelectorAll('.sg2-passage .sg2-v').length !== 30) bad.push(document.querySelectorAll('.sg2-passage .sg2-v').length + ' verses in the passage, not 30');
+    const front = new DOMParser().parseFromString(await (await fetch('../')).text(), 'text/html');
+    if (front.querySelectorAll('.sg2-list a').length !== 10) bad.push('the front page does not list 10 sessions');
+    if (front.querySelectorAll('.sg2-chart textarea').length !== 22) bad.push(front.querySelectorAll('.sg2-chart textarea').length + ' chart boxes on the front page, not 22');
+    const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html');
+    if (ldr.querySelectorAll('.sg2-lsession').length !== 10 || [...ldr.querySelectorAll('.sg2-lsession')].some((x) => !x.querySelector('.sg2-firm'))) bad.push('the leader\\'s page does not say what each of the 10 passages teaches');
+    return bad; })()` });
 // The thirteen-session Genesis guide retired 2026-12-21: old session 10 (Genesis 32-33) lands on part 2, session 6.
 CHECKS.push({ name: 'Retired Genesis guide: an old session link goes to the new session', url: '/study-guides/genesis/#s-10', ready: `location.pathname === '/study-guides/genesis-12-50/6/' && document.readyState === 'complete'`,
   test: `document.querySelector('.sg2-title') && /Wrestling with God/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach Genesis 12–50, session 6']` });
@@ -441,7 +453,7 @@ CHECKS.push({ name: 'Retired John guide: an old session link goes to the new ses
   test: `document.querySelector('.sg2-title') && /Love to the End/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach John 13–21, session 1']` });
 CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
   test: `[...(/not ashamed of the gospel/.test(document.querySelector('.bk-hero__key-verse').textContent) ? [] : ['the key verse text is missing']), ...(document.querySelector('button.sg-print') ? [] : ['no print button'])]` });
-for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john-13-21/7/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/psalms/2/', '/study-guides/romans-1-8/', '/study-guides/romans-1-8/4/', '/study-guides/sermon-on-the-mount/', '/study-guides/sermon-on-the-mount/3/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/leader/', '/study-guides/mark-8-16/', '/study-guides/mark-8-16/7/', '/study-guides/genesis-1-11/', '/study-guides/genesis-12-50/4/', '/study-guides/james/', '/study-guides/james/5/', '/study-guides/isaiah/', '/study-guides/isaiah/10/'])
+for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john-13-21/7/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/psalms/2/', '/study-guides/romans-1-8/', '/study-guides/romans-1-8/4/', '/study-guides/sermon-on-the-mount/', '/study-guides/sermon-on-the-mount/3/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/leader/', '/study-guides/mark-8-16/', '/study-guides/mark-8-16/7/', '/study-guides/genesis-1-11/', '/study-guides/genesis-12-50/4/', '/study-guides/james/', '/study-guides/james/5/', '/study-guides/isaiah/', '/study-guides/isaiah/10/', '/study-guides/luke-1-9/', '/study-guides/luke-1-9/9/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
 // Passage Study scrolls up and down only: the closed side panel must not add a sideways scrollbar.
