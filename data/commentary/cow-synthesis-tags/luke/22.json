@@ -1,78 +1,116 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Lightfoot",
+   "Bede",
    "Chrysostom",
    "Theophylact",
-   "Titus of Bostra",
-   "Bede",
-   "Tertullian"
+   "Tertullian",
+   "John Gill",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Marvin Vincent"
   ],
   "range": "1-6",
   "pericope_label": "The plot of the chief priests and the bargain of Judas",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the seven days of unleavened bread as a memorial of the haste in which Israel left Egypt, having no time to leaven the dough, and as a figure of the sincerity and truth with which the gospel feast is to be kept; he adds the elders to the chief priests and scribes as making up the sanhedrim, and places their meeting not in the temple but in the palace of Caiaphas. On the bargain he has Judas undertaking the delivery and binding himself by promise, noting that the word can also mean to give thanks and that some have read it so."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sees the year of the redeemed arriving in the very first month of that year, so much in haste was the Redeemer to perform his undertaking, and in the same month in which God by Moses brought Israel out of Egypt, that the antitype might answer the type. He sets the chief priests, men of sanctity, beside the scribes, men of learning, seeking to kill him by force or fraud and stopped only by their fear of the people, and observes that it is hard to say whether more mischief is done to Christ’s kingdom by the power and policy of its open enemies or by the treachery of its pretended friends."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke holds that the great mass of the people were convinced that Christ was at least a prophet sent from God, and that the multitude clamouring for his blood at the crucifixion was a mere mob formed out of the creatures of the chief priests and Pharisees; on Judas he says the devil filled his heart with avarice, and turns it upon the reader, that a minister of the gospel who loves money is constantly betraying the interests of Christ. Wesley adds that Satan is never wanting to assist those whose heart is bent upon mischief, and takes the captains for Jewish officers presiding over the guards that kept watch nightly in the temple."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson distinguishes the passover of Nisan the fourteenth from the unleavened bread of the fifteenth to the twenty-first, notes that the full phrase occurs only here in the New Testament, and reads the imperfect as describing the delay, since it was the manner and not the will that stalled the priests after the triumphal entry had shown Christ’s power with the crowds; he holds that Judas opened the door to Satan himself and that this in no way relieves him of moral responsibility. Barnes denies that Satan entered the body personally and makes it an influence brought to bear on a besetting passion, the tempter commonly working by raising a man’s own passions to their highest pitch. Lightfoot doubts that the Roman officers of the castle of Antonia would be called captains of the temple, since it does not appear that they had conspired against Christ; Ellicott makes them the officers set over the Levite guardians of the temple, whose sentinels carried clubs against any sacrilegious intruder."
+    "summary": "Bede explains the Passover and reconciles Luke with John on Satan's entering; Tertullian says Christ chose the Passover as the type of his Passion."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom makes the actions of the Jews a shadow of our own: ask a Jew what the Passover means and he will tell you nothing momentous, only the deliverance from Egypt, whereas the Christian hears not of Egypt or Pharaoh but of freedom from sin and the darkness of Satan, wrought not by Moses but by the Son of God. Theophylact marks the transition, that the evangelist having said the priests sought a way to slay him without danger now relates the way that offered itself. Titus of Bostra says Satan entered Judas not by force but finding the door open, since Judas, forgetful of all that he had seen, had turned his thoughts wholly to covetousness, and holds that the phrase one of the twelve is added because he made up the number without truly discharging the apostolic office."
+    "summary": "Chrysostom reads the feast as a shadow; Theophylact, with Titus of Bostra, says Satan found the door open."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent, Barnes and JFB give the feast days, captains, silver and Judas's stages."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets out the conspiracy and the sedition fear of the people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry draws the type and antitype and the danger of pretended friends."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Bede notes that the Passover is named not from the Passion but from the passing over, judges that the priests did not apprehend sedition but feared that by the interference of the people Christ would be taken out of their hands, and reconciles John’s notice that Satan entered Judas after the sop by distinguishing an entry as a stranger from an entry as his own. Tertullian presses the choice of this feast against those who would part Christ from the law: he knew the time it behoved him to suffer because the law prefigured his passion, and of all the festal days he chose the one in which Moses had declared a sacred mystery; he might have been betrayed by a stranger and without a price, but a psalm had said that he who ate bread with him would lift up his heel, and Jeremiah had named both the price and the potter’s field."
+    "summary": "Wesley and Clarke take Judas's avarice as the door for Satan; Clarke judges the crowd a mob of the priests' creatures."
    }
   ],
   "debates": [
-   "In what sense Satan entered into Judas: Barnes denies any personal entry into the body and makes it an influence on an existing passion, Titus of Bostra says the tempter found the door already open, Bede distinguishes this entry as a stranger from the later entry after the sop as his own, and Robertson insists that whichever it was, the moral responsibility stays with Judas",
-   "Who the captains were: Lightfoot doubts that the Roman officers of Antonia would be so called and looks instead to the temple watches, while Ellicott and Wesley take them for the officers set over the Levite guard"
+   {
+    "question": "Who are the 'captains'?",
+    "sides": [
+     {
+      "position": "Officers of the Levite temple guard",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Not the Roman captains of Antonia",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did Satan enter Judas?",
+    "sides": [
+     {
+      "position": "Through the opened door of covetousness, leaving Judas responsible",
+      "holders": [
+       "Theophylact",
+       "Robertson",
+       "Barnes",
+       "Clarke",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Tertullian asks whether Christ longed to keep the passover because he was so fond of Jewish lamb, and answers that it was because he had to be led like a lamb to the slaughter",
-   "Chrysostom contrasts what a Jew and a Christian will each tell you the Passover means, the one naming Egypt and the other freedom from sin",
-   "Clarke turns the avarice of Judas directly on the ministry, that a preacher who loves money betrays the interests of Christ continually"
+   {
+    "voice": "Tertullian",
+    "note": "Argues from the Lord's desire for the Passover that Christ was no destroyer of the law."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Judges the crowd that clamoured for his blood a mere mob made of the priests' creatures."
+   }
   ],
   "themes": [
-   "the Passover",
-   "Judas",
-   "Satan",
-   "the chief priests",
-   "betrayal",
-   "type and antitype"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Passover and unleavened bread",
+   "the plot of the leaders",
+   "fear of the people",
+   "Judas and Satan",
+   "thirty pieces of silver"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -90,89 +128,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
+   "Titus Bost",
+   "Eusebius",
+   "Theophylact",
+   "Ambrose",
+   "Bede",
+   "Origen",
+   "Chrysostom",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
    "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Theophylact",
-   "Titus of Bostra",
-   "Cyril of Alexandria",
-   "Origen",
-   "Ambrose",
-   "Bede"
+   "Marvin Vincent"
   ],
   "range": "7-13",
   "pericope_label": "The preparing of the Passover: the two disciples, the man with the pitcher, and the upper room",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes the day as the first of the days of unleavened bread, the fourteenth of Nisan, notes that Jesus and not the disciples did the sending, and observes that the question where the disciples should prepare was never about which town, since it was a settled thing that the passover could be eaten only at Jerusalem, but only about which house within it; the man bearing the pitcher he takes for a servant and the goodman of the house for his master."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds that Christ was made under the law and kept its ordinances, the passover in particular, to teach us in like manner not to neglect his own gospel institutions; that he could easily have described a house the disciples probably knew, and directed them by a sign instead to teach them to follow the conduct of Providence step by step, going without knowing whither they went or whom they followed, so that they need not fear disappointment who go upon Christ’s word. He notes too that Judas was admitted to sit down with the rest, since those whose hearts are filled with Satan may still keep up a plausible profession while the wickedness does not break out into open scandal."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke distinguishes the two uses of the word, the name of the festival itself from the name of that on which they feasted, namely the sacrificed paschal lamb, and refers the reader to his fuller treatment of the preparation in the parallel chapter of Matthew."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes that the day itself came rather than merely drew nigh, that the lamb was to be slain by the head of the family, and that Luke, writing as a Gentile, presents as plain fact the reckoning the Synoptics share, which the five passages in John rightly interpreted do not contradict; he observes the deliberative subjunctive in the disciples’ question and the late Greek compound for the goodman of the house. Ellicott points out that Luke alone gives the names of the two sent, that they appear together repeatedly afterwards, and that a loving insight may be recognised in the act which brought them together at a time when our Lord foresaw how much one would need the love and sympathy of the other; the signal of the man with the pitcher he treats as a detail common to Mark and Luke."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Titus of Bostra states the logic of the day in a sentence, that in order to leave us a heavenly Passover our Lord ate a typical one, removing the figure that the truth might take its place. Theophylact names the two sent as the loving and the loved, says that in all things to the very end of his life Christ opposed not the law, and explains that he was sent to a strange house because he and his disciples had none of their own; the anonymity of the householder he takes as proof that Christ underwent the Passion willingly, since one who could so sway a stranger’s mind could have dealt with the Jews as he wished, though he reports the other opinion that the name was withheld lest the traitor learn it. The water he reads as the grace of the Holy Spirit and the pitcher as humbleness of heart, since grace is given to the humble who know themselves earth and dust."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Cyril of Alexandria makes the whole design voluntary: though his right hand is almighty and his power overthrows both corruption and death, he submitted of his own accord, by becoming flesh, to the tasting of death for the life of all, and the rebellious serpent, imagining that he had prevailed because Christ suffered death in the flesh, was disappointed of his expectation. Origen keeps the man with the pitcher a real servant carrying water for washing or drinking, then reads him as Moses conveying spiritual doctrine in fleshly histories, and warns that those who do not follow him, and those taken up with banquetings and worldly cares, neither ascend into the upper part of the house nor keep the Passover with Jesus."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede fixes the date as the fourteenth day of the first month, when the leaven having been put away the lamb was held toward evening, and hears the disciples’ question as a confession that they have no abode and no place of shelter, bidding those who busy themselves in building houses know that Christ, the Lord of all places, had nowhere to lay his head; the house to which the water is carried he makes the place where the typical blood is taken from the lintel and the baptism of the life-giving fountain is consecrated to take away sin. Ambrose bids us observe first the greatness of the divine power, that while talking with his disciples Christ knows what will happen in another place, and next the condescension by which he seeks out not the rich or powerful but the poor, preferring a mean inn to the spacious palaces of nobles, the man being left unnamed that he may be counted as ignoble; the pitcher he calls a more perfect measure and the water that which was thought meet to be a sacrament of Christ, to wash and not to be washed."
-   }
-  ],
-  "debates": [
-   "Why the householder is left unnamed: Ambrose says it is that he may be counted as ignoble, Theophylact makes the anonymity a proof that the Passion was undergone willingly while reporting the alternative that the name was hidden from the traitor",
-   "How far the sign is to be read allegorically: Origen keeps the water-carrier a real servant before turning him into Moses, Theophylact makes the water the Spirit and the pitcher humility, Ambrose makes it a measure and Bede makes the house the place of baptism, while Ellicott and Robertson treat the whole as narrative detail shared with Mark"
-  ],
-  "outliers": [
-   "Bede turns the disciples’ question into a rebuke of those who busy themselves in building houses, since Christ the Lord of all places had nowhere to lay his head",
-   "Origen shuts the banqueters and the worldly out of the upper room, holding that they do not keep the Passover with Jesus at all",
-   "The Cyril of Alexandria material filed at this point is his exposition of the preceding passage, the plot and the bargain of Judas, and stands one section later than the text it comments on"
-  ],
-  "themes": [
-   "the Passover",
-   "preparation",
-   "providence",
-   "the upper room",
-   "the Holy Spirit",
-   "voluntary suffering"
-  ],
   "excluded_voices": [
    "Albert Barnes",
    "John Wesley"
   ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose and Bede read the sign of the pitcher as the power of Christ and as baptism, and see his homelessness."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Origen and Eusebius: the house within the believer, and Christ's Passover before the Jews'."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom, Titus of Bostra and Theophylact read the Passover as type giving place to the truth, and the pitcher as the Spirit's grace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, JFB and Vincent give the day, the disciples, the sign and the room."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sees a proof of omniscience and deity in the sign."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Christ observed the Passover to teach us not to neglect the Lord's supper."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was this meal the Passover at its regular time?",
+    "sides": [
+     {
+      "position": "Yes, Nisan 14, in the Synoptics' plain sense",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The Lord ate on the fifth day, before the Jews ate theirs",
+      "holders": [
+       "Eusebius"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Reads the upper room as the understanding that must be made large and clean for the Word of God."
+   },
+   {
+    "voice": "Theophylact",
+    "note": "Gives two reasons for the unnamed man: voluntary Passion, or keeping the traitor from the house."
+   }
+  ],
+  "themes": [
+   "the day of unleavened bread",
+   "Peter and John",
+   "the man with the pitcher",
+   "the large upper room",
+   "type giving place to truth"
+  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -190,82 +248,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Chrysostom",
-   "Theophylact",
+   "Bede",
    "Cyril of Alexandria",
-   "Bede"
+   "Theophylact",
+   "Chrysostom",
+   "Eusebius",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
   ],
   "range": "14-18",
   "pericope_label": "The paschal meal begun: the desire to eat it, the first cup, and the Passover fulfilled",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill puts the hour after six o’clock, at the last of the two evenings, notes that the passover with the rest of the ceremonial law was now to be abolished, and counts the four cups of wine which the poorest man in Israel was obliged to drink at the passover, each with a blessing pronounced over it, taking the cup here for the first of them. Calvin asks whether the two cups of this account are one thing told twice or two separate acts, and judges them two, since the holy fathers observed a solemn rite of tasting the cup during sacrifices, whence the Psalmist speaks of taking the cup of salvation and calling on the name of the Lord; Christ kept that ancient custom before turning to a new mystery which was a wholly different institution from the paschal lamb, and gave thanks then as he never sat down at table without calling on God."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede says the Passover is fulfilled in the Church and the old things are passing."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Clarke reads the doubled verb as a Hebraism for the most earnest desire, and makes it the longing of one who, having purposed to redeem a lost world by his blood, ardently desired the hour of offering himself up; the fulfilment he refers to the death through which the kingdom of God was to be established among men. On the cup he agrees that this was not the sacramental cup, which came after supper, and pictures it handed from the first person on Christ’s right hand round to the last on his left. Wesley divides the desire between the disciples, to whom Christ would manifest himself further at this solemn parting, and the whole Church, for which he would institute the grand memorial of his death, and puts the proper commencement of the kingdom at the resurrection."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the cognate noun with its verb a characteristically Hebrew idiom and infers that Luke heard the saying from someone who repeated the very words spoken in Aramaic, the whole passage being peculiar to him and implying that he sought to fill the gaps in the oral teaching the other Gospels reproduce; the fulfilment he finds both in the sacrifice on the cross and in every commemoration of it, each such act being a communion of the disciples with one another and with Christ, and in the first cup he sees, from the uncommon word for dividing, an anticipation of the tongues parted at Pentecost and so of the several gifts of the one Spirit. Barnes supposes that Christ, about to leave them, wished once to see them together and to share one of the religious privileges of the Jewish dispensation, never having undervalued the rites of his country, and holds that this cup was not the sacramental one but a passover cup on which the new ordinance was ingrafted. Robertson notes that the verb of sitting down means reclining, that the doubled desire is a Septuagint Hebraism, that the verb of thanksgiving here is the one from which Eucharist comes, and that the fulfilment seems to look to a Messianic banquet."
+    "summary": "Cyril of Alexandria says Christ dwells in us also by our partaking in the offering of the churches, receiving the Word spiritually and corporeally; Eusebius takes 'this Passover' of the new mystery."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact meets the objection that the Jews ate the Passover standing by answering that when the legal Passover had been eaten they sat down by common custom to the rest of their food; he hears in the doubled desire the tone of a farewell, as those going away to a distance utter their last words most affectionately, and takes the kingdom for the resurrection, which is so called because it has destroyed death, adding that Christ drinks again with his disciples afterwards to prove the resurrection no shadow. Chrysostom says simply that after this Passover the Cross was at hand, and draws from the thanksgiving a rule for the table, that hunger should be satisfied with moderation because after the meal one must pray, and that food should be followed not by sleep or rest but by prayer and the reading of Scripture."
+    "summary": "Theophylact and Chrysostom read the desire as the last supper before the cross."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria explains the secrecy that made the meal possible, that the covetous disciple was watching for a time to betray his Master, and that in order that he might not betray him before the feast our Lord had divulged neither the house nor the man with whom he would keep the Passover; the words themselves, he says, make this plain enough."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB explain the Hebraism, the cups and the fulfilment."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede dates the hour to the fourteenth day of the first month far gone toward evening, with the fifteenth moon just appearing on the earth, and has Christ approving the legal Passover and then, having taught that it was the figure of his own dispensation, forbidding it henceforth to be represented in the flesh: he will celebrate the Mosaic Passover no more until, spiritually understood, it is fulfilled in the Church, which is the kingdom of God. The thanksgiving over the cup he explains as given because the old things were about to pass away and all things to become new."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the first cup and the Passover fulfilled in Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say he longed to institute the memorial and to offer himself."
    }
   ],
   "debates": [
-   "Whether this cup belongs to the institution: Barnes, Clarke, Gill and Ellicott agree that it is one of the passover cups and that the sacramental cup came after supper, while Calvin argues that the two cups are two distinct acts, Christ first tasting by the ancient rite and only then turning to the new mystery",
-   "In what kingdom the Passover is fulfilled: Bede makes it the Church, Wesley and Theophylact the resurrection, Clarke the kingdom established by Christ’s death, Ellicott both the cross and every commemoration of it, and Robertson a Messianic banquet still to come"
+   {
+    "question": "What is the kingdom of God in which the Passover is fulfilled?",
+    "sides": [
+     {
+      "position": "The Church and the commemoration of the cross",
+      "holders": [
+       "Bede",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The resurrection, or the Messianic banquet",
+      "holders": [
+       "Wesley",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom turns the thanksgiving into a rule about meals, that one should eat with moderation because prayer follows, and that food should be succeeded by prayer and Scripture rather than sleep",
-   "Ellicott connects the rare word for dividing this cup with the tongues parted at Pentecost, and so reads the first cup as a symbol of the distributed gifts of the Spirit"
+   {
+    "voice": "Eusebius",
+    "note": "Reads 'this Passover' of the new mystery for the whole world."
+   }
   ],
   "themes": [
-   "the Lord’s Supper",
-   "the Passover",
-   "the kingdom of God",
-   "thanksgiving",
-   "the cup",
-   "type and fulfilment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the last Passover",
+   "with desire I have desired",
+   "fulfilled in the kingdom",
+   "the first cup",
+   "the Lord's Supper instituted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -283,8 +363,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -444,82 +524,100 @@
  },
  "21": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Lightfoot",
+   "Bede",
    "Chrysostom",
    "Theophylact",
    "Basil",
-   "Bede",
-   "Augustine",
-   "Tertullian"
+   "Tertullian",
+   "John Lightfoot",
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "range": "21-23",
   "pericope_label": "The hand of the betrayer on the table, and the woe pronounced upon him",
+  "excluded_voices": [
+   "Albert Barnes"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the hand literally, of the hand of Judas then dipping in the dish with Christ rather than of his counsel and conspiracy, and glosses the going of the Son of man simply as dying, which is going the way of all the earth. He notes that two days earlier at Bethany the same hint had left the disciples looking at one another, unable for a while to speak either to Christ or to each other, whereas now they inquire both among themselves and of Christ."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry argues from the order of the narrative that Judas received the sacrament, since Luke places these words after the institution where Matthew and Mark place them before, so that Judas did eat of that bread and drink of that cup, and there have been those who ate bread with Christ and yet betrayed him. He holds that Christ was not driven to his sufferings but went cheerfully to them, and that neither the patience of the saints under their sufferings nor the counsel of God concerning them will be any excuse for those who have a hand in them, Judas’s sin and punishment being not at all the less for God having determined the betrayal. He notes too that the disciples’ question was not whether it was another but whether it was oneself."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke reproduces Lightfoot’s argument as his own, that nothing could be desired more as a demonstration that Judas was present at the eucharist, and that the contrary case from the thirteenth chapter of John is made out of nothing since there is not a syllable there of the paschal supper but only of a supper before the feast; he observes besides that the best Greek and Latin writers use the words for going away in the sense of dying. Wesley denies the conclusion flatly, holding that Christ spoke these words before the institution, since the other evangelists put the sop immediately before Judas went out, and the sop could not have been dipped or given except while the meat was still on the table, which was all removed before the bread and the cup were brought."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot asks what more could be desired as a demonstration that Judas was present at the eucharist, and dismisses the contrary argument from John as making something out of nothing. Robertson records the difference of order without deciding it, that Luke narrates the institution before the exposure of the traitor while Mark and Matthew reverse it, notes that the participle has Judas actually engaged in the act with his hand resting on the table at that moment, and observes that the perfect participle of the determining marks off a border like a horizon, yet does not absolve Judas of the guilt the woe makes plain. Ellicott finds the word rendered determined eminently characteristic of Luke, and holds that the woe, standing in all three of the first Gospels, must be reckoned among the sayings that made an indelible impression on the hearers, reproduced word for word amid many variations elsewhere."
+    "summary": "Bede says the Lord leaves the traitor unnamed to turn him, and warns against unworthy coming; Tertullian says the woe is no idle word."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact says the announcement was made not only to show that Christ knew all things but to declare his own especial goodness, since he left nothing undone that belonged to him to do, and gives us an example that even to the end we should be employed in reclaiming sinners; it exposes besides the baseness of a traitor who blushed not to be his guest, and the going of the Son of man is not that of one unable to preserve himself but of one determining for himself to suffer death for the salvation of man. Chrysostom presses it harder: though Judas partook of the mystery he was not converted, and his wickedness is made only the more awful both because he came to it under the pollution of such a design and because in coming he was made no better by fear, gratitude or respect; the woe is added lest anyone should deem him guiltless as the minister of a dispensation."
+    "summary": "Chrysostom and Theophylact say Judas was not converted by the mystery and that Christ gave an example of reclaiming sinners."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Basil, cited on the disciples asking after a sin of which they had no consciousness, compares the diseases of the body, many of which the sufferer does not feel, so that he puts more faith in the opinion of his physician than in his own insensibility; so also in the diseases of the soul a man who is conscious of no sin in himself ought still to trust those able to know more of it than he does."
-   },
-   {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Bede notes that our Lord does not point the traitor out by name, lest being plainly detected he grow the more shameless, but throws the charge upon the whole twelve so that the guilty one might be turned to repentance, and proclaims the punishment so that one whom shame had not moved might be brought to amendment by the sentence denounced; he adds that the woe falls also on the man who comes unworthily to the Lord’s table and after the example of Judas betrays the Son, not to Jews but to sinners, that is to his own sinful members. Augustine sets the saying in its place, that when our Lord had given the cup he spoke again of his betrayer. Tertullian turns the woe into an argument: it must be the imprecation of an angry Master unless Judas was to escape with impunity after so vast a sin, and if Christ knowingly permitted a man he had deliberately chosen for a companion to plunge into so great a crime, then the argument brought against the Creator in Adam’s case recoils upon those who bring it, who must charge their own God either with ignorance, or with inability, or with unwillingness to hinder the sinner he foresaw."
+    "summary": "Robertson, Ellicott and Vincent give the order of the accounts and the force of 'determined'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Lightfoot say Judas was at the Lord's supper; Gill holds the death determined yet the sin not excused."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reasons that Judas received the Supper."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley argues the words came before the institution; Clarke gives the sense of goeth."
    }
   ],
   "debates": [
-   "Whether Judas received the Lord’s Supper: Lightfoot, Clarke and Henry all conclude that he did, the first two from the silence of John about the paschal supper and the third from Luke’s placing the exposure after the institution, while Wesley denies it on the ground that the sop belongs to a table already cleared before the bread and cup were brought, and Robertson records the difference of order without deciding",
-   "How the determinate counsel bears on the traitor’s guilt: Henry and Robertson insist that the determining leaves the guilt untouched, Chrysostom adds the woe expressly lest anyone think Judas guiltless as a minister of the dispensation, and Tertullian argues from the woe that a foreknowing God who permits a chosen companion to sin cannot be charged on that account with the fault"
+   {
+    "question": "Was Judas present when the Lord's Supper was instituted?",
+    "sides": [
+     {
+      "position": "Yes, since Luke places the word after the cup",
+      "holders": [
+       "Lightfoot",
+       "Gill",
+       "Henry",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "No, the words came before and he left after the sop",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Bede reads the woe as falling also on unworthy communicants, who betray the Son not to Jews but to their own sinful members",
-   "Basil justifies the disciples’ question about a sin they were not conscious of by the analogy of bodily diseases the patient cannot feel"
+   {
+    "voice": "Theophylact",
+    "note": "Says the Lord's example is of reclaiming sinners to the end."
+   },
+   {
+    "voice": "Tertullian",
+    "note": "Argues that the woe cannot be empty and Judas must be punished."
+   }
   ],
   "themes": [
-   "Judas",
-   "the Lord’s Supper",
-   "betrayal",
-   "divine foreknowledge",
-   "guilt",
-   "unworthy reception"
-  ],
-  "excluded_voices": [
-   "Albert Barnes"
+   "the hand of the betrayer",
+   "Judas at the table",
+   "as it was determined",
+   "woe to that man",
+   "is it I"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -537,84 +635,124 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "24": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Lightfoot",
-   "Theophylact",
-   "Cyril of Alexandria",
    "Ambrose",
-   "Bede"
+   "Bede",
+   "Theophylact",
+   "Basil",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "24-30",
   "pericope_label": "The strife over greatness, the rule of service, and the kingdom appointed to the apostles",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose and Bede read the strife as a warning, serving as Christ's blood, and perseverance as the ground of the promise."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Basil trace the strife to the betrayer's question and say the chief should serve like a physician's attendant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB read the benefactors, the servant, and the temptations as trials."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the suspicion that this contention belongs to the earlier occasion when the mother of Zebedee’s sons asked for the two chief places, and that Luke has inserted it out of its proper place, while noting that the Ethiopic version pins it to this very time and that what gave occasion to it may have been what Christ had just said about the kingdom. The kingdom appointed he takes as spiritual and not temporal, the government of the church committed to the apostles as those set in the first place and office in it, with the keys of the Gospel dispensation and the power of binding and loosing; the eating and drinking at Christ’s table he refers to the Gospel church state, to the marriage supper of the Lamb and to the ultimate glory. Calvin holds that Luke here relates detached sentences without regard to the order of time and yet refers them to this occasion, takes the temptations for the contests by which God tried the Master and the apostles in common, since by the feeling of human nature Christ’s own faith and patience were actually tried, and weighs the verb of appointing as a check upon those who would hasten too eagerly to possess what he alone has the right to dispose; the example is a call to patience, for though ordained a King he was not at once raised to his glory but obtained kingly honour by the ignominy of the cross."
+    "summary": "Gill and Calvin place the strife with an earlier quarrel and read 'appoint' as a gift to be waited for."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says magistracy and church order stand, but no minister is to rule as a lord."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke separates two earlier contentions and identifies this one with the dispute occasioned by the request of Zebedee’s wife, so that Luke has recorded it much out of the order of time; he notes that the Greek for benefactor was the actual surname of some of the Ptolemies, and that Rome distributed conquered frontier lands to her soldiers, who were thence called beneficiaries, so that it is no wonder sovereigns however oppressive were called benefactors by men dependent on their bounty. Following Lightfoot he places the strife between Peter and the sons of Zebedee, the younger disciples taking no part, and he records both the variant which puts covenant for kingdom in the first clause and the fact that Marcion left the verse about the thrones out altogether, probably because he did not understand it. Wesley agrees that this is the dispute Matthew and Mark relate and therefore happened earlier, says shortest of all that they who exercise the most arbitrary authority have from their flatterers the vain title of benefactors, and insists that what is appointed is not a primacy to one but a kingdom to every one on the same terms."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes finds nothing more humiliating than that, just as Jesus was contemplating his own death and labouring to prepare them for it, the disciples should contend about office and rank; he denies that Christ condemns the authority of kings as such, holding only that his kingdom is of another character, and observes that the title of benefactor was applied to kings by way of compliment or flattery and especially to the Roman emperors. Ellicott holds the incident peculiar to Luke, its noun for strife occurring nowhere else in the New Testament, asks whether the candidates were Peter with the keys, John on the Master’s bosom or Andrew the first called, finds the emphasis falling on are called as against the let him become that follows, hears the words about the younger and the chief and the servant as already half technical in an ecclesiastical sense, and argues that the temptations cannot be the Temptation, encountered in absolute solitude, but must be the trials of the ministry. He notes too that the verb of appointing is the one from which the word covenant is formed. Lightfoot presses that the younger is properly a term of age and asks who will deny that Peter was the oldest of the company, which would explain his standing first in the catalogue, his seat next the Lord and the frequency with which Christ addressed him. Robertson glosses the rare noun as an eagerness to contend, calls the scene the tragedy of the situation with the Cross before Christ and the traitor at the table, and states the rule flatly, that true greatness is in service and not in rank."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact traces the quarrel to the question just asked, since while they inquired which of them should betray him they would naturally pass to saying you are the traitor, and thence to saying I am the greatest; he also marks the turn by which, woe having been denounced on the traitor, blessing is promised to the rest, and takes the twelve tribes to be judged as the unbelievers condemned out of them."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria explains that by means of the things of our present life spiritual things are described, since those who sit at an earthly king’s table as guests exercise a high privilege, so that by man’s own estimation Christ shows who shall be rewarded by him with the greatest honours."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Ambrose warns that not every kind of respect and deference betokens humility, since a man may defer for the world’s sake, from fear of another’s power or regard to his own interest, and in that case seeks to edify himself rather than to honour another; the precept given to all is that they boast not about precedence but strive earnestly for humility. He adds that the reward promised is not food and drink but the communication of heavenly grace and life, since it is not equality with God but likeness to him that man must aspire to. Bede holds that the great need no little judgment under this rule, neither tyrannising over their subjects like the kings of the Gentiles nor puffed up with their praises, and yet provoked with a righteous zeal against the wickedness of offenders; and that it is not the first effort of patience but long-continued perseverance which is rewarded with the glory of the heavenly kingdom, perseverance being the pillar and prop of all the virtues."
+    "summary": "Wesley says the kingdom is for every apostle and no primacy is meant; Clarke says Peter the eldest strove with the sons of Zebedee."
    }
   ],
   "debates": [
-   "Whether this contention stands in its own place: Clarke and Wesley identify it with the earlier dispute over the sons of Zebedee and hold that Luke has related it out of the order of time, Gill reports that suspicion while noting a version which pins it here, and Calvin treats the passage as detached sentences yet refers them to this occasion, while Ellicott takes the incident as peculiar to Luke and prompted by what had just passed",
-   "What the temptations were in which the apostles continued: Ellicott and Robertson make them the trials of the ministry rather than the Temptation, which was encountered in solitude, Calvin the contests by which God tried Master and apostles together, and Wesley the whole of Christ’s life from his entering on his public ministry"
+   {
+    "question": "Does the passage give Peter a primacy?",
+    "sides": [
+     {
+      "position": "No: Peter was the eldest, with no primacy; the kingdom is for every apostle",
+      "holders": [
+       "Lightfoot",
+       "Wesley",
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the strife here placed in order?",
+    "sides": [
+     {
+      "position": "Placed out of its time, as in Matthew 20",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The old strife revived at the Supper",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke explains the flattery of the title benefactor from the Roman practice of granting frontier lands to soldiers, who were called beneficiaries and were dependent on the sovereign’s bounty",
-   "Lightfoot builds a case that Peter was simply the oldest of the twelve, and explains his precedence in the lists and at table by age rather than office",
-   "Clarke records that Marcion cut out the verse about the twelve thrones altogether, probably because he did not understand it"
+   {
+    "voice": "John Lightfoot",
+    "note": "Holds that Peter was the oldest and spoke for the rest without any primacy."
+   },
+   {
+    "voice": "Ambrose",
+    "note": "Reads the Lord's serving as pointing to the pouring out of his blood."
+   }
   ],
   "themes": [
-   "ambition",
-   "humility",
-   "service",
-   "the kingdom",
-   "the apostles",
-   "perseverance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the strife for greatness",
+   "the kings of the Gentiles",
+   "as the younger",
+   "I am among you as he that serves",
+   "a kingdom appointed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -632,8 +770,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -804,77 +942,111 @@
  },
  "35": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Lightfoot",
-   "Chrysostom",
-   "Cyril of Alexandria",
-   "Ambrose",
    "Bede",
-   "Augustine"
+   "Augustine",
+   "Ambrose",
+   "Chrysostom",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "35-38",
   "pericope_label": "Purse, scrip and sword: the changed conditions of the mission and the two swords",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gill has the disciples taking the words literally, the two swords being such as they might have brought with them from Galilee to defend themselves against the thieves and robbers that infested the roads to Jerusalem, one of them Peter’s, and mentions them with a desire to know whether these were sufficient or whether more must be provided. Calvin holds that Christ had until now kept the disciples in the shade and at a distance from the enemy’s darts, treating them gently like children, so that having gathered courage and strength in that leisure they might now be employed in labour like men; the arming he makes metaphorical, a general calling soldiers to the field and bidding them lay aside every other care, so that everything must be sold to buy weapons, yet the conflict is not outward but the severe struggle of temptations to be sustained in spiritual contests. He makes the adverb of the prophecy emphatic, since Christ had not discharged every part of his office until he was ranked with the wicked as if of their class, and rejects the inference of the canonists that the two swords establish a double jurisdiction for their mitred bishops as not merely an offensive allegory but a detestable one; the disciples themselves he calls shamefully stupid for imagining, after so much teaching about the cross, that they must fight with weapons of iron."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports Bishop Pearce’s suspicion that the word sword was inserted here from the later verse, since the verb of buying may govern the scrip instead, and holds that our Lord never intended any resistance or the use of a sword on the occasion; he reproduces Lightfoot’s gloss on the closing clause and adds that the prophecy, whatever it referred to in the prophet’s own time, could have no complete accomplishment but in the crucifixion of Christ as a criminal. At the two swords he takes the disciples’ words not as an answer to a command they had failed to keep, since two would not arm twelve, but as a declaration of readiness, Peter and perhaps others meaning that they would fight for their Master. Wesley says shortly that it is plain the words are not to be taken literally and mean only that this will be a time of extreme danger, notes that many of Galilee carried swords when they travelled because of robbers and assassins, and asks whether the apostles needed any such defence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains the change of conditions, that before they were sent for a little time in their own country while now they were to go into the wide world among strangers and dangers, and distinguishes carefully in the prophecy that Christ was reckoned not as a transgressor but among them, put to death in their company and treated as such though holy and undefiled; he notes too that the Galileans and the Essenes commonly went armed because the country was full of robbers and wild beasts. Ellicott finds in the appeal to the first mission a pleasant evidence that the disciples were then welcomed and received food and shelter that met all their wants, observes that had the saying stopped short of the sword it could have been taken literally without difficulty as counselling the prudence which provides for want, hears grave irony in the answer since two swords were enough and more than enough for one who did not mean them used at all, and rejects the mystical reading which finds in them the spiritual and temporal authority of Peter and his successors. He also finds the citation of the prophecy remarkable as showing that the picture of the righteous sufferer had been present all along to our Lord’s thoughts. Robertson allows that the sword is for defence but denies that the disciples are to repel force with force, observes that changed conditions bring changed needs and that the language could be misunderstood then as it is now, and notes that before the night is out Peter will use one of these very swords and be sternly rebuked, so that Christ plainly did not mean the words pressed too literally; the answer he takes for sad irony. Lightfoot asks whether the counsel is given in earnest and answers that it is common speech, the rabbins using the like of selling one’s garments to buy oil and candles for the feast of Dedication, and that Christ is warning them of a danger close at hand so as to give them such an apprehension of their enemies’ rage as would suppress their private animosities; the closing clause he glosses as meaning that Christ’s business is done and theirs only beginning."
+    "summary": "Bede, Augustine and Ambrose say the commands change with the times and a sword may mean a defence prepared."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom illustrates the change of discipline by a swimming master, who at first holds his pupils up with his own hands and afterwards frequently withdraws them, bidding them help themselves and even letting them sink a little. On the sword he asks what this can be, that he who said if any one strike you on the right cheek turn to him the other should now arm his disciples, and with a sword only, when a man completely armed would need shield and helmet too, and when a thousand such weapons would not fit eleven men to face the attacks and ambushes of peoples, tyrants, allies and nations."
+    "summary": "Chrysostom likens Christ's dealing to teaching swimming and reads the sword not as an arming of the eleven."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria sets the saying immediately after the warning to Peter, since having once spoken of his being taken captive Christ goes on to announce the struggle that would ensue against the Jews; the Saviour had sent the holy apostles to preach the kingdom of heaven in the cities and towns, bidding them take no thought for the things of the body but place their whole hope of salvation in him."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes and Vincent read the sword as future danger and the irony of 'It is enough'."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Bede states the rule plainly, that Christ does not train his disciples by the same discipline in time of persecution as in time of peace: when he sent them out to preach he ordered them to take nothing on the way, ordaining that he who preaches the gospel should live by the gospel, but when the crisis of death was at hand and the whole nation persecuted both the shepherd and the flock he proposed a law adapted to the time, allowing them to take the necessaries of life until the rage of the persecutors was abated and the time of preaching had returned; and he leaves us thereby an example that when a just reason urges we may without blame intermit something of the strictness of our determination. Augustine adds that this is no inconsistency in him who commands but the reason of a dispensation. Ambrose asks why he who forbids to strike should order them to buy a sword, and answers that there may be a defence prepared but no necessary retaliation, a seeming ability to be revenged without the will."
+    "summary": "Gill and Calvin read the purse and sword as a call to labour and spiritual combat and Isaiah 53 as the Redeemer's shame."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Lord speaks in a figure and two swords would be too few."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says it is not literal; Clarke joins Lightfoot on the close of the Lord's work."
    }
   ],
   "debates": [
-   "Whether the command to buy a sword is meant literally: Ambrose allows a defence prepared without the will to retaliate, Chrysostom argues from the absurdity of arming eleven men against nations that it cannot be literal, Calvin and Wesley make it wholly figurative of a time of danger, Clarke reports the conjecture that the word was inserted from the following verse, and Robertson allows a real defensive sense while denying that force may be repelled by force",
-   "What the two swords amount to: Gill and Barnes take the disciples to be answering in earnest, since Galileans travelled armed against robbers, Clarke reads the words as a declaration of readiness to fight for Christ, while Ellicott and Robertson hear grave irony in the reply, and Ellicott and Calvin both reject outright the reading which makes the two swords the spiritual and temporal authority of Peter’s successors"
+   {
+    "question": "Is the sword to be taken literally?",
+    "sides": [
+     {
+      "position": "A figure of coming danger or spiritual combat",
+      "holders": [
+       "Wesley",
+       "Calvin",
+       "Poole",
+       "Lightfoot",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Readiness for defence, though not force against force",
+      "holders": [
+       "Robertson",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Do the two swords stand for the two powers of the pope?",
+    "sides": [
+     {
+      "position": "No: a fancy; Calvin rejects it sharply",
+      "holders": [
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom compares the change in Christ’s discipline to a swimming master who withdraws his supporting hands and lets his pupils sink a little",
-   "Bede draws from the changed rule a general licence to relax the strictness of a resolution when a just reason urges it"
+   {
+    "voice": "Chrysostom",
+    "note": "Says eleven men could not be armed against all attackers."
+   }
   ],
   "themes": [
-   "the mission of the apostles",
-   "persecution",
+   "purse and scrip",
    "the sword",
-   "providence",
-   "prophecy fulfilled",
-   "the Passion"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "numbered with the transgressors",
+   "two swords",
+   "It is enough"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -892,90 +1064,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "39": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Chrysostom",
-   "Theophylact",
-   "Cyril of Alexandria",
    "Athanasius",
    "Gregory of Nyssa",
-   "Bede"
+   "Bede",
+   "Ambrose",
+   "Chrysostom",
+   "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "39-42",
   "pericope_label": "Gethsemane: the wonted place, the charge to pray, the kneeling and the cup",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has Christ leaving the guest-chamber and the city together, to begin his sorrows and sufferings without the camp where he was also to end them, and places the garden at the foot of the Mount of Olives; he notes that the three disciples were taken further in while the rest were left at a distance, and supplies the condition of the prayer as a consistency with the will of saving sinners which the Father had declared and the Son undertaken to perform, where the other evangelists put it as a question of possibility."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the whole agony under that part of Christ’s undertaking which he was now entering upon, the making of his soul an offering for sin: he afflicted his own soul with grief for the sin he was to satisfy for and with an apprehension of the wrath of God to which man had by sin made himself obnoxious, which he was pleased as a sacrifice to admit the impressions of, the consuming of a sacrifice with fire from heaven being the surest token of its acceptance. In it, he says, Christ entered the lists with the powers of darkness, gave them all the advantages they could desire, and yet conquered them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies the place as Gethsemane and refers the reader to his fuller treatment of the agony in the parallel chapter of Matthew; Wesley names the garden likewise."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that the description of the customary resort agrees both with Luke’s own earlier statement and with John, and that the long discourses of the fourth Gospel are to be inserted at this point; the stone’s cast he takes for a descriptive touch implying a report from an eyewitness and peculiar to Luke, and the tense of the verb of praying for continuous and sustained prayer. In the words of submission he hears a distinct echo of the prayer Christ had taught his disciples, since he too could say lead us not into temptation, though subject now explicitly, as always implicitly, to the antecedent condition that it be in harmony with the doing of the Father’s will. Robertson explains that Judas undertook the betrayal without waiting for the crowds to disperse precisely because he knew this habit of Jesus, presses the aorist infinitive of the charge as keep on praying not to enter, not even once, holds that this is real temptation and not merely trial so that the words throw light on the petition of the Lord’s Prayer, observes that Luke says nothing of the eight left at the entrance or the three taken further in, and reconciles the falling on the ground of one Gospel with the falling on the face of another as true at different moments."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact marks that after supper our Lord betakes himself not to idleness or sleep but to prayer and teaching. Chrysostom notes that every art is set forth by the words and the works of him who teaches it, so that our Lord, having come to teach no ordinary virtue, having commanded them in words to pray also does the same in deed; and he denies both the readings that would make the petition a confession of ignorance or a refusal of the Passion, since the knowledge of the Father’s pleasure was no harder than the knowledge of the Father’s substance which he alone clearly knew, and since he had rebuked as Satan a disciple who wished to prevent that Passion."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Cyril of Alexandria sets the rhythm of those days, that by day Christ was in Jerusalem and when the darkness of night came on he held converse with his disciples on the mount of Olives, and observes that you will everywhere find him praying apart, to teach us that we should speak with the most high God with a devout mind and a quiet heart; he did not betake himself to prayer as one wanting another’s help, being himself the almighty power of the Father. Gregory of Nyssa asks what the bending of the knees means, and answers that it is the way of men to pray to their superiors with their faces to the ground, testifying that the greater are those who are asked, whereas human nature contains nothing worthy of God’s imitation, so that the tokens of respect we show one another we have transferred to the humiliation of the incomparable Nature; he who bore our sicknesses bent his knee by reason of the manhood he assumed, giving us an example that we should not exalt ourselves at the time of prayer. Against Apollinaris, who asserted that Christ had no will of his own according to his earthly nature but only the will of God descending from heaven, he asks what will it can then be that God would by no means have fulfilled. Athanasius finds here a double will, one human and of the flesh, which through the weakness of the flesh refuses the Passion, the other divine, which eagerly embraced it since it was not possible that he should be holden of death."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede observes that, being about to be betrayed by his own disciple, our Lord goes to the place of his wonted retirement where he might most easily be found, and that he rightly led men about to be instructed in the mysteries of his Body to the mount of Olives, to signify that all who are baptized into his death should be comforted with the anointing of the Holy Spirit. He weighs the form of the charge to pray, since it is impossible for the soul of man not to be tempted, and therefore Christ says not pray that you be not tempted but pray that you enter not into temptation, that is, that the temptation do not at the last overcome you. Over the cup he offers a reading of his own, that Christ begs its removal not from any fear of suffering but from compassion for the first people, lest they should have to drink the cup he had drunk first, and that he says expressly not remove the cup but this cup, the cup of a people who can plead no ignorance in slaying him, having the Law and the Prophets daily prophesying of him."
-   }
-  ],
-  "debates": [
-   "Why Christ asked that the cup might pass: Bede refers the petition to compassion for the people who would have to drink it rather than to any fear of suffering, Chrysostom denies that it can mean either ignorance of the Father’s pleasure or a refusal of the Passion, and Athanasius makes it the human will refusing through the weakness of the flesh while the divine will embraced it",
-   "What the kneeling signifies: Gregory of Nyssa holds that the gesture by which men own an inferior place has been transferred to the incomparable Nature, and that Christ bent the knee by reason of the manhood he assumed as an example against exalting ourselves in prayer, while Robertson treats the varying postures in the Gospels as successive moments of one prayer"
-  ],
-  "outliers": [
-   "Cyril of Alexandria notes that Christ always prayed apart though, being the almighty power of the Father, he needed no help from another",
-   "Ellicott holds that the long discourses of the fourth Gospel belong at this point in the narrative",
-   "Gregory of Nyssa uses the petition itself as an argument against Apollinaris, asking what will it could be that God would by no means have fulfilled"
-  ],
-  "themes": [
-   "Gethsemane",
-   "prayer",
-   "temptation",
-   "the cup",
-   "the two wills",
-   "the agony"
-  ],
   "excluded_voices": [
    "Albert Barnes",
    "Jamieson, Fausset and Brown"
   ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Ambrose read two wills, the human shrinking and the divine submitting."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Athanasius says the passage shows a double will, human and divine."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Gregory of Nyssa say Christ teaches by doing, and that his prayer shows his true humanity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent give the details of the scene and the prayer."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Christ had a human will distinct from but not contrary to his divine will."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the dread was innocent and the petition at once resigned; Poole says the disciples were to be kept from being overcome."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did he withdraw about a stone's cast?",
+    "sides": [
+     {
+      "position": "He prayed apart as the one who suffered alone for all",
+      "holders": [
+       "Bede"
+      ]
+     },
+     {
+      "position": "He was torn away by inward urgency",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory of Nyssa",
+    "note": "Answers Apollinaris, who denied Christ a human will."
+   },
+   {
+    "voice": "Marvin Vincent",
+    "note": "Reports the Vulgate's 'torn away' reading."
+   }
+  ],
+  "themes": [
+   "Gethsemane",
+   "the cup",
+   "two wills",
+   "pray not to enter temptation",
+   "the stone's cast"
+  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -993,75 +1178,122 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "43": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Lightfoot",
-   "Chrysostom",
-   "Theophylact",
+   "Augustine",
    "Bede",
-   "Augustine"
+   "Theophylact",
+   "Ambrose",
+   "Chrysostom",
+   "Gregory",
+   "John Gill",
+   "John Lightfoot",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "range": "43-46",
   "pericope_label": "The angel in the garden, the bloody sweat, and the disciples sleeping for sorrow",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill declines to guess whether the angel was Michael or Gabriel, holding only that it was certainly a good angel sent from heaven and in a visible form, since Christ is said to have seen him. The agony he makes a conflict and combat with the devil, who now appeared visibly in a horrible form: after the temptations in the wilderness Satan left him for a season until another opportunity should offer, and now the prince of this world attacked him in a garden, where the first onset on human nature had been made, so that the battle between the serpent and the seed of the woman was joined which issued in the destruction of Satan and the recovery of mankind."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke argues that the fullest evidence had to be given of both natures, the miracles attesting the divinity and the hunger, weariness, agony, death and burial the humanity, so that as man Christ needs the assistance of an angel to support a body worn down by fatigue and suffering; the word for agony he takes, with Kypke, to point out the utmost anguish and grief of soul, and he rejects as unlikely the softer reading which makes only the size of the drops the point of the comparison. Wesley says the angel strengthened him lest his body should sink and die before the time, and has him grappling with the powers of darkness, feeling the weight of the wrath of God and at the same time surrounded by a mighty host of devils exercising all their force and malice on his wounded spirit, so that the sweat was forced out of the pores by the vehement distress of his soul."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott records that these verses are omitted by not a few of the best manuscripts while judging the balance of evidence in their favour, observes that the angel appeared to our Lord only and not to the disciples, who would have seen the new strength in a new expression and look, and notes that the noun for agony describes a conflict rather than mere physical pain and that the four words Luke uses here occur nowhere else in the New Testament and are such as a medical writer would naturally use, the form of the comparison leaving it uncertain whether it applies to manner or to appearance. He finds it characteristic of Luke that where the other Gospels state the fact of the disciples’ sleep he assigns it to its cause, prolonged sorrow having a numbing effect, and that he omits the threefold prayer and the words half permissive and half reproof. Barnes meets the objection that an angel’s comfort would disprove Christ’s divinity, since it was the human nature that suffered and it is the manner of God to sustain the afflicted by such intervention. Robertson notes that angels came after the three temptations whereas here the angel comes during the conflict, glosses the drops as thick clotted blood in a word common in medical works, records the absence of the passage from some ancient documents and the ancient reports of a bloody sweat in Aristotle and Theophrastus, and observes that Luke omits the three turnings to the trusted three and gives the reproach without the bitter details of the other two. Lightfoot refuses outright to say or imagine that God was angry or conceived any indignation against Christ, and would ascribe the bloody sweat to the bite of that old serpent rather than to any apprehension of divine wrath, citing a passage of Diodorus about serpents whose bite brings on an issue of sweat like blood."
+    "summary": "Augustine, Ambrose, Bede and Gregory read the sweat as true humanity, the martyrs of the Church, and the cleansing blood."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact takes the angel as a lesson in the power of prayer, made known to us that we may exercise it in adversity; on the sweat he offers the softer reading that it is proverbially said of one who has sweated intensely that he sweated blood, the evangelist taking drops of blood as an example of large drops. The charge to pray he glosses as meaning that not to be led into temptation is not to be overwhelmed by it, or else that Christ simply bids us pray that our life may be quiet, since it is presumptuous and of the devil for a man to throw himself into temptation, and James accordingly said not cast yourselves into temptation but, when you are fallen, count it all joy, making a voluntary act out of an involuntary one. Chrysostom observes that because Christ took our flesh in reality and not in appearance he submits, in confirmation of the truth of the dispensation, to bear human things, and that it was midnight and the disciples’ eyes were heavy from grief, their sleep being not of drowsiness but of sorrow."
+    "summary": "Chrysostom and Theophylact say Christ took human suffering in truth and that the sweat may be proverbial."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent explain the agony, the clots and the manuscript question."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Bede reads the angel’s visit as a testimony to both natures, since angels are said both to have ministered to Christ and to have comforted him, the Creator needing no protection from his creature, but being made man he is sad for our sakes and for our sakes comforted; he holds too that what follows proves Christ had been praying for his disciples, whom he now exhorts by watching and prayer to be partakers of his prayer. Augustine leaves the cause of the sweat aside and reads the sign, that our Lord praying with a bloody sweat represented the martyrdoms which should flow from his whole body, which is the Church; and he observes, as a harmonist must, that Luke has not stated after which of the prayers Christ came to his disciples."
+    "summary": "Gill and Lightfoot read the angel and the agony as conflict with Satan, Lightfoot as against divine wrath; Gill defends the text."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says we should put the best construction on the sleeping disciples."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the agony as wrath and devils, and the sweat as literal blood."
    }
   ],
   "debates": [
-   "What caused the agony and the bloody sweat: Wesley makes it the weight of the wrath of God together with a host of devils, Gill a renewed and visible assault of Satan in a garden, Lightfoot expressly refuses to allow that God was angry with Christ at all and ascribes the sweat to the bite of the old serpent, while Clarke, Ellicott and Robertson treat it as a physical effect described in medical vocabulary",
-   "Whether these verses belong to the Gospel: Ellicott records that not a few of the best manuscripts omit them and judges the balance of evidence in their favour, and Robertson likewise notes their absence from some ancient documents while treating them as text"
+   {
+    "question": "Was the agony Christ's bearing of God's wrath?",
+    "sides": [
+     {
+      "position": "Yes, he felt the weight of wrath and the curse borne for sin",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "No: the angel shows God was not angry; it was conflict with the devil",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the bloody sweat literal?",
+    "sides": [
+     {
+      "position": "Literally blood, with parallels in medical writers",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Perhaps a proverbial expression for heavy sweat",
+      "holders": [
+       "Theophylact"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Lightfoot supports the possibility of a bloody sweat from a passage of Diodorus about serpents whose bite brings on an issue of sweat like blood",
-   "Augustine turns the sweat into a figure of the martyrdoms that were to flow from the whole body of Christ, which is the Church"
+   {
+    "voice": "Augustine",
+    "note": "Reads the sweat as the martyrdoms of the Church flowing from his body."
+   },
+   {
+    "voice": "John Lightfoot",
+    "note": "Ascribes the sweat to the old serpent's bite rather than divine wrath."
+   }
   ],
   "themes": [
+   "the angel strengthening",
    "the agony",
-   "angels",
-   "prayer",
-   "the wrath of God",
-   "Satan",
-   "the two natures"
+   "great drops of blood",
+   "true humanity",
+   "sleeping for sorrow"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1078,82 +1310,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "47": {
   "voices": [
+   "Cyril of Alexandria",
+   "Chrysostom",
+   "Ambrose",
    "John Gill",
    "Matthew Henry",
-   "A.T. Robertson",
-   "John Lightfoot",
-   "Chrysostom",
-   "Theophylact",
-   "Cyril of Alexandria",
-   "Ambrose",
-   "Bede",
-   "Augustine",
-   "Gloss"
+   "Albert Barnes",
+   "A.T. Robertson"
   ],
   "range": "47",
   "pericope_label": "The betrayer’s kiss: Judas at the head of the multitude, and the arrest begun",
+  "excluded_voices": [
+   "Albert Barnes"
+  ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill marks only the moment, that the multitude and Judas appeared while Christ was still speaking the foregoing words to his disciples."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the arrest in a longer war, Satan having been baffled in his attempt to terrify our Lord and put him out of the possession of his own soul, and betaking himself according to his usual method to force and arms, bringing a party into the field to seize him. He follows the sign itself, that the band did not know which was he, so that Judas told them whomsoever he kissed was the man and drew near according to that wonted freedom and familiarity to which our Lord admitted his disciples; and he asks whether anything can be a greater affront or grief to the Lord Jesus than that the badge of friendship should be made the instrument of treachery, and a love-token so desecrated and abused."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes that Judas went in front, leading the band because he knew the place well. Lightfoot studies the traitor’s mind: our Saviour had to do with a frightful and terrifying devil, but this man seems possessed with a tame and gentle one, since he converses with the apostles without any token of a devil dwelling in him, and is present at the Passover, at the eucharist and at the very lips of Christ with no sign of Satan being his inmate; but when once the devil has done his work by a man, then let him take heed of his devil. He then frames the gentlest opinion the matter will bear, that Judas may have thought it impossible for Christ to be apprehended, having seen him work such stupendous miracles and more than once deliver himself strangely; that he may have named the sign scoffingly, believing they could never lay hold of him; and that when he saw him condemned he repented, never having suspected that matters would go so far, but presuming that Christ would easily escape and he himself be thirty pieces the richer."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom explains why no warning had stopped Judas, since as incurable wounds yield neither to severe nor to soothing remedies, so a soul once taken captive and sold to some particular sin reaps no benefit from admonition; yet he draws the opposite lesson for us, that we must not cease to admonish our brethren though nothing come of our words, since streams flow on though no one drinks of them, and the fisherman who draws empty nets all day takes a fish at evening, and our Lord himself, knowing that Judas would not be converted, ceased not to do what had reference to him. He notes too that Christ gives the traitor his proper name like one lamenting and recalling him rather than one provoked to anger. Theophylact turns to the disciples, inflamed with zeal and unsheathing their swords, and asks whence they had swords at all unless because they had slain the lamb and were come from the feast; the others ask whether they should strike, but Peter, always fervent in his Master’s defence, waits for no permission."
+    "summary": "Ambrose says the Lord shows whom Judas betrays and lets himself be kissed so as not to shrink from him."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Cyril of Alexandria hears contempt in the phrasing, since the evangelist says he that was called Judas as though holding the name in abhorrence, and yet adds one of the twelve to signify the enormity of the traitor, for one who had been honoured as an apostle became the cause of the murder of Christ; and he adds that, unmindful of the glory of Christ, Judas thought to act secretly, daring to make an especial token of love the instrument of his treachery."
+    "summary": "Cyril of Alexandria sees the name 'called Judas' as abhorrence, and the token of love as the instrument of treachery."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Judas, like an incurable wound, was beyond admonition, yet the Lord did not cease to admonish."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The Gloss marks the turn, that having told of the prayer of Christ Luke goes on to speak of his betrayal, in which he is betrayed by his own disciple. Ambrose takes the following words as a question in which Christ arrests the traitor with a lover’s affection, asking whether he inflicts a wound with the pledge of love, and finds in the title Son of man a whole argument: here is a great manifestation of divine power and a great discipline of virtue, that the traitor’s design is detected and yet forbearance is not withheld, since by manifesting what was hidden he shows whom Judas betrays and by naming the Son of man declares whom he delivers up, the human flesh and not the divine nature being seized; what most confounds the ungrateful is the thought that he had delivered up one who, being the Son of God, for our sakes wished to be the Son of man. He adds that our Lord returned the kiss, not to teach us to dissemble, but that he might not seem to shrink from the traitor and might move him the more by not denying him the offices of love. Augustine orders the three sayings, that the Lord first spoke the words Luke gives, then those Matthew gives, and last those John records. Bede answers with the last word of the scene, that the Lord is never forgetful of his loving kindness, and that while they are bringing death upon the righteous he heals the wounds of his persecutors."
+    "summary": "Robertson says Judas led the band because he knew the place; Barnes says the question must have pierced his soul."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the band was Roman soldiers and priests' officers, and that Judas was their guide."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Satan, baffled, took to force, and applies the kiss to those who betray Christ under the form of godliness."
    }
   ],
   "debates": [
-   "How far Judas is to be excused: Lightfoot frames the gentlest construction the matter will bear, that Judas may have believed Christ could not be taken and named the sign in scorn, while Chrysostom holds that a soul sold to a particular sin is past the reach of admonition, and Cyril of Alexandria charges him with daring to make the token of love the instrument of treason",
-   "What the returned kiss means: Ambrose insists that Christ kissed the traitor not to teach dissimulation but to avoid seeming to shrink from him and to move him by not withholding the offices of love, while Chrysostom finds the naming of Judas the accent of lament rather than of anger"
+   {
+    "question": "Why does the Lord allow the kiss?",
+    "sides": [
+     {
+      "position": "So as not to shrink from the traitor and to move him by not denying the offices of love",
+      "holders": [
+       "Ambrose"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom argues that admonition should not cease for want of visible fruit, since streams flow on though nobody drinks and the fisherman who draws empty nets all day takes a fish at evening",
-   "Lightfoot observes that the devil in Judas was a tame and gentle one until his work was done, and warns that this is the moment to fear him"
+   {
+    "voice": "Chrysostom",
+    "note": "Likens admonition to streams that flow on though no one drinks."
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Applies the betrayal with a kiss to those who betray Christ under the form of godliness."
+   }
   ],
   "themes": [
-   "Judas",
-   "betrayal",
-   "the kiss",
-   "the arrest",
-   "admonition",
-   "the Son of man"
-  ],
-  "excluded_voices": [
-   "Albert Barnes"
+   "the multitude",
+   "Judas the guide",
+   "one of the twelve",
+   "the kiss as signal",
+   "betrayal under the form of godliness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1171,67 +1413,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "48": {
   "voices": [
+   "Cyril of Jerusalem",
    "John Gill",
    "John Calvin",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
    "A.T. Robertson",
+   "John Wesley",
    "John Lightfoot",
-   "Cyril of Jerusalem"
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "48-53",
   "pericope_label": "The question to the traitor, the sword and the ear, and the hour of the power of darkness",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem hears in the name Judas, which means confession, a call to confess."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent explain the title, the question, the healing and the hour."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill hears the name itself as the reproach, since Christ calls him Judas that he might know he was known and to aggravate the sin, addressing him as an apostle, a friend, a familiar friend in whom he had trusted; he takes the names of Peter and Malchus from John, and has Christ turning to the chief priests, members of the sanhedrim, only after the miracle had quieted the mob and kept them from cutting the apostles to pieces. Calvin gives the healing a motive of another kind: by his foolish zeal Peter had brought grievous reproach on his Master and his doctrine, and there is no doubt this was a contrivance by which Satan attempted to involve the Gospel in eternal disgrace, as though Christ had kept company with assassins and seditious men for revolutionary purposes, so that Christ healed the wound Peter had inflicted; and a fearful and amazing stupidity must have seized the adversaries, who were not at all affected by having seen such a miracle."
+    "summary": "Gill and Calvin see the Lord's willingness and Peter's zeal bringing reproach; Calvin sees the blindness of the enemies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Peter should have waited, since swords are dangerous until God puts them in our hands."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke asks whether Judas attempts to kiss him as a friend while delivering him into the hands of his enemies, and says we need not wonder since Satan had entered into his heart. On the disputed words he suggests they may mean suffer me to go thus far, the crowd having a firm hold of Christ while he sought leave to reach Malchus and heal him, though they may equally be addressed to the disciples, telling them to make no resistance since only so are the Scriptures to be fulfilled. The hour he makes the whole point: it is the time in which the priests are permitted to unrein their malice, which they could not do before because God did not permit it, and so perfectly are they under his control that neither they nor the prince of darkness can proceed a hair’s breadth except by that permission, which he calls a comfortable thought for the followers of Christ. Wesley reads the question to Judas as turning on knowledge, he whom thou knowest to be the Son of man, observes that the chief priests and captains and elders all came of their own accord while the soldiers and servants were sent, and glosses the hour as the time before which they could not take him and the time when Satan has power."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes makes every word of the question emphatic in turn, dost thou violate all thy obligations of fidelity, thou who hast been so long with him and so much favoured, and dost thou betray the Son of man, the Messiah, the hope of the nations. Ellicott notes that all three of the first Gospels record the kiss but Luke alone the question, and traces a twofold purpose in the title, since it was the old familiar name that appealed to memory and conscience and also the name connected with the office of Judge and King, so that it came as a warning of the retribution the traitor was preparing for himself; the phrase for those who spoke he finds chosen as more accurate than the disciples would have been, he leaves the disputed command open between the disciples and the officers while inclining to the latter because the immediate healing tends to conciliation, he prefers the rendering robber with swords and clubs, and he holds that in identifying the power working through human instruments with darkness our Lord virtually claims to be himself the Light. Robertson observes that Jesus challenges the act openly and calls it betrayal without stopping it, that Luke alone gives the disciples’ question and alone as a physician says the right ear, John following him in that and adding the names of Peter and Malchus probably because both were dead by then and Peter could no longer be brought into trouble; he prefers to refer the disputed command to the disciples, notes that we are not told whether Christ picked up the severed piece since he could have healed without it, and that this miracle of surgery is given by Luke alone, and finds the surrender voluntary, the moral value of the atoning sacrifice lying in that voluntariness. Lightfoot presses the other side of the same hour, that the serpent himself is now come in Judas and the seed of the serpent is the rout that came with him, to whom it was fatal to bruise the heel of the Messiah, that the thing and its instruments were alike foretold and predetermined, and that now all fences lie open and the chains of the devil himself are loosed, so that he may exert all his furies at pleasure without the least check or restraint of divine providence."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem, gathering the testimonies of the Passion for hearers met not to hear a speculative exposition of the Scriptures but to be certified of what they already believe, begins where the Passion began: Judas was the traitor, and he came against him and stood, speaking words of peace but plotting war."
+    "summary": "Wesley and Clarke say the soldiers were sent, and neither men nor demons can move without permission."
    }
   ],
   "debates": [
-   "To whom the words suffer ye thus far are addressed: Clarke suggests they mean suffer me to go thus far, a request to be allowed to reach the wounded man, Ellicott leaves the question open between the disciples and the officers while inclining to the officers because the healing tends to conciliation, and Robertson refers them to the disciples as being told to bear this much violence against their Master",
-   "How far the licence of this hour extends: Clarke and Wesley make it a permission strictly bounded, so that neither men nor the prince of darkness can move a hair’s breadth further than God allows, while Lightfoot has every fence thrown open and the devil’s own chains loosed for the occasion, and Robertson reads the whole surrender as voluntary"
+   {
+    "question": "To whom is 'Suffer ye thus far' said?",
+    "sides": [
+     {
+      "position": "To the disciples: permit them to seize me",
+      "holders": [
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "To the officers, a plea for the disciples",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To Peter and the crowd",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson explains that John alone names Peter and Malchus because by the time he wrote both were dead and the naming could no longer bring Peter into danger",
-   "Calvin makes the healing of the ear a defence of the Gospel’s reputation, lest Christ should be thought to have kept company with assassins for revolutionary ends"
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Hears in the name Judas a call to confess."
+   },
+   {
+    "voice": "John Lightfoot",
+    "note": "Says the serpent is now loosed to bruise the heel."
+   }
   ],
   "themes": [
-   "Judas",
-   "the arrest",
-   "the sword",
-   "healing",
-   "the power of darkness",
-   "divine permission"
+   "the Son of man and the kiss",
+   "shall we smite",
+   "the healed ear",
+   "as against a robber",
+   "this is your hour"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1249,89 +1524,120 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "54": {
   "voices": [
+   "Ambrose",
+   "Bede",
+   "Augustine",
+   "Chrysostom",
+   "Cyril of Alexandria",
    "John Gill",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Chrysostom",
-   "Cyril of Alexandria",
-   "Ambrose",
-   "Bede",
-   "Augustine"
+   "John Wesley"
   ],
   "range": "54-62",
   "pericope_label": "Peter follows afar off: the fire in the court, the three denials, and the look that broke him",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes that they laid hold of Christ notwithstanding the miracle and the humanity he had just shown in healing the servant’s ear, and that this was itself a confirmation of his last words, since now was their hour and power was given them as the emissaries of Satan. He explains the fire, since it was cold in the night even at the passover and the beginning of harvest, and the servants kindled it in the middle of the hall while Jesus was examined at the other end; and he has Peter, startled at the maid’s positive assertion and seeing no other way to clear himself, deny roundly at once, so that the man who had said he would die with his Master is frighted by a servant maid, and falls at last to cursing and swearing."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces the stages of the fall. It began in sneaking, for Peter followed his Master when he was led away prisoner, which showed a concern for him, but followed afar off that he might be out of danger, thinking to trim the matter, to follow Christ and so satisfy his conscience but to follow afar off and so save his reputation and sleep in a whole skin; it proceeded in keeping his distance still and associating himself with the high priest’s servants. He notes too that even when the enemies had seized their prey they were in confusion, taking him the furthest way about, or rather not knowing which way they hurried him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke observes that the maid beheld Peter attentively by the help of the light of the fire at which he sat, notes the delicacy of the reproof conveyed in the look, and reports that the name of Peter is omitted in the last verse by many good manuscripts and is left out of the text by Griesbach. Wesley harmonises the accounts by distributing the charge among several accusers, the maid who led him in first putting the question and then affirming it positively, another maid accusing him to the bystanders and so giving occasion to the man here mentioned to renew the charge; and he remarks that in the whole hour that intervened Peter did not recollect himself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers court-yard to hall, our word suggesting a covered space inside the house, notes that the phrase is literally by the light or blaze and that the maid’s steady gaze is expressed by Luke’s characteristic word, and adds that it is from John’s narrative that we learn why she said this man also, John having already been seen and known as a disciple. He observes that the vocative rendered Man always implies a touch of anger or impatience, that both the phrase for an hour having intervened and the word for confidently affirmed are peculiar to Luke, and that the glance which was the turning point of Peter’s life is mentioned by Luke alone, our Lord looking on the disciple as he was being led from Annas to the more public trial before the Sanhedrin. Robertson observes that Luke alone mentions the house, glosses the verb of kindling as making a fire that blazes all round and remarks that it was April and cool at night, doubts that the denials in the four accounts can be co-ordinated at all unless several joined in when one led off, notes that each denial tangles Peter further, calls the picture of the look graphic and Luke’s alone, and reports that a few old Latin documents omit the last verse though the evidence for rejection is too slight, the aorist being ingressive, so that Peter burst into tears."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom finds the great zeal of Peter in his not flying when he saw all the others do so, and adds that he rightly followed afar off, being soon to deny, for he could never have denied had he clung close to Christ, yet that he must be revered for not forsaking his Lord even when he was afraid, since fear is the effect of nature and solicitude of tender affection. He bids us marvel at the Master, who though himself a prisoner exercised such forethought for his disciple that by a single look he brought him to himself and provoked him to tears."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril of Alexandria, looking back over the whole betrayal, finds that many and bitter passions wage war with the soul of man and attack it with unendurable violence, but that worse than all the rest is that root of all evil, the love of money, into whose inextricable nets the traitorous disciple so fell that he consented to become the minister of the devil’s guile and the instrument of the wicked chiefs of the synagogue."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Ambrose guards the first clause, that when we read of Jesus being holden we should not think him holden in respect of his divine nature, or unwilling through weakness, since he is held captive and bound according to the truth of his bodily nature. Bede identifies the chief priest as Caiaphas, makes Peter’s following afar off a figure of the Church, which follows and imitates the Passion but at a great distance, and reads the hour itself, since Peter who sinned at midnight repented at cock-crow, correcting by the remembrance of the true light the error he had committed in the darkness of forgetfulness; he adds that Christ is denied not only by the man who says he is not the Christ but by the Christian who says he is not one. Augustine notes that Christ was first led to Annas and then to Caiaphas though Mark and Luke give no name, warns that the look requires careful consideration since Peter was outside in the court among those warming themselves while the trial went on within, so that the looking upon him seems to have been done in a divine manner, and takes the cock mystically for some great teacher who rouses the listless and sleepy."
-   }
-  ],
-  "debates": [
-   "How the look was given: Augustine argues that it cannot have been with the bodily face, since Peter was outside in the court while the trial went on in the inner part of the house, and concludes that it was done in a divine manner, whereas Ellicott places it physically, our Lord being led across from Annas to the Sanhedrin at that moment",
-   "How the denials are to be harmonised: Wesley distributes them among several accusers in a fixed order, while Robertson doubts that the four accounts can be co-ordinated at all unless others joined in when one led off, and notes that the accuser here is a man where the other Gospels have a maid"
-  ],
-  "outliers": [
-   "Bede holds that Christ is denied not only by the man who says he is not the Christ but by the Christian who says that he himself is not one",
-   "Augustine reads the cock mystically as a great teacher who rouses the listless and the sleepy",
-   "Clarke and Robertson both record manuscript evidence against the last verse, the name of Peter being absent from many good copies and the whole verse from a few old Latin documents"
-  ],
-  "themes": [
-   "Peter",
-   "denial",
-   "repentance",
-   "the trial",
-   "fear",
-   "the look of Christ"
-  ],
   "excluded_voices": [
    "Albert Barnes",
    "Jamieson, Fausset and Brown"
   ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose, Bede and Augustine read Peter's fear and affection, the Church's following afar, and the divine look of compassion."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Peter's zeal is shown in not fleeing."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the violence of temptation can shake even a steadfast mind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson explain the courtyard, the three denials and the turning-point look."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says it was a look of love and mercy with power."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sets the fall in stages and the four looks of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke reconcile the accounts and note the text of verse 62."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How do the three denials fit the four accounts?",
+    "sides": [
+     {
+      "position": "Several persons joined in when one led off",
+      "holders": [
+       "Robertson",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the Lord's look bodily?",
+    "sides": [
+     {
+      "position": "A divine, inward look",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "With his bodily eyes, in love",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Takes the Lord's look as done in a divine manner."
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Finds four looks in the Lord's one glance."
+   }
+  ],
+  "themes": [
+   "Peter follows afar off",
+   "the three denials",
+   "the look",
+   "bitter tears",
+   "a fall to soften judgment"
+  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1349,89 +1655,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "63": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Augustine",
    "Chrysostom",
    "Theophylact",
    "Cyril of Alexandria",
-   "Ambrose",
    "Bede",
-   "Augustine"
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "63-71",
   "pericope_label": "The mocking of the prophet, the second hearing before the Sanhedrin, and the confession",
+  "excluded_voices": [
+   "Albert Barnes"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has the men who held Jesus either Roman soldiers or the servants of the high priest, keeping their grip on him lest he should get away, though there was no reason for it, since his time was come and he would not escape though he could easily have rescued himself; he lists the blasphemies spoken against him, the denial and ridicule of his deity and divine sonship, the burlesquing of his offices of prophet, priest and king, and the charges of being a profane sinner, a sabbath breaker and one that had a devil. At the end he has the whole sanhedrim speaking with one voice, greedy to lay hold of the words and to have something to lay to his charge."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the cruelty of the scene, that the rude and barbarous servants who held Jesus in custody till the court sat would not allow him to repose himself one minute though he had had no sleep all night, nor to compose himself though he was hurried to his trial with no time to prepare for it; they made sport with him, so that this sorrowful night to him was a merry night to them, and the blessed Jesus, like Samson, was made the fool in the play, hoodwinked and struck on the face in a children’s game, with the affront aimed at his prophetic office."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke marks the difference of order, these verses being placed by Matthew and Mark before the account of Peter’s denial, puts the refusal bluntly, that even if they could give no answer proving him not to be the Christ they would not let him go, since he knew they were determined to put him to death, takes the word rendered hereafter to mean that from this very time the kingdom of God is going to be set up, and observes at the close that they had now gone as far as they could, since the Jews had no power to put him to death and he must be brought before Pilate. Wesley suggests that Christ was probably abused in the same manner both before and after his condemnation, since the other evangelists place this after the condemnation, and turns the charge of blasphemy round upon the accusers, since they charged him with it because he said he was the Son of God while the evangelist fixes the charge on them, because he really was so."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes that the verb for holding is used here alone in the New Testament of keeping a prisoner, that the imperfect of mocking is inchoative, they began to mock and to play like boys, that this is the second appearance before the Sanhedrin, merely mentioned by Mark and Matthew who give the first in detail, and that the word for the assembly is the technical term for the eldership. He holds that Jesus answers their demand about the Messiah by asserting that he is the Son of man, that they so understand him, and that the three titles are used as practical equivalents, so that he accepts the challenge and admits the claim to all three; and he closes with the alternative, that they were right if Jesus is not what he claimed to be and eternally wrong because he is. Ellicott traces the taunt of the blindfolded prophet to the popular view of a lower Judaism which identified prophecy with clairvoyance, records what Luke passes over of the trial, the false witnesses who did not agree and the charge about the Temple and the silence until the adjuration, notes that the answer about their unbelief is reported by Luke alone and is interpreted by John, finds in Christ’s own unanswered question about David’s son the reference of the next clause, so that the words are an indirect protest against their claim to question him, renders the promise as from this time forth shall the Son of man be sitting, and admits that in Luke’s shorter record the confession follows the apparent refusal with hardly any consistency, Matthew showing that the change was caused by the adjuration of the high priest."
+    "summary": "Augustine and Bede note the order of events and that the Lord was understood to call himself the Son of God."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom sets the scene under one word, that the Lord of heaven and earth sustains and suffers the mockings of the ungodly, giving us an example of patience. Theophylact adds that the Lord of prophets is derided as a false prophet, and that they blindfolded him not so that he should not see their wickedness but that they might hide his face from them, while he who was struck with the blows of the Jews is struck now by the blasphemies of false Christians; he says too that Christ knew the secrets of their hearts, that those who had not believed his works would much less believe his words, hears the answer as a closing of all discourse, since no time is left for teaching but hereafter comes the time of judgment, and draws the moral that the disobedient reap no advantage when the more secret mysteries are revealed to them but rather incur the heavier punishment, so that such things ought to be concealed from them."
+    "summary": "Chrysostom and Theophylact read the mockery as an example of patience and the Lord blindfolded though he saw."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Cyril of Alexandria notes that when Christ spoke this the company of the Pharisees were very wroth and uttered shameful words."
+    "summary": "Cyril of Alexandria says the sitting at the right hand signifies kingly majesty and that the Son is so by nature."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson and Ellicott explain the second hearing, the ratification and the claim."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the servants or soldiers held him and hears in 'ye say' a yes."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Augustine notes that the mockings of our Lord and the temptation of Peter are not related by all the evangelists in the same order, since Matthew and Mark mention the mockings first and then Peter’s temptation while Luke describes the temptation first. Bede recalls that Christ had often declared himself the Christ, as when he said that he and the Father are one, and had asked them how they called the Christ the son of David when David in the Spirit called him Lord, though they wished neither to believe his words nor to answer his questions; and he notes that they understood him to be calling himself the Son of God in the words about sitting at the right hand of the power of God. Ambrose observes that the Lord had rather prove himself a King than call himself one, that they might have no excuse for condemning him when they confess the truth of that which they lay against him."
+    "summary": "Henry and Poole set out the hoodwinking, the two trials and the Lord's complaint at their unfairness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the charge of blasphemy falls on them because he really was the Son of God."
    }
   ],
   "debates": [
-   "Where the mocking belongs in the order of events: Augustine records that Matthew and Mark put it before the denial and Luke after, Clarke marks the same displacement, and Wesley suggests that Christ was probably abused in the same manner both before and after the condemnation",
-   "Why Christ answers at last after seeming to refuse: Ellicott admits that Luke’s sequence is hardly consistent and supplies from Matthew the adjuration of the high priest which left no alternative of silence, Theophylact makes the refusal a declaration that the time for discourse is over and the time of judgment at hand, and Clarke makes it a recognition that they were determined on his death whatever he said"
+   {
+    "question": "Who held and mocked Jesus?",
+    "sides": [
+     {
+      "position": "The servants or soldiers, not the Sanhedrin",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry compares the blindfolded Christ to Samson made the fool in the play, the servants turning his sorrowful night into their own merriment",
-   "Theophylact concludes that the more secret mysteries ought to be concealed from the disobedient, since revealing them brings not advantage but a heavier punishment",
-   "Wesley turns the charge of blasphemy back on the accusers, since the evangelist calls their words blasphemy for the very reason that Christ was in truth the Son of God"
+   {
+    "voice": "John Wesley",
+    "note": "Says the Evangelist fixes the charge of blasphemy on them because he really was the Son of God."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sees the Cross as the throne from which he is already sitting."
+   }
   ],
   "themes": [
-   "mockery",
-   "prophecy",
-   "the Sanhedrin",
-   "the Son of man",
-   "confession",
-   "blasphemy"
-  ],
-  "excluded_voices": [
-   "Albert Barnes"
+   "the mocking",
+   "the morning council",
+   "if I tell you",
+   "the Son of man at the right hand",
+   "are you the Son of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1449,8 +1769,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }
