@@ -2526,3 +2526,15 @@ i.bp-dg-money.is-coin { background: #c9a227; } i.bp-dg-money.is-sum { background
 .is-rome.bp-dg-tl-bar, .is-rome.bp-dg-tl-dot, .bp-dg-swatch.is-tl-rome { fill: var(--tl-rome); background: var(--tl-rome); }
 .is-herod.bp-dg-tl-bar, .is-herod.bp-dg-tl-dot, .bp-dg-swatch.is-tl-herod { fill: var(--tl-herod); background: var(--tl-herod); }
 .is-governor.bp-dg-tl-bar, .bp-dg-swatch.is-tl-governor { fill: var(--tl-gov); background: var(--tl-gov); }
+
+/* Ring */
+.bp-diagram--ring .bp-diagram__scroll svg { margin: 0 auto; display: block; }
+.bp-dg-ring-seg { fill: var(--dg-node); stroke: var(--color-surface, #fff); stroke-width: 2; }
+.bp-dg-ring-seg.is-mark, .bp-dg-swatch.is-ring-mark { fill: var(--dg-cur); background: var(--dg-cur); }
+.bp-dg-ring-n { font-size: 12px; font-weight: 700; text-anchor: middle; }
+.bp-dg-ring-n.is-mark { fill: #fff !important; }
+.bp-dg-ring-label { font-size: 12.5px; }
+.bp-dg-ring-label.is-mark { font-weight: 700; fill: var(--dg-cur) !important; }
+a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
+.bp-dg-ring-center { font-size: 13px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-ring-center.is-big { font-size: 17px; font-weight: 700; fill: var(--color-text, #222) !important; }

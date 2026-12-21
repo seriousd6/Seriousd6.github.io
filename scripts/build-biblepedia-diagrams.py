@@ -2262,15 +2262,130 @@ rome = {
     "first_on": ["procurator", "governor"],
 }
 
+# ── 39. The 24 priestly courses ─────────────────────────────────────────────────────────────
+_COURSES = ["Jehoiarib", "Jedaiah", "Harim", "Seorim", "Malchijah", "Mijamin", "Hakkoz", "Abijah", "Jeshua", "Shecaniah", "Eliashib", "Jakim",
+            "Huppah", "Jeshebeab", "Bilgah", "Immer", "Hezir", "Happizzez", "Pethahiah", "Jehezkel", "Jachin", "Gamul", "Delaiah", "Maaziah"]
+courses_ring = {
+    "id": "priestly-courses", "kind": "ring",
+    "title": "The twenty-four priestly courses",
+    "caption": "David divided Aaron's descendants into twenty-four courses by lot, sixteen families from Eleazar and eight from Ithamar "
+               "(1 Chronicles 24:4-5), each to serve at the house of the LORD in turn. The names go round the ring in the order the lots fell "
+               "(24:7-18). By the first century each course served a week at a time, from Sabbath to Sabbath, about twice a year, and all served "
+               "together at the great feasts (Josephus, Antiquities 7.14.7). Zechariah, the father of John the Baptist, belonged to the eighth, "
+               "Abijah's: he was on duty when the angel met him in the temple (Luke 1:5, 8-11).",
+    "ring": [{"n": i + 1, "label": nm, **({"mark": True, "a": "abijah"} if nm == "Abijah" else {})} for i, nm in enumerate(_COURSES)],
+    "center": ["24 courses", "by lot, 1 Chronicles 24", "a week each, in turn"],
+    "mark_note": "Abijah's course: Zechariah's (Luke 1:5)",
+    "views": [
+        {"title": "After the exile",
+         "text": "Only four of the priestly families came back from Babylon by name: Jedaiah, Immer, Pashhur and Harim (Ezra 2:36-39). Jewish tradition "
+                 "says the twenty-four courses were formed again from them and given the old names, so that the order of David still held in "
+                 "Zechariah's day. People have tried to date John's conception, and so Christmas, from the week of Abijah's course, but the "
+                 "starting point of the rotation is not known, and the result is a guess."},
+    ],
+    "refs": ["1 Chronicles 24:1-19", "2 Chronicles 8:14", "Ezra 6:18", "Luke 1:5-23"],
+    "articles": ["courses", "abijah", "zacharias"],
+    "first_on": ["courses"],
+    "members": ["priest", "eleazar", "ithamar", "zadok"],
+}
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome)
+# ── 40. The five books of Psalms ────────────────────────────────────────────────────────────
+def ps(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+psalm_books = {
+    "id": "five-books-of-psalms", "kind": "compare", "rowhead": "Book",
+    "title": "The five books of Psalms",
+    "caption": "The Psalter is five books, not one, and each ends with a short blessing of God, a doxology. The church fathers already compared them "
+               "with the five books of Moses. Psalms 1 and 2 open the whole, and Psalm 150 closes it in praise. The \"names\" column counts how "
+               "often God is called the LORD (YHWH) or God (Elohim): Books Two and Three prefer \"God\".",
+    "cols": [{"label": "Psalms", "ref": "Psalm 1-150"}, {"label": "Mostly by", "ref": "the titles"}, {"label": "God named", "ref": "Psalm 42-83"},
+             {"label": "Ends with", "ref": "the doxologies"}],
+    "colnote": ["how many", "as the titles name them", "the LORD or God", "the book's doxology"],
+    "groups": [
+        {"label": "", "rows": []},
+    ],
+    "refs": ["Psalm 1-2", "Psalm 41:13", "Psalm 72:18-20", "Psalm 89:52", "Psalm 106:48", "Psalm 150"],
+    "articles": ["psalms", "doxology"],
+    "first_on": ["psalms"],
+    "members": ["asaph", "korahites", "hallel", "hallelujah", "heman", "ethan"],
+}
+psalm_books["groups"] = [{"label": "The five books", "rows": [
+    ps("Book One", None, [[None, "1-41 (41)"], [None, "David: nearly all"], [None, "mostly \"the LORD\""],
+        [None, "\"Blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen.\" (41:13)"]]),
+    ps("Book Two", None, [[None, "42-72 (31)"], [None, "the sons of Korah, then David"], [None, "mostly \"God\""],
+        [None, "\"... may all the earth be filled with His glory. Amen and amen.\" (72:19); then \"Thus conclude the prayers of David son of Jesse\" (72:20)"]]),
+    ps("Book Three", None, [[None, "73-89 (17)"], [None, "Asaph, then the sons of Korah"], [None, "mostly \"God\""],
+        [None, "\"Blessed be the LORD forever! Amen and amen.\" (89:52)"]], "ends with the lament for David's fallen throne (89:38-51)"),
+    ps("Book Four", None, [[None, "90-106 (17)"], [None, "mostly unnamed; Moses (90), David"], [None, "\"the LORD\""],
+        [None, "\"... Let all the people say, 'Amen!' Hallelujah!\" (106:48)"]], "\"The LORD reigns\" (93-99)"),
+    ps("Book Five", None, [[None, "107-150 (44)"], [None, "David, and many unnamed"], [None, "\"the LORD\""],
+        [None, "Psalm 150 entire: \"Let everything that has breath praise the LORD! Hallelujah!\" (150:6)"]], "the Hallel (113-118), the Songs of Ascents (120-134)"),
+]}]
+psalm_books["views"] = [
+    {"title": "A story in five books?",
+     "text": "Many readers today see an order in the books, as many in the early church saw one too. Books One and Two are mostly David's prayers; "
+             "Book Three ends with Psalm 89 asking why God's covenant with David seems broken; Book Four answers with Moses' prayer and \"The LORD "
+             "reigns\"; and Book Five gathers the people's praise. This is an interpretation, not something the Psalter states, but the doxologies "
+             "and Psalm 72:20 show that the books were deliberately arranged."},
+]
+
+# ── 41. The seven councils ──────────────────────────────────────────────────────────────────
+def cn(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+councils = {
+    "id": "seven-councils", "kind": "compare", "rowhead": "Council",
+    "title": "The seven councils of the undivided church",
+    "caption": "When teachers denied who Christ is, the church's bishops met to confess the faith of Scripture against the error. The first four "
+               "settled the doctrine of the Trinity and of Christ; the next three applied it. Which councils a church receives is shown in the last "
+               "column. The Catholic Church counts later councils as well.",
+    "cols": [{"label": "When", "ref": "AD"}, {"label": "Against", "ref": "the error"}, {"label": "Confessed", "ref": "the teaching"},
+             {"label": "Received by", "ref": "the churches"}],
+    "colnote": ["year", "the teaching it answered", "what it said", "which churches hold it"],
+    "groups": [
+        {"label": "The four that settled the faith", "rows": [
+            cn("Nicaea I", None, [[None, "325"], [None, "Arius: the Son is a creature, made by the Father"], [None, "the Son is \"of one substance\" with the Father; the Nicene Creed"],
+               [None, "Catholic, Orthodox, Oriental Orthodox, Church of the East, Protestant"]], "John 1:1-3"),
+            cn("Constantinople I", None, [[None, "381"], [None, "those who denied the Spirit's deity; Apollinaris: Christ had no human mind"],
+               [None, "the Holy Spirit is \"the Lord, the giver of life\"; the creed completed"], [None, "Catholic, Orthodox, Oriental Orthodox, Church of the East, Protestant"]], "Acts 5:3-4"),
+            cn("Ephesus", "council-of-ephesus", [[None, "431"], [None, "Nestorius, taken to divide Christ into two persons"],
+               [None, "Christ is one person; Mary is Theotokos, mother of God the Son"], [None, "Catholic, Orthodox, Oriental Orthodox, Protestant; not the Church of the East"]], "John 1:14"),
+            cn("Chalcedon", None, [[None, "451"], [None, "Eutyches: the human nature swallowed up in the divine"],
+               [None, "one person in two natures, \"without confusion, change, division or separation\""], [None, "Catholic, Orthodox, Protestant; not the Oriental Orthodox"]], "Philippians 2:6-8"),
+        ]},
+        {"label": "The three that applied it", "rows": [
+            cn("Constantinople II", None, [[None, "553"], [None, "writings read as Nestorian (the \"Three Chapters\")"], [None, "Chalcedon read as one person, the Word made flesh"],
+               [None, "Catholic, Orthodox; many Protestants accept its teaching"]]),
+            cn("Constantinople III", None, [[None, "680-681"], [None, "Monothelitism: Christ has only one will"], [None, "two wills in Christ, the human freely obeying the divine"],
+               [None, "Catholic, Orthodox; many Protestants accept its teaching"]], "Luke 22:42"),
+            cn("Nicaea II", None, [[None, "787"], [None, "Iconoclasm: all images of Christ and the saints forbidden"], [None, "icons may be honoured, while worship is due to God alone"],
+               [None, "Catholic, Orthodox; Protestants reject its teaching on images"]]),
+        ]},
+    ],
+    "views": [
+        {"title": "Why Protestants receive the councils",
+         "text": "The Reformers held that councils can err and that Scripture alone binds the conscience, but they received the first four councils "
+                 "gladly, because they found their teaching in Scripture (so Calvin, Institutes 4.9.8, and the Lutheran and Anglican confessions). Many "
+                 "Protestants hold the Christology of the fifth and sixth as well. On the seventh they part company: they read the second commandment "
+                 "as forbidding religious images, or at least their veneration (Exodus 20:4-5)."},
+        {"title": "The churches that did not receive Ephesus or Chalcedon",
+         "text": "The Coptic, Ethiopian, Armenian and Syriac Orthodox churches did not accept Chalcedon's wording, and confess Christ as one nature from "
+                 "two; they reject Eutyches too, and in recent decades have said with Catholic and Orthodox leaders that the faith is the same. The "
+                 "Church of the East did not accept Ephesus's title for Mary. These are churches that worship Jesus as God and man."},
+    ],
+    "refs": ["John 1:1-14", "Philippians 2:5-11", "Colossians 2:9", "Hebrews 1:1-3"],
+    "links": [{"label": "Church history: the councils", "href": "church-history/"}],
+    "articles": ["christology", "council-of-ephesus", "nicene-creed", "chalcedonian-definition"],
+    "first_on": ["christology"],
+    "members": ["arius", "nestorius", "eutyches", "trinity", "incarnation"],
+}
+
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -2292,11 +2407,11 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts", "between-the-testaments", "hasmoneans"]),
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -2336,6 +2451,9 @@ BLURB = {
     "between-the-testaments": "Malachi to Christ to scale: Persia, the Greek kings, the Hasmoneans and Rome, with the Septuagint, Antiochus and Herod's temple.",
     "hasmoneans": "The Maccabees' family from Mattathias to Mariamne, the last princess of the line, who married Herod the Great.",
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
+    "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
+    "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "seven-councils": "The seven councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"

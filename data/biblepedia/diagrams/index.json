@@ -452,6 +452,27 @@
   ],
   "pontius-pilate": [
    "judea-under-rome"
+  ],
+  "courses": [
+   "priestly-courses"
+  ],
+  "abijah": [
+   "priestly-courses"
+  ],
+  "zacharias": [
+   "priestly-courses"
+  ],
+  "psalms": [
+   "five-books-of-psalms"
+  ],
+  "doxology": [
+   "five-books-of-psalms"
+  ],
+  "christology": [
+   "seven-councils"
+  ],
+  "council-of-ephesus": [
+   "seven-councils"
   ]
  },
  "members": {
@@ -1152,10 +1173,12 @@
    "levi-and-the-priests"
   ],
   "eleazar": [
-   "levi-and-the-priests"
+   "levi-and-the-priests",
+   "priestly-courses"
   ],
   "ithamar": [
-   "levi-and-the-priests"
+   "levi-and-the-priests",
+   "priestly-courses"
   ],
   "phinehas": [
    "levi-and-the-priests"
@@ -1164,7 +1187,8 @@
    "levi-and-the-priests"
   ],
   "zadok": [
-   "levi-and-the-priests"
+   "levi-and-the-priests",
+   "priestly-courses"
   ],
   "abiathar": [
    "levi-and-the-priests"
@@ -1740,6 +1764,33 @@
   ],
   "paul": [
    "judea-under-rome"
+  ],
+  "priest": [
+   "priestly-courses"
+  ],
+  "asaph": [
+   "five-books-of-psalms"
+  ],
+  "korahites": [
+   "five-books-of-psalms"
+  ],
+  "hallel": [
+   "five-books-of-psalms"
+  ],
+  "hallelujah": [
+   "five-books-of-psalms"
+  ],
+  "heman": [
+   "five-books-of-psalms"
+  ],
+  "ethan": [
+   "five-books-of-psalms"
+  ],
+  "trinity": [
+   "seven-councils"
+  ],
+  "incarnation": [
+   "seven-councils"
   ]
  },
  "catalog": [
@@ -1894,6 +1945,18 @@
   },
   {
    "section": "Old Testament",
+   "id": "priestly-courses",
+   "title": "The twenty-four priestly courses",
+   "kind": "Ring",
+   "blurb": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
+   "articles": [
+    "courses",
+    "abijah",
+    "zacharias"
+   ]
+  },
+  {
+   "section": "Old Testament",
    "id": "judges",
    "title": "The judges: the cycle, and their years",
    "kind": "Cycle and chart",
@@ -1927,6 +1990,17 @@
    "articles": [
     "david",
     "jesse"
+   ]
+  },
+  {
+   "section": "Old Testament",
+   "id": "five-books-of-psalms",
+   "title": "The five books of Psalms",
+   "kind": "Five books compared",
+   "blurb": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+   "articles": [
+    "psalms",
+    "doxology"
    ]
   },
   {
@@ -2176,6 +2250,17 @@
    "articles": [
     "trinity",
     "athanasian;-creed"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "id": "seven-councils",
+   "title": "The seven councils of the undivided church",
+   "kind": "Seven councils compared",
+   "blurb": "The seven councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
+   "articles": [
+    "christology",
+    "council-of-ephesus"
    ]
   },
   {

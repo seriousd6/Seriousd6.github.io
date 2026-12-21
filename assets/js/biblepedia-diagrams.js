@@ -1223,6 +1223,31 @@ function _moneyLadder(d, slug) {
 }
 
 
+// ── Ring (items in a circle, in their order, one or more marked) ───────────────────────────
+// d.ring: [{n, label, a?, mark?}]; d.center: [line, line]; d.mark_note: words for the marked items' key.
+function _ringSvg(d, slug) {
+  var N = d.ring.length, R1 = 112, R2 = 168, RL = 182, C = 200, W = 400, out = [];
+  var P = function (r, t) { return [C + r * Math.sin(t), C - r * Math.cos(t)]; };
+  d.ring.forEach(function (it, i) {
+    var t0 = ((i - 0.5) / N) * 2 * Math.PI, t1 = ((i + 0.5) / N) * 2 * Math.PI, tm = (t0 + t1) / 2;   // item 1 centred at the top
+    var a = P(R2, t0), b = P(R2, t1), c = P(R1, t1), e = P(R1, t0), big = 0;
+    var seg = '<path class="bp-dg-ring-seg' + (it.mark ? ' is-mark' : '') + '" d="M' + a + 'A' + R2 + ' ' + R2 + ' 0 ' + big + ' 1 ' + b + 'L' + c +
+      'A' + R1 + ' ' + R1 + ' 0 ' + big + ' 0 ' + e + 'Z"/>';
+    var nm = P((R1 + R2) / 2, tm), lp = P(RL, tm), right = Math.sin(tm) >= 0;
+    var num = '<text class="bp-dg-ring-n' + (it.mark ? ' is-mark' : '') + '" x="' + nm[0] + '" y="' + (nm[1] + 4) + '">' + it.n + '</text>';
+    var lab = '<text class="bp-dg-ring-label' + (it.mark ? ' is-mark' : '') + '" x="' + lp[0] + '" y="' + (lp[1] + 4 - (Math.cos(tm) > 0.95 ? 4 : Math.cos(tm) < -0.95 ? -8 : 0)) + '" style="text-anchor:' +
+      (Math.abs(Math.sin(tm)) < 0.05 ? 'middle' : right ? 'start' : 'end') + '">' + _e(it.label) + '</text>';
+    var inner = seg + num + lab;
+    out.push(it.a ? _link(it.a, inner, it.n + '. ' + it.label, 'bp-dg-ring-item' + (it.a === slug ? ' is-current' : '')) : '<g class="bp-dg-ring-item">' + inner + '</g>');
+  });
+  (d.center || []).forEach(function (l, i) {
+    out.push('<text class="bp-dg-ring-center' + (i ? '' : ' is-big') + '" x="' + C + '" y="' + (C - 8 + i * 20 - (d.center.length - 2) * 10) + '">' + _e(l) + '</text>');
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--ring" viewBox="-130 -14 ' + (W + 260) + ' ' + (W + 28) + '" width="' + (W + 260) + '" height="' + (W + 28) +
+    '" role="img" aria-label="' + _e(d.title + ': ' + d.ring.map(function (it) { return it.n + ' ' + it.label; }).join(', ')) + '">' + out.join('') + '</svg>';
+}
+
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1233,6 +1258,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'ring' ? '<div class="bp-diagram__scroll" tabindex="0">' + _ringSvg(d, slug) + '</div>' + (d.mark_note ? '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-ring-mark"></i>' + _e(d.mark_note) + '</span></p>' : '')
            : d.kind === 'money' ? '<div class="bp-diagram__scroll" tabindex="0">' + _moneySvg(d, slug) + '</div>' + _moneyLegend() + (d.ladder ? '<h4 class="bp-dg-subhead">' + _e(d.ladder_title) + '</h4>' + _moneyLadder(d, slug) : '')
            : d.kind === 'timeline' ? '<div class="bp-diagram__scroll" tabindex="0">' + _timelineSvg(d, slug) + '</div>' + _timelineLegend(d)
            : d.kind === 'shield' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shieldSvg(d, slug) + '</div>' + _shieldList(d)
