@@ -9,17 +9,17 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
 - [x] Full build written to `data/maps/tiles/` (tiers: globe 0-3, world 4-6, lands 7-9, core 10, levant 11-12, jerusalem 13-15): 12,120 tiles, 40.5 MB (2026-12-21)
 - [x] `base-map.js` draws the tiers (2026-12-21). The old relief pictures are no longer drawn, but stay for `tools/make-guide-maps.mjs` (study-guide printed maps) until that tool cuts from the tiles
 - [x] Tiles in their own offline category: "Close-up maps" (zoom 7 up); zoom 0-6 (about 1 MB) stay with Maps so every map has a background offline
-- [ ] Live (commit) · box checked
+- [x] Live 011f79924 (2026-12-21) · box checked at 3d8215db2 (2026-12-21)
 
 ## Step 2: place names on the background
 
 - [x] Names builder `scripts/build-map-names.py` (371 names: 21 from the widest views, the rest by zoom)
 - [x] Names drawn and kept apart in `base-map.js`. A name the map shows itself is left out; a place the map marks gets its name beside the marker, with no second dot; a name blocked on the right tries the left (2026-12-21)
-- [ ] Live (commit) · box checked
+- [x] Live 011f79924 (2026-12-21) · box checked at 3d8215db2 (2026-12-21)
 
 ## Step 3: our own map engine in place of Leaflet
 
-- [ ] List everything the five map users call on Leaflet
+- [x] List everything the five map users call on Leaflet: [maps-leaflet-inventory.md](maps-leaflet-inventory.md) (2026-12-21), with the plan
 - [ ] Engine: pan and zoom (mouse, touch, keyboard), tiles, markers, routes, regions, popups, time-lapse
 - [ ] Move each user over and check it
 - [ ] Delete the Leaflet files

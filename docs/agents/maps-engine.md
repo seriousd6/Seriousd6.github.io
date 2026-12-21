@@ -1,6 +1,7 @@
 # Maps lane: our own tiles, place names, then our own map engine
 
-Working guide for whoever holds the maps lane. Progress is tracked in [maps-checklist.md](maps-checklist.md);
+Working guide for whoever holds the maps lane. Progress is tracked in [maps-checklist.md](maps-checklist.md); step 3's list of
+Leaflet calls and its plan are in [maps-leaflet-inventory.md](maps-leaflet-inventory.md);
 the task itself is in [../TODO.md](../TODO.md) ("Maps: our own map engine in place of Leaflet...").
 
 ## What and why
