@@ -1,0 +1,512 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Part 1 of Genesis; part 2 is genesis-12-50.json. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "genesis-1-11",
+  "book": "genesis",
+  "title": "Genesis 1–11: In the Beginning",
+  "sessions_line": "7 sessions",
+  "part": "Part 1 of 2: chapters 1–11",
+  "intro": "The Bible opens with God, and with everything he made: light and land, living things, and man and woman in his image, all of it “very good.” Then sin comes in, and spreads from a garden to a family to a whole world. Seven meetings follow the first eleven chapters, and find in each sin God's judgment and God's grace, until he calls one man through whom “all the families of the earth will be blessed.”",
+  "key_verse": "Genesis 1:1",
+  "overview": [
+    "This is the first part of the study; the second is <a href=\"/study-guides/genesis-12-50/\">Genesis 12–50: The God of Promise</a>. Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "From the garden to Babel the same pattern comes back: people sin, God judges, and God shows grace. The chart below follows it. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "grace",
+    "title": "Sin and grace",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What people did", "How God showed grace"],
+    "groups": [
+      ["From the garden to Babel", [
+        ["g-garden", "In the garden", "Genesis 3:6-21"],
+        ["g-cain", "Cain and Abel", "Genesis 4:8-15"],
+        ["g-flood", "Before the flood", "Genesis 6:5-8"],
+        ["g-noah", "After the flood", "Genesis 8:20-22"],
+        ["g-babel", "At Babel", "Genesis 11:4-12:3"]
+      ]]
+    ]
+  },
+  "maps": {
+    "gen-eden": {
+      "sheet": "world.webp",
+      "title": "The rivers of Eden",
+      "box": [[29.3, 37.5], [38.6, 51.6]],
+      "regions": [["region-mesopotamia", 33.4, 44.6, "Mesopotamia"]],
+      "places": [],
+      "labels": [["Euphrates River", 35.4, 39.9, "river"], ["Tigris River", 36.6, 43.0, "river"], ["Persian Gulf", 29.8, 48.9, "water"]],
+      "caption": "Genesis names four rivers flowing out of Eden (2:10–14). Two are well known, the Tigris and the Euphrates. Where the Pishon and the Gihon ran, and so where Eden lay, no one knows."
+    },
+    "gen-ararat": {
+      "sheet": "world.webp",
+      "title": "The mountains of Ararat",
+      "box": [[30.4, 36.5], [41.2, 49.0]],
+      "regions": [["region-mesopotamia", 33.4, 44.6, "Mesopotamia"]],
+      "places": [["ararat", "Ararat", "above"]],
+      "labels": [["Euphrates River", 35.4, 39.9, "river"], ["Tigris River", 36.6, 43.0, "river"]],
+      "caption": "The ark came to rest “on the mountains of Ararat” (8:4): the mountain land of Urartu, north of Mesopotamia, in today's eastern Turkey and Armenia. Genesis names the range, not a single peak; the place shown is the mountain that now bears the name."
+    },
+    "gen-abram": {
+      "sheet": "world.webp",
+      "title": "From Ur to Canaan",
+      "box": [[29.4, 33.4], [38.2, 50.0]],
+      "regions": [["region-mesopotamia", 33.0, 44.0, "Mesopotamia"]],
+      "places": [["ur", "Ur", "left"], ["babylon", "Babylon (Babel)", "left"], ["haran", "Haran", "above"], ["shechem", "Shechem", "right"]],
+      "labels": [["Euphrates River", 35.2, 40.4, "river"], ["Tigris River", 35.9, 43.6, "river"]],
+      "caption": "Terah took Abram from Ur of the Chaldeans toward Canaan and settled in Haran (11:31), some 600 miles up the Euphrates. From Haran Abram went on some 400 miles more to Canaan, as far as Shechem (12:4–6). The tower of Babel stood in Shinar, the land later called Babylonia (11:2)."
+    }
+  },
+  "related": [
+    ["Genesis 12–50: The God of Promise (part 2)", "/study-guides/genesis-12-50/"]
+  ],
+  "sessions": [
+    {
+      "title": "In the Beginning God",
+      "ref": "Genesis 1:1-2:3",
+      "readings": [["Genesis 1:1-19", "Light, sky, sea and land"], ["Genesis 1:20-2:3", "Living things, man and woman, and rest"]],
+      "setting": "Genesis means beginnings. Jewish and Christian tradition receives it as the first of the five books of Moses. Israel's neighbors told stories of gods who fought to make the world, and worshiped the sun, the moon and the sea. Genesis begins differently.",
+      "start": "What is something in creation that makes you stop and look?",
+      "look": [
+        {
+          "q": "Read v. 1. Who is there before anything else, and what does he do?",
+          "core": true,
+          "note": "God. He created the heavens and the earth: everything. There is no struggle and no rival. The first sentence of the Bible names its main character."
+        },
+        {
+          "q": "How does God make things in vv. 3, 6, 9 and 14? What words keep coming back?",
+          "note": "“And God said,” “and it was so,” and “God saw that it was good.” He speaks, and it is."
+        },
+        {
+          "q": "What is different about the making of man (vv. 26–28)?",
+          "core": true,
+          "note": "God says “Let Us make man in Our image.” He makes them male and female, blesses them, and gives them the earth to fill and to rule over its creatures."
+        },
+        {
+          "q": "What does God do on the seventh day (2:1–3)?",
+          "note": "He rests from his work, blesses the day and makes it holy. Not because he is tired: his work is complete."
+        }
+      ],
+      "think": [
+        {
+          "q": "The sun and moon, worshiped as gods by Israel's neighbors, are only “two great lights” God sets in the sky (vv. 14–18). What does that teach about who is God?",
+          "note": "Nothing in creation is divine. Sun, moon and stars serve the Creator and serve his creatures. To worship them is to worship what God made instead of God."
+        },
+        {
+          "q": "What does it mean that man is made “in the image of God” (v. 27)? What does it say about every person you meet?",
+          "core": true,
+          "note": "Human beings reflect God, represent him on earth, rule creation under him, and are made to know him. Every person, of every age, condition and nation, bears that dignity ({Genesis 9:6}; {James 3:9}). Male and female bear it alike.",
+          "teach": [
+            "In the beginning God created the heavens and the earth ({Genesis 1:1|1:1}). He speaks, and it is so; he sees that it is good. On the sixth day he says, “Let Us make man in Our image” ({Genesis 1:26|1:26}): “in the image of God He created him; male and female He created them” ({Genesis 1:27|1:27}). He blesses them and gives them the earth to fill and to rule. God sees all he has made, and it is “very good” ({Genesis 1:31|1:31}). On the seventh day he rests ({Genesis 2:2-3|2:2–3})."
+          ]
+        },
+        {
+          "q": "Everything God makes is good, and at the end “very good” (v. 31). How should that shape the way Christians see the body, food, work and the world?",
+          "note": "Creation is good, not something to escape. Evil is not part of God's making; it comes in later, as an intruder (chapter 3). The body, food, work and the world are gifts to receive with thanks ({1 Timothy 4:4})."
+        }
+      ],
+      "live": [
+        {
+          "q": "God worked six days and rested on the seventh (2:2–3). What would a rhythm of work and rest that honors God look like for you?",
+          "core": true
+        }
+      ],
+      "pray": "Praise God as the Maker of heaven and earth. Thank him that he made you, and every person around you, in his image.",
+      "week": "Read 2:4–25 before we meet.",
+      "leader": {
+        "purpose": "That the group worships God as the Creator of all things, and sees the dignity of every person made in his image.",
+        "firm": "God alone is eternal, and he made all things, the heavens and the earth, out of nothing by his word (1:1, 3; {Hebrews 11:3}). Nothing in creation is God. Man, male and female, is made in God's image, blessed and set to rule the earth under him (1:26–28). All that God made was very good (1:31).",
+        "misread": [
+          "Christians read the days of Genesis 1 in more than one way: as six ordinary days, a few thousand years ago; as long ages; as a framework that arranges creation in two sets of three days; or as the days in which God set up the world as his temple. Some also hold that God formed living things through long processes he governed. Faithful Christians hold each of these views. All agree on what the chapter teaches: God made all things from nothing, by his word, in order and good, and man is made in his image.",
+          "“Let Us make man” (1:26): from the church fathers on, many have heard here a first hint of the Trinity, which the New Testament makes plain ({John 1:1-3}). Others read it as God speaking with his heavenly court. The text does not stop on it; keep the group on its point."
+        ]
+      }
+    },
+    {
+      "title": "Not Good to Be Alone",
+      "ref": "Genesis 2:4-25",
+      "readings": [["Genesis 2:4-17", "The garden"], ["Genesis 2:18-25", "The woman"]],
+      "recall": "Last time we read that God made man in his image. What did he give man and woman to do (1:28)?",
+      "setting": "Genesis now looks closer at the sixth day. God is called “the LORD God”: LORD in capitals stands for his own name, which he made known to Israel. Eden means delight.",
+      "start": "Where is a place you have felt most at home?",
+      "look": [
+        {
+          "q": "How does the LORD God make the man (v. 7)? What makes him alive?",
+          "core": true,
+          "note": "From the dust of the ground, and God breathes into his nostrils the breath of life. Made of earth, and made alive by God."
+        },
+        {
+          "q": "Find the Tigris and the Euphrates on the map (vv. 10–14). What do the rivers tell you about Eden?",
+          "map": "gen-eden",
+          "note": "Eden is told as a real place, in the east, well watered and rich. Two of its rivers are known; two are not."
+        },
+        {
+          "q": "What work and what command does God give the man (vv. 15–17)?",
+          "core": true,
+          "note": "To cultivate and keep the garden. He may eat freely from every tree, except the tree of the knowledge of good and evil; on the day he eats of it he will surely die."
+        },
+        {
+          "q": "What is the first thing God calls “not good” (v. 18)? What does he do about it (vv. 19–22)?",
+          "core": true,
+          "note": "“It is not good for the man to be alone.” He brings the animals, and none is suited to the man. Then he makes the woman from the man's side and brings her to him."
+        }
+      ],
+      "think": [
+        {
+          "q": "God put the man in the garden “to cultivate and keep it” (v. 15) before sin came in. What does that say about work?",
+          "note": "Work is part of the good creation, not a curse. Sin will make it toilsome (3:17–19), but it was good from the start."
+        },
+        {
+          "q": "God gives a wide freedom with one limit and a warning (vv. 16–17). What does that show about the man's life with God?",
+          "note": "The gift is generous: every tree but one. The one limit calls for trust. God, not man, decides what is good and evil."
+        },
+        {
+          "q": "Read vv. 23–24, and how Jesus quotes them in {Mark 10:6-9}. What is marriage in God's design?",
+          "core": true,
+          "note": "One man and one woman, leaving father and mother, joined to each other as one flesh, for life. Jesus takes Genesis 1 and 2 together and adds, “what God has joined together, let man not separate.”",
+          "teach": [
+            "The LORD God forms the man from the dust and breathes life into him ({Genesis 2:7|2:7}). He plants a garden in Eden and puts the man there “to cultivate and keep it” ({Genesis 2:15|2:15}), free to eat from every tree but one ({Genesis 2:16-17|2:16–17}). “It is not good for the man to be alone” ({Genesis 2:18|2:18}), so God makes the woman and brings her to him. “For this reason a man will leave his father and mother and be united to his wife, and they will become one flesh” ({Genesis 2:24|2:24})."
+          ]
+        }
+      ],
+      "live": [
+        {
+          "q": "How can this group honor marriage, and care for those who are single, so that no one here is “alone” (v. 18)?",
+          "core": true,
+          "note": "Ask for one concrete step: a meal, a visit, prayer for a marriage under strain."
+        }
+      ],
+      "pray": "Thank God for his good gifts of life, work and marriage. Pray for the marriages and for the single people among you.",
+      "week": "Read chapter 3 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God's good design for life, work and marriage before sin came in.",
+        "firm": "God formed man from the dust and gave him life (2:7). Work and God's command were part of the good creation (2:15–17). God made the woman for the man, a helper suited to him and his equal in nature (2:18–23). Marriage is God's design: one man and one woman, leaving their parents and joined as one flesh, as Jesus affirms (2:24; {Mark 10:6-9}).",
+        "misread": [
+          "“Helper” (2:18) does not mean lesser. The same Hebrew word is used of God helping his people ({Psalm 33:20}). The woman is the man's equal, made from his own side and suited to him.",
+          "Being single is not a lesser life. Jesus was single, and Paul calls singleness a gift ({1 Corinthians 7:7}). For all God's people, verse 18 is answered in his family, the church, as well as in marriage.",
+          "Many readers see chapter 2 as a closer look at the sixth day, told from the garden; its order follows the subject, not the clock."
+        ]
+      }
+    },
+    {
+      "title": "The Fall",
+      "ref": "Genesis 3:1-24",
+      "readings": [["Genesis 3:1-13", "The serpent"], ["Genesis 3:14-24", "Curse and promise"]],
+      "recall": "Last time God put the man in the garden. What one command did he give (2:16–17)?",
+      "setting": "The serpent is later named: “that ancient serpent called the devil and Satan” ({Revelation 12:9}). Cherubim are mighty angels who guard the holy presence of God.",
+      "start": "When you were a child, what did you do when you were caught doing something wrong?",
+      "look": [
+        {
+          "q": "How does the serpent twist God's word (vv. 1–5)? Compare 2:16–17.",
+          "core": true,
+          "note": "He makes the one limit sound like a ban on every tree, flatly denies the warning, and suggests that God is holding back something good."
+        },
+        {
+          "q": "What does the woman see in the fruit, and what do the man and woman do (v. 6)?",
+          "note": "Good for food, pleasing to the eye, desirable for gaining wisdom. She eats and gives to her husband, who is with her, and he eats."
+        },
+        {
+          "q": "What changes at once (vv. 7–10)?",
+          "core": true,
+          "note": "Their eyes are opened, they know they are naked and cover themselves, they hide from God, and they are afraid."
+        },
+        {
+          "q": "When God questions them, whom does each one blame (vv. 11–13)?",
+          "note": "The man blames the woman, and God who gave her (“The woman whom You gave me”). The woman blames the serpent."
+        }
+      ],
+      "think": [
+        {
+          "q": "God tells the serpent that the woman's seed “will crush your head” (v. 15). Why have Christians called this verse the first gospel?",
+          "core": true,
+          "note": "In the curse comes the first promise of a Savior: a child of the woman who will defeat the serpent, though wounded in doing it. It is fulfilled in Christ, born of a woman ({Galatians 4:4}), who destroyed the devil's work ({Hebrews 2:14}; {1 John 3:8}).",
+          "teach": [
+            "The serpent asks, “Did God really say...?” ({Genesis 3:1|3:1}) and promises, “You will not surely die” ({Genesis 3:4|3:4}). The woman eats, and gives to her husband, and he eats ({Genesis 3:6|3:6}). They hide from God. God curses the serpent and promises that the woman's seed will crush its head: “He will crush your head, and you will strike his heel” ({Genesis 3:15|3:15}). He makes them garments of skin and sends them out of the garden ({Genesis 3:21-24|3:21–24})."
+          ]
+        },
+        {
+          "q": "Sin first breaks trust: with God, who they now hide from, and with each other, whom they now blame (vv. 7–13). Where do you see that in the world now?",
+          "note": "Shame, hiding, fear and blame are the marks of sin in every age. The rest of the chapter adds pain, toil and death."
+        },
+        {
+          "q": "Before he sends them out, God makes them garments of skin (v. 21). What does that show about him?",
+          "chart": ["g-garden"],
+          "note": "Grace in the middle of judgment. God himself covers their shame. Many have seen here a first hint that covering sin will cost a life."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you hear the serpent's question, “Did God really say?” (v. 1), in your own life? How will you answer it?",
+          "core": true
+        }
+      ],
+      "pray": "Confess your sins honestly, without blaming. Thank God for the promised seed of the woman who has crushed the serpent's head.",
+      "week": "Read chapter 4 before we meet.",
+      "leader": {
+        "purpose": "That the group sees how sin came into the world and breaks our trust in God and each other, and how God at once promised a Savior.",
+        "firm": "The first man and woman, made good, chose to distrust and disobey God at the serpent's urging (3:1–6). Sin brought shame, fear, blame, pain and death, and shut them out of the garden and from the tree of life (3:7–24; {Romans 5:12}). In the same breath God promised the seed of the woman who would crush the serpent's head, fulfilled in Jesus Christ (3:15; {Romans 16:20}).",
+        "misread": [
+          "All Christians confess that through Adam's sin, sin and death came to all ({Romans 5:12-19}), and that everyone needs the grace of Christ. They describe what we inherit differently. Catholics teach that we inherit original sin as the loss of original holiness, not as personal guilt; baptism takes it away, while an inclination to sin remains. The Orthodox speak of inheriting mortality and a wounded nature, not Adam's guilt. Lutheran and Reformed Protestants teach that Adam's guilt and a corrupt nature pass to all.",
+          "In 3:15 the Latin Vulgate reads ‘she shall crush your head’; the Hebrew reads ‘he’ or ‘it’, the woman's seed, as modern Catholic translations also give it. From the early Fathers on, Catholics and the Orthodox have also seen in ‘the woman’ Mary, the new Eve, mother of the Savior. All agree that the promise is fulfilled in Christ, born of a woman ({Galatians 4:4})."
+        ]
+      }
+    },
+    {
+      "title": "Sin Crouching at the Door",
+      "ref": "Genesis 4:1-26",
+      "readings": [["Genesis 4:1-16", "Cain and Abel"], ["Genesis 4:17-26", "Cain's line and Seth's"]],
+      "recall": "Last time God promised that the woman's seed would crush the serpent's head (3:15). What else did God do for Adam and Eve before he sent them out (3:21)?",
+      "setting": "Outside the garden. Abel kept flocks; Cain worked the ground. Names in these chapters often carry a meaning or a hope.",
+      "start": "What is the hardest thing about watching someone else be praised?",
+      "look": [
+        {
+          "q": "What do Cain and Abel bring to the LORD, and how does he respond (vv. 3–5)? Compare {Hebrews 11:4}.",
+          "core": true,
+          "note": "Cain brings some of the fruit of the ground; Abel the firstborn of his flock and their fat portions. The LORD looks with favor on Abel and his offering, not on Cain's. Hebrews says Abel offered “by faith.”"
+        },
+        {
+          "q": "What does God warn Cain in vv. 6–7?",
+          "core": true,
+          "note": "If he does right he will be accepted. If not, “sin is crouching at your door; it desires you, but you must master it.”"
+        },
+        {
+          "q": "What happens in the field, and how does Cain answer God (vv. 8–9)?",
+          "chart": ["g-cain"],
+          "note": "He kills his brother. Asked where Abel is: “I do not know!” and “Am I my brother's keeper?”"
+        },
+        {
+          "q": "What does Lamech boast about (vv. 23–24)? How has sin grown from Cain to Lamech?",
+          "note": "He killed a young man for wounding him, and boasts of vengeance seventy-sevenfold. Murder has become a song. Meanwhile cities, music and metalwork appear (vv. 17–22): culture grows, and so does sin."
+        }
+      ],
+      "think": [
+        {
+          "q": "God speaks to Cain before he kills (vv. 6–7). What does that show about God, and about temptation?",
+          "core": true,
+          "note": "God warns and invites even an angry man. Sin is pictured as a beast waiting at the door, wanting to master us. Cain had a choice. By God's grace sin need not rule us ({Romans 6:12-14}).",
+          "teach": [
+            "Cain and Abel bring offerings. The LORD looks with favor on Abel's but not on Cain's, and Cain is angry. God warns him: “sin is crouching at your door; it desires you, but you must master it” ({Genesis 4:7|4:7}). Cain kills his brother and asks, “Am I my brother's keeper?” ({Genesis 4:9|4:9}). Yet God puts a mark on Cain so that no one will kill him ({Genesis 4:15|4:15}). The chapter ends with Seth, and men “began to call upon the name of the LORD” ({Genesis 4:26|4:26})."
+          ]
+        },
+        {
+          "q": "“Am I my brother's keeper?” (v. 9). How would God answer Cain's question?",
+          "core": true,
+          "note": "We are responsible for one another. John points to Cain as the opposite of love ({1 John 3:11-15}): whoever hates his brother is a murderer at heart."
+        },
+        {
+          "q": "Cain is punished, yet God protects him (vv. 13–15). Why would God show mercy to a murderer?",
+          "note": "Vengeance belongs to God, not to whoever finds Cain. God's patience leaves room for repentance, even for the guilty."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where is sin crouching at your door right now: anger, envy, resentment (v. 7)? What would mastering it look like this week?",
+          "core": true
+        }
+      ],
+      "pray": "Ask God for grace to master the sin crouching at your door. Pray for anyone you are tempted to resent.",
+      "week": "Read 5:1–6:4, from Adam to Noah. Then read 6:5–7:24.",
+      "leader": {
+        "purpose": "That the group sees how sin spreads from the garden into the family, and hears God's warning and his mercy.",
+        "firm": "God looks at the heart of the worshiper: Abel offered by faith ({Hebrews 11:4}). Sin seeks to master us, and we are called to master it (4:7). Hatred leads to murder, and we are responsible for our brother ({1 John 3:12}). God judges sin, yet shows mercy even to the guilty (4:11–15), and people began to call on the name of the LORD (4:26).",
+        "misread": [
+          "The text does not say exactly why God accepted Abel's offering and not Cain's. Hebrews says Abel offered “by faith” ({Hebrews 11:4}); some point also to Abel's giving the firstborn and the best. It was not that grain was wrong and animals right: the Law later commands grain offerings ({Leviticus 2:1}).",
+          "Cain's wife (v. 17) puzzles readers. Adam and Eve had other sons and daughters (5:4); in the first generations brothers and sisters married, before God later forbade it in the Law ({Leviticus 18:9})."
+        ]
+      }
+    },
+    {
+      "title": "The Flood",
+      "ref": "Genesis 6:5-7:24",
+      "readings": [["Genesis 6:5-22", "Noah found favor"], ["Genesis 7:1-24", "The waters came"]],
+      "recall": "Last time God warned Cain that sin was crouching at his door. How had sin grown by the time of Lamech (4:23–24)?",
+      "setting": "Many ancient peoples told of a great flood. Genesis tells it as God's judgment on a violent world and his rescue of one family. A cubit was about eighteen inches, so the ark was about 450 feet long.",
+      "start": "When have you seen someone stand alone for what was right?",
+      "look": [
+        {
+          "q": "What does the LORD see in the world, and what does he feel (6:5–7)?",
+          "core": true,
+          "chart": ["g-flood"],
+          "note": "Great wickedness: every inclination of the thoughts of man's heart only evil all the time. He regrets that he made man, and he is grieved in his heart."
+        },
+        {
+          "q": "How is Noah different (6:8–9)?",
+          "core": true,
+          "note": "“Noah, however, found favor in the eyes of the LORD.” He was righteous and blameless among the people of his time, and he walked with God."
+        },
+        {
+          "q": "What does God tell Noah to do, and how does Noah respond (6:13–22)?",
+          "note": "Build an ark, and God will keep his covenant with him (6:18). Noah did everything precisely as God commanded him (6:22)."
+        },
+        {
+          "q": "Who shuts the door of the ark (7:16)? What happens to everything outside (7:21–23)?",
+          "note": "The LORD shut him in. Every living thing on the land outside perished; only Noah and those with him in the ark were left."
+        }
+      ],
+      "think": [
+        {
+          "q": "Read 6:8, then 6:9. Which comes first, God's favor or Noah's righteousness? Why does the order matter?",
+          "core": true,
+          "note": "Noah found favor: grace comes first. His righteous life and his obedience follow, by faith ({Hebrews 11:7}). People are saved by God's grace through faith, in every age.",
+          "teach": [
+            "The LORD sees that the wickedness of man is great, and he is grieved that he made man ({Genesis 6:5-6|6:5–6}). “Noah, however, found favor in the eyes of the LORD” ({Genesis 6:8|6:8}). God tells him to build an ark, and Noah does everything God commands ({Genesis 6:22|6:22}). The LORD shuts him in ({Genesis 7:16|7:16}), the waters cover the earth, and only Noah and those with him in the ark are left ({Genesis 7:23|7:23})."
+          ]
+        },
+        {
+          "q": "The LORD “regretted that He had made man” and was grieved (6:6). What does that say about how God feels about sin?",
+          "note": "God does not make mistakes or change his mind like a man ({Numbers 23:19}). Scripture speaks in human words of his real grief and holy anger at evil. Sin is not small to him; it wounds what he made good."
+        },
+        {
+          "q": "Jesus and Peter use the flood as a picture of what is to come ({Matthew 24:37-39}; {1 Peter 3:20-21}). What does it teach about judgment and salvation?",
+          "core": true,
+          "note": "Judgment is real and can come suddenly while life goes on as usual. There is one way of safety, and God provides it. Peter sees in the ark a picture of salvation, and says that baptism, which corresponds to it, now saves you, not as a washing of the body but as an appeal to God, through the resurrection of Jesus Christ ({1 Peter 3:21})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Noah did what God commanded when no one else did (6:22). Where is God asking you to obey even if those around you do not?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he provides a way of rescue from judgment. Ask for faith to obey him when others do not.",
+      "week": "Read 8:1–9:17 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God's grief and judgment over sin, and his grace in saving Noah, a picture of salvation in Christ.",
+        "firm": "God sees and judges the evil of mankind (6:5–7; 7:21–23). Noah found favor with God and, by faith, obeyed him (6:8, 22; {Hebrews 11:7}). God himself provided the way of rescue and shut Noah in (7:16). The flood is a picture of the judgment to come and of salvation in Christ ({Matthew 24:37-39}; {1 Peter 3:20-21}).",
+        "misread": [
+          "Christians differ on whether the flood covered the whole globe or the whole world of that region. Genesis tells it as a real event, and Jesus speaks of it so. The teaching does not wait on settling the extent.",
+          "{Genesis 6:1-4}, with the “sons of God” and the Nephilim, is read in different ways: as angels, as the line of Seth, or as kings. Do not let it take the session."
+        ]
+      }
+    },
+    {
+      "title": "The Rainbow Covenant",
+      "ref": "Genesis 8:1-9:17",
+      "readings": [["Genesis 8:1-22", "God remembered Noah"], ["Genesis 9:1-17", "The sign in the clouds"]],
+      "recall": "Last time the LORD shut Noah in the ark. What happened to everything outside (7:23)?",
+      "setting": "The waters stay on the earth for months. A covenant is a binding promise, often sealed with a sign. Ararat is the mountain country north of Mesopotamia.",
+      "start": "What is a promise someone made to you that they kept?",
+      "look": [
+        {
+          "q": "“But God remembered Noah” (8:1). What does God do next? Find the mountains of Ararat on the map (8:4).",
+          "core": true,
+          "map": "gen-ararat",
+          "note": "He sends a wind, and the waters go down. The ark comes to rest on the mountains of Ararat. To remember, with God, is to act on his promise."
+        },
+        {
+          "q": "What is the first thing Noah does when he leaves the ark, and what does the LORD promise (8:20–22)?",
+          "core": true,
+          "chart": ["g-noah"],
+          "note": "He builds an altar and offers burnt offerings. The LORD promises never again to curse the ground because of man, and that seedtime and harvest, summer and winter, day and night will not cease."
+        },
+        {
+          "q": "What does God say about human life in 9:5–6, and why?",
+          "note": "He will require an accounting for the life of man; whoever sheds man's blood is answerable, because God made man in his own image."
+        },
+        {
+          "q": "What does God promise in 9:8–17, and what is the sign?",
+          "note": "Never again to destroy all life by a flood. The rainbow in the clouds is the sign of an everlasting covenant with every living creature; when God sees it, he will remember."
+        }
+      ],
+      "think": [
+        {
+          "q": "The LORD promises never again to curse the ground, “even though every inclination of his heart is evil from his youth” (8:21). Why would God keep the world going when people have not changed?",
+          "core": true,
+          "note": "The flood did not cure the human heart; only God can make a new one. His patience keeps the world going so that his plan to save can unfold ({Romans 2:4}; {2 Peter 3:9}).",
+          "teach": [
+            "God remembers Noah, and the waters go down ({Genesis 8:1|8:1}). Noah builds an altar, and the LORD promises that “as long as the earth endures,” seedtime and harvest will not cease ({Genesis 8:22|8:22}). God blesses Noah's family and says that whoever sheds man's blood is answerable, “for in His own image God has made mankind” ({Genesis 9:6|9:6}). He sets his rainbow in the clouds as the sign of an everlasting covenant with every living creature ({Genesis 9:13-16|9:13–16})."
+          ]
+        },
+        {
+          "q": "Why does God ground the worth of human life in his image (9:6)? What follows for how we treat life at its beginning and its end?",
+          "core": true,
+          "note": "Every human life is sacred because it bears God's image. Taking innocent life strikes at God's image. Christians have drawn from this the protection of the unborn, the weak, the sick and the old."
+        },
+        {
+          "q": "God's covenant is with “every living creature” (9:10). What does that say about his care for his world?",
+          "note": "He keeps creation going for all its creatures, and every harvest is his faithfulness. His people are to care for what he cares for."
+        }
+      ],
+      "live": [
+        {
+          "q": "The rainbow reminds God of his promise (9:16). Which of God's promises do you most need to remember this week?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for his patience and for every seedtime and harvest. Pray for the protection of human life.",
+      "week": "Read 9:18–10:32, Noah's sons and the nations. Then read 11:1–12:9.",
+      "leader": {
+        "purpose": "That the group sees God's faithfulness after judgment, his patience with a sinful world, and the worth of every human life.",
+        "firm": "God remembered Noah and made a covenant never again to destroy all life by a flood, sealed with the rainbow (8:1; 9:11–17). In his patience he keeps the world and its seasons, though the human heart is still evil (8:21–22). Human life has worth because man is made in God's image, and shedding innocent blood is a grave wrong (9:5–6).",
+        "misread": [
+          "9:6 grounds justice for murder. Christians differ on whether it requires the death penalty today: some hold that the state may still use it, others that it should not; the Catholic Church now teaches that it is not to be used. All agree that human life must be protected and murder justly punished.",
+          "9:3 gives animals for food; it is no license for cruelty. God's covenant includes the animals too (9:10)."
+        ]
+      }
+    },
+    {
+      "title": "Babel and the Call of Abram",
+      "ref": "Genesis 11:1-12:9",
+      "readings": [["Genesis 11:1-9", "Babel"], ["Genesis 11:10-32", "From Shem to Abram"], ["Genesis 12:1-9", "Go"]],
+      "recall": "Last time God set his rainbow in the clouds. What did he promise (9:11)?",
+      "setting": "Shinar is southern Mesopotamia, later called Babylonia, where cities built great stepped temple towers. The name Babel sounds like the Hebrew word for confuse. Ur was a great city near the Persian Gulf; Haran lay far up the Euphrates.",
+      "start": "Where have you seen people try to build something to make a name for themselves?",
+      "look": [
+        {
+          "q": "What do the people want to build, and why (11:4)?",
+          "core": true,
+          "chart": ["g-babel"],
+          "note": "A city with a tower reaching to the heavens, to make a name for themselves and not be scattered: the opposite of God's command to fill the earth (9:1)."
+        },
+        {
+          "q": "What does the LORD do (11:5–9)?",
+          "note": "He comes down to see the tower (it is so small that he must come down to see it), confuses their language and scatters them over the earth."
+        },
+        {
+          "q": "Find Ur, Haran and Shechem on the map (11:31; 12:5–6). What does God tell Abram to leave, and what does he promise (12:1–3)?",
+          "core": true,
+          "map": "gen-abram",
+          "note": "His country, his kindred and his father's household. God will make him a great nation, bless him, make his name great, and make him a blessing; all the families of the earth will be blessed through him."
+        },
+        {
+          "q": "What does Abram do when he reaches Canaan (12:6–8)?",
+          "note": "The LORD appears and promises the land to his offspring. Abram builds altars and calls on the name of the LORD."
+        }
+      ],
+      "think": [
+        {
+          "q": "At Babel people want to “make a name for ourselves” (11:4). In 12:2 God says to Abram, “I will make your name great.” What is the difference?",
+          "core": true,
+          "note": "Pride grabs; grace gives. God's answer to the scattered nations is one man through whom all nations will be blessed. At Pentecost the gospel is heard in many languages ({Acts 2:6}).",
+          "teach": [
+            "At Babel people build a tower so that they may make a name for themselves ({Genesis 11:4|11:4}). The LORD confuses their language and scatters them ({Genesis 11:9|11:9}). Then he calls Abram to leave his country and his father's house, and promises, “I will make you into a great nation, and I will bless you; I will make your name great” ({Genesis 12:2|12:2}): “all the families of the earth will be blessed through you” ({Genesis 12:3|12:3}). So Abram goes, as the LORD told him ({Genesis 12:4|12:4})."
+          ]
+        },
+        {
+          "q": "Abram was seventy-five (12:4), and he went without knowing where he was going ({Hebrews 11:8}). What did it take to obey?",
+          "note": "Faith in God's word alone. He had a promise and no map."
+        },
+        {
+          "q": "God promises that all the families of the earth will be blessed through Abram (12:3). How does Paul read this in {Galatians 3:8}?",
+          "core": true,
+          "note": "As the gospel announced ahead of time: God would justify the Gentiles by faith. The blessing comes through Christ, Abraham's seed ({Galatians 3:16})."
+        }
+      ],
+      "live": [
+        {
+          "q": "What has God asked you to leave behind, or to go toward, in following him (12:1, 4)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he chose to bless all the families of the earth through Abraham's seed, Jesus Christ. Pray for the nations.",
+      "week": "Read 12:10–14:16. Then go on to part 2, which begins with Abram and Melchizedek (14:17).",
+      "leader": {
+        "purpose": "That the group sees human pride scattered at Babel, and God's answer: the call of Abram, through whom all nations will be blessed.",
+        "firm": "Human pride seeks a name apart from God, and God judges it (11:4–9). Then God acts in grace: he calls Abram and promises to make him a great nation and to bless all the families of the earth through him (12:1–3). That blessing comes in Christ, Abraham's seed ({Galatians 3:8}; {Galatians 3:16}). Abram believed and went (12:4; {Hebrews 11:8}).",
+        "misread": [
+          "Babel does not teach that many languages or cultures are evil. The nations are part of God's plan (10:32), and in the end people from every nation and tongue worship together ({Revelation 7:9})."
+        ]
+      }
+    }
+  ]
+}

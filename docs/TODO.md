@@ -37,8 +37,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Jerusalem on the last night, a chart of the last sayings and the promised Spirit); the whole-book John guide is retired and
   /study-guides/john/ redirects, old session links to the matching new session. **Mark built in two parts** (2026-12-21):
   `mark-1-8.json` "Who Is This?" (eight sessions) and `mark-8-16.json` "The Way of the Cross" (ten), split at Peter's confession,
-  three maps and a chart each; the whole-book Mark guide is retired and /study-guides/mark/ redirects the same way. Next: Genesis,
-  James, Isaiah, then the four hand-built ones, then new books (Luke).
+  three maps and a chart each; the whole-book Mark guide is retired and /study-guides/mark/ redirects the same way. **Genesis
+  built in two parts** (2026-12-21): `genesis-1-11.json` "In the Beginning" (seven sessions) and `genesis-12-50.json` "The God of
+  Promise" (ten), three maps and a chart each (the far maps cut from the world sheet); the thirteen-session guide is retired and
+  /study-guides/genesis/ redirects. Next: James, Isaiah, then the four hand-built ones, then new books (Luke).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

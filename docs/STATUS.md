@@ -1,6 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Genesis in the new shape, two parts. /study-guides/genesis-1-11/ "In the Beginning", seven sessions from
+> creation to the call of Abram, with maps of the rivers of Eden, the mountains of Ararat and the road from Ur to Canaan, and a
+> chart of sin and grace. /study-guides/genesis-12-50/ "The God of Promise", ten sessions from Melchizedek to Joseph's last words,
+> with maps of Beersheba to Moriah, Jacob's road home by the Jabbok, and Hebron to Dothan, and a chart of God's promises.
+> N - theology read the doctrine; their changes are in. A study-guide map region may now carry a shorter name of its own. The
+> thirteen-session Genesis guide retires: /study-guides/genesis/ and its leader's page redirect, old session links to the nearest
+> new session.)
 > 2026-12-21 (Step 6b: Mark in the new shape, two parts split at Peter's confession. /study-guides/mark-1-8/ "Who Is This?",
 > eight sessions of 17–34 verses, with maps of where the crowds came from, the crossing of the lake and the journey through Tyre,
 > Sidon and the Decapolis, and a chart of what everyone says about Jesus. /study-guides/mark-8-16/ "The Way of the Cross", ten

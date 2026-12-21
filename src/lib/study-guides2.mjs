@@ -92,15 +92,16 @@ export function mapView(id, m) {
   const lakes = base.lakes.map(unpack).filter(inBox).map(p => path(p, true));
   const rivers = base.rivers.map(r => unpack(r[1])).filter(inBox).map(p => path(p, false));
   const coast = base.coast.map(unpack).filter(inBox).map(p => path(p, false));
-  // A region is its id, or [id, lat, lon] to place its name where the map has room.
+  // A region is its id, or [id, lat, lon] to place its name where the map has room, or [id, lat, lon, name] to give it
+  // a shorter name than the Maps page's (Mesopotamia, not Mesopotamia (Padan-Aram)).
   const areas = (m.regions || []).map(spec => {
-    const [rid, nla, nlo] = Array.isArray(spec) ? spec : [spec];
+    const [rid, nla, nlo, name] = Array.isArray(spec) ? spec : [spec];
     const r = regions.find(z => z.id === rid);
     const per = r && (r.periods.find(p => p.fromYear <= 30 && p.toYear >= 30) || r.periods[0]);
     if (!per) return null;
     const pts = per.coords;
     const cla = pts.reduce((t, p) => t + p[0], 0) / pts.length, clo = pts.reduce((t, p) => t + p[1], 0) / pts.length;
-    return { label: r.label, color: r.color, d: path(pts, true), lx: x(nlo ?? clo), ly: y(nla ?? cla) };
+    return { label: name || r.label, color: r.color, d: path(pts, true), lx: x(nlo ?? clo), ly: y(nla ?? cla) };
   }).filter(Boolean);
   const places = (m.places || []).map(([pid, label, side, lat, lon]) => {
     const c = lat != null ? { lat, lon } : coords[pid];

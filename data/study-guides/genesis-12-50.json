@@ -1,0 +1,714 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Part 2 of Genesis; part 1 is genesis-1-11.json. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "genesis-12-50",
+  "book": "genesis",
+  "title": "Genesis 12–50: The God of Promise",
+  "sessions_line": "10 sessions",
+  "part": "Part 2 of 2: chapters 12–50",
+  "intro": "God promised Abraham a land, a great nation, and a blessing for all the families of the earth. Then he made him wait. Ten meetings follow that promise through four generations: Abraham believing, Isaac spared, Jacob scheming and wrestling, Joseph sold and raised up. Every one of them sins, and through them all God keeps his word, until Joseph can say, “what you intended against me for evil, God intended for good.”",
+  "key_verse": "Genesis 50:20",
+  "overview": [
+    "This is the second part of the study; the first is <a href=\"/study-guides/genesis-1-11/\">Genesis 1–11: In the Beginning</a>. Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Again and again God speaks a promise, and again and again something stands in its way: old age, a brother's anger, a family's sin, a prison. The chart below follows the promises. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "promise",
+    "title": "The promise",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What God promises or says", "What stood in the way"],
+    "groups": [
+      ["To Abraham", [
+        ["pr-stars", "Count the stars", "Genesis 15:5-6"],
+        ["pr-land", "This land", "Genesis 15:18"],
+        ["pr-name", "A new name", "Genesis 17:4-8"],
+        ["pr-son", "Sarah will have a son", "Genesis 18:10-14"],
+        ["pr-moriah", "On the mountain", "Genesis 22:16-18"]
+      ]],
+      ["To Isaac's sons", [
+        ["pr-blessing", "Isaac's blessing", "Genesis 27:27-29"],
+        ["pr-israel", "A new name for Jacob", "Genesis 32:28"]
+      ]],
+      ["To Joseph's brothers", [
+        ["pr-good", "God intended it for good", "Genesis 50:20"]
+      ]]
+    ]
+  },
+  "maps": {
+    "gen-moriah": {
+      "title": "From Beersheba to Moriah",
+      "box": [[31.1, 34.6], [31.95, 35.6]],
+      "regions": [],
+      "places": [["beersheba", "Beersheba", "right"], ["hebron", "Hebron", "right"], ["moriah", "Moriah?", "left"]],
+      "labels": [["Salt Sea", 31.45, 35.5, "water"]],
+      "caption": "Abraham lived at Beersheba (21:33; 22:19). The land of Moriah was three days' walk away (22:4), some fifty miles. The place shown is the temple mount at Jerusalem, where 2 Chronicles 3:1 sets Mount Moriah; Genesis names only “the land of Moriah.”"
+    },
+    "gen-jacob": {
+      "title": "Jacob comes home",
+      "box": [[31.78, 35.02], [32.42, 35.86]],
+      "regions": [["region-gilead", 32.33, 35.76]],
+      "places": [["bethel", "Bethel", "left"], ["shechem", "Shechem", "left"], ["succoth", "Succoth", "left"], ["penuel", "Peniel", "right"]],
+      "labels": [["Jordan River", 31.95, 35.53, "river"], ["Jabbok River", 32.09, 35.7, "river"]],
+      "caption": "Coming home from Haran, far to the north, Jacob crossed the Jabbok at night, at the place he named Peniel (32:22, 30). Then he went on to Succoth and Shechem (33:17–18), and back to Bethel, where God had met him twenty years before (35:1). Peniel and Succoth are shown at their likely sites."
+    },
+    "gen-joseph": {
+      "title": "Hebron, Shechem and Dothan",
+      "box": [[31.3, 34.6], [32.6, 35.75]],
+      "regions": [],
+      "places": [["hebron", "Hebron", "right"], ["shechem", "Shechem", "right"], ["dothan", "Dothan", "right"]],
+      "labels": [["Salt Sea", 31.45, 35.5, "water"], ["Jordan River", 32.1, 35.52, "river"]],
+      "caption": "Joseph walked from Hebron to Shechem, some fifty miles, and on to Dothan (37:14–17). The traders came from Gilead, across the Jordan, on the way down to Egypt (37:25), far to the southwest."
+    }
+  },
+  "related": [
+    ["Genesis 1–11: In the Beginning (part 1)", "/study-guides/genesis-1-11/"]
+  ],
+  "sessions": [
+    {
+      "title": "Counted as Righteous",
+      "ref": "Genesis 14:17-15:21",
+      "readings": [["Genesis 14:17-24", "Melchizedek"], ["Genesis 15:1-21", "The covenant"]],
+      "setting": "Abram has rescued his nephew Lot from four kings who raided the region (14:1–16). Salem is probably Jerusalem. In chapter 15 God makes a covenant in an old way: those who made it walked between the halves of animals, as if to say, may this be done to me if I break my word.",
+      "start": "What is a promise you have waited a long time to see kept?",
+      "look": [
+        {
+          "q": "Who is Melchizedek, what does he bring, and what does he say (14:18–20)? What does Abram give him?",
+          "core": true,
+          "note": "King of Salem and priest of God Most High. He brings out bread and wine and blesses Abram and God Most High. Abram gives him a tenth of everything."
+        },
+        {
+          "q": "What does Abram tell the king of Sodom, and why (14:21–24)?",
+          "note": "He will take nothing, not even a thread or a sandal strap, so that the king can never say he made Abram rich."
+        },
+        {
+          "q": "What is Abram afraid of, and what does God promise him (15:1–5)?",
+          "core": true,
+          "chart": ["pr-stars"],
+          "note": "He has no heir; a servant will inherit. God: a son from his own body, and offspring as many as the stars."
+        },
+        {
+          "q": "Who passes between the pieces (15:17)? What does God promise in 15:18?",
+          "chart": ["pr-land"],
+          "note": "A smoking firepot and a flaming torch: God alone, while Abram sleeps. He gives the land to Abram's offspring."
+        }
+      ],
+      "think": [
+        {
+          "q": "“Abram believed the LORD, and it was credited to him as righteousness” (15:6). How do Paul and James use this verse ({Romans 4:3}; {James 2:23})?",
+          "core": true,
+          "note": "Paul: Abram was counted righteous by believing God's promise, before he did any work of the Law. James: that faith was living and obedient, and it was shown when Abraham offered Isaac. Faith receives; true faith also obeys.",
+          "teach": [
+            "Melchizedek, king of Salem, brings out bread and wine, for he is “priest of God Most High,” and he blesses Abram ({Genesis 14:18-20|14:18–20}). God tells Abram, “Now look to the heavens and count the stars” and “So shall your offspring be” ({Genesis 15:5|15:5}). “Abram believed the LORD, and it was credited to him as righteousness” ({Genesis 15:6|15:6}). That night a smoking firepot and a flaming torch pass between the pieces, and the LORD makes a covenant with Abram ({Genesis 15:17-18|15:17–18})."
+          ]
+        },
+        {
+          "q": "Only God passes between the pieces (15:17); Abram is asleep. What does that say about who keeps this covenant?",
+          "core": true,
+          "note": "God binds himself alone. The promise rests on his faithfulness, not Abram's ({Hebrews 6:13-18})."
+        },
+        {
+          "q": "Hebrews calls Jesus a priest “in the order of Melchizedek” ({Hebrews 5:6}; {Hebrews 7:1-3}). What in 14:18–20 points to Christ?",
+          "note": "A king of righteousness and of peace (Salem) who is also a priest, who blesses Abraham, and whose beginning and end are not recorded. Christ is our King and our priest forever."
+        }
+      ],
+      "live": [
+        {
+          "q": "Abram believed God when nothing he could see had changed (15:5–6). What promise of God do you need to believe this week, though you cannot yet see it?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he counts faith as righteousness and keeps his own promises. Bring him what you are waiting for.",
+      "week": "Read chapter 16, Hagar and Ishmael. Then read 17:1–18:15.",
+      "leader": {
+        "purpose": "That the group sees Abram counted righteous by believing God's promise, and God binding himself by covenant to keep it.",
+        "firm": "Abram believed the LORD, and God credited it to him as righteousness (15:6): God's people are accepted through faith in his promise, not by their works ({Romans 4:3-5}). God made the covenant alone, binding himself to keep it (15:17–18). Melchizedek, priest of God Most High, points to Christ, our priest forever ({Hebrews 7:1-3}).",
+        "misread": [
+          "Paul and James quote 15:6 for different points and do not contradict each other ({Romans 4:9-10}; {James 2:21-23}). Christians describe justification differently: Protestants speak of righteousness credited through faith alone; Catholics and the Orthodox of a righteousness given and growing, through faith working in love. All teach that it is God's free gift in Christ, not earned.",
+          "Melchizedek's bread and wine (14:18): from the early church on, Catholics and the Orthodox have seen in them a figure of the Eucharist, offered by a priest. Many Protestants see a meal of welcome and blessing, and note that Hebrews draws the line to Christ through Melchizedek's priesthood rather than his meal. All agree Melchizedek points to Christ."
+        ]
+      }
+    },
+    {
+      "title": "Is Anything Too Difficult for the LORD?",
+      "ref": "Genesis 17:1-18:15",
+      "readings": [["Genesis 17:1-27", "A new name and a sign"], ["Genesis 18:1-15", "Visitors at Mamre"]],
+      "recall": "Last time God passed between the pieces. What did Abram do in 15:6, and what did God credit it as?",
+      "setting": "Thirteen years after Hagar bore Ishmael (16:16; 17:1). Abram is ninety-nine, and Sarai about ninety. Other peoples practiced circumcision too, but here God makes it the sign of his covenant with Abraham's household.",
+      "start": "What is something you once thought could never happen, that did?",
+      "look": [
+        {
+          "q": "How does God name himself in 17:1, and what does he ask of Abram?",
+          "note": "“I am God Almighty.” Walk before me and be blameless."
+        },
+        {
+          "q": "What new names does God give, and what do they promise (17:5, 15–16)?",
+          "core": true,
+          "chart": ["pr-name"],
+          "note": "Abram becomes Abraham, father of many nations; Sarai becomes Sarah, mother of nations, with kings among her descendants."
+        },
+        {
+          "q": "How does Abraham respond to the promise of a son, and what does God answer (17:17–21)?",
+          "note": "He falls on his face and laughs, and asks that Ishmael might live before God. God: Sarah will bear a son, Isaac (meaning he laughs), and the covenant will be with him; Ishmael too will be blessed."
+        },
+        {
+          "q": "What does the LORD ask when Sarah laughs (18:13–14)?",
+          "core": true,
+          "chart": ["pr-son"],
+          "note": "“Is anything too difficult for the LORD?” In about a year Sarah will have a son."
+        }
+      ],
+      "think": [
+        {
+          "q": "Why does God wait until Abraham and Sarah are past all hope (17:17; 18:11) before giving the son?",
+          "core": true,
+          "note": "So that the child is plainly God's gift, not their achievement. Paul says Abraham faced the fact that his body was as good as dead, and grew strong in faith ({Romans 4:19-21}).",
+          "teach": [
+            "The LORD appears to Abram at ninety-nine: “I am God Almighty; walk before Me and be blameless” ({Genesis 17:1|17:1}). He renames him Abraham, father of many nations ({Genesis 17:5|17:5}), gives circumcision as the sign of the covenant ({Genesis 17:10-11|17:10–11}), and promises a son through Sarah. At Mamre three visitors come. Sarah laughs at the promise, and the LORD asks, “Is anything too difficult for the LORD?” ({Genesis 18:14|18:14})."
+          ]
+        },
+        {
+          "q": "Circumcision was a sign in the body (17:9–14). How does the New Testament speak of it ({Romans 4:11}; {Colossians 2:11-12})?",
+          "note": "Paul calls it a seal of the righteousness Abraham had by faith. In Christ the true circumcision is of the heart, and Colossians links it with baptism."
+        },
+        {
+          "q": "Abraham runs to serve three strangers (18:2–8). What does {Hebrews 13:2} draw from this?",
+          "note": "Hospitality: some have entertained angels without knowing it. Here the LORD himself came to Abraham's tent (18:1, 13)."
+        }
+      ],
+      "live": [
+        {
+          "q": "What in your life looks too difficult for the LORD? Bring it to him with 18:14.",
+          "core": true
+        }
+      ],
+      "pray": "Praise God Almighty, for whom nothing is too difficult. Bring him the hard things you named.",
+      "week": "Read 18:16–19:29 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God confirm his covenant with new names and a sign, and learns that nothing is too difficult for the LORD.",
+        "firm": "God Almighty confirms his everlasting covenant with Abraham and his offspring and gives circumcision as its sign (17:1–14). He promises a son through Sarah, beyond all natural hope, and keeps his word (17:19; 18:14; 21:1–2). Nothing is too difficult for the LORD.",
+        "misread": [
+          "Christians differ on how circumcision relates to baptism. Churches that baptize infants see baptism as the covenant sign that takes the place of circumcision ({Colossians 2:11-12}) and give it to the children of believers; others hold that the sign of the new covenant is for those who profess faith. All agree the outward sign needs the inward reality, a circumcised heart ({Romans 2:28-29}).",
+          "Who are the three visitors (18:2)? One is called the LORD (18:13), and two are later called angels (19:1). Many, from the early church on, have seen a visit of the Son before his birth; the Orthodox icon of the Trinity draws on this scene. Keep the group on the promise."
+        ]
+      }
+    },
+    {
+      "title": "The Judge of All the Earth",
+      "ref": "Genesis 18:16-19:29",
+      "readings": [["Genesis 18:16-33", "Abraham pleads"], ["Genesis 19:1-29", "Sodom"]],
+      "recall": "Last time the LORD asked, “Is anything too difficult for the LORD?” What had he promised Sarah (18:10)?",
+      "setting": "Sodom and Gomorrah were cities of the plain near the Salt Sea, where Lot had chosen to live (13:10–13). The outcry against them had reached the LORD (18:20).",
+      "start": "Who prayed for you when you did not know it?",
+      "look": [
+        {
+          "q": "Why does the LORD tell Abraham what he is about to do (18:17–19)?",
+          "note": "Abraham is chosen to teach his household to keep the way of the LORD by doing righteousness and justice."
+        },
+        {
+          "q": "How does Abraham plead for Sodom, and how far does he go (18:23–32)?",
+          "core": true,
+          "note": "From fifty righteous down to ten. He is bold, and humble: he is “but dust and ashes” (18:27)."
+        },
+        {
+          "q": "What do the men of Sodom demand, and what does Lot offer (19:4–9)?",
+          "note": "They surround the house and demand the visitors so that they may have relations with them. Lot offers his daughters instead: a shocking offer from a man shaped by the city."
+        },
+        {
+          "q": "How do the angels bring Lot's family out, and what happens to Lot's wife (19:15–26)?",
+          "core": true,
+          "note": "Lot hesitates; the angels take them by the hand, because the LORD had compassion on them (19:16). Lot's wife looks back and becomes a pillar of salt."
+        }
+      ],
+      "think": [
+        {
+          "q": "“Will not the Judge of all the earth do what is right?” (18:25). What does Abraham know about God that makes him bold to pray?",
+          "core": true,
+          "note": "God is just: he will not treat the righteous like the wicked. He is also merciful. Abraham's prayer appeals to God's own character.",
+          "teach": [
+            "The LORD tells Abraham that the outcry against Sodom is great ({Genesis 18:20|18:20}). Abraham draws near and pleads: “Will not the Judge of all the earth do what is right?” ({Genesis 18:25|18:25}). The LORD agrees to spare the city for ten righteous. That evening the men of Sodom surround Lot's house ({Genesis 19:4-5|19:4–5}). The angels lead Lot's family out, and the LORD rains fire on the cities ({Genesis 19:24|19:24}). God remembered Abraham and brought Lot out ({Genesis 19:29|19:29})."
+          ]
+        },
+        {
+          "q": "What was Sodom's sin? Read {Ezekiel 16:49-50} and {Jude 1:7} with 19:4–9.",
+          "core": true,
+          "note": "Ezekiel names pride, excess, ease and neglect of the poor, and detestable acts. Jude names sexual immorality and perversion. Chapter 19 shows a city ready to do violence to strangers. Scripture names all of it."
+        },
+        {
+          "q": "Lot's wife looked back (19:26). Jesus says, “Remember Lot's wife!” ({Luke 17:32}). What was she holding on to?",
+          "note": "Her heart stayed in Sodom. We cannot cling to a world under judgment and walk out of it at the same time."
+        }
+      ],
+      "live": [
+        {
+          "q": "Abraham prayed for a city under judgment (18:23–32). For which place or people will you pray like that this week?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for your town and your nation as Abraham prayed for Sodom, trusting the Judge of all the earth.",
+      "week": "Read 19:30–20:18. Then read 22:1–19 before we meet.",
+      "leader": {
+        "purpose": "That the group learns from Abraham to pray boldly to a just and merciful God, and sees both God's judgment on sin and his rescue of Lot.",
+        "firm": "The Judge of all the earth does what is right: he judges wickedness and does not treat the righteous like the wicked (18:25). He hears the prayers of his people and remembers them (19:29). Sodom was judged for its pride, cruelty and sexual immorality ({Ezekiel 16:49-50}; {Jude 1:7}). God brought Lot out in compassion, not because he deserved it (19:16).",
+        "misread": [
+          "Some say Sodom's sin was only a failure of hospitality. Scripture names more: pride, excess and neglect of the poor ({Ezekiel 16:49-50}), and sexual immorality and perversion ({Jude 1:7}). The men demanded violent sex with men (19:5). The church has consistently taught from Scripture that sexual relations belong only within the marriage of a man and a woman. Be firm on that, and gentle with those who struggle.",
+          "The text does not approve Lot's offer of his daughters (19:8). Genesis reports it plainly, and what follows (19:30–38) shows how deeply Sodom had shaped his family. Peter calls Lot righteous, distressed by the city's evil ({2 Peter 2:7-8}), but not blameless."
+        ]
+      }
+    },
+    {
+      "title": "The LORD Will Provide",
+      "ref": "Genesis 22:1-19",
+      "recall": "Last time Abraham pleaded for Sodom. Whom did God remember, and whom did he bring out (19:29)?",
+      "setting": "Isaac, the promised son, was born when Abraham was a hundred (21:1–5). Now he is old enough to carry wood up a mountain. A burnt offering was wholly given to God on the altar.",
+      "start": "What is the most precious thing you have ever been asked to give up?",
+      "look": [
+        {
+          "q": "What does God ask of Abraham (v. 2)? Notice how he describes Isaac.",
+          "core": true,
+          "note": "“Take your son,” and then “your only son Isaac, whom you love.” Every word makes it harder."
+        },
+        {
+          "q": "Find Beersheba and Moriah on the map. What does Abraham do early the next morning, and what does he tell his servants (vv. 3–5)?",
+          "core": true,
+          "map": "gen-moriah",
+          "note": "He rises early and goes, without delay. To the servants: we will worship, and then we will come back to you. He expects to return with Isaac."
+        },
+        {
+          "q": "What does Isaac ask, and how does Abraham answer (vv. 7–8)?",
+          "note": "Where is the lamb? “God Himself will provide the lamb for the burnt offering, my son.”"
+        },
+        {
+          "q": "What stops Abraham, and what does God provide (vv. 11–14)?",
+          "note": "The angel of the LORD calls from heaven. A ram is caught by its horns in a thicket. Abraham names the place The LORD Will Provide."
+        }
+      ],
+      "think": [
+        {
+          "q": "Hebrews says Abraham reasoned that God could raise the dead ({Hebrews 11:17-19}). How does that explain v. 5?",
+          "core": true,
+          "note": "God had promised offspring through Isaac. Abraham trusted that God would keep that promise even if Isaac died, so he could say they would both come back."
+        },
+        {
+          "q": "Isaac carries the wood up the mountain (v. 6), and a ram dies in his place (v. 13). How does this point to Jesus ({John 1:29}; {Romans 8:32})?",
+          "core": true,
+          "note": "A beloved only son carrying the wood of his own sacrifice; a substitute given by God. Isaac was spared; God did not spare his own Son, the Lamb of God, but gave him up for us all.",
+          "teach": [
+            "God tests Abraham: “Take your son ... your only son Isaac, whom you love” ({Genesis 22:2|22:2}), and offer him on a mountain. Abraham rises early and goes. Isaac asks where the lamb is; Abraham answers, “God Himself will provide the lamb for the burnt offering, my son” ({Genesis 22:8|22:8}). The angel stops him, and Abraham offers a ram in Isaac's place ({Genesis 22:13|22:13}). He names the place The LORD Will Provide, and God swears to bless all nations through his offspring ({Genesis 22:16-18|22:16–18})."
+          ]
+        },
+        {
+          "q": "God swears by himself (v. 16) and repeats his promise (vv. 17–18). Why seal it with an oath now?",
+          "chart": ["pr-moriah"],
+          "note": "Abraham's faith has been proved, and God binds himself with an oath so that his people may have strong hope ({Hebrews 6:13-18}). The blessing for all nations comes through Abraham's offspring."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you hold so tightly that it competes with God? What would it look like to trust him with it (v. 12)?",
+          "core": true
+        },
+        {
+          "q": "Where do you need to trust this week that the LORD will provide (v. 14)?"
+        }
+      ],
+      "pray": "Thank God that he did not spare his own Son but gave him up for us. Trust him with what you hold most dear.",
+      "week": "Read 22:20–26:35: Sarah's death, a wife for Isaac, Abraham's death, and the birth of Jacob and Esau. Then read 27:1–45.",
+      "leader": {
+        "purpose": "That the group sees Abraham's tested faith, and in the son spared and the ram given, the Father who gave his own Son.",
+        "firm": "God tested Abraham, and Abraham obeyed, trusting that God would keep his promise through Isaac, even by raising him from the dead (22:1–10; {Hebrews 11:17-19}). God provided a ram in Isaac's place (22:13–14). The scene points to the Father who did not spare his own Son ({Romans 8:32}) and to Jesus, the Lamb of God ({John 1:29}).",
+        "misread": [
+          "God does not approve child sacrifice; he forbids it ({Leviticus 18:21}; {Jeremiah 7:31}). Here he stops the knife and provides the sacrifice himself.",
+          "God tested Abraham (v. 1); he does not tempt anyone to sin ({James 1:13}). The test proves and strengthens faith.",
+          "Many, Jewish and Christian, place Moriah at Jerusalem, where the temple later stood ({2 Chronicles 3:1}). Genesis names only the land of Moriah."
+        ]
+      }
+    },
+    {
+      "title": "The Stolen Blessing",
+      "ref": "Genesis 27:1-45",
+      "readings": [["Genesis 27:1-29", "Jacob deceives his father"], ["Genesis 27:30-45", "Esau's cry"]],
+      "recall": "Last time Abraham named the mountain The LORD Will Provide. What did God provide, and in whose place (22:13)?",
+      "setting": "Isaac married Rebekah. Before her twins were born, the LORD told her, “the older will serve the younger” (25:23). Esau, the elder, later sold his birthright to Jacob for a bowl of stew (25:29–34). A father's blessing could not be taken back.",
+      "start": "When have you tried to get something good the wrong way?",
+      "look": [
+        {
+          "q": "What does Isaac plan, and who overhears (27:1–6)?",
+          "note": "To bless Esau privately, though God had said the older would serve the younger (25:23). Rebekah hears."
+        },
+        {
+          "q": "What does Rebekah plan, and how does Jacob deceive his father (27:6–27)? Count the lies.",
+          "core": true,
+          "note": "Goats cooked like game, Esau's clothes, skins on his hands. “I am Esau, your firstborn.” He even says the LORD gave him success in the hunt (27:20)."
+        },
+        {
+          "q": "What does Isaac's blessing give Jacob (27:27–29)?",
+          "chart": ["pr-blessing"],
+          "note": "The richness of the land, nations bowing to him, lordship over his brothers, and the promise to Abraham: those who curse him are cursed, and those who bless him are blessed (12:3)."
+        },
+        {
+          "q": "How do Isaac and Esau react when Esau comes in (27:30–41)?",
+          "core": true,
+          "note": "Isaac trembles violently. Esau lets out a loud and bitter cry: “Bless me too, O my father!” Then he plans to kill Jacob."
+        }
+      ],
+      "think": [
+        {
+          "q": "God had said the older would serve the younger (25:23), yet every person in this family sins to get their way. How does God's purpose go forward through their sins?",
+          "core": true,
+          "note": "God's purpose is not stopped by sin, and it does not excuse sin. Jacob receives the blessing and reaps deceit: his uncle Laban will deceive him (29:25). Paul cites this family to show that God chooses by grace ({Romans 9:10-13}).",
+          "teach": [
+            "Isaac means to bless Esau. Rebekah dresses Jacob in Esau's clothes, and Jacob lies to his blind father: “I am Esau, your firstborn” ({Genesis 27:19|27:19}). Isaac blesses him with the richness of the land and lordship over his brothers ({Genesis 27:28-29|27:28–29}). Then Esau comes in, and he lets out “a loud and bitter cry” ({Genesis 27:34|27:34}). He plans to kill Jacob, and Jacob must flee ({Genesis 27:41-43|27:41–43})."
+          ]
+        },
+        {
+          "q": "Hebrews calls Esau “godless” for selling his birthright ({Hebrews 12:16-17}). What did he value, and what did he despise (25:34)?",
+          "note": "A meal now over God's promise later. Esau despised his birthright (25:34). His tears afterward were for the lost blessing, not for his sin."
+        },
+        {
+          "q": "Jacob got the blessing and lost his home (27:42–45). What does this family show about getting God's gifts by our own schemes?",
+          "core": true,
+          "note": "The blessing was God's to give. Scheming brought fear, exile and a broken family. Jacob will be gone twenty years, and Rebekah never sees him again."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you tempted to scheme for something instead of waiting for God to give it (27:6–10)?",
+          "core": true
+        }
+      ],
+      "pray": "Confess where you scheme instead of trusting. Thank God that his purpose stands, and pray for peace in divided families.",
+      "week": "Read 27:46–31:55: Jacob's dream at Bethel, his years with Laban, his marriages and his children. Then read chapter 32.",
+      "leader": {
+        "purpose": "That the group sees God's purpose stand through a family's sins, and counts the cost of grasping at blessing our own way.",
+        "firm": "God chose Jacob before he was born, by grace and not by works (25:23; {Romans 9:10-13}). God's purpose went forward, but the sins of Isaac, Rebekah, Jacob and Esau were real sins with bitter results (27:34–45). Despising God's gifts, as Esau did, is godlessness ({Hebrews 12:16-17}).",
+        "misread": [
+          "Genesis does not approve Jacob's deceit because God's purpose went forward. Jacob is deceived in turn (29:25) and must face his brother.",
+          "Paul uses this family when he speaks of God's choosing ({Romans 9:10-13}). Christians differ on how God's choice relates to human response: Reformed teaching stresses God's free choice; Catholic, Orthodox, Wesleyan and other teaching gives a larger place to God's foreknowledge and to our free response. All agree that salvation is by God's grace, not by human merit."
+        ]
+      }
+    },
+    {
+      "title": "Wrestling with God",
+      "ref": "Genesis 32:1-32",
+      "readings": [["Genesis 32:1-21", "Afraid of Esau"], ["Genesis 32:22-32", "At the Jabbok"]],
+      "recall": "Last time Jacob took Esau's blessing by deceit and had to flee. What did God promise him at Bethel on the way (28:15)?",
+      "setting": "Twenty years later. Jacob, rich in flocks and with a large family, has left his uncle Laban in Haran to go home (31:41). Esau lives in Seir, to the south. The Jabbok is a river that runs west into the Jordan.",
+      "start": "What fear have you had to face head on?",
+      "look": [
+        {
+          "q": "What news reaches Jacob, and what does he do (32:6–8)?",
+          "note": "Esau is coming with four hundred men. Jacob is greatly afraid and divides his people into two camps."
+        },
+        {
+          "q": "What does Jacob say in his prayer (32:9–12)?",
+          "core": true,
+          "note": "He reminds God of his command and promise, confesses, “I am unworthy of all the kindness and faithfulness You have shown Your servant,” and asks to be saved from Esau."
+        },
+        {
+          "q": "Find the Jabbok and Peniel on the map (32:22, 30). What happens to Jacob there in the night (32:24–29)?",
+          "core": true,
+          "map": "gen-jacob",
+          "chart": ["pr-israel"],
+          "note": "A man wrestles with him until daybreak and wrenches his hip. Jacob: “I will not let you go unless you bless me.” He is given a new name: Israel."
+        },
+        {
+          "q": "What does Jacob name the place, and why (32:30–31)?",
+          "note": "Peniel, face of God: “I have seen God face to face, and yet my life was spared.” He leaves limping."
+        }
+      ],
+      "think": [
+        {
+          "q": "The man asks Jacob his name (32:27). Why must Jacob say his name before he receives a new one?",
+          "core": true,
+          "note": "Jacob means he grasps the heel, a deceiver. The last time his father asked who he was, he said, “I am Esau” (27:19). Now he owns who he is, and God gives him a new name: Israel, he struggles with God.",
+          "teach": [
+            "Afraid of meeting Esau, Jacob prays, “I am unworthy of all the kindness and faithfulness You have shown Your servant” ({Genesis 32:10|32:10}). Alone at night by the Jabbok, a man wrestles with him until daybreak. Jacob says, “I will not let you go unless you bless me” ({Genesis 32:26|32:26}). He is told, “Your name will no longer be Jacob, but Israel” ({Genesis 32:28|32:28}). He names the place Peniel: “I have seen God face to face, and yet my life was spared” ({Genesis 32:30|32:30}). He leaves limping."
+          ]
+        },
+        {
+          "q": "Jacob leaves blessed and limping (32:31). Why would God bless him with a wound?",
+          "core": true,
+          "note": "Jacob's own strength had always been his way of getting things. God broke it, and left him leaning on God. Paul learned the same: God's power is made perfect in weakness ({2 Corinthians 12:9})."
+        },
+        {
+          "q": "Compare Jacob's prayer (32:9–12) with how he dealt with trouble twenty years before (27:19). What has changed, and what has not?",
+          "note": "Now he prays, humbly, on God's promise. He still plans and sends gifts to win Esau over (32:13–21). God changes his people over years."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jacob held on: “I will not let you go unless you bless me” (32:26). What would holding on to God in prayer look like for you this week?",
+          "core": true
+        }
+      ],
+      "pray": "Hold on to God in prayer, honest about who you are, and ask for his blessing.",
+      "week": "Read chapters 33–36: Jacob meets Esau, and the years in Canaan. Then read chapter 37.",
+      "leader": {
+        "purpose": "That the group sees God meet a frightened schemer, break his strength and give him a new name, and learns to cling to God in prayer.",
+        "firm": "God keeps his promises, even to an unworthy man (32:9–12; 28:15). In the wrestling God humbled Jacob's strength and blessed him, giving him a new name, Israel (32:24–29). Jacob saw God face to face and lived, by God's mercy (32:30). God's blessing often comes through weakness ({2 Corinthians 12:9}).",
+        "misread": [
+          "Who wrestled with Jacob? The text says “a man” (32:24); Jacob says he saw God face to face (32:30); Hosea speaks of the angel ({Hosea 12:4}). Many, from the early church on, have seen here the Son of God before his birth. All agree that in this struggle Jacob met God.",
+          "This is not a model for forcing God's hand. Jacob's strength was broken, and he was left clinging and asking."
+        ]
+      }
+    },
+    {
+      "title": "Joseph and His Brothers",
+      "ref": "Genesis 37:1-36",
+      "readings": [["Genesis 37:1-11", "The dreamer"], ["Genesis 37:12-36", "Sold"]],
+      "recall": "Last time God gave Jacob a new name. What was it (32:28)?",
+      "setting": "Jacob had twelve sons by four women. Joseph and Benjamin were the sons of Rachel, the wife he loved, who died giving birth to Benjamin (35:16–19). The family lived near Hebron. The traders who passed by carried spices from Gilead down to Egypt.",
+      "start": "Who was the favorite in your family, or at school? How did the others feel?",
+      "look": [
+        {
+          "q": "How does Jacob show his love for Joseph, and how do the brothers respond (37:3–4)?",
+          "core": true,
+          "note": "He makes him a richly made robe. They hate Joseph and cannot speak a kind word to him."
+        },
+        {
+          "q": "What are Joseph's two dreams, and how do his brothers and father react (37:5–11)?",
+          "note": "Sheaves bowing to his sheaf; sun, moon and eleven stars bowing to him. The brothers hate him more and are jealous; his father rebukes him but keeps the matter in mind."
+        },
+        {
+          "q": "Find Hebron, Shechem and Dothan on the map (37:14, 17). What do the brothers plan when they see Joseph coming (37:18–20)? Who argues for something else (37:21–27)?",
+          "core": true,
+          "map": "gen-joseph",
+          "note": "To kill him and throw him into a cistern. Reuben says not to kill him, meaning to rescue him later; Judah says to sell him instead."
+        },
+        {
+          "q": "How do they hide what they have done, and how does Jacob grieve (37:31–35)?",
+          "note": "They dip Joseph's robe in a goat's blood and let Jacob conclude a wild animal killed him. He refuses comfort: “I will go down to Sheol mourning for my son.”"
+        }
+      ],
+      "think": [
+        {
+          "q": "The brothers deceive their father with a goat and a garment (37:31–33), just as Jacob once deceived his own father (27:9, 15–16). What does this show about sin in families?",
+          "core": true,
+          "note": "Sin reaps what it sows, and patterns pass down. The deceiver is deceived. Only God's grace breaks the pattern, as the rest of Genesis shows.",
+          "teach": [
+            "Jacob loves Joseph more than his other sons and makes him a richly made robe ({Genesis 37:3|37:3}). Joseph dreams that his family will bow to him, and his brothers hate him all the more ({Genesis 37:8|37:8}). At Dothan they plot to kill him, then sell him to traders bound for Egypt ({Genesis 37:28|37:28}). They dip his robe in a goat's blood, and Jacob refuses to be comforted: “I will go down to Sheol mourning for my son” ({Genesis 37:35|37:35})."
+          ]
+        },
+        {
+          "q": "God is not mentioned once in chapter 37. Where is he? Look ahead to 45:5–8 and 50:20.",
+          "core": true,
+          "note": "Hidden, and at work. Even the brothers' evil serves his purpose to save many lives."
+        },
+        {
+          "q": "Reuben and Judah each stop the murder, but neither does what is right (37:21–22, 26–27). What does that say about half-measures against sin?",
+          "note": "Reuben means well but fails; Judah turns murder into profit. Watch Judah later: he offers himself in place of Benjamin (44:33)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Envy grew into hatred and then into cruelty (37:4, 11, 18). Where is envy growing in you, and how will you deal with it this week?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for families torn by favoritism and envy. Thank God that he is at work even when he seems absent.",
+      "week": "Read chapter 38, Judah and Tamar. Then read 39:1–40:23.",
+      "leader": {
+        "purpose": "That the group sees how favoritism and envy tear a family apart, and that God is at work even when he is not named.",
+        "firm": "Favoritism, envy and hatred are sins that grow, from the heart into cruelty (37:3–4, 18–20; {James 3:16}). The brothers' deceit repeats their father's, and sin bears bitter fruit in families (37:31–35). God is not named in this chapter, but he is working his purpose through it (45:5–8; 50:20).",
+        "misread": [
+          "Joseph's dreams came from God, but telling them so freely to brothers who already hated him was not wise. The chapter shows faults on every side, and God's purpose working through them all.",
+          "Jacob's favoritism does not excuse the brothers' hatred. Each is answerable for his own sin."
+        ]
+      }
+    },
+    {
+      "title": "The LORD Was with Joseph",
+      "ref": "Genesis 39:1-40:23",
+      "readings": [["Genesis 39:1-23", "Potiphar's house"], ["Genesis 40:1-23", "The prison"]],
+      "recall": "Last time Joseph's brothers sold him. Where was he taken, and to whom was he sold (37:36)?",
+      "setting": "Egypt was the great power of the day. Potiphar was captain of Pharaoh's guard. Joseph was seventeen when he was sold (37:2) and thirty when he stood before Pharaoh (41:46).",
+      "start": "When has doing the right thing cost you something?",
+      "look": [
+        {
+          "q": "How often does chapter 39 say that the LORD was with Joseph (39:2–3, 21, 23)? What did that look like?",
+          "core": true,
+          "note": "Four times. Joseph prospered, his master trusted him with everything, and even in prison the warden put him in charge."
+        },
+        {
+          "q": "How does Joseph answer Potiphar's wife, and what does he do (39:7–12)?",
+          "core": true,
+          "note": "“So how could I do such a great evil and sin against God?” He refuses day after day, and when she grabs him he runs, leaving his cloak in her hand."
+        },
+        {
+          "q": "What happens to Joseph after he does right (39:19–20)?",
+          "note": "He is falsely accused and put in prison. Once again a garment is used to tell a lie about him."
+        },
+        {
+          "q": "What does Joseph say about dreams (40:8), and what does he ask the cupbearer (40:14–15)? What happens (40:23)?",
+          "note": "“Don't interpretations belong to God?” He asks to be remembered to Pharaoh. The cupbearer forgets him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Joseph calls adultery a sin “against God” (39:9). Why does he see it that way, when no one else would know?",
+          "core": true,
+          "note": "God sees. It would betray his master's trust and wrong the woman, but above all it is sin against God ({Psalm 51:4}). Joseph does not argue with temptation; he runs ({1 Corinthians 6:18}).",
+          "teach": [
+            "In Egypt “the LORD was with Joseph” ({Genesis 39:2|39:2}), and Potiphar puts him in charge of everything. When Potiphar's wife tries to seduce him, Joseph refuses: “how could I do such a great evil and sin against God?” ({Genesis 39:9|39:9}). Falsely accused, he is put in prison, but the LORD is with him there too ({Genesis 39:21|39:21}). He interprets the dreams of Pharaoh's cupbearer and baker, asking, “Don't interpretations belong to God?” ({Genesis 40:8|40:8}). But the cupbearer forgets him ({Genesis 40:23|40:23})."
+          ]
+        },
+        {
+          "q": "Joseph does right and ends up in prison (39:20). What does this chapter teach about what it means for God to be with someone?",
+          "core": true,
+          "note": "Not that life goes smoothly. God is present in slavery and prison, giving faithfulness and favor, and working a purpose Joseph cannot yet see."
+        },
+        {
+          "q": "The cupbearer forgot Joseph for two full years (40:23; 41:1). How do you keep trusting God when people forget you?",
+          "note": "God did not forget. His timing brought Joseph out on the day Pharaoh needed him."
+        }
+      ],
+      "live": [
+        {
+          "q": "Joseph ran (39:12). What temptation do you need to run from instead of standing near it?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he is with his people in prison as well as in success. Ask for strength to run from temptation.",
+      "week": "Read chapters 41–43: Pharaoh's dreams, Joseph made ruler, and his brothers' journeys to Egypt. Then read 44:1–45:15.",
+      "leader": {
+        "purpose": "That the group sees God with Joseph in slavery, temptation and prison, and learns to be faithful when it costs.",
+        "firm": "The LORD was with Joseph in every place, in success and in prison (39:2–3, 21–23). Sexual sin is sin against God, and the right answer to temptation is to refuse and to flee (39:9–12; {1 Corinthians 6:18}). Doing right may bring suffering, but God does not abandon his people. Interpretations, and the future, belong to God (40:8).",
+        "misread": [
+          "God's presence does not promise an easy life. Joseph was with God and still a slave, slandered and forgotten.",
+          "This is not a lesson in reading our own dreams. Joseph's gift was given for a purpose in God's plan, and he points every time to God, not to himself (40:8; 41:16)."
+        ]
+      }
+    },
+    {
+      "title": "God Sent Me Ahead",
+      "ref": "Genesis 44:1-45:15",
+      "readings": [["Genesis 44:1-34", "The silver cup"], ["Genesis 45:1-15", "I am Joseph"]],
+      "recall": "Last time Joseph was forgotten in prison. How did he come to rule Egypt (41:14–41)?",
+      "setting": "Joseph is now governor of Egypt, second only to Pharaoh. In the famine his brothers have come twice to buy grain and do not recognize him. He has tested them, and made them bring Benjamin, Rachel's other son.",
+      "start": "When have you seen a broken relationship made whole?",
+      "look": [
+        {
+          "q": "How does Joseph test his brothers with the cup (44:1–13)? What do they do when it is found in Benjamin's sack?",
+          "note": "They tear their clothes and all go back to the city together. They do not abandon Rachel's son, as they once abandoned Joseph."
+        },
+        {
+          "q": "What does Judah confess, and what does he offer (44:16, 33–34)?",
+          "core": true,
+          "note": "“God has exposed the iniquity of your servants.” He offers to stay as a slave in Benjamin's place, for his father's sake."
+        },
+        {
+          "q": "What does Joseph do when he can no longer hold back (45:1–4)?",
+          "core": true,
+          "note": "He sends everyone out, weeps aloud, and says, “I am Joseph.” His brothers are terrified."
+        },
+        {
+          "q": "How does Joseph explain what happened (45:5–8)? Count how many times he says God sent him.",
+          "core": true,
+          "note": "Three times. God sent him ahead to save lives; “it was not you who sent me here, but God.”"
+        }
+      ],
+      "think": [
+        {
+          "q": "Judah, who once sold his brother for silver (37:26–27), now offers himself as a slave in Benjamin's place (44:33). What has happened to him?",
+          "core": true,
+          "note": "Repentance shown in deeds. The man who sold one son of Rachel now gives himself for the other. From Judah's line will come the one who gives himself for many.",
+          "teach": [
+            "Joseph's cup is found in Benjamin's sack. Judah says, “God has exposed the iniquity of your servants” ({Genesis 44:16|44:16}), and offers to stay as a slave in the boy's place ({Genesis 44:33|44:33}). Joseph can hold back no longer: “I am Joseph” ({Genesis 45:3|45:3}). He tells his brothers, “do not be distressed or angry with yourselves that you sold me into this place, because it was to save lives that God sent me before you” ({Genesis 45:5|45:5})."
+          ]
+        },
+        {
+          "q": "Joseph says, “it was not you who sent me here, but God” (45:8). How can that be true when the brothers did sell him?",
+          "note": "Both are true. They sinned, and they are answerable; God ruled over their sin for good. The same is said of the cross ({Acts 2:23})."
+        },
+        {
+          "q": "Why did Joseph test his brothers before he told them who he was (44:1–17)?",
+          "note": "To see whether they had changed: whether they would abandon Rachel's other son as they had abandoned him."
+        }
+      ],
+      "live": [
+        {
+          "q": "Joseph forgave those who had wronged him deeply (45:4–15). Whom do you need to forgive, and what would the first step be?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for his rule that turns evil to good. Ask for grace to forgive as you have been forgiven.",
+      "week": "Read 45:16–49:33: Jacob goes down to Egypt and blesses his sons. Then read chapter 50.",
+      "leader": {
+        "purpose": "That the group sees true repentance in Judah, full forgiveness in Joseph, and God's hand ruling over evil for good.",
+        "firm": "God sent Joseph ahead to save lives: he rules over all things, even human sin, for his good purpose (45:5–8). That does not excuse the brothers; they sinned (44:16; 50:20). True repentance shows itself in changed deeds, as when Judah offers himself in Benjamin's place (44:33). Joseph forgives and restores his brothers (45:4–15).",
+        "misread": [
+          "God's rule over evil does not make him the author of sin. The brothers meant evil and are accountable; God's purpose stood over and through their wrong ({Acts 2:23}).",
+          "Forgiveness is not pretending the wrong did not happen. Joseph names it (“the one you sold into Egypt,” 45:4) and forgives it."
+        ]
+      }
+    },
+    {
+      "title": "God Intended It for Good",
+      "ref": "Genesis 50:1-26",
+      "readings": [["Genesis 50:1-14", "Jacob buried"], ["Genesis 50:15-26", "Joseph's last words"]],
+      "recall": "Last time Joseph told his brothers who he was. Who did he say had sent him to Egypt (45:8)?",
+      "setting": "Jacob lived seventeen years in Egypt and has died, after blessing his sons (49:33). He asked to be buried in Canaan, in the cave Abraham bought, where Abraham and Sarah, Isaac and Rebekah, and Leah lay (49:29–32).",
+      "start": "What is something hard in your past that you now see God used for good?",
+      "look": [
+        {
+          "q": "Where do Joseph and his brothers bury Jacob, and why there (50:5, 12–13)?",
+          "note": "In Canaan, in the cave of Machpelah, in the land God promised. Even in death Jacob holds to the promise."
+        },
+        {
+          "q": "What are the brothers afraid of after Jacob dies, and what do they do (50:15–18)?",
+          "core": true,
+          "note": "That Joseph will now pay them back. They send a message asking forgiveness, then come and bow down: the dream fulfilled."
+        },
+        {
+          "q": "How does Joseph answer them (50:19–21)?",
+          "core": true,
+          "chart": ["pr-good"],
+          "note": "He weeps. “Am I in the place of God?” What they meant for evil, God meant for good, to save many lives. He promises to provide for them and their children."
+        },
+        {
+          "q": "What does Joseph ask before he dies, and why (50:24–25)?",
+          "note": "That they carry his bones up from Egypt when God brings them back to the land. He believes God will keep his promise ({Hebrews 11:22})."
+        }
+      ],
+      "think": [
+        {
+          "q": "Read 50:20 slowly. What does it say about evil, about God, and about the end God has in view?",
+          "core": true,
+          "note": "Two intentions in one event. The evil was real. God's purpose was greater, and it was to save many lives. The cross is the greatest case of this ({Acts 4:27-28}).",
+          "teach": [
+            "After Jacob dies, Joseph's brothers fear he will pay them back. Joseph weeps and answers, “Am I in the place of God?” ({Genesis 50:19|50:19}). “As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people” ({Genesis 50:20|50:20}). Before he dies he says, “God will surely visit you and bring you up from this land” ({Genesis 50:24|50:24})."
+          ]
+        },
+        {
+          "q": "Joseph asks, “Am I in the place of God?” (50:19). How does that question free him to forgive?",
+          "core": true,
+          "note": "Judgment belongs to God ({Romans 12:19}). Joseph trusts God's justice and God's purpose, so he does not need revenge."
+        },
+        {
+          "q": "Genesis ends with a coffin in Egypt (50:26), and also with a promise (50:24). How does this ending point ahead?",
+          "note": "To the Exodus, when God brings Israel up from Egypt, and beyond it to the fulfilling of the promise to Abraham in Christ."
+        }
+      ],
+      "live": [
+        {
+          "q": "Think of something hard in your life now. What would it mean to trust 50:20 in it, before you see the end?",
+          "core": true
+        },
+        {
+          "q": "Look back over the chart of God's promises, from 15:5 to 50:20. Which one means most to you now, and why?"
+        }
+      ],
+      "pray": "Thank God that he works even evil for good for those who love him. Ask for faith to trust him before you see the end.",
+      "week": "Look back over the whole study and the chart. Exodus tells how God kept Joseph's last words.",
+      "leader": {
+        "purpose": "That the group sees God's rule over the whole story, learns forgiveness from Joseph, and ends Genesis looking ahead to God's promise.",
+        "firm": "What people intend for evil, God can intend and use for good: he rules over all things for the saving of many (50:20; {Romans 8:28}). Judgment belongs to God, which frees his people to forgive (50:19; {Romans 12:19}). Genesis ends in hope: God will keep his promise to Abraham, Isaac and Jacob (50:24–25; {Hebrews 11:22}).",
+        "misread": [
+          "50:20 does not mean that everything that happens is good, or that we must call evil good. The brothers' act was evil. God's goodness is in the purpose he works through it, which we may not see in this life.",
+          "Romans 8:28 is often set beside 50:20. Paul says what the good is in the next verse: being conformed to the image of God's Son ({Romans 8:29})."
+        ]
+      }
+    }
+  ]
+}

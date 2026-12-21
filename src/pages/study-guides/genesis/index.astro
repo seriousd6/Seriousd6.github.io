@@ -1,0 +1,25 @@
+---
+// /study-guides/genesis/ — RETIRED 2026-12-21. The thirteen-session guide to Genesis (data/study-guides/genesis.json)
+// was replaced by two guides in the second shape (Step 6b): Genesis 1–11 and Genesis 12–50, seven and ten sessions,
+// one to a page. Kept as a redirect so old links land on the right part; an old session anchor (#s-1 … #s-13) goes to
+// the new session nearest its passage. The old guide is in git history.
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting… — Genesis study guide</title>
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0; url=/study-guides/genesis-1-11/" />
+  <script is:inline>
+    (function () {
+      var a = '/study-guides/genesis-1-11/', b = '/study-guides/genesis-12-50/';
+      var to = { 1: a + '1/', 2: a + '2/', 3: a + '4/', 4: a + '5/', 5: a + '7/', 6: b + '1/', 7: b + '3/', 8: b + '4/',
+        9: b + '5/', 10: b + '6/', 11: b + '7/', 12: b + '9/', 13: b + '10/' };
+      var m = /^#s-(\d+)$/.exec(location.hash);
+      window.location.replace((m && to[m[1]]) || a);
+    }());
+  </script>
+</head>
+<body><p>The Genesis study guide is now in two parts: <a href="/study-guides/genesis-1-11/">Genesis 1–11: In the Beginning</a> and <a href="/study-guides/genesis-12-50/">Genesis 12–50: The God of Promise</a>. Redirecting…</p></body>
+</html>
