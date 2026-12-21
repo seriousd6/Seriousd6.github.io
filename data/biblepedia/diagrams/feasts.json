@@ -1,0 +1,284 @@
+{
+ "id": "feasts",
+ "kind": "wheel",
+ "title": "The feasts of Israel on the year",
+ "caption": "The year runs clockwise from the first month, Abib, in the spring (Exodus 12:2). Months began at the new moon, so each falls across two of ours; a thirteenth month was added in some years to keep Passover in the spring. The outer ring gives the months, the middle ring the farming year, and the marks the feasts: gold for the three pilgrim feasts (Deuteronomy 16:16) and the Passover that opened the first, blue for the other feasts of the Law, outlined for the later feasts of Dedication and Purim. Choose a feast to read about it. The New Testament itself ties Passover, Firstfruits, Pentecost and the Day of Atonement to Christ; links drawn from Trumpets and Tabernacles to His return are interpretation, and are marked so.",
+ "months": [
+  {
+   "name": "Abib",
+   "later": "Nisan",
+   "ours": "Mar–Apr",
+   "ref": "Exodus 13:4; Nehemiah 2:1",
+   "a": "abib"
+  },
+  {
+   "name": "Ziv",
+   "later": "Iyyar",
+   "ours": "Apr–May",
+   "ref": "1 Kings 6:1",
+   "a": null
+  },
+  {
+   "name": "Sivan",
+   "later": null,
+   "ours": "May–Jun",
+   "ref": "Esther 8:9",
+   "a": "sivan"
+  },
+  {
+   "name": null,
+   "later": "Tammuz",
+   "ours": "Jun–Jul",
+   "ref": null,
+   "a": null
+  },
+  {
+   "name": null,
+   "later": "Av",
+   "ours": "Jul–Aug",
+   "ref": null,
+   "a": null
+  },
+  {
+   "name": "Elul",
+   "later": null,
+   "ours": "Aug–Sep",
+   "ref": "Nehemiah 6:15",
+   "a": "elul"
+  },
+  {
+   "name": "Ethanim",
+   "later": "Tishri",
+   "ours": "Sep–Oct",
+   "ref": "1 Kings 8:2",
+   "a": "ethanim"
+  },
+  {
+   "name": "Bul",
+   "later": "Marcheshvan",
+   "ours": "Oct–Nov",
+   "ref": "1 Kings 6:38",
+   "a": "bul"
+  },
+  {
+   "name": "Chislev",
+   "later": null,
+   "ours": "Nov–Dec",
+   "ref": "Nehemiah 1:1; Zechariah 7:1",
+   "a": null
+  },
+  {
+   "name": "Tebeth",
+   "later": null,
+   "ours": "Dec–Jan",
+   "ref": "Esther 2:16",
+   "a": "tebeth"
+  },
+  {
+   "name": "Shebat",
+   "later": null,
+   "ours": "Jan–Feb",
+   "ref": "Zechariah 1:7",
+   "a": null
+  },
+  {
+   "name": "Adar",
+   "later": null,
+   "ours": "Feb–Mar",
+   "ref": "Esther 3:7",
+   "a": "adar"
+  }
+ ],
+ "seasons": [
+  {
+   "from": 1,
+   "to": 2.6,
+   "label": "Barley harvest",
+   "ref": "Ruth 1:22"
+  },
+  {
+   "from": 2.6,
+   "to": 3.9,
+   "label": "Wheat harvest",
+   "ref": "Ruth 2:23"
+  },
+  {
+   "from": 3.9,
+   "to": 6.6,
+   "label": "Dry summer: figs and grapes"
+  },
+  {
+   "from": 6.6,
+   "to": 7.9,
+   "label": "Ingathering of fruit and olives",
+   "ref": "Exodus 23:16"
+  },
+  {
+   "from": 7.9,
+   "to": 9.7,
+   "label": "Autumn rains; ploughing and sowing",
+   "ref": "Deuteronomy 11:14"
+  },
+  {
+   "from": 9.7,
+   "to": 11.9,
+   "label": "Winter rains"
+  },
+  {
+   "from": 11.9,
+   "to": 13,
+   "label": "Spring rains",
+   "ref": "Joel 2:23"
+  }
+ ],
+ "shapes": [
+  {
+   "k": "passover",
+   "label": "Passover",
+   "m": 1,
+   "d": 14,
+   "a": "passover",
+   "ref": "Exodus 12:1-14; Leviticus 23:5",
+   "note": "The fourteenth of the first month, at twilight: the lamb killed and its blood on the doorposts, \"when I see the blood, I will pass over you\" (Exodus 12:13). \"Christ, our Passover lamb, has been sacrificed\" (1 Corinthians 5:7). He was crucified at Passover.",
+   "kind": "pilgrim",
+   "cref": "1 Corinthians 5:7"
+  },
+  {
+   "k": "unleavened",
+   "label": "Unleavened Bread",
+   "m": 1,
+   "d": 15,
+   "d2": 21,
+   "a": "passover",
+   "ref": "Leviticus 23:6-8; Deuteronomy 16:16",
+   "note": "Seven days without leaven, from the fifteenth; one of the three feasts when all the men appeared before the LORD. \"Get rid of the old leaven, that you may be a new unleavened batch\" (1 Corinthians 5:7).",
+   "kind": "pilgrim"
+  },
+  {
+   "k": "firstfruits",
+   "label": "Firstfruits",
+   "m": 1,
+   "d": 16,
+   "a": "firstfruits",
+   "ref": "Leviticus 23:9-14",
+   "note": "The first sheaf of the barley harvest waved before the LORD \"on the day after the Sabbath\" of Passover week (Leviticus 23:11). Christ rose on that first day of the week, \"the firstfruits of those who have fallen asleep\" (1 Corinthians 15:20).",
+   "kind": "law",
+   "cref": "1 Corinthians 15:20"
+  },
+  {
+   "k": "weeks",
+   "label": "Weeks (Pentecost)",
+   "m": 3,
+   "d": 6,
+   "a": "pentecost",
+   "ref": "Leviticus 23:15-21; Deuteronomy 16:9-12",
+   "note": "Fifty days counted from Firstfruits, at the end of the wheat harvest, with an offering of new grain; the second pilgrim feast. On \"the day of Pentecost\" the Holy Spirit was poured out and three thousand were added to the church (Acts 2:1-41).",
+   "kind": "pilgrim",
+   "cref": "Acts 2:1"
+  },
+  {
+   "k": "trumpets",
+   "label": "Trumpets",
+   "m": 7,
+   "d": 1,
+   "a": "trumpets-feast-of",
+   "ref": "Leviticus 23:23-25; Numbers 29:1-6",
+   "note": "The first of the seventh month, \"a sacred assembly announced by trumpet blasts\" (Leviticus 23:24): the new moon that opened the autumn feasts. As many read it: it looks to \"the trumpet of God\" at Christ's return (1 Thessalonians 4:16).",
+   "kind": "law",
+   "interp": true
+  },
+  {
+   "k": "atonement",
+   "label": "Day of Atonement",
+   "m": 7,
+   "d": 10,
+   "a": "day-of-atonement",
+   "ref": "Leviticus 16; 23:26-32",
+   "note": "The tenth of the seventh month, a fast: the high priest entered the Most Holy Place with blood, \"never without blood\" (Hebrews 9:7), to make atonement for the people. Christ \"entered the Most Holy Place once for all by His own blood, thus securing eternal redemption\" (Hebrews 9:12).",
+   "kind": "law",
+   "cref": "Hebrews 9:11-12"
+  },
+  {
+   "k": "tabernacles",
+   "label": "Tabernacles (Booths)",
+   "m": 7,
+   "d": 15,
+   "d2": 22,
+   "a": "tabernacles-feast-of",
+   "ref": "Leviticus 23:33-43; Deuteronomy 16:13-15",
+   "note": "Seven days living in booths after the ingathering, remembering the wilderness, and a solemn eighth day; the third pilgrim feast. On \"the last and greatest day of the feast\" Jesus cried, \"If anyone is thirsty, let him come to Me and drink\" (John 7:37). As many read it: it looks to the day when \"the dwelling place of God is with man\" (Revelation 21:3).",
+   "kind": "pilgrim",
+   "interp": true
+  },
+  {
+   "k": "dedication",
+   "label": "Dedication (Hanukkah)",
+   "m": 9,
+   "d": 25,
+   "a": "dedication-feast-of-the",
+   "ref": "John 10:22",
+   "note": "Eight days remembering the cleansing of the temple in 164 BC after Antiochus defiled it (1 Maccabees 4:52-59). Not commanded in the Law; Jesus was in the temple at this feast, \"It was winter\" (John 10:22).",
+   "kind": "later"
+  },
+  {
+   "k": "purim",
+   "label": "Purim",
+   "m": 12,
+   "d": 14,
+   "d2": 15,
+   "a": "purim",
+   "ref": "Esther 9:20-32",
+   "note": "The fourteenth and fifteenth of Adar, remembering the Jews' deliverance from Haman in the days of Esther (Esther 9:21). Not commanded in the Law.",
+   "kind": "later"
+  }
+ ],
+ "order": [
+  "passover",
+  "unleavened",
+  "firstfruits",
+  "weeks",
+  "trumpets",
+  "atonement",
+  "tabernacles",
+  "dedication",
+  "purim"
+ ],
+ "also": "Every week the Sabbath, and every month the new moon (Numbers 28:9-15); every seventh year a Sabbath year for the land, and every fiftieth the Jubilee (Leviticus 25).",
+ "refs": [
+  "Exodus 23:14-17",
+  "Leviticus 23",
+  "Numbers 28-29",
+  "Deuteronomy 16:1-17"
+ ],
+ "articles": [
+  "feast",
+  "calendar",
+  "month",
+  "year"
+ ],
+ "members": [
+  "passover",
+  "firstfruits",
+  "pentecost",
+  "weeks-feast-of",
+  "trumpets-feast-of",
+  "day-of-atonement",
+  "atonement",
+  "tabernacles-feast-of",
+  "booths",
+  "dedication-feast-of-the",
+  "purim",
+  "pur-purim",
+  "abib",
+  "nisan",
+  "sivan",
+  "elul",
+  "ethanim",
+  "bul",
+  "tebeth",
+  "adar",
+  "new-moon-feast-of",
+  "harvest",
+  "rain"
+ ]
+}

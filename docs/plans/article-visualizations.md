@@ -56,9 +56,9 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 | 4 | Genealogy of Jesus, Matthew and Luke side by side (built, 2026-12-21) | genealogy-of-jesus-christ | tree | 5 | M | The classic explanations of why the lists differ (Joseph's line and Mary's line, legal and natural descent) |
 | 5 | Tabernacle plan, with each piece of furniture clickable (built, b05c436cc) | tabernacle, its furnishings | plan | 5 | M | Plan view only; a note on the cubit |
 | 6 | The Herods, with who ruled which territory (built, 2026-12-21) | herod, herodian-dynasty | tree | 4 | M | Little disputed |
-| 7 | Covenants as a chain, each with its sign | covenant and the covenant articles | concept | 4 | S | Covenant and dispensational framings in labelled columns |
-| 8 | Feasts and months on a year wheel | feast, calendar | wheel | 4 | M | Typology of the autumn feasts marked as interpretation |
-| 9 | Seventy weeks of Daniel 9, one bar per view | seventy-weeks | lanes | 4 | S | Each historic view as its own labelled bar |
+| 7 | Covenants as a chain, each with its sign (built, 2026-12-21) | covenant and the covenant articles | concept | 4 | S | Covenant and dispensational framings in labelled columns |
+| 8 | Feasts and months on a year wheel (built, 2026-12-21) | feast, calendar | wheel | 4 | M | Typology of the autumn feasts marked as interpretation |
+| 9 | Seventy weeks of Daniel 9, one bar per view (built, 2026-12-21) | seventy-weeks | lanes | 4 | S | Each historic view as its own labelled bar |
 | 10 | Camp of Israel (Numbers 2 and 3) | camp, twelve-tribes-of-israel | plan | 4 | S | Little disputed |
 | 11 | House of Omri and the two Jehorams | ahab, jezebel, jehoram | tree | 4 | S | Little disputed |
 | 12 | Levi, the priests and the high priests | levites, high-priest, aaron | tree | 4 | S-M | Little disputed |

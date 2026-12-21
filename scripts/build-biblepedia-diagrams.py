@@ -487,15 +487,191 @@ passion = {
                 "resurrection-of-christ", "herod-antipas", "burial"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion)
+# ── 7. The covenants as a chain ─────────────────────────────────────────────────────────────
+# Each link: with whom, the promise and the sign in BSB words, and how the New Testament says it is fulfilled in Christ.
+def cv(k, name, a, with_, promise, pref, sign, sref, christ, cref, note=None, implied=False):
+    return {"k": k, "name": name, "a": a if has(a) else None, "with": with_, "promise": promise, "pref": pref,
+            "sign": sign, "sref": sref, "christ": christ, "cref": cref, **({"note": note} if note else {}), **({"implied": True} if implied else {})}
+covenants = {
+    "id": "covenants", "kind": "chain",
+    "title": "The covenants of God, one after another",
+    "caption": "The covenants God made, in the order Scripture gives them, each with its promise and its sign in the words of the Bible, "
+               "and where the New Testament says it is fulfilled in Christ. The first card is set apart because Scripture does not call God's "
+               "word to Adam a covenant in Genesis; many read Hosea 6:7 as doing so.",
+    "cards": [
+        cv("adam", "With Adam", "works-covenant-of", "Adam, for all mankind, in Eden (Genesis 2:15-17)",
+           "\"you must not eat from the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die.\"", "Genesis 2:17",
+           "The tree of life", "Genesis 2:9; 3:22",
+           "Where Adam fell, Christ obeyed: \"through the obedience of the one man the many will be made righteous.\"", "Romans 5:19",
+           "Hosea 6:7: \"like Adam, they have transgressed the covenant\". After the fall comes the first promise of a Saviour, the seed of the woman (Genesis 3:15).", True),
+        cv("noah", "With Noah", "noah", "Noah, his descendants and every living creature (Genesis 9:8-17)",
+           "\"Never again will all life be cut off by the waters of a flood.\"", "Genesis 9:11",
+           "The rainbow in the clouds", "Genesis 9:12-13",
+           "The world is kept for the day of salvation; Peter says the water of the flood \"symbolizes the baptism that now saves you\".", "1 Peter 3:20-21"),
+        cv("abraham", "With Abraham", "abraham", "Abraham and his offspring (Genesis 12:1-3; 15; 17)",
+           "\"All the families of the earth will be blessed through you.\"", "Genesis 12:3",
+           "Circumcision", "Genesis 17:10-11",
+           "The promised seed is \"One, who is Christ\"; \"if you belong to Christ, then you are Abraham's seed and heirs according to the promise.\"", "Galatians 3:16, 29"),
+        cv("sinai", "At Sinai, through Moses", "moses", "Israel, brought out of Egypt (Exodus 19-24)",
+           "\"If you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations.\"", "Exodus 19:5",
+           "The Sabbath; sealed with \"the blood of the covenant\"", "Exodus 31:13-17; 24:8",
+           "Christ came not to abolish the Law but to fulfill it, and \"redeemed us from the curse of the law by becoming a curse for us\".", "Matthew 5:17; Galatians 3:13",
+           "The law came 430 years after the promise and \"does not revoke the covenant previously established by God\" (Galatians 3:17)."),
+        cv("david", "With David", "david", "David and his house (2 Samuel 7:8-16)",
+           "\"I will establish the throne of his kingdom forever.\"", "2 Samuel 7:13",
+           "No sign is named; the LORD swore it by oath", "Psalm 89:3-4, 35-37",
+           "\"The Lord God will give Him the throne of His father David ... His kingdom will never end!\"", "Luke 1:32-33"),
+        cv("new", "The new covenant", "new-covenant", "The house of Israel and the house of Judah (Jeremiah 31:31-34), opened to all nations in Christ",
+           "\"I will put My law in their minds and inscribe it on their hearts ... I will forgive their iniquities and will remember their sins no more.\"", "Jeremiah 31:33-34",
+           "The cup: \"This cup is the new covenant in My blood\"", "Luke 22:20",
+           "Christ \"is the mediator of a new covenant\", sealed by \"the blood of the eternal covenant\".", "Hebrews 9:15; 13:20",
+           "Baptism is set beside circumcision in Colossians 2:11-12; the church has long called baptism and the Lord's Supper its signs."),
+    ],
+    "fulfilment": {"text": "\"For all the promises of God are “Yes” in Christ.\"", "ref": "2 Corinthians 1:20"},
+    "views": [
+        {"title": "One covenant of grace (the historic Reformed reading)",
+         "text": "From the first promise in Genesis 3:15 to the new covenant, God has one people and one way of salvation, by grace through faith in "
+                 "the promised Christ; the covenants with Noah, Abraham, Moses and David are stages of one covenant of grace, and the new covenant is its "
+                 "full form (Westminster Confession 7.5-6; Galatians 3:8, 29). Irenaeus already spoke of the covenants given to mankind as one plan of God "
+                 "leading to the gospel (Against Heresies 3.11.8). Baptism, on this reading, takes the place of circumcision."},
+        {"title": "Distinct dispensations (the dispensational reading)",
+         "text": "Taught by J. N. Darby in the nineteenth century and spread by the Scofield Reference Bible (1909): God deals with mankind in a series "
+                 "of dispensations, and keeps Israel and the church distinct. The promises of land and throne to Abraham and David are to be fulfilled "
+                 "to the nation of Israel in a future thousand-year reign. It is a modern reading; both readings hold that salvation is by grace "
+                 "through faith in Christ alone."},
+    ],
+    "refs": ["Genesis 9:8-17", "Genesis 17:1-14", "Exodus 24:1-8", "2 Samuel 7:8-16", "Jeremiah 31:31-34", "Hebrews 8:6-13"],
+    "articles": ["covenant", "covenant-in-the-old-testament", "covenant-in-the-new-testament", "new-covenant", "works-covenant-of"],
+    "members": ["rainbow", "circumcision"],
+}
+
+# ── 8. The feasts on the year wheel ─────────────────────────────────────────────────────────
+# Months from the first (Exodus 12:2); names as the BSB gives them, later Jewish names in brackets where the Bible names none.
+MONTHS = [
+    ("Abib", "Nisan", "Mar–Apr", "Exodus 13:4; Nehemiah 2:1", "abib"), ("Ziv", "Iyyar", "Apr–May", "1 Kings 6:1", None),
+    ("Sivan", None, "May–Jun", "Esther 8:9", "sivan"), (None, "Tammuz", "Jun–Jul", None, None), (None, "Av", "Jul–Aug", None, None),
+    ("Elul", None, "Aug–Sep", "Nehemiah 6:15", "elul"), ("Ethanim", "Tishri", "Sep–Oct", "1 Kings 8:2", "ethanim"),
+    ("Bul", "Marcheshvan", "Oct–Nov", "1 Kings 6:38", "bul"), ("Chislev", None, "Nov–Dec", "Nehemiah 1:1; Zechariah 7:1", None),
+    ("Tebeth", None, "Dec–Jan", "Esther 2:16", "tebeth"), ("Shebat", None, "Jan–Feb", "Zechariah 1:7", None), ("Adar", None, "Feb–Mar", "Esther 3:7", "adar"),
+]
+SEASONS = [   # [from month (1-based, fractional), to month, label]
+    (1, 2.6, "Barley harvest", "Ruth 1:22"), (2.6, 3.9, "Wheat harvest", "Ruth 2:23"), (3.9, 6.6, "Dry summer: figs and grapes", None),
+    (6.6, 7.9, "Ingathering of fruit and olives", "Exodus 23:16"), (7.9, 9.7, "Autumn rains; ploughing and sowing", "Deuteronomy 11:14"),
+    (9.7, 11.9, "Winter rains", None), (11.9, 13, "Spring rains", "Joel 2:23"),
+]
+def fz(k, label, m, d, d2, a, ref, note, kind="law", christ=None, cref=None, interp=False):
+    return {"k": k, "label": label, "m": m, "d": d, **({"d2": d2} if d2 else {}), "a": a if has(a) else None, "ref": ref,
+            "note": note + ((" " + ("As many read it: " if interp else "") + christ) if christ else ""), "kind": kind,
+            **({"cref": cref} if cref else {}), **({"interp": True} if interp else {})}
+FEASTS = [
+    fz("passover", "Passover", 1, 14, None, "passover", "Exodus 12:1-14; Leviticus 23:5",
+       "The fourteenth of the first month, at twilight: the lamb killed and its blood on the doorposts, \"when I see the blood, I will pass over you\" (Exodus 12:13).",
+       "pilgrim", "\"Christ, our Passover lamb, has been sacrificed\" (1 Corinthians 5:7). He was crucified at Passover.", "1 Corinthians 5:7"),
+    fz("unleavened", "Unleavened Bread", 1, 15, 21, "passover", "Leviticus 23:6-8; Deuteronomy 16:16",
+       "Seven days without leaven, from the fifteenth; one of the three feasts when all the men appeared before the LORD.",
+       "pilgrim", "\"Get rid of the old leaven, that you may be a new unleavened batch\" (1 Corinthians 5:7)."),
+    fz("firstfruits", "Firstfruits", 1, 16, None, "firstfruits", "Leviticus 23:9-14",
+       "The first sheaf of the barley harvest waved before the LORD \"on the day after the Sabbath\" of Passover week (Leviticus 23:11).",
+       "law", "Christ rose on that first day of the week, \"the firstfruits of those who have fallen asleep\" (1 Corinthians 15:20).", "1 Corinthians 15:20"),
+    fz("weeks", "Weeks (Pentecost)", 3, 6, None, "pentecost", "Leviticus 23:15-21; Deuteronomy 16:9-12",
+       "Fifty days counted from Firstfruits, at the end of the wheat harvest, with an offering of new grain; the second pilgrim feast.",
+       "pilgrim", "On \"the day of Pentecost\" the Holy Spirit was poured out and three thousand were added to the church (Acts 2:1-41).", "Acts 2:1"),
+    fz("trumpets", "Trumpets", 7, 1, None, "trumpets-feast-of", "Leviticus 23:23-25; Numbers 29:1-6",
+       "The first of the seventh month, \"a sacred assembly announced by trumpet blasts\" (Leviticus 23:24): the new moon that opened the autumn feasts.",
+       "law", "it looks to \"the trumpet of God\" at Christ's return (1 Thessalonians 4:16).", None, True),
+    fz("atonement", "Day of Atonement", 7, 10, None, "day-of-atonement", "Leviticus 16; 23:26-32",
+       "The tenth of the seventh month, a fast: the high priest entered the Most Holy Place with blood, \"never without blood\" (Hebrews 9:7), to make atonement for the people.",
+       "law", "Christ \"entered the Most Holy Place once for all by His own blood, thus securing eternal redemption\" (Hebrews 9:12).", "Hebrews 9:11-12"),
+    fz("tabernacles", "Tabernacles (Booths)", 7, 15, 22, "tabernacles-feast-of", "Leviticus 23:33-43; Deuteronomy 16:13-15",
+       "Seven days living in booths after the ingathering, remembering the wilderness, and a solemn eighth day; the third pilgrim feast. "
+       "On \"the last and greatest day of the feast\" Jesus cried, \"If anyone is thirsty, let him come to Me and drink\" (John 7:37).",
+       "pilgrim", "it looks to the day when \"the dwelling place of God is with man\" (Revelation 21:3).", None, True),
+    fz("dedication", "Dedication (Hanukkah)", 9, 25, None, "dedication-feast-of-the", "John 10:22",
+       "Eight days remembering the cleansing of the temple in 164 BC after Antiochus defiled it (1 Maccabees 4:52-59). Not commanded in the Law; Jesus was in the temple at this feast, \"It was winter\" (John 10:22).",
+       "later"),
+    fz("purim", "Purim", 12, 14, 15, "purim", "Esther 9:20-32",
+       "The fourteenth and fifteenth of Adar, remembering the Jews' deliverance from Haman in the days of Esther (Esther 9:21). Not commanded in the Law.",
+       "later"),
+]
+feasts = {
+    "id": "feasts", "kind": "wheel",
+    "title": "The feasts of Israel on the year",
+    "caption": "The year runs clockwise from the first month, Abib, in the spring (Exodus 12:2). Months began at the new moon, so each falls across two of "
+               "ours; a thirteenth month was added in some years to keep Passover in the spring. The outer ring gives the months, the middle ring the "
+               "farming year, and the marks the feasts: gold for the three pilgrim feasts (Deuteronomy 16:16) and the Passover that opened the first, "
+               "blue for the other feasts of the Law, outlined for the later feasts of Dedication and Purim. Choose a feast to read about it. The New Testament itself ties Passover, Firstfruits, Pentecost and the Day of "
+               "Atonement to Christ; links drawn from Trumpets and Tabernacles to His return are interpretation, and are marked so.",
+    "months": [{"name": m[0], "later": m[1], "ours": m[2], "ref": m[3], "a": m[4] if has(m[4]) else None} for m in MONTHS],
+    "seasons": [{"from": s[0], "to": s[1], "label": s[2], **({"ref": s[3]} if s[3] else {})} for s in SEASONS],
+    "shapes": FEASTS,
+    "order": [f["k"] for f in FEASTS],
+    "also": "Every week the Sabbath, and every month the new moon (Numbers 28:9-15); every seventh year a Sabbath year for the land, and every fiftieth the Jubilee (Leviticus 25).",
+    "refs": ["Exodus 23:14-17", "Leviticus 23", "Numbers 28-29", "Deuteronomy 16:1-17"],
+    "articles": ["feast", "calendar", "month", "year"],
+    "members": ["passover", "firstfruits", "pentecost", "weeks-feast-of", "trumpets-feast-of", "day-of-atonement", "atonement",
+                "tabernacles-feast-of", "booths", "dedication-feast-of-the", "purim", "pur-purim", "abib", "nisan", "sivan", "elul",
+                "ethanim", "bul", "tebeth", "adar", "new-moon-feast-of", "harvest", "rain"],
+}
+
+# ── 9. Daniel's seventy weeks, one bar per reading ──────────────────────────────────────────
+# Years BC negative. Each reading: start, the 7, 62 and 1 weeks as it counts them, marks, and a future week where it puts one.
+def rd(k, label, who, start, ends, marks, note, future=None, gap_label=None):
+    return {"k": k, "label": label, "who": who, "start": start, "ends": ends, "marks": marks, "note": note,
+            **({"future": future} if future else {}), **({"gap": gap_label} if gap_label else {})}
+weeks = {
+    "id": "seventy-weeks", "kind": "weeks",
+    "title": "Daniel's seventy weeks: how they have been counted",
+    "caption": "Daniel 9:24-27 divides seventy weeks (seventy sevens, most take as 490 years) into seven weeks, sixty-two weeks and one week, "
+               "\"until the Messiah, the Prince\" (Daniel 9:25). Each bar is one reading, with the decree it starts from and where it ends. "
+               "Years are BC to the left and AD to the right; all dates are about. The first three readings see Christ in the prophecy, as the church "
+               "always has; the last is a modern critical reading.",
+    "from": -600, "to": 100,
+    "readings": [
+        rd("ezra", "From Ezra's decree to Christ's ministry and cross", "The oldest line of Protestant reckoning (e.g. Hengstenberg, Pusey)",
+           -457, [-408, 27, 34],
+           [{"y": -457, "label": "Artaxerxes' decree, his 7th year", "ref": "Ezra 7:7-26"}, {"y": 27, "label": "Jesus baptized and anointed", "ref": "Luke 3:21-23"},
+            {"y": 31, "label": "Cut off: the cross, in the middle of the week", "ref": "Daniel 9:26-27"}, {"y": 70, "label": "City and temple destroyed", "ref": "Matthew 24:1-2"}],
+           "483 years from 457 BC reach AD 27, when Jesus, \"about thirty years old\", was anointed with the Spirit at His baptism (Luke 3:21-23; Acts 10:38). "
+           "In the middle of the last week He was \"cut off\" and made sacrifice and offering needless (Hebrews 10:18); the covenant He confirms with "
+           "many is the new covenant. Some date the cross AD 30 or 33 and so place the week a little differently."),
+        rd("nehemiah", "From Nehemiah's commission, in lunar years", "Julius Africanus, about AD 220 (kept by Eusebius and Jerome)",
+           -444, [-444 + 475 * 49 / 490, -444 + 475 * 483 / 490, 31],
+           [{"y": -444, "label": "Artaxerxes' 20th year", "ref": "Nehemiah 2:1-8"}, {"y": 31, "label": "Christ's passion", "ref": "Daniel 9:26"}],
+           "Africanus counted from the twentieth year of Artaxerxes, when Nehemiah was sent to rebuild the city (Nehemiah 2:1-8), and reckoned the "
+           "490 years as lunar years, about 475 of ours, so that all seventy weeks end at Christ's passion."),
+        rd("gap", "To the entry into Jerusalem, with a gap before the last week", "Dispensational: Robert Anderson, The Coming Prince (1881); the Scofield Reference Bible (1909)",
+           -445, [-445 + 49 * 360 / 365.24, 32, None],
+           [{"y": -445, "label": "Nehemiah 2:1, as Anderson dated it", "ref": "Nehemiah 2:1"}, {"y": 32, "label": "The King enters Jerusalem", "ref": "Luke 19:28-40"},
+            {"y": 70, "label": "City and temple destroyed", "ref": "Daniel 9:26"}],
+           "Counting years of 360 days, 483 of them from Nehemiah's commission reach the entry into Jerusalem (Anderson: 445 BC to AD 32; others 444 BC to AD 33). "
+           "The church age then stands between the sixty-ninth and seventieth weeks; the last week is still to come, seven years in which \"the prince who is to come\" "
+           "makes a covenant and breaks it in the middle (Daniel 9:26-27), the great tribulation.",
+           future={"label": "The last week, still to come: seven years of tribulation"}, gap_label="The church age"),
+        rd("maccabean", "To Antiochus Epiphanes (a modern critical reading)", "Scholars who date Daniel to about 165 BC",
+           -587, [-538, -171, -164],
+           [{"y": -587, "label": "Jerusalem falls; the word to Jeremiah", "ref": "Jeremiah 25:11-12"}, {"y": -538, "label": "Cyrus, \"His anointed\"", "ref": "Isaiah 45:1"},
+            {"y": -171, "label": "The high priest Onias murdered"}, {"y": -167, "label": "Antiochus defiles the temple"}],
+           "It takes the anointed one of verse 25 as Cyrus or a high priest, the one \"cut off\" as Onias III (171 BC), and the abomination as Antiochus' altar "
+           "in the temple (167 BC). The numbers do not fit: from 538 to 171 BC is 367 years, not 434. It also requires that Daniel was written after the events, "
+           "against Jesus, who spoke of \"the abomination of desolation, described by the prophet Daniel\" (Matthew 24:15)."),
+    ],
+    "aims": "The six things the seventy weeks bring: \"to stop their transgression, to put an end to sin, to make atonement for iniquity, to bring in everlasting "
+            "righteousness, to seal up vision and prophecy, and to anoint the Most Holy Place\" (Daniel 9:24).",
+    "refs": ["Daniel 9:1-27", "Ezra 7:7-26", "Nehemiah 2:1-8", "Matthew 24:15"],
+    "links": [{"label": "The return from exile on the timeline", "href": "timeline/"}],
+    "articles": ["seventy-weeks"],
+    "members": ["daniel", "daniel-book-of", "artaxerxes", "abomination-of-desolation", "messiah", "antiochus-iv-antiochus-epiphanes", "tribulation"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] == "days":
-        return [{"a": a} for a in d.get("members", [])]
+    if d["kind"] in ("days", "chain", "wheel", "weeks"):
+        return [{"a": a} for a in d.get("members", []) if has(a)]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
 idx = {}
@@ -512,6 +688,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days",) for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

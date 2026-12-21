@@ -9,7 +9,9 @@
    works offline and on the box with no outside service. Every person, place and object links to
    its own article; every date or fact carries its Bible reference.
    Also: the Herods with a table of who ruled which land, the genealogy of Jesus in Matthew and
-   Luke side by side (kind 'parallel'), and Passion week as a four-Gospel harmony by day ('days').
+   Luke side by side (kind 'parallel'), Passion week as a four-Gospel harmony by day ('days'), the
+   covenants as a chain of cards ('chain'), the feasts on the year ('wheel') and Daniel's seventy
+   weeks with one bar per reading ('weeks').
    VERIFY: ?a=abraham shows the family tree open; ?a=genealogy-of-jesus-christ shows the two lists
    meeting at Shealtiel and Joseph; ?a=passion lists the days with a column per Gospel; ?a=ahab shows the kings chart folded with Ahab
    marked; ?a=tabernacle shows the plan, and choosing the ark fills the panel under it. */
@@ -325,7 +327,7 @@ function _planKey(d) {
 }
 
 function _planPanel(s) {
-  if (!s) return '<p class="bp-diagram__hint">Choose a part of the plan, or a name in the list, to read about it.</p>';
+  if (!s) return '<p class="bp-diagram__hint">Choose a part of the drawing, or a name in the list, to read about it.</p>';
   return '<h4>' + _e(s.label) + '</h4><p>' + _e(s.note) + '</p><p class="bp-diagram__panel-foot">' + _refSpan(s.ref) +
     (s.a ? ' · <a class="wiki-link" href="' + _e(_href(s.a)) + '">Read the article</a>' : '') + '</p>';
 }
@@ -514,6 +516,157 @@ function _daysHtml(d, slug) {
   }).join('') + '</div>';
 }
 
+// ── Chain (the covenants) ───────────────────────────────────────────────────────────────────
+// d.cards [{k, name, a, with, promise, pref, sign, sref, christ, cref, note, implied}] as cards in
+// order, joined by arrows; d.fulfilment under them all.
+function _chainHtml(d, slug) {
+  return '<ol class="bp-chain">' + d.cards.map(function (l) {
+    var cur = l.a && l.a === slug;
+    var name = l.a ? '<a class="wiki-link" href="' + _e(_href(l.a)) + '">' + _e(l.name) + '</a>' : _e(l.name);
+    return '<li class="bp-chain__card' + (l.implied ? ' is-implied' : '') + (cur ? ' is-current' : '') + '">' +
+      '<h4 class="bp-chain__name">' + name + '</h4>' +
+      '<p class="bp-chain__with">' + _e(l['with']) + '</p>' +
+      '<p class="bp-chain__promise"><span class="bp-chain__k">Promise</span> ' + _e(l.promise) + ' ' + _refSpan(l.pref) + '</p>' +
+      '<p class="bp-chain__sign"><span class="bp-chain__k">Sign</span> ' + _e(l.sign) + ' ' + _refSpan(l.sref) + '</p>' +
+      '<p class="bp-chain__christ"><span class="bp-chain__k">In Christ</span> ' + _e(l.christ) + ' ' + _refSpan(l.cref) + '</p>' +
+      (l.note ? '<p class="bp-chain__note">' + _e(l.note) + '</p>' : '') + '</li>';
+  }).join('') + '</ol>' +
+  (d.fulfilment ? '<p class="bp-chain__all">' + _e(d.fulfilment.text) + ' ' + _refSpan(d.fulfilment.ref) + '</p>' : '');
+}
+
+// ── Wheel (the feasts on the year) ──────────────────────────────────────────────────────────
+// Twelve months clockwise from the top (d.months), the farming year inside (d.seasons, in months
+// from 1), and the feasts as marks (d.shapes: k, label, m, d, d2, kind); choosing a mark fills the
+// panel, as on a plan (_wirePlan).
+function _wheelSvg(d, slug) {
+  var W = 640, C = W / 2, R1 = 300, R2 = 246, R3 = 200, R4 = 150, out = [];
+  var ang = function (mo) { return (mo - 1) / 12 * 2 * Math.PI - Math.PI / 2; };   // month 1.0 at the top
+  var pt = function (r, a) { return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
+  var arc = function (r1, r2, a1, a2) {
+    var p1 = pt(r1, a1), p2 = pt(r1, a2), p3 = pt(r2, a2), p4 = pt(r2, a1), big = a2 - a1 > Math.PI ? 1 : 0;
+    return 'M' + p1 + 'A' + r1 + ' ' + r1 + ' 0 ' + big + ' 1 ' + p2 + 'L' + p3 + 'A' + r2 + ' ' + r2 + ' 0 ' + big + ' 0 ' + p4 + 'Z';
+  };
+  var textArc = function (id, r, a1, a2, flip) {      // a path for text along the ring, read left to right
+    var p1 = pt(r, flip ? a2 : a1), p2 = pt(r, flip ? a1 : a2);
+    return '<path id="' + id + '" d="M' + p1 + 'A' + r + ' ' + r + ' 0 0 ' + (flip ? 0 : 1) + ' ' + p2 + '" fill="none"/>';
+  };
+  var uid = 'wh' + Math.random().toString(36).slice(2, 7), defs = [];
+  d.months.forEach(function (m, i) {
+    var a1 = ang(i + 1), a2 = ang(i + 2), mid = (a1 + a2) / 2;
+    var flip = Math.sin(mid) > 0.2;                  // lower half: write the other way so it is not upside down
+    out.push('<path class="bp-dg-month' + (i % 2 ? ' is-alt' : '') + '" d="' + arc(R1, R2, a1, a2) + '"><title>' +
+      _e((m.name || m.later) + (m.name && m.later ? ' (' + m.later + ')' : '') + ', month ' + (i + 1) + ', about ' + m.ours + (m.ref ? ' — ' + m.ref : '')) + '</title></path>');
+    defs.push(textArc(uid + 'm' + i, flip ? R2 + 15 : R1 - 21, a1, a2, flip));
+    defs.push(textArc(uid + 'o' + i, flip ? R2 + 31 : R1 - 37, a1, a2, flip));
+    var nm = m.name ? m.name + (m.later ? ' (' + m.later + ')' : '') : '(' + m.later + ')';
+    var label = '<textPath href="#' + uid + 'm' + i + '" startOffset="50%">' + (i + 1) + ' ' + _e(nm) + '</textPath>';
+    out.push(m.a ? '<a href="' + _e(_href(m.a)) + '"><text class="bp-dg-month-label">' + label + '</text></a>'
+                 : '<text class="bp-dg-month-label' + (m.name ? '' : ' is-later') + '">' + label + '</text>');
+    out.push('<text class="bp-dg-month-ours"><textPath href="#' + uid + 'o' + i + '" startOffset="50%">' + _e(m.ours) + '</textPath></text>');
+  });
+  d.seasons.forEach(function (s, i) {
+    var a1 = ang(s.from), a2 = ang(s.to), mid = (a1 + a2) / 2, flip = Math.sin(mid) > 0.2;
+    out.push('<path class="bp-dg-season is-s' + i + '" d="' + arc(R2 - 2, R3, a1, a2) + '"><title>' + _e(s.label + (s.ref ? ' — ' + s.ref : '')) + '</title></path>');
+    defs.push(textArc(uid + 's' + i, flip ? R3 + 16 : R2 - 26, a1, a2, flip));
+    var words = _wrap(s.label, Math.max(10, Math.round((a2 - a1) * (R2 - 22) / 6.6)));
+    out.push('<text class="bp-dg-season-label"><textPath href="#' + uid + 's' + i + '" startOffset="50%">' + _e(words[0]) + '</textPath></text>');
+    if (words[1]) {
+      defs.push(textArc(uid + 't' + i, flip ? R3 + 30 : R2 - 40, a1, a2, flip));
+      out.push('<text class="bp-dg-season-label"><textPath href="#' + uid + 't' + i + '" startOffset="50%">' + _e(words.slice(1).join(' ')) + '</textPath></text>');
+    }
+  });
+  // feasts: a mark on the inner edge of the farming ring. Feasts that fall close together form a
+  // group; a group's names are stacked inside the ring, each joined to its own mark by a leader.
+  var fs = d.shapes.map(function (f) {
+    var a1 = ang(f.m + (f.d - 1) / 30), a2 = ang(f.m + ((f.d2 || f.d) - 1) / 30 + 1 / 30);
+    return { f: f, a1: a1, a2: a2, at: a1 + Math.min(a2 - a1, 0.05) / 2 };
+  }).sort(function (x, y) { return x.at - y.at; });
+  var groups = [];
+  fs.forEach(function (x) {
+    var g = groups[groups.length - 1];
+    if (g && x.at - g[g.length - 1].at < 0.3) g.push(x); else groups.push([x]);
+  });
+  groups.forEach(function (g) {
+    var mean = g.reduce(function (t, x) { return t + x.at; }, 0) / g.length;
+    var base = pt(R4 - 6, mean), down = Math.sin(mean) < 0.3;   // upper half: stack downwards
+    var side = Math.cos(mean), anchor = Math.abs(side) < 0.45 ? 'middle' : side > 0 ? 'end' : 'start';
+    g.forEach(function (x, j) {
+      var f = x.f, cur = f.a && f.a === slug;
+      var dotR = R3 - 7 - (g.length > 1 ? j * 11 : 0);
+      var p = pt(dotR, x.at);
+      var ly = base[1] + (down ? j : -(g.length - 1 - j)) * 17;
+      var lx = base[0];
+      var gg = f.d2 ? '<path class="bp-dg-feast-span" d="' + arc(R3 + 1, R3 - 4, x.a1, x.a2) + '"/>' : '';
+      gg += '<path class="bp-dg-leader" d="M' + p[0] + ' ' + p[1] + 'L' + lx + ' ' + (ly - 5) + '"/>';
+      gg += '<circle class="bp-dg-feast-dot" cx="' + p[0] + '" cy="' + p[1] + '" r="6"/>';
+      gg += '<text class="bp-dg-feast-label" x="' + lx + '" y="' + ly + '" text-anchor="' + anchor + '">' + _e(f.label) + '</text>';
+      out.push('<g class="bp-dg-spot bp-dg-feast is-' + f.kind + (cur ? ' is-current' : '') + '" data-k="' + _e(f.k) + '" tabindex="0" role="button" aria-label="' +
+        _e(f.label) + '"><title>' + _e(f.label) + '</title>' + gg + '</g>');
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--wheel" viewBox="0 0 ' + W + ' ' + W + '" width="' + W + '" height="' + W +
+    '" role="group" aria-label="' + _e(d.title) + '"><defs>' + defs.join('') + '</defs>' + out.join('') + '</svg>';
+}
+
+// ── Weeks (Daniel 9, one bar per reading) ───────────────────────────────────────────────────
+// d.readings [{label, who, start, ends[3] (end of the 7, the 62, and the last week; null if it is
+// future), marks[{y, label, ref}], note, future, gap}]; years BC are negative.
+function _weeksSvg(d, slug) {
+  var L = 44, FUT = 150, W = 960, K = (W - L - FUT - 20) / (d.to - d.from), ROWH = 132, TOP = 34;
+  var X = function (yr) { return L + (yr - d.from) * K; };
+  var yrText = function (y) { return y < 0 ? Math.round(-y) + ' BC' : 'AD ' + Math.round(y); };
+  var H = TOP + d.readings.length * ROWH + 10, out = [];
+  for (var yr = -600; yr <= d.to; yr += 100) {
+    out.push('<line class="bp-dg-tick" x1="' + X(yr) + '" x2="' + X(yr) + '" y1="' + (TOP - 6) + '" y2="' + (H - 6) + '"/>');
+    out.push('<text class="bp-dg-year is-mid" x="' + X(yr) + '" y="' + (TOP - 12) + '">' + (yr === 0 ? 'BC | AD' : yrText(yr)) + '</text>');
+  }
+  out.push('<text class="bp-dg-year is-mid" x="' + (W - FUT / 2 - 6) + '" y="' + (TOP - 12) + '">Still to come</text>');
+  d.readings.forEach(function (r, i) {
+    var y0 = TOP + i * ROWH, by = y0 + 40, BH = 22;
+    out.push('<text class="bp-dg-wk-title" x="' + (L - 28) + '" y="' + (y0 + 14) + '">' + _e(r.label) + '</text>');
+    out.push('<text class="bp-dg-wk-who" x="' + (L - 28) + '" y="' + (y0 + 29) + '">' + _e(r.who) + '</text>');
+    var segs = [[r.start, r.ends[0], '7 weeks', 'is-seven'], [r.ends[0], r.ends[1], '62 weeks', 'is-sixtytwo']];
+    if (r.ends[2] !== null) segs.push([r.ends[1], r.ends[2], '1', 'is-one']);
+    segs.forEach(function (sg) {
+      var x1 = X(sg[0]), x2 = Math.max(X(sg[1]), x1 + 4);
+      out.push('<rect class="bp-dg-wk ' + sg[3] + '" x="' + x1 + '" y="' + by + '" width="' + (x2 - x1) + '" height="' + BH + '"><title>' +
+        _e(sg[2] + (sg[2] === '1' ? ' week' : '') + ': ' + yrText(sg[0]) + ' to ' + yrText(sg[1])) + '</title></rect>');
+      if (x2 - x1 > 46) out.push('<text class="bp-dg-wk-label" x="' + ((x1 + x2) / 2) + '" y="' + (by + 15) + '">' + _e(sg[2]) + '</text>');
+    });
+    if (r.ends[2] !== null) {                         // the middle of the last week
+      var xm = X((r.ends[1] + r.ends[2]) / 2);
+      out.push('<line class="bp-dg-wk-mid" x1="' + xm + '" x2="' + xm + '" y1="' + (by - 3) + '" y2="' + (by + BH + 3) + '"/>');
+    }
+    if (r.future) {                                   // a gap, then the last week to come
+      var gx1 = X(r.ends[1]) + 2, fx = W - FUT + 6;
+      out.push('<path class="bp-dg-wk-gap" d="M' + gx1 + ' ' + (by + BH / 2) + 'H' + (fx - 8) + '"/>');
+      out.push('<text class="bp-dg-wk-gap-label" x="' + ((X(d.to) + gx1) / 2 + 30) + '" y="' + (by - 4) + '">' + _e(r.gap || '') + ' …</text>');
+      out.push('<rect class="bp-dg-wk is-one is-future" x="' + fx + '" y="' + by + '" width="' + (FUT - 26) + '" height="' + BH + '"><title>' + _e(r.future.label) + '</title></rect>');
+      out.push('<text class="bp-dg-wk-label" x="' + (fx + (FUT - 26) / 2) + '" y="' + (by + 15) + '">1 week</text>');
+    }
+    // marks under the bar, staggered so neighbours do not collide
+    var lastX = -1e9, row = 0;
+    r.marks.forEach(function (m) {
+      var x = X(m.y);
+      row = x - lastX < 170 ? Math.min(row + 1, 2) : 0;
+      lastX = x;
+      var ty = by + BH + 15 + row * 14;
+      out.push('<line class="bp-dg-wk-tick" x1="' + x + '" x2="' + x + '" y1="' + (by + BH) + '" y2="' + (ty - 10) + '"/>');
+      var anchor = x > W - FUT - 150 ? 'end' : x < L + 130 ? 'start' : 'middle';
+      out.push('<text class="bp-dg-wk-mark" x="' + x + '" y="' + ty + '" text-anchor="' + anchor + '"><title>' + _e(m.label + (m.ref ? ' — ' + m.ref : '')) + '</title>' +
+        _e(yrText(m.y) + ': ' + m.label) + '</text>');
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--weeks" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+
+function _weeksNotes(d) {
+  return '<div class="bp-diagram__views">' + d.readings.map(function (r) {
+    return '<div class="bp-diagram__view"><h4>' + _e(r.label) + '</h4><p>' + _e(r.note) + '</p></div>';
+  }).join('') + '</div>' + (d.aims ? '<p class="bp-diagram__caption">' + _e(d.aims) + '</p>' : '');
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -525,8 +678,9 @@ function _viewsHtml(views) {
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
-          : d.kind === 'parallel' ? _parallelSvg(d, slug) : '';
-  var body = d.kind === 'days' ? _daysHtml(d, slug) : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
+          : d.kind === 'parallel' ? _parallelSvg(d, slug) : d.kind === 'wheel' ? _wheelSvg(d, slug) : d.kind === 'weeks' ? _weeksSvg(d, slug) : '';
+  var body = d.kind === 'days' ? _daysHtml(d, slug) : d.kind === 'chain' ? _chainHtml(d, slug)
+           : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
   if (!body) return '';
   var refs = (d.refs || []).map(_refSpan).join('; ');
   var links = (d.links || []).map(function (l) {
@@ -540,7 +694,9 @@ function _figureHtml(d, open, slug) {
     _tableHtml(d.table, slug) +
     _viewsHtml(d.views) +
     (d.kind === 'lanes' ? _lanesLegend(d) : '') +
-    (d.kind === 'plan' ? _planKey(d) + '<div class="bp-diagram__panel" aria-live="polite">' + _planPanel(null) + '</div>' : '') +
+    (d.kind === 'plan' || d.kind === 'wheel' ? _planKey(d) + '<div class="bp-diagram__panel" aria-live="polite">' + _planPanel(null) + '</div>' : '') +
+    (d.kind === 'wheel' && d.also ? '<p class="bp-diagram__caption">' + _e(d.also) + '</p>' : '') +
+    (d.kind === 'weeks' ? _weeksNotes(d) : '') +
     (d.kind === 'days' ? '' : '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>') +
     (refs || links ? '<p class="bp-diagram__foot">' + (refs ? 'Read: ' + refs : '') + (refs && links ? ' · ' : '') + links + '</p>' : '') +
     '</details>';
@@ -562,7 +718,7 @@ export function renderDiagrams(mount, slug) {
       if (!ds.length) return;
       mount.innerHTML = ds.map(function (x) { return _figureHtml(x[0], x[1], slug); }).join('');
       ds.forEach(function (x) {
-        if (x[0].kind === 'plan') _wirePlan(mount.querySelector('#diagram-' + x[0].id), x[0]);
+        if (x[0].kind === 'plan' || x[0].kind === 'wheel') _wirePlan(mount.querySelector('#diagram-' + x[0].id), x[0]);
       });
       wireRefLinks(mount);
       // a folded diagram opened later: bring the marked member into view inside its scroller
