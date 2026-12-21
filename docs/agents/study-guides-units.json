@@ -1,0 +1,15 @@
+{
+  "_doc": "The units of the Step 6b study-guide lane, one per book, in the order David set (2026-12-21). scripts/study-guides/status.py reads this and git to write study-guides-checklist.md. slugs: the data/study-guides/<slug>.json files of the unit's new-shape guides. retired: old data files the unit replaced. hand_built: the old static page under src/pages/study-guides/ that the unit will replace. review: what N - theology said, by hand, once they have read it (status 'reviewed' until it is live). note: anything the next agent should know.",
+  "units": [
+    { "book": "John", "slugs": ["john-1-12", "john-13-21"], "retired": ["john"], "review": "approved; changes in (2026-12-21)", "note": "The pilot. David approved the shape on reading John 1-12 (2026-12-21)." },
+    { "book": "Mark", "slugs": ["mark-1-8", "mark-8-16"], "retired": ["mark"], "review": "approved; changes in (2026-12-21)" },
+    { "book": "Genesis", "slugs": ["genesis-1-11", "genesis-12-50"], "retired": ["genesis"], "review": "approved; two changes in (2026-12-21)" },
+    { "book": "James", "slugs": ["james"], "review": "approved; one required and two recommended changes in (2026-12-21)", "note": "Rebuilt at its old address; old_sessions maps #s-N links." },
+    { "book": "Isaiah", "slugs": ["isaiah"], "review": "approved; one addition in (2026-12-21)", "note": "Rebuilt at its old address; old_sessions maps #s-N links. Thirteen sessions: three old ones were over 50 verses." },
+    { "book": "Ephesians", "slugs": [], "hand_built": "ephesians", "note": "Hand-built page; leader notes in data/study-guides/leader/ephesians.json." },
+    { "book": "Psalms", "slugs": [], "hand_built": "psalms", "note": "Hand-built page; leader notes in data/study-guides/leader/psalms.json." },
+    { "book": "Romans 1-8", "slugs": [], "hand_built": "romans-1-8", "note": "Hand-built page; leader notes in data/study-guides/leader/romans-1-8.json." },
+    { "book": "Sermon on the Mount", "slugs": [], "hand_built": "sermon-on-the-mount", "note": "Hand-built page; leader notes in data/study-guides/leader/sermon-on-the-mount.json." },
+    { "book": "Luke", "slugs": [], "note": "A new book, the first after the rebuilds (docs/plans/study-guides-teaching.md, 'Luke next, by use')." }
+  ]
+}
