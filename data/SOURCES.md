@@ -342,13 +342,14 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     so full-width and centred capitals are captions and running heads and are dropped; its
     sub-headings ("——In Rabbinical Literature:", "1.—Biblical Data:") become headings. The older
     scans' OCR gives each word a box running up to the next word; the reader allows for that.
-  - 14,920 articles, 8.0 million words, 251 shards; about 4,980 links between articles. Headwords
+  - 14,923 articles, 8.0 million words, 251 shards; about 4,980 links between articles. Headwords
     found: about 95% in the clean scans, checked against the printed catchwords (fewer in IX,
     where Cornell's OCR also misreads many headwords). Headword pass of 2026-12-20: the volume
     title page no longer counts as XII's first article, Hebrew type in facsimiles read as capitals
     is not taken for a heading, and five junk titles ("Cen Phot", "Popp O") are gone.
   - OCR letter confusions corrected by `scripts/fix-encyclopedia-ocr.py` (run by every build) since 2026-12-20: 7,955 corrections ("tlie" the, "jiroposed" proposed), each logged in `docs/plans/encyclopedia-ocr-fixes.tsv`; only where one known confusion gives exactly one common word, never in proper names or beside garbled Greek and Hebrew.
-    OCR misreadings stay, and the Hebrew is lost; the credit line says so.
+  - Greek and Hebrew lines re-read from the page images (2026-12-20): the OCR read Greek and Hebrew type as Latin letters. A local model sorted the 10,769 garbled lines of the three encyclopedias; Sonnet helpers then read the 5,776 likely ones from page crops, eight to a sheet, each batch spot-checked against the image. 2,782 lines (ERE 2,137, JE 635, NSH 10) now carry the reading, logged in `docs/plans/encyclopedia-ocr-lines.tsv` (ident, page, line corner, OCR, reading) and applied by `scripts/encyclopedia_ocr.py`. Lines the reader was unsure of, two-column crops, cursive and manuscript facsimiles, and Arabic and Syriac keep the OCR.
+    Other OCR misreadings stay, and much of the Hebrew is still lost; the credit line says so.
   - Christian response (plan §7.1): `data/encyclopedia/responses/je.json`, applied to the built
     shards by `import-encyclopedias.py respond je` (and on every build): a panel and passage
     notes on the articles that argue against the faith (Jesus of Nazareth, Saul of Tarsus, New
@@ -379,6 +380,7 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     4,978 that can be read only one way; about 3,500 are left as text.
   - OCR letter confusions corrected by `scripts/fix-encyclopedia-ocr.py` (run by every build) since 2026-12-20: 762 corrections ("tlie" the, "jiroposed" proposed), each logged in `docs/plans/encyclopedia-ocr-fixes.tsv`; only where one known confusion gives exactly one common word, never in proper names or beside garbled Greek and Hebrew. A few plate captions in the architecture articles stand as
     articles. OCR misreadings stay and the non-Latin scripts are garbled; the credit line says so.
+  - Greek and Hebrew lines re-read from the page images (2026-12-20): the OCR read Greek and Hebrew type as Latin letters. A local model sorted the 10,769 garbled lines of the three encyclopedias; Sonnet helpers then read the 5,776 likely ones from page crops, eight to a sheet, each batch spot-checked against the image. 2,782 lines (ERE 2,137, JE 635, NSH 10) now carry the reading, logged in `docs/plans/encyclopedia-ocr-lines.tsv` (ident, page, line corner, OCR, reading) and applied by `scripts/encyclopedia_ocr.py`. Lines the reader was unsure of, two-column crops, cursive and manuscript facsimiles, and Arabic and Syriac keep the OCR.
 - ***The New Schaff-Herzog Encyclopedia of Religious Knowledge*** (New York: Funk and Wagnalls,
   1908–12; S. M. Jackson, ed.), code `nsh`. Public domain (1908–12).
   - Vols. I, II and IX: CCEL ThML (`https://ccel.org/ccel/schaff/encyc01.xml`, `encyc02.xml`,
@@ -405,6 +407,7 @@ Sources are kept in `scratchpad/library-sources/encyc/` (not committed).
     their text. The OCR text keeps
     misreadings and has no italics; the credit line says so.
   - OCR letter confusions corrected by `scripts/fix-encyclopedia-ocr.py` (run by every build) since 2026-12-20: 25 corrections ("tlie" the, "jiroposed" proposed), each logged in `docs/plans/encyclopedia-ocr-fixes.tsv`; only where one known confusion gives exactly one common word, never in proper names or beside garbled Greek and Hebrew.
+  - Greek and Hebrew lines re-read from the page images (2026-12-20): the OCR read Greek and Hebrew type as Latin letters. A local model sorted the 10,769 garbled lines of the three encyclopedias; Sonnet helpers then read the 5,776 likely ones from page crops, eight to a sheet, each batch spot-checked against the image. 2,782 lines (ERE 2,137, JE 635, NSH 10) now carry the reading, logged in `docs/plans/encyclopedia-ocr-lines.tsv` (ident, page, line corner, OCR, reading) and applied by `scripts/encyclopedia_ocr.py`. Lines the reader was unsure of, two-column crops, cursive and manuscript facsimiles, and Arabic and Syriac keep the OCR.
 
 ---
 
