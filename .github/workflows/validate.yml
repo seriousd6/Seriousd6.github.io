@@ -55,6 +55,18 @@ jobs:
       - name: Synthesis quality gate (anti-template lint)
         run: python3 scripts/audit-synthesis-quality.py --gate --worst 0 --boilerplate 0
 
+  # The build and the page check run beside the data checks, not after them: the page check is the long part
+  # (about 5 minutes), and it no longer waits about 2.5 minutes for the Python checks to finish.
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
       - name: JS syntax (node --check on all modules)
         run: |
           if command -v node >/dev/null 2>&1; then
@@ -62,11 +74,6 @@ jobs:
           else
             echo "node unavailable; skipping JS syntax check"
           fi
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
 
       - name: Astro build
         run: |

@@ -159,7 +159,7 @@ const CHECKS = [
       const greek = tiles.slice(0, 5).map(t => t.querySelector('.ri-tile__lemma').textContent).join(' ').normalize('NFC');
       if (greek !== 'Ἐν ἀρχῇ ἦν ὁ Λόγος'.normalize('NFC')) bad.push('John 1:1 does not begin as the Greek does: ' + greek);
       let lit;   // the file that matches Greek to English words may arrive just after the row
-      for (let i = 0; i < 20 && !lit; i++) { tiles[2].dispatchEvent(new MouseEvent('mouseenter')); lit = document.querySelector('.ri-word-hl')?.textContent; if (!lit) await new Promise(r => setTimeout(r, 200)); }
+      for (let i = 0; i < 50 && !lit; i++) { tiles[2].dispatchEvent(new MouseEvent('mouseenter')); lit = document.querySelector('.ri-word-hl')?.textContent; if (!lit) await new Promise(r => setTimeout(r, 200)); }
       if (lit !== 'was') bad.push('ἦν lights up "' + lit + '", not "was"');
       tiles[2].click();
       if (!/imperfect indicative active/.test(document.querySelector('.ri-popover')?.innerText || '')) bad.push('the form of ἦν is not explained');
@@ -365,6 +365,47 @@ await send('Page.enable'); await send('Runtime.enable'); await send('Network.ena
 await send('Network.setBypassServiceWorker', { bypass: true });
 await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
 await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
+
+// The pages are checked in several tabs at once (CHECK_PAGES_TABS, 4 unless set; 1 checks them one by one as before).
+// Each tab is in a browser context of its own, so storage, cookies and the cache are never shared: pages checked side
+// by side cannot see each other's settings. One connection to the browser itself makes them.
+const TABS = Math.max(1, Number(process.env.CHECK_PAGES_TABS) || 4);
+const browserWs = new WebSocket((await (await fetch(`http://127.0.0.1:${port}/json/version`)).json()).webSocketDebuggerUrl);
+await new Promise((r) => { browserWs.onopen = r; });
+let bseq = 0;
+const bwaiting = new Map();
+browserWs.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id) { bwaiting.get(m.id)?.(m.result || {}); bwaiting.delete(m.id); } };
+const bsend = (method, params = {}) => new Promise((r) => { const id = ++bseq; bwaiting.set(id, r); browserWs.send(JSON.stringify({ id, method, params })); });
+const openTab = async () => {
+  const { browserContextId } = await bsend('Target.createBrowserContext');
+  const { targetId } = await bsend('Target.createTarget', { url: 'about:blank', browserContextId });
+  const tws = new WebSocket(`ws://127.0.0.1:${port}/devtools/page/${targetId}`);
+  await new Promise((r) => { tws.onopen = r; });
+  const st = { errors: [], outside: [], missing: [] }, tw = new Map();
+  let n = 0;
+  tws.onmessage = (e) => {
+    const m = JSON.parse(e.data), p = m.params;
+    if (m.id) { tw.get(m.id)?.(m.result || {}); tw.delete(m.id); return; }
+    if (m.method === 'Runtime.exceptionThrown') st.errors.push(p.exceptionDetails.exception?.description?.split('\n')[0] || p.exceptionDetails.text);
+    if (m.method === 'Runtime.consoleAPICalled' && p.type === 'error') st.errors.push(p.args.map((a) => a.value || a.description || '').join(' '));
+    if (m.method === 'Network.requestWillBeSent' && /^https?:/.test(p.request.url) && !p.request.url.startsWith(SITE)) st.outside.push(new URL(p.request.url).host);
+    if (m.method === 'Network.responseReceived' && p.response.status >= 400 && p.response.url.startsWith(SITE)) st.missing.push(p.response.status + ' ' + p.response.url.slice(SITE.length));
+  };
+  const tsend = (method, params = {}) => new Promise((r) => {
+    const id = ++n, late = setTimeout(() => { tw.delete(id); r({}); }, 5000);
+    tw.set(id, (v) => { clearTimeout(late); r(v); });
+    tws.send(JSON.stringify({ id, method, params }));
+  });
+  const trun = async (expression) => {
+    const r = await tsend('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+    if (r.exceptionDetails) return ['the check itself failed: ' + (r.exceptionDetails.exception?.description || r.exceptionDetails.text).split('\n')[0]];
+    return r.result?.value;
+  };
+  await tsend('Page.enable'); await tsend('Runtime.enable'); await tsend('Network.enable');
+  await tsend('Network.setBypassServiceWorker', { bypass: true });
+  await tsend('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
+  return { send: tsend, run: trun, st, ws: tws };
+};
 
 /* ── The search: how many real questions find a right answer in the first three results ──
    Every link in the results counts as one result, from the top. A verse is right when it falls inside a passage
@@ -710,33 +751,49 @@ if (process.argv.includes('--notes') || process.argv.includes('--study')) { cons
 let failed = 0;
 // The test browser now and then drops a request (2 of 75 map pages, 2026-12-16), so a page that fails is opened once more
 // and the line says so. A real fault fails both times.
-for (const c of CHECKS) for (let attempt = 1; attempt <= 2; attempt++) {
-  await send('Page.navigate', { url: 'about:blank' });
-  await sleep(300);
-  errors = []; outside = []; missing = [];
-  await send(c.phone || c.wide ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : c.wide ? { width: 1366, height: 850, deviceScaleFactor: 1, mobile: false } : {});
-  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
-  await send('Page.navigate', { url: SITE + c.url });
-  let ok = false;
-  for (let i = 0; i < 80 && !ok; i++) { await sleep(250);
-    if (i % 12 === 11 && (await run('location.protocol')) === 'about:') await send('Page.navigate', { url: SITE + c.url });   // the browser dropped the request
-    ok = (await run(c.ready)) === true;
+// One page in one tab; its lines are returned, not printed, so the report keeps the order of CHECKS.
+const checkPage = async (t, c) => {
+  const lines = [];
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    await t.send('Page.navigate', { url: 'about:blank' });
+    await sleep(300);
+    t.st.errors = []; t.st.outside = []; t.st.missing = [];
+    await t.send(c.phone || c.wide ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : c.wide ? { width: 1366, height: 850, deviceScaleFactor: 1, mobile: false } : {});
+    await t.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
+    await t.send('Page.navigate', { url: SITE + c.url });
+    let ok = false;
+    for (let i = 0; i < 80 && !ok; i++) { await sleep(250);
+      if (i % 12 === 11 && (await t.run('location.protocol')) === 'about:') await t.send('Page.navigate', { url: SITE + c.url });   // the browser dropped the request
+      ok = (await t.run(c.ready)) === true;
+    }
+    const seen = ok ? '' : String(await t.run("location.pathname + location.search + ' · ' + document.readyState + ' · ' + document.body.innerText.slice(0, 160).replace(/\\s+/g, ' ')"));
+    await sleep(600);
+    const bad = ok ? [...(await t.run(STANDARD)) || [], ...(await t.run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
+    if (t.st.errors.length) bad.push('script errors: ' + [...new Set(t.st.errors)].slice(0, 3).join(' | '));
+    if (t.st.outside.length) bad.push('asks another server: ' + [...new Set(t.st.outside)].join(', '));
+    if (t.st.missing.length) bad.push('missing files: ' + [...new Set(t.st.missing)].slice(0, 5).join(', '));
+    if (bad.length && attempt === 1) { lines.push('again ' + c.name + ': ' + bad.join(' | ').slice(0, 200)); continue; }
+    lines.push((bad.length ? 'FAIL  ' : 'ok    ') + c.name + (attempt === 2 ? ' (second try)' : ''));
+    bad.forEach((b) => lines.push('        ' + b));
+    return { lines, failed: bad.length ? 1 : 0 };
   }
-  const seen = ok ? '' : String(await run("location.pathname + location.search + ' · ' + document.readyState + ' · ' + document.body.innerText.slice(0, 160).replace(/\\s+/g, ' ')"));
-  await sleep(600);
-  const bad = ok ? [...(await run(STANDARD)) || [], ...(await run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
-  if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
-  if (outside.length) bad.push('asks another server: ' + [...new Set(outside)].join(', '));
-  if (missing.length) bad.push('missing files: ' + [...new Set(missing)].slice(0, 5).join(', '));
-  if (bad.length && attempt === 1) { console.log('again ' + c.name + ': ' + bad.join(' | ').slice(0, 200)); continue; }
-  console.log((bad.length ? 'FAIL  ' : 'ok    ') + c.name + (attempt === 2 ? ' (second try)' : ''));
-  bad.forEach((b) => console.log('        ' + b));
-  failed += bad.length ? 1 : 0;
-  break;
-}
+};
+// The search is measured in the first tab while the other tabs check the pages; the notes and offline checks wait for
+// both, because the offline check stops the server.
 await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmulatedMedia', { features: [] });
+const searchDone = measureSearch();
+const tabs = await Promise.all(Array.from({ length: TABS }, openTab));
+const results = new Array(CHECKS.length);
+let next = 0, shown = 0;
+await Promise.all(tabs.map(async (t) => {
+  for (let i = next++; i < CHECKS.length; i = next++) {
+    results[i] = await checkPage(t, CHECKS[i]);
+    for (; shown < CHECKS.length && results[shown]; shown++) { results[shown].lines.forEach((l) => console.log(l)); failed += results[shown].failed; }
+  }
+}));
+tabs.forEach((t) => t.ws.close()); browserWs.close();
 {
-  const found = await measureSearch(), good = found >= SEARCH_LEAST;
+  const found = await searchDone, good = found >= SEARCH_LEAST;
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
   failed += good ? 0 : 1;
 }
