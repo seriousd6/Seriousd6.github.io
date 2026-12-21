@@ -912,12 +912,20 @@
         "chapters_done": [],
         "chapters_total": 21
       },
-      "group_guide": {
-        "exists": true,
-        "url": "study-guides/john/",
-        "sessions": 10,
-        "covers": "the whole Gospel"
-      }
+      "group_guide": [
+        {
+          "exists": true,
+          "url": "study-guides/john-1-12/",
+          "sessions": 12,
+          "covers": "chapters 1–12, one session to a page"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/john/",
+          "sessions": 10,
+          "covers": "the whole Gospel"
+        }
+      ]
     },
     "acts": {
       "guide": {

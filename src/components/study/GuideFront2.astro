@@ -1,0 +1,79 @@
+---
+// The front page of a second-shape guide: what it is, how a session runs, the list of sessions (each its own page),
+// and the chart the group fills in as it goes.
+import Base from '../../layouts/Base.astro';
+import { rich, nice, bsbText, readerHref } from '../../lib/study-guides.mjs';
+import GuideChart from './GuideChart.astro';
+import GuideScript from './GuideScript.astro';
+const { g } = Astro.props;
+const keyText = bsbText(g.key_verse);
+const desc = `${g.title}: a ${g.sessions.length}-session group Bible study, one session to a page, with questions that start in the text, a chart to fill in, maps, a leader's page and a print version.`;
+---
+<Base title={`${g.title} — Study Guide — Kingdom Bible Study`} description={desc} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/book-study.css"><link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css"><link rel="stylesheet" href="/assets/css/study-guide2.css">
+</Fragment>
+<nav class="bk-tier-nav" aria-label="Study guide">
+  <div class="bk-tier-nav__inner">
+    <a class="bk-tier-nav__book" href=".">{g.title.split(':')[0]}</a>
+    <ol class="bk-tier-nav__list">
+      <li><a class="bk-tier-nav__link" href="." aria-current="page"><span class="bk-tier-nav__label">Group guide</span><span class="bk-tier-nav__sub">{g.sessions_line}</span></a></li>
+      <li><a class="bk-tier-nav__link" href="leader/"><span class="bk-tier-nav__label">Leader's page</span><span class="bk-tier-nav__sub">plan and notes</span></a></li>
+    </ol>
+    <a class="bk-tier-nav__back" href="/studies/">← All Studies</a>
+  </div>
+</nav>
+<header class="tg-hero tg-hero--cross" style="--tg-accent: #2a4f3a">
+  <div class="tg-hero__inner">
+    <span class="tg-hero__type">Study Guide · {g.sessions_line}{g.part && <> · {g.part}</>}</span>
+    <h1 class="tg-hero__title">{g.title}</h1>
+    <p class="tg-hero__intro" set:html={rich(g.intro)} />
+    {keyText && (
+      <blockquote class="tg-hero__key-verse">
+        <p>{keyText}</p>
+        <cite><a class="ref" data-ref={g.key_verse} href={readerHref(g.key_verse)}>{g.key_verse}</a></cite>
+      </blockquote>
+    )}
+  </div>
+</header>
+<main>
+  <div class="sg2">
+    <div class="sg2-actions">
+      <a href="1/">Start with session 1 →</a>
+      <a href="leader/">Leader's page</a>
+      <a href="all/">The whole guide on one page, to print</a>
+    </div>
+    {g.overview.map(p => <p set:html={rich(p)} />)}
+
+    <h2 class="sg2-h">The sessions</h2>
+    <ol class="sg2-list">
+      {g.sessions.map((s, i) => (
+        <li><a href={`${i + 1}/`} data-s={`s-${i + 1}`}>
+          <span class="sg2-list__n">{i + 1}</span>
+          <span class="sg2-list__t">{s.title}</span>
+          <span class="sg2-list__r">{nice(s.ref).replace(/^[A-Za-z ]+ /, '')}</span>
+        </a></li>
+      ))}
+    </ol>
+
+    {g.chart && (
+      <>
+        <h2 class="sg2-h" id="chart">{g.chart.title}</h2>
+        <GuideChart g={g} />
+      </>
+    )}
+
+    <div class="tg-note">
+      <span class="tg-note__label">Translation</span>
+      Scripture is quoted from the Berean Standard Bible (BSB), which is in the public domain.
+    </div>
+    {g.related && g.related.length > 0 && (
+      <div class="tg-related">
+        <h2 class="tg-related__title">Related Studies</h2>
+        <ul class="tg-related__list">{g.related.map(([t, h]) => <li><a class="tg-related__link" href={h}>{t}</a></li>)}</ul>
+      </div>
+    )}
+  </div>
+</main>
+<GuideScript slug={g.slug} />
+</Base>

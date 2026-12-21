@@ -1,0 +1,112 @@
+/* study-guide2.css — group study guides in the second shape (Step 6b, 2026-12-21).
+ *
+ * INTENT: one session at a time, readable on a phone: short boxes for Last time / Start here / Pray / This week,
+ *   the questions in three parts (Look, Think, Live) with ● on the core ones, a map or chart under the question
+ *   that uses it, and the passage folded away until asked for. On paper: lines to write under every question,
+ *   the chart's boxes empty for pen, one session to a page.
+ * CHANGE? Pages: src/pages/study-guides/[guide]/ (front, leader) and [guide]/[session]/; parts in
+ *   src/components/study/. study-print.css still does the general print work (menus off, black on white).
+ * VERIFY: /study-guides/john-1-12/5/ on a phone: the map fits the width and its names are readable; Ctrl+P shows
+ *   ruled space under each question and no "Show the passage" button.
+ */
+.sg2 { max-width: 760px; margin: 0 auto; padding: 1.2rem 1.1rem 3rem; }
+.sg2 p, .sg2 li { font-family: var(--font-body); font-size: 1.04rem; line-height: 1.6; }
+.sg2-pager { display: flex; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; font-family: var(--font-ui); font-size: 0.92rem; margin: 0 0 1rem; }
+.sg2-pager a { font-weight: 650; }
+.sg2-pager--foot { border-top: 1px solid var(--color-border); padding-top: 0.9rem; margin-top: 2rem; }
+.sg2-crumb { font-family: var(--font-ui); font-size: 0.9rem; margin: 0 0 0.5rem; }
+
+.sg2-eyebrow { font-family: var(--font-ui) !important; font-size: var(--type-min) !important; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-muted); margin: 0 0 0.2rem; }
+.sg2-title { font-family: var(--font-ui); font-weight: 800; font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.2; margin: 0 0 0.3rem; }
+.sg2-meta { font-family: var(--font-ui) !important; font-size: 0.9rem !important; color: var(--color-muted); margin: 0 0 1rem; }
+
+.sg2-h { font-family: var(--font-ui); font-size: 1.12rem; font-weight: 800; margin: 1.5rem 0 0.4rem; color: var(--color-heading); }
+.sg2-h__sub { font-weight: 500; font-size: 0.95rem; color: var(--color-muted); margin-left: 0.35rem; }
+.sg2-box { border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); border-radius: 6px; padding: 0.15rem 0.9rem 0.25rem; margin: 0.8rem 0; background: var(--color-surface-subtle); }
+.sg2-box .sg2-h { margin-top: 0.55rem; font-size: 0.98rem; }
+.sg2-box p { margin: 0.2rem 0 0.55rem; }
+.sg2-box--recall { border-left-color: var(--color-muted); }
+.sg2-box--pray, .sg2-box--week { border-left-color: var(--color-accent); }
+.sg2-read { margin-bottom: 0.3rem; }
+.sg2-setting { color: var(--color-text-soft); font-style: italic; }
+
+.sg2-passage { border: 1px solid var(--color-border); border-radius: 6px; margin: 0.6rem 0 0.4rem; }
+.sg2-passage > summary { cursor: pointer; padding: 0.6rem 0.9rem; font-family: var(--font-ui); font-weight: 650; font-size: 0.95rem; min-height: 44px; box-sizing: border-box; }
+.sg2-passage__part { padding: 0 0.9rem 0.2rem; }
+.sg2-passage__label { font-family: var(--font-ui) !important; font-weight: 750; font-size: 0.92rem !important; margin: 0.6rem 0 0.2rem; }
+.sg2-passage__label span { font-weight: 500; color: var(--color-muted); }
+.sg2-v { color: var(--color-muted); font-family: var(--font-ui); font-weight: 700; margin: 0 0.15em 0 0.1em; }
+
+.sg2-qs { padding-left: 1.6rem; margin: 0.3rem 0 0.6rem; }
+.sg2-qs > li { margin-bottom: 0.85rem; position: relative; }
+.sg2-core { color: var(--color-primary); font-size: 0.8em; margin-right: 0.3em; vertical-align: 0.1em; }
+.sg2-write { display: none; }
+.sg2-key { font-family: var(--font-ui) !important; font-size: 0.88rem !important; color: var(--color-muted); }
+
+/* maps: the picture and its names scale together */
+.sg2-map { margin: 0.7rem 0 0.4rem; max-width: 460px; }
+.sg2-map svg { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 6px; background: #e8e4d4; }
+.sg2-map figcaption { font-family: var(--font-ui); font-size: 0.88rem; line-height: 1.45; color: var(--color-text-soft); margin-top: 0.35rem; }
+.sg2-map__area { fill: var(--c); fill-opacity: 0.13; stroke: var(--c); stroke-width: 2.5; stroke-dasharray: 9 6; stroke-opacity: 0.85; }
+.sg2-map__coast { fill: none; stroke: #6f95a6; stroke-width: 1.5; }
+.sg2-map__lake { fill: #bed3db; stroke: #6f95a6; stroke-width: 1.5; }
+.sg2-map__river { fill: none; stroke: #6f95a6; stroke-width: 2.5; }
+.sg2-map text { font-family: var(--font-ui); paint-order: stroke; stroke: #fbf8ef; stroke-width: 5px; stroke-linejoin: round; fill: #1d1d1d; }
+.sg2-map__region { font-size: 34px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; fill: #5a4636 !important; opacity: 0.75; }
+.sg2-map__label { font-size: 27px; font-style: italic; fill: #2f5f75 !important; }
+.sg2-map__place circle { r: 8px; fill: #8b1e1e; stroke: #fff; stroke-width: 2.5; }
+.sg2-map__place text { font-size: 29px; font-weight: 700; }
+
+/* the chart the group fills in */
+.sg2-chart { overflow-x: auto; margin: 0.6rem 0; }
+.sg2-chart table { border-collapse: collapse; width: 100%; min-width: 520px; font-family: var(--font-ui); font-size: 0.9rem; }
+.sg2-chart th, .sg2-chart td { border: 1px solid var(--color-border); padding: 0.35rem 0.45rem; vertical-align: top; text-align: left; }
+.sg2-chart thead th { background: var(--color-surface-subtle); font-weight: 750; }
+.sg2-chart tbody th { font-weight: 650; width: 30%; }
+.sg2-chart tbody th a { font-weight: 500; white-space: nowrap; }
+.sg2-chart__group th { background: var(--color-surface-alt); font-weight: 800 !important; }
+.sg2-chart textarea { width: 100%; box-sizing: border-box; min-height: 44px; resize: vertical; font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 4px; padding: 0.3rem; }
+.sg2-chart--inline table { min-width: 0; }
+.sg2-chart__intro { font-family: var(--font-ui) !important; font-size: 0.92rem !important; color: var(--color-text-soft); }
+
+/* front page: the sessions */
+.sg2-list { list-style: none; padding: 0; margin: 0.6rem 0 1.2rem; }
+.sg2-list li { border-bottom: 1px solid var(--color-border); }
+.sg2-list a { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.7rem 0.2rem; min-height: 44px; box-sizing: border-box; text-decoration: none; color: inherit; }
+.sg2-list a:hover .sg2-list__t { text-decoration: underline; }
+.sg2-list__n { font-family: var(--font-ui); font-weight: 800; color: var(--color-primary); min-width: 1.6rem; }
+.sg2-list__t { font-family: var(--font-ui); font-weight: 700; flex: 1; }
+.sg2-list__r { font-family: var(--font-ui); font-size: 0.9rem; color: var(--color-muted); white-space: nowrap; }
+.sg2-list__done { color: var(--color-primary); font-size: 0.85rem; }
+.sg2-actions { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; font-family: var(--font-ui); font-size: 0.95rem; margin: 0.6rem 0 1rem; }
+.sg2-actions a { font-weight: 650; }
+
+/* the leader's page */
+.sg2-lead dt { font-family: var(--font-ui); font-weight: 750; font-size: 0.92rem; margin-top: 0.8rem; }
+.sg2-lead dd { margin: 0.15rem 0 0; }
+.sg2-firm { border: 1px solid var(--color-primary); border-radius: 6px; padding: 0.2rem 0.9rem; margin: 0.8rem 0; }
+.sg2-lq { padding-left: 1.6rem; }
+.sg2-lq > li { margin-bottom: 0.9rem; }
+.sg2-lq .q { font-weight: 650; }
+.sg2-lq .n, .sg2-lq .t, .sg2-lq .k { display: block; margin-top: 0.25rem; }
+.sg2-lq .t { border-left: 3px solid var(--color-border); padding-left: 0.7rem; color: var(--color-text-soft); }
+.sg2-lq .k { font-style: italic; }
+.sg2-lq .part { list-style: none; margin-left: -1.6rem; font-family: var(--font-ui); font-weight: 800; margin-top: 1rem; }
+.sg2-plan { border-collapse: collapse; font-family: var(--font-ui); font-size: 0.92rem; margin: 0.4rem 0 1rem; }
+.sg2-plan td { padding: 0.3rem 1.1rem 0.3rem 0; border-bottom: 1px solid var(--color-border); }
+.sg2-lsession { border-top: 1px solid var(--color-border); margin-top: 2rem; padding-top: 1rem; }
+
+@media print {
+  .sg2 { max-width: none; padding: 0; }
+  .sg2-pager, .sg2-passage, .sg2-actions, .sg2-meta a { display: none !important; }
+  .sg2-box { background: none !important; border: 1pt solid #000 !important; break-inside: avoid; }
+  .sg2-core { color: #000 !important; }
+  .sg2-qs > li { break-inside: avoid; }
+  .sg2-write { display: block; height: 4.2em; background: repeating-linear-gradient(transparent 0 1.35em, #999 1.35em calc(1.35em + 0.6pt)); margin-top: 0.3em; }
+  .sg2-map { max-width: 300pt; break-inside: avoid; }
+  .sg2-chart textarea { border: 0 !important; min-height: 3em; resize: none; background: none !important; }
+  .sg2-chart table { min-width: 0; }
+  section.sg2-session { break-before: page; }
+  section.sg2-session:first-of-type { break-before: auto; }
+  .sg2-lsession { break-before: page; border: 0; }
+}

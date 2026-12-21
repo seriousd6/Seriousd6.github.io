@@ -1,0 +1,27 @@
+---
+// A study-guide map (src/lib/study-guides2.mjs mapView): the relief picture with water, regions and the places the
+// passage names, drawn as one SVG so it scales on a phone and prints.
+const { v } = Astro.props;
+const anchor = { right: 'start', left: 'end', above: 'middle', below: 'middle' };
+const dx = { right: 12, left: -12, above: 0, below: 0 };
+const dy = { right: 7, left: 7, above: -14, below: 28 };
+---
+<figure class="sg2-map" id={`map-${v.id}`}>
+  <svg viewBox={`0 0 ${v.w} ${v.h}`} role="img" aria-labelledby={`map-${v.id}-t`}>
+    <title id={`map-${v.id}-t`}>{v.title}</title>
+    <image href={v.img} x="0" y="0" width={v.w} height={v.h} preserveAspectRatio="none" />
+    {v.areas.map(a => <path d={a.d} class="sg2-map__area" style={`--c:${a.color}`} />)}
+    {v.coast.map(d => <path d={d} class="sg2-map__coast" />)}
+    {v.lakes.map(d => <path d={d} class="sg2-map__lake" />)}
+    {v.rivers.map(d => <path d={d} class="sg2-map__river" />)}
+    {v.areas.map(a => <text x={a.lx} y={a.ly} class="sg2-map__region" text-anchor="middle">{a.label}</text>)}
+    {v.labels.map(l => <text x={l.x} y={l.y} class={`sg2-map__label sg2-map__label--${l.kind}`} text-anchor="middle">{l.label}</text>)}
+    {v.places.map(p => (
+      <g class="sg2-map__place">
+        <circle cx={p.x} cy={p.y} r="7" />
+        <text x={p.x + dx[p.side]} y={p.y + dy[p.side]} text-anchor={anchor[p.side]}>{p.label}</text>
+      </g>
+    ))}
+  </svg>
+  <figcaption><strong>{v.title}.</strong> {v.caption}</figcaption>
+</figure>

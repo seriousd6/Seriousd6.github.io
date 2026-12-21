@@ -1,0 +1,26 @@
+---
+// The chart a group fills in as it goes (e.g. John's signs and sayings). Each cell is a text box kept on this
+// device under bsw_sg_chart_<slug> (store.js backs it up by prefix); on paper the boxes print as space to write.
+// rows: limit to these row ids (a session shows only the rows its question uses); omitted, the whole chart.
+import { rich, readerHref, nice } from '../../lib/study-guides.mjs';
+const { g, rows } = Astro.props;
+const c = g.chart;
+const groups = c.groups.map(([label, rs]) => [label, rs.filter(r => !rows || rows.includes(r[0]))]).filter(([, rs]) => rs.length);
+---
+<div class={`sg2-chart${rows ? ' sg2-chart--inline' : ''}`} data-chart={g.slug}>
+  {!rows && <p class="sg2-chart__intro">{c.intro}</p>}
+  <table>
+    <thead><tr><th scope="col">{rows ? c.title : ''}</th>{c.columns.map(col => <th scope="col">{col}</th>)}</tr></thead>
+    {groups.map(([label, rs]) => (
+      <tbody>
+        {!rows && <tr class="sg2-chart__group"><th colspan={c.columns.length + 1} set:html={rich(label)} /></tr>}
+        {rs.map(([id, name, ref]) => (
+          <tr>
+            <th scope="row"><span set:html={rich(name)} /> <a class="ref" data-ref={ref} href={readerHref(ref)}>{nice(ref).replace(/^John /, '')}</a></th>
+            {c.columns.map((col, i) => <td><textarea data-cell={`${id}:${i}`} aria-label={`${name.replace(/[“”]/g, '')}: ${col}`} rows="2"></textarea></td>)}
+          </tr>
+        ))}
+      </tbody>
+    ))}
+  </table>
+</div>

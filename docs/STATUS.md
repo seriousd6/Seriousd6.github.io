@@ -1,6 +1,15 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b, the pilot of the new study-guide shape: John 1–12 at /study-guides/john-1-12/. Twelve sessions of 18–48 verses (the
+> old guide read up to 155 verses a meeting), each on its own page: Last time, Start here, Read (the passage folds open in the page),
+> Look, Think, Live with 8–9 questions pointing to verses and ● on the core ones, Pray, This week. A map of Judea, Samaria and Galilee sits
+> under John 4's first question, and one of Bethany and the Jordan under John 11's, drawn from the site's own relief and place data;
+> a chart of the seven signs and the “I am” sayings fills in as the group goes and is kept on the device. The leader's page has
+> the hour's plan, each session's purpose and what the passage plainly teaches, a note under every question with the old teaching
+> beside the questions it helps, what to ask when the group is stuck, and common misreadings. `check-study-guides.py` enforces the
+> shape (question counts and order, verses per meeting, yes/no questions, prose, every map used) and `check-pages.mjs` checks the
+> pages. The whole-book John guide stays until John 13–21 is built.)
 > 2026-12-21 (Step 12 closed: its "done when" is met. Step 6b begins with a review of Bible-study teaching practice
 > before any more study guides are written).
 > 2026-12-20 (Step 12, third piece: 115 more pages of the big kinds (Answers, Biblepedia, Library authors and works) measured in two

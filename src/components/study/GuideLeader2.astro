@@ -1,0 +1,68 @@
+---
+// The leader's page of a second-shape guide: how a meeting runs, then for each session its purpose, what the
+// passage plainly teaches (the questions must arrive there; N - theology's rule, 2026-12-21), every question with
+// its note, the teaching that helps with it and what to ask if the group is stuck, common misreadings, and what to
+// keep when time is short.
+import Base from '../../layouts/Base.astro';
+import { rich, nice, readerHref } from '../../lib/study-guides.mjs';
+import { numbered, PLAN2, PART_LABEL } from '../../lib/study-guides2.mjs';
+const { g } = Astro.props;
+const minutes = PLAN2.reduce((t, p) => t + p[1], 0);
+---
+<Base title={`Leader's page: ${g.title} — Kingdom Bible Study`} description={`How to lead ${g.title} with a group: the plan for an hour, the purpose of each session, what the passage teaches and notes on every question.`} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css"><link rel="stylesheet" href="/assets/css/study-guide2.css">
+</Fragment>
+<main>
+  <div class="sg2 sg2-lead">
+    <p class="sg2-eyebrow"><a href="../">{g.title}</a> · Leader's page</p>
+    <h1 class="sg2-title">Leading this study</h1>
+    <p><button type="button" class="sg-print" onclick="window.print()">Print the leader's page</button></p>
+    <p>Each session is one meeting of about {minutes} minutes, and every session runs the same way:</p>
+    <table class="sg2-plan"><tbody>{PLAN2.map(([t, m, what]) => <tr><td><strong>{t}</strong></td><td>{m} min</td><td>{what}</td></tr>)}</tbody></table>
+    <p>The group page asks; it does not explain. Let people find the answer in the verses, and ask “Where do you see
+    that?” when someone answers from memory. Don't fear a silence after a question; people are thinking. Use the
+    notes to guide the talk, not to read out. When time is short, keep the questions marked ●.</p>
+    <p>Discovery does not make the passage's teaching one opinion among several. Each session says what the passage
+    plainly teaches: let the group find it, then say it plainly. Where Christians who hold to Scripture differ, the
+    notes say so; name the difference kindly and keep to what the passage says.</p>
+    <p class="sg2-key">● a core question · Teaching: background for you, to use if it helps · If stuck: a smaller question to ask</p>
+
+    {g.sessions.map((s, i) => (
+      <section class="sg2-lsession" id={`s-${i + 1}`}>
+        <h2 class="sg2-h">Session {i + 1}: {s.title}</h2>
+        <p class="sg2-meta"><a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a> · <a href={`../${i + 1}/`}>the group's page</a></p>
+        <dl>
+          <dt>Purpose</dt><dd set:html={rich(s.leader.purpose)} />
+        </dl>
+        <div class="sg2-firm"><p><strong>What the passage teaches.</strong> <span set:html={rich(s.leader.firm)} /></p></div>
+        {s.recall && <p><strong>Last time:</strong> <span set:html={rich(s.recall)} /></p>}
+        <p><strong>Start here:</strong> <span set:html={rich(s.start)} /></p>
+        <ol class="sg2-lq">
+          {numbered(s).map(p => (
+            <>
+              <li class="part" aria-hidden="true">{PART_LABEL[p.part]}</li>
+              {p.qs.map(q => (
+                <li value={q.n}>
+                  <span class="q">{q.core ? '● ' : ''}<span set:html={rich(q.q)} /></span>
+                  {q.note && <span class="n" set:html={rich(q.note)} />}
+                  {(q.teach || []).map(t => <span class="t"><strong>Teaching:</strong> <span set:html={rich(t)} /></span>)}
+                  {q.stuck && <span class="k">If stuck: <span set:html={rich(q.stuck)} /></span>}
+                </li>
+              ))}
+            </>
+          ))}
+        </ol>
+        {s.leader.misread && s.leader.misread.length > 0 && (
+          <dl><dt>Watch for</dt>{s.leader.misread.map(m => <dd set:html={rich(m)} />)}</dl>
+        )}
+        <dl>
+          <dt>Short of time?</dt><dd>Keep questions {numbered(s).flatMap(p => p.qs).filter(q => q.core).map(q => q.n).join(', ')}.</dd>
+          <dt>Pray</dt><dd set:html={rich(s.pray)} />
+          <dt>This week</dt><dd set:html={rich(s.week)} />
+        </dl>
+      </section>
+    ))}
+  </div>
+</main>
+</Base>

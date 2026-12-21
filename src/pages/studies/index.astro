@@ -22,10 +22,11 @@ for (const b of books) {
   const c = content.books[b.id];
   if (!c) continue;
   const links = [];
-  const g = c.group_guide;
-  if (g && g.exists) links.push({ kind: 'Group guide', sub: `${g.sessions} sessions${g.covers ? ' · ' + g.covers : ''}`, href: href(g.url), cls: 'guide' });
+  // group_guide is one guide, or a list when a book has more than one (John during the Step 6b pilot)
+  const gs = [].concat(c.group_guide || []).filter(x => x && x.exists);
+  for (const x of gs) links.push({ kind: 'Group guide', sub: `${x.sessions} sessions${x.covers ? ' · ' + x.covers : ''}`, href: href(x.url), cls: 'guide' });
   if (c.commentary && c.commentary.exists) links.push({ kind: 'Full Treatment', sub: `${c.commentary.chapters_total || b.chapters} chapter${(c.commentary.chapters_total || b.chapters) == 1 ? '' : 's'}`, href: href(c.commentary.url), cls: 'treat' });
-  if (c.guide && c.guide.exists && !(g && g.exists && href(g.url) === href(c.guide.url))) links.push({ kind: 'Book guide', sub: 'an overview', href: href(c.guide.url), cls: 'book' });
+  if (c.guide && c.guide.exists && !gs.some(x => href(x.url) === href(c.guide.url))) links.push({ kind: 'Book guide', sub: 'an overview', href: href(c.guide.url), cls: 'book' });
   if (links.length) shelf.push({ name: b.name, testament: b.testament, links });
 }
 const topical = new Map(content.topical.map(t => [t.slug, t]));

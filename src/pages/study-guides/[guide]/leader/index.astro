@@ -1,8 +1,9 @@
 ---
 // /study-guides/<slug>/leader/ — the leader's page of a group study guide (src/lib/study-guides.mjs).
 // For each session: what it is for, a way to open, a note on every question (in the order the group sees them)
-// and a way to close. It prints like the guide (study-print.css).
+// and a way to close. A second-shape guide ("shape": 2) has its own leader page (components/study/GuideLeader2.astro). It prints like the guide (study-print.css).
 import Base from '../../../../layouts/Base.astro';
+import GuideLeader2 from '../../../../components/study/GuideLeader2.astro';
 import { allGuides, leaderOnlyGuides, rich, nice, readerHref, PLAN } from '../../../../lib/study-guides.mjs';
 
 export function getStaticPaths() {
@@ -13,6 +14,7 @@ const sessions = g.sessions.map((s, i) => ({ ...s, n: i + 1 }));
 const minutes = PLAN.reduce((t, p) => t + p[1], 0);
 ---
 
+{g.shape === 2 ? <GuideLeader2 g={g} /> : (
 <Base title={`Leader's page: ${g.title} — Kingdom Bible Study`} description={`How to lead ${g.title} with a group: the aim of each session, a plan for the time and notes on every question.`} bodyAttrs={{ class: 'tg-study' }}>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="/assets/css/book-study.css"><link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css">
@@ -66,3 +68,4 @@ const minutes = PLAN.reduce((t, p) => t + p[1], 0);
   </div>
 </main>
 </Base>
+)}

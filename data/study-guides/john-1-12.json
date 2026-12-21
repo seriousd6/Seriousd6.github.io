@@ -1,0 +1,526 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Drawn by src/pages/study-guides/[guide]/ (front page, one page per session, the whole guide for print, the leader's page) through src/lib/study-guides.mjs. Each session: recall (not in the first), start, setting, look / think / live questions ({q, core, note, teach, stuck, map, chart}), pray, week, and leader {purpose, firm, misread}. Quotations in curly quotes are the BSB's wording; {Book c:v|label} marks a reference. Checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "john-1-12",
+  "book": "john",
+  "title": "John 1–12: Come and See",
+  "sessions_line": "12 sessions",
+  "part": "Part 1 of 2: chapters 1–12",
+  "intro": "John wrote so that we would believe that Jesus is the Christ, the Son of God, and have life in his name. These twelve meetings follow Jesus from the Word who was with God in the beginning to the day he says, “The hour has come for the Son of Man to be glorified.”",
+  "key_verse": "John 20:31",
+  "overview": [
+    "Each session is one meeting of about an hour. It has its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "John chose seven signs that show who Jesus is, and Jesus' own sayings that begin “I am.” The chart below collects them. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "signs",
+    "title": "Signs and sayings",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What it shows about Jesus", "How people responded"],
+    "groups": [
+      ["The seven signs", [
+        ["water", "Water into wine", "John 2:1-11"],
+        ["official", "The official's son", "John 4:46-54"],
+        ["pool", "The man at the pool", "John 5:1-15"],
+        ["bread", "Five thousand fed", "John 6:1-15"],
+        ["sea", "Walking on the sea", "John 6:16-21"],
+        ["blind", "The man born blind", "John 9:1-41"],
+        ["lazarus", "Lazarus raised", "John 11:1-44"]
+      ]],
+      ["“I am”", [
+        ["s-bread", "“I am the bread of life”", "John 6:35"],
+        ["s-light", "“I am the light of the world”", "John 8:12"],
+        ["s-abraham", "“before Abraham was born, I am!”", "John 8:58"],
+        ["s-gate", "“I am the gate”", "John 10:9"],
+        ["s-shepherd", "“I am the good shepherd”", "John 10:11"],
+        ["s-resurrection", "“I am the resurrection and the life”", "John 11:25"]
+      ]]
+    ]
+  },
+  "maps": {
+    "john-4": {
+      "title": "From Judea to Galilee",
+      "box": [[31.3, 34.62], [33.15, 35.9]],
+      "regions": ["region-judea", "region-samaria", ["region-galilee", 32.6, 35.38]],
+      "places": [["jerusalem", "Jerusalem"], ["sychar", "Sychar"], ["gerizim", "Mount Gerizim", "below"], ["cana", "Cana", "left"], ["capernaum", "Capernaum"]],
+      "labels": [["Jordan River", 32.35, 35.6, "river"], ["Sea of Galilee", 32.83, 35.6, "water"], ["The Great Sea", 32.45, 34.8, "water"], ["Salt Sea", 31.5, 35.5, "water"]],
+      "caption": "The roads north from Jerusalem. Jacob's well lies just below Sychar, at the foot of Mount Gerizim (“this mountain,” 4:20)."
+    },
+    "john-11": {
+      "title": "Bethany, Jerusalem and the Jordan",
+      "box": [[31.62, 35.08], [32.08, 35.72]],
+      "regions": [["region-judea", 31.7, 35.16], ["region-perea", 31.74, 35.66]],
+      "places": [["jerusalem", "Jerusalem", "left"], ["bethany", "Bethany"], ["bethany-beyond", "Bethany beyond the Jordan", "above", 31.837, 35.553], ["ephraim-mount", "Ephraim?", "above"]],
+      "labels": [["Jordan River", 32.04, 35.47, "river"], ["Salt Sea", 31.68, 35.5, "water"]],
+      "caption": "Jesus was across the Jordan (10:40; the place shown is the traditional site) when word came. Bethany was “a little less than two miles” from Jerusalem (11:18). Afterwards he withdrew to Ephraim (11:54); where it stood is not certain."
+    }
+  },
+  "sessions": [
+    {
+      "title": "The Word Became Flesh",
+      "ref": "John 1:1-18",
+      "setting": "John opens his book the way Genesis opens: “In the beginning.”",
+      "start": "Think of someone you know well. How did you come to know what they are really like?",
+      "look": [
+        { "q": "John does not use the name Jesus until verse 17. Before that, what does he call him, and what does he say he is and does? Make a list as you go through vv. 1–18.", "core": true,
+          "note": "Let the list grow: the Word; with God; God (v. 1); maker of all things (v. 3); life and light (vv. 4–5, 9); in the world he made (v. 10); flesh (v. 14); full of grace and truth (v. 14); the one and only Son, himself God, who has made the Father known (v. 18). Keep the list: question 8 comes back to it.",
+          "teach": ["John begins where Genesis begins: “In the beginning.” But where Genesis tells of the world being made, John tells of the one through whom it was made. The Word did not begin to exist at Bethlehem. He was already there in the beginning, “with God,” and he “was God” ({John 1:1-3|1:1–3})."] },
+        { "q": "What do vv. 1–3 say about how the Word is related to God, and to everything that was made?",
+          "note": "Two things at once: the Word is <em>with</em> God (distinct from the Father) and <em>was</em> God (fully God). And nothing that was made was made without him, so he is not one of the things made. Verse 18 says it again: the Son is “Himself God.” This is the root of the church's teaching on the Trinity; the Nicene Creed (325, 381) is the church's own summary of these verses.",
+          "stuck": "Ask: if all things were made through him, can he be one of the things that were made?" },
+        { "q": "Verses 6–8 and 15 break in to speak of John the Baptist. What was his work, and what is he careful to say he is not?",
+          "note": "He came as a witness to the light; he himself was not the light (v. 8). Though born after Jesus, he says Jesus “was before me” (v. 15): the Word existed before his birth at Bethlehem." },
+        { "q": "Verses 10–13 describe two responses to the Word. What does each group do, and what do those who receive him gain?", "core": true,
+          "note": "Receiving him is set beside believing “in His name” (v. 12): trust, not only agreement. Those who receive him gain “the right to become children of God.”" }
+      ],
+      "think": [
+        { "q": "Verse 13 says three ways these children are not born. Why might John press that so hard?",
+          "note": "Not by family line (“blood”), not by human desire, not by a man's decision, “but born of God.” Becoming God's child is his gift, and the theme John takes up with Nicodemus in chapter 3. Christians differ on how God's choosing and our believing fit together; all agree that the new birth is God's work." },
+        { "q": "“Made His dwelling among us” (v. 14) is, word for word, <em>pitched His tent</em>. Compare {Exodus 40:34}: “Then the cloud covered the Tent of Meeting, and the glory of the LORD filled the tabernacle.” What is John saying about Jesus?", "core": true,
+          "note": "God's glory once lived in a tent among his people. Now it is seen in a man: “We have seen His glory” (v. 14). The God of the Exodus has come to live among us in person.",
+          "teach": ["“The Word became flesh and made His dwelling among us” ({John 1:14|1:14}). God did not send a message about himself; he came himself. The word for dwelling is the word for pitching a tent, the same picture as the tabernacle in the wilderness, where God's glory lived among his people. Now that glory has a human face, “full of grace and truth.”"] },
+        { "q": "Verses 17–18 set Moses beside Jesus. What did each bring? Why does it matter that “No one has ever seen God”?",
+          "note": "The law was a true gift, given through Moses; grace and truth came in person. Even Moses was told, “You cannot see My face, for no one can see Me and live” ({Exodus 33:20}). The Son, who is himself God and at the Father's side, has made him known. If we want to know what God is like, we look at Jesus." }
+      ],
+      "live": [
+        { "q": "Verse 18 says the Son “has made Him known.” What is one thing you have believed about God that you would like to test against what Jesus shows in this book? Look back at your list from question 1.", "core": true,
+          "note": "Let people answer honestly; write their answers down and come back to them in the last session." }
+      ],
+      "pray": "Thank God that he came near, and ask to know him as Jesus shows him.",
+      "week": "Read John 1:1–18 once a day. Each day add one line to your list from question 1.",
+      "leader": {
+        "purpose": "That the group sees who Jesus is before what he does: the eternal Word, himself God, who became truly human.",
+        "firm": "The Word was there before anything was made, is distinct from the Father and is himself God (vv. 1, 18); all things were made through him (v. 3); and he became truly human (v. 14). Let the group find this in the verses, then say it plainly. It is what the passage teaches, not one view among several.",
+        "misread": ["Some translations (the New World Translation of Jehovah's Witnesses) make v. 1 “a god.” John's Greek puts the word God first for weight, without “the,” to say what the Word is without saying he is the Father. A lesser god could not be the one through whom <em>all</em> things were made (v. 3; compare {Isaiah 44:24}), and v. 18 calls the Son “Himself God.”"]
+      }
+    },
+    {
+      "title": "Come and See",
+      "ref": "John 1:19-51",
+      "recall": "Last time we made a list of what John says the Word is and does. Which line on your list has stayed with you?",
+      "setting": "The Baptist is preaching at the Jordan, and the leaders in Jerusalem send men to ask who he is.",
+      "start": "Who first told you about Jesus, or about something you now love? What did they say?",
+      "look": [
+        { "q": "Go through vv. 19–51 and list every name or title given to Jesus. Who says each one?", "core": true,
+          "note": "The Lamb of God (vv. 29, 36), the Son of God (vv. 34, 49), Rabbi (v. 38), the Messiah (v. 41), the one Moses and the prophets wrote about (v. 45), the King of Israel (v. 49), and the Son of Man, Jesus' own name for himself (v. 51). One chapter gathers nearly every title the book will use." },
+        { "q": "The Baptist is asked three times who he is (vv. 19–23). How does he answer, and why does he call himself only a voice?",
+          "note": "He quotes {Isaiah 40:3}: his whole work is to prepare the way. His greatness is in pointing away from himself; he will say it in {John 3:30}: “He must increase; I must decrease.”" },
+        { "q": "What does Jesus ask the first two who follow him (v. 38), and what do they ask him?",
+          "note": "“What do you want?” is the first thing Jesus says in this book, and a question for every reader. They want to know where he is staying: they want to be with him, not only to hear him." },
+        { "q": "Trace how each new follower comes to Jesus in vv. 35–51. Who brings whom, and with what words?", "core": true,
+          "note": "The Baptist points two of his disciples to Jesus; Andrew finds his brother Simon; Jesus finds Philip; Philip finds Nathanael. Twice the invitation is the same: “Come and see” (vv. 39, 46). Faith passes from friend to friend." }
+      ],
+      "think": [
+        { "q": "The Baptist calls Jesus “the Lamb of God, who takes away the sin of the world!” (v. 29). What would a lamb mean to someone who knew the Passover ({Exodus 12:13}) and {Isaiah 53:7}: “He was led like a lamb to the slaughter”?", "core": true,
+          "note": "At the first Passover the blood of a lamb on the door meant the judgment passed over that house. Isaiah's Servant goes to his death like a lamb, bearing the sins of others. Every lamb on every altar in Israel's history pointed to this one. In John's account Jesus dies at Passover ({John 19:14|19:14}).",
+          "stuck": "Ask: in Exodus 12, what happened to the houses with the lamb's blood on the door?" },
+        { "q": "Nathanael doubts (v. 46), then confesses (v. 49). What changed his mind?",
+          "note": "Jesus knew him before they met (vv. 47–48). Being known by Jesus comes before knowing him." },
+        { "q": "Jesus promises “greater things” (vv. 50–51). Compare {Genesis 28:12}: “Jacob had a dream about a ladder that rested on the earth with its top reaching up to heaven, and God's angels were going up and down the ladder.” What is Jesus saying about himself?",
+          "note": "Jacob's ladder joined heaven and earth. Jesus says the angels ascend and descend on the Son of Man: he himself is where heaven and earth meet." }
+      ],
+      "live": [
+        { "q": "Who first said “Come and see” to you about Jesus? Name one person you could say it to, and how you might say it.", "core": true,
+          "note": "Encourage simple stories; nobody needs a dramatic testimony. Philip did not argue with Nathanael; he invited him." }
+      ],
+      "pray": "Pray for the person you named, by name if you can.",
+      "week": "Say “Come and see” to one person: an invitation to this group, to church, or to read John with you.",
+      "leader": {
+        "purpose": "That the group sees how people come to Jesus, by being pointed to him, and who the one is they are pointed to.",
+        "firm": "Jesus is the Lamb who takes away the sin of the world (v. 29), the Son of God (v. 34), the Messiah (v. 41) and the King of Israel (v. 49), and he is the place where heaven and earth meet (v. 51).",
+        "misread": ["“Are you Elijah?” “I am not” (v. 21), yet Jesus says John is the Elijah who was to come ({Matthew 11:14}). There is no contradiction: John was not Elijah come back to earth, as some expected, but he came “in the spirit and power of Elijah” ({Luke 1:17})."]
+      }
+    },
+    {
+      "title": "Wine and the Temple",
+      "ref": "John 2:1-25",
+      "recall": "Who did you say “Come and see” to this week? What happened?",
+      "setting": "Two scenes: a village wedding in Galilee, then the temple in Jerusalem at Passover. John calls what Jesus does signs: they point past themselves.",
+      "start": "What makes a celebration go wrong? What makes one worth remembering?",
+      "look": [
+        { "q": "Compare the two scenes (vv. 1–12 and vv. 13–22). Where is Jesus, what is wrong, and what does he do in each?", "core": true,
+          "note": "At Cana the wine has run out; in the temple God's house has become a marketplace. In both Jesus acts with authority, quietly at Cana, openly in Jerusalem." },
+        { "q": "What were the six stone jars for (v. 6), and how much did they hold? What came out when the servants drew from them (vv. 9–10)?",
+          "note": "Water for the Jewish rites of washing, 120 to 180 gallons in all, and it became the best wine of the feast." },
+        { "q": "What does Jesus find in the temple courts (v. 14)? What does he call the temple, and what does he say it has become (v. 16)?",
+          "note": "He calls it “My Father's house.” No prophet had spoken of the temple like that." },
+        { "q": "John says what the first sign showed (v. 11). What was it, and who believed?", "chart": ["water"],
+          "note": "“He thus revealed His glory,” the glory of 1:14. Start the chart here." }
+      ],
+      "think": [
+        { "q": "Jesus fills jars meant for washing rites with the best wine. What might that say about what he brings, compared with what came before?", "core": true,
+          "note": "In the prophets, wine in plenty is a picture of the age to come ({Amos 9:13-14|Amos 9:13–14}). The old washings could not make anyone clean inside; Jesus brings the new thing God promised, and he saves the best until last.",
+          "teach": ["At a wedding in Cana the wine runs out. Jesus turns six large stone jars of water into the best wine of the feast ({John 2:1-11|2:1–11}). John calls it the first of his “signs.” A sign points beyond itself: the jars were for ceremonial washing, and Jesus fills them with the wine of the new age. The disciples saw “His glory” and believed in him."],
+          "stuck": "Ask: what were the jars for before, and what are they full of now?" },
+        { "q": "Jesus says, “Destroy this temple, and in three days I will raise it up again” (v. 19), and John explains that he meant his body (v. 21). If Jesus himself is where we meet God, what changes?", "core": true,
+          "note": "The temple was where God's presence dwelt among his people. Now the place of meeting is a person (compare 1:14). The disciples only understood this after the resurrection (v. 22); it is fine if the group finds it hard at first.",
+          "teach": ["In Jerusalem Jesus drives the traders out of the temple ({John 2:13-22|2:13–22}). Asked for his authority, he answers, “Destroy this temple, and in three days I will raise it up again.” He meant his body. The place where God meets his people is no longer a building but a person."] },
+        { "q": "Many believed because of his signs, yet Jesus “did not entrust Himself to them” (vv. 23–25). What kind of faith might have been missing?",
+          "note": "Being impressed by signs is not yet trusting him. The book will test this kind of belief again (6:26, 66). Jesus knows what is in each person (v. 25), and still he gives himself to those who truly come." }
+      ],
+      "live": [
+        { "q": "His mother told the servants, “Do whatever He tells you” (v. 5). Where do you need to do that this week?", "core": true }
+      ],
+      "pray": "Ask for grace to do whatever he tells you, and give thanks that he saves the best for last.",
+      "week": "Fill in the first row of the chart on the guide's front page, and read John 3:1–21 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus' glory in the first sign and his authority over God's house, and that he himself is the true temple.",
+        "firm": "The sign at Cana revealed his glory (v. 11). Jesus calls the temple “My Father's house” (v. 16) and has authority over it, and his body is the true temple, raised on the third day (vv. 19–22).",
+        "misread": ["“Woman” (v. 4) is not rude; Jesus uses the same word, tenderly, from the cross ({John 19:26|19:26}). “My hour has not yet come” points to the hour of his death and glory, which comes in {John 12:23|12:23}.", "Some will raise questions about alcohol. Keep the focus on the sign and what it shows about Jesus."]
+      }
+    },
+    {
+      "title": "Born from Above",
+      "ref": "John 3:1-21",
+      "recall": "What did the sign at Cana show, and what did Jesus say about the temple of his body?",
+      "setting": "Nicodemus is a Pharisee and a leader of the Jews. He comes to Jesus at night.",
+      "start": "If you could start your life over from the very beginning, what would you hope would be different?",
+      "look": [
+        { "q": "Follow the conversation in vv. 1–15. What does Nicodemus say or ask each time, and how does Jesus answer?", "core": true,
+          "note": "Nicodemus opens politely (v. 2); Jesus goes straight to the new birth (v. 3). Nicodemus takes it literally (v. 4); Jesus speaks of water and the Spirit (vv. 5–8). “How can this be?” (v. 9); Jesus points to the Son of Man lifted up (vv. 13–15)." },
+        { "q": "What two things does Jesus say no one can do unless he is born again (vv. 3, 5)?",
+          "note": "See the kingdom of God, and enter it. The word translated <em>again</em> can also mean <em>from above</em>: both are true." },
+        { "q": "What does Jesus compare the Spirit's work to in v. 8? What can you know about it, and what can't you?",
+          "note": "You cannot see the wind or steer it, but you hear it and see what it does. We cannot give ourselves new life any more than we gave ourselves our first birth." },
+        { "q": "Read {Numbers 21:8-9}: “Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live.” How does Jesus use that story in vv. 14–15?",
+          "note": "The Israelites dying of snakebite were not cured by effort or medicine, but by looking where God told them to look. So everyone who believes in the Son lifted up has eternal life." }
+      ],
+      "think": [
+        { "q": "Nicodemus was “Israel's teacher” (v. 10), a respected and serious man. Why does even he need to be born again?", "core": true,
+          "note": "The best of us cannot reach God by religious effort. This is not an insult to Nicodemus; it is grace. The new birth is something God does." },
+        { "q": "Being “lifted up” (v. 14) points to the cross (see {John 12:32-33|12:32–33}). Why would looking to a crucified man be the way to life?", "core": true,
+          "teach": ["How does the new birth happen? Jesus points to a strange story from the wilderness, when Moses lifted up a bronze serpent and everyone who looked at it lived ({Numbers 21:4-9|Numbers 21:4–9}). “So the Son of Man must be lifted up” ({John 3:14|3:14}), that is, on the cross. Then comes the verse many know by heart: God so loved the world that he gave his Son, so that everyone who believes in him “shall not perish but have eternal life” ({John 3:16|3:16})."],
+          "note": "The snake was the sign of the curse, and God made it the way of healing. On the cross Jesus bears what we deserve, and whoever looks to him in trust lives." },
+        { "q": "Verse 17 says God sent his Son to save the world, not to condemn it. Yet v. 18 says that whoever does not believe “has already been condemned.” How do both fit together?",
+          "note": "Jesus did not come to bring condemnation; it was already there. Whoever does not believe stays where he was, under it (compare v. 36). Whoever believes is not condemned. Both are true, and the passage says both plainly.",
+          "stuck": "Ask: before Jesus came, was the world innocent? Then what does refusing the rescue leave a person with?" }
+      ],
+      "live": [
+        { "q": "What keeps people, ourselves included, from coming into the light (vv. 19–21)? Think quietly of one thing you would bring to him.", "core": true,
+          "note": "Be gentle; this can touch real things. Nobody needs to say their answer aloud." }
+      ],
+      "pray": "Read vv. 16–17 aloud together, then thank God for the gift of his Son.",
+      "week": "Read the rest of chapter 3 (vv. 22–36). Notice what the Baptist says about himself in v. 30.",
+      "leader": {
+        "purpose": "That everyone understands that new life is God's gift, received by trusting the Son lifted up on the cross, and not something we achieve.",
+        "firm": "No one sees the kingdom of God without being born of the Spirit (vv. 3, 5). The Son of Man came down from heaven (v. 13) and must be lifted up (v. 14). Whoever believes in him has eternal life; whoever does not believe has already been condemned (vv. 16–18).",
+        "misread": ["Christians differ on what “water” in v. 5 refers to: many, from the early church on, see baptism; others see natural birth, or the cleansing by the Spirit promised in {Ezekiel 36:25-27|Ezekiel 36:25–27}. Name the difference kindly and keep to what all agree on: the new birth is God's work.", "“Born again” is not a fresh start we make by trying harder. It is life from above, given by God."]
+      }
+    },
+    {
+      "title": "Living Water",
+      "ref": "John 4:1-42",
+      "readings": [["John 4:1-26", "At the well"], ["John 4:27-42", "In the town"]],
+      "recall": "What did Jesus tell Nicodemus a person must have to see the kingdom of God?",
+      "setting": "Jesus is going north, from Judea to Galilee. Jews and Samaritans had been enemies for centuries.",
+      "start": "When have you been really thirsty? What was it like when you finally drank?",
+      "look": [
+        { "q": "Find Judea, Samaria and Galilee on the map. Verse 4 says He “had to pass through Samaria.” Where is Sychar? What does the woman's surprise in v. 9 tell you about Jews and Samaritans?", "core": true, "map": "john-4",
+          "note": "The shortest road north ran through Samaria, about three days' walk; many Jews went the long way round by the Jordan valley to avoid it. “Had to” may also mean more than geography: in John, Jesus does what the Father wills. The quarrel was old: the Samaritans had their own temple on Mount Gerizim, the mountain above the well (v. 20)." },
+        { "q": "List the reasons this conversation should not have happened at all (vv. 7–9, 18, 27).",
+          "note": "She is a Samaritan, a woman, and a woman with a troubled past; he is a Jewish teacher alone with her. Jesus asks her for a drink, and in doing so steps over every wall." },
+        { "q": "Trace how the woman's view of Jesus grows. What does she call him in vv. 9, 11, 19 and 29?", "core": true,
+          "note": "A Jew (v. 9), Sir (v. 11), a prophet (v. 19), and perhaps the Christ (v. 29). Her faith grows as the conversation goes on." },
+        { "q": "What does she do after the conversation, and what happens in the town (vv. 28–30, 39–42)?",
+          "note": "She leaves her water jar and tells the town. Many believe because of her word, then many more because they hear him for themselves." }
+      ],
+      "think": [
+        { "q": "What is the difference between the water in the well and the water Jesus gives (vv. 13–14)? See also {John 7:38-39|7:38–39}.", "core": true,
+          "note": "Ordinary water satisfies for a while; the water Jesus gives becomes “a fount of water springing up to eternal life.” John tells us later that he meant the Spirit.",
+          "teach": ["He offers her “living water.” Whoever drinks ordinary water will be thirsty again, “But whoever drinks the water I give him will never thirst” ({John 4:13-14|4:13–14}). He is speaking of the life God gives by his Spirit ({John 7:37-39|7:37–39}), which satisfies the deepest thirst of the heart."] },
+        { "q": "Why do you think Jesus brought up her husbands (vv. 16–18)? How does he do it without crushing her?",
+          "note": "He names sin to heal it, not to shame her. He says twice that she has spoken truthfully (vv. 17–18). She goes away telling everyone, “He told me everything I ever did,” not hiding." },
+        { "q": "She asks which mountain is the right place to worship (v. 20). What does Jesus say matters instead (vv. 21–24)?", "core": true,
+          "note": "In spirit: from the heart, by the Holy Spirit. In truth: according to what God has made known, centered on Jesus, who is the truth ({John 14:6|14:6}). The place will no longer matter, but the truth does: “You worship what you do not know; we worship what we do know, for salvation is from the Jews” (v. 22)." },
+        { "q": "To her, of all people, Jesus says plainly, “I who speak to you am He” (v. 26). Why might he tell her so openly?",
+          "note": "In the other Gospels Jesus is careful about saying he is the Messiah; here he says it to a Samaritan woman with a past. The Messiah came for people like her, and through her to her whole town." }
+      ],
+      "live": [
+        { "q": "The town ended by calling him “the Savior of the world” (v. 42). Whom would you least expect to welcome? What could crossing that wall look like this week?", "core": true,
+          "note": "Race, religion, reputation: the church is called to cross the same walls Jesus crossed." }
+      ],
+      "pray": "Pray for people you know who are thirsty and don't yet know where to find water.",
+      "week": "Read 4:43–54, the second sign, and add it to the chart.",
+      "leader": {
+        "purpose": "That the group sees Jesus' welcome for outsiders, and his offer of a life that truly satisfies.",
+        "firm": "Jesus gives life by his Spirit that satisfies forever (v. 14). True worship is in spirit and truth, and salvation is from the Jews (vv. 22–24). He is the Messiah (v. 26) and the Savior of the world (v. 42).",
+        "misread": ["“Neither on this mountain nor in Jerusalem” (v. 21) does not mean every religion is a way to God. In the same breath Jesus says the Samaritans worship what they do not know, and that salvation is from the Jews (v. 22); the true worshipers come through him."]
+      }
+    },
+    {
+      "title": "Equal with the Father",
+      "ref": "John 5:1-30",
+      "recall": "What did the people of Sychar end up calling Jesus, and why did they believe?",
+      "setting": "A feast in Jerusalem. By the pool of Bethesda lie many who are sick, hoping to be healed.",
+      "start": "Have you ever waited a long time for help that did not come? What was that like?",
+      "look": [
+        { "q": "What do we learn about the man in vv. 5–9: how long he had been ill, what he hoped for, and what Jesus asked him?", "core": true,
+          "note": "Thirty-eight years. He hoped someone would help him into the water; Jesus asked, “Do you want to get well?” and healed him with a word." },
+        { "q": "What upsets the leaders (vv. 10, 16), and how does Jesus answer them (v. 17)?", "chart": ["pool"],
+          "note": "Carrying a mat on the Sabbath. Jesus answers that his Father is working to this very day, and so is he: God never stops giving life, even on the Sabbath." },
+        { "q": "Verse 18 says why they now wanted to kill him. In their eyes, what was he claiming?", "core": true,
+          "note": "They understood him exactly: by calling God his own Father in this way he was “making Himself equal with God.” Jesus does not take it back." },
+        { "q": "List what vv. 19–29 say the Son does, as the Father does.",
+          "note": "He does whatever the Father does (v. 19); he gives life to whom he wishes (v. 21); all judgment is given to him (v. 22); he is to be honored as the Father is (v. 23); he has life in himself (v. 26); all who are in their graves will hear his voice (vv. 28–29)." }
+      ],
+      "think": [
+        { "q": "All should “honor the Son just as they honor the Father” (v. 23). Could any prophet or angel say that? What does it tell us about Jesus?", "core": true,
+          "note": "God says, “I will not yield My glory to another” ({Isaiah 42:8}). If the Son is to receive the same honor as the Father, he is not another beside God; he is God the Son.",
+          "teach": ["Jesus answers, “To this very day My Father is at His work, and I too am working” ({John 5:17|5:17}). They understood him exactly: he was “making Himself equal with God” ({John 5:18|5:18}). Jesus does not take it back; he says the Son gives life and will judge, so that all may honor the Son as they honor the Father ({John 5:21-23|5:21–23})."] },
+        { "q": "Verse 24 says the one who believes “has crossed over from death to life.” Is that now, or later? Compare vv. 25 and 28–29.",
+          "note": "Both. Eternal life begins now, for those who hear his voice (vv. 24–25); the raising of the body comes at the end, when all who are in their graves will hear him (vv. 28–29)." },
+        { "q": "Later Jesus found the man and said, “Stop sinning, or something worse may happen to you” (v. 14). What could be worse than thirty-eight years of illness?",
+          "note": "Jesus does not say the illness came from a particular sin (compare 9:3). The worse thing is judgment (v. 29). Being healed in body is not the same as being made right with God." }
+      ],
+      "live": [
+        { "q": "Jesus asked, “Do you want to get well?” (v. 6). Is there something you have stopped expecting him to change? Bring it to him when we pray.", "core": true,
+          "note": "Allow silence. Nobody needs to name it aloud." }
+      ],
+      "pray": "Honor the Son: praise Jesus for who he is, as you would praise the Father.",
+      "week": "Read vv. 31–47. Notice the witnesses Jesus names: John, his works, the Father and the Scriptures.",
+      "leader": {
+        "purpose": "That the group hears Jesus' own claim to be equal with God, and sees that the life he gives begins now.",
+        "firm": "Jesus is equal with God (v. 18): he gives life, judges all, has life in himself, and is to be honored just as the Father is (vv. 21–27). Whoever hears and believes has eternal life now and will not come under judgment (v. 24).",
+        "misread": ["“The Son can do nothing by Himself” (v. 19) does not make him less than God. The same sentence says that whatever the Father does, the Son also does; the Son never acts apart from the Father because they are one in being, and so one in will and work. The church has taught this since the Council of Nicaea (325) against those who made the Son a lesser being.", "Verse 4 is missing from most modern Bibles, which is why the verse numbers jump from 3 to 5. It is not in the oldest manuscripts. Nothing in the story depends on it."]
+      }
+    },
+    {
+      "title": "Bread from Heaven",
+      "ref": "John 6:1-35",
+      "readings": [["John 6:1-21", "On the hillside and the sea"], ["John 6:22-35", "The next day"]],
+      "recall": "Last time Jesus said the Son gives life to whom he wishes. What did that look like at the pool?",
+      "setting": "Passover is near. On the far side of the Sea of Galilee a large crowd follows Jesus.",
+      "start": "What meal means the most to you, and why is it more than just food?",
+      "look": [
+        { "q": "Jesus asks Philip a question to test him (vv. 5–9). What do Philip and Andrew answer, and what do they have to work with?", "core": true,
+          "note": "Philip counts the cost: two hundred denarii, about eight months' wages, would not be enough. Andrew finds a boy with five barley loaves and two fish, the bread of the poor." },
+        { "q": "What does the crowd say, and try to do, after the meal (vv. 14–15)? How does Jesus respond?", "chart": ["bread"],
+          "note": "They call him the Prophet and want to make him king by force. He withdraws alone. They were right that he was the Prophet Moses promised ({Deuteronomy 18:15}), but wrong to try to make him their kind of king on their terms." },
+        { "q": "On the sea at night (vv. 16–21), what do the disciples see, and what does Jesus say to them?", "chart": ["sea"],
+          "note": "He comes walking on the sea and says, “It is I; do not be afraid.” In Greek, “It is I” is the same as “I am.” The God of Israel is the one who “treads on the waves of the sea” ({Job 9:8})." },
+        { "q": "Why does the crowd come looking for him the next day (vv. 24–26)? What does he tell them to work for instead (v. 27)?",
+          "note": "They come for more bread. He tells them to work for food that endures to eternal life, which the Son of Man will give." }
+      ],
+      "think": [
+        { "q": "They ask, “What must we do to perform the works of God?” (v. 28). Why is Jesus' answer in v. 29 surprising?", "core": true,
+          "note": "They expect a list of tasks. Jesus gives one: believe in the one God has sent. Eternal life is not earned by works; it is received by trusting him." },
+        { "q": "The crowd brings up the manna (v. 31). How is Jesus like the manna, and how is he more (vv. 32–35)?", "core": true,
+          "note": "The manna came from God, fed people for a day, and they still died (v. 49). The true bread from heaven gives life to the world (v. 33), and it is a person: “I am the bread of life.”",
+          "teach": ["In chapter 6 Jesus feeds five thousand people from five small loaves and two fish ({John 6:1-14|6:1–14}). The crowd wants to make him king by force, and he withdraws. The next day they come looking for more bread, and Jesus tells them to work instead for “food that endures to eternal life” ({John 6:27|6:27}).", "Then he says it plainly: “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst” ({John 6:35|6:35}). The manna in the wilderness kept people alive for a day. Jesus gives life that lasts forever."] },
+        { "q": "The crowd wanted bread, and then a king who would give them bread. How can we want God's gifts more than God himself?",
+          "note": "Seeking Jesus for what he gives (health, success, comfort) rather than for himself is common in every age." }
+      ],
+      "live": [
+        { "q": "“I am the bread of life” (v. 35). What do you turn to for what only he can give? What would coming to him for it look like this week?", "core": true, "chart": ["s-bread"] },
+        { "q": "Andrew brought what little there was (v. 9). What small thing could you put in Jesus' hands this week?" }
+      ],
+      "pray": "Thank Jesus for giving himself as the bread of life, and offer him the small things you have.",
+      "week": "Read the rest of chapter 6 and all of chapter 7. Watch how people divide over Jesus.",
+      "leader": {
+        "purpose": "That the group sees that Jesus does not only give life; he is the life, and he is received by believing in him.",
+        "firm": "Jesus himself is the true bread from heaven, who gives life to the world (vv. 33, 35). The work God asks is to believe in the one he has sent (v. 29). On the sea he comes to his disciples as only God does (vv. 19–20).",
+        "misread": ["This week's reading includes vv. 51–58. Christians differ on how those verses relate to the Lord's Supper. Catholics, the Orthodox and Lutherans, with many church fathers, read them of the Supper; others read them chiefly of believing in Christ's sacrifice, as vv. 35 and 40 put it. All agree that Jesus gives his flesh on the cross for the life of the world, and that we live by trusting him."]
+      }
+    },
+    {
+      "title": "The Light of the World",
+      "ref": "John 8:12-59",
+      "readings": [["John 8:12-30", "Light and witness"], ["John 8:31-59", "Free indeed"]],
+      "recall": "Last time Jesus called himself the bread of life. What did he promise to whoever comes to him (6:35)?",
+      "setting": "It is the Feast of Tabernacles in Jerusalem (7:2), when great lamps were lit in the temple courts. Opinion about Jesus is sharply divided (7:43).",
+      "start": "Have you ever been lost in the dark? How did you find your way?",
+      "look": [
+        { "q": "Read v. 12. What does Jesus claim to be, and what does he promise the one who follows him?", "core": true, "chart": ["s-light"],
+          "note": "Jewish tradition records that during the feast great lamps lit the temple courts, recalling the pillar of fire that led Israel through the wilderness. Jesus says he is that light, for the whole world." },
+        { "q": "In vv. 31–36, what does Jesus say will make a person free? What do his hearers make of it?",
+          "note": "Continuing in his word, knowing the truth, and the Son himself (v. 36). They insist they have never been slaves." },
+        { "q": "Both sides speak of a father (vv. 39–47). Whom do his hearers name, and what does Jesus say shows who a person's father really is?",
+          "note": "They claim Abraham, then God. Jesus says children do their father's works: Abraham did not try to kill the one who told him the truth (v. 40)." },
+        { "q": "Follow the last exchange (vv. 51–59). What does Jesus claim, and what do they do?", "core": true,
+          "note": "Whoever keeps his word will never see death; Abraham rejoiced to see his day; “before Abraham was born, I am!” They pick up stones." }
+      ],
+      "think": [
+        { "q": "Jesus says “everyone who sins is a slave to sin” (v. 34). How can something that feels like freedom turn out to be slavery?",
+          "note": "Sin promises freedom and delivers chains; the Son sets free indeed (v. 36).",
+          "teach": ["He tells those who believe him that if they hold to his teaching, “you will know the truth, and the truth will set you free” ({John 8:31-32|8:31–32}). They protest that they have never been slaves. He answers that everyone who sins is a slave to sin ({John 8:34|8:34})."] },
+        { "q": "“Before Abraham was born, I am!” (v. 58). Compare {Exodus 3:14}: “I AM WHO I AM.” Why did his hearers pick up stones?", "core": true, "chart": ["s-abraham"],
+          "note": "He did not say <em>I was</em>; he said “I am,” the name God gave himself at the burning bush. His hearers understood that he was claiming to be God, and stoning was the penalty for blasphemy ({Leviticus 24:16}). John means us to see that the claim is true.",
+          "stuck": "Ask: if he only meant that he was older than Abraham, what would he have said? Why say “I am”?" },
+        { "q": "Jesus says, “When you have lifted up the Son of Man, then you will know that I am He” (v. 28). What would they come to know, and how?",
+          "note": "“Lifted up” again points to the cross (3:14; 12:32). The cross, and what follows it, will show who he is." }
+      ],
+      "live": [
+        { "q": "Where do you need his light this week: a decision, a habit, a fear? What would following him look like there?", "core": true },
+        { "q": "“If you continue in My word, you are truly My disciples” (v. 31). What would help you keep on in his word?",
+          "note": "Push for something concrete: a time, a place, a plan for reading, someone to read with." }
+      ],
+      "pray": "Pray to walk in his light, and for freedom for anyone who feels trapped.",
+      "week": "Read John 9 before we meet. Add “I am the light of the world” and v. 58 to the chart.",
+      "leader": {
+        "purpose": "That the group sees Jesus as the light who exposes and frees, and hears his claim to be God.",
+        "firm": "Jesus is the light of the world (v. 12); the Son sets people free from slavery to sin (vv. 34–36); and “before Abraham was born, I am!” (v. 58): he takes God's own name, and his hearers knew it.",
+        "misread": ["“You belong to your father, the devil” (v. 44) is said to particular people who were trying to kill him (vv. 37, 40), many of whom had first seemed to believe (v. 31). It is not a word about the Jewish people. Jesus, his disciples and John himself were Jews, and Jesus says “salvation is from the Jews” (4:22).", "The account of the woman caught in adultery (7:53–8:11) comes just before this passage. The oldest manuscripts do not contain it here, and most modern Bibles mark it so; the Catholic and Orthodox churches receive it as Scripture, and most Protestants read it as a true account of Jesus. If the group asks, say so plainly; it shows how carefully the text has been kept."]
+      }
+    },
+    {
+      "title": "The Man Born Blind",
+      "ref": "John 9:1-41",
+      "readings": [["John 9:1-23", "Healed and questioned"], ["John 9:24-41", "Thrown out and found"]],
+      "recall": "What did Jesus say about himself in 8:12? Listen for him saying it again in this chapter.",
+      "setting": "Jesus is still in Jerusalem. He has just called himself the light of the world.",
+      "start": "What is one thing you know for certain, even if you can't explain how?",
+      "look": [
+        { "q": "List everyone the man meets after he is healed (vv. 8–38). How does each one respond to what happened?", "core": true, "chart": ["blind"],
+          "note": "The neighbors argue about whether he is the same man; the Pharisees are divided, then hostile; his parents are afraid; Jesus finds him, and he worships." },
+        { "q": "What do the disciples ask (v. 2), and how does Jesus answer (v. 3)?",
+          "note": "They want someone to blame. Jesus turns the question from cause to purpose: the works of God will be displayed in him." },
+        { "q": "Trace what the man says about Jesus each time (vv. 11, 17, 33, 38).", "core": true,
+          "note": "“The man they call Jesus” (v. 11); “a prophet” (v. 17); a man “from God” (v. 33); “Lord, I believe,” and he worships him (v. 38). The more he is questioned, the more he sees." },
+        { "q": "Why are his parents so careful in what they say (vv. 22–23)?",
+          "note": "Anyone who confessed Jesus as the Christ would be put out of the synagogue: shut out of worship and community." }
+      ],
+      "think": [
+        { "q": "Jesus says this blindness was not punishment for a particular sin (v. 3). How should that change the way we look at the suffering of others, and our own?",
+          "note": "Suffering is not always punishment for a particular sin. That does not mean God is absent from it: he can display his works in it. Be gentle; some in the group may carry hard questions here." },
+        { "q": "The man who was blind comes to see, and those who claim to see become blind (vv. 39–41). What kind of blindness is Jesus talking about?", "core": true,
+          "note": "Not of the eyes but of the heart: refusing to see what is in front of you. Their guilt remains because they say, “We see.”",
+          "teach": ["Jesus goes and finds him. “Do you believe in the Son of Man?” The man asks who he is, and Jesus says, “You have already seen Him.” He believes and worships ({John 9:35-38|9:35–38}). The man who was blind sees; the ones who claimed to see are blind ({John 9:39-41|9:39–41})."] },
+        { "q": "The man knew little, but he held to what he knew: “I was blind, but now I see!” (v. 25). Why was that enough, and why did it make the leaders so angry?",
+          "note": "He did not need to win their argument; he only had to tell the truth about what had happened to him." }
+      ],
+      "live": [
+        { "q": "Being thrown out cost the man a great deal (v. 34), and then Jesus found him (v. 35). What can following Jesus cost today, and what does v. 35 show you about him?", "core": true,
+          "note": "For some in the world, being put out of family or community is a real cost. Pray for them by name if you know of any." }
+      ],
+      "pray": "Thank God for opening your eyes, and pray for those who suffer for following Jesus.",
+      "week": "Write one sentence that begins “One thing I do know” about Jesus, and tell it to someone.",
+      "leader": {
+        "purpose": "That the group sees how Jesus seeks out the rejected, and how faith grows by holding to what you know.",
+        "firm": "Jesus is the light of the world (v. 5) and the Son of Man, rightly worshiped (vv. 35–38). He came so that the blind would see and those who claim to see would be shown blind (v. 39).",
+        "misread": ["Verse 3 does not say the man and his parents had never sinned. It answers the disciples' question: this blindness was not punishment for a particular sin."]
+      }
+    },
+    {
+      "title": "The Good Shepherd",
+      "ref": "John 10:1-30",
+      "recall": "How did the man born blind come, in the end, to worship Jesus?",
+      "setting": "Jesus is still speaking to the Pharisees who had thrown the healed man out. Verses 22–30 come later, in winter, at the Feast of Dedication.",
+      "start": "Whose voice would you know anywhere, even in a crowd? Why?",
+      "look": [
+        { "q": "List what the shepherd does for his sheep in vv. 1–18, and what the sheep do.", "core": true,
+          "note": "He enters by the gate, calls them by name, leads them out, goes ahead, lays down his life, knows them. They listen to his voice, follow him and know him, and they will not follow a stranger." },
+        { "q": "Who else appears in this picture (vv. 1, 5, 10, 12)? What does each want?",
+          "note": "The thief and robber (to steal and destroy), the stranger, the hired hand (to save himself), the wolf." },
+        { "q": "What does Jesus say about his own death in vv. 11, 15 and 17–18?", "core": true, "chart": ["s-gate", "s-shepherd"],
+          "note": "He lays it down for the sheep, of his own accord, and has authority to take it up again." },
+        { "q": "In vv. 24–30, what do the leaders demand, and what does Jesus say about his sheep?",
+          "note": "“If You are the Christ, tell us plainly.” He says his works already testify; his sheep hear his voice and follow him, he gives them eternal life, and no one can snatch them out of his hand or the Father's." }
+      ],
+      "think": [
+        { "q": "Compare {Ezekiel 34:11}: “Behold, I Myself will search for My flock and seek them out.” Who promised to shepherd his people? What is Jesus claiming?",
+          "note": "In Ezekiel 34 God condemns the shepherds of Israel who fed themselves, and promises to shepherd his flock himself. Jesus says, “I am the good shepherd.” See also {Psalm 23:1}: “The LORD is my shepherd.”" },
+        { "q": "The leaders had just thrown a sheep out (9:34). How is Jesus different from them, and from the hired hand (vv. 11–13)?", "core": true,
+          "note": "The hired hand cares for himself; the good shepherd dies for his sheep. The leaders cast the man out; Jesus went and found him.",
+          "teach": ["Into that scene Jesus speaks of shepherds. The leaders had just cast out a sheep; Jesus calls his sheep by name and leads them out ({John 10:3|10:3}). “I am the good shepherd. The good shepherd lays down His life for the sheep” ({John 10:11|10:11}). No one takes his life from him; he lays it down of his own accord ({John 10:18|10:18}), and no one can snatch his sheep out of his hand ({John 10:28|10:28})."] },
+        { "q": "“I and the Father are one” (v. 30). Why did they pick up stones again (vv. 31–33)?", "core": true,
+          "note": "They say it themselves: “You, who are a man, declare Yourself to be God” (v. 33). John's whole book agrees that he is. Notice the wording: “I and the Father” are two, yet “are one”: one in nature and power, not one person. This is what the church means by the Trinity.",
+          "stuck": "Ask: in v. 28 no one can snatch the sheep from Jesus' hand; in v. 29, from the Father's hand. What does that say about the two hands?" },
+        { "q": "Who might the “other sheep that are not of this fold” be (v. 16)?",
+          "note": "Most likely the Gentiles, people outside Israel, who will be brought into “one flock” under “one shepherd.” The Greeks of 12:20 are the first sign of it." }
+      ],
+      "live": [
+        { "q": "“No one can snatch them out of My hand” (v. 28). Where do you need that promise this week?", "core": true }
+      ],
+      "pray": "Read Psalm 23 aloud together, and pray it.",
+      "week": "Read vv. 31–42, and add the gate and the good shepherd to the chart.",
+      "leader": {
+        "purpose": "That the group sees how Jesus seeks out the rejected, lays down his life for them, and keeps them safe.",
+        "firm": "Jesus is the good shepherd who lays down his life of his own accord and takes it up again (vv. 11, 17–18). His sheep are held safe in his hand and the Father's (vv. 28–29). He and the Father are one (v. 30), and his hearers understood him to be claiming to be God (v. 33).",
+        "misread": ["Christians differ on whether a true believer can finally fall away. Some read v. 28 as a promise that Christ will keep every one of his sheep to the end; others hold that a believer can still turn away of his own accord. All agree that no outside power can snatch the sheep from Christ, and that his sheep listen to his voice and follow him (v. 27)."]
+      }
+    },
+    {
+      "title": "The Resurrection and the Life",
+      "ref": "John 11:1-44",
+      "readings": [["John 11:1-16", "The message"], ["John 11:17-44", "At Bethany"]],
+      "recall": "Last time Jesus called himself the good shepherd. What did he say he would do for the sheep?",
+      "setting": "Jesus has gone back across the Jordan to escape arrest (10:39–40). Word comes from friends near Jerusalem.",
+      "start": "When someone you love is hurting, what helps most: words, presence, or something done?",
+      "look": [
+        { "q": "Look at the map. Jesus was across the Jordan (10:40). Where is Bethany, and how far is it from Jerusalem (v. 18)? Why were the disciples afraid to go back (vv. 8, 16)?", "core": true, "map": "john-11",
+          "note": "Bethany was a village just over the Mount of Olives from Jerusalem, where the leaders had just tried to stone him (10:31, 39). To go to Lazarus was to walk back into danger. Thomas expects them all to die." },
+        { "q": "Verses 5 and 6 seem not to fit together. What do they say? What reasons does Jesus give for waiting (vv. 4, 15)?",
+          "note": "He loved them, so he stayed two days. The delay was for the glory of God and for their faith (vv. 4, 15), not from a lack of love." },
+        { "q": "Martha and Mary say the same words to him (vv. 21, 32). How does Jesus answer each of them?",
+          "note": "To Martha he answers with teaching: “I am the resurrection and the life.” With Mary he weeps. He meets each of them where she is." },
+        { "q": "What does Jesus do at the tomb (vv. 38–44)? Whom does he speak to, and why does he pray aloud (vv. 41–42)?", "core": true, "chart": ["lazarus"],
+          "note": "He prays aloud for the sake of those standing by, so that they may believe the Father sent him. Then he calls the dead man by name." }
+      ],
+      "think": [
+        { "q": "Martha believes Lazarus will rise “at the last day” (v. 24). What does Jesus add by saying, “I am the resurrection and the life” (v. 25)?", "core": true, "chart": ["s-resurrection"],
+          "note": "Resurrection is not only an event at the end; it is a person. Those who belong to him already have a life that death cannot end (vv. 25–26).",
+          "teach": ["To Martha Jesus says, “I am the resurrection and the life. Whoever believes in Me will live, even though he dies” ({John 11:25|11:25}). He does not only give life at the last day; he is the life. And with Mary he weeps ({John 11:35|11:35}), though he knows what he is about to do. Then he calls into the tomb, and the dead man comes out."] },
+        { "q": "Jesus knew what he was about to do, yet he was deeply moved and wept (vv. 33–35, 38). What does that tell us about him, and about grief?",
+          "note": "He is truly God, who calls the dead to life, and truly man, who weeps at a friend's grave. Christian hope does not forbid tears; Jesus himself weeps." },
+        { "q": "Read ahead to vv. 47–53. What did raising Lazarus cost Jesus?",
+          "note": "This sign seals his death: from that day the council plots to kill him. Caiaphas says one man must die for the people, and without knowing it he prophesies what Jesus' death will do (vv. 51–52)." }
+      ],
+      "live": [
+        { "q": "Jesus asked Martha, “Do you believe this?” (v. 26). How would believing it change the way you face a loss, or your own death?", "core": true,
+          "note": "Ask gently. Some in the group may be grieving now." }
+      ],
+      "pray": "Pray for anyone who is grieving, and give thanks for the hope of the resurrection.",
+      "week": "Read vv. 45–57, and add the raising of Lazarus and “I am the resurrection and the life” to the chart.",
+      "leader": {
+        "purpose": "That the group meets Jesus as the one who has power over death and shares our sorrow.",
+        "firm": "Jesus is the resurrection and the life: whoever believes in him will live, even though he dies (v. 25). He has power over death and he grieves with us, truly God and truly man. Martha's confession is the one the whole book asks for: “You are the Christ, the Son of God” (v. 27; compare 20:31).",
+        "misread": ["“Lazarus has fallen asleep” (v. 11) does not teach that the dead are unaware until the last day; the disciples misunderstood the word, and Jesus corrects them plainly: “Lazarus is dead” (v. 14). Sleep is the gentle word the New Testament uses for believers who have died, because their bodies will be raised; it does not mean they are unaware until then. Elsewhere Scripture shows that the faithful departed are with the Lord ({Luke 23:43}; {Philippians 1:23}; {2 Corinthians 5:8})."]
+      }
+    },
+    {
+      "title": "The Hour Has Come",
+      "ref": "John 12:1-36",
+      "readings": [["John 12:1-19", "Anointed and welcomed"], ["John 12:20-36", "The hour"]],
+      "recall": "What did Jesus say to Martha in 11:25–26, and what did she answer?",
+      "setting": "Six days before Passover. The council has decided that Jesus must die (11:53). He comes to Bethany, and then to Jerusalem.",
+      "start": "What is the most costly gift you have ever given or received? Why was it worth it?",
+      "look": [
+        { "q": "Compare the people around Jesus in vv. 1–19: Mary, Judas, the chief priests and the crowd. What does each do or say?", "core": true,
+          "note": "Mary pours out costly perfume; Judas complains, and John tells us why (v. 6); the chief priests plan to kill Lazarus too (v. 10); the crowd waves palm branches and shouts “Hosanna!”" },
+        { "q": "What do the crowds shout (v. 13), and what does Jesus ride (vv. 14–15)? Compare {Zechariah 9:9}: “See, your King comes to you, righteous and victorious, humble and riding on a donkey.”",
+          "note": "A king coming on a war horse comes to conquer; on a donkey, in peace. Jesus is the King, but not the kind of king the crowds want." },
+        { "q": "Some Greeks ask to see Jesus (vv. 20–23). What does he say has now come?", "core": true,
+          "note": "“The hour has come for the Son of Man to be glorified.” All through the book his hour had “not yet come” (2:4; 7:30; 8:20). Now it has." },
+        { "q": "What does Jesus say about a kernel of wheat (v. 24), and about the kind of death he will die (vv. 32–33)?",
+          "note": "Unless it falls to the ground and dies, it stays a single seed; if it dies, it bears much fruit. Lifted up from the earth on the cross, he will draw everyone to himself." }
+      ],
+      "think": [
+        { "q": "Judas called Mary's gift a waste (vv. 4–6). What did Jesus see in it (v. 7)?",
+          "note": "She kept the perfume for the day of his burial. Love for Jesus will sometimes look extravagant to others." },
+        { "q": "Why does the coming of Greeks mean the hour has come (vv. 20–23)? Compare v. 32 and 10:16.", "core": true,
+          "note": "Jesus came not only for Israel but for the world. The way to the nations goes through the cross: the seed must die to bear fruit.",
+          "teach": ["Mary pours costly perfume on Jesus' feet ({John 12:3|12:3}), crowds wave palm branches, and some Greeks ask to see him. Jesus answers that his hour has come, and speaks of a kernel of wheat: unless it falls into the ground and dies, “it remains only a seed; but if it dies, it bears much fruit” ({John 12:24|12:24})."] },
+        { "q": "“Now My soul is troubled” (v. 27). What does Jesus pray instead of asking to be saved from the hour? What does that show about him?",
+          "note": "He is truly troubled, and he chooses the cross: “Father, glorify Your name!” The Father answers from heaven (v. 28)." }
+      ],
+      "live": [
+        { "q": "Read vv. 25–26. What would it look like for you to lose your life in order to keep it, in one concrete thing?", "core": true,
+          "note": "This is the pattern of the Christian life: dying to self, living for God, bearing fruit." },
+        { "q": "Mary held nothing back. What would wholehearted love for Jesus look like for you this week?" }
+      ],
+      "pray": "Pray Jesus' own prayer for your life: “Father, glorify Your name!”",
+      "week": "Read 12:37–50, the end of the first half of John. Look over your chart: what do the signs and sayings together tell you about who Jesus is?",
+      "leader": {
+        "purpose": "That the group sees Jesus going willingly to his death as the true King, and that his death is the hour of his glory.",
+        "firm": "Jesus is the King who comes in the name of the Lord (vv. 13–15). His death is the hour of his glory (v. 23), and lifted up on the cross he will draw all people to himself (v. 32). In the week's reading John says that Isaiah “saw Jesus' glory” (12:41), the glory of the Lord on the throne in Isaiah 6.",
+        "misread": ["“The poor you will always have with you” (v. 8) is not permission to neglect the poor. Jesus is quoting {Deuteronomy 15:11}, which goes on to command open-handed giving. His point is that Mary has seized the moment while he is still with them."]
+      }
+    }
+  ],
+  "related": [
+    ["John: That You May Believe (the whole Gospel, ten sessions)", "/study-guides/john/"],
+    ["Christology: The Person & Work of Christ", "/topics/christology/"],
+    ["The Holy Spirit", "/topics/holy-spirit/"]
+  ]
+}

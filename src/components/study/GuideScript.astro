@@ -1,0 +1,27 @@
+---
+// The few things a second-shape guide page does in the browser: keep the chart's boxes on this device
+// (bsw_sg_chart_<slug>, backed up by store.js through its prefix), mark finished sessions in the front page's list
+// (bsw_sg_progress, shared with sg-progress.js) and, on a session page, offer "Mark complete".
+const { slug, progress = false } = Astro.props;
+---
+<script is:inline define:vars={{ slug, progress }}>
+  (function () {
+    var KEY = 'bsw_sg_chart_' + slug, data = {};
+    try { data = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+    document.querySelectorAll('.sg2-chart textarea[data-cell]').forEach(function (t) {
+      t.value = data[t.dataset.cell] || '';
+      t.addEventListener('input', function () {
+        data[t.dataset.cell] = t.value;
+        if (!t.value) delete data[t.dataset.cell];
+        try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+        document.querySelectorAll('.sg2-chart textarea[data-cell="' + t.dataset.cell + '"]').forEach(function (o) { if (o !== t) o.value = t.value; });
+      });
+    });
+    var done = [];
+    try { done = (JSON.parse(localStorage.getItem('bsw_sg_progress')) || {})[slug] || []; } catch (e) {}
+    document.querySelectorAll('.sg2-list [data-s]').forEach(function (a) {
+      if (done.indexOf(a.dataset.s) !== -1) { var m = document.createElement('span'); m.className = 'sg2-list__done'; m.textContent = '✓ done'; a.appendChild(m); }
+    });
+  }());
+</script>
+{progress && <script type="module" is:inline set:html={`import('/assets/js/sg-progress.js').then(function (m) { m.initSgProgress(${JSON.stringify(slug)}, 0); });`} />}

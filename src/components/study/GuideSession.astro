@@ -1,0 +1,71 @@
+---
+// One session of a second-shape study guide, as the group sees it (src/lib/study-guides2.mjs). Used by the session's
+// own page and by the whole-guide page that prints. Order: Last time, Start here, Read, Look, Think, Live, Pray,
+// This week. ● marks the core questions; a map or chart row sits right under the question that uses it.
+import { rich, nice, readerHref } from '../../lib/study-guides.mjs';
+import { numbered, passage, mapView, PART_LABEL, PART_SUB } from '../../lib/study-guides2.mjs';
+import GuideMap from './GuideMap.astro';
+import GuideChart from './GuideChart.astro';
+const { g, s, n, heading = 'h1', leaderHref } = Astro.props;
+const H = heading;
+const parts = numbered(s);
+const text = passage(s);
+const total = parts.reduce((t, p) => t + p.qs.length, 0);
+---
+<section class="tg-section sg2-session" id={`s-${n}`}>
+  <p class="sg2-eyebrow">Session {n} of {g.sessions.length} · <a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a></p>
+  <H class="sg2-title">{s.title}</H>
+  <p class="sg2-meta">{total} questions · about an hour{leaderHref && <> · <a href={leaderHref}>Leader's notes</a></>}</p>
+
+  {s.recall && (
+    <div class="sg2-box sg2-box--recall">
+      <h3 class="sg2-h">Last time</h3>
+      <p set:html={rich(s.recall)} />
+    </div>
+  )}
+  <div class="sg2-box sg2-box--start">
+    <h3 class="sg2-h">Start here</h3>
+    <p set:html={rich(s.start)} />
+  </div>
+
+  <h3 class="sg2-h sg2-h--read">Read</h3>
+  <p class="sg2-read">Read <a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a> aloud, then once more quietly.
+    {s.readings && <>In two parts: {s.readings.map(([r, l], i) => <>{i ? '; ' : ''}<a class="ref" data-ref={r} href={readerHref(r)}>{nice(r).replace(/^[A-Za-z ]+ /, '')}</a> <em>{l}</em></>)}.</>}
+  </p>
+  <p class="sg2-setting" set:html={rich(s.setting)} />
+  <details class="sg2-passage">
+    <summary>Show the passage here (BSB)</summary>
+    {text.map(part => (
+      <div class="sg2-passage__part">
+        {part.label && <p class="sg2-passage__label">{part.label} <span>({nice(part.ref).replace(/^[A-Za-z ]+ /, '')})</span></p>}
+        <p>{part.verses.map(([c, v, t], i) => <><sup class="sg2-v">{i === 0 || v === 1 ? c + ':' + v : v}</sup>{t} </>)}</p>
+      </div>
+    ))}
+  </details>
+
+  {parts.map(p => (
+    <div class={`sg2-part sg2-part--${p.part}`}>
+      <h3 class="sg2-h">{PART_LABEL[p.part]} <span class="sg2-h__sub">{PART_SUB[p.part]}</span></h3>
+      <ol class="sg2-qs" start={p.qs[0] && p.qs[0].n}>
+        {p.qs.map(q => (
+          <li class={q.core ? 'is-core' : ''}>
+            {q.core && <span class="sg2-core" title="A core question: keep it if time is short">●</span>}
+            <span set:html={rich(q.q)} />
+            {q.map && <GuideMap v={mapView(q.map, g.maps[q.map])} />}
+            {q.chart && <GuideChart g={g} rows={q.chart} />}
+            <span class="sg2-write" aria-hidden="true"></span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  ))}
+
+  <div class="sg2-box sg2-box--pray">
+    <h3 class="sg2-h">Pray</h3>
+    <p set:html={rich(s.pray)} />
+  </div>
+  <div class="sg2-box sg2-box--week">
+    <h3 class="sg2-h">This week</h3>
+    <p set:html={rich(s.week)} />
+  </div>
+</section>

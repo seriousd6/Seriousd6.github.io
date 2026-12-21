@@ -1,0 +1,55 @@
+---
+// /study-guides/<slug>/<n>/ — one session of a second-shape guide, on its own page (Step 6b, 2026-12-21), with
+// Previous and Next; /study-guides/<slug>/all/ — every session on one page, to print as a booklet.
+// Only guides with "shape": 2 have these pages (src/lib/study-guides2.mjs).
+import Base from '../../../../layouts/Base.astro';
+import { nice } from '../../../../lib/study-guides.mjs';
+import { shape2 } from '../../../../lib/study-guides2.mjs';
+import GuideSession from '../../../../components/study/GuideSession.astro';
+import GuideScript from '../../../../components/study/GuideScript.astro';
+
+export function getStaticPaths() {
+  return shape2().flatMap(g => [
+    ...g.sessions.map((s, i) => ({ params: { guide: g.slug, session: String(i + 1) }, props: { g, n: i + 1 } })),
+    { params: { guide: g.slug, session: 'all' }, props: { g, n: 0 } },
+  ]);
+}
+const { g, n } = Astro.props;
+const s = n ? g.sessions[n - 1] : null;
+const prev = n > 1 ? { href: `../${n - 1}/`, t: g.sessions[n - 2].title } : null;
+const next = n && n < g.sessions.length ? { href: `../${n + 1}/`, t: g.sessions[n].title } : null;
+const title = s ? `${s.title} (${nice(s.ref)}) — ${g.title}` : `${g.title}: all sessions`;
+const desc = s ? `Session ${n} of ${g.title}: ${nice(s.ref)}. Questions to look, think and live, for a group or on your own.`
+  : `Every session of ${g.title} on one page, to print.`;
+---
+<Base title={`${title} — Kingdom Bible Study`} description={desc} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css"><link rel="stylesheet" href="/assets/css/study-guide2.css">
+</Fragment>
+<main>
+  <div class="sg2">
+    <p class="sg2-crumb"><a href="../">{g.title}</a></p>
+    {s ? (
+      <>
+        <nav class="sg2-pager" aria-label="Sessions">
+          {prev ? <a href={prev.href} rel="prev">← {n - 1}. {prev.t}</a> : <a href="../">← All sessions</a>}
+          {next ? <a href={next.href} rel="next">{n + 1}. {next.t} →</a> : <a href="../#chart">The chart →</a>}
+        </nav>
+        <GuideSession g={g} s={s} n={n} leaderHref={`../leader/#s-${n}`} />
+        <nav class="sg2-pager sg2-pager--foot" aria-label="Sessions">
+          {prev ? <a href={prev.href}>← Previous session</a> : <a href="../">← All sessions</a>}
+          <button type="button" class="sg-print" onclick="window.print()">Print this session</button>
+          {next ? <a href={next.href}>Next session →</a> : <a href="../">All sessions</a>}
+        </nav>
+      </>
+    ) : (
+      <>
+        <h1 class="sg2-title">{g.title}</h1>
+        <p class="sg2-meta">All {g.sessions.length} sessions, one to a printed page. <button type="button" class="sg-print" onclick="window.print()">Print</button></p>
+        {g.sessions.map((x, i) => <GuideSession g={g} s={x} n={i + 1} heading="h2" />)}
+      </>
+    )}
+  </div>
+</main>
+<GuideScript slug={g.slug} progress={!!s} />
+</Base>

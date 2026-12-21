@@ -274,9 +274,37 @@ for (const slug of ['ephesians', 'romans-1-8', 'sermon-on-the-mount', 'psalms'])
     if (ses.length !== s.length) bad.push('the leader\\'s page has ' + ses.length + ' sessions, the guide ' + s.length);
     [...ses].forEach((x, i) => { if (x.querySelectorAll('.ldr-qs li').length !== s[i]?.children.length) bad.push('leader notes for session ' + (i + 1) + ' do not match its questions'); });
     return bad; })()` });
+// A guide in the second shape (Step 6b, docs/plans/study-guides-teaching.md): a front page with the sessions and the
+// chart, one page per session in Look / Think / Live, a map under the question that uses it, and a leader's page that
+// says what each passage plainly teaches.
+CHECKS.push({ name: 'Group guide, second shape: John 1-12 front page and its chart', url: '/study-guides/john-1-12/', ready: `document.querySelectorAll('.sg2-list a').length > 0`,
+  test: `(async () => { const bad = [];
+    if (document.querySelectorAll('.sg2-list a').length !== 12) bad.push(document.querySelectorAll('.sg2-list a').length + ' sessions listed, not 12');
+    for (const a of document.querySelectorAll('.sg2-list a, .sg2-actions a')) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
+    const t = document.querySelector('.sg2-chart textarea[data-cell]');
+    if (document.querySelectorAll('.sg2-chart tbody tr:not(.sg2-chart__group)').length !== 13 || !t) bad.push('the chart does not have its 13 rows to fill in');
+    else { t.value = 'kept'; t.dispatchEvent(new Event('input')); if (!/kept/.test(localStorage.getItem('bsw_sg_chart_john-1-12') || '')) bad.push('what is written in the chart is not kept'); }
+    const all = new DOMParser().parseFromString(await (await fetch('all/')).text(), 'text/html');
+    if (all.querySelectorAll('section.sg2-session').length !== 12) bad.push('the page to print does not have all 12 sessions');
+    return bad; })()` });
+CHECKS.push({ name: 'Group guide, second shape: a session with its map, and the leader\'s notes for it', url: '/study-guides/john-1-12/5/', ready: `!!document.querySelector('.sg2-map svg') && performance.now() > 2000`,
+  test: `(async () => { const bad = [], qs = document.querySelectorAll('.sg2-qs > li');
+    if (qs.length < 8 || qs.length > 10) bad.push(qs.length + ' questions, not 8 to 10');
+    if (!['Last time', 'Start here', 'Read', 'Look', 'Think', 'Live', 'Pray', 'This week'].every((h) => [...document.querySelectorAll('.sg2-h')].some((x) => x.textContent.trim().startsWith(h)))) bad.push('a part of the session is missing');
+    if (!qs[0].querySelector('.sg2-map')) bad.push('the map is not under the question that uses it');
+    const img = document.querySelector('.sg2-map image'), i = new Image(); i.src = img.getAttribute('href');
+    if (!(await new Promise((r) => { i.onload = () => r(i.naturalWidth > 0); i.onerror = () => r(false); }))) bad.push('the map picture does not load');
+    if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Sychar')) bad.push('Sychar is not on the map');
+    if (document.querySelectorAll('.sg2-passage .sg2-v').length !== 42) bad.push(document.querySelectorAll('.sg2-passage .sg2-v').length + ' verses in the passage, not 42');
+    if (!document.querySelector('a[rel="prev"][href="../4/"]') || !document.querySelector('a[rel="next"][href="../6/"]')) bad.push('no Previous and Next');
+    const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html'), ses = ldr.querySelectorAll('.sg2-lsession');
+    if (ses.length !== 12) bad.push('the leader\\'s page has ' + ses.length + ' sessions');
+    if ([...ses].some((x) => !x.querySelector('.sg2-firm'))) bad.push('a session on the leader\\'s page does not say what the passage teaches');
+    if (ses[4] && ses[4].querySelectorAll('.sg2-lq > li:not(.part)').length !== qs.length) bad.push('the leader\\'s notes for session 5 do not match its questions');
+    return bad; })()` });
 CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
   test: `[...(/not ashamed of the gospel/.test(document.querySelector('.bk-hero__key-verse').textContent) ? [] : ['the key verse text is missing']), ...(document.querySelector('button.sg-print') ? [] : ['no print button'])]` });
-for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/'])
+for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/leader/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
 // Passage Study scrolls up and down only: the closed side panel must not add a sideways scrollbar.
@@ -315,7 +343,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/mark/', '/study-guides/james/leader/'])
+  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john/', '/study-guides/john/leader/', '/study-guides/mark/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */

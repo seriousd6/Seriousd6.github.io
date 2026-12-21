@@ -54,6 +54,7 @@ var STORE_PREFIXES = [
   'bsw_study_notes_',  // study-desk per book+chapter notes
   'bsw_ws_notes_',     // workshop per-word/passage notes
   'bsw_map_note_',     // maps per-place notes
+  'bsw_sg_chart_',     // study-guide charts the group fills in, per guide (components/study/GuideScript.astro)
 ];
 
 // Kept out of backups: what one device did last, not what the reader wrote.

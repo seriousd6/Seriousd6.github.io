@@ -64,6 +64,13 @@ def page_exists(url):
                                   os.path.basename(url)[:-5] + '.astro'))
     return any(c and os.path.exists(c) for c in cands)
 
+def entries(tiers):
+    """A book's tiers as (key, entry); a key may hold a list of entries (two group guides for John, Step 6b)."""
+    for k, v in (tiers or {}).items():
+        for x in (v if isinstance(v, list) else [v]):
+            yield k, x
+
+
 def main():
     data = json.load(open(os.path.join(ROOT, 'data/books-content.json'), encoding='utf-8'))
     topical = data.get('topical') or []
@@ -83,7 +90,7 @@ def main():
             reachable.add(m.group(1))
 
     for bid, tiers in books.items():
-        for tier, info in (tiers or {}).items():
+        for tier, info in entries(tiers):
             if not isinstance(info, dict) or not info.get('exists'):
                 continue
             url = (info.get('url') or '').strip('/')
@@ -100,7 +107,7 @@ def main():
         check(bool(g.get('name')) and bool(g.get('about')), f'topical_groups/{g.get("name")}: has a name and a line about it')
 
     # every live group guide is listed under its book
-    guides = {(i.get('url') or '').strip('/') for t in books.values() for k, i in (t or {}).items() if k == 'group_guide' and isinstance(i, dict) and i.get('exists')}
+    guides = {(i.get('url') or '').strip('/') for t in books.values() for k, i in entries(t) if k == 'group_guide' and isinstance(i, dict) and i.get('exists')}
     live = [os.path.basename(os.path.dirname(i)) for i in glob.glob(os.path.join(PAGES, 'study-guides/*/index.astro'))
             if not is_redirect(i) and not os.path.basename(os.path.dirname(i)).startswith('[')]
     live += [os.path.basename(j)[:-5] for j in glob.glob(os.path.join(ROOT, 'data/study-guides/*.json'))]
