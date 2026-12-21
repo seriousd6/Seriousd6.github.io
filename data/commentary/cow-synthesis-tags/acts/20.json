@@ -1,107 +1,82 @@
 {
  "1": {
   "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "range": "1-3",
   "pericope_label": "After the uproar was ceased, Paul called unto him the disciples... and the Jews laid wait for him",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Fill the narrative gap from the epistles and the itinerary: Robertson notes Luke condenses perhaps a whole year and lists what is omitted; Ellicott reconstructs the Corinthian correspondence, the change of route and the preaching in Illyricum; Barnes assigns 2 Corinthians to Macedonia and Romans to Greece, and infers the plot was against the ship."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: much comforting needed after the uproar."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin reads the departure pastorally and morally: the cost of leaving a church 'as yet slender and weak', the credit due to disciples 'careful for the kingdom of Christ', and the double lesson of constancy in straits and prudence in not throwing ourselves 'headlong into the midst of dangers'."
+    "prevalence": "several",
+    "summary": "Gill: he saluted and kissed them at parting; the plot aimed at the collection or his life. Calvin: the church preserved by God's power; constancy, and care of life."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: the Syriac 'consoled them'; Titus, trouble and comfort in Macedonia; Romans written in Greece. Ellicott: fills the gap from the Corinthian letters; the plot at Cenchrea, no Gallio to check it. Robertson: Luke condenses a year; the plot was by Paul's old enemies, not the Judaizers. JFB: brief narrative completed from the epistles; the city is Corinth; Romans sent by Phoebe. Vincent: embraced means took leave; Greece is Achaia."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley scores the riot as a defeat for Demetrius, who 'gained nothing'; Clarke fills in the three months at Corinth, Athens and Achaia, the writing of Romans, and supplies the plot's motive — seizure, sale into slavery, and theft of the collection."
+    "summary": "Clarke: an attack on the ship, to sell him as a slave and take the money. Wesley: Demetrius gained nothing."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the uproar as providential direction to move on, and marks the departure as the close of Paul's pioneering: after this he is never found 'breaking up fresh ground again'."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom notes only what the moment required — 'there was need of much comforting after that uproar.'"
+    "prevalence": "several",
+    "summary": "Poole: yielded for the church's good; he would not tempt God; the holy kiss a civility. Henry: the uproar an indication of providence; his going might ease the rage."
    }
   ],
   "debates": [
    {
-    "question": "Which letters were written during these months?",
-    "positions": [
+    "question": "Why did the Jews of Corinth plot against Paul?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ],
-      "view": "2 Corinthians from Macedonia by Titus, and Romans during the three months in Greece."
+      "position": "To rob him of the collection, or to seize him and sell him",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
      },
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Romans certainly, and Galatians possibly, belong to this period."
-     }
-    ]
-   },
-   {
-    "question": "Who laid the ambush, and where?",
-    "positions": [
-     {
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ],
-      "view": "Jews meaning to attack the ship or seize Paul on shipboard — Clarke adding the aim of selling him and taking the collection money."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "At Cenchreae, where 'amid the stir and bustle of a port' they could act with no Gallio to curb them."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Paul's old Corinthian enemies among the Jews, and specifically not the Judaizers of 2 Corinthians, whose trouble 'seems now past'."
+      "position": "Most likely to take his life, from old hatred",
+      "holders": [
+       "Poole",
+       "Robertson"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "view": "The only voice to treat this departure as the structural end of Paul's frontier mission rather than an incident of travel."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Alone in defending Luke's silence as editorial choice rather than ignorance: 'he did not choose to enlarge upon it.'"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And after the uproar was ceased, Paul called unto him the disciples, and embraced them, and departed for to go into Macedonia.",
-   "And when he had gone over those parts, and had given them much exhortation, he came into Greece,",
-   "And there abode three months. And when the Jews laid wait for him, as he was about to sail into Syria, he purposed to return through Macedonia."
+   "after the uproar",
+   "Paul embraced the disciples",
+   "Macedonia and Greece",
+   "the gap filled from the Corinthian letters",
+   "the plot at Cenchrea",
+   "care of life, not rashness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -120,101 +95,99 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley",
-   "Albert Barnes",
    "A.T. Robertson",
-   "John Chrysostom"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "range": "4-6",
   "pericope_label": "And there accompanied him into Asia Sopater of Berea... we sailed away from Philippi after the days of unleavened bread",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Treat the delegation as documentary evidence: Ellicott explains it as an audit of the collection to forestall slander; Robertson and Barnes weigh the 'into Asia' reading, the assembly point, and the reappearance of the first person plural marking Luke's rejoining the party."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill catalogues the manuscript variants behind the first name, from Sosipater to 'Sopater of Pyrrhus, the Berean; that is, the son of Pyrrhus'."
+    "summary": "Gill: Sopater alone went with him, the rest before; the Passover abolished."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes: Tychicus and Trophimus perhaps alone went before; Luke rejoins. Ellicott: delegates as auditors of the collection; two motives for sending them ahead; the Lord's Supper at Troas. Robertson: 'into Asia' only fits Sopater; delegates from four provinces; Paul observed feasts as a Jew. JFB: Sopater son of Pyrrhus; the party went ahead to prepare. Vincent: the best texts add 'the son of Pyrrhus'; the first person resumed. Scofield: Luke rejoins the apostle."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the textual evidence against 'into Asia' more cautiously and presses the practical difficulty of men both accompanying Paul and going before him; Wesley keeps the received text and reads the itinerary out of it, Trophimus to Jerusalem and Aristarchus to Rome."
+    "summary": "Clarke: Pearce and Wakefield on 'into Asia'; the voyage kept to the coast. Wesley: Trophimus to Jerusalem, Aristarchus to Rome."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Chrysostom removes a confusion of geography, redistributing the names so that Timothy belongs to Derbe rather than Thessalonica."
+    "summary": "Poole: the names remembered; ceremonies dead but not deadly."
    }
   ],
   "debates": [
    {
-    "question": "Do the words 'into Asia' belong in the text?",
-    "positions": [
+    "question": "Who actually went with Paul 'into Asia'?",
+    "sides": [
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "No: the best documents omit them, and the phrase fits only Sopater, since Trophimus went to Jerusalem and Aristarchus to Rome."
+      "position": "Sopater alone, the others going ahead to Troas",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Wakefield (as reported by Clarke)"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "The words are wanting in several witnesses, and even if kept, how the seven could both accompany and precede Paul 'is not so very clear'."
-     },
-     {
-      "held_by": [
-       "John Wesley"
-      ],
-      "view": "Keeps the received reading and builds the itinerary from it — 'to Asia — there some of them left him.'"
+      "position": "Possibly only Tychicus and Trophimus went ahead",
+      "holders": [
+       "Barnes"
+      ]
      }
     ]
    },
    {
-    "question": "Where did the party assemble?",
-    "positions": [
+    "question": "Why did Paul keep the days of unleavened bread?",
+    "sides": [
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Probably Corinth, though 'the party may really have been made up at Philippi'."
+      "position": "As a Jew, without binding Gentiles; ceremonies dead but not deadly",
+      "holders": [
+       "Poole",
+       "Robertson"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "They followed rather than accompanied, 'not in his company till he set sail from Philippi'."
+      "position": "Only to mark the season; the Passover abolished for Christians",
+      "holders": [
+       "Gill"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "The only voice to explain the delegation financially, as auditors chosen so that 'all was right' with the collection."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus.",
-   "These going before tarried for us at Troas.",
-   "And we sailed away from Philippi after the days of unleavened bread, and came unto them to Troas in five days; where we abode seven days."
+   "the seven companions",
+   "delegates with the collection",
+   "the 'we' resumes",
+   "after the days of unleavened bread",
+   "five days at sea",
+   "seven days at Troas"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -233,7 +206,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.12
    }
   }
  },
@@ -413,109 +386,96 @@
  "10": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "10-12",
   "pericope_label": "Paul went down, and fell on him, and embracing him said, Trouble not yourselves; for his life is in him",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Weigh the evidence for death against swoon: Barnes takes a plain miracle, 'life was restored to him as Paul spoke'; Robertson lays out the swoon case and declines to adjudicate; Ellicott paints the scene as an eye-witness would; on the meal they divide, Barnes separating it from the Lord's Supper and Robertson calling it probably the Eucharist."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the prophets are being imitated — Paul stretches himself out only 'that he might more easily stir up himself unto prayer' — and reads his chief care as keeping the accident from shaking the faith of the godly; Gill allows that Paul may have seen the fall, been told, or had 'an intimation of it from the Spirit of God'."
+    "summary": "Gill: Paul went down, perhaps impressed by the Spirit; prayed like Elijah and Elisha; the Supper and a meal. Calvin: the outward act stirred Paul to prayer; he does not deny the death; the miracle sealed the sermon."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: all the appearance of a miracle; the eating distinct from the Supper. Ellicott: the clasp gave intensity to the prayer of faith; the early loaf; communion or love-feast undecided. Robertson: swoon theory indecisive; the Eucharist probably; Bezae reading. JFB: a common meal distinct from the eucharistic bread; lifelike fellowship. Vincent: 'make ye no ado'; 'not dead but sleepeth'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke qualifies the Elisha parallel by noting the natural warmth had not yet left the body; Wesley marks the sharper point that 'our Lord never used this gesture. But Elijah and Elisha did as well as Paul.'"
+    "summary": "Clarke: stretched on him as Elisha; the talk familiar, not solemn. Wesley: our Lord never used this gesture; warns the sleepers under sermons."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: really dead and restored on Paul's prayer; their zeal rebukes a careless generation."
    }
   ],
   "debates": [
    {
-    "question": "Did Eutychus actually die?",
-    "positions": [
+    "question": "Was Eutychus dead or only swooned?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "Yes — 'this has all the appearance of having been a miracle'."
+      "position": "Really dead, and restored by miracle",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill",
+       "Knowling (as reported by Robertson)"
+      ]
      },
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Undecidable: Paul's words 'suit that view, but it suits equally well the idea that he had just been restored to life'. 'One will believe here as the facts appeal to him.'"
+      "position": "Words suit a swoon, though they equally suit restoration",
+      "holders": [
+       "Ramsay, Wendt and Zoeckler (as reported by Robertson)",
+       "Vincent"
+      ]
      }
     ]
    },
    {
-    "question": "Why did Paul stretch himself upon the body?",
-    "positions": [
+    "question": "Was the bread of verse 11 the Lord's Supper?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ],
-      "view": "In imitation of Elijah and Elisha, as an act of tenderness through which vitality passed."
+      "position": "The Supper, Paul being now free to share it",
+      "holders": [
+       "Gill",
+       "Robertson"
+      ]
      },
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Not imitation but self-arousal to prayer: 'the vehemency of his affection did more move him than the emulation of the prophet.'"
-     }
-    ]
-   },
-   {
-    "question": "Was the breaking of bread the Lord's Supper?",
-    "positions": [
-     {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "No: spoken of Paul only, 'it is evidently distinguished from the celebration of the Lord's Supper'."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Probably the Eucharist, interrupted by the accident and observed now."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "No adequate data to decide, though 'tasting of the heavenly gift' inclines him to the communion."
+      "position": "A common meal, distinct from the Supper",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "view": "Alone in denying the prophetic imitation and relocating the gesture's purpose in Paul's own prayer."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And Paul went down, and fell on him, and embracing him said, Trouble not yourselves; for his life is in him.",
-   "When he therefore was come up again, and had broken bread, and eaten, and talked a long while, even till break of day, so he departed.",
-   "And they brought the young man alive, and were not a little comforted."
+   "Eutychus restored",
+   "Paul and Elijah and Elisha",
+   "make ye no ado",
+   "broken bread and eaten",
+   "talk till daybreak",
+   "the gospel confirmed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -534,110 +494,106 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.23
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "range": "13-16",
   "pericope_label": "We went before to ship, and sailed unto Assos... for he hasted, if it were possible for him, to be at Jerusalem",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain the walk to Assos by circumstance and geography: Barnes and Ellicott note the sea route was much longer, Ellicott conjecturing parting counsel in Mysia or a wish for 'comparative solitude for meditation and prayer'; Robertson describes the paved Roman road and grants Paul 'a little time alone'; Ellicott alone rebukes the commentators' classical learning as nothing to the Apostle, and notes Miletus was 'practically the port of Ephesus'."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin admits the motive is uncertain and guesses health — 'he did then eschew the sea for his health's sake' — while defending the courtesy by which Paul spared his companions; Gill supplies the reason for bypassing Ephesus, fear of being detained by the brethren."
+    "summary": "Gill: to Assos, and past Ephesus, to preach to the Jews at Pentecost. Calvin: his health and courtesy to his companions; the church's edification, not the law's worship."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: the distance by land and by sea; sailing past Ephesus to reach Jerusalem in time. Ellicott: the ports of call; solitude and parting counsel; the reasons for Pentecost. Robertson: a chartered coaster; sailing past Ephesus so as not to lose time; the collection. JFB: the sea and land routes compared; the collection at Pentecost. Vincent: afoot, and spend time means fritter away."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke fills in the geography and the textual notes; Wesley reads the walk as chosen for the company of the brethren, though Paul 'had passed the night without sleep' and the road was 'of difficult and dangerous access by land'."
+    "summary": "Clarke: 'take in' means again; to preach to Jews at the feast. Wesley: went on foot for the company of the brethren."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads it as deliberate hardship and deliberate usefulness: Paul had 'decreed or determined within himself' to walk, taking a road the ancients called killing, so as to call on friends by the way and make 'every place he came to the better for him'."
+    "prevalence": "several",
+    "summary": "Poole: to sow the gospel on the way, or commune with God; a fulfilled feast. Henry: doing good by the way, as it were by the by."
    }
   ],
   "debates": [
    {
-    "question": "Why did Paul go on foot to Assos?",
-    "positions": [
+    "question": "Why did Paul go to Assos on foot?",
+    "sides": [
      {
-      "held_by": [
-       "Matthew Henry",
-       "John Wesley"
-      ],
-      "view": "To visit and profit friends on the road, at real cost to himself."
+      "position": "To scatter the gospel, enjoy his brethren, or spare them trouble",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Henry"
+      ]
      },
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Probably for his health, avoiding the sea; and out of courtesy, to spare his companions the land journey."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "Either to give parting counsel in Mysia, or for two days of solitude after the exciting scene at Troas."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Declines a motive and grants only that Paul was entitled to time alone."
+      "position": "For solitude and prayer before the work that lay ahead",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
      }
     ]
    },
    {
-    "question": "Why did Paul hasten to Jerusalem for Pentecost?",
-    "positions": [
+    "question": "Why did he hasten to Jerusalem for Pentecost?",
+    "sides": [
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Not out of regard for a legal feast — 'not that he made so great account of the day' — but for the concourse of strangers and the chance to show 'that the kingdom of Christ was enlarged'."
+      "position": "To preach to the multitude of Jews gathered there",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole",
+       "Calvin"
+      ]
      },
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Practical timing: the Ephesian riot was only a year old and only thirty days remained."
+      "position": "Also to bring the collection and heal the breach between Jewish and Gentile Christians",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Robertson"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "The only voice to dismiss the classical associations of Chios, Samos and Mitylene as 'nothing to the Apostle and his companions'."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And we went before to ship, and sailed unto Assos, there intending to take in Paul: for so had he appointed, minding himself to go afoot.",
-   "And when he met with us at Assos, we took him in, and came to Mitylene.",
-   "And we sailed thence, and came the next day over against Chios; and the next day we arrived at Samos, and tarried at Trogyllium; and the next day we came to Miletus.",
-   "For Paul had determined to sail by Ephesus, because he would not spend the time in Asia: for he hasted, if it were possible for him, to be at Jerusalem the day of Pentecost."
+   "to Assos on foot",
+   "the voyage by Mitylene, Chios and Samos",
+   "Miletus",
+   "sailing past Ephesus",
+   "Pentecost at Jerusalem",
+   "redeeming the time"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -656,105 +612,96 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.06
    }
   }
  },
  "17": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "range": "17-18",
   "pericope_label": "And from Miletus he sent to Ephesus, and called the elders of the church",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Establish the identity of elders and bishops and the setting: Ellicott calls the two names interchangeable at this period; Robertson makes the same identification and holds the bishop-over-elders office undeveloped in the first century; Barnes measures the distance and calls the discourse 'one of the most tender, affectionate, and eloquent' anywhere; Ellicott rests its authenticity on its unmistakably Pauline texture."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: hasting yet taking order for all; makes least of speaking of himself."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin justifies Paul's self-reference as the only true kind of censure, since 'the teacher prescribeth nothing which he himself hath not done indeed before', and notes he 'citeth eye-witnesses, lest he seem to speak of things unknown'; Gill supplies the distance from Miletus."
+    "summary": "Gill: elders are officers, not the aged; the appeal to his own life is for imitation. Calvin: authority of doctrine comes from practising what is taught."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: one of the most tender and eloquent discourses. Ellicott: presbyters and bishops interchangeable; a genuine Pauline speech, Luke present. Robertson: the same men as bishops (Titus 1:5); Ignatius's later bishop over the elders. JFB: identity of presbyters and bishops beyond reasonable dispute. Vincent: Ephesus about thirty miles; elders called overseers in verse 28."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces <em>presbyteros</em> down to the English 'priest' and holds the eldership 'rose out of the state of things' rather than being formally constituted; Wesley reduces the question to a parish, elders and bishops differing no more than 'the rector of a parish and his curates'."
+    "summary": "Clarke: presbyters the first order, bishops selected from them; Bezae's 'three years'. Wesley: elders and bishops perhaps one, or as a rector and his curates."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the summons as Paul managing his own escape — 'if he had gone up to Ephesus, he could never have got away from them' — and notes the charge was designed to travel onward to the people."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom asks why Paul speaks of himself at all and answers that he does it as unwillingly as possible, adducing their testimony first, after the pattern of Samuel, David, and God himself, who brings up his benefits 'only when He is disbelieved'."
+    "prevalence": "several",
+    "summary": "Poole: elders are governors and pastors; not boasting but setting an example. Henry: he could not have got away from Ephesus; Timothy ordained others."
    }
   ],
   "debates": [
    {
-    "question": "Why does Paul speak so much of himself?",
-    "positions": [
+    "question": "Were elders and bishops one office?",
+    "sides": [
      {
-      "held_by": [
-       "John Chrysostom"
-      ],
-      "view": "Under necessity and minimising it — he 'tries to make the least he can of it', citing their own testimony rather than his claim."
+      "position": "One office in the apostles' day; the distinction later",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Robertson",
+       "Ellicott",
+       "Gill",
+       "Poole",
+       "Vincent"
+      ]
      },
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "As the ground of exhortation: he extols his labours 'that his holy exhortation may pierce more deeply', not for commendation."
-     }
-    ]
-   },
-   {
-    "question": "How long was the Ephesian ministry?",
-    "positions": [
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "About two and a half years, 'roughly three years', dating the arrival to spring 51 or 52."
+      "position": "Presbyters first, with overseers selected from them",
+      "holders": [
+       "Clarke"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "Reports the Bezan 'for three years, and even more' and judges that time 'too long'."
+      "position": "Perhaps the same, or as rector and curate",
+      "holders": [
+       "Wesley"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "view": "The only voice to read the choice of Miletus as Paul avoiding an Ephesian welcome he could not have escaped."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "view": "Alone in arguing the speech's authenticity from style: no writer of fictitious speeches 'could have written a discourse so essentially Pauline'."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And from Miletus he sent to Ephesus, and called the elders of the church.",
-   "And when they were come to him, he said unto them, Ye know, from the first day that I came into Asia, after what manner I have been with you at all seasons,"
+   "the elders sent for",
+   "elders and bishops",
+   "ye know how I have been with you",
+   "the example of the pastor",
+   "a genuine Pauline speech"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -780,88 +727,72 @@
  "19": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "19-21",
   "pericope_label": "Serving the Lord with all humility of mind, and with many tears... repentance toward God, and faith toward our Lord Jesus Christ",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Read the verses as ministerial self-description with lexical care: Barnes generalises the service to any vocation and makes 'kept back nothing' a rule of office; Ellicott makes the tears a repudiation of Stoic apathy, derives the verb from reefing sails, and alone notes that Paul limits the claim to what was <em>profitable</em>; Robertson allows the nautical metaphor but holds the ordinary middle sense sufficient."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin narrows 'serving the Lord' to the public function of ministry, reads the humility as contempt endured 'under the contemptible form of the cross', and reduces the teaching to three heads while insisting Scripture holds no 'profound speculations to delight men'; Gill itemises what the humility cost, down to refusing a lawful maintenance."
+    "summary": "Gill: humility, tears and temptations; nothing kept back; evangelical repentance flowing from love. Calvin: serving the Lord is a public ministry; the gospel consists in these two points."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: an admirable model of humility; ministers to preach what is profitable, not what pleases. Ellicott: the tears not Stoic; the sailor's verb; repentance and faith the substance of his teaching. Robertson: the sailor's verb; both Jews and Greeks; repentance and faith in all his preaching. JFB: tears from anxiety and plots; repentance and faith defined. Vincent: doubts a nautical metaphor; repentance and faith have the article."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke extends the service to Paul's private walk, quotes the old figure of the shepherd with bread in his scrip and his dog under command, and guards the order of repentance and faith — repentance 'is insufficient, unless faith in our Lord Jesus Christ accompany it'; Wesley presses the public-and-private pairing and collects the parallels on Paul's tears."
+    "summary": "Clarke: repentance insufficient without faith; a private walk as well. Wesley: holy tears; the public and house-to-house duty; the first motion toward God a kind of repentance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: humility the becoming garment; upon these two the whole gospel depends."
    }
   ],
   "debates": [
    {
-    "question": "What does 'serving the Lord' mean here?",
-    "positions": [
+    "question": "Is 'kept back' a sailor's metaphor?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ],
-      "view": "Broadly — the whole of life and private walk, since 'to discharge aright our duties in any vocation is serving the Lord'."
+      "position": "A sailing word, reefing the sails",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
      },
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Narrowly — 'to execute a public function'; Paul speaks 'not as some one private man, but as one made a minister of the Church'."
-     }
-    ]
-   },
-   {
-    "question": "Is 'kept back nothing' a nautical metaphor?",
-    "positions": [
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "Yes: the verb belongs to sailors, used of reefing sails, and Paul went on 'with all his canvas spread'."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Possible given the voyage, but the ordinary middle sense — to shrink, conceal, dissemble — makes good sense on its own."
+      "position": "Straining a point; Paul's metaphors lie elsewhere",
+      "holders": [
+       "Vincent"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "The only voice to qualify the completeness of Paul's teaching, noting the claim covers what was 'profitable' as measured by the hearers' capacity."
-   },
-   {
-    "voice": "John Wesley",
-    "view": "Alone in drawing the evidential argument that tears from men who seldom weep are 'no mean specimen of the efficacy and proof of the truth of Christianity'."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Serving the Lord with all humility of mind, and with many tears, and temptations, which befell me by the lying in wait of the Jews:",
-   "And how I kept back nothing that was profitable unto you, but have shewed you, and have taught you publickly, and from house to house,",
-   "Testifying both to the Jews, and also to the Greeks, repentance toward God, and faith toward our Lord Jesus Christ."
+   "serving the Lord with humility",
+   "tears and trials",
+   "nothing kept back",
+   "publicly and from house to house",
+   "repentance toward God and faith toward Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -880,112 +811,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.08
    }
   }
  },
  "22": {
   "voices": [
-   "Cyril of Jerusalem",
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "John Chrysostom",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Marvin Vincent"
   ],
   "range": "22-24",
   "pericope_label": "And now, behold, I go bound in the spirit unto Jerusalem... But none of these things move me",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Refer the binding to Paul's own spirit rather than the Holy Ghost — Ellicott 'on the whole', Robertson on the textual ground that the explicit Holy Spirit of the next verse stands 'in contrast to his own spirit here' — and note the racecourse image and the manuscript case against 'with joy'; Barnes reads the warnings as direct influence deepened by uniform experience and makes duty outrank life."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin turns the foreknowledge against excuse-making, since the Spirit that foretells the bonds also holds Paul bound, and explains why he both knows and does not know; Gill canvasses and rejects the lesser readings of 'bound in the spirit' before settling on the Spirit of God."
+    "summary": "Gill: best taken of the Spirit; prophets in the churches; life valued comparatively. Calvin: he speaks doubtfully to soften the blow; the Spirit binds him to obey."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: urged by the Holy Spirit; duty more than life. Ellicott: his own spirit; prophetic utterances like Agabus's; Luther at Worms; 'with joy' omitted. Robertson: bound in my spirit by duty; the final purpose. JFB: internal pressure; the gospel of grace. Scofield: his own spirit; love for the Jews and the gifts of the Gentiles. Vincent: the best texts omit 'neither count I'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads it of the Holy Ghost — 'I have now no choice' — and of ownership, 'my life and being are the Lord's'; Wesley observes that such contempt of the world came not from men who talked elegantly of despising it 'in the full affluence of all its enjoyments'."
+    "summary": "Clarke: the Spirit leaves him no choice; he is not his own. Wesley: strongly impelled; revealed by the ministry of others; apostles unlike Seneca."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem alone uses the verse dogmatically, gathering it with Philip and the chariot and the call of Barnabas and Saul as proof that the Spirit is personal: 'beholdest thou the Spirit living, separating, calling, and with authority sending forth?'"
+    "summary": "Chrysostom: no bondage, he goes willingly; the course and the ministry."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Jerusalem: the Holy Spirit speaks with authority."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: a divine instinct; a good conscience gives joy."
    }
   ],
   "debates": [
    {
-    "question": "Whose spirit binds Paul?",
-    "positions": [
+    "question": "Whose spirit is Paul 'bound' by?",
+    "sides": [
      {
-      "held_by": [
-       "Adam Clarke",
-       "Albert Barnes",
-       "John Gill"
-      ],
-      "view": "The Holy Ghost, obliging him without disclosing what awaits."
+      "position": "The Holy Spirit",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
      },
      {
-      "held_by": [
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ],
-      "view": "Paul's own spirit — the part of him 'most in communion with the Divine Spirit' — the contrast with v.23 being decisive."
-     }
-    ]
-   },
-   {
-    "question": "How did the warnings reach him?",
-    "positions": [
-     {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "Chiefly by direct influence deepened by uniform experience of persecution."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott",
-       "John Calvin",
-       "John Wesley"
-      ],
-      "view": "By prophetic utterance in city after city, of which no separate record survives."
-     }
-    ]
-   },
-   {
-    "question": "Are the words 'with joy' genuine?",
-    "positions": [
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "No — absent from the best manuscripts, 'probably inserted as a rhetorical improvement'; 'the passage is grander without them'."
+      "position": "Paul's own spirit, under the Holy Spirit's control",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Scofield"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "view": "The only voice to press the verse as evidence for the personhood of the Holy Spirit rather than for Paul's resolve."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And now, behold, I go bound in the spirit unto Jerusalem, not knowing the things that shall befall me there:",
-   "Save that the Holy Ghost witnesseth in every city, saying that bonds and afflictions abide me.",
-   "But none of these things move me, neither count I my life dear unto myself, so that I might finish my course with joy, and the ministry, which I have received of the Lord Jesus, to testify the gospel of the grace of God."
+   "bound in the spirit",
+   "the Holy Ghost witnesseth in every city",
+   "bonds and afflictions",
+   "none of these things move me",
+   "finishing the course",
+   "the gospel of the grace of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1004,108 +921,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.07
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "25-27",
   "pericope_label": "I know that ye all... shall see my face no more... I am pure from the blood of all men",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Face the apparent conflict with the Pastoral Epistles head-on: Barnes reads expectation rather than prophecy and concedes Paul probably did return; Ellicott resolves it by principle, since Paul 'expressly disclaims foresight of his own future'; Robertson concurs that 'there need be no surprise that Paul's fears turned out otherwise'; Ellicott also traces the purity from blood to Ezekiel's watchman, and Barnes limits the claim to a conscience void of offence in this matter."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin asks not whether the words were true but why they were said — to imprint the exhortations, and to stop the disciples depending on his presence — and turns the appeal into a rule that pastors may not choose at pleasure what to utter and what to omit; Gill draws the boundary of 'all the counsel of God' at revealed will, not secret decree."
+    "summary": "Gill: he knew by the Spirit; revealed will, not secret decrees. Calvin: a farewell that presses exhortation home; the pastor's rule: no mangling of Scripture."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: no expectation of return, though he probably did return. Ellicott: Paul disclaims foresight; the Pastorals show his return; the watchman image. Robertson: his fears turned out otherwise; the whole counsel in line with redemption. JFB: not an inspired prediction, but what he fully expected. Vincent: 'I' emphatic: knowledge through special revelations."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke offers and then declines two escapes from the difficulty, resting on Paul's own uncertainty; he hears the Septuagint's 'messenger of the great counsel' behind the phrase; Wesley supplies the contrapositive, that otherwise 'their blood would have been on his head'."
+    "summary": "Clarke: only those present, or Ephesus; the Spirit gave no direct revelation; Christ the wonderful counsellor. Wesley: he wisely inserts this that what follows might make a deeper impression."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: his present purpose; God's decree to save all who believe."
    }
   ],
   "debates": [
    {
-    "question": "How can 'ye shall see my face no more' be reconciled with the Pastoral Epistles?",
-    "positions": [
+    "question": "Was 'ye shall see my face no more' a prophecy?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "It records expectation, not prophecy; 'it is probable, however, that he did again return to that city'."
+      "position": "Not an inspired prediction but Paul's settled expectation",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Clarke",
+       "Barnes"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "Considers restricting it to those present or to Ephesus and Miletus, then rests on Paul's uncertainty — 'the Holy Spirit did not think proper to give him a direct revelation on this point'."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "'I know' is said 'after the manner of men who take the fulfilment of their purpose for granted'; and when Paul did return, all had turned away from him."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "No embarrassment: 'he had reason enough for them.'"
-     }
-    ]
-   },
-   {
-    "question": "What is 'all the counsel of God'?",
-    "positions": [
-     {
-      "held_by": [
-       "John Gill"
-      ],
-      "view": "Not the secret decrees 'latent in his own breast' but the revealed will in the Gospel."
-     },
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "The whole of the design concerning Christ, echoing the Septuagint's 'messenger of the great counsel'."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "A measure of the Ephesians' capacity — the phrase implies 'a greater degree of receptivity for Divine truth than had been found elsewhere'."
+      "position": "Known by the Spirit that none of the Asian churches would see him again",
+      "holders": [
+       "Gill"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "view": "The only voice to treat the farewell rhetorically, as calculated to imprint the exhortation because departing words carry 'great force'."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And now, behold, I know that ye all, among whom I have gone preaching the kingdom of God, shall see my face no more.",
-   "Wherefore I take you to record this day, that I am pure from the blood of all men.",
-   "For I have not shunned to declare unto you all the counsel of God."
+   "ye shall see my face no more",
+   "the kingdom of God",
+   "pure from the blood of all men",
+   "the whole counsel of God",
+   "the pastor's rule of teaching"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1124,7 +1016,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.15
    }
   }
  },
@@ -1282,215 +1174,81 @@
  "30": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "30-31",
   "pericope_label": "Also of your own selves shall men arise, speaking perverse things, to draw away disciples after them",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Document the fulfilment and the wording: Barnes names the ambitious types and observes the Church 'would have little to fear from external enemies if it nurtured no foes in its own bosom'; Ellicott points to the later epistles and to the pathos that Hymenaeus and Philetus 'may have been actually present'; Robertson notes such leaders 'can always gain a certain following', traces 'watch' to Christ's own command, and glosses the admonishing verb; Ellicott and Barnes both reckon the three years by arithmetic."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes ambition 'the mother of all heresies', distinguishes hirelings from corrupters of doctrine, and reads the 'every one' as covering the whole church or else the pastors; Gill lists the same defectors and defines the watching as guarding both self and flock."
+    "summary": "Gill: men from within the churches; watch over self and flock. Calvin: ambition the mother of heresies; succession worth nothing without faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: the most dangerous enemies grow in the church's own bosom; the three years a round number. Ellicott: the Pastoral Epistles confirm his foresight; overseers should be watchers. Robertson: in sheep's clothing; false philosophy, immorality, asceticism. JFB: round numbers; Bengel on the pastor's part. Vincent: to put in mind, to admonish."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke alone traces a causal sequence beginning with the pastors themselves — greedy superintendents, alienated members, and only then opportunists who 'preach up the necessity of division'; he names unwatchfulness and forgetfulness 'two grand inlets to apostasy'; Wesley closes with 'this was watching indeed! Who copies after this example?'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "How is the three years to be reckoned?",
-    "positions": [
-     {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "Three months in the synagogue plus two years in the school of Tyrannus, or else 'merely a round number', or reckoned by the Jewish part-year custom."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "The same sum plus an undefined period around the tumult of Demetrius, enough to warrant 'speaking roughly' of three years."
-     },
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "The Greek 'does not necessarily mean three whole years'; one manuscript substitutes two."
-     }
-    ]
-   },
-   {
-    "question": "Where does division in the Church begin?",
-    "positions": [
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "With the pastors: neglect and extortion alienate the people before any schismatic appears."
-     },
-     {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "With ambition in the would-be leaders — 'ambition is the mother of all heresies'."
-     },
-     {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "With men 'under the influence of ambition, or from the love of power or popularity' forming parties."
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "view": "The only voice to lay the first cause of schism at the pastors' door rather than the schismatics'."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "view": "Alone in imagining the future heretics present in the audience and 'warned by him in vain'."
-   }
-  ],
-  "themes": [
-   "Also of your own selves shall men arise, speaking perverse things, to draw away disciples after them.",
-   "Therefore watch, and remember, that by the space of three years I ceased not to warn every one night and day with tears."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "32": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
-  ],
-  "range": "32-33",
-  "pericope_label": "And now, brethren, I commend you to God, and to the word of his grace, which is able to build you up",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Handle the theology of 'the word of his grace': Ellicott concedes it is not the Johannine Logos yet finds 'a quasi-personal character ascribed to it' and a preparation for that teaching; Barnes keeps to the doctrine but reaches for the energetic texts; Robertson keeps the agency with God and notes the vocabulary recurring in Ephesians; on the disclaimer, Ellicott sets Paul beside Samuel, Robertson names the specific slander, and Barnes argues from the wealth Paul could have had."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin defends the turn to prayer against rhetorical objection, since 'no words were sufficient to express the vehemency of the affections wherewith he was inflamed', and infers from the disclaimer that 'no man can be a good minister of the word, but he must also contemn money'; Gill catches the courtesy of the address and reads the vindication as offered for imitation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lays out the rebuilding of the ruined soul in numbered stages and makes the disclaimer a test by which the elders may 'discover the grievous wolves'; Wesley warns against supposing mature Christians have 'less need of human teachers after you know Christ than before'."
+    "summary": "Clarke: the sequence from neglectful pastors to division; unwatchfulness the inlet to apostasy. Wesley: the Nicolaitans; this was watching indeed."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom reads the turn to prayer as tact after the alarm of the wolves, presses the prefix in 'build up' as showing they 'had already been built', and fixes on the verb of the disclaimer: 'he says not, I have not taken, but, not even coveted.'"
+    "summary": "Chrysostom: ambition the cause of heresies; Christ will defend what he bought."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Nicolas and the Nicolaitans; Paul's tears like Christ's over Jerusalem."
    }
   ],
   "debates": [
    {
-    "question": "Is 'the word of his grace' more than the spoken or written word?",
-    "positions": [
+    "question": "Who are the men who arise from among them?",
+    "sides": [
      {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "It carries 'a quasi-personal character... which suggests something more', a preparation for the Johannine Logos, though not that doctrine itself."
+      "position": "Members who became false teachers and party-makers, like Hymenaeus, Philetus and Alexander",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Ellicott",
+       "Poole"
+      ]
      },
      {
-      "held_by": [
-       "Albert Barnes",
-       "A.T. Robertson"
-      ],
-      "view": "The gospel as instrument; God 'works through the word of his grace and so it is able to build up'."
-     }
-    ]
-   },
-   {
-    "question": "What does the disclaimer of covetousness do?",
-    "positions": [
-     {
-      "held_by": [
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ],
-      "view": "Answers a specific slander — that Paul used his ministry as a cloke of covetousness, and raised the collection for himself."
-     },
-     {
-      "held_by": [
-       "John Gill",
-       "Adam Clarke"
-      ],
-      "view": "Serves the elders: offered 'for their imitation', and as a mark by which false teachers may be known."
-     },
-     {
-      "held_by": [
-       "John Chrysostom",
-       "John Calvin"
-      ],
-      "view": "Cuts at the root: not the act but the desire is denied, so that a minister 'must also contemn money'."
+      "position": "Ambitious pastors, among whom the Roman claim of succession is no defence",
+      "holders": [
+       "Calvin"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Chrysostom",
-    "view": "The only voice to read the prayer as pastoral management of alarm, and to press the compound verb 'build up' as evidence they were already built."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And now, brethren, I commend you to God, and to the word of his grace, which is able to build you up, and to give you an inheritance among all them which are sanctified.",
-   "I have coveted no man’s silver, or gold, or apparel."
+   "of your own selves shall men arise",
+   "perverse things",
+   "drawing away disciples",
+   "ambition and heresy",
+   "watch and remember",
+   "night and day with tears"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1510,95 +1268,188 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.14
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "range": "32-33",
+  "pericope_label": "And now, brethren, I commend you to God, and to the word of his grace, which is able to build you up",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: from exhortation to prayer; it is grace that saves."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: he calls them brethren; commends them to grace, wisdom and power; covetousness to be shunned. Calvin: the prayer ends the speech; no good minister who does not despise money."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: commit the church to God's keeping; Paul waived his right to support. Ellicott: the deposit of faith; the word's quasi-personal character; Samuel's parallel. Robertson: the word works by preaching and the Spirit; the slander over the collection. JFB: salvation ascribed to God's ability; pure grace. Vincent: build up is edify; apparel a form of eastern wealth."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the doctrine of grace as the plan of the building; the wolves seek their own interests. Wesley: the word the grand channel; do not think you need teachers less."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God and his word both build; heaven an inheritance by adoption; imitates Moses and Samuel."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is 'the word of his grace'?",
+    "sides": [
+     {
+      "position": "The gospel, the doctrine of salvation by Christ and its promises",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The word with a quasi-personal power, the implanted word",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The instrument God uses in preaching, by the Holy Spirit",
+      "holders": [
+       "Robertson",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "I commend you to God",
+   "the word of his grace",
+   "built up and given an inheritance",
+   "no man's silver or gold",
+   "the minister and money"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "34": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "range": "34-35",
   "pericope_label": "These hands have ministered unto my necessities... It is more blessed to give than to receive",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Establish who was supported and on what evidence: Ellicott reasons from Paul's own rule against idleness that the beneficiaries were the infirm, and finds an undesigned coincidence in a letter written from Ephesus; Robertson names Aquila, Priscilla and Timothy, and widens the plea to help the weak as 'the very spirit of Christ'; Barnes makes the verse a test of ministerial disinterestedness and defends the unrecorded saying by noting the evangelists never claimed completeness."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the example is legislation — Paul 'doth not, in these words, precisely set down a law which all the ministers of the word must needs keep' — and recalls that he elsewhere defends the right to maintenance and accepted it from other churches; Gill notes the pattern set 'in every point, and particularly in this'."
+    "summary": "Gill: he made tents at Ephesus, having the right to be supported; the weak in body or faith. Calvin: no law that every minister must work; their right to support remains."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes: no discredit for a minister to labour; the weak are the poor and infirm. Ellicott: the words cover three years and the infirm; the saying shows wide oral teaching. Robertson: he held up his hands with pride; the plea is the very spirit of Christ. JFB: the golden saying snatched from oblivion. Vincent: in all things I gave you an example; the saying came by oral tradition. Scofield: compares Luke 14:12."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke declares manual labour 'neither sin nor discredit' in a minister, rests the saying on Paul's testimony alone, and gives the beatitude its most humane turn, toward the pain of the receiver; Wesley points at the callous hands and asks 'who is he that envies such a bishop or archbishop as this?', and reads giving as imitating God."
+    "summary": "Clarke: no reproach to a minister who must work; Paul's word is sufficient evidence the saying is Christ's. Wesley: 'who envies such a bishop?'; the disciples remembered many unrecorded words."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: no burden on the poor; giving imitates God's goodness."
    }
   ],
   "debates": [
    {
-    "question": "Does Paul's example bind all ministers to work with their hands?",
-    "positions": [
+    "question": "Must ministers support themselves by labour?",
+    "sides": [
      {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "No — he elsewhere defends the minister's right to maintenance; the example is offered 'how far forth he exhorteth them to follow' it."
+      "position": "It is no discredit, and Paul's example shows the gospel's freedom from greed",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke",
-       "Albert Barnes"
-      ],
-      "view": "It is no discredit to work, and the discredit falls on a people who make it necessary."
-     }
-    ]
-   },
-   {
-    "question": "How is an unrecorded saying of Jesus to be received?",
-    "positions": [
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "As evidence of 'the wide diffusion of an oral teaching... of which the four Gospels are but partial representatives'."
-     },
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "On apostolic testimony alone: 'St. Paul's evidence is quite sufficient to prove. The sentiment is worthy of Christ.'"
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "One of the sayings in current use that Paul 'had received and treasured'; others survive in ancient writers and papyri, 'genuine or not'."
+      "position": "Paul made no law; ministers keep the right to be maintained",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "view": "The only voice to turn the beatitude toward the receiver, urging the giver to 'feel himself the obliged person'."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Yea, ye yourselves know, that these hands have ministered unto my necessities, and to them that were with me.",
-   "I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive."
+   "these hands have ministered",
+   "tent-making at Ephesus",
+   "support the weak",
+   "words of the Lord Jesus not in the Gospels",
+   "more blessed to give than to receive"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1617,108 +1468,94 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.15
    }
   }
  },
  "36": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "John Chrysostom",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "range": "36-38",
   "pericope_label": "And when he had thus spoken, he kneeled down, and prayed with them all... sorrowing most of all for the words which he spake",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Attend to the gesture and the silence: Ellicott reads Luke's omission of the prayer as reverence and points to the Ephesian intercession for its substance, sets the parting beside David and Jonathan's, and notes 'the absence of any suppression of emotion'; Robertson allows kneeling as fitting 'though not the only proper one' and catches the imperfect, 'they kept on kissing'; Barnes ends in ministerial self-examination."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin gives the outward signs of prayer a threefold use, exercising the members, waking our sluggishness, and professing godliness publicly, and insists the sermon is sealed with prayer 'because we can hope for no profit of our doctrine, save only from the blessing of God'; he also defends the tears against those who 'require at the hands of the faithful hard and cruel constancy'; Gill states the principle that 'Christians are not Stoics'."
+    "summary": "Gill: kneeling a gesture of prayer; Christians are not Stoics; they went to see the last of him. Calvin: outward signs in prayer; the Spirit commends their tears."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: three lessons from the parting; the effect of true religion is tenderness. Ellicott: Luke shrinks from reporting the prayer; David and Jonathan. Robertson: the same idiom as Stephen's kneeling; they kept on kissing him. JFB: nothing more touching. Vincent: to see means earnest contemplation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls kneeling the posture of a supplicant, finds the pathos in the man who had first shown them Christ, and argues from the chapter's opening that the Lord's day has been kept 'ever since the apostolic times'; Wesley turns the weeping on his own age and takes the phrase's darkest turn, toward those who 'shall see his face no more' at the judgment."
+    "summary": "Clarke: kneeling humility and submission; the Lord's day from apostolic times. Wesley: the great day when God says they shall see his face no more."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: prayed with much feeling; what grieved them most."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Jerusalem: the word ekklesia of the crowd; one Holy Catholic Church."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry fastens on the word <em>with</em>: it was 'a joint prayer', so that the elders might learn what to ask for themselves when Paul was gone, public prayers being designed to quicken and encourage secret ones."
+    "prevalence": "several",
+    "summary": "Poole: kneeling and bodily signs; a minister's loss is a public loss. Henry: the parting prayer, joint prayer."
    }
   ],
   "debates": [
    {
-    "question": "Are strong emotions consistent with Christian perfection?",
-    "positions": [
+    "question": "Why do outward signs belong to prayer?",
+    "sides": [
      {
-      "held_by": [
-       "John Gill",
-       "John Calvin"
-      ],
-      "view": "Yes: religion 'regulates and governs' the natural affections rather than destroying them, and 'the perfection of the faithful consisteth not in this, that they put off all affections'."
+      "position": "They exercise the body in God's worship, awaken sluggishness and stir devotion",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
      },
      {
-      "held_by": [
-       "John Wesley"
-      ],
-      "view": "Agrees, and complains that his own age has grown ashamed of tears, leaving them 'to women and children'."
-     }
-    ]
-   },
-   {
-    "question": "What use have the outward postures of prayer?",
-    "positions": [
-     {
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
-      ],
-      "view": "Kneeling is the proper posture of a supplicant, arguing 'at once both humility and submission'."
-     },
-     {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "Fitting but not exclusive — 'not the only proper one'."
-     },
-     {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Threefold: exercising the members to God's glory, waking our sluggishness, and, in public, professing godliness."
+      "position": "Kneeling is the fitting, usual posture of humility, though not the only one",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "Clarke"
+      ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "The only voice to read the absence of the prayer as the historian's deliberate reverence rather than an omission."
-   },
-   {
-    "voice": "John Wesley",
-    "view": "Alone in turning 'see my face no more' eschatologically, toward the sentence at the judgment."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And when he had thus spoken, he kneeled down, and prayed with them all.",
-   "And they all wept sore, and fell on Paul’s neck, and kissed him,",
-   "Sorrowing most of all for the words which he spake, that they should see his face no more. And they accompanied him unto the ship."
+   "he kneeled and prayed with them all",
+   "great weeping",
+   "fell on his neck and kissed him",
+   "they should see his face no more",
+   "the Lord's day"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1737,7 +1574,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.08
    }
   }
  }

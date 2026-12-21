@@ -182,4 +182,4 @@ Expect `match N differ 0`, and tell B - Mgr the result.
 Give each helper: this guide; its batch id and keys from `step8-batches.json`; the worktree path; the
 other helper's chapters (so it touches only its own files); its own scratch folder; and the doctrinal
 points that bear on its chapters, from section 2. Add `"assigned": "<who>, <date>"` to the batch in
-`step8-batches.json` when it starts.
+`step8-batches.json` when it starts. Copy the keys from the batch's `spec` exactly, every chapter and every key: batch 39 was once handed out as "acts 19:1-31" and its keys 37-41 were missed. When two helpers share a chapter file, each must load the file fresh just before writing and change only its own keys, and nothing from that file is shipped until both are reviewed.

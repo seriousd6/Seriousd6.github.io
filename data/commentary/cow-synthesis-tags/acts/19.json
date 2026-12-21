@@ -1,35 +1,38 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Adam Clarke",
-   "John Wesley",
-   "John Calvin"
+   "John Calvin",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains the \"upper coasts\" as the interior table-land against low-lying Ephesus; Ellicott traces the inland route; Robertson identifies the Cayster road, describes Asia and Ephesus, and denies any link between these disciples and Apollos."
+    "prevalence": "majority",
+    "summary": "Vincent, Barnes, Ellicott and Robertson fix the route through the interior highlands and the road up the Cayster valley; Robertson sketches Ephesus; Vincent and Robertson separate the twelve from Apollos."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets Apollos at Corinth and the party formed in his name; Calvin sees the church confirmed by a miracle and holds the twelve to have been Jews, since they had John's baptism."
+    "summary": "Gill sets Apollos at Corinth and the party formed in his name; Calvin holds the twelve to be Jews, and the event a miracle confirming the church."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts Paul planting at Ephesus with Apollos watering at Corinth, and places the twelve in the lowest form of Christ's school under John the Baptist."
+    "prevalence": "several",
+    "summary": "Henry contrasts Paul planting with Apollos watering and places the twelve in the lowest form of Christ's school; Poole gives the northern provinces."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the Codex Bezae opening and lists the inland provinces; Wesley gives the geography and calls the disciples imperfectly instructed followers of the Baptist."
+    "summary": "Clarke reports the Codex Bezae opening and lists the inland provinces; Wesley calls the twelve imperfectly instructed followers of John."
    }
   ],
   "debates": [
@@ -37,17 +40,19 @@
     "question": "Who were the twelve disciples Paul found at Ephesus?",
     "sides": [
      {
-      "position": "converts of Apollos, or men of exactly his standing before he was better taught",
+      "position": "Converts of Apollos, or men of exactly his standing before he was better taught",
       "holders": [
        "Henry",
        "Barnes",
+       "JFB",
        "Ellicott"
       ]
      },
      {
-      "position": "unconnected followers of the Baptist who had drifted into Ephesus",
+      "position": "Unconnected followers of the Baptist who had drifted into Ephesus",
       "holders": [
-       "Robertson"
+       "Robertson",
+       "Vincent"
       ]
      }
     ]
@@ -56,14 +61,14 @@
   "outliers": [],
   "themes": [
    "Ephesus and the temple of Diana",
-   "the upper coasts",
+   "the upper country",
    "planting and watering",
    "disciples of John the Baptist"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -82,7 +87,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.14
    }
   }
  },
@@ -94,26 +99,64 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes distinguishes ordinary converting grace from the miraculous gifts and reads the answer sympathetically; Ellicott re-translates \"when ye believed\" and diagnoses a want of spiritual gifts and joy; Robertson notes the interrogative idiom and Paul's suspicion."
+    "prevalence": "majority",
+    "summary": "JFB, Vincent and Ellicott re-translate the aorists as 'when ye believed' and read the answer as ignorance of the Spirit's coming; Barnes, Ellicott and Robertson read Paul's suspicion in the men's conduct."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill limits the question to the extraordinary gifts; Calvin argues that Jews could not have been ignorant of the Spirit as such, so a figure of speech must be at work."
+    "summary": "Gill limits the question to the extraordinary gifts; Calvin argues that Jews could not have been ignorant of the Spirit as such, so a figure of speech is at work."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole ties the gifts to the apostles' laying on of hands and to the planting of the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke insists they cannot have meant they never heard of the Spirit, since John announced the coming baptizer, and guesses they were Asiatic Jews baptized at Jerusalem long before; Wesley reads the question of the extraordinary gifts."
+    "summary": "Clarke says they had not heard that the Spirit in his gifts was given; Wesley reads the question of the extraordinary gifts as well as sanctifying graces."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What did the disciples mean by 'we have not so much as heard whether there be any Holy Ghost'?",
+    "sides": [
+     {
+      "position": "They had not heard that the Spirit's gifts had been given",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole",
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "They had not heard that the Spirit was present on earth",
+      "holders": [
+       "Vincent",
+       "JFB"
+      ]
+     },
+     {
+      "position": "They knew John's message poorly",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the gifts of the Spirit",
@@ -124,7 +167,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -143,7 +186,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.21
    }
   }
  },
@@ -151,38 +194,66 @@
   "voices": [
    "John Gill",
    "Albert Barnes",
+   "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Barnes takes the question as asking what doctrine they professed; Robertson renders it \"on what basis\" and notes this as the last mention of John the Baptist in the New Testament; Ellicott treats the exchange as a completed diagnosis of their position."
+    "summary": "Barnes, Ellicott, Robertson and Vincent read the question as asking on what basis they had been baptized and find in the answer an imperfect instruction."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill sets out the two senses of the question — in whose name they were baptized, and what attended the baptism."
+    "summary": "Gill reasons that these men had been baptized in Christ's name, as John's disciples were, and that John's doctrine could not be separated from his baptism."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole compares baptism unto Moses and explains what John could not yet preach."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley opens the question into two: into what dispensation, and to the sealing of what doctrine?"
+    "summary": "Wesley glosses the question as into what dispensation, to the sealing of what doctrine."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Had these men been baptized in the name of Christ before?",
+    "sides": [
+     {
+      "position": "Yes, as John's disciples were baptized",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "They had John's baptism, a poor baptism without knowledge of the Spirit",
+      "holders": [
+       "Robertson",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "unto what were ye baptized",
    "John's baptism",
-   "the last mention of the Baptist"
+   "an imperfect instruction",
+   "the last mention of John"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -201,7 +272,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.04
+    "expansion": 0.64
    }
   }
  },
@@ -213,37 +284,67 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes gives the design of John's coming as preparation for the Messiah; Ellicott treats the verse as a summary of fuller teaching and finds the elementary doctrines of Hebrews behind it; Robertson takes the genitive as descriptive, not instrumental, and denies that Paul calls John's baptism inadequate."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Robertson read John's baptism as marked by repentance and wholly preparatory; JFB draw the contrast between water unto repentance and the Spirit unto new life."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill argues that John's baptism was in substance the same as Christ's; Calvin turns the verse into a summons forward, since the sense of want is what makes a man desire what he lacks."
+    "summary": "Gill and Calvin hold John's baptism and Christian baptism to be one in substance; Calvin makes Paul's aim to draw the men on."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues that both baptisms had the same sign, the same thing signified and the same end, differing only in circumstance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke isolates what was peculiar to John — the direction to believe on the coming one; Wesley notes that John here gives way to Christ altogether."
+    "summary": "Clarke finds what is peculiar to John's baptism in the call to believe on the coming one; Wesley says it all pointed to Christ."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is John's baptism the same as Christian baptism?",
+    "sides": [
+     {
+      "position": "The same in substance, differing only in circumstance",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Preparatory, not strictly Christian baptism",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Robertson",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the baptism of repentance",
-   "him that should come after",
-   "provisional and preparatory",
-   "going forward"
+   "believe on him which should come",
+   "John points to Christ",
+   "the Spirit's baptism"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -262,7 +363,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.49
+    "expansion": 0.37
    }
   }
  },
@@ -270,77 +371,98 @@
   "voices": [
    "Albert Barnes",
    "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "John Gill"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "A.T. Robertson",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes argues on four grounds that this was a second baptism, concludes that John's baptism was not strictly Christian, and denies that anything here licenses repeating Christian baptism; Robertson holds these men were not so much baptized again as really baptized this time."
+    "prevalence": "majority",
+    "summary": "Barnes reads the plain narrative as a second baptism, not strictly Christian before; Robertson holds that they were really baptized this time and that Apollos was not rebaptized; JFB read it as baptism into the new economy."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the hearers of the first clause; Calvin denies that water baptism was repeated at all, taking Luke to speak of a baptism with the Spirit, as elsewhere."
+    "summary": "Gill assigns the words to Paul's account of John's baptism; Calvin takes the baptism as that of the Spirit, and holds baptism never to be repeated."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole denies that John's disciples were baptized again and argues from the single birth of the flesh and of the Spirit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke accepts a second baptism here and warns in the strongest terms against iterating a baptism already essentially performed; Wesley says they were baptized twice but not with the same baptism."
+    "summary": "Clarke and Wesley read it as a real second baptism, since John did not baptize in the Trinitarian name, and Clarke forbids repeating a baptism essentially performed."
    }
   ],
   "debates": [
    {
-    "question": "Was a second baptism in water administered here?",
+    "question": "Were the twelve baptized a second time?",
     "sides": [
      {
-      "position": "yes — these men had never been baptized as Christ prescribed",
+      "position": "Yes, because John's baptism was not Christian baptism",
       "holders": [
        "Barnes",
        "Clarke",
-       "Robertson",
-       "Wesley"
+       "Wesley",
+       "JFB"
       ]
      },
      {
-      "position": "no — Luke speaks of their being baptized with the Spirit, the laying on of hands being added by way of explanation",
+      "position": "No: Paul only laid his hands, or 'baptized' means the Spirit",
       "holders": [
+       "Gill",
+       "Poole",
        "Calvin"
+      ]
+     },
+     {
+      "position": "Really baptized this time, not rebaptized",
+      "holders": [
+       "Robertson"
       ]
      }
     ]
    },
    {
-    "question": "Does the verse license repeating Christian baptism?",
+    "question": "Is Christian baptism ever to be repeated?",
     "sides": [
      {
-      "position": "no — there is no command and no example, and to iterate a valid baptism is a grave wrong",
+      "position": "Never",
       "holders": [
        "Barnes",
-       "Clarke"
+       "Clarke",
+       "Poole",
+       "Calvin",
+       "Robertson"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone among these witnesses in an extended attack on the anointing of the Roman rite and on laying on of hands as a continuing sacrament."
+   }
+  ],
   "themes": [
+   "baptized in the name of the Lord Jesus",
    "rebaptism",
-   "in the name of the Lord Jesus",
-   "the limits of the precedent",
-   "baptism with the Spirit"
+   "the laying on of hands",
+   "John's baptism and Christ's"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -358,69 +480,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.22
    }
   }
  },
  "6": {
   "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson sets the laying on of hands beside Samaria and Damascus, reads both verbs as inchoative imperfects, and denies that the water conveyed the Spirit; Ellicott corrects the tense to continuous action and argues that tongues meant ecstatic praise rather than foreign languages."
+    "prevalence": "majority",
+    "summary": "Robertson ties the gesture to Samaria and Damascus and reads the imperfects as inchoative; Ellicott takes tongues as ecstatic praise and points to 1 Corinthians 14."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill draws the parallel with Peter and John laying hands on the Samaritans already baptized by Philip."
+    "summary": "Gill compares Samaria and takes tongues as unlearned languages and prophesying as preaching and foretelling."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the suddenness of the change and passes on the suggestion that the gifts fitted these men for the ministry."
+    "prevalence": "several",
+    "summary": "Poole reads the gesture as ordination to preach and gives two senses of prophesying; Henry sees prayer and blessing, and gifts to introduce the gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke takes the tongues as the miraculous gift of foreign languages, used to teach the doctrines of Christianity."
+    "summary": "Clarke takes tongues as languages in which they taught the doctrines of the faith."
    }
   ],
   "debates": [
    {
-    "question": "What was the gift of tongues here?",
+    "question": "What were the tongues?",
     "sides": [
      {
-      "position": "the power of speaking foreign languages, used for teaching",
+      "position": "Foreign languages never learned",
       "holders": [
-       "Clarke"
+       "Gill",
+       "Clarke",
+       "Poole"
       ]
      },
      {
-      "position": "an ecstatic and jubilant praise, of which foreign speech is too small an account",
+      "position": "Ecstatic praise, an expression of new spiritual joy",
       "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the laying on of hands convey?",
+    "sides": [
+     {
+      "position": "Ordination and authorization to preach",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "A sign of blessing and prayer for the gifts",
+      "holders": [
+       "Henry",
        "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Alone in saying that Paul was not a sacramentalist and that baptism in water did not convey the Spirit or forgiveness."
+   }
+  ],
   "themes": [
-   "laying on of hands",
+   "the laying on of hands",
    "tongues and prophecy",
-   "the Spirit not conveyed by water"
+   "the Spirit came on them",
+   "a series of Spirit-comings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -445,60 +596,67 @@
  },
  "7": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Charles Ellicott",
+   "John Gill",
    "Matthew Poole",
-   "Matthew Henry",
-   "Jamieson, Fausset and Brown"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the versions that read exactly twelve and takes the men as the first materials, very likely the elders, of the Ephesian church."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott pictures an ascetic community attending the church's meetings without sharing its fulness; Vincent and Barnes set them beside Apollos; JFB read baptism into the new economy."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes glosses the whole number; Ellicott re-orders the English and suggests an ascetic community; JFB reads verses 5-7 together, the baptism not by Paul and into the fulness of the new economy."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes the versions that omit 'about' and sees the twelve as the first materials of the Ephesian church, perhaps its elders."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole takes the twelve as exact, answering to the apostles; Henry reports the conjecture that they were the elders of Ephesus."
+    "summary": "Poole sees the number as answering to the apostles; Henry reports the view that they were elders and urges compassion toward the badly taught."
    }
   ],
   "debates": [
    {
-    "question": "Is the number approximate or exact?",
+    "question": "Did the number twelve carry a meaning?",
     "sides": [
      {
-      "position": "Exact, as several versions read",
+      "position": "It answers to the apostles",
       "holders": [
-       "Gill",
        "Poole"
       ]
      },
      {
-      "position": "The qualifier covers the group: in all about twelve",
+      "position": "They were the first elders of the Ephesian church",
       "holders": [
-       "Ellicott"
+       "Gill",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in finding in the number twelve an echo of the apostles."
+   }
+  ],
   "themes": [
-   "the church at Ephesus",
-   "John's disciples",
-   "baptism in the name of Jesus"
+   "about twelve",
+   "an ascetic community",
+   "first materials of the church",
+   "the elders of Ephesus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -517,7 +675,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.6
+    "expansion": 2.22
    }
   }
  },
@@ -525,6 +683,7 @@
   "voices": [
    "John Chrysostom",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
@@ -535,42 +694,61 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson read the participles as conative; Robertson notes the three months without interruption and equates the kingdom with the church purchased with Christ's blood; Ellicott reckons up the labour of those months, tent-making and synagogue preaching together."
+    "prevalence": "majority",
+    "summary": "Robertson and Ellicott stress Paul's long hearing in the synagogue and his labour; Robertson ties the kingdom to the church of God."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the sabbath custom and Paul's affection for his countrymen; Calvin defines the kingdom as free forgiveness and newness of life, and pairs sound reasoning with godly exhortation."
+    "summary": "Calvin defines the kingdom as free forgiveness and newness of life and finds in 'boldly' the absence of craft; Gill notes Paul's freedom of speech."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry analyses the preaching as argumentative, affectionate and undaunted, and calls three months a competent time for consideration."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke states the rule that Paul always offered salvation to the Jews first."
+    "prevalence": "several",
+    "summary": "Henry sets out the manner of Paul's preaching as argument, affection and boldness; Poole describes the synagogue and its schools and the spiritual kingdom."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom sees Paul forcing his way into the synagogue everywhere so that the break should come from the Jews' side, and denies that his boldness was harshness."
+    "summary": "Chrysostom sees Paul provoking the Jews to jealousy and speaking of a kingdom with no harshness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke sees Paul's usual order, first to the Jews and then to the Gentiles."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does 'the kingdom of God' mean here?",
+    "sides": [
+     {
+      "position": "The gospel and the grace by which God reigns in us, spiritual and not political",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The church of God purchased with Christ's blood",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the synagogue first",
-   "the kingdom of God",
+   "the synagogue",
+   "speaking boldly",
    "disputing and persuading",
-   "three months"
+   "the kingdom of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -589,35 +767,48 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.13
    }
   }
  },
  "9": {
   "voices": [
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Gill",
    "Albert Barnes",
-   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
-   "Adam Clarke"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson read the hardening as progressive and identify \"the Way\" as a name for the movement; Robertson describes the withdrawal as a cleavage and the founding of a separate church; Barnes objects to \"disputing\" as a rendering and defends separation as prudence."
+    "prevalence": "majority",
+    "summary": "Robertson and Ellicott trace the growing hardening and the Greek and inscriptional background of 'school' and 'Tyrannus'; Barnes explains 'the way' and the separation; JFB take Tyrannus as a convert."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill states the double effect of the word as a savour of life and of death; Calvin makes the withdrawal a rule of patience exhausted and commends Paul's daily diligence."
+    "summary": "Gill and Calvin justify separating from those who blaspheme the gospel; Calvin notes Paul's patient hearing at Ephesus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole compares the gospel to the sun that softens and hardens, and takes Tyrannus as a private teacher."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies Tyrannus as a Jewish schoolmaster who lent his room and rejects the reading that makes the name a title; Wesley notes the teaching was now daily, not weekly."
+    "summary": "Clarke finds some yielding and some hardened, and thinks Tyrannus a well-disposed Jew; Wesley says the school had no consecration but the gospel."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Paul avoided kindling envy and that we should not put ourselves in the way of evil-speakers."
    }
   ],
   "debates": [
@@ -625,23 +816,26 @@
     "question": "Who was Tyrannus?",
     "sides": [
      {
-      "position": "a Jewish teacher who lent or let his room",
+      "position": "A Jewish teacher well disposed to Christians",
       "holders": [
        "Barnes",
        "Clarke"
       ]
      },
      {
-      "position": "a benefactor who built the school and gave it to the city",
+      "position": "A converted teacher of rhetoric or philosophy, or one linked to Luke",
       "holders": [
-       "Calvin"
+       "JFB",
+       "Ellicott",
+       "Robertson"
       ]
      },
      {
-      "position": "a physician of a family known from an Ephesian inscription, possibly known to Luke",
+      "position": "A proper name of a private teacher, or the builder of a public school",
       "holders": [
-       "Ellicott",
-       "Robertson"
+       "Poole",
+       "Gill",
+       "Calvin"
       ]
      }
     ]
@@ -649,15 +843,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the Way spoken against",
+   "hardened",
+   "the Way",
    "separating the disciples",
-   "the school of Tyrannus",
-   "daily teaching"
+   "the school of Tyrannus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -676,350 +870,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.22
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Albert Barnes",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reconciles the two years with the three of the farewell speech, traces the spread of the gospel over the province and Paul's Corinthian anxieties in these years, and cites Pliny; Ellicott makes Ephesus the centre from which the other churches of the Revelation sprang; Barnes explains the influx into the city."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill dates the two years from the end of the three months; Calvin denies that anyone had to travel, the word being carried hand to hand by every man for himself."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supposes Paul journeyed through the towns and villages himself and takes the Greeks for the heathen at large; Wesley notes that the ban on preaching in Asia had now expired."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "two years in the hall",
-   "all Asia heard",
-   "the word carried hand to hand",
-   "Jews and Greeks"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.48
-   }
-  }
- },
- "11": {
-  "voices": [
-   "Charles Ellicott",
-   "A.T. Robertson",
    "Albert Barnes",
    "Adam Clarke",
-   "John Gill",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott shows the phrase is negative and identifies the noun as the physicians' word for healing virtues; Robertson calls it litotes, notes the imperfect, and explains why such proofs were needed against Ephesian magic; Barnes finds the same idiom in Longinus."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill distinguishes these from common miracles and makes God the efficient cause; Calvin reads \"by the hand of\" as ascribing the praise to God alone."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders them miracles of no ordinary kind; Wesley says they were wrought in a very uncommon manner."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "special miracles",
-   "by the hands of Paul",
-   "a city full of magic",
-   "the danger in success"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.52
-   }
-  }
- },
- "12": {
-  "voices": [
-   "Albert Barnes",
    "Charles Ellicott",
-   "John Gill",
    "A.T. Robertson",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes identifies both Latin words and denies any virtue in the cloths, treating them as a sign only; Ellicott asks why Luke dwells on the detail, allows the medium a real function in strengthening faith, and extends the principle to relics; Robertson answers that the power is in God, who condescends to meet ignorance where he can reach it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill gives the domestic sense of the handkerchief and the workman's apron; Calvin insists Paul chose the meanest objects precisely so that no superstition should arise, and refuses the passage to the defenders of relics."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke marks the evident distinction between the diseases and the evil spirits; Wesley allows that the spirits caused many diseases that looked natural."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What accounts for the healing power of the cloths?",
-    "sides": [
-     {
-      "position": "nothing in the objects; they were a sign of whose instrumentality the cure came by",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "a real function as a medium strengthening faith, on which footing cures ascribed to relics admit a like explanation",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "no power in superstition at all, but God condescending to weak faith",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "the meanness of the objects was chosen against superstition, and the passage gives relics no support",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "handkerchiefs and aprons",
-   "faith and its media",
-   "relics",
-   "diseases and spirits"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.48
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Chrysostom",
-   "Matthew Henry",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes rescues the word \"vagabond\" and explains the title exorcist from the oath used; Robertson compares travelling fortune-tellers, notes the article before the name as a magic formula, and the assumption that success turned on exactness; Ellicott places them below Simon and Elymas and says the Name was to them one more formula."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill describes the trade; Calvin traces the office itself to a foolish emulation of the prophets and finds two faults in the invocation — colour without faith, and a calling nobody gave them."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry works out what such men could claim whichever way the experiment went, and notes their formula named the preacher rather than any faith of their own."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the commercial motive in a city full of demoniacs; Wesley calls it a vain undertaking, since Satan yields to nothing but faith."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says they did everything by way of trade, having no mind to believe."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "strolling exorcists",
-   "the Name as a formula",
-   "whom Paul preacheth",
-   "an office without a calling"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "14": {
-  "voices": [
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Matthew Henry"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Barnes rules out the high priesthood and reads the title of the priestly order; Ellicott suggests the title was itself part of the imposture; Robertson admits ignorance, notes the variant reading, and reads the seven sons as a judgement on Ephesian Judaism."
+    "summary": "Robertson, Ellicott and JFB trace the spread to the province and the churches of Asia and tie the two years to Paul's letters; Barnes and Poole give the reasons people came to Ephesus."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry grieves that the house of Aaron should be found in league with Satan and supposes a rambling humour turned them into mountebanks."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill describes the Jews and Greeks who came to Ephesus and heard; Calvin explains that the seed spread by hand to hand."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke prefers the Codex Bezae reading and quotes Josephus on Eleazar's exorcism before Vespasian, judging the ring and the cup plain imposture."
+    "prevalence": "several",
+    "summary": "Clarke has Paul preaching in the towns as well as the school; Wesley says the time had come for Asia after the earlier prohibition."
    }
   ],
   "debates": [
    {
-    "question": "In what sense was Sceva a chief priest?",
+    "question": "How did all Asia hear the word?",
     "sides": [
      {
-      "position": "of the priestly order, a priest of distinction, not the high priest",
+      "position": "Hearers came to Ephesus and carried it home",
       "holders": [
-       "Barnes"
+       "Gill",
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "position": "head of one of the twenty-four courses, taken at face value",
+      "position": "Paul or his helpers went out, and the word passed hand to hand",
       "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "the title was part of the imposture, a name he gave himself",
-      "holders": [
+       "Clarke",
+       "Calvin",
+       "JFB",
+       "Robertson",
        "Ellicott"
-      ]
-     },
-     {
-      "position": "simply \"a certain priest\", following the Codex Bezae",
-      "holders": [
-       "Clarke"
       ]
      }
     ]
@@ -1027,15 +930,15 @@
   ],
   "outliers": [],
   "themes": [
-   "seven sons of Sceva",
-   "a chief priest?",
-   "Solomonic charms",
-   "the number seven"
+   "two years",
+   "all Asia heard",
+   "the seven churches",
+   "the school of Tyrannus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1054,117 +957,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.55
+    "expansion": 0.37
    }
   }
  },
- "15": {
+ "11": {
   "voices": [
+   "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "Albert Barnes",
-   "Matthew Henry",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson distinguish the two verbs — recognition of authority against familiar acquaintance — and Robertson notes the emphatic word order of the closing question; Barnes puts the reply in terms of jurisdiction."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the versions that add \"to them\", fixing the retort on the seven."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears the answer as extorted by the power of God to shame those who misused the Name, and turns it against every faction that professes zeal while serving its own interest."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke renders the two verbs distinctly and cites an old English Bible that kept the difference."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Jesus I know, and Paul I know",
-   "who are ye",
-   "authority and acquaintance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.06
-   }
-  }
- },
- "16": {
-  "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Adam Clarke",
    "John Calvin",
-   "Matthew Henry"
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson gives the verbs their force — springing like a panther, mastering — and shows that \"both\" covers all seven; Ellicott compares the strength of the Gadarene, reads \"naked\" of the outer cloak only, and finds in the story's abrupt end a mark of truthfulness; Barnes cites parallel instances of such strength."
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Robertson and Vincent unpack the negative Greek phrase; Ellicott notes the physician's term and Robertson the magic of Ephesus."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin explains why the act is attributed to the man, and reads God's purpose as showing that his power is not contained in the sound of a voice."
+    "prevalence": "several",
+    "summary": "Gill and Calvin make God the author and Paul the instrument, and make the miracles the seal of the apostle; Calvin warns against relics."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the scene a warning to all who name Christ's name without departing from iniquity."
+    "prevalence": "several",
+    "summary": "Poole shows God working by Paul's hands and by small means; Henry sets the miracles beside Paul's other work."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Clarke turns the disparity of numbers into an argument for the spirit's presence."
+    "summary": "Chrysostom takes the wonders as the fulfilment of Christ's promise of greater works."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What were the miracles for?",
+    "sides": [
+     {
+      "position": "To confirm Paul's apostleship and doctrine",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "To overcome the false spiritualism of Ephesus",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "To show the power of Christ by small means",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone in an attack on relics, the Papists and their worship of relics, which this note answers with the churches' own position."
+   }
+  ],
   "themes": [
-   "one man against seven",
-   "naked and wounded",
-   "the narrative stops",
-   "a name used as a charm"
+   "special miracles",
+   "the hands of Paul",
+   "apostolic signs",
+   "relics"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1187,40 +1062,511 @@
    }
   }
  },
- "17": {
+ "12": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "A.T. Robertson",
-   "Matthew Henry",
    "Albert Barnes",
-   "Charles Ellicott",
    "Adam Clarke",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Chrysostom",
+   "John Wesley",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes the imperfect and calls it a notable victory over the powers of evil; Barnes reads the failure of the impostors as evidence distinguishing them from Paul; Ellicott states the lesson the city drew about using the Name without faith."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Robertson and Vincent identify the Latin words; Barnes and Robertson deny any power in the cloths; Ellicott treats them as relics that stirred faith."
    },
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supposes spectators enough to spread the story; Calvin sees a purpose in the publicity, that the name of Christ should reach more men."
+    "prevalence": "single",
+    "summary": "Gill thinks the handkerchiefs wiped Paul's face and the aprons were worn at his trade; Calvin warns against reading relics into the verse."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry separates the two effects — terror at what they had seen, and glory to a name now shown to be above every name — and warns against compounding Christ's religion with paganism."
+    "prevalence": "several",
+    "summary": "Henry prefers the reading that Paul's own aprons were carried; Poole stresses the small means and the high value of Christ for those who never saw Paul."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke follows exorcism forward into the practice of the early church; Wesley notes that the malice of the devil here furthered the gospel."
+    "summary": "Clarke says the cloths were means in the hand of God and distinguishes diseases from spirits; Wesley says spirits caused some diseases."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sees in the cloths the fulfilment of 'greater works'."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the power in the handkerchiefs and aprons?",
+    "sides": [
+     {
+      "position": "None in them: God worked through Paul, and the cloths were signs",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Robertson",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A medium that strengthened faith, as with Christ's garment and Peter's shadow",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in explaining the healing partly by the body's own recovery under strong belief, and in extending that explanation to relics of saints."
+   }
+  ],
+  "themes": [
+   "handkerchiefs and aprons",
+   "relics",
+   "the hem of the garment",
+   "diseases and evil spirits"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Ellicott and Robertson explain the Greek words 'strolling' and 'exorcist' and set the men beside other magicians; Ellicott cites the bronze bowls."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin see men seeking gain or ambition; Calvin argues that miracles that darken Christ's name are the devil's tricks and rebukes exorcism as a clerical order."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets out the exorcists' motive and compares them with the Roman exorcists; Poole notes their descent from Solomon and calls the practice impiety."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the men copied Paul for revenue; Wesley says Satan is overcome only by divine faith."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the exorcists use the name of Jesus?",
+    "sides": [
+     {
+      "position": "To profit from the power Paul showed",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "As another formula, a charm, to be tried",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Out of emulation or to darken the gospel",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "vagabond Jews",
+   "exorcists",
+   "the name of Jesus",
+   "magic and charm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Robertson ask what 'chief of the priests' means and doubt a true high priest; Vincent reads the participle as a practice."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reports the textual variants and the meaning of the name and doubts that Sceva was a high priest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole proposes the head of a priestly course, or a deposed high priest or his relative."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the Codex Bezae reading and Josephus's account of Solomon's exorcisms, which he doubts."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who was Sceva?",
+    "sides": [
+     {
+      "position": "Head of one of the twenty-four priestly courses",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A priest of distinction who had held a ruler's office",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Not a true high priest; the title was part of the pretence",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Sceva",
+   "chief of the priests",
+   "the seven sons",
+   "Solomon's exorcisms"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.57
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, JFB and Vincent distinguish the two verbs for 'know'; Barnes asks by what right the seven acted."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the reply as owning Christ and Paul and disowning the exorcists as subject to the devil."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues that Satan may be believed here because he speaks to his own disgrace."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the exorcists should have named him as Saviour, that demons confess him, and that rescue from sin is greater than rescue from a demon."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the varied verbs and the demoniac's denial of the exorcists' authority."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the spirit's reply imply?",
+    "sides": [
+     {
+      "position": "It owns the authority of Jesus and Paul and denies the seven's right",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Jesus I know",
+   "who are ye",
+   "two verbs of knowing",
+   "authority over spirits"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson explain the Greek words and the nakedness, and Ellicott draws the truthfulness of the narrative; Vincent notes the textual reading 'both'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reports the textual variants; Calvin says God showed that his power is not in the sound of a voice and that deceptive miracles are an enchantment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the spirit acted by God's permission within bounds set on Satan; Scofield sets the scene as a witness from another side."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the man's strength as proof that it came from the indwelling spirit."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Were all seven overcome, or only two?",
+    "sides": [
+     {
+      "position": "Two only",
+      "holders": [
+       "Gill",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "All seven",
+      "holders": [
+       "Robertson",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "leaped on them",
+   "naked and wounded",
+   "the power of the spirit",
+   "the name not a charm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.64
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott draws the lesson that the Name must not be used without faith; Barnes and Robertson read the magnifying as proof that Paul's miracles were real."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill describes the spread of the report and the greater honour to Christ; Calvin sees God's vengeance as a warning to deceivers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole links the fear to the third commandment and the magnifying to Christ's authority and ministers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke contrasts the real name with lying exorcists and sets out early church exorcisms; Wesley sees the devil's malice serving the gospel."
    }
   ],
   "debates": [],
@@ -1228,13 +1574,13 @@
   "themes": [
    "fear fell on them all",
    "the name magnified",
-   "publicity as providence",
-   "no compounding with paganism"
+   "the third commandment",
+   "exorcists in the early church"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1253,47 +1599,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.52
    }
   }
  },
  "18": {
   "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Wesley",
+   "John Gill",
    "Albert Barnes",
-   "John Calvin"
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Robertson reads the imperfect as a stream of penitents and is candid that believers had kept secret occult contacts; Ellicott corrects the translation, thinks the confession public, and describes the conscience roused by contact with the unseen; Barnes makes willingness to confess a test of renewal."
+    "summary": "Ellicott reads 'many of those that had believed' and the confession as probably public; Robertson and Vincent stress the fullness of the confession and the believers' hidden spells."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill sees believers confessing their deeds; Calvin takes the confession as a sign of repentance and argues against the Roman practice."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Calvin values the confession because it was voluntary, refuses to build a general law on it, and distinguishes it point by point from auricular confession."
+    "summary": "Poole says they exposed the devil's counsel so that the gospel's balm could be applied."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley credits the free and open confession to the word penetrating the inmost soul."
+    "summary": "Wesley says the word of God wrought free and open confession."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Was the confession private or public?",
+    "sides": [
+     {
+      "position": "Probably public",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Open to the apostle and the church, unspecific",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone among these witnesses in setting this passage against the Roman practice of auricular confession."
+   }
+  ],
   "themes": [
-   "confessing and shewing their deeds",
-   "voluntary confession",
-   "secret occult contacts",
-   "not a general law"
+   "confessing their deeds",
+   "believers under the spell of magic",
+   "repentance",
+   "auricular confession"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1312,69 +1693,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.55
    }
   }
  },
  "19": {
   "voices": [
+   "John Gill",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "Adam Clarke",
-   "Matthew Henry",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott assemble the ancient evidence for the Ephesian letters, Ellicott tracing them to an older Phrygian nature-worship and explaining the burning as the cure of a superstition treated homoeopathically; Robertson gives the trade sense of the word and cites Deissmann on the magical papyri."
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson, Ellicott and JFB explain the Greek word and the graphic tense; Ellicott and Robertson describe the Ephesian letters and the amulets; Barnes and Robertson discuss the coin."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin widens the term to cover astrology and every divination about the future, and reads the price as proof that the faithful despised gain."
+    "prevalence": "several",
+    "summary": "Gill and Calvin say the books were burned to remove all occasion of erring, and Calvin takes the word as wider than magic."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry lists the motives for burning rather than keeping the books — indignation, resolution, the removal of temptation, and the prevention of mischief to others."
+    "summary": "Poole says good works justified faith, the books were not sold, and calls the arts devilish cheats."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke retails Suidas and Hesychius on the six words, and computes the sum several ways; Wesley holds burning better than selling, even for the poor's sake."
+    "summary": "Clarke gives the Ephesian letters from Hesychius and the coin; Wesley says burning was better than selling."
    }
   ],
   "debates": [
    {
-    "question": "What was the fifty thousand pieces of silver worth?",
+    "question": "How much were the books worth?",
     "sides": [
      {
-      "position": "Attic drachmae, some £1,770, worth much more in purchasing power",
+      "position": "About two thousand pounds, taking the drachma",
       "holders": [
+       "JFB",
        "Ellicott",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "sestertii or denarii, between £400 and £1,600",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "roughly two thousand pounds",
-      "holders": [
        "Robertson"
       ]
      },
      {
-      "position": "Jewish shekels, over six thousand pounds",
+      "position": "Several times that if shekels or by a different coin",
       "holders": [
-       "Wesley"
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Calvin"
       ]
      }
     ]
@@ -1383,14 +1759,14 @@
   "outliers": [],
   "themes": [
    "curious arts",
-   "the Ephesian letters",
-   "fifty thousand pieces of silver",
-   "burning rather than selling"
+   "Ephesian letters",
+   "burning the books",
+   "renouncing the old life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1409,55 +1785,76 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.23
+    "expansion": 0.18
    }
   }
  },
  "20": {
   "voices": [
-   "A.T. Robertson",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
-   "Albert Barnes"
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson explains the military phrase and the two imperfects; Ellicott notes the continuous growth and the better reading; Barnes turns the episode into a settled principle about withdrawing property from a dishonest trade rather than selling it on."
+    "prevalence": "majority",
+    "summary": "Robertson and Ellicott read the verbs as continuous and the adverb as 'according to strength'; Barnes draws lessons about giving up evil livelihoods."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists what the word had prevailed over and reports a variant reading about faith; Calvin divides the two verbs between numbers added and believers deepened."
+    "summary": "Gill takes the growth as conversion and deliverance from Satan; Calvin takes 'grew' of numbers and 'prevailed' of the depth of faith."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry describes what extensive growth and inward prevailing each look like."
+    "summary": "Poole says the power of the word shows in men's willingness to part with sin and gain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the Codex Bezae addition and dates Paul's fighting with beasts to this period; Wesley divides the verbs into extent and efficacy."
+    "summary": "Clarke gives the Codex Bezae reading and the conflict of 1 Corinthians 15:32; Wesley glosses the verbs as extent and power."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What do 'grew' and 'prevailed' mean?",
+    "sides": [
+     {
+      "position": "The word grew in number of converts and prevailed in depth of faith",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Grew in extent and prevailed in power and efficacy",
+      "holders": [
+       "Wesley",
+       "Robertson",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "so mightily grew the word",
-   "growth and prevailing",
-   "withdrawing an unlawful trade",
-   "Ephesus as a centre"
+   "the word grew",
+   "prevailed mightily",
+   "giving up gain",
+   "Ephesus a centre"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1476,69 +1873,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.58
+    "expansion": 0.6
    }
   }
  },
  "21": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "John Calvin",
    "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
    "Matthew Henry",
+   "Albert Barnes",
    "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson marks a new division of Acts opening with Rome on the horizon and notes the change of route; Ellicott argues that the Greek implies communion with the Divine Spirit and supplies the two motives from the letters; Barnes reads the phrase as a mental resolution and notes how Paul reached Rome."
+    "prevalence": "majority",
+    "summary": "Robertson sets the verse as the start of a new division of Acts and ties the plan to Paul's letters; Ellicott gives the Corinthian antecedents and the collection."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin takes the purpose to be formed by the motion of the Spirit and explains why God conceals the issue from his servants; he also notes Paul giving up Timothy for the Macedonians' sake."
+    "prevalence": "several",
+    "summary": "Gill gives the three goals and Paul's aim at Rome; Calvin reads the purpose as the Spirit's motion and Paul's sacrifice of Timothy."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry leaves both senses of \"in the spirit\" open and denies that seeing Rome meant sightseeing."
+    "prevalence": "several",
+    "summary": "Henry gives both readings of 'in the spirit' and Lightfoot's date; Poole joins Paul's resolve to the Spirit's guidance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke dates the departure and assigns the first Corinthian letter to this period; Wesley measures the reach of the plan against Caesar and Alexander."
+    "summary": "Clarke dates the journey and lists the Corinthian disorders; Wesley praises Paul's magnanimity."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes the words to show that all Paul did was not of his own power, and hears him excusing his delay to the Corinthians."
+    "summary": "Chrysostom takes the purpose as showing that all was done in the Spirit's power and the word on Rome as a prophecy."
    }
   ],
   "debates": [
    {
-    "question": "Whose spirit formed the purpose?",
+    "question": "What does 'purposed in the spirit' mean?",
     "sides": [
      {
-      "position": "the Holy Spirit, moving and governing Paul",
+      "position": "In his own mind or spirit",
+      "holders": [
+       "Scofield",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "By the Holy Spirit's guidance",
       "holders": [
        "Calvin",
        "Chrysostom",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Paul's own mind, a resolution not yet made public",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "either may be meant",
-      "holders": [
+       "Ellicott",
        "Henry"
       ]
      }
@@ -1548,14 +1946,14 @@
   "outliers": [],
   "themes": [
    "purposed in the spirit",
-   "I must also see Rome",
-   "the collection for Jerusalem",
-   "a change of route"
+   "Macedonia and Achaia",
+   "Jerusalem and the collection",
+   "I must also see Rome"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1582,787 +1980,51 @@
   "voices": [
    "John Gill",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Barnes explains why a city treasurer was the right man for a collection; Ellicott lights the mission from the Corinthian letters; Robertson renders the last clause literally, supplies the open door as the motive, and notes that the festival month and the riot cut the stay short."
+    "summary": "Robertson and Ellicott set the mission against the Corinthian letters; Barnes and Ellicott make Erastus the treasurer of Corinth and the collection the aim."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supposes the two went to give notice of Paul's coming and to prepare for him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke traces Timothy's further errand and the later notice of Erastus at Corinth."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Timothy and Erastus",
-   "the collection",
-   "a great door opened",
-   "stayed in Asia for a season"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.58
-   }
-  }
- },
- "23": {
-  "voices": [
-   "A.T. Robertson",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson names the litotes, identifies \"the Way\" as the movement's title, and notes that trouble had preceded this stir; Barnes and Ellicott gloss the phrase."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reports the versions' renderings; Calvin contrasts the uproar with Paul's hope of a quiet departure, makes covetousness the plague behind it, applies the case to the clergy of his own day, and sets Satan behind Demetrius."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes \"that way\" of the gospel the apostles preached."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "no small stir",
-   "the Way",
-   "covetousness as a plague",
-   "Satan behind the instrument"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.39
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Chrysostom"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the shrines for portable silver temples containing an image; Ellicott identifies the word with the inner sanctuary, traces the temple's history and describes the image as an ugly survival of nature-worship whose very ugliness gave it power; Robertson notes that only terra-cotta shrines survive, reports Ramsay and Zoeckler, and reads Demetrius as the head of a guild."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke describes the temple's dimensions and history and takes the shrines as models of the building; Wesley calls them silver models bought by citizens and strangers alike."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom asks how temples could be made of silver, guesses at small boxes, and states that wherever there is idolatry money is at the bottom of it."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What were the silver shrines?",
-    "sides": [
-     {
-      "position": "models of the temple building itself",
-      "holders": [
-       "Barnes",
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "models of the inner sanctuary with the image inside it",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "perhaps small boxes",
-      "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "a misunderstanding of the title \"temple-warden\"",
-      "holders": [
-       "Zoeckler (as reported by Robertson)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "silver shrines",
-   "the temple of Artemis",
-   "the many-breasted image",
-   "a trade guild"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
- "25": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Chrysostom",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes that employer and employees met together, so this was no strike, and reads the appeal as piety for the sake of revenue; Ellicott distinguishes skilled craftsmen from labourers and generalises the element of vested interest, turning it against the later Church as well; Barnes limits \"wealth\" to a livelihood."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the first group for the masters of the trade; Calvin denies the plea any dignity and turns the case on the reader's own self-interest."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke calls the trade most lucrative and gives the word the sense of abundance."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom notes that Demetrius was rich and could bear the loss, while the men he roused were poor and said nothing themselves."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "by this craft we have our wealth",
-   "vested interests",
-   "employer and employees",
-   "suspecting oneself"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.65
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "John Chrysostom"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls the speech a heathen's testimony to Paul's success; Ellicott allows for the exaggeration of alarm but confirms it from Pliny, and notes that the mob-leader has committed himself to the view that the idol is the god; Robertson marks the contempt in \"this Paul\", the present tense of god-making, and the slight to the workmen's craft."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the appeal to sight and hearing together."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the sentence as a pleasing account of the apostles' success; Wesley infers that the images were generally believed to hold a real divinity."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom observes that the speech nearly argued the other way, since a God who could turn so many deserved a question."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the testimony of an enemy",
-   "no gods which are made with hands",
-   "throughout all Asia",
-   "the idol taken for the god"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.8
-   }
-  }
- },
- "27": {
-  "voices": [
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes notes the order of the two counts and traces the temple's burnings and final ruin; Robertson gives the verb its force of exposure and censure and checks the claim of universal worship against Pausanias; Ellicott notes the goddess's standing epithet, quotes Apuleius, and calls the silversmith an unconscious prophet."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill puts the commercial logic in a sentence; Calvin attacks the order of the speech, exposes the plea of religion as a cloak, and names the appeal to numbers as superstition's refuge."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke shows the Ephesian Diana to be a composite nature-goddess, which is why she is called great; Wesley denies that a multitude of those who err turns error into truth."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "set at nought",
-   "the great goddess",
-   "nature worshipped under a name",
-   "the appeal to numbers"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "28": {
-  "voices": [
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Ellicott and Robertson read the tense as continuous and identify the cry as the votaries' liturgical shout, attested in inscriptions; Robertson notes the variant without the article and the Codex Bezae addition; Barnes reads the clamour as a tactic for raising a persecution."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes that masters and workmen were affected alike."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "great is Diana of the Ephesians",
-   "a liturgical shout",
-   "clamour instead of argument"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "the closing paragraph, that the shout answers nothing Demetrius reported Paul as saying, is read off the text by the summary rather than taken from a witness",
-    "expansion": 1.03
-   }
-  }
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "John Calvin"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson describes the flood of confusion and the mob psychology, and gives the theatre's estimated capacity; Ellicott supplies the rumour that spread, compares the panic at Athens, and identifies Gaius and Aristarchus from the later record; Barnes explains the theatre's civic use."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill pictures the cry carried through the streets; Calvin reads the crowd as painted in a picture, counsels invincible constancy, and rests on God's hand upon the helm."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke quotes Tacitus and Frontinus on theatres used for public consultation and lays the blame on one unprincipled man; Wesley supposes the mob meant the two men for the beasts."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the whole city in confusion",
-   "the theatre",
-   "Gaius and Aristarchus",
-   "God governs the storm"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.33
-   }
-  }
- },
- "30": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reads the imperfect as resistance to pressure and says Paul would not leave his comrades in the lurch; Ellicott catches both the zeal and the friends' fear and connects the scene with the fighting with beasts; Barnes states the purpose soberly."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill finds in the attempt the greatness of Paul's soul; Calvin praises the pairing of constancy with modesty, since he yielded to those who knew the case better."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley says he was above all fear and meant to plead his companions' cause."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Paul would have entered",
-   "the disciples suffered him not",
-   "constancy and modesty",
-   "fighting with beasts"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.8
-   }
-  }
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott and Robertson between them describe the Asiarchs — ten men chosen from the chief cities, annually elected, financing the games themselves; Ellicott dates the festival from the Corinthian letter and notes Paul's standing with men in authority; Robertson reads the imperfect as insistence over Paul's protest."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill objects to rendering them princes and cites Philip the Asiarch at Polycarp's martyrdom."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls them a sort of high priest, denies they can have been Christians, and wonders whether Paul went in after all; Wesley identifies them as the priests presiding over the games."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What were the Asiarchs to Paul?",
-    "sides": [
-     {
-      "position": "friends who had heard him preach, though nothing shows them converts",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "certainly not Christians, but genuinely his friends",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "men who thought highly of him and were at least tolerant of his preaching",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the Asiarchs",
-   "the festival of Artemis",
-   "friends in authority",
-   "not to adventure himself"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.49
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Wesley",
-   "Charles Ellicott",
-   "John Gill",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson admire the description of a mob and read the tenses as continuous and settled; Robertson finds contempt in Luke's use of \"assembly\" for such a gathering and notes that Demetrius has now vanished from view; Ellicott argues from the vividness for an eyewitness source and notes the particles that carry the reader back into the theatre."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill guards against reading the disagreement as one among the disciples."
+    "summary": "Gill gives the cities and identifies Erastus with Romans 16:23, correcting the Ethiopic reading."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry draws the rule against haste and unchecked passion."
+    "summary": "Poole sees two men called Erastus and the collection as the purpose of the mission."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke shows that the word for assembly covers any gathering, lawful or not; Wesley notes that such ignorance is usual in a crowd."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a portrait of a mob",
-   "ecclesia",
-   "an eyewitness source",
-   "the ringleader out of sight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.45
-   }
-  }
- },
- "33": {
-  "voices": [
-   "Albert Barnes",
-   "John Gill",
-   "Adam Clarke",
-   "John Calvin",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes corrects \"his defence\" to \"a defence\" and identifies the aim as clearing the Jews; Ellicott reads the same motive, suggests a trade connection with Demetrius, and paints the failed attempt to gain a hearing; Robertson explains the Jews' fear of a mob turning on them and notes that Alexander never got a word out."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill accepts the identification with the coppersmith; Calvin thinks the Jews meant him to be killed and draws a warning about apostasy."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke agrees he was a Jewish advocate and no Christian; Wesley takes him for a Christian pushed forward into danger."
+    "prevalence": "single",
+    "summary": "Clarke says Timothy was to return to Paul and Paul stayed to gather collections."
    }
   ],
   "debates": [
    {
-    "question": "Who was Alexander, and whose cause was he to plead?",
+    "question": "Was this Erastus the chamberlain of Corinth?",
     "sides": [
      {
-      "position": "a Jewish spokesman put forward to clear the Jews of blame",
+      "position": "Yes",
       "holders": [
+       "Gill",
        "Barnes",
-       "Clarke",
-       "Ellicott",
-       "Robertson"
+       "Ellicott"
       ]
      },
      {
-      "position": "a Christian thrust forward by the Jews to expose him to danger",
+      "position": "No, a different Erastus",
       "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "a Jew pushed out so that the crowd might kill him",
-      "holders": [
-       "Calvin"
+       "JFB",
+       "Poole"
       ]
      }
     ]
@@ -2370,75 +2032,15 @@
   ],
   "outliers": [],
   "themes": [
-   "Alexander put forward",
-   "a defence of the Jews",
-   "the coppersmith",
-   "a hearing refused"
+   "Timothy and Erastus",
+   "the collection for Jerusalem",
+   "a season in Asia",
+   "the Corinthian letters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.35
-   }
-  }
- },
- "34": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Albert Barnes",
-   "John Wesley",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott give the verb its force of full recognition, and Robertson notes the broken construction and the unanimity that argument had failed to produce; Barnes explains the ancient hour and the two purposes the shouting served."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill puts the crowd's reasoning in a sentence; Calvin weighs the shout as a hollow confession and turns the comparison against sluggish believers."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley notes that they prevented him as an enemy of images."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "when they knew he was a Jew",
-   "two hours of shouting",
-   "a confession without faith",
-   "believing and then speaking"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2461,48 +2063,634 @@
    }
   }
  },
- "35": {
+ "23": {
   "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
    "John Gill",
-   "Adam Clarke",
    "Albert Barnes",
-   "John Wesley",
-   "John Calvin"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Calvin",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson describes the recorder as the chief magistrate of a free city and notes that he waited for the noise to exhaust itself; Ellicott calls him the keeper of the records, weighs his caution against Demetrius' frankness, and names him the Gamaliel of Ephesus; Barnes explains \"temple-keeper\" as an office of honour and marks the confidence that history refuted."
+    "prevalence": "majority",
+    "summary": "Robertson notes the phrase 'no small stir', its recurrence at Acts 12:18 and the earlier fight with beasts; Barnes, Ellicott and JFB explain 'the Way'."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill objects to the small English title; Calvin refuses to admire the speech, since the tumult was quieted at the price of maintaining the worship, and notes why Luke recorded that Paul was kept out."
+    "summary": "Gill takes the Way as the Christian religion; Calvin traces the tumult to covetousness and Satan's use of it, and rebukes the Roman clergy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes that the stir came when all seemed quiet and that the Way is the gospel."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke traces the history of the title and passes on Isidore's account of artists killed to hide an image's making; Wesley detects a purpose in the appeal to a heaven-fallen image."
+    "prevalence": "single",
+    "summary": "Clarke takes 'the Way' as the gospel the apostles preached."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is 'the Way'?",
+    "sides": [
+     {
+      "position": "The Christian religion or gospel",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Christ himself",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone in extending the lesson of Demetrius to the Roman clergy of his own time."
+   }
+  ],
   "themes": [
-   "the town clerk",
-   "temple-keeper of Artemis",
-   "the image fallen from Jupiter",
-   "quieting a crowd at a price"
+   "the Way",
+   "no small stir",
+   "covetousness",
+   "Demetrius and the craftsmen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.49
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent describe the temple, the cult and the shrines; Robertson notes the terra-cotta finds and the inscription; JFB and Vincent compare the shrines to later pilgrim souvenirs."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the shrines as little silver temples with the image inside, not coins."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole allows temples or medals as incitement to devotion; Henry compares the shrines to crucifixes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke describes the temple and its destruction and its later use; Wesley calls the shrines silver models bought by citizens and strangers."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What were the silver shrines?",
+    "sides": [
+     {
+      "position": "Small silver models of the temple with the image inside",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "JFB",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Perhaps medals bearing the goddess's image",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone in calling the Roman practice of shrine models Christianity paganized, a charge answered here with the churches' own position."
+   }
+  ],
+  "themes": [
+   "Demetrius the silversmith",
+   "silver shrines",
+   "the temple of Artemis",
+   "pilgrims and souvenirs"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and Vincent explain the workmen and the word for wealth; Ellicott draws the point of vested interests."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin condemn Demetrius's self-interest and his headlong malice, and Calvin warns each reader to suspect his own gain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says gain and a pretext of piety keep up false worship."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the danger to the craft ought to have led them to see how great Paul's God is."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke explains the word for wealth as abundance and the threat to the worship of Diana."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does Demetrius really mean they were rich?",
+    "sides": [
+     {
+      "position": "Wealth means welfare or livelihood, not necessarily riches",
+      "holders": [
+       "Barnes",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Abundance and a lucrative trade",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the meeting of craftsmen",
+   "our wealth",
+   "vested interest",
+   "piety for revenue"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson allow exaggeration and confirm the extent of Paul's work from Pliny and Acts 19:10; Robertson ties the idol prohibition to Isaiah and Exodus."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill answers Demetrius that Paul's doctrine is true by reason and revelation; Barnes hears a pagan tribute."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes that Demetrius conceals the reasons for Paul's doctrine."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke hears the pleasing account of success from a heathen; Wesley says the people believed in a real divinity in the images."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Demetrius exaggerate?",
+    "sides": [
+     {
+      "position": "Yes, to incite the workmen",
+      "holders": [
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "No, a noble testimony to Paul's influence",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone in saying that the belief about images 'is exactly so in the Church of Rome'."
+   }
+  ],
+  "themes": [
+   "no gods made with hands",
+   "a pagan's tribute",
+   "exaggeration",
+   "idol and image"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.63
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Ellicott explain the Greek and describe the Ephesian goddess, her priests and the cult; Barnes draws lessons on trades that serve vice."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill adds the risk of punishment for idolatry and the pretence of religion; Calvin says self-interest hid behind religion and rebukes the Roman clergy and custom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the loss was both of work and of reputation and gives the standing of the goddess among Rome's twelve."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke explains the goddess as nature and her symbols; Wesley says no multitude of errors turns error into truth."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was behind Demetrius's appeal to religion?",
+    "sides": [
+     {
+      "position": "Pretence covering self-interest",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Both interest and superstition, edged together",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone in charging the Roman clergy and in pointing at the plea of custom."
+   }
+  ],
+  "themes": [
+   "the craft in danger",
+   "the great goddess Diana",
+   "all Asia and the world",
+   "hypocrisy of self-interest"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read the continuing cry as the festival chorus and the Codex Bezae variants; Scofield identifies the image."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the many Dianas, the priest and the temple's privileges, and why she is called great."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says profit and pretended antiquity and universality drove the cry."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What kind of cry was 'Great is Diana'?",
+    "sides": [
+     {
+      "position": "The usual liturgical chorus of the festivals of Artemis",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A cry to gather and incense the mob",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "great is Diana",
+   "wrath and clamour",
+   "the Ephesian image",
+   "pecuniary interest and religion"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.59
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson describe the crowd, the theatre and the missionary companions; Robertson suggests Paul's illness and Aquila's house."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill pictures the spreading mob and the two companions; Calvin draws the pastor's lesson of constancy and Christ's helm."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists the uses of the theatre and the mob's purpose."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke blames the unprincipled interest of one man; Wesley says criminals were thrown to the beasts there."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the mob seize Gaius and Aristarchus?",
+    "sides": [
+     {
+      "position": "They could not find Paul, and wanted victims for the theatre",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "To have the Christians condemned for supposed sacrilege",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the whole city in confusion",
+   "Gaius and Aristarchus",
+   "the theatre",
+   "constancy in tumults"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2525,43 +2713,78 @@
    }
   }
  },
- "36": {
+ "30": {
   "voices": [
-   "A.T. Robertson",
    "John Gill",
    "Albert Barnes",
    "Charles Ellicott",
-   "Matthew Henry"
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Robertson notes the rare verbal adjective and observes what is being called undeniable; Barnes lays out the syllogism; Ellicott hears an official acceptance of the cult rather than devotion, and a worldly prudence in the counsel against zeal."
+    "summary": "Robertson and Ellicott read Paul's impetuous zeal, the negative imperfect and the link to 1 Corinthians 15:32; JFB read the tense as an effort to restrain."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the sentence as reassurance that the crowd had mistaken the men."
+    "prevalence": "several",
+    "summary": "Gill and Calvin praise Paul's firmness and modesty and the disciples' love."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry turns the advice into a rule for private and public affairs alike."
+    "summary": "Poole says Paul wished to appease the tumult or to die for Christ and was held by their entreaties."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom commends the disciples' lack of display and their forethought."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says Paul wished to plead for his companions and prove that idols are not gods."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What did Paul mean to do in the theatre?",
+    "sides": [
+     {
+      "position": "Preach to the crowd and defend his companions",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Appease the tumult, or die for Christ",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "cannot be spoken against",
-   "ye ought to be quiet",
-   "do nothing rashly",
-   "prudence without faith"
+   "Paul would have entered",
+   "the disciples suffered him not",
+   "constancy and modesty",
+   "fighting with beasts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2578,50 +2801,670 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "the closing paragraph, that the counsel is good whatever the creed of the man giving it, is the summary's own; Ellicott supplies the judgement that the devotion was official rather than personal",
-    "expansion": 0.97
+    "expansion": 0.79
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and Vincent describe the Asiarchs as wealthy annual officers of the festivals; Ellicott draws Paul's good standing with authorities."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies the Asiarchs as Asian priests and cites Philip at Polycarp's martyrdom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sees God's providence raising deliverers from his enemies."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says they were friends but not Christians; Wesley calls them the priests who presided over the games."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Paul complied for he was not vainglorious."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What were the Asiarchs to Paul?",
+    "sides": [
+     {
+      "position": "Friends who had heard him preach, though not shown to be converts",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Men tolerant of his preaching and at least friendly",
+      "holders": [
+       "Robertson",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone in noting that May is the month Romanism dedicates to the Virgin; given with the churches' own position on Mary."
+   }
+  ],
+  "themes": [
+   "the Asiarchs",
+   "the festival of Artemis",
+   "friends in authority",
+   "not to adventure himself"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the confusion was the crowd's, most not knowing why they had come; so too in religious assemblies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: an admirable description of a mob. Ellicott: 'kept on crying'; an eyewitness behind the narrative; ekklesia used loosely. Robertson: a disorganised mob, not a lawful assembly; Demetrius kept in the background. JFB: Paul would have entered, the disciples restrained him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: a mob without law or reason; ekklesia means any assembly, good or bad. Wesley: the greater part did not know why they had come."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: an excellent description of a popular tumult. Henry: do nothing in haste; God keeps the public peace."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the crowd in the theatre an ekklesia?",
+    "sides": [
+     {
+      "position": "The word means any assembly, lawful or not; the town-clerk's distinction comes later",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "It was a disorderly mob, not a lawful assembly, and Luke's contempt shows",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the mob in the theatre",
+   "some cried one thing, some another",
+   "the ekklesia",
+   "the ringleader hidden",
+   "Paul restrained by the disciples",
+   "God keeps the public peace"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.47
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: brought forward to be killed or perhaps a Christian wanting to make an apology; same as the coppersmith, some think. Calvin: the Jews wished him murdered; if the coppersmith, a warning against falling away."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: a defence of the Jews in general; identification with the coppersmith not clear. Ellicott: Jews anxious not to be identified with Paul; trade link with Demetrius if the coppersmith. Robertson: Jews feared the mob; the better text is 'put together'; tried to speak but got no words out. JFB: the Jews put him forward to clear them; Bengel's conjecture has little to support it. Vincent: 'urged forward' is the more correct sense."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: chosen as an able speaker to shift the blame; probably the coppersmith, no ground to think him a Christian. Wesley: probably a Christian, pushed forward to expose him to danger."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: to defend the Jews; thought to be the Alexander of the Timothy letters."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why was Alexander put forward?",
+    "sides": [
+     {
+      "position": "To defend the Jews and clear them of the tumult",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Robertson",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "As a Christian, or to be killed, so that the crowd's rage would fall on him",
+      "holders": [
+       "Wesley",
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is he Alexander the coppersmith?",
+    "sides": [
+     {
+      "position": "Probably, or allowable",
+      "holders": [
+       "Clarke",
+       "Calvin",
+       "Poole",
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not clear, or little to support it",
+      "holders": [
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Alexander put forward",
+   "the Jews and the mob",
+   "the coppersmith of Timothy",
+   "a defence that never began",
+   "beckoning with the hand"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.31
+   }
+  }
+ },
+ "34": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: as a Jew he was as much an enemy to idolatry as Paul; two hours of shouting. Calvin: a clamorous confession, not of the heart; martyrs' constancy differs; our shame if less ready to confess the true faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes: general prejudice against Jews; Christians seen as a Jewish sect. Ellicott: 'when they recognised' is the better rendering. Robertson: recognised by his features; one voice at last; the creed in one yell. JFB: his appearance had the opposite effect; frantic two-hour shout. Vincent: the rock-face of the theatre echoed the cries."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: an enemy of image-worship; they prevented him by crying out."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: unanimity does not make a bad cause good."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did the crowd's cry amount to?",
+    "sides": [
+     {
+      "position": "A frantic, unsound confession, without faith of the heart",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A drowning of Alexander's defence out of loyalty to Diana",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "when they knew he was a Jew",
+   "great is Diana",
+   "two hours of shouting",
+   "confession of the heart and of the mouth",
+   "unanimity does not make a cause good"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.44
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the clerk a chief man of the city; neokoros an honour; the image perhaps another deity. Calvin: a politic man who defended idolatry; Paul would have died a hundred times first."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes: a recorder keeping the peace; heaven-fallen images; the despised religion would overturn Diana. Ellicott: the Gamaliel of Ephesus; 'Our Lady of Ephesus' and the month of Mary; possibly a meteorite. Robertson: the chief magistrate; he waited until the noise exhausted itself; legends of heaven-fallen images. JFB: keeper of the archives; compares legends of images in the Romish Church. Vincent: next to the commander, the most important man in a free Greek city."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: a magistrate of authority; four heads of the speech; neokoros rose from sexton to honour. Wesley: insinuated the image was not made by hands."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the clerk's prudence; God permits trials to awaken the disciples."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the priests persuaded the credulous the image fell from heaven."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the town-clerk's speech wise?",
+    "sides": [
+     {
+      "position": "Prudent, and effective in quieting the crowd",
+      "holders": [
+       "Chrysostom",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A politic defence of idolatry that Paul could not have shared",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the town-clerk",
+   "neokoros, temple-keeper",
+   "the image fallen from Jupiter",
+   "Our Lady of Ephesus",
+   "the prudence of the unbeliever",
+   "trials awaken the disciples"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "36": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Chrysostom",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the facts undeniable, so they must be mistaken; sit down and think again."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes: no danger of the worship being overturned by a few evil-disposed Jews, so no occasion for tumult. Ellicott: the ring of official acceptance rather than devotion; worldly prudence; Talleyrand's maxim. Robertson: 'cannot be spoken against': undeniable; rash means headlong; look before you leap. JFB: the city's fixed character; would itinerant orators overturn it?. Vincent: the verb for quiet means to lower or check; rash is headlong."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: more cunning than honest; populus vult decipi. Henry: be quiet and do nothing rashly; consider the account we owe God."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: 'our city' worships her; he chides them for acting rashly."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the town-clerk's tone in verse 36?",
+    "sides": [
+     {
+      "position": "A cunning evasion, official acceptance of a cult, not personal conviction",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sound prudence that quiets the crowd and chides its rashness",
+      "holders": [
+       "Chrysostom",
+       "Gill",
+       "Barnes",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "cannot be spoken against",
+   "be quiet and do nothing rashly",
+   "official acceptance of an established cult",
+   "populus vult decipi"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.79
    }
   }
  },
  "37": {
   "voices": [
+   "John Gill",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Adam Clarke",
    "John Calvin",
-   "John Gill"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes corrects \"churches\" to temples and draws the lesson that reason, not reviling, is the way to remove an evil; Ellicott notes the inscriptions naming sacrilege as a capital crime and contrasts the apostles' manner with Alexander's; Robertson explains how gravely temple-robbing was viewed and calls the seizure rash."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB correct 'churches' to temples; Barnes draws the lesson that reason, not reviling, removes an evil; Ellicott and JFB find a testimony to the apostles' quiet manner; Robertson cites Ephesian inscriptions and says Paul used tact as at Athens."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the two men; Calvin accepts the acquittal but rejects the recorder's definition of sacrilege, since transferring God's honour to idols is the real thing."
+    "summary": "Gill identifies the two men and says the clerk may have told an officious lie; Calvin accepts the acquittal of temple-robbery but rejects the clerk's definition of sacrilege, since transferring God's honour to idols is the real thing."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke commends the choice of an incontrovertible fact; Wesley says they simply declared the one God and the vanity of idols."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Clarke commends the choice of an incontrovertible fact and describes the apostles' method as enlightening the multitude."
+    "summary": "Poole says Paul preached the truth without upbraiding, as Michael did not rail at the devil (Jude 9)."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the clerk's acquittal of the apostles a true account of their conduct, and is his definition of sacrilege right?",
+    "sides": [
+     {
+      "position": "A true testimony that they persuaded and did not revile",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Robertson",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Right that they robbed no temple, but wrong in making sacrilege mean only speaking against Diana, since giving God's honour to idols is the real sacrilege",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "neither robbers of temples nor blasphemers",
    "reason rather than reviling",
-   "what sacrilege really is"
+   "what sacrilege really is",
+   "a droll anachronism"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2646,50 +3489,60 @@
  },
  "38": {
   "voices": [
+   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "John Calvin",
-   "John Gill"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott explain the court days and the technical force of \"implead\"; Ellicott accounts for the plural by the joint authority after Silanus' murder; Robertson calls it a rhetorical plural, notes the Trajanic inscription with the same vocabulary, and reads the appeal as a rebuke to lynch-law."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the court days and the proconsul(s); Ellicott gives three accounts of the plural and the technical force of 'implead'; Robertson cites the Trajanic inscription and reads the appeal as a rebuke to lynch-law."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill names the ringleaders; Calvin distinguishes private suits from public business and explains the plural by legates keeping court."
+    "summary": "Gill names the ringleaders and the proper order of a suit; Calvin separates private suits from public business."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the phrase for the terms of law or the sitting of the judges; Wesley says there was one proconsul in every province."
+    "summary": "Clarke explains the terms of law and the proconsuls' duty to guard the peace; Wesley says one proconsul per province."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says law is fittest to settle disputes since men are partial to their own cause."
    }
   ],
   "debates": [
    {
-    "question": "Why \"deputies\" in the plural, when Asia had one proconsul?",
+    "question": "Why does the clerk say 'deputies' (proconsuls) in the plural?",
     "sides": [
      {
-      "position": "a rhetorical or general plural",
+      "position": "A rhetorical or colloquial plural for the single proconsul",
       "holders": [
        "Robertson",
+       "Ellicott",
        "Wesley"
       ]
      },
      {
-      "position": "legates who sometimes held court in the proconsul's place",
+      "position": "The proconsul with his council or assessors as a court of appeal",
       "holders": [
-       "Calvin"
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
       ]
      },
      {
-      "position": "two procurators exercising joint proconsular authority after the murder of Junius Silanus",
+      "position": "Two men held proconsular authority after the poisoning of Silanus",
       "holders": [
        "Ellicott"
       ]
@@ -2700,14 +3553,14 @@
   "outliers": [],
   "themes": [
    "the law is open",
-   "there are deputies",
+   "deputies and proconsuls",
    "implead one another",
-   "legal process against mob rule"
+   "orderly law against mob violence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2726,48 +3579,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.53
    }
   }
  },
  "39": {
   "voices": [
+   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "John Gill"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes distinguishes private wrong from public affairs and derives the word for assembly as that which is called out; Ellicott makes the point legislative rather than judicial and cites an Ephesian inscription using the same phrase; Robertson quotes another and notes that only the Roman authorities could sanction such a meeting."
+    "prevalence": "majority",
+    "summary": "Barnes derives the word for assembly as 'called out'; Ellicott makes the point legislative rather than judicial and cites an Ephesian inscription; Robertson gives the textual variant, another inscription, and the Roman sanction; JFB call it a public question."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill defines the other matters as anything beyond the trade of Demetrius and the artificers."
+    "summary": "Gill defines the other matters as anything beyond the trade of Demetrius."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that such business belongs to a mob; Wesley describes a body competent to judge religious and political affairs."
+    "summary": "Clarke says state or national worship is not the mob's business; Wesley says the lawful assembly judges religious and political affairs."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the matter concerns the city's government or the established religion, to be treated in an assembly called by lawful authority, held at least three times a month."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "a lawful assembly",
-   "called out",
-   "legislative and judicial",
-   "sorting a panic into categories"
+   "ekklesia, called out",
+   "the textual variant",
+   "order depends on who may convene"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2784,10 +3644,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "the closing paragraph, describing the recorder as sorting a religious emergency into two ordinary categories, is the summary's framing of what Barnes, Ellicott and Gill each say of one part",
-    "expansion": 0.73
+    "expansion": 0.76
    }
   }
  },
@@ -2798,101 +3657,45 @@
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes quotes the Roman law making riot a capital offence; Ellicott catches the inclusive \"we\", notes that the same verb was used of impleading, and produces a Trajanic inscription carrying nearly all the speech's technical terms; Robertson cites Seneca on Roman jealousy of tumultuous meetings."
+    "prevalence": "majority",
+    "summary": "Barnes quotes the Roman law making riot capital; Ellicott catches the inclusive 'we' and the Trajanic inscription; Robertson notes the uncertain text, the word for conspiracy, and Seneca; Vincent gives 'a twisting together'; JFB read 'we' as the authorities."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill lists the authorities to whom the city was answerable."
+    "summary": "Gill lists the authorities the city answered to."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the law against Demetrius, whose life now lay at the mercy of the men he accused; Wesley notes the inoffensive name given to the concourse."
+    "summary": "Clarke says commotions are rightly dreaded by all governments and that Demetrius's own life was at risk; Wesley says the clerk calls it by an inoffensive name."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the clerk wisely reminded them that sedition cost liberties and a tumultuous meeting was capital."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "called in question",
-   "this day's uproar",
-   "no cause to give",
-   "defendants, not plaintiffs"
+   "a capital offence",
+   "the loss of their liberties",
+   "this concourse"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
- "41": {
-  "voices": [
-   "A.T. Robertson",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson explains what the formal dismissal accomplished legally and argues from the vividness of the account for an eyewitness source in Aristarchus; Barnes notes the word usually rendered church applied to a riotous assemblage."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks that the dismissal followed the speech and its arguments."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke calls it another proof that the word covers any assembly, and closes with reflections on the power of right words, the blessing of civil law, and gain as the root of most outcry against reformation."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem builds a point of catechesis on this very verse, that since the word is used of a mob in a theatre one must ask not merely for the Church but for the catholic Church."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "he dismissed the assembly",
-   "the word ecclesia",
-   "an eyewitness behind Luke",
-   "gain behind the outcry"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-15",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2912,6 +3715,76 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.57
+   }
+  }
+ },
+ "41": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Cyril of Jerusalem",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson explains the legal effect of the formal dismissal and argues from the account's vividness for an eyewitness in Aristarchus; Barnes notes the word usually rendered church is applied to a riotous assemblage."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the dismissal followed the speech and delivered Paul and his companions."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the word covers any assembly, and closes with reflections on law, opposition and the self-interest behind outcries against revival."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sees God keeping his church from ruin by friends and foes alike."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem builds a point of catechesis on the verse: since the word is used of a mob, one must ask for the Catholic Church."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "he dismissed the assembly",
+   "the word ecclesia",
+   "an eyewitness behind Luke",
+   "God keeps his church by friends and foes"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.53
    }
   }
  }
