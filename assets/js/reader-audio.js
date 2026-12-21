@@ -18,6 +18,7 @@
 import {
   speechSupported, warmVoices, getRate, setRate, createPlayer, voiceSelect, pickVoice, describeError
 } from './speech.js';
+import { normalizeBook, getVersion } from './core.js';
 
 var _verses   = [];          // ordered .reader-verse elements being read
 var _btn      = null;
@@ -80,7 +81,10 @@ function _play() {
   _showMessage('');
   if (_voiceSel) { var fresh = _makeVoiceSel(lang); _voiceSel.replaceWith(fresh); _voiceSel = fresh; }
   _armObserver();
-  var items = _verses.map(function (v) { return { text: _verseText(v), lang: _langOf(v) }; });
+  var items = _verses.map(function (v) {
+    return { text: _verseText(v), lang: _langOf(v),
+      ref: { book: normalizeBook(v.getAttribute('data-book') || ''), ch: +v.getAttribute('data-ch'), v: +v.getAttribute('data-v') } };
+  });
   var start = (_player.index >= 0 && _player.index < _verses.length) ? _player.index : _firstVisibleIndex();
   _player.play(items, start);
 }
@@ -198,6 +202,7 @@ export function initReaderAudio() {
   }
   warmVoices();
   _player = createPlayer({
+    version: getVersion,
     onItem: function (i) { _highlight(i); _updateUi(_player.state); },
     onProgress: function (m) { _showMessage(m); _updateUi(_player.state); },
     onState: function (state, msg) {

@@ -58,6 +58,9 @@ credentials.*
 # Astro
 /.astro/
 
+# The recorded reading (Souer, ~600 MB) lives on the household box only, beside the site.
+/data/audio/
+
 # Bible texts: only versions approved for the public site (see tools/check-bible-versions.mjs)
 /data/bible/*/
 !/data/bible/KJV/

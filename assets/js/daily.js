@@ -312,6 +312,7 @@ function _dailyWireListen(root, passages) {
   var lang = vmeta.lang || 'en';
   bar.querySelector('.daily-listen-bar__voice').appendChild(voiceSelect(lang, function () { p.restartItem(); }));
   var p = _dailyPlayer = createPlayer({
+    version: function () { return ver; },
     onItem: function (i) { status.textContent = labels[i] || ''; },
     onProgress: function (m) { if (m) say(m); else if (!msg.hidden) say(''); },
     onState: function (s, m) {
@@ -337,7 +338,8 @@ function _dailyWireListen(root, passages) {
             var its = [{ text: ref + '.', lang: 'en' }];
             labels.push(ref);
             vs.forEach(function (v) {
-              its.push({ text: String(v.text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), lang: lang });
+              its.push({ text: String(v.text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), lang: lang,
+                ref: { book: pr.bookId, ch: v.chapter, v: v.verse } });
               labels.push(v.ref);
             });
             p.append(its);

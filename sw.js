@@ -445,6 +445,9 @@ self.addEventListener('fetch', function (e) {
     return;
   }
   if (path.indexOf('/data/tts/') !== -1) return;
+  // The recorded reading (recorded-voice.js, box only): chapters play by range requests and
+  // are far too large to keep; the network serves them straight.
+  if (path.indexOf('/data/audio/') !== -1) return;
 
   // JSON data files → cache-first in this dataset's own bucket (so a new version of one
   // dataset doesn't touch the others). _dataCacheForPath maps the URL to bsw-data-{seg}-{ver}.

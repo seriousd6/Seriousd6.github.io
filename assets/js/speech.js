@@ -14,6 +14,7 @@
 'use strict';
 
 import { NATURAL_VOICES, NATURAL_SIZE_MB, naturalSupported, naturalDownloaded, createNaturalPlayer } from './natural-voice.js';
+import { recordedAvailable, recordedKnown, createRecordedPlayer, RECORDED_ID, RECORDED_LABEL, RECORDED_VERSION } from './recorded-voice.js';
 
 var _synth = (typeof window !== 'undefined') ? window.speechSynthesis : null;
 var RATE_KEY = 'bsw_reader_tts_rate';
@@ -27,6 +28,7 @@ export function speechSupported() {
 
 // Ask for the voice list early; browsers fill it in asynchronously.
 export function warmVoices() {
+  recordedAvailable();                     // so a chosen recording is known before Listen
   if (!speechSupported()) return;
   _synth.getVoices();
   if (_synth.addEventListener) _synth.addEventListener('voiceschanged', function () { _synth.getVoices(); });
@@ -74,6 +76,13 @@ export function naturalChoice(lang) {
   return NATURAL_VOICES.some(function (v) { return v.id === id; }) ? id : null;
 }
 
+// The recorded reading (recorded-voice.js) when it is chosen and this site has it. English
+// only; it reads only the version it was recorded from (createPlayer's version option).
+export function recordedChoice(lang) {
+  if (_base(lang) !== 'en' || !recordedKnown()) return null;
+  return localStorage.getItem('bsw_tts_voice_en') === 'recorded:' + RECORDED_ID ? RECORDED_ID : null;
+}
+
 // The saved voice for this language if the device still has it, otherwise the best
 // on-device voice. null = no voice list yet (let the browser choose); false = the
 // device has no voice for this language at all.
@@ -102,8 +111,18 @@ export function voiceSelect(lang, onChange) {
   sel.setAttribute('aria-label', 'Reading voice');
   function fill() {
     var list = voicesFor(lang).slice().sort(function (a, b) { return _score(b) - _score(a); });
-    var cur = pickVoice(lang), nat = naturalChoice(lang);
+    var cur = pickVoice(lang), nat = naturalChoice(lang), rec = recordedChoice(lang);
     sel.innerHTML = '';
+    if (_base(lang) === 'en' && recordedKnown()) {
+      var rg = document.createElement('optgroup');
+      rg.label = 'Recorded reading (' + RECORDED_VERSION + ' only)';
+      var ro = document.createElement('option');
+      ro.value = 'recorded:' + RECORDED_ID; ro.textContent = RECORDED_LABEL;
+      if (rec) ro.selected = true;
+      rg.appendChild(ro);
+      sel.appendChild(rg);
+      if (!naturalSupported() && list.length) { var dg0 = document.createElement('optgroup'); dg0.label = 'This device\u2019s voices'; sel.appendChild(dg0); }
+    }
     if (_base(lang) === 'en' && naturalSupported()) {
       var g = document.createElement('optgroup');
       g.label = naturalDownloaded() ? 'Natural voices (work offline)' : 'Natural voices (download about ' + NATURAL_SIZE_MB + ' MB once)';
@@ -128,11 +147,12 @@ export function voiceSelect(lang, onChange) {
       var o = document.createElement('option');
       o.value = v.name;
       o.textContent = v.name.replace(/^Microsoft |^Google /, '') + (v.localService ? '' : ' (needs internet)');
-      if (!nat && cur && cur.name === v.name) o.selected = true;
+      if (!nat && !rec && cur && cur.name === v.name) o.selected = true;
       target.appendChild(o);
     });
   }
   fill();
+  if (_base(lang) === 'en') recordedAvailable().then(function (ok) { if (ok) fill(); });
   if (speechSupported() && _synth.addEventListener) _synth.addEventListener('voiceschanged', fill);
   sel.addEventListener('change', function () { setVoice(lang, sel.value); if (onChange) onChange(); });
   sel.refill = fill;
@@ -173,8 +193,12 @@ function _deviceSpeak(it, onend, onfail) {
 //   onItem(i)               — item i is being read
 //   onState(state, message) — 'playing' | 'paused' | 'stopped'; message when it stopped on a fault
 //   onProgress(message)     — natural voice loading ('' when done)
-// The natural voice (natural-voice.js) reads when one is chosen for English; otherwise
-// the device's voices. Both engines share this interface; play() picks one.
+//   version()               — the Bible version being read (so the recording plays only
+//                             for the version it was recorded from)
+// Items may carry ref: { book: bookId, ch, v } for the recorded reading.
+// The recorded reading (recorded-voice.js) plays when it is chosen and the version
+// matches; the natural voice (natural-voice.js) when one is chosen for English;
+// otherwise the device's voices. All share this interface; play() picks one.
 export function createPlayer(opts) {
   opts = opts || {};
   var quiet = false;
@@ -185,9 +209,12 @@ export function createPlayer(opts) {
     onDone: function () { if (opts.onDone) opts.onDone(); },
     deviceSpeak: _deviceSpeak
   };
-  var dev = _createDevicePlayer(wrapped), nat = null, natId = null, cur = dev;
+  var dev = _createDevicePlayer(wrapped), nat = null, natId = null, rec = null, cur = dev;
   function want(items) {
     var first = (items && items[0]) || {};
+    if (recordedChoice(first.lang || 'en') && opts.version && opts.version() === RECORDED_VERSION) {
+      return rec || (rec = createRecordedPlayer(wrapped));
+    }
     var id = naturalChoice(first.lang || 'en');
     if (!id) return dev;
     if (!nat || natId !== id) { if (nat) nat.stop(); nat = createNaturalPlayer(id, wrapped); natId = id; }

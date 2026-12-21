@@ -20,7 +20,7 @@ OUT = DATA / 'offline-manifest.json'
 # Read only by the writing scripts, never by a page: source texts, tags and notes the build or the authors work from.
 EXCLUDE = ('data/commentary/cow-sources/', 'data/commentary/cow-synthesis-tags/', 'data/translation/notes/',
            'data/red-letter-sources/', 'data/library/responses/', 'data/encyclopedia/responses/', 'data/offline-manifest.json',
-           'data/tts/')
+           'data/tts/', 'data/audio/')
 
 
 def other_language_bibles():
@@ -37,7 +37,7 @@ GROUPS = [
     ('bible', 'Bibles in English', 'KJV, BSB, WEB, ASV, MSB and LSV, the Apocrypha, and the reader',
      ['data/bible/KJV/', 'data/bible/BSB/', 'data/bible/WEB/', 'data/bible/ASV/', 'data/bible/MSB/', 'data/bible/LSV/',
       'data/bible-apocrypha/', 'data/bible/books.json', 'data/versions/', 'data/paragraphs/', 'data/books/', 'data/books-content.json',
-      'data/sections-', 'data/apocrypha-', 'data/languages/'],
+      'data/sections-', 'data/apocrypha-', 'data/languages/', 'data/audio-recordings.json'],
      ['read/', 'compare/', 'apocrypha/']),
     ('bible-languages', 'Bibles in other languages', 'Spanish, French, German, Portuguese, Russian, Chinese, Japanese, Korean, Arabic and more',
      [f'data/bible/{v}/' for v in sorted(LANG)], []),
