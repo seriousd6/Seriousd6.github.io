@@ -743,6 +743,113 @@ function _cycleLegend(d) {
     (d.end ? '<p class="bp-diagram__caption"><em>"' + _e(d.end.quote) + '"</em> ' + _refSpan(d.end.ref) + '</p>' : '');
 }
 
+// ── Acts (rings of Acts 1:8, then a timeline of the years with Paul's letters) ─────────────────
+// d.rings: three {label, chapters, events}; d.phases: [from, to, label, ring, ref]; d.after: the
+// years after Acts; d.fixed: dates fixed outside the Bible; d.letters: [year, label, where, a, ref, alt].
+function _actsRingsSvg(d) {
+  var W = 660, H = 300, C = [150, 150], R = [52, 98, 144], out = [];
+  for (var i = 2; i >= 0; i--) out.push('<circle class="bp-dg-ring is-r' + i + '" cx="' + C[0] + '" cy="' + C[1] + '" r="' + R[i] + '"/>');
+  d.rings.forEach(function (r, i) {
+    var ly = i === 0 ? C[1] - 4 : C[1] - (R[i] + R[i - 1]) / 2 - 4;
+    out.push('<text class="bp-dg-ring-label" x="' + C[0] + '" y="' + ly + '">' + _e(r.label) + '</text>');
+    out.push('<text class="bp-dg-ring-ch" x="' + C[0] + '" y="' + (ly + 13) + '">' + _e(r.chapters) + '</text>');
+    var top = 20 + i * 92;
+    out.push('<text class="bp-dg-ring-head is-r' + i + '" x="324" y="' + (top + 8) + '">' + _e(r.label) + ' · ' + _e(r.chapters) + '</text>');
+    r.events.forEach(function (ev, j) {
+      out.push('<text class="bp-dg-ring-ev" x="334" y="' + (top + 25 + j * 14) + '">· ' + _e(ev) + '</text>');
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--rings" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="Acts 1:8: ' + _e(d.rings.map(function (r) { return r.label + ', ' + r.chapters; }).join('; ')) + '">' + out.join('') + '</svg>';
+}
+
+// Spread labels that want to sit at ys so that no two are closer than gap; returns the new ys.
+function _spread(ys, gap, min) {
+  var out = [], last = -1e9;
+  ys.forEach(function (y) { var v = Math.max(y, last + gap, min || -1e9); out.push(v); last = v; });
+  return out;
+}
+
+function _actsTimelineSvg(d, slug) {
+  var K = 22, TOP = 34, AX = 52, BAR = 60, PL = 84, LD = 330, LL = 344, W = 660, out = [];
+  var Y = function (yr) { return TOP + (yr - d.from) * K; };
+  var H = Y(d.to) + 16;
+  out.push('<text class="bp-dg-head is-start" x="' + PL + '" y="16">In Acts</text>');
+  out.push('<text class="bp-dg-head is-start" x="' + LL + '" y="16">Paul\'s letters, where he wrote them</text>');
+  for (var yr = d.from; yr <= d.to; yr += 2) {
+    out.push('<line class="bp-dg-tick" x1="' + (AX - 4) + '" x2="' + AX + '" y1="' + Y(yr) + '" y2="' + Y(yr) + '"/>');
+    out.push('<text class="bp-dg-year" x="' + (AX - 8) + '" y="' + (Y(yr) + 4) + '">AD ' + yr + '</text>');
+  }
+  out.push('<line class="bp-dg-axis" x1="' + AX + '" x2="' + AX + '" y1="' + TOP + '" y2="' + Y(d.to) + '"/>');
+  // fixed dates: a dashed rule across both columns
+  d.fixed.forEach(function (f) {
+    out.push('<line class="bp-dg-fixed" x1="' + (AX - 4) + '" x2="' + (BAR + 18) + '" y1="' + Y(f.y) + '" y2="' + Y(f.y) + '"/>');
+    out.push('<line class="bp-dg-fixed" x1="' + (LD - 14) + '" x2="' + (LD + 10) + '" y1="' + Y(f.y) + '" y2="' + Y(f.y) + '"/>');
+  });
+  // left column: phases and fixed dates share one list of labels
+  var left = d.phases.map(function (p) { return {y: Y((p[0] + p[1]) / 2), p: p}; })
+    .concat((d.after || []).map(function (p) { return {y: Y((p[0] + p[1]) / 2), p: p, after: true}; }))
+    .concat(d.fixed.map(function (f) { return {y: Y(f.y), f: f}; }))
+    .sort(function (a, b) { return a.y - b.y; });
+  var ly = _spread(left.map(function (l) { return l.y; }), 15, TOP + 4);
+  d.phases.forEach(function (p) {
+    out.push('<rect class="bp-dg-phase is-r' + p[3] + '" x="' + BAR + '" y="' + Y(p[0]) + '" width="14" height="' + Math.max(3, (p[1] - p[0]) * K - 1) + '" rx="2"><title>' +
+      _e(p[2] + ' — ' + p[4]) + '</title></rect>');
+  });
+  (d.after || []).forEach(function (p) {
+    out.push('<rect class="bp-dg-phase is-after" x="' + BAR + '" y="' + Y(p[0]) + '" width="14" height="' + ((p[1] - p[0]) * K) + '" rx="2"/>');
+  });
+  left.forEach(function (l, i) {
+    var y = ly[i];
+    if (Math.abs(y - l.y) > 2) out.push('<path class="bp-dg-lead" d="M' + (BAR + 16) + ' ' + l.y + 'L' + (PL - 3) + ' ' + (y - 4) + '"/>');
+    if (l.f) out.push('<text class="bp-dg-fixed-label" x="' + PL + '" y="' + y + '">' + _e(l.f.label) + ', AD ' + _e(l.f.when || String(l.f.y)) +
+      (l.f.ref ? ' (' + _e(l.f.ref) + ')' : '') + '</text>');
+    else out.push('<text class="bp-dg-phase-label' + (l.after ? ' is-after' : '') + '" x="' + PL + '" y="' + y + '">' + _e(l.p[2]) +
+      ' <tspan class="bp-dg-phase-ref">' + _e(l.after ? l.p[3] : l.p[4]) + '</tspan></text>');
+  });
+  // right column: the letters
+  var letters = d.letters.slice().sort(function (a, b) { return a[0] - b[0]; });
+  var ry = _spread(letters.map(function (L) { return Y(L[0]); }), 28, TOP + 4);
+  letters.forEach(function (L, i) {
+    var y0 = Y(L[0]), y = ry[i], cur = L[3] && L[3] === slug;
+    out.push('<circle class="bp-dg-letter-dot' + (L[5] ? ' is-alt' : '') + '" cx="' + LD + '" cy="' + y0 + '" r="4.5"/>');
+    if (Math.abs(y - y0) > 2) out.push('<path class="bp-dg-lead" d="M' + (LD + 5) + ' ' + y0 + 'L' + (LL - 3) + ' ' + (y - 4) + '"/>');
+    var inner = '<text class="bp-dg-letter' + (cur ? ' is-current' : '') + '" x="' + LL + '" y="' + y + '">' + _e(L[1]) + '</text>' +
+      '<text class="bp-dg-letter-where" x="' + LL + '" y="' + (y + 13) + '">' + _e(L[2]) + ' · about AD ' + Math.floor(L[0]) + '</text>';
+    out.push(_link(L[3], inner, L[1] + ', ' + L[2] + ' — ' + L[4], 'bp-dg-letter-g' + (cur ? ' is-current' : '')));
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--acts" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="Timeline of Acts, AD ' + d.from + ' to ' + d.to + ', with Paul\'s letters">' + out.join('') + '</svg>';
+}
+
+function _actsLegend() {
+  var sw = function (cls, text) { return '<span class="bp-diagram__key"><i class="bp-dg-swatch ' + cls + '"></i>' + _e(text) + '</span>'; };
+  return '<p class="bp-diagram__legend">' + sw('is-r0', 'Jerusalem') + sw('is-r1', 'Judea and Samaria') + sw('is-r2', 'To the ends of the earth') +
+    sw('is-after', 'After Acts') + '<span class="bp-diagram__key"><i class="bp-dg-swatch is-fixed"></i>Date fixed outside the Bible</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch is-alt"></i>Other possible date</span></p>';
+}
+
+// ── Compare (one set of names in several lists) ─────────────────────────────────────────────
+// d.cols: [{label, ref}]; d.groups: [{label, rows: [{who, a, note, cells: [[place, name]]}]}].
+function _compareHtml(d, slug) {
+  var link = function (a, text) {
+    return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(text) + '</a>' : _e(text);
+  };
+  var n = d.cols.length + 1;
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare"><thead><tr><th scope="col">Apostle</th>' +
+    d.cols.map(function (c) { return '<th scope="col">' + _refSpan(c.ref) + '</th>'; }).join('') + '</tr></thead>' +
+    d.groups.map(function (g, gi) {
+      return '<tbody class="is-g' + gi + '"><tr class="bp-dg-cmp-group"><th colspan="' + n + '" scope="rowgroup">' + _e(g.label) + '</th></tr>' +
+        g.rows.map(function (r) {
+          return '<tr' + (r.a && r.a === slug ? ' class="is-current"' : '') + '><th scope="row">' + link(r.a, r.who) +
+            (r.note ? '<span class="bp-dg-cmp-note">' + _e(r.note) + '</span>' : '') + '</th>' +
+            r.cells.map(function (c) {
+              return '<td>' + (c[0] ? '<b class="bp-dg-cmp-n">' + c[0] + '</b> ' : '') + _e(c[1]) + '</td>';
+            }).join('') + '</tr>';
+        }).join('') + '</tbody>';
+    }).join('') + '</table></div>';
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -758,6 +865,9 @@ function _figureHtml(d, open, slug) {
   var body = d.kind === 'days' ? _daysHtml(d, slug) : d.kind === 'chain' ? _chainHtml(d, slug)
            : d.kind === 'cycle' ? '<div class="bp-diagram__scroll" tabindex="0">' + _cycleSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _judgeBarsSvg(d, slug) + '</div>' + _cycleLegend(d)
+           : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
+             '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
+           : d.kind === 'compare' ? _compareHtml(d, slug)
            : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
   if (!body) return '';
   var refs = (d.refs || []).map(_refSpan).join('; ');

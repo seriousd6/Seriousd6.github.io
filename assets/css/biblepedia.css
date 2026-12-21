@@ -557,14 +557,14 @@
 
 .bp-article__layout {
   display: grid;
-  grid-template-columns: 1fr 300px;
+  grid-template-columns: minmax(0, 1fr) 300px;
   gap: 1.75rem;
   align-items: start;
 }
 
 @media (max-width: 860px) {
   .bp-article__layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   /* Article text FIRST on phones. The old `order: -1` floated the sidebar
      above the article — fine when it was one small Quick Info box, but the
@@ -2212,6 +2212,48 @@ a.bp-dg-judge:hover .bp-dg-judge-name, a.bp-dg-judge:focus .bp-dg-judge-name { t
 .bp-dg-jbar.is-rest, .bp-dg-swatch.is-rest { fill: var(--dg-right); background: var(--dg-right); }
 .bp-dg-jbar.is-judged, .bp-dg-swatch.is-judged { fill: var(--dg-prophet); background: var(--dg-prophet); }
 .bp-dg-jbar.is-king, .bp-dg-swatch.is-king { fill: var(--dg-none); background: var(--dg-none); }
+
+/* acts: rings and timeline */
+.bp-diagram { --dg-r0: #b7791f; --dg-r1: #2f7d4f; --dg-r2: #4a5fc1; }
+[data-theme="dark"] .bp-diagram { --dg-r0: #e0a84a; --dg-r1: #5cbf85; --dg-r2: #8c9cf0; }
+.bp-dg-ring { stroke-width: 2; fill-opacity: .14; }
+.bp-dg-ring.is-r0 { fill: var(--dg-r0); stroke: var(--dg-r0); fill-opacity: .3; }
+.bp-dg-ring.is-r1 { fill: var(--dg-r1); stroke: var(--dg-r1); }
+.bp-dg-ring.is-r2 { fill: var(--dg-r2); stroke: var(--dg-r2); }
+.bp-dg-ring-label { text-anchor: middle; font-weight: 700; font-size: 12.5px; }
+.bp-dg-ring-ch { text-anchor: middle; font-size: 11.5px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-ring-head { font-weight: 700; font-size: 13.5px; }
+.bp-dg-ring-head.is-r0 { fill: var(--dg-r0) !important; } .bp-dg-ring-head.is-r1 { fill: var(--dg-r1) !important; } .bp-dg-ring-head.is-r2 { fill: var(--dg-r2) !important; }
+.bp-dg-ring-ev { font-size: 12.5px; }
+.bp-dg-axis { stroke: var(--dg-line); stroke-width: 1.2; }
+.bp-dg-fixed { stroke: var(--dg-evil); stroke-width: 1; stroke-dasharray: 4 4; opacity: .7; }
+.bp-dg-fixed-label { font-size: 12px; font-style: italic; fill: var(--dg-evil) !important; }
+.bp-dg-phase.is-r0, .bp-dg-swatch.is-r0 { fill: var(--dg-r0); background: var(--dg-r0); }
+.bp-dg-phase.is-r1, .bp-dg-swatch.is-r1 { fill: var(--dg-r1); background: var(--dg-r1); }
+.bp-dg-phase.is-r2, .bp-dg-swatch.is-r2 { fill: var(--dg-r2); background: var(--dg-r2); }
+.bp-dg-phase.is-after { fill: none; stroke: var(--dg-none); stroke-width: 1.5; stroke-dasharray: 3 2; }
+.bp-dg-swatch.is-after { border: 1.5px dashed var(--dg-none); }
+.bp-dg-swatch.is-fixed { height: 0; border-top: 2px dashed var(--dg-evil); border-radius: 0; vertical-align: middle; }
+.bp-dg-swatch.is-alt { border: 1.5px solid var(--dg-cur); border-radius: 50%; }
+.bp-dg-phase-label { font-size: 12.5px; }
+.bp-dg-phase-label.is-after { font-style: italic; }
+.bp-dg-phase-ref { font-size: 11.5px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-lead { fill: none; stroke: var(--dg-line); stroke-width: .8; }
+.bp-dg-letter-dot { fill: var(--dg-cur); }
+.bp-dg-letter-dot.is-alt { fill: var(--color-surface, #fff); stroke: var(--dg-cur); stroke-width: 1.5; }
+.bp-dg-letter { font-weight: 700; font-size: 13px; }
+.bp-dg-letter-where { font-size: 11.5px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { text-decoration: underline; fill: var(--dg-cur); }
+.bp-dg-letter.is-current { fill: var(--dg-cur) !important; }
+
+/* compare: the twelve in four lists */
+.bp-diagram__compare tbody th { width: 24%; min-width: 9rem; }
+.bp-diagram__compare td { min-width: 6.5rem; }
+.bp-dg-cmp-group th { background: var(--dg-node); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; font-weight: 700; }
+.bp-dg-cmp-note { display: block; font-weight: 400; font-size: .8rem; font-style: italic; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-dg-cmp-n { display: inline-block; min-width: 1.5em; text-align: center; border-radius: 999px; background: var(--dg-node);
+  border: 1px solid var(--color-border, #ccc); font-size: .75rem; margin-right: .2rem; }
+.bp-diagram__compare tr.is-current th, .bp-diagram__compare tr.is-current td { background: color-mix(in srgb, var(--dg-cur) 12%, transparent); }
 
 /* ── Long browse lists: count and letter bar ─────────────────────────────── */
 .bp-browse-count {

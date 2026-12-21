@@ -814,14 +814,191 @@ judges = {
     "members": ["othniel", "ehud", "shamgar", "deborah", "barak", "gideon", "abimelech", "tola", "jair", "jephthah", "ibzan", "elon", "abdon", "samson"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges)
+# ── 13. Levi, the priests and the high priests ──────────────────────────────────────────────
+N = []
+n("levi", "Levi", 3.0, 0, "Genesis 29:34; Exodus 6:16", sub=["Jacob's third son"])
+n("gershon", "Gershon", 0.9, 1, "Exodus 6:17; Numbers 3:21-26", sub=["clans of Libni", "and Shimei"])
+n("kohath", "Kohath", 3.0, 1, "Exodus 6:18; Numbers 3:27-31", sub=["carried the", "holy things"])
+n("merari", "Merari", 5.4, 1, "Exodus 6:19; Numbers 3:33-37", sub=["clans of Mahli", "and Mushi"])
+n("jochebed", "Jochebed", 1.0, 2, "Exodus 6:20; Numbers 26:59", sub=["a daughter", "of Levi"])
+n("amram", "Amram", 2.1, 2, "Exodus 6:18, 20")
+n("izhar", "Izhar", 3.2, 2, "Exodus 6:18, 21")
+n("hebron", "Hebron", 4.3, 2, "Exodus 6:18", a="")
+n("uzziel", "Uzziel", 5.4, 2, "Exodus 6:18, 22")
+n("miriam", "Miriam", 0.2, 3, "Numbers 26:59; Exodus 15:20", sub=["the prophetess"])
+n("elisheba", "Elisheba", 1.3, 3, "Exodus 6:23", sub=["sister of Nahshon", "of Judah"])
+n("aaron", "Aaron", 2.4, 3, "Exodus 28:1; Numbers 20:28", sub=["the first", "high priest"])
+n("moses", "Moses", 3.5, 3, "Exodus 2:1-10; 6:20")
+n("korah", "Korah", 4.6, 3, "Exodus 6:21; Numbers 16", sub=["rebelled against", "Moses and Aaron"])
+n("nadab", "Nadab", 0.6, 4, "Leviticus 10:1-2", sub=["died before", "the LORD"])
+n("abihu", "Abihu", 1.6, 4, "Leviticus 10:1-2", sub=["died before", "the LORD"])
+n("eleazar", "Eleazar", 2.7, 4, "Numbers 3:32; 20:28", sub=["high priest", "after Aaron"])
+n("ithamar", "Ithamar", 3.8, 4, "Numbers 4:28, 33", sub=["over Gershon", "and Merari"])
+n("phinehas", "Phinehas", 2.7, 5, "Numbers 25:11-13", sub=["\"a covenant of", "permanent priesthood\""])
+n("eli", "Eli", 3.8, 5, "1 Samuel 1-4; 14:3", sub=["high priest", "at Shiloh"])
+n("zadok", "Zadok", 2.7, 6, "1 Chronicles 6:4-8; 1 Kings 2:35", sub=["high priest", "under Solomon"])
+n("abiathar", "Abiathar", 3.8, 6, "1 Samuel 22:20; 1 Kings 2:27", sub=["banished by", "Solomon"])
+levi = {
+    "id": "levi-and-the-priests", "kind": "tree",
+    "title": "Levi, the priests and the high priests",
+    "caption": "Levi's three sons gave the three clans of Levites who served at the tabernacle (Numbers 3). From Kohath came Amram, the father of Aaron, "
+               "Moses and Miriam; Aaron's sons were the priests, and the high priesthood passed from Aaron to Eleazar (Numbers 20:28). Dashed lines "
+               "skip generations: Zadok descends from Phinehas (1 Chronicles 6:4-8), and Abiathar from Eli, whose line came from Ithamar "
+               "(1 Chronicles 24:3; 1 Samuel 14:3; 22:20). When Solomon banished Abiathar and set Zadok in his place, \"the word that the LORD had "
+               "spoken at Shiloh against the house of Eli\" was fulfilled (1 Kings 2:27, 35). The table above gives the high priests named in "
+               "Scripture, to Christ.",
+    "unit": [118, 82], "box": [110, 58],
+    "nodes": N,
+    "families": [{"from": "levi", "to": ["gershon", "kohath", "merari"]}, {"from": "kohath", "to": ["amram", "izhar", "hebron", "uzziel"]},
+                 {"from": "jochebed", "to": ["miriam", "aaron", "moses"]}, {"from": "izhar", "to": ["korah"]},
+                 {"from": "elisheba", "to": ["nadab", "abihu", "eleazar", "ithamar"]}, {"from": "eleazar", "to": ["phinehas"]},
+                 {"from": "ithamar", "to": ["eli"], "dashed": True}, {"from": "phinehas", "to": ["zadok"], "dashed": True},
+                 {"from": "eli", "to": ["abiathar"], "dashed": True}],
+    "marriages": [["jochebed", "amram"], ["elisheba", "aaron"]],
+    "table": {
+        "caption": "The high priests named in Scripture",
+        "head": ["When", "In turn"],
+        "rows": [
+            {"land": "In the wilderness", "a": None, "steps": [
+                {"label": "Aaron", "a": "aaron", "years": "", "ref": "Exodus 28:1"}, {"label": "Eleazar", "a": "eleazar", "years": "", "ref": "Numbers 20:28"},
+                {"label": "Phinehas", "a": "phinehas", "years": "", "ref": "Numbers 25:11-13"}]},
+            {"land": "Shiloh to David: the line of Ithamar", "a": None, "steps": [
+                {"label": "Eli", "a": "eli", "years": "judged forty years", "ref": "1 Samuel 4:18"},
+                {"label": "Ahimelech son of Ahitub, killed at Nob", "a": "ahimelech", "years": "", "ref": "1 Samuel 22:9-19"},
+                {"label": "Abiathar, beside Zadok under David", "a": "abiathar", "years": "", "ref": "1 Samuel 22:20; 2 Samuel 8:17"}]},
+            {"land": "Solomon to the exile: the line of Zadok", "a": None, "steps": [
+                {"label": "Zadok", "a": "zadok", "years": "", "ref": "1 Kings 2:35"}, {"label": "Azariah", "a": None, "years": "", "ref": "1 Kings 4:2"},
+                {"label": "Jehoiada, who crowned Joash", "a": "jehoiada", "years": "", "ref": "2 Kings 11:4-21"},
+                {"label": "Azariah, who withstood Uzziah", "a": None, "years": "", "ref": "2 Chronicles 26:17-20"},
+                {"label": "Hilkiah, who found the Book of the Law", "a": "hilkiah", "years": "", "ref": "2 Kings 22:8"},
+                {"label": "Seraiah, taken by the Babylonians", "a": "seraiah", "years": "", "ref": "2 Kings 25:18-21"},
+                {"label": "Jehozadak, into exile", "a": "jehozadak", "years": "", "ref": "1 Chronicles 6:15"}]},
+            {"land": "After the exile", "a": None, "steps": [
+                {"label": "Joshua (Jeshua) son of Jehozadak", "a": "jeshua", "years": "", "ref": "Haggai 1:1; Zechariah 3:1"},
+                {"label": "Joiakim", "a": None, "years": ""}, {"label": "Eliashib", "a": "eliashib", "years": "", "ref": "Nehemiah 3:1"},
+                {"label": "Joiada", "a": None, "years": ""}, {"label": "Jonathan", "a": None, "years": ""},
+                {"label": "Jaddua", "a": "jaddua", "years": "", "ref": "Nehemiah 12:10-11"}]},
+            {"land": "In the New Testament", "a": None, "steps": [
+                {"label": "Annas", "a": "annas", "years": "", "ref": "Luke 3:2; John 18:13"},
+                {"label": "Caiaphas, \"high priest that year\"", "a": "caiaphas", "years": "", "ref": "John 11:49-51"},
+                {"label": "Ananias, at Paul's trial", "a": None, "years": "", "ref": "Acts 23:2"}]},
+            {"land": "For ever", "a": "melchizedek", "steps": [
+                {"label": "Jesus the Son of God, \"a great high priest who has passed through the heavens\", \"a priest forever in the order of Melchizedek\"",
+                 "a": "high-priest", "years": "", "ref": "Hebrews 4:14; 7:17"}]},
+        ]},
+    "refs": ["Exodus 6:16-25", "Numbers 3", "1 Chronicles 6:1-15", "Hebrews 7:23-28"],
+    "articles": ["levites", "high-priest", "priest", "aaron"],
+}
+for row in levi["table"]["rows"]:
+    row["a"] = row["a"] if has(row["a"]) else None
+    for s in row["steps"]:
+        if s.get("a") and not has(s["a"]): s["a"] = None
+
+# ── 14. Acts: Jerusalem to the ends of the earth, with Paul's letters ───────────────────────
+acts = {
+    "id": "acts-and-letters", "kind": "acts",
+    "title": "Acts, from Jerusalem to Rome, with Paul's letters",
+    "caption": "\"...you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth\" (Acts 1:8): the book follows that "
+               "order. Below, the years of Acts and the letters Paul wrote along the way, each set where he was when he wrote it. Dates are about; "
+               "three are fixed by history outside the Bible: Herod Agrippa I died in AD 44 (Acts 12:23), Gallio was proconsul of Achaia about "
+               "AD 51-52 (Acts 18:12), and Festus followed Felix about AD 59 (Acts 24:27). The letters after Acts belong to the years after Paul's "
+               "release from his first imprisonment, as Eusebius records (Church History 2.22).",
+    "rings": [
+        {"label": "Jerusalem", "chapters": "Acts 1-7", "events": ["The Spirit at Pentecost (2:1-41)", "The church grows; the apostles before the council", "Stephen stoned (7:54-60)"]},
+        {"label": "Judea and Samaria", "chapters": "Acts 8-12", "events": ["The church scattered (8:1)", "Philip in Samaria (8:5)", "Saul turned on the Damascus road (9:3)",
+                                                                           "Cornelius and the Gentiles (10:44)", "\"first called Christians at Antioch\" (11:26)"]},
+        {"label": "To the ends of the earth", "chapters": "Acts 13-28", "events": ["Barnabas and Saul sent out (13:2-4)", "The council at Jerusalem (15)",
+                                                                                   "Three journeys round the Aegean", "Paul taken to Rome (27-28)"]},
+    ],
+    "from": 30, "to": 68,
+    "phases": [   # [from, to, label, ring 0-2, ref]
+        [30, 33, "Church in Jerusalem", 0, "Acts 1-7"], [33, 37, "Scattered; Saul turned", 1, "Acts 8-9"], [37, 44, "Cornelius; Antioch", 1, "Acts 10-12"],
+        [47, 48.6, "1st journey", 2, "Acts 13-14"], [49, 49.6, "Council", 2, "Acts 15"], [49.7, 52.4, "2nd journey", 2, "Acts 15:36-18:22"],
+        [52.6, 57.3, "3rd journey", 2, "Acts 18:23-21:16"], [57.4, 59.4, "Prisoner at Caesarea", 2, "Acts 21:27-26:32"], [59.5, 60.2, "Voyage", 2, "Acts 27-28:15"],
+        [60.2, 62.2, "Rome, two years", 2, "Acts 28:16-31"],
+    ],
+    "after": [[62.3, 67, "After Acts: freed; death in Rome", ""]],
+    "fixed": [{"y": 44, "label": "Herod Agrippa I dies", "ref": "Acts 12:23"}, {"y": 51.5, "when": "51-52", "label": "Gallio proconsul", "ref": "Acts 18:12"},
+              {"y": 59, "label": "Festus follows Felix", "ref": "Acts 24:27"}, {"y": 64, "label": "Nero's persecution", "ref": None}],
+    "letters": [   # [year, label, from where, article, ref, alt]
+        [48.7, "Galatians", "from Antioch, if early", "galatians-epistle-to", "Galatians 1:2", "early"],
+        [54.5, "Galatians", "from Ephesus, if late", "galatians-epistle-to", "Galatians 1:2", "late"],
+        [50.6, "1 Thessalonians", "from Corinth", "thessalonians-first-epistle-to-the", "1 Thessalonians 3:1-6", None],
+        [51.2, "2 Thessalonians", "from Corinth", "thessalonians-epistles-to-the", "2 Thessalonians 1:1", None],
+        [55.2, "1 Corinthians", "from Ephesus", "corinthians-first-epistle-to-the", "1 Corinthians 16:8", None],
+        [56.2, "2 Corinthians", "from Macedonia", "corinthians-second-epistle-to-the", "2 Corinthians 7:5", None],
+        [57.0, "Romans", "from Corinth", "romans-epistle-to-the", "Romans 15:25-26; 16:1", None],
+        [60.8, "Ephesians, Colossians, Philemon", "from Rome, in chains", "ephesians-epistle-to-the", "Ephesians 6:20; Colossians 4:18; Philemon 1:1", None],
+        [61.8, "Philippians", "from Rome", "philippians-epistle-to", "Philippians 1:13", None],
+        [63.0, "1 Timothy, Titus", "after release", "pastoral-epistles", "1 Timothy 1:3; Titus 1:5", None],
+        [66.0, "2 Timothy", "from Rome, the last", "timothy-second-epistle-to", "2 Timothy 4:6", None],
+    ],
+    "views": [
+        {"title": "Galatians: early or late",
+         "text": "If Paul wrote to the churches of southern Galatia he founded on the first journey (Acts 13-14), the letter may come from about AD 48, "
+                 "before the council of Acts 15, which would explain why he does not cite its decision; then it is his earliest letter. If he wrote "
+                 "to the Galatian people further north, it comes from the third journey, about AD 53-55. Both readings are held by faithful scholars."},
+        {"title": "The prison letters",
+         "text": "Ephesians, Colossians, Philemon and Philippians were written in chains (Ephesians 6:20; Philippians 1:13). The church has long placed "
+                 "them in Rome (Acts 28:30); some place one or more in Caesarea (Acts 24:27) or an imprisonment at Ephesus."},
+    ],
+    "refs": ["Acts 1:8", "Acts 13:1-3", "Acts 15:1-35", "Acts 28:30-31"],
+    "links": [{"label": "Paul's journeys on the time-lapse map", "href": "maps/timelapse/"}],
+    "articles": ["acts-of-the-apostles", "paul"],
+    "members": ["pentecost", "stephen", "cornelius", "antioch", "galatians-epistle-to", "romans-epistle-to-the", "corinthians-first-epistle-to-the",
+                "corinthians-second-epistle-to-the", "ephesians-epistle-to-the", "philippians-epistle-to", "colossians-epistle-to-the",
+                "thessalonians-first-epistle-to-the", "thessalonians-epistles-to-the", "timothy-first-epistle-to", "timothy-second-epistle-to",
+                "titus-epistle-to", "philemon-epistle-to", "pastoral-epistles"],
+}
+for L in acts["letters"]:
+    L[3] = L[3] if has(L[3]) else None
+
+# ── 15. The twelve apostles in the four lists ───────────────────────────────────────────────
+def ap(who, a, cells, note=None):
+    return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+apostles = {
+    "id": "twelve-apostles", "kind": "compare",
+    "title": "The twelve apostles in the four lists",
+    "caption": "The New Testament lists the Twelve four times. Each list falls into three groups of four, and each group always begins with the same man: "
+               "Peter, then Philip, then James son of Alphaeus. Within a group the order changes. The number is each man's place in that list, "
+               "and the names are as the BSB gives them. Judas Iscariot always comes last; Acts lists eleven, and the lot then fell to Matthias (Acts 1:26).",
+    "cols": [{"label": "Matthew", "ref": "Matthew 10:2-4"}, {"label": "Mark", "ref": "Mark 3:16-19"}, {"label": "Luke", "ref": "Luke 6:14-16"}, {"label": "Acts", "ref": "Acts 1:13"}],
+    "groups": [
+        {"label": "First four, led by Peter", "rows": [
+            ap("Peter", "peter", [[1, "Simon, called Peter"], [1, "Simon (whom He named Peter)"], [1, "Simon, whom He named Peter"], [1, "Peter"]], "\"first\" (Matthew 10:2)"),
+            ap("Andrew", "andrew", [[2, "Andrew"], [4, "Andrew"], [2, "Andrew"], [4, "Andrew"]], "Peter's brother"),
+            ap("James son of Zebedee", "james", [[3, "James son of Zebedee"], [2, "James son of Zebedee"], [3, "James"], [3, "James"]], "the first apostle killed (Acts 12:2)"),
+            ap("John", "john-the-apostle", [[4, "John"], [3, "John"], [4, "John"], [2, "John"]], "with James, \"Sons of Thunder\" (Mark 3:17)"),
+        ]},
+        {"label": "Second four, led by Philip", "rows": [
+            ap("Philip", "philip", [[5, "Philip"], [5, "Philip"], [5, "Philip"], [5, "Philip"]]),
+            ap("Bartholomew", "bartholomew", [[6, "Bartholomew"], [6, "Bartholomew"], [6, "Bartholomew"], [7, "Bartholomew"]],
+               "often taken to be Nathanael, whom Philip brought (John 1:45)"),
+            ap("Thomas", "thomas", [[7, "Thomas"], [8, "Thomas"], [8, "Thomas"], [6, "Thomas"]], "called Didymus, the Twin (John 21:2)"),
+            ap("Matthew", "matthew", [[8, "Matthew the tax collector"], [7, "Matthew"], [7, "Matthew"], [8, "Matthew"]], "also called Levi (Mark 2:14; Luke 5:27)"),
+        ]},
+        {"label": "Third four, led by James son of Alphaeus", "rows": [
+            ap("James son of Alphaeus", "james-the-less", [[9, "James son of Alphaeus"], [9, "James son of Alphaeus"], [9, "James son of Alphaeus"], [9, "James son of Alphaeus"]]),
+            ap("Thaddaeus, or Judas son of James", "thaddaeus", [[10, "Thaddaeus"], [10, "Thaddaeus"], [11, "Judas son of James"], [11, "Judas son of James"]],
+               "one man by two names; \"Judas (not Iscariot)\" (John 14:22)"),
+            ap("Simon the Zealot", "simon", [[11, "Simon the Zealot"], [11, "Simon the Zealot"], [10, "Simon called the Zealot"], [10, "Simon the Zealot"]]),
+            ap("Judas Iscariot", "judas", [[12, "Judas Iscariot, who betrayed Jesus"], [12, "Judas Iscariot, who betrayed Jesus"], [12, "Judas Iscariot, who became a traitor"], [None, "—"]],
+               "replaced by Matthias (Acts 1:26)"),
+        ]},
+    ],
+    "refs": ["Matthew 10:2-4", "Mark 3:16-19", "Luke 6:13-16", "Acts 1:13-26"],
+    "articles": ["apostles"],
+    "members": ["peter", "andrew", "john-the-apostle", "philip", "matthew", "bartholomew", "thomas", "thaddaeus", "james-the-less", "matthias", "nathanael"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
@@ -839,6 +1016,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
