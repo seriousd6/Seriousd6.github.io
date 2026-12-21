@@ -15,17 +15,20 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared | 99a3695d5 |
 | Old Testament | The camp of Israel around the tabernacle | `camp-of-israel` | Plan | 832619f97 |
 | Old Testament | The tabernacle and its court | `tabernacle` | Plan | b05c436cc |
+| Old Testament | The high priest's garments and the breastpiece | `high-priest-garments` | Drawing | eed23ec5c |
+| Old Testament | The Day of Atonement, step by step | `day-of-atonement-route` | Route on a plan | eed23ec5c |
 | Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | f08732787 |
 | Old Testament | Levi, the priests and the high priests | `levi-and-the-priests` | Family tree | 979a1ea16 |
-| Old Testament | The twenty-four priestly courses | `priestly-courses` | Ring | ddbcb6e48 |
+| Old Testament | The twenty-four priestly courses | `priestly-courses` | Ring | 687a2314d |
 | Old Testament | The judges: the cycle, and their years | `judges` | Cycle and chart | 832619f97 |
 | Old Testament | The house of Saul | `house-of-saul` | Family tree | f08732787 |
 | Old Testament | The house of David | `house-of-david` | Family tree | eebe020d0 |
-| Old Testament | The five books of Psalms | `five-books-of-psalms` | Five books compared | ddbcb6e48 |
+| Old Testament | The five books of Psalms | `five-books-of-psalms` | Five books compared | 687a2314d |
 | Old Testament | Solomon's temple | `solomons-temple` | Plan | eebe020d0 |
 | Old Testament | Kings of Israel and Judah, with the prophets | `kings-and-prophets` | Reigns in lanes | b05c436cc |
 | Old Testament | The house of Omri, and the two Jehorams | `house-of-omri` | Family tree | 832619f97 |
 | Old Testament | The exile and the returns | `exile` | Timeline to scale | 0df1bd4aa |
+| Old Testament | Nehemiah's wall: the gates and who built them | `nehemiahs-gates` | Gates in a ring | eed23ec5c |
 | Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
 | Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale | de9bc812f |
 | Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree | de9bc812f |
@@ -42,7 +45,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Across Scripture | The covenants of God, one after another | `covenants` | Chain of cards | fdf5b1a02 |
 | Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared | fdf5b1a02 |
 | Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture | 0df1bd4aa |
-| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared | ddbcb6e48 |
+| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared | 687a2314d |
 | Across Scripture | Which books are in the Bible: Protestant, Catholic and Orthodox | `canon-shelves` | Three churches compared | 38c721bd3 |
 | Across Scripture | Baptism: what Christians hold | `baptism-views` | Views side by side | ec2ad2371 |
 | Across Scripture | The Lord's Supper: what Christians hold | `lords-supper-views` | Views side by side | ec2ad2371 |
@@ -55,7 +58,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -67,9 +70,9 @@ Queue, cheapest first:
 - [x] 27 The seven councils, the error each answered, and who receives them (compare or timeline)
 - [x] 48 The five books of Psalms and their doxologies (compare)
 - [x] 50 The 24 priestly courses, and Abijah in Luke 1 (compare or ring)
-- [ ] 32 The high priest's garments and the breastplate grid (plan)
-- [ ] 33 The Day of Atonement traced on the tabernacle plan (plan)
-- [ ] 34 Nehemiah 3's gates and builders (plan; "approximate")
+- [x] 32 The high priest's garments and the breastplate grid (plan)
+- [x] 33 The Day of Atonement traced on the tabernacle plan (plan)
+- [x] 34 Nehemiah 3's gates and builders (plan; "approximate")
 - [ ] 19 The table of nations, Genesis 10 (tree; "usually linked with")
 - [ ] 26 Daniel 11: kings of the north and south (lanes; three readings of 11:36-45)
 - [ ] 39 Daniel 2's statue beside Daniel 7's beasts (concept)
