@@ -886,7 +886,8 @@ function _figureHtml(d, open, slug) {
     (d.kind === 'wheel' && d.also ? '<p class="bp-diagram__caption">' + _e(d.also) + '</p>' : '') +
     (d.kind === 'weeks' ? _weeksNotes(d) : '') +
     (d.kind === 'days' ? '' : '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>') +
-    (refs || links ? '<p class="bp-diagram__foot">' + (refs ? 'Read: ' + refs : '') + (refs && links ? ' · ' : '') + links + '</p>' : '') +
+    '<p class="bp-diagram__foot">' + (refs ? 'Read: ' + refs + ' · ' : '') + (links ? links + ' · ' : '') +
+      '<a href="' + _e(BIBLEPEDIA_URL + '?cat=diagrams') + '">All diagrams</a></p>' +
     '</details>';
 }
 
@@ -904,6 +905,28 @@ export function renderDiagrams(mount, slug) {
     })).then(function (ds) {
       ds = ds.filter(Boolean);
       if (!ds.length) return;
+      _mount(mount, ds, slug);
+    });
+  });
+}
+
+// The list of every diagram, for the browse page: [{section, id, title, kind, blurb, articles}].
+export function loadCatalog() {
+  return _loadIndex().then(function (ix) { return ix.catalog || []; });
+}
+
+// Draw one diagram, open, into mount (the browse page). Resolves false when it cannot be loaded.
+export function renderDiagram(mount, id) {
+  return fetch(DIR + encodeURIComponent(id) + '.json').then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { return null; })
+    .then(function (d) {
+      if (!d || !mount) return false;
+      _mount(mount, [[d, true]], '');
+      return true;
+    });
+}
+
+function _mount(mount, ds, slug) {
       mount.innerHTML = ds.map(function (x) { return _figureHtml(x[0], x[1], slug); }).join('');
       ds.forEach(function (x) {
         if (x[0].kind === 'plan' || x[0].kind === 'wheel') _wirePlan(mount.querySelector('#diagram-' + x[0].id), x[0]);
@@ -922,6 +945,4 @@ export function renderDiagrams(mount, slug) {
         if (det.open) setTimeout(show, 0);
         det.addEventListener('toggle', function () { if (det.open) show(); });
       });
-    });
-  });
 }

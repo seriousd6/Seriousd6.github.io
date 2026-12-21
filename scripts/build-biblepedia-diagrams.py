@@ -1,5 +1,6 @@
 """Write data/biblepedia/diagrams/*.json (patriarchs and Herods trees, kings and prophets lanes, tabernacle plan,
 the genealogy of Jesus in Matthew and Luke, Passion week day by day) and index.json."""
+import re
 import json, os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data", "biblepedia", "diagrams")
@@ -1012,10 +1013,39 @@ for d in ALL:
     for x in _items(d):
         if x.get("a") and x["a"] not in idx and d["id"] not in members.get(x["a"], []):
             members.setdefault(x["a"], []).append(d["id"])
+# The browse page (Biblepedia > Diagrams): every diagram in story order, in three sections.
+KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
+              "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
+              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared"}
+SECTIONS = [("Old Testament", ["patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "kings-and-prophets", "house-of-omri", "feasts"]),
+            ("New Testament", ["genealogy-of-jesus", "herods", "passion-week", "twelve-apostles", "acts-and-letters"]),
+            ("Across Scripture", ["covenants", "seventy-weeks"])]
+_byid = {d["id"]: d for d in ALL}
+assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
+BLURB = {
+    "patriarchs": "Abraham's family from Terah to Jacob's twelve sons, with their wives and the nations that came from them.",
+    "camp-of-israel": "How the twelve tribes camped around the tabernacle, each drawn to its numbers, with the Levite clans and the order of march.",
+    "tabernacle": "The court, the holy place and the Most Holy Place to scale, with every piece of furniture and what it was for.",
+    "levi-and-the-priests": "Levi's family through Aaron to Zadok and Abiathar, and every high priest Scripture names, to Christ.",
+    "judges": "The cycle of sin, oppression, crying out and rescue that the book repeats, and a chart of every judge's years.",
+    "kings-and-prophets": "Every king of Israel and Judah in two lanes, year by year, with the prophets who spoke to them.",
+    "house-of-omri": "Omri's house and how it married into David's, with the two Jehorams and the two Ahaziahs.",
+    "feasts": "The months of Israel's year on a wheel, with the farming seasons and the feasts the Law appointed.",
+    "genealogy-of-jesus": "Matthew's and Luke's genealogies of Jesus side by side, and the classic explanations of why they differ.",
+    "herods": "The Herods who appear in the New Testament, their family, and who ruled which land after Herod the Great.",
+    "passion-week": "The last week of Jesus' life, from the entry into Jerusalem to the resurrection, from all four Gospels in one order.",
+    "twelve-apostles": "The four lists of the Twelve side by side, in their three groups of four, with each apostle's other names.",
+    "acts-and-letters": "Acts from Jerusalem to Rome on a timeline, with each of Paul's letters set where he wrote it.",
+    "covenants": "God's covenants from Adam to the new covenant, each with its promise, its sign and its fulfilment in Christ.",
+    "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
+}
+assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
+catalog = [{"section": sec, "id": i, "title": _byid[i]["title"], "kind": KIND_LABEL[_byid[i]["kind"]],
+            "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
-           "articles": idx, "members": members}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
+           "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

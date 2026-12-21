@@ -167,7 +167,8 @@ var CATEGORY_TILES = [
 var SPECIAL_TILES = [
   { id: 'anchors', label: 'Anchors', icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M5 12H3a9 9 0 0 0 18 0h-2M12 21a9 9 0 0 1-9-9M12 21a9 9 0 0 0 9-9\"/></svg>', desc: 'The major people, places & concepts', special: true },
   { id: 'groups',  label: 'Groups',  icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d=\"M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M3 10h18\"/></svg>', desc: 'The Twelve, the kings, the tribes…',  special: true },
-  { id: 'motifs',  label: 'Motifs',  icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d=\"M20 6c-5 0-8 3-9 7l-5-2-3 2 5 4c1 3 4 4 7 4 5 0 7-6 7-11z\"/><path d=\"M16 9h.01\"/></svg>', desc: 'Imagery, metaphor & types of Christ', special: true }
+  { id: 'motifs',  label: 'Motifs',  icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d=\"M20 6c-5 0-8 3-9 7l-5-2-3 2 5 4c1 3 4 4 7 4 5 0 7-6 7-11z\"/><path d=\"M16 9h.01\"/></svg>', desc: 'Imagery, metaphor & types of Christ', special: true },
+  { id: 'diagrams', label: 'Diagrams', icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"3\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"15\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M12 7v5M6 17v-5h12v5\"/></svg>', desc: 'Family trees, plans & timelines', special: true }
 ];
 
 var FEATURED_SLUGS = ['jerusalem', 'covenant', 'atonement', 'faith', 'prayer', 'grace', 'messiah'];
@@ -438,6 +439,7 @@ function _showCategory(container, cat) {
   if (cat === 'groups')  { _showGroups(container);  return; }
   if (cat === 'anchors') { _showAnchors(container); return; }
   if (cat === 'motifs')  { _showMotifs(container);  return; }
+  if (cat === 'diagrams') { _showDiagrams(container); return; }
   // 'regions' IS a real category (articles carry category=regions), but it gets a custom
   // registry-driven browse (grouped by kind, with member counts) instead of the generic A–Z list.
   if (cat === 'regions') { _showRegions(container); return; }
@@ -501,6 +503,85 @@ function _showGroups(container) {
     });
     html += '</div>';
     container.insertAdjacentHTML('beforeend', html);
+  });
+}
+
+// ── Diagrams view (browse every diagram) ──────────────────────────────────────
+// INTENT: A home "Diagrams" tile lands here — every diagram from diagrams/index.json "catalog", in
+//   story order under Old Testament / New Testament / Across Scripture, each a card with what it
+//   shows and the articles it opens in. "Show the diagram" draws it right in the card (the same
+//   renderer the articles use); ?cat=diagrams#diagram-ID opens that one on arrival.
+function _showDiagrams(container) {
+  _bpSetTitle('Diagrams');
+  container.innerHTML =
+    '<nav class="bp-breadcrumb">' +
+      '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
+      '<span class="bp-breadcrumb__sep">›</span><span>Diagrams</span>' +
+    '</nav>' +
+    '<div class="bp-browse-header"><h2>' + SPECIAL_TILES.find(function (t) { return t.id === 'diagrams'; }).icon + ' Diagrams</h2></div>' +
+    '<p class="bp-browse-sub">Family trees, plans, timelines and charts drawn from the text of Scripture. ' +
+      'Show a diagram here, or open it in its article.</p>' +
+    '<p class="bp-loading-init">Loading…</p>';
+
+  Promise.all([import('./biblepedia-diagrams.js'), _bpIdxLoad()]).then(function (res) {
+    var dg = res[0];
+    return dg.loadCatalog().then(function (catalog) {
+      var loadingEl = container.querySelector('.bp-loading-init');
+      if (loadingEl) loadingEl.remove();
+      if (!catalog.length) {
+        container.insertAdjacentHTML('beforeend', '<p class="bp-browse-sub">No diagrams could be loaded.</p>');
+        return;
+      }
+      var html = '', section = null;
+      catalog.forEach(function (c) {
+        if (c.section !== section) {
+          html += (section === null ? '' : '</div>') + '<h3 class="bp-dg-browse__section">' + escHtml(c.section) + '</h3><div class="bp-dg-browse">';
+          section = c.section;
+        }
+        var all = c.articles || [], MAX = 6;
+        var arts = all.slice(0, MAX).map(function (a) {
+          var e = _bpIdxMap && _bpIdxMap[a];
+          return '<a class="wiki-link" href="' + escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(a)) + '">' +
+            escHtml((e && e.term) || a.replace(/-/g, ' ')) + '</a>';
+        }).join(' · ') + (all.length > MAX ? ' · and ' + (all.length - MAX) + ' more' : '');
+        html += '<section class="bp-dg-card" id="card-' + escHtml(c.id) + '" data-id="' + escHtml(c.id) + '">' +
+          '<span class="bp-dg-card__kind">' + escHtml(c.kind) + '</span>' +
+          '<h4 class="bp-dg-card__title">' + escHtml(c.title) + '</h4>' +
+          '<p class="bp-dg-card__blurb">' + escHtml(c.blurb) + '</p>' +
+          (arts ? '<p class="bp-dg-card__in">Opens in: ' + arts + '</p>' : '') +
+          '<button type="button" class="bp-dg-card__show" aria-expanded="false">Show the diagram</button>' +
+          '<div class="bp-dg-card__mount"></div>' +
+        '</section>';
+      });
+      container.insertAdjacentHTML('beforeend', html + '</div>');
+      var show = function (card, scroll) {
+        var btn = card.querySelector('.bp-dg-card__show'), mount = card.querySelector('.bp-dg-card__mount');
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        if (open) {
+          mount.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Show the diagram';
+          card.classList.remove('is-open');
+          return;
+        }
+        card.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true'); btn.textContent = 'Hide the diagram'; mount.hidden = false;
+        var done = function () { if (scroll) card.scrollIntoView({ block: 'start' }); };
+        if (mount.firstChild) { done(); return; }
+        mount.innerHTML = '<p class="bp-loading-init">Loading…</p>';
+        dg.renderDiagram(mount, card.getAttribute('data-id')).then(function (ok) {
+          if (!ok) mount.innerHTML = '<p class="bp-browse-sub">This diagram could not be loaded.</p>';
+          done();
+        });
+      };
+      container.querySelectorAll('.bp-dg-card').forEach(function (card) {
+        card.querySelector('.bp-dg-card__show').addEventListener('click', function () { show(card, false); });
+      });
+      var m = /^#diagram-(.+)$/.exec(location.hash || '');
+      var target = m && container.querySelector('.bp-dg-card[data-id="' + CSS.escape(decodeURIComponent(m[1])) + '"]');
+      if (target) show(target, true);
+    });
+  }).catch(function () {
+    var loadingEl = container.querySelector('.bp-loading-init');
+    if (loadingEl) loadingEl.textContent = 'The diagrams could not be loaded.';
   });
 }
 
