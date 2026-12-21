@@ -11,7 +11,7 @@
    Also: the Herods with a table of who ruled which land, the genealogy of Jesus in Matthew and
    Luke side by side (kind 'parallel'), Passion week as a four-Gospel harmony by day ('days'), the
    covenants as a chain of cards ('chain'), the feasts on the year ('wheel') and Daniel's seventy
-   weeks with one bar per reading ('weeks').
+   weeks with one bar per reading ('weeks'), and the judges' cycle with their years ('cycle').
    VERIFY: ?a=abraham shows the family tree open; ?a=genealogy-of-jesus-christ shows the two lists
    meeting at Shealtiel and Joseph; ?a=passion lists the days with a column per Gospel; ?a=ahab shows the kings chart folded with Ahab
    marked; ?a=tabernacle shows the plan, and choosing the ark fills the panel under it. */
@@ -109,7 +109,7 @@ function _treeSvg(d, slug) {
         return '<text class="bp-dg-sub" x="' + (x + bw / 2) + '" y="' + (top + 16 + i * 14) + '">' + _e(s) + '</text>';
       }).join('');
     var title = n.label + (subs.length ? ' (' + subs.join(' ') + ')' : '') + ' — ' + n.ref;
-    out.push(_link(n.a, inner, title, 'bp-dg-node' + (cur ? ' is-current' : '') + (n.a ? '' : ' is-plain')));
+    out.push(_link(n.a, inner, title, 'bp-dg-node' + (n.tone ? ' is-tone-' + n.tone : '') + (cur ? ' is-current' : '') + (n.a ? '' : ' is-plain')));
   });
   return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--tree" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
     '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
@@ -267,7 +267,10 @@ function _planSvg(d, slug) {
   d.shapes.forEach(function (x) { by[x.k] = x; });
   var out = [];
   out.push('<text class="bp-dg-compass" x="' + M + '" y="18">N ↑</text>');
-  out.push('<text class="bp-dg-compass" x="' + (W - M) + '" y="18" text-anchor="end">East: the gate →</text>');
+  out.push('<text class="bp-dg-compass" x="' + (W - M) + '" y="18" text-anchor="end">' + _e(d.east || 'East: the gate →') + '</text>');
+  (d.texts || []).forEach(function (t) {             // headings set on the plan, e.g. the four camps
+    out.push('<text class="bp-dg-plan-text" x="' + (M + t.x * S) + '" y="' + (TOPM + t.y * S) + '">' + _e(t.t) + '</text>');
+  });
   if (ins) {                                       // lines from the region on the plan to its enlargement
     var f0 = frames[0], f1 = frames[1];
     out.push('<path class="bp-dg-zoom" d="M' + f0.X(ins.x) + ' ' + f0.Y(ins.y + ins.h) + 'L' + f1.X(ins.x) + ' ' + f1.Y(ins.y) +
@@ -307,9 +310,10 @@ function _planSvg(d, slug) {
       if (named) {
         var n = num[k] ? num[k] + ' ' : '';
         g += '<text class="bp-dg-part-label" x="' + X(x.label_at[0]) + '" y="' + Y(x.label_at[1]) + '" text-anchor="' + x.label_at[2] + '">' + _e(n + x.label) + '</text>';
+        if (x.sub) g += '<text class="bp-dg-part-sub" x="' + X(x.label_at[0]) + '" y="' + (Y(x.label_at[1]) + 15) + '" text-anchor="' + x.label_at[2] + '">' + _e(x.sub) + '</text>';
       }
       var cur = x.a && x.a === slug;
-      out.push('<g class="bp-dg-spot is-' + x.shape + (cur ? ' is-current' : '') + '" data-k="' + _e(k) + '" tabindex="' + (F.big || !ins || ins.keys.indexOf(k) < 0 ? 0 : -1) +
+      out.push('<g class="bp-dg-spot is-' + x.shape + (x.tone ? ' is-tone-' + x.tone : '') + (cur ? ' is-current' : '') + '" data-k="' + _e(k) + '" tabindex="' + (F.big || !ins || ins.keys.indexOf(k) < 0 ? 0 : -1) +
         '" role="button" aria-label="' + _e(x.label) + '"><title>' + _e(x.label) + '</title>' + g + '</g>');
     });
   });
@@ -320,9 +324,10 @@ function _planSvg(d, slug) {
 function _planKey(d) {
   var by = {};
   d.shapes.forEach(function (s) { by[s.k] = s; });
-  var ks = (d.order || []).concat(['court']).filter(function (k) { return by[k]; });
+  var un = d.unnumbered || ['court'];
+  var ks = (d.order || []).concat(un).filter(function (k) { return by[k]; });
   return '<ol class="bp-diagram__parts">' + ks.map(function (k) {
-    return '<li' + (k === 'court' ? ' class="is-unnumbered"' : '') + '><button type="button" data-k="' + _e(k) + '">' + _e(by[k].label) + '</button></li>';
+    return '<li' + (un.indexOf(k) >= 0 ? ' class="is-unnumbered"' : '') + '><button type="button" data-k="' + _e(k) + '">' + _e(by[k].label) + '</button></li>';
   }).join('') + '</ol>';
 }
 
@@ -667,6 +672,77 @@ function _weeksNotes(d) {
   }).join('') + '</div>' + (d.aims ? '<p class="bp-diagram__caption">' + _e(d.aims) + '</p>' : '');
 }
 
+// ── Cycle (the judges) ──────────────────────────────────────────────────────────────────────
+// d.steps round a circle with arrows between them, d.worse in the middle; then d.bars, one row per
+// judge: years under an enemy (opp) and years of rest or rule (rest), to scale.
+function _cycleSvg(d) {
+  var W = 660, H = 430, C = [W / 2, H / 2], R = 150, BW = 176, BH = 66, out = [];
+  var n = d.steps.length;
+  var at = function (i) { var a = -Math.PI / 2 + i * 2 * Math.PI / n; return [C[0] + R * 1.25 * Math.cos(a), C[1] + R * Math.sin(a)]; };
+  out.push('<defs><marker id="bp-dg-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">' +
+    '<path d="M0 0L10 5L0 10z" class="bp-dg-arrowhead"/></marker></defs>');
+  d.steps.forEach(function (s, i) {                 // arrows first, so the boxes sit on top
+    var a1 = -Math.PI / 2 + (i + 0.3) * 2 * Math.PI / n, a2 = -Math.PI / 2 + (i + 0.7) * 2 * Math.PI / n;
+    var p1 = [C[0] + R * 1.25 * Math.cos(a1), C[1] + R * Math.sin(a1)], p2 = [C[0] + R * 1.25 * Math.cos(a2), C[1] + R * Math.sin(a2)];
+    out.push('<path class="bp-dg-cycle-arrow" d="M' + p1 + 'A' + (R * 1.25) + ' ' + R + ' 0 0 1 ' + p2 + '" marker-end="url(#bp-dg-arrow)"/>');
+  });
+  d.steps.forEach(function (s, i) {
+    var p = at(i), x = p[0] - BW / 2, y = p[1] - BH / 2;
+    var lines = _wrap('"' + s.quote + '"', 30);
+    out.push('<g class="bp-dg-cycle-step is-s' + i + '"><title>' + _e(s.label + ': ' + s.quote + ' — ' + s.ref) + '</title>' +
+      '<rect x="' + x + '" y="' + y + '" width="' + BW + '" height="' + BH + '" rx="10"/>' +
+      '<text class="bp-dg-cycle-label" x="' + p[0] + '" y="' + (y + 18) + '">' + (i + 1) + '. ' + _e(s.label) + '</text>' +
+      lines.map(function (l, j) { return '<text class="bp-dg-cycle-quote" x="' + p[0] + '" y="' + (y + 34 + j * 13) + '">' + _e(l) + '</text>'; }).join('') +
+      '<text class="bp-dg-cycle-ref" x="' + (x + BW - 6) + '" y="' + (y + BH - 5) + '">' + _e(s.ref) + '</text></g>');
+  });
+  if (d.worse) {
+    _wrap('…and ' + '"' + d.worse.quote + '"', 24).concat([d.worse.ref]).forEach(function (l, j, all) {
+      out.push('<text class="bp-dg-cycle-centre' + (j === all.length - 1 ? ' is-ref' : '') + '" x="' + C[0] + '" y="' + (C[1] - (all.length - 1) * 8 + j * 16 + 4) + '">' + _e(l) + '</text>');
+    });
+  }
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--cycle" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + ': ' + _e(d.steps.map(function (s) { return s.label; }).join(', ')) + '">' + out.join('') + '</svg>';
+}
+
+function _judgeBarsSvg(d, slug) {
+  var RH = 34, NAME = 190, K = 3.2, TEXT = NAME + 104 * K + 12, W = TEXT + 470, TOP = 26, out = [];
+  var H = TOP + d.bars.length * RH + 8;
+  out.push('<text class="bp-dg-head is-start" x="4" y="16">Judge</text>');
+  out.push('<text class="bp-dg-head is-start" x="' + NAME + '" y="16">Years, to scale</text>');
+  for (var yr = 0; yr <= 100; yr += 20) {
+    out.push('<line class="bp-dg-tick" x1="' + (NAME + yr * K) + '" x2="' + (NAME + yr * K) + '" y1="' + (TOP - 4) + '" y2="' + (H - 6) + '"/>');
+  }
+  d.bars.forEach(function (b, i) {
+    var y = TOP + i * RH, cur = b.a && b.a === slug, x = NAME, inner = '';
+    inner += '<text class="bp-dg-judge-name" x="4" y="' + (y + 14) + '">' + _e(b.label) + '</text>';
+    if (b.tribe) inner += '<text class="bp-dg-judge-tribe" x="4" y="' + (y + 28) + '">' + _e(b.tribe) + '</text>';
+    var parts = [];
+    if (b.opp) {
+      inner += '<rect class="bp-dg-jbar is-opp" x="' + x + '" y="' + (y + 6) + '" width="' + (b.opp * K) + '" height="18"><title>' + _e(b.opp + ' years under ' + b.enemy + ' — ' + b.oref) + '</title></rect>';
+      x += b.opp * K;
+      parts.push(b.opp + ' years under ' + b.enemy);
+    }
+    if (b.rest) {
+      inner += '<rect class="bp-dg-jbar is-' + b.rkind + '" x="' + x + '" y="' + (y + 6) + '" width="' + (b.rest * K) + '" height="18"><title>' + _e(b.rest + ' years — ' + b.rref) + '</title></rect>';
+      parts.push(b.rkind === 'rest' ? 'rest ' + b.rest + ' years' : b.rkind === 'king' ? 'reigned ' + b.rest + ' years' : 'judged ' + b.rest + ' years');
+    }
+    if (!b.opp && !b.rest && b.enemy) parts.push('against ' + b.enemy);
+    var refs = [b.oref, b.rref].filter(Boolean).map(function (r) { return r.replace('Judges ', ''); }).join(', ');
+    inner += '<text class="bp-dg-judge-text" x="' + TEXT + '" y="' + (y + 14) + '">' + _e(parts.join(' · ')) + (refs ? ' <tspan class="bp-dg-judge-ref">(' + _e(refs) + ')</tspan>' : '') + '</text>';
+    if (b.note) inner += '<text class="bp-dg-judge-note" x="' + TEXT + '" y="' + (y + 28) + '">' + _e(b.note) + '</text>';
+    out.push(_link(b.a, inner, b.label + ': ' + parts.join('; '), 'bp-dg-judge' + (cur ? ' is-current' : '') + (b.rkind === 'king' ? ' is-usurper' : '')));
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--judges" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="The judges and their years">' + out.join('') + '</svg>';
+}
+
+function _cycleLegend(d) {
+  var sw = function (cls, text) { return '<span class="bp-diagram__key"><i class="bp-dg-swatch ' + cls + '"></i>' + _e(text) + '</span>'; };
+  return '<p class="bp-diagram__legend">' + sw('is-opp', 'Under an enemy') + sw('is-rest', 'The land had rest') +
+    sw('is-judged', 'Judged Israel') + sw('is-king', 'Abimelech reigned') + '</p>' +
+    (d.end ? '<p class="bp-diagram__caption"><em>"' + _e(d.end.quote) + '"</em> ' + _refSpan(d.end.ref) + '</p>' : '');
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -680,6 +756,8 @@ function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
           : d.kind === 'parallel' ? _parallelSvg(d, slug) : d.kind === 'wheel' ? _wheelSvg(d, slug) : d.kind === 'weeks' ? _weeksSvg(d, slug) : '';
   var body = d.kind === 'days' ? _daysHtml(d, slug) : d.kind === 'chain' ? _chainHtml(d, slug)
+           : d.kind === 'cycle' ? '<div class="bp-diagram__scroll" tabindex="0">' + _cycleSvg(d) + '</div>' +
+             '<div class="bp-diagram__scroll" tabindex="0">' + _judgeBarsSvg(d, slug) + '</div>' + _cycleLegend(d)
            : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
   if (!body) return '';
   var refs = (d.refs || []).map(_refSpan).join('; ');

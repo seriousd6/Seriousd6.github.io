@@ -59,10 +59,10 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 | 7 | Covenants as a chain, each with its sign (built, 2026-12-21) | covenant and the covenant articles | concept | 4 | S | Covenant and dispensational framings in labelled columns |
 | 8 | Feasts and months on a year wheel (built, 2026-12-21) | feast, calendar | wheel | 4 | M | Typology of the autumn feasts marked as interpretation |
 | 9 | Seventy weeks of Daniel 9, one bar per view (built, 2026-12-21) | seventy-weeks | lanes | 4 | S | Each historic view as its own labelled bar |
-| 10 | Camp of Israel (Numbers 2 and 3) | camp, twelve-tribes-of-israel | plan | 4 | S | Little disputed |
-| 11 | House of Omri and the two Jehorams | ahab, jezebel, jehoram | tree | 4 | S | Little disputed |
+| 10 | Camp of Israel (Numbers 2 and 3) (built, 2026-12-21) | camp, twelve-tribes-of-israel | plan | 4 | S | Little disputed |
+| 11 | House of Omri and the two Jehorams (built, 2026-12-21) | ahab, jezebel, jehoram | tree | 4 | S | Little disputed |
 | 12 | Levi, the priests and the high priests | levites, high-priest, aaron | tree | 4 | S-M | Little disputed |
-| 13 | Judges: the cycle, with a chart of their years | judges, judges-book-of | cycle and bars | 4 | S | Overlapping judgeships noted |
+| 13 | Judges: the cycle, with a chart of their years (built, 2026-12-21) | judges, judges-book-of | cycle and bars | 4 | S | Overlapping judgeships noted |
 | 14 | Acts 1:8 rings, with Paul's letters set on his journeys | acts-of-the-apostles, paul | lanes | 4 | M | Early or late Galatians; links to N's maps for the routes |
 | 15 | The twelve apostles: the four lists aligned | apostles | comparison | 3 | S | Little disputed |
 | 16 | Weights and money in days' wages | weights-and-measures, money | quantities | 4 | S | Values marked "about"; they varied by period |

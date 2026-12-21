@@ -663,14 +663,165 @@ weeks = {
     "members": ["daniel", "daniel-book-of", "artaxerxes", "abomination-of-desolation", "messiah", "antiochus-iv-antiochus-epiphanes", "tribulation"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks)
+# ── 10. The camp of Israel (Numbers 2 and 3) ────────────────────────────────────────────────
+# A plan, north at the top and east on the right as the tabernacle plan; each camp's depth follows its numbers.
+def tribe_a(name):
+    s = name.lower()
+    for c in (s + "-tribe-of", s + "-the-tribe-of", s):
+        if has(c): return c
+    return None
+CAMPS = [   # side, camp leader, total, set out, ref of total, [(tribe, number, leader, ref)] in drawing order
+    ("east", "Judah", 186400, "first", "Numbers 2:9", [("Issachar", 54400, "Nethanel son of Zuar", "Numbers 2:5-6"), ("Judah", 74600, "Nahshon son of Amminadab", "Numbers 2:3-4"), ("Zebulun", 57400, "Eliab son of Helon", "Numbers 2:7-8")]),
+    ("south", "Reuben", 151450, "second", "Numbers 2:16", [("Gad", 45650, "Eliasaph son of Deuel", "Numbers 2:14-15"), ("Reuben", 46500, "Elizur son of Shedeur", "Numbers 2:10-11"), ("Simeon", 59300, "Shelumiel son of Zurishaddai", "Numbers 2:12-13")]),
+    ("west", "Ephraim", 108100, "third", "Numbers 2:24", [("Manasseh", 32200, "Gamaliel son of Pedahzur", "Numbers 2:20-21"), ("Ephraim", 40500, "Elishama son of Ammihud", "Numbers 2:18-19"), ("Benjamin", 35400, "Abidan son of Gideoni", "Numbers 2:22-23")]),
+    ("north", "Dan", 157600, "last", "Numbers 2:31", [("Asher", 41500, "Pagiel son of Ocran", "Numbers 2:27-28"), ("Dan", 62700, "Ahiezer son of Ammishaddai", "Numbers 2:25-26"), ("Naphtali", 53400, "Ahira son of Enan", "Numbers 2:29-30")]),
+]
+MAXD, CS = 22, []
+for side, lead, total, when, tref, tribes in CAMPS:
+    depth = round(MAXD * total / 186400, 1)
+    vertical = side in ("east", "west")
+    span0, span1 = (10, 90) if vertical else (30, 70)
+    length, gap = span1 - span0 - 2 * 1.5, 1.5
+    pos = span0
+    for name, num, leader, ref in tribes:
+        L = round(length * num / total, 1)
+        if side == "east": x, y, w, h = 74, pos, depth, L
+        elif side == "west": x, y, w, h = 26 - depth, pos, depth, L
+        elif side == "north": x, y, w, h = pos, 33 - depth, L, depth
+        else: x, y, w, h = pos, 67, L, depth
+        cx, cy = x + w / 2, y + h / 2
+        CS.append({"k": name.lower(), "shape": "rect", "x": round(x, 1), "y": round(y, 1), "w": w, "h": h, "label": name, "a": tribe_a(name),
+                   "sub": f"{num:,}", "tone": side, "ref": ref, "label_at": [round(cx, 1), round(cy - 0.4, 1), "middle"],
+                   "note": f"{name}: {num:,} men twenty years old or more, able to serve, under {leader} ({ref}). "
+                           + (f"It led the camp of {lead}" if name == lead else f"It camped with {lead} in the camp of {lead}")
+                           + f", {total:,} in all, on the {side} side, which set out {when} ({tref})."})
+        pos += L + gap
+LEV = [
+    {"k": "tent", "shape": "room", "x": 40, "y": 44, "w": 20, "h": 12, "label": "Tabernacle", "a": "tabernacle", "ref": "Numbers 2:2, 17", "tone": "tent",
+     "label_at": [50, 50.6, "middle"], "note": "The Tent of Meeting in its court, in the middle of the camp, every tribe camping around it \"at a distance from it\" (Numbers 2:2). When Israel moved, it travelled in the middle of the march (Numbers 2:17)."},
+    {"k": "priests", "shape": "rect", "x": 61, "y": 38, "w": 11, "h": 24, "label": "Priests", "sub": "Moses, Aaron", "a": "aaron", "ref": "Numbers 3:38", "tone": "levi",
+     "label_at": [66.5, 49.6, "middle"], "note": "Moses, Aaron and Aaron's sons camped on the east, before the entrance, \"toward the sunrise\", guarding the sanctuary; \"any outsider who approached the sanctuary was to be put to death\" (Numbers 3:38)."},
+    {"k": "gershon", "shape": "rect", "x": 28, "y": 38, "w": 11, "h": 24, "label": "Gershon", "sub": "7,500", "a": "gershon", "ref": "Numbers 3:21-26", "tone": "levi",
+     "label_at": [33.5, 49.6, "middle"], "note": "The Gershonites, 7,500 males a month old or more, camped on the west, behind the tabernacle, under Eliasaph son of Lael. They carried the tent, its coverings and the curtains (Numbers 3:22-26), and set out with the Merarites after the camp of Judah (Numbers 10:17)."},
+    {"k": "kohath", "shape": "rect", "x": 40, "y": 57, "w": 20, "h": 7, "label": "Kohath", "sub": "8,600", "a": "kohathites", "ref": "Numbers 3:27-31", "tone": "levi",
+     "label_at": [50, 60.1, "middle"], "note": "The Kohathites, 8,600, camped on the south under Elizaphan son of Uzziel. They carried the ark, the table, the lampstand and the altars (Numbers 3:28-31), and set out after the camp of Reuben, so that the tabernacle was standing before they arrived (Numbers 10:21)."},
+    {"k": "merari", "shape": "rect", "x": 40, "y": 36, "w": 20, "h": 7, "label": "Merari", "sub": "6,200", "a": "merarites", "ref": "Numbers 3:33-37", "tone": "levi",
+     "label_at": [50, 39.1, "middle"], "note": "The Merarites, 6,200, camped on the north under Zuriel son of Abihail. They carried the frames, crossbars, posts and bases (Numbers 3:34-37), and set out with the Gershonites (Numbers 10:17)."},
+]
+for x in CS + LEV:
+    x["a"] = x["a"] if has(x["a"]) else None
+camp = {
+    "id": "camp-of-israel", "kind": "plan",
+    "title": "The camp of Israel around the tabernacle",
+    "caption": "Numbers 2 and 3, seen from above: north at the top and east, toward the sunrise, on the right. The tabernacle stood in the middle with the "
+               "Levites around it, and the twelve tribes in four camps of three, \"each man under his standard, with the banners of his family\" (Numbers 2:2). "
+               "Each tribe is drawn in proportion to its fighting men, and each camp as deep as its total, so Judah's is the largest. "
+               "The numbers give the order of march (Numbers 10:11-28). Choose any part to read about it. Exodus and Numbers give the sides, not the distances, "
+               "so the spacing is only a picture.",
+    "w": 100, "h": 92, "shapes": LEV + CS,
+    "east": "East: toward the sunrise →",
+    "texts": [{"x": 84, "y": 7.5, "t": "Camp of Judah: 186,400, set out 1st"}, {"x": 50, "y": 90, "t": "Camp of Reuben: 151,450, set out 2nd"},
+              {"x": 16, "y": 7.5, "t": "Camp of Ephraim: 108,100, set out 3rd"}, {"x": 50, "y": 11.8, "t": "Camp of Dan: 157,600, set out last"}],
+    "main": [x["k"] for x in LEV + CS],
+    "order": ["judah", "issachar", "zebulun", "gershon", "merari", "reuben", "simeon", "gad", "kohath", "ephraim", "manasseh", "benjamin", "dan", "asher", "naphtali"],
+    "unnumbered": ["tent", "priests"],
+    "refs": ["Numbers 2:1-34", "Numbers 3:14-39", "Numbers 10:11-28"],
+    "articles": ["camp", "twelve-tribes-of-israel"],
+    "members": ["levites", "gershon", "kohath", "kohathites", "merari", "merarites", "standard", "banner"],
+}
+
+# ── 11. The house of Omri and the two Jehorams ──────────────────────────────────────────────
+N = []
+n("ethbaal", "Ethbaal", 0, 0, "1 Kings 16:31", a="", sub=["king of the", "Sidonians"])
+n("omri", "Omri", 1.6, 0, "1 Kings 16:16-28", sub=["king of Israel,", "885–874 BC"])
+n("asa", "Asa", 4.6, 0, "1 Kings 15:9-24", sub=["king of Judah,", "911–870 BC"])
+n("jezebel", "Jezebel", 0.4, 1, "1 Kings 16:31; 2 Kings 9:30-37", sub=["served Baal;", "killed by Jehu"])
+n("ahab", "Ahab", 1.6, 1, "1 Kings 16:29-22:40", sub=["king of Israel,", "874–853 BC"])
+n("jehoshaphat", "Jehoshaphat", 4.6, 1, "1 Kings 22:41-50; 2 Chronicles 18:1", sub=["king of Judah,", "872–848 BC"])
+n("ahaziah-i", "Ahaziah", 0, 2, "1 Kings 22:51-2 Kings 1:18", a="ahaziah", sub=["king of Israel,", "853–852 BC"])
+n("jehoram-i", "Jehoram (Joram)", 1.1, 2, "2 Kings 3:1; 9:24", a="joram", sub=["Israel, 852–841 BC;", "killed by Jehu"])
+n("athaliah", "Athaliah", 2.3, 2, "2 Kings 8:18, 26; 11:1-16", sub=["seized Judah's", "throne, 841–835"])
+n("jehoram-j", "Jehoram (Joram)", 3.5, 2, "2 Kings 8:16-24", a="jehoram", sub=["king of Judah,", "853–841 BC"])
+n("ahaziah-j", "Ahaziah", 3.0, 3, "2 Kings 8:25-29; 9:27", a="ahaziah", sub=["Judah, 841 BC;", "killed by Jehu"])
+n("jehosheba", "Jehosheba", 4.2, 3, "2 Kings 11:2; 2 Chronicles 22:11", sub=["hid the boy", "Joash"])
+n("jehoiada", "Jehoiada", 5.4, 3, "2 Kings 11:4-21", sub=["the priest"])
+n("joash", "Joash", 3.0, 4, "2 Kings 11:2-12:21", sub=["hidden six years;", "king 835–796 BC"])
+for x in N:
+    x["tone"] = {"ethbaal": "sidon", "jezebel": "sidon", "omri": "omri", "ahab": "omri", "ahaziah-i": "omri", "jehoram-i": "omri",
+                 "athaliah": "omri", "jehoiada": None}.get(x["k"], "david")
+omri = {
+    "id": "house-of-omri", "kind": "tree",
+    "title": "The house of Omri, and the two Jehorams",
+    "caption": "How Ahab's house married into David's. Jehoshaphat of Judah \"allied himself with Ahab by marriage\" (2 Chronicles 18:1): his son Jehoram "
+               "married Ahab's daughter Athaliah (2 Kings 8:18). So both kingdoms had a king Jehoram, also written Joram, at the same time, and each "
+               "had a king Ahaziah. Red edges mark the house of Omri, blue the house of David, grey the Sidonian royal house. Jehu killed Joram of Israel, "
+               "Ahaziah of Judah and Jezebel (2 Kings 9), Ahab's seventy sons (2 Kings 10:7) and forty-two of Ahaziah's relatives (2 Kings 10:14). "
+               "Then Athaliah killed the royal heirs of Judah and reigned six years; only the baby Joash was saved, hidden by his aunt Jehosheba "
+               "(2 Kings 11:1-3), and David's line went on through him. Dates follow Thiele, as on the chart of the kings.",
+    "unit": [128, 84], "box": [120, 58],
+    "nodes": N,
+    "families": [{"from": "ethbaal", "to": ["jezebel"]}, {"from": "omri", "to": ["ahab"]}, {"from": "asa", "to": ["jehoshaphat"]},
+                 {"from": "ahab", "to": ["ahaziah-i", "jehoram-i", "athaliah"]}, {"from": "jehoshaphat", "to": ["jehoram-j"]},
+                 {"from": "jehoram-j", "to": ["ahaziah-j", "jehosheba"]}, {"from": "ahaziah-j", "to": ["joash"]}],
+    "marriages": [["jezebel", "ahab"], ["athaliah", "jehoram-j"], ["jehosheba", "jehoiada"]],
+    "refs": ["1 Kings 16:23-33", "2 Kings 8:16-29", "2 Kings 9-11", "2 Chronicles 21-22"],
+    "links": [{"label": "The kings and prophets chart", "href": "biblepedia/?a=kings-of-israel"}],
+    "articles": ["omri", "ahab", "athaliah", "jehoram", "joram"],
+}
+
+# ── 12. The judges: the cycle, and the years ────────────────────────────────────────────────
+def jg(label, a, tribe, ta, enemy, ea, opp, oref, rest, rref, rkind="rest", note=None):
+    return {"label": label, "a": a if has(a) else None, "tribe": tribe, "ta": ta if has(ta) else None, "enemy": enemy, "ea": ea if has(ea) else None,
+            "opp": opp, "oref": oref, "rest": rest, "rref": rref, "rkind": rkind, **({"note": note} if note else {})}
+judges = {
+    "id": "judges", "kind": "cycle",
+    "title": "The judges: the cycle, and their years",
+    "caption": "Judges 2:11-19 tells the pattern the book then repeats: Israel sins, God gives them to an enemy, they cry out, He raises a judge who saves "
+               "them, the land rests, and when the judge dies they turn back, \"even more corrupt than their fathers\" (Judges 2:19). The chart gives the "
+               "years the book states: red for years under an enemy, green for the years of rest or of a judge's rule. Laid end to end they come to "
+               "about 410 years, more than 1 Kings 6:1 leaves room for once the wilderness, Joshua, Eli, Samuel, Saul and David are counted, so some "
+               "judges probably ruled at the same time in different parts of the land: Judges 10:7 puts the Ammonites in the east and the Philistines "
+               "in the west in the same years.",
+    "steps": [
+        {"label": "Sin", "quote": "the Israelites did evil in the sight of the LORD", "ref": "Judges 2:11"},
+        {"label": "Servitude", "quote": "He sold them into the hands of their enemies", "ref": "Judges 2:14"},
+        {"label": "Supplication", "quote": "the Israelites cried out to the LORD", "ref": "Judges 3:9"},
+        {"label": "Salvation", "quote": "the LORD raised up judges, who saved them", "ref": "Judges 2:16"},
+        {"label": "Rest", "quote": "the land had rest", "ref": "Judges 3:11"},
+    ],
+    "worse": {"quote": "when the judge died, the Israelites became even more corrupt", "ref": "Judges 2:19"},
+    "bars": [
+        jg("Othniel", "othniel", "Judah", "judah-tribe-of", "Cushan-rishathaim of Aram", None, 8, "Judges 3:8", 40, "Judges 3:11"),
+        jg("Ehud", "ehud", "Benjamin", "benjamin-the-tribe-of", "Eglon of Moab", "eglon", 18, "Judges 3:14", 80, "Judges 3:30"),
+        jg("Shamgar", "shamgar", None, None, "the Philistines", "philistines", None, None, None, None, note="struck down six hundred Philistines with an oxgoad (Judges 3:31)"),
+        jg("Deborah and Barak", "deborah", "Ephraim, Naphtali", None, "Jabin of Canaan", "jabin", 20, "Judges 4:3", 40, "Judges 5:31"),
+        jg("Gideon", "gideon", "Manasseh", "manasseh", "Midian", "midian", 7, "Judges 6:1", 40, "Judges 8:28"),
+        jg("Abimelech", "abimelech", "Manasseh", "manasseh", None, None, None, None, 3, "Judges 9:22", "king",
+           note="Gideon's son, who killed his brothers and reigned; not a judge"),
+        jg("Tola", "tola", "Issachar", "issachar", None, None, None, None, 23, "Judges 10:2", "judged"),
+        jg("Jair", "jair", "Gilead", "gilead", None, None, None, None, 22, "Judges 10:3", "judged"),
+        jg("Jephthah", "jephthah", "Gilead", "gilead", "the Ammonites", "ammon", 18, "Judges 10:8", 6, "Judges 12:7", "judged"),
+        jg("Ibzan", "ibzan", "Bethlehem", "bethlehem", None, None, None, None, 7, "Judges 12:9", "judged"),
+        jg("Elon", "elon", "Zebulun", "zebulun-tribe-of", None, None, None, None, 10, "Judges 12:11", "judged"),
+        jg("Abdon", "abdon", "Ephraim", "ephraim", None, None, None, None, 8, "Judges 12:14", "judged"),
+        jg("Samson", "samson", "Dan", "dan", "the Philistines", "philistines", 40, "Judges 13:1", 20, "Judges 15:20", "judged",
+           note="judged \"in the days of the Philistines\", within their forty years"),
+    ],
+    "end": {"quote": "In those days there was no king in Israel; everyone did what was right in his own eyes.", "ref": "Judges 21:25"},
+    "refs": ["Judges 2:11-19", "Judges 3:7-16:31", "1 Kings 6:1", "1 Samuel 4:18"],
+    "links": [{"label": "The judges on the timeline", "href": "timeline/"}],
+    "articles": ["judges", "judges-book-of"],
+    "members": ["othniel", "ehud", "shamgar", "deborah", "barak", "gideon", "abimelech", "tola", "jair", "jephthah", "ibzan", "elon", "abdon", "samson"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
@@ -688,6 +839,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

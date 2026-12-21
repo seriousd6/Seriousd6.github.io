@@ -2172,6 +2172,47 @@ a.bp-dg-pnode:hover rect, a.bp-dg-pnode:focus rect { stroke: var(--dg-cur); stro
 .bp-dg-wk-tick { stroke: var(--dg-line); stroke-width: 1; }
 .bp-dg-wk-mark { font-size: 12px; paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
 
+/* tones: the camps of Israel (plan) and royal houses (tree) */
+.bp-dg-spot.is-tone-east rect { fill: rgba(183, 121, 31, .30); }
+.bp-dg-spot.is-tone-south rect { fill: rgba(178, 58, 58, .24); }
+.bp-dg-spot.is-tone-west rect { fill: rgba(47, 125, 79, .26); }
+.bp-dg-spot.is-tone-north rect { fill: rgba(74, 95, 193, .24); }
+.bp-dg-spot.is-tone-levi rect { fill: var(--color-surface, #fff); stroke-dasharray: 4 2; }
+.bp-dg-spot.is-tone-tent rect { fill: rgba(216, 178, 60, .45); }
+.bp-dg-part-sub { font-size: 12px; text-anchor: middle; fill: var(--color-text-muted, var(--color-muted, #666)) !important;
+  paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
+.bp-dg-plan-text { font-size: 12px; font-weight: 700; font-style: italic; text-anchor: middle; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-node.is-tone-omri rect { stroke: var(--dg-evil); stroke-width: 2.2; }
+.bp-dg-node.is-tone-david rect { stroke: var(--dg-prophet); stroke-width: 2.2; }
+.bp-dg-node.is-tone-sidon rect { stroke: var(--dg-none); stroke-width: 2.2; }
+
+/* cycle (the judges) */
+.bp-dg-cycle-arrow { fill: none; stroke: var(--dg-line); stroke-width: 2; }
+.bp-dg-arrowhead { fill: var(--dg-line); }
+.bp-dg-cycle-step rect { fill: var(--dg-node); stroke: var(--color-border, #ccc); stroke-width: 1.2; }
+.bp-dg-cycle-step.is-s0 rect { stroke: var(--dg-evil); stroke-width: 2.2; }
+.bp-dg-cycle-step.is-s1 rect { stroke: var(--dg-evil); stroke-width: 2.2; stroke-dasharray: 5 3; }
+.bp-dg-cycle-step.is-s2 rect { stroke: var(--dg-mixed); stroke-width: 2.2; }
+.bp-dg-cycle-step.is-s3 rect { stroke: var(--dg-prophet); stroke-width: 2.2; }
+.bp-dg-cycle-step.is-s4 rect { stroke: var(--dg-right); stroke-width: 2.2; }
+.bp-dg-cycle-label { text-anchor: middle; font-weight: 700; font-size: 13.5px; }
+.bp-dg-cycle-quote { text-anchor: middle; font-size: 12px; font-style: italic; }
+.bp-dg-cycle-ref { text-anchor: end; font-size: 11.5px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-cycle-centre { text-anchor: middle; font-size: 13px; font-style: italic; fill: var(--dg-evil) !important; }
+.bp-dg-cycle-centre.is-ref { font-style: normal; font-size: 12px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-head.is-start { text-anchor: start; font-size: 12px; }
+.bp-dg-judge-name { font-weight: 700; font-size: 13.5px; }
+.bp-dg-judge-tribe, .bp-dg-judge-note, .bp-dg-judge-ref { font-size: 12px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-judge-note { font-style: italic; }
+.bp-dg-judge-text { font-size: 12.5px; }
+a.bp-dg-judge:hover .bp-dg-judge-name, a.bp-dg-judge:focus .bp-dg-judge-name { text-decoration: underline; fill: var(--dg-cur); }
+.bp-dg-judge.is-current .bp-dg-judge-name { fill: var(--dg-cur); }
+.bp-dg-judge.is-usurper .bp-dg-judge-name { font-style: italic; font-weight: 600; }
+.bp-dg-jbar.is-opp, .bp-dg-swatch.is-opp { fill: var(--dg-evil); background: var(--dg-evil); }
+.bp-dg-jbar.is-rest, .bp-dg-swatch.is-rest { fill: var(--dg-right); background: var(--dg-right); }
+.bp-dg-jbar.is-judged, .bp-dg-swatch.is-judged { fill: var(--dg-prophet); background: var(--dg-prophet); }
+.bp-dg-jbar.is-king, .bp-dg-swatch.is-king { fill: var(--dg-none); background: var(--dg-none); }
+
 /* ── Long browse lists: count and letter bar ─────────────────────────────── */
 .bp-browse-count {
   margin: .25rem 0 .4rem;
