@@ -34,7 +34,7 @@ import {
 } from './core.js';
 
 var _LIBRARY_ROOT = _resolve('../../library/');
-import { _naveLoad, _naveData, DICT_PAGE_URL } from './library.js';
+import { _naveLoad, _naveData } from './library.js';
 import { createSearch, decodeVerseId, phraseScore, stemWord } from './search-index.js';
 import { STOP, WEAK } from './search-words.js';
 
@@ -994,7 +994,7 @@ function _exploreTopics(about, container) {
     var list = (d[0] || []).map(function (t) { return { t: t.t, n: t.n, href: '/answers/' + t.s + '/' }; });
     var have = new Set(list.map(function (t) { return t.t.toLowerCase(); })), seen = new Set(), res = [];
     (_torreyData || []).forEach(function (t) {
-      if (!have.has(t.title.toLowerCase())) list.push({ t: t.title, n: t.verses.length, href: DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=torrey' });
+      if (!have.has(t.title.toLowerCase())) list.push({ t: t.title, n: t.verses.length, href: '/biblepedia/?torrey=' + encodeURIComponent(t.slug) });
     });
     about.forEach(function (w) {
       _firstHits([w], list, function (t, re) { return re.test(t.t); }).hits.forEach(function (t) { if (!seen.has(t.href)) { seen.add(t.href); res.push(t); } });
@@ -1021,7 +1021,7 @@ function _exploreNames(about, container) {
     _setExploreCount('names', res.length);
     if (!res.length) { container.innerHTML = '<p class="omni-none">No name entries found.</p>'; return; }
     container.innerHTML = res.slice(0, 10).map(function (e) {
-      var href = escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(e.id) + '&src=hitchcock');
+      var href = escHtml(_bpHref(e.id));
       return '<div class="search-dict-result">' +
         '<div class="sdr-head">' +
           '<a class="sdr-term" href="' + href + '">' + escHtml(e.term) + '</a>' +

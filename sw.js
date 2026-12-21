@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v233';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v234';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -44,10 +44,10 @@ var DATA_VERSIONS = {
   workshop: 'v2',
   bible: 'v3', commentary: 'v12', interlinear: 'v3', strongs: 'v5',
   crossrefs: 'v2', echoes: 'v4', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
-  library: 'v29', biblepedia: 'v72', maps: 'v9', timeline: 'v3', study: 'v1',
+  library: 'v29', biblepedia: 'v73', maps: 'v9', timeline: 'v3', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
   grammar: 'v3', idioms: 'v2', 'idioms-index': 'v2', plans: 'v1', devotionals: 'v2', translation: 'v2', synthesis: 'v2',
-  encyclopedia: 'v10', versions: 'v2', provenance: 'v2', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2', 'ot-in-nt': 'v4', 'bible-apocrypha': 'v3'
+  encyclopedia: 'v11', versions: 'v2', provenance: 'v2', isbe: 'v2', cultural: 'v2', illustrator: 'v1', lexicons: 'v2', 'ot-in-nt': 'v4', 'bible-apocrypha': 'v3'
 };
 function _dataSeg(path) {
   var m = path.match(/\/data\/([^\/?#]+)(\/|$)/);

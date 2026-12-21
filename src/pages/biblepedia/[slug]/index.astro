@@ -46,6 +46,10 @@ const CAT = {
   commentator: { cls: 'commentator', label: 'Commentator' },
   regions:     { cls: 'region',      label: 'Region' },
 }[cat] || { cls: 'concept', label: 'Concept' };
+// The breadcrumb's category links to that category's list.
+const CAT_LIST = { people: 'People', places: 'Places', concepts: 'Concepts', names: 'Names', events: 'Events',
+  father: 'Church Fathers', commentator: 'Commentators', regions: 'Regions' };
+const catKey = cat in CAT_LIST ? cat : 'concepts';
 
 const meaning = article.hitchcock_meaning;
 const keyRefs = article.key_refs || meta.key_refs || [];
@@ -56,7 +60,8 @@ const SOURCE_NAMES = {
   hitchcock: "Hitchcock's Bible Names (1874)",
   nave:   "Nave's Topical Bible (1896)",
 };
-const sources = Object.keys(article.source_ids || {}).map(k => SOURCE_NAMES[k] || k);
+// Only the works that have an entry on the subject (a null id means the work has none).
+const sources = Object.keys(article.source_ids || {}).filter(k => article.source_ids[k]).map(k => SOURCE_NAMES[k] || k);
 const brief = (meta.brief || '').slice(0, 158);
 const description = brief || `${term} — Biblepedia article on Kingdom Bible Study.`;
 const readerHref = (ref) => `/read/?ref=${encodeURIComponent(ref)}`;
@@ -74,7 +79,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
       <nav class="bp-breadcrumb">
         <a href="/biblepedia/">Biblepedia</a>
         <span class="bp-breadcrumb__sep">›</span>
-        <span class={`bp-cat-badge bp-cat-badge--${CAT.cls}`} style="font-size:var(--type-min)">{CAT.label}</span>
+        <a href={`/biblepedia/?cat=${catKey}`} class={`bp-cat-badge bp-cat-badge--${CAT.cls}`} style="font-size:var(--type-min)">{CAT_LIST[catKey]}</a>
         <span class="bp-breadcrumb__sep">›</span>
         <span>{term}</span>
       </nav>

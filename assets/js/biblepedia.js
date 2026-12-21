@@ -6,6 +6,7 @@ import {
   _smithLoad, _smithData, _smithMap, _smithLoadEntry,
   _isbeLoad, _isbeData, _isbeMap, _isbeLoadEntry,
   _hitchLoad, _hitchData, _hitchMap,
+  _torreyLoad, _torreyMap,
   _resolve, READER_URL, MAPS_URL
 } from './core.js';
 import {
@@ -262,6 +263,11 @@ function _bpRoute(container) {
     else showEncycBrowse(container, encCode);
     return;
   }
+  // A topic of Nave's or Torrey's topical Bible: ?nave=SLUG / ?torrey=SLUG (old /dictionary/ links land here).
+  if (params.get('nave') || params.get('torrey')) {
+    _showTopic(container, params.get('nave') ? 'nave' : 'torrey', params.get('nave') || params.get('torrey'));
+    return;
+  }
   var slug     = (params.get('a') || params.get('entry') || '').toLowerCase().replace(/\s+/g, '-');
   // Static article pages (Phase 4): /biblepedia/<slug>/ is pre-rendered at build
   // time; detect the path and enhance it exactly like the ?a= flow (the client
@@ -352,7 +358,9 @@ function _showHome(container) {
     // a hardcoded, inflated figure that disagreed with the index and the page meta tag.
     var countEl = container.querySelector('#bp-home-count');
     if (countEl && _bpIdxData && _bpIdxData.length) {
-      var rounded = Math.floor(_bpIdxData.length / 100) * 100;
+      // Articles only: another name that points to an article is not an article of its own.
+      var real = _bpIdxData.filter(function (e) { return e.has_article && !e.redirect; }).length;
+      var rounded = Math.floor(real / 100) * 100;
       countEl.textContent = rounded.toLocaleString() + '+ articles on Biblical people, places, concepts, and topics';
     }
     var featuredWrap = container.querySelector('#bp-featured-wrap');
@@ -380,7 +388,7 @@ function _recentHtml(recent) {
     '<div class="bp-recent__chips">' +
     recent.map(function (r) {
       return '<a class="bp-recent__chip" href="' +
-        escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(r.slug)) + '">' +
+        escHtml(_bpArticleUrl(r.slug)) + '">' +
         escHtml(r.term) + '</a>';
     }).join('') +
     '</div></div>';
@@ -736,48 +744,50 @@ function _showSearchResults(container, query) {
           '<p class="bp-results-empty__suggest">Try a different spelling or browse by letter.</p>' +
         '</div>';
     } else {
-      if (titleMatches.length) {
-        html += '<h3 class="bp-results-group-head">Title matches ' +
-          '<span class="bp-results-group-count">(' + titleMatches.length + ')</span></h3>';
-        html += '<div class="bp-results-list">';
-        titleMatches.forEach(function (item) {
-          var brief = item.brief || '';
-          if (brief.length > 140) brief = brief.slice(0, 137) + '…';
-          html += '<button type="button" class="bp-result-item" data-slug="' + escHtml(item.id) + '">' +
-            '<div class="bp-result-item__head">' +
-              _catBadgeHtml(item.category || 'concepts') +
-              '<span class="bp-result-item__term">' + _highlightMatch(item.term, q) + '</span>' +
-              _akaHtml(item) +
-            '</div>' +
-            (brief ? '<span class="bp-result-item__brief">' + escHtml(brief) + '</span>' : '') +
-          '</button>';
-        });
-        html += '</div>';
-      }
-      if (bodyMatches.length) {
-        html += '<h3 class="bp-results-group-head">Content matches ' +
-          '<span class="bp-results-group-count">(' + bodyMatches.length + ')</span></h3>';
-        html += '<div class="bp-results-list">';
-        bodyMatches.forEach(function (item) {
-          html += '<button type="button" class="bp-result-item" data-slug="' + escHtml(item.id) + '">' +
-            '<div class="bp-result-item__head">' +
-              _catBadgeHtml(item.category || 'concepts') +
-              '<span class="bp-result-item__term">' + escHtml(item.term) + '</span>' +
-            '</div>' +
-            (item.brief ? '<span class="bp-result-item__brief">' + _excerptMatch(item.brief, q, 70) + '</span>' : '') +
-          '</button>';
-        });
-        html += '</div>';
-      }
+      // Each group shows its first 50; "Show all" lists the rest (a two-letter search can match
+      // thousands). Results are links, so they open in a new tab like any link.
+      html += _bpResultGroup('Title matches', 'title', titleMatches.length);
+      html += _bpResultGroup('Content matches', 'body', bodyMatches.length);
     }
 
     var wrap = document.createElement('div');
     wrap.innerHTML = html;
     container.appendChild(wrap);
-
-    wrap.querySelectorAll('.bp-result-item[data-slug]').forEach(function (btn) {
-      btn.addEventListener('click', function () { _bpGo(container, _bpArticleUrl(btn.dataset.slug)); });
+    var groups = { title: titleMatches, body: bodyMatches };
+    function titleItem(item) {
+      var brief = item.brief || '';
+      if (brief.length > 140) brief = brief.slice(0, 137) + '…';
+      return '<a class="bp-result-item" href="' + escHtml(_bpArticleUrl(item.id)) + '">' +
+        '<span class="bp-result-item__head">' +
+          _catBadgeHtml(item.category || 'concepts') +
+          '<span class="bp-result-item__term">' + _highlightMatch(item.term, q) + '</span>' +
+          _akaHtml(item) +
+        '</span>' +
+        (brief ? '<span class="bp-result-item__brief">' + escHtml(brief) + '</span>' : '') +
+      '</a>';
+    }
+    function bodyItem(item) {
+      return '<a class="bp-result-item" href="' + escHtml(_bpArticleUrl(item.id)) + '">' +
+        '<span class="bp-result-item__head">' +
+          _catBadgeHtml(item.category || 'concepts') +
+          '<span class="bp-result-item__term">' + escHtml(item.term) + '</span>' +
+        '</span>' +
+        (item.brief ? '<span class="bp-result-item__brief">' + _excerptMatch(item.brief, q, 70) + '</span>' : '') +
+      '</a>';
+    }
+    function fill(kind, all) {
+      var list = wrap.querySelector('.bp-results-list[data-kind="' + kind + '"]');
+      if (!list) return;
+      var items = all ? groups[kind] : groups[kind].slice(0, 50);
+      list.innerHTML = items.map(kind === 'title' ? titleItem : bodyItem).join('');
+      var more = wrap.querySelector('.bp-results-more[data-kind="' + kind + '"]');
+      if (more) more.hidden = all;
+    }
+    fill('title'); fill('body');
+    wrap.querySelectorAll('.bp-results-more').forEach(function (btn) {
+      btn.addEventListener('click', function () { fill(btn.dataset.kind, true); });
     });
+    _bpWireLinks(wrap, 'a.bp-result-item', container);
 
     var backBtn = wrap.querySelector('#bp-search-home');
     if (backBtn) backBtn.addEventListener('click', function () { _bpGo(container, BIBLEPEDIA_URL); });
@@ -790,6 +800,15 @@ function _showSearchResults(container, query) {
       container.appendChild(encWrap);
     });
   });
+}
+
+function _bpResultGroup(label, kind, n) {
+  if (!n) return '';
+  return '<h3 class="bp-results-group-head">' + label +
+      ' <span class="bp-results-group-count">(' + n.toLocaleString() + ')</span></h3>' +
+    '<div class="bp-results-list" data-kind="' + kind + '"></div>' +
+    (n > 50 ? '<button type="button" class="bp-results-more" data-kind="' + kind + '">Show all ' +
+      n.toLocaleString() + ' ' + label.toLowerCase() + '</button>' : '');
 }
 
 // ── Search dropdown ───────────────────────────────────────────────────────────
@@ -910,7 +929,55 @@ function _excerptMatch(brief, q, ctx) {
 
 // ── Article view ──────────────────────────────────────────────────────────────
 
+// INTENT: An article needs only Biblepedia's index (redirects, connections) and its own file:
+//   the file's source_ids name its Easton, Smith and ISBE entries, which are fetched by id. The
+//   three dictionary indexes (~3.5 MB) are loaded only by the slow path below, for a page with
+//   no article file or no source_ids. A pre-rendered /biblepedia/<id>/ page stays on screen
+//   until the full view is ready instead of flashing "Loading article…".
+// VERIFY: /biblepedia/cloak/ shows ISBE "Cloak; Cloke"; the network panel shows no
+//   data/dictionary/index.json, smith/index.json or isbe/index.json fetch.
 function _showArticle(container, slug) {
+  var prerendered = !!container.querySelector('.bp-article__title') &&
+    /\/biblepedia\/[^/]+\/(index\.html)?$/.test(window.location.pathname) &&
+    window.location.pathname.indexOf('/biblepedia/' + slug + '/') >= 0;
+  if (!prerendered) container.innerHTML = '<p class="bp-loading-init">Loading article…</p>';
+  _bpIdxLoad().then(function () {
+    var s = slug, anchor = '';
+    for (var hop = 0; hop < 6 && _bpIdxMap && _bpIdxMap[s] && _bpIdxMap[s].redirect && _bpIdxMap[_bpIdxMap[s].redirect]; hop++) {
+      if (_bpIdxMap[s].anchor) anchor = _bpIdxMap[s].anchor;
+      s = _bpIdxMap[s].redirect;
+    }
+    if (!anchor && window.location.hash) anchor = window.location.hash.slice(1);
+    var bpIdx = _bpIdxMap && _bpIdxMap[s];
+    if (!bpIdx || !bpIdx.has_article) { _showArticleSlow(container, slug); return; }
+    return fetch(BP_ARTICLES_URL + s + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (file) {
+        var sid = file && file.source_ids;
+        if (!sid || typeof sid !== 'object' || Array.isArray(sid)) { _showArticleSlow(container, slug); return; }
+        var term = file.term || bpIdx.term || s;
+        var meaning = file.hitchcock_meaning || bpIdx.hitchcock_meaning;
+        var hitch = meaning ? { meaning: meaning } : null;
+        var get = function (fn, id) { return id ? fn(id).catch(function () { return null; }) : Promise.resolve(null); };
+        _addRecent(s, term);
+        if (!prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
+        return Promise.all([get(_dictLoadEntry, sid.easton), get(_smithLoadEntry, sid.smith), get(_isbeLoadEntry, sid.isbe)])
+          .then(function (b) {
+            if (prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
+            _populateArticleBody(container, s, term, b[0], b[1], b[2], hitch, file, bpIdx);
+            _loadConnections(container, s, [b[0], b[1], b[2], file]);
+            if (anchor) _openFacet(container, anchor);
+          });
+      });
+  }).catch(function () {
+    var bodyEl = container.querySelector('#bp-article-body');
+    if (bodyEl) bodyEl.innerHTML = '<p>Could not load article content.</p>';
+  });
+}
+
+// The slow path: finds the dictionary entries through the three dictionary indexes.
+function _showArticleSlow(container, slug) {
   container.innerHTML = '<p class="bp-loading-init">Loading article…</p>';
 
   Promise.all([
@@ -975,7 +1042,20 @@ function _showArticle(container, slug) {
         .catch(function () { return null; })
     ];
 
+    // A dictionary the slug and title lookups missed may still be named in the article file's
+    // source_ids (ISBE "Cloak; Cloke" for Cloak; scripts/repair-biblepedia-source-ids.py keeps
+    // them true), so fetch those entries before the body is drawn.
     Promise.all(loads).then(function (bodies) {
+      var sid = (bodies[3] && bodies[3].source_ids) || {};
+      var more = [
+        [0, 'easton', _dictMap, _dictLoadEntry], [1, 'smith', _smithMap, _smithLoadEntry], [2, 'isbe', _isbeMap, _isbeLoadEntry]
+      ].map(function (d) {
+        var id = sid[d[1]];
+        if (bodies[d[0]] || !id || !d[2] || !d[2][id]) return null;
+        return d[3](id).then(function (full) { bodies[d[0]] = full; }, function () {});
+      });
+      return Promise.all(more).then(function () { return bodies; });
+    }).then(function (bodies) {
       _populateArticleBody(
         container, slug, displayTerm,
         bodies[0], bodies[1], bodies[2],
@@ -1005,8 +1085,9 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
     '<nav class="bp-breadcrumb">' +
       '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
-      '<span class="bp-cat-badge ' + _catClass(cat) + '" style="font-size:var(--type-min)">' +
-        escHtml(cat.charAt(0).toUpperCase() + cat.slice(1)) + '</span>' +
+      '<a class="bp-cat-badge bp-crumb-cat ' + _catClass(cat) + '" style="font-size:var(--type-min)" href="' +
+        escHtml(BIBLEPEDIA_URL + '?cat=' + encodeURIComponent(_crumbCat(cat).id)) + '">' +
+        escHtml(_crumbCat(cat).label) + '</a>' +
       '<span class="bp-breadcrumb__sep">›</span>' +
       '<span>' + escHtml(term) + '</span>' +
     '</nav>' +
@@ -1044,6 +1125,13 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
         '</div>' +
       '</aside>' +
     '</div>';
+  _bpWireLinks(container.querySelector('.bp-breadcrumb'), 'a', container);
+}
+
+// The breadcrumb's category: its list's id and label (an unknown category falls back to Concepts).
+function _crumbCat(cat) {
+  var c = _normCat(cat);
+  return CATEGORY_TILES.find(function (t) { return t.id === c; }) || CATEGORY_TILES.find(function (t) { return t.id === 'concepts'; });
 }
 
 function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbeFull, hitch, bpArticle, bpIdx) {
@@ -1812,7 +1900,7 @@ function _naveBodyHtml(naveTopics) {
   var html = '';
   naveTopics.forEach(function (t) {
     var verses = t.verses || [];
-    var title  = t.title.charAt(0) + t.title.slice(1).toLowerCase();
+    var title  = _topicTitle(t.title);
     html += '<div class="bp-nave-topic">' +
       '<p class="bp-nave-topic__title">' + escHtml(title) +
         ' <span class="bp-nave-topic__count">(' + verses.length + ' verses)</span></p>' +
@@ -1826,6 +1914,55 @@ function _naveBodyHtml(naveTopics) {
     html += '</div></div>';
   });
   return html;
+}
+
+// ── One topic of Nave's or Torrey's topical Bible ─────────────────────────────
+// Every verse the topic lists, and our article on the subject when one carries the topic
+// (index.json nave_topics) or has the same title.
+// "ACCESS TO GOD" → "Access to God": the topical Bibles print their headings in capitals.
+var _TOPIC_SMALL = { of: 1, the: 1, and: 1, 'in': 1, to: 1, 'for': 1, a: 1, an: 1, or: 1, 'with': 1, by: 1, on: 1, at: 1, from: 1 };
+function _topicTitle(t) {
+  return String(t).toLowerCase().replace(/[^\s(\-]+/g, function (w, i) {
+    return i && _TOPIC_SMALL[w] ? w : w.charAt(0).toUpperCase() + w.slice(1);
+  });
+}
+var TOPIC_WORKS = { nave: "Nave's Topical Bible", torrey: "Torrey's New Topical Textbook" };
+function _showTopic(container, src, slug) {
+  container.innerHTML = '<p class="bp-loading-init">Loading topic…</p>';
+  var load = src === 'nave' ? _naveLoad() : _torreyLoad();
+  Promise.all([load, _bpIdxLoad()]).then(function () {
+    var t = (src === 'nave' ? _naveMap : _torreyMap) || {};
+    t = t[slug];
+    if (!t) { _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(slug.replace(/-/g, ' ')), true); return; }
+    var title = _topicTitle(t.title);
+    var verses = t.verses || [];
+    var ours = null, low = t.title.toLowerCase();
+    (_bpIdxData || []).forEach(function (e) {
+      if (ours || !e.has_article || e.redirect) return;
+      if ((src === 'nave' && (e.nave_topics || []).some(function (n) { return n.slug === slug; })) ||
+          e.term.toLowerCase() === low) ours = e;
+    });
+    _bpSetTitle(title + ' — ' + TOPIC_WORKS[src]);
+    container.innerHTML =
+      '<nav class="bp-breadcrumb">' +
+        '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
+        '<span class="bp-breadcrumb__sep">›</span><span>' + escHtml(TOPIC_WORKS[src]) + '</span>' +
+      '</nav>' +
+      '<header class="bp-article__header">' +
+        '<h1 class="bp-article__title">' + escHtml(title) + '</h1>' +
+        '<p class="bp-enc-count">' + verses.length.toLocaleString() + ' verse' + (verses.length === 1 ? '' : 's') +
+          ' in ' + escHtml(TOPIC_WORKS[src]) + '</p>' +
+      '</header>' +
+      (ours ? '<p class="bp-enc-ours">Our Biblepedia article: <a href="' + escHtml(_bpArticleUrl(ours.id)) + '">' +
+        escHtml(ours.term) + '</a></p>' : '') +
+      '<div class="bp-nave-topic"><div class="bp-nave-topic__verses">' +
+        verses.map(function (v) { return '<a class="ref" data-ref="' + escHtml(v) + '">' + escHtml(v) + '</a>'; }).join('') +
+      '</div></div>';
+    wireRefLinks(container);
+    _bpWireLinks(container.querySelector('.bp-breadcrumb'), 'a', container);
+  }).catch(function () {
+    container.innerHTML = '<p class="bp-loading-init">Could not load this topic.</p>';
+  });
 }
 
 // ── Original Language Connections ─────────────────────────────────────────────
@@ -2245,8 +2382,10 @@ function _syncCatBadges(container, cat) {
   var nc = _normCat(cat);
   var crumb = container.querySelector('.bp-breadcrumb .bp-cat-badge');
   if (crumb) {
-    crumb.className = 'bp-cat-badge ' + _catClass(nc);
-    crumb.textContent = nc.charAt(0).toUpperCase() + nc.slice(1);
+    var cc = _crumbCat(nc);
+    crumb.className = 'bp-cat-badge bp-crumb-cat ' + _catClass(nc);
+    crumb.textContent = cc.label;
+    if (crumb.tagName === 'A') crumb.setAttribute('href', BIBLEPEDIA_URL + '?cat=' + encodeURIComponent(cc.id));
   }
   var head = container.querySelector('.bp-article__badges .bp-cat-badge');
   if (head) head.outerHTML = _catBadgeHtml(nc);
@@ -2317,13 +2456,16 @@ function _buildOmniByLetter() {
   if (!_bpIdxData) return {};
   var byl  = {};
   var seen = {};
+  // Every article is listed, even two with one title (Ammon the people and Ammon the region:
+  // the category badge tells them apart). Another name is listed, marked "aka", unless an
+  // article already carries that title.
+  _bpIdxData.forEach(function (e) { if (!e.redirect) seen[e.term.toLowerCase()] = true; });
   _bpIdxData.forEach(function (e) {
-    var letter = e.term.charAt(0).toUpperCase();
+    if (e.redirect && seen[e.term.toLowerCase()]) return;
+    if (e.redirect) seen[e.term.toLowerCase()] = true;
+    var letter = _bpFold(e.term.charAt(0)).toUpperCase();
     if (!byl[letter]) byl[letter] = [];
-    if (!seen[e.term.toLowerCase()]) {
-      seen[e.term.toLowerCase()] = true;
-      byl[letter].push(e);
-    }
+    byl[letter].push(e);
   });
   Object.keys(byl).forEach(function (l) {
     byl[l].sort(function (a, b) { return a.term.localeCompare(b.term); });
@@ -2392,7 +2534,7 @@ function _renderBrowseList(wrapper, items, container, inAddress) {
       var id = item.id || item.slug;
       out += '<a class="bp-browse-item" href="' + escHtml(_bpArticleUrl(id)) + '" data-slug="' + escHtml(id) + '">' +
         _catBadgeHtml(item.category || 'concepts') +
-        '<span class="bp-browse-item__term">' + escHtml(item.term || item.label || '') + '</span>' +
+        '<span class="bp-browse-item__term">' + escHtml(item.term || item.label || '') + _akaHtml(item) + '</span>' +
       '</a>';
     });
     listEl.innerHTML = out;

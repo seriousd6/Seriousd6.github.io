@@ -180,7 +180,8 @@ def clean_term(t):
     t = t.replace("_", " ")
     t = re.sub(r"\s+", " ", t).strip(" .:;,")
     if t == t.upper() and re.search(r"[A-Z]{3}", t):
-        t = re.sub(r"[A-Za-z]+", lambda m: m.group(0).capitalize()
+        # [^\W\d_] is any letter, accented ones too: [A-Za-z] split "LIPSCHÜTZ" into "LipschÜTz".
+        t = re.sub(r"[^\W\d_]+", lambda m: m.group(0).capitalize()
                    if m.group(0).lower() not in ("and", "of", "the", "in", "de", "von", "to")
                    else m.group(0).lower(), t)
         t = t[0].upper() + t[1:]

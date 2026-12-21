@@ -201,11 +201,11 @@ export function renderModalTopics(parsed, container) {
       var label = naveTopics.length === 1 ? '1 topic' : naveTopics.length + ' topics';
       html += '<p class="topical-modal-meta">' +
         '<span>' + label + ' in Nave\'s</span>' +
-        '<a class="topical-modal-browse" href="' + escHtml(DICT_PAGE_URL) + '">Browse all →</a>' +
+        '<a class="topical-modal-browse" href="' + escHtml(BIBLEPEDIA_URL) + '">Browse all →</a>' +
         '</p><div class="topical-modal-chips">';
       naveTopics.forEach(function (t) {
         html += '<a class="topical-modal-chip" href="' +
-          escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=nave') + '">' +
+          escHtml(BIBLEPEDIA_URL + '?nave=' + encodeURIComponent(t.slug)) + '">' +
           escHtml(t.title) +
           '<span class="topical-modal-chip__count">' + t.verses.length + '</span></a>';
       });
@@ -216,11 +216,11 @@ export function renderModalTopics(parsed, container) {
       var tlabel = torreyTopics.length === 1 ? '1 topic' : torreyTopics.length + ' topics';
       html += '<p class="topical-modal-meta topical-modal-meta--torrey">' +
         '<span>' + tlabel + ' in Torrey\'s</span>' +
-        '<a class="topical-modal-browse" href="' + escHtml(DICT_PAGE_URL) + '">Browse →</a>' +
+        '<a class="topical-modal-browse" href="' + escHtml(BIBLEPEDIA_URL) + '">Browse →</a>' +
         '</p><div class="topical-modal-chips">';
       torreyTopics.forEach(function (t) {
         html += '<a class="topical-modal-chip" href="' +
-          escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=torrey') + '">' +
+          escHtml(BIBLEPEDIA_URL + '?torrey=' + encodeURIComponent(t.slug)) + '">' +
           escHtml(t.title) +
           '<span class="topical-modal-chip__count">' + (t.verses ? t.verses.length : '') + '</span></a>';
       });
@@ -343,7 +343,7 @@ export function renderVSTopics(parsed, container) {
     var html = '<div class="vs-topical-list">';
     topics.forEach(function (t) {
       html += '<a class="vs-topical-item" href="' +
-        escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(t.slug) + '&src=nave') + '">' +
+        escHtml(BIBLEPEDIA_URL + '?nave=' + encodeURIComponent(t.slug)) + '">' +
         escHtml(t.title) +
         '<span class="vs-topical-count">' + t.verses.length + '</span>' +
         '</a>';
