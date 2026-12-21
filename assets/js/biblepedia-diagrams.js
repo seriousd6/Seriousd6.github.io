@@ -277,7 +277,7 @@ function _planSvg(d, slug) {
       'M' + f0.X(ins.x + ins.w) + ' ' + f0.Y(ins.y + ins.h) + 'L' + f1.X(ins.x + ins.w) + ' ' + f1.Y(ins.y) + '"/>');
     out.push('<text class="bp-dg-compass" x="' + f1.X(ins.x) + '" y="' + (f1.Y(ins.y) - 8) + '">' + _e(ins.label || '') + '</text>');
   }
-  var paint = ['court', 'room', 'gate', 'rect', 'circle', 'lamp', 'veil'];
+  var paint = ['court', 'band', 'room', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil'];
   frames.forEach(function (F) {
     var ks = F.keys.filter(function (k) { return by[k]; }).sort(function (a, b) {
       return paint.indexOf(by[a].shape) - paint.indexOf(by[b].shape);
@@ -299,6 +299,18 @@ function _planSvg(d, slug) {
             'M' + (cx - r * 0.5) + ' ' + (cy - r) + 'Q' + (cx - r * 0.5) + ' ' + (cy - r * 0.1) + ' ' + cx + ' ' + (cy - r * 0.1) + 'Q' + (cx + r * 0.5) + ' ' + (cy - r * 0.1) + ' ' + (cx + r * 0.5) + ' ' + (cy - r) +
             'M' + (cx - r * 0.5) + ' ' + (cy + r) + 'H' + (cx + r * 0.5) + '"/>' +
             '<circle class="bp-dg-hit" cx="' + cx + '" cy="' + cy + '" r="' + (r + 4) + '"/>';
+      } else if (x.shape === 'band') {           // rooms built round three sides, open to the east
+        var t = x.t;
+        g = '<path d="M' + X(x.x + x.w) + ' ' + Y(x.y) + 'H' + X(x.x) + 'V' + Y(x.y + x.h) + 'H' + X(x.x + x.w) + 'V' + Y(x.y + x.h - t) +
+            'H' + X(x.x + t) + 'V' + Y(x.y + t) + 'H' + X(x.x + x.w) + 'Z"/>';
+      } else if (x.shape === 'many') {           // a set of like things: squares (size) or dots (dot)
+        g = x.pts.map(function (p) {
+          return x.dot ? '<circle cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="' + Math.max(x.dot * s, 2.5) + '"/>'
+                       : '<rect x="' + X(p[0] - x.size / 2) + '" y="' + Y(p[1] - x.size / 2) + '" width="' + Math.max(x.size * s, 3) + '" height="' + Math.max(x.size * s, 3) + '"/>';
+        }).join('');
+      } else if (x.shape === 'wings') {          // two cherubim, their wings spanning the room
+        g = '<ellipse cx="' + X(x.x) + '" cy="' + Y(x.y + x.h / 4) + '" rx="' + x.rx * s + '" ry="' + (x.h / 4) * s + '"/>' +
+            '<ellipse cx="' + X(x.x) + '" cy="' + Y(x.y + x.h * 3 / 4) + '" rx="' + x.rx * s + '" ry="' + (x.h / 4) * s + '"/>';
       } else if (x.shape === 'veil') {
         g = '<line x1="' + X(x.x) + '" x2="' + X(x.x) + '" y1="' + Y(x.y) + '" y2="' + Y(x.y + x.h) + '"/>' +
             '<rect class="bp-dg-hit" x="' + (X(x.x) - 6) + '" y="' + Y(x.y) + '" width="12" height="' + (x.h * s) + '"/>';
@@ -319,6 +331,35 @@ function _planSvg(d, slug) {
   });
   return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--plan" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
     '" role="group" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+
+// A side view under a plan: d.elevation.parts [{x, w, y, h, cls, label, lx, ly}] in cubits from the
+// ground, plus narrow windows and a person for scale. Uses the plan's x scale so the two line up.
+function _elevationSvg(d) {
+  var e = d.elevation;
+  if (!e) return '';
+  var S = 7, M = 26, TOP = 30, W = d.w * S + M * 2, H = TOP + e.h * S + 30;
+  var X = function (v) { return M + v * S; }, Y = function (v) { return TOP + (e.h - v) * S; };
+  var out = ['<text class="bp-dg-compass" x="' + M + '" y="18">' + _e(e.label) + '</text>',
+             '<text class="bp-dg-compass" x="' + (W - M) + '" y="18" text-anchor="end">West ← → East</text>'];
+  e.parts.forEach(function (p) {
+    out.push('<rect class="bp-dg-elev is-' + _e(p.cls) + '" x="' + X(p.x) + '" y="' + Y(p.y + p.h) + '" width="' + p.w * S + '" height="' + p.h * S + '"/>');
+  });
+  (e.windows || []).forEach(function (w) {
+    out.push('<rect class="bp-dg-elev-window" x="' + X(w[0]) + '" y="' + Y(w[1] + 3) + '" width="' + (0.8 * S) + '" height="' + (3 * S) + '"/>');
+  });
+  if (e.person) {                                  // about 4 cubits (6 feet) tall
+    var px = X(e.person), g = Y(0), u = S;
+    out.push('<g class="bp-dg-elev-person"><title>A person, about 6 feet tall</title><circle cx="' + px + '" cy="' + (g - 3.55 * u) + '" r="' + (0.45 * u) + '"/>' +
+      '<path d="M' + px + ' ' + (g - 3.1 * u) + 'V' + (g - 1.6 * u) + 'M' + px + ' ' + (g - 1.6 * u) + 'L' + (px - 0.6 * u) + ' ' + g +
+      'M' + px + ' ' + (g - 1.6 * u) + 'L' + (px + 0.6 * u) + ' ' + g + 'M' + (px - 0.8 * u) + ' ' + (g - 2.6 * u) + 'H' + (px + 0.8 * u) + '"/></g>');
+  }
+  out.push('<line class="bp-dg-elev-ground" x1="' + M + '" x2="' + (W - M) + '" y1="' + Y(0) + '" y2="' + Y(0) + '"/>');
+  e.parts.forEach(function (p) {
+    if (p.label) out.push('<text class="bp-dg-elev-label" x="' + X(p.lx) + '" y="' + Y(p.ly) + '">' + _e(p.label) + '</text>');
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--elev" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title + ', ' + e.label) + '">' + out.join('') + '</svg>';
 }
 
 function _planKey(d) {
@@ -850,6 +891,73 @@ function _compareHtml(d, slug) {
     }).join('') + '</table></div>';
 }
 
+
+// ── Life (phases to scale, with the feasts that date them and the Gospels that tell them) ──
+// d.phases: [{label, short, when, before?, from, to, g: [Mt, Mk, Lk, Jn] (1, 0.5 or 0), events, more}];
+// d.feasts: [month, label, ref, p|f|m]; d.months: the length of the scale.
+function _lifeSvg(d) {
+  var LAB = 70, PRE = 76, GAP = 22, K = 17, X0 = LAB + PRE + GAP, W = X0 + d.months * K + 20;
+  var SY = 58, SH = 34, GY = SY + SH + 16, GH = 15, out = [];
+  var X = function (m) { return X0 + m * K; };
+  var GN = ['Matthew', 'Mark', 'Luke', 'John'];
+  var H = GY + 4 * (GH + 5) + 6;
+  // feasts: a tick down to the strip, labels in two staggered rows
+  d.feasts.forEach(function (f, i) {
+    var x = X(f[0]), y = 12 + (i % 3) * 14;
+    var half = (f[1].length + f[2].length + 1) * 3.3, tx = x, anchor = '';
+    if (x + half > W - 4) { tx = x + 4; anchor = ' style="text-anchor:end"'; }
+    out.push('<line class="bp-dg-life-tick is-' + f[3] + '" x1="' + x + '" x2="' + x + '" y1="' + (y + 4) + '" y2="' + (GY + 4 * (GH + 5) - 5) + '"/>');
+    out.push('<text class="bp-dg-life-feast is-' + f[3] + '" x="' + tx + '" y="' + y + '"' + anchor + '><title>' + _e(f[1] + ' — ' + f[2]) + '</title>' + _e(f[1]) +
+      ' <tspan class="bp-dg-life-feast-ref">' + _e(f[2]) + '</tspan></text>');
+  });
+  var span = function (p) { return p.before ? [LAB, LAB + PRE] : [X(p.from), Math.max(X(p.to), X(p.from) + 10)]; };
+  d.phases.forEach(function (p, i) {
+    var s = span(p), w = s[1] - s[0];
+    var label = (i + 1) + (w > (p.short.length + 3) * 7 ? ' ' + p.short : '');
+    out.push('<g class="bp-dg-life-phase is-p' + i + '"><title>' + _e((i + 1) + '. ' + p.label + ' (' + p.when + ')') + '</title>' +
+      '<rect x="' + (s[0] + 0.5) + '" y="' + SY + '" width="' + (w - 1) + '" height="' + SH + '" rx="4"/>' +
+      '<text class="bp-dg-life-plabel" x="' + (s[0] + w / 2) + '" y="' + (SY + SH / 2 + 4.5) + '">' + _e(label) + '</text></g>');
+    p.g.forEach(function (v, j) {
+      if (!v) return;
+      out.push('<rect class="bp-dg-life-g' + (v < 1 ? ' is-part' : '') + '" x="' + (s[0] + 0.5) + '" y="' + (GY + j * (GH + 5)) + '" width="' + (w - 1) +
+        '" height="' + GH + '" rx="3"><title>' + _e(GN[j] + ': ' + p.label + (v < 1 && p.gnote ? ' — ' + p.gnote : '')) + '</title></rect>');
+    });
+  });
+  // the break between the not-to-scale birth block and the scale
+  var bx = LAB + PRE + GAP / 2;
+  out.push('<path class="bp-dg-life-break" d="M' + (bx - 4) + ' ' + (SY - 4) + 'l8 ' + (SH + 8) + '"/>');
+  GN.forEach(function (g, j) {
+    out.push('<text class="bp-dg-life-gname" x="' + (LAB - 8) + '" y="' + (GY + j * (GH + 5) + 11.5) + '">' + g + '</text>');
+  });
+  out.push('<text class="bp-dg-life-gname" x="' + (LAB - 8) + '" y="' + (SY + SH / 2 + 4.5) + '">Part</text>');
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--life" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title + ': ' + d.phases.map(function (p) { return p.label; }).join(', ')) + '">' + out.join('') + '</svg>';
+}
+
+function _lifeCards(d, slug) {
+  var GL = ['Mt', 'Mk', 'Lk', 'Jn'];
+  var link = function (a, text) {
+    return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(text) + '</a>' : _e(text);
+  };
+  return '<ol class="bp-life">' + d.phases.map(function (p, i) {
+    var cur = p.events.some(function (e) { return e.a && e.a === slug; });
+    return '<li class="bp-life__card is-p' + i + (cur ? ' is-current' : '') + '">' +
+      '<h4><span class="bp-life__n">' + (i + 1) + '</span> ' + _e(p.label) + '</h4>' +
+      '<p class="bp-life__when">' + _e(p.when) + ' · told by ' + p.g.map(function (v, j) { return v ? GL[j] + (v < 1 ? '*' : '') : ''; }).filter(Boolean).join(', ') +
+      (p.gnote ? '<br>* ' + _e(p.gnote) : '') + '</p>' +
+      '<ul>' + p.events.map(function (e) { return '<li>' + link(e.a, e.t) + ' ' + _refSpan(e.ref) + '</li>'; }).join('') + '</ul>' +
+      (p.more ? '<p class="bp-life__more"><a href="' + _e(_href(p.more.a)) + '#diagram-passion-week">' + _e(p.more.label) + ' →</a></p>' : '') +
+      '</li>';
+  }).join('') + '</ol>';
+}
+
+function _lifeLegend() {
+  return '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-life-p"></i>Passover</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch is-life-m"></i>A feast that may be a Passover</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch is-life-f"></i>Another feast</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch is-life-g"></i>The Gospel tells this part</span></p>';
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -868,7 +976,9 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
-           : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
+           : d.kind === 'life' ? '<div class="bp-diagram__scroll" tabindex="0">' + _lifeSvg(d) + '</div>' + _lifeLegend() + _lifeCards(d, slug)
+           : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' +
+             (d.elevation ? '<div class="bp-diagram__scroll" tabindex="0">' + _elevationSvg(d) + '</div>' : '') : '';
   if (!body) return '';
   var refs = (d.refs || []).map(_refSpan).join('; ');
   var links = (d.links || []).map(function (l) {

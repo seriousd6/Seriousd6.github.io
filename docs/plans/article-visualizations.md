@@ -69,7 +69,9 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 | 17 | Shield of the Trinity | trinity | concept | 4 | S | Public domain; notes why the popular analogies fail |
 | 18 | Canon shelves: Protestant, Catholic, Orthodox | canon, apocrypha | comparison | 3 | S | Shown as each church receives it |
 | 19 | Grids comparing views (millennium, baptism, Lord's Supper, order of salvation) | millennium, baptism, lords-supper | comparison | 4 | S | Equal columns; only Christian traditions, as the site's doctrine rules say |
-| 20 | Life of Christ by phases and Passovers | jesus-christ | lanes | 4 | M | Length of the ministry; AD 30 or 33 |
+| 20 | Life of Christ by phases and Passovers (built, 2026-12-21) | jesus-christ | lanes | 4 | M | Length of the ministry; AD 30 or 33 |
+
+Also built from the full list (inventory.md section 3), 2026-12-21: the house of David (item 16, with Ruth's line, item 20) and Solomon's temple (item 30, plan and side view).
 
 Later, or only if wanted: book-structure bands, filtered cross-reference arcs (for example Isaiah
 in the New Testament), networks of the people in one book, bars of contemporaries' lifespans, and

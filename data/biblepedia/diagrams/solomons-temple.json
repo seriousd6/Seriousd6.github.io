@@ -1,0 +1,597 @@
+{
+ "id": "solomons-temple",
+ "kind": "plan",
+ "title": "Solomon's temple",
+ "caption": "Solomon's temple seen from above, with north at the top, and below it from the south, both to scale in cubits. The cubit was probably the longer \"old standard\" (2 Chronicles 3:3), about 20 inches or 52 cm, which makes the house about 100 feet long. Its rooms doubled the tabernacle's: the main hall was 40 cubits by 20 against the tent's 20 by 10, and the Most Holy Place a cube of 20 against 10. Scripture gives the sizes of the house and its furnishings, not the size of the court or where everything stood; the spacing follows the usual reconstruction. Choose any part to read about it.",
+ "w": 118,
+ "h": 62,
+ "shapes": [
+  {
+   "k": "court",
+   "shape": "court",
+   "label": "Inner court",
+   "ref": "1 Kings 6:36; 2 Chronicles 4:9",
+   "note": "Solomon built the inner courtyard \"with three rows of dressed stone and one row of trimmed cedar beams\" (1 Kings 6:36); Chronicles names the courtyard of the priests and the large court (2 Chronicles 4:9). Scripture gives no measurements for them: the court drawn here is only a frame.",
+   "a": "court",
+   "x": 0,
+   "y": 0,
+   "w": 118,
+   "h": 62
+  },
+  {
+   "k": "altar",
+   "shape": "rect",
+   "label": "Bronze altar",
+   "ref": "2 Chronicles 4:1; 1 Kings 8:64",
+   "note": "A bronze altar twenty cubits long, twenty wide and ten high (2 Chronicles 4:1), four times the tabernacle's altar in length and in breadth. At the dedication even this was too small for all the offerings, and Solomon consecrated the middle of the courtyard as well (1 Kings 8:64).",
+   "a": "altar",
+   "x": 94,
+   "y": 21,
+   "w": 20,
+   "h": 20,
+   "label_at": [
+    104,
+    31.8,
+    "middle"
+   ]
+  },
+  {
+   "k": "sea",
+   "shape": "circle",
+   "label": "The Sea",
+   "ref": "1 Kings 7:23-26, 39",
+   "note": "A great round basin of cast bronze, ten cubits across and five high, standing on twelve bronze oxen, three facing each way (1 Kings 7:23-25). It held two thousand baths (1 Kings 7:26; Chronicles gives three thousand, 2 Chronicles 4:5), and the priests used it for washing (2 Chronicles 4:6). It stood on the south side, at the southeast corner of the house (1 Kings 7:39).",
+   "a": "sea-the-molten",
+   "x": 82,
+   "y": 52,
+   "r": 5,
+   "label_at": [
+    82,
+    60.4,
+    "middle"
+   ]
+  },
+  {
+   "k": "stands",
+   "shape": "many",
+   "label": "Ten stands and basins",
+   "ref": "1 Kings 7:27-39; 2 Chronicles 4:6",
+   "note": "Ten bronze stands on wheels, each four cubits square and three high, worked with lions, oxen and cherubim, each carrying a basin of forty baths; five stood on the south side of the house and five on the north (1 Kings 7:27-39). In them the parts of the burnt offerings were rinsed (2 Chronicles 4:6). Where along the sides they stood is not told.",
+   "a": null,
+   "size": 4,
+   "pts": [
+    [
+     22,
+     9
+    ],
+    [
+     32,
+     9
+    ],
+    [
+     42,
+     9
+    ],
+    [
+     52,
+     9
+    ],
+    [
+     62,
+     9
+    ],
+    [
+     22,
+     49
+    ],
+    [
+     32,
+     49
+    ],
+    [
+     42,
+     49
+    ],
+    [
+     52,
+     49
+    ],
+    [
+     62,
+     49
+    ]
+   ],
+   "label_at": [
+    42,
+    56.8,
+    "middle"
+   ]
+  },
+  {
+   "k": "jachin",
+   "shape": "circle",
+   "label": "Jachin",
+   "ref": "1 Kings 7:15-22",
+   "note": "The pillar on the south, of cast bronze, eighteen cubits high and twelve around, with a capital five cubits high worked with lilies, network and pomegranates (1 Kings 7:15-21). Chronicles gives the two together as thirty-five cubits (2 Chronicles 3:15). Jachin probably means \"he establishes\". The Babylonians broke both pillars up and carried the bronze away (2 Kings 25:13).",
+   "a": "jachin-and-boaz",
+   "x": 87,
+   "y": 37,
+   "r": 1.9,
+   "label_at": [
+    87,
+    42.4,
+    "middle"
+   ]
+  },
+  {
+   "k": "boaz",
+   "shape": "circle",
+   "label": "Boaz",
+   "ref": "1 Kings 7:21; 2 Chronicles 3:17",
+   "note": "The pillar on the north, the twin of Jachin (1 Kings 7:21). Boaz probably means \"in him is strength\". Both were cast by Huram, a craftsman in bronze from Tyre, whose mother was of the tribe of Naphtali (1 Kings 7:13-15).",
+   "a": "jachin-and-boaz",
+   "x": 87,
+   "y": 25,
+   "r": 1.9,
+   "label_at": [
+    87,
+    21.6,
+    "middle"
+   ]
+  },
+  {
+   "k": "portico",
+   "shape": "room",
+   "label": "Portico",
+   "ref": "1 Kings 6:3; 2 Chronicles 3:4",
+   "note": "The porch at the front, twenty cubits across the width of the house and ten deep (1 Kings 6:3). Chronicles gives its height as twenty cubits, and says it was overlaid inside with pure gold (2 Chronicles 3:4).",
+   "a": null,
+   "x": 74,
+   "y": 21,
+   "w": 10,
+   "h": 20,
+   "label_at": [
+    79,
+    31.5,
+    "middle"
+   ]
+  },
+  {
+   "k": "hall",
+   "shape": "room",
+   "label": "Main hall",
+   "ref": "1 Kings 6:2, 15-18",
+   "note": "The main hall, the Holy Place: forty cubits long, twenty wide and thirty high (1 Kings 6:2, 17). Its walls were lined with cedar carved with gourds and open flowers and overlaid with gold: \"Everything was cedar; not a stone could be seen\" (1 Kings 6:18, 21-22). Narrow windows were set high in the walls (6:4), and its doors were of cypress, each with two folding panels (6:34).",
+   "a": "holy-place",
+   "x": 34,
+   "y": 21,
+   "w": 40,
+   "h": 20,
+   "label_at": [
+    58,
+    31.6,
+    "middle"
+   ]
+  },
+  {
+   "k": "lamps",
+   "shape": "many",
+   "label": "Ten lampstands",
+   "ref": "1 Kings 7:49; 2 Chronicles 4:7",
+   "note": "Ten lampstands of pure gold, \"five on the right side and five on the left\", in front of the inner sanctuary (1 Kings 7:49; 2 Chronicles 4:7). The tabernacle had one. Where they stood along the walls is not told; they are drawn evenly.",
+   "a": "lampstand",
+   "dot": 0.8,
+   "pts": [
+    [
+     40,
+     24
+    ],
+    [
+     47,
+     24
+    ],
+    [
+     54,
+     24
+    ],
+    [
+     61,
+     24
+    ],
+    [
+     68,
+     24
+    ],
+    [
+     40,
+     38
+    ],
+    [
+     47,
+     38
+    ],
+    [
+     54,
+     38
+    ],
+    [
+     61,
+     38
+    ],
+    [
+     68,
+     38
+    ]
+   ],
+   "label_at": [
+    54,
+    27.4,
+    "middle"
+   ]
+  },
+  {
+   "k": "tables",
+   "shape": "many",
+   "label": "Ten tables",
+   "ref": "2 Chronicles 4:8; 1 Kings 7:48",
+   "note": "Ten tables, five on the south side and five on the north (2 Chronicles 4:8), and \"the golden table on which was placed the Bread of the Presence\" (1 Kings 7:48).",
+   "a": "shewbread",
+   "size": 1.4,
+   "pts": [
+    [
+     43.5,
+     23.3
+    ],
+    [
+     50.5,
+     23.3
+    ],
+    [
+     57.5,
+     23.3
+    ],
+    [
+     64.5,
+     23.3
+    ],
+    [
+     71,
+     23.3
+    ],
+    [
+     43.5,
+     37.3
+    ],
+    [
+     50.5,
+     37.3
+    ],
+    [
+     57.5,
+     37.3
+    ],
+    [
+     64.5,
+     37.3
+    ],
+    [
+     71,
+     37.3
+    ]
+   ],
+   "label_at": [
+    54,
+    36.4,
+    "middle"
+   ]
+  },
+  {
+   "k": "incense",
+   "shape": "rect",
+   "label": "Golden altar",
+   "ref": "1 Kings 6:20-22; 7:48",
+   "note": "The golden altar (1 Kings 7:48), of cedar overlaid with gold, the \"altar that belonged to the inner sanctuary\" (1 Kings 6:20-22), where incense was burned before the LORD. Its size is not given.",
+   "a": "incense",
+   "x": 35.6,
+   "y": 30,
+   "w": 2,
+   "h": 2,
+   "label_at": [
+    38.6,
+    31.6,
+    "start"
+   ]
+  },
+  {
+   "k": "doors",
+   "shape": "veil",
+   "label": "Doors and veil",
+   "ref": "1 Kings 6:21, 31-32; 2 Chronicles 3:14",
+   "note": "Double doors of olive wood carved with cherubim, palm trees and open flowers and overlaid with gold (1 Kings 6:31-32), with gold chains across the front of the inner sanctuary (6:21). Chronicles adds the veil \"of blue, purple, and crimson yarn and fine linen, with cherubim woven into it\" (2 Chronicles 3:14). At Jesus' death the veil of the temple of His day \"was torn in two from top to bottom\" (Matthew 27:51).",
+   "a": "veil",
+   "x": 34,
+   "y": 21,
+   "w": 0,
+   "h": 20,
+   "label_at": [
+    34,
+    19.2,
+    "middle"
+   ]
+  },
+  {
+   "k": "inner",
+   "shape": "room",
+   "label": "Most Holy Place",
+   "ref": "1 Kings 6:16-20; 2 Chronicles 3:8",
+   "note": "The inner sanctuary, the Most Holy Place: a cube of twenty cubits (1 Kings 6:20), overlaid with pure gold, made to hold the ark of the covenant (6:19). The house was thirty cubits high, so ten cubits lay above it; Scripture does not say what filled them.",
+   "a": "holy-of-holies",
+   "x": 14,
+   "y": 21,
+   "w": 20,
+   "h": 20,
+   "label_at": [
+    20.5,
+    23.6,
+    "middle"
+   ]
+  },
+  {
+   "k": "cherubim",
+   "shape": "wings",
+   "label": "Cherubim",
+   "ref": "1 Kings 6:23-28; 2 Chronicles 3:10-13",
+   "note": "Two cherubim of olive wood overlaid with gold, each ten cubits high, with wings of five cubits: the outer wings touched the walls and the inner wings touched in the middle of the room (1 Kings 6:23-28). They stood facing the main room (2 Chronicles 3:13).",
+   "a": "cherubim",
+   "x": 27.8,
+   "y": 21,
+   "h": 20,
+   "rx": 1.2,
+   "label_at": [
+    21.5,
+    39.6,
+    "middle"
+   ]
+  },
+  {
+   "k": "ark",
+   "shape": "rect",
+   "label": "The ark",
+   "ref": "1 Kings 8:6-11",
+   "note": "The ark of the covenant was brought into the inner sanctuary \"beneath the wings of the cherubim\" (1 Kings 8:6-7). Nothing was in it but the two stone tablets Moses had placed there at Horeb (8:9). When the priests came out, the cloud filled the house, \"for the glory of the LORD filled the house of the LORD\" (8:10-11).",
+   "a": "ark",
+   "x": 24.6,
+   "y": 30.25,
+   "w": 2.5,
+   "h": 1.5,
+   "label_at": [
+    24.2,
+    31.6,
+    "end"
+   ]
+  },
+  {
+   "k": "side",
+   "shape": "band",
+   "label": "Side rooms",
+   "ref": "1 Kings 6:5-10",
+   "note": "Rooms built against the walls on three sides, in three floors each five cubits high; the bottom floor was five cubits wide, the middle six and the top seven, resting on ledges so that nothing was set into the temple's walls (1 Kings 6:5-6, 10). The entrance was on the south side, with a stairway up to the floors above (6:8).",
+   "a": "chamber",
+   "x": 9,
+   "y": 16,
+   "w": 65,
+   "h": 30,
+   "t": 5,
+   "label_at": [
+    54,
+    44.6,
+    "middle"
+   ]
+  }
+ ],
+ "east": "East: the entrance →",
+ "inset": {
+  "x": 9,
+  "y": 16,
+  "w": 75,
+  "h": 30,
+  "scale": 10,
+  "label": "The house, drawn larger",
+  "keys": [
+   "side",
+   "portico",
+   "hall",
+   "inner",
+   "lamps",
+   "tables",
+   "incense",
+   "doors",
+   "cherubim",
+   "ark"
+  ]
+ },
+ "main": [
+  "court",
+  "side",
+  "portico",
+  "hall",
+  "inner",
+  "altar",
+  "sea",
+  "stands",
+  "jachin",
+  "boaz"
+ ],
+ "order": [
+  "altar",
+  "sea",
+  "stands",
+  "jachin",
+  "boaz",
+  "portico",
+  "hall",
+  "lamps",
+  "tables",
+  "incense",
+  "doors",
+  "inner",
+  "cherubim",
+  "ark"
+ ],
+ "unnumbered": [
+  "court",
+  "side"
+ ],
+ "elevation": {
+  "label": "From the south, to the same scale",
+  "h": 32,
+  "parts": [
+   {
+    "x": 14,
+    "w": 60,
+    "y": 0,
+    "h": 30,
+    "cls": "house",
+    "label": "House, 30 cubits high",
+    "lx": 44,
+    "ly": 26.5
+   },
+   {
+    "x": 14,
+    "w": 20,
+    "y": 0,
+    "h": 20,
+    "cls": "inner",
+    "label": "Most Holy Place, 20",
+    "lx": 24,
+    "ly": 17.5
+   },
+   {
+    "x": 74,
+    "w": 10,
+    "y": 0,
+    "h": 20,
+    "cls": "porch",
+    "label": "Portico, 20",
+    "lx": 79,
+    "ly": 11
+   },
+   {
+    "x": 9,
+    "w": 65,
+    "y": 0,
+    "h": 5,
+    "cls": "side",
+    "label": "",
+    "lx": 0,
+    "ly": 0
+   },
+   {
+    "x": 9,
+    "w": 65,
+    "y": 5,
+    "h": 5,
+    "cls": "side",
+    "label": "Side rooms: three floors of 5",
+    "lx": 44,
+    "ly": 6.6
+   },
+   {
+    "x": 9,
+    "w": 65,
+    "y": 10,
+    "h": 5,
+    "cls": "side",
+    "label": "",
+    "lx": 0,
+    "ly": 0
+   },
+   {
+    "x": 86.1,
+    "w": 1.8,
+    "y": 0,
+    "h": 18,
+    "cls": "pillar",
+    "label": "",
+    "lx": 0,
+    "ly": 0
+   },
+   {
+    "x": 85.6,
+    "w": 2.8,
+    "y": 18,
+    "h": 5,
+    "cls": "capital",
+    "label": "Pillar 18 + capital 5",
+    "lx": 87,
+    "ly": 24.5
+   },
+   {
+    "x": 94,
+    "w": 20,
+    "y": 0,
+    "h": 10,
+    "cls": "altar",
+    "label": "Altar, 10",
+    "lx": 104,
+    "ly": 4.2
+   }
+  ],
+  "windows": [
+   [
+    18,
+    22
+   ],
+   [
+    24,
+    22
+   ],
+   [
+    30,
+    22
+   ],
+   [
+    36,
+    22
+   ],
+   [
+    42,
+    22
+   ],
+   [
+    48,
+    22
+   ],
+   [
+    54,
+    22
+   ],
+   [
+    60,
+    22
+   ],
+   [
+    66,
+    22
+   ],
+   [
+    72,
+    22
+   ]
+  ],
+  "person": 91,
+  "ref": "1 Kings 6:2-10; 7:15-16; 2 Chronicles 3:4; 4:1"
+ },
+ "refs": [
+  "1 Kings 6-8",
+  "2 Chronicles 3-5",
+  "1 Kings 8:27-30",
+  "John 2:19-21"
+ ],
+ "articles": [
+  "temple-solomons",
+  "temple",
+  "jachin-and-boaz",
+  "sea-the-molten"
+ ]
+}

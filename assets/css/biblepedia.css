@@ -2275,6 +2275,68 @@ a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { tex
 .bp-dg-card__show:hover, .bp-dg-card__show:focus-visible { background: var(--color-primary, #7a4b1e); color: var(--color-surface, #fff); }
 .bp-dg-card__mount .bp-diagram { margin: .7rem 0 0; }
 
+/* tree tone: Saul's house beside David's */
+.bp-dg-node.is-tone-saul rect { stroke: var(--dg-mixed); stroke-width: 2.2; }
+
+/* Solomon's temple: new plan parts and the side view */
+.bp-dg-spot.is-band path { fill: rgba(138, 143, 152, .22); stroke-dasharray: 3 2; }
+.bp-dg-spot.is-many rect { fill: #d8b23c; stroke-width: 1; }
+.bp-dg-spot.is-many circle:not(.bp-dg-hit) { fill: var(--dg-mixed); stroke: none; }
+.bp-dg-spot[data-k="stands"] rect { fill: #c08a4a; }
+.bp-dg-spot[data-k="sea"] circle:not(.bp-dg-hit), .bp-dg-spot[data-k="jachin"] circle:not(.bp-dg-hit),
+.bp-dg-spot[data-k="boaz"] circle:not(.bp-dg-hit) { fill: #c08a4a; }
+.bp-dg-spot.is-wings ellipse { fill: rgba(216, 178, 60, .35); stroke: #b8962a; stroke-width: 1.2; }
+.bp-dg-elev { stroke: var(--color-text-muted, #666); stroke-width: 1.2; fill: var(--color-surface-subtle, #f3efe6); }
+.bp-dg-elev.is-house { fill: var(--color-surface-subtle, #f3efe6); }
+.bp-dg-elev.is-inner { fill: rgba(216, 178, 60, .28); stroke-dasharray: 4 3; }
+.bp-dg-elev.is-porch { fill: var(--dg-node); }
+.bp-dg-elev.is-side { fill: rgba(138, 143, 152, .30); }
+.bp-dg-elev.is-pillar, .bp-dg-elev.is-capital, .bp-dg-elev.is-altar { fill: #c08a4a; }
+.bp-dg-elev-window { fill: var(--color-text-muted, #666); opacity: .55; }
+.bp-dg-elev-ground { stroke: var(--color-text, #1a1a1a); stroke-width: 1.5; }
+.bp-dg-elev-person circle { fill: var(--color-text, #1a1a1a); }
+.bp-dg-elev-person path { fill: none; stroke: var(--color-text, #1a1a1a); stroke-width: 1.6; stroke-linecap: round; }
+.bp-dg-elev-label { text-anchor: middle; font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
+[data-theme="dark"] .bp-dg-spot.is-band path { fill: rgba(154, 160, 170, .22); }
+[data-theme="dark"] .bp-dg-elev.is-side { fill: rgba(154, 160, 170, .3); }
+
+/* life of Christ: phases to scale */
+.bp-dg-life-phase rect { fill: var(--dg-node); stroke: var(--color-text-muted, #666); stroke-width: 1.2; }
+.bp-dg-life-phase.is-p0 rect { stroke-dasharray: 4 3; }
+.bp-dg-life-phase.is-p6 rect { fill: var(--dg-evil); stroke: none; }
+.bp-dg-life-phase.is-p7 rect { fill: var(--dg-right); stroke: none; }
+.bp-dg-life-plabel { text-anchor: middle; font-size: 12.5px; font-weight: 700; }
+.bp-dg-life-phase.is-p6 .bp-dg-life-plabel, .bp-dg-life-phase.is-p7 .bp-dg-life-plabel { fill: #fff !important; font-size: 11px; }
+.bp-dg-life-g { fill: var(--dg-prophet); opacity: .75; }
+.bp-dg-life-g.is-part { opacity: .3; }
+.bp-dg-life-gname { text-anchor: end; font-size: 12px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-life-tick { stroke-width: 1.4; }
+.bp-dg-life-tick.is-p { stroke: var(--dg-evil); }
+.bp-dg-life-tick.is-m { stroke: var(--dg-evil); stroke-dasharray: 3 3; }
+.bp-dg-life-tick.is-f { stroke: var(--dg-mixed); stroke-dasharray: 1 3; }
+.bp-dg-life-feast { text-anchor: middle; font-size: 12px; font-weight: 700; }
+.bp-dg-life-feast.is-p, .bp-dg-life-feast.is-m { fill: var(--dg-evil) !important; }
+.bp-dg-life-feast.is-f { fill: var(--dg-mixed) !important; }
+.bp-dg-life-feast-ref { font-weight: 400; font-size: 11px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-life-break { stroke: var(--color-text-muted, #666); stroke-width: 1.5; fill: none; }
+.bp-dg-swatch.is-life-p { height: 0; border-top: 2px solid var(--dg-evil); border-radius: 0; vertical-align: middle; }
+.bp-dg-swatch.is-life-m { height: 0; border-top: 2px dashed var(--dg-evil); border-radius: 0; vertical-align: middle; }
+.bp-dg-swatch.is-life-f { height: 0; border-top: 2px dotted var(--dg-mixed); border-radius: 0; vertical-align: middle; }
+.bp-dg-swatch.is-life-g { background: var(--dg-prophet); opacity: .75; }
+.bp-life { list-style: none; margin: .4rem 1rem .6rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .7rem; }
+.bp-life__card { border: 1px solid var(--color-border, #e0e0e0); border-radius: var(--radius-card, 8px); padding: .6rem .8rem; background: var(--color-surface, #fff); min-width: 0; }
+.bp-life__card.is-current { border-color: var(--dg-cur); box-shadow: 0 0 0 1px var(--dg-cur); }
+.bp-life__card h4 { margin: 0 0 .2rem; font-size: .95rem; }
+.bp-life__n { display: inline-block; min-width: 1.5em; text-align: center; border-radius: 999px; background: var(--dg-node);
+  border: 1px solid var(--color-border, #ccc); font-size: .8rem; margin-right: .15rem; }
+.bp-life__card.is-p6 .bp-life__n { background: var(--dg-evil); color: #fff; border-color: transparent; }
+.bp-life__card.is-p7 .bp-life__n { background: var(--dg-right); color: #fff; border-color: transparent; }
+.bp-life__when { margin: 0 0 .35rem; font-size: .8rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-life__card ul { margin: 0; padding-left: 1.1rem; font-size: .88rem; line-height: 1.45; }
+.bp-life__card li + li { margin-top: .2rem; }
+.bp-life__more { margin: .4rem 0 0; font-size: .85rem; }
+.bp-life__more a { color: var(--color-primary, #7a4b1e); }
+
 /* ── Long browse lists: count and letter bar ─────────────────────────────── */
 .bp-browse-count {
   margin: .25rem 0 .4rem;

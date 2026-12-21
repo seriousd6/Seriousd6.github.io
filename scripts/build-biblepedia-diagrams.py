@@ -992,14 +992,279 @@ apostles = {
     "members": ["peter", "andrew", "john-the-apostle", "philip", "matthew", "bartholomew", "thomas", "thaddaeus", "james-the-less", "matthias", "nathanael"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles)
+# ── 16. The life of Christ by phases and Passovers ──────────────────────────────────────────
+def ev(t, ref, a=None):
+    return {"t": t, "ref": ref, **({"a": a} if has(a) else {})}
+life = {
+    "id": "life-of-christ", "kind": "life",
+    "title": "The life of Christ, phase by phase",
+    "caption": "Jesus' life in eight parts, from His birth to His ascension. The ministry is drawn to scale in months, measured by the feasts John names; "
+               "the four rows show which Gospels tell each part. John alone tells the early months in Judea; Matthew, Mark and Luke follow the "
+               "ministry in Galilee and the road to Jerusalem. No years are written on the scale, because Christians date it two ways (see below).",
+    "months": 31.6,
+    "phases": [
+        {"label": "Birth and boyhood", "short": "Birth", "when": "about 6–4 BC to AD 8; not to scale", "before": True, "g": [1, 0, 1, 0], "events": [
+            ev("Born of the virgin Mary in Bethlehem", "Matthew 1:18-25; Luke 2:1-7", "virgin-birth"),
+            ev("Shepherds come; presented in the temple to Simeon and Anna", "Luke 2:8-38", "anna"),
+            ev("The Magi; the flight to Egypt; home to Nazareth", "Matthew 2:1-23", "magi"),
+            ev("In His Father's house at twelve", "Luke 2:41-52")]},
+        {"label": "Beginnings", "short": "Beginnings", "from": 0, "to": 6, "when": "the months before the first Passover", "g": [1, 1, 1, 1], "events": [
+            ev("John the Baptist preaches in the wilderness", "Matthew 3:1-12; Mark 1:2-8; Luke 3:1-18", "john-the-baptist"),
+            ev("Baptized in the Jordan", "Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22", "baptism"),
+            ev("Tempted forty days in the wilderness", "Matthew 4:1-11; Mark 1:12-13; Luke 4:1-13", "temptation-of-christ"),
+            ev("The first disciples: Andrew, Peter, Philip, Nathanael", "John 1:35-51", "apostles"),
+            ev("Water made wine at Cana", "John 2:1-11", "cana")]},
+        {"label": "Early ministry in Judea", "short": "Judea", "from": 6, "to": 13, "when": "from the first Passover, about eight months", "g": [0, 0, 0, 1], "events": [
+            ev("The temple cleansed at the first Passover", "John 2:13-22", "temple"),
+            ev("Nicodemus comes by night", "John 3:1-21", "nicodemus"),
+            ev("John the Baptist points to Him: \"He must increase; I must decrease.\"", "John 3:22-36", "john-the-baptist"),
+            ev("The woman at the well in Samaria", "John 4:1-42", "sychar"),
+            ev("John is put in prison; Jesus goes to Galilee", "Matthew 4:12; Mark 1:14")]},
+        {"label": "Ministry in Galilee", "short": "Galilee", "from": 13, "to": 19, "when": "to just after the second Passover", "g": [1, 1, 1, 1], "events": [
+            ev("Rejected at Nazareth; makes His home in Capernaum", "Luke 4:16-31; Matthew 4:13", "capernaum"),
+            ev("Calls the fishermen, and Matthew the tax collector", "Mark 1:16-20; 2:13-17"),
+            ev("Heals a man at the pool of Bethesda, at \"a feast of the Jews\" in Jerusalem", "John 5:1-15", "bethesda"),
+            ev("Chooses the Twelve; the Sermon on the Mount", "Luke 6:12-16; Matthew 5-7", "sermon-on-the-mount"),
+            ev("Parables by the sea; the storm stilled", "Matthew 13; Mark 4", "parables"),
+            ev("Sends out the Twelve; John the Baptist beheaded", "Mark 6:7-29"),
+            ev("Feeds the five thousand near the second Passover; walks on the water", "John 6:1-21; Mark 6:30-52", "miracles"),
+            ev("\"I am the bread of life\"; many turn back", "John 6:22-71")]},
+        {"label": "Withdrawals, and the road to the cross", "short": "Withdrawals", "from": 19, "to": 24, "when": "summer, before the Feast of Tabernacles", "g": [1, 1, 1, 0], "events": [
+            ev("To Tyre and Sidon: the Canaanite woman", "Matthew 15:21-28; Mark 7:24-30", "tyre"),
+            ev("Feeds the four thousand", "Matthew 15:32-39; Mark 8:1-10"),
+            ev("Peter's confession at Caesarea Philippi", "Matthew 16:13-20; Mark 8:27-30; Luke 9:18-21", "caesarea-philippi"),
+            ev("First tells of His death and rising", "Matthew 16:21; Mark 8:31; Luke 9:22"),
+            ev("The Transfiguration", "Matthew 17:1-8; Mark 9:2-8; Luke 9:28-36", "transfiguration")]},
+        {"label": "Later ministry in Judea and Perea", "short": "Judea and Perea", "from": 24, "to": 30, "when": "from Tabernacles to the last Passover", "g": [1, 1, 1, 1], "events": [
+            ev("At the Feast of Tabernacles in Jerusalem", "John 7:2-52", "tabernacles-feast-of"),
+            ev("Sets out resolutely for Jerusalem; sends out the seventy-two", "Luke 9:51; 10:1-24"),
+            ev("The good Samaritan; Mary and Martha", "Luke 10:25-42", "bethany"),
+            ev("The man born blind; the good shepherd", "John 9:1-10:21"),
+            ev("At the Feast of Dedication: \"I and the Father are one.\"", "John 10:22-39", "dedication-feast-of-the"),
+            ev("Across the Jordan, in Perea", "John 10:40-42; Matthew 19:1; Mark 10:1", "perea"),
+            ev("Parables of the lost sheep, the lost son, the rich man and Lazarus", "Luke 15-16", "parables"),
+            ev("Raises Lazarus at Bethany", "John 11:1-44", "lazarus"),
+            ev("Blesses the children; the rich young ruler; Zacchaeus at Jericho", "Mark 10:13-31; Luke 19:1-10", "zacchaeus")]},
+        {"label": "Passion week", "short": "Passion", "from": 30, "to": 30.25, "when": "the last Passover; drawn day by day in its own diagram", "g": [1, 1, 1, 1],
+         "more": {"label": "Passion week, day by day", "a": "passion"}, "events": [
+            ev("Anointed at Bethany; enters Jerusalem", "John 12:1-19"),
+            ev("The Last Supper, Gethsemane and the trials", "Matthew 26:17-27:26", "gethsemane"),
+            ev("Crucified on the Friday", "John 19:16-42", "crucifixion"),
+            ev("Risen on the first day of the week", "Matthew 28:1-10; Mark 16:1-8; Luke 24:1-12; John 20:1-18", "resurrection")]},
+        {"label": "The forty days", "short": "Forty days", "from": 30.25, "to": 31.6, "when": "\"over a span of forty days\" (Acts 1:3)", "g": [1, 0.5, 1, 1],
+         "gnote": "Mark's appearances (Mark 16:9-20) are missing from some early manuscripts.", "events": [
+            ev("Appears to Mary Magdalene, to two on the road to Emmaus, and to the disciples", "John 20:11-29; Luke 24:13-49", "emmaus"),
+            ev("By the Sea of Galilee: Peter restored", "John 21", "galilee-sea-of"),
+            ev("The Great Commission", "Matthew 28:16-20"),
+            ev("Seen by more than five hundred at once", "1 Corinthians 15:6"),
+            ev("Taken up into heaven from the Mount of Olives", "Luke 24:50-53; Acts 1:3-12", "ascension")]},
+    ],
+    "feasts": [   # month on the scale, label, ref, kind: p = a Passover, f = another feast, m = a feast that may be a Passover
+        [6, "Passover", "John 2:13", "p"], [14.5, "\"a feast\"", "John 5:1", "m"], [18, "Passover", "John 6:4", "p"],
+        [24, "Tabernacles", "John 7:2", "f"], [27, "Dedication", "John 10:22", "f"], [30, "Passover", "John 11:55", "p"]],
+    "views": [
+        {"title": "How long was the ministry?",
+         "text": "John names three Passovers (John 2:13; 6:4; 11:55), so the ministry lasted at least two years and some months, as drawn here. If the "
+                 "unnamed \"feast of the Jews\" of John 5:1 was also a Passover, it lasted about three and a half years, the view of most older harmonies; "
+                 "Eusebius counted almost four years (Church History 1.10). The order of events is the same either way: only the ministry in Galilee "
+                 "grows by a year."},
+        {"title": "Which years?",
+         "text": "Jesus was born before Herod the Great died in 4 BC (Matthew 2:1, 19), so about 6–4 BC. John began to preach in the fifteenth year of "
+                 "Tiberius (Luke 3:1), AD 28–29, or AD 26–27 if counted from when Tiberius began to share the rule, and Jesus was \"about thirty years "
+                 "old\" (Luke 3:23). At the first Passover the temple \"took forty-six years to build\" (John 2:20); Herod began it about 20–19 BC, which "
+                 "points to AD 27–28. A Friday crucifixion at Passover fits AD 30 (7 April) or AD 33 (3 April). Both are held."},
+    ],
+    "refs": ["Luke 1:1-4", "John 20:30-31", "Acts 1:1-3", "Acts 10:37-41"],
+    "links": [{"label": "The Gospels on the timeline", "href": "timeline/?era=gospels"}],
+    "articles": ["jesus-christ", "gospels"],
+}
+life["members"] = sorted({e["a"] for p in life["phases"] for e in p["events"] if e.get("a")} | {"passion"})
+for p in life["phases"]:
+    if p.get("more") and not has(p["more"]["a"]): p.pop("more")
+
+# ── 17. The house of David ──────────────────────────────────────────────────────────────────
+N = []
+n("boaz", "Boaz", 3.6, 0, "Ruth 4:13-22; Matthew 1:5", sub=["of Bethlehem;", "line of Perez"])
+n("ruth", "Ruth", 4.75, 0, "Ruth 1:4; 4:13", sub=["the Moabite woman"])
+n("obed", "Obed", 4.2, 1, "Ruth 4:17, 21")
+n("jesse", "Jesse", 4.2, 2, "1 Samuel 16:1; 17:12", sub=["of Bethlehem,", "eight sons"])
+n("eliab", "Eliab", 0, 3, "1 Samuel 16:6; 17:13", sub=["firstborn"])
+n("abinadab", "Abinadab", 1.0, 3, "1 Samuel 16:8; 1 Chronicles 2:13", sub=["second"])
+n("shammah", "Shammah", 2.0, 3, "1 Samuel 16:9; 1 Chronicles 2:13", sub=["third; Shimea", "in Chronicles"])
+n("three-more", "Three more", 3.0, 3, "1 Chronicles 2:14-15", a="", sub=["Nethanel, Raddai,", "Ozem"])
+n("david", "David", 4.2, 3, "1 Samuel 16:11-13; 2 Samuel 5:4-5", sub=["youngest son;", "king 40 years"])
+n("zeruiah", "Zeruiah", 5.25, 3, "1 Chronicles 2:16", sub=["mother of Joab,", "Abishai, Asahel"])
+n("abigail-sister", "Abigail", 6.3, 3, "1 Chronicles 2:16-17", a="abigail", sub=["David's sister,", "mother of Amasa"])
+n("saul", "Saul", 9.2, 3, "1 Samuel 9:1-2; 14:49", sub=["the first king"])
+n("ahinoam", "Ahinoam", 1.4, 4, "2 Samuel 3:2", sub=["of Jezreel"])
+n("abigail", "Abigail", 2.45, 4, "1 Samuel 25:39-42; 2 Samuel 3:3", sub=["widow of Nabal", "of Carmel"])
+n("maacah", "Maacah", 4.0, 4, "2 Samuel 3:3", sub=["daughter of Talmai,", "king of Geshur"])
+n("haggith", "Haggith", 5.5, 4, "2 Samuel 3:4")
+n("bathsheba", "Bathsheba", 7.05, 4, "2 Samuel 11:3; 12:24; 1 Chronicles 3:5", a="bath-sheba", sub=["Uriah's wife"])
+n("michal", "Michal", 8.65, 4, "1 Samuel 18:27; 2 Samuel 6:23", sub=["Saul's daughter;", "no children"])
+n("jonathan", "Jonathan", 9.75, 4, "1 Samuel 14:49; 18:1-4; 20", sub=["David's friend"])
+n("amnon", "Amnon", 1.4, 5, "2 Samuel 3:2; 13", sub=["firstborn"])
+n("chileab", "Chileab", 2.45, 5, "2 Samuel 3:3; 1 Chronicles 3:1", sub=["Daniel in", "Chronicles"])
+n("absalom", "Absalom", 3.5, 5, "2 Samuel 3:3; 15-18", sub=["rebelled"])
+n("tamar", "Tamar", 4.5, 5, "2 Samuel 13:1; 1 Chronicles 3:9", sub=["their sister"])
+n("adonijah", "Adonijah", 5.5, 5, "2 Samuel 3:4; 1 Kings 1", sub=["sought the", "throne"])
+n("nathan-son", "Nathan", 6.55, 5, "1 Chronicles 3:5; Luke 3:31", a="", sub=["Luke's line", "to Jesus"])
+n("solomon", "Solomon", 7.6, 5, "1 Chronicles 3:5; 1 Kings 1:39; Matthew 1:6", sub=["king; Matthew's", "line to Jesus"])
+n("mephibosheth", "Mephibosheth", 9.75, 5, "2 Samuel 4:4; 9", sub=["lame; ate at", "David's table"])
+n("rehoboam", "Rehoboam", 7.6, 6, "1 Kings 11:43; 1 Chronicles 3:10-14", sub=["and the kings", "of Judah"])
+n("jeconiah", "Jeconiah", 7.6, 7, "1 Chronicles 3:16-17; 2 Kings 24:12-15", a="jehoiachin", sub=["taken captive", "to Babylon"])
+n("zerubbabel", "Zerubbabel", 7.6, 8, "Ezra 3:2; Haggai 1:1; Matthew 1:12", sub=["led the return", "from exile"])
+for x in N:
+    if x["k"] in ("david", "solomon", "rehoboam", "jeconiah", "zerubbabel"): x["tone"] = "david"
+    if x["k"] in ("saul", "michal", "jonathan", "mephibosheth"): x["tone"] = "saul"
+david = {
+    "id": "house-of-david", "kind": "tree",
+    "title": "The house of David",
+    "caption": "David's family from Boaz and Ruth to Zerubbabel, who led the return from exile. Jesse had eight sons (1 Samuel 17:12); Chronicles names seven, "
+               "with David the seventh, and two sisters (1 Chronicles 2:13-16). Coloured lines join husband and wife; blue borders mark the royal line, gold Saul's house. Six sons were born to David in "
+               "Hebron, by six wives; the two not drawn are Shephatiah, son of Abital, and Ithream, son of Eglah (2 Samuel 3:4-5). Four sons were born "
+               "to him by Bathsheba in Jerusalem, Solomon and Nathan among them, and nine more by other wives (1 Chronicles 3:5-9). Dashed lines skip "
+               "generations: Solomon's line ran through the kings of Judah to Jeconiah (1 Chronicles 3:10-17), and Matthew names Shealtiel as "
+               "Zerubbabel's father (Matthew 1:12), where Chronicles names Shealtiel's brother Pedaiah (1 Chronicles 3:19). Saul's house is joined to "
+               "David's through Michal, and through Jonathan's son, to whom David showed kindness \"for the sake of Jonathan\" (2 Samuel 9:1).",
+    "unit": [104, 84], "box": [98, 58],
+    "nodes": N,
+    "families": [{"from": "boaz", "to": ["obed"]}, {"from": "obed", "to": ["jesse"]},
+                 {"from": "jesse", "to": ["eliab", "abinadab", "shammah", "three-more", "david", "zeruiah", "abigail-sister"]},
+                 {"from": "saul", "to": ["michal", "jonathan"]}, {"from": "jonathan", "to": ["mephibosheth"]},
+                 {"from": "ahinoam", "to": ["amnon"]}, {"from": "abigail", "to": ["chileab"]}, {"from": "maacah", "to": ["absalom", "tamar"]},
+                 {"from": "haggith", "to": ["adonijah"]}, {"from": "bathsheba", "to": ["nathan-son", "solomon"]},
+                 {"from": "solomon", "to": ["rehoboam"]}, {"from": "rehoboam", "to": ["jeconiah"], "dashed": True},
+                 {"from": "jeconiah", "to": ["zerubbabel"], "dashed": True}],
+    "marriages": [["boaz", "ruth"], ["david", "ahinoam"], ["david", "abigail"], ["david", "maacah"], ["david", "haggith"], ["david", "bathsheba"], ["david", "michal"]],
+    "refs": ["Ruth 4:13-22", "1 Chronicles 2:10-17", "1 Chronicles 3:1-19", "2 Samuel 7:12-16"],
+    "links": [{"label": "The genealogy of Jesus in Matthew and Luke", "href": "biblepedia/?a=genealogy-of-jesus-christ"}],
+    "articles": ["david", "jesse"],
+}
+
+# ── 18. Solomon's temple ────────────────────────────────────────────────────────────────────
+# Plan in cubits, north at the top, east (the entrance) on the right. House 60 x 20, portico 10 deep (1 Kings 6:2-3).
+def sp(k, shape, label, ref, note, a=None, at=None, **geo):
+    d = {"k": k, "shape": shape, "label": label, "ref": ref, "note": note, "a": a if has(a) else None, **geo}
+    if at: d["label_at"] = at
+    return d
+S = [
+    sp("court", "court", "Inner court", "1 Kings 6:36; 2 Chronicles 4:9",
+       "Solomon built the inner courtyard \"with three rows of dressed stone and one row of trimmed cedar beams\" (1 Kings 6:36); Chronicles names "
+       "the courtyard of the priests and the large court (2 Chronicles 4:9). Scripture gives no measurements for them: the court drawn here is only a frame.",
+       a="court", x=0, y=0, w=118, h=62),
+    sp("altar", "rect", "Bronze altar", "2 Chronicles 4:1; 1 Kings 8:64",
+       "A bronze altar twenty cubits long, twenty wide and ten high (2 Chronicles 4:1), four times the tabernacle's altar in length and in breadth. At "
+       "the dedication even this was too small for all the offerings, and Solomon consecrated the middle of the courtyard as well (1 Kings 8:64).",
+       a="altar", at=[104, 31.8, "middle"], x=94, y=21, w=20, h=20),
+    sp("sea", "circle", "The Sea", "1 Kings 7:23-26, 39",
+       "A great round basin of cast bronze, ten cubits across and five high, standing on twelve bronze oxen, three facing each way (1 Kings 7:23-25). "
+       "It held two thousand baths (1 Kings 7:26; Chronicles gives three thousand, 2 Chronicles 4:5), and the priests used it for washing "
+       "(2 Chronicles 4:6). It stood on the south side, at the southeast corner of the house (1 Kings 7:39).",
+       a="sea-the-molten", at=[82, 60.4, "middle"], x=82, y=52, r=5),
+    sp("stands", "many", "Ten stands and basins", "1 Kings 7:27-39; 2 Chronicles 4:6",
+       "Ten bronze stands on wheels, each four cubits square and three high, worked with lions, oxen and cherubim, each carrying a basin of forty "
+       "baths; five stood on the south side of the house and five on the north (1 Kings 7:27-39). In them the parts of the burnt offerings were "
+       "rinsed (2 Chronicles 4:6). Where along the sides they stood is not told.",
+       at=[42, 56.8, "middle"], size=4, pts=[[x, y] for y in (9, 49) for x in (22, 32, 42, 52, 62)]),
+    sp("jachin", "circle", "Jachin", "1 Kings 7:15-22",
+       "The pillar on the south, of cast bronze, eighteen cubits high and twelve around, with a capital five cubits high worked with lilies, network "
+       "and pomegranates (1 Kings 7:15-21). Chronicles gives the two together as thirty-five cubits (2 Chronicles 3:15). Jachin probably means "
+       "\"he establishes\". The Babylonians broke both pillars up and carried the bronze away (2 Kings 25:13).",
+       a="jachin-and-boaz", at=[87, 42.4, "middle"], x=87, y=37, r=1.9),
+    sp("boaz", "circle", "Boaz", "1 Kings 7:21; 2 Chronicles 3:17",
+       "The pillar on the north, the twin of Jachin (1 Kings 7:21). Boaz probably means \"in him is strength\". Both were cast by Huram, a craftsman "
+       "in bronze from Tyre, whose mother was of the tribe of Naphtali (1 Kings 7:13-15).",
+       a="jachin-and-boaz", at=[87, 21.6, "middle"], x=87, y=25, r=1.9),
+    sp("portico", "room", "Portico", "1 Kings 6:3; 2 Chronicles 3:4",
+       "The porch at the front, twenty cubits across the width of the house and ten deep (1 Kings 6:3). Chronicles gives its height as twenty "
+       "cubits, and says it was overlaid inside with pure gold (2 Chronicles 3:4).",
+       at=[79, 31.5, "middle"], x=74, y=21, w=10, h=20),
+    sp("hall", "room", "Main hall", "1 Kings 6:2, 15-18",
+       "The main hall, the Holy Place: forty cubits long, twenty wide and thirty high (1 Kings 6:2, 17). Its walls were lined with cedar carved with "
+       "gourds and open flowers and overlaid with gold: \"Everything was cedar; not a stone could be seen\" (1 Kings 6:18, 21-22). Narrow windows "
+       "were set high in the walls (6:4), and its doors were of cypress, each with two folding panels (6:34).",
+       a="holy-place", at=[58, 31.6, "middle"], x=34, y=21, w=40, h=20),
+    sp("lamps", "many", "Ten lampstands", "1 Kings 7:49; 2 Chronicles 4:7",
+       "Ten lampstands of pure gold, \"five on the right side and five on the left\", in front of the inner sanctuary (1 Kings 7:49; 2 Chronicles 4:7). "
+       "The tabernacle had one. Where they stood along the walls is not told; they are drawn evenly.",
+       a="lampstand", at=[54, 27.4, "middle"], dot=0.8, pts=[[x, y] for y in (24, 38) for x in (40, 47, 54, 61, 68)]),
+    sp("tables", "many", "Ten tables", "2 Chronicles 4:8; 1 Kings 7:48",
+       "Ten tables, five on the south side and five on the north (2 Chronicles 4:8), and \"the golden table on which was placed the Bread of the "
+       "Presence\" (1 Kings 7:48).",
+       a="shewbread", at=[54, 36.4, "middle"], size=1.4, pts=[[x, y] for y in (23.3, 37.3) for x in (43.5, 50.5, 57.5, 64.5, 71)]),
+    sp("incense", "rect", "Golden altar", "1 Kings 6:20-22; 7:48",
+       "The golden altar (1 Kings 7:48), of cedar overlaid with gold, the \"altar that belonged to the inner sanctuary\" (1 Kings 6:20-22), where "
+       "incense was burned before the LORD. Its size is not given.",
+       a="incense", at=[38.6, 31.6, "start"], x=35.6, y=30, w=2, h=2),
+    sp("doors", "veil", "Doors and veil", "1 Kings 6:21, 31-32; 2 Chronicles 3:14",
+       "Double doors of olive wood carved with cherubim, palm trees and open flowers and overlaid with gold (1 Kings 6:31-32), with gold chains across "
+       "the front of the inner sanctuary (6:21). Chronicles adds the veil \"of blue, purple, and crimson yarn and fine linen, with cherubim woven into "
+       "it\" (2 Chronicles 3:14). At Jesus' death the veil of the temple of His day \"was torn in two from top to bottom\" (Matthew 27:51).",
+       a="veil", at=[34, 19.2, "middle"], x=34, y=21, w=0, h=20),
+    sp("inner", "room", "Most Holy Place", "1 Kings 6:16-20; 2 Chronicles 3:8",
+       "The inner sanctuary, the Most Holy Place: a cube of twenty cubits (1 Kings 6:20), overlaid with pure gold, made to hold the ark of the "
+       "covenant (6:19). The house was thirty cubits high, so ten cubits lay above it; Scripture does not say what filled them.",
+       a="holy-of-holies", at=[20.5, 23.6, "middle"], x=14, y=21, w=20, h=20),
+    sp("cherubim", "wings", "Cherubim", "1 Kings 6:23-28; 2 Chronicles 3:10-13",
+       "Two cherubim of olive wood overlaid with gold, each ten cubits high, with wings of five cubits: the outer wings touched the walls and the "
+       "inner wings touched in the middle of the room (1 Kings 6:23-28). They stood facing the main room (2 Chronicles 3:13).",
+       a="cherubim", at=[21.5, 39.6, "middle"], x=27.8, y=21, h=20, rx=1.2),
+    sp("ark", "rect", "The ark", "1 Kings 8:6-11",
+       "The ark of the covenant was brought into the inner sanctuary \"beneath the wings of the cherubim\" (1 Kings 8:6-7). Nothing was in it but the "
+       "two stone tablets Moses had placed there at Horeb (8:9). When the priests came out, the cloud filled the house, \"for the glory of the LORD "
+       "filled the house of the LORD\" (8:10-11).",
+       a="ark", at=[24.2, 31.6, "end"], x=24.6, y=30.25, w=2.5, h=1.5),
+    sp("side", "band", "Side rooms", "1 Kings 6:5-10",
+       "Rooms built against the walls on three sides, in three floors each five cubits high; the bottom floor was five cubits wide, the middle six "
+       "and the top seven, resting on ledges so that nothing was set into the temple's walls (1 Kings 6:5-6, 10). The entrance was on the south "
+       "side, with a stairway up to the floors above (6:8).",
+       a="chamber", at=[54, 44.6, "middle"], x=9, y=16, w=65, h=30, t=5),
+]
+temple = {
+    "id": "solomons-temple", "kind": "plan",
+    "title": "Solomon's temple",
+    "caption": "Solomon's temple seen from above, with north at the top, and below it from the south, both to scale in cubits. The cubit was probably "
+               "the longer \"old standard\" (2 Chronicles 3:3), about 20 inches or 52 cm, which makes the house about 100 feet long. Its rooms "
+               "doubled the tabernacle's: the main hall was 40 cubits by 20 against the tent's 20 by 10, and the Most Holy Place a cube of 20 "
+               "against 10. Scripture gives the sizes of the house and its furnishings, not the size of the court or where everything stood; "
+               "the spacing follows the usual reconstruction. Choose any part to read about it.",
+    "w": 118, "h": 62, "shapes": S, "east": "East: the entrance →",
+    "inset": {"x": 9, "y": 16, "w": 75, "h": 30, "scale": 10, "label": "The house, drawn larger",
+              "keys": ["side", "portico", "hall", "inner", "lamps", "tables", "incense", "doors", "cherubim", "ark"]},
+    "main": ["court", "side", "portico", "hall", "inner", "altar", "sea", "stands", "jachin", "boaz"],
+    "order": ["altar", "sea", "stands", "jachin", "boaz", "portico", "hall", "lamps", "tables", "incense", "doors", "inner", "cherubim", "ark"],
+    "unnumbered": ["court", "side"],
+    "elevation": {
+        "label": "From the south, to the same scale",
+        "h": 32,
+        "parts": [   # x, width, bottom, height in cubits; cls; label and where to write it
+            {"x": 14, "w": 60, "y": 0, "h": 30, "cls": "house", "label": "House, 30 cubits high", "lx": 44, "ly": 26.5},
+            {"x": 14, "w": 20, "y": 0, "h": 20, "cls": "inner", "label": "Most Holy Place, 20", "lx": 24, "ly": 17.5},
+            {"x": 74, "w": 10, "y": 0, "h": 20, "cls": "porch", "label": "Portico, 20", "lx": 79, "ly": 11},
+            {"x": 9, "w": 65, "y": 0, "h": 5, "cls": "side", "label": "", "lx": 0, "ly": 0},
+            {"x": 9, "w": 65, "y": 5, "h": 5, "cls": "side", "label": "Side rooms: three floors of 5", "lx": 44, "ly": 6.6},
+            {"x": 9, "w": 65, "y": 10, "h": 5, "cls": "side", "label": "", "lx": 0, "ly": 0},
+            {"x": 86.1, "w": 1.8, "y": 0, "h": 18, "cls": "pillar", "label": "", "lx": 0, "ly": 0},
+            {"x": 85.6, "w": 2.8, "y": 18, "h": 5, "cls": "capital", "label": "Pillar 18 + capital 5", "lx": 87, "ly": 24.5},
+            {"x": 94, "w": 20, "y": 0, "h": 10, "cls": "altar", "label": "Altar, 10", "lx": 104, "ly": 4.2},
+        ],
+        "windows": [[x, 22] for x in range(18, 74, 6)],
+        "person": 91,
+        "ref": "1 Kings 6:2-10; 7:15-16; 2 Chronicles 3:4; 4:1",
+    },
+    "refs": ["1 Kings 6-8", "2 Chronicles 3-5", "1 Kings 8:27-30", "John 2:19-21"],
+    "articles": ["temple-solomons", "temple", "jachin-and-boaz", "sea-the-molten"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
@@ -1011,14 +1276,14 @@ for d in ALL:
 members = {}
 for d in ALL:
     for x in _items(d):
-        if x.get("a") and x["a"] not in idx and d["id"] not in members.get(x["a"], []):
+        if x.get("a") and d["id"] not in idx.get(x["a"], []) and d["id"] not in members.get(x["a"], []):
             members.setdefault(x["a"], []).append(d["id"])
 # The browse page (Biblepedia > Diagrams): every diagram in story order, in three sections.
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
-              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared"}
-SECTIONS = [("Old Testament", ["patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "kings-and-prophets", "house-of-omri", "feasts"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "passion-week", "twelve-apostles", "acts-and-letters"]),
+              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale"}
+SECTIONS = [("Old Testament", ["patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "feasts"]),
+            ("New Testament", ["genealogy-of-jesus", "herods", "life-of-christ", "passion-week", "twelve-apostles", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
@@ -1037,6 +1302,9 @@ BLURB = {
     "twelve-apostles": "The four lists of the Twelve side by side, in their three groups of four, with each apostle's other names.",
     "acts-and-letters": "Acts from Jerusalem to Rome on a timeline, with each of Paul's letters set where he wrote it.",
     "covenants": "God's covenants from Adam to the new covenant, each with its promise, its sign and its fulfilment in Christ.",
+    "house-of-david": "David's family from Boaz and Ruth: Jesse's sons, David's wives and sons, Saul's house joined to it, and the line to Zerubbabel.",
+    "solomons-temple": "Solomon's temple from above and from the side, to scale, with the pillars, the Sea, the altar and everything inside.",
+    "life-of-christ": "Jesus' life in eight parts, measured by the feasts John names, with which Gospels tell each part.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
@@ -1046,6 +1314,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
