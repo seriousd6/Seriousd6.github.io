@@ -1,0 +1,590 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the hand-built four-session Psalms page at the same address; old_sessions sends an old session link (#s-1 … #s-4) to the new session nearest its psalms. A session reads one continuous passage, so the guide takes psalms that stand together (1-2, 42-43, 22-23, 90-91, 148-150). Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "psalms",
+  "book": "psalms",
+  "title": "Psalms: Learning to Pray",
+  "sessions_line": "8 sessions",
+  "part": "Fourteen psalms",
+  "intro": "The Psalms are the prayer book of Israel and of the church. They give words for every season of the soul: longing, sorrow, guilt, trust and joy. They also speak of the King God promised, and Jesus said they were written about him. Eight meetings learn to pray them, from the door of the book to its last Hallelujah.",
+  "key_verse": "Psalm 103:1",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "The Psalms were written over many centuries and gathered for Israel's worship. Some cry out in sorrow, some confess sin, some trust, some praise, and some speak of the coming King, whom the New Testament shows to be Jesus. These eight meetings take fourteen psalms of every kind. The chart below follows them. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": {"1": 2, "2": 6, "3": 7, "4": 5},
+  "chart": {
+    "id": "pray",
+    "title": "Praying the Psalms",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What the psalm says", "How I can pray it"],
+    "groups": [
+      ["The way and the King", [
+        ["ps-ways", "The blessed man", "Psalm 1:1-3"],
+        ["ps-son", "The Son and King", "Psalm 2:7-8"],
+        ["ps-lord", "Priest and King forever", "Psalm 110:1-4"]
+      ]],
+      ["Sorrow and confession", [
+        ["ps-hope", "Hope in God", "Psalm 42:5"],
+        ["ps-forsaken", "Forsaken", "Psalm 22:1-5"],
+        ["ps-clean", "A clean heart", "Psalm 51:10-12"]
+      ]],
+      ["Trust and praise", [
+        ["ps-shepherd", "My shepherd", "Psalm 23:1-4"],
+        ["ps-days", "Number our days", "Psalm 90:12-14"],
+        ["ps-shelter", "In His shelter", "Psalm 91:1-2"],
+        ["ps-bless", "Do not forget", "Psalm 103:2-5"],
+        ["ps-breath", "Everything that has breath", "Psalm 150:6"]
+      ]]
+    ]
+  },
+  "maps": {
+    "ps-hermon": {
+      "title": "Far from the house of God",
+      "box": [[31.55, 34.85], [33.55, 36.15]],
+      "places": [
+        ["hermon", "Mount Hermon", "left"],
+        ["dan-jaan", "Dan", "below"],
+        ["jerusalem", "Jerusalem", "right"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.82, 35.6, "water"],
+        ["Jordan River", 32.25, 35.58, "river"],
+        ["Dead Sea", 31.65, 35.5, "water"]
+      ],
+      "caption": "The psalmist remembers God “from the land of Jordan and the peaks of Hermon” (42:6). There, at the foot of Mount Hermon near Dan, springs burst from the rock and fall toward the Jordan. Jerusalem and the house of God lay about 170 kilometres to the south."
+    }
+  },
+  "related": [
+    ["Isaiah: The Holy One of Israel", "/study-guides/isaiah/"]
+  ],
+  "sessions": [
+    {
+      "title": "The Two Ways and the King",
+      "ref": "Psalm 1:1-2:12",
+      "readings": [["Psalm 1:1-6", "The two ways"], ["Psalm 2:1-12", "The LORD's King"]],
+      "setting": "Psalms 1 and 2 stand at the door of the whole book. Psalm 1 begins “Blessed is the man”, and Psalm 2 ends “Blessed are all who take refuge in Him.” The Psalms were Israel's songbook and prayer book, and Jesus prayed them.",
+      "start": "What songs or prayers have you known by heart since childhood?",
+      "look": [
+        {
+          "q": "What three things does the blessed man not do, and what does he do instead (1:1-2)?",
+          "core": true,
+          "chart": ["ps-ways"],
+          "note": "He does not walk in the counsel of the wicked, set foot on the path of sinners or sit in the seat of mockers. He delights in the Law of the LORD and meditates on it day and night."
+        },
+        {
+          "q": "How does 1:3-6 picture the righteous and the wicked, and where does each way end?",
+          "note": "The righteous is a tree by streams of water, fruitful, its leaf never withering. The wicked are chaff the wind drives away. The LORD guards the path of the righteous, but the way of the wicked will perish."
+        },
+        {
+          "q": "What do the nations and their kings plan, and how does the LORD answer them (2:1-6)?",
+          "core": true,
+          "note": "They plot against the LORD and his Anointed, to throw off his rule. He laughs at them, rebukes them and declares that he has installed his King on Zion."
+        },
+        {
+          "q": "What does the LORD say to his King in 2:7-9?",
+          "chart": ["ps-son"],
+          "note": "“You are My Son; today I have become Your Father.” The nations will be his inheritance and the ends of the earth his possession, and he will rule them with an iron scepter."
+        }
+      ],
+      "think": [
+        {
+          "q": "The apostles prayed Psalm 2 about Jesus ({Acts 4:25}), and Paul preached 2:7 as fulfilled when God raised him ({Acts 13:33}). Who is the Son of Psalm 2, and how does that change the way we read the Psalms?",
+          "core": true,
+          "note": "The first readers heard a promise to David's royal line. The New Testament hears its fulfilment in Jesus, the Anointed One (Messiah in Hebrew, Christ in Greek), raised and enthroned. Jesus said the Psalms were written about him ({Luke 24:44}).",
+          "teach": [
+            "Psalm 2 asks, “Why do the nations rage and the peoples plot in vain?” ({Psalm 2:1|2:1}). The LORD answers, “I have installed My King on Zion, upon My holy mountain” ({Psalm 2:6|2:6}), and the King tells the decree: “You are My Son; today I have become Your Father” ({Psalm 2:7|2:7}). The church in Jerusalem prayed these verses when its leaders were threatened ({Acts 4:25|Acts 4:25–26}). Paul preached that God had kept his promise “by raising up Jesus” ({Acts 13:33|Acts 13:33}), and at Jesus' baptism the voice from heaven said, “This is My beloved Son, in whom I am well pleased” ({Matthew 3:17|Matthew 3:17}). Jesus taught that “Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms” ({Luke 24:44|Luke 24:44})."
+          ]
+        },
+        {
+          "q": "Psalm 1 calls blessed the one who delights in God's law (1:2), and Psalm 2 the one who takes refuge in the Son (2:12). How do the two belong together?",
+          "note": "Delight in God's word and refuge in his King are one life of faith. The way of the righteous is not proud self-effort; it is trust in the LORD and his Anointed."
+        },
+        {
+          "q": "What does it mean to “Kiss the Son” (2:12), and why is it urgent?",
+          "note": "To kiss was to do homage to a king. The rulers are told to submit to the LORD's Son now, while there is time, and so find refuge instead of wrath."
+        }
+      ],
+      "live": [
+        {
+          "q": "The blessed man “meditates day and night” on God's law (1:2). Where in your week could you make room for that?",
+          "core": true
+        },
+        {
+          "q": "Whose counsel shapes you most (1:1)? What would change if God's word had the louder voice?"
+        }
+      ],
+      "pray": "Pray 1:1–3 for one another by name. Thank God for his King, and ask him to make each of you a tree planted by streams of water.",
+      "week": "Read Psalms 42 and 43 before we meet.",
+      "leader": {
+        "purpose": "That the group meets the Psalms as God's word and Israel's prayer book, opened by two psalms: the way of the righteous, who delight in God's law, and the LORD's King, the Son, in whom all who take refuge are blessed.",
+        "firm": "There are two ways: the LORD guards the way of the righteous, and the way of the wicked perishes (1:1-6). The nations rebel against the LORD and his Anointed in vain; God has installed his King on Zion and calls him his Son (2:1-7). The New Testament reads Psalm 2 of Jesus, raised and enthroned ({Acts 4:25}; {Acts 13:33}; {Hebrews 1:5}). All are called to submit to the Son, and all who take refuge in him are blessed (2:10–12).",
+        "misread": [
+          "Psalm 1 does not teach that good people earn God's favor by keeping the law. The blessed man delights in God's word because he trusts God, and Psalm 2 ends with the blessing on those who take refuge in the Son. The righteous are those who trust God and so walk with him.",
+          "“today I have become Your Father” (2:7) does not mean the Son began to exist on that day. In Israel the words belonged to a king's crowning. The New Testament applies them to Jesus' resurrection and enthronement ({Acts 13:33}); the church confesses the Son eternally begotten of the Father, not made. Many of the Fathers read ‘today’ of God's eternal present, in which the Son is ever begotten."
+        ]
+      }
+    },
+    {
+      "title": "Why Are You Downcast?",
+      "ref": "Psalm 42:1-43:5",
+      "readings": [["Psalm 42:1-11", "Thirsting for God"], ["Psalm 43:1-5", "Send out Your light"]],
+      "recall": "Last time we met two psalms at the door of the book. What is the blessed man like, according to 1:3?",
+      "setting": "Psalms 42 and 43 are one song with one refrain. The heading names the sons of Korah, Levites who sang in the temple. The singer is far to the north, by the sources of the Jordan under Mount Hermon, cut off from the house of God.",
+      "start": "When have you felt far from God, or far from his people?",
+      "look": [
+        {
+          "q": "How does the psalmist describe his longing for God (42:1-3)?",
+          "core": true,
+          "note": "As a deer pants for water, his soul thirsts for the living God. His tears are his food day and night, while people taunt him: “Where is your God?”"
+        },
+        {
+          "q": "What does he remember (42:4), and where is he now (42:6-7)?",
+          "map": "ps-hermon",
+          "note": "He remembers leading the festival crowd to the house of God with shouts of joy. Now he is far to the north, in the land of the Jordan and the peaks of Hermon, where the waterfalls roar; grief rolls over him like breakers and waves."
+        },
+        {
+          "q": "Find the refrain that comes three times (42:5, 42:11, 43:5). What does the psalmist say to his own soul?",
+          "core": true,
+          "chart": ["ps-hope"],
+          "note": "“Why are you downcast, O my soul?” He questions his own despair and tells himself to hope in God, for he will yet praise him."
+        },
+        {
+          "q": "What does he ask God to do in 43:1-4?",
+          "note": "Vindicate him and deliver him; send out his light and his truth to lead him back to the holy mountain and the altar, to God, his greatest joy."
+        }
+      ],
+      "think": [
+        {
+          "q": "The psalmist talks to God (42:9) and to himself (42:5). Why might faith need both?",
+          "core": true,
+          "note": "Prayer brings the pain honestly to God. Speaking to one's own soul argues against despair from what is true about God. Feelings are not ignored, but they are not given the last word.",
+          "teach": [
+            "The psalmist does not hide his sorrow: “My tears have been my food both day and night” ({Psalm 42:3|42:3}). He asks God, “Why have You forgotten me?” ({Psalm 42:9|42:9}). Yet he speaks to his own soul: “Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God” ({Psalm 42:11|42:11}). Many psalms are laments like this, and some end in the dark: Psalm 88 closes with “darkness is my closest companion” ({Psalm 88:18|88:18}). Scripture gives words for sorrow as well as joy, and Jesus prayed a lament from the cross ({Matthew 27:46|Matthew 27:46})."
+          ]
+        },
+        {
+          "q": "Even in the dark he says, “The LORD decrees His loving devotion by day” (42:8). What does he still know about God when he cannot feel it?",
+          "note": "God's loving devotion, his song in the night, that God is his Rock (42:9) and the God of his refuge (43:2). Faith holds on to who God is."
+        },
+        {
+          "q": "Why is being away from worship with God's people such a grief to him (42:2, 42:4; 43:3-4)?",
+          "note": "To appear before God at his house, with his people, was the centre of his life. For Christians too, gathered worship is not an extra; it is where God meets his people."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would it sound like to say 43:5 to your own soul this week, in your own words?",
+          "core": true
+        }
+      ],
+      "pray": "Let anyone who is downcast say so, if they wish, and pray for them by name. Then pray 43:3 together, asking God to send out his light and truth to lead you.",
+      "week": "Read Psalms 22 and 23 before we meet.",
+      "leader": {
+        "purpose": "That the group learns to bring sorrow honestly to God, and to hope in God when feelings say otherwise.",
+        "firm": "The psalmist longs for the living God and grieves to be far from worship (42:1-4). He brings his complaint to God openly, even asking why God has forgotten him (42:9; 43:2). He speaks to his own soul and tells it to hope in God, for he will yet praise him (42:5, 11; 43:5). God's loving devotion, his light and his truth lead his people home (42:8; 43:3).",
+        "misread": [
+          "The refrain is not a cure by willpower, or a rebuke to anyone who is sad. The psalm stays honest about sorrow to the end; hope rests on God, not on the strength of the singer's feelings. Deep, lasting sadness may also need the care of others, and the church should give it.",
+          "Lament is not unbelief. To ask God “Why?” is to keep talking to him. Jesus prayed in the words of a lament psalm ({Matthew 27:46})."
+        ]
+      }
+    },
+    {
+      "title": "Forsaken and Shepherded",
+      "ref": "Psalm 22:1-23:6",
+      "readings": [["Psalm 22:1-21", "My God, why?"], ["Psalm 22:22-31", "I will praise You"], ["Psalm 23:1-6", "The LORD is my shepherd"]],
+      "recall": "Last time the psalmist spoke to his own soul. What did he tell it to do (42:5)?",
+      "setting": "Psalm 22 is a prayer of David. A thousand years later Jesus cried its first line from the cross, and the Gospels saw its details fulfilled there. Psalm 23, the best known of all the psalms, follows straight after it.",
+      "start": "When were you sure God was far away, and later saw he was not?",
+      "look": [
+        {
+          "q": "What does David cry out in 22:1-2, and what does he remember about God in 22:3-5?",
+          "core": true,
+          "chart": ["ps-forsaken"],
+          "note": "He feels forsaken: he cries day and night and hears no answer. Yet God is holy, enthroned on Israel's praises, and their fathers trusted him and were delivered."
+        },
+        {
+          "q": "What do his enemies say and do to him (22:6-8, 22:12-18)?",
+          "note": "They mock him and shake their heads, sneering that the LORD should rescue him. They surround him like bulls, lions and dogs; they pierce his hands and feet, stare at him and cast lots for his clothing."
+        },
+        {
+          "q": "Where does the psalm turn, and what does David then promise (22:21-25)?",
+          "core": true,
+          "note": "At v. 21: “You have answered me!” He will proclaim God's name to his brothers and praise him in the great assembly, for God has not despised the afflicted or hidden his face from him."
+        },
+        {
+          "q": "What does the LORD, the shepherd, do for David (23:1-3), and why does David fear no evil (23:4)?",
+          "chart": ["ps-shepherd"],
+          "note": "He provides, gives rest in green pastures, leads beside quiet waters, restores his soul and guides him in right paths. Even in the valley of the shadow of death David fears no evil, because the LORD is with him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Compare 22:1, 22:7-8, 22:16 and 22:18 with the crucifixion ({Matthew 27:35}; {Matthew 27:39}; {Matthew 27:46}; {John 19:24}). Why do you think Jesus prayed this psalm on the cross?",
+          "core": true,
+          "note": "Jesus took the words of the suffering righteous one as his own. He truly bore our sin and its curse, and he prayed a psalm that ends in praise and the turning of the nations: his cry was the prayer of one who still says “My God.”",
+          "teach": [
+            "David cries, “My God, my God, why have You forsaken me?” ({Psalm 22:1|22:1}). His mockers say, “He trusts in the LORD, let the LORD deliver him” ({Psalm 22:8|22:8}); “they have pierced my hands and feet” ({Psalm 22:16|22:16}); “They divide my garments among them and cast lots for my clothing” ({Psalm 22:18|22:18}). At the ninth hour Jesus cried the first line aloud ({Matthew 27:46|Matthew 27:46}), and John writes that the soldiers cast lots for his tunic “to fulfill the Scripture” ({John 19:24|John 19:24}). Hebrews hears Christ himself speak 22:22: “I will proclaim Your name to My brothers” ({Hebrews 2:12|Hebrews 2:12})."
+          ]
+        },
+        {
+          "q": "The psalm moves from “why have You forsaken me?” (22:1) to all the ends of the earth turning to the LORD (22:27-31). What does that say about the cross and what came after it?",
+          "note": "The forsaken one is heard and vindicated (22:24), and his deliverance brings praise in the assembly and the nations to God. The cross leads to the resurrection and the gospel going to all the world."
+        },
+        {
+          "q": "Jesus says, “I am the good shepherd” ({John 10:11}). How does Psalm 22 show what that shepherd paid, and Psalm 23 what he gives?",
+          "note": "The shepherd of Psalm 23 is the LORD; Jesus claims that role and lays down his life for the sheep. Because he passed through the forsakenness of Psalm 22, his people can walk through the valley of the shadow of death fearing no evil."
+        },
+        {
+          "q": "What does 23:5-6 promise about the end of the journey?",
+          "note": "A table spread even with enemies watching, a head anointed, a cup overflowing; goodness and mercy following all one's days, and a home in the house of the LORD forever."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which line of 23:1-6 do you most need this week? Learn it by heart.",
+          "core": true
+        }
+      ],
+      "pray": "Pray Psalm 23 aloud together, slowly. Thank Jesus that he went through the dark of Psalm 22 for us.",
+      "week": "Read Psalm 51 before we meet.",
+      "leader": {
+        "purpose": "That the group sees the suffering and vindication of Christ in Psalm 22, and rests in the LORD who shepherds his people through death.",
+        "firm": "David cries to God in the anguish of being forsaken, yet trusts the holy God who delivered his fathers (22:1-5). The sufferer is mocked, pierced and stripped (22:6-18), then heard by God (22:21, 24), and his deliverance brings praise in the assembly and the turning of the nations (22:22-31). The New Testament hears Christ in this psalm ({Matthew 27:46}; {John 19:24}; {Hebrews 2:12}). The LORD is the shepherd who provides, restores and stays with his people through the valley of death, and brings them home (23:1–6).",
+        "misread": [
+          "Jesus' cry (22:1) does not mean that he lost faith, that the Father stopped loving the Son, or that the Son stopped being God. He made the psalm his own prayer as he bore the sin of the world, and the psalm he prayed ends in praise.",
+          "Psalm 23 does not promise that believers will never walk through the valley of the shadow of death (23:4). It promises that the LORD will be with them in it, and bring them home."
+        ]
+      }
+    },
+    {
+      "title": "Create in Me a Clean Heart",
+      "ref": "Psalm 51:1-19",
+      "readings": [["Psalm 51:1-12", "Wash me"], ["Psalm 51:13-19", "A broken and contrite heart"]],
+      "recall": "Last time we read Psalms 22 and 23. What does David say about the valley of the shadow of death (23:4)?",
+      "setting": "The heading of Psalm 51 says David wrote it after the prophet Nathan came to him. David had taken Bathsheba, another man's wife, and had her husband Uriah killed (2 Samuel 11-12). Nathan's rebuke brought him to confession.",
+      "start": "Why is it so hard to say ‘I was wrong’?",
+      "look": [
+        {
+          "q": "What does David ask God to do with his sin (vv. 1-2, 7-9)?",
+          "core": true,
+          "note": "Have mercy; blot out his transgressions; wash him clean and cleanse him; purify him and make him whiter than snow; hide God's face from his sins."
+        },
+        {
+          "q": "On what does David base his plea (v. 1)? What does he not offer as a reason?",
+          "note": "God's loving devotion and great compassion. He offers no excuse and no good deeds."
+        },
+        {
+          "q": "What does David confess in vv. 3-5?",
+          "core": true,
+          "note": "He knows his transgressions and his sin is always before him. He has sinned against God and done evil in his sight, so God is right to judge. He has been sinful from his very beginning."
+        },
+        {
+          "q": "What does David ask for in vv. 10-12, and what does he promise in vv. 13-15?",
+          "chart": ["ps-clean"],
+          "note": "A clean heart, a renewed spirit, not to be cast from God's presence or lose his Holy Spirit, and the joy of salvation restored. Then he will teach transgressors God's ways and sing of his righteousness."
+        }
+      ],
+      "think": [
+        {
+          "q": "David wronged Bathsheba and Uriah, yet says “Against You, You only, have I sinned” (v. 4). What does he mean?",
+          "core": true,
+          "note": "Every sin against a neighbour is first a sin against God, whose law it breaks and whose image it harms. David is not denying the harm he did to others; he is naming its deepest wrong.",
+          "teach": [
+            "David prays, “Have mercy on me, O God, according to Your loving devotion” ({Psalm 51:1|51:1}). He confesses, “For I know my transgressions, and my sin is always before me” ({Psalm 51:3|51:3}), and asks for more than pardon: “Create in me a clean heart, O God, and renew a right spirit within me” ({Psalm 51:10|51:10}). When Nathan confronted him, David said, “I have sinned against the LORD” ({2 Samuel 12:13|2 Samuel 12:13}). The New Testament promises the same mercy: “If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness” ({1 John 1:9|1 John 1:9})."
+          ]
+        },
+        {
+          "q": "“Surely I was brought forth in iniquity” (v. 5). What does David see about himself that goes deeper than one act?",
+          "note": "His sin is not an accident in an otherwise good life; it comes from a heart sinful from the start. So he needs God to create a new heart, not only to forgive one deed."
+        },
+        {
+          "q": "Why does God want “a broken and a contrite heart” (v. 17) rather than sacrifices (v. 16)?",
+          "note": "Sacrifice without repentance was empty. God wants the sinner himself, humbled and turned to him. In Christ the one sacrifice for sins has been offered ({Hebrews 10:12}); we come with repentance and faith, and offer our lives and praise."
+        },
+        {
+          "q": "What happens to others when one sinner is forgiven (vv. 13-15)?",
+          "note": "He teaches transgressors God's ways, and sinners return to God. Forgiven people become witnesses to mercy."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you need to name honestly before God, as David does in v. 3? Keep a moment of silence.",
+          "core": true
+        }
+      ],
+      "pray": "Keep a short silence for each to confess privately. Then pray vv. 10–12 together, and thank God for his mercy in Christ.",
+      "week": "Read Psalms 90 and 91 before we meet.",
+      "leader": {
+        "purpose": "That the group learns true repentance from David: honest confession, trust in God's mercy alone, and a plea for a new heart.",
+        "firm": "David appeals to God's loving devotion and compassion, not his own merit (v. 1). He confesses his sin fully, as sin against God (vv. 3-4), and owns that he has been sinful from his beginning (v. 5). He asks to be washed, made clean and given a new heart and spirit (vv. 7-12). God does not despise a broken and contrite heart (v. 17), and those he forgives teach others his ways (v. 13).",
+        "misread": [
+          "Verse 5 does not say that sex or birth is sinful, or that David's mother sinned in conceiving him. It confesses that sin reaches back to his very beginning. The churches describe this inheritance from Adam differently. Catholic teaching calls it original sin, ‘contracted, not committed’: the loss of original holiness, which is not a personal fault. Lutheran and Reformed teaching holds that it brings guilt before God. Orthodox teaching speaks of a fallen, mortal nature that inclines to sin, without inherited guilt. All agree that every person needs God's mercy ({Romans 3:23}).",
+          "“Take not Your Holy Spirit from me” (v. 11) recalls how the Spirit of the LORD had left King Saul ({1 Samuel 16:14}). David is not doubting God's mercy; he is begging not to be cast off as Saul was. Every believer may pray it as a plea to stay near God."
+        ]
+      }
+    },
+    {
+      "title": "Our Dwelling Place",
+      "ref": "Psalm 90:1-91:16",
+      "readings": [["Psalm 90:1-17", "Teach us to number our days"], ["Psalm 91:1-16", "In the shelter of the Most High"]],
+      "recall": "Last time David confessed his sin. What did he ask God to create in him (51:10)?",
+      "setting": "Psalm 90 is the only psalm headed ‘A prayer of Moses, the man of God’, the oldest voice in the book, from the generation that died in the wilderness. Psalm 91 answers it: God himself is the shelter of those who trust him.",
+      "start": "How long is a long life? What would you want to have done with yours?",
+      "look": [
+        {
+          "q": "How does Moses contrast God and man (90:1-6)?",
+          "core": true,
+          "note": "God has been his people's dwelling place in every generation; from everlasting to everlasting he is God, and a thousand years are like a day to him. Man returns to dust and fades like grass in a day."
+        },
+        {
+          "q": "Why are our days short and troubled, according to 90:7-11?",
+          "note": "We are under God's anger; our sins, even secret ones, lie open before him. Our seventy or eighty years are labor and sorrow, and they quickly pass."
+        },
+        {
+          "q": "What does Moses ask God for in 90:12-17?",
+          "chart": ["ps-days"],
+          "note": "To number our days and gain a heart of wisdom; that God would return and have compassion; satisfy us with his loving devotion; make us glad; show his work and establish the work of our hands."
+        },
+        {
+          "q": "What does the one who dwells in the shelter of the Most High say, and what does God promise him (91:1-4, 91:14-16)?",
+          "core": true,
+          "chart": ["ps-shelter"],
+          "note": "He says the LORD is his refuge and fortress, his God, whom he trusts. God promises to deliver him, cover him with his wings, answer him, be with him in trouble, honor him and show him his salvation."
+        }
+      ],
+      "think": [
+        {
+          "q": "The devil quoted 91:11-12 to Jesus, urging him to throw himself from the temple ({Matthew 4:5-7}). How did Jesus answer, and how should we read the promises of Psalm 91?",
+          "core": true,
+          "note": "Jesus refused to put God to the test. The promises are for those who trust, not a guarantee against all suffering to be claimed on demand. The psalm itself says God will be with him in trouble (91:15): trouble comes, and God is there. Its last word is salvation (91:16).",
+          "teach": [
+            "Moses prays, “Lord, You have been our dwelling place through all generations” ({Psalm 90:1|90:1}), and Psalm 91 says, “He who dwells in the shelter of the Most High will abide in the shadow of the Almighty” ({Psalm 91:1|91:1}). The devil quoted Psalm 91 to Jesus: “He will command His angels concerning You” ({Matthew 4:6|Matthew 4:6}). Jesus replied, “Do not put the Lord your God to the test” ({Matthew 4:7|Matthew 4:7}). God's promise is “I will be with him in trouble” ({Psalm 91:15|91:15}), and Jesus trusted the Father to the end: “Father, into Your hands I commit My Spirit” ({Luke 23:46|Luke 23:46})."
+          ]
+        },
+        {
+          "q": "“So teach us to number our days, that we may present a heart of wisdom” (90:12). How does knowing that life is short make a person wise?",
+          "note": "It keeps us from living as though we had forever, turns us to God, and moves us to spend our days on what lasts."
+        },
+        {
+          "q": "Both psalms call God a dwelling (90:1; 91:9). What does it mean to make the LORD your home?",
+          "note": "To live in his presence and trust him day by day, finding safety and rest in him rather than in our strength, wealth or plans."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would numbering your days (90:12) change in how you spend this week?",
+          "core": true
+        }
+      ],
+      "pray": "Pray 90:14–17 for one another's work and families. Thank God that he is your dwelling place.",
+      "week": "Read Psalm 103 before we meet.",
+      "leader": {
+        "purpose": "That the group faces the shortness of life honestly and finds its home and safety in the eternal God.",
+        "firm": "God is eternal and has been the dwelling place of his people in every generation (90:1-2). Human life is short and lies under God's judgment on sin (90:3-11). God's people ask for wisdom, his compassion and his loving devotion (90:12-17). Those who make the Most High their refuge are kept by him; he is with them in trouble and shows them his salvation (91:1-2, 14-16).",
+        "misread": [
+          "Psalm 91 does not promise that believers will never fall ill, be harmed or die. Jesus refused to use its promises to test God ({Matthew 4:5-7}), and faithful people in Scripture suffered and died. The psalm promises God's presence in trouble and his final deliverance (91:15–16).",
+          "‘Seventy years, or eighty if we are strong’ (90:10) is not a span fixed for every life; it describes how brief life is."
+        ]
+      }
+    },
+    {
+      "title": "Bless the LORD, O My Soul",
+      "ref": "Psalm 103:1-22",
+      "readings": [["Psalm 103:1-5", "Do not forget"], ["Psalm 103:6-18", "As far as the east is from the west"], ["Psalm 103:19-22", "Bless the LORD, all His works"]],
+      "recall": "Last time Moses prayed. What did he ask God to teach us (90:12)?",
+      "setting": "Psalm 103 is a psalm of David. The Hebrew name of the whole book is Tehillim, ‘praises’. David begins by speaking to his own soul and ends by calling the angels and all creation to join him.",
+      "start": "What good gift from God have you been slow to thank him for?",
+      "look": [
+        {
+          "q": "What “kind deeds” of the LORD does David tell his soul not to forget (vv. 2-5)?",
+          "core": true,
+          "chart": ["ps-bless"],
+          "note": "He forgives all your iniquities, heals all your diseases, redeems your life from the Pit, crowns you with loving devotion and compassion, and satisfies you with good things."
+        },
+        {
+          "q": "What does v. 8 say about the LORD, and where did he first make this known (v. 7; {Exodus 34:6})?",
+          "note": "Compassionate and gracious, slow to anger, abounding in loving devotion. God proclaimed his name in these words to Moses at Sinai."
+        },
+        {
+          "q": "What three pictures does David use for God's mercy in vv. 11-13?",
+          "core": true,
+          "note": "His loving devotion is as high as the heavens above the earth; he removes our transgressions as far as the east is from the west; he has compassion as a father has on his children."
+        },
+        {
+          "q": "How does David describe human life in vv. 14-18, and what lasts?",
+          "note": "We are dust; our days are like grass and the flowers of the field, gone when the wind passes. But the LORD's loving devotion is from everlasting to everlasting on those who fear him, and on their children's children."
+        }
+      ],
+      "think": [
+        {
+          "q": "God “has not dealt with us according to our sins” (v. 10). How can a just God do that?",
+          "core": true,
+          "note": "Not by ignoring sin, but by removing it (v. 12). The New Testament shows how: Christ died for sin, so that God is both just and the one who justifies the one who has faith in Jesus ({Romans 3:26}). Mercy and justice meet at the cross.",
+          "teach": [
+            "David tells his soul, “Bless the LORD, O my soul, and do not forget all His kind deeds” ({Psalm 103:2|103:2}). “The LORD is compassionate and gracious, slow to anger, abounding in loving devotion” ({Psalm 103:8|103:8}). “As far as the east is from the west, so far has He removed our transgressions from us” ({Psalm 103:12|103:12}). “For He knows our frame; He is mindful that we are dust” ({Psalm 103:14|103:14}). Paul explains how God forgives without ceasing to be righteous: in Christ's death God acted “so as to be just and to justify the one who has faith in Jesus” ({Romans 3:26|Romans 3:26})."
+          ]
+        },
+        {
+          "q": "“He knows our frame; He is mindful that we are dust” (v. 14). Why is that a comfort?",
+          "note": "God does not expect from us the strength of angels. He pities our weakness as a father does, and his love does not depend on our strength."
+        },
+        {
+          "q": "Why does David call the angels, the hosts and all God's works to praise (vv. 19-22), and then end with his own soul?",
+          "note": "God's kingdom rules over all (v. 19), so all should praise him. But the praise of heaven does not excuse the single heart: David ends where he began, with himself."
+        }
+      ],
+      "live": [
+        {
+          "q": "Make your own list of God's kind deeds to you, like vv. 2-5. Share one with the group.",
+          "core": true
+        },
+        {
+          "q": "Whom could you treat this week with the compassion God shows in vv. 8-10?"
+        }
+      ],
+      "pray": "Go round the group, each thanking God for one thing from your list. End by reading vv. 1–2 together.",
+      "week": "Read Psalm 110 before we meet. It is short: read it twice.",
+      "leader": {
+        "purpose": "That the group praises God for his mercy in forgiving sin, his compassion on our weakness and his everlasting love.",
+        "firm": "David calls his own soul to bless the LORD and remember his kind deeds: forgiveness, healing, redemption, love and good things (vv. 1-5). The LORD is compassionate and gracious, slow to anger and abounding in loving devotion, as he declared to Moses (vv. 7-8). He does not repay us as our sins deserve, but removes our transgressions and has compassion like a father (vv. 10-13). Our life is brief, but his loving devotion is everlasting toward those who fear him (vv. 15-17). He rules over all, and all his works should bless him (vv. 19-22).",
+        "misread": [
+          "“heals all your diseases” (v. 3) is not a promise that every illness will be cured in this life. It praises God as the healer of his people, who heals in many ways now and fully in the resurrection.",
+          "God's forgiveness (v. 12) is not indifference to sin. He forgives because sin is dealt with, once for all, through the death of Christ, to which the sacrifices of the old covenant pointed ({Hebrews 10:1-4})."
+        ]
+      }
+    },
+    {
+      "title": "The LORD Said to My Lord",
+      "ref": "Psalm 110:1-7",
+      "recall": "Last time David blessed the LORD. How far has God removed our transgressions from us (103:12)?",
+      "setting": "Psalm 110 is a psalm of David, and the New Testament quotes or echoes it more than any other psalm. Melchizedek (v. 4) was the king of Salem and priest of God Most High who blessed Abraham (Genesis 14:18-20).",
+      "start": "Who has spoken up for you before someone more powerful than you?",
+      "look": [
+        {
+          "q": "What does the LORD say to David's Lord in v. 1, and what will happen to his enemies?",
+          "core": true,
+          "chart": ["ps-lord"],
+          "note": "Sit at my right hand, the place of honor and power, until I make your enemies a footstool for your feet."
+        },
+        {
+          "q": "How will this King rule, and how will his people come to him (vv. 2-3)?",
+          "note": "The LORD extends his mighty scepter from Zion; he rules in the midst of his enemies. His people offer themselves willingly on his day of battle, arrayed in holy splendor."
+        },
+        {
+          "q": "What does the LORD swear in v. 4, and why is it surprising for a king of David's line?",
+          "core": true,
+          "note": "That he is a priest forever in the order of Melchizedek. David's sons came from the tribe of Judah and were not priests; priests came from Levi. This King is both, by God's oath, in an older order."
+        },
+        {
+          "q": "What will the Lord at God's right hand do on the day of his wrath (vv. 5-7)?",
+          "note": "Crush kings, judge the nations and, refreshed by the brook along the way, lift up his head in victory."
+        }
+      ],
+      "think": [
+        {
+          "q": "Read Jesus' question in {Matthew 22:41-45}. How does v. 1 show that the Christ is more than David's son?",
+          "core": true,
+          "note": "David calls his own descendant ‘my Lord’. The Messiah is David's son by birth and David's Lord by right: God the Son, made man.",
+          "teach": [
+            "The LORD says to David's Lord, “Sit at My right hand until I make Your enemies a footstool for Your feet” ({Psalm 110:1|110:1}). Jesus asked the Pharisees how David, speaking by the Spirit, could call the Christ his Lord ({Matthew 22:43|Matthew 22:43–45}). After the resurrection Peter preached this psalm and said, “God has made this Jesus, whom you crucified, both Lord and Christ” ({Acts 2:36|Acts 2:36}). Hebrews quotes v. 4, “You are a priest forever in the order of Melchizedek” ({Hebrews 7:17|Hebrews 7:17}), and says of Jesus, “He always lives to intercede for them” ({Hebrews 7:25|Hebrews 7:25})."
+          ]
+        },
+        {
+          "q": "Jesus is now seated at God's right hand ({Hebrews 10:12-13}). What is he doing there for his people, according to v. 4 and {Hebrews 7:24-25}?",
+          "note": "He is a priest forever: having offered one sacrifice for sins, he lives to intercede for those who come to God through him. And he reigns until every enemy is under his feet."
+        },
+        {
+          "q": "Why does it matter for Christians who suffer now that the King's enemies will be his footstool (v. 1)?",
+          "note": "The outcome is fixed by God's word. Every enemy, and last of all death, will be put under Christ's feet ({1 Corinthians 15:25-26}). Christians can endure, knowing who reigns."
+        }
+      ],
+      "live": [
+        {
+          "q": "Christ “always lives to intercede” for his people ({Hebrews 7:25}). What will you bring to God this week, knowing that?",
+          "core": true
+        },
+        {
+          "q": "His people offer themselves willingly (v. 3). Where is Christ asking for your willing service?"
+        }
+      ],
+      "pray": "Thank Christ that he reigns at the Father's right hand and prays for you. Pray for Christians who suffer for his name.",
+      "week": "Read Psalms 148–150 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus as David's Lord, enthroned at God's right hand, King and eternal Priest.",
+        "firm": "The LORD invites David's Lord to sit at his right hand until all his enemies are subdued (v. 1). He rules from Zion, and his people come willingly (vv. 2-3). By God's oath he is a priest forever in the order of Melchizedek (v. 4). He will judge the nations and triumph (vv. 5-7). Jesus taught that the Christ is David's Lord ({Matthew 22:41-45}); the apostles preached him raised and seated at God's right hand ({Acts 2:34-36}), our high priest forever ({Hebrews 7:17}; {Hebrews 7:25}).",
+        "misread": [
+          "Verse 1 does not speak of two gods. The LORD and David's Lord are distinct persons, and the New Testament confesses Jesus as Lord, seated on the Father's throne; the church holds this in its confession of one God in three persons.",
+          "The crushing of kings and nations (vv. 5–6) is the work of the Lord himself on the day of judgment, not a call for his people to take up arms ({Revelation 19:15})."
+        ]
+      }
+    },
+    {
+      "title": "Let Everything That Has Breath",
+      "ref": "Psalm 148:1-150:6",
+      "readings": [["Psalm 148:1-14", "Heaven and earth"], ["Psalm 149:1-9", "A new song"], ["Psalm 150:1-6", "Praise the LORD!"]],
+      "recall": "Last time we read Psalm 110. What did the LORD swear about David's Lord (110:4)?",
+      "setting": "The last five psalms each begin and end with Hallelujah, ‘Praise the LORD’. The book has moved from the blessing of Psalm 1, through lament and confession, to nothing but praise. Christians are told to sing psalms to one another (Ephesians 5:19; Colossians 3:16).",
+      "start": "What song of praise means the most to you, and why?",
+      "look": [
+        {
+          "q": "Who and what is called to praise the LORD in 148:1-12?",
+          "core": true,
+          "note": "In the heavens: angels, hosts, sun, moon, stars and the highest heavens. On earth: sea creatures and ocean depths, weather, mountains, trees, animals and birds, kings and peoples, young and old."
+        },
+        {
+          "q": "Why should they praise him (148:5-6, 148:13-14)?",
+          "note": "He commanded and they were created; he established them forever. His name alone is exalted, and he has raised up a horn, a strong one, for his people."
+        },
+        {
+          "q": "Why does Israel rejoice, according to 149:2-4?",
+          "core": true,
+          "note": "In their Maker and King; because the LORD takes pleasure in his people and adorns the afflicted with salvation."
+        },
+        {
+          "q": "Where, for what and with what is God praised in 150:1-6?",
+          "chart": ["ps-breath"],
+          "note": "In his sanctuary and his mighty heavens; for his mighty acts and excellent greatness; with horn, harp, lyre, tambourine, dancing, strings, flute and cymbals; and by everything that has breath."
+        }
+      ],
+      "think": [
+        {
+          "q": "Psalm 149 joins praise with a sword (149:6-9). How should Christians read this, in light of {Ephesians 6:17} and {Revelation 19:15}?",
+          "core": true,
+          "note": "Israel was given a part in God's judgments in its day. For the church, the sword is the word of God, and final judgment belongs to Christ. The faith is not spread by force.",
+          "teach": [
+            "“Let everything that has breath praise the LORD!” ({Psalm 150:6|150:6}). Psalm 149 adds, “May the high praises of God be in their mouths, and a double-edged sword in their hands” ({Psalm 149:6|149:6}). In the New Testament the believer takes up “the sword of the Spirit, which is the word of God” ({Ephesians 6:17|Ephesians 6:17}), and judgment belongs to Christ, from whose mouth proceeds “a sharp sword with which to strike down the nations” ({Revelation 19:15|Revelation 19:15}). John hears every creature in heaven and on earth praising God and the Lamb ({Revelation 5:13|Revelation 5:13})."
+          ]
+        },
+        {
+          "q": "Why do you think the book ends in praise, after so much lament?",
+          "note": "The story of God's people ends in praise. Lament is real, but it is not the last word; God's purposes end in joy."
+        },
+        {
+          "q": "John sees every creature praising God and the Lamb ({Revelation 5:13}). How does Psalm 148 look forward to that day?",
+          "note": "Psalm 148 calls all creation to praise; Revelation shows it done, centred on Christ, the Lamb who was slain."
+        }
+      ],
+      "live": [
+        {
+          "q": "Looking back over these eight meetings, which psalm will you keep praying, and why?",
+          "core": true
+        },
+        {
+          "q": "How could your praise grow, at home and with God's people, in the spirit of 150:6?"
+        }
+      ],
+      "pray": "Let each person pray one line of praise from these psalms. End by reading Psalm 150 aloud together.",
+      "week": "Choose one psalm from this study and pray it every day this week.",
+      "leader": {
+        "purpose": "That the group ends the study praising God with all creation, and leaves with the Psalms as a prayer book for life.",
+        "firm": "All creation, in heaven and on earth, is called to praise the LORD, because he created all things by his command and his name alone is exalted (148:1-13). He takes pleasure in his people and saves the afflicted (149:4). He is to be praised for his mighty acts and greatness by everything that has breath (150:1-6). The book ends in praise, and the New Testament shows all creation praising God and the Lamb ({Revelation 5:13}).",
+        "misread": [
+          "Psalm 149:6–9 is not a charter for Christians to use violence for God. The church's sword is the word of God ({Ephesians 6:17}), and judgment is Christ's ({Revelation 19:15}).",
+          "Churches differ on music in worship: some sing without instruments, and some sing only psalms; others use many instruments. Psalm 150 shows God's people praising him with every instrument. All agree that praise must come from the heart."
+        ]
+      }
+    }
+  ]
+}

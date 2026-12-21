@@ -193,8 +193,8 @@
     { slug: 'hebrews',            title: 'Hebrews: The Better Covenant',      total: 14, href: ROOT + 'study-guides/hebrews/' },
     { slug: 'romans-1-8',         title: 'Romans 1–8: The Righteousness of God', total: 9, href: ROOT + 'study-guides/romans-1-8/' },
     { slug: 'ephesians',          title: 'Ephesians: Every Spiritual Blessing', total: 8, href: ROOT + 'study-guides/ephesians/' },
-    { slug: 'sermon-on-the-mount',title: 'The Sermon on the Mount',           total: 6, href: ROOT + 'study-guides/sermon-on-the-mount/' },
-    { slug: 'psalms',             title: 'The Psalms: A 4-Week Devotional',   total: 5, href: ROOT + 'study-guides/psalms/' },
+    { slug: 'sermon-on-the-mount',title: 'The Sermon on the Mount',           total: 7, href: ROOT + 'study-guides/sermon-on-the-mount/' },
+    { slug: 'psalms',             title: 'Psalms: Learning to Pray',          total: 8, href: ROOT + 'study-guides/psalms/' },
   ];
 
   function renderLibHistory() {
@@ -282,7 +282,7 @@
     el.innerHTML = [
       { title: 'Hebrews: The Better Covenant',      href: ROOT + 'study-guides/hebrews/',    meta: '13 chapters · Study Guide' },
       { title: 'Justification by Faith',             href: ROOT + 'topics/justification/',   meta: 'Topical Article' },
-      { title: 'Romans 1–8: The Righteousness of God', href: ROOT + 'study-guides/romans-1-8/', meta: '8 sessions · Study Guide' },
+      { title: 'Romans 1–8: The Righteousness of God', href: ROOT + 'study-guides/romans-1-8/', meta: '9 sessions · Study Guide' },
     ].map(function (item) {
       return '<a class="daily-history-item" href="' + item.href + '">' +
         '<span class="daily-history-ref">📖 ' + item.title + '</span>' +

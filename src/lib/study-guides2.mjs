@@ -42,7 +42,7 @@ function chapters(book) {
 function span(ref) {
   const m = /^((?:[1-3] )?[A-Za-z ]+?) (\d+):(\d+)-(?:(\d+):)?(\d+)$/.exec(ref.trim());
   if (!m) return null;
-  return { book: m[1].toLowerCase().replace(/[^a-z0-9]/g, ''), c1: +m[2], v1: +m[3], c2: +(m[4] || m[2]), v2: +m[5] };
+  return { book: m[1].toLowerCase().replace(/[^a-z0-9]/g, '').replace(/^psalm$/, 'psalms'), c1: +m[2], v1: +m[3], c2: +(m[4] || m[2]), v2: +m[5] };
 }
 export function passage(s) {
   const parts = s.readings && s.readings.length ? s.readings : [[s.ref, '']];

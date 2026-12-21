@@ -1,6 +1,12 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: the last three hand-built guides in the new shape, each at its own address, in place of the hand-built
+> pages and their leader's files. Psalms "Learning to Pray", eight sessions of fourteen psalms (1–2, 42–43, 22–23, 51, 90–91,
+> 103, 110, 148–150), with a map of Hermon and the Jordan. Romans 1–8 "The Righteousness of God", nine sessions (1:18–3:20 is
+> now two), with a map from Corinth to Rome. The Sermon on the Mount "The Way of the Kingdom", seven sessions, with a map of
+> where the crowds came from. N - theology read the doctrine of each; their changes are in. Old session links go to the matching
+> new session. Every group guide is now in the second shape.)
 > 2026-12-21 (Step 6b: Ephesians in the new shape, at its own address. /study-guides/ephesians/ "Every Spiritual Blessing",
 > eight sessions, one to a page, in place of the hand-built six-session page and its separate leader's file, with a map of Ephesus
 > in Asia and a chart of who we are in Christ and how we walk. N - theology read the doctrine; their five changes are in. Old

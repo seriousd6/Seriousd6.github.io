@@ -1,0 +1,641 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the hand-built eight-session Romans 1–8 page at the same address; the old second session (1:18–3:20, 81 verses) is now two meetings, and old_sessions sends an old session link (#s-1 … #s-8) to the new session that holds its passage. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "romans-1-8",
+  "book": "romans",
+  "title": "Romans 1–8: The Righteousness of God",
+  "sessions_line": "9 sessions",
+  "part": "Chapters 1–8",
+  "intro": "Paul writes to the church in Rome to set out the gospel he preaches: the whole world under sin, God's righteousness given freely to all who believe, peace with God, new life in Christ, and the Spirit who makes us God's children. It ends with the promise that nothing can separate us from the love of God. Nine meetings take the first eight chapters in order.",
+  "key_verse": "Romans 1:16",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Romans 1–8 moves in three steps: the need (1:18–3:20), the gift of God's righteousness through faith (3:21–5:21), and the new life in Christ and the Spirit (6–8). The chart below follows them. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": {"1": 1, "2": 2, "3": 4, "4": 5, "5": 6, "6": 7, "7": 8, "8": 9},
+  "chart": {
+    "id": "gospel",
+    "title": "The gospel in Romans 1–8",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Paul says", "What it means for me"],
+    "groups": [
+      ["The need: 1:1–3:20", [
+        ["r-power", "The power of God", "Romans 1:16-17"],
+        ["r-wrath", "Without excuse", "Romans 1:18-21"],
+        ["r-none", "No one righteous", "Romans 3:9-12"]
+      ]],
+      ["The gift: 3:21–5:21", [
+        ["r-justified", "Justified freely", "Romans 3:23-26"],
+        ["r-abraham", "Abraham believed", "Romans 4:3-5"],
+        ["r-peace", "Peace with God", "Romans 5:1-5"],
+        ["r-adam", "Adam and Christ", "Romans 5:18-19"]
+      ]],
+      ["The new life: 6–8", [
+        ["r-dead", "Dead to sin, alive to God", "Romans 6:11-14"],
+        ["r-wretched", "Who will rescue me?", "Romans 7:24-25"],
+        ["r-nocondemn", "No condemnation", "Romans 8:1-4"],
+        ["r-sons", "Children and heirs", "Romans 8:14-17"],
+        ["r-love", "Nothing can separate us", "Romans 8:35-39"]
+      ]]
+    ]
+  },
+  "maps": {
+    "rom-rome": {
+      "sheet": "world.webp",
+      "title": "From Corinth to Rome",
+      "box": [[30.5, 10.0], [43.5, 38.0]],
+      "places": [
+        ["rome", "Rome", "above"],
+        ["corinth", "Corinth", "below"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 34.3, 20.0, "water"]
+      ],
+      "caption": "Paul wrote from Corinth around AD 57, about to take a gift from the churches of Macedonia and Achaia to the poor in Jerusalem (15:25–26). Then he hoped to visit Rome on his way to Spain (15:24). Phoebe, of Cenchrea, the port of Corinth, probably carried the letter (16:1–2)."
+    }
+  },
+  "related": [
+    ["Ephesians: Every Spiritual Blessing", "/study-guides/ephesians/"]
+  ],
+  "sessions": [
+    {
+      "title": "Not Ashamed of the Gospel",
+      "ref": "Romans 1:1-17",
+      "readings": [["Romans 1:1-7", "Paul and his gospel"], ["Romans 1:8-17", "Eager to come to Rome"]],
+      "setting": "Paul wrote to the church in Rome around AD 57, from Corinth. He had never been there. The church had Jewish and Gentile believers, and Paul sets out for them the gospel he preaches.",
+      "start": "What good news have you been eager to tell someone?",
+      "look": [
+        {
+          "q": "What does Paul say about the gospel and about God's Son in 1:1–4?",
+          "core": true,
+          "note": "It is the gospel of God, promised beforehand in the Scriptures, about his Son: a descendant of David as a man, and declared with power to be the Son of God by his resurrection: Jesus Christ our Lord."
+        },
+        {
+          "q": "To whom does Paul write, and what does he call them (1:6–7)?",
+          "note": "To all in Rome who are loved by God, called to belong to Jesus Christ and called to be saints."
+        },
+        {
+          "q": "Why has Paul wanted to come to Rome (1:8–15)?",
+          "map": "rom-rome",
+          "note": "To strengthen them and be encouraged by their faith, and to have a harvest among them as among other Gentiles. He is eager to preach the gospel in Rome too."
+        },
+        {
+          "q": "Why is Paul not ashamed of the gospel (1:16–17)?",
+          "core": true,
+          "chart": ["r-power"],
+          "note": "It is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek. In it the righteousness of God is revealed, by faith from start to finish."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul quotes the prophet Habakkuk: “The righteous will live by faith” (1:17; {Habakkuk 2:4}). What is the righteousness of God that the gospel reveals?",
+          "core": true,
+          "note": "God's own righteousness, shown in keeping his promises and putting sinners right with himself; and the right standing with God he gives to all who believe. It is received by faith, not earned.",
+          "teach": [
+            "Paul writes, “I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek” ({Romans 1:16|1:16}). “For the gospel reveals the righteousness of God that comes by faith from start to finish” ({Romans 1:17|1:17}). He quotes the prophet: “the righteous will live by faith” ({Habakkuk 2:4|Habakkuk 2:4}). The gospel is about God's Son, “declared with power to be the Son of God by His resurrection from the dead” ({Romans 1:4|1:4})."
+          ]
+        },
+        {
+          "q": "Why might someone be ashamed of the gospel, in Rome then or where you live now?",
+          "note": "In Rome a crucified Jew as Lord seemed foolish and weak. Today the gospel may seem narrow or out of date. Paul's answer is that it is God's power to save."
+        },
+        {
+          "q": "Paul says he is “obligated both to Greeks and non-Greeks” (1:14). What does he owe them?",
+          "note": "The gospel. Having received grace, he owes it to everyone; it is not his to keep."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who in your life has not heard the gospel clearly? How could you share it this month (1:16)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the people you named, and for Christians where the gospel brings shame or danger. Thank God for the power of the gospel.",
+      "week": "Read 1:18–32 before we meet. It is hard reading: read it slowly.",
+      "leader": {
+        "purpose": "That the group knows the gospel Paul preached: God's power to save everyone who believes, revealing God's righteousness by faith.",
+        "firm": "The gospel is God's, promised in the Scriptures, about his Son, descended from David and declared Son of God by the resurrection (1:1–4). Believers are loved by God and called to be saints (1:7). The gospel is the power of God for salvation to everyone who believes, Jew and Gentile (1:16). In it the righteousness of God is revealed, by faith from first to last (1:17).",
+        "misread": [
+          "“declared with power to be the Son of God by His resurrection” (1:4) does not mean Jesus became the Son at the resurrection. He is God's Son already in 1:3; the resurrection declared him so with power.",
+          "“First to the Jew” (1:16) does not mean Jews are saved another way, or that Gentiles are second-class. The gospel came first to Israel, as God promised, and it saves Jew and Gentile alike through faith (3:22, 29–30)."
+        ]
+      }
+    },
+    {
+      "title": "God Gave Them Over",
+      "ref": "Romans 1:18-32",
+      "recall": "Last time Paul said he was not ashamed of the gospel. Why not (1:16)?",
+      "setting": "Before Paul explains the good news, he shows why it is needed. Rome was full of temples and images of gods, and its own writers knew the vices Paul lists. He begins with the world without the Bible; in chapter 2 he will turn to the religious.",
+      "start": "Where do you see people today swapping something true for something false?",
+      "look": [
+        {
+          "q": "What is being revealed from heaven, and against what (1:18)?",
+          "core": true,
+          "chart": ["r-wrath"],
+          "note": "The wrath of God, against all the godlessness and wickedness of people who suppress the truth."
+        },
+        {
+          "q": "What can everyone know about God, and how (1:19–20)?",
+          "note": "His eternal power and divine nature, clearly seen in what he has made; so people are without excuse."
+        },
+        {
+          "q": "What exchanges does Paul describe in 1:21–25?",
+          "core": true,
+          "note": "Knowing God, people did not glorify him or give thanks. They exchanged the glory of the immortal God for images, and the truth of God for a lie, worshiping the creature rather than the Creator."
+        },
+        {
+          "q": "Three times God “gave them over” (1:24, 1:26, 1:28). To what?",
+          "note": "To impurity and the dishonoring of their bodies; to dishonorable passions; to a depraved mind and every kind of wickedness."
+        }
+      ],
+      "think": [
+        {
+          "q": "What does it mean that God's wrath is shown by giving people over to what they want (1:24–28)?",
+          "core": true,
+          "note": "God's judgment begins by letting people have their choice: turning from God leads to disorder in desire and in all of life. Sin becomes its own punishment, and this shows why all need the gospel.",
+          "teach": [
+            "“The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness” ({Romans 1:18|1:18}). God is known through what he has made, “so that men are without excuse” ({Romans 1:20|1:20}). “For although they knew God, they neither glorified Him as God nor gave thanks to Him” ({Romans 1:21|1:21}). “They exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator” ({Romans 1:25|1:25}). The list that follows includes sexual sin, and also greed, envy, gossip, arrogance and disobedience to parents ({Romans 1:29|1:29–31})."
+          ]
+        },
+        {
+          "q": "Look at the list in 1:29–31. Which of these sins are thought respectable where you live?",
+          "note": "Greed, envy, gossip, boasting and disobedience to parents stand on the same list. No one can read it and point only at others."
+        },
+        {
+          "q": "Why does Paul begin with a failure to give thanks (1:21)? How can that lead to the rest?",
+          "note": "Refusing to honor and thank God puts self at the centre; the heart darkens, and something else is worshiped. Idolatry is the root of the other sins."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you put in God's place, as 1:25 describes? What would giving thanks to God look like this week (1:21)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for things he has made and given. Ask him to show each of you where you have worshiped created things.",
+      "week": "Read 2:1–3:20 before we meet.",
+      "leader": {
+        "purpose": "That the group sees humanity's rebellion against God as Paul does: knowing God and refusing to honor him, and so given over to sin.",
+        "firm": "God's wrath is revealed against the ungodliness of those who suppress the truth (1:18). God's power and divine nature are plain in creation, so all are without excuse (1:19–20). People refused to honor or thank God and exchanged his glory and truth for idols (1:21–25). God gave them over to impurity, dishonorable passions and a depraved mind: sexual sin, including same-sex acts (1:24–27), and greed, envy, murder, deceit, gossip, pride and disobedience (1:28–31). Those who do such things and approve of them stand under God's judgment (1:32).",
+        "misread": [
+          "Paul's words on same-sex acts (1:26–27) stand in a list of sins of which everyone is guilty; they are not singled out as the worst. The church has always taught from them, and from the rest of Scripture ({1 Corinthians 6:9-11}), that such acts are sinful, as are adultery and all sex outside the marriage of a man and a woman. The same Scripture promises washing and new life in Christ to every sinner who turns to him ({1 Corinthians 6:11}).",
+          "God's wrath (1:18) is not bad temper. It is his settled, just opposition to evil, and Paul goes on to show his mercy to sinners in Christ (3:21–26; 5:8–9)."
+        ]
+      }
+    },
+    {
+      "title": "No One Righteous",
+      "ref": "Romans 2:1-3:20",
+      "readings": [["Romans 2:1-16", "God's righteous judgment"], ["Romans 2:17-29", "The law and the heart"], ["Romans 3:1-20", "All under sin"]],
+      "recall": "Last time Paul showed the world without God. For what did people exchange the truth of God (1:25)?",
+      "setting": "In chapter 1 Paul described the pagan world. Now he turns to anyone who agrees with his verdict on others, and then to his own people, the Jews, who had God's law. His conclusion: every mouth is silenced, for Jews and Gentiles alike are all under sin.",
+      "start": "Why is it easier to see faults in others than in ourselves?",
+      "look": [
+        {
+          "q": "What does Paul say to the one who judges others (2:1–5)?",
+          "core": true,
+          "note": "You have no excuse; you do the same things and condemn yourself. Do not despise God's kindness, which is meant to lead you to repentance; a hard heart stores up wrath."
+        },
+        {
+          "q": "On what basis will God judge everyone (2:6–11, 2:16)?",
+          "note": "He will repay each one according to his deeds, without favoritism, Jew and Gentile alike; he will judge people's secrets through Christ Jesus."
+        },
+        {
+          "q": "What does Paul ask the one who relies on the law and teaches others (2:17–24)?",
+          "note": "Do you not teach yourself? You preach against stealing, adultery and idols, yet do the same, and God's name is blasphemed among the Gentiles because of you."
+        },
+        {
+          "q": "What is Paul's verdict in 3:9–20?",
+          "core": true,
+          "chart": ["r-none"],
+          "note": "Jews and Greeks alike are all under sin; no one is righteous, not even one. Every mouth is silenced and the whole world is accountable to God. No one is justified by works of the law, which brings awareness of sin."
+        }
+      ],
+      "think": [
+        {
+          "q": "“There is no one righteous, not even one” (3:10). Why does Paul say this before the good news of 3:21?",
+          "core": true,
+          "note": "No one can stand before God on their own record. That leaves room only for grace. Paul shuts every other door so that we will come in by the one door, Christ.",
+          "teach": [
+            "“You, therefore, have no excuse, you who pass judgment on another” ({Romans 2:1|2:1}). Paul asks whether they are “not realizing that God's kindness leads you to repentance” ({Romans 2:4|2:4}). “For God does not show favoritism” ({Romans 2:11|2:11}). Then he gathers the Scriptures to make his case: “There is no one righteous, not even one” ({Romans 3:10|3:10}). The law speaks “so that every mouth may be silenced and the whole world held accountable to God” ({Romans 3:19|3:19}). “Therefore no one will be justified in His sight by works of the law” ({Romans 3:20|3:20})."
+          ]
+        },
+        {
+          "q": "Paul says God gives eternal life to those who persevere in doing good (2:7), and that the doers of the law will be declared righteous (2:13). How does that fit with 3:20?",
+          "note": "Christians read this in more than one way: some hear Paul stating the law's standard, which no one meets (3:10, 20); others hear him describing the life of faith that the Spirit produces (2:29). Either way, no one is put right with God by their own works apart from grace."
+        },
+        {
+          "q": "What does Paul mean by circumcision of the heart, by the Spirit (2:28–29)?",
+          "note": "Outward signs and belonging do not make someone God's. God looks for a heart changed by his Spirit, whose praise comes from God, not from people."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you quick to judge others for what you excuse in yourself (2:1)?",
+          "core": true
+        },
+        {
+          "q": "God's kindness is meant to lead to repentance (2:4). What kindness of God is calling you to turn?"
+        }
+      ],
+      "pray": "Confess together, in silence, that no one is righteous before God. Thank him that his kindness leads to repentance, and that the good news comes next.",
+      "week": "Read 3:21–4:25 before we meet.",
+      "leader": {
+        "purpose": "That each member sees themselves, not only others, under sin and accountable to God, and so is ready for the gospel of grace.",
+        "firm": "Those who judge others while doing the same things are without excuse (2:1–3). God's kindness is meant to lead to repentance (2:4). God judges all impartially by their deeds, and will judge secrets through Christ Jesus (2:6–16). Having the law, or circumcision, does not save; God looks for the heart changed by his Spirit (2:17–29). Jews and Gentiles alike are all under sin; no one is righteous; no one is justified by works of the law (3:9–20).",
+        "misread": [
+          "2:1 does not forbid ever calling anything sin; Paul has just done so (1:18–32). It forbids condemning others while excusing ourselves ({Matthew 7:1-5}).",
+          "Paul's charge (2:17–24) is not that Jews are worse than others. He writes as a Jew to show that having God's law exempts no one, and he insists that God's gifts to Israel remain (3:1–2)."
+        ]
+      }
+    },
+    {
+      "title": "Justified by Faith",
+      "ref": "Romans 3:21-4:25",
+      "readings": [["Romans 3:21-31", "The righteousness of God revealed"], ["Romans 4:1-25", "Abraham believed God"]],
+      "recall": "Last time Paul's verdict was that all are under sin. How many are righteous on their own (3:10)?",
+      "setting": "“But now” (3:21) turns the letter. Then Paul calls Abraham as his witness. The Jews honored Abraham as their father, and Genesis 15:6 says he believed God and it was credited to him as righteousness, years before he was circumcised and centuries before the law.",
+      "start": "What is the best gift you have received that you could never have earned?",
+      "look": [
+        {
+          "q": "How has the righteousness of God been revealed, and to whom does it come (3:21–24)?",
+          "core": true,
+          "chart": ["r-justified"],
+          "note": "Apart from the law, yet witnessed by the Law and the Prophets; through faith in Jesus Christ to all who believe, without distinction. All have sinned, and are justified freely by his grace through the redemption in Christ Jesus."
+        },
+        {
+          "q": "What did God do in presenting Christ as the atoning sacrifice, and why (3:25–26)?",
+          "core": true,
+          "note": "He set Christ forth as the atoning sacrifice, received through faith in his blood, to show his righteousness, so that he is both just and the one who justifies the one who has faith in Jesus."
+        },
+        {
+          "q": "What happens to boasting, and why (3:27–30)?",
+          "note": "It is excluded, because a person is justified by faith apart from works of the law, and the one God justifies Jew and Gentile alike through faith."
+        },
+        {
+          "q": "When and how was Abraham counted righteous (4:3, 4:9–11)?",
+          "chart": ["r-abraham"],
+          "note": "He believed God and it was credited to him as righteousness, before he was circumcised. Circumcision was the seal of the righteousness he already had by faith, so he is the father of all who believe."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul says God “justifies the wicked” (4:5). What does it mean to be justified, and why is it surprising?",
+          "core": true,
+          "note": "To be justified is to be put right with God and accepted by him. It is not a reward for the godly but a gift to the ungodly who trust him; that is why it is grace.",
+          "teach": [
+            "“But now, apart from the law, the righteousness of God has been revealed” ({Romans 3:21|3:21}). “For all have sinned and fall short of the glory of God” ({Romans 3:23|3:23}) “and are justified freely by His grace through the redemption that is in Christ Jesus” ({Romans 3:24|3:24}). God did this “so as to be just and to justify the one who has faith in Jesus” ({Romans 3:26|3:26}). Paul's witness is Abraham: “Abraham believed God, and it was credited to him as righteousness” ({Romans 4:3|4:3}; {Genesis 15:6|Genesis 15:6}). Christ “was delivered over to death for our trespasses and was raised to life for our justification” ({Romans 4:25|4:25})."
+          ]
+        },
+        {
+          "q": "How did Abraham believe God, according to 4:18–21? What does that teach about faith?",
+          "note": "Against all hope he believed God's promise. He faced the facts of his age and Sarah's barrenness, and was fully persuaded that God could do what he had promised. Faith rests on God's power and word, not on what is seen."
+        },
+        {
+          "q": "“Do we, then, nullify the law by this faith?” (3:31). Why does Paul answer no?",
+          "note": "Faith upholds the law: the law itself bears witness to righteousness by faith (3:21; 4:3), and those justified by faith come to fulfil what the law requires (8:4)."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you lean on, other than Christ, when you think about standing before God (3:27–28)?",
+          "core": true
+        },
+        {
+          "q": "Abraham gave glory to God (4:20). Where do you need to trust a promise of God you cannot yet see?"
+        }
+      ],
+      "pray": "Thank God that he justifies the ungodly through faith in Jesus. Pray for any you know who are trying to earn his favor.",
+      "week": "Read chapter 5 before we meet.",
+      "leader": {
+        "purpose": "That the group grasps the heart of the gospel: God puts sinners right with himself freely by his grace, through faith in Christ, who died and rose for us.",
+        "firm": "Apart from the law, the righteousness of God has been revealed, through faith in Jesus Christ, to all who believe (3:21–22). All have sinned, and are justified freely by God's grace through the redemption in Christ Jesus (3:23–24). God presented Christ as the atoning sacrifice, so that he is both just and the one who justifies the one who has faith in Jesus (3:25–26). Boasting is excluded, and God justifies Jew and Gentile by faith (3:27–30). Abraham believed God and was counted righteous before he was circumcised; he is the father of all who believe (4:3, 9–12). Christ was delivered over for our trespasses and raised for our justification (4:25).",
+        "misread": [
+          "All the churches confess that we are justified freely by God's grace (3:24). They explain how faith and works belong together in different ways: Protestants teach that we are justified by faith alone (3:28), and that good works follow as its fruit; Catholic and Orthodox teaching holds that grace works through faith, baptism and a life of love, in which the believer cooperates with God, and Catholic teaching adds that nothing before justification, faith or works, merits it. All agree that saving faith is a living faith, which shows itself in deeds ({James 2:24}).",
+          "“Works of the law” (3:20, 28) has been read in more than one way: as any deeds done to earn God's favor, or chiefly as the marks of Jewish life under the law, such as circumcision. Either way, Paul's point stands: no one is put right with God by what they do, but by God's grace received through faith (3:24; 4:4–5)."
+        ]
+      }
+    },
+    {
+      "title": "Peace with God",
+      "ref": "Romans 5:1-21",
+      "readings": [["Romans 5:1-11", "Peace, hope and love"], ["Romans 5:12-21", "Adam and Christ"]],
+      "recall": "Last time we met Abraham. How was he counted righteous (4:3)?",
+      "setting": "Paul now shows what being justified brings. Then he steps back to look at the whole human story: two men, Adam and Christ, and all who belong to each.",
+      "start": "What makes a friendship hard to restore after it breaks?",
+      "look": [
+        {
+          "q": "What do we have now that we have been justified through faith (5:1–2)?",
+          "core": true,
+          "chart": ["r-peace"],
+          "note": "Peace with God through our Lord Jesus Christ; access into the grace in which we stand; and joy in the hope of the glory of God."
+        },
+        {
+          "q": "What does suffering produce, and why does hope not disappoint (5:3–5)?",
+          "note": "Perseverance, character and hope. Hope does not disappoint, because God has poured out his love into our hearts through the Holy Spirit."
+        },
+        {
+          "q": "How does God prove his love for us (5:6–8)?",
+          "core": true,
+          "note": "While we were still powerless, ungodly and sinners, Christ died for us. People rarely die even for a good man; Christ died for his enemies."
+        },
+        {
+          "q": "What came through Adam, and what came through Christ (5:12–19)?",
+          "chart": ["r-adam"],
+          "note": "Through Adam: sin, death and condemnation; the many were made sinners. Through Christ: grace, the gift of righteousness, justification and life; the many will be made righteous."
+        }
+      ],
+      "think": [
+        {
+          "q": "“While we were still sinners, Christ died for us” (5:8). How should that change the way we think about God's love when we fail?",
+          "core": true,
+          "note": "God's love did not wait for us to improve; it came to us at our worst. If he loved us then, he will not stop loving his children now (5:9–10).",
+          "teach": [
+            "“Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ” ({Romans 5:1|5:1}). “But God proves His love for us in this: While we were still sinners, Christ died for us” ({Romans 5:8|5:8}). “For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life!” ({Romans 5:10|5:10}). “For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous” ({Romans 5:19|5:19}). “But where sin increased, grace increased all the more” ({Romans 5:20|5:20})."
+          ]
+        },
+        {
+          "q": "Paul keeps saying “how much more” (5:9, 5:10, 5:15, 5:17). What is he arguing?",
+          "note": "If God did the harder thing, reconciling enemies through Christ's death, he will surely do the rest, saving his friends through Christ's life. Grace is greater than sin."
+        },
+        {
+          "q": "Why does Paul compare Christ with Adam (5:14, 5:18–19)?",
+          "note": "Each acts for many. As Adam's one sin brought death to all who are in him, Christ's one act of righteousness brings life to all who are in him. Our hope rests on what Christ did for us."
+        }
+      ],
+      "live": [
+        {
+          "q": "How could 5:3–5 help you face a trouble you are in now?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for peace with him through Christ. Pray for those who are suffering, that it will produce hope.",
+      "week": "Read chapter 6 before we meet.",
+      "leader": {
+        "purpose": "That the group rejoices in what justification brings: peace with God, hope, and the love of God shown in Christ, whose obedience undoes Adam's fall.",
+        "firm": "Justified through faith, we have peace with God, access to grace and the hope of glory (5:1–2). Suffering produces perseverance, character and hope, and the Spirit pours God's love into our hearts (5:3–5). God shows his love in this: Christ died for us while we were sinners (5:6–8). Justified by his blood and reconciled, we will be saved through him (5:9–11). Through Adam's sin, sin and death came to all; through Christ's obedience, grace, righteousness and life abound to many (5:12–21).",
+        "misread": [
+          "The churches explain how Adam's sin reaches us (5:12) in different ways. Western teaching, from Augustine, speaks of original sin passed to all: Catholic teaching calls it a sin ‘contracted, not committed’, the loss of original holiness, which is not a personal fault; Lutheran and Reformed teaching holds that it brings guilt before God. Orthodox teaching stresses the inheritance of death and a fallen nature, without inherited guilt. All agree that all have sinned (5:12), all need Christ, and Christ's grace is greater than Adam's fall (5:15–17).",
+          "“justification and life for all men” (5:18) does not mean every person is saved whether they believe or not. Paul speaks of “those who receive an abundance of grace and of the gift of righteousness” (5:17), and of being justified through faith (5:1)."
+        ]
+      }
+    },
+    {
+      "title": "Dead to Sin, Alive to God",
+      "ref": "Romans 6:1-23",
+      "readings": [["Romans 6:1-14", "Buried and raised with Christ"], ["Romans 6:15-23", "Slaves of righteousness"]],
+      "recall": "Last time Paul compared Adam and Christ. Where sin increased, what increased all the more (5:20)?",
+      "setting": "If grace increases where sin increases (5:20), someone could ask: then why not sin more? Some accused Paul of teaching just that (3:8). Chapter 6 is his answer. Many in the church at Rome were slaves or former slaves; Paul's picture of slavery was close to home.",
+      "start": "What change in your life has been hardest to make last?",
+      "look": [
+        {
+          "q": "What question does Paul ask in 6:1, and how does he answer it (6:2–4)?",
+          "core": true,
+          "note": "Shall we keep on sinning so that grace may increase? Certainly not! We died to sin. We were buried with Christ through baptism into death, so that as he was raised, we too may walk in newness of life."
+        },
+        {
+          "q": "What happened to our old self, and why (6:5–7)?",
+          "note": "It was crucified with Christ, so that the body of sin might be rendered powerless and we would no longer be slaves to sin."
+        },
+        {
+          "q": "What does Paul tell the believers to count true, and to do (6:11–14)?",
+          "core": true,
+          "chart": ["r-dead"],
+          "note": "Count yourselves dead to sin and alive to God in Christ Jesus. Do not let sin reign in your body or present your members to sin, but present yourselves to God as instruments of righteousness."
+        },
+        {
+          "q": "What are the two masters, and where does each lead (6:16–23)?",
+          "note": "Sin, leading to death; and obedience, or God, leading to righteousness, holiness and eternal life. The wages of sin is death; the gift of God is eternal life in Christ Jesus our Lord."
+        }
+      ],
+      "think": [
+        {
+          "q": "What does it mean to be baptized into Christ's death (6:3–4)? How does that answer the question of 6:1?",
+          "core": true,
+          "note": "Joined to Christ, the believer shares his death to sin and his new life. Someone who has died with Christ cannot treat sin as a friend. Grace is not permission to sin; it is a new life.",
+          "teach": [
+            "“Shall we continue in sin so that grace may increase?” ({Romans 6:1|6:1}). “Certainly not! How can we who died to sin live in it any longer?” ({Romans 6:2|6:2}). “We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life” ({Romans 6:4|6:4}). “So you too must count yourselves dead to sin, but alive to God in Christ Jesus” ({Romans 6:11|6:11}). “For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord” ({Romans 6:23|6:23})."
+          ]
+        },
+        {
+          "q": "“Count yourselves dead to sin” (6:11). How is that different from simply trying harder?",
+          "note": "It starts from what God has done, not from our effort: we are in Christ. Living it out still takes choices (6:12–13), but they flow from a new identity."
+        },
+        {
+          "q": "Paul sets wages against a gift (6:23). Why does that matter?",
+          "note": "Death is earned; eternal life is not. Sin pays what it promises; God gives what we could never earn."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which part of your life do you need to present to God as an instrument of righteousness this week (6:13)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for new life in Christ. Ask him for strength where sin still pulls at each of you.",
+      "week": "Read chapter 7 before we meet.",
+      "leader": {
+        "purpose": "That the group understands that grace does not permit sin: in Christ believers have died to sin and live a new life for God.",
+        "firm": "Grace is no license to sin: believers have died to sin (6:1–2). Baptized into Christ, they were buried with him into death, so that they might walk in newness of life (6:3–4). Their old self was crucified with him, so they are no longer slaves to sin (6:6–7). They are to count themselves dead to sin and alive to God, and present themselves to God (6:11–13). Set free from sin, they are slaves of God, and the outcome is eternal life, God's free gift in Christ (6:22–23).",
+        "misread": [
+          "Christians understand baptism in Romans 6 in different ways. Catholic, Orthodox, Lutheran and Anglican teaching holds that in baptism God unites the believer to Christ's death and resurrection; Reformed teaching calls baptism a sign and seal of that union, through which God gives what it signifies to those who believe; Baptists see it as the believer's confession of a union already made by faith. All agree that union with Christ is the ground of the new life Paul describes.",
+          "“not under law, but under grace” (6:14) does not mean God's moral commands no longer matter. Paul says the opposite at once (6:15): grace frees believers from sin's mastery so that they may obey God."
+        ]
+      }
+    },
+    {
+      "title": "The Law and the Flesh",
+      "ref": "Romans 7:1-25",
+      "readings": [["Romans 7:1-6", "Free to belong to Christ"], ["Romans 7:7-25", "Sin and the good law"]],
+      "recall": "Last time Paul said we died to sin. What is the gift of God (6:23)?",
+      "setting": "Paul has said believers are not under law (6:14). Does that make the law bad? Chapter 7 defends God's law and shows what it cannot do: it reveals sin but cannot defeat it. Paul writes as “I”, and Christians have long debated whose experience he describes.",
+      "start": "When have you known the right thing to do and still not done it?",
+      "look": [
+        {
+          "q": "What picture does Paul use in 7:1–4, and what is his point?",
+          "core": true,
+          "note": "A wife is bound to her husband while he lives, and free to marry another if he dies. So believers have died to the law through Christ's body, to belong to the risen Christ and bear fruit for God."
+        },
+        {
+          "q": "What does the law do, and what does sin do with it (7:7–11)?",
+          "note": "The law makes sin known: ‘Do not covet.’ Sin seizes the commandment as an opportunity, stirs up desire, deceives and brings death."
+        },
+        {
+          "q": "What does Paul say about the law in 7:12–14?",
+          "note": "It is holy, and the commandment is holy, righteous and good; the law is spiritual. The fault lies in sin, which uses what is good to bring death."
+        },
+        {
+          "q": "Describe the struggle of 7:15–23 in your own words.",
+          "core": true,
+          "note": "He wants to do good and does not; he does the evil he hates. He delights in God's law in his inner being, but another law in his body wars against it and holds him captive to sin."
+        }
+      ],
+      "think": [
+        {
+          "q": "“What a wretched man I am! Who will rescue me from this body of death?” (7:24). How does Paul answer in 7:25 and 8:1–2?",
+          "core": true,
+          "chart": ["r-wretched"],
+          "note": "Thanks be to God, through Jesus Christ our Lord! There is no condemnation for those in Christ, and the Spirit sets them free from the law of sin and death. Rescue comes from outside us.",
+          "teach": [
+            "“So then, the law is holy, and the commandment is holy, righteous, and good” ({Romans 7:12|7:12}). “For I do not do the good I want to do. Instead, I keep on doing the evil I do not want to do” ({Romans 7:19|7:19}). “For in my inner being I delight in God's law” ({Romans 7:22|7:22}). “What a wretched man I am! Who will rescue me from this body of death?” ({Romans 7:24|7:24}). “Thanks be to God, through Jesus Christ our Lord!” ({Romans 7:25|7:25}). “Therefore, there is now no condemnation for those who are in Christ Jesus” ({Romans 8:1|8:1})."
+          ]
+        },
+        {
+          "q": "If the law is good (7:12), why can it not make us good (7:14, 7:18)?",
+          "note": "The law shows what is good but gives no power to do it. The problem is the flesh, human nature turned from God. What the law could not do, God did by sending his Son and giving his Spirit (8:3–4)."
+        },
+        {
+          "q": "Christians debate whether 7:14–25 describes Paul before he knew Christ or as a believer. What in the passage points each way?",
+          "note": "For a believer: he delights in God's law (7:22) and serves it with his mind (7:25). For life before Christ, or under the law alone: he is ‘sold as a slave to sin’ (7:14), and the Spirit is not named until chapter 8. Either way the law cannot rescue, and Christ does (7:25)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you feel the struggle of 7:19? How does 7:25 speak to it?",
+          "core": true
+        }
+      ],
+      "pray": "Bring your struggles with sin to God honestly, and thank him that rescue comes through Jesus Christ our Lord.",
+      "week": "Read 8:1–17 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God's law as holy and good, yet powerless to rescue sinners, and looks to Christ for deliverance.",
+        "firm": "Believers have died to the law through Christ's body, to belong to the risen Christ and bear fruit for God (7:4–6). The law is not sin; it makes sin known (7:7). Sin uses the good commandment to deceive and bring death (7:8–11, 13). The law is holy, righteous and good (7:12). Sin dwelling in the flesh wars against the desire to do good (7:14–23). Deliverance comes through Jesus Christ our Lord (7:24–25).",
+        "misread": [
+          "Christians read 7:14–25 in more than one way. Augustine in his later years, Luther, Calvin and many Protestants hear the struggle of a believer, who delights in God's law (7:22) but still fights sin. Many of the Greek Fathers, and many modern scholars, hear a person under the law without the Spirit, or Paul looking back on life before Christ. Both readings agree that the law cannot rescue, and that Christ does.",
+          "“it is no longer I who do it” (7:17) does not excuse sin. Paul is not blaming something outside himself; he is confessing how deep sin goes, and crying out for rescue."
+        ]
+      }
+    },
+    {
+      "title": "No Condemnation",
+      "ref": "Romans 8:1-17",
+      "recall": "Last time Paul cried, “Who will rescue me from this body of death?” What was his answer (7:25)?",
+      "setting": "Romans 8 is often called the high point of the letter. The Holy Spirit, named only a few times in chapters 1–7, is named about twenty times in this chapter.",
+      "start": "What is it like to be fully forgiven by someone you wronged?",
+      "look": [
+        {
+          "q": "Why is there now no condemnation for those in Christ (8:1–4)?",
+          "core": true,
+          "chart": ["r-nocondemn"],
+          "note": "The law of the Spirit of life has set them free from the law of sin and death. What the law could not do, God did: he sent his own Son as an offering for sin and condemned sin in the flesh, so that the law's righteous standard is fulfilled in those who walk by the Spirit."
+        },
+        {
+          "q": "How does Paul contrast the flesh and the Spirit (8:5–9)?",
+          "note": "The mind of the flesh is death, hostile to God and unable to please him; the mind of the Spirit is life and peace. Believers are in the Spirit if the Spirit of God lives in them; anyone without the Spirit of Christ does not belong to him."
+        },
+        {
+          "q": "What will the Spirit do for our mortal bodies (8:10–11)?",
+          "note": "The one who raised Jesus from the dead will give life to our mortal bodies through his Spirit, who lives in us."
+        },
+        {
+          "q": "What does the Spirit testify, and what does it mean to be God's children (8:14–17)?",
+          "core": true,
+          "chart": ["r-sons"],
+          "note": "That we are God's children. We cry ‘Abba! Father!’; we are heirs of God and co-heirs with Christ, if we suffer with him so that we may be glorified with him."
+        }
+      ],
+      "think": [
+        {
+          "q": "We did not receive a spirit of slavery that returns us to fear, but the Spirit of sonship (8:15). What is the difference between a slave's fear and a child's trust?",
+          "core": true,
+          "note": "A slave works in fear of punishment; a child lives in the father's love and belongs to the household. Believers come to God as Father, not as anxious servants.",
+          "teach": [
+            "“Therefore, there is now no condemnation for those who are in Christ Jesus” ({Romans 8:1|8:1}). God did what the law could not, “by sending His own Son in the likeness of sinful man, as an offering for sin” ({Romans 8:3|8:3}). “For all who are led by the Spirit of God are sons of God” ({Romans 8:14|8:14}). “The Spirit Himself testifies with our spirit that we are God's children” ({Romans 8:16|8:16}). “And if we are children, then we are heirs: heirs of God and co-heirs with Christ” ({Romans 8:17|8:17}). Paul tells the Galatians the same ({Galatians 4:6|Galatians 4:6})."
+          ]
+        },
+        {
+          "q": "“If by the Spirit you put to death the deeds of the body, you will live” (8:13). How does a believer do that?",
+          "note": "By the Spirit's power, not our own: refusing sin and turning to God, with the help he gives through his word, prayer and his people. It is daily work, not a single act."
+        },
+        {
+          "q": "The law's righteous standard is fulfilled “in us, who do not walk according to the flesh but according to the Spirit” (8:4). What does that say about obedience in the Christian life?",
+          "note": "Freed from condemnation, believers are not freed from God's will but enabled to do it. The Spirit produces the righteousness the law asked for."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you still living as though under condemnation? What would it mean to believe 8:1 this week?",
+          "core": true
+        }
+      ],
+      "pray": "Pray to God as Father, each in one sentence. Thank him for his Spirit and for making you his children and heirs.",
+      "week": "Read 8:18–39 before we meet.",
+      "leader": {
+        "purpose": "That the group rests in the truth that there is no condemnation for those in Christ, and lives by the Spirit as God's children.",
+        "firm": "There is no condemnation for those in Christ Jesus (8:1). God sent his Son as an offering for sin and condemned sin in the flesh, so that the law's righteous standard is fulfilled in those who walk by the Spirit (8:3–4). The mind of the flesh is death; the mind of the Spirit is life and peace (8:5–8). The Spirit dwells in believers and will give life to their mortal bodies (8:9–11). By the Spirit they put to death the deeds of the body (8:13). They are God's children, heirs of God and co-heirs with Christ (8:14–17).",
+        "misread": [
+          "‘Flesh’ (8:5–9) does not mean that the body is evil. Paul means human nature turned away from God; the body itself will be raised (8:11).",
+          "No condemnation (8:1) does not mean that how believers live does not matter. Paul at once speaks of walking by the Spirit and putting to death the deeds of the body (8:4, 13)."
+        ]
+      }
+    },
+    {
+      "title": "More Than Conquerors",
+      "ref": "Romans 8:18-39",
+      "readings": [["Romans 8:18-30", "The glory to come"], ["Romans 8:31-39", "Nothing can separate us"]],
+      "recall": "Last time we met the Spirit of sonship. What does the Spirit testify with our spirit (8:16)?",
+      "setting": "The church in Rome would know suffering. About seven years after this letter, the emperor Nero blamed the Christians for the great fire of Rome (AD 64) and put many to death. By the church's tradition, Peter and Paul died there as martyrs.",
+      "start": "What is the hardest thing you have had to wait for?",
+      "look": [
+        {
+          "q": "How does Paul compare present suffering with the glory to come (8:18–21)?",
+          "core": true,
+          "note": "Present sufferings are not worth comparing with the glory to be revealed. Creation itself waits, subjected to futility, in hope of being set free from decay into the freedom of God's children."
+        },
+        {
+          "q": "Who groans, and for what (8:22–27)?",
+          "note": "The whole creation, as in childbirth; we who have the Spirit, waiting for our adoption, the redemption of our bodies; and the Spirit, interceding for us with groans too deep for words."
+        },
+        {
+          "q": "What does God work for the good of those who love him, and what is his purpose (8:28–30)?",
+          "core": true,
+          "note": "All things. His purpose: those he foreknew he predestined to be conformed to the image of his Son; those he predestined he called, justified and glorified."
+        },
+        {
+          "q": "What questions does Paul ask in 8:31–35, and what are the answers?",
+          "note": "If God is for us, who can be against us? He who gave his Son will give us all things. Who will bring a charge? God justifies. Who will condemn? Christ died, rose and intercedes. Who will separate us from Christ's love? Nothing."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul lists trouble, distress, persecution, famine, nakedness, danger and sword (8:35), then everything in creation (8:38–39). Why can none of them separate us from God's love?",
+          "core": true,
+          "chart": ["r-love"],
+          "note": "Because the love is God's, in Christ Jesus our Lord, not ours. It was shown when God did not spare his own Son (8:32), and Christ now intercedes for us (8:34). We are more than conquerors through him who loved us.",
+          "teach": [
+            "“I consider that our present sufferings are not comparable to the glory that will be revealed in us” ({Romans 8:18|8:18}). “And we know that God works all things together for the good of those who love Him, who are called according to His purpose” ({Romans 8:28|8:28}). “If God is for us, who can be against us?” ({Romans 8:31|8:31}). “He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?” ({Romans 8:32|8:32}). “No, in all these things we are more than conquerors through Him who loved us” ({Romans 8:37|8:37}). Nothing “will be able to separate us from the love of God that is in Christ Jesus our Lord” ({Romans 8:39|8:39})."
+          ]
+        },
+        {
+          "q": "8:28 says God works all things together for good, not that all things are good. What is the good, according to 8:29?",
+          "note": "To be conformed to the image of his Son. God's good is not always our comfort; it is our becoming like Christ, and our final glory."
+        },
+        {
+          "q": "How does it help, when we cannot pray, to know that the Spirit intercedes for us (8:26–27), and Christ too (8:34)?",
+          "note": "Our weakness does not stop our prayers reaching God: the Spirit prays in us, and Christ prays for us."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of the things in 8:35 or 8:38–39 do you fear most? Say 8:39 over it.",
+          "core": true
+        },
+        {
+          "q": "Who do you know who is suffering and needs to hear 8:18 or 8:28? How could you tell them gently?"
+        }
+      ],
+      "pray": "Pray for Christians who are persecuted. Close by reading 8:38–39 aloud together.",
+      "week": "Look back over Romans 1–8. Which verse will you carry with you? Learn it by heart.",
+      "leader": {
+        "purpose": "That the group faces suffering with hope, sure of God's purpose and that nothing can separate them from his love in Christ.",
+        "firm": "Present sufferings are not comparable with the coming glory; creation and believers wait for redemption (8:18–25). The Spirit helps us in weakness and intercedes for us (8:26–27). God works all things together for the good of those who love him, and those he foreknew he predestined, called, justified and glorified (8:28–30). God is for us: he gave his Son, he justifies, and Christ intercedes (8:31–34). Nothing in all creation can separate us from the love of God in Christ Jesus our Lord (8:35–39).",
+        "misread": [
+          "Christians understand God's foreknowing and predestining (8:29–30) in different ways. In the line of Augustine, followed by Aquinas and by Reformed Protestants, God's choice rests on his will alone, not on anything foreseen in us; Calvin and the Reformed confessions say this most sharply. The Orthodox, and Wesleyan and other Arminian Protestants, hold that God predestines those he foreknows will believe, and that his call goes out to all. Lutherans teach that God's election to salvation is his free grace alone, yet deny that he chooses anyone for damnation. Catholic teaching holds together God's sovereign grace and real human freedom, allows a range of views between, and holds that God predestines no one to hell. All agree that salvation is God's free grace from first to last, that God desires all people to be saved ({1 Timothy 2:4}), and that his purpose is to make his people like his Son (8:29).",
+          "8:28 is not a promise that hard things will turn out pleasant in this life. The good is likeness to Christ and final glory (8:29–30), and Paul writes it beside a list of real sufferings (8:35–36)."
+        ]
+      }
+    }
+  ]
+}

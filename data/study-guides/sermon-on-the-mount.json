@@ -1,0 +1,521 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the hand-built five-session Sermon on the Mount page at the same address; the old second session (5:13–48) and fourth (6:19–7:6) are each now two meetings, and old_sessions sends an old session link (#s-1 … #s-5) to the new session that holds the start of its passage. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "sermon-on-the-mount",
+  "book": "matthew",
+  "title": "The Sermon on the Mount: The Way of the Kingdom",
+  "sessions_line": "7 sessions",
+  "part": "Matthew 5–7",
+  "intro": "Jesus' longest teaching in the Gospels shows what life looks like in the kingdom of heaven: who is blessed, a righteousness of the heart, prayer in secret, trust instead of worry, and a house built on the rock. Seven meetings take Matthew 5–7 in order.",
+  "key_verse": "Matthew 5:3",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "The sermon moves in three steps: who belongs to the kingdom (5:1–20), a righteousness deeper than the rules (5:21–6:18), and trust and choice (6:19–7:29). The chart below follows them. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": {"1": 1, "2": 2, "3": 4, "4": 5, "5": 7},
+  "chart": {
+    "id": "kingdom",
+    "title": "The life of the kingdom",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Jesus says", "What it means for me"],
+    "groups": [
+      ["Who belongs: 5:1–20", [
+        ["m-poor", "The blessed", "Matthew 5:3-6"],
+        ["m-light", "Salt and light", "Matthew 5:14-16"],
+        ["m-fulfil", "To fulfill the Law", "Matthew 5:17-20"]
+      ]],
+      ["A deeper righteousness: 5:21–6:18", [
+        ["m-anger", "Anger and reconciling", "Matthew 5:22-24"],
+        ["m-enemies", "Love your enemies", "Matthew 5:44-48"],
+        ["m-prayer", "Our Father", "Matthew 6:9-13"]
+      ]],
+      ["Trust and choose: 6:19–7:29", [
+        ["m-treasure", "Treasure in heaven", "Matthew 6:19-21"],
+        ["m-worry", "Seek first the kingdom", "Matthew 6:31-34"],
+        ["m-ask", "Ask, seek, knock", "Matthew 7:7-11"],
+        ["m-gate", "The narrow gate", "Matthew 7:13-14"],
+        ["m-rock", "On the rock", "Matthew 7:24-25"]
+      ]]
+    ]
+  },
+  "maps": {
+    "som-galilee": {
+      "title": "The crowds",
+      "box": [[31.5, 34.85], [33.35, 36.75]],
+      "regions": [
+        ["region-galilee", 32.95, 35.3, "Galilee"],
+        ["region-decapolis", 32.55, 36.1, "Decapolis"],
+        ["region-judea", 31.6, 35.2, "Judea"],
+        ["region-perea", 32.0, 35.95, "Beyond the Jordan"]
+      ],
+      "places": [
+        ["capernaum", "Capernaum", "above"],
+        ["jerusalem", "Jerusalem", "right"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.6, "water"]
+      ],
+      "caption": "The crowds that followed Jesus “came from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan” (4:25). He taught them on a mountain, by tradition the hillside above the Sea of Galilee near Capernaum, where he had made his home (4:13)."
+    }
+  },
+  "related": [
+    ["Mark 1–8: Who Is This?", "/study-guides/mark-1-8/"]
+  ],
+  "sessions": [
+    {
+      "title": "Blessed",
+      "ref": "Matthew 5:1-12",
+      "setting": "Jesus had begun to preach, “Repent, for the kingdom of heaven is near” (4:17), and crowds followed him from far and wide. On a mountain he sat down, as teachers did, and taught his disciples, with the crowds listening (7:28). Luke gives a shorter form of this teaching (Luke 6:20–49).",
+      "start": "If you asked people in the street who is blessed, or lucky, what would they say?",
+      "look": [
+        {
+          "q": "Who came to hear Jesus, and from where (4:25–5:2)?",
+          "map": "som-galilee",
+          "note": "Large crowds from Galilee, the Decapolis, Jerusalem, Judea and beyond the Jordan. Jesus went up on the mountain, sat down and taught his disciples."
+        },
+        {
+          "q": "Whom does Jesus call blessed in 5:3–6, and what does he promise each?",
+          "core": true,
+          "chart": ["m-poor"],
+          "note": "The poor in spirit: the kingdom of heaven. Those who mourn: comfort. The meek: the earth. Those who hunger and thirst for righteousness: they will be filled."
+        },
+        {
+          "q": "Whom does he call blessed in 5:7–10, and what does he promise?",
+          "note": "The merciful: mercy. The pure in heart: they will see God. The peacemakers: they will be called sons of God. Those persecuted because of righteousness: the kingdom of heaven."
+        },
+        {
+          "q": "What does Jesus tell his followers to do when they are insulted and persecuted because of him (5:11–12)?",
+          "core": true,
+          "note": "Rejoice and be glad, for their reward in heaven is great; the prophets before them were persecuted in the same way."
+        }
+      ],
+      "think": [
+        {
+          "q": "What does it mean to be “poor in spirit” (5:3), and why does Jesus begin there?",
+          "core": true,
+          "note": "To know we have nothing to bring God, and to depend wholly on him. The kingdom is given, not earned, so it begins with empty hands.",
+          "teach": [
+            "“Blessed are the poor in spirit, for theirs is the kingdom of heaven” ({Matthew 5:3|5:3}). “Blessed are those who mourn, for they will be comforted” ({Matthew 5:4|5:4}). Isaiah had promised one anointed “to preach good news to the poor” ({Isaiah 61:1|Isaiah 61:1}) and “to comfort all who mourn” ({Isaiah 61:2|Isaiah 61:2}). “Blessed are those who hunger and thirst for righteousness, for they will be filled” ({Matthew 5:6|5:6}). “Blessed are the pure in heart, for they will see God” ({Matthew 5:8|5:8}). In Luke, Jesus says, “Blessed are you who are poor, for yours is the kingdom of God” ({Luke 6:20|Luke 6:20})."
+          ]
+        },
+        {
+          "q": "How do the blessings of 5:3–10 turn the world's ideas of success upside down?",
+          "note": "The world praises the strong, the self-assured, the satisfied and the admired. Jesus blesses the needy, the grieving, the gentle, the hungry for God and the persecuted, because God's kingdom comes to them."
+        },
+        {
+          "q": "Some blessings speak of now (“theirs is the kingdom of heaven”, 5:3) and some of later (“they will see God”, 5:8). What does that say about the Christian life?",
+          "note": "The kingdom has come in Jesus and is given already, but its fullness is still to come. Disciples live in between, already blessed and still waiting."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which blessing of 5:3–10 do you most need to grow in? What would one step look like this week?",
+          "core": true
+        }
+      ],
+      "pray": "Pray through the blessings, asking God to make each of you poor in spirit, merciful, pure in heart and a peacemaker. Pray for Christians who are persecuted.",
+      "week": "Read 5:13–20 before we meet.",
+      "leader": {
+        "purpose": "That the group hears the blessings as Jesus' description of those who belong to God's kingdom, blessed by grace, not as rules to earn it.",
+        "firm": "Jesus taught his disciples, with the crowds listening (5:1–2; 7:28). He calls blessed the poor in spirit, the mourning, the meek, those who hunger for righteousness, the merciful, the pure in heart, the peacemakers and the persecuted, and promises them the kingdom of heaven, comfort, the earth, fullness, mercy, the sight of God and the name of God's sons (5:3–10). Those persecuted because of him are to rejoice, for their reward in heaven is great (5:11–12).",
+        "misread": [
+          "The blessings are not a list of things to do to earn God's favor. They describe the people God blesses in his kingdom: the character his grace forms in Jesus' disciples.",
+          "“poor in spirit” (5:3) does not mean that poverty itself makes someone holy, or that owning things is sin. It means humble dependence on God. Luke's form ({Luke 6:20}) shows God's special care for the poor; the two belong together."
+        ]
+      }
+    },
+    {
+      "title": "Salt, Light and the Law",
+      "ref": "Matthew 5:13-20",
+      "recall": "Last time we heard the blessings. What is promised to the pure in heart (5:8)?",
+      "setting": "Salt kept food from going bad and gave it flavor. In a one-room house an oil lamp stood on a stand to light everyone. The scribes and Pharisees were the most careful keepers of the law in Jesus' day.",
+      "start": "Who has been salt and light in your life? What did they do?",
+      "look": [
+        {
+          "q": "What does Jesus call his disciples in 5:13–14, and what warning does he give?",
+          "core": true,
+          "note": "The salt of the earth and the light of the world. Salt that loses its savor is good for nothing; a city on a hill cannot be hidden."
+        },
+        {
+          "q": "Why do people light a lamp, and what should our light lead to (5:15–16)?",
+          "chart": ["m-light"],
+          "note": "To set it on a stand to light the whole house. Our good deeds are to be seen so that people glorify our Father in heaven, not us."
+        },
+        {
+          "q": "What did Jesus come to do with the Law and the Prophets (5:17–18)?",
+          "core": true,
+          "chart": ["m-fulfil"],
+          "note": "Not to abolish them but to fulfill them. Not the smallest stroke will disappear from the Law until everything is accomplished."
+        },
+        {
+          "q": "What righteousness does Jesus require in 5:19–20?",
+          "note": "Doing and teaching the commandments; a righteousness that exceeds that of the scribes and Pharisees, without which no one will enter the kingdom of heaven."
+        }
+      ],
+      "think": [
+        {
+          "q": "How does Jesus fulfill the Law and the Prophets (5:17)?",
+          "core": true,
+          "note": "He does what they promised and required: he keeps the law perfectly, he is the one the prophets foretold, and he brings its sacrifices and signs to their goal. He also teaches its true depth, as the next verses show.",
+          "teach": [
+            "“You are the salt of the earth” ({Matthew 5:13|5:13}). “You are the light of the world. A city on a hill cannot be hidden” ({Matthew 5:14|5:14}). “In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven” ({Matthew 5:16|5:16}). “Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them” ({Matthew 5:17|5:17}). Paul writes, “For Christ is the end of the law, to bring righteousness to everyone who believes” ({Romans 10:4|Romans 10:4}); his word for end also means goal."
+          ]
+        },
+        {
+          "q": "The Pharisees were very strict. How can anyone's righteousness exceed theirs (5:20)?",
+          "note": "Not by more rules, but by a righteousness of the heart, as 5:21–48 will show; and in the end only through the righteousness God gives in Christ, which then changes the heart."
+        },
+        {
+          "q": "How might salt lose its savor, or a light be hidden (5:13, 5:15)? What makes Christians lose their difference?",
+          "note": "Blending in with the world, or hiding faith out of fear. Disciples are useful only as long as they are different."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where could your good deeds this week lead someone to glorify God, not you (5:16)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for one another's workplaces, schools and streets, that your light would shine there, and for the people you named.",
+      "week": "Read 5:21–48 before we meet.",
+      "leader": {
+        "purpose": "That the group knows Jesus' disciples are salt and light in the world, and that Jesus fulfills the law rather than abolishing it.",
+        "firm": "Disciples are the salt of the earth and the light of the world; their good deeds are to be seen so that others glorify the Father (5:13–16). Jesus came not to abolish the Law and the Prophets but to fulfill them (5:17–18). The commandments are to be done and taught, and the righteousness of the kingdom must exceed that of the scribes and Pharisees (5:19–20).",
+        "misread": [
+          "“to fulfill them” (5:17) does not mean that every law of Moses binds Christians in the same way. The church has long taught that the moral law still holds, while the sacrifices, food laws and other signs pointed to Christ and are fulfilled in him ({Hebrews 10:1}; {Mark 7:19}). Christians draw these lines in somewhat different ways, but all hold that the law is fulfilled in Christ, not cancelled.",
+          "Letting our light shine (5:16) is not showing off; 6:1 warns against doing good to be seen. The aim of 5:16 is that God is glorified."
+        ]
+      }
+    },
+    {
+      "title": "But I Tell You",
+      "ref": "Matthew 5:21-48",
+      "readings": [["Matthew 5:21-32", "Anger and lust"], ["Matthew 5:33-48", "Oaths, revenge and enemies"]],
+      "recall": "Last time Jesus said he came to fulfill the law. Whose righteousness must ours exceed (5:20)?",
+      "setting": "Six times Jesus says, in effect, ‘You have heard that it was said … but I tell you.’ He quotes the law, and some common teaching about it, and then speaks on his own authority, going to the heart. No teacher of the law spoke like this, and the crowds noticed (7:29).",
+      "start": "Which is harder: to stop doing something wrong, or to stop wanting to?",
+      "look": [
+        {
+          "q": "What does Jesus say about anger and insults, and what should we do first (5:21–26)?",
+          "core": true,
+          "chart": ["m-anger"],
+          "note": "Anger and contempt bring judgment, as murder does. Before offering a gift at the altar, go and be reconciled to your brother; settle quickly with your adversary."
+        },
+        {
+          "q": "Where does adultery begin, according to 5:27–30, and how seriously should we fight it?",
+          "note": "In the heart, with looking in order to lust. Deal with sin drastically, as if cutting off a hand or an eye, rather than be lost."
+        },
+        {
+          "q": "What does Jesus teach about oaths and about revenge (5:33–42)?",
+          "note": "Do not swear at all; let your yes be yes and your no be no. Do not take revenge: turn the other cheek, give your cloak too, go the second mile, give to the one who asks."
+        },
+        {
+          "q": "Whom must we love, and why (5:43–48)?",
+          "core": true,
+          "chart": ["m-enemies"],
+          "note": "Our enemies, praying for those who persecute us, so that we may be sons of our Father, who sends sun and rain on the evil and the good. Loving only those who love us is nothing special."
+        }
+      ],
+      "think": [
+        {
+          "q": "In each case, how does Jesus go beyond the outward act to the heart (5:22, 5:28, 5:44)?",
+          "core": true,
+          "note": "Murder starts in anger, adultery in lust, revenge in hatred. God wants a heart that is clean, truthful and loving, not only hands that keep the rules.",
+          "teach": [
+            "“But I tell you that anyone who is angry with his brother will be subject to judgment” ({Matthew 5:22|5:22}). “First go and be reconciled to your brother; then come and offer your gift” ({Matthew 5:24|5:24}). “But I tell you that anyone who looks at a woman to lust after her has already committed adultery with her in his heart” ({Matthew 5:28|5:28}). The law said “eye for eye, tooth for tooth” ({Exodus 21:24|Exodus 21:24}), a rule for judges to keep punishment just; Jesus speaks to his disciples' own revenge. “But I tell you, love your enemies and pray for those who persecute you” ({Matthew 5:44|5:44}). “Be perfect, therefore, as your heavenly Father is perfect” ({Matthew 5:48|5:48})."
+          ]
+        },
+        {
+          "q": "“Be perfect, therefore, as your heavenly Father is perfect” (5:48). How can anyone obey that?",
+          "note": "Perfect here means whole and complete, above all in love, like the Father who loves even his enemies. No one does this by effort alone: it sends us to God's mercy, and the Spirit grows it in us over a lifetime."
+        },
+        {
+          "q": "Jesus says to be reconciled before worship (5:23–24). Why does God care about that order?",
+          "note": "Worship of God and love of neighbor cannot be separated. God does not want gifts from a heart holding a grudge."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who is hard for you to love? How will you pray for them this week (5:44)?",
+          "core": true
+        },
+        {
+          "q": "With whom do you need to be reconciled (5:24)? What first step could you take?"
+        }
+      ],
+      "pray": "Pray in silence, by name, for someone who has wronged you. Ask God for a heart of love toward them.",
+      "week": "Read 6:1–18 before we meet.",
+      "leader": {
+        "purpose": "That the group hears Jesus' authority as he takes God's law to the heart, and asks for hearts free of anger, lust, falseness and revenge, and full of love even for enemies.",
+        "firm": "Jesus speaks on his own authority (5:22, 28, 32, 34, 39, 44). Anger and contempt are sin like murder, and reconciliation comes before worship (5:21–26). Lust is adultery in the heart; sin is to be fought drastically (5:27–30). Divorce, except for sexual immorality, leads to adultery (5:31–32). Disciples speak the plain truth (5:33–37), do not take revenge (5:38–42), and love their enemies, as the Father does (5:43–48).",
+        "misread": [
+          "Christians apply 5:32 in different ways. Catholic teaching holds that a valid sacramental marriage cannot be dissolved, and reads the exception of unions that were never valid; Orthodox churches allow a second marriage in some cases, as an act of mercy, with penitence; most Protestants allow divorce for adultery and desertion ({1 Corinthians 7:15}), and remarriage after it. All hold that God made marriage for life, that divorce was never his design ({Matthew 19:8}), and that Jesus' words call disciples to faithfulness.",
+          "Turning the other cheek (5:39) is about personal revenge, not about whether rulers may punish crime or protect the innocent ({Romans 13:4}). Christians differ on whether a believer may use force in war or self-defence: the peace churches say no; most churches allow it in a just cause, as a last resort. All agree that disciples must not repay evil for evil ({Romans 12:17}).",
+          "Most churches hold that a solemn oath in court is allowed despite 5:34, since Jesus answered under oath ({Matthew 26:63-64}); Quakers, Mennonites and others refuse all oaths. All agree that a disciple's plain word must be true ({James 5:12})."
+        ]
+      }
+    },
+    {
+      "title": "In Secret",
+      "ref": "Matthew 6:1-18",
+      "readings": [["Matthew 6:1-8", "Giving and prayer in secret"], ["Matthew 6:9-15", "The Lord's Prayer"], ["Matthew 6:16-18", "Fasting"]],
+      "recall": "Last time Jesus told us to love our enemies. Why (5:45)?",
+      "setting": "Giving to the poor, prayer and fasting were the three great acts of devotion in Judaism. Jesus assumes his disciples will do all three: he says ‘when’, not ‘if’. His question is, for whom?",
+      "start": "Why do we care so much what other people think of us?",
+      "look": [
+        {
+          "q": "What warning does Jesus give in 6:1, and what does he say about giving (6:2–4)?",
+          "core": true,
+          "note": "Do not do righteous acts before people to be seen by them, or you will have no reward from the Father. Give in secret, without fanfare; the Father who sees in secret will reward you."
+        },
+        {
+          "q": "How should we pray, and how not (6:5–8)?",
+          "note": "Not to be seen, like the hypocrites, nor babbling many words like the pagans; but in the inner room, to the Father who sees in secret and knows what we need before we ask."
+        },
+        {
+          "q": "What do we ask for in the prayer Jesus gives (6:9–13)?",
+          "core": true,
+          "chart": ["m-prayer"],
+          "note": "That God's name be hallowed, his kingdom come and his will be done on earth as in heaven; daily bread; forgiveness, as we forgive; not to be led into temptation, but to be delivered from the evil one."
+        },
+        {
+          "q": "What does Jesus say about forgiveness in 6:14–15, and about fasting in 6:16–18?",
+          "note": "If we forgive others, the Father forgives us; if we refuse, he does not. Fast without showing it, and the Father who sees in secret will reward you."
+        }
+      ],
+      "think": [
+        {
+          "q": "The prayer begins with God's name, kingdom and will before our needs (6:9–10). What does that order teach us?",
+          "core": true,
+          "note": "Prayer starts with God, not with our list. Seeking his glory and rule shapes what we ask for ourselves, and puts our needs in their place.",
+          "teach": [
+            "“Be careful not to perform your righteous acts before men to be seen by them” ({Matthew 6:1|6:1}). “But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen” ({Matthew 6:6|6:6}), “for your Father knows what you need before you ask Him” ({Matthew 6:8|6:8}). Jesus gives his disciples a pattern: “Our Father in heaven, hallowed be Your name” ({Matthew 6:9|6:9}). “Your kingdom come, Your will be done, on earth as it is in heaven” ({Matthew 6:10|6:10}). “Give us this day our daily bread” ({Matthew 6:11|6:11})."
+          ]
+        },
+        {
+          "q": "Why does Jesus come back to forgiving others (6:12, 6:14–15)?",
+          "note": "Those who know God's forgiveness must forgive. A heart that refuses to forgive shows it has not received mercy. This is not earning forgiveness, but its fruit."
+        },
+        {
+          "q": "What is the reward from the Father who sees in secret (6:4, 6:6, 6:18)?",
+          "note": "God himself, his approval and nearness, now and at the end. Those who act for human praise get only that."
+        }
+      ],
+      "live": [
+        {
+          "q": "What part of your giving, prayer or fasting is done for others to see? What could you do in secret this week (6:6)?",
+          "core": true
+        },
+        {
+          "q": "Pray the Lord's Prayer slowly this week, one line a day (6:9–13). Which line is hardest for you to pray honestly?"
+        }
+      ],
+      "pray": "Pray the Lord's Prayer together slowly, pausing after each line for anyone to add a short prayer.",
+      "week": "Read 6:19–34 before we meet.",
+      "leader": {
+        "purpose": "That the group gives, prays and fasts for the Father alone, and learns to pray as Jesus taught.",
+        "firm": "Acts of devotion done to be seen by people have no reward from the Father (6:1). Giving, prayer and fasting are to be done in secret, before the Father who sees in secret and rewards (6:2–6, 16–18). God knows our needs before we ask, so we need no heap of words (6:7–8). Jesus taught his disciples to pray for God's name, kingdom and will, for daily bread, for forgiveness, and for deliverance from temptation and the evil one (6:9–13). Those who forgive others are forgiven; those who refuse are not (6:14–15).",
+        "misread": [
+          "6:6 does not forbid praying together or in church. Jesus gives a prayer that begins ‘Our Father’, and the early church prayed together. He forbids praying to be seen.",
+          "6:14–15 does not mean we earn God's forgiveness by forgiving. Forgiveness is his gift; a heart that will not forgive shows that it has not truly received it ({Matthew 18:21-35}).",
+          "Many churches end the prayer with ‘For Yours is the kingdom and the power and the glory forever. Amen.’ It is in many later manuscripts but not the earliest, and comes from the early church's use of the prayer in worship."
+        ]
+      }
+    },
+    {
+      "title": "Treasure in Heaven",
+      "ref": "Matthew 6:19-34",
+      "readings": [["Matthew 6:19-24", "Two treasures, two masters"], ["Matthew 6:25-34", "Do not worry"]],
+      "recall": "Last time Jesus taught us to pray. What did he say about forgiving others (6:14)?",
+      "setting": "In Galilee wealth was often kept as fine clothes, which moths could ruin, or as coins buried in a house's earth floor, which thieves could dig through. Most of Jesus' hearers were farmers and fishermen who worried about food and clothes.",
+      "start": "Honestly, what do you worry about most?",
+      "look": [
+        {
+          "q": "Where does Jesus tell us to store treasure, and why (6:19–21)?",
+          "core": true,
+          "chart": ["m-treasure"],
+          "note": "In heaven, not on earth, where moth, rust and thieves destroy; for where your treasure is, there your heart will be also."
+        },
+        {
+          "q": "What does Jesus say about the eye and about two masters (6:22–24)?",
+          "note": "A good eye fills the body with light; a bad eye with darkness. No one can serve two masters: you cannot serve both God and money."
+        },
+        {
+          "q": "What reasons does Jesus give not to worry (6:25–32)?",
+          "core": true,
+          "note": "Life is more than food and clothes; the Father feeds the birds and clothes the lilies, and we are worth more; worry adds nothing; the Father knows what we need."
+        },
+        {
+          "q": "What should we seek first, and what is promised (6:33–34)?",
+          "chart": ["m-worry"],
+          "note": "The kingdom of God and his righteousness; and all these things will be added. Do not worry about tomorrow."
+        }
+      ],
+      "think": [
+        {
+          "q": "“For where your treasure is, there your heart will be also” (6:21). How does what we do with money shape what we love?",
+          "core": true,
+          "note": "Our hearts follow what we invest in. Giving and using money for God's kingdom draws our love toward God; hoarding draws it toward things.",
+          "teach": [
+            "“But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal” ({Matthew 6:20|6:20}). “For where your treasure is, there your heart will be also” ({Matthew 6:21|6:21}). “You cannot serve both God and money” ({Matthew 6:24|6:24}). “Look at the birds of the air: They do not sow or reap or gather into barns—and yet your heavenly Father feeds them” ({Matthew 6:26|6:26}). “But seek first the kingdom of God and His righteousness, and all these things will be added unto you” ({Matthew 6:33|6:33}). Paul tells the rich to put their hope “in God, who richly provides all things for us to enjoy” ({1 Timothy 6:17|1 Timothy 6:17})."
+          ]
+        },
+        {
+          "q": "Why is worry a matter of faith (6:30), and not only of feelings?",
+          "note": "Worry acts as if our Father did not know or care. Jesus calls it little faith, and answers it by pointing to the Father's care. Trust grows by looking at him."
+        },
+        {
+          "q": "Jesus says not to worry, but he does not say not to work (6:26). How do work, planning and trust fit together?",
+          "note": "Birds still look for food; farmers still sow. Disciples work and plan, but without anxious grasping, trusting the Father for the outcome, one day at a time (6:34)."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would seeking God's kingdom first (6:33) change in your calendar or your budget this month?",
+          "core": true
+        }
+      ],
+      "pray": "Name your worries to God one by one. Then pray 6:33 together, and give him each worry.",
+      "week": "Read 7:1–12 before we meet.",
+      "leader": {
+        "purpose": "That the group treasures God above money and trusts the Father instead of worrying, seeking first his kingdom.",
+        "firm": "Disciples store up treasure in heaven, for the heart follows its treasure (6:19–21). No one can serve both God and money (6:24). They need not worry about food or clothing, for the Father who feeds the birds and clothes the lilies knows what they need (6:25–32). They seek first his kingdom and righteousness, and he provides what they need (6:33–34).",
+        "misread": [
+          "Jesus does not forbid owning things, saving or planning; Scripture commends diligent work and care for one's family. He forbids trusting in wealth and serving it as a master (6:24), and calls for generosity ({1 Timothy 6:17-18}).",
+          "6:33 is not a promise of wealth to those who seek God. ‘All these things’ are food, drink and clothing (6:31–32): God provides what his children need, as he sees fit."
+        ]
+      }
+    },
+    {
+      "title": "Ask, Seek, Knock",
+      "ref": "Matthew 7:1-12",
+      "readings": [["Matthew 7:1-6", "Do not judge"], ["Matthew 7:7-12", "Ask and it will be given"]],
+      "recall": "Last time Jesus spoke about worry. What should we seek first (6:33)?",
+      "setting": "These short sayings close the body of the sermon. In 7:12 Jesus sums up the whole teaching that began at 5:17: this is the essence of the Law and the Prophets.",
+      "start": "What is the best thing a parent or friend ever gave you without your asking?",
+      "look": [
+        {
+          "q": "What does Jesus say about judging others (7:1–2)?",
+          "core": true,
+          "note": "Do not judge, or you will be judged; the measure you use will be used on you."
+        },
+        {
+          "q": "What picture does Jesus use in 7:3–5, and what does he tell us to do?",
+          "note": "Someone with a beam in his own eye trying to take a speck out of his brother's eye. First take the beam out of your own eye; then you will see clearly to help your brother."
+        },
+        {
+          "q": "What does Jesus promise those who ask, seek and knock (7:7–8)?",
+          "core": true,
+          "chart": ["m-ask"],
+          "note": "It will be given; they will find; the door will be opened. Everyone who asks receives."
+        },
+        {
+          "q": "How does Jesus compare human fathers with the Father in heaven (7:9–11)?",
+          "note": "If people who are evil give good gifts to their children, how much more will the Father in heaven give good things to those who ask him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus tells us not to judge (7:1), yet also to help remove the speck (7:5) and not to give what is holy to dogs (7:6). What kind of judging does he forbid?",
+          "core": true,
+          "note": "Harsh, hypocritical condemnation that ignores our own sin. He does not forbid discernment or loving correction; he requires that we judge ourselves first, and correct others humbly.",
+          "teach": [
+            "“Do not judge, or you will be judged” ({Matthew 7:1|7:1}). “You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother's eye” ({Matthew 7:5|7:5}). Elsewhere Jesus says, “If your brother sins against you, go and confront him privately” ({Matthew 18:15|Matthew 18:15}). “Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you” ({Matthew 7:7|7:7}). “In everything, then, do to others as you would have them do to you. For this is the essence of the Law and the Prophets” ({Matthew 7:12|7:12})."
+          ]
+        },
+        {
+          "q": "Why does Jesus point to the Father's good gifts (7:11) when he teaches us to keep asking?",
+          "note": "Our confidence in prayer rests on God's character. He is a better Father than any earthly one, so we can keep asking, trusting him to give what is good."
+        },
+        {
+          "q": "Why might 7:12 be called the essence of the Law and the Prophets?",
+          "note": "It gathers up love of neighbor in one rule: treat others as you want to be treated. With love for God, it sums up the whole law ({Matthew 22:37-40})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom do you judge harshly? What beam in your own eye should you deal with first (7:3–5)?",
+          "core": true
+        },
+        {
+          "q": "What will you ask, seek and knock for this week (7:7)?"
+        }
+      ],
+      "pray": "Ask God boldly for what you need and for others, trusting him as your Father.",
+      "week": "Read 7:13–29 before we meet.",
+      "leader": {
+        "purpose": "That the group learns to judge itself before others, to ask the Father with confidence, and to treat others as they would be treated.",
+        "firm": "Disciples must not judge others hypocritically; they will be judged by the measure they use, and must deal with their own sin first (7:1–5). They must also use discernment with what is holy (7:6). The Father gives good things to those who ask, seek and knock (7:7–11). The whole Law and Prophets are summed up in treating others as we would be treated (7:12).",
+        "misread": [
+          "“Do not judge” (7:1) does not mean that Christians may never call anything wrong, or that the church may not correct its members. Jesus himself teaches correction ({Matthew 18:15}). He forbids self-righteous condemnation.",
+          "7:7–8 is not a promise that we will get whatever we ask. It promises that the Father hears and gives what is good (7:11), as a wise father does."
+        ]
+      }
+    },
+    {
+      "title": "Two Ways, Two Foundations",
+      "ref": "Matthew 7:13-29",
+      "readings": [["Matthew 7:13-23", "Gates, trees and words"], ["Matthew 7:24-29", "Rock and sand"]],
+      "recall": "Last time Jesus taught us to ask. What will the Father give to those who ask him (7:11)?",
+      "setting": "In Galilee the winter rains could turn a dry stream bed into a torrent within hours. A house built on the sand of a dry stream bed would be swept away; a wise builder dug down to rock. The crowds were astonished, because Jesus taught with authority (7:28–29).",
+      "start": "What have you built or made that has lasted?",
+      "look": [
+        {
+          "q": "What two gates and two ways does Jesus describe (7:13–14)?",
+          "core": true,
+          "chart": ["m-gate"],
+          "note": "A wide gate and a broad way to destruction, which many take; a small gate and a narrow way to life, which few find."
+        },
+        {
+          "q": "How can false prophets be recognized (7:15–20)?",
+          "note": "They come in sheep's clothing but are wolves inside; they are known by their fruit, as good trees bear good fruit and bad trees bad fruit."
+        },
+        {
+          "q": "Whom will Jesus turn away on that day, even though they call him Lord (7:21–23)?",
+          "core": true,
+          "note": "Those who call him Lord and did mighty works in his name, but did not do the will of his Father; he never knew them."
+        },
+        {
+          "q": "What is the difference between the two builders (7:24–27)?",
+          "chart": ["m-rock"],
+          "note": "Both hear Jesus' words. The wise man acts on them and builds on the rock, and his house stands in the storm. The foolish man does not, builds on sand, and his house falls."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus says “I never knew you” (7:23) to people who did impressive things in his name. What matters most to him?",
+          "core": true,
+          "note": "Knowing him and doing the Father's will, not religious words or works. A real relationship with Jesus shows itself in obedience.",
+          "teach": [
+            "“Enter through the narrow gate. For wide is the gate and broad is the way that leads to destruction, and many enter through it” ({Matthew 7:13|7:13}). “By their fruit you will recognize them” ({Matthew 7:16|7:16}). Only “he who does the will of My Father in heaven” will enter the kingdom ({Matthew 7:21|7:21}). “Therefore everyone who hears these words of Mine and acts on them is like a wise man who built his house on the rock” ({Matthew 7:24|7:24}). James writes, “Be doers of the word, and not hearers only” ({James 1:22|James 1:22}). The crowds were astonished, “because He taught as one who had authority, and not as their scribes” ({Matthew 7:29|7:29})."
+          ]
+        },
+        {
+          "q": "Jesus speaks of himself as the judge on that day (7:22–23), and makes “these words of Mine” the rock (7:24). What does that say about who he is?",
+          "note": "He claims to be the final judge, and makes his own words the foundation of life, as only God could. The crowds saw his authority (7:29)."
+        },
+        {
+          "q": "How does the call to do Jesus' words (7:24) fit with salvation by grace?",
+          "note": "No one is saved by keeping the sermon; it shows how far we fall short and sends us to Christ. But those who truly come to him build on his words: grace makes doers, not only hearers ({Ephesians 2:10})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of Jesus' words in this sermon do you most need to act on, not just hear (7:24)? What will you do?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus for his words, and ask him to make each of you a doer, building on the rock. Pray for anyone you know on the broad way.",
+      "week": "Read the whole sermon, Matthew 5–7, in one sitting.",
+      "leader": {
+        "purpose": "That the group chooses the narrow way and builds life on Jesus' words by doing them, knowing him as the Lord who judges.",
+        "firm": "There are two gates and two ways, to destruction and to life (7:13–14). False prophets are known by their fruit (7:15–20). Not everyone who calls Jesus Lord will enter the kingdom, but those who do the Father's will; to some he will say that he never knew them (7:21–23). Whoever hears Jesus' words and does them is like a wise man building on rock; whoever does not will fall (7:24–27). Jesus taught with his own authority (7:28–29).",
+        "misread": [
+          "The sermon does not teach that we are saved by our own effort to keep it. It describes the life of the kingdom that Jesus' grace makes possible: Catholic and Orthodox teaching calls it the new law of the Gospel, lived by the grace of the Holy Spirit, and Lutheran teaching stresses that it also shows every hearer their need of Christ ({Ephesians 2:8-10}).",
+          "“only a few find it” (7:14) does not mean Jesus is unwilling to save. He calls all to enter; the warning is that the way to life is not the easy, popular one."
+        ]
+      }
+    }
+  ]
+}
