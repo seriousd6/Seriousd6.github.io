@@ -1999,3 +1999,39 @@ a.bp-dg-king:hover .bp-dg-bar-label, a.bp-dg-king:focus .bp-dg-bar-label { text-
 .bp-diagram__panel p { margin: 0 0 .35rem; }
 .bp-diagram__panel-foot { font-size: .85rem; color: var(--color-text-muted, var(--color-muted, #666)); }
 .bp-diagram__hint { color: var(--color-text-muted, var(--color-muted, #666)); font-style: italic; margin: 0; }
+
+/* ── Long browse lists: count and letter bar ─────────────────────────────── */
+.bp-browse-count {
+  margin: .25rem 0 .4rem;
+  color: var(--color-muted);
+  font-size: .85rem;
+}
+.bp-browse-letters {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem;
+  padding: .4rem 0;
+  margin-bottom: .5rem;
+  background: var(--color-bg, #faf8f4);
+  border-bottom: 1px solid var(--color-border, #e0e0e0);
+}
+.bp-browse-letters a {
+  min-width: 1.9rem;
+  padding: .2rem .35rem;
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: .85rem;
+  font-weight: 600;
+}
+.bp-browse-letters a:hover,
+.bp-browse-letters a:focus-visible {
+  border-color: var(--color-primary);
+  background: var(--color-surface-subtle, #f5f5f5);
+}
+.bp-browse-list > .bp-browse-item[id] { scroll-margin-top: 3rem; }

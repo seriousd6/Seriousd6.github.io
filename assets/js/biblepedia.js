@@ -198,7 +198,62 @@ function _bpIdxLoad() {
 export function initBiblepediaPage() {
   var container = document.getElementById('bp-container');
   if (!container) return;
+  // Moving between articles, lists and searches inside the page pushes the address (_bpGo), so
+  // Back/Forward, reload, sharing and the tab title follow what is on screen. Back re-renders
+  // from the address, exactly as a first load would.
+  if (!_bpPopBound) {
+    _bpPopBound = true;
+    window.addEventListener('popstate', function () {
+      // A change of #hash alone (an in-page link) is not a new view.
+      if (window.location.pathname + window.location.search === _bpRouted) return;
+      _bpRoute(container); window.scrollTo(0, 0);
+    });
+  }
+  _bpRoute(container);
+}
 
+var _bpPopBound = false, _bpRouted = '';
+
+// The address of an article: the static page /biblepedia/<id>/ for a canonical article whose id
+// is path-safe, else ?a=<id>. An alias goes to its canonical article (and umbrella section).
+function _bpArticleUrl(slug) {
+  var anchor = '', e = _bpIdxMap && _bpIdxMap[slug];
+  for (var hop = 0; hop < 6 && e && e.redirect && _bpIdxMap[e.redirect]; hop++) {
+    if (e.anchor) anchor = e.anchor;
+    slug = e.redirect; e = _bpIdxMap[slug];
+  }
+  var path = (e && e.has_article !== false && /^[a-z0-9.-]+$/.test(slug))
+    ? BIBLEPEDIA_URL + slug + '/'
+    : BIBLEPEDIA_URL + '?a=' + encodeURIComponent(slug);
+  return path + (anchor ? '#' + anchor : '');
+}
+
+// Navigate inside Biblepedia: set the address (push, or replace while typing), then render it.
+function _bpGo(container, url, replace) {
+  try {
+    if (url !== window.location.href) history[replace ? 'replaceState' : 'pushState'](null, '', url);
+  } catch (err) { window.location.href = url; return; }
+  _bpRoute(container);
+  if (!replace) window.scrollTo(0, 0);
+}
+
+// A link that navigates in place, but still opens in a new tab on Ctrl/Cmd/Shift/middle click.
+function _bpWireLinks(root, selector, container) {
+  root.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest(selector);
+    if (!a || !root.contains(a) || ev.defaultPrevented || ev.button !== 0 ||
+        ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    _bpGo(container, a.href);
+  });
+}
+
+function _bpSetTitle(text) {
+  document.title = (text ? text + ' — ' : '') + 'Biblepedia — Kingdom Bible Study';
+}
+
+function _bpRoute(container) {
+  _bpRouted = window.location.pathname + window.location.search;
   var params   = new URLSearchParams(window.location.search);
   // Reference encyclopedias (encyclopedia.js): ?enc=CODE browses a work, &e=ID opens an article.
   var encCode  = params.get('enc');
@@ -222,10 +277,14 @@ export function initBiblepediaPage() {
   if (slug) {
     _showArticle(container, slug);
   } else if (query) {
+    _bpSetTitle('Search: ' + query);
     _showSearchResults(container, query);
   } else if (category) {
+    var tile = CATEGORY_TILES.find(function (c) { return c.id === category; });
+    _bpSetTitle(tile ? tile.label : '');
     _showCategory(container, category);
   } else {
+    _bpSetTitle('');
     _showHome(container);
   }
 }
@@ -282,7 +341,7 @@ function _showHome(container) {
       if (e.key === 'Enter') {
         var q = searchEl.value.trim();
         _closeDrop();
-        if (q.length >= 2) _showSearchResults(container, q);
+        if (q.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q));
       }
       if (e.key === 'Escape') _closeDrop();
     });
@@ -375,7 +434,7 @@ function _showCategory(container, cat) {
   // registry-driven browse (grouped by kind, with member counts) instead of the generic A–Z list.
   if (cat === 'regions') { _showRegions(container); return; }
   var info = CATEGORY_TILES.find(function (c) { return c.id === cat; });
-  if (!info) { _showHome(container); return; }
+  if (!info) { _bpGo(container, BIBLEPEDIA_URL, true); return; }
 
   container.innerHTML =
     '<nav class="bp-breadcrumb">' +
@@ -611,7 +670,7 @@ function _showAnchors(container) {
     });
     container.insertAdjacentHTML('beforeend', html);
     container.querySelectorAll('.bp-browse-item[data-slug]').forEach(function (btn) {
-      btn.addEventListener('click', function () { _showArticle(container, btn.dataset.slug); });
+      btn.addEventListener('click', function () { _bpGo(container, _bpArticleUrl(btn.dataset.slug)); });
     });
   });
 }
@@ -642,11 +701,11 @@ function _showSearchResults(container, query) {
     refineEl.addEventListener('input', function () {
       clearTimeout(_rTimer);
       var nq = refineEl.value.trim();
-      _rTimer = setTimeout(function () { if (nq.length >= 2) _showSearchResults(container, nq); }, 200);
+      _rTimer = setTimeout(function () { if (nq.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(nq), true); }, 200);
     });
     refineEl.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { var nq = refineEl.value.trim(); if (nq.length >= 2) _showSearchResults(container, nq); }
-      if (e.key === 'Escape') _showHome(container);
+      if (e.key === 'Enter') { var nq = refineEl.value.trim(); if (nq.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(nq)); }
+      if (e.key === 'Escape') _bpGo(container, BIBLEPEDIA_URL);
     });
     refineEl.focus();
     refineEl.select();
@@ -717,11 +776,11 @@ function _showSearchResults(container, query) {
     container.appendChild(wrap);
 
     wrap.querySelectorAll('.bp-result-item[data-slug]').forEach(function (btn) {
-      btn.addEventListener('click', function () { _showArticle(container, btn.dataset.slug); });
+      btn.addEventListener('click', function () { _bpGo(container, _bpArticleUrl(btn.dataset.slug)); });
     });
 
     var backBtn = wrap.querySelector('#bp-search-home');
-    if (backBtn) backBtn.addEventListener('click', function () { _showHome(container); });
+    if (backBtn) backBtn.addEventListener('click', function () { _bpGo(container, BIBLEPEDIA_URL); });
 
     // Titles from the reference encyclopedias, after Biblepedia's own results.
     encycSearchHtml(query).then(function (encHtml) {
@@ -811,7 +870,7 @@ function _showSearchDropdown(searchEl, container, q) {
   drop.querySelectorAll('.bp-drop-item[data-slug]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       _closeDrop();
-      _showArticle(container, btn.dataset.slug);
+      _bpGo(container, _bpArticleUrl(btn.dataset.slug));
     });
   });
 
@@ -819,7 +878,7 @@ function _showSearchDropdown(searchEl, container, q) {
   if (allBtn) {
     allBtn.addEventListener('click', function () {
       _closeDrop();
-      _showSearchResults(container, allBtn.dataset.q);
+      _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(allBtn.dataset.q));
     });
   }
 }
@@ -898,7 +957,7 @@ function _showArticle(container, slug) {
     // dictionaries Easton/Smith/ISBE. Without the bpIdx check those fall through to
     // search and never open.
     if (!eastonMeta && !smithMeta && !isbeMeta && !bpIdx) {
-      _showSearchResults(container, slug.replace(/-/g, ' '));
+      _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(slug.replace(/-/g, ' ')), true);
       return;
     }
 
@@ -941,6 +1000,7 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
     badgeHtml += ' <span class="bp-cat-badge bp-cat-badge--name">Name</span>';
   }
 
+  _bpSetTitle(term);
   container.innerHTML =
     '<nav class="bp-breadcrumb">' +
       '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
@@ -2034,7 +2094,7 @@ function _loadConnections(container, slug, bodies) {
     el.innerHTML = html;
     el.querySelectorAll('.bp-related-item[data-slug]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        _showArticle(container.closest('#bp-container') || container, btn.dataset.slug);
+        _bpGo(container.closest('#bp-container') || container, _bpArticleUrl(btn.dataset.slug));
       });
     });
   });
@@ -2108,7 +2168,7 @@ function _loadRelatedArticles(container, eastonFull, smithFull, isbeFull, curren
 
       relatedEl.querySelectorAll('.bp-related-item[data-slug]').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          _showArticle(container.closest('#bp-container') || container, btn.dataset.slug);
+          _bpGo(container.closest('#bp-container') || container, _bpArticleUrl(btn.dataset.slug));
         });
       });
     })
@@ -2271,18 +2331,42 @@ function _renderBrowseList(wrapper, items, container) {
     return;
   }
 
-  var html = '<div class="bp-browse-list">';
-  items.slice(0, 400).forEach(function (item) {
-    html += '<button type="button" class="bp-browse-item" data-slug="' + escHtml(item.id || item.slug) + '">' +
+  // Every entry is listed (a long category used to stop silently at 400). A list longer than
+  // that gets a letter bar that jumps to the first entry of each letter.
+  var html = '', letters = [], seenL = {};
+  if (items.length > 400) {
+    items.forEach(function (item) {
+      var l = (item.term || item.label || '').charAt(0).toUpperCase();
+      if (l && !(l in seenL)) { seenL[l] = letters.length; letters.push(l); }
+    });
+    html += '<p class="bp-browse-count">' + items.length.toLocaleString() + ' entries</p>';
+    if (letters.length > 1) html +=
+      '<nav class="bp-browse-letters" aria-label="Jump to letter">' +
+      letters.map(function (l, i) { return '<a href="#bp-l-' + i + '" data-letter="' + i + '">' + escHtml(l) + '</a>'; }).join('') +
+      '</nav>';
+    else letters = [];
+  }
+  var marked = {};
+  html += '<div class="bp-browse-list">';
+  items.forEach(function (item) {
+    var id = item.id || item.slug, term = item.term || item.label || '';
+    var l = term.charAt(0).toUpperCase(), idAttr = '';
+    if (letters.length && l && !marked[l]) { marked[l] = true; idAttr = ' id="bp-l-' + seenL[l] + '"'; }
+    html += '<a class="bp-browse-item"' + idAttr + ' href="' + escHtml(_bpArticleUrl(id)) + '" data-slug="' + escHtml(id) + '">' +
       _catBadgeHtml(item.category || 'concepts') +
-      '<span class="bp-browse-item__term">' + escHtml(item.term || item.label) + '</span>' +
-    '</button>';
+      '<span class="bp-browse-item__term">' + escHtml(term) + '</span>' +
+    '</a>';
   });
   html += '</div>';
   el.innerHTML = html;
 
-  el.querySelectorAll('.bp-browse-item[data-slug]').forEach(function (btn) {
-    btn.addEventListener('click', function () { _showArticle(container, btn.dataset.slug); });
+  if (!el._bpWired) { el._bpWired = true; _bpWireLinks(el, 'a.bp-browse-item', container); }
+  el.querySelectorAll('.bp-browse-letters a[data-letter]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var t = el.querySelector('#bp-l-' + a.dataset.letter);
+      if (t) t.scrollIntoView({ block: 'start' });
+    });
   });
 }
 
