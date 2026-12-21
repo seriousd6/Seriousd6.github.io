@@ -96,6 +96,23 @@ function _aboutHtml(w) {
     ' <span class="bp-enc-credit">' + escHtml(w.credit) + '</span></p>';
 }
 
+// ── Back to our own article ──────────────────────────────────────────────────
+// data/encyclopedia/<code>/bp.json (scripts/build-biblepedia-subjects.py) maps an entry to our
+// article on the same subject: [id or id#anchor, title]. Our ids are path-safe static pages.
+var _bpMaps = {};
+function _ourArticle(code, id) {
+  if (!_bpMaps[code]) {
+    _bpMaps[code] = fetch(ENC_URL + code + '/bp.json')
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; });
+  }
+  return _bpMaps[code].then(function (m) { return m[id] || null; });
+}
+function _ourHref(t) {
+  var i = t.indexOf('#'), slug = i < 0 ? t : t.slice(0, i), hash = i < 0 ? '' : t.slice(i);
+  return (/^[a-z0-9.-]+$/.test(slug) ? BIBLEPEDIA_URL + slug + '/' : BIBLEPEDIA_URL + '?a=' + encodeURIComponent(slug)) + hash;
+}
+
 // ── One article ───────────────────────────────────────────────────────────────
 export function showEncycArticle(container, code, id) {
   container.innerHTML = '<p class="bp-loading-init">Loading article…</p>';
@@ -111,6 +128,7 @@ export function showEncycArticle(container, code, id) {
             '<div class="bp-article__badges">' + _badge(w) + '</div>' +
           '</div>' + _aboutHtml(w) +
         '</header>' +
+        '<p class="bp-enc-ours" id="bp-enc-ours" hidden></p>' +
         '<div class="bp-enc-body">' + full.html + '</div>' +
         '<div class="bp-enc-also" id="bp-enc-also"></div>';
       wireRefLinks(container.querySelector('.bp-enc-body'));
@@ -118,6 +136,12 @@ export function showEncycArticle(container, code, id) {
         a.setAttribute('href', encHref(code, a.dataset.id));
       });
       encycLookup(container.querySelector('#bp-enc-also'), full.term, code);
+      _ourArticle(code, id).then(function (t) {
+        var p = container.querySelector('#bp-enc-ours');
+        if (!t || !p) return;
+        p.innerHTML = 'Our Biblepedia article: <a href="' + escHtml(_ourHref(t[0])) + '">' + escHtml(t[1]) + '</a>';
+        p.hidden = false;
+      });
     });
   }).catch(function () {
     container.innerHTML = '<p class="bp-loading-init">Could not load this article.</p>';

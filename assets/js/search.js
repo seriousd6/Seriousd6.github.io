@@ -29,7 +29,7 @@ import {
   READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL,
   escHtml, computeTextSimilarity, _scoreResult,
   _loadLibIndex, _loadLibSearch, libIndexCache, bookCache,
-  loadStrongs, _smithLoad, _smithData, _resolve,
+  loadStrongs, _resolve,
   _torreyLoad, _torreyData, _hitchLoad, _hitchData
 } from './core.js';
 
@@ -466,17 +466,31 @@ function _fillVerses(res, literal, version) {
 // ── Where to start ────────────────────────────────────────────────────────
 // Up to three lines above the verses: the Greek or Hebrew word typed, the book, topic or article, and a study.
 var _articles = null;
+// articles.json: { t: {id: title}, n: {name-slug: [target, name as written]} } (tools/build-search-index.mjs).
 function _loadArticles() {
-  if (!_articles) _articles = fetch(_resolve('../search-index/articles.json')).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { _articles = null; return {}; });
+  if (!_articles) _articles = fetch(_resolve('../search-index/articles.json')).then(function (r) { return r.ok ? r.json() : {}; })
+    .then(function (a) { return { t: (a && a.t) || {}, n: (a && a.n) || {} }; })
+    .catch(function () { _articles = null; return { t: {}, n: {} }; });
   return _articles;
 }
+// The article a name answers to: its canonical id (with "#section" for a name inside an umbrella article).
+function _articleFor(a, key) {
+  if (!key) return null;
+  if (a.t[key]) return key;
+  return a.n[key] ? a.n[key][0] : null;
+}
+function _bpHref(target) {
+  var h = target.indexOf('#'), id = h < 0 ? target : target.slice(0, h), hash = h < 0 ? '' : target.slice(h);
+  return (/^[a-z0-9.-]+$/.test(id) ? '/biblepedia/' + id + '/' : '/biblepedia/?a=' + encodeURIComponent(id)) + hash;
+}
+function _bpTitle(a, target) { return a.t[target.split('#')[0]] || target; }
 var _SMALL = new Set(['of', 'the', 'and', 'in', 'to', 'for', 'a', 'an', 'or', 'with', 'by', 'on']);
 function _niceTitle(t) {
   return String(t).toLowerCase().split(/(\s+|-|\()/).map(function (w, i) { return i && _SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join('');
 }
 function _leads(query, res, results) {
   return Promise.all([_loadArticles(), _buildTopicsIndex()]).then(function (d) {
-    var articles = d[0] || {}, guides = d[1] || [], leads = [], typed = res.query.join(' '), topic = res.topics[0];
+    var articles = d[0] || { t: {}, n: {} }, guides = d[1] || [], leads = [], typed = res.query.join(' '), topic = res.topics[0];
     // One word of a phrase is not its subject: "mark of the beast" is not about marks, and the verses already answer it.
     if (topic && !topic.sure && results.slice(0, 3).some(function (v) { return v.phrase || v.title; })) topic = null;
     // A book: its name alone, or its name in a question about a book ("who wrote the book of Hebrews").
@@ -488,11 +502,11 @@ function _leads(query, res, results) {
     // The article: the name typed, then the topic found, then the only word that matters.
     var names = [res.query.join('-'), res.words.join('-')].concat(book ? [bookId, book.name.toLowerCase().replace(/\s+/g, '-')] : [], topic ? [topic.slug] : [],
       res.words.length === 1 ? [res.words[0].replace(/s$/, '')] : []);
-    var id = names.filter(function (n) { return n && articles[n]; })[0], article = id && ['Article', '/biblepedia/?a=' + encodeURIComponent(id)];
+    var id = names.map(function (n) { return _articleFor(articles, n); }).filter(Boolean)[0], article = id && ['Article', _bpHref(id)];
     if (book) leads.push({ kind: 'Book', title: book.name, links: [['Read it', READER_URL + '?ref=' + encodeURIComponent(book.name + ' 1')]].concat(article ? [article] : []) });
     else if (topic && topic.question) leads.push({ kind: 'Answer', title: topic.question, sub: topic.short, links: [['Read the answer', '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
     else if (topic && !(res.word && topic.n < 5)) leads.push({ kind: 'Topic', title: _niceTitle(topic.title), links: [[topic.n + (topic.n === 1 ? ' verse' : ' verses'), '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
-    else if (article) leads.push({ kind: 'Article', title: articles[id], links: [['Read it', article[1]]] });
+    else if (article) leads.push({ kind: 'Article', title: _bpTitle(articles, id), links: [['Read it', article[1]]] });
     // A study, when every word that names it is in the query or its topics.
     var about = new Set([].concat.apply(res.words, res.topics.map(function (t) { return t.slug.split('-'); })).concat(book ? [bookId] : []).map(stemWord));
     var guide = guides.filter(function (g) {
@@ -734,7 +748,7 @@ export function handleExploreSearch(query, res) {
     { key: 'topics',     title: 'Topics' },
     { key: 'words',      title: 'Greek and Hebrew words' },
     { key: 'guides',     title: 'Studies' },
-    { key: 'dictionary', title: 'Dictionary' },
+    { key: 'dictionary', title: 'Biblepedia' },
     { key: 'names',      title: 'Meaning of names' },
     { key: 'library',    title: 'Library' }
   ];
@@ -1019,33 +1033,46 @@ function _exploreNames(about, container) {
   });
 }
 
-// ── Explore: Dictionary ───────────────────────────────────────────────────
-// Searches Smith's Bible Dictionary index for terms containing the query.
-// Shows up to 5 entries with brief descriptions and links to the dictionary page.
+// ── Explore: Biblepedia ───────────────────────────────────────────────────
+// Biblepedia's articles whose title, or another name they answer to (Calvary for Golgotha), holds the
+// query's word: up to 8, the exact name first. (This section once listed Smith's titles only; Smith's,
+// Easton's and ISBE are all read inside the Biblepedia articles.)
+var _bpList = null;
+function _bpNames(a) {
+  if (_bpList) return _bpList;
+  _bpList = Object.keys(a.t).map(function (id) { return { target: id, term: a.t[id] }; });
+  Object.keys(a.n).forEach(function (k) {
+    var v = a.n[k];
+    if (v[1] !== a.t[v[0].split('#')[0]]) _bpList.push({ target: v[0], term: v[1], alias: true });
+  });
+  return _bpList;
+}
 function _exploreDict(about, container) {
-  _smithLoad().then(function () {
-    if (!_smithData) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-    var res = _firstHits(about, _smithData, function (e, re) { return re.test(e.term); }).hits;
+  _loadArticles().then(function (a) {
+    var found = _firstHits(about, _bpNames(a), function (e, re) { return re.test(e.term); });
+    var w = String(found.word || '').toLowerCase().replace(/s$/, '');
+    var rank = function (e) { var t = e.term.toLowerCase(); return t === w || t === w + 's' ? 0 : t.indexOf(w) === 0 ? 1 : 2; };
+    var seen = {}, res = found.hits.slice().sort(function (x, y) {
+      return rank(x) - rank(y) || (x.alias ? 1 : 0) - (y.alias ? 1 : 0) || x.term.length - y.term.length || x.term.localeCompare(y.term);
+    }).filter(function (e) { var k = e.target.split('#')[0]; if (seen[k]) return false; seen[k] = true; return true; });
     _setExploreCount('dictionary', res.length);
     if (!res.length) {
-      container.innerHTML = '<p class="omni-none">No dictionary entries found.</p>';
+      container.innerHTML = '<p class="omni-none">No Biblepedia articles found.</p>';
       return;
     }
-    container.innerHTML = res.slice(0, 5).map(function (e) {
-      var href = escHtml(DICT_PAGE_URL + '?entry=' + encodeURIComponent(e.id));
+    container.innerHTML = res.slice(0, 8).map(function (e) {
       return '<div class="search-dict-result">' +
         '<div class="sdr-head">' +
-          '<a class="sdr-term" href="' + href + '">' + escHtml(e.term) + '</a>' +
-          "<span class=\"sdr-source\">Smith's</span>" +
+          '<a class="sdr-term" href="' + escHtml(_bpHref(e.target)) + '">' + escHtml(e.alias ? _bpTitle(a, e.target) : e.term) + '</a>' +
+          '<span class="sdr-source">Biblepedia</span>' +
         '</div>' +
-        (e.brief ? '<p class="sdr-brief">' + escHtml(e.brief.slice(0, 160)) + '</p>' : '') +
+        (e.alias ? '<p class="sdr-brief">Also called ' + escHtml(e.term) + '</p>' : '') +
       '</div>';
     }).join('') +
-    (res.length > 5
-      ? '<a class="omni-see-all" href="' + escHtml(DICT_PAGE_URL) + '">Browse full dictionary →</a>'
-      : '');
+    '<a class="omni-see-all" href="' + escHtml('/biblepedia/?q=' + encodeURIComponent(found.word || about[0] || '')) + '">' +
+      (res.length > 8 ? 'All ' + res.length + ' in Biblepedia, with the reference encyclopedias →' : 'Search Biblepedia and the reference encyclopedias →') + '</a>';
   }).catch(function () {
-    container.innerHTML = '<p class="omni-none">Could not load dictionary.</p>';
+    container.innerHTML = '<p class="omni-none">Could not load Biblepedia.</p>';
   });
 }
 

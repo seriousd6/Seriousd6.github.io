@@ -102,10 +102,32 @@ write('fame.json', books.map((b) => {
   console.log(`[search-index] headings: ${heads.length}, ${(write('headings.json', heads) / 1024).toFixed(0)} KB`);
 }
 
-/* ── Biblepedia articles, by every name they answer to ─────── */
+/* ── Biblepedia articles, by every name they answer to ───────
+ * t: canonical id → title. n: every other name (alias, merged synonym, redirect id) as a slug →
+ * [target, name as written], where target is the canonical id, with "#section" for a name that
+ * points into an umbrella article. A slug that is a canonical id, or the slug of its own title,
+ * needs no n entry. */
 {
-  const list = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8')).filter((e) => e.has_article && !e.redirect);
-  write('articles.json', Object.fromEntries(list.map((e) => [e.id, e.term])));
+  const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8'));
+  const byId = new Map(idx.map((e) => [e.id, e]));
+  const slug = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const t = {}, n = {};
+  for (const e of idx) if (e.has_article && !e.redirect) t[e.id] = e.term;
+  const canon = (e) => {
+    let anchor = '';
+    for (let hop = 0; hop < 6 && e && e.redirect && byId.has(e.redirect); hop++) { if (e.anchor) anchor = e.anchor; e = byId.get(e.redirect); }
+    return e && t[e.id] ? e.id + (anchor ? '#' + anchor : '') : null;
+  };
+  const add = (name, target) => {
+    const k = slug(name);
+    if (!k || k === target || t[k] || n[k] || slug(t[target] || '') === k) return;
+    n[k] = [target, String(name)];
+  };
+  for (const id of Object.keys(t)) { const k = slug(t[id]); if (k && k !== id && !t[k] && !n[k]) n[k] = [id, t[id]]; }
+  for (const e of idx) if (t[e.id]) (e.aliases || []).forEach((a) => add(a, e.id));
+  for (const e of idx) if (e.redirect) { const c = canon(e); if (c) { add(e.term, c); add(e.id, c); } }
+  const kb = write('articles.json', { t, n }) / 1024;
+  console.log(`[search-index] articles: ${Object.keys(t).length} titles, ${Object.keys(n).length} other names, ${kb.toFixed(0)} KB`);
 }
 
 /* ── Commentary sections ───────────────────────────────────────

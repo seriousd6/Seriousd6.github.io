@@ -451,7 +451,7 @@ function _showCategory(container, cat) {
     var items = _getItemsByCategory(cat);
     var loadingEl = container.querySelector('.bp-loading-init');
     if (loadingEl) loadingEl.remove();
-    _renderBrowseList(container, items, container);
+    _renderBrowseList(container, items, container, true);
   });
 }
 
@@ -2254,15 +2254,32 @@ function _syncCatBadges(container, cat) {
 
 // ── Browse / search helpers ───────────────────────────────────────────────────
 
-// Returns entries whose term contains q, ranked by match quality
+// Accents fold away, so "nimes" finds Nîmes and "chatel" Châtel.
+function _bpFold(t) { return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
+// Returns entries whose term, or another name of the article (its `aliases`: "Calvary" for
+// Golgotha), contains q, ranked by match quality. A name matched only through an alias comes back
+// as {id: canonical, term: alias, redirect: canonical}, so it shows "Alias (aka Title)" and opens
+// the article, like the redirect entries do.
 function _searchTitleMatches(q) {
   if (!_bpIdxData) return [];
-  var scored = [];
+  q = _bpFold(q);
+  var scored = [], terms = {};
+  var rank = function (t) { return (t === q) ? 0 : t.startsWith(q) ? 1 : _wordStartsWith(t, q) ? 2 : 3; };
   _bpIdxData.forEach(function (e) {
-    var t = e.term.toLowerCase();
+    var t = _bpFold(e.term);
     if (t.indexOf(q) < 0) return;
-    var score = (t === q) ? 0 : t.startsWith(q) ? 1 : _wordStartsWith(t, q) ? 2 : 3;
-    scored.push({ e: e, score: score });
+    terms[t] = true;
+    scored.push({ e: e, score: rank(t) });
+  });
+  _bpIdxData.forEach(function (e) {
+    if (!e.has_article || e.redirect || !e.aliases) return;
+    e.aliases.forEach(function (a) {
+      var t = _bpFold(a);
+      if (t.indexOf(q) < 0 || terms[t]) return;
+      terms[t] = true;
+      scored.push({ e: { id: e.id, term: a, redirect: e.id, has_article: false, category: e.category }, score: rank(t) });
+    });
   });
   scored.sort(function (a, b) {
     if (a.score !== b.score) return a.score - b.score;
@@ -2279,7 +2296,7 @@ function _searchBodyMatches(q, excludeIds) {
   var results = [];
   _bpIdxData.forEach(function (e) {
     if (excludeIds.has(e.id)) return;
-    if ((e.brief || '').toLowerCase().indexOf(q) < 0) return;
+    if (_bpFold(e.brief || '').indexOf(_bpFold(q)) < 0) return;
     results.push(e);
   });
   results.sort(function (a, b) {
@@ -2324,50 +2341,94 @@ function _getItemsByCategory(cat) {
     .sort(function (a, b) { return a.term.localeCompare(b.term); });
 }
 
-function _renderBrowseList(wrapper, items, container) {
+function _renderBrowseList(wrapper, items, container, inAddress) {
   var el = wrapper.querySelector('#bp-alpha-results') || wrapper;
   if (!items.length) {
     el.innerHTML = '<p style="color:var(--color-muted);font-style:italic;padding:.5rem">No entries found.</p>';
     return;
   }
-
-  // Every entry is listed (a long category used to stop silently at 400). A list longer than
-  // that gets a letter bar that jumps to the first entry of each letter.
-  var html = '', letters = [], seenL = {};
-  if (items.length > 400) {
-    items.forEach(function (item) {
-      var l = (item.term || item.label || '').charAt(0).toUpperCase();
-      if (l && !(l in seenL)) { seenL[l] = letters.length; letters.push(l); }
-    });
-    html += '<p class="bp-browse-count">' + items.length.toLocaleString() + ' entries</p>';
-    if (letters.length > 1) html +=
-      '<nav class="bp-browse-letters" aria-label="Jump to letter">' +
-      letters.map(function (l, i) { return '<a href="#bp-l-' + i + '" data-letter="' + i + '">' + escHtml(l) + '</a>'; }).join('') +
-      '</nav>';
-    else letters = [];
+  // Every entry is listed (a long category used to stop silently at 400). A long list gets a
+  // letter bar: each letter is a filter that can be combined with others (tap A and B to see
+  // only A and B entries). With inAddress the choice rides in the address as &l=ab, so Back
+  // from an article, reload and sharing keep it; changing it replaces the address rather than
+  // adding a history step per tap.
+  function letterOf(item) {
+    var c = _bpFold((item.term || item.label || '').charAt(0)).toUpperCase();
+    return /[A-Z]/.test(c) ? c : '#';
   }
-  var marked = {};
-  html += '<div class="bp-browse-list">';
-  items.forEach(function (item) {
-    var id = item.id || item.slug, term = item.term || item.label || '';
-    var l = term.charAt(0).toUpperCase(), idAttr = '';
-    if (letters.length && l && !marked[l]) { marked[l] = true; idAttr = ' id="bp-l-' + seenL[l] + '"'; }
-    html += '<a class="bp-browse-item"' + idAttr + ' href="' + escHtml(_bpArticleUrl(id)) + '" data-slug="' + escHtml(id) + '">' +
-      _catBadgeHtml(item.category || 'concepts') +
-      '<span class="bp-browse-item__term">' + escHtml(term) + '</span>' +
-    '</a>';
-  });
-  html += '</div>';
-  el.innerHTML = html;
-
-  if (!el._bpWired) { el._bpWired = true; _bpWireLinks(el, 'a.bp-browse-item', container); }
-  el.querySelectorAll('.bp-browse-letters a[data-letter]').forEach(function (a) {
-    a.addEventListener('click', function (ev) {
-      ev.preventDefault();
-      var t = el.querySelector('#bp-l-' + a.dataset.letter);
-      if (t) t.scrollIntoView({ block: 'start' });
+  var letters = [];
+  if (items.length > 150) {
+    var seen = {};
+    items.forEach(function (item) { var l = letterOf(item); if (!seen[l]) { seen[l] = 1; letters.push(l); } });
+    letters.sort(function (x, y) { return x === '#' ? -1 : y === '#' ? 1 : x < y ? -1 : 1; });
+    if (letters.length < 2) letters = [];
+  }
+  var chosen = {};
+  if (letters.length && inAddress) {
+    (new URLSearchParams(window.location.search).get('l') || '').toUpperCase().split('').forEach(function (l) {
+      if (letters.indexOf(l) >= 0) chosen[l] = true;
     });
-  });
+  }
+
+  var html = '';
+  if (letters.length) {
+    html += '<p class="bp-browse-count" aria-live="polite"></p>' +
+      '<div class="bp-browse-letters" role="group" aria-label="Show only entries starting with these letters">' +
+      '<button type="button" class="bp-browse-all" data-all="1">All</button>' +
+      letters.map(function (l) {
+        return '<button type="button" data-letter="' + escHtml(l) + '" aria-pressed="false"' +
+          (l === '#' ? ' aria-label="Numbers and other characters"' : '') + '>' + escHtml(l) + '</button>';
+      }).join('') + '</div>';
+  }
+  html += '<div class="bp-browse-list"></div>';
+  el.innerHTML = html;
+  var listEl = el.querySelector('.bp-browse-list'), countEl = el.querySelector('.bp-browse-count');
+
+  function draw() {
+    var any = Object.keys(chosen).length > 0, shown = 0, out = '';
+    items.forEach(function (item) {
+      if (any && !chosen[letterOf(item)]) return;
+      shown++;
+      var id = item.id || item.slug;
+      out += '<a class="bp-browse-item" href="' + escHtml(_bpArticleUrl(id)) + '" data-slug="' + escHtml(id) + '">' +
+        _catBadgeHtml(item.category || 'concepts') +
+        '<span class="bp-browse-item__term">' + escHtml(item.term || item.label || '') + '</span>' +
+      '</a>';
+    });
+    listEl.innerHTML = out;
+    if (!letters.length) return;
+    countEl.textContent = any
+      ? shown.toLocaleString() + ' of ' + items.length.toLocaleString() + ' entries · starting with ' +
+        letters.filter(function (l) { return chosen[l]; }).join(', ')
+      : items.length.toLocaleString() + ' entries';
+    el.querySelectorAll('.bp-browse-letters button[data-letter]').forEach(function (b) {
+      var on = !!chosen[b.dataset.letter];
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.classList.toggle('bp-browse-letter--on', on);
+    });
+    var allBtn = el.querySelector('.bp-browse-all');
+    allBtn.classList.toggle('bp-browse-letter--on', !any);
+    allBtn.disabled = !any;
+  }
+  function save() {
+    if (!inAddress) return;
+    var u = new URL(window.location.href), v = letters.filter(function (l) { return chosen[l]; }).join('').toLowerCase();
+    if (v) u.searchParams.set('l', v); else u.searchParams.delete('l');
+    try { history.replaceState(history.state, '', u.toString()); } catch (err) { return; }
+    _bpRouted = window.location.pathname + window.location.search;
+  }
+  if (letters.length) {
+    el.querySelector('.bp-browse-letters').addEventListener('click', function (ev) {
+      var b = ev.target.closest && ev.target.closest('button');
+      if (!b) return;
+      if (b.dataset.all) chosen = {};
+      else if (chosen[b.dataset.letter]) delete chosen[b.dataset.letter];
+      else chosen[b.dataset.letter] = true;
+      draw(); save();
+    });
+  }
+  draw();
+  if (!el._bpWired) { el._bpWired = true; _bpWireLinks(el, 'a.bp-browse-item', container); }
 }
 
 // ── Lookup helpers ────────────────────────────────────────────────────────────

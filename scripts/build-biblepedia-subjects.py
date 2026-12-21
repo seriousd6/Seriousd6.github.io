@@ -427,6 +427,44 @@ def build():
     return list(byk.values()), bad, twins, entries
 
 
+ENC_WORKS = ('nsh', 'je', 'ere', 'ce', 'dcb')
+
+
+def write_backlinks(rows):
+    """data/encyclopedia/<work>/bp.json: {entry id: [our article (id or id#anchor), its title]}.
+    The encyclopedia page reads it to link an entry back to our article on the same subject."""
+    idx = json.loads((ROOT / 'data/biblepedia/index.json').read_text(encoding='utf-8'))
+    by = {e['id']: e for e in idx}
+
+    def target(i):
+        anchor = ''
+        for _ in range(5):
+            e = by.get(i)
+            if not e:
+                return None
+            if e.get('has_article'):
+                return [i + ('#' + anchor if anchor else ''), e['term']]
+            if not e.get('redirect'):
+                return None
+            anchor = anchor or e.get('anchor') or ''
+            i = e['redirect']
+        return None
+    maps = {w: {} for w in ENC_WORKS}
+    for r in sorted(rows, key=lambda r: r['state'] != 'good'):
+        if r['state'] not in ('good', 'thin', 'section'):
+            continue
+        t = target(r['id'])
+        if not t:
+            continue
+        for w in ENC_WORKS:
+            for eid in r.get('in', {}).get(w, []):
+                maps[w].setdefault(eid, t)
+    for w, m in maps.items():
+        with open(ROOT / 'data/encyclopedia' / w / 'bp.json', 'w', encoding='utf-8', newline='\n') as f:
+            f.write(json.dumps(dict(sorted(m.items())), ensure_ascii=False, separators=(',', ':')) + '\n')
+    print('back-links:', {w: len(m) for w, m in maps.items()})
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     if '--find' in sys.argv:                     # looks in the list as last built
@@ -444,6 +482,7 @@ def main():
         f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows))
         f.write('\n]}\n')
     print(json.dumps(meta))
+    write_backlinks(rows)
     print('none, but near:', sum('near' in r for r in rows), 'related:', sum('related' in r for r in rows))
     t = collections.Counter((r['area'], r['state']) for r in rows)
     for a in ('bible', 'church', 'religions', 'jewish'):
