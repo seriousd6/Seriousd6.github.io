@@ -2,66 +2,103 @@
  "1": {
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Matthew Henry",
-   "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
+   "John Lightfoot",
    "Cyril of Jerusalem"
   ],
   "range": "1-3",
   "pericope_label": "The church at Antioch sets apart Barnabas and Saul",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem cites the Spirit&rsquo;s speaking in Acts as proof that the Holy Spirit is a divine person who speaks and sends."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin treats Paul's appointment as the key that opened the kingdom to the Gentiles, breaking the wall that Peter's errand to Cornelius had only breached by exception; he attacks the use of the word for 'ministered' to support the mass, and reads the public fast as praying not for guidance but for strength equal to the burden. Gill denies the fast fell on a sabbath and guesses it was appointed for the famine."
+    "summary": "Gill and Calvin take the laying on of hands as a blessing or consecration, not an ordination, since Paul was an apostle by Christ and Barnabas already ministered."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Lightfoot merges prophets and teachers, since Antioch was not yet mature enough for teachers without the gift of prophecy, argues that the sending out was done by the church's own settled ministers rather than visitors from Jerusalem, and refuses to build anything on the Jewish weekly fasts; with Clarke he notes that three ordainers match synagogue rule while the laying-on of hands departs from it. Henry makes the men prophets by occasional inspiration and teachers by settled office at once."
+    "summary": "Henry reads it as an ordination by imposition of hands with fasting and prayer, while Poole sees a setting apart and the church&rsquo;s approval."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the five names, the Greek of ministering, and the laying on of hands as a commissioning."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the ministering as the public work of prayer and service, distinguishes the divine call and qualification from the church's sanction, and details the rabbinic rule that ordination used no imposition of hands. Wesley denies flatly that this was ordination, Paul having been ordained long before and not by man, and notes that Manaen was now freed from the temptations of a court."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson marks the passage as the hinge of the book, dividing the five men three and two by the Greek particles, deriving 'liturgy' from the verb, and observing that Antioch gave goodwill but no money. Ellicott distinguishes prophecy from teaching by directness of message, connects the verb with priestly ministry, and rejects the identification of Lucius with the evangelist. Barnes merges the two orders and insists the separating designates rather than ordains."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril cites the verse in a catechetical proof that the Holy Spirit is a living person, since he is here seen separating, calling and sending forth with authority."
+    "summary": "Clarke and Wesley say Paul was already ordained, so the rite was an induction to a mission, though Clarke compares the Jewish ordination of elders by three."
    }
   ],
   "debates": [
-   "Whether the prophets and teachers are two distinct orders (Robertson, dividing the five three and two; Ellicott, by the directness of the message) or one body under two names (Barnes, Lightfoot, Henry)",
-   "Whether Symeon Niger is Simon of Cyrene who carried the cross (Robertson) or a different man distinguished from him by the epithet (Ellicott)",
-   "What the laying-on of hands effected: a designation to one enterprise and nothing more (Barnes, Wesley, Robertson), or the church's formal attestation and blessing of a divine mission (Ellicott, Clarke, Calvin)"
+   {
+    "question": "Was this an ordination?",
+    "sides": [
+     {
+      "position": "An ordination by the Church through imposition of hands, in the Catholic and Orthodox tradition",
+      "holders": [
+       "Henry",
+       "Catholic and Orthodox position"
+      ]
+     },
+     {
+      "position": "A commissioning to the mission, since both were already ministers and Paul an apostle by Christ",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Barnes",
+       "Robertson",
+       "Calvin",
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Lucius of Cyrene the evangelist Luke?",
+    "sides": [
+     {
+      "position": "No, since Lucas abbreviates Lucanus, not Lucius",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson notes that the sending church contributed goodwill but no money, so the missionaries paid their own way, Philippi being the first church to support Paul financially",
-   "Lightfoot warns against three successive conjectures about the fast, each bolder than the last, and declines all of them"
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes that the Antioch prophets laid hands on the two, three of them, like Jewish ordination by three, yet departing from the usual Jewish custom, which used no imposition of hands."
+   }
   ],
   "themes": [
-   "mission to the Gentiles",
-   "prophets and teachers",
-   "fasting",
-   "laying on of hands",
-   "the Holy Spirit"
+   "prophets and teachers at Antioch",
+   "Manaen foster brother of Herod",
+   "separate me Barnabas and Saul",
+   "fasting and prayer",
+   "the laying on of hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,72 +115,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "Matthew Henry",
    "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Chrysostom",
    "Cyril of Jerusalem"
   ],
   "range": "4-5",
   "pericope_label": "Sent by the Spirit to Cyprus, and preaching first in the synagogues",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Chrysostom and Cyril of Jerusalem stress that the Spirit directs the whole journey; Chrysostom says it is not for us to ask why Cyprus, when the Spirit sends."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin notes that no church election is mentioned because the calling was wholly divine, defends the apostles against the charge of beginning amiss by preaching to Jews when sent to Gentiles, and insists that John's ministry was help in preaching rather than bodily service. Gill explains the clause about the Spirit as a guard against supposing a merely human commission, and fills in the antiquities of Salamis."
+    "summary": "Gill and Calvin say the sending was wholly divine: the Church only received those whom God put into its hands."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry makes the Spirit's sending the ground of their courage, so that they fear no colours and leave a quiet harbour for a stormy sea, and suggests Cyprus was chosen because Barnabas was a native and would give his own country the firstfruits. Lightfoot identifies Seleucia of Pieria from Strabo, Ptolemy and Pliny, and gauges the Jewish population of Cyprus from the later revolt under Trajan."
+    "prevalence": "single",
+    "summary": "Henry notes Barnabas was a native of Cyprus and draws the lesson that those who look back from the plough are not fit for the work of the ministry."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent, JFB and Poole give the geography of Seleucia, Cyprus and Salamis, the Jewish population behind the synagogues, and John Mark&rsquo;s place as attendant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke divides the sending into influence, authority and direction, without any one of which they could not have gone at all, and keeps John Mark to minor offices so that the apostles might give themselves wholly to the doctrine. Wesley notes only that they used every opportunity offered."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson observes that Luke credits the Spirit rather than the church with their authority, calls preaching to the Jew first Paul's settled rule, and takes John's title in its literal sense of under-rower, probably the synagogue attendant. Ellicott argues for a fresh revelation directing the route, supplies the history and cults of Seleucia and Cyprus, and calls Mark the courier of the apostolic church. Barnes makes him a travelling companion rather than an equal in office."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom gives reasons for the choice of Cyprus and then withdraws them, since one may not ask why and wherefore when the Spirit is directing, and notes that preaching to the Jews first avoided making them more contentious. Cyril recounts the whole Antioch chain, from Barnabas fetching Paul out of Tarsus to the naming of Christians and the Spirit's command."
+    "summary": "Clarke reads the Spirit&rsquo;s sending as influence, authority and continual direction; Wesley notes that they used every opening."
    }
   ],
   "debates": [
-   "Whether the reason for choosing Cyprus may be sought at all: Chrysostom lists reasons and then forbids the question, since the Spirit was directing, while Henry and Robertson ground the choice in Barnabas's birth on the island",
-   "What John Mark's office was: help in the actual preaching (Calvin), the synagogue attendant's role and perhaps baptising (Robertson, Ellicott), or minor offices and travel arrangements freeing the apostles for doctrine (Barnes, Clarke)"
+   {
+    "question": "Why did they preach first in the synagogues when sent to the Gentiles?",
+    "sides": [
+     {
+      "position": "God did not take from them the office they already held toward the Jews, and the gospel went to the Jew first",
+      "holders": [
+       "Calvin",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "It was the best place to find hearers, as the synagogues were large and people gathered there",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was John Mark&rsquo;s place?",
+    "sides": [
+     {
+      "position": "An attendant or servant who took the lesser tasks so they could give themselves to the word",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A helper in preaching as well, so that he had the less excuse for leaving later",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the charge that the apostles began amiss by preaching to Jews, arguing that the new commission to the Gentiles did not depose them from the office they already held"
+   {
+    "voice": "John Lightfoot",
+    "note": "Spends his comment on Seleucia of Pieria and the Jewish rising at Cyrene under Trajan&rsquo;s times, with long Greek quotations from Strabo."
+   }
   ],
   "themes": [
-   "mission",
-   "the Holy Spirit",
-   "Cyprus",
-   "to the Jew first",
-   "John Mark"
+   "sent forth by the Holy Spirit",
+   "Seleucia and Cyprus",
+   "Barnabas native of Cyprus",
+   "synagogues of Salamis",
+   "John Mark attendant"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -161,8 +240,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -173,8 +252,12 @@
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
    "John Calvin",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
    "John Wesley"
   ],
   "range": "6-8",
@@ -183,46 +266,79 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill supplies the antiquities of Paphos and holds that Elymas interprets the name Bar-jesus rather than the word for sorcerer. Calvin refuses to read Luke's silence about the journey as failure, marvels that the gospel should reach so foul a place, reads the proconsul's superstition as a search for something better than his childhood religion, and turns the sorcerer's opposition into a warning about the enticements Satan supplies where no magician is present."
+    "summary": "Calvin reads Sergius Paulus as a man seeking better than his upbringing whom God was drawing, and sees Satan at work through the sorcerer, as in every enticement against faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain Paphos, the title proconsul, the word magos and the names Bar-jesus and Elymas, and defend Luke&rsquo;s exact accuracy."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot examines whether the second element of Bar-jesus is a proper name or a common noun, reports the Syriac reading of it as son of a swelling or a wound, and concludes that Elymas cannot interpret the name at all if it is a proper name."
+    "summary": "Poole sees the proconsul&rsquo;s desire to hear as God&rsquo;s work preparing him for conversion, and the sorcerers as rivals to the real miracles of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states the rule distinguishing imperial from senatorial provinces, calls Paphos perhaps the most dissolute town in the world, insists that Elymas glosses the word for sorcerer, and speculates that the proconsul's conversion is why his name vanished from the consular lists. Wesley notes that he was not overswayed by the sorcerer but wished to inquire further."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson answers the old charge against Luke's use of 'proconsul' from the transfer of the province and from inscriptions naming proconsuls of Cyprus, one bearing the name Paulus. Ellicott recounts the same history with the coins of Claudius Barnes appeals to Lardner for the same vindication, reads the proconsul as candid and inquiring, and traces the sorcerer's resistance to threatened self-interest."
+    "summary": "Clarke and Wesley note the proconsul&rsquo;s good sense and that he did not persecute the apostles, but sent for them to hear for himself."
    }
   ],
   "debates": [
-   "Whether 'Elymas' interprets the title 'the sorcerer' (Barnes, Clarke, and Lightfoot by implication) or the name 'Bar-jesus' (Gill)",
-   "How the accuracy of 'proconsul' is to be defended: from the province's transfer to the Senate (Robertson, Clarke), from surviving coins and inscriptions (Ellicott, Robertson), or on the authority of earlier scholarship (Barnes)"
+   {
+    "question": "Was Elymas the interpretation of Bar-jesus?",
+    "sides": [
+     {
+      "position": "No: Elymas translates the word for sorcerer, not the patronymic Bar-jesus",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A second name of the same man, a title for wise man or magician, as Simon Bar-jona",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Vincent",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Cyprus governed by a proconsul in Luke&rsquo;s day?",
+    "sides": [
+     {
+      "position": "Yes: Augustus returned it to the Senate in A.D. 22, and a proconsul&rsquo;s name appears on coins and an inscription",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Robertson",
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke conjectures that Sergius Paulus was struck out of the consular records precisely because he became a Christian",
-   "Robertson meets surprise that an intelligent governor kept a sorcerer by recalling Juvenal's picture of the emperor on Capri surrounded by his astrologers"
+   {
+    "voice": "John Lightfoot",
+    "note": "Writes mainly of Lycaonian cities and the Hebrew form of the name Bar-jesus, little about the passage itself."
+   }
   ],
   "themes": [
-   "Paphos",
-   "proconsul",
-   "sorcery",
-   "historical accuracy",
-   "opposition to the gospel"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Paphos and the temple of Venus",
+   "Bar-jesus the sorcerer and false prophet",
+   "Sergius Paulus the proconsul",
+   "Elymas withstood them",
+   "Luke's accuracy about the proconsul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -240,8 +356,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -255,59 +371,107 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Cyril of Jerusalem",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "9-12",
   "pericope_label": "Paul rebukes Elymas, and the proconsul believes",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Chrysostom says Paul&rsquo;s sharp words are accusation, not abuse, and that the temporary blindness was meant to win the proconsul and the sorcerer."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill explains the two names by ordinary Jewish custom. Calvin defends the severity as neither hasty nor personal, since Paul begins with doctrine and turns on the man only when he sees him openly fighting the gospel under the Spirit's guidance; he treats the punitive power as exceptional, rare because miracles should resemble a gentle Christ, and reads the proconsul's astonishment as reverence for doctrine, which is faith's beginning."
+    "summary": "Calvin and Gill see the Spirit&rsquo;s guidance behind Paul&rsquo;s heat, and Calvin reads the blindness as a fit sign against the man who tried to darken the sun."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the name Paul, the Greek of Paul&rsquo;s words, the medical term for the mist, and the proconsul&rsquo;s faith."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot explains the double name from Paul's standing in both nations, compares Silas and Silvanus, and observes that Luke gives the Gentile name alone from the moment the apostle of the Gentiles begins his work among them."
+    "summary": "Poole reads the blindness as a medicine rather than a punishment, God remembering mercy in judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke derives the name from a Hebrew root meaning wonderful on Jerome's authority, insists that the prediction of a blindness not yet visible proves immediate inspiration, stresses that the penalty was temporary and merciful, reports the tradition that Elymas was afterwards converted, and calls the word a two-edged sword. Wesley divides the charges between the false prophet and the magician."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott connects the new name with the proconsul's conversion and lists three reasons for its adoption, traces the vocabulary of trickery, and suggests that Paul chose blindness in prayer out of memory of his own. Robertson denies that the name was new at all and dismisses the borrowing theory as vulgar, describes the rebuke as deadly accurate, and answers the objection that a proconsul could not be converted by a miracle. Barnes reports the Latin sense of the name and traces the vocabulary of trickery."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril, expounding the power at work in the apostles, insists that the Spirit who fills them is one and undivided while his operations are various."
+    "summary": "Clarke and Wesley stress the full rebuke and the mist within and darkness without; Clarke adds that the apostle had probably warned him before."
    }
   ],
   "debates": [
-   "Whether Paul took the name from Sergius Paulus at this moment (Ellicott, with Jerome) or had borne it from birth as a Roman citizen, the borrowing theory being beneath him (Robertson, Lightfoot, Gill)",
-   "What the name means: little or dwarfish from the Latin (Barnes) or wonderful from a Hebrew root (Clarke)"
+   {
+    "question": "Why did Saul become Paul here?",
+    "sides": [
+     {
+      "position": "It was the Roman name he used among the Gentiles, which Luke uses henceforth as his work turned to them",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It was taken from the convert, Sergius Paulus, as a link with him",
+      "holders": [
+       "Ellicott",
+       "Gill (as a view held by some)"
+      ]
+     },
+     {
+      "position": "A softening of Saul to Roman ears, perhaps alluding to his small stature",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Sergius Paulus truly believe?",
+    "sides": [
+     {
+      "position": "Yes, a real faith, begun by the miracle and the teaching",
+      "holders": [
+       "Barnes",
+       "Robertson",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "He may have believed without openly joining the Christians, since baptism is not mentioned",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin treats the apostolic power to punish as a deliberate rarity, since miracles ought for the most part to resemble the gentleness of Christ, and denies the apostles could use it at their own discretion",
-   "Robertson allows that Sergius Paulus may have believed without openly joining the Christians, no baptism being recorded, and denies that conversion need have cost him his office"
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes that Luke gives the Gentile name only, since Paul was the apostle of the Gentiles; a later part of his note deals with the Lycaonian tongue."
+   }
   ],
   "themes": [
-   "Saul and Paul",
-   "sorcery",
-   "judgment and mercy",
-   "blindness",
-   "conversion"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Saul also called Paul",
+   "Paul filled with the Holy Spirit",
+   "child of the devil, enemy of all righteousness",
+   "the hand of the Lord on Elymas",
+   "blindness for a season",
+   "proconsul believed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -325,66 +489,122 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Lightfoot"
   ],
   "range": "13-14",
   "pericope_label": "From Paphos to Antioch of Pisidia, and John Mark turns back",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Chrysostom says John left because they were undertaking a longer journey, though the danger was not his, and that they hurried past the other cities to the metropolis."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin names John Mark's withdrawal softness, explains that Luke records it because it later caused a sorry quarrel, and reads the praise of the others' constancy into the same sentence; on the sabbath assembly he distinguishes the figure now fulfilled in Christ from the practical use of a day set free for worship, which still holds. Gill traces the later history of a church at Perga through its martyrs and bishops to fill the silence of the narrative."
+    "summary": "Calvin says John&rsquo;s departure was afterward the cause of a doleful disagreement, and that Luke by noting John&rsquo;s softness praises the others who followed Paul with constancy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the geography of Perga and Pisidian Antioch, the phrase &ldquo;those around Paul&rdquo; as marking Paul as leader, and the likely causes of John&rsquo;s leaving."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry accepts the silence about Perga as ordinary selection, since the apostles' travels, like Christ's, pass over much worth recording. Lightfoot notes that Strabo's list of Pisidian cities omits Antioch, and observes that sitting down was the recognised posture of a teacher, so the rulers could infer that these visitors were preachers."
+    "prevalence": "single",
+    "summary": "Poole calls John&rsquo;s departure blameworthy, gives three possible motives, and warns that he who stands should take heed lest he fall."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke marks the reversal by which Paul is named before Barnabas from this point, guesses that Mark went to see his mother and Peter, supposes a long river passage up to Perga, and notes how many towns bore the name Antioch. Wesley ascribes the withdrawal to fatigue or fear and distinguishes this Antioch from the sending church."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson explains the Greek idiom for a leader and his followers, quotes the tribute to Barnabas for accepting second place, suspects Mark resented the change of leadership, reports the conjectures of malaria and summer heat behind the sudden move inland, and identifies Antioch as a Roman colony really in Phrygia. Ellicott explains the silence about Perga by the absence of synagogues, supplies the city's foundation and status, and reads the sitting down as taking the rabbi's seat. Barnes distinguishes the province from the label and conjectures fear as Mark's motive."
+    "summary": "Clarke thinks John went to see his mother and Peter, and notes that Barnabas, unlike Paul, found excuse for him; Wesley says he was tired with the fatigue or shrinking from danger."
    }
   ],
   "debates": [
-   "Why John Mark turned back: fear of the journey (Barnes, Wesley), family ties at Jerusalem (Clarke, Ellicott), resentment at Paul's new leadership (Robertson), or plain softness (Calvin)",
-   "Why nothing is recorded of Perga: because there was no synagogue to preach in (Ellicott), or because the narrative simply passes over much that happened (Henry)"
+   {
+    "question": "Why did John Mark leave?",
+    "sides": [
+     {
+      "position": "Fear of the dangers and hardships of the interior, or weariness of the work",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Poole",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Affection for his mother at Jerusalem, perhaps the famine there",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "An aversion to going among the Gentiles",
+      "holders": [
+       "Poole (as one possibility)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did Paul and Barnabas pass quickly through Perga?",
+    "sides": [
+     {
+      "position": "There were no synagogues, and they made the synagogue their base",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sickness or malaria drove them up to the hills",
+      "holders": [
+       "Robertson (Ramsay",
+       "Farrar)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke places Perga a long way up the river Cestrus while Ellicott puts it only seven miles from the mouth, a discrepancy neither notices",
-   "Barnes and Robertson agree that Antioch lay in Phrygia and was called Pisidian only to distinguish it from the Antioch in Syria"
+   {
+    "voice": "John Lightfoot",
+    "note": "Spends his note on Strabo and Pliny on the cities of Pisidia, and on sitting down in the synagogue as the custom of those who taught."
+   }
   ],
   "themes": [
-   "leadership",
-   "John Mark",
-   "Perga",
-   "Antioch of Pisidia",
-   "synagogue"
+   "Paul and his company",
+   "Perga in Pamphylia",
+   "John Mark returns to Jerusalem",
+   "Antioch in Pisidia",
+   "sat down in the synagogue"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -402,8 +622,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
@@ -417,55 +637,97 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "John Chrysostom"
   ],
   "range": "15-16",
   "pericope_label": "The invitation to speak, and the opening of Paul’s sermon",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Chrysostom notes Barnabas giving place to Paul, and that Paul prepares the way by praising his hearers and passing over Israel&rsquo;s faults to dwell on God&rsquo;s kindness."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill counts the annual cycle of the law and takes Paul's rising as acceptance of the invitation. Calvin draws a rule of worship from the order described, the Scriptures holding the first place because nothing may be set before the Church that is not drawn from them and exposition coming second, and notes that all alike were admitted to the reading; he also states the root of Paul's argument, that Israel's whole privilege hung on the promise of a Saviour."
+    "summary": "Calvin and Gill take the order of the synagogue as a pattern of orderly teaching from Scripture, and Calvin reads Paul&rsquo;s sermon as bringing the Jews to faith in the Christ promised to them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the synagogue lessons, the rulers, the word &ldquo;exhortation&rdquo; and the two groups addressed."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot questions whether the Greek Bible could have been understood in Pisidia at all, citing Strabo's list of four regional languages in which Pisidian is distinguished from Greek."
+    "summary": "Poole stresses that the invitation followed the reading with a sermon, and that those who would hear with profit must attend in the fear of God&rsquo;s name."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supplies the tables of law and prophet lessons, presses the same difficulty about language, and praises Paul for proving his case by plain history rather than rhetorical art. Wesley supposes the apostles asked leave to speak beforehand as a matter of decency, and takes those who feared God to be proselytes or heathens indifferently."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott dates the lectionary, uses the echoes of the day's two lessons to fix the very sabbath of the sermon, is certain that Paul spoke Greek throughout, and reads the hand gesture as a call for silence reported by an eyewitness. Barnes describes the rulers' powers and admires Paul's postponement of his main claim. Robertson supplies the history of the readings and sees in the God-fearers the opening Paul needed to the pagan world."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom notes Barnabas giving place to the man he had fetched from Tarsus, as John gave way to Peter, both looking only to the common advantage; and he observes that Paul praises his hearers before arguing with them, avoiding the word proselytes as a term of disadvantage."
+    "summary": "Clarke and Wesley note the yearly cycle of the law and the lesson from the prophets, and that anyone might speak afterward, though Paul would observe decency by asking leave."
    }
   ],
   "debates": [
-   "Whether the Scriptures could have been read and the sermon preached in Greek at Antioch: Lightfoot and Clarke doubt it from Strabo's account of the Pisidian languages, while Ellicott calls it absolutely certain from the verbal echoes of the day's lessons",
-   "Whether standing to speak was the Jewish custom (Chrysostom) or the Greek and Roman one, the Jewish being to sit (Robertson)"
+   {
+    "question": "Who were &ldquo;ye that fear God&rdquo;?",
+    "sides": [
+     {
+      "position": "Proselytes of the gate, who had left idolatry and worshipped with the Jews but were not circumcised",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Gentiles who feared God, proselytes or heathens",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "In what language were the law and prophets read at Pisidian Antioch?",
+    "sides": [
+     {
+      "position": "In Hebrew, with an interpreter into the people&rsquo;s tongue",
+      "holders": [
+       "Lightfoot",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "In Greek, the Septuagint being at hand",
+      "holders": [
+       "Clarke (as also likely)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott identifies the exact sabbath of the sermon from the two appointed lessons, both of which Paul quotes, and concludes that he began from what the congregation had just heard read"
+   {
+    "voice": "John Lightfoot",
+    "note": "Asks at length whether the law and prophets were read in Hebrew or in a local tongue in a Pisidian synagogue."
+   }
   ],
   "themes": [
-   "synagogue worship",
-   "Scripture reading",
-   "preaching",
-   "God-fearers",
-   "promise to Israel"
+   "reading of the law and the prophets",
+   "rulers of the synagogue",
+   "word of exhortation",
+   "Paul stood and beckoned",
+   "men of Israel and ye that fear God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -483,8 +745,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -497,7 +759,11 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "range": "17-22",
   "pericope_label": "From the choosing of the fathers to the raising up of David",
@@ -505,47 +771,105 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists the seven nations and the judges by name. Calvin reads the whole preface as proof that Paul brought in nothing new, keeps the harsher reading by which God bore with a stubborn people, and takes the commendation of David not as praise of the man but as a device for lifting the hearers' minds to the Christ whom David figured, the mention of Jesse enlarging the grace."
+    "summary": "Calvin reads the history as the free love of God to Israel, whose election outlasts their failures, and as a lifting of the mind to Christ in David; Gill sees the exodus as nothing short of divine power."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the Greek words, the four hundred and fifty years, Saul&rsquo;s forty years and the composite quotation about David."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot argues from the qualifying word 'about' that the forty years may cover the span between the decree of exclusion and the entry into Canaan, and notes with Clarke that 'the seven nations' was a fixed rabbinic term."
+    "summary": "Poole stresses that Israel owed everything to God&rsquo;s grace alone, and that God may do with his own as he pleases; he sees the demand for a king as a rejection of God&rsquo;s rule."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports Scaliger's name for the chronological crux, treats the two readings of the disputed verb as of equal value, and restricts the praise of David, on Benson's authority, to his public conduct as a ruler. Wesley calls these verses the sum of the Old Testament, includes Samuel's years in Saul's forty, and warns that taking 'a man after God's own heart' for David's whole character is a gross and dangerous mistake."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott identifies Stephen's plan behind the speech, prefers the reading that makes God nurse rather than endure his people, and resolves the four hundred and fifty years by a better text that attaches them to what precedes. Robertson concurs on both readings and on the composite quotation about David. Barnes states the chronological difficulty against the figure in Kings and canvasses the proposed solutions."
+    "summary": "Clarke gives the chronological puzzle of the judges as the crux of chronologers; Wesley limits &ldquo;a man after my own heart&rdquo; to the points in which David did God&rsquo;s will."
    }
   ],
   "debates": [
-   "Whether the disputed verb means that God bore with Israel's manners (Barnes, Calvin) or nursed them as a father carries his child (Ellicott, Robertson), Clarke calling the readings of equal value",
-   "How the four hundred and fifty years are to be reckoned: as the period of the judges, requiring a chronological solution (Barnes, Clarke), or as the interval before them on a better reading (Ellicott, Robertson)",
-   "What 'a man after mine own heart' commends: David's public administration only (Clarke, Wesley) or the figure of Christ in him (Calvin)"
+   {
+    "question": "What is meant by &ldquo;suffered he their manners&rdquo;?",
+    "sides": [
+     {
+      "position": "Bore with their ways in patience, as the older reading has it",
+      "holders": [
+       "Calvin",
+       "Poole (first sense)"
+      ]
+     },
+     {
+      "position": "Cherished or carried them as a nurse or father carries a child, the better manuscripts",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Vincent",
+       "Robertson",
+       "Wesley",
+       "Poole (second sense)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How are the 450 years to be counted?",
+    "sides": [
+     {
+      "position": "From the choice of the fathers to the division of the land, the better manuscripts reading differently",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "JFB",
+       "Clarke (Knatchbull)"
+      ]
+     },
+     {
+      "position": "As the time of the judges themselves, with periods of foreign rule included",
+      "holders": [
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was David a man after God&rsquo;s own heart in everything?",
+    "sides": [
+     {
+      "position": "Only in the respects named, as compared with Saul, and not in the matter of Uriah",
+      "holders": [
+       "Wesley",
+       "Robertson (Hackett)"
+      ]
+     },
+     {
+      "position": "Whom God found and set apart as his servant, whose house leads to Christ",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley states flatly that in the matter of Uriah David was as far from being a man after God's own heart as Saul was, and calls the contrary supposition dangerous",
-   "Robertson observes that Paul names his own tribe with pride while passing over Saul's sin in silence"
+   {
+    "voice": "John Lightfoot",
+    "note": "Treats the Greek of &ldquo;suffered their manners&rdquo; and the Hebrew phrase for the seven nations rather than the sense of the verse."
+   }
   ],
   "themes": [
-   "history of Israel",
-   "textual variants",
-   "chronology",
-   "kingship",
-   "David"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "God of this people chose our fathers",
+   "Egypt and the high arm",
+   "forty years in the wilderness",
+   "seven nations and the land by lot",
+   "judges, Saul, David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -563,8 +887,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -576,7 +900,11 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
    "John Wesley",
+   "Marvin Vincent",
    "Cyril of Jerusalem"
   ],
   "range": "23-27",
@@ -585,46 +913,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill observes the Jewish claim on the title 'men', which they denied to the nations. Calvin grounds the mission in God's bare faithfulness to his own promise, explains why the Baptist's testimony carries weight, treats his question as rebuke rather than doubt, and shows how the objection from Jerusalem's authority could have overthrown the whole sermon had it not been met."
+    "summary": "Calvin reads the promise as free grace, John as a sent herald whose refusal of the Messiah&rsquo;s title strengthens his witness, and the rejection at Jerusalem as an offence Paul turns into proof from the Scriptures."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the seed of David, the baptism of repentance, John&rsquo;s course, and the point of &ldquo;they knew him not.&rdquo;"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole stresses that salvation concerns each hearer, and that the Jerusalem rulers&rsquo; ignorance was a sin because they had the means of knowing Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke would render the address simply 'brethren', and calls the plea of ignorance a gentle excuse for the priests which nevertheless convicts them of not wishing to know God's will. Wesley argues that the Baptist's fame must have reached Pisidia, and finds in the condemnation of an innocent man the proof that the rulers had not understood their own prophets."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes that the Baptist is asked what rather than who he is, and holds that ignorance mitigated the rulers' guilt without removing it. Ellicott judges that the names of Jesus and John were already vaguely known in Pisidia, contrasts the two classes in the audience, and turns the synagogue lectionary into a witness against the hearers at Jerusalem. Barnes admires the tenderness with which the murderers are described and keeps the word of salvation addressed particularly to Jews."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril, marvelling at the same preacher, calls it a wise dispensation of the Spirit that the former persecutor was granted more epistles than the rest, so that the doctrine might stand beyond question."
+    "summary": "Clarke and Wesley note the unbroken line from David and that the Jerusalem leaders&rsquo; condemnation of an innocent man shows they did not understand the prophets they read."
    }
   ],
   "debates": [
-   "To whom the word of salvation is said to be sent: to both Jews and God-fearers together as one audience (Robertson) or particularly to the Jewish people (Barnes)",
-   "How far the ignorance of the rulers excuses them: it is a gentle excuse that still convicts them of unwillingness to know (Clarke), a mitigation of degree only (Robertson), or a charge proved by their own sentence on an innocent man (Wesley)"
+   {
+    "question": "Why does Paul say &ldquo;they knew him not&rdquo; of the Jerusalem rulers?",
+    "sides": [
+     {
+      "position": "To mitigate their crime with wisdom and tenderness, though it was real guilt",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Their ignorance was a sin, not an excuse, since they had the means to know him",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "It answers the objection why the leaders did not believe, and shows the Scriptures fulfilled",
+      "holders": [
+       "Wesley",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott infers from the frequency of pilgrimage that the story of Jesus and of John was already vaguely known in Pisidia, so that Paul speaks as one offering clearness rather than news",
-   "Calvin explains that Christ's death at Jerusalem was itself the strongest objection to the gospel, since to receive one cast out of the temple looked like departing from the Church"
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Is used only for a general remark on the Spirit&rsquo;s ordering of the apostolic letters, nothing on the passage."
+   }
   ],
   "themes": [
-   "promise",
-   "John the Baptist",
-   "testimony",
-   "ignorance",
-   "Jerusalem"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Saviour Jesus of David's seed",
+   "John's baptism of repentance",
+   "I am not he",
+   "word of this salvation",
+   "they knew him not",
+   "voices of the prophets read every sabbath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -642,15 +994,14 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "28": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
@@ -658,7 +1009,12 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "John Chrysostom",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Marvin Vincent"
   ],
   "range": "28-33",
   "pericope_label": "The death of the guiltless, the raising up, and the second psalm",
@@ -666,53 +1022,97 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that the suborned witnesses could not support their charges and that Pilate declared the innocence repeatedly. Calvin grounds the doctrine of justification on that innocence, since a death suffered for a man's own crimes could not satisfy for others; admits the difficulty in saying that the killers buried him, makes the resurrection the ground on which the death can be preached at all, and uses the word 'children' to defend a natural posterity against allegorising interpreters."
+    "summary": "Calvin reads Christ&rsquo;s guiltless death as the satisfaction for sin, and &ldquo;raised up&rdquo; in verse 33 as God&rsquo;s appointing him Messiah; Gill takes the &ldquo;raising up&rdquo; there as his being sent as Saviour and king, and holds that the sonship in Psalm 2 does not harm eternal generation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and JFB explain the trial, the burial, the many days of appearing, the plural &ldquo;our children,&rdquo; and the sonship of Psalm 2:7 as manifested or declared at the resurrection."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry makes the resurrection the great proof of Christ's sonship, since one who had life in himself could not be held by death. Lightfoot supplies the rabbinic discussion bearing on whether the psalm beginning 'why do the heathen rage' was counted separately from the first."
+    "summary": "Poole says Christ was manifested as Son of God at the resurrection, not begun to be so then, and notes that some ancients read &ldquo;this day&rdquo; of the eternal generation; Henry calls the resurrection the great proof of Christ&rsquo;s being Son of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues that God would not raise the dead except on an extraordinary occasion so that the rising proves the innocence, and canvasses the manuscript evidence for 'the first psalm' while rejecting it. Wesley insists that Christ was Son of God from eternity, so that the begetting is a declaration, beautifully dated from the day he seemed born out of the earth anew."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes describes the legal manoeuvre, answers the difficulty about the burial, and takes the sonship in the psalm to be declared by the resurrection. Ellicott traces the shifting accusations, hears in the account of the witnesses a man who had questioned them himself, and prefers the reading 'unto our children'. Robertson notes that Paul knew the innocence before any Gospel was written, treats the variants as a primitive corruption, and distinguishes the raising up of this verse from the resurrection."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril turns the words of the second psalm against those who confess one God but deny that he is the Father of Jesus Christ, and so set themselves against their own prophets."
+    "summary": "Wesley says Christ was Son from eternity and was declared so by the resurrection; Clarke holds that eternal Sonship is irreconcilable to reason."
    }
   ],
   "debates": [
-   "What 'this day have I begotten thee' asserts: a sonship constituted or evidenced by the resurrection (Barnes, Henry) or an eternal sonship publicly declared on that day (Wesley)",
-   "Whether the 'raising up' of the quotation refers to the resurrection at all, Robertson distinguishing it as the sending of Jesus and finding two different raisings in the passage",
-   "How to read the reference to the second psalm, given manuscripts and Hebrew copies in which the first two psalms are one (Clarke, Ellicott, Robertson, with Lightfoot's rabbinic evidence)"
+   {
+    "question": "What does &ldquo;this day have I begotten thee&rdquo; mean?",
+    "sides": [
+     {
+      "position": "A declaring or manifesting, at the resurrection, of a Sonship he already had, as in Romans 1:4",
+      "holders": [
+       "Wesley",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The resurrection as the beginning of his Sonship, so that the text does not prove eternal generation",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The human nature begotten by the Spirit in the virgin&rsquo;s womb, with the resurrection declaring it",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Possibly an eternal day, the eternal generation of the Son",
+      "holders": [
+       "Poole (as some ancients read it)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does &ldquo;raised up Jesus&rdquo; in verse 33 mean the resurrection?",
+    "sides": [
+     {
+      "position": "Yes, the stress is on the again, and the context is the resurrection",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "No, it means raised up to be Messiah and king",
+      "holders": [
+       "Calvin",
+       "Gill (though he allows the resurrection)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin insists that 'children' means natural descendants, against interpreters who dissolve the promise into allegory and so empty the covenant made with Abraham's seed",
-   "Robertson observes that Paul could assert Christ's innocence though no Gospel had yet been written"
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Quotes Psalm 2:7 and Psalm 89 against those who deny the Father is the Father of Jesus; this general polemic is not used here."
+   }
   ],
   "themes": [
-   "innocence",
-   "burial",
-   "resurrection",
-   "witnesses",
-   "sonship"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no cause of death",
+   "they took him down and laid him in a sepulchre",
+   "God raised him from the dead",
+   "seen many days by witnesses",
+   "glad tidings of the promise",
+   "second psalm, this day have I begotten thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -729,8 +1129,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
@@ -744,6 +1144,9 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Cyril of Jerusalem"
   ],
   "range": "34-37",
@@ -752,48 +1155,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill distinguishes the raising up from the raising from the dead, records the variant renderings of the second citation, and describes David's service as government, protection and the promotion of worship. Calvin argues that a resurrection still liable to change would leave a cold hope, that the perpetuity of Christ's life is ours because he rose for our sake, and that the prophecy, fulfilled perfectly in Christ as head, holds also for the members in their measure."
+    "summary": "Calvin and Gill read the resurrection as the proof that Christ lives forever, and Calvin adds that it reaches the members from the Head; Gill reads &ldquo;raised him from the dead&rdquo; as a distinct article after the sending of the eternal Son."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain &ldquo;no more to return to corruption&rdquo; as no more dying, the Isaiah quotation, and Psalm 16:10 as fulfilled bodily in Christ and not in David."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot observes that the phrase comes from the Greek of Isaiah, and that the rabbis themselves understood 'David' there of the Messiah, so that the sure mercies of David are properly the sure mercies of Christ."
+    "summary": "Poole says the sure mercies of David all rest on the everlasting kingdom of the Son of David, which could not be set up unless Christ rose and conquered death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes corruption for the grave rather than putrefaction, and argues from David's undisturbed decay that the psalm can be applied to Jesus only. Wesley reads the sure mercies as blessings solid to every believer which require the resurrection, contrasts David's service to one generation with a ministry to all, and turns the verse into a direct question to the reader about whether he is serving God's will now."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson agree that corruption here means death or the grave, Robertson adding that Christ did not return like Lazarus. Ellicott concedes that the words from Isaiah are not in themselves messianic but become pregnant to a mind full of the prophets, and hears in David's ministry to one generation a contrast with the endless ministry of the Son of Man. Barnes calls the phrase about serving a generation almost unintelligible; Robertson finds three constructions all defensible."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril quotes the psalm under a different number and applies its earlier verses to those who refused Christ and chose Caesar for their king before coming to the promise about corruption."
+    "summary": "Wesley takes the sure mercies as the blessings promised to David in Christ, to every true believer, and Clarke reads &ldquo;corruption&rdquo; as the grave and death."
    }
   ],
   "debates": [
-   "How the promise of the sure mercies bears on the resurrection: because 'David' in the prophet already means the Messiah (Lightfoot, Clarke) or because words not in themselves messianic become so to minds steeped in prophecy (Ellicott), or because the blessings could not otherwise be given (Wesley)",
-   "How to construe the clause about serving one's own generation, which Barnes calls almost unintelligible and Robertson leaves open among three grammatical possibilities"
+   {
+    "question": "What does &ldquo;no more to return to corruption&rdquo; mean?",
+    "sides": [
+     {
+      "position": "That he would die no more, corruption standing for death and the grave",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "That his body did not see decay, as Psalm 16:10 says",
+      "holders": [
+       "Robertson",
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the &ldquo;sure mercies of David&rdquo; a prophecy of the resurrection?",
+    "sides": [
+     {
+      "position": "Not in themselves: Paul&rsquo;s aim is to show that being risen he would not die again",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Yes, since Isaiah speaks of redemption promised to David, which is firm only in Christ&rsquo;s immortal kingdom",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin extends the prophecy beyond its head, holding that what was fulfilled perfectly in Christ takes place in every member according to his measure",
-   "Cyril's citation of this psalm under a different number is a further witness to the variant psalm-numbering discussed at the previous verse"
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes that &ldquo;the sure mercies&rdquo; is taken from the Greek of Isaiah 55:3, and that the blessings flow from the resurrection."
+   }
   ],
   "themes": [
-   "corruption",
-   "resurrection",
-   "sure mercies",
-   "Psalm 16",
-   "service"
+   "no more to return to corruption",
+   "sure mercies of David",
+   "thou shalt not suffer thy Holy One to see corruption",
+   "David fell on sleep",
+   "he whom God raised saw no corruption"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -811,8 +1252,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -938,7 +1379,6 @@
  "42": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
@@ -946,57 +1386,102 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Chrysostom"
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry"
   ],
   "range": "42-43",
   "pericope_label": "The request for a second hearing, and those who followed the apostles",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Chrysostom admires Paul&rsquo;s wisdom in leaving a longing for a second hearing and dropping seeds he did not at once explain."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the copies that omit the clause about the synagogue and asks whether the assembly was dismissed in order or broke up in disorder. Calvin prefers to read the phrase with the Jews, so that the apostles left while the assembly still sat, and is alone in stating plainly that the closing exhortation may run either way, the hearers urging constancy on the preachers or the preachers strengthening the hearers."
+    "summary": "Calvin reads the Gentiles as asking for teaching in the week, and the exhortation to continue in grace as encouraging the apostles for the conflicts ahead; Gill gives the sense of the Sabbath between."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB weigh the manuscripts for who was going out, the sense of &ldquo;the next sabbath,&rdquo; and the proselytes who followed Paul."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry explains the walkout as incensed refusal to hear preaching addressed to themselves rather than to the Gentiles, done by agreement and in contempt. Lightfoot argues that the Greek order favours the rendering by which the apostles besought the Gentiles, and that the departure of offended Jews makes it the likelier sense."
+    "prevalence": "single",
+    "summary": "Henry observes that some Jews went out in contempt while the sermon was going on, and Poole gives three senses of the grace of God in which they were to continue."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke prefers the same rendering as Lightfoot and pictures the apostle turning to better-minded hearers, identifies the departing Jews with the despisers of the prophecy, takes the proselytes for proselytes of the gate, and glosses continuance in grace as crediting the gospel and bringing forth its fruits. Wesley thinks many left before the sermon ended, refers the appointed day to the sabbath between the first and tenth of Tisri, and gives the reason for the exhortation, that trials were at hand."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson hold that the better manuscripts omit 'the Gentiles' altogether, Robertson adding that the received text wrongly makes the Jews hostile from the first when both parties asked for a repetition. Barnes surveys the manuscripts and versions and concludes the true reading may be undeterminable. Ellicott also settles the day as the following sabbath, notes that both classes followed, and supposes the apostles worked at their trade during the week."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom traces the request for a second hearing to Paul's deliberate restraint: he dropped seeds and declined to resolve the questions he had raised, stating the fact of remission without explaining how, so as to leave his hearers wanting more rather than sated."
+    "summary": "Clarke says some Jews believed and were saved while others hardened; Wesley takes the persuasion as an exhortation to adhere to the gospel in the trials at hand."
    }
   ],
   "debates": [
-   "Whether the Gentiles besought the apostles or the apostles besought the Gentiles (Lightfoot and Clarke preferring the latter on the order of the words), or whether the word 'Gentiles' belongs in the text at all (Ellicott, Robertson), with Barnes judging the reading undeterminable",
-   "Who exhorts whom to continue in the grace of God, Calvin allowing that the hearers may be urging constancy on the preachers as readily as the reverse"
+   {
+    "question": "Who asked for the sermon to be repeated?",
+    "sides": [
+     {
+      "position": "Both Jews and Gentiles, as they went out, according to the better manuscripts",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Gentiles, as the Received text has it",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is &ldquo;the next sabbath&rdquo;?",
+    "sides": [
+     {
+      "position": "The sabbath following, as verse 44 fixes it",
+      "holders": [
+       "Vincent",
+       "Ellicott",
+       "Robertson",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The time between, during the week",
+      "holders": [
+       "Wesley",
+       "Clarke (as another sense)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley identifies the appointed day with the sabbath falling between the first and tenth of Tisri, which sits awkwardly beside Ellicott's earlier dating of the sermon to the forty-fourth sabbath of the year",
-   "Ellicott infers from the apostles' trade that they supported themselves by tent-making during the intervening week"
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes that the discourse was held in the forenoon, when the synagogue assembled, and that the Greek of the Gentiles&rsquo; request may be read either way."
+   }
   ],
   "themes": [
-   "preaching",
-   "textual variants",
-   "proselytes",
-   "perseverance",
-   "synagogue"
+   "the Jews going out of the synagogue",
+   "they besought that these words be preached the next sabbath",
+   "many followed Paul and Barnabas",
+   "persuaded them to continue in the grace of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1013,8 +1498,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
@@ -1026,7 +1511,12 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "range": "44-47",
   "pericope_label": "Almost the whole city, the envy of the Jews, and the turn to the Gentiles",
@@ -1034,38 +1524,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill refers the command not to the prophet but to the enlarged commission given after the resurrection. Calvin takes the crowd as proof of unwearied work between the sabbaths while suspecting the hearers were still undecided, states as a rule that the wicked rage more as the light comes nearer, reads the rebuke as a deliberate excommunication reserved for the hopeless, and holds that the prophet's words are addressed to the Son though much that Scripture gives Christ belongs to his ministers as well."
+    "summary": "Calvin reads the crowd as prepared by the week&rsquo;s teaching and reads &ldquo;it was necessary&rdquo; as God&rsquo;s honour to Israel, and Gill sees the words of Christ beginning to be fulfilled in the turn to the Gentiles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the Greek of jealousy and thrusting away, the order Jew first, and the Servant of Isaiah 49:6 as the Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three reasons the word had to be preached to the Jews first: the promise, Christ&rsquo;s command, and Christ&rsquo;s own pattern."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues that conversion comes as much through the private conduct of believers scattered like leaven as through public preaching, and turns their use of Scripture into a rule that no minister should go farther than he can say it is written, with quotations fairly made. Wesley says hinderers must be publicly reproved, catches the irony that men who thought none but themselves worthy pronounced themselves unworthy by refusing, and denies that the turn to the Gentiles ended preaching to Jews elsewhere."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott shows that the synagogue could not have held the crowd and offers two arrangements for it, explains the envy as outrage at seeing Gentiles treated as brethren on the same level rather than as tolerated inferiors, and calls the citation the germ of the argument later developed in Romans. Robertson distinguishes these Jews from the proselytes of the previous verse and blames the rabbis, noting that no such crowds came for them. Barnes explains the word for envy and accounts for the appeal to the Old Testament rather than to the words of Jesus."
+    "summary": "Clarke says private teaching by those who have received the truth spreads it as a leaven; Wesley says Paul and Barnabas turned to the Gentiles at Antioch only, not leaving off preaching to Jews elsewhere."
    }
   ],
   "debates": [
-   "To whom the words of the prophet are addressed: to the Son, with only a derived application to his ministers (Calvin, Wesley), or to the apostles as their commission (Gill, and the sense Robertson gives the command)",
-   "Whether the prophet's words constitute a commission that may be transferred to preachers at all, Calvin conceding much to Christ's ministers while reserving titles proper to his person"
+   {
+    "question": "Why did the Jews of Antioch turn against them?",
+    "sides": [
+     {
+      "position": "Jealousy at the crowds of Gentiles, stirred by the rabbis, and indignation",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Grief that the Gentiles were made equal with the people of God and the treasure of doctrine set at all men&rsquo;s feet",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did &ldquo;we turn to the Gentiles&rdquo; mean?",
+    "sides": [
+     {
+      "position": "A turn made there at Antioch only, not an end of preaching to Jews",
+      "holders": [
+       "Wesley",
+       "Robertson (the Jew first",
+       "will always hold)"
+      ]
+     },
+     {
+      "position": "A last solemn protestation and a crisis, echoing the Lord&rsquo;s words to Paul in the Temple",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke lays down that a preacher must go no farther than he can say 'it is written', and must not produce a detached clause because it happens to suit the system he wishes to establish",
-   "Barnes explains the appeal to Isaiah rather than to Christ's own command by the fact that the hearers acknowledged the prophets but would have scorned a word of Jesus of Nazareth"
-  ],
+  "outliers": [],
   "themes": [
-   "preaching to the Gentiles",
-   "envy",
-   "boldness",
-   "to the Jew first",
-   "Isaiah"
+   "almost the whole city gathered",
+   "jealousy of the crowds",
+   "contradicting and blaspheming",
+   "it was necessary to speak to you first",
+   "we turn to the Gentiles",
+   "a light of the Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1083,8 +1613,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },

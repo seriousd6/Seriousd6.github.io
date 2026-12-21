@@ -1,78 +1,215 @@
 {
  "1": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Lightfoot"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "1-5",
   "pericope_label": "Now about that time Herod the king stretched forth his hands to vex certain of the church. And he killed James the brother of John with the sword. And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.) And when he had apprehended him, he put him in prison, and delivered him to four quaternions of soldiers to keep him; intending after Easter to bring him forth to the people. Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Fix the king exactly, since Herod Agrippa the First was king of Palestine for three years only and no Herod was king again after Herod the Great, so that the title in the text is accurate at this particular moment; fill in the career that made such a man possible, sent to Rome as a boy after his father fell to his grandfather's suspicions and growing up intimate with the future Caligula; argue from the manner of execution, since a Sanhedrin sentence for blasphemy would have been stoning and decapitation shows a civil ruler adopting Roman punishments; illustrate the king's craving for popular favour from the story of his weeping at the law about setting a stranger over Israel; and supply the rabbinic list of the four deaths delivered into the hands of the Sanhedrim."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes the stricter the custody the more wondrous the deliverance, and the time of Herod&rsquo;s persecution."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Attend to the timing rather than the man, noting that the church had enjoyed a short truce and warning the faithful not to expect perpetual rest after one or two conflicts as worn-out soldiers expect a discharge, but to be content if the Lord grants time to recover strength; and distinguish the causes of persecution, since a perverse zeal sometimes drives men to shed innocent blood for their superstitions while the greater part are moved only by private advantage, this king belonging to the second sort."
+    "summary": "Gill and Calvin set Herod&rsquo;s act in the famine year and read the church&rsquo;s prayers as the faithful fighting beside Peter."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the persecution as an assault on the church&rsquo;s leaders met by prayer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent, Scofield and JFB identify Herod Agrippa I, the date, the sword, the quaternions and the passover."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Trace the family connections that place the king &mdash; grandson of Herod the Great, nephew to the Herod who beheaded John, brother to Herodias, father to the Agrippa before whom Paul would later make his defence; note the fulfilment of the word to the sons of Zebedee that they should drink their Lord's cup, one brother going to God first of the apostles and the other last; observe that the number of the apostles was thereby reduced to eleven and never filled up, since the apostles had no successors; and reserve indignation for the rendering of the Passover as Easter, perhaps the most unhappy translation ever made."
+    "summary": "Clarke and Wesley note the form of James&rsquo;s death and the timing, and Clarke criticises the translation Easter."
    }
   ],
   "debates": [
    {
-    "question": "Why was James killed with the sword rather than stoned?",
+    "question": "Why did Herod seize Peter?",
     "sides": [
      {
-      "position": "Because a Sanhedrin sentence for blasphemy would have been stoning; decapitation shows a civil ruler adopting Roman punishments and terrifying the Jews by them",
+      "position": "To please the Jews and gain popularity, not zeal for the law or hatred of the gospel",
       "holders": [
-       "Ellicott"
+       "Calvin",
+       "Ellicott",
+       "Barnes",
+       "Jamieson",
+       "Fausset and Brown"
       ]
      },
      {
-      "position": "Because killing with the sword was itself one of the four deaths delivered into the hands of the Sanhedrim",
+      "position": "To destroy the church&rsquo;s pillars",
       "holders": [
-       "Lightfoot"
+       "Clarke",
+       "Poole"
       ]
      },
      {
-      "position": "Because the Roman procurators were entrusted with authority over life, whether by beheading or by piercing through",
+      "position": "Fear that Peter would flee after James&rsquo;s death",
       "holders": [
-       "Barnes"
+       "Chrysostom"
       ]
      }
     ]
    },
    {
-    "question": "What moved Herod to persecute?",
+    "question": "What does &ldquo;Easter&rdquo; in verse 4 mean?",
     "sides": [
      {
-      "position": "Not zeal for Moses' law nor hatred of the gospel, but private advantage &mdash; he proceeds in cruelty to win the people's favour",
+      "position": "The passover, a translation note only",
       "holders": [
-       "Calvin",
-       "Gill"
+       "Scofield",
+       "Gill",
+       "Ellicott",
+       "Jamieson",
+       "Fausset and Brown",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Asks why the church had not prayed for James, and answers that he was put to death as soon as apprehended."
+   }
+  ],
+  "themes": [
+   "Herod Agrippa I",
+   "James killed with the sword",
+   "Peter imprisoned",
+   "four quaternions of soldiers",
+   "prayer made without ceasing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.03
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "6-11",
+  "pericope_label": "And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison. And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands. And the angel said unto him, Gird thyself, and bind on thy sandals. And so he did. And he saith unto him, Cast thy garment about thee, and follow me. And he went out, and followed him; and wist not that it was true which was done by the angel; but thought he saw a vision. When they were past the first and the second ward, they came unto the iron gate that leadeth unto the city; which opened to them of his own accord: and they went out, and passed on through one street; and forthwith the angel departed from him. And when Peter was come to himself, he said, Now I know of a surety, that the Lord hath sent his angel, and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews.",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes that the angel bid Peter gird himself so that he would know it was no fancy, and Peter&rsquo;s amazement at the gates."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the deliverance as God&rsquo;s work through many straits, the light seen by Peter alone, and the church&rsquo;s prayers heard."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole see the peace of a good conscience and the angel as a ministering spirit for the heirs of salvation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent, Scofield and JFB give the guard, the two chains, the sandals, the watches and the gate."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley explain the chains, the girding and the gate opening of itself."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did Peter think was happening?",
+    "sides": [
+     {
+      "position": "He took it for a vision until he came to himself",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Robertson"
       ]
      },
      {
-      "position": "The ruling policy of his house: political expediency rather than fanatic zeal, sharpened by his sensitivity to popular opinion about his Idumaean descent",
+      "position": "Chrysostom notes the angel&rsquo;s command to gird himself shows it was no fancy",
       "holders": [
-       "Ellicott"
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did God bring him through the gates?",
+    "sides": [
+     {
+      "position": "Through many straits, in order, though God could have carried him away in a moment",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "position": "The need of a ruler holding his appointment from Rome to court a people to whom foreign rule was always unpopular",
+      "position": "By the gate opening of its own accord, with the angel sufficient for the rest",
       "holders": [
-       "Barnes"
+       "Wesley",
+       "Chrysostom"
       ]
      }
     ]
@@ -81,22 +218,391 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "note": "Alone reads the persecution as a lesson about the rhythm of the church’s life, warning the faithful not to expect perpetual rest after one or two conflicts as worn-out soldiers expect a discharge."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone draws from the death of James that the number of the apostles was reduced to eleven and never filled up, since the apostles had no successors; and alone attacks the rendering of the Passover as Easter as perhaps the most unhappy translation ever made."
+    "note": "Asks how the church could seem to pray in vain when the day of execution was at hand, and answers that God ordered the delay."
    }
   ],
   "themes": [
-   "Herod the king",
-   "James killed with the sword",
-   "four quaternions of soldiers"
+   "Peter asleep between two soldiers",
+   "the angel of the Lord",
+   "the chains fall off",
+   "the iron gate opens",
+   "now I know of a surety"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "12-17",
+  "pericope_label": "And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying. And as Peter knocked at the door of the gate, a damsel came to hearken, named Rhoda. And when she knew Peter’s voice, she opened not the gate for gladness, but ran in, and told how Peter stood before the gate. And they said unto her, Thou art mad. But she constantly affirmed that it was even so. Then said they, It is his angel. But Peter continued knocking: and when they had opened the door, and saw him, they were astonished. But he, beckoning unto them with the hand to hold their peace, declared unto them how the Lord had brought him out of the prison. And he said, Go shew these things unto James, and to the brethren. And he departed, and went into another place.",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes Peter&rsquo;s words that the Lord sent his angel and delivered him from the expectation of the people."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin see the prayerful house of Mary, the church&rsquo;s unlooked-for answer, and Calvin gives Scripture&rsquo;s account of angels watching God&rsquo;s people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read Peter&rsquo;s prudence, Rhoda&rsquo;s joy and the guardian-angel opinion as probable but not needful."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the house, the gate, Rhoda, the beckoning and who James was."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley note the Jewish opinion of guardian angels and treat Peter&rsquo;s other place as a retreat from danger."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did the disciples mean by &ldquo;it is his angel&rdquo;?",
+    "sides": [
+     {
+      "position": "A guardian angel, a common Jewish belief that Luke records without endorsing",
+      "holders": [
+       "Robertson",
+       "Wesley",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "A messenger from Peter, or an angel in his likeness, or his departed spirit",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "An angel appointed as his keeper, though Scripture does not promise each person a single one",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where did Peter go in verse 17?",
+    "sides": [
+     {
+      "position": "Some place of privacy, unknown, until the danger passed",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Calvin",
+       "Wesley",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Catholic tradition links his later ministry to Rome, though the verse does not say",
+      "holders": [
+       "Catholic tradition"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Argues that the praying church did not pray without faith but hoped for something else, so that the answer surpassed their desires."
+   }
+  ],
+  "themes": [
+   "Mary's house",
+   "Rhoda at the gate",
+   "thou art mad",
+   "it is his angel",
+   "go show these things to James"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "18-19",
+  "pericope_label": "Now as soon as it was day, there was no small stir among the soldiers, what was become of Peter. And when Herod had sought for him, and found him not, he examined the keepers, and commanded that they should be put to death. And he went down from Judea to Cesarea, and there abode.",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom takes up the problem of God letting the soldiers die and answers that it was not yet the time of judgment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read Herod&rsquo;s inquiry and the keepers&rsquo; fate as an example of blindness resisting the power of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole imagines the soldiers&rsquo; amazement at chains still holding them though Peter was loosed, and notes God&rsquo;s meeting persecutors in the world."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain the watches, the Greek of the examination and Roman penalty, and Herod&rsquo;s move to Caesarea."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the keepers&rsquo; death as Herod&rsquo;s pretence and the wicked suffering in the room of the righteous."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did God let the keepers die?",
+    "sides": [
+     {
+      "position": "It was not yet the time of judgment and the wonder is made manifest by it",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A tyrant&rsquo;s rage and shame, a Roman routine and not special cruelty",
+      "holders": [
+       "Calvin",
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Herod pretended the keepers were negligent so that the Jews would believe it",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Notes Furneaux&rsquo;s suggestion that Manaen rescued Peter, and rejects it since Peter himself ascribes it to the Lord&rsquo;s angel."
+   }
+  ],
+  "themes": [
+   "no small stir",
+   "the keepers examined",
+   "led away to execution",
+   "Herod goes down to Caesarea",
+   "blindness of the persecutor"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "20-23",
+  "pericope_label": "And Herod was highly displeased with them of Tyre and Sidon: but they came with one accord to him, and, having made Blastus the king’s chamberlain their friend, desired peace; because their country was nourished by the king’s country. And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them. And the people gave a shout, saying, It is the voice of a god, and not of a man. And immediately the angel of the Lord smote him, because he gave not God the glory: and he was eaten of worms, and gave up the ghost.",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues from Herod&rsquo;s death that Christ is God, since a man who merely accepted the title suffered such things."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read Herod&rsquo;s pride and death as God&rsquo;s hatred of pride and judgment on the Church&rsquo;s enemies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole see the angel who delivered Peter now destroying Herod, as God&rsquo;s host serving his Church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB set the Tyre and Sidon quarrel, the games in honour of Claudius, and Josephus&rsquo;s parallel account."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley dwell on the silver robe and the withheld glory of God, and Wesley says the persecutor perished while the Gospel grew."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the Tyrians and Sidonians sue for peace?",
+    "sides": [
+     {
+      "position": "Herod cut off their food supply from Palestine, perhaps worsened by the famine",
+      "holders": [
+       "Robertson",
+       "Jamieson",
+       "Fausset and Brown",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The reason for his displeasure is unknown",
+      "holders": [
+       "Clarke",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the crowd&rsquo;s cry?",
+    "sides": [
+     {
+      "position": "A pagan cry, &ldquo;a god&rdquo;, meant by heathen flatterers, not the Supreme Being",
+      "holders": [
+       "Vincent",
+       "Robertson",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Flattery commonly paid to princes, whose commonness only adds guilt",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Observes that the commonness of a wicked custom increases the guilt rather than lessening it."
+   }
+  ],
+  "themes": [
+   "Tyre and Sidon seek peace",
+   "Blastus the chamberlain",
+   "the royal robe",
+   "the voice of a god",
+   "smitten by the angel of the Lord"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -117,548 +623,77 @@
     "checked_by": "self",
     "expansion": 0.04
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "6": {
-  "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
-  "range": "6-11",
-  "pericope_label": "And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison. And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands. And the angel said unto him, Gird thyself, and bind on thy sandals. And so he did. And he saith unto him, Cast thy garment about thee, and follow me. And he went out, and followed him; and wist not that it was true which was done by the angel; but thought he saw a vision. When they were past the first and the second ward, they came unto the iron gate that leadeth unto the city; which opened to them of his own accord: and they went out, and passed on through one street; and forthwith the angel departed from him. And when Peter was come to himself, he said, Now I know of a surety, that the Lord hath sent his angel, and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain the arrangement that makes the prisoner's sleep remarkable, one chain fastened to each of two soldiers lying either side of him while two more kept the door; reject the notion that the light was lightning, since light and splendour commonly accompany heavenly visitors, and observe that the phrase for the angel's sudden standing by is a form used seven times in this writer's Gospel and eight in the Acts and nowhere else; note that the word rendered prison here means properly a dwelling or chamber; and admit that the language about the wards is not clear, while insisting that on any reading the difficulties of escape are made plain."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Say the thing in the fewest words &mdash; easy and void of fear &mdash; and describe the chains by which each arm was bound to a different soldier; then reconstruct the topography of the escape from three walls about the old city and successive gates through them, the prison at the outer wall and the iron gate at the inner, plated over for security as eastern gates still are; and refuse all patience to a rationalising divine who made the angel an illusion and credited the escape to a friendly prefect."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Take the sleep as evidence of what a peaceful conscience can do, since a lively hope and the consolations of the Spirit keep men calm in the full prospect of death, even men who have been most distracted with terrors on that account; and note that God's time to help is when things are brought to the last extremity, so that when he will work salvation for his people every difficulty is overcome and even gates of iron are made to open."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Answer the objection that the prayers of the church came too late, since God often takes his time at the last and farthest point of necessity, and suggest that they prayed less for the apostle's life than that he might be armed with invincible fortitude; and ask why the deliverance was staged at all when God could have carried him away in a moment, answering that he overcomes one strait after another so that the glory of the miracle might be greater, as he made the world in six days not from need of time but to hold us in meditation on his works."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who saw the light in the cell?",
-    "sides": [
-     {
-      "position": "Peter alone, and it would be to him an undoubted proof of divine interposition",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Peter alone, the soldiers sleeping too soundly or being too amazed to perceive anything &mdash; either for his use in the darkness or as a token of the heavenly glory",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "The light corresponds to the glory of the Lord in the nativity narrative, the phrase being identical",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What are the first and second ward?",
-    "sides": [
-     {
-      "position": "Successive gates through three city walls, the prison at the outer and the iron gate at the inner",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Two courtyards passed on the way out from the innermost dungeon",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The prison lay between the inner and outer walls of the city",
-      "holders": [
-       "Lightfoot (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "It is not clear: perhaps single soldiers, perhaps guards beyond the sixteen &mdash; but on any reading the difficulties of escape are plain",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "Alone asks why the escape was staged in successive stages when God could have carried Peter away in a moment, answering that the glory of the miracle is increased by it, as the world was made in six days not from need of time."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone turns aside to attack a rationalising commentator who made the angel an illusion and credited the escape to a friendly prison prefect."
-   }
-  ],
-  "themes": [
-   "Peter was sleeping",
-   "the angel of the Lord",
-   "the iron gate"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.1
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
-  ],
-  "range": "12-17",
-  "pericope_label": "And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying. And as Peter knocked at the door of the gate, a damsel came to hearken, named Rhoda. And when she knew Peter’s voice, she opened not the gate for gladness, but ran in, and told how Peter stood before the gate. And they said unto her, Thou art mad. But she constantly affirmed that it was even so. Then said they, It is his angel. But Peter continued knocking: and when they had opened the door, and saw him, they were astonished. But he, beckoning unto them with the hand to hold their peace, declared unto them how the Lord had brought him out of the prison. And he said, Go shew these things unto James, and to the brethren. And he departed, and went into another place.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Gather what can be inferred about the household &mdash; that Mark was probably converted by Peter, who calls him his son; that he was cousin to Barnabas and so connected with the tribe of Levi; that a house serving as the church's meeting place indicates comparative wealth; and that the absence of any father makes it likely the mother was a widow; take the naming of a slave girl as evidence of the historian's care over details, since opening the door to strangers was commonly a female slave's office; and distinguish the two words used for the entrance, the door itself and the passageway leading from it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Infer the mistress's rare godliness from her house being as it were a certain temple of God, and reason that the brethren must have met in companies at several places in the city, since one house could not hold them all and a single gathering could not have avoided the fear of tumult; and take the brethren to whom the news was to be carried as the apostles and elders rather than the whole church, since the man named would worthily have his fellows in office certified first."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Draw the practical rule that God's providence leaves room for the use of our prudence even where he has undertaken to perform and perfect what he has begun; and remark on the reception of the news, that what we most earnestly wish for we are often most backward to believe, so that men ought always to pray and not to faint, continuing in prayer as long as they are kept waiting for a mercy."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Explain the name of the girl, which means a rose, and note the custom of giving daughters the names of flowers and trees &mdash; a lily, a myrtle, a palm; suppose the door shut for fear of the Jews and the knocking done at an outer gate across the courtyard, which is why she had to go and listen at all; report the Jewish belief in a guardian angel that assumes the likeness of the man it protects, with the stories of Elijah appearing as various rabbins, while allowing that the word may simply mean a messenger; and observe that the apostle here defers to another and that no supremacy for him can be found in it."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did the praying church disbelieve the answer to its prayer?",
-    "sides": [
-     {
-      "position": "It shows with how little faith men pray, since they were overwhelmed at the success of their own petitions and slow to believe the thing sought could be granted",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "They may have prayed in faith without expecting deliverance, asking rather that Peter might be supported and bear a glorious testimony by his death",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "What we most earnestly wish for we are often most backward to believe",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is meant by It is his angel?",
-    "sides": [
-     {
-      "position": "The common Jewish belief that every man has a guardian angel which assumes his likeness when it appears &mdash; a belief the record of a casual utterance cannot be taken to sanction",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The same belief, with the rabbinic stories of Elijah appearing in the likeness of various teachers",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Possibly only a messenger sent from Peter, since the word means a messenger in general",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone builds five separate inferences about Mark’s family out of the mention of his mother’s house &mdash; his conversion by Peter, his kinship to Barnabas, the family’s comparative wealth, his mother’s widowhood, and his identity with the evangelist."
-   },
-   {
-    "voice": "Albert Barnes",
-    "note": "Alone turns the disbelief of the praying church into a reproof of the reader, observing that Christians are often surprised when their prayers are answered and that this shows how little faith they pray with."
-   }
-  ],
-  "themes": [
-   "the house of Mary",
-   "a damsel named Rhoda",
-   "it is his angel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
-   }
-  },
-  "excluded_voices": [
-   "Lightfoot",
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "18": {
-  "voices": [
-   "John Calvin",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Chrysostom"
-  ],
-  "range": "18-19",
-  "pericope_label": "Now as soon as it was day, there was no small stir among the soldiers, what was become of Peter. And when Herod had sought for him, and found him not, he examined the keepers, and commanded that they should be put to death. And he went down from Judea to Cesarea, and there abode.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Describe the exposure of the guards, who were answerable for the prisoner with their lives, and settle the phrase about their fate as half-technical and half-euphemistic, literally that they should be led away, capital punishment being by Roman usage the almost inevitable penalty for letting a prisoner escape &mdash; as the gaoler at Philippi showed when he was on the point of anticipating sentence by suicide; note that this was ordinary Roman routine and no proof of special cruelty; observe that a rigid scrutiny of the guards shows the king had no intention of admitting a miraculous interposition; and add that he went down to the coast for the public games in honour of the emperor."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Raise the question the narrative leaves open, why God should look on quietly while the soldiers are put to death, when it was possible to have rescued them too &mdash; answering that it was not yet the time of judgment when each is rendered his deserts, and that it was not the apostle who put them into the king's hands; then find the king's real grievance in being made ridiculous, as his grandfather had been cut to the heart by the wise men, and note that he had heard under examination that the chains were left behind and the sandals taken."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Read the examination as a judicial proceeding that convicted the judge, since the king could not suspect violence or subtlety, so that on finding the soldiers blameless he was himself compelled to be a witness of a deliverance wrought by God &mdash; an excellent example of blindness, that a man should see so much and be moved so little; and hesitate honestly over what the command was, since the words may mean either that the men were carried off to prison or dragged at once to execution."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "State the ordinary practice, that jailers and watchmen suffered the punishment which should have fallen on the prisoner whose escape they were supposed to have favoured; and confess ignorance where the sources are silent, since how soon the king went down to the coast and how long he stayed there are not known."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why were the soldiers left to die?",
-    "sides": [
-     {
-      "position": "It was not yet the time of judgment when each is rendered his deserts, and it was not Peter who put them into Herod's hands",
-      "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "Capital punishment was the almost inevitable Roman penalty for letting a prisoner escape, and no special cruelty is shown",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Jailers ordinarily suffered the punishment which should have fallen on the prisoner",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Were the keepers executed or imprisoned?",
-    "sides": [
-     {
-      "position": "The words may mean either carried off to prison or dragged at once to execution; the first would be rage mixed with tyranny and shame",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Led away to execution, the phrase being half-technical and half-euphemistic",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Chrysostom",
-    "note": "Alone asks why God permitted the guards to die, and locates the king’s real motive in the humiliation of being made ridiculous rather than in the escape itself."
-   },
-   {
-    "voice": "John Calvin",
-    "note": "Alone reads the judicial examination as convicting the judge, since Herod, finding the soldiers blameless, was compelled to become a witness of the very deliverance he refused to acknowledge."
-   }
-  ],
-  "themes": [
-   "no small stir",
-   "he examined the keepers",
-   "down to Caesarea"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
   }
- },
- "20": {
-  "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Lightfoot"
-  ],
-  "range": "20-23",
-  "pericope_label": "And Herod was highly displeased with them of Tyre and Sidon: but they came with one accord to him, and, having made Blastus the king’s chamberlain their friend, desired peace; because their country was nourished by the king’s country. And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them. And the people gave a shout, saying, It is the voice of a god, and not of a man. And immediately the angel of the Lord smote him, because he gave not God the glory: and he was eaten of worms, and gave up the ghost.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Confess that the cause of the quarrel is unrecorded and that conjecture is useless, since even the historian who narrates the journey passes it over, while allowing that commerce is the likeliest ground; explain what made the cities anxious, that with large populations on narrow strips of territory they depended on imported corn and oil and wine, a relation traceable from the days of Solomon down to the prophet's oracle against Tyre; set the parallel account beside the text and find the two supplementing each other without contradiction, down to the robe of silver tissue and the second day of the festival; and be careful about the stroke, since disease and death are often ascribed to an angel in Scripture so that no miracle need be intended, though a divine judgment certainly is."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Suppose the chamberlain a eunuch with considerable influence over his master, so that reaching the king meant bribing the servant; give the detail of the robe, a garment wrought wholly of silver whose contexture was truly wonderful, worn into the theatre early so that the first rays of the sun struck it; observe that the reconciliation delivered the Christians of those parts from scarcity by the providence of God; and refuse the excuse of custom for the flattery, since the commonness of a wicked custom rather increases than lessens the guilt of it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Make the pride the whole point, since the measure of the king's iniquity was filled up by it and a haughty spirit commonly goes before a fall; and observe that God reckoned with him not merely for putting one apostle to death but for the design and endeavour against another, sinners being called to account for the mischief they would have done as well as for the mischief they did."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Compare the two accounts closely and note that the historian calls him Agrippa throughout where the evangelist calls him Herod, suggesting that Agrippa was his own name while the other was the dynastic title assumed on becoming king; then read the episode as a glass showing both the end prepared for the enemies of the church and how greatly God hates pride, and turn it on the reader &mdash; if pride was punished so sharply in a king whom prosperity had puffed up, what shall become of common men."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What was the quarrel with Tyre and Sidon about?",
-    "sides": [
-     {
-      "position": "Unrecorded, and conjecture is useless, since even Josephus passes it over",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Probably commerce, the cities having perhaps embarrassed the king's regulations",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Probably commercial, since Phoenicia belonged to Syria and Herod had no authority there",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Fear of a prohibition on exports of corn and oil and wine, on which the cities depended for subsistence",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone states plainly that the cause of the quarrel is nowhere recorded and that it is useless to conjecture, having checked the historian who narrates the journey."
-   },
-   {
-    "voice": "John Wesley",
-    "note": "Alone refuses the excuse of custom for the crowd’s flattery, holding that the commonness of a wicked custom rather increases than lessens the guilt of it."
-   }
-  ],
-  "themes": [
-   "Blastus the king’s chamberlain",
-   "the voice of a god",
-   "eaten of worms"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
  },
  "24": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Albert Barnes",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "24-25",
   "pericope_label": "But the word of God grew and multiplied. And Barnabas and Saul returned from Jerusalem, when they had fulfilled their ministry, and took with them John, whose surname was Mark.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Give the plain historical cause of the growth, that the death of the chief persecutor left free scope for the preachers, and call it the reaction from the death of one apostle and the imprisonment of another; then handle the textual difficulty in the last verse, where the likely reading is that they returned from Jerusalem though two great uncials give to Jerusalem, an impossible reading contradicted by what stands on either side of it; note that the aorist participle for taking Mark along does not express action later than the main verb; and identify the ministry fulfilled as the carrying of alms, the same word being used for it as for the relief when the collection was first described."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "State the growth as a general rule with a figure to carry it, that when the tyrant was taken away the church was delivered as out of the jaws of the wolf, and that though the faithful are counted sheep appointed to be slain the church always outlives her enemies; identify the fulfilled ministry as the alms gathered at Antioch after the prophet foretold the famine; and see the shadow already in the man taken along, since he whose mother had just been honourably commended would afterwards be the cause of grievous and dangerous discord between the two who now took him."
+    "summary": "Gill and Calvin see the word growing under persecution and the Church delivered from the wolf&rsquo;s jaws."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the word as seed and says persecutors by pulling down the church build it up."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and JFB read the growth as the sequel to Herod&rsquo;s death and settle the text and the identity of Mark."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Hear agricultural language in the summary, since the two verbs describe corn growing into stalk and ear and then being multiplied in the full ear, so that the sentence probably alludes to the parable of the sower where the seed is the word of God &mdash; and give a reason for the growth, that there was no corruption in the word and that God watered it from on high; then trace the course of the young companion from here to Cyprus and onward until he left the apostles at Perga."
+    "summary": "Clarke finds the word grows because it is God&rsquo;s uncorrupted doctrine, and Wesley names Mark as Mary&rsquo;s son and Barnabas&rsquo;s kin."
    }
   ],
   "debates": [
    {
-    "question": "Is the reading returned from Jerusalem or to Jerusalem?",
+    "question": "Is the Mark who went with them the Evangelist?",
     "sides": [
      {
-      "position": "From Jerusalem is the probable text; to Jerusalem, though given by two great uncials, is an impossible reading contradicted by the surrounding narrative",
+      "position": "Probably the Evangelist, owing his conversion to Peter",
       "holders": [
-       "Robertson"
+       "Ellicott"
       ]
      },
      {
-      "position": "From Jerusalem, and several witnesses supply the destination, unto Antioch, which is certainly right",
+      "position": "Not to be confounded with the second Evangelist",
       "holders": [
-       "Gill"
+       "Jamieson",
+       "Fausset and Brown"
       ]
-     },
+     }
+    ]
+   },
+   {
+    "question": "What was the ministry fulfilled?",
+    "sides": [
      {
-      "position": "From Jerusalem, the ministry fulfilled being the carrying of the alms",
+      "position": "The relief carried to Judea from Antioch",
       "holders": [
+       "Calvin",
+       "Clarke",
+       "Gill",
+       "Poole",
+       "Jamieson",
+       "Fausset and Brown",
        "Barnes",
-       "Calvin"
+       "Ellicott"
       ]
      }
     ]
@@ -666,23 +701,21 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Alone hears the parable of the sower behind the two verbs of the summary, which describe corn growing into stalk and ear and then multiplying in the full ear."
-   },
-   {
-    "voice": "Albert Barnes",
-    "note": "Alone steps back to the shape of the book, observing that from this point the historian records chiefly the labours of Paul and seldom mentions the other apostles again."
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Says Mark is not to be confounded with the second Evangelist, though his uncle was Barnabas and his spiritual father Peter."
    }
   ],
   "themes": [
-   "the word of God grew",
-   "their ministry fulfilled",
-   "John whose surname was Mark"
+   "the word of God grew and multiplied",
+   "the church delivered",
+   "Barnabas and Saul return",
+   "the ministry fulfilled",
+   "John Mark"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -701,7 +734,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.24
    }
   }
  }

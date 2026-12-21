@@ -1,7 +1,11 @@
 {
  "1": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
@@ -13,61 +17,91 @@
   "pericope_label": "News reaches Jerusalem, and Peter is called to account",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reports Peter&rsquo;s coming up to Jerusalem and the charge of those of the circumcision."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin read the contention as the Jews&rsquo; astonishment at the Gentiles&rsquo; reception, and Gill reports Epiphanius on Cerinthus."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole treat the news as the Gentiles&rsquo; reason for joy, and the objection as a defence of the traditions of the elders."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain who the circumcision party were and use the scene to speak of Peter&rsquo;s standing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke argues that the Jerusalem church&rsquo;s calling Peter to account shows they did not hold him a prince of the apostles."
    }
   ],
   "debates": [
-   "Who those of the circumcision were: Calvin argues they cannot be simply the Jews, since all the disciples at Jerusalem were circumcised, and takes them for men who allowed no place in the kingdom to any who had not professed the law; Robertson reports a scholar who confines the phrase to the six brethren who accompanied Peter, rejects that, and reads it as Luke anticipating the later controversy",
-   "What the objection actually was: Robertson holds that they did not object to the preaching but to the entering of the house and the eating, while Ellicott takes the charge as resting on ceremonial uncleanness"
+   {
+    "question": "Who were those of the circumcision?",
+    "sides": [
+     {
+      "position": "The stricter Jewish Christians, the Judaizing party that later insisted on circumcision",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Christians converted from the Jews generally",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Peter&rsquo;s being called to account show about his standing?",
+    "sides": [
+     {
+      "position": "Voices read it against the claims of papal supremacy",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Robertson",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Peter&rsquo;s primacy is a service of unity, and Catholic teaching limits infallibility to definitive teaching on faith and morals",
+      "holders": [
+       "Catholic position"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "The agreement of Barnes, Clarke, Robertson and Henry that Peter's being called to account is itself decisive against any supremacy claimed for him, since men who thought him infallible head of the church would have submitted at once",
-   "Calvin's observation that the thing complained of was not forbidden by the law of God but was a tradition from the fathers, and that Peter does not say so but submits himself to the judgment of the church as one of the flock",
-   "Clarke's report of a long addition in one manuscript, which has Peter travelling towards Jerusalem for some time, confirming the brethren and speaking of the grace of God, before the dispute opens"
+   {
+    "voice": "John Gill",
+    "note": "Reports from Epiphanius that Cerinthus stood at the head of the contention."
+   }
   ],
   "themes": [
-   "the calling of the Gentiles",
-   "Peter and the primacy",
-   "the circumcision party",
-   "table fellowship",
-   "tradition and law"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Lightfoot"
+   "the news from Caesarea",
+   "Peter comes up to Jerusalem",
+   "those of the circumcision",
+   "thou wentest in to men uncircumcised",
+   "the Gentiles receive the word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -85,8 +119,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -97,7 +131,11 @@
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "4-15",
   "pericope_label": "Peter rehearses the vision, the messengers, and the household",
@@ -105,52 +143,88 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sees Peter submitting his case to the brethren and explains that the gospel saves only when joined with God&rsquo;s power."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes Peter&rsquo;s condescension, the six brethren as witnesses, and that after Christ there is no way of salvation but through him."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB compare Peter&rsquo;s account with Acts 10 and the wording of its small changes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke notes Luke&rsquo;s style and the added promise of salvation; Wesley says Peter did not take it ill to be questioned and reads salvation as full Christian salvation."
    }
   ],
   "debates": [
-   "Why the narrative is repeated almost verbatim: Ellicott grants the difficulty and explains it by supposing Luke had the two accounts from two different sets of informants, whose agreement he took for confirmation, while Robertson treats the repetition as a mark of authenticity preserved deliberately",
-   "How to read the phrase rendered nothing doubting: Robertson reports the critical reading, making no distinction, and holds that the change of voice changes the sense, while Ellicott points out that the verb is the same as the one rendered contended two verses earlier"
+   {
+    "question": "What does the new clause &ldquo;thou and all thy house shall be saved&rdquo; add?",
+    "sides": [
+     {
+      "position": "Not in the earlier report of the angel&rsquo;s speech but implied in it, and gives the full promise",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The gospel saves only as joined to God&rsquo;s power, not by the faith of others",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Cornelius was not yet saved in the Christian sense",
+      "holders": [
+       "Robertson",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does Peter&rsquo;s manner of answering bear on papal claims?",
+    "sides": [
+     {
+      "position": "Read against primacy and infallibility",
+      "holders": [
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Peter&rsquo;s primacy is a service of unity, with infallibility only in definitive teaching (Catholic teaching)",
+      "holders": [
+       "Catholic position"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's observation that Peter, guided by the Spirit, raised no debate of the very kind that was now being raised against him, the same Greek verb serving for both",
-   "Barnes's rule drawn from Peter's method, that a plain unvarnished statement of facts disarms prejudice better than angry contention, since opposition commonly rests on exaggerated report",
-   "Robertson's notice that Peter avoids naming Cornelius or his office, and that in mentioning the angel's order for the third time he seems anxious to show he did not go on his own initiative"
+   {
+    "voice": "A.T. Robertson",
+    "note": "Notes the household conversion before household baptism, and Peter&rsquo;s vivid new details such as the sheet coming even to him."
+   }
   ],
   "themes": [
-   "the repetition of the narrative",
-   "the vision at Joppa",
-   "the guidance of the Spirit",
-   "household salvation",
-   "the marks of authenticity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Lightfoot"
+   "Peter rehearses the matter",
+   "the vision retold",
+   "the Spirit bade me go",
+   "the six brethren",
+   "the Spirit fell as on us"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -168,8 +242,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -181,7 +255,10 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "16-18",
   "pericope_label": "The word remembered, the question that ends the debate, and the silence",
@@ -189,51 +266,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin hold that the greater baptism of the Spirit entitles to the lesser of water, and Calvin distinguishes the sign from the reality that only Christ gives."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues that those who have the grace signified by baptism may not be denied the seal, and calls repentance God&rsquo;s gift."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB read Peter&rsquo;s argument from Acts 1:5 and the &ldquo;if&rdquo; of verse 17, and note that the contention was only quieted."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke widens the promise to all believers and Wesley warns church governors against rules that shut out those God has admitted."
    }
   ],
   "debates": [
-   "What the saying about the two baptisms proves: Robertson concludes that water baptism is merely the symbol or picture of the spiritual baptism in the heart, while Calvin, though distinguishing the minister from the author, warns expressly against making baptism a cold spectacle void of all grace of the Spirit",
-   "What the question who was I is a weapon against: Wesley turns it against church governors who lay down rules of communion excluding those God has admitted, while Calvin turns it against those who oppose the baptizing of infants and against magistrates who silence the martyrs",
-   "How willing the acquiescence was: Calvin takes the ceasing to contend as an evident sign of godliness, while Robertson judges it reluctant and Clarke observes that not all were ultimately satisfied, pointing to the later disputes"
+   {
+    "question": "Is the baptism of the Spirit separable from water baptism?",
+    "sides": [
+     {
+      "position": "The greater includes the less, so the Gentiles may not be denied water",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Water is the symbol or picture of the spiritual baptism",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The sacrament joins Christ&rsquo;s work to the minister&rsquo;s sign",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did the circumcision party truly agree with Peter?",
+    "sides": [
+     {
+      "position": "They glorified God, fully satisfied",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Reluctant acquiescence, for the party took it as an exceptional case, and later disputes show this",
+      "holders": [
+       "Robertson",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley's outburst that laying down rules of Christian communion which exclude any whom God has admitted is a bold usurpation on the authority of the supreme Lord of the Church",
-   "Barnes's claim that a powerful revival of religion destroys more erroneous doctrine than all the fierce contentions ever waged for the purity of the church",
-   "Robertson's report of a suggestion that this affair, however skilfully defended, decreased Peter's influence at Jerusalem and helped open the way for the leadership of James",
-   "Ellicott's inference that the formal approval given here left the later Judaisers opposing the very church from which they pretended to derive their authority"
+   {
+    "voice": "John Wesley",
+    "note": "Uses Peter&rsquo;s &ldquo;who was I&rdquo; to warn church governors against rules of communion that exclude those God has admitted."
+   }
   ],
   "themes": [
-   "water and Spirit",
-   "the promise of the Spirit",
-   "withstanding God",
-   "terms of communion",
-   "the church opened to the Gentiles"
+   "John baptized with water",
+   "the like gift",
+   "who was I that I could withstand God",
+   "they held their peace",
+   "repentance unto life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -251,22 +367,26 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "19": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "John Chrysostom"
+   "John Wesley"
   ],
   "range": "19-21",
   "pericope_label": "Scattered by persecution, and the word spoken at Antioch",
@@ -274,68 +394,90 @@
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": [
-     "Chrysostom"
-    ]
+    "summary": "Chrysostom sees the scattering as providence that spread the preaching through the dispersal of the teachers."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin read the success at Antioch as the hand of God&rsquo;s power, and Calvin sees the scattered seed reaching far countries."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole connect Stephen&rsquo;s death, the blood of martyrs as seed, and the planting of the church at Antioch."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB date the scattering, name Antioch, and settle whether the Gentiles or Hellenists were meant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke and Wesley follow the route through Phoenicia, Cyprus and Antioch and the preachers from Cyprus and Cyrene."
    }
   ],
   "debates": [
-   "Whether the word was spoken to Greeks or to Grecian Jews: Clarke and Robertson hold the reading Greeks to be certain, Ellicott finds the manuscripts nearly balanced and decides for Greeks on internal grounds, Barnes and Calvin keep the other reading but expound it of Gentiles all the same, and Henry alone takes it of Hellenist Jews",
-   "What the hand of the Lord with them means: Chrysostom takes it of miracles, Henry expressly prefers the power of grace on the heart because many saw the miracles and were not converted, and Clarke takes it of the energy accompanying the preaching"
+   {
+    "question": "Did the Cyprus and Cyrene preachers speak to Gentile Greeks or to Greek-speaking Jews?",
+    "sides": [
+     {
+      "position": "Gentiles, uncircumcised Greeks, as the true reading and the force of &ldquo;also&rdquo; imply",
+      "holders": [
+       "Robertson",
+       "Calvin",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Grecian Jews (Hellenists)",
+      "holders": [
+       "Scofield",
+       "Vincent (notes the variant)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does &ldquo;the hand of the Lord&rdquo; and &ldquo;turned to the Lord&rdquo; mean?",
+    "sides": [
+     {
+      "position": "The power of God, by whom faith is wrought, not man&rsquo;s will",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "God&rsquo;s approval, and the Lord Jesus placed on a par with Jehovah",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom's remark that had the persecutors made it their express study how best to establish the church they could have done no other thing than this, since they dispersed the teachers",
-   "Robertson's inference from the verse that the hand of the Lord is Jehovah's while the Lord to whom men turned is Jesus, so that the early disciples put Jesus on a par with Jehovah and his deity was no late development read back into the history",
-   "Calvin's rule for how far Christians may flee persecution, namely that they may do so in order to spend what is left of life in spreading the glory of God",
-   "Ellicott's note that one great codex reads Evangelists in this place, an obviously wrong reading which nevertheless tells for Hellenists as the word the transcriber had before him"
+   {
+    "voice": "A.T. Robertson",
+    "note": "Argues the Antioch work probably reached Jerusalem after Peter&rsquo;s defence, which is why Barnabas was sent rather than Peter."
+   }
   ],
   "themes": [
-   "persecution and dispersion",
-   "the founding of the church at Antioch",
-   "a textual crux",
-   "the hand of the Lord",
-   "the deity of Christ"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Lightfoot"
+   "the scattering after Stephen",
+   "Phenice, Cyprus and Antioch",
+   "to the Jews only",
+   "the Greeks also",
+   "the hand of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -353,14 +495,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "22": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
@@ -371,54 +517,94 @@
   "pericope_label": "Barnabas sent to Antioch, and what he found there",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes that Barnabas&rsquo;s exhortation brought still more people to the Lord."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin see the grace of God in the Antioch converts and Calvin gives the apostles the duty of ordering the churches."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole stresses the church&rsquo;s readiness to hear the news and Barnabas&rsquo;s good works."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain why Barnabas was chosen and what &ldquo;good&rdquo; and &ldquo;purpose of heart&rdquo; mean."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke says the converts must use the grace given, which would otherwise be resumed, and places the mother church at Jerusalem."
    }
   ],
   "debates": [
-   "Whether grace once given may be lost: Clarke argues from the exhortation that God gave the grace but they must use it or the gift would be resumed, and denies that any word of Scripture promises an unavoidable recovery from a fall, while Barnes takes the same phrase for a settled plan formed at conversion and Ellicott for the co-operation of the will with grace",
-   "Why Barnabas was chosen: Barnes and Robertson point to his being a Cypriot with friends among the preachers, Ellicott to his known sympathies as the Son of Consolation, and Calvin to the apostles' duty of setting churches in order before Satan could corrupt them"
+   {
+    "question": "Who sent Barnabas, and with what authority?",
+    "sides": [
+     {
+      "position": "The Jerusalem church collectively had power to commission its members",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The apostles bore the burden and so ordered the churches",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A mission of inquiry by those who knew Antioch and the Cyprus preachers",
+      "holders": [
+       "Jamieson",
+       "Fausset and Brown",
+       "Barnes",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Must those who begin well persevere?",
+    "sides": [
+     {
+      "position": "A call to persevere, because faith must take root in the heart; most who profess stand not",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The grace given may be resumed if they do not work together with it",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's warning that Satan, as soon as he sees a gate opened for the gospel, endeavours by all means to corrupt what is sincere, so that the greater a church's gifts the more careful it must be, nothing being easier than to corrupt corn in the blade",
-   "Barnes's observation that Barnabas is praised for no distinguished talents but for piety, with the remark that there is nothing on this earth so mighty as goodness",
-   "Ellicott's suggestion that Luke was the more anxious to record this praise because he had soon to narrate the contention that parted Barnabas from Paul",
-   "Robertson's borrowed judgment that a smaller man than Barnabas would have raised difficulties as to circumcision or baptism"
+   {
+    "voice": "John Gill",
+    "note": "Lists the bishops of Jerusalem through the centuries as evidence that the mother church continued."
+   }
   ],
   "themes": [
-   "the mother church at Jerusalem",
-   "the mission of Barnabas",
-   "perseverance and falling away",
-   "the character of a minister",
-   "joy in another's success"
-  ],
-  "excluded_voices": [
-   "Lightfoot"
+   "tidings to Jerusalem",
+   "Barnabas sent to Antioch",
+   "the grace of God seen",
+   "with purpose of heart cleave to the Lord",
+   "a good man full of the Holy Ghost"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -436,85 +622,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
    "Cyril of Jerusalem"
   ],
   "range": "25-26",
   "pericope_label": "Saul fetched from Tarsus, and the disciples first called Christians",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem recounts Barnabas bringing Paul from Tarsus to Antioch as a fellow labourer."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin read Barnabas&rsquo;s seeking Saul as humility and church order, and Calvin answers Roman claims from the glory of Antioch."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole make the name Christian a mark of Christ&rsquo;s disciples and of unction, given by divine authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB weigh who gave the name and what the Greek verb means."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Cyril"
-    ]
+    "summary": "Clarke reasons Saul&rsquo;s fitness and argues the name came by divine appointment; Wesley notes the earlier names Nazarenes and Galileans."
    }
   ],
   "debates": [
-   "Who gave the name Christian: Clarke argues from the verb, which in the New Testament means to name by divine direction, that the name is from God and was probably given through Saul and Barnabas, while Barnes grants that sense is the commonest and yet inclines to the Gentiles having given it, and Robertson holds that the Gentiles must have given it since the Jews would not use the word Christ of them"
+   {
+    "question": "Who gave the name Christian?",
+    "sides": [
+     {
+      "position": "By divine appointment, through Saul and Barnabas",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "By the Gentiles, as a distinctive title and not necessarily mockery",
+      "holders": [
+       "Vincent",
+       "Robertson",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Antioch&rsquo;s honour imply for other churches?",
+    "sides": [
+     {
+      "position": "Antioch&rsquo;s title shows that no one city&rsquo;s standing is permanent, against Roman claims (Calvin)",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Catholic teaching: Rome&rsquo;s primacy rests on Peter and Paul, not on being the first church",
+      "holders": [
+       "Catholic position"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's tracing of the name beyond the verse, to the tradition that the first bishop of Antioch coined it, to his successor forming from it the word Christianity as against Judaism, and to the heathen misspelling that made it come from a word meaning good, which the Christians accepted as an unconscious witness",
-   "Barnes's observation that the name soon became a term of reproach and has usually been so since among the wicked and the gay, though it is the most honourable appellation that can be conferred on a mortal",
-   "Henry's turning of the name into an examination, that multitudes take it to whom it does not rightly belong, and that the name without the reality will only add to our guilt"
+   {
+    "voice": "John Calvin",
+    "note": "Uses the glory of Antioch to answer the Pope&rsquo;s claim that Rome is the mother and head of all churches."
+   }
   ],
   "themes": [
-   "the fetching of Saul",
-   "the name Christian",
-   "disciples and brethren",
-   "profession and reality",
-   "the church at Antioch"
+   "Barnabas seeks Saul at Tarsus",
+   "a whole year at Antioch",
+   "disciples first called Christians",
+   "divine appointment of the name",
+   "church order and peace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -532,21 +744,25 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "27": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "27-28",
   "pericope_label": "Prophets come down from Jerusalem, and Agabus foretells the dearth",
@@ -554,61 +770,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin hold that Agabus spoke by the Spirit and Calvin commends the Antioch church&rsquo;s unasked charity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Henry and Poole treat the prophets as Christ&rsquo;s gift to the Church and the foretelling as God&rsquo;s provision, as with Joseph in Egypt."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB define prophets, name Agabus, and date the famine under Claudius."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke and Wesley settle the sense of the whole world and the standing of the prophets."
    }
   ],
   "debates": [
-   "What prophet means here: Barnes and Clarke both allow that the word often means no more than a teacher, but hold that these men were under divine inspiration and that Agabus at least foretold events",
-   "How far the dearth reached: Ellicott, Wesley and Robertson all take the phrase for the Roman empire rather than the globe, Robertson calling it a common hyperbole and noting that Josephus appears to restrict the famine to Palestine"
+   {
+    "question": "What did &ldquo;all the world&rdquo; mean?",
+    "sides": [
+     {
+      "position": "The whole Roman empire",
+      "holders": [
+       "Wesley",
+       "Jamieson",
+       "Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Probably Judea, though the phrase can mean the whole empire",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were New Testament prophets only foretellers?",
+    "sides": [
+     {
+      "position": "Inspired teachers who sometimes foretold",
+      "holders": [
+       "Jamieson",
+       "Fausset and Brown",
+       "Robertson",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "With the gift here to foretell things to come",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's remark that Jerusalem, infamous for killing the prophets and abusing them, is now justly deprived of them, and that the best understanding of scripture predictions is got in the way of obedience to scripture instructions",
-   "Barnes's list of four famines under Claudius, and Clarke's narrowing of the date by an editor's note that fixes it to the emperor's fourth consulship against an earlier scholar's dating",
-   "Calvin's list of reasons why God foretells his judgments, ending with the observation that the profit of this prophecy appears in the text itself, since it pricked the men of Antioch forward to relieve their brethren",
-   "Calvin's report from the Roman historians that crusts were thrown at the emperor's head in the market, and that his fear of stoning made him careful ever after to provide victual"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests the prophets from Jerusalem belonged to the Seventy, who symbolised the Gentile mission."
+   }
   ],
   "themes": [
-   "the prophetic office",
-   "Agabus",
-   "the famine under Claudius",
-   "the reach of a prophecy",
-   "why judgments are foretold"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Lightfoot"
+   "prophets from Jerusalem",
+   "Agabus foretells",
+   "a great dearth",
+   "the reign of Claudius",
+   "by the Spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -626,8 +866,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -639,7 +879,10 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "29-30",
   "pericope_label": "The relief sent to Judea by the hands of Barnabas and Saul",
@@ -647,49 +890,101 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill and Calvin read the relief as gratitude for the gospel received and as sent through chosen elders under whom the deacons served."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole makes the measure of giving what each is able and notes the poverty of the Judean believers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB explain &ldquo;according to his ability&rdquo;, the ministration, the elders and the visit&rsquo;s date."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Clarke and Wesley give the motive as gratitude and as proof of the reality of conversion."
    }
   ],
   "debates": [
-   "Who the elders were to whom the money was sent: Barnes doubts that an office is meant at all and inclines to the aged and prudent members of the church, expressly rejecting Calvin's view that the apostles are intended, while Clarke inclines to the deacons and reports a threefold division of the primitive disciples",
-   "Why Judea alone was relieved when the famine was general: Calvin gives three reasons from its particular distress, but rests the case on gratitude, that those should reap earthly things who have sown spiritual things"
+   {
+    "question": "Who were the elders who received the relief?",
+    "sides": [
+     {
+      "position": "Officers of the church, the apostles chief among them",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Those who governed, with elders and bishops interchangeable in the Gentile churches",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Aged and experienced members, without respect to office",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The first believers or deacons",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Governors of the churches in Judea, the apostles being absent",
+      "holders": [
+       "Poole",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does this verse show of church order?",
+    "sides": [
+     {
+      "position": "Catholic and Orthodox churches hold the threefold ministry of bishop, priest and deacon to be of apostolic origin",
+      "holders": [
+       "Catholic and Orthodox position"
+      ]
+     },
+     {
+      "position": "Many Protestants take elder and bishop as one office",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's observation that this was the beginning of the collection for the poor saints at Jerusalem which afterwards filled so much of the apostle's labours and which he regarded as a bond of union between the Jewish and Gentile sections of the church",
-   "Calvin's rule that each should consider how much is granted him, so that a poor man may have a liberal mind and a small gift be counted a fat and gorgeous sacrifice, with his inference from the word for ministration that rich men are given abundance on condition of being the ministers of the poor",
-   "Clarke's dry historical note that the community of goods had by this time ceased"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the elders as the governors of the Church with the apostles chief, and the deacons as under them."
+   }
   ],
   "themes": [
-   "famine relief",
-   "gratitude for spiritual mercies",
-   "voluntary giving",
-   "the office of elder",
-   "Jew and Gentile in one church"
+   "the disciples determine to send relief",
+   "according to ability",
+   "the brethren in Judea",
+   "by the hands of Barnabas and Saul",
+   "to the elders"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -707,8 +1002,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  }
