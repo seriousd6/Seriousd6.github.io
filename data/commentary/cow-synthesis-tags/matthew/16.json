@@ -1,85 +1,59 @@
 {
   "1": {
     "voices": [
-      "A.T. Robertson",
       "Origen",
       "Matthew Henry",
+      "Matthew Poole",
       "John Gill",
       "Charles Ellicott",
-      "Albert Barnes",
-      "John Wesley",
+      "A.T. Robertson",
       "Remigius",
+      "John Wesley",
+      "Albert Barnes",
+      "Chrysostom",
       "John Calvin",
+      "Jerome",
       "Hilary"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson notes that this is the first time the two parties appear in combination, and makes the alliance the point: they disliked each other exceedingly, but…; Ellicott finds the presence of the second sect genuinely noticeable, since they appear nowhere else in the Galilean ministry, and…"
-      },
-      {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen presses the same oddity harder, since the disagreement between them ran to the most essential truths — the Pharisees championing the resurrection of the dead…"
+        "summary": "Origen: the two parties differ on the resurrection yet agree to tempt Jesus."
       },
       {
-        "school": "puritan-evangelical",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Henry says the same from the other end: men at variance among themselves were unanimous in opposing Christ, because his doctrine equally overthrew the Sadducees’ denial…"
+        "summary": "Chrysostom: anger deserved, yet he pities them; they asked not to believe but to lay hold of him."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill locates the deputation, not from Jerusalem this time but from the neighbouring places, Galilean Sadducees and Pharisees of the sort the Mishnah mentions; Calvin conjectures from Mark that this was a last resource after they had been beaten in argument, obstinate men being accustomed, when…"
+        "summary": "Gill, Poole and Calvin: an insincere demand after many signs; no sign would convince them."
       },
       {
-        "school": "wesleyan-arminian",
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Wesley suggests a test behind the choice, that such a sign they imagined Satan could not counterfeit"
+        "summary": "Henry: they chose their own sign and despised the signs that healed the sick."
       },
       {
-        "school": "latin-fathers",
+        "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Remigius calls the request a wondrous blindness, since they asked for a sign from heaven as though what they were already looking at were not signs; Hilary reads the departure at the end of the exchange as a verdict: we do not read here, as we do elsewhere, that he sent the…"
+        "summary": "Ellicott, Robertson, Barnes and Gill: who the two parties were and what sign they had in mind."
       }
     ],
-    "debates": [
-      {
-        "question": "Are the weather-sayings of vv.2-3 original to Matthew?",
-        "sides": [
-          {
-            "position": "Doubtful / likely not original (absent from Aleph, B)",
-            "holders": [
-              "Robertson",
-              "Westcott-Hort (bracketed)"
-            ]
-          },
-          {
-            "position": "Genuine, the omission being a later difficulty",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Dwells on the hostile alliance, likening it to Herod and Pilate uniting to destroy Jesus."
-      }
-    ],
+    "debates": [],
+    "outliers": [],
     "themes": [
       "sign from heaven",
+      "testing Jesus",
       "Pharisees and Sadducees",
-      "two advents",
-      "unbelief judged"
+      "unbelief"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -98,52 +72,442 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.12
+        "expansion": 0.06
       }
     }
   },
   "2": {
     "voices": [
-      "Albert Barnes",
-      "A.T. Robertson",
-      "John Calvin",
       "Charles Ellicott",
-      "Jerome",
-      "Adam Clarke"
+      "A.T. Robertson",
+      "John Gill",
+      "Adam Clarke",
+      "Marvin Vincent",
+      "John Lightfoot",
+      "Matthew Poole",
+      "John Wesley",
+      "John Calvin",
+      "Chrysostom"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes paraphrases the answer as an argument from their own habits: you have indications by which you judge the weather, and evidence in the redness of…; Robertson glosses the word for fair weather as an old poetic compound formed on the name of the ruler of the air and giver of good…; Ellicott…"
+        "prevalence": "majority",
+        "summary": "Ellicott, Robertson, Gill, Vincent and Lightfoot: the manuscripts, the weather lore and the dull eye for the Messiah's time."
       },
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin calls the comparison beautiful and highly appropriate: the aspect of the sky is changeable, so that a storm sometimes rises unexpectedly and fair weather springs…"
+        "prevalence": "several",
+        "summary": "Poole, Gill and Calvin: the fulfilled marks of the Messiah; they were blinded by wilful malice."
       },
       {
-        "school": "latin-fathers",
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: the signs show it is the time of the Messiah."
+      },
+      {
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Jerome had met the difficulty long before, reporting that it is not found in most copies of the Greek text while holding the sense clear enough…"
+        "summary": "Chrysostom: signs on earth now, signs in the heavens at the second coming."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Are these verses part of Matthew's text?",
+        "sides": [
+          {
+            "position": "Probably original, omitted by copyists",
+            "holders": [
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Doubtful, as the best manuscripts omit them",
+            "holders": [
+              "Robertson"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "signs of the times",
+      "fulfilled prophecy",
+      "willing blindness",
+      "hypocrisy"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.43
+      }
+    }
+  },
+  "3": {
+    "voices": [
+      "John Gill",
+      "John Lightfoot",
+      "John Calvin",
+      "A.T. Robertson",
+      "Marvin Vincent",
+      "Adam Clarke",
+      "John Wesley",
+      "Chrysostom"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Calvin: hypocrisy and willing indifference; the Scriptures and the signs of the Messiah ignored."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Lightfoot, Robertson, Vincent and Clarke: the weather lore and the words used."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Calvin and Clarke both turn the comparison into an indictment"
+        "summary": "Wesley: the signs show this is the time of the Messiah."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: a physician now, a judge then."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "weather-signs",
-      "reading the times",
-      "voluntary blindness"
+      "signs of the times",
+      "hypocrisy",
+      "willing indifference",
+      "coming of the Messiah"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.4
+      }
+    }
+  },
+  "4": {
+    "voices": [
+      "A.T. Robertson",
+      "John Calvin",
+      "Matthew Poole",
+      "Charles Ellicott",
+      "Adam Clarke",
+      "John Wesley",
+      "Origen",
+      "John Gill"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Robertson, Ellicott and Gill: the same words as Matthew 12:39; Mark's more absolute refusal."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin and Poole: provoking God; Jonah as type of Christ; the Gospel heard everywhere."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: the sign of Jonah is itself a sign from heaven, the resurrection."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: spiritual adultery; sign upon sign."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "sign of Jonah",
+      "resurrection",
+      "adulterous generation",
+      "unbelief"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.18
+      }
+    }
+  },
+  "5": {
+    "voices": [
+      "Albert Barnes",
+      "John Gill",
+      "Charles Ellicott",
+      "A.T. Robertson",
+      "Matthew Henry",
+      "Remigius",
+      "Chrysostom",
+      "John Calvin",
+      "Hilary",
+      "Jerome",
+      "Origen"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Barnes, Gill, Ellicott and Robertson: the crossing and the forgotten bread."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: why the warning is given through the forgotten bread."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "several",
+        "summary": "Jerome, Hilary and Remigius: the leaven as heresy and the bread as true teaching."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: the crossing from material to spiritual; Christ the living bread."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Calvin: the human mind inclines to vanity, so the warning was needed."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: disciples are least guarded against pretenders to devotion and to free inquiry."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "leaven",
+      "forgotten bread",
+      "false teaching",
+      "warning"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.1
+      }
+    }
+  },
+  "6": {
+    "voices": [
+      "John Wesley",
+      "Adam Clarke",
+      "John Gill",
+      "Matthew Poole",
+      "Charles Ellicott",
+      "John Lightfoot",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Gill, Ellicott and Lightfoot: the content of the two parties' teaching and why the disciples misread leaven."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: false doctrine spreads in the soul as leaven in meal."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Poole: justification by works and the binding tradition against the Sadducees' denial of resurrection."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: the principles were souring, swelling and spreading."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Why does Mark say Herod?",
+        "sides": [
+          {
+            "position": "Christ warned against all three, or Herodians were mostly Sadducees",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "Mark preserves the form spoken; Matthew substitutes the better known Sadducees",
+            "holders": [
+              "Ellicott"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "leaven",
+      "hypocrisy",
+      "false doctrine",
+      "Herod"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.63
+      }
+    }
+  },
+  "7": {
+    "voices": [
+      "John Gill",
+      "A.T. Robertson",
+      "John Wesley",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Matthew Henry",
+      "Albert Barnes",
+      "John Lightfoot",
+      "Origen",
+      "Remigius"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Gill, Robertson, Ellicott, Barnes and Lightfoot: the Jewish rules about bread and leaven; the Greek."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: reasonings of the heart; Christ's knowledge of them shows his divinity."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: several guesses at what they thought the Lord meant."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke and Wesley: body's needs seen at once, the soul's rarely."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "misunderstanding",
+      "leaven",
+      "little faith",
+      "Christ's knowledge"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -166,401 +530,57 @@
       }
     }
   },
-  "3": {
-    "voices": [
-      "Adam Clarke",
-      "A.T. Robertson",
-      "John Gill",
-      "John Lightfoot",
-      "John Calvin",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke observes that these signs were watched in much the same way among the Romans and most other peoples, and quotes the lines from the Georgics…; Wesley says only what the signs were: those which evidently show that this is the time of the Messiah"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson glosses the word for lowring as a sky covered with cloud, a word used also of a gloomy countenance — of the rich young ruler…; Lightfoot supplies a rabbinic instance of the same curiosity about the seasons of the heavens and the temper of the air"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill describes the daily habit plainly, rising in the morning and taking a survey of the heavens; Calvin explains the name the questioners are given"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "signs of the times",
-      "Jewish weather-lore",
-      "ingratitude",
-      "day-spring"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.47
-      }
-    }
-  },
-  "4": {
-    "voices": [
-      "A.T. Robertson",
-      "John Gill",
-      "Albert Barnes",
-      "Charles Ellicott",
-      "Adam Clarke",
-      "John Wesley",
-      "John Calvin",
-      "Origen"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson records that the words are the same as those used four chapters earlier, with only the title of the prophet added, and calls it a…; Barnes brings in Mark’s detail that he sighed deeply in spirit, and reads feeling into it: the reply was not made without emotion, the speaker being…;…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill says the same thing without the term, that he says here what he had said to the Pharisees on a like occasion; Calvin draws a distinction the others pass over: they are not condemned merely for demanding a sign, since the Lord sometimes permitted his people to do…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke explains the charge of adultery from the standing figure of the Scriptures, where the people are married to the Most High and, like a disloyal…; Wesley compresses the whole diagnosis: they would seek no further sign did not their wickedness, their love of the world which is spiritual…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen answers the demand on its own terms, which the rest leave alone"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Reads the soul as wife of the law-husband (Romans 7); the abandoned law makes them adulterous; Jonah's sign is heavenly."
-      }
-    ],
-    "themes": [
-      "sign of Jonah",
-      "spiritual adultery",
-      "tempting God",
-      "resurrection"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.5
-      }
-    }
-  },
-  "5": {
-    "voices": [
-      "Albert Barnes",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "A.T. Robertson",
-      "John Gill",
-      "Matthew Henry",
-      "Remigius",
-      "Origen",
-      "Chrysostom",
-      "Gloss",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes and Clarke fix the crossing: the exchange with the Pharisees had taken place on the east of the sea of Galilee, and they crossed again…; Ellicott prefers the plain past, that they forgot, and brings in Mark’s precision that they had but one loaf with them;; Robertson guesses at the hurry…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Barnes and Clarke fix the crossing: the exchange with the Pharisees had taken place on the east of the sea of Galilee, and they crossed again…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill places the moment of recollection either in the ship or on the way up from the shore; Calvin sets out how crowded the danger was: the Pharisees had come, the Sadducees joined them, and apart from both stood Herod, a very wicked man…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry hopes their minds and memories were filled with better things, and remarks that Christ’s disciples are often men with no great forecast for the world"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Remigius makes it a positive virtue: they were bound to their Master with so great affection that they were unwilling to part from him for even…; Gloss ties the warning to the departure just recorded, that as the Lord had left the Pharisees on account of their unbelief he now teaches his…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen reads the forgetting as a figure of the crossing itself"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom presses the question why the warning took the form it did, rather than saying plainly, take heed of the doctrine of the Pharisees"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Reads the crossing to 'the other side' as the soul's passage from sensible to intellectual things."
-      }
-    ],
-    "themes": [
-      "leaven",
-      "false doctrine",
-      "little faith",
-      "unleavened sincerity"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.12
-      }
-    }
-  },
-  "6": {
-    "voices": [
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Wesley",
-      "John Lightfoot",
-      "Jerome",
-      "Hilary",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes explains the figure by how leaven actually behaves: it passes through the flour and sets it fermenting, secretly and silently but certainly, so that nobody…; Lightfoot explains why the disciples took the word literally, and gives two reasons; Ellicott notes that Mark reports the saying…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke puts it as a rule about creeds: bad doctrines act in the soul as leaven does in meal, assimilating the whole spirit to their own…; Wesley calls the figure elegant for the same reason, that false doctrine spreads in the soul, or in the Church, as leaven spreads in meal"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Jerome turns the warning into a positive instruction and then widens it; Hilary gives the admonition a different direction: the Apostles are warned not to be partakers in the doctrine of the Jews, since the works of the…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "leaven",
-      "Pharisees and Sadducees",
-      "false doctrine"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.61
-      }
-    }
-  },
-  "7": {
-    "voices": [
-      "A.T. Robertson",
-      "John Lightfoot",
-      "Adam Clarke",
-      "John Gill",
-      "Charles Ellicott",
-      "Origen"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson calls the scene pathetic, the almost jejune inability of the disciples to take a parabolic warning after the collision with both parties that had happened…; Lightfoot, repeats that the term for leaven was rarely used among the Jews of doctrine, so the meaning did not immediately reach…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke, following Lightfoot, repeats that the term for leaven was rarely used among the Jews of doctrine, so the meaning did not immediately reach them —…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill allows two accounts of the perplexity: either they could not see what the caution meant and why it was given, or they were anxiously concerned…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen reads the rebuke as falling on thought alone, and draws a general rule from it"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Develops a doctrine of inward sin (adultery, theft, false witness 'in the heart only') from the rebuke on inward reasoning."
-      }
-    ],
-    "themes": [
-      "little faith",
-      "inward reasoning",
-      "carnal misunderstanding"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.7
-      }
-    }
-  },
   "8": {
     "voices": [
       "John Gill",
-      "Adam Clarke",
-      "Charles Ellicott",
+      "Origen",
       "John Wesley",
-      "Chrysostom",
+      "Charles Ellicott",
       "John Calvin",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Adam Clarke",
       "A.T. Robertson"
     ],
     "schools": [
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill makes the point that nothing was overheard: the debates were known by omniscience, the doubts and unbelief and anxious solicitude of their minds along with…; Calvin says, but they are forgetful of a favour lately received and do not consider that the remedy is in their Master’s own power"
+        "summary": "Calvin and Poole: ingratitude and forgetfulness of God's gifts as unbelief; ignorance, unbelief and forgetfulness."
       },
       {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke adds a textual note, that the pronoun after the verb is wanting in a long list of manuscripts and in the Syriac, Armenian, Ethiopic and…; Wesley turns the question into its own answer — why be troubled about this, when a word would supply them if need required"
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: not their forecast but their little faith; they had the Fountain."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Ellicott is careful about what is being reproved; Robertson counts four pungent questions about intellectual dulness in the verses that follow, and remarks that every teacher recognises this strain upon the patience of the…"
+        "summary": "Ellicott, Gill and Robertson: faith aided by memory; the Lord's knowledge of their thoughts."
       },
       {
-        "school": "eastern-antiochene",
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke and Wesley: degrees of faith; the Lord able to supply by a word."
+      },
+      {
+        "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Chrysostom asks why the rebuke comes now rather than earlier, since the question where so much bread was to be had in the wilderness looked the…"
+        "summary": "Origen: Christ's knowledge of hearts is beyond human power."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
       "little faith",
-      "Christ's omniscience",
-      "memory and faith",
-      "ingratitude"
+      "memory of God's gifts",
+      "anxiety about bread",
+      "Christ's divinity"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -579,56 +599,61 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.71
+        "expansion": 0.39
       }
     }
   },
   "9": {
     "voices": [
       "John Gill",
+      "C.I. Scofield",
       "A.T. Robertson",
       "Adam Clarke",
-      "Chrysostom",
-      "Matthew Henry"
+      "Matthew Poole",
+      "Matthew Henry",
+      "John Calvin",
+      "Charles Ellicott",
+      "Origen"
     ],
     "schools": [
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill allows two things that might be meant by understanding here: either the sense of the advice just given, or, as he prefers, the almighty power…"
-      },
-      {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Robertson observes that the two miracles are kept distinct even in the vocabulary, a different word being used for the baskets of the five thousand from…"
+        "prevalence": "several",
+        "summary": "Gill, Scofield and Robertson: the two miracles and the two kinds of basket."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke cannot get past the improbability of the lapse"
+        "summary": "Clarke: men forget mercies, so God lets them be in want and then supplies."
       },
       {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom notices the manner rather than the matter"
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Poole and Calvin: faith keeps God's gifts in memory; forgetting is unbelief."
       },
       {
         "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Henry makes the same observation about what is NOT rebuked"
+        "summary": "Henry: the baskets as memorials; the meat of the body was meat for faith."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: they needed no leaven of the Pharisees, having received loaves from him."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "memory of miracles",
-      "providence",
-      "forgetfulness"
+      "feeding of the five thousand",
+      "memory of God's gifts",
+      "unbelief",
+      "baskets"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -654,48 +679,53 @@
   "10": {
     "voices": [
       "John Gill",
+      "C.I. Scofield",
       "A.T. Robertson",
+      "Matthew Poole",
       "Chrysostom",
+      "Jerome",
       "Origen",
       "Matthew Henry"
     ],
     "schools": [
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill supplies the plain sense: have you forgotten the other miracle, done only a very little while ago, when four thousand men besides women and children…"
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Gill, Scofield and Robertson: the second miracle and the two kinds of basket."
       },
       {
-        "school": "grammatical-historical",
+        "school": "reformed",
         "prevalence": "single",
-        "summary": "Robertson adds that the second feeding keeps its own vocabulary, the word for these baskets differing from the word used of the earlier ones, so that…"
+        "summary": "Poole: ignorance, unbelief and forgetfulness after both miracles."
       },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom measures the effect of the reproof instead of its content"
+        "summary": "Chrysostom: why the rebuke came now and why it was mild."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Jerome: the loaves signify true and uncorrupt doctrine."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen identifies what the leaven was that made the warning necessary at the crossing"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry closes the episode with a distinction worth the two verses it takes"
+        "summary": "Origen: with Jesus present we need not eat the forbidden leaven."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
       "feeding of the four thousand",
-      "double proof"
+      "baskets",
+      "unbelief",
+      "true doctrine"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -714,56 +744,65 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 7.94
+        "expansion": 5.11
       }
     }
   },
   "11": {
     "voices": [
-      "Origen",
-      "Charles Ellicott",
       "John Gill",
       "John Wesley",
-      "Adam Clarke"
+      "Charles Ellicott",
+      "Adam Clarke",
+      "Matthew Henry",
+      "Origen",
+      "Jerome",
+      "Chrysostom"
     ],
     "schools": [
       {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen describes what the question does for men caught by an ambiguity"
-      },
-      {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott makes the reticence deliberate: true to his method of education he does not interpret the parable himself but is content to suggest the train of…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill paraphrases the exasperation without softening it: that you should be so senseless and void of thought, after such instances, as to imagine I concerned myself…"
+        "prevalence": "several",
+        "summary": "Gill, Ellicott and Wesley: the figure of leaven; the Lord leads them to the sense."
       },
       {
         "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley supplies the elliptical sense of the opening words, that besides all this they do not understand that bread was never what the leaven of the…; Clarke locates the fault and then names what was finally grasped"
+        "prevalence": "single",
+        "summary": "Clarke: ignorance comes of unimproved advantages."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: the disciples' slowness in divine things; his meat was to do the Father's will."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: figurative reading; Christ's knowledge of hearts shows his divinity."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: the rebuke freed them from Jewish observances about food."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Jerome: heresy as leaven that brings the whole mixture to its own flavour."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Reads the abiding presence of Christ (Matthew 28:20) as the believer's bread against the forbidden leaven."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "teaching by parable",
-      "memory quickening faith",
-      "abiding presence"
+      "leaven",
+      "parable",
+      "understanding",
+      "Christ's divinity"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -782,7 +821,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.78
+        "expansion": 0.5
       }
     }
   },
@@ -790,38 +829,60 @@
     "voices": [
       "A.T. Robertson",
       "John Gill",
-      "Albert Barnes",
       "Charles Ellicott",
-      "John Calvin"
+      "Matthew Poole",
+      "John Calvin",
+      "Matthew Henry",
+      "Adam Clarke"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
         "prevalence": "majority",
-        "summary": "Robertson parses the aorist of a verb for grasping or comprehending and says they saw the point only after this elaborate rebuke, namely that by leaven…; Barnes sets out five respects in which erroneous doctrines answer to the figure: they are slight and unimportant in appearance at first;;…"
+        "summary": "Robertson, Gill and Ellicott: leaven as teaching; hypocrisy and worldliness."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill notes that the understanding came without any further explication of the meaning;; Calvin reads the word as a deliberate contrast"
-      }
-    ],
-    "debates": [],
-    "outliers": [
+        "summary": "Poole and Calvin: justification by works and tradition; every foreign mixture is leaven."
+      },
       {
-        "voice": "Jamieson, Fausset and Brown",
-        "note": "Comments on the parallel Nazareth scene ('Is not this the carpenter?'), reading it as evidence of Christ's real humanity."
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: the Lord leads them to the sense so that they dig it out."
       }
     ],
+    "debates": [
+      {
+        "question": "What is the place of church tradition?",
+        "sides": [
+          {
+            "position": "Apostolic tradition alongside Scripture",
+            "holders": [
+              "Catholic",
+              "Orthodox"
+            ]
+          },
+          {
+            "position": "Scripture alone as final rule",
+            "holders": [
+              "Protestant"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
     "themes": [
-      "doctrine as leaven",
+      "leaven",
+      "false doctrine",
       "hypocrisy",
-      "simplicity of Christ"
+      "human inventions"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -840,81 +901,71 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.49
+        "expansion": 0.71
       }
     }
   },
   "13": {
     "voices": [
-      "Albert Barnes",
       "John Gill",
+      "Albert Barnes",
       "Adam Clarke",
-      "Jerome",
-      "A.T. Robertson",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
       "Charles Ellicott",
-      "Chrysostom",
-      "Gloss",
-      "Matthew Henry",
-      "Hilary",
-      "John Lightfoot",
-      "Raban",
+      "John Wesley",
       "Origen",
-      "Cyril of Jerusalem"
+      "Matthew Henry",
+      "Raban",
+      "Chrysostom",
+      "John Lightfoot",
+      "Hilary",
+      "Jerome"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes, Clarke and Gill distinguish it from the Caesarea on the Mediterranean: it had been Leshem, then Dan, then Paneas from the fountain of Jordan beside…; Robertson places it on a spur of Mount Hermon, and Barnes reports it reduced in his own day to some two hundred houses; Ellicott…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Barnes, Clarke and Gill distinguish it from the Caesarea on the Mediterranean: it had been Leshem, then Dan, then Paneas from the fountain of Jordan beside…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke and Gill distinguish it from the Caesarea on the Mediterranean: it had been Leshem, then Dan, then Paneas from the fountain of Jordan beside it…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Jerome names the builder as Herod’s brother, tetrarch of Ituraea; Gloss ties it to the warning just given: having taken his disciples out of the teaching of the Pharisees, he lays the foundations of the Gospel…; Hilary takes the title to imply that something ought to be thought of him beyond…"
+        "prevalence": "majority",
+        "summary": "Gill, Barnes, Clarke, Ellicott and JFB: the place, the withdrawal and the Greek of the verse."
       },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom says he led his disciples far out of the way of the Jews so that, being set free from all fear, they might say freely…"
+        "summary": "Chrysostom: asked far from the Jews; the common people's opinion free from malice."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "several",
+        "summary": "Jerome, Hilary and Raban: Son of Adam; both natures confessed; confession rewarded."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: learn what men think of us."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Poole: asked to draw out the confession."
       },
       {
         "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Henry makes the remoteness practical: in that far corner there was less flocking after him and so leisure for private conversation, from which he draws the…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "several",
-        "summary": "Origen reads a method into it, that we should always investigate what opinion men form of us, cutting off occasions of ill and multiplying occasions of…; Cyril of Jerusalem gives the motive as instruction and not vain-glory: he wished to show them the truth, lest, dwelling with the Only-begotten…"
+        "summary": "Henry: the Son of man as common title or Mediator's title."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Cyril of Jerusalem",
-        "note": "Reads the scene as Christ building a 'second Holy Church' of Christians out of the rejected synagogue."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "Son of Man",
       "Caesarea Philippi",
-      "second Adam",
-      "opinions of men"
+      "Son of man",
+      "what men say of Jesus",
+      "confession"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -933,48 +984,50 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.05
+        "expansion": 0.03
       }
     }
   },
   "14": {
     "voices": [
-      "A.T. Robertson",
       "John Gill",
-      "Albert Barnes",
-      "John Wesley",
-      "Charles Ellicott",
       "John Lightfoot",
+      "John Wesley",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "A.T. Robertson",
       "John Calvin"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
         "prevalence": "majority",
-        "summary": "Robertson says the disciples were ready to answer, knowing that popular opinion was divided, and that four distinct views are offered;; Barnes explains what made it plausible, the many miracles and the strong resemblance to John in manner of life and in the doctrines taught; Ellicott values the…"
+        "summary": "Gill, Lightfoot, Ellicott, Poole and JFB: the four guesses and their backgrounds."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill traces the first of them: some of the Jews held that this was John the Baptist risen from the dead, a notion which spread through…; Calvin is interested in whose errors these were"
+        "summary": "Calvin and Gill: friendly but wrong; the weakness of the human mind; no excuse for sloth."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Wesley accounts for the last of the four from a current tradition among the Jews, that either Jeremiah or some other of the ancient prophets would…"
+        "summary": "Wesley: a current tradition that a prophet would rise before the Messiah."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
       "popular opinions",
-      "risen prophet",
-      "high but not high enough"
+      "John the Baptist",
+      "Elijah",
+      "Jeremiah"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -993,46 +1046,81 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.3
+        "expansion": 0.24
       }
     }
   },
   "15": {
     "voices": [
-      "A.T. Robertson",
       "Charles Ellicott",
+      "A.T. Robertson",
       "John Gill",
+      "Chrysostom",
+      "Jerome",
+      "Cyril of Jerusalem",
+      "Matthew Poole",
       "John Calvin",
-      "Cyril of Jerusalem"
+      "Jamieson, Fausset and Brown",
+      "Marvin Vincent"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson says this is what matters and what Jesus wanted to hear, and notes its emphatic position; Ellicott finds it doubly emphasised in the Greek — but ye, whom say ye?"
+        "prevalence": "majority",
+        "summary": "Ellicott, Robertson, Gill and Vincent: the emphatic pronoun; faith must be confessed."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: the disciples ought not to share the multitude's opinion; Peter answers for all."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill notices two things about the way the second question is framed; Calvin reads the division of the question as a division of the company"
+        "summary": "Calvin and Poole: keep to Christ amid the world's voices; Peter spoke first by temper."
       },
       {
-        "school": "eastern-alexandrian",
+        "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Cyril of Jerusalem explains why the second question is put to this particular audience"
+        "summary": "Jerome: the apostles are asked what they think of him."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What does Peter's speaking for the Twelve mean?",
+        "sides": [
+          {
+            "position": "A primacy of office among the apostles",
+            "holders": [
+              "Catholic"
+            ]
+          },
+          {
+            "position": "First among the apostles in honour, not a universal ruler",
+            "holders": [
+              "Orthodox"
+            ]
+          },
+          {
+            "position": "Spoke first by temperament, with no office passed on",
+            "holders": [
+              "Protestant"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "personal confession",
-      "intimacy with Christ",
-      "ministers examined"
+      "who do you say",
+      "confession",
+      "unity of faith",
+      "Peter"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -1051,7 +1139,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.81
+        "expansion": 0.51
       }
     }
   },
@@ -1176,47 +1264,51 @@
   },
   "17": {
     "voices": [
-      "A.T. Robertson",
       "Charles Ellicott",
-      "Albert Barnes",
+      "A.T. Robertson",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "John Gill",
+      "Jerome",
       "Adam Clarke",
-      "John Lightfoot",
       "John Wesley",
+      "John Lightfoot",
       "John Calvin"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
         "prevalence": "majority",
-        "summary": "Robertson treats the beatitude as an acceptance: the confession is taken as true, and in taking it so the speaker solemnly claims on this occasion to…; Ellicott, arguing from the reality of that human nature and its capacity for wonder, anger and sorrow, thinks it not over-bold to hear in the…"
+        "summary": "Ellicott, Robertson, Gill and Lightfoot: the beatitude, the name Bar-jona and the Hebrew idiom of flesh and blood."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Poole and Calvin: faith is the gift of the Father; the happiness of knowing Christ."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Barnes and Clarke both unpack the patronymic, that the name means son of Jona, the first element being the Syriac word for son;; Wesley glosses them as a man’s own reason or any natural power whatsoever"
+        "summary": "Clarke and Wesley: flesh and blood means man; a revelation is needed."
       },
       {
-        "school": "reformed",
+        "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Calvin asks what the beatitude is for, and widens it"
+        "summary": "Jerome: Bar-jona as son of the dove or of grace."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Cyril of Jerusalem",
-        "note": "Exalts the apostles above the prophets, citing the rapture to the third heaven (2 Corinthians 12:2)."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "revelation not flesh and blood",
-      "saving faith a gift",
-      "blessedness"
+      "beatitude",
+      "revelation of the Father",
+      "faith as gift",
+      "deity of Christ"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -1235,7 +1327,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.36
+        "expansion": 0.22
       }
     }
   },
@@ -1548,58 +1640,85 @@
   },
   "20": {
     "voices": [
-      "Albert Barnes",
       "Adam Clarke",
+      "John Gill",
+      "Jamieson, Fausset and Brown",
       "A.T. Robertson",
       "Charles Ellicott",
       "John Wesley",
+      "Matthew Poole",
       "Jerome",
       "Origen",
-      "Chrysostom"
+      "C.I. Scofield",
+      "John Calvin"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes reports the force of the verb: Mark and Luke have him strictly or severely charging them, laying emphasis on it as a matter of much…; Robertson gives it shortly: for the very reason that he had avoided the claim in public, since he was the Messiah but the people would inevitably…;…"
+        "prevalence": "majority",
+        "summary": "Gill, Robertson, Ellicott and Wesley: the danger of a political Messiah; the time before the resurrection."
       },
       {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke supplies the textual detail behind that: some very good manuscripts use a word meaning that he threatened them, the reading of the Codex Bezae in…; Wesley notes that he had not said it expressly even to the apostles but left them to infer it from his doctrine and miracles, and that…"
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Poole: a temporary precept; his death must come first."
       },
       {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Jerome notices an apparent contradiction with the earlier commission to preach his advent, and resolves it by a distinction: it is one thing to preach Christ…"
+        "summary": "Jerome: preach Jesus the Christ after he has suffered."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen offers two accounts instead. Either they had spoken of him until now in lowly words, as a great and wonderful man, without yet proclaiming him…"
+        "summary": "Origen: the fuller preaching is of the crucified Christ."
       },
       {
-        "school": "eastern-antiochene",
+        "school": "grammatical-historical",
         "prevalence": "single",
-        "summary": "Chrysostom explains why the sorrowful things are dwelt on in its place: what has once taken root and then been torn up is retained with difficulty…"
+        "summary": "Scofield: the kingdom testimony ended and the church's testimony of the crucified Christ was not yet ready."
       }
     ],
-    "debates": [],
-    "outliers": [
+    "debates": [
       {
-        "voice": "Origen",
-        "note": "Stresses that the proclamation of Christ is defective until it includes the cross; dwells on the verb 'show.'"
+        "question": "Why were the disciples told to be silent?",
+        "sides": [
+          {
+            "position": "The danger of a political Messiah and of hastening his death",
+            "holders": [
+              "Gill",
+              "Robertson",
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Until the resurrection had proved him",
+            "holders": [
+              "Wesley",
+              "Poole",
+              "Jerome"
+            ]
+          },
+          {
+            "position": "The change from the kingdom message to the church's message of the cross",
+            "holders": [
+              "Scofield"
+            ]
+          }
+        ]
       }
     ],
+    "outliers": [],
     "themes": [
-      "messianic secret",
-      "cross before proclamation",
-      "political Messiah"
+      "Messianic secret",
+      "silence",
+      "political Messiah",
+      "before the cross"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -1618,65 +1737,243 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.23
+        "expansion": 0.16
       }
     }
   },
   "21": {
     "voices": [
-      "Charles Ellicott",
       "A.T. Robertson",
-      "Albert Barnes",
-      "Adam Clarke",
-      "Matthew Henry",
+      "Marvin Vincent",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
       "John Gill",
+      "Albert Barnes",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Adam Clarke",
       "John Wesley",
-      "Origen"
+      "Chrysostom",
+      "Origen",
+      "John Calvin"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Robertson, Vincent, Ellicott, JFB and Barnes: the first plain prediction and its timing."
+      },
+      {
+        "school": "reformed",
         "prevalence": "several",
-        "summary": "Ellicott takes the prominence given to the prediction as evidence that it struck the disciples as something altogether new; Robertson dates the disclosure, a little over six months before the cross, and calls the moment suitable: they had to know it now in order to…; Barnes observes that this is…"
+        "summary": "Gill, Poole and Calvin: faith first established, then the sufferings; the ignominious beginning of his reign."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke says that before this he had spoken of his death only vaguely and obscurely, because he would not afflict his disciples sooner than necessity required…; Wesley names them with the same irony: the elders were the most honourable and experienced men, the chief priests were accounted the…"
+        "summary": "Clarke and Wesley: the three orders of persecutors; not many wise or noble are called."
       },
       {
-        "school": "puritan-evangelical",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Henry gives the same reason, that the disciples were weak and could not well bear the notice of a thing so strange and so melancholy"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill adds two of his own: their faith was by now well grounded and established, so that they could bear what would earlier have staggered them…"
+        "summary": "Chrysostom: they feared to ask how and did not grasp the resurrection."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen draws out what the confession changed for the preachers"
+        "summary": "Origen: the fuller preaching is of the crucified Christ."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Christ lets in light as they can bear it."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Reads the necessity of Jerusalem allegorically — the place of the prophet's death and of the resurrection's first-fruits."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "passion prediction",
-      "divine necessity",
-      "gradual revelation",
-      "third day"
+      "first passion prediction",
+      "must suffer",
+      "resurrection on the third day",
+      "gradual teaching"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.07
+      }
+    }
+  },
+  "22": {
+    "voices": [
+      "John Gill",
+      "A.T. Robertson",
+      "Marvin Vincent",
+      "Jamieson, Fausset and Brown",
+      "Jerome",
+      "Origen",
+      "Charles Ellicott",
+      "Chrysostom",
+      "Adam Clarke",
+      "Matthew Poole",
+      "John Calvin",
+      "Cyril of Jerusalem"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Gill, Robertson, Vincent, JFB and Ellicott: Peter's familiarity and the force of the Greek."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Jerome: zeal and affection, not a suggestion of the devil."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: he thought suffering unworthy of the Son, not yet knowing the propitiation."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: he judged by earthly standards what he had not been shown."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin and Poole: presumption; good intentions do not justify."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "first passion prediction",
+      "Peter's protest",
+      "Peter's zeal",
+      "atonement"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.17
+      }
+    }
+  },
+  "23": {
+    "voices": [
+      "A.T. Robertson",
+      "John Gill",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "Marvin Vincent",
+      "Adam Clarke",
+      "Matthew Poole",
+      "John Calvin",
+      "John Wesley",
+      "Origen",
+      "Hilary"
+    ],
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Robertson, Gill, Ellicott, JFB and Vincent: the turning, the Tempter's words, the stone out of place."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin and Poole: Satan means adversary but with abhorrence; the counsel of God is redemption by his death."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke and Wesley: adversary; advice to favour thyself is Satan's."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: behind me versus go thy way."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "single",
+        "summary": "Hilary: Satan is the one who prompted Peter."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Does 'Satan' name the devil or an adversary?",
+        "sides": [
+          {
+            "position": "The tempter's lure speaking through Peter",
+            "holders": [
+              "Calvin",
+              "Ellicott",
+              "Wesley",
+              "JFB"
+            ]
+          },
+          {
+            "position": "A plain word meaning adversary",
+            "holders": [
+              "Clarke",
+              "Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "Satan",
+      "stumbling block",
+      "the cross",
+      "human thoughts"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -1696,177 +1993,6 @@
         "grade": "A",
         "checked_by": "self",
         "expansion": 0.14
-      }
-    }
-  },
-  "22": {
-    "voices": [
-      "A.T. Robertson",
-      "Adam Clarke",
-      "Albert Barnes",
-      "John Gill",
-      "Charles Ellicott",
-      "Jerome",
-      "Hilary",
-      "Chrysostom",
-      "Origen",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson reads the gesture out of the middle voice: taking him to himself, aside and apart, as if by a right of his own; Barnes prefers that friendlier sense, a hand laid on him as a friend’s, and reads the exclamation as an abbreviated prayer, that God would be merciful…; Ellicott explains the…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke renders the verb as taking him up, interrupting him suddenly as though calling him to order, and notes that other versions give it the sense…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill collects the versions, where the Arabic has called to him, the Ethiopic answered him, the Syriac led him and the Persic privately said to him; Calvin is the sharpest of them. The zeal is excessive, though the respect appears in his not venturing to reprove his Master in front of others…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Jerome measures the fault generously. Peter had too hot a zeal and a very great affection towards the Saviour, and after that confession and the reward…; Hilary refuses to let the harder word fall on Peter at all: the order to get behind is an order to follow the example of the…"
-      },
-      {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom asks what wonder it is that this should befall a man who had received no revelation about these things, and makes the lapse evidence for…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen puts the fault theologically: while the beginnings of these things were still being spoken, Peter judged them unworthy of the Son of the living God…"
-      }
-    ],
-    "debates": [
-      {
-        "question": "Was Peter's protest a satanic suggestion or only an error of love?",
-        "sides": [
-          {
-            "position": "Only mistaken love, not the devil's prompting",
-            "holders": [
-              "Jerome",
-              "Hilary"
-            ]
-          },
-          {
-            "position": "A real temptation through Peter, judged severely",
-            "holders": [
-              "Calvin",
-              "Chrysostom",
-              "Origen"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "pity thyself",
-      "loving but carnal protest",
-      "offence of the cross"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.22
-      }
-    }
-  },
-  "23": {
-    "voices": [
-      "A.T. Robertson",
-      "John Gill",
-      "Charles Ellicott",
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Wesley",
-      "John Calvin",
-      "Origen"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson reads the turn as a movement of revulsion, a quick ingressive aorist away from Peter and towards the other disciples; Ellicott takes the same point from Mark, who adds that he turned about and looked on them;; Barnes and Clarke both soften it by translation"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill notes that the argument had been private and the reproof was not: what was said was so offensive that the rebuke was given publicly, before…; Calvin dismisses one line of speculation about the preposition, that Peter was being ordered to follow and not to go before;"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Barnes and Clarke both soften it by translation; Wesley observes that no other apostle is recorded to have received so sharp a reproof on any occasion, thinks it needful for the pride of a…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen builds on the comparison Calvin rejects. Set beside what was said to the devil, this saying adds the words behind me, which the other did…"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Distinguishes 'get behind me' (a call to follow) from the 'get hence' said to Satan; probes how the Lord can be 'offended.'"
-      }
-    ],
-    "themes": [
-      "get behind me Satan",
-      "wisdom of the flesh",
-      "temptation renewed",
-      "things of God vs men"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.19
       }
     }
   },
@@ -1962,52 +2088,56 @@
   },
   "25": {
     "voices": [
-      "A.T. Robertson",
+      "Matthew Poole",
+      "John Calvin",
       "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "A.T. Robertson",
       "John Gill",
       "Adam Clarke",
       "John Wesley",
       "Origen",
-      "John Calvin"
+      "Chrysostom"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson calls it a paradoxical play on one word, used in two senses, and the same with the saving and the losing; Ellicott finds a subtler distinction which the English fails to carry: the first clause has whoever willeth, wishes, to save his life, where the second has…"
+        "prevalence": "majority",
+        "summary": "Ellicott, JFB and Robertson: the double sense of life and soul; the Greek wording."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill describes the man meant in detail: one desirous of preserving himself from troubles, reproaches, persecutions and death, who takes the method of forsaking Christ, denying…; Calvin reads the second clause as a most appropriate consolation, that men who willingly suffer death for Christ’s…"
+        "summary": "Gill and Calvin: forsaking Christ to save life brings everlasting punishment; consolation for those who die for him."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke adds the irony of the outcome, that a man who wishes to save his life at the expense of his conscience, casting the cross aside…; Wesley sets the test at its highest: whoever will not renounce himself in the one instance of life itself shall be lost eternally — and he…"
+        "summary": "Clarke and Wesley: saving life at the expense of conscience loses it for ever."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen notes that the first expression is ambiguous, and takes it this way: if anyone, being a lover of life and thinking the present life good…"
+        "summary": "Origen: two readings, losing life to the world and losing the sinning life."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: sparing is the cost; keeping the soul wrongly is the worst loss."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Keeps the two senses (bodily death vs mortified flesh) parallel to his reading of self-denial in v.24."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "losing to save",
-      "martyrdom",
-      "eternal scales"
+      "losing life",
+      "cross",
+      "self-denial",
+      "eternal life"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-21",
       "grade": "A",
       "checks": [
         "length",
@@ -2026,7 +2156,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.31
+        "expansion": 0.28
       }
     }
   },
@@ -2254,76 +2384,74 @@
   },
   "28": {
     "voices": [
-      "A.T. Robertson",
+      "John Gill",
+      "Matthew Poole",
       "Origen",
       "Chrysostom",
-      "Charles Ellicott",
-      "Albert Barnes",
+      "John Calvin",
+      "Jamieson, Fausset and Brown",
       "Adam Clarke",
       "John Wesley",
-      "John Calvin",
-      "John Gill",
-      "Raban",
-      "Remigius"
+      "Charles Ellicott",
+      "A.T. Robertson"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Robertson lists the candidates and refuses to choose: the Transfiguration, the Resurrection, Pentecost, the destruction of Jerusalem, the Second Coming and Judgment; Ellicott dissents from the Transfiguration reading, with a reason drawn from the wording; Barnes rules out the other extreme, that…"
-      },
-      {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen reports the commonest answer, that the words look six days ahead — eight, as Luke counts — to the going up of the three into…"
+        "summary": "Origen: the Transfiguration, and degrees of seeing the kingdom."
       },
       {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Chrysostom supplies the motive for giving any such proof: having discoursed much of dangers and death, of his own passion and the slaughter of his disciples…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke takes the Jerusalem reading outright: the words speak of the Church established after Pentecost and triumphant after the destruction of the Jewish polity, which fell…; Wesley agrees, that some there should live to see the mediatorial kingdom set up with great power by the increase of the…"
+        "summary": "Chrysostom: the vision of the kingdom to comfort them about death."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Calvin reads the promise as an interim concession; Gill marks the strength of the asseveration, that Christ puts his own Amen to it and declares a certain truth which may firmly be believed"
+        "summary": "Poole, Calvin and Gill: the resurrection, ascension and Spirit; kingdom come with power."
       },
       {
-        "school": "latin-fathers",
+        "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Raban glosses the tasting of death, that it is said of the saints, by whom the death of the body is tasted as though sipped, while…; Remigius applies the fulfilment to the three who went up, to whom the Lord transfigured showed the joys of the eternal inheritance and who saw him…"
+        "summary": "Clarke and Wesley: the church after Pentecost and the fall of Jerusalem."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, JFB and Robertson: the fall of Jerusalem and the kingdom's progress; Robertson refuses to choose."
       }
     ],
     "debates": [
       {
-        "question": "What is the 'coming in his kingdom' that some would see before death?",
+        "question": "What is the coming of the Son of man in his kingdom?",
         "sides": [
           {
-            "position": "The Transfiguration (placed next in all three Gospels)",
+            "position": "The Transfiguration",
             "holders": [
-              "the patristic/traditional reading",
-              "Robertson (listed first)"
+              "Origen",
+              "Chrysostom"
             ]
           },
           {
-            "position": "The resurrection, Pentecost, and the miracles — the glory of the new heavenly life",
+            "position": "The resurrection, ascension and the Spirit",
             "holders": [
-              "Calvin"
+              "Poole",
+              "Calvin",
+              "JFB"
             ]
           },
           {
-            "position": "The mediatorial kingdom in power, issuing in the destruction of Jerusalem",
+            "position": "The destruction of Jerusalem and the church's growth",
             "holders": [
+              "Clarke",
               "Wesley",
+              "Ellicott",
               "Gill"
             ]
           },
           {
-            "position": "Deliberately left open / typified in several ways",
+            "position": "Left open among several",
             "holders": [
               "Robertson"
             ]
@@ -2331,24 +2459,18 @@
         ]
       }
     ],
-    "outliers": [
-      {
-        "voice": "Origen",
-        "note": "Reads the 'tasting no death' inwardly, of the soul that comes to behold the kingdom in the Word."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "coming in his kingdom",
       "Transfiguration",
-      "Pentecost",
-      "destruction of Jerusalem",
-      "not taste death"
+      "kingdom come with power",
+      "not tasting death",
+      "Second Coming"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
-      "grade": "A",
+      "generated": "2026-12-21",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -2366,7 +2488,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.11
+        "expansion": 0.09
       }
     }
   }
