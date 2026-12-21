@@ -251,7 +251,7 @@ function _lanesLegend(d) {
 // larger, below it (d.inset.keys), so that small things are shown at their true size. Each part
 // is written at its label_at [x, y, anchor], numbered in the order of d.order.
 function _planSvg(d, slug) {
-  var S = 7, M = 26, TOPM = 36;
+  var S = d.scale || 7, M = 26, TOPM = 36;
   var ins = d.inset, S2 = ins ? ins.scale : 0;
   var mainH = d.h * S, insTop = TOPM + mainH + 46;
   var W = Math.max(d.w * S, ins ? ins.w * S2 + 40 : 0) + M * 2;
@@ -280,14 +280,15 @@ function _planSvg(d, slug) {
   var paint = ['court', 'band', 'room', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil'];
   frames.forEach(function (F) {
     var ks = F.keys.filter(function (k) { return by[k]; }).sort(function (a, b) {
-      return paint.indexOf(by[a].shape) - paint.indexOf(by[b].shape);
+      var za = by[a].z != null ? by[a].z : paint.indexOf(by[a].shape), zb = by[b].z != null ? by[b].z : paint.indexOf(by[b].shape);
+      return za - zb;
     });
     ks.forEach(function (k) {
       var x = by[k], g = '', X = F.X, Y = F.Y, s = F.s;
       if (x.shape === 'court') {
         var gate = by.gate;
-        g = '<path d="M' + X(x.x + x.w) + ' ' + Y(gate ? gate.y : 0) + 'V' + Y(x.y) + 'H' + X(x.x) + 'V' + Y(x.y + x.h) + 'H' + X(x.x + x.w) +
-            'V' + Y(gate ? gate.y + gate.h : x.h) + '"/>' +
+        g = '<path d="M' + X(x.x + x.w) + ' ' + Y(gate ? gate.y : x.y) + 'V' + Y(x.y) + 'H' + X(x.x) + 'V' + Y(x.y + x.h) + 'H' + X(x.x + x.w) +
+            'V' + Y(gate ? gate.y + gate.h : x.y + x.h) + '"/>' +
             '<rect class="bp-dg-hit" x="' + X(x.x) + '" y="' + Y(x.y) + '" width="' + (x.w * s) + '" height="' + (4 * s) + '"/>' +
             '<text class="bp-dg-room-label is-start" x="' + (X(x.x) + 8) + '" y="' + (Y(x.y) + 18) + '">' + _e(x.label) + '</text>';
       } else if (x.shape === 'circle') {
@@ -877,8 +878,11 @@ function _compareHtml(d, slug) {
     return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(text) + '</a>' : _e(text);
   };
   var n = d.cols.length + 1;
-  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare"><thead><tr><th scope="col">Apostle</th>' +
-    d.cols.map(function (c) { return '<th scope="col">' + _refSpan(c.ref) + '</th>'; }).join('') + '</tr></thead>' +
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare"><thead><tr><th scope="col">' + _e(d.rowhead || 'Apostle') + '</th>' +
+    d.cols.map(function (c, i) {
+      return '<th scope="col">' + (d.colnote ? '<span class="bp-dg-cmp-col">' + _e(c.label) + '</span>' : '') + _refSpan(c.ref) +
+        (d.colnote ? '<span class="bp-dg-cmp-note">' + _e(d.colnote[i]) + '</span>' : '') + '</th>';
+    }).join('') + '</tr></thead>' +
     d.groups.map(function (g, gi) {
       return '<tbody class="is-g' + gi + '"><tr class="bp-dg-cmp-group"><th colspan="' + n + '" scope="rowgroup">' + _e(g.label) + '</th></tr>' +
         g.rows.map(function (r) {
@@ -1059,6 +1063,118 @@ function _arkYearSvg(d) {
     '" role="img" aria-label="The flood year: ' + _e(d.year.map(function (e) { return e[1] + ', ' + e[2]; }).join('; ')) + '">' + out.join('') + '</svg>';
 }
 
+// ── Timeline (rows of bars and marks on one year scale) ─────────────────────────────────────
+// d.from, d.to (years; BC negative), d.tick; d.rows: [{label, bars: [{from, to, label, ref, a, tone}],
+// marks: [{y, label, sub, ref, a, tone}]}]. Bars and mark labels are stacked so that none overlap.
+function _tw(s, px) { return String(s || '').length * px; }
+function _yr(y) { return y < 0 ? -y + ' BC' : 'AD ' + y; }
+function _timelineSvg(d, slug) {
+  var LAB = 112, K = 3.8, R = 16, W = LAB + (d.to - d.from) * K + R, TOP = 34, out = [], rows = [];
+  var X = function (y) { return LAB + (y - d.from) * K; };
+  var y0 = TOP;
+  d.rows.forEach(function (r) {
+    var parts = [], ends = [], h = 0;
+    (r.bars || []).forEach(function (b) {               // label above a thin bar; stack into lanes
+      var x1 = X(b.from), x2 = Math.max(X(b.to), x1 + 3), wTxt = _tw(b.label, 6.4);
+      var end = Math.max(x2, x1 + wTxt) + 8, anchorEnd = x1 + wTxt > W - 4;
+      var lane = 0;
+      while (ends[lane] !== undefined && ends[lane] > x1) lane++;
+      ends[lane] = end;
+      parts.push({b: b, x1: x1, x2: x2, lane: lane, endA: anchorEnd});
+      h = Math.max(h, (lane + 1) * 30);
+    });
+    var mends = [], mrows = 0, marks = [];
+    (r.marks || []).forEach(function (m) {               // a dot on the row's line, its words below
+      var x = X(m.y), w = Math.max(_tw(m.label, 6.4), _tw(m.sub, 5.6)), endA = x + w > W - 4;
+      var s = endA ? x - w : x - 4, e = endA ? x + 4 : x + w;
+      var row = 0;
+      while (mends[row] !== undefined && mends[row] > s - 10) row++;
+      mends[row] = e;
+      marks.push({m: m, x: x, row: row, endA: endA});
+      mrows = Math.max(mrows, row + 1);
+    });
+    if (marks.length) h = Math.max(h, 14 + mrows * 32);
+    rows.push({r: r, y: y0, h: h + 10, bars: parts, marks: marks});
+    y0 += h + 10;
+  });
+  var H = y0 + 8, under = [];
+  for (var t = Math.ceil(d.from / d.tick) * d.tick; t <= d.to; t += d.tick) {
+    out.push('<line class="bp-dg-tl-grid" x1="' + X(t) + '" x2="' + X(t) + '" y1="' + (TOP - 6) + '" y2="' + (H - 6) + '"/>');
+    if (K * d.tick >= 50 || Math.round(t / d.tick) % 2 === 0) out.push('<text class="bp-dg-tl-year" x="' + X(t) + '" y="' + (TOP - 12) + '">' + _yr(t) + '</text>');
+  }
+  rows.forEach(function (o, i) {
+    if (i) out.push('<line class="bp-dg-tl-rule" x1="0" x2="' + W + '" y1="' + o.y + '" y2="' + o.y + '"/>');
+    out.push('<text class="bp-dg-tl-row" x="4" y="' + (o.y + 18) + '">' + _e(o.r.label) + '</text>');
+    o.bars.forEach(function (p) {
+      var b = p.b, ly = o.y + 6 + p.lane * 30, cur = b.a && b.a === slug;
+      var lx = p.endA ? p.x2 : p.x1;
+      var inner = '<text class="bp-dg-tl-label' + (p.endA ? ' is-end' : '') + '" x="' + lx + '" y="' + (ly + 12) + '">' + _e(b.label) + '</text>' +
+        '<rect class="bp-dg-tl-bar is-' + _e(b.tone || 'plain') + '" x="' + p.x1 + '" y="' + (ly + 16) + '" width="' + (p.x2 - p.x1) + '" height="7" rx="2"/>';
+      out.push(_link(b.a, inner, b.label + ', ' + _yr(b.from) + ' to ' + _yr(b.to) + ' — ' + b.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
+    });
+    o.marks.forEach(function (p) {
+      var m = p.m, ly = o.y + 26 + p.row * 32, cur = m.a && m.a === slug, cls = p.endA ? ' is-end' : '';
+      under.push('<line class="bp-dg-tl-lead" x1="' + p.x + '" x2="' + p.x + '" y1="' + (o.y + 10) + '" y2="' + (ly - 10) + '"/>');
+      var inner = '<circle class="bp-dg-tl-dot is-' + _e(m.tone || 'plain') + '" cx="' + p.x + '" cy="' + (o.y + 10) + '" r="5"/>' +
+        '<text class="bp-dg-tl-label' + cls + '" x="' + (p.endA ? p.x + 4 : p.x - 4) + '" y="' + ly + '">' + _e(m.label) + '</text>' +
+        '<text class="bp-dg-tl-sub' + cls + '" x="' + (p.endA ? p.x + 4 : p.x - 4) + '" y="' + (ly + 13) + '">' + _e(m.sub) + '</text>';
+      out.push(_link(m.a, inner, m.label + ' — ' + m.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--timeline" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title + ', ' + _yr(d.from) + ' to ' + _yr(d.to)) + '">' + under.join('') + out.join('') + '</svg>';
+}
+
+function _timelineLegend(d) {
+  var tones = {babylon: 'Babylon', persia: 'Persia', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years'};
+  var seen = {};
+  d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; }); });
+  return '<p class="bp-diagram__legend">' + Object.keys(tones).filter(function (k) { return seen[k]; }).map(function (k) {
+    return '<span class="bp-diagram__key"><i class="bp-dg-swatch is-tl-' + k + '"></i>' + _e(tones[k]) + '</span>';
+  }).join('') + '</p>';
+}
+
+// ── Shield (the Scutum Fidei) ───────────────────────────────────────────────────────────────
+// d.persons [{k: f|s|h|g, label, a}]; d.is, d.isnot [{who, ref, q}]; d.one [{ref, q}].
+function _shieldSvg(d, slug) {
+  var W = 520, H = 470, P = {f: [118, 92], s: [402, 92], h: [260, 380], g: [260, 205]}, R = 50, out = [];
+  out.push('<path class="bp-dg-shield" d="M40 30H480V215Q480 380 260 452Q40 380 40 215Z"/>');
+  var mid = function (a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; };
+  var edge = function (a, b, word, cls, dy) {      // a line between two circles with its word in the middle
+    var A = P[a], B = P[b], L = Math.hypot(B[0] - A[0], B[1] - A[1]), u = R / L;
+    var p = mid(A, B, u), q = mid(A, B, 1 - u), m = mid(A, B, 0.5);
+    var ang = Math.atan2(B[1] - A[1], B[0] - A[0]) * 180 / Math.PI;
+    if (ang > 90) ang -= 180; else if (ang < -90) ang += 180;
+    out.push('<line class="bp-dg-sh-line ' + cls + '" x1="' + p[0] + '" y1="' + p[1] + '" x2="' + q[0] + '" y2="' + q[1] + '"/>');
+    out.push('<text class="bp-dg-sh-word ' + cls + '" x="' + m[0] + '" y="' + (m[1] + (dy || 0)) + '" transform="rotate(' + ang.toFixed(1) + ' ' + m[0] + ' ' + m[1] + ')">' + word + '</text>');
+  };
+  edge('f', 's', 'is not', 'is-not', -6); edge('s', 'h', 'is not', 'is-not', -6); edge('h', 'f', 'is not', 'is-not', -6);
+  edge('f', 'g', 'is', 'is-is', -6); edge('s', 'g', 'is', 'is-is', -6); edge('h', 'g', 'is', 'is-is', -6);
+  d.persons.forEach(function (p) {
+    var c = P[p.k], cur = p.a && p.a === slug, words = p.label.split(' ');
+    var lines = words.length > 2 ? [words.slice(0, 2).join(' '), words.slice(2).join(' ')] : [p.label];
+    var inner = '<circle class="bp-dg-sh-node' + (p.k === 'g' ? ' is-god' : '') + '" cx="' + c[0] + '" cy="' + c[1] + '" r="' + R + '"/>' +
+      lines.map(function (l, i) {
+        return '<text class="bp-dg-sh-name' + (p.k === 'g' ? ' is-god' : '') + '" x="' + c[0] + '" y="' + (c[1] + 5 + (i - (lines.length - 1) / 2) * 17) + '">' + _e(l) + '</text>';
+      }).join('');
+    out.push(_link(p.a, inner, p.label, 'bp-dg-sh-person' + (cur ? ' is-current' : '')));
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--shield" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="The Shield of the Trinity: the Father, the Son and the Holy Spirit each is God; the Father is not the Son, the Son is not the Spirit, the Spirit is not the Father">' +
+    out.join('') + '</svg>';
+}
+
+function _shieldList(d) {
+  var li = function (x, cls) {
+    return '<li class="' + cls + '"><b>' + _e(x.who || '') + '</b>' + (x.who ? ' ' : '') + '<q>' + _e(x.q) + '</q> ' + _refSpan(x.ref) + '</li>';
+  };
+  return '<div class="bp-shield-lists">' +
+    '<div><h4>Each is God</h4><ul>' + d.is.map(function (x) { return li(x, 'is-is'); }).join('') + '</ul></div>' +
+    '<div><h4>Each is distinct</h4><ul>' + d.isnot.map(function (x) { return li(x, 'is-not'); }).join('') + '</ul></div>' +
+    '<div><h4>Yet God is one</h4><ul>' + d.one.map(function (x) { return li(x, 'is-one'); }).join('') + '</ul></div>' +
+    '</div><h4 class="bp-shield-why">Why the usual pictures fall short</h4>';
+}
+
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
 function _viewsHtml(views) {
   if (!views || !views.length) return '';
@@ -1077,6 +1193,8 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'timeline' ? '<div class="bp-diagram__scroll" tabindex="0">' + _timelineSvg(d, slug) + '</div>' + _timelineLegend(d)
+           : d.kind === 'shield' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shieldSvg(d, slug) + '</div>' + _shieldList(d)
            : d.kind === 'ark' ? '<div class="bp-diagram__scroll" tabindex="0">' + _arkCompareSvg(d, slug) + '</div>' + _arkFacts(d) +
              '<div class="bp-diagram__scroll" tabindex="0">' + _arkInsideSvg() + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _arkYearSvg(d) + '</div>'

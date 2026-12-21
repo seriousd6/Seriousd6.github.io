@@ -2452,3 +2452,57 @@ a.bp-dg-cmp-row:hover .bp-dg-cmp-label { text-decoration: underline; fill: var(-
 }
 .bp-breadcrumb a.bp-cat-badge:hover,
 .bp-breadcrumb a.bp-cat-badge:focus-visible { text-decoration: underline; }
+
+/* compare: column names over the references (the twelve tribes) */
+.bp-dg-cmp-col { display: block; font-weight: 700; }
+.bp-diagram__compare thead .bp-dg-cmp-note { font-size: .75rem; }
+
+/* plan: the soreg, a low railing drawn dashed */
+.bp-dg-spot.is-tone-soreg rect { fill: none; stroke-dasharray: 5 4; }
+
+/* timeline: rows of bars and dated marks (the exile) */
+.bp-dg-tl-grid { stroke: var(--color-border, #ddd); stroke-width: 1; }
+.bp-dg-tl-rule { stroke: var(--color-border, #ccc); stroke-width: 1; }
+.bp-dg-tl-year { text-anchor: middle; font-size: 11.5px; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-tl-row { font-weight: 700; font-size: 12.5px; }
+.bp-dg-tl-label { font-size: 12px; paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
+.bp-dg-tl-sub { font-size: 11px; fill: var(--color-text-muted, var(--color-muted, #666)) !important;
+  paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
+.bp-dg-tl-label.is-end, .bp-dg-tl-sub.is-end { text-anchor: end; }
+.bp-dg-tl-lead { stroke: var(--dg-line); stroke-width: .8; }
+.bp-dg-tl-bar, .bp-dg-tl-dot { fill: var(--dg-none); }
+.bp-dg-tl-dot { stroke: var(--color-surface, #fff); stroke-width: 1.5; }
+.is-babylon.bp-dg-tl-bar, .bp-dg-swatch.is-tl-babylon { fill: var(--dg-evil); background: var(--dg-evil); }
+.is-persia.bp-dg-tl-bar, .bp-dg-swatch.is-tl-persia { fill: var(--dg-mixed); background: var(--dg-mixed); }
+.is-judah.bp-dg-tl-bar, .bp-dg-swatch.is-tl-judah { fill: var(--dg-cur); background: var(--dg-cur); }
+.is-prophet.bp-dg-tl-bar, .bp-dg-swatch.is-tl-prophet { fill: var(--dg-prophet); background: var(--dg-prophet); }
+.is-out.bp-dg-tl-dot, .bp-dg-swatch.is-tl-out { fill: var(--dg-evil); background: var(--dg-evil); }
+.is-home.bp-dg-tl-dot, .bp-dg-swatch.is-tl-home { fill: var(--dg-right); background: var(--dg-right); }
+.is-seventy.bp-dg-tl-bar, .bp-dg-swatch.is-tl-seventy { fill: var(--dg-marriage); background: var(--dg-marriage); }
+a.bp-dg-tl-item:hover .bp-dg-tl-label, a.bp-dg-tl-item:focus .bp-dg-tl-label { text-decoration: underline; fill: var(--dg-cur); }
+.bp-dg-tl-item.is-current .bp-dg-tl-label { font-weight: 700; fill: var(--dg-cur); }
+
+/* shield of the Trinity */
+.bp-diagram--shield .bp-diagram__scroll svg { margin: 0 auto; }
+.bp-dg-shield { fill: var(--dg-node); stroke: var(--color-border, #ccc); stroke-width: 2; }
+.bp-dg-sh-line { stroke-width: 3; }
+.bp-dg-sh-line.is-is { stroke: var(--dg-right); }
+.bp-dg-sh-line.is-not { stroke: var(--dg-evil); stroke-dasharray: 7 5; }
+.bp-dg-sh-word { text-anchor: middle; font-size: 14px; font-weight: 700; font-style: italic;
+  paint-order: stroke; stroke: var(--dg-node); stroke-width: 5px; stroke-linejoin: round; }
+.bp-dg-sh-word.is-is { fill: var(--dg-right) !important; }
+.bp-dg-sh-word.is-not { fill: var(--dg-evil) !important; }
+.bp-dg-sh-node { fill: var(--color-surface, #fff); stroke: var(--color-text-muted, #666); stroke-width: 2; }
+.bp-dg-sh-node.is-god { stroke: var(--dg-cur); stroke-width: 3; }
+.bp-dg-sh-name { text-anchor: middle; font-weight: 700; font-size: 15px; }
+.bp-dg-sh-name.is-god { font-size: 20px; }
+a.bp-dg-sh-person:hover .bp-dg-sh-node, a.bp-dg-sh-person:focus .bp-dg-sh-node { stroke: var(--dg-cur); stroke-width: 3; }
+.bp-dg-sh-person.is-current .bp-dg-sh-node { fill: color-mix(in srgb, var(--dg-cur) 14%, var(--color-surface, #fff)); stroke: var(--dg-cur); }
+.bp-shield-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .4rem 1.2rem; margin: .4rem 1rem; }
+.bp-shield-lists h4, .bp-shield-why { margin: .4rem 0 .2rem; font-size: .9rem; }
+.bp-shield-why { margin: .8rem 1rem .2rem; }
+.bp-shield-lists ul { margin: 0; padding-left: 1rem; font-size: .88rem; line-height: 1.45; }
+.bp-shield-lists li { margin-bottom: .35rem; }
+.bp-shield-lists li.is-is::marker { color: var(--dg-right); }
+.bp-shield-lists li.is-not::marker { color: var(--dg-evil); }
+.bp-shield-lists q { font-style: italic; }

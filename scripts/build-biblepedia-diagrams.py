@@ -1311,15 +1311,347 @@ noahs_ark["members"] = [a for a in noahs_ark["members"] if has(a)]
 for c in noahs_ark["compare"]:
     c[4] = c[4] if has(c[4]) else None
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark)
+# ── 20. The twelve tribes in six lists ──────────────────────────────────────────────────────
+def tb(who, a, cells, note=None):
+    return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+X = [None, "—"]
+tribes = {
+    "id": "twelve-tribes", "kind": "compare", "rowhead": "Son of Jacob",
+    "title": "The twelve tribes in six lists",
+    "caption": "Scripture lists the tribes of Israel many times, and never quite the same way. The number is each tribe's place in that list; a dash "
+               "means the tribe is not named there. Jacob had twelve sons, but Joseph's two sons became tribes of their own (Genesis 48:5), so the "
+               "lists always have one more name than they need: some leave out Levi, which had no land, and count Ephraim and Manasseh; others keep "
+               "Levi and Joseph. The sons are grouped by their mothers, Jacob's wives Leah and Rachel and their servants Bilhah and Zilpah.",
+    "cols": [{"label": "Born", "ref": "Genesis 29:31-30:24"}, {"label": "Jacob's blessing", "ref": "Genesis 49:3-27"},
+             {"label": "The census", "ref": "Numbers 1:5-15"}, {"label": "Moses' blessing", "ref": "Deuteronomy 33:6-25"},
+             {"label": "Ezekiel's land", "ref": "Ezekiel 48:1-29"}, {"label": "The sealed", "ref": "Revelation 7:5-8"}],
+    "colnote": ["the order of birth", "Jacob's last words", "leaders for the census", "Moses' last words", "north to south", "12,000 from each"],
+    "groups": [
+        {"label": "Leah's sons", "rows": [
+            tb("Reuben", "reuben", [[1, "the firstborn"], [1, ""], [1, ""], [1, ""], [6, ""], [2, ""]],
+               "lost the birthright for his sin (Genesis 49:4; 1 Chronicles 5:1)"),
+            tb("Simeon", "simeon", [[2, ""], [2, "with Levi"], [2, ""], X, [9, ""], [7, ""]],
+               "absent from Moses' blessing; his lot lay inside Judah's (Joshua 19:1)"),
+            tb("Levi", "levi", [[3, ""], [3, "with Simeon"], [None, "not counted (1:47)"], [3, ""], [None, "in the holy portion (48:13)"], [8, ""]],
+               "the priestly tribe, with no land of its own"),
+            tb("Judah", "judah", [[4, ""], [4, ""], [3, ""], [2, ""], [7, ""], [1, "first"]], "the royal tribe, from which Christ came"),
+            tb("Issachar", "issachar", [[9, ""], [6, ""], [4, ""], [7, ""], [10, ""], [9, ""]]),
+            tb("Zebulun", "zebulun", [[10, ""], [5, ""], [5, ""], [6, "with Issachar"], [11, ""], [10, ""]]),
+        ]},
+        {"label": "Sons of Bilhah, Rachel's servant", "rows": [
+            tb("Dan", "dan", [[5, ""], [7, ""], [9, ""], [9, ""], [1, ""], X], "missing from Revelation 7"),
+            tb("Naphtali", "naphtali", [[6, ""], [10, ""], [12, ""], [10, ""], [3, ""], [5, ""]]),
+        ]},
+        {"label": "Sons of Zilpah, Leah's servant", "rows": [
+            tb("Gad", "gad", [[7, ""], [8, ""], [11, ""], [8, ""], [12, ""], [3, ""]]),
+            tb("Asher", "asher", [[8, ""], [9, ""], [10, ""], [11, ""], [2, ""], [4, ""]]),
+        ]},
+        {"label": "Rachel's sons, and Joseph's two", "rows": [
+            tb("Joseph", "joseph", [[11, ""], [11, ""], [None, "as his two sons"], [5, "names both (33:17)"], [None, "as his two sons"], [11, ""]],
+               "received the double portion of the firstborn"),
+            tb("Manasseh", "manasseh", [[None, "Joseph's firstborn (41:51)"], X, [7, ""], [None, "in Joseph's blessing"], [4, ""], [6, ""]]),
+            tb("Ephraim", "ephraim", [[None, "Joseph's second (41:52)"], X, [6, ""], [None, "in Joseph's blessing"], [5, ""], X],
+               "blessed above his older brother (Genesis 48:14)"),
+            tb("Benjamin", "benjamin", [[12, "the youngest"], [12, ""], [8, ""], [4, ""], [8, ""], [12, "last"]], "Rachel died at his birth (Genesis 35:18)"),
+        ]},
+    ],
+    "views": [
+        {"title": "Why Joseph counts twice",
+         "text": "Jacob adopted Joseph's sons as his own: \"Ephraim and Manasseh shall be mine, just as Reuben and Simeon are mine\" (Genesis 48:5). "
+                 "That gave Joseph the firstborn's double share, for Reuben \"defiled his father's bed\" and \"his birthright was given to the sons of "
+                 "Joseph\" (1 Chronicles 5:1). So the land was divided among thirteen names, and Joshua says plainly that \"the descendants of Joseph "
+                 "became two tribes, Manasseh and Ephraim\" (Joshua 14:4)."},
+        {"title": "Why Levi has no land",
+         "text": "Jacob said of Simeon and Levi, \"I will disperse them in Jacob and scatter them in Israel\" (Genesis 49:7). For Levi the scattering "
+                 "became an honour: the tribe served at the tabernacle and lived in towns spread through all the other tribes. \"Although they have no "
+                 "inheritance among their brothers, the LORD is their inheritance\" (Deuteronomy 18:2; Joshua 13:33). So the census and Ezekiel's land "
+                 "leave Levi out, and count Joseph as two."},
+        {"title": "Why Dan is missing from Revelation",
+         "text": "Revelation 7 names Levi and Joseph and leaves out Dan, and Scripture does not say why. Dan was the first tribe to set up idols "
+                 "(Judges 18:30), and Jeroboam put one of his golden calves there (1 Kings 12:29-30). From this, Irenaeus (about 180) and many after "
+                 "him held that the Antichrist would come from Dan (Against Heresies 5.30.2). Others see only the idolatry, which shut Dan out of the "
+                 "list as idolaters are shut out of the city (Revelation 21:8). Either way, Ezekiel still gives Dan the first portion of the land "
+                 "(Ezekiel 48:1), and his city has a gate of Dan (48:32)."},
+    ],
+    "refs": ["Genesis 29:31-30:24", "Genesis 35:16-18", "Genesis 48-49", "Numbers 1-2", "Deuteronomy 33", "Ezekiel 48", "Revelation 7:4-8"],
+    "articles": ["israel", "jacob"],
+    "members": ["reuben", "simeon", "levi", "judah", "issachar", "zebulun", "dan", "naphtali", "gad", "asher", "joseph", "manasseh", "ephraim", "benjamin",
+                "leah", "rachel", "bilhah", "zilpah"],
+}
+
+# ── 21. The exile and the returns ───────────────────────────────────────────────────────────
+# Years BC as negative numbers. Dates follow the usual chronology (Thiele and others): see each note.
+def br(f, t, label, ref, a=None, tone=None, sub=None):
+    return {"from": f, "to": t, "label": label, "ref": ref, **({"a": a} if has(a) else {}), **({"tone": tone} if tone else {}), **({"sub": sub} if sub else {})}
+def mk(y, label, sub, ref, a=None, tone=None):
+    return {"y": y, "label": label, "sub": sub, "ref": ref, **({"a": a} if has(a) else {}), **({"tone": tone} if tone else {})}
+exile = {
+    "id": "exile", "kind": "timeline",
+    "title": "The exile and the returns",
+    "caption": "Judah went into exile in Babylon in three waves, not one, and came home in three waves too, over almost a century. The bars are drawn "
+               "to scale. Dates are BC, and most can be fixed to the year because Babylon's and Persia's kings are dated by their own records; "
+               "the Bible dates events by those kings' years. Choose any name to read its article.",
+    "from": -611, "to": -428, "tick": 10,
+    "rows": [
+        {"label": "Rulers", "bars": [
+            br(-605, -562, "Nebuchadnezzar", "2 Kings 24:1", "nebuchadnezzar", "babylon", "Babylon"),
+            br(-562, -539, "his successors", "2 Kings 25:27; Daniel 5:30", None, "babylon"),
+            br(-539, -530, "Cyrus", "Ezra 1:1", "cyrus", "persia", "Persia"),
+            br(-530, -522, "Cambyses", "Ezra 4:6", None, "persia"),
+            br(-522, -486, "Darius I", "Ezra 6:15", "darius", "persia"),
+            br(-486, -465, "Xerxes", "Esther 1:1", "ahasuerus", "persia"),
+            br(-465, -428, "Artaxerxes I (to 424)", "Ezra 7:7; Nehemiah 2:1", "artaxerxes", "persia"),
+        ]},
+        {"label": "Kings of Judah", "bars": [
+            br(-609, -598, "Jehoiakim", "2 Kings 23:36", "jehoiakim", "judah"),
+            br(-598, -597, "Jehoiachin", "2 Kings 24:8", "jehoiachin", "judah"),
+            br(-597, -586, "Zedekiah", "2 Kings 24:18", "zedekiah", "judah"),
+            br(-586, -585, "Gedaliah, governor", "2 Kings 25:22-25", "gedaliah", "judah"),
+        ]},
+        {"label": "Prophets", "bars": [
+            br(-612, -583, "Jeremiah (from 627)", "Jeremiah 1:2-3; 43:7", "jeremiah", "prophet"),
+            br(-605, -536, "Daniel", "Daniel 1:1-6; 10:1", "daniel", "prophet"),
+            br(-593, -571, "Ezekiel", "Ezekiel 1:2; 29:17", "ezekiel", "prophet"),
+            br(-520, -518, "Haggai, Zechariah", "Ezra 5:1; Haggai 1:1; Zechariah 1:1", "haggai", "prophet"),
+            br(-440, -430, "Malachi (about)", "Malachi 1:1", "malachi", "prophet"),
+        ]},
+        {"label": "Taken away", "marks": [
+            mk(-605, "Daniel and his friends", "605 · Daniel 1:1-6", "Daniel 1:1-6", None, "out"),
+            mk(-597, "Jehoiachin and 10,000", "597 · 2 Kings 24:14", "2 Kings 24:10-16", "jehoiachin", "out"),
+            mk(-586, "Jerusalem burned", "586 · 2 Kings 25:8-11", "2 Kings 25:8-11", None, "out"),
+            mk(-582, "745 more", "582 · Jeremiah 52:30", "Jeremiah 52:30", None, "out"),
+            mk(-561, "Jehoiachin freed", "561 · 2 Kings 25:27", "2 Kings 25:27", "evil-merodach"),
+            mk(-539, "Babylon falls", "539 · Daniel 5:30", "Daniel 5:30-31", "belshazzar"),
+        ]},
+        {"label": "Coming home", "marks": [
+            mk(-538, "Cyrus's decree; 42,360 return", "538 · Ezra 1:1; 2:64", "Ezra 1:1-4; 2:64", "zerubbabel", "home"),
+            mk(-536, "Foundation laid", "536 · Ezra 3:8-10", "Ezra 3:8-13", None, "home"),
+            mk(-520, "Work begins again", "520 · Ezra 4:24-5:2", "Ezra 4:24-5:2", None, "home"),
+            mk(-516, "Temple finished", "516 · Ezra 6:15", "Ezra 6:15-16", None, "home"),
+            mk(-483, "Esther's story begins", "483 · Esther 1:3", "Esther 1:3", "esther"),
+            mk(-458, "Ezra comes", "458 · Ezra 7:7-9", "Ezra 7:7-9", "ezra", "home"),
+            mk(-445, "Nehemiah builds the wall", "445 · Nehemiah 2:1; 6:15", "Nehemiah 2:1; 6:15", "nehemiah", "home"),
+        ]},
+        {"label": "Seventy years", "bars": [
+            br(-605, -536, "Serving Babylon: 605 to 536", "Jeremiah 29:10; Daniel 9:2", None, "seventy"),
+            br(-586, -516, "The temple in ruins: 586 to 516", "Zechariah 1:12; 7:5", None, "seventy"),
+        ]},
+    ],
+    "views": [
+        {"title": "Three waves out",
+         "text": "Nebuchadnezzar first took young nobles, Daniel among them, \"in the third year of the reign of Jehoiakim\" (Daniel 1:1-6). In 597 he took "
+                 "King Jehoiachin with \"ten thousand captives in all\" (2 Kings 24:14), Ezekiel among them (Ezekiel 1:2). In 586 the city and the "
+                 "temple were burned (2 Kings 25:8-11). Jeremiah gives smaller counts, 3,023, 832 and 745, \"in all, 4,600 people\" (Jeremiah 52:28-30): "
+                 "probably the men of certain groups only, or the count from a different list."},
+        {"title": "Three waves home",
+         "text": "In the first year of Cyrus over Babylon, \"to fulfill the word of the LORD spoken through Jeremiah\", the king let the Jews go home "
+                 "(Ezra 1:1). The first return under Zerubbabel and Jeshua numbered 42,360 (Ezra 2:64) and rebuilt the temple. Ezra came with a second "
+                 "group in 458 to teach the Law (Ezra 7), and Nehemiah in 445 to rebuild the walls, \"completed in fifty-two days\" (Nehemiah 6:15). "
+                 "Esther's story falls between, among the Jews who stayed in Persia."},
+        {"title": "Two ways to count the seventy years",
+         "text": "Jeremiah foretold that the nations \"will serve the king of Babylon for seventy years\" (Jeremiah 25:11; 29:10), and Daniel read it as "
+                 "\"the desolation of Jerusalem\" (Daniel 9:2). Counted from the first captives in 605 to the return and the new foundation in 536, it "
+                 "is seventy years. Zechariah, speaking in 519, also says God had been angry \"these seventy years\" (Zechariah 1:12): from the temple's "
+                 "burning in 586 to its rebuilding in 516 is seventy years again. Chronicles adds that the land \"enjoyed its Sabbath rest\" all those "
+                 "years (2 Chronicles 36:21). Both counts are exact, and many have seen the overlap as part of the fulfilment."},
+    ],
+    "refs": ["2 Kings 24-25", "Jeremiah 52:28-30", "2 Chronicles 36:17-23", "Ezra 1-7", "Nehemiah 1-6", "Daniel 9:1-2"],
+    "articles": ["exile", "captivity", "babylonian-captivity", "captivities-of-the-jews"],
+}
+
+# ── 22. Herod's temple ──────────────────────────────────────────────────────────────────────
+# Plan in cubits from the Mishnah, tractate Middot: the inner court (Azarah) 187 x 135, the Court of the Women 135 square.
+# The outer court is a frame only: Herod's platform was far larger and not square.
+H = [
+    sp("outer", "court", "Court of the Gentiles", "Mark 11:15-17",
+       "The great outer court, open to everyone, Gentiles included. Here the money changers and dove sellers set up their tables, and Jesus drove "
+       "them out: \"My house will be called a house of prayer for all the nations\" (Mark 11:17). Herod doubled the old temple mount, building out "
+       "on huge retaining walls; the court was much larger than drawn here, and not square. The Mishnah gives the older mount as 500 cubits a side "
+       "(Middot 2:1). It says the largest open space was to the south, then the east, then the north, and the smallest to the west.",
+       x=30, y=40, w=450, h=330),
+    sp("stoa", "rect", "Royal Portico", "Acts 3:11; John 10:23",
+       "Josephus describes a great basilica along the south side with four rows of 162 columns, so tall that looking down from its roof into the "
+       "valley made one dizzy (Antiquities 15.11.5). Colonnades ran round the other sides as well.",
+       at=[255, 364.5, "middle"], x=30, y=352, w=450, h=18),
+    sp("solomon", "rect", "Solomon's Colonnade", "John 10:23; Acts 3:11; 5:12",
+       "The colonnade on the east side, which people said went back to Solomon. Jesus walked there at the Feast of Dedication (John 10:23), and "
+       "after Pentecost \"the believers gathered together in Solomon's Colonnade\" (Acts 5:12).",
+       a="solomons-porch", at=[457, 300, "end"], x=462, y=40, w=18, h=312),
+    sp("pinnacle", "circle", "Pinnacle", "Matthew 4:5; Luke 4:9",
+       "\"The devil took Him to the holy city and set Him on the pinnacle of the temple\" (Matthew 4:5). Scripture does not say which point is "
+       "meant; the southeast corner, high above the Kidron Valley, is the usual guess.",
+       a="pinnacle", at=[480, 384, "end"], x=477, y=367, r=4),
+    sp("antonia", "rect", "Fortress of Antonia", "Acts 21:30-40",
+       "Herod's fortress at the northwest corner, named for Mark Antony, where a Roman cohort watched the courts. When the crowd seized Paul, the "
+       "commander ran down, and \"ordered that Paul be brought into the barracks\" (Acts 21:34); from its steps Paul spoke to the crowd "
+       "(21:40). Josephus says stairs led down from it into the porticoes (War 5.5.8).",
+       a="antonia", at=[52, 25.5, "middle"], x=4, y=4, w=96, h=36),
+    sp("soreg", "rect", "Dividing barrier", "Acts 21:28-29; Ephesians 2:14",
+       "A low stone railing round the inner courts. Notices on it in Greek and Latin warned Gentiles not to go further on pain of death "
+       "(Josephus, War 5.5.2); one was found in 1871. Paul was nearly killed when the crowd \"assumed that Paul had brought\" a Gentile inside "
+       "(Acts 21:29). Many have seen it behind Paul's words that Christ \"has made the two one and has torn down the dividing wall of hostility\" "
+       "(Ephesians 2:14).",
+       at=[221, 87.5, "middle"], tone="soreg", x=50, y=90, w=342, h=155),
+    sp("women", "room", "Court of the Women", "Mark 12:41-44; Luke 2:36-38",
+       "A court 135 cubits square (Middot 2:5), the furthest a Jewish woman could go, and so the court where most people gathered. It had chambers "
+       "in its four corners. Anna, who \"never left the temple\", probably met the child Jesus here or near it (Luke 2:36-38).",
+       at=[314.5, 166, "middle"], z=0.5, x=247, y=100, w=135, h=135),
+    sp("treasury", "many", "Treasury", "Mark 12:41-44; John 8:20",
+       "Thirteen chests shaped like trumpets, for the temple tax and gifts (Mishnah, Shekalim 6:5). Here Jesus watched the poor widow put in two "
+       "small coins, \"more than all the others\" (Mark 12:41-44), and taught \"near the treasury\" (John 8:20). Where they stood is not told "
+       "exactly; they are drawn along the walls.",
+       a="treasury", at=[314.5, 224, "middle"], dot=1.2, pts=[[x, 229] for x in range(262, 371, 18)] + [[x, 106] for x in range(271, 362, 18)]),
+    sp("beautiful", "rect", "Beautiful Gate", "Acts 3:1-10",
+       "The man lame from birth was \"carried to the temple gate called Beautiful\" (Acts 3:2) and healed by Peter and John. It was most likely the "
+       "east gate into the Court of the Women, covered with Corinthian bronze, which Josephus says was worth more than gates plated with silver "
+       "and gold (War 5.5.3). Some put it at the Nicanor Gate instead.",
+       a="beautiful-gate", at=[389, 159, "start"], x=380, y=161, w=4, h=13),
+    sp("nicanor", "rect", "Nicanor Gate", "Luke 2:22-24",
+       "The great bronze gate at the top of fifteen curved steps, from the Court of the Women up into the inner court, where the Levites sang the "
+       "fifteen Songs of Ascents, Psalms 120 to 134 (Middot 2:5). Its doors were named for Nicanor, a man of Alexandria who gave them. Those "
+       "bringing offerings, such as Mary and Joseph with \"a pair of turtledoves or two young pigeons\" (Luke 2:24), came this far.",
+       at=[251, 151, "start"], x=245, y=161, w=4, h=13),
+    sp("azarah", "room", "Inner court", "Luke 1:8-10; Matthew 23:35",
+       "The inner court, 187 cubits by 135 (Middot 5:1), for Jewish men and the priests. Its east end held the Court of Israel and the Court of "
+       "the Priests, then the altar, the sanctuary, and a narrow space behind it. Zechariah was murdered \"between the temple and the altar\" "
+       "(Matthew 23:35).",
+       a="court", at=[63, 104.5, "start"], z=0.5, x=60, y=100, w=187, h=135),
+    sp("israel", "room", "Court of Israel", "Luke 18:10-13",
+       "A strip only 11 cubits deep across the court (Middot 5:1), where men of Israel stood to watch the sacrifices. The Pharisee and the tax "
+       "collector of Jesus' story went up to the temple to pray (Luke 18:10).",
+       at=[247, 240, "end"], x=236, y=100, w=11, h=135),
+    sp("priests", "room", "Court of the Priests", "Luke 1:8-10",
+       "Another strip of 11 cubits, a step higher, kept for the priests on duty, who came and went from here to the altar and the sanctuary.",
+       at=[234, 97.5, "end"], x=225, y=100, w=11, h=135),
+    sp("altar", "rect", "Altar", "Matthew 5:23-24; 23:18-20",
+       "A great altar of unhewn stones, 32 cubits square at the base and narrowing upward (Middot 3:1). \"If you are offering your gift at the "
+       "altar and there remember that your brother has something against you, leave your gift there before the altar\" (Matthew 5:23-24).",
+       a="altar", at=[209, 168.5, "middle"], x=193, y=151.5, w=32, h=32),
+    sp("ramp", "rect", "Ramp", "Exodus 20:26",
+       "The priests went up the altar by a ramp on its south side, 32 cubits long and 16 wide (Middot 3:3), not by steps, as the Law required "
+       "(Exodus 20:26).",
+       at=[209, 202, "middle"], x=201, y=183.5, w=16, h=32),
+    sp("laver", "circle", "Laver", "Exodus 30:18-21",
+       "The basin where the priests washed their hands and feet before serving (Exodus 30:18-21). It stood between the porch and the altar, a "
+       "little to the south (Middot 3:6).",
+       a="laver", at=[183, 200, "middle"], x=183, y=192, r=2.5),
+    sp("slaughter", "many", "Place of slaughter", "Leviticus 1:11",
+       "North of the altar, where the Law said the burnt offering was killed: \"He shall slaughter it on the north side of the altar before the "
+       "LORD\" (Leviticus 1:11). The Mishnah counts 24 rings in the floor to hold the animals, with hooks and marble tables beside them "
+       "(Middot 3:5).",
+       at=[208.5, 132, "middle"], dot=0.7, pts=[[x, y] for y in (108, 114, 120, 126) for x in (196, 201, 206, 211, 216, 221)]),
+    sp("porch", "room", "Porch", "Mark 13:1-2",
+       "The front of the sanctuary, 100 cubits wide and 100 high, broader than the house behind it (Middot 4:6-7). Its gateway had no doors, and "
+       "over it hung a golden vine. Of all these buildings Jesus said, \"Not one stone here will be left on another\" (Mark 13:2); the Romans "
+       "burned the temple in AD 70.",
+       at=[163, 125, "middle"], x=155, y=117.5, w=16, h=100),
+    sp("side", "band", "Side rooms", "John 2:20",
+       "Rooms in three storeys round three sides of the house, as in Solomon's temple (Middot 4:3). The walls and rooms are simplified here. Herod "
+       "began rebuilding in about 20 BC; \"This temple took forty-six years to build,\" people said to Jesus (John 2:20), and work went on until "
+       "just before the Romans destroyed it.",
+       a="chamber", at=[130, 151, "middle"], x=71, y=140.5, w=84, h=54, t=17),
+    sp("holy", "room", "Holy Place", "Luke 1:8-11",
+       "The main room, 40 cubits long, 20 wide and 40 high (Middot 4:7). Here Zechariah was chosen by lot \"to enter the temple of the Lord and burn "
+       "incense\", and the angel stood \"at the right side of the altar of incense\" (Luke 1:9-11).",
+       a="holy-place", at=[126, 168.5, "middle"], x=109, y=157.5, w=40, h=20),
+    sp("lamp", "lamp", "Lampstand", "Exodus 25:31-40",
+       "The golden lampstand of seven branches, on the south side. After AD 70 it was carried to Rome; the Arch of Titus still shows it in the "
+       "victory procession.",
+       a="lampstand", x=125, y=173.6, r=1.6),
+    sp("table", "rect", "Table", "Exodus 25:23-30",
+       "The table of the Bread of the Presence, on the north side, opposite the lampstand.",
+       a="shewbread", x=123, y=160.5, w=4, h=2),
+    sp("incense", "rect", "Altar of incense", "Luke 1:9-11",
+       "The golden altar in front of the veil, where incense was burned morning and evening while the people prayed outside (Luke 1:10).",
+       a="incense", x=145, y=166.5, w=2, h=2),
+    sp("veil", "veil", "Veil", "Matthew 27:51; Hebrews 10:19-20",
+       "Two great curtains a cubit apart closed off the Most Holy Place (Mishnah, Yoma 5:1). When Jesus died, \"the veil of the temple was torn in "
+       "two from top to bottom\" (Matthew 27:51), and Hebrews speaks of \"the new and living way opened for us through the curtain of His body\" "
+       "(Hebrews 10:20).",
+       a="veil", at=[108.5, 155.5, "middle"], x=108.5, y=157.5, w=0, h=20),
+    sp("hoh", "room", "Most Holy Place", "Hebrews 9:7-8",
+       "A room 20 cubits square, and empty: the ark had been lost with the first temple, and Josephus says \"nothing at all\" stood in it (War "
+       "5.5.5). Only the high priest went in, once a year on the Day of Atonement (Hebrews 9:7).",
+       a="holy-of-holies", at=[98, 188, "middle"], x=88, y=157.5, w=20, h=20),
+]
+herods_temple = {
+    "id": "herods-temple", "kind": "plan", "scale": 1.5,
+    "title": "Herod's temple",
+    "caption": "The temple of Jesus' day, from above, with north at the top. Each court was holier than the one outside it, and fewer could enter: "
+               "Gentiles only the outer court, Jewish women as far as their court, Jewish men the Court of Israel, priests the inner court and the "
+               "Holy Place, and the high priest alone the Most Holy Place. The inner courts follow the measurements in the Mishnah (Middot, about AD "
+               "200) and Josephus (Jewish War 5.5); the outer court is only a frame. Choose any part to read about it.",
+    "w": 490, "h": 390, "shapes": H, "east": "East: toward the Mount of Olives →",
+    "inset": {"x": 60, "y": 100, "w": 187, "h": 135, "scale": 4, "label": "The inner court, drawn larger",
+              "keys": ["azarah", "israel", "priests", "slaughter", "altar", "ramp", "laver", "porch", "side", "holy", "lamp", "table", "incense", "veil", "hoh"]},
+    "main": ["outer", "stoa", "solomon", "pinnacle", "antonia", "soreg", "women", "treasury", "beautiful", "nicanor", "azarah", "side", "porch", "altar"],
+    "order": ["antonia", "solomon", "stoa", "pinnacle", "soreg", "beautiful", "women", "treasury", "nicanor", "israel", "priests", "altar", "ramp",
+              "laver", "slaughter", "porch", "holy", "lamp", "table", "incense", "veil", "hoh"],
+    "unnumbered": ["outer", "azarah", "side"],
+    "refs": ["Mark 11:15-17", "Mark 13:1-2", "John 2:19-21", "Acts 21:26-36", "Ephesians 2:14", "Hebrews 9:1-12"],
+    "articles": ["temple-herods"],
+    "first_on": ["temple-herods"],
+}
+
+# ── 23. The Shield of the Trinity ───────────────────────────────────────────────────────────
+shield = {
+    "id": "shield-of-the-trinity", "kind": "shield",
+    "title": "The Shield of the Trinity",
+    "caption": "An old teaching diagram, found in manuscripts from the early 1200s on. Read along any spoke and it says \"is\": the Father is God, "
+               "the Son is God, the Holy Spirit is God. Read along any edge and it says \"is not\": the Father is not the Son, and so on. Yet there "
+               "is one God, not three. It puts in one picture what the Athanasian Creed says: we worship one God in Trinity and Trinity in unity, "
+               "neither mixing the Persons together nor dividing the one being (a paraphrase).",
+    "persons": [
+        {"k": "f", "label": "The Father", "a": "father"},
+        {"k": "s", "label": "The Son", "a": "son-of-god"},
+        {"k": "h", "label": "The Holy Spirit", "a": "holy-spirit"},
+        {"k": "g", "label": "God", "a": "god"},
+    ],
+    "is": [
+        {"who": "The Father is God", "ref": "1 Corinthians 8:6", "q": "for us there is but one God, the Father, from whom all things came"},
+        {"who": "The Son is God", "ref": "John 1:1; 20:28", "q": "the Word was with God, and the Word was God · \"My Lord and my God!\""},
+        {"who": "The Holy Spirit is God", "ref": "Acts 5:3-4", "q": "to lie to the Holy Spirit … You have not lied to men, but to God!"},
+    ],
+    "isnot": [
+        {"who": "The Father is not the Son", "ref": "John 8:18", "q": "I am One who testifies about Myself, and the Father, who sent Me, also testifies about Me."},
+        {"who": "The Son is not the Spirit", "ref": "John 14:16", "q": "I will ask the Father, and He will give you another Advocate"},
+        {"who": "The Spirit is not the Father", "ref": "John 15:26", "q": "the Spirit of truth who proceeds from the Father"},
+    ],
+    "one": [
+        {"ref": "Deuteronomy 6:4", "q": "Hear, O Israel: The LORD our God, the LORD is One."},
+        {"ref": "Matthew 28:19", "q": "baptizing them in the name of the Father, and of the Son, and of the Holy Spirit"},
+        {"ref": "Matthew 3:16-17", "q": "He saw the Spirit of God descending like a dove … And a voice from heaven said, \"This is My beloved Son\""},
+    ],
+    "views": [
+        {"title": "Water, ice and steam",
+         "text": "One thing in three forms, or one man who is a father, a son and a husband. This makes the Persons three roles that one Person plays "
+                 "in turn, the old error of modalism, taught by Sabellius and rejected by the early church. At Jesus' baptism all three are present "
+                 "at once: the Son in the water, the Spirit descending, and the Father's voice from heaven (Matthew 3:16-17)."},
+        {"title": "An egg, or a three-leaf clover",
+         "text": "Shell, white and yolk; three leaves on one stem. This makes each Person a part, a third of God. But each Person is wholly God: \"in "
+                 "Christ all the fullness of the Deity dwells in bodily form\" (Colossians 2:9). The shield never divides the centre."},
+        {"title": "The sun, its light and its heat",
+         "text": "The light and heat come from the sun, but they are not the sun; they are things it gives off. Pressed, this makes the Son and the "
+                 "Spirit lesser than the Father, made by Him, close to the error of Arius, rejected at Nicaea in 325. But the Son is not made: "
+                 "\"Through Him all things were made\" (John 1:3), and He shared the Father's glory \"before the world existed\" (John 17:5)."},
+    ],
+    "refs": ["Deuteronomy 6:4", "Matthew 3:16-17", "Matthew 28:19", "John 1:1-3", "John 14:16-26", "2 Corinthians 13:14"],
+    "articles": ["trinity", "athanasian;-creed"],
+    "first_on": ["trinity", "athanasian;-creed"],
+    "members": ["father", "son-of-god", "holy-spirit", "god"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
+    if d["kind"] == "timeline":
+        return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
 idx = {}
@@ -1337,10 +1669,12 @@ for d in ALL:
 # The browse page (Biblepedia > Diagrams): every diagram in story order, in three sections.
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
-              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year"}
-SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "feasts"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "life-of-christ", "passion-week", "twelve-apostles", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks"])]
+              "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared"}
+SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
+            ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "acts-and-letters"]),
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -1362,15 +1696,19 @@ BLURB = {
     "house-of-david": "David's family from Boaz and Ruth: Jesse's sons, David's wives and sons, Saul's house joined to it, and the line to Zerubbabel.",
     "solomons-temple": "Solomon's temple from above and from the side, to scale, with the pillars, the Sea, the altar and everything inside.",
     "life-of-christ": "Jesus' life in eight parts, measured by the feasts John names, with which Gospels tell each part.",
+    "twelve-tribes": "Jacob's sons and the tribes in six lists from Genesis to Revelation, grouped by their mothers, and why the lists differ.",
+    "exile": "The three deportations to Babylon and the three returns, to scale, with the kings, the prophets and two counts of the seventy years.",
+    "herods-temple": "The temple of Jesus' day from above: the courts as rings of access, the altar, the sanctuary, and where the Gospel scenes happened.",
+    "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
-catalog = [{"section": sec, "id": i, "title": _byid[i]["title"], "kind": KIND_LABEL[_byid[i]["kind"]],
+catalog = [{"section": sec, "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
             "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "timeline") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
