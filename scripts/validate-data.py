@@ -279,6 +279,24 @@ for f in sorted((ROOT / 'data' / 'echoes').glob('*.json')):
                 if not (it.get('note') or '').strip(): bad.append(f'{where}: no note')
 check(not bad, f'{n} echoes; problems ({len(bad)}): {bad[:8]}')
 
+# NT quotations of the OT (Step 10): known kinds, unique ids, plain short notes.
+print('\n[quotations] NT quotations of the OT')
+_KINDS = {'direct-predictive', 'typological', 'typological-predictive', 'applicational', 'scriptural-proof'}
+bad, ids = [], set()
+_qs = load('data/ot-in-nt/quotations.json')
+for q in _qs:
+    w = q.get('id', '?')
+    if w in ids: bad.append(f'{w}: id twice')
+    ids.add(w)
+    if q.get('fulfillment_type') not in _KINDS: bad.append(f'{w}: kind {q.get("fulfillment_type")}')
+    for k in ('nt_ref', 'ot_ref'):
+        if not re.search(r'\d+:\d+', q.get(k) or ''): bad.append(f'{w}: {k}')
+    note = (q.get('interpretation_note') or '').strip()
+    if not note: bad.append(f'{w}: no note')
+    if q.get('drafted') and ('<' in note or len(note.split()) > 80): bad.append(f'{w}: drafted note not short plain text')
+    if q.get('lxx_english') and not q.get('lxx_ref'): bad.append(f'{w}: Septuagint text without its reference')
+check(not bad, f'{len(_qs)} quotations; problems: {bad[:8]}')
+
 # Cross-reference reasons (Step 10): the shared-word reasons match the word data.
 print('\n[crossrefs] reasons for the strongest links')
 got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'build-crossref-reasons.py'), '--check'],
