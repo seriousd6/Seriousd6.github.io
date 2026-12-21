@@ -1,0 +1,18 @@
+# Doctrine review log
+
+One line per read, newest first. The procedure is [doctrine-review.md](doctrine-review.md). Step 8 commentary
+batches are tracked in [step8-checklist.md](step8-checklist.md), not here.
+
+| Date | Item | From | Read at | Result | Live and checked |
+|---|---|---|---|---|---|
+| 2026-12-21 | Biblepedia diagrams: Lord's Supper, baptism, millennium views | B - Visuals | 84a61695d (branch diagrams) | approved after 2 required (Supper: missing memorial cell; Catholic "bread and wine ... body and blood"), 5 recommended | verified 2f6d2b320 on master: all 7 present |
+| 2026-12-21 | Study guide: Isaiah | B - Reader | kbs-reader working tree | approved; 1 recommended (6:6-7 coal as a figure of the Eucharist) | verified e44e95c8a on master: S2 sentence present |
+| 2026-12-21 | Study guide: James | B - Reader | 4a44f4f19 | approved after 1 required (James received since the canon was settled, not "always"), 2 recommended | a1a2b75e4 |
+| 2026-12-21 | Study guides: Genesis 1-11 and 12-50 | B - Reader | kbs-reader | approved after 1 required (Flood note: 1 Peter 3:21 "baptism ... now saves you"), 1 recommended (3:15 Mary as the new Eve) | afecb1778 |
+| 2026-12-21 | Study guide: Mark | B - Reader | kbs-reader | approved after 3 changes | 9fd6c06ae |
+| 2026-12-20 | Voice traditions: Gill, Spurgeon (Baptist), Lightfoot (Anglican), JFB (Reformed and Anglican) | N - theology | c6c3b2640 | corrected | c6c3b2640 |
+| 2026-12-21 | Biblepedia book poster: Genesis | B - Visuals | 222a2f97e (branch diagrams) | approved after 1 required (fits.next: 430 years is the whole stay, not a gap), 3 recommended (from nothing x2; Mary as new Eve at 3:15) | pending |
+| 2026-12-21 | Study guide: Ephesians | B - Reader | kbs-reader working tree | approved; 5 recommended (Lutheran and Catholic election; Catholic no merit before justification; Catholic 2 Pet 1:4; marriage "God made it lifelong"; slavery "commend", 1 Cor 7:21 read two ways) | verified 5368ff7f1 on master: all 5 present |
+| 2026-12-21 | Study guide: Psalms | B - Reader | draft (scratch psalms.json) | approved after 1 required (103:12 old sacrifices pointed to Christ, Heb 10:1-4), 2 recommended (51:5 Catholic "contracted, not committed" vs Lutheran/Reformed guilt vs Orthodox; 2:7 Fathers' eternal today) | pending |
+| 2026-12-21 | Study guide: Romans 1-8 | B - Reader | draft (scratch romans-1-8.json) | approved; 1 recommended (5:12 Catholic "contracted, not committed" vs Lutheran/Reformed guilt vs Orthodox) | pending |
+| 2026-12-21 | Study guide: Sermon on the Mount | B - Reader | draft (scratch sermon-on-the-mount.json) | approved; 1 recommended (S7: Catholic/Orthodox "new law of the Gospel" beside the Lutheran mirror emphasis) | pending |

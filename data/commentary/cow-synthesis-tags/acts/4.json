@@ -1,94 +1,89 @@
 {
  "1": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "John Chrysostom"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "The priests, the captain of the temple and the Sadducees come upon them, grieved that they preached the resurrection",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the arrest as God&rsquo;s timing, shameless sin grown bold, and the resurrection preached in Jesus as the cause of ours."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin allows the arrest a show of law which only its outcome exposes, and reckons the infamy that private men incur in taking up a public charge; Gill supplies that John preached as well as Peter."
+    "summary": "Calvin allows the priests a show of law that only the outcome exposes and takes the captain for a Roman; Gill takes him for the Levitical officer of the Mishnah and says John preached too."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the opposition into a rule of resolution for Christ&rsquo;s servants."
+    "prevalence": "several",
+    "summary": "Henry and Poole both make the captain a Roman, so that Jew and Gentile join against Christ, and trace the priests&rsquo; grief to jealousy of office and the Sadducees&rsquo; to the resurrection."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Lightfoot identify the captain from Jewish and rabbinic sources; Ellicott describes his nightly rounds and traces the Sadducees&rsquo; vindictiveness to their earlier defeat, noting that in Acts they and not the Pharisees are the persecutors; Barnes takes the party for peace officers rather than a mob and locates the offence as much in the teachers as in the doctrine."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Lightfoot, Barnes and JFB identify the captain from Josephus and the Mishnah and explain why the Sadducees, not the Pharisees, lead the opposition in Acts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke grounds the anger in the Sadducean denial of immortality and any future world; Wesley finds it in their own guilt for the crucifixion, and reads the arrest as God&rsquo;s ordering that they testify first in the temple and then before the council."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom reads the choice of officer as a design to give a private grievance the colour of public criminality."
+    "summary": "Wesley finds God&rsquo;s ordering in the arrest and the priests&rsquo; guilt in their grief; Clarke stresses the vexation of the Sadducees."
    }
   ],
   "debates": [
    {
-    "question": "Did the party come as magistrates or as a mob?",
+    "question": "Who was the captain of the temple?",
     "sides": [
      {
-      "position": "As keepers of the peace expecting a tumult, though the verb still implies suddenness",
+      "position": "A Roman officer of the Antonia garrison",
       "holders": [
-       "Barnes",
-       "Robertson"
+       "Calvin",
+       "Poole",
+       "Henry"
       ]
      },
      {
-      "position": "Of set purpose, with a genuine show of law that only the outcome exposes as wicked",
+      "position": "The Levitical officer who commanded the temple guard",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "By design, to dress a private grievance as a public crime",
-      "holders": [
-       "Chrysostom"
+       "Gill",
+       "Lightfoot",
+       "Vincent",
+       "Robertson",
+       "Ellicott",
+       "JFB"
       ]
      }
     ]
    },
    {
-    "question": "Why did the preaching grieve them?",
+    "question": "Why do the Sadducees lead the opposition in Acts?",
     "sides": [
      {
-      "position": "Because the Sadducean denial of immortality and a future world was at stake",
+      "position": "Because the apostles preached the resurrection which they denied",
       "holders": [
-       "Clarke"
+       "Robertson",
+       "Barnes",
+       "Clarke",
+       "JFB",
+       "Vincent"
       ]
      },
      {
-      "position": "Because their authority was bypassed by unauthorised teachers, the miracle itself never being examined",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Because the resurrection convicted them of the crucifixion",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Because old defeat had added vindictiveness to a calculating policy",
+      "position": "Also shame at being silenced by Christ, and the high-priestly families being of their party",
       "holders": [
        "Ellicott"
       ]
@@ -96,20 +91,27 @@
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "the Sadducees",
-   "the resurrection",
-   "persecution",
-   "apostolic preaching"
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Allows the priests a lawful ground for acting, since they had to restrain unauthorised teachers, and counts the apostles&rsquo; lack of public authority a real source of reproach."
+   },
+   {
+    "voice": "John Chrysostom",
+    "note": "Reads the arrest as part of God&rsquo;s disposing of events: bold after two discourses and a miracle, the apostles now enter the lists."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "the captain of the temple",
+   "the Sadducees and the resurrection",
+   "opposition to the gospel",
+   "resurrection in Jesus",
+   "the council and the people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -127,14 +129,142 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Wesley",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Chrysostom"
+  ],
+  "range": "3-4",
+  "pericope_label": "They are put in hold until the morrow, and the number of believers reaches about five thousand",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the preaching spread though the apostles were bound and counts the 5,000 the whole church; Gill makes it the believers alone, a fresh eight thousand with the earlier three."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the arrest as God training his servants by degrees and the 5,000 as additional to the 3,000; Poole takes the custody as possibly mild and the prediction of Luke 21:12 as beginning to be fulfilled."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB fix the hour, the custody and the count; Barnes draws the lesson that persecution spreads the faith, and JFB that the setting in Jerusalem put the facts within every critic&rsquo;s reach."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke makes 5,000 the total from the 120 onward; Wesley counts them as men beside women and children and sees the feeding of the five thousand in the number."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sees the apostles&rsquo; boldness steeled by the delay, and Peter&rsquo;s sermon having laid the seed deep in the hearers."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the 5,000 count?",
+    "sides": [
+     {
+      "position": "The total of believers up to this point, including the 120 and the 3,000",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Believers newly added now, beyond the 3,000",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole (as one option)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the custody a prison?",
+    "sides": [
+     {
+      "position": "A lesser custody, perhaps in a temple chamber or in the hands of guards",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The same word as the prison of Acts 5:18",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Rejects as a conceit any tie between this five thousand and Christ&rsquo;s feeding of the five thousand, which Wesley and Ellicott both draw."
+   }
+  ],
+  "themes": [
+   "custody for the night",
+   "the number of believers",
+   "persecution that spreads the word",
+   "many Jews believe"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "John Chrysostom",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
@@ -143,190 +273,91 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "3-4",
-  "pericope_label": "They are put in hold until the morrow, and the number of believers reaches about five thousand",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes the version that has both apostles seized by force; Calvin takes the number for the whole church and marvels that unarmed men without garrisons show more power in their voice than the world does in raging, and that novices were not discouraged from taking up the cross at so hard a beginning."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states that the church&rsquo;s suffering days have sometimes been her growing days."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains the custody and the hour and reads the growth as the standing proof that persecution spreads what it means to destroy, taking the number as a running total; Robertson locates the ward and notes that the delay observed a rule broken at Christ&rsquo;s own trial; Ellicott fixes the times, renders the figure as a total made up to five thousand, and draws the parallel with the feeding of the five thousand."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke itemises the arithmetic of the five thousand, denies that all were converted that day, and calls the result a goodly flock as the church&rsquo;s commencement."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the five thousand count that day&rsquo;s converts or the whole body?",
-    "sides": [
-     {
-      "position": "The whole body to date, since so many could not have been converted at one portico",
-      "holders": [
-       "Barnes",
-       "Ellicott",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "The whole body, itemised: a hundred and twenty, three thousand, and one thousand eight hundred and eighty since",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why record the growth at the moment of the arrest?",
-    "sides": [
-     {
-      "position": "Because persecution is the very means by which doctrines spread",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Because the church&rsquo;s suffering days have sometimes been her growing days",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "persecution",
-   "church growth",
-   "the five thousand",
-   "custody"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot"
-  ],
   "range": "5",
   "pericope_label": "On the morrow the rulers, elders and scribes are gathered together at Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes and Lightfoot analyse who sat: the three classes of the Sanhedrin, Pharisee scribes among the Sadducees, the persons named, and whether the gathering was a formal meeting."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin sees only tyranny restrained by fear of the people, and raises the chronological difficulty about which man held the high priesthood; Gill notes the overnight custody."
+    "summary": "Calvin sees God turning the rulers&rsquo; scheming to nothing through fear of the people; Gill gives the council&rsquo;s makeup of seventy-one."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds a slackening in the daylight sitting, weighs the learning and power ranged against the gospel, and counts Jerusalem itself an aggravation."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson gives the three classes and numbers of the Sanhedrin; Barnes glosses the elders, catches the Gentile-facing their rulers, and infers from the council&rsquo;s wanderings why the trial was deferred; Ellicott repunctuates the verse and dates the sitting as the first formal one since Christ&rsquo;s trial; Lightfoot weighs both senses of at Jerusalem and doubts the arrest was made by a proper Sanhedrim at all."
+    "summary": "Henry notes the morrow rather than the night and the weight of learning and power ranged against the gospel; Poole sees every group of the rulers as one against it, as Herod against Christ in the manger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies the assembly as the grand council; Wesley marks the judges as eminent for power, wisdom and learning."
+    "summary": "Clarke names the council with Annas; Wesley says its members were eminent for power, wisdom and learning."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the Law was no longer observed and the tribunal was a form to make the apostles guilty."
    }
   ],
   "debates": [
    {
-    "question": "Why were they gathered, and what does at Jerusalem indicate?",
+    "question": "Was this a regular meeting of the Sanhedrin?",
     "sides": [
      {
-      "position": "Summoned expressly to meet the new facts, the first formal sitting since Christ&rsquo;s trial",
+      "position": "The first formal meeting since the trial of Jesus",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "Probably in the city for a solemnity of the day rather than for this case",
+      "position": "Perhaps an arrest by chief priests, the captain and Sadducees, not a duly constituted council",
       "holders": [
        "Lightfoot"
-      ]
-     },
-     {
-      "position": "Named because the council by then sometimes sat elsewhere; the members were absent the night before",
-      "holders": [
-       "Barnes"
       ]
      }
     ]
    },
    {
-    "question": "How eager was the court?",
+    "question": "Who sat on it?",
     "sides": [
      {
-      "position": "Less hot than at Christ&rsquo;s trial, since they waited for daylight; it was well if they began to relent",
+      "position": "Sadducean chief priests, Pharisaic scribes and elders of neither party",
       "holders": [
-       "Henry"
+       "Robertson",
+       "Ellicott"
       ]
      },
      {
-      "position": "As tyrannous as they dared be, and restrained only by fear of the people",
+      "position": "The great council of seventy-one, with Annas and Caiaphas",
       "holders": [
-       "Calvin"
+       "Gill",
+       "Barnes",
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Says the form of a tribunal was used to make the apostles guilty by an iniquitous sentence, the Law being no longer observed."
+   }
+  ],
   "themes": [
+   "the council convened",
    "the Sanhedrin",
-   "ecclesiastical courts",
-   "persecution",
-   "Jerusalem"
+   "Annas and Caiaphas",
+   "rulers elders and scribes",
+   "God frustrating the wicked"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -344,117 +375,117 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Lightfoot",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "John Lightfoot"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
+   "Marvin Vincent"
   ],
   "range": "6-7",
   "pericope_label": "Annas, Caiaphas, John and Alexander gathered; by what power or by what name have ye done this?",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill allows the title either from past office or from the deputyship but denies the presidency, and describes the half-circle of the court; Calvin allows the judges a feigned zeal for God&rsquo;s glory while they labour to wring a denial out of the apostles by fear."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and Lightfoot explain the roster of names, the semicircle of the court and the contemptuous, magic-suspecting tone of the question."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson separates the Roman legal title from the Jewish opinion and hears a magical formula behind the question; Ellicott supplies the dates, proposes the presidency as the reason for the title, gives the rabbi&rsquo;s death-bed words, and hears scorn in the refusal to call the cure a sign; Barnes knows nothing of the minor names and reads the question as intimidation that never examines the miracle; Lightfoot supplies the rabbinic identification and the tradition of the opening temple gates."
+    "summary": "Gill explains why Annas is called high priest and how the court sat; Calvin hears the question as feigned zeal for God&rsquo;s honour which God turns to nothing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole weighs why both Annas and Caiaphas are called high priests and calls the rulers wilfully ignorant of whose power the miracle showed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke accounts for the retained title from the length of the tenure and the five sons who succeeded, adopts the rabbinic identification of the third name, and reads the question as a legal trap for a capital charge of magic; Wesley states the bare succession and calls the question deliberately ambiguous."
+    "summary": "Clarke gathers Josephus and Talmud for Annas, John and Alexander and takes the question as a hunt for magic; Wesley says they spoke ambiguously on purpose."
    }
   ],
   "debates": [
    {
-    "question": "Why is Annas called the high priest?",
+    "question": "How is Annas called high priest?",
     "sides": [
      {
-      "position": "He had held the office eleven years and bore the title for life",
+      "position": "He had been high priest and kept the title, with Caiaphas the actual holder",
       "holders": [
+       "Gill",
        "Clarke",
+       "Robertson",
        "Wesley"
       ]
      },
      {
-      "position": "Caiaphas held it by Roman law, Annas in the opinion of the Jews",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "He probably presided over this very council as its President",
+      "position": "He may have presided over the council as its prince",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "From past office or the deputyship, but not from any presidency, which Gamaliel then held",
+      "position": "The office perhaps held by turns, or put in and out by Rome",
       "holders": [
-       "Gill"
+       "Poole"
       ]
      }
     ]
    },
    {
-    "question": "What is the force of the question put to them?",
+    "question": "What did the question imply?",
     "sides": [
      {
-      "position": "A trap: a suspicion of magic that might carry a capital charge",
+      "position": "A suspicion of magic or sorcery",
       "holders": [
        "Clarke",
-       "Robertson"
+       "Ellicott",
+       "Robertson",
+       "Gill"
       ]
      },
      {
-      "position": "Scorn: they concede the cure but refuse to name it a sign",
+      "position": "A demand for the apostles&rsquo; authority to teach",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Intimidation, assuming imposture without ever examining the miracle",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "A feigned zeal for God&rsquo;s honour, meant to frighten them into a denial",
-      "holders": [
-       "Calvin"
+       "Barnes",
+       "Wesley",
+       "Clarke",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "the high priesthood",
-   "the Sanhedrin",
-   "accusations of magic",
-   "apostolic authority"
+  "outliers": [
+   {
+    "voice": "John Lightfoot",
+    "note": "Proposes that &ldquo;John&rdquo; is Rabban Jochanan ben Zaccai, the famous rabbi and priest, a conjecture Clarke thinks probable and Ellicott calls uncertain at best."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "the high priestly family",
+   "the court in a half-circle",
+   "by what power",
+   "suspicion of magic",
+   "authority to teach"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -472,8 +503,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -486,7 +517,7 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Matthew Poole"
   ],
   "range": "8-9",
   "pericope_label": "Peter, filled with the Holy Ghost, answers the rulers concerning the good deed done to the impotent man",
@@ -494,85 +525,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin grounds the boldness wholly in the Spirit, since the man who quailed before a servant girl would have fainted at their pomp, and hears a taunting preface in the appeal to a good deed; Gill dates the filling to the instant and marks the alteration in the man."
+    "summary": "Gill takes the fullness as a fresh measure and the address as due honour; Calvin makes the Spirit&rsquo;s filling the source of Peter&rsquo;s authority and teaches believers to ask for it, and reads the opening as a witty rebuke of unjust judges."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the boldness as proof of a genuine repentance seeking to repair the evil done in that very room, and finds the address wholly respectful; Ellicott makes the tense a sudden inspiration, notes the matching names on the two sides of the chamber, traces more deference here than in Paul&rsquo;s later address, and glosses the good deed and the pregnant verb for healing; Robertson calls the substitution of benefactor for malefactor a skilful turn."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Robertson read the filling as sudden inspiration fulfilling the promises of Christ, note the respect of the address, and press the force of &ldquo;good deed&rdquo; and &ldquo;made whole.&rdquo;"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sees the promise of unpremeditated speech fulfilled; Wesley makes the timing the point, that God moves his instruments when he sees it needful, and notes the honour paid to the office."
+    "summary": "Clarke and Wesley point to the promise of Matthew 10 and to the timing of the Spirit&rsquo;s help."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem sets the hour in a longer arc of one Spirit working from Pentecost through the healing at the Beautiful gate to the confuting of the rulers."
+    "summary": "Poole sees Peter transformed from denial to confession and the council as an echo of Moses&rsquo; seventy."
    }
   ],
   "debates": [
    {
-    "question": "What accounts for Peter&rsquo;s boldness?",
+    "question": "Is the opening address deferential or pointed?",
     "sides": [
      {
-      "position": "The Spirit alone; of himself he would have fainted at their pomp",
+      "position": "Respectful address to the court",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "A genuine repentance seeking to undo the denial made before these very men",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "A sudden inspiration given at the moment it was needed",
-      "holders": [
-       "Ellicott",
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "In what tone does he begin?",
-    "sides": [
-     {
-      "position": "With perfect respect, not questioning the court&rsquo;s authority",
-      "holders": [
+       "Gill",
        "Barnes",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "With more deference than Paul would later show the same court",
-      "holders": [
+       "Wesley",
        "Ellicott"
       ]
      },
      {
-      "position": "With a taunting preface, girding judges who sit to condemn good deeds",
+      "position": "Respect with a taunt at unjust judges",
       "holders": [
-       "Calvin"
+       "Calvin",
+       "Gill (tacitly)"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes the pairing of two Johns and of Cephas and Caiaphas, and that Peter is more deferential here than Paul before the same court."
+   }
+  ],
   "themes": [
-   "the fulness of the Spirit",
-   "boldness",
-   "repentance",
-   "trial before the Sanhedrin"
+   "filled with the Holy Ghost",
+   "Peter&rsquo",
+   "s change",
+   "respect for rulers",
+   "the good deed",
+   "made whole"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -590,8 +601,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
@@ -604,6 +615,9 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Lightfoot"
   ],
   "range": "10-11",
@@ -612,85 +626,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains why the subterfuges were refused, orders the argument from miracle to resurrection, and turns the rejected stone into a standing check on ecclesiastical office, the papacy included; Gill identifies the stone with the Messiah."
+    "summary": "Calvin makes the miracle the occasion to preach Christ&rsquo;s resurrection, reads the stone against rulers who think a title is authority, and Gill makes the stone the Messiah on whom Jews and Gentiles are built."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls the avowal the greatest instance of boldness and argues that only the truth of the religion accounts for the change in Peter; Robertson marks the emphatic pronoun and the play on words and leaves the corner stone&rsquo;s position open; Ellicott fixes the responsibility on the council rather than Pilate and reads the builders as their own official calling; Lightfoot sets out why the Jews would never apply the verse to their Messiah."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Lightfoot and JFB press the force of &ldquo;ye&rdquo; and &ldquo;builders,&rdquo; link the Psalm to Christ and to Peter&rsquo;s later epistle, and note how Jews read it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads &ldquo;God raised&rdquo; as the Father discharging our Surety and lists four reasons Christ is the corner stone."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rests on the plain evidence of the cure and infers that the rest of the prophecy will be fulfilled as literally as the rejection was; Wesley observes that the council never dared plead before the apostles the tale they had paid the soldiers to tell."
+    "summary": "Clarke sees the rulers fulfilling their own Psalm by the rejection and Wesley says they knew in conscience that he was risen."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Peter hides neither the country nor the death and warns them with Christ&rsquo;s saying about the stone that crushes."
    }
   ],
   "debates": [
    {
-    "question": "To whom did the Jews apply the stone?",
+    "question": "Who is charged with the crucifixion?",
     "sides": [
      {
-      "position": "To Jacob, or David, or the congregation of Israel, but never to their Messiah",
+      "position": "Pilate and the soldiers carried it out, but at the leaders&rsquo; instigation",
       "holders": [
-       "Lightfoot"
-      ]
-     },
-     {
-      "position": "To David, on the ancient reading; the apostles apply it without doubt to the Messiah",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "To David truly, but as a shadow of what God expressed perfectly in the Messiah",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "They had heard it applied already and thought in their blindness they could defy the warning",
-      "holders": [
+       "Gill",
        "Ellicott"
+      ]
+     },
+     {
+      "position": "Peter presses the charge on the council itself",
+      "holders": [
+       "Barnes",
+       "Robertson",
+       "Calvin"
       ]
      }
     ]
    },
    {
-    "question": "Who is charged with the crucifixion?",
+    "question": "To whom did the Psalm refer?",
     "sides": [
      {
-      "position": "The council itself, whatever the formal sentence Pilate gave",
+      "position": "Christ the Messiah, as Christ himself applied it",
       "holders": [
+       "Gill",
+       "Barnes",
+       "Calvin",
        "Ellicott",
-       "Robertson"
+       "Robertson",
+       "JFB"
       ]
      },
      {
-      "position": "They are charged so that they may know they strove against God in vain, not merely to upbraid them",
+      "position": "Jewish interpreters applied it to David, Jacob or the congregation of Israel",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "They knew it in conscience, and never dared plead their bought story",
-      "holders": [
-       "Wesley"
+       "Barnes",
+       "Lightfoot"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Turns the stone and the builders against the Pope&rsquo;s title, as being at most chief builders with Annas and Caiaphas; Catholic teaching holds the pope and bishops serve Christ as the one foundation."
+   }
+  ],
   "themes": [
-   "the name of Jesus",
-   "the rejected stone",
-   "the resurrection",
-   "ecclesiastical authority"
+   "by the name of Jesus Christ of Nazareth",
+   "whom ye crucified, whom God raised",
+   "the stone the builders rejected",
+   "head of the corner",
+   "salvation in Christ alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -708,8 +728,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -834,97 +854,99 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "13-14",
   "pericope_label": "They marvel at the boldness of unlearned men, take knowledge that they had been with Jesus, and can say nothing against the healed man",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin turns the recognition into self-conviction, since to confess the sign manifest is to condemn oneself, and asks whether the arm of God is broken when two simple men are silenced; Gill has the healed man appearing of his own accord as a witness."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and Barnes weigh &ldquo;unlearned&rdquo; and &ldquo;ignorant&rdquo; as unlettered laymen without rabbinic training, and Ellicott, Robertson and Barnes press the force of &ldquo;boldness&rdquo; and of the man standing before them."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson defines both words as marks of standing rather than capacity and notes that Peter had arraigned the court before God; Ellicott derives the first from the scribes&rsquo; own name and traces the second into the modern word idiot, and observes that John&rsquo;s bearing spoke though he did not; Barnes keeps the older sense, supposes the recognition came from the miracle and the boldness, and calls the healed man&rsquo;s presence unanswerable."
+    "summary": "Calvin reads the council&rsquo;s wonder as an evil conscience warring against a manifest work of God; Gill takes the boldness as the apostles&rsquo; plain statement and charge."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rejects the English rendering of ignorant outright and credits the apostles with strong common sense; Wesley draws the general rule that God has in all ages used such men to preach."
+    "summary": "Clarke makes the boldness the Spirit&rsquo;s and argues from the miracle to the doctrine; Wesley says God has used uneducated men in all ages."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the apostles as laymen of ordinary education and the rulers as having seen them with Jesus."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom credits the apostles&rsquo; victory in speech to the grace of the Spirit, and the healed man&rsquo;s presence to his courage."
    }
   ],
   "debates": [
    {
-    "question": "What do unlearned and ignorant mean?",
+    "question": "Does &ldquo;ignorant&rdquo; mean ignorance?",
     "sides": [
      {
-      "position": "Not educated as a scribe, and a common man &mdash; the word that later became idiot",
+      "position": "No: private persons or laymen without rabbinic training, not men of no sense",
       "holders": [
-       "Ellicott"
+       "Clarke",
+       "Robertson",
+       "Ellicott",
+       "Barnes",
+       "Poole",
+       "Vincent"
       ]
      },
      {
-      "position": "Without rabbinical training, and a layman rather than an officer",
+      "position": "Wesley&rsquo;s &ldquo;illiterate and uneducated&rdquo; leaves the same point",
       "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The English rendering is improper; in no sense were the apostles ignorant men",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Men without education or practice in public speaking, and Galileans besides",
-      "holders": [
-       "Barnes"
+       "Wesley"
       ]
      }
     ]
    },
    {
-    "question": "How did the council know they had been with Jesus?",
+    "question": "Why did the healed man stand there?",
     "sides": [
      {
-      "position": "They began to recognise their faces from the temple teaching",
+      "position": "He came of his own accord as witness",
       "holders": [
-       "Ellicott",
-       "Robertson",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "It is not said; probably from the miracle, the boldness, and what such boldness implied",
-      "holders": [
+       "Gill",
        "Barnes"
       ]
      },
      {
-      "position": "By an unwilling wonder that convicted their own consciences",
+      "position": "He may have been taken into custody with them",
       "holders": [
-       "Calvin"
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "boldness",
-   "unlearned men",
-   "the healed man",
-   "conviction of conscience"
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Traces how the Greek idiotes, through the Vulgate&rsquo;s idiota, passed into European languages as &ldquo;idiot&rdquo; and so took on the sense of ignorance."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "boldness of speech",
+   "unlearned and ignorant",
+   "been with Jesus",
+   "the healed man as witness",
+   "nothing to say against it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -942,19 +964,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "15": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
+   "A.T. Robertson",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-16",
   "pericope_label": "The council confers apart: what shall we do to these men, for a notable miracle is manifest and we cannot deny it",
@@ -962,84 +986,58 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill enumerates the penalties weighed and suggests the healed man withdrew with the apostles."
+    "summary": "Gill sets the council&rsquo;s retirement in the Mishnaic and Talmudic account of where the Sanhedrin sat and lists the punishments they weighed."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry answers their question with what they should have done, explains why the prisoners were sent out, and reads the trial as a graded schooling in suffering."
+    "prevalence": "several",
+    "summary": "Henry and Poole see a closed consultation of men who cannot deny the sign yet seek a way to hide it, as Psalm 2:2 said, valuing credit above souls."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson has the court comparing notes on its predicament and reduces the admission to calculation; Barnes lists the penalties considered, explains why a threat was thought sufficient and notes that it failed; Ellicott objects that a court of justice had abandoned its office for a debate on expediency and hears a frustrated will in the confession."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke sets out the public evidence that made denial impossible."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Clarke and JFB render the Greek, call the miracle a sign, and note that a court abandoned justice for policy."
    }
   ],
   "debates": [
    {
-    "question": "What was the court actually deciding?",
+    "question": "What were the council weighing?",
     "sides": [
      {
-      "position": "Which penalty would stop the preaching, fear of the people ruling out the severer ones",
+      "position": "Whether to scourge, imprison or release, held back by fear of the crowd",
       "holders": [
-       "Barnes",
-       "Gill"
+       "Gill",
+       "Barnes"
       ]
      },
      {
-      "position": "Nothing it had any business deciding; a court of justice had turned to a debate on policy",
+      "position": "How to hide or palliate the sign they could not deny",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "A question that answers itself, if they would receive the doctrine and be baptized",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does we cannot deny it reveal?",
-    "sides": [
-     {
-      "position": "A will to deny that lacks the power",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "A calculation that denial would do no good with the man standing there",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "A fact so public that no means of disproof existed",
-      "holders": [
-       "Clarke"
+       "Poole",
+       "Henry",
+       "JFB"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that a court of justice here discusses expedience, as Caiaphas did in John 11."
+   }
+  ],
   "themes": [
-   "the Sanhedrin",
-   "expediency",
-   "undeniable miracle",
-   "training in suffering"
+   "the council confers apart",
+   "a notable sign",
+   "we cannot deny it",
+   "policy over justice",
+   "fear of the people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1057,102 +1055,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "17": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "John Lightfoot",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "17-18",
   "pericope_label": "Let us straitly threaten them, and they command them not to speak at all nor teach in the name of Jesus",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill limits the fear to the country beyond Jerusalem; Calvin draws from the command a rule that pastoral authority has bounds it may not pass, beyond which obedience may lawfully be refused, and warns against preferring the wicked to church government."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Lightfoot and JFB read the Hebraism of &ldquo;threaten with threats,&rdquo; the contemptuous &ldquo;this name,&rdquo; and the council&rsquo;s spite against Jesus above John the Baptist."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Lightfoot contrasts their tolerance of the Baptist and infers that they knew or suspected Jesus was the Messiah; Ellicott identifies the reduplicated idiom and weighs whether it proves an Aramaic original; Barnes glosses the Hebraism; Robertson marks the contemptuous this name and the grammar of the command."
+    "summary": "Calvin draws from the threat the limits of pastors&rsquo; authority and the right to refuse unlawful commands; Gill sets out what the ban covered and the penalties in view."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies what they feared, reckons the converts already made, traces the hatred to their own guilt as crucifiers, and makes the unpopularity of the doctrine an argument for its truth; Wesley calls their view of the gospel a gangrene, divides speaking from teaching, and tells the court it does nothing."
+    "summary": "Wesley says they regard the gospel as a gangrene and cannot stop it; Clarke says the name of Christ crucified was ominous to those who had crucified him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out three ways the apostles might use the name: preaching, praying, working miracles."
    }
   ],
   "debates": [
    {
-    "question": "Why so implacable against this name in particular?",
+    "question": "What did the ban forbid?",
     "sides": [
      {
-      "position": "Because they knew, or suspected, that he was the Messiah; they had tolerated the Baptist",
+      "position": "Preaching, and also praying in the name and working miracles by it",
       "holders": [
-       "Lightfoot"
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "position": "Because they were his crucifiers and could not bear salvation preached through him",
+      "position": "Both private speaking and public teaching",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Their recoil shows in the wording: they slur at this name rather than speak it",
-      "holders": [
-       "Robertson",
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does the reduplicated threat point to an Aramaic original?",
-    "sides": [
-     {
-      "position": "So far as it goes yes, though a Greek speaker might have reproduced the old formula",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Yes; it proves the council&rsquo;s words were translated just as spoken",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "It is simply a Hebraism of intensity, and the grammar needs no more explanation",
-      "holders": [
-       "Barnes",
-       "Robertson"
+       "Wesley",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Draws from the council&rsquo;s threat the limits of pastoral authority and the right to refuse commands against God."
+   },
+   {
+    "voice": "John Lightfoot",
+    "note": "Suggests the council had either knowledge or suspicion that Jesus was the Messiah, which explains their spite beyond that shown to John the Baptist."
+   }
+  ],
   "themes": [
-   "the name of Jesus",
-   "limits of church authority",
-   "persecution",
-   "Hebraisms in Acts"
+   "threatened with threats",
+   "no more in this name",
+   "the limits of authority",
+   "the doctrine as a gangrene",
+   "spite against Jesus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1170,8 +1156,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.34
    }
   }
  },
@@ -1181,9 +1167,10 @@
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "A.T. Robertson"
   ],
   "range": "19-20",
   "pericope_label": "Whether it be right to hearken unto you more than unto God, judge ye: we cannot but speak",
@@ -1191,88 +1178,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies obedience to pastors who abuse a real authority, subjects all their traditions to the rule of the Word, and yet cautions that much may rightly be concealed for peace, the gospel alone being exempt; Gill distinguishes moral from physical impossibility."
+    "summary": "Gill allows that magistrates are to be obeyed but not against God; Calvin makes obedience to rulers conditional on their not robbing God, and applies the same to unfaithful pastors and traditions."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the verse as an early charter of liberty of conscience and shows why the court could not resist the appeal; Ellicott grants the axiom but limits it by the difference between witnessing to facts and proclaiming opinions, and places the burden of proof on whoever claims the higher authority; Robertson calls the defiance justified and the courage that of martyrs in every age."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Barnes defend the claim of conscience, with Ellicott setting the burden of proof on the one who claims higher authority."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke opposes secular prudence to acting before God and calls suppression of the testimony treason; Wesley sets a pagan philosopher&rsquo;s answer to his judges beside the apostles&rsquo;."
+    "summary": "Clarke has the apostles reason from worldly prudence to the divine command; Wesley compares Socrates."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the answer as one Spirit in both apostles and as the rabbis&rsquo; own rule, with a moral necessity to speak."
    }
   ],
   "debates": [
    {
-    "question": "How far does the right of conscience extend?",
+    "question": "How does the apostles&rsquo; answer apply to authority today?",
     "sides": [
      {
-      "position": "Responsibility for religious opinion is direct to God, and no man may control it",
+      "position": "Obey rulers and pastors unless they command what God forbids, and examine traditions by the Word",
       "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The claim of conscience under divine authority must be tested by evidence and reason",
+      "holders": [
+       "Ellicott",
        "Barnes"
-      ]
-     },
-     {
-      "position": "Even to lawful church authority, which forfeits obedience the moment it leads away from God",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Axiomatic for witness to facts, but narrowing as one passes to doctrine, opinion and conjecture",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "To justified defiance, where authority steps between the conscience and God",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why could they not be silent?",
-    "sides": [
-     {
-      "position": "A necessity was laid on them by the evidence and by the command to preach",
-      "holders": [
-       "Barnes",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Because it is the gospel that is in hand; other things may rightly be concealed for peace",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Because suppressing the testimony would be treason against God",
-      "holders": [
-       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "liberty of conscience",
-   "obedience to God",
-   "limits of authority",
-   "witness"
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Applies the answer to unfaithful pastors, tradition and the Pope; Catholic teaching holds papal infallibility covers only solemn definitions of faith and morals and that the magisterium serves the word of God."
+   },
+   {
+    "voice": "John Wesley",
+    "note": "Compares Socrates&rsquo; refusal to cease teaching at Athens with the apostles&rsquo; answer."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "obey God rather than men",
+   "conscience and authority",
+   "we cannot but speak",
+   "witness to what we have seen and heard",
+   "limits of obedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1290,8 +1255,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -1303,7 +1268,10 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "21-22",
   "pericope_label": "They threaten them further and let them go, for all men glorified God, the man being above forty years old",
@@ -1311,79 +1279,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin looks past the human cause to the providence that binds the wicked without their knowledge, finds the adversaries confirming the gospel against their will, insists the victory is still under the cross, and doubts that all who praised God came the whole way to Christ; Gill supposes the threats were repeated or sharpened for want of an answer."
+    "summary": "Calvin sees God binding the wicked with a chain they do not know and Christ&rsquo;s glory furthered by his enemies; Gill says they feared the people, not God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the fear of the people, not of God, held them, that the release was provisional, and why the man was healed only now."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes traces the release to fear of a tumult and reads the popular praise as the highest evidence of the miracle; Robertson finds irony in the continued glorifying while the council still threatened; Ellicott notes the same tense and the writer&rsquo;s habit of recording the impression made on the people and the duration of infirmities."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB examine the Greek of &ldquo;punish&rdquo; and &ldquo;glorified,&rdquo; and Barnes and Ellicott draw the force of the man&rsquo;s forty years and the people&rsquo;s praise."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke counts the converts that made an insurrection likely, reports a variant reading of the clause, and turns the man&rsquo;s forty years into an argument that no age is beyond conversion but none may presume on it; Wesley finds the people wiser than their rulers."
+    "summary": "Clarke reads &ldquo;finding no cause&rdquo; in the Bezan text and the man&rsquo;s age as proof that God can convert at any age; Wesley says the people were wiser than their rulers."
    }
   ],
   "debates": [
    {
-    "question": "Why did the council stop at threats?",
+    "question": "Why did the council let them go?",
     "sides": [
      {
-      "position": "It could punish no further without a tumult, its power depending on the people&rsquo;s caprice",
+      "position": "The fear of the people and of a tumult, not respect for God",
       "holders": [
-       "Barnes"
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Calvin",
+       "JFB"
       ]
      },
      {
-      "position": "The converts were by now numerous enough to make an insurrection likely",
+      "position": "They found no cause and had no pretext",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Regard of the people restrained them, but it was God who bound them, unknown to themselves",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does the people&rsquo;s glorifying prove?",
-    "sides": [
-     {
-      "position": "The reality of the miracle, since neither adversaries nor neighbours questioned it",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "The helplessness of the court, praised over while it was still threatening",
-      "holders": [
-       "Robertson",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Real fruit, but perhaps not saving fruit; to feel the power and not come to Christ is to stop midway",
-      "holders": [
-       "Calvin"
+       "Clarke (Codex Bezae)"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Draws from the man&rsquo;s forty years the lesson that God can convert a sinner of forty or eighty as easily as one of ten, and that one who refuses now has no right to hope to obtain salvation later."
+   }
+  ],
   "themes": [
-   "providence",
-   "popular opinion",
-   "the reality of the miracle",
-   "conversion"
+   "threatened again and released",
+   "fear of the people",
+   "the people glorify God",
+   "the man above forty",
+   "God overruling the wicked"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1401,123 +1354,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.34
    }
   }
  },
  "23": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Chrysostom"
+   "John Calvin"
   ],
   "range": "23",
   "pericope_label": "Being let go, they went to their own company and reported all that the chief priests and elders had said",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Calvin gives emboldening and prayer as the two ends and insists that the apostles never submitted servilely to the decree; Gill notes the dismissal from custody."
+    "summary": "Henry sees the apostles unpuffed by honour, seeking the communion of saints and the public good; Poole says like seek like, and the report forewarned and encouraged."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws two lessons from the return, that honour should not lift a man above the communion of saints and that a public station must seek the public good, and adds that the record was kept for posterity."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill identifies the company and says saints love to be together; Calvin says the report was to embolden, to arm with prayer, and bind believers together against the common adversary."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott infers a recognised place of meeting and widens the chief priests to the heads of the courses; Robertson takes the company as the whole brotherhood and finds real apprehension behind the report; Barnes reads the report as a consultation about whether to obey or to leave the city."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB read &ldquo;their own company&rdquo; as the whole body of disciples and a known meeting-place, weigh the council&rsquo;s threat, and see the two sides about to come into conflict."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke identifies this as the first persecution since the resurrection and pictures the church already at prayer when the two arrived."
+    "summary": "Clarke counts this the first persecution since the resurrection and imagines the brethren already at prayer."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom denies any motive of glory in the telling, notes that they reported the adversaries&rsquo; words and omitted their own, and admires the fitness with which each apostolic prayer addresses the attribute the occasion needs."
+    "summary": "Chrysostom says the apostles told the tale for Christ&rsquo;s glory and not their own, to give the hearers courage."
    }
   ],
   "debates": [
    {
-    "question": "Why did they report what was said?",
+    "question": "Who were &ldquo;their own company&rdquo;?",
     "sides": [
      {
-      "position": "Not for their own glory but to display the proofs of Christ&rsquo;s grace, omitting their own part",
+      "position": "The other apostles only",
       "holders": [
-       "Chrysostom"
+       "Gill (as one option)"
       ]
      },
      {
-      "position": "To embolden the brethren and to arm them with prayer against the threatenings",
+      "position": "The whole company of disciples",
       "holders": [
-       "Calvin",
-       "Henry"
-      ]
-     },
-     {
-      "position": "To take counsel about what they should now do, a proper example under persecution",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Because for all the defiance they had real apprehension of the outcome",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What was their own company?",
-    "sides": [
-     {
-      "position": "A recognised society meeting at fixed times in a known place",
-      "holders": [
+       "Robertson",
+       "Poole",
+       "Gill",
        "Ellicott"
-      ]
-     },
-     {
-      "position": "The whole body of disciples, not the apostles only",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The church already gathered in supplication for their safety",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The fellowship whose duties and privileges no honour puts a man above",
-      "holders": [
-       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Says the apostles told the tale to display the proofs of Christ&rsquo;s grace, and probably left their own part out."
+   }
+  ],
   "themes": [
-   "the communion of saints",
-   "persecution",
-   "prayer",
-   "apostolic testimony"
+   "their own company",
+   "the report to the church",
+   "communion of saints",
+   "going to prayer after threats",
+   "first persecution"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1535,8 +1457,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -1548,7 +1470,11 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "24-25",
   "pericope_label": "They lifted up their voice with one accord: Lord, thou art God, who by the mouth of thy servant David hast said",
@@ -1556,93 +1482,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the Jewish tradition of the Psalm&rsquo;s authorship and its messianic reading; Calvin insists that David speaks first of himself and his own hard-won kingdom, which was established to be a figure, so that he does not stay in the shadow but apprehends the body, and draws from the prayer the rule that God&rsquo;s power and promise are the two foundations of boldness."
+    "summary": "Gill notes how the Jews read Psalm 2 of the Messiah and the apostles pray without plots or arms; Calvin makes David the first subject, his kingdom the shadow of Christ&rsquo;s, and prayer sound when it rests on promise and power."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs three accounts of the joint utterance and prefers that the people followed Peter clause by clause, calls the prayer the church&rsquo;s earliest recorded praise, and treats the citation as a lesson in apostolic interpretation; Barnes glosses the Hebrew idiom, the unbroken union of the company and the force of the title, and holds the Psalm to speak solely of the Messiah; Robertson reports the suggestion that the company sang the Psalm and glosses the verb for raging."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB weigh Despotes, the textual variants, the Greek of &ldquo;rage&rdquo; and &ldquo;imagine,&rdquo; and the application of the Psalm; Barnes holds it refers directly and solely to the Messiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke paraphrases the title as universal rule and unlimited power; Wesley compresses the whole prayer into a sentence."
+    "summary": "Clarke takes the Psalm as David by inspiration and as Christ&rsquo;s, and Despotes as absolute sovereign; Wesley says God&rsquo;s word is fulfilled and men rage in vain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Trinity is worshipped in whichever person is addressed, that David spoke through the Holy Ghost, and that the martyrs&rsquo; blood is the church&rsquo;s seed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the prayer was framed to the need, with lordship named because the need was to stop adversaries&rsquo; mouths."
    }
   ],
   "debates": [
    {
-    "question": "Of whom does the second Psalm speak?",
+    "question": "Of whom does Psalm 2 speak?",
     "sides": [
      {
-      "position": "Directly and solely of the Messiah; the apostles&rsquo; use settles it",
+      "position": "Directly and solely of the Messiah",
       "holders": [
-       "Barnes"
+       "Barnes",
+       "Gill"
       ]
      },
      {
-      "position": "Of David first and truly, but as a figure whose body is Christ",
+      "position": "David first, his kingdom the shadow of Christ&rsquo;s",
       "holders": [
        "Calvin"
       ]
      },
      {
-      "position": "Of the Messiah, by the settled sense of the ancient doctors, though some read it of Gog and Magog",
+      "position": "Both, as Messianic and as spoken in David",
       "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Of Christ, predicting the vain attempts of Jewish and heathen powers against the gospel",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Uncited in the Gospels and unreferred to Christ until Hebrews; here is the apostles&rsquo; own school of interpretation",
-      "holders": [
-       "Ellicott"
+       "Clarke",
+       "JFB"
       ]
      }
     ]
    },
    {
-    "question": "How did the whole company speak one prayer?",
+    "question": "How did they pray with one accord?",
     "sides": [
      {
-      "position": "The people most likely followed Peter clause by clause",
+      "position": "The company following Peter clause by clause",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "Perhaps the company sang the Psalm and Peter then applied it",
+      "position": "The company singing the Psalm, which Peter then applied",
       "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The phrase means only that they prayed, with one mind and purpose",
-      "holders": [
-       "Barnes"
+       "Robertson (citing Baumgarten)"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "prayer of the church",
-   "the second Psalm",
-   "prophetic interpretation",
-   "the sovereignty of God"
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Offers three explanations of how the company spoke with one voice and prefers that they followed Peter clause by clause."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "lifted up their voice with one accord",
+   "Lord, thou art God",
+   "creator of heaven and earth",
+   "Psalm 2 by David",
+   "the Trinity addressed in prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1660,8 +1583,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -1674,8 +1597,7 @@
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Lightfoot",
-   "Cyril of Jerusalem"
+   "Matthew Poole"
   ],
   "range": "26-27",
   "pericope_label": "The kings of the earth against the Lord and his Christ: Herod and Pilate with the Gentiles and Israel gathered against thy holy child Jesus",
@@ -1683,48 +1605,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that all who refuse to submit to Christ make war on God, and reads the double-sensed word as either fitting Christ better or alluding to David&rsquo;s resemblance to him, and explains the two peoples as one body drawn from many countries; Gill identifies the kings and presses the holiness of the one they rose against."
+    "summary": "Gill names the kings and rulers, the Child as Christ&rsquo;s human nature united to the Son of God, and the anointing from eternity and in time; Calvin says opposing Christ is war on God and the events prove the prophecy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes makes opposition to the Messiah opposition to God, reads the paired nouns as parallelism, and prefers son to child; Ellicott renders the title Servant and notes the missing articles; Lightfoot explains why the Jews would resist the added words in this city; Robertson notes that only this writer records the two rulers&rsquo; reconciliation."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Robertson explain &ldquo;stood up,&rdquo; &ldquo;servant&rdquo; or &ldquo;child,&rdquo; Herod&rsquo;s share found only in Luke, and the Anointed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke would translate the word as Anointed and thinks the added in this city far more emphatic; Wesley refers the anointing to the kingship of Israel."
+    "summary": "Clarke reads the parenthesis as opposing, not fulfilling, God&rsquo;s purpose; Wesley says the anointing was to be king of Israel."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem applies the raging to those who would be friends of the Father apart from the Son, and asks how one who denies the Door can be thought worthy of entrance."
+    "summary": "Poole says what is done to Christ&rsquo;s people is done to him, and that Jews and Gentiles never combined so before."
    }
   ],
   "debates": [
    {
-    "question": "Is the word child, son or servant?",
+    "question": "Does &ldquo;what thy hand and counsel determined&rdquo; describe what the rulers did?",
     "sides": [
      {
-      "position": "Not the usual word for the Lord Jesus and unrelated to age; son would be happier",
+      "position": "No: the rulers gathered to hinder what God had determined",
       "holders": [
-       "Barnes"
+       "Clarke"
       ]
      },
      {
-      "position": "Servant, as the same word is used of David two verses before",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Child, from the union of the human nature with the Son &mdash; or else servant, as Mediator",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Deliberately double, perhaps to mark the resemblance between David and Christ",
+      "position": "God ordained what the enemies could do and no more",
       "holders": [
        "Calvin"
       ]
@@ -1732,40 +1642,43 @@
     ]
    },
    {
-    "question": "Who are the Gentiles and the peoples?",
+    "question": "What does &ldquo;the people of Israel&rdquo; mean?",
     "sides": [
      {
-      "position": "The Romans who crucified him, and the Jews stirred up by their rulers",
+      "position": "The Jews who were excited to it by the rulers",
       "holders": [
-       "Barnes"
+       "Barnes",
+       "Gill"
       ]
      },
      {
-      "position": "Both terms, on the Hebrew usage, denote Israel",
+      "position": "The peoples of Israel as one body, or Jews from many countries come to the feast",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "One body drawn from many countries, gathered to the feast",
-      "holders": [
+       "Ellicott",
        "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the parenthesis of verse 28 as modifying verse 27, so that the council gathered against God&rsquo;s purpose, not as its instrument."
+   }
+  ],
   "themes": [
-   "opposition to Christ",
-   "the second Psalm",
-   "the servant of God",
-   "the crucifixion"
+   "kings and rulers against the Lord",
+   "his Anointed",
+   "Herod and Pilate",
+   "Gentiles and Israel",
+   "the holy servant Jesus",
+   "war against God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1783,8 +1696,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
@@ -1792,11 +1705,14 @@
   "voices": [
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Adam Clarke"
   ],
   "range": "28-29",
   "pericope_label": "To do whatsoever thy hand and thy counsel determined before to be done; and now, Lord, behold their threatenings",
@@ -1804,98 +1720,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that God brings to pass by the wicked what he determined, bridling them so far as is expedient to exercise us, and convicts those who own foreknowledge without ordination; Gill separates their intention from the event; both read the petition as seeking liberty to preach rather than quiet."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott states the problem of purpose and free agency and denies that any solution is possible, holding both facts without a formula; Barnes collects the historical facts instead of the theory and notes what the petition does not ask; Robertson sees them rising above sight to the Hand that shapes men&rsquo;s ends, and finds a wholesome lesson in men who had defied the court still praying for courage."
+    "summary": "Gill and Calvin hold that God&rsquo;s secret counsel orders all that is done, even through the wicked, without making him the author of sin or taking away the will&rsquo;s liberty; Calvin applies the request to the church&rsquo;s cause."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the clause as a parenthesis belonging to Christ, not to the gatherers, since to make their rage the thing determined would be impious and absurd, and turns the threatenings outward as aimed at God; Wesley reduces the counsel to permission."
+    "summary": "Wesley says God determined to permit what was needed, so that the enemies could do no more than he allowed; Clarke reads the prayer as asking boldness while God&rsquo;s counsel is being fulfilled."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says God makes a straight line with a crooked stick, overrules and permits evils without excusing the instruments, and the lot of the two goats pictures it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott leaves the relation of purpose and freedom as mystery; Robertson, Vincent and JFB read &ldquo;foreordained&rdquo; and &ldquo;hand.&rdquo;"
    }
   ],
   "debates": [
    {
-    "question": "What was foreordained &mdash; their act, or what they opposed?",
+    "question": "How do God&rsquo;s purpose and the rulers&rsquo; acts fit?",
     "sides": [
      {
-      "position": "Not their act; the clause is a parenthesis about what Christ was to perform, which they gathered to hinder",
+      "position": "God&rsquo;s secret counsel ordains and governs all events, even through the wicked",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Their act itself; God brings to pass by the wicked what he has determined, turning their counsels backward",
-      "holders": [
+       "Gill",
        "Calvin"
       ]
      },
      {
-      "position": "Not their intention but the event, which providence disposed to God&rsquo;s decree",
+      "position": "God determined to permit what was needful for salvation, and the enemies could do no more",
       "holders": [
-       "Gill"
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Only what God permitted, according to his counsel to save mankind by his Son&rsquo;s sufferings",
+      "position": "The relation is a mystery both to be held without a formula",
       "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The question admits no solution; both facts must be held without a formula of reconciliation",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does the church ask for?",
-    "sides": [
-     {
-      "position": "Not safety but freedom from being deterred, since they had resolved to persevere",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Liberty to preach rather than a quiet life, which would forsake their calling",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "That God notice threatenings aimed at himself, not at them",
-      "holders": [
-       "Clarke",
-       "Gill"
-      ]
-     },
-     {
-      "position": "Courage in deed to match brave words already spoken",
-      "holders": [
-       "Robertson",
        "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Leaves the relation of the divine purpose to human freedom as a mystery with no logical solution, holding both facts."
+   }
+  ],
   "themes": [
-   "providence and free agency",
-   "foreordination",
-   "boldness in preaching",
-   "persecution"
+   "thy hand and thy counsel determined before",
+   "God overruling evil",
+   "not the author of sin",
+   "behold their threatenings",
+   "boldness",
+   "predestination"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1913,8 +1800,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
@@ -1926,7 +1813,10 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom"
   ],
   "range": "30-31",
   "pericope_label": "Grant signs and wonders by the name of Jesus; and the place was shaken and they spake the word with boldness",
@@ -1934,83 +1824,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin asks why men who suffered for one miracle should want more daily, and answers from their preference of God&rsquo;s glory to their own safety; he refuses to rest on the shaking, since the sign was extraordinary while the answered prayer is the perpetual profit set before us; Gill lists what the healings would accomplish."
+    "summary": "Calvin says they set light by all else against the glory of God shown by miracles and asks that the free confession of the gospel be kept as God&rsquo;s gift; Gill says prayer is answered at once and the shaking was a symbol of the divine presence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes notes that the prayer never asks for safety and gives four reasons why the shaking was taken as an answer; Ellicott hears an assonance between healing and the name of Jesus, and reads the sign as Pentecost renewed but deliberately without the tongues; Robertson takes it for an earthquake and notes the prayer&rsquo;s own words used of the answer."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB give the Greek, the earthquake as sign of God&rsquo;s presence, and the Spirit&rsquo;s filling as renewed boldness, not a new gift."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke frames the petition as an appeal to magnify the crucified Son, and draws from the fresh filling that grace is given for the time being and not in stock for the future; Wesley notes simply that the petition was granted."
+    "summary": "Clarke says the filling was fresh and grace is given for the time, not as a stock for the future, so the Spirit&rsquo;s supplies are renewed; Wesley says the petition was granted."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says miracles were the seal of the apostles&rsquo; commission and the filling was given to all in their condition."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom takes the shaking as the proof they were heard and the filling as the Gift burning up within them."
    }
   ],
   "debates": [
    {
-    "question": "Why ask for further miracles?",
+    "question": "What did the filling add?",
     "sides": [
      {
-      "position": "Because they valued the declaring of God&rsquo;s power above their own safety, whatever the adversaries did",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "As evidence of the truth of their message; they never asked to be preserved from danger",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "To magnify the Son whom the council had crucified, and to animate the preachers",
+      "position": "A fresh and larger supply of the Spirit",
       "holders": [
        "Clarke",
-       "Gill"
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Boldness rather than new powers",
+      "holders": [
+       "Barnes",
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "What was the shaking?",
+    "question": "Was the shaking an earthquake?",
     "sides": [
      {
-      "position": "An earthquake, and by every mark an answer to the prayer",
+      "position": "An earthquake or violent shaking, as in Acts 16",
       "holders": [
        "Barnes",
        "Robertson"
       ]
      },
      {
-      "position": "Pentecost renewed, without the tongues that signified a gift given once for all",
+      "position": "A shaking with rushing wind, as at Pentecost",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "A mere token of God&rsquo;s presence; the fruit that follows is the thing to stand on",
-      "holders": [
-       "Calvin"
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "answered prayer",
-   "signs and wonders",
-   "the fulness of the Spirit",
-   "boldness"
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that God gives grace for the time being but no stock for the future, so that all believers stay dependent on him."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "signs and wonders",
+   "boldness",
+   "the place shaken",
+   "filled with the Holy Ghost",
+   "prayer answered",
+   "the holy servant Jesus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2028,21 +1922,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "32": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "32-33",
   "pericope_label": "Of one heart and of one soul, having all things common, and with great power the apostles gave witness",
@@ -2050,91 +1946,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes faith the thing that knits hearts, notes that wicked men also conspire so that only the faithful&rsquo;s concord is holy, orders love before beneficence and denies value to a beneficence not rising from the heart, and says they were beloved because beneficent; Gill numbers the believers and glosses the power three ways."
+    "summary": "Gill calls the sharing free and voluntary and not for imitation as such, and Calvin makes inward unity the root and the sharing its fruit, with the resurrection standing for the whole gospel."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marvels that strangers of different sects and old civil quarrels became intimate, and calls the church&rsquo;s increase its glory."
+    "prevalence": "several",
+    "summary": "Henry praises the harmony of the multitude and the apostles&rsquo; power, and Poole says the community of goods was never commanded, was chosen for Jerusalem in that season, and was needed to keep a scattered church alive."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott separates heart from soul on Hebrew usage, insists the community of goods was voluntary and its owners stewards rather than possessors, and refuses to decide whether the grace is God&rsquo;s or the people&rsquo;s; Robertson corrects the English construction, limits the community to use rather than possession, and notes the witness continued on the very point for which they were arrested; Barnes rests the power on the preaching of the resurrection and reads the grace as favour won by kindness."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB stress that the sharing was not compulsory, that goods were common in use and not in possession, and that &ldquo;grace&rdquo; may mean God&rsquo;s favour or the people&rsquo;s."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke matches the ancient definition of a friend against one soul in five thousand bodies and holds the grace to be both God&rsquo;s favour and the people&rsquo;s; Wesley grounds the community of goods wholly in the love that made it inevitable."
+    "summary": "Wesley says love made it impossible to hold anything as one&rsquo;s own; Clarke takes the grace as God&rsquo;s favour and benevolence for all."
    }
   ],
   "debates": [
    {
-    "question": "What was the community of goods?",
+    "question": "Was the common purse a rule?",
     "sides": [
      {
-      "position": "Voluntary; property was not abolished but held as stewardship under the law of love",
+      "position": "A free and voluntary act, not binding on others",
       "holders": [
-       "Ellicott"
+       "Gill",
+       "Poole",
+       "Ellicott",
+       "Robertson"
       ]
      },
      {
-      "position": "Common in use, not in possession",
+      "position": "The natural result of one heart and soul",
       "holders": [
-       "Robertson",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "An inevitable consequence of one soul; while the love lasted it could not be otherwise",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The outward fruit whose root is inward love, worthless if it does not rise from the heart",
-      "holders": [
+       "Wesley",
        "Calvin"
       ]
      }
     ]
    },
    {
-    "question": "Whose grace was upon them all?",
+    "question": "What is &ldquo;great grace&rdquo;?",
     "sides": [
      {
-      "position": "The people&rsquo;s favour, won largely by their union and liberality",
+      "position": "God&rsquo;s favour and gifts on the whole church",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The people&rsquo;s favour won by their generosity",
       "holders": [
        "Barnes",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Both at once, since God&rsquo;s benevolence is never exerted without his beneficence",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Undecidable; there are no sufficient data and the question must be left open",
-      "holders": [
-       "Ellicott"
+       "Calvin",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads &ldquo;great grace upon them all&rdquo; as true of the whole human race, for whom the Son of God tasted death."
+   }
+  ],
   "themes": [
-   "the primitive church",
-   "community of goods",
-   "the resurrection",
-   "grace"
+   "one heart and one soul",
+   "goods in common",
+   "voluntary sharing",
+   "witness to the resurrection",
+   "great grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2152,8 +2043,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -2165,7 +2056,9 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "34-35",
   "pericope_label": "No man lacked, for possessors of lands sold them and laid the prices at the apostles&rsquo; feet",
@@ -2173,79 +2066,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds the universal speech indefinite, restricts the selling to what need required, praises the discretion of an unequal distribution, and turns the passage into a rebuke of his own generation; Gill notes the favour such care of the poor won."
+    "summary": "Gill says the sharing flowed from grace and was distributed by the apostles as each needed; Calvin says the speech is general but only as much was sold as need required, and the sharing was discreet, not equal."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes denies that all sold everything and points to Ananias and to the one man named as proof, and notes the office soon grew burdensome; Ellicott marks the repeated action, suggests the sales were an act of faith in the desolation Christ foretold, and pictures the Eastern manner of giving at the feet; Robertson keeps the tenses of selling and distributing in view."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and JFB read the Greek as continuous selling from time to time, the sale as voluntary and prudent, and the laying at the feet as Eastern custom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the need from the loss of the poor&rsquo;s share in the sacrifices and calls the provision temporary; Wesley makes the absence of want the proof of the grace, and holds that the same grace would produce the same effect in any age."
+    "summary": "Wesley says there was no command but the natural fruit of great grace and love; Clarke says the pooling was a temporary and timely remedy for the Christian poor shut out from the temple sacrifices."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says not everyone sold everything, since full community of goods would undo the eighth commandment, and the poor man&rsquo;s want is the measure for relief."
    }
   ],
   "debates": [
    {
-    "question": "Did every believer sell all?",
+    "question": "Did everyone sell everything?",
     "sides": [
      {
-      "position": "No; the phrase is indefinite, and Ananias and the man named prove it was not obligatory",
+      "position": "No: only what need required, and not as an obligation",
       "holders": [
        "Barnes",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "There was no command, but the same grace anywhere would bear the same fruit",
-      "holders": [
+       "Calvin",
+       "Poole",
        "Wesley"
       ]
      },
      {
-      "position": "It met a temporary need created by the poor&rsquo;s exclusion from the sacrifices",
+      "position": "The wording is universal, but taken as many everywhere",
       "holders": [
-       "Clarke"
+       "Calvin"
       ]
      }
     ]
    },
    {
-    "question": "Why sell land in particular?",
+    "question": "Why did they sell?",
     "sides": [
      {
-      "position": "Faith in the coming desolation their Master had foretold, land being then a source of anxiety",
+      "position": "The impulse of love and need",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Also the Lord&rsquo;s warnings of coming desolation",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "They were preparing to leave their native country and preach elsewhere",
+      "position": "The poor cut off from the temple feasts",
       "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Because need required it, and the distribution was measured to each case",
-      "holders": [
-       "Calvin"
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the pooling was temporary and made suitably and seasonably, because the Christian poor were shut out of the temple sacrifices where the poor were fed."
+   }
+  ],
   "themes": [
-   "community of goods",
-   "care of the poor",
-   "liberality",
-   "the apostles&rsquo; oversight"
+   "none lacked",
+   "selling lands and houses",
+   "at the apostles&rsquo",
+   "feet",
+   "distribution by need",
+   "voluntary giving",
+   "eighth commandment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2263,115 +2167,113 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "36": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
+   "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "John Lightfoot",
-   "John Chrysostom"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "36-37",
   "pericope_label": "Joses, surnamed Barnabas by the apostles, a Levite of Cyprus, having land, sold it and laid the money at the apostles&rsquo; feet",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sets Barnabas against Ananias, the virtuous deed shown first to make the sin of the next chapter the more glaring."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill leaves open where the land lay and how it was got, rehearsing the Levitical rule and the rabbinic reading of it, and notes the name is a contraction."
+    "summary": "Gill weighs the manuscript names Joses and Joseph, the meaning of Barnabas as exhorter and comforter, and whether a Levite could hold and sell land."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes gives three reasons for the naming and traces the man&rsquo;s later career with Paul; Robertson infers from the singling out that not all actually sold, and alone doubts that the apostles coined the name; Ellicott derives it as son of prophecy or counsel, reads it as the gift of paraclesis, and supposes an earlier acquaintance behind the later friendship; Lightfoot takes the surname as distinguishing two noted men of one name."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Lightfoot and JFB treat Joseph&rsquo;s name and nickname, the Levite&rsquo;s land, his companionship with Paul and Mary his relative, and the point that not all sold."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke allows individual Levites to purchase land anywhere, argues the name means son of exhortation, and observes that both apostles to the Gentiles were born in Gentile countries; Wesley refers the title to the fortune given and the gifts exercised."
+    "summary": "Wesley says the surname fits his help to the poor and his gifts of comfort and exhortation; Clarke gives his land probably in Cyprus and his later service with Paul."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Chrysostom explains the naming as a deliberate foil: the virtuous deed is set down first so that the sin about to be related may appear at its worst."
+    "summary": "Poole says Joses was named as a large giver or the first of this kind, and that a Levite might hold land by marriage or gift."
    }
   ],
   "debates": [
    {
-    "question": "Why is this man named?",
+    "question": "Why is Barnabas named?",
     "sides": [
      {
-      "position": "As a foil, so that the sin about to be told may show at its worst",
+      "position": "A notable instance of the sale, as all did not sell",
       "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "Because he was a foreigner, remarkably liberal, and afterwards eminent in the ministry",
-      "holders": [
+       "Robertson",
+       "Poole",
        "Barnes"
       ]
      },
      {
-      "position": "As one illustration only &mdash; which argues that not all in fact sold",
+      "position": "To set his virtue against the sin of Ananias that follows",
       "holders": [
-       "Robertson"
+       "Chrysostom"
       ]
      }
     ]
    },
    {
-    "question": "What does the new name mean?",
+    "question": "Could a Levite own land?",
     "sides": [
      {
-      "position": "Son of prophecy, rendered by a Greek word for exhortation",
+      "position": "Yes, by purchase, marriage or gift, as with Jeremiah",
       "holders": [
-       "Barnes",
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "He had no distinct inheritance in Israel, and the land was probably in Cyprus",
+      "holders": [
+       "Wesley",
        "Clarke"
-      ]
-     },
-     {
-      "position": "Son of prophecy or counsel, marking the gift of persuasive utterance the apostles traced to the Spirit",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Encouragement is the chief idea, but the apostles may not have coined the name at all",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Both his liberality and his gifts of comfort and exhortation",
-      "holders": [
-       "Wesley"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "Barnabas",
-   "the Levites",
-   "liberality",
-   "spiritual gifts"
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Says Luke names Barnabas first so that the sin of Ananias that follows will be seen to have been committed in the face of every example of virtue."
+   }
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+  "themes": [
+   "Joses surnamed Barnabas",
+   "son of consolation",
+   "Levite of Cyprus",
+   "sold his land",
+   "not all sold",
+   "Barnabas and Paul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2389,8 +2291,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }
