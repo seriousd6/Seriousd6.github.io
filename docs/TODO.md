@@ -112,6 +112,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
 
+- [ ] **Step 13, apologetics** (owner-approved 2026-12-21): [plans/apologetics.md](plans/apologetics.md). Phase 1 (the
+  Reasons for faith hub) first, then Phases 2 and 4 together, with Phase 3 (the contradiction notes) in a lane of its own;
+  Phases 5 and 6 last. B - Mgr assigns the lanes.
+
 ### Content review follow-ups (2026-12-15)
 
 - [x] **JFB source gaps** (2026-12-20: no better edition needed. The printed 1878 JFB, read from archive.org, has only a short introduction for these chapters, mostly a cross-reference. Each introduction had been filed under the next chapter; it now sits in its own chapter): no usable JFB for Psalms 70, 108, 139, 141, 144, 146, Matthew 24 and 26,

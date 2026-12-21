@@ -1,7 +1,8 @@
 # Apologetics: the plan
 
-> **Draft, 2026-12-21, by B - Mgr. Nothing here is built yet.** The decisions at the end wait for the owner.
-> Sessions: do not start a phase until its lane is assigned in the table under "Who does what".
+> **Approved by the owner, 2026-12-21, with all five recommended decisions (see the end).** It is Step 13 of the
+> [site plan](site-evaluation-and-improvement.md). Nothing is built yet. Sessions: do not start a phase until B - Mgr assigns its
+> lane under "Who does what".
 
 ## The aim
 
@@ -187,7 +188,7 @@ Every lane keeps a guide and a checklist in `docs/agents/`, as all lanes do now.
 Phase 1 first: it is small and makes the existing work findable at once. Then Phases 2 and 4 together, since the answers cite the
 new sources. Phase 3 can run beside them in its own lane. Phases 5 and 6 come last.
 
-## Decisions for the owner
+## Decisions (the owner approved all five recommendations, 2026-12-21)
 
 1. **Where it lives.** Recommended: a **Reasons for faith** hub page, with the new answers as a group inside Answers, so search,
    offline download and the existing format all carry over. The other choice is a separate top-level section.
