@@ -1,64 +1,89 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Gill",
+   "Albert Barnes",
+   "Ambrose",
+   "Theophylact",
    "Gregory",
-   "Ambrose"
+   "Tertullian"
   ],
   "range": "1-2",
   "pericope_label": "Publicans draw near to hear him; Pharisees and scribes murmur that he receives sinners and eats with them",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sets the scene on a sabbath as Jesus leaves the Pharisee&rsquo;s house, the crowd closing in once he is outside."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes, Clarke and JFB read the Greek articles, the contemptuous 'this' and the setting after the Pharisee's feast."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry defends the publicans as put into an ill name by national prejudice, notes the modesty of a crowd that came only near enough to hear, and observes that the meal was attacked because the preaching could not be."
+    "prevalence": "several",
+    "summary": "Poole and Henry take 'all' as many and read the publicans' humble approach and the Pharisees' pride."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott dates the boldness of the approach to Christ&rsquo;s withdrawal from the Pharisee&rsquo;s table; Robertson parses the periphrastic imperfect, the purpose infinitive, the doubled article separating publicans from sinners, the sneering demonstrative and the settled present of a habitual welcome; Barnes exposes the inference that kindness proves shared character."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the murmur as contempt and notes the Pharisees' traditions against sharing a table with such persons."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the pair as tax-gatherers and heathens and presses the welcoming verb as taking to the bosom; Wesley limits &ldquo;all&rdquo; to all who were in that place and puts the scene in Galilee of the Gentiles."
+    "prevalence": "single",
+    "summary": "Wesley and Clarke read the welcome as a cordial, affectionate reception of sinners."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ambrose reads the chapter as the remedy offered after the fall; Gregory contrasts true justice, which feels compassion, with false justice, which scorns."
+    "summary": "Ambrose, Gregory and Tertullian read the scene as the Physician's remedy after the fall, the contrast between true and false justice, and the owner seeking his own lost."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: he took flesh to receive sinners, as a physician the sick."
    }
   ],
   "debates": [
-   "Whether the &ldquo;sinners&rdquo; are lax Jews or Gentiles: Clarke calls them heathens who believed neither in Christ nor Moses, and Wesley and Henry suspect a setting in Galilee of the Gentiles, while the grammarians treat them simply as the disreputable of the district."
+   {
+    "question": "Does 'all the publicans' mean every one?",
+    "sides": [
+     {
+      "position": "A great many, or all in that place",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson reaches outside the text for a comparison, likening the outcasts to the untouchables of India."
+   {
+    "voice": "Tertullian",
+    "note": "Uses the parables against Marcion: only the Creator, who owned man, can seek and find him."
+   }
   ],
   "themes": [
-   "reception of sinners",
-   "murmuring",
-   "table fellowship",
-   "false and true justice"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "publicans and sinners",
+   "murmuring Pharisees",
+   "receiving sinners",
+   "the Physician",
+   "true and false justice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -76,75 +101,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "John Lightfoot",
-   "Cyril",
-   "Gregory of Nyssa",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Cyril of Alexandria",
    "Gregory",
-   "Ambrose",
-   "Augustine"
+   "Augustine",
+   "Gregory of Nyssa"
   ],
   "range": "3-6",
   "pericope_label": "The parable of the lost sheep: the shepherd leaves the ninety and nine, seeks the one, carries it home and calls for shared joy",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent and JFB read the Greek and the Eastern shepherd and take the point as God's seeking love."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the hundred as the whole of the elect, the one sheep as Christ's love for every soul, and the ninety-nine as the glorified saints."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the parable to convict the Pharisees, encourage the publicans and vindicate the speaker at once."
+    "summary": "Gill rejects the angelic reading and takes the ninety-nine as self-righteous Pharisees, and the finding as the Spirit's call."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supplies the natural history of a straying sheep and the raven that blinds the lamb, and asks who but a Pharisee or a devil would fault the rescue; Wesley identifies the wilderness as common land and reads the three parables as one answer."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson makes the wilderness ordinary pasture rather than peril, reads the seeking as a linear present closed by an effective aorist, and hears fellowship demanded by the verb of shared joy; Lightfoot documents the Jewish habit of dividing between one and ninety-nine; Ellicott allows both a narrow application to one soul present and a cosmic one in which the ninety and nine are unfallen creatures elsewhere."
+    "summary": "Wesley and Clarke stress that God labours to recover the lost and that to leave sinners alone is unchristian."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril presses the perfection of the number ten times ten and denies that the shepherd was angry with the rest, who were left in safety."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Gregory of Nyssa observes that the sheep was neither punished nor driven but lifted and carried gently."
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria and Gregory of Nyssa read the hundred as angels and men and the shepherd as carrying the sheep gently, not driving it."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gregory takes the ninety and nine for the angelic companies left in heaven and dwells on the call to rejoice with the shepherd rather than with the sheep; Augustine dissents, reading them as the proud who want to appear alone; Ambrose calls the shepherd rich, of whom each of us is a hundredth part."
+    "summary": "Gregory the Great reads the ninety-nine as angels and the carrying as Christ bearing our sins; Augustine reads them as the proud."
    }
   ],
   "debates": [
-   "What the ninety and nine stand for. Ellicott and Gregory read unfallen angels, Clarke the whole flock of mankind, Robertson simply sheep at their usual pasture, while Augustine reverses the picture entirely and finds in them the proud who lack the unity that would complete them."
+   {
+    "question": "Who are the ninety-nine?",
+    "sides": [
+     {
+      "position": "Angels left in heaven",
+      "holders": [
+       "Cyril of Alexandria",
+       "Gregory"
+      ]
+     },
+     {
+      "position": "The glorified saints",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The self-righteous, Pharisees or the proud",
+      "holders": [
+       "Gill",
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues from his own observation of sheep and of ravens blinding lambs rather than from the text."
+   {
+    "voice": "Augustine",
+    "note": "Takes the ninety-nine as the proud who bear solitude in their minds and lack unity."
+   }
   ],
   "themes": [
-   "seeking and finding",
-   "the shoulders of the shepherd",
-   "shared joy",
-   "the perfect number"
+   "the lost sheep",
+   "the seeking shepherd",
+   "joy at repentance",
+   "the ninety-nine",
+   "carried on his shoulders"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -162,8 +216,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -299,67 +353,101 @@
  },
  "8": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "John Lightfoot",
-   "Gregory of Nyssa",
-   "Gregory Nazianzen",
+   "Charles Ellicott",
+   "Adam Clarke",
    "Gregory",
-   "Augustine",
    "Chrysostom",
-   "Theophylact"
+   "Gregory Nazianzen",
+   "Gregory of Nyssa",
+   "Augustine"
   ],
   "range": "8-10",
   "pericope_label": "The parable of the lost coin: the woman lights a candle, sweeps and seeks until she finds it, and joy arises before the angels of God",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill makes the woman Christ and the coins the Jewish nation, and presses the coin&rsquo;s helplessness as proof of the sinner&rsquo;s passivity in conversion; Calvin explains the greater joy as the brighter shining of mercy on one already cut off, ascribed to God after the manner of men."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Ellicott and Lightfoot read the coin, the house and the lamp, with Ellicott finding the image of God on the coin and the lost soul in the house of God's people."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds significance in a coin lost indoors and in a woman seeking, and refuses to reduce the change of sex to an appeal to the women listening; Robertson traces the coin&rsquo;s name to a verb for grasping, infers a windowless house with a dirt floor, and observes that she lost the coin whereas the shepherd did not lose the sheep; Barnes notes the sum was small but was all she had; Lightfoot supplies a rabbinic parallel of candles lit for a lost shekel."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill stresses God's work in conversion and reads the ten coins as the Jews, the nine as scribes and Pharisees, his own allegory."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads both parables as Christ seeking sinners for their repentance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke keeps the ancient coin names and observes that a coin long lost loses colour, gathers dirt and may have its image worn away, while warning that parables must not be made to go on all fours."
+    "summary": "Clarke reads the coin as the defaced image of God and the sinner as called to heed the word, receive the Spirit and seek diligently."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom reads the coin as man struck with the royal image, complementing the sheep; Gregory of Nyssa relocates the search inside one soul, the coins being the virtues and the house the conscience; Gregory Nazianzen makes the heavenly powers partners in the joy, and Theophylact ranks friends against nearer neighbours."
+    "summary": "Chrysostom, Gregory Nazianzen and Gregory of Nyssa read the coin as the image of God, the woman as divine Wisdom and the lamp as the Godhead in flesh or the word."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Gregory makes the woman God and the nine coins the nine angelic orders, man created tenth; Augustine reads the nine instead as those who prefer themselves to returning sinners."
+    "prevalence": "single",
+    "summary": "Augustine takes the nine as those who trust in themselves."
    }
   ],
   "debates": [
-   "What the nine remaining coins are. Gregory counts nine angelic orders with man as the tenth; Augustine takes them for the self-satisfied; Gill identifies them with the scribes and Pharisees; Gregory of Nyssa makes them the other virtues of a single soul.",
-   "Who the woman is: Christ for Gill, God and the wisdom of God for Gregory, and for Ellicott partly the Wisdom of Proverbs and partly the church."
+   {
+    "question": "Who are the ten coins?",
+    "sides": [
+     {
+      "position": "Nine orders of angels and man the tenth, or humankind made in God's image",
+      "holders": [
+       "Chrysostom",
+       "Gregory",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The Jews, with the nine as scribes and Pharisees (Gill's own allegory)",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The nine are those trusting in themselves",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues from the physical decay of a mislaid coin rather than from the text, and Robertson reconstructs the house from archaeology to explain the lamp."
+   {
+    "voice": "John Gill",
+    "note": "Reads the ten coins as the Jews and the lost coin as the elect among them; the churches do not hold that the Jewish people as a whole are lost (Romans 11:1)."
+   }
   ],
   "themes": [
-   "the image of God",
-   "passivity in conversion",
-   "diligent search",
-   "joy before the angels"
+   "the lost coin",
+   "image of God",
+   "the seeking woman",
+   "the lamp and the house",
+   "joy of the angels",
+   "grace in conversion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -376,85 +464,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Cyril",
    "Ambrose",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Gill",
+   "Cyril",
+   "John Lightfoot",
    "Augustine",
-   "Basil",
    "Chrysostom",
-   "Theophylact"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Adam Clarke"
   ],
   "range": "11-12",
   "pericope_label": "A certain man had two sons; the younger asks for his portion of goods, and the father divides his living between them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Ellicott and JFB read the inheritance law, the Pharisees and publicans and the Jew and Gentile reading as a wider and looser parallel."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the parable as confirming the preceding doctrine, with a father who goes out to meet rather than merely pardon; Gill takes the younger son for the elect among publicans and sinners."
+    "summary": "Calvin and Gill read the parable as God's readiness to pardon and the younger son as the elect in a state of nature."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes God father to the whole family of Adam, so that the publicans are the Pharisees&rsquo; own brethren, and draws the sons as characters rather than ciphers."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot finds the Jew-and-Gentile reading long established and fitting; Ellicott holds the narrow and wide applications together but turns the elder son against the angelic reading of the ninety and nine; Barnes and Robertson work out the law of the double share, the younger taking a third and probably in movable goods, with Roman and Syrophoenician parallels for claiming it early."
+    "summary": "Poole and Henry read the parable as the riches of gospel grace and the elder son's envy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the early division an immemorial eastern custom the father could not legally refuse, framed to protect a child from ill usage."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril reports and rejects the Israel-and-Gentiles reading on the ground that the elder son&rsquo;s boast cannot fit a people so often reproved, preferring two ranks of the righteous, and locates free will in the father&rsquo;s refusal either to detain or to drive out."
+    "summary": "Wesley and Clarke read the request as the root of sin in a desire for independence and note the eastern custom of early inheritance."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ambrose reads the three parables as pity, intercession and reconciliation; Augustine finds two nations from the beginning of the race, one keeping the worship of God and one deserting to idols, and hears in the request a soul pleased with its own power asking for what was always a gift."
+    "summary": "Ambrose and Augustine read the three parables as a threefold remedy and the two sons as two peoples."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom distinguishes a sheep that cannot find its way back from a son who acts by his own will, and refuses the reading that makes the elder son the angels; Theophylact makes the substance the capacity of reason with its liberty, together with heaven, earth, the Law and the Prophets; Basil notes that age is a matter of mind rather than grey hairs."
+    "summary": "Chrysostom and Cyril report readings of the elder son as angels or as Israel and note the freedom of the will in the father's division."
    }
   ],
   "debates": [
-   "Whom the two sons represent. Barnes, Henry and Ellicott read Pharisees and publicans, with Lightfoot and Ellicott extending it to Jew and Gentile; Augustine sees two nations from the creation of the race; Cyril rejects the national reading because the elder son&rsquo;s claim of unbroken obedience cannot be said of Israel, and substitutes two ranks of the righteous; Chrysostom reports and rejects an older view that the elder son is the angels.",
-   "Ellicott argues from the elder son back to the earlier parables, holding that because he cannot stand for unfallen creation the ninety and nine sheep and the nine coins should not be read as angels either &mdash; against the reading he himself had allowed on verse 4."
+   {
+    "question": "Who is the elder son?",
+    "sides": [
+     {
+      "position": "The respectable Pharisees, and on a wider scale Israel after the flesh, no one cast off",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Henry",
+       "Gill",
+       "Lightfoot",
+       "Augustine",
+       "Cyril"
+      ]
+     },
+     {
+      "position": "The angels",
+      "holders": [
+       "Chrysostom (reported, doubted)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke supports the legal point from an eastern law code and its scale of fines rather than from Jewish sources."
+   {
+    "voice": "Chrysostom",
+    "note": "Reports the angelic reading of the elder son but doubts it."
+   }
   ],
   "themes": [
-   "free will",
    "the two sons",
-   "inheritance",
-   "the fatherhood of God"
+   "the prodigal's request",
+   "independence from God",
+   "the inheritance",
+   "the father's freedom to give"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -472,72 +581,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.04
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Charles Ellicott",
    "John Lightfoot",
-   "Ambrose",
-   "Augustine",
-   "Chrysostom"
+   "John Gill"
   ],
   "range": "13-14",
   "pericope_label": "The younger son gathers all, journeys into a far country, wastes his substance in riotous living, and a mighty famine leaves him in want",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Ellicott and JFB read the Greek verbs, eastern emigration and the famine as the soul's hunger."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill argues that sin strips the man of the divine image and of all strength for good, leaving nothing of free will and no capacity to prepare for conversion."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson sets the gathering against a scattering that is the word for winnowing and derives &ldquo;riotous&rdquo; from a root meaning unsaveable; Ellicott fills in the emigration to Alexandria, Rome or Corinth and reads the far country as a spirit wandering from God, with the famine under Claudius behind the second verse; Barnes keeps to the surface, converting the property to money and naturalising the famine from crop failure and plague."
+    "summary": "Gill reads the passage as fallen man stripped of all by sin, with no free will able to turn to God, so that all good comes from grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supplies a motive of flight from legal penalty and reproach, traces the money to harlots on the elder brother&rsquo;s later charge, and supposes a country of riot where want must follow; Wesley compresses it to a God not in all his thoughts and grace squandered."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine traces the departure to a perverse imitation of God&rsquo;s ungoverned freedom, ending in a soul grown cold and vanishing from truth, and defines prodigal living as outward display that exhausts a man within; Ambrose calls the famine a fast not of food but of good works."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom denies that the far country is a place at all, since God is everywhere present; the flight is of the heart, so as to stand at a distance."
+    "summary": "Wesley reads the far country as far from God and the waste as squandered grace; Clarke notes the sin of living among harlots."
    }
   ],
   "debates": [
-   "Whether the prodigal answers to the stubborn and rebellious son of Deuteronomy. Lightfoot raises the question and denies it, showing from the Sanhedrin&rsquo;s own definition that the conditions are drawn so narrowly that hardly such a son could exist."
+   {
+    "question": "What is the far country?",
+    "sides": [
+     {
+      "position": "Distance from God, the state of the fallen spirit",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The Gentile world and idolatry",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke infers a flight from legal penalty that the narrative does not mention, and Lightfoot breaks off into an anecdote about an emperor&rsquo;s appetite."
+   {
+    "voice": "John Lightfoot",
+    "note": "Argues that the Sanhedrin's definition of the stubborn son makes it hard to apply to the prodigal."
+   }
   ],
   "themes": [
    "the far country",
-   "waste",
-   "famine",
-   "the loss of the image"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wasted substance",
+   "riotous living",
+   "the famine",
+   "idolatry and fornication"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -555,70 +676,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Wesley",
-   "Ambrose",
    "Augustine",
-   "Theophylact",
-   "Bede"
+   "Bede",
+   "Ambrose",
+   "Chrysostom",
+   "John Gill",
+   "Theophylact"
   ],
   "range": "15-16",
   "pericope_label": "He joins himself to a citizen of that country, is sent into the fields to feed swine, and no man gives him even the husks",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill rejects both saints and devil &mdash; the devil being the country&rsquo;s prince rather than a citizen &mdash; and identifies an unregenerate legal preacher with gifts but no grace."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Clarke, Ellicott and JFB read the Greek, the carob pods and the degradation of a Jew among swine."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reads the passive of a verb meaning to glue and derives the pod&rsquo;s name from the word for horn; Ellicott hears in the same verb the cleaving of husband to wife, denies that the citizen can be the tempter since he is one of many and serves to punish and preserve rather than to seduce, and records the manuscript variant behind the coarser phrase; Barnes takes the citizen simply for a landowner and quotes a traveller on the carob pods still fed to swine."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the citizen as a pharisaical, legal preacher and the husks as works of righteousness done by men, his own reading."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley makes the citizen the devil or one of his children; Clarke argues from a botanist that the word never meant husks, and reports the Egyptian swineherd&rsquo;s exclusion from society, worship and marriage."
+    "prevalence": "single",
+    "summary": "Wesley takes the citizen as the devil or his children and the husks as vain worldly comforts."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ambrose calls the citizen a prince of the world and the farm an enslavement to worldly goods, and Bede glosses the farm the same way; Augustine names a prince of the air."
+    "summary": "Augustine, Bede and Ambrose read the citizen as the prince of this world, the swine as unclean spirits and the husks as the world's teaching."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact assigns the feeding of swine to those who outdid others in vice and taught their trade to others."
+    "prevalence": "several",
+    "summary": "Chrysostom reads swine-feeding as nourishing unclean thoughts; Theophylact says the devils never give satiety of evil."
    }
   ],
   "debates": [
-   "Whom the citizen represents. Wesley, Ambrose, Bede and Augustine make him the devil or a prince of this world; Gill argues the devil is that country&rsquo;s ruler and not one of its citizens, and proposes a graceless legal preacher; Ellicott rules out the tempter because the citizen is one of many and functions to punish rather than to seduce, and reads him as worldly prudence and religionless ethics.",
-   "Whether the word rendered husks means husks at all: Clarke denies it on botanical authority, and Barnes, Robertson and Ellicott all identify the carob pod instead."
+   {
+    "question": "Who is the citizen of the far country?",
+    "sides": [
+     {
+      "position": "The devil or the prince of this world",
+      "holders": [
+       "Wesley",
+       "Augustine",
+       "Ambrose"
+      ]
+     },
+     {
+      "position": "An unregenerate, legal preacher (his own reading)",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A worldly man of the Gentile country",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes and Clarke both settle the botany from outside sources, a travel narrative and a seventeenth-century naturalist, rather than from the text."
+   {
+    "voice": "John Gill",
+    "note": "Reads the citizen as a pharisaical legal preacher and the husks as works of righteousness."
+   }
   ],
   "themes": [
-   "degradation",
-   "dependence",
-   "unsatisfied appetite",
-   "the far country"
+   "joined to a citizen",
+   "feeding swine",
+   "the husks",
+   "the lowest depth",
+   "hunger for something better"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -636,77 +787,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Calvin",
-   "Gregory of Nyssa",
-   "Ambrose",
-   "Augustine",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Basil",
+   "John Calvin",
    "Chrysostom",
-   "Bede"
+   "Gregory of Nyssa",
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "Augustine",
+   "Ambrose"
   ],
   "range": "17",
   "pericope_label": "And when he came to himself, he said, How many hired servants of my father&rsquo;s have bread enough and to spare, and I perish with hunger",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson, Ellicott and JFB read coming to himself as waking from madness to the memory of home."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill divides the madness between the voluptuary and the self-righteous man; Calvin makes hunger the best teacher and God&rsquo;s wedges hard for hard knots, but insists that hope of the father&rsquo;s kindness is what gave courage, so repentance must begin in an acknowledgment of mercy."
+    "summary": "Calvin, Gill and Poole hold that God brings the sinner back by chastening and by the Spirit, the unregenerate will being stubborn."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry treats the coming to oneself as the turning point of conversion, where the convinced sinner sees the meanest servant of God happier than himself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the phrase as recovery from derangement and hears the sting in a son who had property and a kind father; Robertson keeps it spatial and weighs the Greek clause against clause, loaves like a flood against a man perishing here; Ellicott distinguishes the false self the man had been living to, and identifies the hired servants as those who serve for reward yet find enough."
+    "summary": "Henry: the Lord opens his eyes and convinces him of sin; this is the turning-point."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke calls sin a course of madness and repentance a return to sound sense, and records the added &ldquo;here&rdquo; in many witnesses."
+    "summary": "Clarke: repentance is a restoration to sound sense."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Basil sorts obedience into servile, mercenary and filial; Chrysostom hears wounded rank, a free and noble son sunk below hirelings by his own will; Gregory of Nyssa marks the arc from contempt to a chastened return."
+    "summary": "Chrysostom and Gregory of Nyssa say that hunger taught him, through the fault of his own will, and he returned chastened; Basil on three kinds of obedience."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ambrose turns the phrase into a paradox, that returning to God restores a man to himself, and gives the heir&rsquo;s right against the wage; Augustine locates the turn in conscience and sharpens the mercenaries into preachers who work for a temporal reward; Bede notes the son asks only a hireling&rsquo;s place and admits he could not deserve even that."
+    "summary": "Augustine says he turned his mind inward and wished pardon by grace, not merit; Ambrose says he restores himself to himself by returning to God."
    }
   ],
   "debates": [
-   "What the hired servants stand for. Ellicott and Basil read them as a real if lower order of obedience that is genuinely fed; Augustine narrows them to preachers of the true word who work for pay; Ambrose contrasts them with the heir who holds the pledge of the Spirit."
+   {
+    "question": "What brings the son to himself?",
+    "sides": [
+     {
+      "position": "God's chastening and the Spirit's work on a stubborn will",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The son's own will, taught by hunger and turning inward",
+      "holders": [
+       "Chrysostom",
+       "Gregory of Nyssa",
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin generalises from the parable into a doctrine of affliction as God&rsquo;s ordinary teaching method, well beyond the scope of the verse."
+   {
+    "voice": "Basil",
+    "note": "Distinguishes the obedience of fear, of reward, and of love."
+   }
   ],
   "themes": [
-   "self-knowledge",
-   "madness and sanity",
-   "sonship and hire",
-   "the uses of hunger"
+   "coming to himself",
+   "grace and free will",
+   "hired servants",
+   "hunger teaches",
+   "repentance as sound mind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -724,67 +902,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "Ambrose",
-   "Augustine",
-   "Chrysostom",
-   "Bede"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Gill",
+   "Cyril of Jerusalem",
+   "Adam Clarke",
+   "Matthew Poole"
   ],
   "range": "18",
   "pericope_label": "I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and before thee",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distinguishes leaving one&rsquo;s vices while remaining in the far country from leaving the country itself, its acquaintance and its ministry."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, Ellicott and JFB read the resolution as the will's turn, the claim of sonship, and 'heaven' as a periphrasis for God."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson makes the resolve an act of will after clear sight and notes the hard word said first, a verb for missing the mark; Ellicott presses the aorist back to the first act of sin and reads the willingness to be a hired servant as the contrite heart taking the lowest place; Barnes treats the opening verb as an idiom for setting about business and argues that the offended father is the only place left to go."
+    "summary": "Gill and Poole stress that the return is by the Spirit's work and the Father's drawing, with Poole citing John 6 and Philippians."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley marks the accuracy of the steps and glosses heaven as God; Clarke grants the periphrasis but reports the rival rendering &ldquo;even unto heaven&rdquo;, an idiom for sinning beyond description."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine asks whether the two clauses name one thing or two, offering the father&rsquo;s supremacy, or the souls of the saints against the sanctuary of conscience; Ambrose reads the Spirit&rsquo;s gifts or the heavenly Jerusalem, and urges that God waits for the voice of confession though he knows all things; Bede notes the request is pitched below sonship on purpose."
+    "summary": "Wesley and Clarke read the first steps of true repentance and 'against heaven' as against God."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom proposes that heaven here stands for Christ, since to sin against the visible heaven is to sin against the manhood he assumed."
+    "summary": "Cyril of Jerusalem: we call God Father by adoption, translated from servitude to sonship by the grace of the Father through the Son and Spirit."
    }
   ],
   "debates": [
-   "What &ldquo;against heaven&rdquo; means. Barnes and Wesley take it as the customary substitute for the name of God, while Clarke passes on a rendering that makes it an idiom of degree rather than an object; Chrysostom proposes Christ; Augustine offers the father&rsquo;s supremacy or the souls of the saints; Ambrose the gifts of the Spirit or the heavenly Jerusalem."
+   {
+    "question": "Is the return the sinner's act or God's work?",
+    "sides": [
+     {
+      "position": "Both: the sinner arises and goes, by the Father's drawing and the Spirit's stirring",
+      "holders": [
+       "Poole",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The act of the will after he comes to himself",
+      "holders": [
+       "Robertson",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Argues that men have natural power for natural motions but not for spiritual actions, and that God stirs the first good motions."
+   }
+  ],
   "themes": [
-   "resolution",
-   "confession",
-   "the name of God",
-   "humility"
+   "I will arise",
+   "my father",
+   "against heaven",
+   "the first steps of repentance",
+   "grace draws"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -802,8 +999,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.64
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
@@ -892,290 +1089,92 @@
  },
  "21": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Marvin Vincent",
    "John Calvin",
+   "Matthew Poole",
    "John Wesley",
-   "Ambrose",
-   "Augustine",
-   "Chrysostom",
+   "Albert Barnes",
    "Theophylact",
+   "Augustine",
+   "Ambrose",
+   "Chrysostom",
    "Bede"
   ],
   "range": "21-22",
   "pericope_label": "The son confesses that he has sinned and is no more worthy to be called a son; the father calls for the best robe, a ring and shoes",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin defines a second branch of repentance as conviction attended by grief and shame, distinguishes this confession from the auricular kind, and allows that the Father restores the gifts he had stripped away; Gill hears grace in the conjunction and has the son prevented from asking pardon by the kiss already given."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears an unvaried confession and a dropped request, since a man who has felt the kiss cannot ask for a hireling&rsquo;s place; Robertson defends the disputed clause on manuscript grounds and reads the robe as first in rank, with ring and sandals as marks of a freeman; Barnes refuses to spiritualise the gifts at all, taking them as narrative colour for a single truth."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read the manuscripts, the repeated confession after the kiss and the robe, ring and shoes as a free man's marks."
    },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke judges the extra clause an interpolation that spoils the beauty of an interrupted confession, and supplies the festal garment, the ring of dignity and the shoes restored with liberty; Wesley draws the moral that God often cuts an earnest confession short with a display of pardoning love."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine has the son nobly disdain the request after the kiss, and makes the robe the dignity Adam lost and the servants the preachers of reconciliation; Ambrose calls the robe the cloak of wisdom and the ring the seal of unfeigned faith, and Bede reads the hand as a man&rsquo;s working."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom notes that the father answers the steward rather than the son, because a penitent receives no reply in words but sees mercy at work; Theophylact takes the servants for ministering spirits or for priests who clothe the soul with Christ in baptism."
-   }
-  ],
-  "debates": [
-   "Whether the words &ldquo;make me as one of thy hired servants&rdquo; belong in the son&rsquo;s speech. Clarke calls them an interpolation supplied to match the earlier resolve; Robertson notes the leading early manuscripts carry them and supposes the father broke in; Ellicott and Augustine hold that the son himself dropped the request once he had been kissed.",
-   "Whether the robe, ring and shoes should be read symbolically. Barnes forbids it outright and Calvin calls minute allegorising idle, while Ellicott, Ambrose, Augustine, Bede and Theophylact each assign the gifts a meaning."
-  ],
-  "outliers": [
-   "Clarke supports the note on shoes with the price of Bengali and Chinese footwear in his own day."
-  ],
-  "themes": [
-   "confession",
-   "pardon",
-   "restoration",
-   "the marks of sonship"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
-   }
-  }
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "23-24",
-  "pericope_label": "Bring the fatted calf and kill it, and let us eat and be merry; for this my son was dead and is alive again, was lost and is found",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the calf with Christ in allusion to the sin, peace and burnt offerings of the day of atonement, and unfolds the death as death in Adam, death under the law&rsquo;s sentence, and death in trespasses and sins."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes the verb as the technical word for slaying a victim and finds a hint that the joy required a death, with the article pointing to a calf already fattened for a particular feast; Robertson denies the sacrificial sense outright and keeps to the vocabulary, an animal fed on wheat and kept for festive occasions; Barnes corrects the English &ldquo;merry&rdquo;, which suggests jovial mirth where the Greek means simply joy, and weighs two senses of &ldquo;was dead&rdquo;, preferring death to virtue."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders the imperative &ldquo;sacrifice it&rdquo; and explains that feast animals were first offered to God, the flesh consecrated and the guests fed on divine food; Wesley insists the word rendered merry implies no levity but a solid, serious, heartfelt joy."
-   }
-  ],
-  "debates": [
-   "Whether the calf is killed sacrificially. Clarke and Ellicott both press the sacrificial force of the verb, Clarke from ancient feast custom and Ellicott from its technical use, while Robertson denies it flatly and takes the killing as ordinary provision for a feast."
-  ],
-  "outliers": [
-   "Clarke supports the sacrificial reading from present-day eastern custom rather than from the passage or its Jewish background."
-  ],
-  "themes": [
-   "sacrifice and feast",
-   "joy",
-   "death and life",
-   "the completed trilogy"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Ambrose",
-   "Augustine",
-   "Jerome",
-   "Theophylact",
-   "Bede"
-  ],
-  "range": "25",
-  "pericope_label": "Now his elder son was in the field, and as he came and drew nigh to the house he heard musick and dancing",
-  "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the scribes and Pharisees by eliminating angels, mature converts and the Jewish nation; Calvin grants the national reading some force but holds it inattentive to the occasion, and notes that Christ concedes the boast for the sake of argument."
+    "summary": "Calvin and Gill read grief and shame as a branch of repentance, and the father's 'but' as grace; Calvin attacks the Pope's confession, his own view."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes the character for the Pharisees though not of them alone, and finds grace shining almost as bright in God&rsquo;s bearing with peevish saints as in his receiving of prodigals."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the elder son for the Pharisees and defends the mention of dancing without endorsing it; Ellicott identifies a symphony of voices and instruments and derives our word choir from the second term; Robertson keeps the dance as a circular one on the green."
+    "summary": "Poole: the Spirit's work ripens resolution into confession and trust in free grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports a scholar who denies the word means dancing at all, taking it for a choir of singers; Wesley identifies the elder son with the scribes and Pharisees of the opening verses."
+    "summary": "Wesley and Clarke read the father cutting short the confession with pardoning love."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede marks the third parable as the one that blames the envious; Augustine reads the elder son as Israel, out in the field of the Law and the Prophets, and takes the father&rsquo;s going out as an open calling of the Jews after the fullness of the Gentiles; Ambrose makes the younger son the Gentile people and derives the elder&rsquo;s age from envy; Jerome traces the kid to a deliverance from Rome that never came and adds that all human justice is injustice beside God&rsquo;s."
+    "summary": "Augustine, Ambrose and Bede read the robe as lost dignity or wisdom and the ring as pledge of the Spirit and of faith working in works."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact widens the figure to everyone offended at the sudden salvation of others."
+    "prevalence": "several",
+    "summary": "Theophylact reads the robe as Christ put on in baptism; Chrysostom reads the ring as the pledge of espousal with Christ."
    }
   ],
   "debates": [
-   "Whom the elder son represents. Barnes, Wesley and Gill confine him to the scribes and Pharisees, Gill arguing the point by eliminating angels, mature believers and the nation; Augustine and Ambrose read Israel against the Gentiles; Calvin grants that reading some argument but judges it inattentive to the occasion; Theophylact generalises to anyone who resents another&rsquo;s salvation.",
-   "What the kid means. Ambrose reads it as the sacrifice the Jew still waits for and links it to Antichrist; Augustine rejects that reading with three objections and makes the kid the Lord himself, withheld from a nation that reckons him a sinner; Jerome makes it a deliverance from Rome; Theophylact a persecutor whose downfall would have given relief.",
-   "Whether &ldquo;dancing&rdquo; means dancing. Clarke reports a denial that the word ever means it, and Ellicott derives it from the dramatic chorus and includes song, while Robertson keeps a literal circular dance."
+   {
+    "question": "Is the confession the kind the Church teaches?",
+    "sides": [
+     {
+      "position": "A humble appeal to the father, not a priestly confession (Calvin's own view)",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Sins after baptism are confessed to a priest, the sacrament of penance (the Catholic and Orthodox churches)",
+      "holders": [
+       "the Catholic and Orthodox churches"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes leaves the verse to argue at length about the propriety of dancing and what may or may not be pleaded from scriptural examples."
+   {
+    "voice": "John Calvin",
+    "note": "Contrasts the son's confession with the Pope's; the Catholic Church holds that Christ gave the power to forgive sins."
+   }
   ],
   "themes": [
-   "envy",
-   "the elder son",
-   "music and joy",
-   "Israel and the Gentiles"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "confession",
+   "the father interrupts",
+   "best robe",
+   "ring and shoes",
+   "grace before merit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Augustine"
-  ],
-  "range": "26-27",
-  "pericope_label": "He calls a servant and asks what these things mean, and is told that his brother is come and his father has killed the fatted calf because he has received him safe and sound",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill finds it characteristic that the son questions a servant rather than his father, as the scribes put their objections to a disciple rather than to Christ, and records the variation among the versions at the opening of the answer."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson distinguishes the servant questioned from the bondslaves of the earlier verse, reads the imperfect as eager repeated inquiry, defends the indirect question against a charge of poor Greek, and works through three tenses in the report, ending with a father who has got his son back in good health despite everything; Ellicott gives the last word as literally &ldquo;in health&rdquo; and notes the participle as characteristic of Luke and Paul."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley notices which detail the servant chose, guessing that the calf was mentioned rather than the robe or ring because it stood nearer to the music and dancing."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the consultation as the searching of a prophet, so that the question is why these feasts are kept in the church, and hears in the answer the new song rising from the end of the earth. Augustine carries the figure one step further: for the sake of him who was afar off was slain the Man who knows how to bear our infirmities, so that they who had never been told of him have seen him."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "inquiry",
-   "report",
-   "recovery",
-   "the outsider at the door"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1194,69 +1193,413 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Repaired 2026-10-25. Single-metric B on ttr, 0.008 under, with compress clear. Three causes, all in the machinery rather than the matter: the word servant ran seven times in 443 tokens; the word verb four and answer four as the stock terms for Robertson's lexical notes; and three '&rsquo;s' possessives, which the audit's visible() does not unescape, so each contributed two junk tokens and six of the 443 were not words at all. Servant is now three (attendant, man, household carrying the rest), the lexical notes are varied, and the possessives are rephrased away to one - reduced by REPHRASING, not by converting the entity, since all eighteen entries in this chapter use &rsquo; and converting one would have made it the odd one out. Augustine's unused tail is added. 437w/ttr 0.5722 to 473w/0.6014, compress 0.4440 to 0.4529. Attribution checked and left alone: Augustine is correct here, see the note against this verse.",
-    "expansion": 1.19
+    "expansion": 0.13
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Chrysostom",
+   "Augustine",
+   "Ambrose",
+   "Charles Ellicott",
+   "John Gill",
+   "Theophylact"
+  ],
+  "range": "23-24",
+  "pericope_label": "Bring the fatted calf and kill it, and let us eat and be merry; for this my son was dead and is alive again, was lost and is found",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Ellicott and JFB read the festal calf, the Greek for killing, and the lost-and-found of the parables."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the calf as Christ, the sacrifice that satisfied law and justice, set forth in the word and the Lord's supper for believers to feed on by faith."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read 'merry' as solid religious joy and the feast animal as first sacrificed in the ancient custom."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Theophylact read the calf as Christ, sufficient for the world, and the son as restored from sin."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Ambrose read the calf as Christ's body and blood and the priestly victim for sin; Ambrose reads the dead son as Adam and all in him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the fatted calf?",
+    "sides": [
+     {
+      "position": "Christ himself, the sacrifice, and the feast of his body and blood in the Church",
+      "holders": [
+       "Chrysostom",
+       "Augustine",
+       "Ambrose",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A calf kept for a festal occasion, slain for the feast",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that ancient feast animals were first sacrificed to God."
+   }
+  ],
+  "themes": [
+   "the fatted calf",
+   "joy and feasting",
+   "dead and alive again",
+   "lost and found",
+   "Christ the sacrifice"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Augustine",
+   "Ambrose",
+   "Theophylact",
+   "Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Titus of Bostra"
+  ],
+  "range": "25",
+  "pericope_label": "Now his elder son was in the field, and as he came and drew nigh to the house he heard musick and dancing",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read the symphony and the chorus, and the elder son at his father's work."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill take the elder son as the scribes and Pharisees in their pride, Calvin cautioning against the national reading, Gill reading the field as the world and works done for life."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read envy at others' grace, found in the Pharisees and in the best of God's people."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the elder son as the Pharisees or morally regular persons."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads Israel in the Law and Prophets and hopes for the calling of all Israel when the Gentiles have come in; Ambrose reads a Jewish demand for a kid, rejected by Augustine."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact, Chrysostom and Titus of Bostra read the elder son as those offended at others' salvation, no saint grieving at it."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the elder son?",
+    "sides": [
+     {
+      "position": "The scribes and Pharisees who murmured",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Israel, with a promised calling of all Israel",
+      "holders": [
+       "Augustine",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Everyone with pride and envy, the best of God's people included",
+      "holders": [
+       "Poole",
+       "Theophylact"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ambrose",
+    "note": "Reads the kid as the Jewish demand and as Antichrist; Augustine rejects it and holds that all Israel will be called."
+   }
+  ],
+  "themes": [
+   "the elder son",
+   "in the field",
+   "music and dancing",
+   "envy at grace",
+   "the calling of all Israel"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "Bede",
+   "Augustine",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Wesley"
+  ],
+  "range": "26-27",
+  "pericope_label": "He calls a servant and asks what these things mean, and is told that his brother is come and his father has killed the fatted calf because he has received him safe and sound",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Barnes read the Greek word for servant, the repeated inquiry, and 'safe and sound'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the servant as a minister or disciple, the ignorant self-righteous Pharisees, and the finding of the elect as by redemption and effectual calling."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley notes why the calf is mentioned rather than the robe."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede and Augustine read the servant as a prophet whom Israel questions about the feasts of the Church."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the servant the elder son asks?",
+    "sides": [
+     {
+      "position": "One of the disciples or ministers of the word",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "One of the prophets whom Israel reads",
+      "holders": [
+       "Bede",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Draws election and the covenant of grace from the servant's answer; the churches differ on predestination."
+   }
+  ],
+  "themes": [
+   "asking a servant",
+   "safe and sound",
+   "the brother is come",
+   "the father's feast",
+   "ignorance of grace"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
    }
   }
  },
  "28": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley",
-   "Augustine",
-   "Chrysostom",
-   "Theophylact"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Jerome"
   ],
   "range": "28-29",
   "pericope_label": "He is angry and will not go in; his father comes out and entreats him, and he answers that he has served many years and never transgressed, yet was never given a kid to make merry with his friends",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the offence as anger at the preaching of a crucified Christ and free, discriminating grace; Calvin grants the boast for argument&rsquo;s sake and answers that not even a holiness equal to the angels would justify complaining that a brother is pardoned."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read the Greek of anger and service, the slavery of the elder son and the unreasonableness of his claim."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson makes the anger an ingressive explosion after long resentment, sets the aorist of never transgressing against the present of long serving, and notes what the complaint avoids saying;  Ellicott presses the verb for slavish service and traces the absence of joy to an unconsciousness of transgression; Barnes calls the complaint unreasonable."
+    "summary": "Calvin reads the father's entreaty as a rebuke of hypocrites' pride; Gill reads the anger as offence at election and particular redemption, a distinctively Reformed view."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues from the earlier division and from eastern inheritance law that the anger was groundless,; Wesley finds the resentment natural, identifies this son with the just persons of the earlier verse, and suggests God gives little joy to those who never felt the sorrows of repentance."
+    "summary": "Wesley and Clarke read natural resentment and an unjust complaint against the father."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine limits the unbroken commandment to the worship of one God, so that the son stands for Israelites who never turned to idols; Jerome likens him to the Pharisee justifying himself, keeping the law in the letter; Ambrose warns that grudging pardon to another may cost us our own."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact turns the concession into a question, whether being truly just could ever be a reason to refuse those who turn from iniquity; Chrysostom answers that no saint grieves at another&rsquo;s good but counts it his own."
+    "summary": "Jerome: all justice compared with God's is injustice."
    }
   ],
   "debates": [
-   "Whether the elder son&rsquo;s claim of unbroken obedience is to be believed. Wesley takes him for one of the just persons who need no repentance named earlier in the chapter; Ellicott and Robertson treat the claim as the Pharisees&rsquo; own valuation of themselves; Calvin and Theophylact concede it hypothetically only, to show that even a perfect obedience would give no right to resent a brother&rsquo;s pardon; Augustine narrows it to a single commandment actually kept."
+   {
+    "question": "What offends the elder son?",
+    "sides": [
+     {
+      "position": "Free, discriminating grace that sets aside his works (Reformed reading)",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The father's joy at a brother he regards as unworthy",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "JFB",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke again settles the question of inheritance rights from an eastern law code rather than from Jewish practice."
+   {
+    "voice": "John Gill",
+    "note": "Draws particular redemption and election from the elder son's anger; the churches differ on both."
+   }
   ],
   "themes": [
-   "envy",
-   "self-righteousness",
-   "free grace",
-   "brotherhood refused"
+   "the elder brother's anger",
+   "the father entreats",
+   "serving as a slave",
+   "a kid for my friends",
+   "self-righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1274,61 +1617,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "30": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "Ambrose",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Gill",
+   "Jerome",
    "Augustine",
-   "Jerome"
+   "Ambrose"
   ],
   "range": "30",
   "pericope_label": "But as soon as this thy son was come, which hath devoured thy living with harlots, thou hast killed for him the fatted calf",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the refusal of the word brother as a refusal of the relation the father had just acknowledged, and reads the objection as offence that a crucified Christ should be preached to sinners so soon."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and Ellicott read 'this thy son' as contempt, 'eaten down' and the unknown harlots, and the father's joy as outweighing the folly."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls &ldquo;this thy son&rdquo; an expression of great contempt and a striking instance of petty malice, insulting brother and father at once; Robertson catches what is not said, neither &ldquo;came back&rdquo; nor &ldquo;came home&rdquo;, renders the verb for devouring as eaten down, and observes that the charge about harlots may be true but was beyond the accuser&rsquo;s knowledge, and may show what he would have done himself; Ellicott hears a concentrated malignity in the turn of the phrase."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the offence as a crucified Christ preached at once to sinners who need present help."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke finds supreme contempt in a man who will not use his brother&rsquo;s name, reproaching an affectionate father in the same breath."
+    "summary": "Clarke reads the supreme contempt of 'this thy son' and the reproach of the tender father."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome likens the speaker to the Pharisee justifying himself, keeping the law in the letter while accusing his brother wickedly; Augustine reads the harlots as Gentile superstition; Ambrose warns that grudging pardon to another may cost a man his own."
+    "summary": "Jerome, Augustine and Ambrose read the elder son as Pharisaic envy, the harlots as pagan superstitions, and the father's invitation to a better joy."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Does the elder son's accusation have any ground?",
+    "sides": [
+     {
+      "position": "It may be true, but he does not know it, and reflects what he would himself have done",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "It is petty malice against the father's will",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Robertson notes that the accusation about harlots, though it matches the narrative, is something the speaker could not have known."
+   {
+    "voice": "Augustine",
+    "note": "Reads the harlots as the superstitions of the Gentiles."
+   }
   ],
   "themes": [
+   "this thy son",
    "contempt",
-   "accusation",
-   "self-justification",
-   "the refused brother"
+   "the devoured living",
+   "the fatted calf",
+   "envy at grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1345,53 +1712,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.62
+    "checked_by": "self",
+    "expansion": 0.75
    }
   }
  },
  "31": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
    "John Calvin",
+   "Albert Barnes",
+   "John Gill",
+   "Charles Ellicott",
+   "Augustine",
+   "Jerome",
+   "Ambrose",
    "John Wesley"
   ],
   "range": "31",
   "pericope_label": "Son, thou art ever with me, and all that I have is thine",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin divides the answer into two arguments, that the brother&rsquo;s reception costs the elder son nothing and that grief at another&rsquo;s rescue is wicked hardness of heart; Gill grants the title of son by creation, national adoption and profession."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, Ellicott and JFB read the emphatic 'thou', the inheritance still the elder son's, and Israel's gifts as literally his."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson notes the informal &ldquo;child&rdquo; and the emphatic pronoun of a man who never appreciated his privileges at home; Ellicott raises and rejects the suggestion that the compliment is ironical, since the covenants, law and promises really had been given and only the power to use them was lacking; Barnes settles the legal question, that the property had been divided and what remained was already the elder son&rsquo;s."
+    "summary": "Calvin reads two reasons against the elder son's anger; Gill limits 'ever with me' to the legal worship and the outward ordinances of Romans 9:4."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley finds a strong reason against murmuring, since receiving the younger son disinherited nobody, but adds that the returning sinner will not be raised to a glory equal to that of those who have made greater progress in holiness."
+    "summary": "Wesley reads it as a reason against murmuring at the mercy shown to sinners, with a view of his own on degrees of glory."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine, Jerome and Ambrose read the father inviting the elder son to share the joy, as Jew in the law or as baptized."
    }
   ],
   "debates": [
-   "Whether the words are ironical. Ellicott raises the possibility that they are spoken from the Pharisees&rsquo; own point of view and rejects it, holding them literally true of Israel; Wesley turns them into a comparative reward, denying the penitent an equal glory where the servant has made greater progress; Calvin and Barnes take them as a plain statement that the elder son had lost nothing."
+   {
+    "question": "What is the elder son's 'all that I have'?",
+    "sides": [
+     {
+      "position": "Outward ordinances and privileges of the legal dispensation, which remain Israel's gifts",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The whole inheritance, undiminished, to be shared in love",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "His own view that the penitent will not be raised to a glory equal to those who served longer, if the latter have progressed further in holiness."
+   }
+  ],
   "themes": [
-   "no loss in mercy",
-   "privilege unused",
-   "inheritance",
-   "comparative reward"
+   "thou art ever with me",
+   "all that I have is thine",
+   "no loss to the elder son",
+   "an invitation to share the joy",
+   "Israel's gifts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1409,53 +1810,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.26
    }
   }
  },
  "32": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "32",
   "pericope_label": "It was meet that we should make merry and be glad, for this thy brother was dead and is alive again, and was lost and is found",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill adds that the elder brother had reason of his own to keep the feast, had he felt for his kinsmen what the apostle felt for his."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott presses the Greek for moral necessity rather than fitness, finds the repeated &ldquo;he was dead&rdquo; singularly emphatic, and hears tenderness as well as reproof in the answer &ldquo;this thy brother&rdquo;; Robertson locates the necessity in the father&rsquo;s heart, notes that the two verbs mean deep-seated joy and not hilarity, and ends with the objectors silenced by a picture of their own attitude."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott and JFB read the necessity and deep joy of the father's words and the contrast of 'this thy son' with 'this thy brother'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley calls the change of pronoun one of a thousand delicate touches an inattentive reader misses, and draws from it the intimation that the best of men should account the worst sinners their brethren still; Clarke has the father return his son&rsquo;s unkind words in a wholly different spirit and holds that the hearers, unable to approve the elder son, had to condemn themselves in silence."
+    "summary": "Wesley and Clarke read the delicate touch of 'this thy brother' and take the parable as Christ's vindication and the Pharisees' self-condemnation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the elder brother silenced and the apostle's affection for his kinsmen as the pattern he lacked."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How does the parable end for the elder son?",
+    "sides": [
+     {
+      "position": "He is silenced, with nothing to say against the father's reasoning",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Clarke frames his closing reflections on the parable around a devotional writer&rsquo;s three-part scheme rather than the text."
+   {
+    "voice": "Adam Clarke",
+    "note": "Adds Quesnel's reflections on the degrees of the sinner's fall and restoration."
+   }
   ],
   "themes": [
-   "moral necessity of joy",
-   "brotherhood",
-   "death and life",
-   "the parable&rsquo;s purpose"
+   "it was meet",
+   "this thy brother",
+   "dead and alive",
+   "lost and found",
+   "the Pharisees silenced"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1473,8 +1892,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  }
