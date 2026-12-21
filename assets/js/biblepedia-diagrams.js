@@ -1069,7 +1069,8 @@ function _arkYearSvg(d) {
 function _tw(s, px) { return String(s || '').length * px; }
 function _yr(y) { return y < 0 ? -y + ' BC' : 'AD ' + y; }
 function _timelineSvg(d, slug) {
-  var LAB = 112, K = 3.8, R = 16, W = LAB + (d.to - d.from) * K + R, TOP = 34, out = [], rows = [];
+  var Yr = d.years ? function (y) { return d.years + ' ' + y; } : _yr;   // d.years: a label such as "Year" for counts from an epoch
+  var LAB = d.lab || 112, K = d.k || 3.8, R = 16, W = LAB + (d.to - d.from) * K + R, TOP = 34, out = [], rows = [];
   var X = function (y) { return LAB + (y - d.from) * K; };
   var y0 = TOP;
   d.rows.forEach(function (r) {
@@ -1100,7 +1101,7 @@ function _timelineSvg(d, slug) {
   var H = y0 + 8, under = [];
   for (var t = Math.ceil(d.from / d.tick) * d.tick; t <= d.to; t += d.tick) {
     out.push('<line class="bp-dg-tl-grid" x1="' + X(t) + '" x2="' + X(t) + '" y1="' + (TOP - 6) + '" y2="' + (H - 6) + '"/>');
-    if (K * d.tick >= 50 || Math.round(t / d.tick) % 2 === 0) out.push('<text class="bp-dg-tl-year" x="' + X(t) + '" y="' + (TOP - 12) + '">' + _yr(t) + '</text>');
+    if (K * d.tick >= 50 || Math.round(t / d.tick) % 2 === 0) out.push('<text class="bp-dg-tl-year" x="' + X(t) + '" y="' + (TOP - 12) + '">' + (d.years ? t : Yr(t)) + '</text>');
   }
   rows.forEach(function (o, i) {
     if (i) out.push('<line class="bp-dg-tl-rule" x1="0" x2="' + W + '" y1="' + o.y + '" y2="' + o.y + '"/>');
@@ -1110,7 +1111,7 @@ function _timelineSvg(d, slug) {
       var lx = p.endA ? p.x2 : p.x1;
       var inner = '<text class="bp-dg-tl-label' + (p.endA ? ' is-end' : '') + '" x="' + lx + '" y="' + (ly + 12) + '">' + _e(b.label) + '</text>' +
         '<rect class="bp-dg-tl-bar is-' + _e(b.tone || 'plain') + '" x="' + p.x1 + '" y="' + (ly + 16) + '" width="' + (p.x2 - p.x1) + '" height="7" rx="2"/>';
-      out.push(_link(b.a, inner, b.label + ', ' + _yr(b.from) + ' to ' + _yr(b.to) + ' — ' + b.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
+      out.push(_link(b.a, inner, b.label + ', ' + Yr(b.from) + ' to ' + Yr(b.to) + ' — ' + b.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
     });
     o.marks.forEach(function (p) {
       var m = p.m, ly = o.y + 26 + p.row * 32, cur = m.a && m.a === slug, cls = p.endA ? ' is-end' : '';
@@ -1122,7 +1123,7 @@ function _timelineSvg(d, slug) {
     });
   });
   return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--timeline" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
-    '" role="img" aria-label="' + _e(d.title + ', ' + _yr(d.from) + ' to ' + _yr(d.to)) + '">' + under.join('') + out.join('') + '</svg>';
+    '" role="img" aria-label="' + _e(d.title + ', ' + Yr(d.from) + ' to ' + Yr(d.to)) + '">' + under.join('') + out.join('') + '</svg>';
 }
 
 function _timelineLegend(d) {

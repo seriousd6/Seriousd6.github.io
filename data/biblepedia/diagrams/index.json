@@ -400,6 +400,27 @@
   ],
   "zealots": [
    "jewish-parties"
+  ],
+  "ten-commandments": [
+   "ten-commandments-numbered"
+  ],
+  "decalogue": [
+   "ten-commandments-numbered"
+  ],
+  "plagues-of-egypt": [
+   "ten-plagues"
+  ],
+  "plagues-the-ten": [
+   "ten-plagues"
+  ],
+  "antediluvians": [
+   "lifespans-adam-to-abraham"
+  ],
+  "genealogy": [
+   "lifespans-adam-to-abraham"
+  ],
+  "methuselah": [
+   "lifespans-adam-to-abraham"
   ]
  },
  "members": {
@@ -722,59 +743,76 @@
    "herods"
   ],
   "adam": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "seth": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "cainan": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "mahalaleel": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "jared": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "enoch": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "methuselah": [
    "genealogy-of-jesus"
   ],
   "lamech": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "noah": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "shem": [
    "genealogy-of-jesus",
-   "noahs-ark"
+   "noahs-ark",
+   "lifespans-adam-to-abraham"
   ],
   "arphaxad": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "eber": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "peleg": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "serug": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "nahor": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "terah": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "abraham": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "isaac": [
-   "genealogy-of-jesus"
+   "genealogy-of-jesus",
+   "lifespans-adam-to-abraham"
   ],
   "jacob": [
    "genealogy-of-jesus"
@@ -962,7 +1000,8 @@
    "camp-of-israel"
   ],
   "aaron": [
-   "camp-of-israel"
+   "camp-of-israel",
+   "ten-plagues"
   ],
   "gershon": [
    "camp-of-israel",
@@ -1068,7 +1107,8 @@
    "levi-and-the-priests"
   ],
   "moses": [
-   "levi-and-the-priests"
+   "levi-and-the-priests",
+   "ten-plagues"
   ],
   "korah": [
    "levi-and-the-priests"
@@ -1579,9 +1619,51 @@
   ],
   "tradition": [
    "jewish-parties"
+  ],
+  "law": [
+   "ten-commandments-numbered"
+  ],
+  "sabbath": [
+   "ten-commandments-numbered"
+  ],
+  "idolatry": [
+   "ten-commandments-numbered"
+  ],
+  "covetousness": [
+   "ten-commandments-numbered"
+  ],
+  "pharaoh": [
+   "ten-plagues"
+  ],
+  "goshen": [
+   "ten-plagues"
+  ],
+  "magicians": [
+   "ten-plagues"
+  ],
+  "enos": [
+   "lifespans-adam-to-abraham"
+  ],
+  "shelah": [
+   "lifespans-adam-to-abraham"
+  ],
+  "flood": [
+   "lifespans-adam-to-abraham"
   ]
  },
  "catalog": [
+  {
+   "section": "Old Testament",
+   "id": "lifespans-adam-to-abraham",
+   "title": "Lifespans from Adam to Abraham",
+   "kind": "Timeline to scale",
+   "blurb": "Every man of Genesis 5 and 11 to scale, from Adam to Isaac: who lived alongside whom, and the flood year.",
+   "articles": [
+    "antediluvians",
+    "genealogy",
+    "methuselah"
+   ]
+  },
   {
    "section": "Old Testament",
    "id": "noahs-ark",
@@ -1634,6 +1716,28 @@
    "articles": [
     "israel",
     "jacob"
+   ]
+  },
+  {
+   "section": "Old Testament",
+   "id": "ten-plagues",
+   "title": "The ten plagues: three cycles of three, and the last",
+   "kind": "Pattern in a table",
+   "blurb": "The ten plagues in their three rounds of three: the warnings, the magicians, Goshen spared, and Pharaoh's answers.",
+   "articles": [
+    "plagues-of-egypt",
+    "plagues-the-ten"
+   ]
+  },
+  {
+   "section": "Old Testament",
+   "id": "ten-commandments-numbered",
+   "title": "The Ten Commandments, numbered three ways",
+   "kind": "Three numberings compared",
+   "blurb": "The Ten Commandments in the Jewish, Orthodox and Reformed, and Catholic and Lutheran numberings, and why they differ.",
+   "articles": [
+    "ten-commandments",
+    "decalogue"
    ]
   },
   {

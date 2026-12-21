@@ -7,15 +7,18 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 
 | Section | Diagram | Id | Kind | Built in |
 |---|---|---|---|---|
+| Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale | this push |
 | Old Testament | Noah's ark, to scale | `noahs-ark` | To scale, with the flood year | bd9900d43 |
 | Old Testament | The patriarchs: Terah to the twelve sons of Jacob | `patriarchs` | Family tree | b05c436cc |
 | Old Testament | The twelve tribes in six lists | `twelve-tribes` | Six lists compared | 0df1bd4aa |
+| Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table | this push |
+| Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared | this push |
 | Old Testament | The camp of Israel around the tabernacle | `camp-of-israel` | Plan | 832619f97 |
 | Old Testament | The tabernacle and its court | `tabernacle` | Plan | b05c436cc |
-| Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | this push |
+| Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | f08732787 |
 | Old Testament | Levi, the priests and the high priests | `levi-and-the-priests` | Family tree | 979a1ea16 |
 | Old Testament | The judges: the cycle, and their years | `judges` | Cycle and chart | 832619f97 |
-| Old Testament | The house of Saul | `house-of-saul` | Family tree | this push |
+| Old Testament | The house of Saul | `house-of-saul` | Family tree | f08732787 |
 | Old Testament | The house of David | `house-of-david` | Family tree | eebe020d0 |
 | Old Testament | Solomon's temple | `solomons-temple` | Plan | eebe020d0 |
 | Old Testament | Kings of Israel and Judah, with the prophets | `kings-and-prophets` | Reigns in lanes | b05c436cc |
@@ -25,7 +28,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side | d2cba9d4d |
 | New Testament | The Herods, and who ruled which land | `herods` | Family tree | d2cba9d4d |
 | New Testament | Herod's temple | `herods-temple` | Plan | 0df1bd4aa |
-| New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared | this push |
+| New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared | f08732787 |
 | New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale | eebe020d0 |
 | New Testament | Passion week, day by day | `passion-week` | Day by day | d2cba9d4d |
 | New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared | 979a1ea16 |
@@ -46,12 +49,12 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23 (2026-12-21).
 Queue, cheapest first:
 
-- [ ] 43 Ten Commandments: two tablets with both numberings (compare)
-- [ ] 38 The ten plagues: the 3x3+1 pattern (compare; flag plagues-of-egypt / plagues-the-ten as duplicates)
-- [ ] 23 Lifespans from Genesis 5 and 11, with the Masoretic, Septuagint and Samaritan numbers (timeline)
+- [x] 43 Ten Commandments: two tablets with both numberings (compare)
+- [x] 38 The ten plagues: the 3x3+1 pattern (compare; flag plagues-of-egypt / plagues-the-ten as duplicates)
+- [x] 23 Lifespans from Genesis 5 and 11, with the Masoretic, Septuagint and Samaritan numbers (timeline)
 - [ ] 25 Between the Testaments in one bar (timeline)
 - [ ] 18 The Hasmoneans, joining the Herod tree through Mariamne (tree; 1-2 Maccabees not canonical for Protestants: say so)
 - [ ] 29 Roman governors of Judea beside the Herods (timeline, or add to `herods`)

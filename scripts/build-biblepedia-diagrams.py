@@ -1998,8 +1998,149 @@ parties = {
     "members": ["sanhedrin", "scribes", "josephus", "tradition", "resurrection"],
 }
 
+# ── 33. The Ten Commandments, and how they are numbered ─────────────────────────────────────
+def tc(who, cells, note=None): return {"who": who, "a": None, "cells": cells, **({"note": note} if note else {})}
+commandments = {
+    "id": "ten-commandments-numbered", "kind": "compare", "rowhead": "The words (Exodus 20)",
+    "title": "The Ten Commandments, numbered three ways",
+    "caption": "Scripture calls them \"the Ten Commandments\", literally \"the ten words\" (Exodus 34:28; Deuteronomy 4:13), but does not number "
+               "them. Three ways of counting came down from early times. The words are the same in all three; only the dividing lines move. "
+               "Each column gives that tradition's number, and the last column shows where it divides the two tablets.",
+    "cols": [{"label": "Jewish", "ref": "Talmud; Exodus 20:2"}, {"label": "Orthodox, Reformed and most Protestants", "ref": "Philo; Josephus"},
+             {"label": "Catholic and Lutheran", "ref": "Augustine"}],
+    "colnote": ["the first word is God's self-introduction", "two commands about God are kept apart", "the two coveting commands are kept apart"],
+    "groups": [
+        {"label": "Toward God", "rows": [
+            tc("\"I am the LORD your God, who brought you out of the land of Egypt\" (20:2)", [[1, ""], [None, "the preface"], [None, "the preface"]]),
+            tc("\"You shall have no other gods before Me\" (20:3)", [[2, "with the next"], [1, ""], [1, "with the next"]]),
+            tc("\"You shall not make for yourself an idol\" (20:4-6)", [[2, ""], [2, ""], [1, ""]]),
+            tc("\"You shall not take the name of the LORD your God in vain\" (20:7)", [[3, ""], [3, ""], [2, ""]]),
+            tc("\"Remember the Sabbath day by keeping it holy\" (20:8-11)", [[4, ""], [4, "end of the first tablet"], [3, "end of the first tablet"]]),
+        ]},
+        {"label": "Toward one's neighbour", "rows": [
+            tc("\"Honor your father and mother\" (20:12)", [[5, ""], [5, ""], [4, ""]], "the first command with a promise (Ephesians 6:2)"),
+            tc("\"You shall not murder\" (20:13)", [[6, ""], [6, ""], [5, ""]]),
+            tc("\"You shall not commit adultery\" (20:14)", [[7, ""], [7, ""], [6, ""]]),
+            tc("\"You shall not steal\" (20:15)", [[8, ""], [8, ""], [7, ""]]),
+            tc("\"You shall not bear false witness against your neighbor\" (20:16)", [[9, ""], [9, ""], [8, ""]]),
+            tc("\"You shall not covet your neighbor's house\" (20:17a)", [[10, "with the next"], [10, "with the next"], [10, "9 in Deuteronomy's order"]]),
+            tc("\"You shall not covet your neighbor's wife … or anything that belongs to your neighbor\" (20:17b)", [[10, ""], [10, ""], [9, "in Deuteronomy's order (5:21)"]]),
+        ]},
+    ],
+    "views": [
+        {"title": "Why the counting differs",
+         "text": "The Jewish count makes God's opening words the first \"word\", because the law begins with grace: He saved them before He commanded "
+                 "them. Philo and Josephus in the first century kept \"no other gods\" and \"no idol\" apart, as the Orthodox and Reformed do. Augustine "
+                 "joined them, as the worship of God alone, and split the coveting command, following Deuteronomy 5:21, which names the wife first and "
+                 "uses a different verb for her. Lutherans kept Augustine's count. No count adds or removes a word."},
+        {"title": "The two tablets",
+         "text": "The law was written on \"the two tablets of the Testimony, tablets of stone\" (Exodus 31:18). Jesus summed it up in two commands: love God with all your heart, and "
+                 "love your neighbour as yourself (Matthew 22:37-40). Most traditions divide the tablets the same way: duties toward God, then toward "
+                 "one's neighbour, beginning with honouring parents."},
+    ],
+    "refs": ["Exodus 20:1-17", "Deuteronomy 5:6-21", "Matthew 22:37-40", "Romans 13:9"],
+    "articles": ["ten-commandments", "decalogue"],
+    "first_on": ["ten-commandments", "decalogue"],
+    "members": ["law", "sabbath", "idolatry", "covetousness", "commandment"],
+}
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties)
+# ── 34. The ten plagues: three cycles of three, and the last ────────────────────────────────
+def pl(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
+plagues = {
+    "id": "ten-plagues", "kind": "compare", "rowhead": "Plague",
+    "title": "The ten plagues: three cycles of three, and the last",
+    "caption": "Exodus tells the first nine plagues in three rounds of three, each built the same way. The first of each round is announced to "
+               "Pharaoh in the morning by the water; the second is announced at his palace; the third comes with no warning at all. As the rounds go "
+               "on, Egypt's magicians fail, and God spares Goshen, where Israel lived. The tenth stands alone.",
+    "cols": [{"label": "Warning", "ref": "Exodus 7:15; 8:1; 8:16"}, {"label": "The magicians", "ref": "Exodus 8:18-19"},
+             {"label": "Israel spared", "ref": "Exodus 8:22-23"}, {"label": "Pharaoh", "ref": "Exodus 8:15"}],
+    "colnote": ["how it was announced", "copied it, or could not", "Goshen set apart", "what he did"],
+    "groups": [
+        {"label": "First round", "rows": [
+            pl("1. Water to blood", None, [[None, "in the morning, at the Nile (7:15)"], [None, "copied it (7:22)"], [None, "—"], [None, "his heart was hardened"]], "Exodus 7:14-25"),
+            pl("2. Frogs", None, [[None, "at the palace: \"Go to Pharaoh\" (8:1)"], [None, "copied it (8:7)"], [None, "—"], [None, "asked for prayer, then hardened his heart (8:15)"]], "Exodus 8:1-15"),
+            pl("3. Gnats", None, [[None, "none (8:16)"], [None, "could not: \"This is the finger of God\" (8:19)"], [None, "—"], [None, "his heart was hardened"]], "Exodus 8:16-19"),
+        ]},
+        {"label": "Second round", "rows": [
+            pl("4. Flies", None, [[None, "in the morning, at the water (8:20)"], [None, "—"], [None, "yes: \"I will make a distinction\" (8:22-23)"], [None, "offered terms, then hardened his heart (8:32)"]], "Exodus 8:20-32"),
+            pl("5. Livestock die", None, [[None, "at the palace (9:1)"], [None, "—"], [None, "yes: not one of Israel's died (9:6)"], [None, "his heart was hard"]], "Exodus 9:1-7"),
+            pl("6. Boils", None, [[None, "none (9:8)"], [None, "struck down: could not stand before Moses (9:11)"], [None, "—"], [None, "the LORD hardened his heart (9:12)"]], "Exodus 9:8-12"),
+        ]},
+        {"label": "Third round", "rows": [
+            pl("7. Hail", None, [[None, "in the morning (9:13)"], [None, "—"], [None, "yes: no hail in Goshen (9:26)"], [None, "\"I have sinned\" (9:27), then hardened his heart"]], "Exodus 9:13-35"),
+            pl("8. Locusts", None, [[None, "at the palace (10:1-3)"], [None, "—"], [None, "—"], [None, "his officials begged him; he relented, then refused"]], "Exodus 10:1-20"),
+            pl("9. Darkness", None, [[None, "none (10:21)"], [None, "—"], [None, "yes: \"all the Israelites had light\" (10:23)"], [None, "threatened Moses with death (10:28)"]], "Exodus 10:21-29"),
+        ]},
+        {"label": "The last", "rows": [
+            pl("10. The firstborn die", "passover", [[None, "announced to Pharaoh's face (11:4-8)"], [None, "—"], [None, "yes: the Passover lamb's blood on the doorposts (12:13)"], [None, "let Israel go (12:31)"]], "Exodus 11-12"),
+        ]},
+    ],
+    "views": [
+        {"title": "Against the gods of Egypt",
+         "text": "God said, \"I will execute judgment against all the gods of Egypt. I am the LORD\" (Exodus 12:12; Numbers 33:4). Many link single plagues "
+                 "with single Egyptian gods: the Nile with Hapi, the frogs with Heqet, the darkness with the sun-god Ra. Those pairings are a proposal "
+                 "by modern readers, not something Exodus spells out; the text says only that the judgment fell on them all."},
+        {"title": "Who hardened Pharaoh's heart",
+         "text": "Exodus says both: Pharaoh hardened his own heart (8:15, 32) and the LORD hardened it (9:12; 10:20), as He had said He would (4:21). "
+                 "Paul cites it to show God's freedom in mercy and judgment (Romans 9:17-18)."},
+    ],
+    "refs": ["Exodus 7-12", "Psalm 105:26-38", "Romans 9:17-18"],
+    "articles": ["plagues-of-egypt", "plagues-the-ten"],
+    "first_on": ["plagues-of-egypt", "plagues-the-ten"],
+    "members": ["pharaoh", "goshen", "magicians", "moses", "aaron"],
+}
+
+# ── 35. Lifespans from Adam to Abraham (Genesis 5 and 11) ───────────────────────────────────
+# Years counted from Adam's creation, from the Hebrew (Masoretic) numbers, worked out here from each father's age at his son's birth.
+_LINE = [("Adam", "adam", 0, 130, 930, "Genesis 5:3-5"), ("Seth", "seth", 1, 105, 912, "Genesis 5:6-8"), ("Enosh", "enos", 2, 90, 905, "Genesis 5:9-11"),
+         ("Kenan", "cainan", 3, 70, 910, "Genesis 5:12-14"), ("Mahalalel", "mahalaleel", 4, 65, 895, "Genesis 5:15-17"),
+         ("Jared", "jared", 5, 162, 962, "Genesis 5:18-20"), ("Enoch", "enoch", 6, 65, 365, "Genesis 5:21-24"),
+         ("Methuselah", "methuselah", 7, 187, 969, "Genesis 5:25-27"), ("Lamech", "lamech", 8, 182, 777, "Genesis 5:28-31"),
+         ("Noah", "noah", 9, 502, 950, "Genesis 5:32; 9:29")]
+_POST = [("Shem", "shem", 100, 600, "Genesis 11:10-11"), ("Arphaxad", "arphaxad", 35, 438, "Genesis 11:12-13"), ("Shelah", "shelah", 30, 433, "Genesis 11:14-15"),
+         ("Eber", "eber", 34, 464, "Genesis 11:16-17"), ("Peleg", "peleg", 30, 239, "Genesis 11:18-19"), ("Reu", "reu", 32, 239, "Genesis 11:20-21"),
+         ("Serug", "serug", 30, 230, "Genesis 11:22-23"), ("Nahor", "nahor", 29, 148, "Genesis 11:24-25"), ("Terah", "terah", 70, 205, "Genesis 11:26, 32"),
+         ("Abraham", "abraham", 100, 175, "Genesis 11:26; 25:7"), ("Isaac", "isaac", 60, 180, "Genesis 21:5; 35:28")]
+_born, _pre, _post = 0, [], []
+for name, a, _i, son_at, span, ref in _LINE:
+    _pre.append(br(_born, _born + span, f"{name} {span}", ref, a)); noah_born = _born; _born += son_at
+# Shem was born when Noah was 502: "two years after the flood, when Shem was 100" (11:10), and the flood came in Noah's 600th year (7:6).
+FLOOD = 1656
+_born = noah_born + 502
+for name, a, son_at, span, ref in _POST:
+    _post.append(br(_born, _born + span, f"{name} {span}", ref, a)); _born += son_at
+assert _pre[7]["to"] == FLOOD, "Methuselah dies in the flood year"
+lifespans = {
+    "id": "lifespans-adam-to-abraham", "kind": "timeline",
+    "title": "Lifespans from Adam to Abraham",
+    "caption": "Every man of Genesis 5 and 11 as a bar from birth to death, counted from Adam's creation with the Hebrew text's numbers. Read down a "
+               "year and you see who was alive together: Adam lived into Lamech's life, Methuselah died in the year of the flood, Noah lived until "
+               "Abraham was about 58, and Shem outlived Abraham. The number after each name is his age at death.",
+    "from": 0, "to": 2230, "tick": 100, "k": 0.48, "lab": 96, "years": "Year",
+    "rows": [
+        {"label": "Genesis 5", "bars": _pre},
+        {"label": "Genesis 11", "bars": _post},
+        {"label": "Events", "marks": [mk(930, "Adam dies", "Lamech is 56", "Genesis 5:5"), mk(987, "Enoch taken", "\"God had taken him away\"", "Genesis 5:24", "enoch"),
+                                      mk(FLOOD, "The flood", "Noah is 600", "Genesis 7:6", "flood"),
+                                      mk(2023, "Abram leaves Haran", "aged 75", "Genesis 12:4", "abraham")]},
+    ],
+    "views": [
+        {"title": "Three sets of numbers",
+         "text": "The Greek Septuagint and the Samaritan Pentateuch give some of these fathers different ages at their sons' births. The Septuagint adds "
+                 "well over a thousand years before Abraham and puts an extra Cainan in Genesis 11, whom Luke also names (Luke 3:36). This chart follows the "
+                 "Hebrew text, as most English Bibles do."},
+        {"title": "Can the years be added up?",
+         "text": "Ussher added them to reach creation in 4004 BC. Many others, from the Reformers' time to now, hold that the lists may skip generations, "
+                 "as Matthew 1 does, so that \"father of\" can mean \"ancestor of\". Ussher also took Abram to be born when Terah was 130, reading "
+                 "Genesis 11:26 with 11:32 and Acts 7:4; this chart puts his birth at Terah's 70, as 11:26 reads at first sight."},
+    ],
+    "refs": ["Genesis 5", "Genesis 11:10-32", "Luke 3:34-38"],
+    "articles": ["antediluvians", "genealogy", "methuselah"],
+    "first_on": ["antediluvians"],
+}
+
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2029,8 +2170,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared"}
-SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "judges", "house-of-saul", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -2066,6 +2207,9 @@ BLURB = {
     "house-of-saul": "Saul's family from Abiel to Mica: the sons who fell at Gilboa, Ish-bosheth's short reign, Michal and Merab, Rizpah's sons and Mephibosheth.",
     "five-offerings": "The burnt, grain, peace, sin and guilt offerings side by side: what was brought, what was burned, who ate the rest, and what each was for.",
     "jewish-parties": "Pharisees, Sadducees, Essenes, Zealots and Herodians compared: the resurrection, angels, tradition, Rome, and where they meet Jesus.",
+    "ten-commandments-numbered": "The Ten Commandments in the Jewish, Orthodox and Reformed, and Catholic and Lutheran numberings, and why they differ.",
+    "ten-plagues": "The ten plagues in their three rounds of three: the warnings, the magicians, Goshen spared, and Pharaoh's answers.",
+    "lifespans-adam-to-abraham": "Every man of Genesis 5 and 11 to scale, from Adam to Isaac: who lived alongside whom, and the flood year.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
