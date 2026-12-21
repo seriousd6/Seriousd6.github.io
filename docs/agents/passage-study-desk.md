@@ -1,0 +1,67 @@
+# Passage Study and the Desk (plan Step 4)
+
+This is the working guide for the Passage Study panel, the study drawer and the Desk. Any session can
+pick it up from here. Status is in [passage-study-desk-checklist.md](passage-study-desk-checklist.md).
+The plan's section is "D. Passage Study and the Desk" in
+[../plans/site-evaluation-and-improvement.md](../plans/site-evaluation-and-improvement.md). The Desk's
+older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
+
+**What and why.**
+- **The evaluation (2026-12-15):** Passage Study is the nearest thing to a guided study, but:
+  - a passage opens as a list of everything found;
+  - key words are ranked by count, so John 3 leads with "God", "come", "say" and "is";
+  - the Desk asks the reader to build their own layout.
+- **Done when:** a beginner can take John 3 from reading to a saved page in the notebook along one
+  path, and the Desk's linked panels are tested.
+- **Built 2026-12-19 (c6848183b):**
+  - "Study this chapter" in the reader's bar;
+  - a one-line "what to do" at the top of the panel;
+  - "Your notes" right after the key words, kept as a note in My Study;
+  - a Bible panel on the Desk opens at the last passage read.
+
+  It was used as a reader would, on a computer and a phone.
+- **Not built yet** (the plan's improvements 1–4): a guided path (Read · Observe · Words · Compare ·
+  Hear the church · Apply · Save), key words ranked by how unusual they are, ready-made Desk layouts
+  by purpose, and spelled-out side labels. Ask David before starting them.
+
+**Roles.**
+- **N - Bible Study** owns these pages.
+- **B - Reader** keeps out of Step 4's files until N - Bible Study reports.
+- **B - Mgr** refreshes the box after a push.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `assets/js/study-desk.js` | The Passage Study panel: outline, speakers, key words, places, setting, cross-references, echoes, commentary by section, Your notes |
+| `assets/css/reader-study.css` | Its styles |
+| `assets/js/reader-rail.js`, `assets/js/reader.js` | "Study this chapter" (button; on a phone, the first chip above the chapter) |
+| `assets/js/notebook.js`, `assets/js/notes-db.js` | Passage notes are the My Study note `n_ch_<book>_<ch>` (old `bsw_study_notes_*` moved in) |
+| `assets/js/desk.js`, `assets/js/desk-frame.js`, `src/pages/desk/` | The Desk: panels in iframes, linking, named and shared layouts (`bsw_desk_layouts_v1`) |
+| `src/pages/study/passage/` | The stand-alone Passage Study page, also used as a Desk panel |
+
+## How to make one change, start to finish
+
+1. Change the panel or the Desk.
+2. Build, then run `node tools/check-pages.mjs --study`. It tests:
+   - the path from reading John 3 to My Study, on a computer and a phone;
+   - five linked Desk panels: two Bibles, Passage Study, the map and the Word Dossier follow a
+     passage change, and an unlinked panel stays.
+3. Use it by hand as a reader: John 3, read, study, write a note, open My Study, and back. Check a
+   phone width too.
+4. Validate the usual way: the full validate.sh, `node tools/check-bible-versions.mjs` and the full
+   `node tools/check-pages.mjs`.
+5. Commit by path, push master, and send B - Mgr the commit. Update the checklist.
+
+## Gotchas
+
+- **Passage notes are saved** as you type, on blur, on a chapter change and on pagehide. The old
+  copy is removed only once the new one is kept.
+- **My Study opens a passage note** with `&panel=study`: only the study panel, nothing else switched
+  on.
+- **A new chapter shows "Loading"** until its data arrives, not the last chapter's study under the
+  new heading.
+- **Speakers and places once were wrong (Step 0).** These are facts a beginner cannot check: change
+  their data only from a source.
+- **The Desk's panels are iframes.** Test linking through the real Desk, not by opening a panel's
+  page alone.

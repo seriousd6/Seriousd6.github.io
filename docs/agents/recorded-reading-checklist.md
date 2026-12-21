@@ -1,0 +1,16 @@
+# Recorded reading checklist
+
+The guide is [recorded-reading.md](recorded-reading.md). Update this file with every push in this lane.
+
+| # | Item | Status | Commit or note |
+|---|---|---|---|
+| 1 | Licence checked: public domain (berean.bible/terms.htm) | done 2026-12-21 | credited on the About page, 6072925b2 |
+| 2 | Site code: recorded voice for BSB, offered only where `data/audio-recordings.json` lists it | live 2026-12-21 | 6072925b2; box at de4539392 (empty list, nothing offered) |
+| 3 | Download, 1,189 MP3s (5.2 GB) | done 2026-12-21 | fetch.py |
+| 4 | Encode to Opus 16 kbps, 1,189 webm (563 MB) | done 2026-12-21 | convert.py, 0 failures |
+| 5 | Verse times, 1,189 chapters | running | align.py with ALIGN_Q8=1; trial chapters scored about −0.05 to −0.10 |
+| 6 | Pack and spot-check (200 verse starts) | waiting on 5 | pack.py, verify.py; a 40-verse trial gave 39 of 40 (the miss was a contraction) |
+| 7 | Tar to B - Mgr, unpacked under `bible-study/audio/`, apply.sh run once | waiting on 6 | B - Mgr's refresh hook runs apply.sh after each refresh (nomad-pantry 6c80a561) |
+| 8 | Checked on the box: list, 200 and 206 answers, plays in the reader | waiting on 7 | |
+| 9 | David told | waiting on 8 | |
+| 10 | Scripts and guide in the repo | done 2026-12-21 | this commit |

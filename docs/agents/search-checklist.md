@@ -1,0 +1,16 @@
+# Search checklist
+
+The guide is [search.md](search.md). Update this file with every push in this lane.
+
+| # | Item | Status | Commit or note |
+|---|---|---|---|
+| 1 | 100 real questions and a way to score the search against them | live 2026-12-16 | 62dde3c47 |
+| 2 | Question words dropped, related words joined, topics and articles lead | live 2026-12-16 | ade311193 |
+| 3 | Transliterations (agape, hesed, logos, shalom) before spelling correction | live 2026-12-16 | ade311193 |
+| 4 | Commentary and the synthesis searchable | live 2026-12-16 | ade311193 (the older commentators' full text is not indexed) |
+| 5 | Start here: three doors | live 2026-12-16 | ade311193 |
+| 6 | Only groups that found something; our own page-not-found page | live 2026-12-16 | ade311193 |
+| 7 | Result recorded: 90 of 100 in the first three; 0 find nothing | done 2026-12-16 | 677e132d4 |
+| 8 | Better matching of Answers in search | live 2026-12-16 | 42afceb9d |
+| 9 | A question in the address always opens the Search tab | live 2026-12-19 | 3786beda5 |
+| 10 | Questions whose subject is not one word | open | waits on Step 5's written answers (B - Biblepedia) |

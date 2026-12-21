@@ -1,0 +1,72 @@
+# Search and finding your way (plan Step 2)
+
+This is the working guide for the site search, Start here and the page-not-found page. Any session can
+pick it up from here. Status is in [search-checklist.md](search-checklist.md). The plan's section is
+"B. Search and finding your way" in
+[../plans/site-evaluation-and-improvement.md](../plans/site-evaluation-and-improvement.md).
+
+**What and why.**
+- **The evaluation (2026-12-15):** twelve real searches showed the search failed at questions.
+  - "should christians keep the sabbath" found nothing.
+  - "agape" led with agate, a gemstone.
+  - "hesed" led with Ben-hesed, a district officer.
+  - Commentary could not be searched.
+- **David approved the six improvements (2026-12-15)** and they were built on 2026-12-16:
+  1. a fixed list of 100 real questions to measure against;
+  2. question words dropped and related words joined, leading with the matching topic, study or
+     article;
+  3. transliterations known before spelling is corrected;
+  4. commentary and the synthesis searchable;
+  5. Start here;
+  6. only the groups that found something shown, and our own page-not-found page.
+- **The result:** 90 of the 100 questions have a right answer in the first three results (it was
+  30), and none find nothing (it was 45).
+
+**Roles.**
+- **N - Bible Study** owns the search code and the score.
+- **B - Biblepedia** writes Answers and articles: Step 5 is the cure for questions whose subject is
+  not one word.
+- **B - Mgr** refreshes the box after a push.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `assets/js/search.js` | The Search page: groups, ranking, the query in the address (`?q=` always opens the Search tab) |
+| `assets/js/search-index.js` | Reads the built index files and scores verses (word weights by rarity, asked-topic boosts) |
+| `assets/js/search-words.js` | STOP, WEAK, ASKED and TRANSLIT lists. The build reads it too |
+| `assets/js/search-synonyms.js` | How people ask → how the text says it. Shared with `src/lib/answers-topics.mjs` |
+| `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time (BSB verse tokens, verse weight, commentary sections, Greek and Hebrew words); run by `npm run build` |
+| `src/lib/verse-weight.mjs` | How well known each verse is, which breaks ties |
+| `tools/search-questions.json` | The 100 questions and their right answers, in two sets: tuning and held back |
+| `src/pages/start/`, `src/pages/404.astro` | Start here (three doors) and the page-not-found page |
+
+## How to make one change, start to finish
+
+1. Run `npm run build`, then `node tools/check-pages.mjs --search` **before** the change, and note
+   the total. Add `--all` to list every question with where its first right answer came.
+2. Make the change: usually a word list in `search-words.js` or `search-synonyms.js`, or a weight
+   in `search-index.js`.
+3. Build, and score again.
+   - The total must not drop.
+   - Look at the held-back questions separately. A gain only on the tuning set is overfitting.
+   - **Never add a word only because a held-back question needs it.**
+4. Search the words by hand in the built site (`node tools/check-pages.mjs --serve 4403`). Check
+   the questions you meant to fix, and two or three that already worked.
+5. Validate the usual way: the full validate.sh, `node tools/check-bible-versions.mjs` and
+   `node tools/check-pages.mjs`. The page check fails if the search score is under
+   `SEARCH_LEAST` (86) in check-pages.mjs. Raise that number when the search improves; **never
+   lower it** to let a change through.
+6. Commit by path, push master, and send B - Mgr the commit for the box. Update the checklist.
+
+## Gotchas
+
+- **The index covers the BSB only.** Other versions fall back to a slower book-by-book scan in
+  search.js.
+- **The older commentators' full text (296 MB) is not indexed:** only the site's own commentary and
+  the summaries are.
+- **A topic page counts as a right answer** in the score only when a right verse stands beside it.
+- **The verse-id encoding** (`bookIdx << 16 | ch << 8 | v`, delta-encoded) is written in
+  build-search-index.mjs and read in search-index.js. Change both together.
+- **search-words.js is read at build time as well,** so a change needs a rebuild before it is
+  scored.
