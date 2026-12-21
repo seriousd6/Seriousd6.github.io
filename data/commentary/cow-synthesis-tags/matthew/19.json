@@ -1,77 +1,100 @@
 {
  "1": {
-  "voices": [
-   "Matthew Henry",
-   "John Wesley",
-   "Chrysostom",
-   "Origen",
-   "A.T. Robertson",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Lightfoot",
-   "Charles Ellicott",
-   "Raban",
-   "Pseudo-Chrysostom",
-   "Hilary"
-  ],
   "range": "1-2",
   "pericope_label": "He leaves Galilee for the coasts of Judea beyond Jordan, and heals the multitudes",
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Origen",
+   "Adam Clarke",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Hilary",
+   "Chrysostom",
+   "Pseudo-Chrysostom"
+  ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the departure as a final farewell to Galilee, where Christ was reared and did most of his work, and draws from it a lesson of timing rather than geography: faithful ministers are not removed from a place before their testimony in it is finished, which comforts any who follow providence instead of their own humours."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom explains the return to Judaea by the nearness of the passion, notes that Christ stops at the borders, and marks the alternation of word and work in the two verses, so that the miracles win belief for the teaching and the teaching shows what the miracles are good for; the Pharisees alone were hardened by them."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen hears a claim in the formula of transition, since to finish one&rsquo;s words is to leave nothing unsaid and that can be said of Jesus only; he also presses that the healing happened where baptism had been given, baptism being where spiritual sickness is truly cured, and separates crowds who merely followed from Matthew, who arose and followed."
-   },
-   {
-    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Raban divides the Judaean ministry, east of Jordan first and then westward by Jericho and Bethphage, and distinguishes Judaea proper from the whole land that bore the name; Pseudo-Chrysostom sees a father setting out on a long journey and leaving his children a pledge of his love; Hilary finds the Gentiles admitted at the frontier to the pardon prepared for the Jews."
+    "summary": "Henry reads the departure as a farewell with a visitation for the lost sheep and a glance at the Gentiles; Poole finds the crowds seeking bodies and loaves, not faith."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes has Christ cross the river to avoid Samaria and travel south through Peraea, old territory of Reuben, Gad and Manasseh; Robertson agrees that Galileans commonly took that way, adds from Luke that this journey skirted Samaria as well, treats the clause as a formula closing Matthew&rsquo;s great blocks of sayings, and glosses the verb as meaning to lift and shift; Lightfoot allows the eastern sense but prefers Mark&rsquo;s plainer wording; Ellicott steps back from the route to the interval the verse covers, a whole Peraean ministry and two visits to Jerusalem."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke dissents over the preposition, holding that beyond Jordan here means by the side of Jordan, since Jericho lies seven miles west of the water in the one journey to the final passover, and he sorts the motives of the throng into instruction, cure, curiosity and entrapment; Wesley states the bare fact that from that time Christ walked no more in Galilee."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB, Robertson, Vincent and Clarke fix the route, the Perean ministry and the sense of beyond Jordan."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supplies the content of the sayings now ended: humility, offences, the manner of reproving an offender and the forgiving of him."
+    "summary": "Gill takes the departure as final until the resurrection and renders beyond Jordan as on this side."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says he walked no more in Galilee; Clarke lists mixed motives in the crowd."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom sees the nearness of the passion, the alternation of teaching and miracle, and the craft of the Pharisees."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "minority",
+    "summary": "Origen reads finished words and healing beyond Jordan where baptism was given."
    }
   ],
   "debates": [
-   "Whether beyond Jordan places the road east of the river (Barnes, Robertson) or alongside its western bank (Clarke), with Lightfoot allowing the eastern sense but preferring Mark&rsquo;s plainer wording."
+   {
+    "question": "Where was the coast of Judea beyond Jordan?",
+    "sides": [
+     {
+      "position": "Perea on the east side of the river",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "By or on this side of the river, not across it",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Origen alone makes finishing one&rsquo;s words a claim no one else can bear, neither Moses nor the prophets.",
-   "Hilary alone reads the border healings as the Gentiles admitted to a pardon prepared for the Jews."
+   {
+    "voice": "Origen",
+    "note": "Reads the healing beyond Jordan as the healing given in baptism."
+   },
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Holds that one who presses the question of divorce shows his own lust."
+   }
   ],
   "themes": [
    "farewell to Galilee",
-   "the road to Jerusalem",
-   "word and work",
-   "healing at the border",
-   "following Christ"
+   "Perean ministry",
+   "beyond Jordan",
+   "multitudes healed",
+   "motives of the crowd"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-01",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -90,7 +113,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.07
    }
   }
  },
@@ -241,82 +264,120 @@
   }
  },
  "13": {
-  "voices": [
-   "Pseudo-Chrysostom",
-   "Jerome",
-   "Chrysostom",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Origen",
-   "Remigius",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Gloss",
-   "Matthew Henry",
-   "John Calvin",
-   "John Gill",
-   "John Lightfoot",
-   "Hilary"
-  ],
   "range": "13-15",
   "pericope_label": "Little children are brought to him and he lays his hands on them",
+  "voices": [
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Wesley",
+   "John Lightfoot",
+   "Pseudo-Chrysostom",
+   "Origen",
+   "Jerome",
+   "Chrysostom",
+   "John Calvin",
+   "A.T. Robertson",
+   "Hilary"
+  ],
   "schools": [
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom explains the timing, since the discourse had been of chastity and the hearers brought the purest bodies they had, and finds the rebuke sharper for following so soon on the child Christ had set in the midst; Jerome marks the pronoun, of such and not of these, because disposition and not years decided the judgment; Remigius recalls the old custom of bringing little children to aged men for benediction by hand or tongue; the Gloss notes that the hands were laid while men held them, signifying that the grace of his aid was needed; Hilary allegorises the infants as the Gentiles."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom lays the rebuke to a jealous regard for Christ&rsquo;s dignity, from which the disciples would have thrust the children away."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen turns the rebuke inward: the more advanced, before they have learnt the way of righteousness that is for children, rebuke those who bring the unlearned, and must learn to be babes to babes, as he who was in the form of God was made a babe."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds that the gesture mingles love and familiarity with authority, and that whom Christ prays for in heaven he lays his hand upon by his Spirit; he reads the children of believing parents into the visible church, takes it ill of any who forbid them the water, and hears finality in the departure, as though enough had been done once the rights of the lambs were settled."
+    "summary": "Ellicott, Robertson and Barnes ask who the children were and why the disciples rebuked them; Ellicott takes the blessing as warrant for infant baptism."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin presses what the act presumed, that those who brought them must have been persuaded the Spirit was at Christ&rsquo;s disposal and, since the less is blessed by the better, allowed him the honour of the highest Prophet though they had not grasped his office; he then uses the passage as a shield against the Anabaptists, baptism being the pledge of forgiveness and adoption and so not to be denied to those whom God adopts and renews by the Spirit according to the capacity of their age; Gill enters a caution about the age, that the words used do not always mean newborns."
+    "summary": "Calvin argues from the passage for infant baptism and against the Anabaptists; Gill, a Baptist, finds Christ silent about baptism."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Robertson thinks the Twelve believed they were doing Jesus a kindness, having no vision of his love for children; Barnes argues that the phrase means persons resembling children in temper, of whom the church is composed, and that although he hopes all infants saved the passage was not framed to teach it; Ellicott ties the rebuke to the saying just spoken, since men who had heard the eunuch life honoured could take mothers and infants only for an interruption of prayer, and finds here the true warrant of the English baptismal office, asking why those capable of spiritual blessing then should be thought incapable now; Lightfoot, pressing that believers brought them and not Jews who despised him, concludes that their infants were disciples as much as their parents."
+    "summary": "Henry sees faith in the parents; Poole says the children came for a blessing and that infant baptism should rest on Christ's words, not his example."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the kingdom to be literally composed of such and holds that the contrary doctrine of non-elect infants&rsquo; damnation sprung from Moloch; he and Wesley trace the rite of laying on hands to Jacob&rsquo;s hands on the sons of Joseph and read it as a consecration, the person thereafter held sacred property."
+    "summary": "Wesley and Clarke read of such as the childlike and infants; Clarke rejects the damnation of non-elect infants."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom and Pseudo-Chrysostom read the rebuke as pride and forgetfulness of humility."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Jerome reads of such as disposition, not years; Hilary reads the children as a type of the Gentiles."
    }
   ],
   "debates": [
-   "What of such means: Jerome and Barnes take it of disposition rather than years, Barnes adding that the passage does not teach that all infants are saved, while Clarke and Ellicott take the kingdom to belong to these children themselves.",
-   "Whether the passage warrants infant baptism: Calvin, Clarke, Henry, Lightfoot and Ellicott all build on it, Ellicott calling it a surer warrant than doubtful passages in the Acts and Epistles, while Barnes keeps to temper and the composition of the church."
+   {
+    "question": "What does the passage say about baptizing infants?",
+    "sides": [
+     {
+      "position": "It warrants bringing infants to Christ and baptizing them",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Poole (from his words, not his example)"
+      ]
+     },
+     {
+      "position": "It says nothing of baptism, and the silence does not favour it",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the children, and who is the kingdom of heaven made of?",
+    "sides": [
+     {
+      "position": "Infants as well as the childlike",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Gill (granting that infants may be saved)"
+      ]
+     },
+     {
+      "position": "Persons of childlike temper rather than infants as such",
+      "holders": [
+       "Barnes",
+       "Jerome",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Hilary alone makes the infants a type of the Gentiles, forbidden by disciples still zealous for Israel and due to receive the Spirit by laid-on hands when the Law had ceased.",
-   "Origen alone reads the rebuke as a parable of the advanced despising the simple."
+   {
+    "voice": "Hilary",
+    "note": "Reads the children as a type of the Gentiles."
+   },
+   {
+    "voice": "Origen",
+    "note": "Says the parents brought the children because they had seen his touch and prayer turn evils away."
+   }
   ],
   "themes": [
-   "children brought to Christ",
+   "little children brought",
    "laying on of hands",
    "of such is the kingdom",
    "infant baptism",
-   "the disciples&rsquo; rebuke"
+   "the disciples rebuke"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-01",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -335,88 +396,128 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.07
    }
   }
  },
  "16": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Charles Ellicott",
-   "Jerome",
-   "Chrysostom",
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Augustine",
-   "Albert Barnes",
-   "John Wesley",
-   "John Lightfoot",
-   "Raban",
-   "Remigius",
-   "Pseudo-Augustine",
-   "Origen"
-  ],
   "range": "16-22",
   "pericope_label": "The rich young ruler asks what he must do, and goes away sorrowful",
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Jerome",
+   "Chrysostom",
+   "John Calvin",
+   "Charles Ellicott",
+   "Augustine",
+   "John Wesley",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "Remigius",
+   "Raban",
+   "Pseudo-Augustine"
+  ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott presses the anonymity of a conspicuous man and ventures that the ruler was Lazarus, on the evidence of a wealthy household, friends among the chief rulers, a sister who believed in eternal life, and the one thing lacking that answers the one thing needful; he also holds the command to sell binding in spirit and not letter, naming schools, hospitals and missions as its modern form; Barnes takes the correction of the title for a reproof of flattering titles and no disclaimer of divinity; Robertson asks whether the question betrayed proud complacency or pathetic despair and answers both; Lightfoot answers that Christ used the nation&rsquo;s own idiom of perfection, its casuists having capped alms at a fifth of an estate, to try a man who boasted of keeping the law."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds that Christ would have him either know him God or not call him good, the correction being a lesson in transferring to God all praise given us; he adds that a merely moral man is no complete Christian while an immoral man is none at all, since our light burns in love to God but shines in love to our neighbour, and he names covetousness the rock the ruler split on, crediting him the honesty of going rather than pretending."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin rejects the refinement that the correction hints at the Godhead, holding that only the authority of the doctrine is maintained, since to call Christ good falsely is to refuse to own that he came from God; he also explains the recital of the second table, observance of the first being readily feigned so that the second serves better for scrutiny, and sets the fifth commandment in that table against Josephus; Gill takes the man for a civil magistrate rather than a synagogue officer."
-   },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome finds him young, rich and proud, asking as one who tempts, and reads his which? as insidious since he could read the commandments himself; answering Vigilantius, he denies that those who keep their estates and dole out the income do better than those who sell at once. Augustine harmonises the forms of the question, having Christ point past the title given to the form of a son of man toward the one God, and will not shut out the hired multitude who merely fed the hungry, finding parting with what we own the harder thing, like losing a limb. Remigius marks every word of the command, not consume but sell, not some as Ananias did but all, and to the poor rather than to neighbours or the rich; Pseudo-Augustine grants discriminate alms good and the single stripping better; Raban sees two lives set out, the active belonging to the Law and the contemplative to the Gospel."
+    "summary": "Jerome, Pseudo-Augustine, Remigius and Raban read \"be perfect\" as a call to a higher way of life; Augustine does not exclude those who give without selling all."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom will not call him a hypocrite, since Mark has him running and kneeling and reports that Jesus looked on him and loved him, and since it is unsafe to decide uncertain cases, above all in blame."
+    "summary": "Chrysostom defends the man's sincerity and warns of the tyranny of wealth."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen turns the possessions into the acts of the mind, to be sold off to the virtues that were poor in all that is good."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill take the command to sell all as the scrutiny of a hidden vice, not a general rule."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the man as sincere yet trusting in his works; Poole rejects counsels of perfection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke marshals the manuscripts for a different reading of the question, why dost thou question me concerning that good thing, which Griesbach admitted, and notes that the anti-trinitarian argument built on the common form collapses if it stands; Wesley calls the command to sell particular and never meant for a rule, necessary for this man and for many of us a sin, and insists the earlier answer is plain and serious, not ironical."
+    "summary": "Wesley and Clarke take the command to sell all as a remedy for this man, not a rule for all."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and Barnes consider the manuscripts, the second table and the man's dissatisfaction."
    }
   ],
   "debates": [
-   "Whether the question was honest: Jerome reads it as a temptation and the following which? as insidious, while Chrysostom, Calvin and Henry take him for a sincere though self-deceived inquirer.",
-   "What the correction of good corrects: Henry takes it as a claim to be owned as God, Calvin denies the Godhead is in view and makes it a demand that the doctrine be received as from God, Barnes reads only a reproof of flattering titles.",
-   "How far sell that thou hast binds: Jerome and Pseudo-Augustine prefer the single stripping, Augustine will not exclude those who only fed the hungry, Wesley and Ellicott hold it particular to the man and binding on others in spirit alone."
+   {
+    "question": "Is \"if thou wilt be perfect, sell all\" a higher way beyond the commandments?",
+    "sides": [
+     {
+      "position": "A higher way of perfection open to all, required of none",
+      "holders": [
+       "Remigius",
+       "Raban",
+       "Jerome",
+       "Pseudo-Augustine"
+      ]
+     },
+     {
+      "position": "A remedy for this man's love of wealth, not a general counsel",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Ellicott",
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"Why callest thou me good?\" teach?",
+    "sides": [
+     {
+      "position": "Christ leads the man toward knowing his deity",
+      "holders": [
+       "Jerome",
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Christ points him to hear God speaking in his teaching, not asserting his Godhead here",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone identifies the young ruler with Lazarus, arguing from the anonymity, the household&rsquo;s wealth, the words one thing thou lackest, and the love Mark records.",
-   "Clarke alone rests the doctrinal weight of the passage on a variant reading, arguing that the anti-trinitarian case built on the received form collapses with it."
+   {
+    "voice": "Jerome",
+    "note": "Holds that the man asked in order to tempt him."
+   }
   ],
   "themes": [
-   "eternal life and doing",
-   "the one who is good",
-   "the second table",
-   "perfection and possessions",
-   "covetousness"
+   "the rich young man",
+   "why callest thou me good",
+   "keep the commandments",
+   "if thou wilt be perfect",
+   "counsels of perfection",
+   "went away sorrowful"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-01",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -435,92 +536,137 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.04
+    "expansion": 0.02
    }
   }
  },
  "23": {
+  "range": "23-30",
+  "pericope_label": "Hard for a rich man; Peter asks their reward, and the twelve thrones are promised",
   "voices": [
    "Chrysostom",
    "Hilary",
-   "Raban",
-   "Remigius",
-   "Jerome",
-   "Augustine",
-   "Adam Clarke",
-   "Matthew Henry",
    "John Calvin",
-   "Charles Ellicott",
+   "Raban",
+   "Jerome",
+   "John Gill",
+   "Adam Clarke",
    "A.T. Robertson",
+   "Marvin Vincent",
    "John Lightfoot",
+   "Charles Ellicott",
    "Gloss",
    "Pseudo-Chrysostom",
-   "Origen",
    "Gregory",
-   "Albert Barnes",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Remigius",
+   "Origen",
+   "Augustine",
+   "C.I. Scofield"
   ],
-  "range": "23-30",
-  "pericope_label": "Hard for a rich man; Peter asks their reward, and the twelve thrones are promised",
   "schools": [
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom aims the saying not at wealth but at those enslaved by it, and at comforting poor disciples who need not be ashamed; he marks the move from hard to impossible, finds in the word beheld a merciful eye, and answers Peter by asking what this all was &mdash; the reeds, the net, the boat &mdash; concluding that he asked not to parade his sacrifice but to bring in the poor, lest any think perfection closed to him."
+    "prevalence": "minority",
+    "summary": "Chrysostom blames the enslavement to riches, not riches, and reads Peter's all as encouragement to the poor."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Hilary agrees that having riches is no sin, since the saints&rsquo; necessities cannot be supplied with nothing to give, though growing rich is a dangerous toil; Raban grants the distinction between having and loving yet calls it safer to do neither, and applies the reversal to all who begin in zeal and cool; Remigius takes Mark&rsquo;s them that trust in riches as the sense and applies the reversal to the ruler, first by the Law and last by his substance; Jerome says hard and not impossible, since difficulty marks infrequency, notes that Crates and other philosophers despised riches too so that the weight falls on have followed thee, and protests that a literal hundredfold would shame the promise in the matter of wives; Augustine counts all who merely wish for riches among the rich and reads the twelve as a number standing for all who judge; the Gloss offers a Jerusalem gate called the needle&rsquo;s eye; Pseudo-Chrysostom allegorises the needle and places the thrones in the gospel age; Gregory holds that whoever forsakes his possessions will appear as judge with the Judge."
+    "summary": "Hilary, Jerome, Gregory, Raban and Augustine read the camel and the needle spiritually and the twelve thrones of all who leave all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill locate the difficulty in trust, and hold that God alone changes the rich man's heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defines the rich man as one who keeps the surplus of his household&rsquo;s need while the poor starve, supplies the school idiom of the palm tree of gold and the elephant, keeps the regeneration for the restitution at the judgment and repunctuates the verse to join it to the Son of man&rsquo;s sitting, and reads the reversal of Israel and the Gentiles; Wesley observes the one throne left empty, since the promise was to those who followed and Judas proved unworthy."
+    "summary": "Wesley and Clarke call the salvation of the rich impossible to man; Wesley reads a condition into the twelve thrones."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the figure of the camel: a rich man carries a load that is another&rsquo;s, had from others, spent for others, and shortly left to others."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin breaks from the rest on the camel, taking the word for a sailor&rsquo;s rope rather than the animal; he places the regeneration at the first advent while distinguishing the reign&rsquo;s beginning from its completion, and faces the objection that exiles recover nothing by answering that the little God sweetens is better than abundance held outside Christ."
+    "prevalence": "several",
+    "summary": "Poole reads the first and last as a warning to the apostles and places the thrones at the last coming; Scofield reads the regeneration as the re-creation of the order under the kingdom."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott answers that no manuscript gives the word for a cable, which the best scholars think coined for this verse, knows the Syrian parallel to the needle&rsquo;s eye gate and judges it unproven and unnecessary, has relationships multiply by spiritual sympathy rather than by a literal hundredfold, hears Mark&rsquo;s with persecutions as too strange not to have been spoken, and observes the throne of Judas left vacant; Robertson calls every such escape from the figure jejune, since Christ goes on to say impossible, and keeps the regeneration for the final consummation; Barnes likewise reads it of the restitution at the judgment; Lightfoot supplies the school idiom and recalls the disciples from the grosser Jewish hope, since what is renewed is manners and doctrine, not the fabric of the world."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen credits Peter&rsquo;s will rather than the price of what he left, has him inquire like a victorious athlete after his prizes, and reads the reversal of Israel and the Gentiles, adding that angels once first were made last by sin."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Lightfoot and Ellicott treat the needle as proverb and the regeneration as the final renewal."
    }
   ],
   "debates": [
-   "Whether salvation for the rich is hard or impossible: Chrysostom moves from the one to the other and Calvin holds that Christ increases rather than extenuates the danger, while Jerome insists that hard marks infrequency and not exclusion.",
-   "Whether the camel is an animal or a cable: Calvin takes the word for a sailor&rsquo;s rope; Ellicott answers that no manuscript gives it and the best scholars think it coined for this verse; Robertson calls the escape jejune.",
-   "What the regeneration is: the laver of baptism (Hilary), the gospel age from the first advent (Pseudo-Chrysostom, Calvin), a renovation of manners and doctrine (Lightfoot), or the restitution at the judgment (Barnes, Clarke, Robertson, Wesley)."
+   {
+    "question": "What is the camel and the needle's eye?",
+    "sides": [
+     {
+      "position": "A proverb of the impossible",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "Gill",
+       "Lightfoot",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A gate through which a camel passed kneeling, or a figure of Christ or the Gentiles",
+      "holders": [
+       "Gloss",
+       "Pseudo-Chrysostom",
+       "Gregory"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the regeneration\" in which the twelve sit on thrones?",
+    "sides": [
+     {
+      "position": "Baptism and the Christian age",
+      "holders": [
+       "Hilary",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "The final renewal of all things",
+      "holders": [
+       "Wesley",
+       "Vincent",
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The re-creation of the order under the kingdom, with the apostles governing Israel",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Pseudo-Chrysostom alone allegorises the needle as the Son of God, fine at the point of his divinity and thicker in his flesh, and makes each Christian who receives an apostle&rsquo;s word that apostle&rsquo;s throne.",
-   "Augustine alone argues from the number twelve that Paul and all who left everything belong among the judges, and that Levi as the thirteenth tribe is not exempt from being judged."
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Takes the needle as the Son of God and the camel as the Gentiles."
+   }
   ],
   "themes": [
-   "wealth as hindrance",
-   "the camel and the needle",
-   "with God all things possible",
-   "Peter&rsquo;s question",
-   "the twelve thrones",
-   "the hundredfold",
-   "first and last"
+   "rich man enter the kingdom",
+   "camel and needle",
+   "with God all things are possible",
+   "twelve thrones",
+   "the regeneration",
+   "the first shall be last"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-01",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",

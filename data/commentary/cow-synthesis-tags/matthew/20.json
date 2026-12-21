@@ -1,76 +1,87 @@
 {
  "1": {
   "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Charles Ellicott",
    "Remigius",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke",
+   "John Gill",
    "Pseudo-Chrysostom",
    "Gregory",
    "Origen",
-   "Hilary",
-   "Raban",
-   "Gloss",
-   "Augustine",
-   "Chrysostom",
-   "Jerome",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Lightfoot"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Allegorise the hours as ages of the world or of human life, the denarius as eternal life, the vineyard as the Church; Augustine adds 'many mansions' within the one reward."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The kingdom as a matter of rewards; rooted in the rich young ruler episode and the disciples' 'What shall we have?'; vineyard from Isaiah 5:7."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin curbs the allegory: the sole point is that the first have no right to boast; God may call latecomers and make them equal."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen: the present life is one day, the marketplace all outside the Church, the denarius salvation."
+    "summary": "Calvin refuses to press every detail and takes the lesson as no boasting over later called; Gill reads the householder as Christ and the vineyard as the church."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry holds both the Jew/Gentile sense and the general truth that God is debtor to no man."
+    "prevalence": "several",
+    "summary": "Poole and Henry take the scope as Jews and Gentiles and God debtor to no man."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley reads a primary (Jews rejected, Gentiles accepted) and secondary (order of reward) scope."
+    "prevalence": "several",
+    "summary": "Wesley gives Jews and Gentiles as the primary scope and differing glory among the Gentiles as the secondary; Clarke says the Gentiles are preferred."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Vincent, Ellicott and Robertson connect the parable with 19:30 and Peter's question and set the scene."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius, Gregory and Pseudo-Chrysostom read the householder as Christ, the vineyard as the church or righteousness, and the labourers as the hired."
    }
   ],
   "debates": [
    {
-    "question": "Should the parable's details be allegorised (hours, denarius, etc.) or read for one point only?",
+    "question": "What is the chief point of the parable?",
     "sides": [
      {
-      "position": "Allegorise the ages/stages and the call of the Gentiles",
+      "position": "Jews and Gentiles: the Gentiles made equal partakers of grace",
       "holders": [
-       "Gregory",
-       "Pseudo-Chrysostom",
-       "Jerome",
-       "Origen"
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "position": "Read for the single point that the first have no right to boast",
+      "position": "No boasting by the first-called, and a spur to press on, without arguing equal glory",
       "holders": [
-       "Calvin",
-       "Barnes"
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the householder?",
+    "sides": [
+     {
+      "position": "Christ",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Gregory"
+      ]
+     },
+     {
+      "position": "God the Father",
+      "holders": [
+       "Poole",
+       "Henry"
       ]
      }
     ]
@@ -78,20 +89,21 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine",
-    "note": "Reconciles the one denarius with 'many mansions' — equal eternal life but diverse degrees of glory."
+    "voice": "Pseudo-Chrysostom",
+    "note": "Takes the vineyard as righteousness, with the virtues as its vines."
    }
   ],
   "themes": [
    "labourers in the vineyard",
    "the last first",
-   "free grace",
-   "ages of the world"
+   "the householder",
+   "the vineyard as the church",
+   "Jews and Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -116,43 +128,95 @@
  },
  "2": {
   "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
    "John Gill",
    "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson"
+   "Origen",
+   "Remigius",
+   "Jerome",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "Pseudo-Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "The penny as the Roman denarius: Barnes on its name from ten asses and its coinage, Clarke on the drachma equivalence and English parallels, Ellicott on purchasing power rather than weight, Robertson preferring 'shilling'; Lightfoot distinguishes day-hire from hour-hire from the rabbinic canons."
+    "summary": "Barnes, Clarke, JFB, Vincent, Robertson and Ellicott fix the denarius as a fair day's pay; Ellicott takes the wages as the kingdom itself."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill notes these were labourers 'hired for a day'."
+    "prevalence": "several",
+    "summary": "Calvin says God owes nothing and gives the crown freely; Gill says the hiring means grace, not merit, with eternal life promised."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the penny proves no reward of works or debt; Poole takes it as the spiritual privileges of the church."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen takes the denarius to mean salvation."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius and Jerome take the denarius as the reward bearing the king's image and likeness."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is the penny?",
+    "sides": [
+     {
+      "position": "Salvation or eternal life",
+      "holders": [
+       "Origen",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The king's image and likeness, the reward of keeping the commandments",
+      "holders": [
+       "Jerome",
+       "Remigius"
+      ]
+     },
+     {
+      "position": "The spiritual privileges of the church",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voice": "Jamieson, Fausset and Brown",
-    "note": "The note here concerns the opinions about Jesus in Matthew 14, not this verse."
+    "voice": "Pseudo-Chrysostom",
+    "note": "Holds that only the first were given terms because God knew Adam would fall."
    }
   ],
   "themes": [
+   "a penny a day",
    "the denarius",
-   "a just day's wage",
-   "day-hire versus hour-hire",
-   "the contract freely struck"
+   "wages and grace",
+   "the hired labourer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -170,344 +234,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.53
+    "expansion": 0.44
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "3": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Matthew Henry"
+   "Gregory",
+   "Pseudo-Chrysostom",
+   "Origen",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "The third hour as nine a.m.; the marketplace as the place where the unemployed waited to be hired; Ellicott sees the later calls picturing Matthew and others summoned after the first disciples."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the idleness morally: the market-place is where men stand idle till hired into God's service, a sinful state being a state of idleness; the gospel calls men out of a place of concourse, sport and business."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the third hour",
-   "standing idle",
-   "the seeking householder"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 1.39,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 7 of 16 substantive sentences name the voice they rest on (0.44, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "No fixed wage with the later labourers but trust in the householder's equity; a little work done in trust better than much in the hireling's spirit (Ellicott)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: a call of free grace out of the world into the church, to the weak and base things of the world (1 Corinthians 1:27)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry on the work (the church as God's vineyard, religion as vineyard-work, 'a man may go idle to hell') and on the wage: 'whatsoever is right' guarantees that God will not be behind-hand with any, the crown being one of righteousness."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "whatsoever is right",
-   "trust over contract",
-   "free grace"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 1.67,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 7 of 16 substantive sentences name the voice they rest on (0.44, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the third, sixth and ninth hours were the Jewish hours of prayer; the householder keeps going forth to call, giving the same promise."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke fixes the sixth hour at noon and the ninth at three in the afternoon."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry applies the middle hours both to the apostolic missions to the Jews before the Gentiles were called, and to conversions in the midst of worldly pursuits, distinguishing the common call from the effectual."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the recurring call",
-   "hours of prayer",
-   "persistence of grace"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 4.36,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 5 of 12 substantive sentences name the voice they rest on (0.42, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The eleventh hour as five p.m., one hour left; Ellicott hints the first labourers worked less zealously; Robertson on 'the problem of the unemployed'."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill reads the hours as ages of the world, gospel dispensations, or stages of life, the eleventh hour the aged and the Gentiles."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the eleventh hour means very late, long after the rest."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the old-age reading both ways: hope for old sinners since true repentance is never too late, and hope of them since nothing is too hard for almighty grace, but none may presume and put off repentance."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the eleventh hour",
-   "grace to the latecomer",
-   "standing idle"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 0.95,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 16 substantive sentences name the voice they rest on (0.38, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The latecomers' idleness was no fault of theirs; they obeyed at once in full faith (Ellicott); Clarke notes the textual doubt over the last clause."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill applies the excuse to the Gentiles, long neglected until the gospel was sent to the nations."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry allows the plea only to the unsummoned: those who refused offers at the third or sixth hour cannot plead 'no man has hired us', nor count on a later call, so now is the accepted time."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'no man hath hired us'",
-   "prompt obedience",
-   "the call of the Gentiles"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 1.82,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 14 substantive sentences name the voice they rest on (0.43, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The steward and the prompt payment by Mosaic law (Deuteronomy 24:15); the last-to-first order needed to make the murmuring possible."
+    "summary": "Barnes, Clarke, JFB, Ellicott and Robertson fix the hour and the market-place and note the labourers waiting to be hired."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: seek no mystery in the order — it only sets up the murmuring; men have no right to complain of God's bounty to the unworthy."
+    "summary": "Gill reads the market-place as the world and the idle as God's elect before calling; Calvin says life is idle until ordered by God's calling."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the evening as the reckoning time after death, and presses the reversed order as a picture of the last day from 1 Thessalonians 4 — the same text Calvin cites to forbid the reading."
+    "prevalence": "several",
+    "summary": "Henry and Poole read idleness as neglect of the work for which man was made."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory reads the idle as one living to himself; Pseudo-Chrysostom as one who does not work the work of God; Origen the market-place as outside the church."
    }
   ],
   "debates": [
    {
-    "question": "Does paying the last first teach that the temporally last are crowned above the first?",
+    "question": "Who are the idle at the third hour?",
     "sides": [
      {
-      "position": "No — it is only a device to occasion the murmuring",
+      "position": "Sinners before conversion, outside the church",
       "holders": [
-       "Calvin",
+       "Origen",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Not sinners as such but those not working the work of God",
+      "holders": [
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "Waiting in the proper place, not idle by disposition",
+      "holders": [
        "Barnes"
       ]
      }
@@ -516,19 +304,20 @@
   ],
   "outliers": [
    {
-    "voice": "Jamieson, Fausset and Brown",
-    "note": "The note here concerns Peter and the keys (Matthew 16), not this verse."
+    "voice": "Barnes",
+    "note": "Says those in the market-place were not disposed to be idle but waiting to be hired."
    }
   ],
   "themes": [
-   "the steward",
-   "last paid first",
-   "prompt just wages"
+   "third hour",
+   "market-place",
+   "idle labourers",
+   "the call of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -547,54 +336,85 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.51
+    "expansion": 0.76
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
- "9": {
+ "4": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
    "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
+   "John Gill",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
+   "Origen",
+   "Matthew Henry",
+   "John Calvin",
+   "Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The full wage to one-hour men as generosity not injustice; the standard qualitative not quantitative; the penny as eternal life (Ellicott)."
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Robertson and Ellicott read whatsoever is right as a fair wage in proportion to the time, trusted to the householder."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the eleventh-hour men are the aged, the Gentiles, or the last of the elect, receiving the same inheritance by free grace."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley holds both senses — the Gentiles, or any called late in life."
+    "prevalence": "several",
+    "summary": "Gill reads the call as mere grace and the wage as grace, not justice; Calvin ties the call to labour for the brethren."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gives the arithmetic of grace: the whole wage for a tenth of the work shows reward distributed by grace and sovereignty, not debt; every vessel in heaven is brimful though not alike large; and the best labourers have themselves worked scarcely one hour of their twelve."
+    "prevalence": "several",
+    "summary": "Henry says God is behind-hand with no one and distinguishes the common and effectual call; Poole takes the hire as the promise of the gospel."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Pseudo-Chrysostom and Origen say the later hired had no contract and might do as much as they chose."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What does \"whatsoever is right\" promise?",
+    "sides": [
+     {
+      "position": "A fair wage in proportion to their time, trusted to the householder",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Grace, not strict justice, and more than they could hope",
+      "holders": [
+       "Gill",
+       "Pseudo-Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Says the later hired were left to their own choice how much to work."
+   }
+  ],
   "themes": [
-   "the full wage",
-   "reward by grace",
-   "eternal life the penny"
+   "whatsoever is right",
+   "trust in the householder",
+   "the call of grace",
+   "effectual call"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -611,120 +431,639 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "expansion": 1.37,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 5 of 12 substantive sentences name the voice they rest on (0.42, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
+    "expansion": 0.93
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Calvin",
+   "Gregory",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Wesley fix noon and three o'clock; JFB notes fresh labourers each time."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill sets out three readings of the hours; Calvin explains the division of the day."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the hours as the calling of the Jews and the prophets; Henry as the apostles' missions and the ages of life."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory reads the hours as ages of the world and of life; Pseudo-Chrysostom couples the sixth and ninth as the calling of the Jews."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the hours reflect differences of mind and warns against pressing every detail."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What do the successive hours mean?",
+    "sides": [
+     {
+      "position": "Ages of the world: patriarchs, law, prophets, Gentiles",
+      "holders": [
+       "Gregory",
+       "Pseudo-Chrysostom",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Ages of a human life",
+      "holders": [
+       "Gregory",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The differences of the minds of those called, not to be pressed in every detail",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Chrysostom",
+    "note": "Says the successive calls arose from differences of mind and warns against pressing every detail."
+   }
+  ],
+  "themes": [
+   "sixth and ninth hour",
+   "ages of the world",
+   "ages of life",
+   "hours of prayer"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.54
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Wesley",
+   "Charles Ellicott",
+   "Gregory",
+   "Matthew Poole",
+   "Chrysostom",
+   "Matthew Henry",
+   "Origen"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB, Robertson and Ellicott fix the hour and note the urgency and the willing late labourers."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill applies the eleventh hour to the Gentiles and the last of God's elect."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the eleventh hour as the calling of the Gentiles; Henry, as late conversion of old sinners without presumption."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory reads the eleventh hour as the Gentiles and as old age; Origen warns that the late call differs for the prodigal."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the parable quickens those converted in extreme old age."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the labourers of the eleventh hour?",
+    "sides": [
+     {
+      "position": "The Gentiles, called last in the history of salvation",
+      "holders": [
+       "Gregory",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Those converted in extreme old age",
+      "holders": [
+       "Gregory",
+       "Henry",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ellicott",
+    "note": "Suggests the first-hired were working only on their contract, without the zeal of the late-called."
+   }
+  ],
+  "themes": [
+   "the eleventh hour",
+   "late conversion",
+   "the Gentiles called",
+   "the unemployed"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.79
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Gill",
+   "Gregory",
+   "Pseudo-Chrysostom",
+   "Matthew Henry",
+   "Chrysostom",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Hilary"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the late called as the Gentiles, long neglected and then called by grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the Gentiles came late because the gospel was not preached to them, and warns those who refused earlier offers."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory and Pseudo-Chrysostom read the Gentiles without preacher, prophet, or knowledge of God's promises; Hilary notes they are sent in."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom declines to press the labourers' reply, which is theirs, not the Lord's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Clarke note the last-called's alacrity and the manuscript variants."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is meant by \"no man hath hired us\"?",
+    "sides": [
+     {
+      "position": "The Gentiles, to whom no prophet or preacher came before",
+      "holders": [
+       "Gill",
+       "Gregory",
+       "Pseudo-Chrysostom",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A detail of the parable not to be pressed; it is the labourers' words, not the Lord's",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Chrysostom",
+    "note": "Declines to press the labourers' reply."
+   }
+  ],
+  "themes": [
+   "no man hath hired us",
+   "the Gentiles called",
+   "the clause whatsoever is right",
+   "manuscript readings"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.22
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Matthew Henry",
+   "Remigius",
+   "Pseudo-Chrysostom",
+   "Origen",
+   "Albert Barnes",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill takes the steward as Christ with the stores of grace; Calvin warns against seeking a mystery in the order and denies the words aim at the Jews."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Clarke, Ellicott, JFB, Lightfoot and Barnes explain the evening, the law of prompt payment and the order of payment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry makes the evening the reckoning at death and at the last day."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius, Pseudo-Chrysostom and Origen offer readings of the steward and of the last paid first."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the parable aim at the envy of the Jews?",
+    "sides": [
+     {
+      "position": "No; it only shows that men may not complain of God's bounty to those lately called",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The murmuring first-called answer to Jews envious of the Gentiles",
+      "holders": [
+       "Henry",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the steward?",
+    "sides": [
+     {
+      "position": "Christ",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Remigius"
+      ]
+     },
+     {
+      "position": "The Holy Spirit, or an angel",
+      "holders": [
+       "Pseudo-Chrysostom",
+       "Origen"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Takes the steward as the Holy Spirit addressed by the Son."
+   }
+  ],
+  "themes": [
+   "evening reckoning",
+   "the steward",
+   "paying the last first",
+   "no complaint of God's bounty"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "Gregory",
+   "Matthew Henry",
+   "Augustine",
+   "Pseudo-Chrysostom",
+   "John Wesley",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson and Vincent explain the equal penny as generous equity, qualitative not quantitative."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill draws out the equal title, love, covenant, righteousness and inheritance of all believers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry holds degrees of glory yet a complete happiness for all, given by grace not debt."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes the eleventh-hour labourers as Gentiles or those who heard the call late."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory and Augustine hold the denarius equal to all and the mansions different; Pseudo-Chrysostom says the equality is not unjust."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the reward the same for all, or different in degree?",
+    "sides": [
+     {
+      "position": "The same denarius of eternal life for all, complete in each",
+      "holders": [
+       "Gill",
+       "Gregory",
+       "Henry",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The same denarius, but many mansions and different brightness within it",
+      "holders": [
+       "Augustine",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the eleventh-hour labourers?",
+    "sides": [
+     {
+      "position": "The Gentiles",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Those of any age called late in life",
+      "holders": [
+       "Wesley",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Notes Bruce asking whether the householder was a humorist in paying the last first."
+   }
+  ],
+  "themes": [
+   "every man a penny",
+   "equal reward",
+   "degrees of glory",
+   "grace not debt"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.67
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Albert Barnes",
+   "John Gill",
    "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The first expected more by length of labour; Ellicott sees the disciples' own thoughts (Matthew 19:27) mirrored; the paid wage softens the severity."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill reads the first as the earliest saints or first-believing Jews."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the first are the Jews expecting precedence over the Gentiles."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry diagnoses a standing habit — thinking we have too little and others too much — and suggests Christ is warning Peter not to boast of having left all, setting Paul's self-abasement against it."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "false expectation",
-   "measuring by comparison",
-   "Jews and precedence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 1.08,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 14 substantive sentences name the voice they rest on (0.43, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "Matthew Henry"
+   "Marvin Vincent",
+   "Pseudo-Chrysostom",
+   "Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Goodman of the house' corrected to 'householder'; the verb an onomatopoetic, prolonged 'began to grumble'."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke: the Jews made the call of the Gentiles a pretext to reject the gospel (Acts 11, 15)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the murmurers receive only the external privileges of the dispensation."
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes, Robertson and Vincent read the verse as the disciples' own expectation of more reflected, with Peter's question behind it."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry denies that the murmuring can be read as happening in heaven, where there is neither guilt nor grief; it pictures discontent in this world about what is promised in the next, like the prodigal's elder brother repining at his father's generosity."
+    "summary": "Henry takes it as a caution to Peter not to boast of having left all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the first as the first saints, believing Jews or early called, who hoped from their Lord's goodness for more."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes the first as the Jews who supposed they would always be preferred before the Gentiles."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Pseudo-Chrysostom and Chrysostom find envy and vainglory in the first and a spur to the late-converted."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Who are the first who supposed they would receive more?",
+    "sides": [
+     {
+      "position": "The disciples and Peter, expecting precedence",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The Jews, expecting always to be preferred before the Gentiles",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The first saints, or those called early",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ellicott",
+    "note": "Compares the murmuring labourers with the elder son in the parable of the Prodigal."
+   }
+  ],
   "themes": [
-   "murmuring",
-   "envy of grace",
-   "Jews and Gentiles"
+   "they supposed they should have received more",
+   "mercenary spirit",
+   "Peter's question",
+   "envy and vainglory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -743,52 +1082,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.25
+    "expansion": 0.8
    }
   }
  },
- "12": {
+ "11": {
   "voices": [
+   "Adam Clarke",
    "John Gill",
-   "Albert Barnes",
+   "Jerome",
+   "Hilary",
+   "Matthew Henry",
+   "Chrysostom",
+   "Gregory",
+   "John Calvin",
+   "Pseudo-Chrysostom",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "Matthew Henry"
+   "Albert Barnes"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The burden and heat as the scorching sirocco (Genesis 41:6; Jonah 4:8; Ezekiel 17:10); the labourers 'seemed to have a good case'."
-   },
-   {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley ties 'made them equal' to Acts 15:9 — God put no difference between Jew and Gentile."
+    "prevalence": "single",
+    "summary": "Clarke reads the murmuring as the Jews' pretext against the gospel to the Gentiles."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the equal pay for one hour was grudged by the Jews."
+    "prevalence": "several",
+    "summary": "Gill reads the Jews uneasy at the calling of the Gentiles; Calvin says no murmuring is meant at the last day."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry hears the plea as a boast at its strongest, and shrinks it: sinners labour 'in the very fire' while God's servants labour only in the sun; he applies the equality directly to Gentiles admitted on the same terms as Jews under the ceremonial yoke."
+    "summary": "Henry says there is no murmuring in heaven, only concerning heaven while it is in prospect."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom says heaven is pure from envy and the saints rejoice at others' blessings."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome, Hilary and Gregory read the murmur as that of the Jews or old fathers pained at the grace given to the Gentiles."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Is there murmuring in the end, in heaven?",
+    "sides": [
+     {
+      "position": "None; heaven is pure from envy and the murmur belongs to earth and to this life",
+      "holders": [
+       "Henry",
+       "Chrysostom",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The murmur is that of the old fathers not yet brought to the kingdom until the Lord came",
+      "holders": [
+       "Gregory"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory",
+    "note": "Reads the murmur as that of the old fathers before the Lord's coming."
+   }
+  ],
   "themes": [
-   "burden and heat of the day",
-   "resentment of equality",
-   "reward by grace not hours"
+   "they murmured",
+   "envy of the Gentiles",
+   "the goodman of the house",
+   "no murmuring in heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -811,185 +1187,77 @@
    }
   }
  },
- "13": {
+ "12": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
    "Albert Barnes",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Matthew Henry"
+   "Marvin Vincent",
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry",
+   "Pseudo-Chrysostom",
+   "Gregory",
+   "Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "'Friend' carries reproof (cf. Matthew 22:12; 26:50); the householder kept the contract and may freely do as he wills with the rest; no disciple should grudge grace to the penitent thief."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke: the call of the Gentiles is no impediment to the Jews — room enough in heaven for all."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes 'friend' as courtesy, not reproof — soft words and hard arguments — and grounds the reply in the axiom that God can do no wrong, so that free grace for ever excludes both boasting and murmuring."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "A catechetical passage on the penitent thief, touching the theme of mercy to the latecomer rather than expounding the verse."
-   }
-  ],
-  "themes": [
-   "'I do thee no wrong'",
-   "the kept contract",
-   "grace to the latecomer"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.45
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Take what is justly yours' and the sovereign 'what I will'; Ellicott on whether the murmurers forfeit the reward — heaven a state of harmony with God, not a place."
+    "summary": "Barnes, JFB, Ellicott, Robertson and Vincent describe the toil and the scorching east wind."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the dismissal pictures nominal Jewish professors from whom the gospel was taken."
+    "prevalence": "single",
+    "summary": "Gill reads the burden and heat as the burdensome Jewish ceremonial law and the complaint as the Jews' grudging."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the sovereign will to give the last (Gentiles, publicans, sinners) as much as the first."
+    "prevalence": "single",
+    "summary": "Wesley cites Acts 15:9 that God has put no difference between Jews and Gentiles and says the equally holy will be equally happy."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry finds the dismissal cuts two ways: dreadful if 'thine' means desert, since the highest creature would go away into nothing; comforting if it means gift, teaching contentment with what we have."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Jamieson, Fausset and Brown",
-    "note": "The note here concerns taking up the cross (Mark 8:34), not this verse."
-   }
-  ],
-  "themes": [
-   "dismissal",
-   "sovereign bounty",
-   "reward as a state"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.87
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The 'evil eye' as the envious, malicious eye (Deuteronomy 15:9; Proverbs 23:6); the householder responsible to God only, free to give of his own."
+    "summary": "Henry says sinners labour in the fire, God's servants in the sun, and we undervalue others and overvalue ourselves."
    },
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gill: gifts, grace and glory are God's own, bestowed by sovereign pleasure (Romans 9:15-24)."
+    "summary": "Pseudo-Chrysostom and Gregory read the burden as the Law or the long heat of the flesh."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley limits the sovereignty to bounty — it cannot warrant reprobating an unborn soul; the rebuke is of envy."
-   },
-   {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry sharpens the sovereignty by a distinction — what we have is not our own, what God has is — and anatomises envy as an evil eye, unlikeness to God, breaking both great commandments at once."
+    "summary": "Chrysostom warns against pressing every detail."
    }
   ],
   "debates": [
    {
-    "question": "How far does 'do what I will with mine own' extend God's sovereignty?",
+    "question": "What is \"the burden and heat of the day\"?",
     "sides": [
      {
-      "position": "To the free bestowal of grace and glory on whom he will",
+      "position": "The long toil and scorching heat of the actual day",
       "holders": [
-       "Gill"
+       "Barnes",
+       "JFB",
+       "Ellicott",
+       "Robertson",
+       "Vincent"
       ]
      },
      {
-      "position": "Only to bounty, not to reprobating the unborn",
+      "position": "The burden of the Jewish ceremonial law",
       "holders": [
-       "Wesley"
+       "Gill",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "The heats of the flesh over a long life",
+      "holders": [
+       "Gregory"
       ]
      }
     ]
@@ -997,19 +1265,20 @@
   ],
   "outliers": [
    {
-    "voice": "Cyril of Jerusalem",
-    "note": "A catechetical passage on the penitent thief, tangential to the verse."
+    "voice": "Pseudo-Chrysostom",
+    "note": "Reads the burden as the Law and the heat as temptation to error stirred by evil spirits."
    }
   ],
   "themes": [
-   "sovereignty of grace",
-   "the evil eye",
-   "envy"
+   "burden and heat of the day",
+   "equal reward",
+   "the scorching wind",
+   "the ceremonial law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1032,75 +1301,293 @@
    }
   }
  },
- "16": {
+ "13": {
   "voices": [
-   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Charles Ellicott",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry",
+   "John Lightfoot",
+   "Jerome",
+   "Remigius"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Robertson, Ellicott and Barnes read the friend, the contract fully met, and the generous master."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the salvation of the Gentiles is no impediment to the Jews and there is room in heaven for all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says God does no wrong by distinctions among his creatures and gives to none what is due."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says God can do no wrong, and free grace excludes both boasting and murmuring."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome reads the denarius as the king's image and likeness; Remigius takes the complainer as the believing Jews."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"I do thee no wrong\" show?",
+    "sides": [
+     {
+      "position": "The contract was met and the master may do as he wills with his own",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "God does no wrong by distinctions among his creatures, since none has a right to grace",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "There is the same Jesus for Jew and Greek, with room for all in heaven",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Lightfoot",
+    "note": "Explains the different hours and the missing contract from the custom of the place, with labourers coming from several towns."
+   }
+  ],
+  "themes": [
+   "friend I do thee no wrong",
+   "the agreement for a penny",
+   "God does no wrong",
+   "custom of the place"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.35
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Albert Barnes",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Remigius",
+   "Origen",
+   "Jerome",
+   "Augustine",
+   "Gregory"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and Ellicott explain the Greek, the point of the householder's will, and the blessedness of the penny."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the dismissal as true of nominal Jewish professors and the same privileges given to the last."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the Lord wills to give to the last called as to the first."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says what is ours by gift teaches contentment and thankfulness, and God's purposes silence murmuring."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius, Origen, Jerome, Augustine and Gregory read the penny as reward, salvation, image, eternal life, with different splendour in many mansions."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does it mean that the murmurer is told to go his way?",
+    "sides": [
+     {
+      "position": "Be content with what is given freely",
+      "holders": [
+       "Henry",
+       "Remigius"
+      ]
+     },
+     {
+      "position": "A dismissal of nominal professors",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The reward is the presence of God, whose blessedness depends on likeness to God",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Wonders whether the last called, who worked one hour and was made equal, might be Paul."
+   }
+  ],
+  "themes": [
+   "take that thine is",
+   "it is my will to give",
+   "what is our own and what is a gift",
+   "the penny as eternal life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.92
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Gregory",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Remigius",
+   "John Gill",
    "John Wesley",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes narrows it to degrees of reward within the church; Ellicott to degrees in the life to come by temper not duration; both note 'few chosen' is text-critically doubtful here."
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes and Robertson read the lawful right and the evil eye as an appeal to a standard none could question and as envy."
    },
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: not Jew/Gentile nor elect/reprobate, but a call to run with alacrity and share the prize modestly."
+    "prevalence": "single",
+    "summary": "Gill takes mine own to cover external privileges, special grace in election, and glory, disposed by sovereign will, wronging none."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley keep the Jew/Gentile sense; 'called' = all who hear, 'chosen' = those who obey."
+    "summary": "Wesley says it is lawful to give beyond desert but denies that it follows that God consigns an unborn soul to hell; Clarke says God gives eternal life as he pleases."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry adds a future reach the others do not allow: the Gentile church then unborn would yield more eminent Christians than the Jews, and the church in its old age may flourish more than ever; he presses rather than discounts 'many called, few chosen'."
+    "summary": "Henry says God is owner of all good and may give or withhold as he pleases."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory says it is foolish to murmur against God's goodness; Remigius reads the evil eye as the Jews' purpose."
    }
   ],
   "debates": [
    {
-    "question": "What is the scope of 'the last first'?",
+    "question": "How far does the householder's right to do what he will reach?",
     "sides": [
      {
-      "position": "Degrees of reward within the church, not election or Gentiles",
+      "position": "It covers special grace and election, disposed by sovereign will, wronging none",
       "holders": [
-       "Barnes"
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "position": "The call of the Gentiles over the Jews",
+      "position": "It is lawful to give beyond desert, but it does not follow that God consigns an unborn soul to hell",
       "holders": [
-       "Clarke",
        "Wesley"
-      ]
-     },
-     {
-      "position": "A general call to humble diligence",
-      "holders": [
-       "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Offers a Quesnel application of the whole parable to the ages of a man's life."
+   }
+  ],
   "themes": [
-   "the last first",
-   "many called few chosen",
-   "degrees of reward"
+   "it is lawful to do what I will with mine own",
+   "the evil eye",
+   "envy of the good",
+   "sovereign gift"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1119,185 +1606,115 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.32
    }
   }
  },
- "17": {
+ "16": {
   "voices": [
-   "Chrysostom",
-   "Origen",
-   "Pseudo-Chrysostom",
-   "Jerome",
-   "Raban",
-   "Augustine",
-   "John Chrysostom",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: the prediction is private lest the multitude be confounded; Jesus comes to his passion wittingly and willingly; Pseudo-Chrysostom: to be willing to die is more than human."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome and Raban: he fortifies them against the scandal of the cross; Augustine meditates on the two deaths and one resurrection."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The setting after Lazarus and Ephraim; Mark's note that Jesus went before them, amazed and afraid (Mark 10:32) — the shadow of the cross."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Calvin: he repeats the prediction to exhort them to steadiness, fortifying them by foreknowledge and the prophets."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry: it is good to think and speak often of our death — a way of dying daily."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "third passion prediction",
-   "willing to suffer",
-   "privacy of the disclosure"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Cyril of Jerusalem",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The stages of the prediction — betrayal, Sanhedrin's condemnation, delivery to the Gentiles — foretold in Isaiah 53 and Daniel 9:26; new definiteness over Matthew 17:22."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: the minute foreknowledge proves his divinity; he willingly hastens to death yet candidly warns the disciples and points to the resurrection."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "minority",
-    "summary": "Cyril of Jerusalem (on point): Christ came to his passion willingly, lest the world perish; the Cross is his glory."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry measures the courage against ordinary nerve: the things foretold were enough to damp an ordinary resolution, yet the more clearly he foresaw his sufferings the more cheerfully he went to meet them."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "betrayed and condemned",
-   "willing passion",
-   "foreknowledge proving deity"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.37
-   }
-  }
- },
- "19": {
-  "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Matthew Henry"
+   "Albert Barnes",
+   "Gregory"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "The Gentile agents — Herod's mockery, Pilate's scourging and crucifixion; the prophecies (Isaiah 53:5; Acts 3:13); the resurrection clause hidden from the disciples (Luke 18:34)."
+    "summary": "Robertson, Ellicott, Barnes and JFB read the saying as no equality of degree and as a warning to the disciples."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley holds called all who hear and chosen only those who obey; Clarke reads Jews and Gentiles and doubts the clause."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin refuses the Jew and Gentile reading and the elect and reprobate reading; Gill makes the chosen those chosen in Christ from eternity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry explains why both nations appear — Christ suffered from the malice of Jews and Gentiles because he was to reconcile both by his cross — and gives three reasons the resurrection is annexed: for himself, for the disciples, and for later readers under affliction."
+    "summary": "Poole reads the chosen as ordained to eternal life by free and unchangeable decree."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says many come to the faith but few reach the kingdom, so none should presume or despair."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What does \"many called, few chosen\" mean here?",
+    "sides": [
+     {
+      "position": "The called are those who hear, the chosen those who obey",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The called are invited and the chosen are chosen to salvation by God's decree",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The clause is of doubtful text here, or does not bear on elect and reprobate",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the first-last saying about?",
+    "sides": [
+     {
+      "position": "Jews and Gentiles",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A caution against ambition and a spur to modesty and perseverance among the first called",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Cites a Talmudic saying that Rabbi Bun wrought more in twenty-eight years than scholars in a hundred."
+   }
+  ],
   "themes": [
-   "delivered to the Gentiles",
-   "crucifixion foretold",
-   "the third day"
+   "the last first",
+   "many called few chosen",
+   "degrees of reward",
+   "warning to the disciples"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1314,84 +1731,396 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "expansion": 1.28,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 15 substantive sentences name the voice they rest on (0.40, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
+    "expansion": 0.2
    }
   }
  },
- "20": {
+ "17": {
   "voices": [
-   "Jerome",
-   "Pseudo-Chrysostom",
-   "Augustine",
-   "Chrysostom",
-   "Origen",
-   "Hilary",
-   "Raban",
-   "Remigius",
+   "Albert Barnes",
    "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
+   "Chrysostom",
+   "Pseudo-Chrysostom",
+   "Origen",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Jerome"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The mother as Salome, possibly the Lord's aunt, prompting her sons; an inopportune request fixed on the twelve thrones (Matthew 19:28; Luke 19:11)."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome on her womanish eagerness; Pseudo-Chrysostom defends the heavenly aim but faults the ignorance; Augustine harmonises with Mark 10:35."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Robertson place the journey and read the inward struggle and the shadow of the cross."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: a mirror of human vanity — holy zeal corrupted by ambition; the brothers put their mother forward, conscience reproving them."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen: womanish simplicity and the brothers' imperfect notions of Christ's kingdom."
+    "summary": "Gill and Calvin give the reasons for the privacy and the fear, and Calvin the two means of confirming the disciples."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole give the privacy, the great Passover and the edifying travelling talk."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "minority",
-    "summary": "Henry: whom Christ loves best he reproves most."
+    "summary": "Chrysostom and Pseudo-Chrysostom say he went knowingly and willingly and rests salvation on his death."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Jerome and Origen note the fortifying of the disciples and Judas still among the twelve."
    }
   ],
   "debates": [
    {
-    "question": "Did the mother or the sons make the request?",
+    "question": "Why were the disciples afraid as they followed?",
     "sides": [
      {
-      "position": "The sons, through their mother (harmonising with Mark 10:35)",
+      "position": "They knew he was going into the nest of his enemies",
       "holders": [
-       "Augustine",
+       "Poole",
        "Calvin"
+      ]
+     },
+     {
+      "position": "They saw him go before them silently, the shadow of the cross upon him",
+      "holders": [
+       "Ellicott",
+       "Robertson"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Notes that Judas was still among the twelve, perhaps still worthy to hear in private."
+   }
+  ],
   "themes": [
-   "Zebedee's sons",
-   "ambition for thrones",
-   "zeal corrupted",
-   "an earthly kingdom"
+   "going up to Jerusalem",
+   "the twelve apart",
+   "the great Passover",
+   "the shadow of the cross",
+   "salvation rests on his death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Pseudo-Chrysostom",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Origen",
+   "Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the foreknowledge of the details as proof of his divinity and the going up as free and willing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Clarke give the details of the third prediction and the Sanhedrin's part."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says his heart was on his suffering work with desire, not fear."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Pseudo-Chrysostom says to be willing to die is more than human; Chrysostom notes the added delivery to the Gentiles."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says we may sometimes offer ourselves to trial but the wise judge when to flee."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the foreknowledge of the details show?",
+    "sides": [
+     {
+      "position": "His divinity and omniscience, and that he went willingly",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "The vividness of the prediction as he drew near the cross",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Draws from the saying to flee persecution a lesson about when to offer oneself to trial."
+   }
+  ],
+  "themes": [
+   "we go up to Jerusalem",
+   "foreknowledge of the passion",
+   "free and willing death",
+   "the prophets fulfilled"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.59
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Raban",
+   "Adam Clarke",
+   "John Gill",
+   "Albert Barnes",
+   "Augustine",
+   "Chrysostom",
+   "John Calvin",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Origen",
+   "Matthew Henry",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Clarke, Barnes, Ellicott and Robertson set out the actors, the Roman cross and the disciples' failure to understand."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin say the disciples' rooted hope of a temporal kingdom blinded them; Calvin gives hope in the resurrection."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the two lessons of the passion and resurrection and one death saving from two deaths; Raban notes Judas, the Jews, then the Gentiles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the prediction fortified the disciples without scandalizing the multitude."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the resurrection was added so they should look beyond the suffering."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the disciples not understand?",
+    "sides": [
+     {
+      "position": "The words contradicted their rooted hope of a temporal Messianic kingdom",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "They were afraid the same suffering would fall on them, as Peter was rebuked",
+      "holders": [
+       "Origen"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads the one death as salvation from two deaths and the one resurrection as gaining two."
+   }
+  ],
+  "themes": [
+   "delivered to the Gentiles",
+   "mock scourge crucify",
+   "the third day he shall rise",
+   "a sacrifice for the whole world",
+   "the disciples did not understand"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.78
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Wesley",
+   "John Calvin",
+   "Augustine",
+   "Matthew Henry",
+   "Chrysostom",
+   "Jerome",
+   "Pseudo-Chrysostom",
+   "Origen",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads a mirror of human vanity, zeal joined with ambition; Gill gives hopes of kinship."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Robertson and Gill identify Salome and the request made through her."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the policy in putting the mother forward and the abuse of what was said in comfort; Poole the unseasonable petition."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom and Pseudo-Chrysostom read the seek for primacy of the seat and the mother's concern for her sons' souls."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Jerome and Augustine read womanish eagerness and the reconciliation of Matthew and Mark."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the request ambitious, or for heavenly things?",
+    "sides": [
+     {
+      "position": "Ambitious, seeking the first seats and a temporal kingdom",
+      "holders": [
+       "Calvin",
+       "Chrysostom",
+       "Jerome",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "For heavenly things, from love of the Lord and concern for their souls",
+      "holders": [
+       "Pseudo-Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Says she asked heavenly, not earthly, things for her sons."
+   }
+  ],
+  "themes": [
+   "mother of Zebedee's children",
+   "Salome",
+   "the request for places",
+   "ambition in disciples",
+   "the third day he shall rise"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1417,133 +2146,84 @@
  "21": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Pseudo-Chrysostom",
    "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "They sought the highest places in a temporal kingdom (1 Kings 2:19); Clarke links it to the twelve thrones and the Sanhedrin arrangement; Ellicott notes the favour already shown them."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: a noble faith in Christ's kingdom corrupted by ambition and a non-existent earthly picture; pray that faith be kept pure."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: still they expected a temporal kingdom."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs faith against ignorance in the petition, notes they asked for honour and not employment, marks the tactic of seeking a general grant first, and distinguishes holy from sinful ambition."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "right hand and left",
-   "temporal kingdom",
-   "faith mixed with ambition"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.51
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
+   "Matthew Henry",
    "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem",
-   "Matthew Henry"
+   "Origen",
+   "Jerome",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The cup as affliction (Isaiah 51:17; Psalm 75:8), the baptism as overwhelming calamity (Psalm 42:7; Luke 12:50); the baptism clause text-critically doubtful; 'We are able' proves their ignorance."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Christ corrects ambition by holding out the cross — none shares his kingdom who has not shared his sufferings; their answer is the presumption of the flesh."
+    "summary": "Calvin finds faith corrupted into ambition; Gill reads goodness and patience in Christ and a temporal kingdom sought."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sees great faith and great ignorance; Poole doubts whether the notion was carnal or secular."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke applies it to coveting church office; Wesley: all who share his kingdom must first share his sufferings."
+    "summary": "Wesley and Clarke read a temporal kingdom, or on Clarke's guess ecclesiastical honours beside the Sanhedrin's president."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "minority",
-    "summary": "Cyril of Jerusalem (on point): martyrdom is a baptism in one's own blood."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and Vincent give the custom of right and left, the favour already shown, and the Greek."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Henry locates the ignorance in the road rather than the goal — asking the end while overlooking the means — yet refuses to leave the cup a terror: it is a cup, not an ocean, and in a Father's hand."
+    "summary": "Origen reads the right and left hand of Christ allegorically."
    }
   ],
   "debates": [
    {
-    "question": "Is the clause 'baptized with the baptism' part of the original text here?",
+    "question": "Did they seek a temporal or an ecclesiastical kingdom?",
     "sides": [
      {
-      "position": "Probably not — absent from the best MSS, added from Mark",
+      "position": "A temporal kingdom with worldly honours",
       "holders": [
-       "Clarke",
-       "Ellicott"
+       "Barnes",
+       "Gill",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Probably ecclesiastical honours, as at the Sanhedrin",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Reads the right and left hand as the invisible and visible creation."
+   }
+  ],
   "themes": [
-   "the cup of suffering",
-   "baptism as martyrdom",
-   "counting the cost",
-   "presumption of the flesh"
+   "what wilt thou",
+   "right hand and left",
+   "temporal kingdom",
+   "faith and ambition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1562,64 +2242,488 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.46
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "John Gill",
+   "Pseudo-Chrysostom",
+   "Chrysostom",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "C.I. Scofield",
+   "Jerome",
+   "John Lightfoot",
+   "A.T. Robertson"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the ignorance as ambition and a phantom kingdom, corrected by the cross; Gill reads the cup as a bitter cup of wrath appointed to Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Lightfoot, Robertson and Clarke explain the cup, the baptism and the Greek verb, and note the textual doubt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield read the cup as the portion of sufferings and, in Scofield's notes, as bearing our sins."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says all who share the kingdom must first share his sufferings."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom and Pseudo-Chrysostom read a request for honours answered by the call to labour and to share the passion."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the baptism clause belong to Matthew?",
+    "sides": [
+     {
+      "position": "Probably added from Mark; missing from many of the best manuscripts",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Present in many Greek copies and the Syriac, Arabic and Persic versions",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Refers the cup to Gethsemane and the passages on Christ bearing our sins."
+   }
+  ],
+  "themes": [
+   "ye know not what ye ask",
+   "the cup",
+   "the baptism",
+   "share his sufferings"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "23": {
   "voices": [
+   "John Calvin",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Jerome",
+   "Chrysostom",
+   "Origen",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
    "John Wesley",
-   "Cyril of Jerusalem",
-   "Matthew Henry"
+   "Augustine",
+   "Remigius",
+   "Hilary"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Christ surrenders nothing and warns against prying into degrees of glory; Gill says they should drink a like cup."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole defends the deity and equality against those denying it, reading the words of his office as Mediator or as man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says it is Christ's to give as God and man, to those for whom prepared; Clarke corrects the translation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson note the contrast between James and John and the sense of the Greek."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary, Jerome and Augustine read the reply as to whom the seats are prepared for, with differences on whether Moses and Elijah are meant."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the reply as condescension to the petitioners, the throne being inaccessible even to angels."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"not mine to give\" mean?",
+    "sides": [
+     {
+      "position": "He gives it only to those for whom the Father has prepared it, without denying his own deity",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A reply of condescension: the throne at the right hand is inaccessible even to angels",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are those for whom it is prepared?",
+    "sides": [
+     {
+      "position": "Those whose conduct is fit for it, not named lest others be shut out",
+      "holders": [
+       "Jerome"
+      ]
+     },
+     {
+      "position": "Perhaps Moses and Elijah beside the apostles",
+      "holders": [
+       "Hilary"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Chrysostom",
+    "note": "Holds that the seat at the right hand is inaccessible even to angels and that no one shall sit there."
+   }
+  ],
+  "themes": [
+   "ye shall drink my cup",
+   "not mine to give",
+   "prepared by my Father",
+   "James and John's martyrdom"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Gill",
+   "John Calvin",
+   "Chrysostom",
+   "Jerome",
+   "Pseudo-Chrysostom",
+   "Adam Clarke",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The italicised 'it shall be given' perverts the sense — read 'except to those for whom it is prepared' (cf. Matthew 25:34); James martyred (Acts 12:2), John exiled (Revelation 1:9)."
+    "summary": "Ellicott and Robertson read the ten as jealous rivals, angry at an advantage taken."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Christ surrenders nothing but says the Father had not assigned him to allot each one's place; be wise with sobriety (1 John 3:2)."
+    "summary": "Gill and Calvin say the same ambition lay in all, and the ten were not righteously indignant."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: it is his to give in strictest propriety, but only to those prepared — who endure in faith working by love."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "minority",
-    "summary": "Cyril of Jerusalem repeats the martyr-baptism theme."
+    "prevalence": "single",
+    "summary": "Clarke says the ambition for spiritual lordship causes murmurings and ruins churches."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reaches the corrective reading independently, adds that the places fall to the humble rather than the ambitious, explains the silence about who they are, and turns the predicted cup into comfort; he notes John's Patmos and the caldron at Ephesus."
+    "summary": "Poole observes that no claim of Peter's primacy appears in the dispute."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "minority",
+    "summary": "Chrysostom and Pseudo-Chrysostom read the indignation as grief at another being preferred."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome notes the meekness of the Master toward both parties."
    }
   ],
   "debates": [
    {
-    "question": "Does 'not mine to give' deny Christ's power to bestow the places?",
+    "question": "Was the indignation of the ten zeal or envy?",
     "sides": [
      {
-      "position": "No — the KJV insertion distorts it; he gives them, but to those prepared by the Father",
+      "position": "Envy and jealousy of rivals, with the same ambition in all",
       "holders": [
-       "Barnes",
-       "Clarke",
        "Ellicott",
-       "Wesley"
+       "Gill",
+       "Calvin",
+       "Pseudo-Chrysostom",
+       "Robertson"
       ]
      },
      {
-      "position": "The Father, not the Son, assigns each one's place",
+      "position": "Grief at the request when they heard Christ's rebuke",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Uses the silence of the passage on Peter's primacy as an observation about the dispute."
+   }
+  ],
+  "themes": [
+   "the ten were moved with indignation",
+   "jealousy among the apostles",
+   "the Master's meekness",
+   "no claim of primacy"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Origen",
+   "Pseudo-Chrysostom"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the primacy has no place in Christ's kingdom, rejects the Anabaptist reading that excludes magistrates, and says pastors serve; Gill says the apostles were equal and not to imitate Gentile princes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the popular Jewish expectation as heathen in character, substituting might for right."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says church government rests on humility and the church and state ruin each other when mixed; Wesley says it will be otherwise among them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole distinguishes the spiritual kingdom from the kingdoms of the world and condemns ambition."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says spiritual rulers should rest their power in the love of their subjects, not their fears."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom says to desire primacy of honour is vanity and governors in the church serve."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the saying forbid magistracy and rule among Christians?",
+    "sides": [
+     {
+      "position": "No; the comparison is between the nature of offices, and it applies to rulers and private persons alike",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Poole declines to enter the dispute; Christ distinguishes his spiritual kingdom",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Says church and state ruin each other when mixed."
+   }
+  ],
+  "themes": [
+   "princes of the Gentiles",
+   "lording it over",
+   "the spiritual kingdom",
+   "pastors serve not rule"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Calvin",
+   "John Wesley",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes service the only primacy; Gill limits the saying to the equality of the apostles and of pastors and denies it excludes magistracy or church authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read greatness as service and explain the Greek words for servant."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley glosses minister as servant; Clarke reads deacon and condemns spiritual domination."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How far does \"not so among you\" restrict church authority?",
+    "sides": [
+     {
+      "position": "It excludes lordship but not ecclesiastical authority or magistracy; it concerns the equality of apostles and pastors",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "It condemns every kind of spiritual domination over the church",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "It makes service the only primacy",
       "holders": [
        "Calvin"
       ]
@@ -1627,159 +2731,22 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Names the Church of Rome as an example of spiritual domination."
+   }
+  ],
   "themes": [
-   "sharing Christ's cup",
-   "'not mine to give'",
-   "prepared of the Father",
-   "James and John's fates"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 0.28,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 5 of 13 substantive sentences name the voice they rest on (0.38, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Chrysostom",
-   "Jerome",
-   "Pseudo-Chrysostom",
-   "Origen",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The ten's anger was the jealousy of rivals, not righteous zeal (Ellicott); ambition for spiritual lordship has ruined churches (Clarke)."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: they vented grief nursed since the Transfiguration; Pseudo-Chrysostom: the ten grieve as carnally as the two asked."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Calvin: their displeasure was ill-founded; Christ exposes a disease lurking in all of them."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen contrasts oppressive worldly rulers with Christ's order."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry distinguishes the ten's real grievance — not that the two sought preferment but that they sought it before them — and generalises that most indignation at sin is only indignation at being touched by it."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "indignation of the ten",
-   "ambition in all",
-   "jealousy of rivals"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 0.28,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 8 of 19 substantive sentences name the voice they rest on (0.42, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The Gentile rulers 'lord it over' their subjects (1 Peter 5:3); Christ's kingdom has no ranks of dominion; 'minister' = deacon, servant; Clarke warns against mixing politics and church."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin distinguishes the Church's government from worldly empire — pastors serve, not rule; guards against the Anabaptist exclusion of magistrates."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: they imagined the chief would lord it as the Gentiles, but it is quite otherwise."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry extends the prohibition further than Calvin: it forbids not only tyranny but the claim or use of any such secular authority as Gentile princes lawfully exercise, which Christ saw fit wholly to banish out of his church."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Gentile dominion",
    "not so among you",
-   "service not lordship"
+   "great means servant",
+   "minister and deacon",
+   "laudable ambition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1798,118 +2765,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Jesus does not condemn the desire for greatness but redirects it — the way to be first is to serve; service is itself the highest greatness (Robertson, Ellicott)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: self-love is to be turned to a new object — to submit to the brethren; Gill: the saying does not abolish church order but levels the apostles among themselves."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke's fivefold portrait of the true minister — not lording, serving by loving instruction, ready to die for the flock."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the duty concrete before making it honourable — stooping to the meanest offices of love — and fixes the reversal in a comparison: as he must become a fool that would be wise, so he must become a servant that would be chief."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "greatness as service",
-   "the great reversal",
-   "ambition redirected"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
+    "expansion": 0.5
    }
   }
  },
  "27": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Matthew Henry"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Gill",
+   "Chrysostom",
+   "Jerome",
+   "Origen"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Servant' (slave) is lower than 'minister', 'chief' higher than 'great'; the greatness IS the service, not a reward deferred to the next life (Ellicott)."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read the chief as the slave of all and the greatness as the service itself."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke: the minister is not a lord over the flock but a servant ready to lay down his life."
+    "prevalence": "single",
+    "summary": "Clarke draws five rules for a minister of Christ from the servant's place."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill glosses 'chief' as the first place in the Messiah's kingdom."
+    "prevalence": "single",
+    "summary": "Gill reads the chief as the servant of all, as in Paul."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry offers Paul as the instance, and ventures that the first post of honour may have been prepared for him rather than for James who sought it, James being cut off just as Paul rose."
+    "summary": "Chrysostom says no one can humble himself as far as the Lord did."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome sets Christ's own example before them."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen says the heads of the church should imitate Christ's affability and wash their brethren's feet."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Is the greatness of the servant a later reward, or the service itself?",
+    "sides": [
+     {
+      "position": "The greatness is the service itself",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The chief is truly a servant of all, as Paul, who counted himself least",
+      "holders": [
+       "Gill",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Contrasts the Church's leaders, who make themselves awful and hard of access to the poor, with Christ's affability."
+   }
+  ],
   "themes": [
-   "chief as bond-servant",
-   "the lowest stoop",
-   "primacy by service"
+   "chief among you",
+   "servant of all",
+   "doulos and diakonos",
+   "Christ's example"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1925,10 +2864,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "expansion": 1.53,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 5 of 13 substantive sentences name the voice they rest on (0.38, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
+    "expansion": 1.22
    }
   }
  },
@@ -2045,61 +2983,83 @@
  },
  "29": {
   "voices": [
-   "Pseudo-Chrysostom",
-   "Augustine",
-   "Hilary",
-   "Origen",
-   "Chrysostom",
-   "Jerome",
-   "Raban",
-   "John Chrysostom",
+   "Albert Barnes",
    "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Pseudo-Chrysostom",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Augustine",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Jerome",
+   "Origen",
+   "Raban",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Harmonise the one blind man (Bartimaeus) with Matthew's two and Luke's 'came nigh' (Luke 18:35); old and new Jericho; Jericho's history (Joshua 6:26; 1 Kings 16:34)."
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Ellicott and Scofield give the place and the crowd, and Robertson and Scofield the harmony of the accounts."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom and Chrysostom: spiritual love feels no fatigue; faith quickened by being forbidden; Christ let them be hindered to prove their desire."
+    "summary": "Calvin and Gill reconcile the Gospels; Calvin rejects four blind men, Gill reads three."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine and others allegorise the two blind men as Israel and the Gentiles, or souls hindered by the worldly crowd; Jerome/Raban as Pharisees and Sadducees, Jericho the changeful world."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry: joint prayer pleases Christ (Matthew 18:19); place yourself where Christ passes."
+    "summary": "Augustine and Jerome name Bartimaeus and read the story as a figure."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen reads the two blind men as Judah and Israel, blind to the true word of Law and Prophets."
+    "prevalence": "single",
+    "summary": "Origen takes Jericho for the world."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "How do Matthew's two blind men fit Mark's and Luke's one?",
+    "sides": [
+     {
+      "position": "One event, with the Evangelists naming or counting differently",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole",
+       "Albert Barnes",
+       "A.T. Robertson",
+       "C.I. Scofield"
+      ]
+     },
+     {
+      "position": "Luke records a separate healing",
+      "holders": [
+       "Augustine",
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Raban",
+    "note": "Takes Jericho as the moon, standing for the infirmity of our changeableness."
+   }
+  ],
   "themes": [
+   "Jericho",
    "two blind men",
-   "persevering faith",
-   "departing Jericho",
-   "faith hindered"
+   "Bartimaeus",
+   "harmony of the Gospels",
+   "great multitude"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2118,65 +3078,143 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.06
    }
   }
  },
  "30": {
   "voices": [
-   "Origen",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
+   "John Gill",
    "John Wesley",
-   "Matthew Henry"
+   "C.I. Scofield",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Calvin",
+   "Origen"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Mark/Luke name only Bartimaeus; Gill posits three blind men; Ellicott allows Luke may be more accurate; 'Son of David' the popular messianic title (cf. Matthew 15:22)."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and Scofield describe the scene and the harmony of the Gospels."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: they honour Christ by seeking relief and confess him Messiah, Son of David, the only Author of salvation."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen gathers the titles 'Son of David' and 'Son of God' to show the differences of those who come to Christ."
+    "summary": "Calvin and Gill read the title as faith in the promised Messiah."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: Bartimaeus, the more eminent, spoke for both."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke name Bartimaeus and read the cry as a pattern of seeking."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Henry finds four things in the short cry — importunity, humility, faith and perseverance — and commends eyeing Christ in the grace and glory of his Messiahship."
+    "summary": "Origen distinguishes those who call him Son of David from those who call him Son of God."
    }
   ],
   "debates": [
    {
-    "question": "How are the differing Gospel accounts (one/two men, entering/leaving Jericho) reconciled?",
+    "question": "Does Luke record a different healing or the same one differently placed?",
     "sides": [
      {
-      "position": "Mark/Luke name the conspicuous one; Matthew counts two",
+      "position": "The same event; the accounts supplement each other",
       "holders": [
-       "Barnes",
-       "Ellicott",
-       "Robertson"
+       "C.I. Scofield",
+       "John Gill"
       ]
      },
      {
-      "position": "There were three blind men in all",
+      "position": "The same event, with Luke less exactly informed about the time",
       "holders": [
-       "Gill"
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests that Luke may have been misinformed about the time of the healing; the other voices harmonise without saying so."
+   }
+  ],
+  "themes": [
+   "Son of David",
+   "have mercy",
+   "two blind men",
+   "blindness of heart",
+   "their one opportunity"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the rebuke as unfriendly or mistaken and the redoubled cry as faith under opposition."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the rebuke as the world resisting a soul that cries for salvation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott explains why the crowd rebuked them and notes the Kyrie in Christian worship."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the multitude rebuke them?",
+    "sides": [
+     {
+      "position": "Friends who thought them unworthy of his notice, or an intrusion on the approach of the King",
+      "holders": [
+       "John Gill",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Hostile or cool hearers displeased at the honour given to Christ",
+      "holders": [
+       "John Gill"
       ]
      }
     ]
@@ -2184,80 +3222,15 @@
   ],
   "outliers": [],
   "themes": [
-   "'Son of David'",
-   "appeal to mercy",
-   "Gospel harmony"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 0.27,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 17 substantive sentences name the voice they rest on (0.35, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
-   }
-  }
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The crowd rebuked them as troublesome; Jesus had them called and Bartimaeus cast off his garment; the Kyrie Eleïson modelled on their cry (Ellicott)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: the world drowns the soul's cry, but the rebuke proves salvation is nigh — cry the more, or come short of a cure."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: even Christ's followers may hinder our approach; perseverance and the redoubled cry overcome every obstacle."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reckons hindrance to be expected and permitted as a trial, observes that the worst rebukes come from those who follow Christ in pretence, and gives the image of a stream of fervency rising higher for being stopped."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "rebuked but undeterred",
+   "rebuke of the crowd",
    "perseverance in prayer",
-   "hindrances overcome"
+   "they cried the more",
+   "Kyrie eleison"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2276,47 +3249,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.69
+    "expansion": 0.56
    }
   }
  },
  "32": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
-   "Matthew Henry"
+   "Jerome",
+   "Origen"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Christ's standing still shows his regard for faith and prayer; Mark's 'Be of good cheer' and Bartimaeus casting off his cloak; the question asked with the insight of sympathy."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Christ asks though resolved to grant, since they prayed by a special movement of the Spirit; the question awakens the crowd to observe the miracle."
+    "summary": "Gill and Calvin say the question was for the people and to show his power; Calvin reads the prayer as a movement of the Spirit."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry weighs the halt against the errand — straitened for Jerusalem, yet standing still to do good — and reads the question as a fair offer on an easy condition, prayer qualifying us for mercy as the boatman's hook draws the boat to the shore."
+    "summary": "Clarke says Christ is infinitely willing to save sinners and delays not."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott brings in Mark's words of the call and the sympathy of the question."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Jerome says he stood because the blind could not find the way."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Reads their prayer as prompted by a special movement of the Spirit, which he says rarely happens."
+   }
+  ],
   "themes": [
-   "Christ stands still",
-   "'what will ye?'",
-   "prayer qualifying us for mercy"
+   "Jesus stood still",
+   "what will you",
+   "the question for the crowd",
+   "call of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2333,49 +3317,76 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "expansion": 0.83,
-    "note": "Every claim traces to a witness in this chapter and each quotation was checked word for word against the source text, but only 6 of 15 substantive sentences name the voice they rest on (0.40, below the 0.45 rule applied across this run). The measure is a conservative proxy: it does not count the sentences that continue a named commentator's quoted material without repeating his name, which is most of the shortfall here. Faithful but stretched in its attribution, not in its content."
+    "expansion": 0.66
    }
   }
  },
  "33": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
+   "Pseudo-Chrysostom",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "They ask sight, not alms — the afflicted heart tells its own sorrow; Mark preserves 'Rabboni' (cf. John 20:16)."
-   },
-   {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: asking sight not alms shows faith in his power; opening blind eyes was a prophesied Messianic work (Isaiah 35:5)."
+    "prevalence": "single",
+    "summary": "Gill reads their request as faith in him as Messiah and as more than a mere man."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry marks how readily bodily wants are felt and related, and turns the ease of the petition into a reproach: many are spiritually blind and yet say they see."
+    "summary": "Clarke says the afflicted heart needs no set words to pray."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott notes the Hebrew word Rabboni in Mark."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom reads the change from Son of David to Lord as the point of the cure."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Does the change of title from Son of David to Lord mark the cure?",
+    "sides": [
+     {
+      "position": "They moved from calling him Son of David to calling him Lord, confessing his Godhead",
+      "holders": [
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "Both titles are a confession of the Messiah",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Says set forms of devotion matter little when the afflicted heart pleads for itself."
+   }
+  ],
   "themes": [
-   "'that our eyes may be opened'",
-   "definite believing prayer",
-   "Messianic sign"
+   "that our eyes may be opened",
+   "Isaiah 35:5",
+   "not alms but sight",
+   "Rabboni"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2394,54 +3405,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.06
+    "expansion": 1.1
    }
   }
  },
  "34": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "Matthew Henry"
+   "Charles Ellicott",
+   "John Gill",
+   "A.T. Robertson"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The verb of tender compassion and the soothing touch; 'thy faith hath saved thee' — faith led them to Jesus; the marks of an undoubted public miracle (Barnes)."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the following is gratitude — the healed become disciples, mirrors of Christ's grace confirming the miracle."
+    "summary": "Calvin and Gill read the compassion, the touch and the following as grace given and gratefully received."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke's appeal: act for your soul as they did for their sight, for Christ is passing by."
+    "prevalence": "single",
+    "summary": "Clarke presses the tender pity of Christ and the reader's own urgency."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry divides the verse between the pity and the power, and on the following supplies the rule that none follow Christ blindfold, the best evidence of illumination being inseparable adherence to him."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson attend to the Greek word and the order in Luke."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What part does faith play in the cure?",
+    "sides": [
+     {
+      "position": "Faith is the way and means by which the cure is received, not its cause",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "compassion of Christ",
-   "faith leading to Christ",
-   "sight restored",
-   "following Jesus"
+   "touched their eyes",
+   "they followed him",
+   "gratitude and witness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2460,7 +3476,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.47
    }
   }
  }
