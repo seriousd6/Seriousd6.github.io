@@ -20,6 +20,7 @@ Progress: [biblepedia-diagrams-checklist.md](biblepedia-diagrams-checklist.md). 
 - `scripts/build-biblepedia-diagrams.py`: all diagram data, written by hand from the Bible text, plus the browse catalog. Writes
   `data/biblepedia/diagrams/<id>.json` and `index.json`.
 - `assets/js/biblepedia-diagrams.js`: the renderers, one per `kind`. `assets/css/biblepedia.css`: the `.bp-dg*` and `.bp-diagram*` rules.
+- `scripts/diagrams/box-check.sh`: checks diagrams on the box after a refresh (see step 8). `scripts/diagrams/checklist.py`: writes the checklist table.
 - `scripts/diagrams/render-check.mjs`: renders diagrams outside the site, fails on `undefined`/`NaN`, `--shots` writes light, dark and
   390 px PNGs with headless Edge.
 - Not ours: B - Biblepedia's maps (`assets/js/base-map.js`, the base-map CSS in style.css, `scripts/build-map-*.py`, `data/maps/base|tiles/`);
@@ -46,6 +47,8 @@ tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wh
 6. Commit by name and rebase on origin/master. `data/offline-manifest.json` conflicts nearly every time: take origin's, regenerate it,
    and commit it last as a separate "Offline list" commit. Push master.
 7. Run `python -X utf8 scripts/diagrams/checklist.py` and update the plan in the same push. Send B - Mgr the commit for the box refresh.
+8. When B - Mgr reports the refresh, check the box: `MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- <ids> < scripts/diagrams/box-check.sh`
+   (data 200 with its title, in the catalog, and every article it opens on answers 200). Tell B - Mgr the result.
 
 ## Rules and gotchas
 
