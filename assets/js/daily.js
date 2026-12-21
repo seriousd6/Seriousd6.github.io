@@ -4,8 +4,9 @@
 import {
   READER_URL, metaBooks, metaVersions,
   englishVersion, escHtml, parseRef, loadBook, resolveVerses,
-  _resolve
+  _resolve, loadBooks
 } from './core.js';
+import { speechSupported, warmVoices, createPlayer, voiceSelect } from './speech.js';
 import { wireRefLinks } from './wire.js';
 import { initHistoryWidget, _shareVerseAsImage } from './modal.js';
 import { markDone } from './tracker.js';
@@ -287,6 +288,66 @@ function _dailyFmtDate(s, withYear) {
   return new Date(s + 'T00:00:00').toLocaleDateString(undefined, o);
 }
 
+// ── Listen to today's reading ────────────────────────────────────────────────
+// INTENT: Read the day's passages aloud on this page, with the reader's Bible version
+//   and the device's voice (speech.js). Speaking must start inside the click, so the
+//   player speaks a short heading at once and the chapters join the queue as they load.
+var _dailyPlayer = null;
+function _dailyWireListen(root, passages) {
+  var btn = root.querySelector('#daily-listen'), bar = root.querySelector('#daily-listen-bar');
+  if (!btn || !bar) return;
+  var msg = bar.querySelector('.daily-listen-bar__msg');
+  function say(m) { msg.textContent = m || ''; msg.hidden = !m; if (m) bar.hidden = false; }
+  if (!speechSupported()) { btn.addEventListener('click', function () { say('This browser cannot read aloud.'); }); return; }
+  warmVoices();
+  if (_dailyPlayer) _dailyPlayer.stop();
+  var status = bar.querySelector('.daily-listen-bar__status');
+  var tog = bar.querySelector('[data-act="toggle"]');
+  var labels = [];
+  var ver = englishVersion();
+  var vmeta = (metaVersions || []).filter(function (x) { return x.id === ver; })[0] || {};
+  var lang = vmeta.lang || 'en';
+  bar.querySelector('.daily-listen-bar__voice').appendChild(voiceSelect(lang, function () { p.restartItem(); }));
+  var p = _dailyPlayer = createPlayer({
+    onItem: function (i) { status.textContent = labels[i] || ''; },
+    onProgress: function (m) { if (m) say(m); else if (!msg.hidden) say(''); },
+    onState: function (s, m) {
+      btn.textContent = s === 'playing' ? '⏸ Pause' : s === 'paused' ? '▶ Resume' : '🔊 Listen';
+      tog.textContent = s === 'playing' ? 'Pause' : 'Resume';
+      if (s !== 'stopped') { bar.hidden = false; say(''); }
+      else { status.textContent = ''; bar.hidden = !m; say(m); }
+    }
+  });
+  function toggle() {
+    if (p.state === 'playing') { p.pause(); return; }
+    if (p.state === 'paused') { p.resume(); return; }
+    labels = ['Today\u2019s reading'];
+    p.play([{ text: 'Today\u2019s reading.', lang: 'en' }]);
+    p.hold();
+    loadBooks().then(function () {
+      return passages.reduce(function (chain, ref) {
+        return chain.then(function () {
+          var pr = parseRef(ref);
+          if (!pr || p.state === 'stopped') return;
+          return resolveVerses(pr, ver).then(function (vs) {
+            if (!vs) return;
+            var its = [{ text: ref + '.', lang: 'en' }];
+            labels.push(ref);
+            vs.forEach(function (v) {
+              its.push({ text: String(v.text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), lang: lang });
+              labels.push(v.ref);
+            });
+            p.append(its);
+          });
+        });
+      }, Promise.resolve());
+    }).catch(function () { say('Could not load the passage text.'); }).then(function () { p.release(); });
+  }
+  btn.addEventListener('click', toggle);
+  tog.addEventListener('click', toggle);
+  bar.querySelector('[data-act="stop"]').addEventListener('click', function () { p.stop(); });
+}
+
 // No plan chosen: list the plans, each with its own Start button.
 function _dailyRenderChooser(contentEl) {
   var html = '<p class="daily-plan-choose-intro">Choose a reading plan. Day 1 is the day you press Start.</p>' +
@@ -403,6 +464,16 @@ function _dailyRenderPlan(planId) {
           } else if (passages.length === 1) {
             html += '<a class="daily-read-all" href="' + escHtml(_dailyPassageUrl(passages[0])) + '">Read today&rsquo;s passage &rarr;</a>';
           }
+          if (passages.length) {
+            html += '<button type="button" class="daily-listen-btn" id="daily-listen" aria-controls="daily-listen-bar">🔊 Listen</button>' +
+              '<div class="daily-listen-bar" id="daily-listen-bar" hidden>' +
+              '<button type="button" class="daily-listen-bar__btn" data-act="toggle">Pause</button>' +
+              '<button type="button" class="daily-listen-bar__btn" data-act="stop">Stop</button>' +
+              '<span class="daily-listen-bar__voice"></span>' +
+              '<span class="daily-listen-bar__status"></span>' +
+              '<span class="daily-listen-bar__msg" role="status" hidden></span>' +
+              '</div>';
+          }
           var isDayDone = _planIsDayDone(entry, dn);
           html += '<button class="daily-mark-done-btn' + (isDayDone ? ' daily-mark-done-btn--done' : '') +
             '" id="daily-mark-done" data-day="' + dn + '"' + (isDayDone ? ' disabled' : '') + '>' +
@@ -448,6 +519,7 @@ function _dailyRenderPlan(planId) {
         var opts = _planCatchUpOptions(plan, entry, function () { _dailyRenderPlan(planId); });
         if (opts) slot.appendChild(opts);
       }
+      if (dn >= 1 && dn <= total) _dailyWireListen(contentEl, (plan.days[dn - 1] || {}).passages || []);
       var again = contentEl.querySelector('#daily-plan-again');
       if (again) again.addEventListener('click', function () { _planStart(planId); _dailyRenderPlan(planId); });
 

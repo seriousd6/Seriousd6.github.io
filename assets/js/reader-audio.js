@@ -1,37 +1,31 @@
 /*
- * reader-audio.js — read-aloud (TTS) of the open reader passage via the Web Speech API.
+ * reader-audio.js — read-aloud (TTS) of the open reader passage.
  *
  * Reads the rendered chapter verse-by-verse, highlighting and auto-scrolling to the
- * current verse, with play / pause / stop and a speed control. No backend, no data —
- * uses the browser's built-in speechSynthesis. Verses are spoken one utterance each
- * (short utterances avoid the Chrome long-utterance cutoff and give clean per-verse
- * progress + highlight tracking).
+ * current verse, with play / pause / stop, speed and voice controls. Speaking is done
+ * by speech.js (the device's voices, on-device ones preferred so it works offline);
+ * when the device cannot speak, the bar says why instead of skipping verses silently.
  *
  * INTENT: Turn passive reading into a hands-free / accessible study + devotional mode.
  * CHANGE? Reads `.reader-verse[data-v]` elements inside #reader-results (skipping compare
  *   cells); if that verse markup changes, update _collectVerses/_verseText. A
  *   MutationObserver on #reader-results stops playback on any re-render (new lookup /
  *   chapter) so audio never desyncs from the visible text.
- * VERIFY: Open /read/, load a chapter, click "🔊 Listen" — it reads aloud, the current
- *   verse highlights and scrolls into view; Pause/Resume/Stop and the speed select work;
+ * VERIFY: Open /read/, load a chapter, click "Listen" — it reads aloud, the current
+ *   verse highlights and scrolls into view; Pause/Resume/Stop, speed and voice work;
  *   navigating to another chapter stops playback.
  */
-
-var _RATE_KEY = 'bsw_reader_tts_rate';
-var _synth    = (typeof window !== 'undefined') ? window.speechSynthesis : null;
+import {
+  speechSupported, warmVoices, getRate, setRate, createPlayer, voiceSelect, pickVoice, describeError
+} from './speech.js';
 
 var _verses   = [];          // ordered .reader-verse elements being read
-var _idx      = -1;          // index of the verse currently/last spoken
-var _state    = 'stopped';   // 'stopped' | 'playing' | 'paused'
 var _btn      = null;
 var _barEl    = null;
+var _msgEl    = null;
 var _observer = null;
-
-function _rate() {
-  var r = parseFloat(localStorage.getItem(_RATE_KEY));
-  return (r >= 0.5 && r <= 2) ? r : 1;
-}
-function _setRate(r) { try { localStorage.setItem(_RATE_KEY, String(r)); } catch (e) {} }
+var _player   = null;
+var _voiceSel = null;
 
 // Clean spoken text for one verse: drop the verse-number sup, xref notes, echo chips,
 // and any injected interlinear row, then collapse whitespace.
@@ -48,6 +42,11 @@ function _collectVerses() {
   if (!results) return [];
   return Array.prototype.slice.call(results.querySelectorAll('.reader-verse[data-v]'))
     .filter(function (v) { return !v.closest('.reader-compare-cell'); });
+}
+
+function _langOf(verse) {
+  var el = verse && verse.closest('[lang]');
+  return el ? el.lang : 'en';
 }
 
 // The first verse not scrolled above the top of the viewport — so "Listen" starts
@@ -67,80 +66,42 @@ function _highlight(i) {
   }
 }
 
-// The voice for a passage in the original languages; null for English, false when the device has none.
-function _voiceFor(verse) {
-  var el = verse && verse.closest('[lang="hbo"], [lang="grc"]');
-  if (!el) return null;
-  var want = el.lang === 'hbo' ? /^(he|iw)\b/i : /^el\b/i;
-  return _synth.getVoices().filter(function (v) { return want.test(v.lang); })[0] || false;
-}
-
-function _speakFrom(i) {
-  if (!_synth) return;
-  if (i >= _verses.length) { _stop(); return; }
-  _idx = i;
-  _highlight(i);
-  _updateUi();
-  var text = _verseText(_verses[i]);
-  if (!text) { _speakFrom(i + 1); return; }
-  var u = new SpeechSynthesisUtterance(text);
-  u.rate = _rate();
-  // Biblical Hebrew and Greek are read by the device's modern Hebrew or Greek voice;
-  // other-language versions by a voice for that language, if the device has one.
-  var voice = _voiceFor(_verses[i]);
-  if (voice) { u.voice = voice; u.lang = voice.lang; }
-  else { var langEl = _verses[i].closest('[lang]'); if (langEl) u.lang = langEl.lang; }
-  u.onend   = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
-  u.onerror = function () { if (_state === 'playing') _speakFrom(_idx + 1); };
-  _synth.speak(u);
+function _showMessage(msg) {
+  if (!_msgEl) return;
+  _msgEl.textContent = msg || '';
+  _msgEl.hidden = !msg;
 }
 
 function _play() {
   _verses = _collectVerses();
   if (!_verses.length) return;
-  if (_voiceFor(_verses[0]) === false) {
-    _btn.textContent = 'No voice for this language';
-    _btn.title = 'This device has no ' + (_verses[0].closest('[lang="hbo"]') ? 'Hebrew' : 'Greek') + ' voice installed';
-    setTimeout(_updateUi, 3000);
-    return;
-  }
-  _state = 'playing';
+  var lang = _langOf(_verses[0]);
+  if (pickVoice(lang) === false) { _showMessage(describeError('no-voice', lang)); return; }
+  _showMessage('');
+  if (_voiceSel) { var fresh = _makeVoiceSel(lang); _voiceSel.replaceWith(fresh); _voiceSel = fresh; }
   _armObserver();
-  _updateUi();
-  var start = (_idx >= 0 && _idx < _verses.length) ? _idx : _firstVisibleIndex();
-  _synth.cancel();
-  _speakFrom(start);
+  var items = _verses.map(function (v) { return { text: _verseText(v), lang: _langOf(v) }; });
+  var start = (_player.index >= 0 && _player.index < _verses.length) ? _player.index : _firstVisibleIndex();
+  _player.play(items, start);
 }
 
 // Click a verse while reading is active to jump playback there. Capture phase so it
 // runs before the verse-text-highlight / number-popup handlers, which it suppresses.
 function _onVerseClick(e) {
-  if (_state === 'stopped') return;
-  if (e.target.closest('.reader-verse__num, a, button, .reader-echo-marker, .reader-xref-note, .reader-audio-bar')) return;
+  if (!_player || _player.state === 'stopped') return;
+  if (e.target.closest('.reader-verse__num, a, button, select, .reader-echo-marker, .reader-xref-note, .reader-audio-bar')) return;
   var verse = e.target.closest('#reader-results .reader-verse[data-v]');
   if (!verse || verse.closest('.reader-compare-cell')) return;
-  if (!_verses.length) _verses = _collectVerses();
   var i = _verses.indexOf(verse);
   if (i < 0) return;
   e.preventDefault();
   e.stopPropagation();
-  _state = 'playing';
-  _armObserver();
-  _synth.cancel();
-  _speakFrom(i);
+  _player.jump(i);
 }
-function _pause()  { if (_synth && _state === 'playing') { _synth.pause();  _state = 'paused';  _updateUi(); } }
-function _resume() { if (_synth && _state === 'paused')  { _synth.resume(); _state = 'playing'; _updateUi(); } }
-function _stop() {
-  if (_synth) _synth.cancel();
-  _state = 'stopped'; _idx = -1;
-  _verses.forEach(function (v) { v.classList.remove('reader-verse--reading'); });
-  _disarmObserver();
-  _updateUi();
-}
+
 function _toggle() {
-  if (_state === 'playing') _pause();
-  else if (_state === 'paused') _resume();
+  if (_player.state === 'playing') _player.pause();
+  else if (_player.state === 'paused') _player.resume();
   else _play();
 }
 
@@ -149,29 +110,35 @@ function _armObserver() {
   if (_observer) return;
   var results = document.getElementById('reader-results');
   if (!results) return;
-  _observer = new MutationObserver(function () { _stop(); });
+  _observer = new MutationObserver(function () { _player.stop(); });
   _observer.observe(results, { childList: true });
 }
 function _disarmObserver() { if (_observer) { _observer.disconnect(); _observer = null; } }
 
-function _updateUi() {
+function _updateUi(state) {
   // While active, verses show a pointer cursor (they're click-to-jump targets).
-  document.body.classList.toggle('bsw-reader-audio-active', _state !== 'stopped');
+  document.body.classList.toggle('bsw-reader-audio-active', state !== 'stopped');
   if (_btn) {
-    var playing = _state === 'playing';
-    var active  = _state !== 'stopped';
+    var active = state !== 'stopped';
     _btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     _btn.classList.toggle('reader-audio-btn--on', active);
-    _btn.textContent = playing ? 'Pause' : (active ? 'Resume' : 'Listen');
+    _btn.textContent = state === 'playing' ? 'Pause' : (active ? 'Resume' : 'Listen');
   }
   if (_barEl) {
-    _barEl.hidden = _state === 'stopped';
+    var msgShown = _msgEl && !_msgEl.hidden;
+    _barEl.hidden = state === 'stopped' && !msgShown;
     var tb = _barEl.querySelector('[data-act="toggle"]');
-    if (tb) tb.textContent = _state === 'playing' ? '⏸' : '▶';
+    if (tb) tb.textContent = state === 'playing' ? '⏸' : '▶';
     var st = _barEl.querySelector('.reader-audio-bar__status');
-    if (st) st.textContent = (_idx >= 0 && _verses[_idx])
-      ? 'verse ' + (_verses[_idx].getAttribute('data-v') || '') : '';
+    var i = _player ? _player.index : -1;
+    if (st) st.textContent = (i >= 0 && _verses[i]) ? 'verse ' + (_verses[i].getAttribute('data-v') || '') : '';
   }
+}
+
+function _makeVoiceSel(lang) {
+  var s = voiceSelect(lang, function () { _player.restartItem(); });
+  s.classList.add('reader-audio-bar__voice');
+  return s;
 }
 
 function _buildBar() {
@@ -186,23 +153,26 @@ function _buildBar() {
         '<option value="0.75">0.75×</option><option value="1">1×</option>' +
         '<option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>' +
       '</select></label>' +
+    '<span class="reader-audio-bar__voice-slot"></span>' +
     '<span class="reader-audio-bar__status"></span>' +
-    '<span class="reader-audio-bar__hint">tap a verse to jump</span>';
+    '<span class="reader-audio-bar__hint">tap a verse to jump</span>' +
+    '<span class="reader-audio-bar__msg" role="status" hidden></span>';
   document.body.appendChild(bar);
+  _msgEl = bar.querySelector('.reader-audio-bar__msg');
+  _voiceSel = _makeVoiceSel('en');
+  bar.querySelector('.reader-audio-bar__voice-slot').appendChild(_voiceSel);
   var sel = bar.querySelector('.reader-audio-bar__rate-sel');
-  sel.value = String(_rate());
+  sel.value = String(getRate());
   sel.addEventListener('change', function () {
-    _setRate(parseFloat(sel.value));
-    if (_state === 'playing') { _synth.cancel(); _speakFrom(_idx); }  // apply mid-read
+    setRate(parseFloat(sel.value));
+    _player.restartItem();  // apply mid-read
   });
   bar.querySelector('[data-act="toggle"]').addEventListener('click', _toggle);
-  bar.querySelector('[data-act="stop"]').addEventListener('click', _stop);
+  bar.querySelector('[data-act="stop"]').addEventListener('click', function () { _showMessage(''); _player.stop(); });
   return bar;
 }
 
 export function initReaderAudio() {
-  // Graceful: if the browser lacks the Web Speech API, no button is shown.
-  if (!_synth || typeof SpeechSynthesisUtterance === 'undefined') return;
   var browseBar = document.querySelector('.reader-browse-bar');
   if (!browseBar || document.getElementById('reader-audio-btn')) return;
 
@@ -217,10 +187,31 @@ export function initReaderAudio() {
   // Visible directly in the browse bar (not tucked inside the view popover).
   var hint = browseBar.querySelector('.reader-browse-hint');
   browseBar.insertBefore(_btn, hint || null);
-  _btn.addEventListener('click', _toggle);
 
+  if (!speechSupported()) {
+    // Say so rather than hide the button: the reader may not know why it is missing.
+    _btn.addEventListener('click', function () {
+      _btn.textContent = 'This browser cannot read aloud';
+      setTimeout(function () { _btn.textContent = 'Listen'; }, 4000);
+    });
+    return;
+  }
+  warmVoices();
+  _player = createPlayer({
+    onItem: function (i) { _highlight(i); _updateUi(_player.state); },
+    onProgress: function (m) { _showMessage(m); _updateUi(_player.state); },
+    onState: function (state, msg) {
+      if (state === 'stopped') {
+        _verses.forEach(function (v) { v.classList.remove('reader-verse--reading'); });
+        _disarmObserver();
+        if (msg) _showMessage(msg);
+      }
+      _updateUi(state);
+    }
+  });
+  _btn.addEventListener('click', _toggle);
   _barEl = _buildBar();
   document.addEventListener('click', _onVerseClick, true);  // click-a-verse-to-jump
-  window.addEventListener('beforeunload', _stop);
-  _synth.cancel();   // clear any lingering utterance from a prior page
+  window.addEventListener('beforeunload', function () { _player.stop(); });
+  window.speechSynthesis.cancel();   // clear any lingering utterance from a prior page
 }

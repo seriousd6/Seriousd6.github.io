@@ -19,7 +19,8 @@ OUT = DATA / 'offline-manifest.json'
 
 # Read only by the writing scripts, never by a page: source texts, tags and notes the build or the authors work from.
 EXCLUDE = ('data/commentary/cow-sources/', 'data/commentary/cow-synthesis-tags/', 'data/translation/notes/',
-           'data/red-letter-sources/', 'data/library/responses/', 'data/encyclopedia/responses/', 'data/offline-manifest.json')
+           'data/red-letter-sources/', 'data/library/responses/', 'data/encyclopedia/responses/', 'data/offline-manifest.json',
+           'data/tts/')
 
 
 def other_language_bibles():

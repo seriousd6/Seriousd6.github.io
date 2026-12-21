@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v231';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v232';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -210,6 +210,8 @@ var SHELL_URLS = [
   './assets/js/reader.js',
   './assets/js/reader-language.js',
   './assets/js/reader-audio.js',
+  './assets/js/speech.js',
+  './assets/js/natural-voice.js',
   './assets/js/study-desk.js',
   './assets/js/parallels.js',
   './assets/js/synoptic.js',
@@ -381,6 +383,19 @@ self.addEventListener('fetch', function (e) {
     e.respondWith(networkFirst(req, APP_CACHE_V));
     return;
   }
+
+  // The natural reading voice (natural-voice.js). Its runtime is kept once and never
+  // re-checked: a stale-while-revalidate here would fetch 24 MB again on every use. The
+  // model and voices are kept by the libraries' own caches, so the worker leaves them alone.
+  if (path.indexOf('/data/tts/runtime/') !== -1) {
+    e.respondWith(caches.open(_dataCacheName('tts')).then(function (c) {
+      return c.match(req).then(function (hit) {
+        return hit || fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+      });
+    }));
+    return;
+  }
+  if (path.indexOf('/data/tts/') !== -1) return;
 
   // JSON data files → cache-first in this dataset's own bucket (so a bump to one dataset
   // doesn't evict the others). _dataCacheForPath maps the URL to bsw-data-{seg}-{ver}.

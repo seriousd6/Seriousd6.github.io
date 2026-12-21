@@ -4373,3 +4373,8 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   /* ── Notes open below the text ───────────────── */
   .reader-layout--notes-open .reader-xref-panel { display: block; }
 }
+/* Voice choice and fault message in the Listen bar (speech.js) */
+.reader-audio-bar { flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 1.5rem); border-radius: 18px; }
+.reader-audio-bar__voice .tts-voice-sel, .reader-audio-bar__voice { font-family: var(--font-ui); font-size: .8rem; padding: .15rem .3rem; border: 1px solid var(--color-border); border-radius: 5px; background: var(--color-surface); color: var(--color-text); max-width: 12rem; }
+.reader-audio-bar__msg { flex-basis: 100%; text-align: center; color: var(--color-accent); font-size: .8rem; }
+.reader-audio-bar__msg[hidden] { display: none; }
