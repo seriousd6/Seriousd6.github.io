@@ -270,10 +270,25 @@ CHECKS.push({ name: 'Group guide, second shape: Isaiah, the map of Galilee and t
     const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html');
     if (ldr.querySelectorAll('.sg2-lsession').length !== 13 || [...ldr.querySelectorAll('.sg2-lsession')].some((x) => !x.querySelector('.sg2-firm'))) bad.push('the leader\\'s page does not say what each of the 13 passages teaches');
     return bad; })()` });
+// Ephesians, the first hand-built guide rebuilt in the second shape (2026-12-21), at its own address.
+CHECKS.push({ name: 'Group guide, second shape: Ephesians, the map and the leader\'s page', url: '/study-guides/ephesians/1/', ready: `!!document.querySelector('.sg2-map svg') && performance.now() > 2000`,
+  test: `(async () => { const bad = [], qs = document.querySelectorAll('.sg2-qs > li');
+    if (qs.length < 8 || qs.length > 10) bad.push(qs.length + ' questions, not 8 to 10');
+    if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Ephesus')) bad.push('Ephesus is not on the map');
+    if (!document.querySelector('.sg2-chart textarea[data-cell^="e-chosen:"]')) bad.push('the chart row for chosen and adopted is not under its question');
+    if (document.querySelectorAll('.sg2-passage .sg2-v').length !== 14) bad.push(document.querySelectorAll('.sg2-passage .sg2-v').length + ' verses in the passage, not 14');
+    const front = new DOMParser().parseFromString(await (await fetch('../')).text(), 'text/html');
+    if (front.querySelectorAll('.sg2-list a').length !== 8) bad.push('the front page does not list 8 sessions');
+    if (front.querySelectorAll('.sg2-chart textarea').length !== 20) bad.push('the front page chart does not have 10 rows of 2');
+    const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html');
+    if (ldr.querySelectorAll('.sg2-lsession').length !== 8 || [...ldr.querySelectorAll('.sg2-lsession')].some((x) => !x.querySelector('.sg2-firm'))) bad.push('the leader\\'s page does not say what each of the 8 passages teaches');
+    return bad; })()` });
+CHECKS.push({ name: 'Rebuilt Ephesians guide: an old session link goes to the new session', url: '/study-guides/ephesians/#s-6', ready: `location.pathname === '/study-guides/ephesians/8/' && document.readyState === 'complete'`,
+  test: `document.querySelector('.sg2-title') && /The Armor of God/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach Ephesians, session 8']` });
 // An old one-page Isaiah link (#s-9, Isaiah 52:13-53:12) lands on the new session 10.
 CHECKS.push({ name: 'Rebuilt Isaiah guide: an old session link goes to the new session', url: '/study-guides/isaiah/#s-9', ready: `location.pathname === '/study-guides/isaiah/10/' && document.readyState === 'complete'`,
   test: `[...(document.querySelector('.sg2-title') && /Pierced for Our Transgressions/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach Isaiah, session 10']), ...(/parts:/.test(document.querySelector('.sg2-read').textContent) ? ['a passage read in one part is said to have parts'] : [])]` });
-for (const slug of ['ephesians', 'romans-1-8', 'sermon-on-the-mount', 'psalms']) CHECKS.push({ name: 'Leader\'s page for the hand-built guide ' + slug, url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
+for (const slug of ['romans-1-8', 'sermon-on-the-mount', 'psalms']) CHECKS.push({ name: 'Leader\'s page for the hand-built guide ' + slug, url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
   test: `(async () => { const bad = [], s = document.querySelectorAll('.sg-questions__list');
     if (!document.querySelector('a.sg-leader-link[href="leader/"]')) bad.push('no link to the leader\\'s page');
     const ldr = new DOMParser().parseFromString(await (await fetch('leader/')).text(), 'text/html'), ses = ldr.querySelectorAll('.ldr-session');

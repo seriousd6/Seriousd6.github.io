@@ -5,7 +5,7 @@
 #   copy of the site, and that retired files are gone. It changes nothing.
 # USE (from the PC, Git Bash; see the nomad-box skill for why it goes through a file):
 #   export MSYS_NO_PATHCONV=1
-#   wsl -d nomad -u root -- bash -c "cat > /root/box-check.sh" < scripts/study-guides/box-check.sh
+#   tr -d '\r' < scripts/study-guides/box-check.sh | wsl -d nomad -u root -- bash -c "cat > /root/box-check.sh"
 #   wsl -d nomad -u root -- sh /root/box-check.sh isaiah james genesis-1-11
 #   Pass -gone SLUG for a retired data file that must be absent: sh /root/box-check.sh mark-1-8 -gone mark
 # Do not run it while N - Mgr has asked for no wsl calls (a disk shrink): any wsl command restarts WSL.

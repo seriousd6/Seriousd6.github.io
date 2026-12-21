@@ -103,11 +103,12 @@ every phrase in curly quotes “…” is the BSB's own wording (use ‘…’ f
 
 ```
 export MSYS_NO_PATHCONV=1
-wsl -d nomad -u root -- bash -c "cat > /root/box-check.sh" < scripts/study-guides/box-check.sh
+tr -d '\r' < scripts/study-guides/box-check.sh | wsl -d nomad -u root -- bash -c "cat > /root/box-check.sh"
 wsl -d nomad -u root -- sh /root/box-check.sh isaiah james -gone mark
 ```
 
-Make no wsl call at all while N - Mgr has asked for none (a disk shrink): any wsl command restarts WSL.
+The `tr` strips the CRLF endings this clone gives every file; the box's `sh` fails on them ("Syntax error: word
+unexpected"). Make no wsl call at all while N - Mgr has asked for none (a disk shrink): any wsl command restarts WSL.
 
 ## Gotchas
 

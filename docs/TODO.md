@@ -42,8 +42,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Promise" (ten), three maps and a chart each (the far maps cut from the world sheet); the thirteen-session guide is retired and
   /study-guides/genesis/ redirects. **James rebuilt** (2026-12-21) at its own address: seven sessions, a map of the
   Dispersion, a chart of hearers and doers; old session links go to the new sessions. **Isaiah rebuilt** (2026-12-21) at its own
-  address: thirteen sessions, three maps, a chart of Isaiah in the New Testament. Next: the four hand-built ones, then new
-  books (Luke).
+  address: thirteen sessions, three maps, a chart of Isaiah in the New Testament. **Ephesians rebuilt** (2026-12-21), the first of
+  the four hand-built ones: eight sessions, a map of Asia, a chart of who we are and how we walk. Next: Psalms, Romans 1–8, the
+  Sermon on the Mount, then new books (Luke).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

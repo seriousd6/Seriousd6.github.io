@@ -1,0 +1,597 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the hand-built six-session Ephesians page at the same address; old_sessions sends an old session link (#s-1 … #s-6) to the new session that holds its passage. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "ephesians",
+  "book": "ephesians",
+  "title": "Ephesians: Every Spiritual Blessing",
+  "sessions_line": "8 sessions",
+  "part": "The whole letter",
+  "intro": "Paul writes from prison to the church in Ephesus about the riches of God's grace: every spiritual blessing in Christ, the dead made alive, Jew and Gentile made one. Then he shows how to walk in that grace, at church, at home and at work, and how to stand against the powers of darkness. Eight meetings take the letter in order.",
+  "key_verse": "Ephesians 2:8",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "The letter has two halves. Chapters 1–3 tell what God has done for us in Christ; chapters 4–6 tell how to walk because of it. The chart below follows both. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": { "1": 1, "2": 2, "3": 3, "4": 5, "5": 6, "6": 8 },
+  "chart": {
+    "id": "walk",
+    "title": "Who we are, how we walk",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Paul says", "What it means for me"],
+    "groups": [
+      ["Who we are: chapters 1–3", [
+        ["e-chosen", "Chosen and adopted", "Ephesians 1:4-6"],
+        ["e-sealed", "Sealed with the Spirit", "Ephesians 1:13-14"],
+        ["e-alive", "Made alive with Christ", "Ephesians 2:4-7"],
+        ["e-grace", "By grace, through faith", "Ephesians 2:8-10"],
+        ["e-one", "Made one", "Ephesians 2:14-16"],
+        ["e-love", "The love of Christ", "Ephesians 3:17-19"]
+      ]],
+      ["How we walk: chapters 4–6", [
+        ["e-worthy", "Worthy of the calling", "Ephesians 4:1-3"],
+        ["e-newself", "The new self", "Ephesians 4:22-24"],
+        ["e-light", "Children of light", "Ephesians 5:8-10"],
+        ["e-armor", "The armor of God", "Ephesians 6:13-17"]
+      ]]
+    ]
+  },
+  "maps": {
+    "eph-ephesus": {
+      "sheet": "world.webp",
+      "title": "From Rome to Ephesus",
+      "box": [[35.0, 10.5], [43.0, 31.0]],
+      "regions": [
+        ["region-asia", 38.9, 29.3, "Asia"]
+      ],
+      "places": [
+        ["rome", "Rome", "above"],
+        ["ephesus", "Ephesus", "left"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 35.8, 19.5, "water"],
+        ["Aegean Sea", 38.6, 25.0, "water"]
+      ],
+      "caption": "Paul wrote as a prisoner (3:1; 4:1; 6:20), most likely in Rome, around AD 60–62. Ephesus was the leading city of the Roman province of Asia, where Paul had taught for more than two years (Acts 19:10). Tychicus carried the letter (6:21)."
+    }
+  },
+  "related": [
+    ["Romans 1–8", "/study-guides/romans-1-8/"]
+  ],
+  "sessions": [
+    {
+      "title": "Every Spiritual Blessing",
+      "ref": "Ephesians 1:1-14",
+      "readings": [
+        ["Ephesians 1:1-6", "Chosen and adopted"],
+        ["Ephesians 1:7-14", "Redeemed and sealed"]
+      ],
+      "setting": "Ephesus was a port city of perhaps a quarter of a million people, famous for its great temple of Artemis and its magic arts. Paul had taught there for more than two years. Verses 3–14 are one long sentence in Greek, a burst of praise.",
+      "start": "What is a gift you received that you did nothing to earn?",
+      "look": [
+        {
+          "q": "Find Rome and Ephesus on the map. Who is writing, from where, and to whom (1:1; 3:1)?",
+          "core": true,
+          "map": "eph-ephesus",
+          "note": "Paul, an apostle by the will of God, now a prisoner (3:1), writing to “the saints in Ephesus, the faithful in Christ Jesus.”"
+        },
+        {
+          "q": "What has God done for us, according to vv. 3–6?",
+          "core": true,
+          "chart": ["e-chosen"],
+          "note": "He has blessed us with every spiritual blessing in Christ; chosen us before the foundation of the world to be holy and blameless; predestined us for adoption as his sons, to the praise of his glorious grace."
+        },
+        {
+          "q": "What do we have in Christ, according to vv. 7–10?",
+          "note": "Redemption through his blood, the forgiveness of our trespasses, from the riches of his grace; and the mystery of his will made known: to bring all things in heaven and on earth together in Christ."
+        },
+        {
+          "q": "What happened when the readers believed the gospel, and what does the Spirit do (vv. 13–14)?",
+          "chart": ["e-sealed"],
+          "note": "They were sealed with the promised Holy Spirit, who is the pledge of our inheritance: God's down payment on all that is to come."
+        }
+      ],
+      "think": [
+        {
+          "q": "Count how often “in Him” or “in Christ” comes in vv. 3–14. What does it mean to be in Christ?",
+          "core": true,
+          "note": "Every blessing comes to us joined to Christ: chosen in him, redeemed in him, sealed in him. Being in Christ is the heart of the Christian life: we share what he has because we are joined to him by faith and the Spirit.",
+          "teach": [
+            "Paul begins with praise: God “has blessed us in Christ with every spiritual blessing in the heavenly realms” ({Ephesians 1:3|1:3}). “For He chose us in Him before the foundation of the world to be holy and blameless in His presence” ({Ephesians 1:4|1:4}). “In Him we have redemption through His blood, the forgiveness of our trespasses” ({Ephesians 1:7|1:7}). Having believed the gospel, “you were sealed with the promised Holy Spirit” ({Ephesians 1:13|1:13}), the pledge of our inheritance ({Ephesians 1:14|1:14}). All of it is “to the praise of His glorious grace” ({Ephesians 1:6|1:6})."
+          ]
+        },
+        {
+          "q": "Paul keeps saying that all this is “to the praise of His glory” (vv. 6, 12, 14). Why does God's plan end in praise?",
+          "note": "Salvation is God's work from first to last, and it shows who he is. The right answer to grace is worship, not pride."
+        },
+        {
+          "q": "What does it mean that God chose us “before the foundation of the world” (v. 4)? What did he choose us for?",
+          "note": "His love for his people did not begin with their choosing him; it goes back before creation. He chose them to be holy and blameless, and for adoption as sons. Election is never a reason for pride or carelessness, only for praise and holiness. Christians understand it in different ways; the leader's page sets them out."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which blessing in vv. 3–14 do you most need to remember this week? Why?",
+          "core": true
+        }
+      ],
+      "pray": "Read vv. 3–14 aloud together as praise. Thank God for each blessing you can name.",
+      "week": "Read 1:15–2:10 before we meet.",
+      "leader": {
+        "purpose": "That the group praises God for every spiritual blessing in Christ: chosen, adopted, redeemed, forgiven and sealed with the Spirit.",
+        "firm": "Every spiritual blessing is given in Christ (1:3). God chose his people in Christ before the foundation of the world, to be holy, and predestined them for adoption (1:4–5). In Christ we have redemption through his blood, the forgiveness of sins (1:7). Those who believe the gospel are sealed with the Holy Spirit, the pledge of their inheritance (1:13–14). All is to the praise of God's glorious grace (1:6, 12, 14).",
+        "misread": [
+          "Christians understand God's choosing (1:4–5, 11) in different ways. In the line of Augustine, followed by Aquinas and by Reformed Protestants, God's choice rests on his will alone, not on anything foreseen in us; Calvin and the Reformed confessions say this most sharply. The Orthodox, and Wesleyan and other Arminian Protestants, hold that God chooses in Christ those he foreknows will believe, and that his call goes out to all. Lutherans teach that God's election to salvation is his free grace alone, yet deny that he chooses anyone for damnation. Catholic teaching holds together God's sovereign grace and real human freedom, allows a range of views between, and holds that God predestines no one to hell. All agree that salvation is God's free grace from first to last, that God desires all people to be saved ({1 Timothy 2:4}), and that election is in Christ.",
+          "The words “in Ephesus” (1:1) are missing from some of the earliest manuscripts, and the letter has few personal greetings; many think it was meant to go round several churches of Asia. Many modern scholars doubt that Paul wrote it; the church from the beginning received it as Paul's, as it says (1:1; 3:1). The teaching does not hang on either question."
+        ]
+      }
+    },
+    {
+      "title": "The Power That Raised Him",
+      "ref": "Ephesians 1:15-2:10",
+      "readings": [
+        ["Ephesians 1:15-23", "Paul's prayer"],
+        ["Ephesians 2:1-10", "Dead, then alive"]
+      ],
+      "recall": "Last time Paul praised God for every spiritual blessing. With what were the believers sealed (1:13)?",
+      "setting": "People in Ephesus feared unseen powers and paid for magic to control them; after Paul preached there, many burned their books of magic. Paul writes of Christ raised far above every power.",
+      "start": "When have you seen someone changed in a way only God could do?",
+      "look": [
+        {
+          "q": "What does Paul pray that the Ephesians will know (1:17–19)?",
+          "core": true,
+          "note": "The hope of God's calling, the riches of his glorious inheritance in the saints, and the surpassing greatness of his power to those who believe."
+        },
+        {
+          "q": "What did that power do for Christ (1:20–23)?",
+          "note": "It raised him from the dead and seated him at God's right hand, far above all rule and authority and every name; God put everything under his feet and made him head over everything for the church, his body."
+        },
+        {
+          "q": "What were we before God acted, according to 2:1–3?",
+          "core": true,
+          "note": "Dead in trespasses and sins; following the ways of the world, the ruler of the power of the air and the cravings of the flesh; by nature children of wrath."
+        },
+        {
+          "q": "What did God do, and why (2:4–7)?",
+          "chart": ["e-alive"],
+          "note": "Because of his great love and rich mercy, he made us alive with Christ, raised us up and seated us with him, to show the surpassing riches of his grace."
+        }
+      ],
+      "think": [
+        {
+          "q": "“For it is by grace you have been saved through faith” (2:8). What do 2:8–10 say about grace, faith and good works?",
+          "core": true,
+          "chart": ["e-grace"],
+          "note": "Salvation is God's gift, not our achievement, so no one can boast. Faith receives it. And good works follow: we are God's workmanship, created in Christ for the good works he prepared.",
+          "teach": [
+            "Paul prays that the believers will know “the surpassing greatness of His power to us who believe” ({Ephesians 1:19|1:19}), the power that raised Christ and seated him at God's right hand ({Ephesians 1:20|1:20}). We “were dead in your trespasses and sins” ({Ephesians 2:1|2:1}). “But because of His great love for us, God, who is rich in mercy” ({Ephesians 2:4|2:4}), “made us alive with Christ even when we were dead in our trespasses” ({Ephesians 2:5|2:5}). “For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God” ({Ephesians 2:8|2:8}), “not by works, so that no one can boast” ({Ephesians 2:9|2:9}). “For we are God's workmanship, created in Christ Jesus to do good works” ({Ephesians 2:10|2:10})."
+          ]
+        },
+        {
+          "q": "If we were dead (2:1), what could we do to save ourselves? What does that say about how anyone becomes a Christian?",
+          "note": "The dead do nothing. Life comes from God's act: he made us alive. That is why it is grace."
+        },
+        {
+          "q": "The power that raised Jesus is at work “to us who believe” (1:19). What difference should that make on an ordinary day?",
+          "note": "No sin, fear or power is beyond the reach of the power that emptied the tomb. Christians live by that power, not their own."
+        }
+      ],
+      "live": [
+        {
+          "q": "Paul says no one can boast (2:9). Where are you tempted to think you have earned God's favor, or lost it?",
+          "core": true
+        }
+      ],
+      "pray": "Pray Paul's prayer of 1:17–19 for one another, name by name. Thank God that he made you alive with Christ.",
+      "week": "Read 2:11–22 before we meet.",
+      "leader": {
+        "purpose": "That the group knows the greatness of God's power and grace: by grace, through faith, the dead are made alive in Christ.",
+        "firm": "God raised Christ from the dead and seated him far above every power, as head over all things for the church (1:20–22). Without Christ we were dead in sin and by nature children of wrath (2:1–3). God, rich in mercy, made us alive with Christ (2:4–5). Salvation is by grace through faith, the gift of God, not by works, so that no one may boast; and we are created in Christ for good works (2:8–10).",
+        "misread": [
+          "All the churches confess that salvation is by grace, the gift of God (2:8). They explain how faith and works belong together in different ways: Protestants teach that we are justified by faith alone, and that good works follow as its fruit; Catholic and Orthodox teaching holds that grace works through faith, baptism and a life of love, in which the believer cooperates with God, and Catholic teaching adds that nothing before justification, faith or works, merits it. All agree with v. 10: we are saved not by good works but for them.",
+          "“Dead in your trespasses” (2:1) does not mean that people without Christ can do nothing good, or are not responsible. It means they cannot give themselves spiritual life; God must.",
+          "“Seated us with Him in the heavenly realms” (2:6) is already true of believers, who are joined to the risen Christ; its full display is still to come (2:7)."
+        ]
+      }
+    },
+    {
+      "title": "One New Humanity",
+      "ref": "Ephesians 2:11-22",
+      "readings": [
+        ["Ephesians 2:11-22", "Near through the blood of Christ"]
+      ],
+      "recall": "Last time Paul said we are saved by grace through faith. For what were we created in Christ Jesus (2:10)?",
+      "setting": "A stone wall in the Jerusalem temple kept Gentiles out of the inner courts, with signs warning that any Gentile who passed it would die. Paul himself was arrested when he was accused of bringing Trophimus, a Gentile from Ephesus, beyond it.",
+      "start": "Where have you seen a barrier between groups of people come down?",
+      "look": [
+        {
+          "q": "What were the Gentiles before Christ (vv. 11–12)?",
+          "core": true,
+          "note": "Separate from Christ, alienated from the commonwealth of Israel, strangers to the covenants of the promise, without hope and without God in the world."
+        },
+        {
+          "q": "What has Christ done (vv. 13–16)?",
+          "core": true,
+          "chart": ["e-one"],
+          "note": "Brought the far ones near through his blood; become our peace; torn down the dividing wall of hostility; made one new man out of the two; reconciled both to God in one body through the cross."
+        },
+        {
+          "q": "What did Christ come and preach, and to whom (vv. 17–18)?",
+          "note": "Peace, to those far away and to those near. Through him both have access to the Father by one Spirit."
+        },
+        {
+          "q": "What are believing Gentiles now (vv. 19–22)?",
+          "note": "Fellow citizens with the saints and members of God's household, built on the foundation of the apostles and prophets with Christ as the cornerstone: a holy temple where God dwells by his Spirit."
+        }
+      ],
+      "think": [
+        {
+          "q": "“For He Himself is our peace” (v. 14). How does the cross make peace both with God and between people?",
+          "core": true,
+          "note": "Reconciled to God in one body (v. 16), Jew and Gentile are reconciled to each other. Peace with God and peace with one another come together; a church divided by race or class contradicts the cross.",
+          "teach": [
+            "Gentiles were once “without hope and without God in the world” ({Ephesians 2:12|2:12}). “But now in Christ Jesus you who once were far away have been brought near through the blood of Christ” ({Ephesians 2:13|2:13}). “For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility” ({Ephesians 2:14|2:14}). He reconciled both of them to God in one body through the cross ({Ephesians 2:16|2:16}). “Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God's household” ({Ephesians 2:19|2:19})."
+          ]
+        },
+        {
+          "q": "Look at v. 18: through Christ, by one Spirit, to the Father. What does it mean to have “access to the Father”?",
+          "note": "We may come into God's presence as his children, not as strangers. The whole Trinity is at work in it: the Son opens the way, the Spirit brings us, the Father receives us."
+        },
+        {
+          "q": "The church is a temple being built, where God lives by his Spirit (vv. 21–22). What does that say about the church, and about each of us?",
+          "note": "God no longer dwells in a building of stone but in his people together. No one is a spare brick; each believer is being built in."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who are the “far away” people in your life or your church, and how could you treat them as fellow citizens (vv. 13, 19)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that in Christ the far ones are brought near. Pray for unity in your church across every dividing line.",
+      "week": "Read 3:1–21 before we meet.",
+      "leader": {
+        "purpose": "That the group rejoices that Christ has made Jew and Gentile one, and lives out that peace across every human division.",
+        "firm": "Without Christ, people are without hope and without God (2:12). By his blood Christ brings the far near, makes peace, ends the hostility between Jew and Gentile, and reconciles both to God in one body through the cross (2:13–16). Through him all have access to the Father by one Spirit (2:18). The church is God's household and holy temple, built on the apostles and prophets with Christ the cornerstone (2:19–22).",
+        "misread": [
+          "“Abolishing in His flesh the law of commandments and decrees” (2:15) does not mean that God's moral law no longer matters (4:25–5:5; 6:2). Christ ended the law as a wall dividing Jew from Gentile, as in circumcision and the food laws, and fulfilled it.",
+          "Unity in Christ does not erase that Israel was God's people first (2:12, 19). Gentiles are brought into Israel's promises, not the other way round ({Romans 11:17-18}).",
+          "Christians differ on how 2:20 bears on the church today. Catholics and the Orthodox see the apostles' authority carried on in bishops who succeed them; Protestants see the foundation in the apostles' and prophets' teaching, now given in Scripture. All agree that Christ himself is the cornerstone."
+        ]
+      }
+    },
+    {
+      "title": "The Mystery Made Known",
+      "ref": "Ephesians 3:1-21",
+      "readings": [
+        ["Ephesians 3:1-13", "The mystery"],
+        ["Ephesians 3:14-21", "Paul's prayer"]
+      ],
+      "recall": "Last time Paul said Christ is our peace. What did Christ tear down (2:14)?",
+      "setting": "Paul wrote this letter in chains, probably in Rome. In the New Testament a mystery is not a puzzle but a part of God's plan, once hidden and now made known.",
+      "start": "What is the biggest thing you have ever prayed for?",
+      "look": [
+        {
+          "q": "What is the mystery that has now been revealed (vv. 3–6)?",
+          "core": true,
+          "note": "That through the gospel the Gentiles are fellow heirs, fellow members of the body, and fellow partakers of the promise in Christ Jesus."
+        },
+        {
+          "q": "How does Paul see himself and his work (vv. 7–9)?",
+          "note": "As “less than the least of all the saints,” given grace to preach to the Gentiles the unsearchable riches of Christ."
+        },
+        {
+          "q": "What does God make known through the church, and to whom (v. 10)?",
+          "note": "His manifold wisdom, to the rulers and authorities in the heavenly realms."
+        },
+        {
+          "q": "What does Paul ask for the Ephesians (vv. 16–19)?",
+          "core": true,
+          "chart": ["e-love"],
+          "note": "Strength by the Spirit in the inner being; Christ dwelling in their hearts through faith; power to grasp the length and width and height and depth of Christ's love; and to be filled with all the fullness of God."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul prays that they will know a love “that surpasses knowledge” (v. 19). How can we know what is beyond knowing?",
+          "core": true,
+          "note": "We will never reach the end of Christ's love, but we can know it more and more: by the Spirit, through faith, and together with all the saints. It is known by being loved, not only by thinking about it.",
+          "teach": [
+            "Paul tells the mystery made known to him: “through the gospel the Gentiles are fellow heirs, fellow members of the body, and fellow partakers of the promise in Christ Jesus” ({Ephesians 3:6|3:6}). Through the church “the manifold wisdom of God should be made known” ({Ephesians 3:10|3:10}). Then he prays “so that Christ may dwell in your hearts through faith” ({Ephesians 3:17|3:17}), that they may know “this love that surpasses knowledge” ({Ephesians 3:19|3:19}). “Now to Him who is able to do immeasurably more than all we ask or imagine” ({Ephesians 3:20|3:20}), “to Him be the glory in the church and in Christ Jesus throughout all generations” ({Ephesians 3:21|3:21})."
+          ]
+        },
+        {
+          "q": "Why does Paul say “together with all the saints” (v. 18)? What can we not grasp alone?",
+          "note": "The love of Christ is too large for one believer's experience. We learn it from one another, and from the church in every place and time."
+        },
+        {
+          "q": "Paul ends with the God who is “able to do immeasurably more than all we ask or imagine” (v. 20). How should that shape the way we pray?",
+          "note": "Boldly and with expectation, for God's glory, not limited to what seems possible. His power is already at work within us."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom will you pray Paul's prayer (vv. 16–19) for this week?",
+          "core": true
+        }
+      ],
+      "pray": "Kneel, if you can, as Paul did (v. 14), and pray vv. 16–21 for one another.",
+      "week": "Read 4:1–5:2 before we meet.",
+      "leader": {
+        "purpose": "That the group marvels at God's plan to unite all peoples in Christ, and prays to know the love of Christ that surpasses knowledge.",
+        "firm": "God's plan, hidden for ages and now revealed, is that Gentiles are fellow heirs with Israel in Christ (3:6). Through the church God makes his manifold wisdom known (3:10). In Christ, through faith, we may come to God with boldness (3:12). Christ dwells in believers' hearts through faith, and his love is beyond knowing (3:17–19). God is able to do far more than we ask, and the glory is his, in the church and in Christ, forever (3:20–21).",
+        "misread": [
+          "“Mystery” (3:3–6) does not mean a secret for an inner circle. It is God's plan, once hidden and now proclaimed openly to everyone (3:9).",
+          "“That you may be filled with all the fullness of God” (3:19) does not mean that believers become God by nature. The Orthodox speak of theosis, sharing in God's life by grace while remaining creatures ({2 Peter 1:4}); Western Christians more often speak of union with Christ and of sanctification, though Catholic teaching also speaks of sharing in the divine nature ({2 Peter 1:4}). All agree that we are filled by God's gift."
+        ]
+      }
+    },
+    {
+      "title": "Walk Worthy",
+      "ref": "Ephesians 4:1-5:2",
+      "readings": [
+        ["Ephesians 4:1-16", "One body, many gifts"],
+        ["Ephesians 4:17-5:2", "Off with the old, on with the new"]
+      ],
+      "recall": "Last time Paul prayed that we would know Christ's love. What is God able to do (3:20)?",
+      "setting": "Here the letter turns. Chapters 1–3 say what God has done; chapters 4–6 say how to live because of it. To walk is Paul's word for the whole way a person lives.",
+      "start": "What habit, good or bad, has shaped your life the most?",
+      "look": [
+        {
+          "q": "How should believers walk, and what should they keep (4:1–3)?",
+          "core": true,
+          "chart": ["e-worthy"],
+          "note": "Worthy of their calling: with humility, gentleness and patience, bearing with one another in love, diligent to preserve the unity of the Spirit through the bond of peace."
+        },
+        {
+          "q": "List the “ones” in 4:4–6. Why does Paul stress them?",
+          "note": "One body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father of all. The unity the church keeps is the unity God has already made."
+        },
+        {
+          "q": "What gifts did Christ give the church, and what are they for (4:11–13)?",
+          "note": "Apostles, prophets, evangelists, pastors and teachers, to equip the saints for works of ministry and build up the body, until all reach unity in the faith and maturity in Christ."
+        },
+        {
+          "q": "What must believers put off, and what must they put on (4:22–32)?",
+          "core": true,
+          "chart": ["e-newself"],
+          "note": "Put off the old self and its deceitful desires; put on the new self, created to be like God in true righteousness and holiness: truthful speech, anger that does not sin, honest work, words that build up, kindness and forgiveness."
+        }
+      ],
+      "think": [
+        {
+          "q": "Why does Paul ground our forgiving in God's forgiving (4:32–5:2)?",
+          "core": true,
+          "note": "Because we forgive as people who have been forgiven. Christ loved us and gave himself up for us; his love is both the reason for ours and its measure.",
+          "teach": [
+            "Paul urges, “walk in a manner worthy of the calling you have received” ({Ephesians 4:1|4:1}). “There is one body and one Spirit” ({Ephesians 4:4|4:4}); “one Lord, one faith, one baptism” ({Ephesians 4:5|4:5}). Christ gave leaders “to equip the saints for works of ministry and to build up the body of Christ” ({Ephesians 4:12|4:12}). So “put on the new self, created to be like God in true righteousness and holiness” ({Ephesians 4:24|4:24}). “Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you” ({Ephesians 4:32|4:32})."
+          ]
+        },
+        {
+          "q": "Who does the works of ministry, according to 4:11–12? What does that mean for the rest of us?",
+          "note": "The saints: every believer. Leaders equip; the whole body serves. No Christian is a spectator."
+        },
+        {
+          "q": "“Speaking the truth in love” (4:15). Why do we need both?",
+          "note": "Truth without love wounds; love without truth deceives. Christ's body grows when the two are held together."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which thing in 4:25–32 does God want you to put off this week, and what will you put on in its place?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the unity of your church. Confess any bitterness, and forgive as God in Christ forgave you.",
+      "week": "Read 5:3–21 before we meet.",
+      "leader": {
+        "purpose": "That the group walks worthy of its calling: keeping the unity of the Spirit, using Christ's gifts to build up the body, and putting on the new self.",
+        "firm": "Believers are to live worthy of their calling, in humility, patience and love, keeping the unity of the Spirit (4:1–3). There is one body, one Spirit, one Lord, one faith, one baptism, one God and Father of all (4:4–6). The ascended Christ gives the church its ministers to equip all the saints for ministry (4:7–12). Believers put off the old self and put on the new, created like God in righteousness and holiness (4:22–24), and forgive as God in Christ forgave them (4:32–5:2).",
+        "misread": [
+          "Christians differ on 4:11. Many hold that apostles and prophets in the first sense laid the church's foundation (2:20) and do not continue; Catholics and the Orthodox see the apostolic ministry carried on in bishops; Pentecostal and charismatic Christians expect apostles and prophets today. All agree that Christ gives his church its ministers, to build up the whole body.",
+          "“Be angry, yet do not sin” (4:26) neither makes all anger sin nor all anger right. It warns against holding on to anger, which gives the devil a foothold (4:27).",
+          "“One baptism” (4:5): Christians differ on whom to baptize and how, but the historic churches agree that baptism is one, and is not repeated."
+        ]
+      }
+    },
+    {
+      "title": "Walk in the Light",
+      "ref": "Ephesians 5:3-21",
+      "readings": [
+        ["Ephesians 5:3-14", "Children of light"],
+        ["Ephesians 5:15-21", "Filled with the Spirit"]
+      ],
+      "recall": "Last time Paul told us to put on the new self. How are we to forgive one another (4:32)?",
+      "setting": "In Ephesus, sexual immorality was part of some temple worship and ordinary in the city's life. Drunkenness belonged to the feasts of Dionysus, the god of wine.",
+      "start": "What is something that looks different once you see it in daylight?",
+      "look": [
+        {
+          "q": "What must not be found among the saints, and why (5:3–6)?",
+          "core": true,
+          "note": "Not even a hint of sexual immorality, impurity or greed; nor obscenity and crude joking. No immoral, impure or greedy person has any inheritance in the kingdom, and God's wrath comes because of such things."
+        },
+        {
+          "q": "What were believers once, and what are they now (5:8–10)?",
+          "core": true,
+          "chart": ["e-light"],
+          "note": "Once darkness, now light in the Lord. They walk as children of light, whose fruit is goodness, righteousness and truth."
+        },
+        {
+          "q": "What should we do with the deeds of darkness (5:11–14)?",
+          "note": "Have no fellowship with them, but expose them; what the light exposes becomes visible. “Wake up, O sleeper.”"
+        },
+        {
+          "q": "What does Paul set against getting drunk (5:18–21)?",
+          "note": "Being filled with the Spirit, shown in singing to one another and to the Lord, giving thanks always, and submitting to one another out of reverence for Christ."
+        }
+      ],
+      "think": [
+        {
+          "q": "Why does Paul set being drunk on wine beside being filled with the Spirit (v. 18)?",
+          "core": true,
+          "note": "Both mean being under an influence. Wine leads to recklessness; the Spirit leads to praise, thanks and humble service. Christians are to live under the Spirit's control.",
+          "teach": [
+            "Among God's people “there must not be even a hint of sexual immorality, or of any kind of impurity, or of greed” ({Ephesians 5:3|5:3}). “For you were once darkness, but now you are light in the Lord. Walk as children of light” ({Ephesians 5:8|5:8}). “Pay careful attention, then, to how you walk” ({Ephesians 5:15|5:15}). “Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit” ({Ephesians 5:18|5:18}), always “giving thanks to God the Father for everything” ({Ephesians 5:20|5:20})."
+          ]
+        },
+        {
+          "q": "Paul calls the greedy person an idolater (5:5). Why?",
+          "note": "Greed puts something in God's place: what we must have becomes what we serve. Sexual sin does the same; both trade God for desire."
+        },
+        {
+          "q": "Why is thanksgiving the alternative to crude joking (5:4), and a mark of the Spirit (5:20)?",
+          "note": "Thanksgiving treats people and pleasures as gifts from God, not as things to use. A thankful heart is hard to pull into impurity."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need to walk as a child of light: in what you watch, say, buy or hide (5:8–12)?",
+          "core": true
+        }
+      ],
+      "pray": "Sing or read a psalm together (5:19). Ask the Spirit to fill each of you, and give thanks for everything.",
+      "week": "Read 5:22–6:9 before we meet.",
+      "leader": {
+        "purpose": "That the group walks as children of light, free from impurity and greed, and lives filled with the Spirit in thankful worship.",
+        "firm": "Sexual immorality, impurity and greed have no place among God's people, and those who live in them have no inheritance in God's kingdom (5:3–5). Believers, once darkness, are light in the Lord and walk in goodness, righteousness and truth (5:8–9). They expose the deeds of darkness (5:11). They are not to be drunk, but filled with the Spirit: worshiping, giving thanks, and submitting to one another in reverence for Christ (5:18–21).",
+        "misread": [
+          "5:5 does not mean that anyone who has ever sinned in these ways is shut out. Paul speaks of those who go on living in them unrepentant; some of the Corinthians had done such things, and were washed and justified ({1 Corinthians 6:9-11}).",
+          "Paul does not forbid wine ({John 2:1-11}; {1 Timothy 5:23}); he forbids drunkenness. Some Christians abstain altogether, for their own sake or for others'; both are within the faith.",
+          "“Be filled with the Spirit” (5:18) is understood differently: some look for a distinct experience after conversion; others see a daily yielding to the Spirit whom every believer already has. All agree that it is a command for every Christian, and that its marks are worship, thanks and humble service (5:19–21)."
+        ]
+      }
+    },
+    {
+      "title": "Christ in the Household",
+      "ref": "Ephesians 5:22-6:9",
+      "readings": [
+        ["Ephesians 5:22-33", "Wives and husbands"],
+        ["Ephesians 6:1-9", "Children and fathers, servants and masters"]
+      ],
+      "recall": "Last time Paul said to be filled with the Spirit. How should believers treat one another (5:21)?",
+      "setting": "Greek and Roman writers taught rules for the household, addressed to its head. Paul speaks to every member directly: wives, husbands, children, fathers, slaves and masters, and sets each one under the same Lord. Many people in a city like Ephesus were slaves.",
+      "start": "Who taught you the most about love by how they treated their family?",
+      "look": [
+        {
+          "q": "What does Paul say to wives and to husbands (5:22–25, 28, 33)?",
+          "core": true,
+          "note": "Wives, submit to your husbands as to the Lord, and respect them. Husbands, love your wives just as Christ loved the church and gave himself up for her, and as your own bodies."
+        },
+        {
+          "q": "What did Christ do for the church, and why (5:25–27)?",
+          "note": "He gave himself up for her, to sanctify and cleanse her and to present her to himself glorious and holy, without stain or wrinkle."
+        },
+        {
+          "q": "What does Paul say to children and to fathers (6:1–4)?",
+          "note": "Children, obey your parents in the Lord and honor them; it is the first commandment with a promise. Fathers, do not provoke your children to wrath, but bring them up in the discipline and instruction of the Lord."
+        },
+        {
+          "q": "What does Paul say to slaves and to masters, and whom do both serve (6:5–9)?",
+          "core": true,
+          "note": "Slaves are to serve sincerely, as they would serve Christ. Masters are to give up threats, knowing that their Master and the slaves' Master is the same, in heaven, and that he shows no favoritism."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul says marriage speaks of Christ and the church (5:31–32). What does that teach about what marriage is for?",
+          "core": true,
+          "note": "Marriage, given from the beginning as a man and a woman becoming one flesh, is meant to show Christ's self-giving love and the church's glad response to it. Each spouse's calling is shaped by Christ: the husband's love by the cross, the wife's respect by the church's trust in its Lord.",
+          "teach": [
+            "Paul writes, “Submit to one another out of reverence for Christ” ({Ephesians 5:21|5:21}). “Wives, submit to your husbands as to the Lord” ({Ephesians 5:22|5:22}). “Husbands, love your wives, just as Christ loved the church and gave Himself up for her” ({Ephesians 5:25|5:25}). Quoting Genesis, he says “the two will become one flesh” ({Ephesians 5:31|5:31}), and adds, “This mystery is profound, but I am speaking about Christ and the church” ({Ephesians 5:32|5:32}). Children and fathers, slaves and masters all serve the same Lord, and “there is no favoritism with Him” ({Ephesians 6:9|6:9})."
+          ]
+        },
+        {
+          "q": "Read 5:25 again. How far does a husband's love have to go? Why is this command so demanding?",
+          "note": "As far as Christ's: to giving himself up. Headship in Christ is never control for one's own sake; it is laying down one's life for the other's good."
+        },
+        {
+          "q": "Paul tells slaves and masters alike that they serve one Master in heaven (6:9). How does that change the way we work and lead today?",
+          "note": "We work sincerely, as to the Lord, whether or not anyone is watching. Those with authority give up threats and remember that they answer to God, who shows no favoritism."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which relationship at home or at work does God want you to treat “as to the Lord” this week (6:7)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the marriages and families in your group and church, and for those who live alone. Pray for your places of work.",
+      "week": "Read 6:10–24 before we meet.",
+      "leader": {
+        "purpose": "That the group sees each relationship of home and work reshaped by Christ: marriage showing Christ and the church, and families and workers serving one Lord.",
+        "firm": "Believers submit to one another in reverence for Christ (5:21). Wives are to submit to their husbands as to the Lord; husbands are to love their wives as Christ loved the church and gave himself up for her (5:22–25). Marriage joins a man and a woman as one flesh and speaks of Christ and the church (5:31–32). Children obey and honor their parents; fathers raise them in the Lord without provoking them (6:1–4). Servants and masters alike answer to one Lord, who shows no favoritism (6:5–9).",
+        "misread": [
+          "Christians read 5:21–33 in different ways. The Orthodox, much Catholic teaching and many Protestants (often called complementarians) hold that the husband has a real headship in the home, to be exercised as Christ's self-giving love and never as rule for his own sake; Catholic teaching since John Paul II has also stressed the mutual submission of v. 21. Other Protestants (often called egalitarians) read v. 21 as governing all that follows: mutual submission, without a lasting headship. All agree that nothing here permits harshness, control or abuse; a husband who harms his wife defies this passage.",
+          "Catholics and the Orthodox hold marriage to be a sacrament, and point to v. 32, where the Latin Bible says ‘sacramentum’ for mystery. Most Protestants honor marriage as a holy covenant ordained by God, but not a sacrament. All hold that God made it the lifelong union of a man and a woman (5:31; {Genesis 2:24}).",
+          "Paul does not commend slavery. He tells slaves and masters how to live as Christians within it, sets both under one Master (6:9), and elsewhere tells a slave who can gain his freedom to take it ({1 Corinthians 7:21}, as most read it). Christians drew on this teaching in the long struggle to end slavery, though others shamefully used these verses to defend it."
+        ]
+      }
+    },
+    {
+      "title": "The Armor of God",
+      "ref": "Ephesians 6:10-24",
+      "readings": [
+        ["Ephesians 6:10-20", "Stand"],
+        ["Ephesians 6:21-24", "Farewell"]
+      ],
+      "recall": "Last time Paul spoke to every member of the household. Whom do slaves and masters both serve (6:9)?",
+      "setting": "Paul wrote in chains (6:20), most likely guarded by a Roman soldier, and could see a soldier's armor up close. Isaiah had pictured God himself putting on righteousness as a breastplate and salvation as a helmet.",
+      "start": "What do you rely on when you feel under attack?",
+      "look": [
+        {
+          "q": "Who is our real enemy, according to vv. 11–12?",
+          "core": true,
+          "note": "Not flesh and blood, but the devil and his schemes: the rulers, authorities and spiritual forces of evil in the heavenly realms."
+        },
+        {
+          "q": "What is each piece of the armor, and what does it stand for (vv. 14–17)?",
+          "core": true,
+          "chart": ["e-armor"],
+          "note": "The belt of truth, the breastplate of righteousness, feet fitted with the readiness of the gospel of peace, the shield of faith, the helmet of salvation, and the sword of the Spirit, which is the word of God."
+        },
+        {
+          "q": "What does Paul ask the Ephesians to pray, for all the saints and for himself (vv. 18–20)?",
+          "note": "Prayer in the Spirit at all times, with perseverance, for all the saints; and for Paul, an ambassador in chains, that he may make known the mystery of the gospel boldly."
+        },
+        {
+          "q": "Who is Tychicus, and why is Paul sending him (vv. 21–22)?",
+          "note": "A beloved brother and faithful servant in the Lord, sent to tell them Paul's news and to encourage their hearts."
+        }
+      ],
+      "think": [
+        {
+          "q": "Again and again Paul says to stand (vv. 11, 13, 14). Why stand, rather than attack?",
+          "core": true,
+          "note": "Christ has already triumphed over every power (1:20–22). The Christian's battle is to hold the ground he has won: to keep trusting, obeying and praying when the day of evil comes.",
+          "teach": [
+            "“Finally, be strong in the Lord and in His mighty power” ({Ephesians 6:10|6:10}). “Put on the full armor of God, so that you can make your stand against the devil's schemes” ({Ephesians 6:11|6:11}). “For our struggle is not against flesh and blood” ({Ephesians 6:12|6:12}). Take up “the shield of faith, with which you can extinguish all the flaming arrows of the evil one” ({Ephesians 6:16|6:16}), and “the sword of the Spirit, which is the word of God” ({Ephesians 6:17|6:17}). “Pray in the Spirit at all times” ({Ephesians 6:18|6:18})."
+          ]
+        },
+        {
+          "q": "Isaiah saw God himself wear the breastplate and the helmet ({Isaiah 59:17}). What does it mean that this is “the full armor of God” (v. 11)?",
+          "note": "It is God's own strength, given to us in Christ: his truth, his righteousness, his salvation. We do not fight in our own power."
+        },
+        {
+          "q": "Why does Paul end the armor with prayer (v. 18)?",
+          "note": "The armor is put on and used in dependence on God. Prayer keeps the soldier in touch with his commander, and it is how believers fight for one another."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you under attack right now? Which piece of the armor do you most need to take up (vv. 14–17)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray in the Spirit for all the saints, and for those who preach the gospel, that they may speak boldly (6:18–20).",
+      "week": "The study is finished. This week, read the whole letter in one sitting.",
+      "leader": {
+        "purpose": "That the group stands firm in the Lord's strength against the devil's schemes, clothed in God's armor and praying at all times.",
+        "firm": "Believers are strong in the Lord and his power, not their own (6:10). Their real enemy is the devil and the spiritual forces of evil (6:11–12). God gives his armor: truth, righteousness, the gospel of peace, faith, salvation, and his word (6:13–17). Believers pray at all times in the Spirit for all the saints and for the spread of the gospel (6:18–20).",
+        "misread": [
+          "“Our struggle is not against flesh and blood” (6:12) does not mean that people are not responsible for their sins, or that every trouble is a demon. Scripture takes the devil seriously without putting him at the center; Christ has already won (1:21; {Colossians 2:15}).",
+          "The armor is not a formula to recite. It is the gospel lived: truth, righteousness, faith, the word of God and prayer."
+        ]
+      }
+    }
+  ]
+}
