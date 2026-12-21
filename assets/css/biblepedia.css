@@ -2331,6 +2331,8 @@ a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { tex
   border: 1px solid var(--color-border, #ccc); font-size: .8rem; margin-right: .15rem; }
 .bp-life__card.is-p6 .bp-life__n { background: var(--dg-evil); color: #fff; border-color: transparent; }
 .bp-life__card.is-p7 .bp-life__n { background: var(--dg-right); color: #fff; border-color: transparent; }
+[data-theme="dark"] .bp-life__card.is-p6 .bp-life__n, [data-theme="dark"] .bp-life__card.is-p7 .bp-life__n { color: #111; }
+[data-theme="dark"] .bp-dg-life-phase.is-p6 .bp-dg-life-plabel, [data-theme="dark"] .bp-dg-life-phase.is-p7 .bp-dg-life-plabel { fill: #111 !important; }
 .bp-life__when { margin: 0 0 .35rem; font-size: .8rem; color: var(--color-text-muted, var(--color-muted, #666)); }
 .bp-life__card ul { margin: 0; padding-left: 1.1rem; font-size: .88rem; line-height: 1.45; }
 .bp-life__card li + li { margin-top: .2rem; }
