@@ -307,6 +307,10 @@ import Base from '../../layouts/Base.astro';
 <Fragment slot="after-scripts">
 <!-- Status dots + devotional/memory tracker wiring --><script type="module" is:inline="">
   import { getToday, markDone, isDone, isAuto, onUpdate } from '../assets/js/tracker.js';
+  import * as BSWPlans from '../assets/js/plans-state.js';
+  /* The Plans tab below is a classic script; it waits for this event before drawing. */
+  window.BSWPlans = BSWPlans;
+  window.dispatchEvent(new CustomEvent('bsw-plans-ready'));
 
   var DOT_COLORS = {
     reading:    '#5c3d1e',
@@ -534,17 +538,12 @@ import Base from '../../layouts/Base.astro';
     var READ_URL   = '../read/';
     var PLAN_IDS   = ['bible-in-a-year','bible-in-a-year-chronological','mcheyne','nt-90-days','psalms-proverbs','gospels-30-days','heidelberg-weekly','wsc-quarterly'];
 
-    function getState()   { try { return JSON.parse(localStorage.getItem(PLANS_KEY)||'{}'); } catch(e) { return {}; } }
-    function saveState(s) { localStorage.setItem(PLANS_KEY, JSON.stringify(s)); }
-    function todayStr()   { return new Date().toISOString().slice(0,10); }
+    /* Plan state lives in assets/js/plans-state.js (window.BSWPlans), shared with Today. */
+    function PS()         { return window.BSWPlans; }
+    function getState()   { return PS().getState(); }
     function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
-    function dayNum(state) {
-      if (!state||!state.startDate) return 1;
-      var start=new Date(state.startDate+'T00:00:00'), today=new Date();
-      today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
-      return Math.floor((today-start)/86400000)+1;
-    }
+    function dayNum(state, plan) { return PS().dayNum(state, null, plan); }
     function passageUrl(p) { return READ_URL+'?ref='+encodeURIComponent(p); }
 
     /* Plan JSON is cached after the first fetch so toggling a day re-renders from
@@ -567,12 +566,8 @@ import Base from '../../layouts/Base.astro';
     //   the same shape to decide whether the reading discipline is done for a given date.
     //   Storing the completion DATE (not just true) keeps that mapping auditable.
     function setDayDone(planId, dayNum, done) {
-      var s = getState();
-      if (!s[planId]) return;
-      if (!s[planId].completed) s[planId].completed = {};
-      if (done) s[planId].completed[dayNum] = todayStr();
-      else delete s[planId].completed[dayNum];
-      saveState(s);
+      if (!getState()[planId]) return;
+      PS().setDayDone(planId, dayNum, done);
       rerenderPlans();
     }
 
@@ -581,17 +576,12 @@ import Base from '../../layouts/Base.astro';
     }
 
     /* Day numbers that are in the past (or today) and still unmarked. */
-    function missedDays(plan, enrollment) {
-      var dn = Math.min(dayNum(enrollment), plan.total_days), out = [];
-      for (var i = 1; i < dn; i++) if (!isDayDone(enrollment, i)) out.push(i);
-      return out;
-    }
+    function missedDays(plan, enrollment) { return PS().missedDays(plan, enrollment); }
 
     /* The calendar date a given plan day falls on — lets the catch-up list say *when*. */
-    function dayDateLabel(enrollment, dn) {
+    function dayDateLabel(enrollment, dn, plan) {
       if (!enrollment || !enrollment.startDate) return '';
-      var d = new Date(enrollment.startDate + 'T00:00:00');
-      d.setDate(d.getDate() + dn - 1);
+      var d = new Date(PS().dateOfDay(enrollment, dn, plan) + 'T00:00:00');
       return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
     }
 
@@ -646,18 +636,27 @@ import Base from '../../layouts/Base.astro';
 
     function renderTodaySection(plan,enrollment) {
       var div=document.createElement('div'); div.className='plan-today';
-      var dn=dayNum(enrollment);
-      if (dn<1||dn>plan.total_days){
+      var dn=dayNum(enrollment,plan), missedNow=missedDays(plan,enrollment);
+      var startDt=new Date(enrollment.startDate+'T00:00:00');
+      if (dn<1){
+        div.innerHTML='<div class="plan-today__label">Begins '+esc(startDt.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}))+'</div>';
+        return div;
+      }
+      if (dn>plan.total_days&&!missedNow.length){
         div.innerHTML='<div class="plan-today__label">Plan complete!</div><p class="plan-today__complete-msg">You\'ve finished '+esc(plan.title)+'. 🎉</p>';
         return div;
       }
-      var day=plan.days[dn-1], done=!!(enrollment.completed&&enrollment.completed[dn]);
       var daysCompleted=Object.keys(enrollment.completed||{}).length;
-      var startDt=new Date(enrollment.startDate+'T00:00:00'), finishDt=new Date(startDt.getTime());
-      finishDt.setDate(finishDt.getDate()+plan.total_days-1);
+      var finishDt=new Date(PS().dateOfDay(enrollment,plan.total_days,plan)+'T00:00:00');
       var finishStr=finishDt.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
-      div.innerHTML='<div class="plan-today__label">Today\'s Reading — Day '+dn+' of '+plan.total_days+'</div>'+
-        '<div class="plan-today__progress">'+progressBar(dn,plan.total_days)+' '+daysCompleted+' of '+plan.total_days+' days done &nbsp;·&nbsp; '+Math.round(dn/plan.total_days*100)+'% &nbsp;·&nbsp; Finish by '+finishStr+'</div>';
+      var progHtml='<div class="plan-today__progress">'+progressBar(daysCompleted,plan.total_days)+' '+daysCompleted+' of '+plan.total_days+' days done &nbsp;·&nbsp; '+Math.round(daysCompleted/plan.total_days*100)+'% &nbsp;·&nbsp; Finish by '+finishStr+'</div>';
+      if (dn>plan.total_days){
+        div.innerHTML='<div class="plan-today__label">The schedule has ended — '+missedNow.length+' '+(missedNow.length===1?'day':'days')+' still unread</div>'+progHtml;
+        appendCatchUp(div,plan,enrollment);
+        return div;
+      }
+      var day=plan.days[dn-1], done=!!(enrollment.completed&&enrollment.completed[dn]);
+      div.innerHTML='<div class="plan-today__label">Today\'s Reading — Day '+dn+' of '+plan.total_days+'</div>'+progHtml;
       var passDiv=document.createElement('div'); passDiv.className='plan-today__passages';
       if (day.passages&&day.passages.length) {
         day.passages.forEach(function(p){
@@ -684,9 +683,34 @@ import Base from '../../layouts/Base.astro';
         doneDiv.appendChild(cta);
       }
       div.appendChild(doneDiv);
+      appendCatchUp(div,plan,enrollment);
+      return div;
+    }
+
+    /* Catch-up readings due today under the chosen pace, the ways back on pace
+       (plans-state.js catchUpOptions, shared with Today), then the full missed list. */
+    function appendCatchUp(div,plan,enrollment){
+      PS().catchUpToday(plan,enrollment).forEach(function(cd){
+        var cdDay=plan.days[cd-1]; if(!cdDay) return;
+        var item=document.createElement('div'); item.className='plan-today__catchup-item';
+        var lab=document.createElement('div'); lab.className='plan-today__label';
+        lab.textContent='Catch-up — '+(cdDay.label||('Day '+cd))+' ('+dayDateLabel(enrollment,cd,plan)+')';
+        item.appendChild(lab);
+        var pd=document.createElement('div'); pd.className='plan-today__passages';
+        (cdDay.passages||[]).forEach(function(p){
+          var a=document.createElement('a'); a.className='plan-today__passage'; a.href=passageUrl(p); a.textContent=p; pd.appendChild(a);
+        });
+        item.appendChild(pd);
+        var b=document.createElement('button'); b.type='button'; b.className='plan-btn plan-today__mark';
+        b.textContent='Mark '+(cdDay.label||('Day '+cd))+' complete';
+        b.addEventListener('click',function(){ setDayDone(plan.id,cd,true); });
+        item.appendChild(b);
+        div.appendChild(item);
+      });
+      var opts=PS().catchUpOptions(plan,enrollment,rerenderPlans);
+      if (opts) div.appendChild(opts);
       var catchUp=renderCatchUp(plan,enrollment);
       if (catchUp) div.appendChild(catchUp);
-      return div;
     }
 
     // INTENT: Missing a few days is the normal failure mode of a year-long plan, and the
@@ -732,7 +756,7 @@ import Base from '../../layouts/Base.astro';
 
         var meta=document.createElement('span'); meta.className='plan-catchup__day';
         meta.textContent=(day.label||('Day '+dn));
-        var when=dayDateLabel(enrollment,dn);
+        var when=dayDateLabel(enrollment,dn,plan);
         if (when){ var w=document.createElement('span'); w.className='plan-catchup__date'; w.textContent=when; meta.appendChild(w); }
 
         var pass=document.createElement('span'); pass.className='plan-catchup__passages';
@@ -764,7 +788,7 @@ import Base from '../../layouts/Base.astro';
     //   ahead — can be marked or unmarked. This is the "select the date" path: the schedule
     //   itself is the date picker. Preview mode (not enrolled) stays read-only.
     function buildCalendar(cal,plan,enrollment) {
-      var today=dayNum(enrollment||{}),comp=(enrollment&&enrollment.completed)||{};
+      var today=dayNum(enrollment||{},plan),comp=(enrollment&&enrollment.completed)||{};
       var show=enrollment?plan.days:plan.days.slice(0,14);
       show.forEach(function(day){
         var dn=day.day,isToday=enrollment&&dn===today,isDone=!!comp[dn];
@@ -795,8 +819,8 @@ import Base from '../../layouts/Base.astro';
         '<span style="display:block;height:100%;width:'+pct+'%;background:var(--color-primary);border-radius:3px;"></span></span>';
     }
 
-    function enrollPlan(plan){var s=getState();s[plan.id]={startDate:todayStr(),completed:{}};saveState(s);loadAndRenderPlans();}
-    function unenrollPlan(id){if(!confirm('Remove this reading plan and all progress?'))return;var s=getState();delete s[id];saveState(s);loadAndRenderPlans();}
+    function enrollPlan(plan){PS().startPlan(plan.id);loadAndRenderPlans();}
+    function unenrollPlan(id){if(!confirm('Remove this reading plan and all progress?'))return;PS().stopPlan(id);loadAndRenderPlans();}
 
     function loadAndRenderPlans() {
       var listEl=document.getElementById('plans-list');
@@ -811,7 +835,13 @@ import Base from '../../layouts/Base.astro';
       });
     }
 
-    function initPlans() { loadAndRenderPlans(); }
+    function initPlans() {
+      if (window.BSWPlans) loadAndRenderPlans();
+      else window.addEventListener('bsw-plans-ready', loadAndRenderPlans, { once: true });
+    }
+    window.addEventListener('storage', function (e) {
+      if (e.key === PLANS_KEY && _planCache && window.BSWPlans) rerenderPlans();
+    });
 
     /* ══════════════════════════ DEVOTIONALS ════════════════════════════════ */
     var DEVOT_BASE = '../data/devotionals/';

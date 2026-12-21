@@ -10,6 +10,13 @@ import { wireRefLinks } from './wire.js';
 import { initHistoryWidget, _shareVerseAsImage } from './modal.js';
 import { markDone } from './tracker.js';
 import {
+  getState as _plansState, isStarted as _planStarted, startedIds as _planStartedIds,
+  startPlan as _planStart, setStartDate as _planSetStart, setDayDone as _planSetDayDone,
+  dayNum as _planDayNum, dateOfDay as _planDateOfDay, isDayDone as _planIsDayDone,
+  completedCount as _planCompleted, missedDays as _planMissed, catchUpToday as _planCatchUpToday,
+  catchUpOptions as _planCatchUpOptions, localToday as _planToday
+} from './plans-state.js';
+import {
   MEMORY_KEY, MEMORY_MODE_KEY,
   _memGet, _memSet, _memHas, _memAdd, _memRemove, _memTodayStr,
   _memIsDue, _memApplyScore, _memDaysUntil, _memAllTags,
@@ -26,15 +33,13 @@ var DAILY_VOTD_URL      = _resolve('../../data/votd/verses.json');
 var DAILY_CALENDAR_BASE = _resolve('../../read/');
 var DAILY_DEVOT_BASE    = _resolve('../../data/devotionals');
 
-var DAILY_AUTO_PLANS = ['bible-in-a-year', 'bible-in-a-year-chronological'];
-
 var DAILY_PLAN_META = [
-  { id: 'bible-in-a-year',               title: 'Bible in a Year',               days: 365 },
-  { id: 'bible-in-a-year-chronological', title: 'Bible in a Year — Chronological', days: 365 },
-  { id: 'mcheyne',                        title: "M'Cheyne",                       days: 365 },
-  { id: 'nt-90-days',                     title: 'NT in 90 Days',                  days: 90  },
-  { id: 'psalms-proverbs',               title: 'Psalms & Proverbs',              days: 31  },
-  { id: 'gospels-30-days',               title: 'Gospels in 30 Days',             days: 30  }
+  { id: 'bible-in-a-year',               title: 'Bible in a Year',               days: 365, desc: 'The whole Bible in a year, Old and New Testament each day.' },
+  { id: 'bible-in-a-year-chronological', title: 'Bible in a Year — Chronological', days: 365, desc: 'The whole Bible in a year, in the order the events happened.' },
+  { id: 'mcheyne',                        title: "M'Cheyne",                       days: 365, desc: 'Four chapters a day: the Old Testament once, the New Testament and Psalms twice.' },
+  { id: 'nt-90-days',                     title: 'NT in 90 Days',                  days: 90,  desc: 'Matthew to Revelation in three months.' },
+  { id: 'psalms-proverbs',               title: 'Psalms & Proverbs',              days: 31,  desc: 'Five psalms and one chapter of Proverbs a day for a month.' },
+  { id: 'gospels-30-days',               title: 'Gospels in 30 Days',             days: 30,  desc: 'Matthew, Mark, Luke and John in a month.' }
 ];
 
 // Catechism plans removed from home page selector; migrate any saved choice
@@ -140,17 +145,6 @@ function _dailyPeriod() {
   return new Date().getHours() < 12 ? 'morning' : 'evening';
 }
 
-function _dailyDayNum(planId, startDateStr) {
-  if (DAILY_AUTO_PLANS.indexOf(planId) !== -1) {
-    return _dailyDayOfYear();
-  }
-  if (!startDateStr) return 1;
-  var start = new Date(startDateStr + 'T00:00:00');
-  var today = new Date();
-  today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-  return Math.max(1, Math.floor((today - start) / 86400000) + 1);
-}
-
 function _dailyPassageUrl(passage) {
   return DAILY_CALENDAR_BASE + '?ref=' + encodeURIComponent(passage);
 }
@@ -162,11 +156,10 @@ function _dailyReadAllUrl(passages) {
 // ── initDailyPage ─────────────────────────────────────────────────────────────
 // INTENT: Bootstrap the full daily reading page (daily.html) — reads DAILY_PLAN_KEY
 //   and DAILY_DEVOT_KEY from localStorage to restore the user's last plan and
-//   devotional selection, reads bsw_daily_start_{pid} to compute today's day
-//   number, and renders greeting, plan passages, VOTD, and devotional sections.
+//   devotional selection, takes the plan state from plans-state.js, and renders greeting, plan passages, VOTD, and devotional sections.
 // CHANGE? Depends on localStorage keys: DAILY_PLAN_KEY, DAILY_DEVOT_KEY,
-//   `bsw_daily_start_${planId}`, STREAK_KEY. If any key name changes, also update
-//   the corresponding getters/setters and the plan-reset logic in _dailyRenderPlan.
+//   bsw_plans (through plans-state.js), STREAK_KEY. If any key name changes, also update
+//   the corresponding getters/setters.
 // VERIFY: Open /daily/, switch reading plan via the select — passages update and
 //   the selection persists after a hard reload.
 export function initDailyPage() {
@@ -188,18 +181,26 @@ export function initDailyPage() {
     dateEl.textContent = days[now.getDay()] + ' • ' + months[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
   }
 
-  var savedPlan = localStorage.getItem(DAILY_PLAN_KEY) || 'bible-in-a-year';
-  if (_CATECHISM_PLAN_IDS.indexOf(savedPlan) !== -1) {
-    savedPlan = 'bible-in-a-year';
-    localStorage.setItem(DAILY_PLAN_KEY, savedPlan);
-  }
+  // A plan shows here only once it has been started (Day 1 = the day Start was pressed).
+  // The saved choice wins when it is started; otherwise the first started plan; otherwise
+  // nothing, and the card offers the plans to choose from.
+  var savedPlan = localStorage.getItem(DAILY_PLAN_KEY) || '';
+  if (_CATECHISM_PLAN_IDS.indexOf(savedPlan) !== -1) savedPlan = '';
+  var startedToday = _planStartedIds().filter(_dailyIsTodayPlan);
+  if (startedToday.indexOf(savedPlan) === -1) savedPlan = startedToday[0] || '';
+  if (savedPlan) localStorage.setItem(DAILY_PLAN_KEY, savedPlan);
+  else localStorage.removeItem(DAILY_PLAN_KEY);
+  var blank = document.createElement('option');
+  blank.value = '';
+  blank.textContent = 'Choose a plan…';
+  planSelect.appendChild(blank);
   DAILY_PLAN_META.forEach(function (pm) {
     var opt = document.createElement('option');
     opt.value = pm.id;
     opt.textContent = pm.title;
-    if (pm.id === savedPlan) opt.selected = true;
     planSelect.appendChild(opt);
   });
+  planSelect.value = savedPlan;
 
   // HP-D: devot source chips
   var defaultDevot = period === 'morning' ? 'spurgeon-morning' : 'spurgeon-evening';
@@ -223,21 +224,23 @@ export function initDailyPage() {
 
   planSelect.addEventListener('change', function () {
     var pid = planSelect.value;
-    localStorage.setItem(DAILY_PLAN_KEY, pid);
+    if (pid) localStorage.setItem(DAILY_PLAN_KEY, pid);
+    else localStorage.removeItem(DAILY_PLAN_KEY);
     _dailyRenderPlan(pid);
   });
 
-  var datepicker = document.getElementById('daily-plan-datepicker');
   var dateInput  = document.getElementById('daily-start-date');
   if (dateInput) {
     dateInput.addEventListener('change', function () {
       var pid = planSelect.value;
-      if (dateInput.value) {
-        localStorage.setItem('bsw_daily_start_' + pid, dateInput.value);
-      }
+      if (pid && dateInput.value) _planSetStart(pid, dateInput.value);
       _dailyRenderPlan(pid);
     });
   }
+  // Another tab (or the Discipline page in this one) changed a plan: redraw.
+  window.addEventListener('storage', function (e) {
+    if (e.key === 'bsw_plans') _dailyRenderPlan(planSelect.value);
+  });
 
   _dailyRenderPlan(savedPlan);
   _dailyRenderVOTD();
@@ -246,112 +249,179 @@ export function initDailyPage() {
   initHistoryWidget();
 }
 
-// INTENT: Fetch today's passages for planId and render them into #daily-plan-content,
-//   computing today's day number from the plan start date in localStorage. Also
-//   wires the "Mark as read" button which updates bsw_plans and re-renders to
-//   refresh the streak badge.
+function _dailyIsTodayPlan(id) {
+  return DAILY_PLAN_META.some(function (p) { return p.id === id; });
+}
+
+// Option labels carry a tick for every started plan, so the menu shows at a glance
+// which plans are running.
+function _dailySyncPlanOptions(planId) {
+  var sel = document.getElementById('daily-plan-select');
+  if (!sel) return;
+  var st = _plansState();
+  Array.prototype.forEach.call(sel.options, function (opt) {
+    var meta = DAILY_PLAN_META.find(function (p) { return p.id === opt.value; });
+    if (meta) opt.textContent = meta.title + (_planStarted(st[meta.id]) ? ' ✓' : '');
+  });
+  if (sel.value !== (planId || '')) sel.value = planId || '';
+}
+
+function _dailyChoose(planId) {
+  var sel = document.getElementById('daily-plan-select');
+  if (sel) sel.value = planId;
+  localStorage.setItem(DAILY_PLAN_KEY, planId);
+  _dailyRenderPlan(planId);
+}
+
+function _dailyPassageChips(passages) {
+  var html = '<div class="daily-passages">';
+  passages.forEach(function (p) {
+    html += '<a class="daily-passage-chip" href="' + escHtml(_dailyPassageUrl(p)) + '">' + escHtml(p) + '</a>';
+  });
+  return html + '</div>';
+}
+
+function _dailyFmtDate(s, withYear) {
+  var o = { month: 'short', day: 'numeric' };
+  if (withYear) o.year = 'numeric';
+  return new Date(s + 'T00:00:00').toLocaleDateString(undefined, o);
+}
+
+// No plan chosen: list the plans, each with its own Start button.
+function _dailyRenderChooser(contentEl) {
+  var html = '<p class="daily-plan-choose-intro">Choose a reading plan. Day 1 is the day you press Start.</p>' +
+    '<ul class="daily-plan-choices">';
+  DAILY_PLAN_META.forEach(function (pm) {
+    html += '<li class="daily-plan-choice">' +
+      '<div class="daily-plan-choice__text"><span class="daily-plan-choice__title">' + escHtml(pm.title) + '</span>' +
+      ' <span class="daily-plan-choice__days">' + pm.days + ' days</span>' +
+      '<span class="daily-plan-choice__desc">' + escHtml(pm.desc || '') + '</span></div>' +
+      '<button type="button" class="daily-plan-start-btn" data-plan="' + escHtml(pm.id) + '">Start</button>' +
+      '</li>';
+  });
+  html += '</ul>';
+  contentEl.innerHTML = html;
+  contentEl.querySelectorAll('.daily-plan-start-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      _planStart(b.getAttribute('data-plan'));
+      _dailyChoose(b.getAttribute('data-plan'));
+    });
+  });
+}
+
+// A plan picked from the menu but not started: what it is, Day 1, and Start.
+function _dailyRenderStartCard(contentEl, planId, plan) {
+  var meta = DAILY_PLAN_META.find(function (p) { return p.id === planId; }) || {};
+  var day1 = plan.days[0] || {};
+  var html = '<p class="daily-plan-choose-intro">' + escHtml(plan.description || meta.desc || '') + '</p>' +
+    '<p class="daily-plan-day">Day 1 of ' + plan.total_days + '</p>' +
+    _dailyPassageChips(day1.passages || []) +
+    '<div class="daily-plan-start-row">' +
+    '<button type="button" class="daily-plan-start-btn" id="daily-plan-start-now">Start today</button>' +
+    '<label class="daily-plan-start-later">or start on <input type="date" class="daily-date-input" id="daily-plan-start-on"></label>' +
+    '</div>';
+  contentEl.innerHTML = html;
+  contentEl.querySelector('#daily-plan-start-now').addEventListener('click', function () {
+    _planStart(planId);
+    _dailyRenderPlan(planId);
+  });
+  var on = contentEl.querySelector('#daily-plan-start-on');
+  on.value = _planToday();
+  on.addEventListener('change', function () {
+    if (!on.value) return;
+    _planStart(planId, on.value);
+    _dailyRenderPlan(planId);
+  });
+}
+
+// INTENT: Render the chosen plan into #daily-plan-content from the shared plan state
+//   (plans-state.js, key bsw_plans): today's day, any catch-up readings, the ways
+//   back on pace when days were missed, and a Mark-as-read button per reading.
+//   With no plan chosen it offers the plans; a chosen plan that is not started
+//   offers Start. Nothing here starts a plan by being viewed.
+// CHANGE? The Discipline page's Plans tab draws from the same state through the same
+//   module; tracker.js counts reading as done on any date a plan day was marked.
 function _dailyRenderPlan(planId) {
   var contentEl  = document.getElementById('daily-plan-content');
   var datepicker = document.getElementById('daily-plan-datepicker');
   var dateInput  = document.getElementById('daily-start-date');
   if (!contentEl) return;
+  _dailySyncPlanOptions(planId);
 
-  var isAuto = DAILY_AUTO_PLANS.indexOf(planId) !== -1;
+  var entry = planId ? _plansState()[planId] : null;
+  var started = _planStarted(entry);
   if (datepicker) {
-    if (isAuto) datepicker.setAttribute('hidden', '');
-    else        datepicker.removeAttribute('hidden');
+    if (started) datepicker.removeAttribute('hidden');
+    else datepicker.setAttribute('hidden', '');
   }
+  if (dateInput && started) dateInput.value = entry.startDate;
 
-  var startDateStr = isAuto ? null : (localStorage.getItem('bsw_daily_start_' + planId) || '');
-  if (dateInput) {
-    dateInput.value = startDateStr || '';
-    if (!isAuto && !startDateStr) {
-      var today = new Date();
-      var yyyy  = today.getFullYear();
-      var mm    = ('0' + (today.getMonth() + 1)).slice(-2);
-      var dd    = ('0' + today.getDate()).slice(-2);
-      var todayStr = yyyy + '-' + mm + '-' + dd;
-      dateInput.value = todayStr;
-      localStorage.setItem('bsw_daily_start_' + planId, todayStr);
-      startDateStr = todayStr;
-    }
-  }
-
-  var dn   = _dailyDayNum(planId, startDateStr);
-  var meta = DAILY_PLAN_META.find(function (p) { return p.id === planId; });
+  if (!planId) { _dailyRenderChooser(contentEl); return; }
 
   contentEl.innerHTML = '<div class="daily-loading">Loading…</div>';
 
   fetch(DAILY_PLANS_ROOT + '/' + planId + '.json')
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (plan) {
-      var clampedDay = Math.min(Math.max(dn, 1), plan.total_days);
-      var dayData    = plan.days[clampedDay - 1];
-      if (!dayData) { contentEl.innerHTML = '<p class="daily-plan-empty">No reading for today.</p>'; return; }
+      if (!started) { _dailyRenderStartCard(contentEl, planId, plan); return; }
 
-      // CHANGE? bsw_plans schema: { [planId]: { completed: { [dayNum]: dateStr } } }
-      //   tracker.js:isReadingDone reads this same key to determine daily-discipline status.
-      //   bsw_daily_start_{planId} is a per-plan start date written only by this function;
-      //   if the key pattern changes, the date picker restore at line ~203 breaks silently.
-      var plansStateRaw = {};
-      try { plansStateRaw = JSON.parse(localStorage.getItem('bsw_plans') || '{}'); } catch (_) {}
-      var completedMap  = (plansStateRaw[planId] && plansStateRaw[planId].completed) || {};
-      var completedCount = Object.keys(completedMap).length;
-      var pct = plan.type === 'catechism' ? Math.min(100, Math.round((clampedDay / plan.total_days) * 100))
-                                           : Math.min(100, Math.round((completedCount / plan.total_days) * 100));
-      var expectedPct = Math.round((dn / plan.total_days) * 100);
-      var paceStatus = pct > expectedPct + 2 ? 'ahead' : pct < expectedPct - 2 ? 'behind' : 'on-track';
-      var finishLabel = '';
-      if (isAuto) {
-        var endDt = new Date(new Date().getFullYear(), 0, 1);
-        endDt.setDate(endDt.getDate() + plan.total_days - 1);
-        finishLabel = endDt.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
-      } else if (startDateStr) {
-        var sDt = new Date(startDateStr + 'T00:00:00');
-        var fDt = new Date(sDt.getTime() + (plan.total_days - 1) * 86400000);
-        finishLabel = fDt.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
-      }
+      var total = plan.total_days;
+      var dn    = _planDayNum(entry, null, plan);
+      var done  = _planCompleted(entry);
+      var missed = _planMissed(plan, entry);
+      var pct   = Math.min(100, Math.round((done / total) * 100));
+      var ahead = 0;
+      for (var k in (entry.completed || {})) if (+k > dn) ahead++;
+      var pace  = missed.length ? 'behind' : ahead ? 'ahead' : 'on-track';
+      var paceLabel = missed.length ? missed.length + (missed.length === 1 ? ' day' : ' days') + ' behind'
+                    : ahead ? 'ahead' : 'on track';
+      var finish = _planDateOfDay(entry, total, plan);
+
       var html = '<div class="daily-plan-progress">' +
         '<div class="daily-plan-progress-bar"><div class="daily-plan-progress-fill" style="width:' + pct + '%"></div></div>' +
         '<span class="daily-plan-progress-text">' + pct + '%' +
-        (finishLabel ? ' &nbsp;·&nbsp; Finish: ' + finishLabel : '') +
-        ' &nbsp;<span class="daily-plan-pace daily-plan-pace--' + paceStatus + '">' +
-        (paceStatus === 'behind' ? 'catching up' : paceStatus === 'ahead' ? 'ahead' : 'on track') +
-        '</span></span>' +
-        '</div>' +
-        '<p class="daily-plan-day">' +
-        (plan.type === 'catechism'
-          ? dayData.label
-          : 'Day ' + clampedDay + ' of ' + plan.total_days +
-            (completedCount ? ' &nbsp;·&nbsp; ' + completedCount + ' completed' : '')) +
-        '</p>';
+        ' &nbsp;·&nbsp; Finish: ' + escHtml(_dailyFmtDate(finish, true)) +
+        ' &nbsp;<span class="daily-plan-pace daily-plan-pace--' + pace + '">' + paceLabel + '</span></span>' +
+        '</div>';
 
-      if (plan.type === 'catechism' && dayData.href) {
-        if (dayData.questions) {
-          html += '<p class="daily-plan-questions">' + escHtml(dayData.questions) + '</p>';
-        }
-        if (dayData.desc) {
-          html += '<p class="daily-plan-desc">' + escHtml(dayData.desc) + '</p>';
-        }
-        var libHref = _resolve('../../') + dayData.href;
-        html += '<a class="daily-read-all" href="' + escHtml(libHref) + '">Read today\'s section &rarr;</a>';
+      if (dn < 1) {
+        // Set to begin on a later date.
+        html += '<p class="daily-plan-day">Begins ' + escHtml(_dailyFmtDate(entry.startDate, true)) + '. Day 1:</p>' +
+          _dailyPassageChips((plan.days[0] || {}).passages || []);
+      } else if (dn > total && !missed.length) {
+        html += '<p class="daily-plan-day">Plan complete. You read all ' + total + ' days. 🎉</p>' +
+          '<button type="button" class="daily-plan-start-btn" id="daily-plan-again">Start it again today</button>';
       } else {
-        var passages = dayData.passages || [];
-        html += '<div class="daily-passages">';
-        passages.forEach(function (p) {
-          html += '<a class="daily-passage-chip" href="' + escHtml(_dailyPassageUrl(p)) + '">' + escHtml(p) + '</a>';
-        });
-        html += '</div>';
-        if (passages.length > 1) {
-          html += '<a class="daily-read-all" href="' + escHtml(_dailyReadAllUrl(passages)) + '">Read all today&rsquo;s sections &rarr;</a>';
-        } else if (passages.length === 1) {
-          html += '<a class="daily-read-all" href="' + escHtml(_dailyPassageUrl(passages[0])) + '">Read today&rsquo;s passage &rarr;</a>';
+        if (dn <= total) {
+          var dayData = plan.days[dn - 1] || {};
+          var passages = dayData.passages || [];
+          html += '<p class="daily-plan-day">Day ' + dn + ' of ' + total +
+            (done ? ' &nbsp;·&nbsp; ' + done + ' completed' : '') + '</p>';
+          html += _dailyPassageChips(passages);
+          if (passages.length > 1) {
+            html += '<a class="daily-read-all" href="' + escHtml(_dailyReadAllUrl(passages)) + '">Read all today&rsquo;s sections &rarr;</a>';
+          } else if (passages.length === 1) {
+            html += '<a class="daily-read-all" href="' + escHtml(_dailyPassageUrl(passages[0])) + '">Read today&rsquo;s passage &rarr;</a>';
+          }
+          var isDayDone = _planIsDayDone(entry, dn);
+          html += '<button class="daily-mark-done-btn' + (isDayDone ? ' daily-mark-done-btn--done' : '') +
+            '" id="daily-mark-done" data-day="' + dn + '"' + (isDayDone ? ' disabled' : '') + '>' +
+            (isDayDone ? '✓ Done' : '✓ Mark today as done') + '</button>';
+        } else {
+          html += '<p class="daily-plan-day">The plan&rsquo;s last day has passed. ' + missed.length +
+            (missed.length === 1 ? ' day is' : ' days are') + ' still unread.</p>';
         }
-        // Mark today done button
-        var isDayDone = !!completedMap[clampedDay];
-        html += '<button class="daily-mark-done-btn' + (isDayDone ? ' daily-mark-done-btn--done' : '') +
-          '" id="daily-mark-done" data-plan="' + escHtml(planId) + '" data-day="' + clampedDay + '"' +
-          (isDayDone ? ' disabled' : '') + '>' + (isDayDone ? '✓ Done' : '✓ Mark today as done') + '</button>';
+        // Missed days offered today under the chosen catch-up pace.
+        _planCatchUpToday(plan, entry).forEach(function (cd) {
+          var cdData = plan.days[cd - 1] || {};
+          html += '<div class="daily-catchup-item">' +
+            '<p class="daily-catchup-item__label">Catch-up: Day ' + cd + ' <span class="daily-catchup-item__date">(' +
+            escHtml(_dailyFmtDate(_planDateOfDay(entry, cd, plan))) + ')</span></p>' +
+            _dailyPassageChips(cdData.passages || []) +
+            '<button class="daily-mark-done-btn" data-day="' + cd + '">✓ Mark Day ' + cd + ' as done</button>' +
+            '</div>';
+        });
+        html += '<div id="daily-catchup-slot"></div>';
       }
 
       // Reading streak (from bsw_streak.days — every day the Bible reader was opened)
@@ -372,24 +442,23 @@ function _dailyRenderPlan(planId) {
       html += '</div>';
 
       contentEl.innerHTML = html;
-      // Wire mark-done click
-      var markBtn = contentEl.querySelector('#daily-mark-done');
-      if (markBtn && !markBtn.disabled) {
-        markBtn.addEventListener('click', function () {
-          try {
-            var state = JSON.parse(localStorage.getItem('bsw_plans') || '{}');
-            if (!state[planId]) state[planId] = { completed: {} };
-            if (!state[planId].completed) state[planId].completed = {};
-            state[planId].completed[clampedDay] = new Date().toISOString().slice(0, 10);
-            localStorage.setItem('bsw_plans', JSON.stringify(state));
-          } catch (_) {}
-          markDone('reading');
-          markBtn.textContent = '✓ Done';
-          markBtn.classList.add('daily-mark-done-btn--done');
-          markBtn.disabled = true;
-          _dailyRenderPlan(planId); // re-render to update pct + streak
-        });
+
+      var slot = contentEl.querySelector('#daily-catchup-slot');
+      if (slot) {
+        var opts = _planCatchUpOptions(plan, entry, function () { _dailyRenderPlan(planId); });
+        if (opts) slot.appendChild(opts);
       }
+      var again = contentEl.querySelector('#daily-plan-again');
+      if (again) again.addEventListener('click', function () { _planStart(planId); _dailyRenderPlan(planId); });
+
+      contentEl.querySelectorAll('.daily-mark-done-btn[data-day]').forEach(function (btn) {
+        if (btn.disabled) return;
+        btn.addEventListener('click', function () {
+          _planSetDayDone(planId, +btn.getAttribute('data-day'), true);
+          markDone('reading');
+          _dailyRenderPlan(planId);
+        });
+      });
     })
     .catch(function () {
       contentEl.innerHTML = '<p class="daily-plan-empty">Could not load plan data.</p>';
@@ -1282,13 +1351,7 @@ var PLANS_KEY  = 'bsw_plans';
 var PLANS_ROOT = _resolve('../../data/plans');
 
 function _plansGetState()   { try { return JSON.parse(localStorage.getItem(PLANS_KEY) || '{}'); } catch (e) { return {}; } }
-function _plansDayNum(s) {
-  if (!s || !s.startDate) return 1;
-  var start = new Date(s.startDate + 'T00:00:00');
-  var today = new Date();
-  today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-  return Math.floor((today - start) / 86400000) + 1;
-}
+function _plansDayNum(s) { return _planDayNum(s); }
 
 // INTENT: Render the reading plan progress widget on the studies home page —
 //   reads plan state from localStorage via _plansGetState and outputs a compact

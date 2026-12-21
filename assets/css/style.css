@@ -1456,3 +1456,11 @@ blockquote.scripture,
 
 /* What a menu entry is for, beside the four that list subjects */
 .sb-hint { display: block; font-size: var(--type-min); font-weight: 400; line-height: 1.3; color: var(--color-muted); }
+
+/* Reading-plan catch-up choices (plans-state.js), on Today and the Discipline Plans tab */
+.plan-catchup-opts { margin-top: .8rem; padding: .6rem .75rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface-subtle, rgba(122,98,34,.06)); }
+.plan-catchup-opts__head { margin: 0 0 .45rem; font-size: .84rem; font-weight: 600; color: var(--color-text); }
+.plan-catchup-opts__row { display: flex; flex-wrap: wrap; gap: .4rem; }
+.plan-catchup-opts__btn { padding: .32rem .75rem; font: inherit; font-size: .8rem; border: 1px solid var(--color-border); border-radius: 20px; background: var(--color-bg); color: var(--color-text); cursor: pointer; }
+.plan-catchup-opts__btn:hover { border-color: var(--color-primary); color: var(--color-primary); }
+@media (max-width: 600px) { .plan-catchup-opts__btn { min-height: 44px; } }

@@ -643,3 +643,6 @@
   .disc-tab       { min-height: 2.75rem; }
   .journal-btn--sm { min-height: 2.75rem; padding-top: .5rem; padding-bottom: .5rem; }
 }
+
+/* Catch-up readings due today (plans-state.js catchUpToday) */
+.plan-today__catchup-item { margin-top: .75rem; padding-top: .6rem; border-top: 1px dashed var(--color-border); }

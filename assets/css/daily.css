@@ -768,3 +768,21 @@
   .daily-votd-btn     { min-height: 44px; display: inline-flex; align-items: center; }
   .daily-mark-done-btn { min-height: 44px; display: inline-flex; align-items: center; }
 }
+
+/* ── Reading plan: choose, start, catch up ──────────────────────────────────── */
+.daily-plan-choose-intro { margin: 0 0 .6rem; font-size: .9rem; color: var(--color-muted); }
+.daily-plan-choices { list-style: none; margin: 0; padding: 0; }
+.daily-plan-choice { display: flex; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--color-border); }
+.daily-plan-choice:last-child { border-bottom: none; }
+.daily-plan-choice__text { flex: 1; min-width: 0; }
+.daily-plan-choice__title { font-weight: 600; color: var(--color-text); }
+.daily-plan-choice__days { font-size: .78rem; color: var(--color-muted); }
+.daily-plan-choice__desc { display: block; font-size: .82rem; color: var(--color-muted); }
+.daily-plan-start-btn { flex-shrink: 0; padding: .38rem .95rem; font: inherit; font-size: .84rem; font-weight: 600; border: 1px solid var(--color-primary); border-radius: 20px; background: var(--color-primary); color: var(--color-on-primary, #fff); cursor: pointer; }
+.daily-plan-start-btn:hover { filter: brightness(1.08); }
+.daily-plan-start-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .7rem; }
+.daily-plan-start-later { font-size: .84rem; color: var(--color-muted); }
+.daily-catchup-item { margin-top: .8rem; padding-top: .6rem; border-top: 1px dashed var(--color-border); }
+.daily-catchup-item__label { margin: 0 0 .4rem; font-size: .88rem; font-weight: 600; color: var(--color-text); }
+.daily-catchup-item__date { font-weight: 400; color: var(--color-muted); }
+@media (max-width: 600px) { .daily-plan-start-btn { min-height: 44px; } }

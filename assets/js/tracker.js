@@ -146,19 +146,17 @@ export function isDone(discipline, date) {
 // Each `_raw*` reads another module's storage key and is deliberately override-free;
 // the exported `is*Done` wrappers below apply the override on top.
 
-// CHANGE? Reads 'bsw_plans' (schema { [planId]: { startDate: string, completed: { [dayNum]: … } } })
-//   owned by daily.js and the Plans tab. If either renames the key or changes the schema this
-//   silently returns false — update all three together.
+// CHANGE? Reads 'bsw_plans' (schema in plans-state.js: { [planId]: { startDate, completed:
+//   { [dayNum]: 'YYYY-MM-DD' } } }). Reading counts as done on every date a plan day was
+//   marked, whichever day of the plan it was (catching up counts), plus the explicit bit.
 function _rawReadingDone(date) {
+  if (_explicit('reading', date)) return true;
   var plans = _readJson('bsw_plans', '{}');
   if (!plans) return false;
-  var d = new Date(date + 'T00:00:00');
   return Object.keys(plans).some(function (id) {
-    var p = plans[id];
-    if (!p || !p.startDate) return false;
-    var start  = new Date(p.startDate + 'T00:00:00');
-    var dayNum = Math.floor((d - start) / 86400000) + 1;
-    return !!(p.completed && p.completed[dayNum]);
+    var c = plans[id] && plans[id].completed;
+    if (!c) return false;
+    return Object.keys(c).some(function (k) { return c[k] === date; });
   });
 }
 

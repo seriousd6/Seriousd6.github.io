@@ -41,7 +41,7 @@ const SRC_JS = path.join(ROOT, 'assets', 'js');
 
 // Modules that must keep their stable URL because inline page scripts import
 // them directly. Bundles reference them as externals at these exact URLs.
-const EXTERNAL_STABLE = ['core.js', 'tracker.js', 'notes-db.js', 'version-languages.js']  // the last is imported by core.js;
+const EXTERNAL_STABLE = ['core.js', 'tracker.js', 'plans-state.js', 'notes-db.js', 'version-languages.js']  // the last is imported by core.js;
 // Stable files never reachable from bundles: classic scripts + inline-only leaves.
 const COPY_STABLE = ['main.js', 'settings.js', 'store.js', 'sg-progress.js'];
 
