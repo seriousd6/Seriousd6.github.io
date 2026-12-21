@@ -994,6 +994,7 @@ export function initMemorizePage() {
     _memRenderList();
   }
   if (addPassBtn)   addPassBtn.addEventListener('click', doAddPassage);
+  _memRenderStarter();
   if (addPassInput) addPassInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') doAddPassage(); });
 
   var backBtn = document.getElementById('mem-back-browse');
@@ -1056,6 +1057,8 @@ export function initMemorizePage() {
 }
 
 function _memRenderList() {
+  // Keep the starter panel's ticks in step when a verse is added or removed.
+  if (document.getElementById('mem-starter')) _memRenderStarter();
   var listEl   = document.getElementById('mem-list');
   var emptyEl  = document.getElementById('mem-empty');
   var footerEl = document.getElementById('mem-list-footer');
@@ -1415,6 +1418,102 @@ function _memWireRatingBtns(ref) {
       _memShowReviewCard();
       _memRenderList();
     }, { once: true });
+  });
+}
+
+// ── Starter memory verses ─────────────────────────────────────────────────────
+// INTENT: A new reader's memory list is empty and "Add a verse" assumes they know what
+//   to learn. These groups (read by N - theology before release) can be added one verse
+//   at a time or a group at once; each verse is tagged with its group.
+// CHANGE? References only: the text always comes from the reader's own version.
+var MEM_STARTER = [
+  { tag: 'gospel', label: 'The gospel', refs: ['John 1:14', 'John 3:16', 'Romans 3:23', 'Romans 6:23', 'Romans 5:8', 'Ephesians 2:8-10', '1 Corinthians 15:3-4', 'Isaiah 53:5-6', '2 Corinthians 5:21', 'Romans 10:9'] },
+  { tag: 'assurance', label: 'Assurance', refs: ['John 10:27-28', 'Romans 8:1', 'Romans 8:38-39', '1 John 5:13', 'Philippians 1:6', 'John 5:24', 'Hebrews 7:25', 'Galatians 2:20'] },
+  { tag: 'temptation', label: 'Temptation', refs: ['1 Corinthians 10:13', 'Psalm 119:11', 'James 4:7', 'Matthew 26:41', 'Galatians 5:16', 'Hebrews 4:15-16', '1 John 1:9'] },
+  { tag: 'prayer', label: 'Prayer', refs: ['Matthew 6:9-13', 'Philippians 4:6-7', '1 John 5:14-15', '1 Thessalonians 5:16-18', 'Matthew 7:7', 'Romans 8:26', 'Psalm 62:8'] },
+  { tag: 'guidance', label: 'Guidance', refs: ['Proverbs 3:5-6', 'Psalm 119:105', 'James 1:5', '2 Timothy 3:16-17', 'Romans 12:2', 'Psalm 32:8', 'Micah 6:8', 'Matthew 28:19-20'] },
+  { tag: 'comfort', label: 'Comfort', refs: ['Psalm 23:1-4', 'Isaiah 41:10', 'Matthew 11:28-30', '2 Corinthians 1:3-4', 'Psalm 46:1', 'John 14:1-3', 'Romans 8:28', 'Revelation 21:4'] }
+];
+
+// Add a verse or a passage by reference, the same way the two Add boxes do. Returns the
+// stored key, or null when the reference does not parse.
+function _memAddByRef(raw, tag) {
+  var parsed = parseRef(raw);
+  if (!parsed || !parsed.bookId || !parsed.v) return null;
+  var single = (!parsed.endV || parsed.endV === parsed.v) && (!parsed.endCh || parsed.endCh === parsed.ch);
+  var key;
+  if (single) {
+    key = parsed.bookName + ' ' + parsed.ch + ':' + parsed.v;
+    _memAdd(key);
+  } else {
+    key = parsed.display;
+    var state = _memGet();
+    if (!state[key]) {
+      var today = _memTodayStr();
+      state[key] = {
+        addedDate: today, interval: 1, nextReview: today, score: 0, reps: 0, isPassage: true,
+        passStart: { bookId: parsed.bookId, bookName: parsed.bookName, ch: parsed.ch, v: parsed.v },
+        passEnd: { ch: parsed.endCh, v: parsed.endV }
+      };
+      _memSet(state);
+    }
+  }
+  if (tag) _memTagAdd(key, tag);
+  return key;
+}
+
+function _memStarterKey(raw) {
+  var parsed = parseRef(raw);
+  if (!parsed || !parsed.v) return raw;
+  var single = (!parsed.endV || parsed.endV === parsed.v) && (!parsed.endCh || parsed.endCh === parsed.ch);
+  return single ? parsed.bookName + ' ' + parsed.ch + ':' + parsed.v : parsed.display;
+}
+
+function _memRenderStarter() {
+  var host = document.getElementById('mem-starter');
+  if (!host) {
+    var after = document.getElementById('mem-add-error');
+    if (!after || !after.parentNode) return;
+    host = document.createElement('details');
+    host.id = 'mem-starter';
+    host.className = 'mem-starter';
+    after.parentNode.insertBefore(host, after.nextSibling);
+    if (!Object.keys(_memGet()).length) host.open = true;   // an empty list opens it
+  }
+  var wasOpen = host.open;
+  var have = _memGet();
+  var html = '<summary class="mem-starter__summary">Starter verses: add one, or a whole group</summary>';
+  MEM_STARTER.forEach(function (g, gi) {
+    var keys = g.refs.map(_memStarterKey);
+    var left = keys.filter(function (k) { return !have[k]; }).length;
+    html += '<div class="mem-starter__group"><div class="mem-starter__head"><h3 class="mem-starter__title">' + escHtml(g.label) + '</h3>' +
+      (left ? '<button type="button" class="mem-starter__all" data-g="' + gi + '">Add all ' + left + '</button>'
+            : '<span class="mem-starter__done">All added ✓</span>') + '</div><div class="mem-starter__refs">';
+    g.refs.forEach(function (r, ri) {
+      var added = !!have[keys[ri]];
+      html += '<button type="button" class="mem-starter__ref' + (added ? ' mem-starter__ref--added' : '') + '" data-g="' + gi + '" data-r="' + ri + '"' +
+        (added ? ' disabled aria-label="' + escHtml(r) + ', added"' : ' aria-label="Add ' + escHtml(r) + '"') + '>' +
+        (added ? '✓ ' : '+ ') + escHtml(r) + '</button>';
+    });
+    html += '</div></div>';
+  });
+  host.innerHTML = html;
+  host.open = wasOpen;
+  host.querySelectorAll('.mem-starter__ref:not([disabled])').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var g = MEM_STARTER[+b.dataset.g];
+      _memAddByRef(g.refs[+b.dataset.r], g.tag);
+      _memRenderStarter();
+      _memRenderList();
+    });
+  });
+  host.querySelectorAll('.mem-starter__all').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var g = MEM_STARTER[+b.dataset.g];
+      g.refs.forEach(function (r) { _memAddByRef(r, g.tag); });
+      _memRenderStarter();
+      _memRenderList();
+    });
   });
 }
 

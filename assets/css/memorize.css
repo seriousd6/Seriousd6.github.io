@@ -605,3 +605,16 @@
     color: var(--color-btn-text);
   }
 }
+/* ── Starter verses (daily.js MEM_STARTER) ─────────────────────────────────── */
+.mem-starter { margin: .6rem 0 1rem; border: 1px solid var(--color-border); border-radius: 8px; padding: .5rem .8rem; background: var(--color-surface); }
+.mem-starter__summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--color-text); }
+.mem-starter__group { margin-top: .7rem; }
+.mem-starter__head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .35rem; }
+.mem-starter__title { margin: 0; font-size: .86rem; }
+.mem-starter__all { padding: .25rem .7rem; font: inherit; font-size: .78rem; border: 1px solid var(--color-primary); border-radius: 16px; background: var(--color-bg); color: var(--color-primary); cursor: pointer; }
+.mem-starter__done { font-size: .76rem; color: var(--color-muted); }
+.mem-starter__refs { display: flex; flex-wrap: wrap; gap: .35rem; }
+.mem-starter__ref { padding: .22rem .6rem; font: inherit; font-size: .78rem; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-bg); color: var(--color-text); cursor: pointer; }
+.mem-starter__ref:hover { border-color: var(--color-primary); }
+.mem-starter__ref--added { color: var(--color-muted); cursor: default; }
+@media (max-width: 600px) { .mem-starter__ref, .mem-starter__all { min-height: 40px; } }
