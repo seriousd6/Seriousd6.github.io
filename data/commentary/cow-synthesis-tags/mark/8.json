@@ -993,66 +993,114 @@
  "29": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Bede",
+   "Chrysostom",
+   "Theophylact",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "Adam Clarke",
+   "Origen",
    "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact explains the omission of the blessing on Peter as the evangelist reticence, lest by relating it he should seem to be favouring his own master; Chrysostom looks past the silence to what ends it, that Christ would wait to fix the pure faith in their minds until the Crucifixion, which was an offence to them, was over, and that after it was perfected he sent them to teach all nations."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the people's opinions are asked first to test the disciples' own faith."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Ellicott regards the omission as evidence of Petrine humility, since he shrank from what might seem to savour of self-assertion; Robertson says plainly that all praise of Peter is omitted, probably because Peter himself had done so in telling the story, and notes the modern criticism that treats the fuller narrative as a later development; on the silence he says only that the time was not yet ripe, and that when it came the very stones would cry out if men did not."
+    "summary": "Chrysostom: Peter the head and mouth of the apostles; silence until the cross was past. Theophylact: Mark omits the blessing lest he favour Peter; the glory hidden lest many be offended."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen observes only the fact, that the two shorter Gospels give the confession without the additional words and therefore without the blessing that answered them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley gives three reasons for the silence at once, that he might not encourage the people to set him up for a temporal king, that he might not provoke the scribes and Pharisees to destroy him before the time, and that he might not forestall the bright evidence to be given of his divine character after the resurrection; Clarke notes that a few manuscripts supply the longer form of the confession here."
+    "summary": "Origen notes that Mark and Luke give the shorter confession and omit the blessing."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill lists exactly what is missing, the rock, the gates of hell, the keys, and the binding and loosing."
+    "summary": "Gill: Peter spoke for all, confessing the Messiah foretold by all the prophets; the rock and keys belong to this moment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley gives three reasons for silence; Clarke notes manuscripts adding 'the Son of the living God'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: silence reserved his divine sonship for the resurrection; Mark's omission tells against a settled primacy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Ellicott and Vincent: Mark's brief form carries the full idea; the omission reflects Peter's humility."
    }
   ],
   "debates": [
    {
-    "question": "Why does this Gospel omit the blessing on Peter?",
-    "positions": "Theophylact, Ellicott and Robertson converge on Petrine modesty, whether as the evangelist unwillingness to favour his own master or as Peter own reticence in telling the story; Origen registers only the fact of the omission without assigning a cause; Gill itemises what is absent without explaining it."
+    "question": "Why does Mark omit Christ's blessing of Peter?",
+    "sides": [
+     {
+      "position": "So as not to seem to favour his master Peter, or from Peter's own humility",
+      "holders": [
+       "Theophylact",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The silence shows the early disciples did not take it to settle Peter's primacy",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    },
    {
-    "question": "Why was silence imposed?",
-    "positions": "Wesley gives three reasons together, political, prudential and evidential; Robertson gives one, that the time was not ripe; Chrysostom reads the silence forward to the Crucifixion, after which the preaching was to begin; Henry explains instead why the crowd had not reached the confession themselves."
+    "question": "Why were they to tell no man?",
+    "sides": [
+     {
+      "position": "To hide his glory and spare the offended a worse punishment",
+      "holders": [
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "To let faith be fixed after the offence of the cross and the resurrection",
+      "holders": [
+       "Chrysostom",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "To avoid a political rising and a premature death",
+      "holders": [
+       "Wesley",
+       "Robertson"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "view": "Explains the popular failure by the teachers rather than the people, that the crowd would have acknowledged him had their teachers not possessed them with the notion that the Messiah must be a temporal Prince appearing in outward pomp."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "thou art the Christ",
-   "he charged them",
-   "tell no man of him",
-   "after the cross and resurrection"
+   "Peter's confession",
+   "Jesus the Christ",
+   "the omission of Peter's blessing",
+   "the charge to silence",
+   "the test of faith"
   ],
   "range": "29-30",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1071,7 +1119,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.8
+    "expansion": 0.51
    }
   }
  },
@@ -1232,74 +1280,91 @@
  },
  "34": {
   "voices": [
-   "Bede",
-   "Chrysostom",
-   "Theophylact",
-   "Pseudo-Jerome",
-   "Remigius",
-   "Pseudo-Chrysostom",
-   "Gregory",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
+   "Marvin Vincent",
    "John Wesley",
-   "Matthew Henry"
+   "Bede",
+   "Matthew Poole",
+   "Chrysostom",
+   "Adam Clarke",
+   "Theophylact",
+   "John Gill",
+   "Matthew Henry",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom refuses to read the call as compulsion, that Christ calls to those good things which a man should wish for and does not force, since he who does violence to his hearer often stands in his way while he who leaves him free rather draws him, and presses self-denial past mere hardness, that a man should have nothing in common with himself and look on his own sufferings as if another were suffering, which is really to spare himself; he takes the cross at full strength as meaning even the most shameful death, and warns that a man may suffer and yet not follow Christ when he does not suffer for Christ sake; Theophylact presses the family image, that one who denies a brother or father does not grieve at his fate, and explains the shame of the cross historically."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede sets self-denial in time rather than in feeling, that we deny ourselves when we avoid what we were of old and strive to reach the point whither we are newly called, and allows a second sense of the cross for times without persecution, the body pained by abstinence or the soul afflicted by fellow-feeling; Pseudo-Jerome gives the reason for saying any of it so early, that a skilful pilot foreseeing a storm in a calm wishes his sailors prepared."
+    "summary": "Bede: we deny ourselves by turning from what we were; the cross is borne in abstinence and compassion. Pseudo-Jerome: the pilot who readies his crew for the storm."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Clarke thinks the conditions are formed on those the Jews required of a proselyte, of which the first was that a man come voluntarily with neither force nor influence employed, and reads renunciation as answering to a new birth, the yoke of the law as answering to Christ own doctrine and cross, and perseverance to death as comprised in the last word; Wesley makes self-denial a matter of will in all things small and great, however pleasing, and that continually."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Robertson notes that this Gospel alone records the unexpected presence of a crowd in heathen territory, and that in its presence Jesus explains his philosophy of life and death in direct contrast with the one Peter had just offered."
+    "summary": "Chrysostom: Christ calls and does not force; self-denial disregards the body's suffering; the cross means even the most shameful death. Theophylact: the cross was a shame, and following needs new strength."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supplies how the crowd came to be there, that they had followed him out of Galilee and from Bethsaida and were following at some distance, so that when the private conversation ended he beckoned them nearer."
+    "summary": "Gill: followers deny themselves worldly advantages and suffer as he did."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: deny one's own will and embrace God's will daily, following in holiness to glory; Clarke: the proselyte's four conditions applied to discipleship."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: the law of discipleship after Peter's stumbling; Henry: no indulging the body's ease."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: the crowd peculiar to Mark, 'say no to himself', and the emphatic 'his' cross."
    }
   ],
   "debates": [
    {
-    "question": "What does denying oneself amount to?",
-    "positions": "Chrysostom will not settle for the milder word and requires that a man have nothing in common with himself, facing danger as if another were suffering, which he calls the true sparing; Theophylact makes it the coldness one shows to a disowned relation; Bede makes it a leaving of what we were of old for what we are newly called to; Wesley makes it a continual denial of one own will."
-   },
-   {
-    "question": "What is the cross here?",
-    "positions": "Chrysostom takes it at full strength as the most shameful death, and adds that suffering not borne for Christ sake is not a following of him; Theophylact explains its shame from the punishment of malefactors; Bede allows a second sense for peacetime, abstinence in the body and fellow-feeling in the soul."
+    "question": "What does it mean to deny oneself?",
+    "sides": [
+     {
+      "position": "To disregard what the body suffers, as if another bore it",
+      "holders": [
+       "Chrysostom",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "To turn from one's former self toward the new calling",
+      "holders": [
+       "Bede",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "To deny one's own will, or the world's advantages",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "view": "Reads the whole verse as built on the four conditions the Jews required of a proselyte, beginning with the rule that a convert must come voluntarily and that neither force nor influence should be employed."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "whosoever will come after me",
-   "let him deny himself",
-   "take up his cross",
-   "and follow me"
+   "self-denial",
+   "taking up the cross",
+   "following Christ",
+   "the will and the call",
+   "discipleship for all"
   ],
   "range": "34",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1318,7 +1383,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.2
    }
   }
  },

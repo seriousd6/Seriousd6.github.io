@@ -1027,35 +1027,85 @@
  "19": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Bede",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Wesley",
+   "C.I. Scofield",
    "A.T. Robertson",
-   "John Wesley"
+   "Theophylact"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the heart is the soul's seat; food offered to idols is unclean only through the invocation of demons."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact: the law of meats was not to be taken carnally."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the heart is the fountain of pollution; the draught purges what the body does not keep."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read 'purging' of digestion and the draught."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield paraphrases 'purifying all the food'."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Food reaches the belly, not the heart (the mind, Hebrew idiom; Prov 9:4; 1 Cor 6:13); 'purging all meats' (better text: masculine participle) is Mark's comment that Jesus thereby declared all foods clean — anticipating Acts 10:15 (cf. 10:14), a revolutionary abolition of the clean/unclean distinction."
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent follow the masculine participle: Mark's comment that Christ declared all foods clean, as in Acts 10:15."
    }
   ],
   "debates": [
    {
-    "question": "What does 'purging all meats' modify?",
+    "question": "What does 'purging all meats' refer to?",
     "sides": [
      {
-      "position": "Mark's comment that Jesus (the speaker) thereby made all foods clean (cf. Acts 10:15)",
+      "position": "Digestion: the draught carries off the impure part and leaves the food purged",
       "holders": [
-       "Ellicott",
-       "A.T. Robertson"
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Scofield"
       ]
      },
      {
-      "position": "The natural process — the draught carries off the impure, leaving the nourishing",
+      "position": "Mark's comment on Christ's saying: in saying this he declared all foods clean",
       "holders": [
-       "Barnes",
-       "Adam Clarke"
+       "Ellicott",
+       "Robertson",
+       "Vincent",
+       "Chrysostom (as reported by Vincent)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the words original to Mark's text?",
+    "sides": [
+     {
+      "position": "Original, as the evangelist's own comment",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Possibly a marginal note that entered the text",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -1063,15 +1113,16 @@
   ],
   "outliers": [],
   "themes": [
-   "food enters not the heart",
-   "the digestion explained",
-   "Jesus declares all meats clean",
-   "anticipating Acts 10"
+   "defilement from within",
+   "the heart",
+   "clean and unclean meats",
+   "a text question",
+   "Peter's vision at Joppa"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1090,7 +1141,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.41
    }
   }
  },

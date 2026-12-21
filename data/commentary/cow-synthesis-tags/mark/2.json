@@ -247,104 +247,122 @@
  },
  "5": {
   "voices": [
-   "Bede",
    "Pseudo-Chrysostom",
-   "Chrysostom",
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "John Lightfoot",
+   "Bede",
+   "Theophylact",
    "A.T. Robertson",
-   "John Wesley"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Wesley",
+   "John Lightfoot",
+   "Charles Ellicott"
   ],
   "range": "5-8",
   "pericope_label": "When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee. But there were certain of the scribes sitting there, and reasoning in their hearts, Why doth this man thus speak blasphemies? who can forgive sins but God only? And immediately when Jesus perceived in his spirit that they so reasoned within themselves, he said unto them, Why reason ye these things in your hearts?",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson includes the paralytic's own faith, calls the forgiveness rather than the healing the astonishing thing, and reads the scribes' silent charge off their faces; Barnes glosses the address as a word of consolation and argues that the testimony was borne to the judges rather than against them; Ellicott notes the better manuscripts breaking the charge into two sentences, and takes the naming of the spirit as bearing on the completeness of Christ's human nature; Lightfoot supplies the rabbinic axiom that pardon belongs to God alone."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill includes both the sick man's faith and his friends', and insists the spirit here is the divine nature and not the human soul."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley turns on the objectors, noting that the first offence came from the men of learning and not from the plain people."
+    "summary": "Bede: sin's bonds loosed before the joints; Christ proved very God because he remits sins as God; God also remits through those he empowers."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom holds that the faith seen was the bearers' and not the sick man's; Chrysostom explains the order of the miracle, the soul healed first so that a visible work might afterwards confirm the word."
+    "summary": "Pseudo-Chrysostom credits the bearers' faith; Theophylact the sick man's own."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Bede makes the sins the cause of the palsy so that the bonds had to be loosed first, hears Christ's humility in calling the man son, and notes that the charge of blasphemy anticipated a sentence of death."
+    "summary": "Gill: none but God forgives, and Christ is truly God and man; ministers remit only declaratively; the spirit is his divine nature."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the first offence came from the learned, not the plain people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: a royal proclamation of pardon by him to whom it belonged; Lightfoot on the rabbis' Metatron who could not forgive."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: the clash is over Christ's deity; Ellicott: 'in his spirit' shows his full human nature; Vincent on the inward dialogue and full perception."
    }
   ],
   "debates": [
    {
     "question": "Whose faith did Jesus see?",
-    "positions": [
+    "sides": [
      {
-      "position": "The bearers', not the sick man's; a man is sometimes healed by another's faith",
-      "held_by": [
-       "Pseudo-Chrysostom"
-      ]
-     },
-     {
-      "position": "Both the sick man's and his friends'",
-      "held_by": [
-       "John Gill",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "Another's faith carried such force that a whole man rose healed by one man's merit",
-      "held_by": [
+      "position": "The bearers' faith; a man may be healed by another's faith",
+      "holders": [
+       "Pseudo-Chrysostom",
        "Bede"
+      ]
+     },
+     {
+      "position": "The faith of the four and of the sick man together",
+      "holders": [
+       "Theophylact",
+       "Robertson",
+       "Gill",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
    },
    {
-    "question": "What is the spirit in which Jesus perceived their reasoning?",
-    "positions": [
+    "question": "Does God remit sins through men?",
+    "sides": [
      {
-      "position": "The divine nature, by which he knew all things, not the human soul",
-      "held_by": [
-       "John Gill"
+      "position": "Yes, through those to whom he has given the power of remitting",
+      "holders": [
+       "Bede"
       ]
      },
      {
-      "position": "The region of his consciousness, bearing on the reality of his human nature",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Only declaratively, by preaching pardon to those who believe",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'spirit' in which he perceived their thoughts?",
+    "sides": [
+     {
+      "position": "His divine nature, by which he knows all hearts",
+      "holders": [
+       "Gill",
+       "Bede"
+      ]
+     },
+     {
+      "position": "His human spirit, showing the completeness of his human nature",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Lightfoot",
-    "claim": "Quotes a rabbinic dispute over the angel bearing the divine name, where both sides assume that pardon belongs to God alone, and turns it back on the rabbis for rejecting the one in whom the name was."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee.",
-   "But there were certain of the scribes sitting there, and reasoning in their hearts,",
-   "Why doth this man thus speak blasphemies? who can forgive sins but God only?",
-   "And immediately when Jesus perceived in his spirit that they so reasoned within themselves, he said unto them, Why reason ye these things in your hearts?"
+   "the faith of the bearers",
+   "forgiveness before healing",
+   "Christ forgives as God",
+   "the deity of Christ",
+   "blasphemy charged",
+   "Christ knows the heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -363,7 +381,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.56
+    "expansion": 0.2
    }
   }
  },
@@ -1028,82 +1046,141 @@
  },
  "26": {
   "voices": [
+   "Charles Ellicott",
+   "Bede",
+   "John Wesley",
    "John Gill",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
+   "A.T. Robertson",
    "Adam Clarke",
-   "A.T. Robertson"
+   "John Lightfoot",
+   "Marvin Vincent",
+   "John Calvin",
+   "Pseudo-Chrysostom"
   ],
   "range": "26-28",
   "pericope_label": "How he went into the house of God in the days of Abiathar the high priest, and did eat the shewbread, which is not lawful to eat but for the priests, and gave also to them which were with him? And he said unto them, The sabbath was made for man, and not man for the sabbath: Therefore the Son of man is Lord also of the sabbath.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot proposes that Abiathar stood by association for the Urim and Thummim, so that the phrase is a claim about authority rather than a date; Barnes sets out what the day was designed to do and argues from consequences for its observance, then makes the second clause a matter of sequence; Robertson points to the word even, which Mark alone supplies, as a mark of how large a claim was being made."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: father and son both present, Abiathar the worthier named; man's life outweighs the Sabbath; Christ the true King and Priest."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: the Law has no authority over the Lawgiver, the Son of God called Son of man."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes the place as the tabernacle and reads the Son of man as Christ himself, with power to abrogate the sabbath as he did the rest of the ceremonial law."
+    "prevalence": "several",
+    "summary": "Calvin: the Sabbath is for man's benefit, not abolished here; Gill: man means Israel, and Christ abrogated the Sabbath with the ceremonial law."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reports and rejects the reading that makes any man lord of the sabbath, and puts in its place a statement of purpose: the ordinances are regulated by their end, and God asks worship out of goodness rather than indigence or interest."
+    "prevalence": "several",
+    "summary": "Wesley: the supreme Lawgiver may dispense with his own laws; Clarke: the Sabbath's moral obligation stands, the Son of man is Christ, not any man."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry calls the sabbath a privilege rather than a drudgery and holds that every observance of it is to be interpreted by the rule of mercy."
+    "summary": "Lightfoot: Abiathar named as the priest of the Urim and Thummim, acting by divine direction."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent treat the Abiathar difficulty, the shewbread, and Mark's 'even' as a great claim."
    }
   ],
   "debates": [
    {
-    "question": "Who is the Son of man who is lord of the sabbath?",
-    "positions": [
+    "question": "Why does Mark name Abiathar rather than Ahimelech?",
+    "sides": [
      {
-      "position": "Christ himself, with power to dispense with the day and to abrogate it",
-      "held_by": [
-       "John Gill"
+      "position": "Abiathar was present and the more famous or worthier, later high priest",
+      "holders": [
+       "Bede",
+       "Wesley",
+       "Ellicott"
       ]
      },
      {
-      "position": "Man in general, the day being made for his ease and use — reported and rejected as harsh and lax",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Father and son each bore both names, or the son acted as deputy",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The name recalls the Urim and Thummim and divine direction",
+      "holders": [
+       "Lightfoot"
       ]
      }
     ]
    },
    {
-    "question": "How should the phrase in the days of Abiathar be read?",
-    "positions": [
+    "question": "Does Christ's lordship abolish the Sabbath?",
+    "sides": [
      {
-      "position": "As a claim about authority: the priest had the oracle with him and acted by divine direction",
-      "held_by": [
-       "John Lightfoot"
+      "position": "He abrogated it with the ceremonial law",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not here; its full abolition came with the rent veil",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Not to abolish but to interpret it and give it a new name",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Its moral obligation remains",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is 'man' for whom the Sabbath was made?",
+    "sides": [
+     {
+      "position": "Mankind generally",
+      "holders": [
+       "Robertson",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Israel, to whom the seventh-day Sabbath was given as a sign",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Gives the social reasons for the command to rest: that servants should not be oppressed by their masters and that the labouring beasts might have their necessary rest."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "How he went into the house of God in the days of Abiathar the high priest, and did eat the shewbread, which is not lawful to eat but for the priests, and gave also to them which were with him?",
-   "And he said unto them, The sabbath was made for man, and not man for the sabbath:",
-   "Therefore the Son of man is Lord also of the sabbath."
+   "Abiathar the high priest",
+   "the shewbread",
+   "the Sabbath made for man",
+   "necessity and the Law",
+   "Christ Lord of the Sabbath",
+   "the Lawgiver above the Law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1122,7 +1199,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.13
    }
   }
  }

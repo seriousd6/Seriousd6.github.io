@@ -480,67 +480,112 @@
  },
  "34": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "John Calvin",
    "Albert Barnes",
+   "Adam Clarke",
+   "Chrysostom",
+   "John Gill",
+   "John Wesley",
    "A.T. Robertson",
-   "John Lightfoot",
+   "Bede",
    "Ambrose",
+   "Athan",
    "Theophylact",
-   "John Chrysostom"
+   "Cyril of Alexandria",
+   "John Lightfoot"
   ],
   "range": "34",
   "pericope_label": "The prayer for the crucifiers, and the parting of the garments",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom reads the prayer as a lesson in praying for persecutors and forgiveness for the penitent; Theophylact reads the soldiers' motives."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede limits the prayer to the ignorant and sees it answered after the Passion, and grace in the lot; Ambrose reads the stripping as the second Adam suffering as man, though both God and man."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Athanasius says he put on Adam's garments to clothe us with incorruption; Cyril of Alexandria faults the rulers for missing Psalm 22."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets the prayer first among the words from the cross and takes the parting of the raiment as the exact fulfilment of the psalm; Calvin finds in the words the proof that Christ was the lamb led out to be sacrificed, since he not only abstained from revenge but pleaded for the salvation of those who tormented him, and notes that Peter proposes this very forbearance as the pattern of our patience."
+    "summary": "Calvin sees the gentle lamb praying for a blind multitude while leaving the obstinate to God; Gill limits the prayer to the elect and grounds intercession on Christ's sacrifice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke weighs how far ignorance excuses and observes that the soldiers acted by custom rather than malice; Wesley observes that our Lord passed most of his time on the cross in prayer."
+    "summary": "Wesley sees forgiveness for the penitent and a stay of vengeance for others; Clarke says ignorance lessens but does not excuse."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes takes the prayer for a fulfilment of the prophecy of intercession for transgressors and applies it to Romans and Jews together, the soldiers being ignorant that he was the Son of God and the Jews not knowing what judgments they were bringing on their country; Ellicott narrows it to the soldiers who nailed him, since Pilate knew he had condemned the innocent and the priests sinned against light, while allowing an ultimate extension to all who sin without knowing; Robertson agrees that the prayer was for the soldiers and not the Sanhedrin and adds that some of the oldest documents omit the verse though the words are utterly unlike anyone else; Lightfoot reports the rabbinic tradition that Moses ministered in a seamless white vestment and records with contempt the reason given for its seamlessness."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Ambrose considers the condition in which Christ ascends the cross, that he sees him naked, and draws the lesson that whoever would overcome the world should seek none of its appliances, since Adam was overcome seeking a covering while Christ overcame by laying his aside; he adds that in putting off the royal garments he showed that he suffered not as God but as man, and his block carries the further reading that he wore our garments, the signs of Adam's death, to put them off and clothe us with incorruption."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom sets the prayer against the Lord's own command to pray for persecutors, holds that he prayed not from inability to pardon but to teach us to do so in deed as well as word, and limits the petition to forgiveness upon repentance; the catena adds that he obtained the fruit of his prayer in those who believed after the Passion, that he prayed for such as had zeal without knowledge and not for those who chose to crucify rather than confess him, and that those who remained in unbelief afterwards cannot plead ignorance; Theophylact asks what the soldiers wanted with such clothes and answers that they were in want, or rather acted from reproach and wantonness."
+    "summary": "Ellicott and Robertson take the soldiers as the first objects of the prayer; Barnes includes the Jews; Robertson notes the textual question."
    }
   ],
   "debates": [
-   "For whom the prayer was offered: Barnes takes in both Romans and Jews, Ellicott and Robertson restrict it to the soldiers and exclude the Sanhedrin, and Chrysostom makes it conditional upon repentance",
-   "Whether the verse belongs to the text, which Robertson doubts on manuscript grounds while holding the words certainly authentic"
+   {
+    "question": "For whom did Christ pray?",
+    "sides": [
+     {
+      "position": "First the soldiers, who acted from duty",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The ignorant multitude, not the rulers who sinned against light",
+      "holders": [
+       "Calvin",
+       "Bede"
+      ]
+     },
+     {
+      "position": "Both soldiers and Jews",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The elect among the crucifiers",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the verse original to Luke?",
+    "sides": [
+     {
+      "position": "Absent from some of the oldest manuscripts, yet certainly the words of Jesus",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Lightfoot pursues the seamless coat into rabbinic tradition about Moses' vestment of consecration, and dismisses the reason given there for its lack of seams",
-   "The catena preserves a note that the casting of lots commends the grace of God, since a lot yields not to merit but to the secret judgment of God"
-  ],
+  "outliers": [],
   "themes": [
-   "intercession",
-   "forgiveness",
-   "ignorance",
-   "nakedness",
-   "the garments",
-   "prophecy"
+   "forgiveness of enemies",
+   "Christ's intercession",
+   "ignorance and guilt",
+   "the prayer answered",
+   "the garments parted",
+   "the second Adam"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -558,8 +603,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -656,70 +701,120 @@
  },
  "39": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Lightfoot",
+   "John Calvin",
+   "John Gill",
    "Leo",
-   "Cyril of Jerusalem"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Cyril of Jerusalem",
+   "Albert Barnes",
+   "C.I. Scofield"
   ],
   "range": "39-43",
   "pericope_label": "The two malefactors, and the promise of paradise",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill presses the question whether a man so near death should not fear God, defines paradise as the place where the souls of the righteous wait, and notes that Jesus answered immediately; Calvin observes that the reproach from a fellow-sufferer completed Christ's abasement, and calls the penitent thief's faith the most remarkable example since the creation of the world, wondering that a murderer untaught in Christ's school should rise higher than the apostles, adoring as king one who hung on a gallows, asking what marks of royalty he could have seen, answering that he beheld life in death and glory in shame, turning the example against his readers' sloth, and tracing his assurance of pardon to his seeing in that death a sacrifice able to expiate the world's sins."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the rebuke as evidence that suffering had wrought on one and not the other, reports that Marcion and the Manichees omitted the verse of promise, takes the saying for a strong proof of the soul's immateriality, and attacks the expedient of placing a comma after today so as to make the sense I tell thee this today, calling it a feeble criticism a good cause cannot need; Wesley marks the change from the plural of the other evangelists to the singular and defines paradise as the place where souls wait."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes opens with the discrepancy between Matthew and Luke over the thieves, reads the impenitent man's prayer as a request to be spared the cross rather than his sins and compares those who pray in sickness and forget on recovery, glosses the due reward of their deeds, doubts that the day can be pushed forward to the resurrection, and notes that the promise is peculiar to Luke; Ellicott collects and then sets aside the legends of Dysmas who had once attacked the holy family, finds the penitent impressed by the sufferer's holiness so that words uttered in mockery worked his conversion, locates the root in a fear of God his companion lacked, observes that accepting his punishment as just made it reformatory rather than penal, and traces the word paradise from a Persian term for a royal park through the Greek translators; Robertson marks the imperfect of the railing and gives the plain construction of the promise; Lightfoot shows from rabbinic usage that paradise meant the garden of Eden and reports the tradition of the four who entered it."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Leo, following the Passion through a course of sermons, finds in the two robbers the difference that must be made among all men displayed in the very incidents of the cross, the believing thief a type of those to be saved and the blasphemer a figure of those to be damned."
+    "summary": "Leo reads the two robbers as a figure of the judgment, the believer saved and the blasphemer damned."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem addresses the robber directly, asking what power led him to so great a confession."
+    "summary": "Cyril of Jerusalem: faith is accepted where death prevents works; the speedy grace undoes Adam's fall by the tree."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads repentance as God's work and the robber's faith as the most striking since the creation; Gill takes paradise as heaven itself, entered at once."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley marvels at the grace shown but forbids delaying repentance, and reads paradise as the place of righteous souls till the resurrection; Clarke rejects the comma after 'today'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Lightfoot and Jamieson, Fausset and Brown see his faith in a kingdom beyond death outrunning the apostles'; Barnes infers the soul's survival; Scofield: none need despair, none should presume."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent and Ellicott treat the imperfect 'railed', 'nothing out of place', and the history of the word paradise."
    }
   ],
   "debates": [
-   "Whether the promise means paradise the same day or a declaration made that day, Clarke attacking the comma that produces the second sense",
-   "How far the legends of the penitent thief may be used: Ellicott reports them fully and then confines himself to what Luke records",
-   "Whether the impenitent thief's cry was a prayer at all, which Barnes denies since he asked only to be spared the cross"
+   {
+    "question": "Did both robbers revile Jesus at first?",
+    "sides": [
+     {
+      "position": "Both reviled him at first until one repented",
+      "holders": [
+       "Robertson",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Matthew and Mark may put the plural for the singular",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the paradise promised 'today'?",
+    "sides": [
+     {
+      "position": "The place or state where righteous souls rest until the resurrection",
+      "holders": [
+       "Wesley",
+       "Calvin",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Heaven itself; the evidence for an intermediate state is too weak",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'today' belong to the promise or only to the saying?",
+    "sides": [
+     {
+      "position": "To the promise: he would be with Christ that day; the comma after 'today' is rejected",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke reports that Marcion and the Manichees are said to have struck the verse of promise from their copies",
-   "Calvin sets the thief's faith above that of all the apostles and makes it the chief marvel of the chapter"
-  ],
+  "outliers": [],
   "themes": [
-   "faith",
-   "repentance",
+   "the penitent thief",
+   "repentance and faith at the last hour",
+   "the kingdom beyond death",
    "paradise",
-   "mockery",
-   "the cross",
-   "assurance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the soul after death",
+   "grace and presumption"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -737,8 +832,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },

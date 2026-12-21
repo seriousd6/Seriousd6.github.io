@@ -1411,60 +1411,111 @@
   },
   "41": {
     "voices": [
+      "Theophylact",
+      "Jamieson, Fausset and Brown",
       "John Gill",
+      "Bede",
+      "Matthew Poole",
+      "Marvin Vincent",
       "Charles Ellicott",
       "John Wesley",
-      "Theophylact",
-      "Bede"
+      "C.I. Scofield"
     ],
     "range": "41-45",
     "pericope_label": "The ten were displeased: whosoever will be great among you shall be your minister",
     "schools": [
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill identifies what the ten had heard, observes that Christ could discern their heat from a little distance and knew they shared the same ambition, records a variant turning the prohibition into a command, and treats the closing clause as the last step of the argument, Christ adding his own example to check their ambitious desires."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott twice notes that the form is indicative rather than imperative, that whoever will be great shall be minister and shall be servant, and refers the two verbs used of Gentile rulers to the fuller discussion elsewhere."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley reads the same phrase in the opposite direction, that the ransom was for as many souls as needed such a ransom."
-      },
-      {
         "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Theophylact traces the indignation of the ten to envy at not having been preferred themselves, notes that they were still imperfect and afterwards yielded the first place to one another, and describes the cure in two movements, a drawing near to comfort and a lesson that ambition belongs to Gentile rulers who seize the chief place tyrannically."
+        "summary": "Theophylact: the ten moved by envy while still imperfect; Christ comforts them and makes his crucified humility his glory."
       },
       {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Bede states the principle that the greater is the one who is less and that the height of virtue is reached by humility rather than power, and holds that the ransom is said to be for many and not for all, meaning those who would believe on him."
+        "summary": "Bede: both parties at fault; virtue reached by humility, not power; 'many' means those who would believe."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "JFB, Vincent and Ellicott on the wording: indignation with a spice of rivalry, 'shall be your minister', the ransom 'instead of many'."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill: greatness by labour in the ministry; the ransom paid for all the elect."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole: the rulers of the three Gospels are the same persons; Scofield: the life given is the soul."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Wesley: a ransom for as many souls as needed one."
       }
     ],
     "debates": [
-      "What a ransom for many means: Bede presses the wording as a deliberate limit, that Christ did not say for all but for many, meaning those who would believe, while Wesley takes the same two words to cover as many souls as needed such a ransom."
+      {
+        "question": "Who are the 'many' for whom the ransom was given?",
+        "sides": [
+          {
+            "position": "Those who would believe",
+            "holders": [
+              "Bede"
+            ]
+          },
+          {
+            "position": "All the elect",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "As many as needed a ransom",
+            "holders": [
+              "Wesley"
+            ]
+          },
+          {
+            "position": "The many set against the one, not against few or all",
+            "holders": [
+              "JFB"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Were the ten to blame for their indignation?",
+        "sides": [
+          {
+            "position": "Moved by envy",
+            "holders": [
+              "Theophylact",
+              "Bede"
+            ]
+          },
+          {
+            "position": "Understandable, but tinged with rivalry",
+            "holders": [
+              "JFB"
+            ]
+          }
+        ]
+      }
     ],
-    "outliers": [
-      "Theophylact excuses the ten only so far, granting that their anger was envy while noting that the same men later yielded precedence to one another."
-    ],
+    "outliers": [],
     "themes": [
-      "envy among the twelve",
-      "greatness as service",
-      "Gentile rule contrasted",
+      "the indignation of the ten",
+      "Gentile lordship",
+      "greatness by service",
+      "the Son of man as servant",
       "a ransom for many"
-    ],
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-25",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1483,7 +1534,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.46
+        "expansion": 0.27
       }
     }
   },

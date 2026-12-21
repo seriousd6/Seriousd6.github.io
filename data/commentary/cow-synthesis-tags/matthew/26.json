@@ -1684,53 +1684,54 @@
   "26": {
     "voices": [
       "Jerome",
-      "Gloss",
-      "Augustine",
-      "Cyril of Jerusalem",
-      "Chrysostom",
-      "Hilary",
-      "Leo",
-      "Albert Barnes",
-      "John Wesley",
-      "A.T. Robertson",
+      "John Chrysostom",
+      "Matthew Henry",
       "John Calvin",
-      "Matthew Henry"
+      "John Wesley",
+      "Adam Clarke",
+      "Albert Barnes",
+      "Matthew Poole",
+      "Remigius",
+      "Cyril of Jerusalem",
+      "Ambrose",
+      "Augustine",
+      "A.T. Robertson",
+      "John Gill",
+      "Charles Ellicott",
+      "Gregory",
+      "Leo",
+      "Hilary"
     ],
     "schools": [
       {
         "school": "latin-fathers",
         "prevalence": "several",
-        "summary": "Jerome marks the transition the moment represents: the typical Passover being ended, Christ passes to the true paschal sacrament, offering what Melchizedek had foreshadowed in bread…; Gloss explains why the gift comes under another kind than its own, that faith might have its merit; Augustine…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Cyril of Jerusalem presses the effect on the recipient, that the faithful are thereby made of the same body and blood with Christ"
+        "summary": "Jerome reads the true paschal sacrament of Christ's Body and Blood; the catena under Ambrose's and Augustine's names teaches the bread made Christ's flesh by the word of consecration; Leo and Hilary treat Judas."
       },
       {
         "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom, Leo and Hilary turn to the man still at the table"
+        "prevalence": "several",
+        "summary": "Cyril of Jerusalem bids none doubt that the bread is his Body; Chrysostom sets the truth in place of the type."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads a sacramental figure in which believers truly partake of Christ by the Spirit; Gill an emblem and representation."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry reads a sign that represents his body; Poole sets out the three readings and holds a real spiritual partaking by faith."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke take 'is' as 'signifies' after the Hebrew idiom."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Barnes agrees that it represents his body. Robertson adds a textual correction that bears on the usual language about the rite: the genuine text of 1…; Robertson adds a textual correction that bears on the usual language about the rite: the genuine text of 1 Corinthians 11:24 omits the word…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley states the Reformed reading of the words without hedging: this bread is, that is, signifies or represents my body, according to the style of the…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin reads the two elements as a single lesson, that Christ employed two symbols to show that our life is shut up in him, supplying in…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry fixes the timing, that this happened as they were eating, at the latter end of the passover supper, the new ordinance coming in the room…"
+        "summary": "Barnes and Robertson read a symbol and memorial; Ellicott reads the words through John 6 and sets aside the scholastic theories."
       }
     ],
     "debates": [
@@ -1738,37 +1739,95 @@
         "question": "In what sense is the bread Christ's body?",
         "sides": [
           {
-            "position": "a real participation in the Body (sacramental realism)",
+            "position": "After consecration it is his Body; none should doubt his words",
             "holders": [
+              "Cyril of Jerusalem",
               "Jerome",
-              "Augustine",
-              "Gloss",
-              "Cyril of Jerusalem"
+              "the catena (Ambrose)",
+              "the catena (Augustine)"
             ]
           },
           {
-            "position": "a sign that 'signifies/represents' the body, sealing union by faith",
+            "position": "A sacramental figure, by which believers truly partake of his flesh through faith and the Spirit",
             "holders": [
               "Calvin",
-              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "It signifies or represents his body",
+            "holders": [
+              "Wesley",
+              "Clarke",
               "Barnes",
-              "Wesley"
+              "Gill",
+              "Henry",
+              "Robertson"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Is the Supper an offering?",
+        "sides": [
+          {
+            "position": "Christ offered the verity of his Body and Blood after Melchizedek's figure",
+            "holders": [
+              "Jerome"
+            ]
+          },
+          {
+            "position": "A memorial with a sacrificial aspect, not a command to offer",
+            "holders": [
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Christ alone offers; the communicants take",
+            "holders": [
+              "Calvin"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Must the bread be unleavened?",
+        "sides": [
+          {
+            "position": "Either is lawful; both make one body",
+            "holders": [
+              "Gregory",
+              "Poole",
+              "Henry"
+            ]
+          },
+          {
+            "position": "Unleavened bread should be kept",
+            "holders": [
+              "Clarke"
             ]
           }
         ]
       }
     ],
-    "outliers": [],
+    "outliers": [
+      {
+        "voice": "Hilary",
+        "note": "Holds that Judas had left before the bread was broken."
+      }
+    ],
     "themes": [
-      "institution of the Supper",
-      "'this is my body'",
-      "real presence vs sign",
-      "Melchizedek type"
+      "the Lord's Supper",
+      "This is my body",
+      "the Passover fulfilled",
+      "the presence of Christ",
+      "consecration",
+      "Judas at the table"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1787,7 +1846,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.02
+        "expansion": 0.03
       }
     }
   },
@@ -1868,48 +1927,112 @@
   },
   "28": {
     "voices": [
-      "Albert Barnes",
       "Adam Clarke",
-      "A.T. Robertson",
       "Charles Ellicott",
+      "A.T. Robertson",
+      "Marvin Vincent",
       "John Gill",
+      "Matthew Henry",
+      "Albert Barnes",
+      "C.I. Scofield",
       "John Wesley",
+      "Matthew Poole",
       "Cyril of Jerusalem"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes reads the words as he read those over the bread, that this represents his blood, and notes that Luke and Paul give the saying in…; Robertson explains the Greek term, which serves both for a covenant and for a will, and becomes operative at death ( Hebrews 9:15–17 ); Ellicott and Robertson…"
+        "prevalence": "majority",
+        "summary": "Ellicott, Robertson, Vincent and Barnes render 'covenant', note the textual omission of 'new', and read Exodus 24 and the present participle."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Barnes and Clarke hold that covenant is the right rendering, and Clarke warns against the popular error that takes the New Testament for the printed book…; Wesley reads the scope wide, taking it of as many as spring from Adam"
+        "summary": "Clarke reads the covenant sacrifice poured out for the multitudes; Wesley the sign of his blood shed for all Adam's race."
       },
       {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Gill treats the cup as an emblem of the precious blood by which the new dispensation of the covenant of grace was ratified and confirmed, and…"
+        "summary": "Gill reads an emblem of the blood that made full satisfaction for the elect."
       },
       {
-        "school": "eastern-alexandrian",
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry reads a propitiation for the whole world; Poole limits 'many' to those who obtain remission; Scofield defines remission as sending away."
+      },
+      {
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Cyril of Jerusalem reaches instead for the Psalm, finding in the table prepared before him ( Psalm 23:5 ) the mystical table now set in the…"
+        "summary": "Cyril of Jerusalem reads the cup of the mystical table, of which Jesus said 'This is My blood'."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "For whom is the blood shed ('for many')?",
+        "sides": [
+          {
+            "position": "For all men",
+            "holders": [
+              "Ellicott",
+              "Wesley",
+              "Clarke",
+              "Henry"
+            ]
+          },
+          {
+            "position": "For the elect, who obtain remission",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "What is the cup?",
+        "sides": [
+          {
+            "position": "A sign and emblem of his blood confirming the covenant",
+            "holders": [
+              "Wesley",
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "The cup of the mystical table, of which he said 'This is My blood'",
+            "holders": [
+              "Cyril of Jerusalem"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Did Matthew write 'new' covenant?",
+        "sides": [
+          {
+            "position": "The best manuscripts omit it",
+            "holders": [
+              "Ellicott",
+              "Robertson"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "blood of the covenant",
-      "new testament",
-      "shed for many",
-      "remission of sins"
+      "the blood of the covenant",
+      "the new covenant",
+      "remission of sins",
+      "for many",
+      "the cup",
+      "Exodus 24"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1928,7 +2051,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.09
+        "expansion": 0.14
       }
     }
   },
@@ -2604,60 +2727,107 @@
   },
   "39": {
     "voices": [
-      "Origen",
-      "Augustine",
-      "Hilary",
-      "Leo",
-      "Albert Barnes",
+      "John Gill",
       "Charles Ellicott",
-      "A.T. Robertson",
+      "John Wesley",
+      "Adam Clarke",
+      "Matthew Poole",
       "John Calvin",
-      "John Wesley"
+      "Origen",
+      "A.T. Robertson",
+      "C.I. Scofield",
+      "Jerome",
+      "Hilary",
+      "Augustine",
+      "Chrysostom",
+      "Remigius",
+      "Leo"
     ],
     "schools": [
       {
-        "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen guards the mystery by locating the prayer precisely"
-      },
-      {
         "school": "latin-fathers",
         "prevalence": "several",
-        "summary": "Augustine reads the same words as a pattern offered to us: man, behold thyself in me, that thou canst will somewhat apart of thyself, and then…; Hilary proposes a distinctive reading in which the petition is not for himself at all, Christ praying not from fear but that the cup, as it…; Leo makes…"
+        "summary": "Augustine reads Christ's human will submitted to God's; Jerome the cup of the Jews; Hilary the cup passing to the disciples; Leo the prayer of the whole body; Remigius the real soul and flesh."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "single",
+        "summary": "Origen: he prays according to his human, not his divine and impassible, nature."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom finds the repeated prayer a proof that he was truly made man."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Calvin affirm two wills, human and divine, without conflict, and read the cup as divine wrath borne for sin."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole says Christ prayed as man; Scofield that he paid the full cost willingly."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads the cup of death; Wesley the inward conflict relieved."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Barnes draws the doctrine of the atonement out of the refusal rather than the request; Ellicott connects the prayer to the statement that he learned obedience by the things he suffered ( Hebrews 5:8 ), and reads the conditional clause as…; Robertson marks the speed of the surrender, that he…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin gives the fullest treatment, and begins by admitting the prayer is abrupt, like a vessel tossed by tempests: the strength and violence of grief suddenly…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley adds the outcome from Hebrews, that he was heard in the thing he feared, God taking away the terror and severity of that inward conflict"
+        "summary": "Ellicott and Robertson read the human will shrinking and surrendering to the Father."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What is the cup he prays may pass?",
+        "sides": [
+          {
+            "position": "His death, with the wrath borne for sin",
+            "holders": [
+              "Gill",
+              "Calvin",
+              "Robertson",
+              "Scofield",
+              "Clarke"
+            ]
+          },
+          {
+            "position": "The guilt the Jews would incur",
+            "holders": [
+              "Jerome",
+              "Origen (alternative)"
+            ]
+          },
+          {
+            "position": "Suffering that he prays may pass to his disciples",
+            "holders": [
+              "Hilary"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [
       {
         "voice": "Hilary",
-        "note": "Reads 'let this cup pass' as a prayer that the disciples might drink it without fear, not that Christ might avoid it."
+        "note": "Holds that Christ did not fear the cup for himself but prayed for his disciples who would suffer after him."
       }
     ],
     "themes": [
-      "let this cup pass",
-      "two wills of Christ",
+      "Gethsemane",
+      "the cup",
+      "two wills",
+      "submission to the Father",
       "true humanity",
-      "not as I will"
+      "prayer"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-01",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -2676,7 +2846,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.08
+        "expansion": 0.07
       }
     }
   },

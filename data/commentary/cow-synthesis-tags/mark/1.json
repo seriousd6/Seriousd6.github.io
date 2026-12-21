@@ -1,78 +1,122 @@
 {
  "1": {
   "voices": [
-   "Jerome",
-   "Pseudo-Jerome",
-   "Bede",
-   "Hilary",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Cyril of Jerusalem",
+   "John Lightfoot",
+   "Pseudo-Jerome",
+   "Charles Ellicott",
+   "Hilary",
+   "Bede",
+   "C.I. Scofield",
+   "Jerome",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson notes the absence of the article and allows the phrase to be a heading or superscription placed by Mark or a scribe, reports the manuscript division over Son of God, and borrows from Swete the point that every evangelist chooses a different starting point; Ellicott catches the word in transition between the good news of the kingdom and a book; Barnes denies it can mean history or life and reads the title as placed to secure respect."
+    "summary": "Hilary: the Son by nature, not adoption; Bede: one Christ, Son of God and Son of man; Pseudo-Jerome: one Gospel in four; Jerome on Mark's origin."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: John the end of the prophets and the first-fruit of the Gospel history."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill guards against the idea that the gospel first began to be preached here, since it was preached by Isaiah and to Abraham and as early as Eden; Calvin makes the late start a divine intention, the life of the Son being buried in silence until the time of full revelation."
+    "summary": "Calvin: the Gospel begins with John as a new form of instruction, and redemption comes only from the Son of God; Gill: Mark begins with Christ's divinity, both natures in one person."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley says the evangelist speaks with strict propriety, the beginning being the account of John and the Gospel itself the rest of the book; Clarke reports the ancient accounts of how the book was composed, rejects most as conjecture, and argues from its Latin words that it was written for the Roman people."
+    "summary": "Wesley places the beginning in the Baptist's account; Clarke reads 'Son of God' as his divine origin."
    },
    {
-    "school": "latin-fathers",
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry, Poole, Lightfoot, Barnes, Scofield and Jamieson, Fausset and Brown read the Gospel dispensation begun in John and Christ as more than man, the mighty God."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Pseudo-Jerome insists the four Gospels are one and one Gospel in four and gives the name in three languages; Bede finds a deliberate ascent from Matthew opening with the Son of David to Mark opening with the Son of God; Jerome makes Mark a Levite who had served the priesthood and wrote in Italy; Hilary presses Son by origin against sons by adoption."
+    "summary": "Vincent, Robertson and Ellicott treat the anarthrous title, the word 'gospel', and the reading 'Son of God'."
    }
   ],
   "debates": [
    {
-    "question": "Is the opening clause a title or the first sentence of the narrative?",
-    "positions": "Robertson allows either, a heading for the paragraph about the Baptist or a superscription for the whole book, possibly added by a scribe; Barnes treats a prefixed title as the customary thing; Gill, Wesley and Calvin all read it as the narrative statement that this account begins with the ministry of John."
+    "question": "Is the evangelist the same as John Mark, Paul's companion?",
+    "sides": [
+     {
+      "position": "Yes, John Mark, Barnabas's nephew, who wrote as Peter's interpreter",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Peter's interpreter, but a different man from Paul's companion",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Scripture does not settle it",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    },
    {
-    "question": "How was the Gospel of Mark composed?",
-    "positions": "Clarke reports the primitive fathers making Mark the amanuensis of Peter, Augustine first maintaining that he abridged Matthew, and others supposing a compilation out of Matthew and Luke, and calls most of these conjectures with little foundation; Barnes states the tradition as uniform, that Mark was the interpreter of Peter and wrote under his eye and with his approbation."
+    "question": "Does 'the beginning' head the Baptist paragraph or the whole book?",
+    "sides": [
+     {
+      "position": "The beginning of the Gospel facts, in the Baptist's ministry",
+      "holders": [
+       "Vincent",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Possibly either, a heading by Mark or a scribe",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "view": "Reports the textual division over the last three words, that some manuscripts omit Son of God while the great mass have it, and judges the phrase genuine on the ground that Mark uses it elsewhere."
-   },
-   {
     "voice": "Jerome",
-    "view": "Makes Mark a Levite who served the priesthood and wrote his Gospel in Italy, and reads the opening prophetic cry as showing the order of the election of Levi."
+    "note": "Calls Mark a Levite by birth who wrote his Gospel in Italy."
    }
   ],
   "themes": [
-   "the beginning of the gospel",
-   "the Son of God",
-   "one Gospel in four",
-   "a name in three languages",
-   "from less things to greater"
+   "the beginning of the Gospel",
+   "the Law and the Prophets until John",
+   "Christ the Son of God",
+   "the two natures of Christ",
+   "the meaning of 'gospel'",
+   "Mark and Peter"
   ],
   "range": "1",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -91,7 +135,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.06
    }
   }
  },
@@ -902,76 +946,104 @@
  },
  "15": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "John Gill",
+   "Pseudo-Chrysostom",
+   "Theophylact",
+   "Origen",
+   "Pseudo-Jerome",
+   "Bede"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke and Wesley both refer the fulfilled time to the term specified by Daniel, Clarke adding that nothing is done but according to a plan laid by the Divine wisdom and never performed until the appointed time was filled up."
+    "summary": "Pseudo-Jerome: repentance breaks the shell to reach the kernel, and belief brings understanding; Bede: faith comes first and good works follow."
    },
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Gill offers two references for the fulfilled time and chooses neither, the end of the legal dispensation or the fulness of time agreed between the Father and the Son; Calvin asks why Mark separates repentance from believing the Gospel and answers with two reasons, the second being that the faith enjoined relates chiefly to the forgiveness of sins."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that the clause is absent from the parallels and carries the Apostle s thought of the fulness of time, and that Mark adds the call to believe and prefers the kingdom of God to the kingdom of heaven; Robertson works on the word itself as an opportunity or crisis rather than time in general."
+    "summary": "Pseudo-Chrysostom: the fulness of times brings God's last dispensation; Theophylact: the time of the Law is complete and the Kingdom is a life according to the Gospel."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen holds that the kingdom of God and the kingdom of heaven are essentially the same though they differ in idea, and that the kingdom of God is confined neither by place nor by time."
+    "summary": "Origen: the Kingdom of God and of heaven are one in substance; God's reign is bound by neither place nor time."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the fulfilled time as the end of the Mosaic order or the appointed coming of Messiah, and the Gospel as pardon and righteousness by Christ through free grace."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the time foretold by Daniel; Clarke: the reign of grace begins with repentance and only obstinate sin keeps a soul out."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry insists that repentance and faith must be held together, since reforming our lives will not save us without trusting the righteousness of Christ nor trusting Christ without reformation of heart and life."
+    "summary": "Barnes reads the long-foretold time of Messiah and defines repentance as sorrow for sin and turning from it."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Bede reaches the same balance from the other side, that believing without good works is of no use while the merit of good works does not bring a man to faith, but faith begins in order that good works may follow; Pseudo-Jerome argues it by images, the kernel and the shell, the apple and its bitter root, the hope of gain and the dangers of the sea."
+    "summary": "Ellicott and Vincent note Mark's own wording: the fulfilled season, 'kingdom of God', and the added 'believe the gospel'."
    }
   ],
   "debates": [
    {
-    "question": "Are repentance and faith one demand or two?",
-    "positions": "Calvin puts the question directly, since repentance depends on the Gospel, and answers that God sometimes calls for a changed life and afterwards shows that newness of life is his own gift, so duty is enjoined and the grace of obedience offered together; Henry insists the two are inseparable and that what Christ has joined no man should put asunder; Bede orders them, faith first and good works following, while denying that works can earn faith."
-   },
-   {
-    "question": "What does the fulfilled time refer to?",
-    "positions": "Clarke and Wesley name the term specified by Daniel; Gill allows either the close of the legal dispensation or the fulness of time agreed between Father and Son and does not choose; Ellicott and Robertson connect it with the Apostle s fulness of time and note the choice of a word meaning crisis or opportunity."
+    "question": "What time is fulfilled?",
+    "sides": [
+     {
+      "position": "The season foretold by Daniel for the Messiah's kingdom",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The end of the Mosaic order and the time of the Law",
+      "holders": [
+       "Gill",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "The long-foretold time of the Messiah's appearing",
+      "holders": [
+       "Barnes",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The fulness of time agreed between the Father and the Son, when the Son was sent",
+      "holders": [
+       "Gill",
+       "Pseudo-Chrysostom"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Origen",
-    "view": "Distinguishes the kingdom of God and the kingdom of heaven in idea while identifying them in substance, and insists that the kingdom of God is confined neither by place nor by time."
-   },
-   {
-    "voice": "Pseudo-Jerome",
-    "view": "Argues the necessity of repentance entirely by comparison, that he who would have the kernel breaks the shell, that the sweetness of the apple makes up for the bitterness of its root, and that the hope of health takes away from the painfulness of medicine."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the time is fulfilled",
-   "the kingdom of God is at hand",
-   "repent ye and believe the gospel",
    "the fulness of time",
-   "faith begins that works may follow"
+   "the kingdom of God at hand",
+   "repentance",
+   "faith in the Gospel",
+   "the reign of grace",
+   "faith and good works"
   ],
   "range": "15",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -990,7 +1062,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.13
+    "expansion": 0.88
    }
   }
  },
