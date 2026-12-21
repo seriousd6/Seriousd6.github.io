@@ -2,7 +2,8 @@
  *
  * Cards are built from the note store (verse highlights, verse notes, marks in the Bible and in Library works,
  * saved places) and, for reading only, from the pages that keep their own notes: the study panel, the
- * translation workshop, the maps, reflections and the prayer journal. Each of those cards links to its page.
+ * translation workshop, the maps, and the Discipline page's journals (prayer, reflections, gratitude, sermon
+ * notes, fasting log). Each of those cards links to its page; their storage stays where it is.
  * A study is an ordered list of cards with a name; it is itself a mark of the kind 'study'.
  * CHANGE? A card's `keys` are note-store ids; a study keeps those ids, so never renumber them.
  * VERIFY: node tools/check-pages.mjs  ("My Study")
@@ -15,7 +16,7 @@ import { createNoteV2 } from './storage.js';
 import { downloadBackup, importAll, readBackupFile, summarise } from './store.js';
 import { COLORS, sourceOf, linkOf, copyText, say, removeWithUndo, splitTags } from './markup.js';
 
-var KINDS = [['', 'Everything'], ['mark', 'Highlights'], ['note', 'Notes'], ['snippet', 'Saved passages'], ['place', 'Places'], ['page', 'From other pages']];
+var KINDS = [['', 'Everything'], ['mark', 'Highlights'], ['note', 'Notes'], ['snippet', 'Saved passages'], ['place', 'Places'], ['page', 'Journals and other pages']];
 var OLD_COLORS = { red: 'Red', lavender: 'Lavender', teal: 'Teal', mint: 'Mint' };
 var _f = { q: '', kind: '', where: '', tag: '', color: '', study: '', sort: 'order' };
 var _sel = new Set(), _shown = 60, _root = null, _cards = [];
@@ -78,8 +79,19 @@ function build() {
     else if (k.indexOf('bsw_ws_notes_') === 0) page(k, 'Translation workshop: ' + k.slice(13).replace(/_/g, ' '), 'Translation workshop', localStorage.getItem(k), '/ol/word/', 'Open word study');
     else if (k.indexOf('bsw_map_note_') === 0) page(k, 'Map: ' + k.slice(13).replace(/[_-]/g, ' '), 'Maps', localStorage.getItem(k), '/maps/', 'Open the maps');
   }
-  arr('bsw_reflections').forEach(function (e, n) { page('r' + (e.id || n), e.title || e.passage || 'Reflection', 'Reflections', e.body, '/discipline/?tab=reflections', 'Open reflections', Date.parse(e.date), e.tags); });
-  arr('bsw_journal').forEach(function (e, n) { page('j' + (e.id || n), e.title || 'Prayer', 'Prayer journal', e.body, '/discipline/?tab=journal', 'Open the journal', Date.parse(e.date), e.tags); });
+  arr('bsw_reflections').forEach(function (e, n) { page('r' + (e.id || n), e.title || e.passage || 'Reflection', 'Reflections', e.body, '/discipline/?tab=journal&jtab=reflections', 'Open reflections', Date.parse(e.date), e.tags); });
+  arr('bsw_journal').forEach(function (e, n) { page('j' + (e.id || n), e.title || 'Prayer', 'Prayer journal', e.body, '/discipline/?tab=journal&jtab=prayers', 'Open the journal', Date.parse(e.date), e.tags); });
+  arr('bsw_gratitude').forEach(function (e, n) { page('g' + (e.id || n), 'Gratitude' + (e.date ? ', ' + e.date : ''), 'Gratitude journal', e.text || e.body, '/discipline/?tab=journal&jtab=gratitude', 'Open the gratitude journal', Date.parse(e.date), e.tags); });
+  // Sermon notes: every filled field, so search finds the preacher, the church and the passage too.
+  arr('bsw_worship').forEach(function (e, n) {
+    var who = [e.preacher, e.church].filter(Boolean).join(', ');
+    var text = [who, e.passage, e.notes, e.takeaways ? 'Takeaways: ' + e.takeaways : ''].filter(function (x) { return x && String(x).trim(); }).join('\n\n');
+    page('w' + (e.id || n), e.title || ('Sermon' + (e.passage ? ': ' + e.passage : '')), 'Sermon notes', text, '/discipline/?tab=worship&wtab=sermons', 'Open sermon notes', Date.parse(e.date), e.tags);
+  });
+  arr('bsw_fasting').forEach(function (e, n) {
+    var text = [e.hours ? e.hours + ' hours' : '', e.notes].filter(function (x) { return x && String(x).trim(); }).join('. ');
+    page('f' + (e.id || n), 'Fast' + (e.type ? ': ' + e.type : '') + (e.date ? ', ' + e.date : ''), 'Fasting log', text, '/discipline/?tab=worship&wtab=fasting', 'Open the fasting log', Date.parse(e.date), e.tags);
+  });
   _cards = out;
 }
 
