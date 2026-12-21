@@ -646,3 +646,46 @@
 
 /* Catch-up readings due today (plans-state.js catchUpToday) */
 .plan-today__catchup-item { margin-top: .75rem; padding-top: .6rem; border-top: 1px dashed var(--color-border); }
+
+/* ── History (assets/js/discipline-history.js) ─────────────────────────────── */
+.hist { max-width: 960px; }
+.hist-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.hist-streaks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .5rem; margin-bottom: 1.1rem; }
+.hist-streak { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: .45rem; padding: .55rem .7rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface); }
+.hist-streak .hist-dot { grid-row: span 2; }
+.hist-streak__num { font-size: 1.25rem; font-weight: 800; line-height: 1; color: var(--color-primary); }
+.hist-streak__lbl { grid-column: 2; font-size: .74rem; color: var(--color-text); }
+.hist-streak__best { grid-column: 2; font-size: .7rem; color: var(--color-muted); }
+.hist-streak--any { grid-template-columns: 1fr; border-color: var(--color-primary); }
+.hist-streak--any .hist-streak__lbl, .hist-streak--any .hist-streak__best { grid-column: 1; }
+.hist-main { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .hist-main { grid-template-columns: 1fr; } }
+.hist-cal, .hist-day { border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface); padding: .75rem; }
+.hist-cal__nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; }
+.hist-cal__title { margin: 0; font-size: 1rem; }
+.hist-cal__btn { width: 2.2rem; height: 2.2rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-bg); color: var(--color-text); font-size: 1.1rem; cursor: pointer; }
+.hist-cal__btn:disabled { opacity: .35; cursor: default; }
+.hist-cal__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.hist-cal__dow { text-align: center; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--color-muted); padding-bottom: .3rem; }
+.hist-cal__day { display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 52px; padding: .3rem .15rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-bg); color: var(--color-text); font: inherit; cursor: pointer; }
+.hist-cal__day:hover { border-color: var(--color-primary); }
+.hist-cal__day--some { background: color-mix(in srgb, var(--color-primary) 7%, var(--color-bg)); }
+.hist-cal__day--today .hist-cal__num { color: var(--color-primary); font-weight: 800; }
+.hist-cal__day--sel { outline: 2px solid var(--color-primary); outline-offset: -1px; }
+.hist-cal__day--future { opacity: .35; cursor: default; }
+.hist-cal__num { font-size: .78rem; line-height: 1; }
+.hist-cal__dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; max-width: 44px; }
+.hist-cal__dots .hist-dot { width: 7px; height: 7px; }
+.hist-cal__sum { margin: .6rem 0 .4rem; font-size: .8rem; color: var(--color-muted); }
+.hist-legend { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .74rem; color: var(--color-muted); }
+.hist-legend__item { display: inline-flex; align-items: center; gap: .3rem; }
+.hist-day__title { margin: 0 0 .5rem; font-size: .95rem; }
+.hist-day__list { list-style: none; margin: 0; padding: 0; }
+.hist-day__row { display: flex; align-items: center; gap: .5rem; padding: .32rem 0; border-bottom: 1px solid var(--color-border); font-size: .84rem; }
+.hist-day__row:last-child { border-bottom: none; }
+.hist-day__tick { width: 1.5rem; height: 1.5rem; flex-shrink: 0; padding: 0; border: 2px solid var(--color-border); border-radius: 50%; background: transparent; color: #fff; font-size: .8rem; line-height: 1; cursor: pointer; }
+.hist-day__tick--on { background: var(--color-primary); border-color: var(--color-primary); }
+.hist-day__lbl { flex: 1; }
+.hist-day__how { font-size: .7rem; color: var(--color-muted); }
+.hist-day__hint { margin: .6rem 0 0; font-size: .74rem; color: var(--color-muted); }
+@media (max-width: 600px) { .hist-day__tick { width: 2rem; height: 2rem; } .hist-cal__day { min-height: 46px; } }

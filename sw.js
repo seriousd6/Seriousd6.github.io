@@ -25,7 +25,7 @@
 
 'use strict';
 
-var APP_CACHE_V  = 'bsw-app-v228';  // bump when HTML/CSS/JS/icon changes
+var APP_CACHE_V  = 'bsw-app-v229';  // bump when HTML/CSS/JS/icon changes
 
 // ── Per-dataset data caches ────────────────────────────────────────────────
 // A SINGLE global data cache meant every JSON tweak (e.g. one red-letter or commentary
@@ -236,6 +236,7 @@ var SHELL_URLS = [
   './assets/js/timelapse-map.js',
   './assets/js/tracker.js',
   './assets/js/plans-state.js',
+  './assets/js/discipline-history.js',
   './assets/css/workshop.css',
   './assets/js/workshop.js',
   // ── BUILD:ASSETS-END ──────────────────────────────────────────────────────

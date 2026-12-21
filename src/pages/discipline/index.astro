@@ -299,8 +299,9 @@ import Base from '../../layouts/Base.astro';
     </div>
 
     <!-- ══════════════════════════ HISTORY PANEL ════════════════════════════ -->
-    <div id="disc-history" class="disc-panel" hidden="">
-      <iframe id="disc-history-iframe" class="disc-embed-frame" data-src="../tracker/?minimal=1" src="" style="display:none" title="Discipline History"></iframe>
+    <div id="disc-history" class="disc-panel disc-body" role="tabpanel" hidden="">
+      <h2 class="sr-only">History</h2>
+      <div id="disc-history-root" class="hist-root"><p class="plans-loading">Loading…</p></div>
     </div>
 
   </main>
@@ -308,6 +309,14 @@ import Base from '../../layouts/Base.astro';
 <!-- Status dots + devotional/memory tracker wiring --><script type="module" is:inline="">
   import { getToday, markDone, isDone, isAuto, onUpdate } from '../assets/js/tracker.js';
   import * as BSWPlans from '../assets/js/plans-state.js';
+  import { renderHistory } from '../assets/js/discipline-history.js';
+  /* History draws the first time its panel is shown (it reads a year of tracker data). */
+  (function () {
+    var panel = document.getElementById('disc-history'), done = false;
+    function go() { if (!done && panel && !panel.hidden) { done = true; renderHistory(document.getElementById('disc-history-root')); } }
+    if (panel) new MutationObserver(go).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+    go();
+  })();
   /* The Plans tab below is a classic script; it waits for this event before drawing. */
   window.BSWPlans = BSWPlans;
   window.dispatchEvent(new CustomEvent('bsw-plans-ready'));
@@ -442,7 +451,7 @@ import Base from '../../layouts/Base.astro';
       }
 
       // Lazy-load iframe panels
-      if (tab === 'notes' || tab === 'progress' || tab === 'history') {
+      if (tab === 'notes' || tab === 'progress') {
         var iframe = document.getElementById('disc-' + tab + '-iframe');
         if (iframe) {
           iframe.style.display = 'block';
