@@ -2378,7 +2378,225 @@ councils = {
 }
 
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils)
+# ── 42. The high priest's garments ──────────────────────────────────────────────────────────
+# A front view in made-up units (no compass); the breastpiece drawn larger below. Exodus 28 gives
+# materials, not the cut, so the shapes are the usual reconstruction. Stone names are the BSB's.
+O = 2   # shifts the figure right, for room for the names on the left
+_STONES = [  # (BSB name, Hebrew, KJV, fill, note on the name)
+    [("Ruby", "odem", "sardius", "#b3263a", "The Hebrew word is linked with \"red\"."),
+     ("Topaz", "pitdah", "topaz", "#e2b53c", ""),
+     ("Emerald", "bareqet", "carbuncle", "#2e8b57", "The Hebrew word is linked with a flash of light.")],
+    [("Turquoise", "nophek", "emerald", "#3fb5b0", ""),
+     ("Sapphire", "sappir", "sapphire", "#2f4fa8", "Many think the blue stone the ancients called sapphire was lapis lazuli."),
+     ("Diamond", "yahalom", "diamond", "#dfe7ec", "Many doubt a diamond is meant, as it could hardly be engraved with the tools of the time.")],
+    [("Jacinth", "leshem", "ligure", "#d9772b", ""),
+     ("Agate", "shebo", "agate", "#a0785a", ""),
+     ("Amethyst", "achlamah", "amethyst", "#8a5cb5", "")],
+    [("Beryl", "tarshish", "beryl", "#7fc8b8", ""),
+     ("Onyx", "shoham", "onyx", "#2b2b2b", "The same word as the two shoulder stones (Exodus 28:9)."),
+     ("Jasper", "yashpheh", "jasper", "#b5543a", "")],
+]
+_BIRTH = ["Reuben", "Simeon", "Levi", "Judah", "Dan", "Naphtali", "Gad", "Asher", "Issachar", "Zebulun", "Joseph", "Benjamin"]
+G = [
+    {"k": "robe", "shape": "poly", "pts": [[25 + O, 10], [39 + O, 10], [43 + O, 54], [21 + O, 54]], "fill": "#4a6fb5",
+     "label": "Robe of the ephod", "a": None, "ref": "Exodus 28:31-35", "label_at": [19, 44, "end"],
+     "note": "Worn under the ephod and reaching below it, \"entirely of blue cloth\" (Exodus 28:31), with an opening for the head bound so that it would not tear (28:32)."},
+    {"k": "tunic", "shape": "rect", "x": 22.5 + O, "y": 54, "w": 19, "h": 6, "fill": "#f1ece0",
+     "label": "Linen tunic", "a": "coat", "ref": "Exodus 28:39", "label_at": [45 + O, 58, "start"],
+     "note": "A long shirt woven of fine linen, worn next to the body under the robe and tied with an embroidered sash (Exodus 28:39). Aaron's sons wore tunics, sashes and headbands too (28:40). The KJV calls it a coat."},
+    {"k": "ephod", "shape": "rect", "x": 25 + O, "y": 10, "w": 14, "h": 24, "fill": "#c9a64a",
+     "label": "Ephod", "a": "ephod", "ref": "Exodus 28:6-8", "label_at": [44 + O, 27, "start"],
+     "note": "Made \"of finely spun linen embroidered with gold, and with blue, purple, and scarlet yarn\" (Exodus 28:6), with two shoulder pieces (28:7). Exodus does not describe its cut; it is usually pictured as a vest or apron over the robe."},
+    {"k": "waistband", "shape": "rect", "x": 25 + O, "y": 30.5, "w": 14, "h": 2.2, "fill": "#8a4f9e",
+     "label": "Woven waistband", "a": "girdle", "ref": "Exodus 28:8",
+     "label_at": [19, 32.2, "end"],
+     "note": "\"The skillfully woven waistband of the ephod must be of one piece, of the same workmanship\" (Exodus 28:8). It held the ephod to the body."},
+    {"k": "shoulders", "shape": "many", "dot": 0.9, "pts": [[27.5 + O, 11.8], [36.5 + O, 11.8]], "fill": "#2b2b2b",
+     "label": "Onyx shoulder stones", "a": "onyx", "ref": "Exodus 28:9-12", "label_at": [19, 12.5, "end"],
+     "note": "Two onyx stones set in gold on the shoulder pieces, each engraved with six names of the sons of Israel \"in the order of their birth\" (Exodus 28:10). \"Aaron is to bear their names on his two shoulders as a memorial before the LORD\" (28:12)."},
+    {"k": "breastpiece", "shape": "rect", "x": 29 + O, "y": 15, "w": 6, "h": 6, "fill": "#d8b23c",
+     "label": "Breastpiece of judgment", "a": "breastplate", "ref": "Exodus 28:15-30", "label_at": [44 + O, 18.5, "start"],
+     "note": "Of the same work as the ephod, square, \"a span long and a span wide\" (about 9 inches) when folded double (Exodus 28:16), and tied to the ephod with blue cord above the waistband (28:28). Twelve stones were set in it in four rows, and the Urim and Thummim were placed in it (28:30). \"Whenever Aaron enters the Holy Place, he shall bear the names of the sons of Israel over his heart\" (28:29)."},
+    {"k": "turban", "shape": "rect", "x": 28 + O, "y": 1.5, "w": 8, "h": 6, "rx": 2, "fill": "#f1ece0",
+     "label": "Turban", "a": "mitre", "ref": "Exodus 28:37-39", "label_at": [40 + O, 4, "start"],
+     "note": "Of fine linen (Exodus 28:39), with the gold plate fastened to its front by a blue cord (28:37). The KJV calls it a mitre."},
+    {"k": "plate", "shape": "rect", "x": 30 + O, "y": 4.6, "w": 4, "h": 1.3, "fill": "#e0b830",
+     "label": "Gold plate", "a": None, "ref": "Exodus 28:36-38", "label_at": [24, 5.9, "end"],
+     "note": "\"You are to make a plate of pure gold and engrave on it as on a seal: HOLY TO THE LORD\" (Exodus 28:36). Worn on Aaron's forehead, \"so that they may be acceptable before the LORD\" (28:38). Exodus 29:6 calls it the holy diadem."},
+    {"k": "bells", "shape": "many", "dot": 0.45, "pts": [[x + O + 0.0, 53.2] for x in range(22, 43, 2)], "fill": "#e0b830",
+     "label": "Gold bells", "a": "bell", "ref": "Exodus 28:33-35", "label_at": [19, 53.6, "end"],
+     "note": "Gold bells round the hem, between the pomegranates (Exodus 28:33-34). \"Its sound will be heard when he enters or exits the sanctuary before the LORD, so that he will not die\" (28:35)."},
+    {"k": "pomegranates", "shape": "many", "dot": 0.45, "pts": [[x + O + 0.0, 53.2] for x in range(23, 42, 2)], "fill": "#b3263a",
+     "label": "Pomegranates", "a": "pomegranate", "ref": "Exodus 28:33-34",
+     "note": "Pomegranates \"of blue, purple, and scarlet yarn all the way around the lower hem\", alternating with the gold bells (Exodus 28:33-34)."},
+]
+_gem_keys = []
+for r, row in enumerate(_STONES):
+    for c, (nm, heb, kjv, fill, extra) in enumerate(row):
+        i = r * 3 + c
+        k = "stone-" + nm.lower()
+        _gem_keys.append(k)
+        cx, top = 30 + O + 2 * c, 15 + 1.5 * r
+        G.append({"k": k, "shape": "rect", "x": cx - 0.7, "y": top + 0.15, "w": 1.4, "h": 0.75, "rx": 0.12, "fill": fill,
+                  "label": nm, "a": nm.lower() if has(nm.lower()) else None, "ref": f"Exodus 28:{17 + r}",
+                  "label_at": [cx, top + 1.32, "middle"],
+                  "note": f"Row {r + 1}, stone {c + 1}. Hebrew {heb}; the KJV has {kjv}. " + (extra + " " if extra else "") +
+                          "Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) "
+                          f"but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore {_BIRTH[i]}'s."})
+G.append(dict(next(g for g in G if g["k"] == "breastpiece"), k="breastpiece-big", label_at=None))
+G[-1].pop("label_at")
+garments = {
+    "id": "high-priest-garments", "kind": "plan", "compass": False, "scale": 6,
+    "title": "The high priest's garments and the breastpiece",
+    "caption": "The garments God commanded for Aaron, \"to give him glory and splendor\" (Exodus 28:2), drawn from the front. Exodus gives the materials, "
+               "the order of the stones and how the parts were fastened, but not the cut, so the shapes follow the usual reconstruction. Not seen here: "
+               "the embroidered sash round the tunic and the linen undergarments (28:39, 42). On the Day of Atonement the high priest laid these aside and "
+               "went in wearing plain linen (Leviticus 16:4). Which modern stones the Hebrew names mean is not certain, and Exodus does not say which "
+               "tribe's name went on which stone. Choose any part to read about it.",
+    "w": 68, "h": 62, "shapes": G,
+    "inset": {"x": 29 + O, "y": 15, "w": 6, "h": 6, "scale": 52, "label": "The breastpiece, drawn larger: a span square, about 9 inches",
+              "keys": ["breastpiece-big"] + _gem_keys},
+    "main": ["robe", "tunic", "ephod", "waistband", "shoulders", "breastpiece", "turban", "plate", "bells", "pomegranates"] + _gem_keys,
+    "order": ["turban", "plate", "shoulders", "ephod", "breastpiece", "waistband", "robe", "bells", "pomegranates", "tunic"],
+    "unnumbered": _gem_keys,
+    "refs": ["Exodus 28", "Exodus 39:1-31", "Leviticus 8:7-9", "Hebrews 4:14-16"],
+    "articles": ["vestments", "ephod", "breastplate", "urim-and-thummim", "high-priest", "stones-precious", "mitre"],
+    "first_on": ["vestments", "breastplate"],
+}
+
+# ── 43. The Day of Atonement on the tabernacle plan ─────────────────────────────────────────
+# The tabernacle's shapes again, unlinked, with numbered stops for Leviticus 16 in order.
+import copy
+AT = []
+for t in copy.deepcopy(T):
+    t["a"] = None
+    AT.append(t)
+def st(k, x, y, label, ref, note, a=None):
+    AT.append({"k": k, "shape": "step", "x": x, "y": y, "label": label, "ref": ref, "note": note, "a": a if has(a) else None})
+st("s1", 62, 17.5, "He bathes and puts on the linen garments", "Leviticus 16:4",
+   "\"He is to wear the sacred linen tunic, with linen undergarments. He must tie a linen sash around him and put on the linen turban. These are holy garments, "
+   "and he must bathe himself with water before he wears them.\" Not the garments of glory but plain linen. Leviticus does not say where he bathed; the marker is at the laver.")
+st("s2", 93, 20, "He brings the bull, the ram and the two goats", "Leviticus 16:3-6",
+   "A young bull for his own sin offering and a ram for his burnt offering, and from the people two male goats for a sin offering and a ram for a burnt offering (16:3, 5). "
+   "He presents the bull \"to make atonement for himself and his household\" (16:6).")
+st("s3", 53.5, 25, "He casts lots for the two goats", "Leviticus 16:7-10",
+   "At the entrance to the Tent of Meeting he casts lots, \"one for the LORD and the other for the scapegoat\" (16:8). The first is to be sacrificed; the second is kept alive "
+   "\"to make atonement by sending it into the wilderness\" (16:10).", a="azazel")
+st("s4", 78, 17.5, "He slaughters the bull for himself", "Leviticus 16:11",
+   "First his own sin: \"he is to slaughter the bull for his own sin offering.\" Leviticus does not give the spot; burnt offerings were killed on the north side of the altar (Leviticus 1:11).")
+st("s5", 22, 21.8, "He brings incense behind the veil", "Leviticus 16:12-13",
+   "He takes \"a censer full of burning coals from the altar before the LORD, and two handfuls of finely ground fragrant incense\" inside the veil, and \"the cloud of incense will cover "
+   "the mercy seat above the Testimony, so that he will not die\" (16:12-13).")
+st("s6", 28.2, 25, "He sprinkles the bull's blood on the mercy seat", "Leviticus 16:14",
+   "\"He is to take some of the bull's blood and sprinkle it with his finger on the east side of the mercy seat; then he shall sprinkle some of it with his finger seven times "
+   "before the mercy seat.\"", a="mercy-seat")
+st("s7", 78, 31.5, "He slaughters the goat for the people", "Leviticus 16:15",
+   "Then the goat chosen for the LORD, \"the goat for the sin offering for the people\" (16:15). As with the bull, the marker is only where it is usually placed.")
+st("s8", 25, 28.2, "He sprinkles the goat's blood on the mercy seat", "Leviticus 16:15-16",
+   "\"With its blood he must do as he did with the bull's blood\" (16:15). \"So he shall make atonement for the Most Holy Place because of the impurities and rebellious acts of the "
+   "Israelites in regard to all their sins\" (16:16). No one else may be in the tent until he comes out (16:17).")
+st("s9", 46, 25, "He makes atonement for the Tent of Meeting", "Leviticus 16:16",
+   "\"He is to do the same for the Tent of Meeting which abides among them, because it is surrounded by their impurities.\" Exodus 30:10 adds that once a year the horns of the altar of incense "
+   "were cleansed with the same blood.")
+st("s10", 73.2, 25, "He puts the blood on the altar's horns", "Leviticus 16:18-19",
+   "\"He is to take some of the bull's blood and some of the goat's blood and put it on all the horns of the altar\" (16:18), and sprinkle it seven times \"to cleanse it and consecrate it from "
+   "the uncleanness of the Israelites\" (16:19).")
+st("s11", 106, 25, "He confesses Israel's sins over the live goat, and it is sent away", "Leviticus 16:20-22",
+   "\"Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites\" (16:21). A man appointed for the task "
+   "leads it away: \"The goat will carry on itself all their iniquities into a solitary place\" (16:22).", a="scapegoat")
+st("s12", 47, 21.6, "He takes off the linen and bathes again", "Leviticus 16:23-24",
+   "He enters the Tent of Meeting, takes off the linen garments and leaves them there, then bathes \"in a holy place and put on his own clothes\" (16:23-24).")
+st("s13", 83, 25, "He offers the two burnt offerings", "Leviticus 16:24-25",
+   "In his own garments again he offers \"his burnt offering and the people's burnt offering to make atonement for himself and for the people\" (16:24), and burns the fat of the sin offering on the altar (16:25).")
+st("s14", 106, 38, "The bull and the goat are burned outside the camp", "Leviticus 16:27",
+   "\"The bull for the sin offering and the goat for the sin offering, whose blood was brought into the Most Holy Place to make atonement, must be taken outside the camp; and their hides, "
+   "flesh, and dung must be burned up.\" Hebrews 13:11-12 sees Jesus here: \"so Jesus also suffered outside the city gate, to sanctify the people by His own blood.\"")
+_steps = ["s%d" % i for i in range(1, 15)]
+_tent = ["holy-place", "holy-of-holies", "veil", "table", "lampstand", "incense", "ark"]
+atonement = {
+    "id": "day-of-atonement-route", "kind": "plan", "east": "East →",
+    "title": "The Day of Atonement, step by step",
+    "caption": "The high priest's work on the tenth day of the seventh month (Leviticus 16:29; 23:27), traced on the tabernacle. Follow the numbers; the steps "
+               "inside the tent are drawn in the enlargement below. Leviticus 16:6-10 first gives the outline and then, from verse 11, the detail; the steps follow "
+               "that order. Where Leviticus does not name the spot (the bathing, the slaughter), the marker is where it is usually placed. Only on this day, "
+               "and only the high priest, went behind the veil, \"and never without blood\" (Hebrews 9:7). Choose a number to read the verse.",
+    "w": 112, "h": 50, "shapes": AT,
+    "texts": [{"x": 106, "y": 31.2, "t": "Outside"}],
+    "inset": {"x": 20, "y": 20, "w": 30, "h": 10, "scale": 22, "label": "Inside the tent, drawn larger", "keys": _tent + ["s5", "s6", "s8", "s9", "s12"]},
+    "main": ["court", "gate", "altar", "laver", "holy-place", "holy-of-holies", "s1", "s2", "s3", "s4", "s7", "s10", "s11", "s13", "s14"],
+    "order": _steps, "unnumbered": [],
+    "views": [
+        {"title": "The scapegoat, or \"for Azazel\"",
+         "text": "Where the BSB has \"the scapegoat\" the Hebrew has la'aza'zel, \"for Azazel\" (16:8, 10, 26), a word found nowhere else. It has been read in three main ways: "
+                 "as \"the goat that goes away\", which gave the Latin and the KJV \"scapegoat\"; as the name of the place, a rugged or solitary place; or as the name of a "
+                 "wilderness spirit, to whom the goat is sent not as an offering but to carry the sins back out of the camp. On what the goat shows Christians agree: sin "
+                 "carried away, out of sight. \"As far as the east is from the west, so far has He removed our transgressions from us\" (Psalm 103:12)."},
+        {"title": "Christ our high priest",
+         "text": "Hebrews reads the day as a picture of Christ's work. The high priest went in every year \"with blood that is not his own\" (Hebrews 9:25); "
+                 "Christ \"entered the Most Holy Place once for all by His own blood, thus securing eternal redemption\" (9:12), \"heaven itself, now to appear on our "
+                 "behalf in the presence of God\" (9:24). Jews keep the day as Yom Kippur, with fasting and prayer, since there has been no temple from AD 70."},
+    ],
+    "refs": ["Leviticus 16", "Leviticus 23:26-32", "Hebrews 9:1-14", "Hebrews 9:23-28", "Hebrews 13:11-12"],
+    "articles": ["day-of-atonement", "azazel", "scapegoat", "atonement", "high-priest", "mercy-seat"],
+    "first_on": ["day-of-atonement", "azazel", "scapegoat"],
+}
+
+# ── 44. Nehemiah's gates ────────────────────────────────────────────────────────────────────
+# Nehemiah 3 in order round the wall, from the Sheep Gate west, south, and up the east side.
+def wg(n, label, a, builders, mark=False):
+    return {"n": n, "label": label, "a": a if has(a) else None, "b": builders, **({"mark": True} if mark else {})}
+def bl(label, ref): return {"label": label, "years": "", "ref": "Nehemiah " + ref}
+_GATES = [
+    wg(1, "Sheep Gate", "sheep-gate", [bl("Eliashib the high priest and the priests, as far as the Tower of the Hundred and the Tower of Hananel", "3:1"),
+                                      bl("The men of Jericho", "3:2"), bl("Zaccur son of Imri", "3:2")], mark=True),
+    wg(2, "Fish Gate", "", [bl("The sons of Hassenaah", "3:3"), bl("Meremoth son of Uriah", "3:4"), bl("Meshullam son of Berechiah", "3:4"),
+                           bl("Zadok son of Baana", "3:4"), bl("The Tekoites, though their nobles would not work", "3:5")]),
+    wg(3, "Jeshanah Gate", "jeshanah", [bl("Joiada son of Paseah and Meshullam son of Besodeiah", "3:6"),
+                                        bl("Melatiah, Jadon and the men of Gibeon and Mizpah", "3:7"),
+                                        bl("Uzziel the goldsmith and Hananiah son of the perfumer, as far as the Broad Wall", "3:8"),
+                                        bl("Rephaiah son of Hur", "3:9"), bl("Jedaiah son of Harumaph, across from his house", "3:10"), bl("Hattush", "3:10"),
+                                        bl("Malchijah and Hasshub, with the Tower of the Ovens", "3:11"), bl("Shallum, with the help of his daughters", "3:12")]),
+    wg(4, "Valley Gate", "", [bl("Hanun and the people of Zanoah, with a thousand cubits of wall", "3:13")]),
+    wg(5, "Dung Gate", "dung-gate", [bl("Malchijah son of Rechab", "3:14")]),
+    wg(6, "Fountain Gate", "", [bl("Shallun son of Col-hozeh, with the wall of the Pool of Shelah", "3:15"),
+                               bl("Nehemiah son of Azbuk (not the governor), to the tombs of David", "3:16"),
+                               bl("The Levites under Rehum, and Hashabiah", "3:17"), bl("Their countrymen under Binnui", "3:18"),
+                               bl("Ezer son of Jeshua, at the angle", "3:19"), bl("Baruch son of Zabbai, who worked \"diligently\"", "3:20"),
+                               bl("Meremoth, a second section", "3:21"), bl("The priests of the surrounding area", "3:22"),
+                               bl("Benjamin and Hasshub, and Azariah, beside their houses", "3:23"), bl("Binnui son of Henadad", "3:24"),
+                               bl("Palal son of Uzai, by the tower of the palace", "3:25")]),
+    wg(7, "Water Gate", "", [bl("Pedaiah son of Parosh and the temple servants on Ophel", "3:25-26"), bl("The Tekoites, a second section", "3:27")]),
+    wg(8, "Horse Gate", "horse-gate", [bl("The priests, each in front of his own house", "3:28")]),
+    wg(9, "East Gate", "east-gate", [bl("Zadok son of Immer", "3:29"), bl("Shemaiah, the guard of the East Gate", "3:29"),
+                                     bl("Hananiah and Hanun", "3:30"), bl("Meshullam son of Berechiah, by his own quarters", "3:30")]),
+    wg(10, "Inspection Gate", "", [bl("Malchijah the goldsmith", "3:31"), bl("The goldsmiths and merchants, back to the Sheep Gate", "3:32")]),
+]
+nehemiah_gates = {
+    "id": "nehemiahs-gates", "kind": "ring", "start": 20, "ccw": True, "compass": "N ↑",
+    "title": "Nehemiah's wall: the gates and who built them",
+    "caption": "Nehemiah 3 goes round the rebuilt wall of Jerusalem in order: from the Sheep Gate north of the temple, west along the north wall, south down "
+               "the west side, round the City of David and back up the east side. The ring keeps that order but not the shape or the distances, and "
+               "where several gates stood is approximate: later building has covered them. Below, the builders are listed from each gate to the next, "
+               "as the chapter names them. The work was done in fifty-two days (Nehemiah 6:15).",
+    "ring": [{k: v for k, v in g.items() if k != "b"} for g in _GATES],
+    "center": ["Jerusalem's wall", "rebuilt in 52 days", "Nehemiah 6:15"],
+    "mark_note": "Where the work began and ended (Nehemiah 3:1, 32)",
+    "table": {"caption": "Who built, from each gate to the next (Nehemiah 3)", "head": ["Gate", "Builders, in the chapter's order"],
+              "rows": [{"land": g["label"], "a": g["a"], "steps": g["b"]} for g in _GATES]},
+    "views": [
+        {"title": "The dedication",
+         "text": "When the wall was finished Nehemiah set two thanksgiving choirs on top of it, and they walked round in opposite directions. One went right, "
+                 "toward the Dung Gate, up the steps of the City of David by the Fountain Gate, to the Water Gate on the east (Nehemiah 12:31, 37). The other went "
+                 "left past the Tower of the Ovens and the Broad Wall, over the Gate of Ephraim, the Jeshanah Gate and the Fish Gate, past the towers to the Sheep "
+                 "Gate, and stopped at the Gate of the Guard (12:38-39). The two met in the house of God (12:40). The Gate of Ephraim and the Gate of the Guard "
+                 "are named only there."},
+    ],
+    "refs": ["Nehemiah 2:11-20", "Nehemiah 3", "Nehemiah 6:15-16", "Nehemiah 12:27-43"],
+    "articles": ["gate", "nehemiah", "sheep-gate", "dung-gate", "horse-gate", "east-gate", "old-gate", "jeshanah", "wall", "eliashib"],
+    "first_on": ["gate"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2408,8 +2626,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts", "between-the-testaments", "hasmoneans"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -2453,6 +2671,9 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "high-priest-garments": "Aaron's garments from the front, each part with its verse, and the twelve stones of the breastpiece drawn larger.",
+    "day-of-atonement-route": "Leviticus 16 in fourteen numbered steps, traced on the tabernacle from the laver to the Most Holy Place and out to the wilderness.",
+    "nehemiahs-gates": "The ten gates of Nehemiah 3 in order round Jerusalem's wall, and who built each stretch.",
     "seven-councils": "The seven ecumenical councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }

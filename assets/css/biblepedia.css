@@ -1979,6 +1979,8 @@ a.bp-dg-king:hover .bp-dg-bar-label, a.bp-dg-king:focus .bp-dg-bar-label { text-
 }
 .bp-dg-spot.is-picked.is-court path, .bp-dg-spot.is-court:hover path { stroke: var(--dg-cur); }
 .bp-dg-spot.is-picked.is-veil line, .bp-dg-spot.is-veil:hover line { stroke: var(--dg-cur); }
+.bp-dg-spot.is-step:hover .bp-dg-num circle, .bp-dg-spot.is-step:focus-visible .bp-dg-num circle,
+.bp-dg-spot.is-step.is-picked .bp-dg-num circle { fill: var(--dg-cur) !important; }
 .bp-diagram__parts {
   display: flex; flex-wrap: wrap; gap: .3rem .5rem; margin: .2rem 1rem .5rem; padding: 0;
   list-style: none; counter-reset: part;

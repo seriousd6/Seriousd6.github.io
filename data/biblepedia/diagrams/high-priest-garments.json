@@ -1,0 +1,624 @@
+{
+ "id": "high-priest-garments",
+ "kind": "plan",
+ "compass": false,
+ "scale": 6,
+ "title": "The high priest's garments and the breastpiece",
+ "caption": "The garments God commanded for Aaron, \"to give him glory and splendor\" (Exodus 28:2), drawn from the front. Exodus gives the materials, the order of the stones and how the parts were fastened, but not the cut, so the shapes follow the usual reconstruction. Not seen here: the embroidered sash round the tunic and the linen undergarments (28:39, 42). On the Day of Atonement the high priest laid these aside and went in wearing plain linen (Leviticus 16:4). Which modern stones the Hebrew names mean is not certain, and Exodus does not say which tribe's name went on which stone. Choose any part to read about it.",
+ "w": 68,
+ "h": 62,
+ "shapes": [
+  {
+   "k": "robe",
+   "shape": "poly",
+   "pts": [
+    [
+     27,
+     10
+    ],
+    [
+     41,
+     10
+    ],
+    [
+     45,
+     54
+    ],
+    [
+     23,
+     54
+    ]
+   ],
+   "fill": "#4a6fb5",
+   "label": "Robe of the ephod",
+   "a": null,
+   "ref": "Exodus 28:31-35",
+   "label_at": [
+    19,
+    44,
+    "end"
+   ],
+   "note": "Worn under the ephod and reaching below it, \"entirely of blue cloth\" (Exodus 28:31), with an opening for the head bound so that it would not tear (28:32)."
+  },
+  {
+   "k": "tunic",
+   "shape": "rect",
+   "x": 24.5,
+   "y": 54,
+   "w": 19,
+   "h": 6,
+   "fill": "#f1ece0",
+   "label": "Linen tunic",
+   "a": "coat",
+   "ref": "Exodus 28:39",
+   "label_at": [
+    47,
+    58,
+    "start"
+   ],
+   "note": "A long shirt woven of fine linen, worn next to the body under the robe and tied with an embroidered sash (Exodus 28:39). Aaron's sons wore tunics, sashes and headbands too (28:40). The KJV calls it a coat."
+  },
+  {
+   "k": "ephod",
+   "shape": "rect",
+   "x": 27,
+   "y": 10,
+   "w": 14,
+   "h": 24,
+   "fill": "#c9a64a",
+   "label": "Ephod",
+   "a": "ephod",
+   "ref": "Exodus 28:6-8",
+   "label_at": [
+    46,
+    27,
+    "start"
+   ],
+   "note": "Made \"of finely spun linen embroidered with gold, and with blue, purple, and scarlet yarn\" (Exodus 28:6), with two shoulder pieces (28:7). Exodus does not describe its cut; it is usually pictured as a vest or apron over the robe."
+  },
+  {
+   "k": "waistband",
+   "shape": "rect",
+   "x": 27,
+   "y": 30.5,
+   "w": 14,
+   "h": 2.2,
+   "fill": "#8a4f9e",
+   "label": "Woven waistband",
+   "a": "girdle",
+   "ref": "Exodus 28:8",
+   "label_at": [
+    19,
+    32.2,
+    "end"
+   ],
+   "note": "\"The skillfully woven waistband of the ephod must be of one piece, of the same workmanship\" (Exodus 28:8). It held the ephod to the body."
+  },
+  {
+   "k": "shoulders",
+   "shape": "many",
+   "dot": 0.9,
+   "pts": [
+    [
+     29.5,
+     11.8
+    ],
+    [
+     38.5,
+     11.8
+    ]
+   ],
+   "fill": "#2b2b2b",
+   "label": "Onyx shoulder stones",
+   "a": "onyx",
+   "ref": "Exodus 28:9-12",
+   "label_at": [
+    19,
+    12.5,
+    "end"
+   ],
+   "note": "Two onyx stones set in gold on the shoulder pieces, each engraved with six names of the sons of Israel \"in the order of their birth\" (Exodus 28:10). \"Aaron is to bear their names on his two shoulders as a memorial before the LORD\" (28:12)."
+  },
+  {
+   "k": "breastpiece",
+   "shape": "rect",
+   "x": 31,
+   "y": 15,
+   "w": 6,
+   "h": 6,
+   "fill": "#d8b23c",
+   "label": "Breastpiece of judgment",
+   "a": "breastplate",
+   "ref": "Exodus 28:15-30",
+   "label_at": [
+    46,
+    18.5,
+    "start"
+   ],
+   "note": "Of the same work as the ephod, square, \"a span long and a span wide\" (about 9 inches) when folded double (Exodus 28:16), and tied to the ephod with blue cord above the waistband (28:28). Twelve stones were set in it in four rows, and the Urim and Thummim were placed in it (28:30). \"Whenever Aaron enters the Holy Place, he shall bear the names of the sons of Israel over his heart\" (28:29)."
+  },
+  {
+   "k": "turban",
+   "shape": "rect",
+   "x": 30,
+   "y": 1.5,
+   "w": 8,
+   "h": 6,
+   "rx": 2,
+   "fill": "#f1ece0",
+   "label": "Turban",
+   "a": "mitre",
+   "ref": "Exodus 28:37-39",
+   "label_at": [
+    42,
+    4,
+    "start"
+   ],
+   "note": "Of fine linen (Exodus 28:39), with the gold plate fastened to its front by a blue cord (28:37). The KJV calls it a mitre."
+  },
+  {
+   "k": "plate",
+   "shape": "rect",
+   "x": 32,
+   "y": 4.6,
+   "w": 4,
+   "h": 1.3,
+   "fill": "#e0b830",
+   "label": "Gold plate",
+   "a": null,
+   "ref": "Exodus 28:36-38",
+   "label_at": [
+    24,
+    5.9,
+    "end"
+   ],
+   "note": "\"You are to make a plate of pure gold and engrave on it as on a seal: HOLY TO THE LORD\" (Exodus 28:36). Worn on Aaron's forehead, \"so that they may be acceptable before the LORD\" (28:38). Exodus 29:6 calls it the holy diadem."
+  },
+  {
+   "k": "bells",
+   "shape": "many",
+   "dot": 0.45,
+   "pts": [
+    [
+     24.0,
+     53.2
+    ],
+    [
+     26.0,
+     53.2
+    ],
+    [
+     28.0,
+     53.2
+    ],
+    [
+     30.0,
+     53.2
+    ],
+    [
+     32.0,
+     53.2
+    ],
+    [
+     34.0,
+     53.2
+    ],
+    [
+     36.0,
+     53.2
+    ],
+    [
+     38.0,
+     53.2
+    ],
+    [
+     40.0,
+     53.2
+    ],
+    [
+     42.0,
+     53.2
+    ],
+    [
+     44.0,
+     53.2
+    ]
+   ],
+   "fill": "#e0b830",
+   "label": "Gold bells",
+   "a": "bell",
+   "ref": "Exodus 28:33-35",
+   "label_at": [
+    19,
+    53.6,
+    "end"
+   ],
+   "note": "Gold bells round the hem, between the pomegranates (Exodus 28:33-34). \"Its sound will be heard when he enters or exits the sanctuary before the LORD, so that he will not die\" (28:35)."
+  },
+  {
+   "k": "pomegranates",
+   "shape": "many",
+   "dot": 0.45,
+   "pts": [
+    [
+     25.0,
+     53.2
+    ],
+    [
+     27.0,
+     53.2
+    ],
+    [
+     29.0,
+     53.2
+    ],
+    [
+     31.0,
+     53.2
+    ],
+    [
+     33.0,
+     53.2
+    ],
+    [
+     35.0,
+     53.2
+    ],
+    [
+     37.0,
+     53.2
+    ],
+    [
+     39.0,
+     53.2
+    ],
+    [
+     41.0,
+     53.2
+    ],
+    [
+     43.0,
+     53.2
+    ]
+   ],
+   "fill": "#b3263a",
+   "label": "Pomegranates",
+   "a": "pomegranate",
+   "ref": "Exodus 28:33-34",
+   "note": "Pomegranates \"of blue, purple, and scarlet yarn all the way around the lower hem\", alternating with the gold bells (Exodus 28:33-34)."
+  },
+  {
+   "k": "stone-ruby",
+   "shape": "rect",
+   "x": 31.3,
+   "y": 15.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#b3263a",
+   "label": "Ruby",
+   "a": "ruby",
+   "ref": "Exodus 28:17",
+   "label_at": [
+    32,
+    16.32,
+    "middle"
+   ],
+   "note": "Row 1, stone 1. Hebrew odem; the KJV has sardius. The Hebrew word is linked with \"red\". Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Reuben's."
+  },
+  {
+   "k": "stone-topaz",
+   "shape": "rect",
+   "x": 33.3,
+   "y": 15.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#e2b53c",
+   "label": "Topaz",
+   "a": "topaz",
+   "ref": "Exodus 28:17",
+   "label_at": [
+    34,
+    16.32,
+    "middle"
+   ],
+   "note": "Row 1, stone 2. Hebrew pitdah; the KJV has topaz. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Simeon's."
+  },
+  {
+   "k": "stone-emerald",
+   "shape": "rect",
+   "x": 35.3,
+   "y": 15.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#2e8b57",
+   "label": "Emerald",
+   "a": "emerald",
+   "ref": "Exodus 28:17",
+   "label_at": [
+    36,
+    16.32,
+    "middle"
+   ],
+   "note": "Row 1, stone 3. Hebrew bareqet; the KJV has carbuncle. The Hebrew word is linked with a flash of light. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Levi's."
+  },
+  {
+   "k": "stone-turquoise",
+   "shape": "rect",
+   "x": 31.3,
+   "y": 16.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#3fb5b0",
+   "label": "Turquoise",
+   "a": null,
+   "ref": "Exodus 28:18",
+   "label_at": [
+    32,
+    17.82,
+    "middle"
+   ],
+   "note": "Row 2, stone 1. Hebrew nophek; the KJV has emerald. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Judah's."
+  },
+  {
+   "k": "stone-sapphire",
+   "shape": "rect",
+   "x": 33.3,
+   "y": 16.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#2f4fa8",
+   "label": "Sapphire",
+   "a": "sapphire",
+   "ref": "Exodus 28:18",
+   "label_at": [
+    34,
+    17.82,
+    "middle"
+   ],
+   "note": "Row 2, stone 2. Hebrew sappir; the KJV has sapphire. Many think the blue stone the ancients called sapphire was lapis lazuli. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Dan's."
+  },
+  {
+   "k": "stone-diamond",
+   "shape": "rect",
+   "x": 35.3,
+   "y": 16.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#dfe7ec",
+   "label": "Diamond",
+   "a": "diamond",
+   "ref": "Exodus 28:18",
+   "label_at": [
+    36,
+    17.82,
+    "middle"
+   ],
+   "note": "Row 2, stone 3. Hebrew yahalom; the KJV has diamond. Many doubt a diamond is meant, as it could hardly be engraved with the tools of the time. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Naphtali's."
+  },
+  {
+   "k": "stone-jacinth",
+   "shape": "rect",
+   "x": 31.3,
+   "y": 18.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#d9772b",
+   "label": "Jacinth",
+   "a": "jacinth",
+   "ref": "Exodus 28:19",
+   "label_at": [
+    32,
+    19.32,
+    "middle"
+   ],
+   "note": "Row 3, stone 1. Hebrew leshem; the KJV has ligure. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Gad's."
+  },
+  {
+   "k": "stone-agate",
+   "shape": "rect",
+   "x": 33.3,
+   "y": 18.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#a0785a",
+   "label": "Agate",
+   "a": "agate",
+   "ref": "Exodus 28:19",
+   "label_at": [
+    34,
+    19.32,
+    "middle"
+   ],
+   "note": "Row 3, stone 2. Hebrew shebo; the KJV has agate. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Asher's."
+  },
+  {
+   "k": "stone-amethyst",
+   "shape": "rect",
+   "x": 35.3,
+   "y": 18.15,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#8a5cb5",
+   "label": "Amethyst",
+   "a": "amethyst",
+   "ref": "Exodus 28:19",
+   "label_at": [
+    36,
+    19.32,
+    "middle"
+   ],
+   "note": "Row 3, stone 3. Hebrew achlamah; the KJV has amethyst. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Issachar's."
+  },
+  {
+   "k": "stone-beryl",
+   "shape": "rect",
+   "x": 31.3,
+   "y": 19.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#7fc8b8",
+   "label": "Beryl",
+   "a": "beryl",
+   "ref": "Exodus 28:20",
+   "label_at": [
+    32,
+    20.82,
+    "middle"
+   ],
+   "note": "Row 4, stone 1. Hebrew tarshish; the KJV has beryl. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Zebulun's."
+  },
+  {
+   "k": "stone-onyx",
+   "shape": "rect",
+   "x": 33.3,
+   "y": 19.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#2b2b2b",
+   "label": "Onyx",
+   "a": "onyx",
+   "ref": "Exodus 28:20",
+   "label_at": [
+    34,
+    20.82,
+    "middle"
+   ],
+   "note": "Row 4, stone 2. Hebrew shoham; the KJV has onyx. The same word as the two shoulder stones (Exodus 28:9). Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Joseph's."
+  },
+  {
+   "k": "stone-jasper",
+   "shape": "rect",
+   "x": 35.3,
+   "y": 19.65,
+   "w": 1.4,
+   "h": 0.75,
+   "rx": 0.12,
+   "fill": "#b5543a",
+   "label": "Jasper",
+   "a": "jasper",
+   "ref": "Exodus 28:20",
+   "label_at": [
+    36,
+    20.82,
+    "middle"
+   ],
+   "note": "Row 4, stone 3. Hebrew yashpheh; the KJV has jasper. Which modern stone the Hebrew name means is not certain. Exodus says each stone bore the name of one tribe (28:21) but not which; if the names ran in birth order, as Josephus says (Antiquities 3.7.5), this one bore Benjamin's."
+  },
+  {
+   "k": "breastpiece-big",
+   "shape": "rect",
+   "x": 31,
+   "y": 15,
+   "w": 6,
+   "h": 6,
+   "fill": "#d8b23c",
+   "label": "Breastpiece of judgment",
+   "a": "breastplate",
+   "ref": "Exodus 28:15-30",
+   "note": "Of the same work as the ephod, square, \"a span long and a span wide\" (about 9 inches) when folded double (Exodus 28:16), and tied to the ephod with blue cord above the waistband (28:28). Twelve stones were set in it in four rows, and the Urim and Thummim were placed in it (28:30). \"Whenever Aaron enters the Holy Place, he shall bear the names of the sons of Israel over his heart\" (28:29)."
+  }
+ ],
+ "inset": {
+  "x": 31,
+  "y": 15,
+  "w": 6,
+  "h": 6,
+  "scale": 52,
+  "label": "The breastpiece, drawn larger: a span square, about 9 inches",
+  "keys": [
+   "breastpiece-big",
+   "stone-ruby",
+   "stone-topaz",
+   "stone-emerald",
+   "stone-turquoise",
+   "stone-sapphire",
+   "stone-diamond",
+   "stone-jacinth",
+   "stone-agate",
+   "stone-amethyst",
+   "stone-beryl",
+   "stone-onyx",
+   "stone-jasper"
+  ]
+ },
+ "main": [
+  "robe",
+  "tunic",
+  "ephod",
+  "waistband",
+  "shoulders",
+  "breastpiece",
+  "turban",
+  "plate",
+  "bells",
+  "pomegranates",
+  "stone-ruby",
+  "stone-topaz",
+  "stone-emerald",
+  "stone-turquoise",
+  "stone-sapphire",
+  "stone-diamond",
+  "stone-jacinth",
+  "stone-agate",
+  "stone-amethyst",
+  "stone-beryl",
+  "stone-onyx",
+  "stone-jasper"
+ ],
+ "order": [
+  "turban",
+  "plate",
+  "shoulders",
+  "ephod",
+  "breastpiece",
+  "waistband",
+  "robe",
+  "bells",
+  "pomegranates",
+  "tunic"
+ ],
+ "unnumbered": [
+  "stone-ruby",
+  "stone-topaz",
+  "stone-emerald",
+  "stone-turquoise",
+  "stone-sapphire",
+  "stone-diamond",
+  "stone-jacinth",
+  "stone-agate",
+  "stone-amethyst",
+  "stone-beryl",
+  "stone-onyx",
+  "stone-jasper"
+ ],
+ "refs": [
+  "Exodus 28",
+  "Exodus 39:1-31",
+  "Leviticus 8:7-9",
+  "Hebrews 4:14-16"
+ ],
+ "articles": [
+  "vestments",
+  "ephod",
+  "breastplate",
+  "urim-and-thummim",
+  "high-priest",
+  "stones-precious",
+  "mitre"
+ ],
+ "first_on": [
+  "vestments",
+  "breastplate"
+ ]
+}
