@@ -1380,6 +1380,8 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
   }
   /* On a phone Study Tools starts its row, so its menu opens to the right; hung from its right edge it ran off the screen. */
   .reader-studytools-popover { left: 0; right: auto; }
+  /* In Just read, Study Tools is hidden and Aa moves left, so its menu opens to the right too. */
+  body.bsw-reader-mode .reader-view-popover { left: 0; right: auto; }
 
   /* ── Results ─────────────────────────────────── */
   .reader-browse-hint { display: none; }

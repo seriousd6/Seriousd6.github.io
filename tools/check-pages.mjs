@@ -748,7 +748,8 @@ async function reportNotes() {
 async function reportOffline() { errors = []; const bad = await checkOffline(); console.log((bad.length ? 'FAIL  ' : 'ok    ') + 'Offline: pages read and pages kept open without a connection; a page never seen shows the offline page'); bad.forEach((b) => console.log('        ' + b)); return bad.length ? 1 : 0; }
 if (process.argv.includes('--offline')) { const r = await reportOffline(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 // Step 12: menus, dialogs and panels measured open, at phone size in dark and at computer size in light. Each must meet the
-// standard and stay on the screen (the phone Study Tools menu once opened off its left edge). A closed drawer wholly off the screen is fine.
+// standard and stay on the screen, starting from a reader's first visit (fresh: no settings left by earlier checks, such as Just read)
+// (the phone Study Tools and Just read Aa menus once opened off its left edge). A closed drawer wholly off the screen is fine.
 const OPEN_ALL = `(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); document.querySelectorAll('main [aria-expanded="false"]').forEach((b) => b.click()); })()`;
 const READER_TOOLS = "(async () => { const t = document.getElementById('reader-tools-btn'); if (t && t.getBoundingClientRect().width > 1 && t.getAttribute('aria-expanded') !== 'true') { t.click(); await new Promise(r => setTimeout(r, 600)); } ";
 const ON_SCREEN = `(() => { const out = new Set(); for (const e of document.querySelectorAll('body *')) { const s = getComputedStyle(e); if (!/absolute|fixed/.test(s.position) || s.visibility === 'hidden' || !e.innerText || !e.innerText.trim()) continue;
@@ -758,6 +759,7 @@ for (const [what, url, ready, open, phoneOnly] of [
   ["site menu", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", "(() => { const h = document.querySelector('.mobile-topbar__hamburger'); (h && h.getBoundingClientRect().width > 1 ? h : document.querySelector('.sidebar-tab')).click(); })()", true],
   ["site menu", "/biblepedia/paul/", "!!document.querySelector('.bp-article__title')", "(() => { const h = document.querySelector('.mobile-topbar__hamburger'); (h && h.getBoundingClientRect().width > 1 ? h : document.querySelector('.sidebar-tab')).click(); })()", true],
   ["reader tools bar", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + '})()'],
+  ['reader view options in Just read', '/read/?ref=John+3', "!!document.getElementById('reader-mode-btn')", READER_TOOLS + "document.getElementById('reader-mode-btn').click(); await new Promise(r => setTimeout(r, 900)); document.getElementById('reader-view-btn').click(); })()", true],
   ["reader view options", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + "document.getElementById('reader-view-btn').click(); })()"],
   ["reader study tools", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + "document.getElementById('reader-studytools-btn').click(); })()"],
   ["reader connections", "/read/?ref=John+3", "!!document.querySelector('.reader-echo-marker')", "document.querySelector('.reader-echo-marker').click()"],
@@ -780,7 +782,7 @@ for (const [what, url, ready, open, phoneOnly] of [
   ["more menu", "/discipline/", "!!document.getElementById('disc-more-btn')", "document.getElementById('disc-more-btn').click()"],
   ["find bar", "/library/read/augustine-confessions/", "!!document.getElementById('lr-find-btn')", "document.getElementById('lr-find-btn').click()"],
 ]) for (const v of phoneOnly ? [{ phone: true, dark: true }, { phone: true }] : [{ phone: true, dark: true }, { wide: true }])
-  CHECKS.push({ name: 'Opened, ' + (v.dark ? 'dark phone' : v.phone ? 'light phone' : 'light wide') + ': ' + what + ' on ' + url, url, ...v, open,
+  CHECKS.push({ name: 'Opened, ' + (v.dark ? 'dark phone' : v.phone ? 'light phone' : 'light wide') + ': ' + what + ' on ' + url, url, ...v, open, fresh: true,
     ready: `document.readyState === 'complete' && performance.now() > 2500 && ${ready}`, test: ON_SCREEN });
 // Step 12: pages of the big kinds that failed once (note signs under 11px).
 for (const url of ['/library/westminster-larger-catechism/', '/library/read/westminster-confession/', '/library/read/'])
