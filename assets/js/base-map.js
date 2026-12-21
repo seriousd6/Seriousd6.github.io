@@ -13,6 +13,7 @@
 'use strict';
 
 import { _resolve } from './core.js';
+import { KL } from './kbs-map.js';
 
 var _ROOT = _resolve('../../data/maps/base/');
 var _data = null;
@@ -33,7 +34,7 @@ function _unpack(q) {
 }
 
 export function addBaseMap(map) {
-  var L = window.L;
+  var L = map instanceof KL.Map ? KL : window.L;   // our own engine, or Leaflet for maps not yet moved
   map.setMinZoom(1);           // the globe sheet covers the whole world, so world-wide maps can zoom out
   map.setMaxZoom(15);          // with no tile layer Leaflet would otherwise zoom without limit
   map.getContainer().classList.add('kbs-base-map');

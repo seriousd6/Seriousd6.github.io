@@ -32,9 +32,10 @@ the task itself is in [../TODO.md](../TODO.md) ("Maps: our own map engine in pla
 | `scripts/build-map-tiles.py` | Relief tiles → `data/maps/tiles/{z}/{x}/{y}.webp`, and `tiers` + `tiles` in `data/maps/base/base.json`. TIERS sets which area is drawn at which zooms. |
 | `scripts/build-map-names.py` | Place names → `places` in `base.json`, from `data/maps/places.json` (the 95 map places) and `data/maps/place-coords.json` (identified sites only). |
 | `scripts/build-map-base.py` | Coast, lakes, rivers, sea and river names in `base.json`. It keeps `tiers`, `tiles`, `places` and `credit` when it rewrites the file. Its four relief pictures are no longer drawn by the site, but `tools/make-guide-maps.mjs` (study guides) still cuts printed maps from them, so they stay. |
-| `assets/js/base-map.js` | Draws the tiers as Leaflet tile layers (closer tiers above), then lines and names. Names are dropped where they would overlap a more important one. |
+| `assets/js/base-map.js` | Draws the tiers as tile layers, with our engine or Leaflet, whichever made the map (closer tiers above), then lines and names. Names are dropped where they would overlap a more important one. |
 | `assets/css/style.css` | The base-map section: `.kbs-base-map`, `.kbs-map-name`, `.kbs-map-place`. |
-| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, screenshots for a look. |
+| `assets/js/kbs-map.js` | Our own map engine (step 3), exported as `KL` with Leaflet's call shapes and class names. Maps move to it one at a time; the plan and call list are in [maps-leaflet-inventory.md](maps-leaflet-inventory.md). |
+| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the reader's place pop-up works on our engine (tiles, label, hover, drag, zoom); screenshots go to `tools/out/`. |
 
 The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timelapse-map.js`), Passage Study places
 (`study-desk.js`), Biblepedia location maps (`biblepedia.js`) and the reader's place map (`reader-place.js`).
@@ -78,6 +79,11 @@ The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timel
 - **Offline:** zoom 0-6 tiles are in the Maps category, zoom 7 and up in "Close-up maps" (`scripts/build-offline-manifest.py`).
 - **Offline size:** keep the tiles in an offline category of their own, so readers choose whether to download them
   (B - Mgr, 2026-12-21).
+- **Two engines during the move.** `base-map.js` uses `KL` when the map is a `KL.Map` and `window.L` otherwise, so a
+  page may hold both (the Desk). A moved map imports `KL` from `kbs-map.js`; it never sets `window.L`. The engine adds
+  its own base styles as the first `<style>` in `<head>`, so the site's map CSS still wins. It keeps Leaflet's class
+  names (`leaflet-container`, `leaflet-tooltip`, `leaflet-interactive` ...) because the site CSS, `placeNames()` and
+  `tools/check-pages.mjs` look for them. Add a call to the engine only when a map needs it, and list it in the inventory.
 - `tools/check-pages.mjs` treats an `img` in the `kbsPaper` pane as "the map drew a background". Tiles live in that pane.
 - The coast lines come from Natural Earth 1:10m, as does the land mask in the tiles, so the two line up. At zoom 12
   both are about a kilometre off the true coast.

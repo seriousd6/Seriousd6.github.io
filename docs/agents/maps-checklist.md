@@ -20,7 +20,13 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
 ## Step 3: our own map engine in place of Leaflet
 
 - [x] List everything the five map users call on Leaflet: [maps-leaflet-inventory.md](maps-leaflet-inventory.md) (2026-12-21), with the plan
-- [ ] Engine: pan and zoom (mouse, touch, keyboard), tiles, markers, routes, regions, popups, time-lapse
-- [ ] Move each user over and check it
+- [x] Engine `assets/js/kbs-map.js` (2026-12-21): pan and zoom (mouse, touch, keyboard), tiles, markers, routes, regions,
+      tooltips, popups, controls. 48.7 KB minified, 13.7 KB gzipped (Leaflet: 147 KB minified); aim was 40 KB
+- [ ] Move each user over and check it:
+  - [x] Reader place pop-up (`reader-place.js`), checked by `tools/check-maps.mjs` (tiles, label, hover name, drag, + button)
+  - [ ] Biblepedia location maps (`biblepedia.js`)
+  - [ ] Passage Study (`study-desk.js`)
+  - [ ] Maps page (`maps.js`)
+  - [ ] Time-lapse (`timelapse-map.js`): the engine's vectors are SVG; check its speed on a phone before moving it
 - [ ] Delete the Leaflet files
 - [ ] Live (commit) · box checked

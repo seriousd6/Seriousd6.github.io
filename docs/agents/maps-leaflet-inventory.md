@@ -40,8 +40,9 @@ Leaflet 1.x is self-hosted in `assets/vendor/leaflet/` (leaflet.js 148 KB, leafl
 
 ## Plan
 
-**Recommendation: our own engine with the same call shapes** (`assets/js/kbs-map.js`, exposed as `window.L` for the
-calls listed above and nothing more). Each map moves over by changing only what loads, not its own code, so every step
+**Recommendation: our own engine with the same call shapes** (`assets/js/kbs-map.js`, for the calls listed above and
+nothing more). Built 2026-12-21. It is exported as `KL`, not set as `window.L`, because a page can hold both engines
+while maps move (the Desk); a map moves over by importing `KL` and using it where it used `window.L`, so every step
 is small and can be checked on its own. A new, different API would mean rewriting over 4,300 lines of map code (maps.js, timelapse-map.js, reader-place.js, and the map parts of study-desk.js and biblepedia.js) at once.
 
 What the engine needs, in the order it is built:
@@ -52,7 +53,7 @@ What the engine needs, in the order it is built:
    double-click or double-tap to zoom, keyboard (arrow keys pan, + and - zoom; the map is focusable and says so).
 3. **Tiles:** our tiers with `minNativeZoom`/`maxNativeZoom`/`bounds`, kept as `img` in the `kbsPaper` pane so
    `tools/check-pages.mjs` still sees a background.
-4. **Vectors on one canvas per pane:** polylines, polygons, circle markers with every path option above, `setStyle`,
+4. **Vectors (built as SVG per pane, which the browser hit-tests; a canvas renderer for plain lines such as the coast):** polylines, polygons, circle markers with every path option above, `setStyle`,
    `setLatLngs`, `bringToFront`, and hit-testing for click and hover (the time-lapse relies on it).
 5. **DOM markers:** `divIcon` markers (`iconSize`, `iconAnchor`, `className`, html), `setLatLng`, `setOpacity`, `getElement`.
 6. **Tooltips and popups:** hover, sticky and permanent tooltips with direction and offset; the two popups.

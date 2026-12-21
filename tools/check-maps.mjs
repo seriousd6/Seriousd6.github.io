@@ -62,6 +62,33 @@ await view('jerusalem area z11', 31.8, 35.25, 11, 'map-z11.png');
 await view('jerusalem z14', 31.776, 35.234, 14, 'map-z14.png');
 await view('babylon z9', 32.5, 44.4, 9, 'map-babylon-z9.png');
 await view('corinth z10', 37.9, 22.9, 10, 'map-corinth-z10.png');
+// The reader's place pop-up, drawn by our own engine (assets/js/kbs-map.js): no Leaflet on the page, tiles load,
+// the place's name stays shown, a neighbour names itself on hover, and drag, zoom and the + button work.
+await go('/read/?ref=Luke+2');
+check('reader ready', await until(`typeof window.__bswOpenPlacePopup === 'function'`, 30000));
+await send('Emulation.setDeviceMetricsOverride', { width: 1100, height: 900, deviceScaleFactor: 1, mobile: false });
+await run(`window.__bswOpenPlacePopup('bethlehem'), 1`);
+const popReady = await until(`!!document.querySelector('.bsw-placepop .kbs-map .kbs-tile img.leaflet-tile-loaded')`, 20000);
+await sleep(1500);
+const pop = await run(`(()=>{const c=document.querySelector('.bsw-placepop .kbs-map'); if(!c) return null; const t=[...c.querySelectorAll('.kbs-tile img')];
+  return {leaflet: !!window.L, size: [c.clientWidth, c.clientHeight], tiles: t.length, loaded: t.filter(i=>i.complete&&i.naturalWidth).length,
+    label: (c.querySelector('.leaflet-tooltip-permanent')||{}).textContent||null, dots: c.querySelectorAll('path.leaflet-interactive').length,
+    names: c.querySelectorAll('.kbs-map-place').length, credit: (c.querySelector('.leaflet-control-attribution')||{}).textContent||''}})()`);
+check('reader pop-up map', popReady && pop && !pop.leaflet && pop.loaded > 0 && pop.label && pop.dots > 1 && /OpenBible/.test(pop.credit), pop);
+const hover = await run(`(()=>{const c=document.querySelector('.bsw-placepop .kbs-map'); const d=[...c.querySelectorAll('path.leaflet-interactive')][0];
+  d.dispatchEvent(new MouseEvent('mouseover',{bubbles:true})); const t=[...c.querySelectorAll('.leaflet-tooltip:not(.leaflet-tooltip-permanent)')].map(e=>e.textContent);
+  d.dispatchEvent(new MouseEvent('mouseout',{bubbles:true})); return {shown:t, after:c.querySelectorAll('.leaflet-tooltip:not(.leaflet-tooltip-permanent)').length}})()`);
+check('neighbour name on hover', hover && hover.shown.length === 1 && hover.after === 0, hover);
+const moved = await run(`(async()=>{const c=document.querySelector('.bsw-placepop .kbs-map'), m=c._kbsMap, a=m.getCenter(), z=m.getZoom(), r=c.getBoundingClientRect();
+  const ev=(t,x,y,el)=>(el||document).dispatchEvent(new PointerEvent(t,{bubbles:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',button:0}));
+  ev('pointerdown',r.left+100,r.top+100,c); for(let i=1;i<=5;i++) ev('pointermove',r.left+100+i*20,r.top+100+i*10); ev('pointerup',r.left+200,r.top+150);
+  const b=m.getCenter(); c.querySelector('.leaflet-control-zoom-in').click(); await new Promise(r=>setTimeout(r,600));
+  return {dragLon: +(a.lng-b.lng).toFixed(4), z0: z, z1: m.getZoom()}})()`);
+check('drag and zoom', moved && moved.dragLon > 0 && moved.z1 === moved.z0 + 1, moved);
+await sleep(1500);
+{ const r = await run(`(()=>{const b=document.querySelector('.bsw-placepop').getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
+  const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
+  fs.writeFileSync(path.join(OUT, 'reader-place.png'), Buffer.from(img.data, 'base64')); }
 check('no page errors', !errors.length, errors.slice(0, 5));
 console.log(out.join('\n'));
 ws.close(); chrome.kill(); process.exit(0);

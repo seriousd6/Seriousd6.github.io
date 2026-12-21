@@ -13,7 +13,7 @@
 
 import { escHtml } from './core.js';
 import { getPlace, getAllPlaces, hidePlaceTip, placeMapHref } from './places.js';
-import { ensureLeaflet } from './leaflet-loader.js';
+import { KL } from './kbs-map.js';
 import { addBaseMap } from './base-map.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 
@@ -125,9 +125,9 @@ function _openPlacePopup(place) {
 function _fillMiniMap(place) {
   var mapEl = _backdrop && _backdrop.querySelector('.bsw-placepop__map');
   if (!mapEl || typeof place.lat !== 'number') { if (mapEl) mapEl.remove(); return; }
-  ensureLeaflet().then(function () {
+  Promise.resolve().then(function () {
     if (!_backdrop || !_backdrop.querySelector('.bsw-placepop__map')) return;
-    var L = window.L;
+    var L = KL;
     _leafletMap = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
     addBaseMap(_leafletMap);
     // Regions (Galilee, Judea, …) are areas, not points: wider view, and the
@@ -161,7 +161,7 @@ function _fillMiniMap(place) {
       fillColor: '#c0392b', fillOpacity: isRegion ? 0.10 : 0.25,
     }).addTo(_leafletMap).bindTooltip(escHtml(place.name), { permanent: true, direction: 'top' }).openTooltip();
 
-    // The popup just animated in; Leaflet measured a mid-animation size.
+    // The popup just animated in; the map measured a mid-animation size.
     setTimeout(function () { if (_leafletMap) _leafletMap.invalidateSize(); }, 120);
   }).catch(function () {
     if (mapEl) {
