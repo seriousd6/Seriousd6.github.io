@@ -1470,3 +1470,26 @@ blockquote.scripture,
 .plan-catchup-opts__btn { padding: .32rem .75rem; font: inherit; font-size: .8rem; border: 1px solid var(--color-border); border-radius: 20px; background: var(--color-bg); color: var(--color-text); cursor: pointer; }
 .plan-catchup-opts__btn:hover { border-color: var(--color-primary); color: var(--color-primary); }
 @media (max-width: 600px) { .plan-catchup-opts__btn { min-height: 44px; } }
+
+/* Place names on the map background (base-map.js, from scripts/build-map-names.py): a dot and the name for a
+   city, a small triangle for a mountain, wide-spaced capitals for a land. Never clickable: the maps' own
+   markers sit above them. */
+.kbs-map-place { pointer-events: none; white-space: nowrap; }
+.kbs-map-place span {
+  position: absolute; left: 6px; top: -8px; color: #3b2f1f; font: 600 12px/16px var(--font-ui, system-ui, sans-serif);
+  text-shadow: 0 0 2px #f6efdf, 0 0 3px #f6efdf, 0 0 4px #f6efdf;
+}
+.kbs-map-place i {
+  position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%;
+  background: #3b2f1f; box-shadow: 0 0 0 1.5px #f6efdf;
+}
+.kbs-map-place.is-great span { font-size: 13px; font-weight: 700; }
+.kbs-map-place.is-great i { width: 8px; height: 8px; left: -4px; top: -4px; }
+.kbs-map-place.is-site span { font-size: 11px; font-weight: 500; }
+.kbs-map-place.is-site i { border-radius: 1px; }
+.kbs-map-place.is-mount i { width: 0; height: 0; border-radius: 0; background: none; box-shadow: none; left: -4px; top: -4px;
+  border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 7px solid #6b5536; }
+.kbs-map-place.is-region span {
+  left: 0; transform: translateX(-50%); top: -9px; color: #7a5a36; font: italic 600 12.5px/18px var(--font-body, Georgia, serif);
+  letter-spacing: .18em; text-transform: uppercase;
+}

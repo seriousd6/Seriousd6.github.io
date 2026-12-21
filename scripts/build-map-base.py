@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build our own map background: data/maps/base/{globe,world,levant,jerusalem}.webp and base.json.
+"""Build the lines of our own map background: coast, lakes, rivers and sea names in data/maps/base/base.json.
+
+The relief is now drawn as tiles by scripts/build-map-tiles.py, and place names by scripts/build-map-names.py;
+the four relief pictures this script also draws ({globe,world,levant,jerusalem}.webp) are no longer drawn by the site's
+maps, but tools/make-guide-maps.mjs still cuts the study guides' printed maps from them, so they stay.
 
 Why: CARTO stopped serving its free tiles without a key on 2026-09-25 and every map on the site broke.
 This background needs no key, no server but ours, works offline, and shows no modern roads or borders.
@@ -178,7 +182,7 @@ def main():
         west, north = unpx(x0, y0, z); east, south = unpx(x0 + im.width, y0 + im.height, z)
         sheets.append({'file': f'{name}.webp', 'bounds': [[round(south, 5), round(west, 5)], [round(north, 5), round(east, 5)]],
                        'from': {'globe': 0, 'world': 0, 'levant': 7, 'jerusalem': 12}[name]})
-        if write:
+        if write:   # no longer drawn by the site, but tools/make-guide-maps.mjs still cuts study-guide maps from them
             im.save(OUT / f'{name}.webp', quality=72, method=6)
             print(f'  {im.width}x{im.height}, {(OUT / (name + ".webp")).stat().st_size // 1024} KB')
     W = next(x for x in SHEETS if x[0] == 'world'); box = (W[1], W[2], W[3], W[4])
@@ -202,7 +206,11 @@ def main():
     data = {'sheets': sheets, 'coast': coast, 'lakes': lakes, 'rivers': rivers, 'labels': LABELS,
             'credit': 'Relief: NOAA, USGS · Coast and rivers: Natural Earth'}
     txt = json.dumps(data, separators=(',', ':'), ensure_ascii=False)
-    if write: (OUT / 'base.json').write_text(txt, encoding='utf-8', newline='\n')
+    if write:
+        old = OUT / 'base.json'   # keep what the other two scripts write: tiles (build-map-tiles.py) and names (build-map-names.py)
+        keep = {k: v for k, v in json.loads(old.read_text(encoding='utf-8')).items() if k in ('tiers', 'tiles', 'places', 'credit')} if old.exists() else {}
+        txt = json.dumps({**data, **keep}, separators=(',', ':'), ensure_ascii=False)
+        old.write_text(txt, encoding='utf-8', newline='\n')
     print(f'base.json {len(txt) // 1024} KB: {len(coast)} coast lines, {len(lakes)} lakes, {len(rivers)} rivers')
 
 

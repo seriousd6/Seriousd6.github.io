@@ -66,8 +66,11 @@ GROUPS = [
     ('topics', 'Studies', 'Topical studies, Full Treatments and group study guides', ['data/topics', 'data/study-guides/'],
      ['topics/', 'studies/', 'study-guides/']),
     ('lessons', 'Greek, Hebrew and Aramaic lessons', 'The three courses and their picture stories', ['data/lessons/'], ['learn/']),
-    ('maps', 'Maps and timelines', 'Bible maps, the time-lapse, the Bible and church-history timelines', ['data/maps/', 'data/timeline/'],
+    ('maps', 'Maps and timelines', 'Bible maps, the time-lapse, the Bible and church-history timelines',
+     ['data/maps/', 'data/timeline/'] + [f'data/maps/tiles/{z}/' for z in range(7)],   # the wide-view map tiles come with the maps
      ['maps/', 'timeline/', 'church-history/', 'history/']),
+    ('map-tiles', 'Close-up maps', 'Sharp hills and valleys when you zoom in on a map: the Bible lands, Israel and Jerusalem',
+     ['data/maps/tiles/'], []),
     ('plans', 'Plans and devotionals', 'Reading plans, devotionals and the verse of the day', ['data/devotionals/', 'data/plans/', 'data/votd/'],
      ['discipline/', 'today/', 'progress/', 'tracker/']),
     ('workshop', 'Translation workshop', "The workshop's draft translations and book studies", ['data/translation/', 'data/workshop/'],

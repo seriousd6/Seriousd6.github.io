@@ -74,7 +74,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Abraham and the Exodus (with links to the time-lapse map), Noah's sons, David's sons, and a timeline of the captivity and return.
 - [ ] **Maps: our own map engine in place of Leaflet, a sharp background and place names** (David, 2026-12-21: "add to the
   biblepedia roadmap to replace the leaflet with our own backend as well. also, i noticed that our map is low resolution when
-  zoomed in, and has no map data for major places"). Not started. What the maps run on now: Leaflet 1.x, self-hosted
+  zoomed in, and has no map data for major places"). What the maps ran on before: Leaflet 1.x, self-hosted
   (`assets/js/leaflet-loader.js`), drawing our own background (`assets/js/base-map.js`, built by `scripts/build-map-base.py`)
   in place of CARTO's tiles since Step 0. Every map uses it: Maps, Time-lapse, Passage Study places, Biblepedia and the reader's place maps.
   Why it blurs (measured 2026-12-21): the background is four fixed pictures, not tiles. The world sheet (3961 px over 87° of
@@ -91,8 +91,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   modern roads or borders. (3) Our own map code in place of Leaflet: pan and zoom (mouse, touch, keyboard), the tile layer,
   markers, routes, region shapes, popups and the time-lapse. Everything the five map users call is listed first, then each is
   moved over and checked, and the Leaflet files are deleted last. `tools/check-pages.mjs` keeps its "map draws a background"
-  check, and gains checks that the tiles are sharp at high zoom and that the major places are named. Maps lane: route
-  through B - Mgr.
+  check, and gains checks that the tiles are sharp at high zoom and that the major places are named. Maps lane: B - Biblepedia (assigned 2026-12-21);
+  guide `docs/agents/maps-engine.md`, progress `docs/agents/maps-checklist.md`. **Steps 1 and 2 done 2026-12-21** (David: "yes"): 12,120 relief tiles
+  (40.5 MB), sharp to zoom 9 across the Bible lands, 10 from Greece to Susa, 12 in Israel and 15 in Jerusalem; 371 place names on the
+  background that give way to the maps' own labels; the close-up tiles are their own offline category. Next: step 3, the engine.
 - [ ] **Visualizations on article pages** *(in progress — 2026-12-20)* (David, 2026-12-20: "identify articles, concepts,
   family trees, series of events, etc. that would qualify to be a good target for an improved visualization, diagram, etc.
   on the article page. I want impactful visualizations. Do a survey of the most common Christian visualizations, tools etc
