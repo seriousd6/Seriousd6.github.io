@@ -29,7 +29,7 @@ Progress: [biblepedia-diagrams-checklist.md](biblepedia-diagrams-checklist.md). 
 ## Kinds
 
 tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wheel, weeks, cycle, acts, compare (takes `rowhead`,
-`colnote`; a column's `ref` is optional), life, ark, timeline, shield, money (log scale of days' wages, plus a `ladder`).
+`colnote`; a column's `ref` is optional), life, ark, timeline (takes `k` for scale, `lab`, and `years` for counts from an epoch), shield, money (log scale of days' wages, plus a `ladder`), ring (items in a circle; item 1 at the top).
 `KIND_LABEL` names a kind on the browse page; `KIND_BY_ID` overrides it for one diagram.
 
 ## Adding a diagram
@@ -60,4 +60,5 @@ tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wh
   Christian traditions, and never a group that approves what Scripture calls sin. Don't draw what Scripture doesn't give: say
   "spacing follows the usual reconstruction".
 - Old Testament silver is not turned into days' wages (wages differed: Judges 17:10).
+- In SVG, set `text-anchor` with an inline `style`, not the attribute: CSS rules override presentation attributes.
 - The article grid column is `minmax(0,1fr)`, or phones scroll sideways. check-pages also checks dark-mode badge contrast.

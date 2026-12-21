@@ -2295,7 +2295,7 @@ psalm_books = {
     "id": "five-books-of-psalms", "kind": "compare", "rowhead": "Book",
     "title": "The five books of Psalms",
     "caption": "The Psalter is five books, not one, and each ends with a short blessing of God, a doxology. The church fathers already compared them "
-               "with the five books of Moses. Psalms 1 and 2 open the whole, and Psalm 150 closes it in praise. The \"names\" column counts how "
+               "with the five books of Moses. Psalms 1 and 2 open the whole, and Psalm 150 closes it in praise. The \"God named\" column shows how "
                "often God is called the LORD (YHWH) or God (Elohim): Books Two and Three prefer \"God\".",
     "cols": [{"label": "Psalms", "ref": "Psalm 1-150"}, {"label": "Mostly by", "ref": "the titles"}, {"label": "God named", "ref": "Psalm 42-83"},
              {"label": "Ends with", "ref": "the doxologies"}],
@@ -2332,8 +2332,8 @@ psalm_books["views"] = [
 def cn(who, a, cells, note=None): return {"who": who, "a": a if has(a) else None, "cells": cells, **({"note": note} if note else {})}
 councils = {
     "id": "seven-councils", "kind": "compare", "rowhead": "Council",
-    "title": "The seven councils of the undivided church",
-    "caption": "When teachers denied who Christ is, the church's bishops met to confess the faith of Scripture against the error. The first four "
+    "title": "The seven ecumenical councils",
+    "caption": "Often called the councils of the undivided church. When teachers denied who Christ is, the church's bishops met to confess the faith of Scripture against the error. The first four "
                "settled the doctrine of the Trinity and of Christ; the next three applied it. Which councils a church receives is shown in the last "
                "column. The Catholic Church counts later councils as well.",
     "cols": [{"label": "When", "ref": "AD"}, {"label": "Against", "ref": "the error"}, {"label": "Confessed", "ref": "the teaching"},
@@ -2356,7 +2356,7 @@ councils = {
             cn("Constantinople III", None, [[None, "680-681"], [None, "Monothelitism: Christ has only one will"], [None, "two wills in Christ, the human freely obeying the divine"],
                [None, "Catholic, Orthodox; many Protestants accept its teaching"]], "Luke 22:42"),
             cn("Nicaea II", None, [[None, "787"], [None, "Iconoclasm: all images of Christ and the saints forbidden"], [None, "icons may be honoured, while worship is due to God alone"],
-               [None, "Catholic, Orthodox; Protestants reject its teaching on images"]]),
+               [None, "Catholic, Orthodox; Protestants reject its teaching on venerating images"]]),
         ]},
     ],
     "views": [
@@ -2368,7 +2368,7 @@ councils = {
         {"title": "The churches that did not receive Ephesus or Chalcedon",
          "text": "The Coptic, Ethiopian, Armenian and Syriac Orthodox churches did not accept Chalcedon's wording, and confess Christ as one nature from "
                  "two; they reject Eutyches too, and in recent decades have said with Catholic and Orthodox leaders that the faith is the same. The "
-                 "Church of the East did not accept Ephesus's title for Mary. These are churches that worship Jesus as God and man."},
+                 "Church of the East did not accept Ephesus's title for Mary; it calls her mother of Christ, and in 1994 confessed a common faith in Christ with the Catholic Church. These are churches that worship Jesus as God and man."},
     ],
     "refs": ["John 1:1-14", "Philippians 2:5-11", "Colossians 2:9", "Hebrews 1:1-3"],
     "links": [{"label": "Church history: the councils", "href": "church-history/"}],
@@ -2453,7 +2453,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
-    "seven-councils": "The seven councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
+    "seven-councils": "The seven ecumenical councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
