@@ -69,6 +69,27 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   pentateuch, old-testament, new-testament, herod. The older feast, offering, jubilee, weights and shekel articles got
   linked tables (link_tables) the same day. tables-02.txt (2026-12-20) closed the map, timeline and family-tree gaps: routes for Paul,
   Abraham and the Exodus (with links to the time-lapse map), Noah's sons, David's sons, and a timeline of the captivity and return.
+- [ ] **Maps: our own map engine in place of Leaflet, a sharp background and place names** (David, 2026-12-21: "add to the
+  biblepedia roadmap to replace the leaflet with our own backend as well. also, i noticed that our map is low resolution when
+  zoomed in, and has no map data for major places"). Not started. What the maps run on now: Leaflet 1.x, self-hosted
+  (`assets/js/leaflet-loader.js`), drawing our own background (`assets/js/base-map.js`, built by `scripts/build-map-base.py`)
+  in place of CARTO's tiles since Step 0. Every map uses it: Maps, Time-lapse, Passage Study places, Biblepedia and the reader's place maps.
+  Why it blurs (measured 2026-12-21): the background is four fixed pictures, not tiles. The world sheet (3961 px over 87° of
+  longitude) is sharp only to zoom 6. Outside the Levant (Egypt, Babylon, Persia, Asia Minor, Greece, Rome) nothing sharper
+  exists, so at zoom 9 it is stretched 8 times. The Levant sheet is sharp to zoom 10 and stretched 4 times at 12, and the
+  Jerusalem sheet is sharp to 13 and stretched 4 times at 15. Why no places: the background carries only 13 names (seas and
+  rivers). The 900 located places in `data/maps/places.json` appear only as a map's own markers, never as names on the
+  background, so Rome, Babylon or Jerusalem are unnamed unless a map pins them.
+  Steps: (1) the background as tiles we build and serve ourselves: hill shading and land and water drawn per zoom level
+  from public-domain data (Natural Earth, SRTM/GEBCO relief), cut into a tile pyramid under `data/maps/tiles/`, sharp at
+  every zoom up to at least 12 everywhere in the Bible world and 15 around Jerusalem. Kept offline and on the box, and its size
+  weighed against the offline download (by category, so maps stay optional). (2) Place names on the background from our own
+  places data, ranked so major cities show first and smaller places appear as one zooms in, in their biblical names, never
+  modern roads or borders. (3) Our own map code in place of Leaflet: pan and zoom (mouse, touch, keyboard), the tile layer,
+  markers, routes, region shapes, popups and the time-lapse. Everything the five map users call is listed first, then each is
+  moved over and checked, and the Leaflet files are deleted last. `tools/check-pages.mjs` keeps its "map draws a background"
+  check, and gains checks that the tiles are sharp at high zoom and that the major places are named. Maps lane: route
+  through B - Mgr.
 - [ ] **Visualizations on article pages** *(in progress — 2026-12-20)* (David, 2026-12-20: "identify articles, concepts,
   family trees, series of events, etc. that would qualify to be a good target for an improved visualization, diagram, etc.
   on the article page. I want impactful visualizations. Do a survey of the most common Christian visualizations, tools etc
