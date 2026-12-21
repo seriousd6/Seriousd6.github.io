@@ -550,6 +550,10 @@ body.sidebar-collapsed .sidebar-tab { left: 0; }
 /* Overlay mode: no tab visible on desktop for topic pages */
 body.sidebar-overlay .sidebar-tab { left: 0; }
 body.sb-open .sidebar-tab { left: var(--sidebar-w) !important; }
+/* The tab only reopens a closed sidebar: while the sidebar shows, the ‹ in its header closes it, and a
+   second ‹ on the edge only covered content (David, 2026-12-21). */
+body:not(.sidebar-collapsed):not(.sidebar-overlay) .sidebar-tab,
+body.sb-open .sidebar-tab { display: none; }
 
 /* ── Mobile topbar ─────────────────────────────────────────── */
 .mobile-topbar {
