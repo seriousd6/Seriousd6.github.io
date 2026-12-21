@@ -318,6 +318,39 @@
   ],
   "mite": [
    "money-in-wages"
+  ],
+  "lords-supper": [
+   "lords-supper-views"
+  ],
+  "eucharist": [
+   "lords-supper-views"
+  ],
+  "communion": [
+   "lords-supper-views"
+  ],
+  "supper": [
+   "lords-supper-views"
+  ],
+  "baptism": [
+   "baptism-views"
+  ],
+  "baptism-christian": [
+   "baptism-views"
+  ],
+  "baptism-infant": [
+   "baptism-views"
+  ],
+  "baptismal-regeneration": [
+   "baptism-views"
+  ],
+  "millennium": [
+   "millennium-views"
+  ],
+  "millennium-premillennial-view": [
+   "millennium-views"
+  ],
+  "millennium-postmillennial-view": [
+   "millennium-views"
   ]
  },
  "members": {
@@ -873,7 +906,8 @@
    "seventy-weeks"
   ],
   "tribulation": [
-   "seventy-weeks"
+   "seventy-weeks",
+   "millennium-views"
   ],
   "tabernacle": [
    "camp-of-israel"
@@ -1413,7 +1447,8 @@
    "canon-shelves"
   ],
   "martin-luther": [
-   "canon-shelves"
+   "canon-shelves",
+   "lords-supper-views"
   ],
   "farthing": [
    "money-in-wages"
@@ -1441,6 +1476,20 @@
   ],
   "tribute-money": [
    "money-in-wages"
+  ],
+  "sacraments": [
+   "lords-supper-views",
+   "baptism-views"
+  ],
+  "ordinance": [
+   "lords-supper-views",
+   "baptism-views"
+  ],
+  "john-calvin": [
+   "lords-supper-views"
+  ],
+  "dispensation": [
+   "millennium-views"
   ]
  },
  "catalog": [
@@ -1775,6 +1824,44 @@
     "apocrypha",
     "deutero-canonical-books",
     "canon-of-the-old-testament"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "id": "baptism-views",
+   "title": "Baptism: what Christians hold",
+   "kind": "Views side by side",
+   "blurb": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",
+   "articles": [
+    "baptism",
+    "baptism-christian",
+    "baptism-infant",
+    "baptismal-regeneration"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "id": "lords-supper-views",
+   "title": "The Lord's Supper: what Christians hold",
+   "kind": "Views side by side",
+   "blurb": "How Christ is present in the Lord's Supper, from transubstantiation to the memorial view, and what all hold together.",
+   "articles": [
+    "lords-supper",
+    "eucharist",
+    "communion",
+    "supper"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "id": "millennium-views",
+   "title": "The thousand years: four views",
+   "kind": "Views side by side",
+   "blurb": "The four historic readings of the thousand years in Revelation 20, side by side, with what all agree on.",
+   "articles": [
+    "millennium",
+    "millennium-premillennial-view",
+    "millennium-postmillennial-view"
    ]
   }
  ]

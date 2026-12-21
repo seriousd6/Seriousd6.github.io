@@ -1755,7 +1755,128 @@ money = {
     "members": ["farthing", "penny", "drachma", "stater", "pound", "gerah", "bekah", "maneh", "tribute-money"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money)
+# ── 26-28. Grids of views where faithful Christians differ (item 19) ────────────────────────
+# Draft for N - theology's read. Uses ap() and X from the build script.
+supper = {
+    "id": "lords-supper-views", "kind": "compare", "rowhead": "Question",
+    "title": "The Lord's Supper: what Christians hold",
+    "caption": "All agree that Jesus commanded it on the night He was betrayed (1 Corinthians 11:23-26), that it proclaims His death until He "
+               "comes, and that it must not be taken in an unworthy way (11:27-29). They differ on how Christ is present in the bread and the cup. "
+               "Each column gives a tradition's own teaching, in the order they arose.",
+    "cols": [{"label": "Catholic"}, {"label": "Orthodox"}, {"label": "Lutheran"}, {"label": "Reformed"}, {"label": "Memorial"}],
+    "colnote": ["transubstantiation", "a holy mystery", "sacramental union", "spiritual presence", "Zwingli; most Baptists"],
+    "groups": [
+        {"label": "Christ's presence", "rows": [
+            ap("\"This is My body\" (Matthew 26:26)", None, [[None, "the bread becomes His body; only its appearance remains"],
+                [None, "truly His body and blood, without defining how"], [None, "His body truly \"in, with and under\" the bread"],
+                [None, "a sign joined to what it signifies; Christ is received by faith"], [None, "\"This represents\"; a figure, as \"I am the door\""]]),
+            ap("Where Christ's body is", None, [[None, "on the altar, under the form of bread"], [None, "in the gifts, by the Spirit's work"],
+                [None, "wherever the Supper is held"], [None, "in heaven; the Spirit lifts us to Him"], [None, "in heaven, until He returns"]],
+               "Acts 3:21"),
+        ]},
+        {"label": "What it does", "rows": [
+            ap("What the believer receives", None, [[None, "Christ Himself, and grace"], [None, "communion with Christ, for forgiveness and life"],
+                [None, "forgiveness of sins, through the word joined to it"], [None, "Christ and His benefits, feeding the soul"],
+                [None, "a remembrance that stirs faith and thanks"]], "1 Corinthians 10:16"),
+            ap("A sacrifice?", None, [[None, "the one sacrifice of Calvary made present"], [None, "the \"bloodless sacrifice\" offered in the liturgy"],
+                [None, "no; a gift received"], [None, "no; a meal of thanks for the finished sacrifice"], [None, "no"]], "Hebrews 10:10-14"),
+            ap("Who may take it", None, [[None, "baptized Catholics in a state of grace"], [None, "baptized Orthodox, prepared by fasting and confession"],
+                [None, "the baptized who confess the real presence"], [None, "baptized believers who examine themselves"],
+                [None, "baptized believers"]], "1 Corinthians 11:28"),
+        ]},
+    ],
+    "views": [
+        {"title": "What all hold together",
+         "text": "The Supper is Christ's own command, not a church invention: \"Do this in remembrance of Me\" (Luke 22:19). It looks back to His "
+                 "death, looks up to Him now (\"Is not the cup of blessing that we bless a participation in the blood of Christ?\" 1 Corinthians "
+                 "10:16), and looks ahead to His coming (11:26). It unites believers: \"we who are many are one body, for we all partake of the "
+                 "one loaf\" (10:17)."},
+        {"title": "Why the words are read differently",
+         "text": "Those who hold a bodily presence take \"This is My body\" and John 6:53-56 at their plainest. Those who hold a spiritual or memorial "
+                 "view point to Jesus' other figures of speech, to \"the Spirit gives life; the flesh profits nothing\" (John 6:63), and to His "
+                 "bodily ascension (Acts 1:11). At Marburg in 1529 Luther and Zwingli agreed on fourteen articles and parted over this one."},
+    ],
+    "refs": ["Matthew 26:26-29", "Luke 22:14-20", "John 6:48-63", "1 Corinthians 10:16-17", "1 Corinthians 11:23-29"],
+    "articles": ["lords-supper", "eucharist", "communion", "supper"],
+    "first_on": ["lords-supper", "eucharist"],
+    "members": ["sacraments", "ordinance", "martin-luther", "john-calvin"],
+}
+
+baptism_v = {
+    "id": "baptism-views", "kind": "compare", "rowhead": "Question",
+    "title": "Baptism: what Christians hold",
+    "caption": "All agree that Christ commanded baptism in the name of the Father, the Son and the Holy Spirit (Matthew 28:19), with water, once. "
+               "They differ on whom to baptize, how, and what baptism does.",
+    "cols": [{"label": "Catholic and Orthodox"}, {"label": "Lutheran"}, {"label": "Reformed and Presbyterian"}, {"label": "Baptist"}],
+    "colnote": ["a sacrament", "a means of grace", "a sign and seal", "an ordinance"],
+    "groups": [
+        {"label": "Who, how and why", "rows": [
+            ap("Who is baptized", None, [[None, "believers and their infants"], [None, "believers and their infants"],
+                [None, "believers and their infants, as in the covenant"], [None, "believers only, on their profession of faith"]],
+               "Acts 2:38-39; 16:31-33"),
+            ap("How", None, [[None, "pouring (Catholic); three-fold immersion (Orthodox)"], [None, "pouring or sprinkling usually"],
+                [None, "pouring or sprinkling usually; any mode valid"], [None, "immersion, the picture of burial and rising"]], "Romans 6:3-4"),
+            ap("What it does", None, [[None, "washes away sin and gives new birth"], [None, "gives forgiveness and new birth, received by faith"],
+                [None, "signs and seals God's promise; not tied to the moment"], [None, "shows a new birth that has already happened"]],
+               "Titus 3:5; 1 Peter 3:21"),
+            ap("Can it be lost or repeated?", None, [[None, "never repeated"], [None, "never repeated"], [None, "never repeated"],
+                [None, "infant baptism is not counted; believers are baptized"]], "Ephesians 4:5"),
+            ap("Like circumcision?", None, [[None, "its fulfilment"], [None, "its fulfilment"], [None, "yes: the covenant sign for believers' children"],
+                [None, "the new covenant is made with those who know the Lord"]], "Colossians 2:11-12; Jeremiah 31:34"),
+        ]},
+    ],
+    "views": [
+        {"title": "The case for baptizing infants",
+         "text": "The promise is \"for you and your children\" (Acts 2:39). Whole households were baptized (Acts 16:15, 33; 1 Corinthians 1:16), "
+                 "as infants received circumcision, the covenant sign that baptism now fills (Colossians 2:11-12). Origen and Cyprian already speak "
+                 "of it as the church's practice in the third century."},
+        {"title": "The case for baptizing believers",
+         "text": "In every baptism the New Testament describes, people heard, repented and believed first (Acts 2:41; 8:12, 36-38; 18:8). Baptism "
+                 "is \"the pledge of a clear conscience toward God\" (1 Peter 3:21) and pictures burial with Christ (Romans 6:4), which belongs to "
+                 "those who have faith. The households are not said to include infants."},
+    ],
+    "refs": ["Matthew 28:19", "Acts 2:38-41", "Romans 6:3-4", "Colossians 2:11-12", "1 Peter 3:21"],
+    "articles": ["baptism", "baptism-christian", "baptism-infant", "baptismal-regeneration"],
+    "first_on": ["baptism-christian", "baptism-infant"],
+    "members": ["sacraments", "ordinance"],
+}
+
+millennium_v = {
+    "id": "millennium-views", "kind": "compare", "rowhead": "Question",
+    "title": "The thousand years: four views",
+    "caption": "All agree that Christ will return bodily and visibly, raise the dead, judge the world and make all things new. They differ over "
+               "the thousand years of Revelation 20:1-6 and how it fits the time before and after His coming.",
+    "cols": [{"label": "Amillennial"}, {"label": "Postmillennial"}, {"label": "Historic premillennial"}, {"label": "Dispensational premillennial"}],
+    "colnote": ["Augustine; much Reformed and Catholic teaching", "Edwards; Hodge; Warfield", "Irenaeus; Justin; Ladd", "Darby; Scofield"],
+    "groups": [
+        {"label": "The views compared", "rows": [
+            ap("The thousand years", None, [[None, "now: Christ reigns from heaven and the saints with Him"],
+                [None, "a golden age of the gospel before Christ returns"], [None, "after Christ returns, an earthly reign"],
+                [None, "after Christ returns, an earthly reign from Jerusalem"]], "Revelation 20:4"),
+            ap("When Christ returns", None, [[None, "after the thousand years, which is now"], [None, "after the thousand years"],
+                [None, "before the thousand years"], [None, "before the thousand years, with a rapture first"]], "Revelation 19:11-16"),
+            ap("Satan bound", None, [[None, "now, so the nations hear the gospel"], [None, "now, more and more"],
+                [None, "at Christ's return"], [None, "at Christ's return"]], "Matthew 12:29; Revelation 20:2-3"),
+            ap("The tribulation", None, [[None, "the whole church age, worst at the end"], [None, "mostly past (AD 70) or the church age"],
+                [None, "the church goes through it"], [None, "seven years; the church taken out before it"]], "Matthew 24:21"),
+            ap("Israel and the church", None, [[None, "one people of God in Christ"], [None, "one people; a great turning of the Jews to Christ"],
+                [None, "one people; Israel's promises met in Christ, a turning of the Jews"], [None, "two peoples; Israel's land promises kept in the reign"]],
+               "Romans 11:25-26"),
+        ]},
+    ],
+    "views": [
+        {"title": "Why the views exist",
+         "text": "Revelation is full of symbols, and Revelation 20 is the only passage that speaks of a thousand years. Those who read it as following "
+                 "chapter 19 in time place it after Christ's return; those who read it as a new vision of the whole church age place it now. "
+                 "The creeds confess only that \"He will come again in glory to judge the living and the dead\", and leave the rest open."},
+    ],
+    "refs": ["Revelation 20:1-10", "Matthew 24-25", "1 Thessalonians 4:13-5:11", "2 Thessalonians 2:1-12", "Romans 11:25-27"],
+    "articles": ["millennium", "millennium-premillennial-view", "millennium-postmillennial-view"],
+    "first_on": ["millennium"],
+    "members": ["tribulation", "dispensation"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -1785,10 +1906,10 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side"}
 SECTIONS = [("Old Testament", ["noahs-ark", "patriarchs", "twelve-tribes", "camp-of-israel", "tabernacle", "levi-and-the-priests", "judges", "house-of-david", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "feasts"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "herods-temple", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -1816,6 +1937,9 @@ BLURB = {
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
     "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
+    "baptism-views": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",
+    "lords-supper-views": "How Christ is present in the Lord's Supper, from transubstantiation to the memorial view, and what all hold together.",
+    "millennium-views": "The four historic readings of the thousand years in Revelation 20, side by side, with what all agree on.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
