@@ -1762,12 +1762,12 @@ supper = {
     "title": "The Lord's Supper: what Christians hold",
     "caption": "All agree that Jesus commanded it on the night He was betrayed (1 Corinthians 11:23-26), that it proclaims His death until He "
                "comes, and that it must not be taken in an unworthy way (11:27-29). They differ on how Christ is present in the bread and the cup. "
-               "Each column gives a tradition's own teaching, in the order they arose.",
+               "Each column gives a tradition's own teaching.",
     "cols": [{"label": "Catholic"}, {"label": "Orthodox"}, {"label": "Lutheran"}, {"label": "Reformed"}, {"label": "Memorial"}],
     "colnote": ["transubstantiation", "a holy mystery", "sacramental union", "spiritual presence", "Zwingli; most Baptists"],
     "groups": [
         {"label": "Christ's presence", "rows": [
-            ap("\"This is My body\" (Matthew 26:26)", None, [[None, "the bread becomes His body; only its appearance remains"],
+            ap("\"This is My body\" (Matthew 26:26)", None, [[None, "the bread and wine become His body and blood; only their appearances remain"],
                 [None, "truly His body and blood, without defining how"], [None, "His body truly \"in, with and under\" the bread"],
                 [None, "a sign joined to what it signifies; Christ is received by faith"], [None, "\"This represents\"; a figure, as \"I am the door\""]]),
             ap("Where Christ's body is", None, [[None, "on the altar, under the form of bread"], [None, "in the gifts, by the Spirit's work"],
@@ -1779,9 +1779,9 @@ supper = {
                 [None, "forgiveness of sins, through the word joined to it"], [None, "Christ and His benefits, feeding the soul"],
                 [None, "a remembrance that stirs faith and thanks"]], "1 Corinthians 10:16"),
             ap("A sacrifice?", None, [[None, "the one sacrifice of Calvary made present"], [None, "the \"bloodless sacrifice\" offered in the liturgy"],
-                [None, "no; a gift received"], [None, "no; a meal of thanks for the finished sacrifice"], [None, "no"]], "Hebrews 10:10-14"),
+                [None, "no; a gift received"], [None, "no; a meal of thanks for the finished sacrifice"], [None, "no; a remembrance of the finished sacrifice"]], "Hebrews 10:10-14"),
             ap("Who may take it", None, [[None, "baptized Catholics in a state of grace"], [None, "baptized Orthodox, prepared by fasting and confession"],
-                [None, "the baptized who confess the real presence"], [None, "baptized believers who examine themselves"],
+                [None, "the baptized; many Lutheran churches ask agreement in the faith of the real presence"], [None, "baptized believers who examine themselves"],
                 [None, "baptized believers"]], "1 Corinthians 11:28"),
         ]},
     ],
@@ -1806,7 +1806,7 @@ baptism_v = {
     "id": "baptism-views", "kind": "compare", "rowhead": "Question",
     "title": "Baptism: what Christians hold",
     "caption": "All agree that Christ commanded baptism in the name of the Father, the Son and the Holy Spirit (Matthew 28:19), with water, once. "
-               "They differ on whom to baptize, how, and what baptism does.",
+               "They differ on whom to baptize, how, and what baptism does. Anglicans and Methodists also baptize infants.",
     "cols": [{"label": "Catholic and Orthodox"}, {"label": "Lutheran"}, {"label": "Reformed and Presbyterian"}, {"label": "Baptist"}],
     "colnote": ["a sacrament", "a means of grace", "a sign and seal", "an ordinance"],
     "groups": [
@@ -1814,7 +1814,7 @@ baptism_v = {
             ap("Who is baptized", None, [[None, "believers and their infants"], [None, "believers and their infants"],
                 [None, "believers and their infants, as in the covenant"], [None, "believers only, on their profession of faith"]],
                "Acts 2:38-39; 16:31-33"),
-            ap("How", None, [[None, "pouring (Catholic); three-fold immersion (Orthodox)"], [None, "pouring or sprinkling usually"],
+            ap("How", None, [[None, "pouring or immersion (Catholic); threefold immersion (Orthodox)"], [None, "pouring or sprinkling usually"],
                 [None, "pouring or sprinkling usually; any mode valid"], [None, "immersion, the picture of burial and rising"]], "Romans 6:3-4"),
             ap("What it does", None, [[None, "washes away sin and gives new birth"], [None, "gives forgiveness and new birth, received by faith"],
                 [None, "signs and seals God's promise; not tied to the moment"], [None, "shows a new birth that has already happened"]],
@@ -1847,7 +1847,7 @@ millennium_v = {
     "caption": "All agree that Christ will return bodily and visibly, raise the dead, judge the world and make all things new. They differ over "
                "the thousand years of Revelation 20:1-6 and how it fits the time before and after His coming.",
     "cols": [{"label": "Amillennial"}, {"label": "Postmillennial"}, {"label": "Historic premillennial"}, {"label": "Dispensational premillennial"}],
-    "colnote": ["Augustine; much Reformed and Catholic teaching", "Edwards; Hodge; Warfield", "Irenaeus; Justin; Ladd", "Darby; Scofield"],
+    "colnote": ["Augustine; Catholic, Orthodox, Lutheran and much Reformed teaching", "Edwards; Hodge; Warfield", "Irenaeus; Justin; Ladd", "Darby; Scofield"],
     "groups": [
         {"label": "The views compared", "rows": [
             ap("The thousand years", None, [[None, "now: Christ reigns from heaven and the saints with Him"],
