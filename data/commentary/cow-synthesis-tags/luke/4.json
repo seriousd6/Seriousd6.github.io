@@ -429,72 +429,113 @@
  "16": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
    "A.T. Robertson",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "Tertullian",
    "John Lightfoot",
-   "Cyril of Jerusalem",
-   "Tertullian"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "16-21",
   "pericope_label": "At Nazareth he reads Isaiah and says: this day is this scripture fulfilled in your ears",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Draw from Christ’s regular attendance the duty of public worship even where doctrine is impure; set out the order of the synagogue service and the state of the rolls; infer from the handing of the roll that the passage was the appointed lesson; note that the text read follows the Greek version and includes a clause absent from the Hebrew; and rebuke the fathers who inferred a one-year ministry from the word “year”."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes set out the synagogue order, the Septuagint text, the Jubilee, and the teacher's seat; Scofield marks the stop before 'the day of vengeance'."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Deny that the passage was appointed and hold that Christ deliberately chose it, a liberty of choice being allowed him; make the time of redemption depend on God’s good pleasure against minds impatient of delay; explain the congregation’s fixed attention as an astonishment God sent to keep them from interrupting; and note that the Spirit was given to Christ as man without measure."
+    "summary": "Calvin has Christ choose the text, act by God's authority, and keep the church's order in a corrupt synagogue; Gill reads the Spirit given without measure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole notes the Septuagint wording and doubts this is Matthew's visit; Lightfoot sets out the synagogue customs."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Hold that better worship is attended imperfectly than not at all; state the rule that the Jews read standing and preached sitting; take the finding of the place as a particular providence rather than a lesson or a choice; and observe that a second prophetic passage is joined to the first in the reading."
+    "summary": "Wesley sees the Trinity in the verse and the passage found by providence; Clarke reads the Jubilee and attendance at imperfect worship."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Use the name of the town as a prophecy that binds Christ to the Creator, and therefore against a Christ who should have avoided the Creator’s places."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Follow the opening clause about the Spirit not into the sermon but into the Acts, as evidence that the Spirit speaks, separates, calls and sends with authority."
+    "summary": "Tertullian, against Marcion, takes 'Nazarene' as a title fitted to the Creator's Christ."
    }
   ],
   "debates": [
-   "Whether the passage was the appointed lesson for the day (Ellicott, Clarke), deliberately chosen by Christ (Calvin), or opened on by particular providence (Wesley).",
-   "Whether Isaiah was a separate roll — Lightfoot leaves it open, Barnes infers that the books were kept apart, Ellicott says it is clear.",
-   "Whether the word “year” fixes the length of the ministry, which Ellicott and Robertson both deny and blame on a slavish literalism among the fathers.",
-   "What sitting down signified, which Ellicott says means the opposite to a Jewish reader from what it suggests to a modern one."
+   {
+    "question": "Is this the same visit as Matthew 13:54-58?",
+    "sides": [
+     {
+      "position": "A separate, earlier visit",
+      "holders": [
+       "Robertson",
+       "Scofield",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The same visit",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Jesus choose the passage or read the appointed lesson?",
+    "sides": [
+     {
+      "position": "He deliberately chose it",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It was probably the lesson for the day",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "He found it by God's providence",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Lightfoot alone supplies the rabbinic rules about standing and leaning to read.",
-   "Calvin alone denies that the lectionary settled the text and insists on a deliberate choice.",
-   "Tertullian alone reads the place-name as a prophecy and turns it into a polemical argument.",
-   "Ellicott alone reconstructs why the claim startled hearers who had known the family."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Assigns the omitted 'day of vengeance' to the second advent as a distinct dispensation."
+   }
   ],
   "themes": [
-   "Scripture",
-   "Worship",
-   "Messiah",
-   "Jubilee",
-   "Synagogue",
-   "Prophecy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Nazareth",
+   "as his custom was",
+   "the synagogue service",
+   "Isaiah 61",
+   "the Spirit and the anointing",
+   "the acceptable year",
+   "the Jubilee",
+   "fulfilled today"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -512,8 +553,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },

@@ -1185,48 +1185,98 @@
  },
  "27": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
+   "A.T. Robertson",
    "John Wesley",
+   "John Gill",
+   "Cyril of Jerusalem",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Adam Clarke",
+   "Ambrose",
+   "Gregory of Nyssa",
+   "Greek Ex",
+   "Jerome",
+   "Augustine",
+   "John Calvin",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes"
   ],
   "range": "27-28",
   "pericope_label": "Hail, thou that art highly favoured, the Lord is with thee",
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Ambrose, Jerome and Augustine in the Catena dwell on Mary's retirement and modesty and read the greeting as fullness of grace, with the Lord already with her."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "minority",
+    "summary": "Gregory of Nyssa and the Greek Exposition set Mary against Eve; Cyril of Jerusalem defends the virgin birth from the word 'wife'."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill puts the scene plainly, that the angel came into her house and into the room where she was. Calvin explains why grace should head the message at all: our capacities admit too slender a portion of knowledge to comprehend the greatness of God's works, so the angel first prepares the heart by meditation on undeserved favour and then enlarges it to receive an incomprehensible mystery, a conviction of the Divine goodness being the entrance of faith. From which he draws his conclusion: if Mary's happiness and righteousness flow from the undeserved love of God, and her excellence is nothing more than the Divine kindness, it is the height of absurdity to seek from her what she derives from the same quarter as ourselves — the words being a simple congratulation, which those who have turned them into a prayer both misuse and address to a person who is absent."
+    "summary": "Calvin reads the undeserved favour of God and refuses to turn the salutation into a prayer; Gill reads special favour in being chosen mother of the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole weighs favour received against gracious habits and chooses the first, from v.30."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke refuses to dissolve the visit into a dream, since divine visions are announced as such in the sacred writings, and states the limit as sharply as Calvin — highly favoured as chosen before all women to be the mother of the Messiah, not the mother of God, which he calls blasphemy. Wesley works through the parallels, that what is said here of favour was said of Noah and Moses and David, that the Lord is with thee was said to Gideon, and that Jael was called blessed above women."
+    "summary": "Wesley explains the betrothal and finds the same favour said of Noah, Moses and David; Clarke renders the greeting as peace be to thee."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott is careful to say how little is known of Mary: the canonical Gospels tell us nothing of her parentage, and the apocryphal legends have left their impress on Christian art without any claim to the character even of tradition; the scanty notices are that she was a kinswoman of Elisabeth, and so possibly of the daughters of Aaron, and that she had a sister, while the silence about her parents suggests an orphan and the narrative presupposes poverty. On the disputed participle he says the verb is the same elsewhere translated hath made us accepted, and that the rendering full of grace has no warrant in the meaning of the word; he notes too that the closing clause is omitted in many of the best manuscripts. Robertson adds the legal weight of the betrothal, which usually lasted a year and under which unfaithfulness in the bride was punished with death, glosses the perfect passive as endowed with grace, and reports that the oldest manuscripts carry the blessing not here but later in the chapter. Barnes takes the greeting as equivalent to peace be with thee and observes that the verb is absent from the next clause in the Greek, so that it may as well be read as the angel's prayer."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent, JFB and Barnes work from the participle of Eph 1:6, the greeting formula, and the manuscripts that lack 'blessed among women' here."
    }
   ],
   "debates": [
    {
-    "question": "What does the word rendered highly favoured mean?",
-    "positions": [
+    "question": "Does 'highly favoured' mean favour received or fullness of grace?",
+    "sides": [
      {
-      "position": "endowed with grace; the Vulgate's full of grace has no warrant in the meaning of the word",
+      "position": "Fullness of grace infused into Mary",
       "holders": [
-       "Charles Ellicott",
-       "A.T. Robertson"
+       "Jerome",
+       "Greek Ex"
       ]
      },
      {
-      "position": "the undeserved favour of God, so that nothing in her is her own to be sought from her",
+      "position": "The undeserved favour or acceptance of God, as in Eph 1:6",
       "holders": [
-       "John Calvin"
+       "Calvin",
+       "Poole",
+       "Ellicott",
+       "Vincent",
+       "JFB",
+       "Robertson",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the angel's greeting a form for prayer to Mary?",
+    "sides": [
+     {
+      "position": "A congratulation only, not a prayer",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Her singular blessing restores what came by Eve",
+      "holders": [
+       "Greek Ex",
+       "Gregory of Nyssa"
       ]
      }
     ]
@@ -1235,18 +1285,21 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "sets aside the whole apocryphal tradition of Mary's childhood as having no claim even to the character of tradition, while granting its influence on Christian art"
+    "note": "Sets aside the apocryphal legends of Mary's childhood as having no claim even to tradition."
    }
   ],
   "themes": [
-   "what is and is not known of Mary",
-   "the disputed participle and the Vulgate",
-   "a congratulation turned into a prayer"
+   "the betrothal",
+   "the house of David",
+   "Mary and Eve",
+   "highly favoured",
+   "full of grace",
+   "salutation not prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1265,7 +1318,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.18
    }
   }
  },
@@ -1529,13 +1582,18 @@
  },
  "35": {
   "voices": [
-   "John Gill",
+   "John Lightfoot",
    "John Calvin",
-   "Adam Clarke",
+   "A.T. Robertson",
+   "John Gill",
    "John Wesley",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Cyril of Jerusalem",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Marvin Vincent"
   ],
   "range": "35",
   "pericope_label": "The Holy Ghost shall come upon thee; that holy thing shall be called the Son of God",
@@ -1543,46 +1601,74 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that the angel now gives an account of the manner, with things to strengthen her faith. Calvin warns it is not designed to satisfy curiosity: it leads the virgin to contemplate the power of the Spirit and surrender herself silently to his guidance. The first verb denotes an extraordinary work in which natural means have no place; the second carries an elegant metaphor, for though God's protection is often likened to a shadow, the sense here seems peculiar — the Spirit's operation would be secret, as if an intervening cloud forbade it to be seen by men. Calvin then answers the argument drawn from the word therefore. Those who imagine Christ became the Son of God after his human generation seize on this very particle; but the conclusion is false, for though he was manifested to be the Son of God in the flesh it does not follow that he was not the Word begotten of the Father before the ages, and the name, which belonged to the divine essence from the beginning, is now applied unitedly to both natures. He explains the word holy in a practical way: as Christ had to be a real man, to expiate our sins in our flesh, so he had to be free from every spot if he was to cleanse others."
+    "summary": "Calvin keeps the manner hidden and holds the eternal Son appeared as Son in the flesh; Gill ascribes the forming of the human nature to the Spirit as sanctifier."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads an extraordinary work of the Spirit and the whole person of the incarnate Word called Son; Lightfoot reads the verse as the gloss on Isaiah 7:14."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke presses the opposite case as far as it will go. The angel does not give the appellation to the divine nature at all, but to that holy thing which was to be born of the virgin, since the divine nature could not be born and had no beginning; and he says outright that the doctrine of the eternal Sonship seems to him anti-scriptural and highly dangerous, since son implies a father and so precedency in time — the phrase eternal Son being, in his judgement, a positive self-contradiction. He also agrees that the allusion is to the Spirit brooding on the waters, confirming his view that Christ's human nature was a real creation in the womb. Wesley holds both halves together: the power of the Highest was exerted by the Spirit as his own, and the title belongs to Christ not only as he is God from eternity but on this account likewise."
+    "summary": "Wesley calls the Spirit with Father and Son the most high God; Clarke confesses the eternal Word but rejects the eternal Sonship."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the passage to prove beyond controversy that one reason Jesus was called the Son of God is that he was begotten in a supernatural manner; the body was created by the direct power of God because a Messiah atoning for others and not himself needed a human nature free from the corruption of the fall. Ellicott holds a middle position: the words do appear to rest the title on the supernatural birth rather than the eternal pre-existence, and we may accept that the angel's message was a partial and not a complete revelation, giving a sufficient reason for the name and no more than was then required. Robertson takes the figure of overshadowing the other way, the verb being used of the bright cloud at the Transfiguration, and hears in it the Shekinah glory, where the cloud represents the presence and power of God; he adds that the phrase was in any case a recognised designation of the Messiah."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB, Ellicott and Barnes work from the cloud imagery of 'overshadow' and the link between the birth and the title Son of God."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem calls the generation immaculate and undefiled because the Spirit breathed upon it."
    }
   ],
   "debates": [
    {
-    "question": "Does the word therefore rest the title Son of God on the supernatural birth?",
-    "positions": [
+    "question": "On what ground is the child called the Son of God here?",
+    "sides": [
      {
-      "position": "yes, and it proves beyond controversy that this was one reason for the name",
+      "position": "The eternal Son, manifest also as Son in the flesh; one person",
       "holders": [
-       "Albert Barnes"
+       "Calvin",
+       "JFB",
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "position": "yes, and only on that — the doctrine of an eternal Sonship is anti-scriptural and a self-contradiction",
+      "position": "The title here rests on the supernatural birth, a partial revelation",
       "holders": [
-       "Adam Clarke"
+       "Ellicott",
+       "Barnes"
       ]
      },
      {
-      "position": "apparently so, but the message was a partial and not a complete revelation of the mystery",
+      "position": "Sonship belongs to the human nature; the eternal Sonship rejected",
       "holders": [
-       "Charles Ellicott"
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What image lies behind 'overshadow'?",
+    "sides": [
+     {
+      "position": "The Spirit brooding over the waters, Gen 1:2",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott"
       ]
      },
      {
-      "position": "no — he who was the Son from eternity was here manifested as such in the flesh",
+      "position": "The cloud of God's presence",
       "holders": [
-       "John Calvin",
-       "John Wesley"
+       "Robertson",
+       "Vincent",
+       "Calvin"
       ]
      }
     ]
@@ -1591,18 +1677,21 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "declares the doctrine of the eternal Sonship anti-scriptural and highly dangerous, holding that son implies a father and therefore precedency in time, so that eternal Son is a positive self-contradiction"
+    "note": "Rejects the doctrine of the eternal Sonship while confessing the eternal deity of the Word."
    }
   ],
   "themes": [
-   "the overshadowing cloud",
-   "whether the title rests on the birth or on eternal generation",
-   "why the child is called holy"
+   "the virgin birth",
+   "the Holy Spirit's work",
+   "overshadow",
+   "Son of God",
+   "the eternal Son",
+   "a holy human nature"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1621,64 +1710,111 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.14
    }
   }
  },
  "36": {
   "voices": [
-   "John Chrysostom",
    "John Gill",
+   "Chrysostom",
    "John Calvin",
+   "John Lightfoot",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Gregory Nazianzen",
+   "Augustine",
+   "Ambrose",
+   "Greek Ex",
+   "Gregory",
+   "Bede"
   ],
   "range": "36-38",
   "pericope_label": "With God nothing shall be impossible: behold the handmaid of the Lord",
   "schools": [
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom admires the tact of the sign: the previous words had overcome the mind of the virgin, so the angel drops to a humbler subject and persuades her by sensible things; he did not remind her of Sarah or Rebecca or Rachel, examples of ancient times, but brought forward a recent event, to strike her mind the more forcibly. For the same reason he named the age and the natural infirmity, and spoke not at the beginning of Elisabeth's conception but after six months, when the swelling of the womb could confirm it."
+    "prevalence": "minority",
+    "summary": "Chrysostom admires the angel's choice of a recent, visible sign and the timing of the sixth month."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "minority",
+    "summary": "Gregory Nazianzen sees the royal and priestly lines joined in Christ; the Greek Exposition sets Mary against Eve and Zacharias."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Ambrose praises the handmaid's humility; Augustine limits omnipotence by God's nature; Gregory calls her handmaid and mother; Bede has the angel return."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill explains that Elisabeth might be of Levi by her father and of Judah by her mother, intermarriage between the tribes being frequent and no offence against the intention of the law, which forbade it in order to preserve each tribe's inheritance — a danger that did not arise where Levi had no inheritance at all. Calvin reasons from the same instance: if neither barrenness nor old age could prevent God from making Elisabeth a mother, Mary had no reason to confine her view within the ordinary limits of nature; and the month is named because a woman usually feels the child quicken in the fifth, so the sixth removes all doubt. He uses the closing maxim to correct a habit of mind. Taken strictly it means that God will do what he has promised, since no hindrance can resist his power; and they wander widely from the truth who imagine the power of God to be something lying beyond his word, for it is idle and even dangerous to argue what God can do without taking into account what he resolves to do. What the angel does here God frequently does in Scripture — employ a general doctrine to confirm one particular promise, since promises in their general form make little impression on us. On the answer that follows Calvin notes that the virgin stops the entrance of opposing arguments and compels herself to obey, which is the real proof of faith, boldness in disputing being the mother of unbelief."
+    "summary": "Calvin reads a condescending sign for weak faith and an obedience that refuses to dispute; Gill hears her Amen."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Lightfoot explain the kinship and the barren births as preparing belief in a virgin's conception."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke hears in the angel's closing maxim the words spoken to Sarah when the birth of Isaac was foretold, and thinks Mary could not have missed the allusion. Wesley states the legal point more narrowly: the law forbade only heiresses to marry outside their tribe, so that others intermarried continually, particularly the families of David and Levi."
+    "summary": "Wesley and Clarke explain the kinship through the mother and suggest conception followed her act of faith."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott infers from the word for kinswoman that either a parent of Mary was of the house of Aaron or the mother of Elisabeth of the house of David; on Mary's answer he hears more than submission — a half-consciousness that the lot she accepts may bring unknown sufferings as well as untold blessedness, so that she shrinks from the awfulness of the position and yet can say what her Son would say in his own hour, not my will but thine be done. Robertson cuts the knot on the kinship: the word need not mean cousin, but simply relative. Barnes says the case of Elisabeth was mentioned to inspire confidence, being almost as improbable as Mary's own, and reads the final words as resignation and faith at once."
+    "summary": "Robertson, Vincent and JFB note the loose kinship term and the sense of rhema; Ellicott sees a foreboding in 'handmaid'."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How could Mary of Judah be kin to Elizabeth of Aaron?",
+    "sides": [
+     {
+      "position": "Through a mother; the law barred only marriages moving inheritances",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "By divine design joining the royal and priestly lines",
+      "holders": [
+       "Gregory Nazianzen"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "note": "warns against separating the power of God from his word, holding it idle and even dangerous to argue what God can do without also asking what he has resolved to do"
+    "voice": "Charles Ellicott",
+    "note": "Hears in 'Behold the handmaid' a half-consciousness of coming sorrow."
    }
   ],
   "themes": [
-   "why a recent sign rather than an ancient one",
-   "how Mary and Elisabeth were related",
-   "what God can do and what he resolves to do"
+   "Elizabeth as sign",
+   "the sixth month",
+   "Judah and Levi",
+   "nothing impossible with God",
+   "the handmaid of the Lord",
+   "the obedience of faith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1697,7 +1833,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.13
    }
   }
  },
@@ -1985,47 +2121,94 @@
  },
  "46": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Ambrose",
+   "John Wesley",
+   "John Gill",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Matthew Poole",
+   "Origen",
+   "Greek Ex",
+   "Basil",
+   "John Calvin",
+   "Bede"
   ],
   "range": "46-47",
   "pericope_label": "My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Vincent and Robertson trace the song to Hannah's, weigh soul and spirit, and note God as Saviour in the Old Testament."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Ambrose sets good coming by women against evil, and has Mary worship the one God; Bede reads her joy in the eternal Godhead of Jesus."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "minority",
+    "summary": "Origen makes the soul an image of Christ magnified by holy living; Basil reads soul and spirit as one."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill puts the verb as ascribing greatness rather than conferring it, since God cannot be made greater than he is, and notes that Mary did this not in lip and word only but with the whole soul, speaking throughout in the prophetic style, of things as already done which were then doing or shortly to be done. Calvin takes soul and spirit for two faculties, the one the understanding and the other the seat of the affections, and observes that what stands second here comes first in order, since the will is not set going to praise God unless a rejoicing of spirit goes before it — sadness and anxiety lock up the soul and restrain the tongue from celebrating the goodness of God. He notes why the title Saviour belongs just here: until God has been recognised as a Father the mind is not free for true and full joy, and the Greek word means not that he once delivered but that he is the author of an eternal salvation."
+    "summary": "Calvin distinguishes understanding and affections and makes knowing God as Saviour the root of joy; Gill reads her joy in Christ above motherhood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads magnifying as declaring God's greatness with the whole heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke marks a textual curiosity, that two copies of the Itala and some books mentioned by Origen give the song to Elisabeth instead, and disputes the common claim that this is the first piece of poetry in the New Testament, since the angel's address to Zacharias, his address to the virgin, and Elisabeth's answer are all delivered the same way and all reduce to the hemistich form of Hebrew verse. He says the verb signifies to celebrate with words and extol with praises, which is the only way God can be magnified at all, since nothing can be added to one who is infinite and eternal. Wesley draws the sharpest consequence of the second clause: Mary rejoiced in the hope of salvation through faith in her Son, which is a blessing common to all believers, more than in being his mother after the flesh, which was an honour peculiar to herself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott introduces the song as the first of the great canticles Luke records, which since the time of Caesarius of Arles, who first brought them into public worship, have belonged to the hymnal treasures of Western Christendom; he supposes the Virgin either committed the words to writing at the time or remembered them afterwards, and notes that the song is manifestly built on Hannah's, both in its opening words and in much of its substance. On the name Saviour he thinks it was chosen for its meaning, which was the very work she had been told would be her Son's. Robertson reports that Harnack argued the song was Elisabeth's from a few Latin manuscripts, and dismisses it: Mary is correct, and she draws her material from the Old Testament and sings in the noblest strain. He will not press the difference between soul and spirit — Bruce calls them synonyms in parallel clauses, Vincent makes the soul the principle of individuality and the spirit the point of contact between God and man, but it is doubtful whether the threefold division of man is to be insisted on at all — and marks the tone, that Mary is not excited as Elisabeth was but breathes a spirit of composed rapture. Barnes gives the verb's range, to make great and then to extol, and rules that here it means to increase in our estimation."
+    "summary": "Wesley calls her salvation by faith common to all believers; Clarke notes the variant giving the song to Elizabeth."
    }
   ],
   "debates": [
    {
-    "question": "To whom does the Magnificat belong?",
-    "positions": [
+    "question": "Are soul and spirit distinct here?",
+    "sides": [
      {
-      "position": "to Mary; the few Latin manuscripts that give it to Elisabeth do not carry the point",
+      "position": "Two words for one thing, the whole heart",
       "holders": [
-       "A.T. Robertson"
+       "Poole",
+       "Basil",
+       "JFB",
+       "Robertson"
       ]
      },
      {
-      "position": "to Mary, though two copies of the Itala and some books mentioned by Origen assign it to Elisabeth",
+      "position": "Distinct faculties or levels",
       "holders": [
-       "Adam Clarke"
+       "Calvin",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'God my Saviour' imply about Mary?",
+    "sides": [
+     {
+      "position": "She was redeemed as all believers are, against an immaculate conception",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Her joy is in the eternal Godhead of the Jesus she bears",
+      "holders": [
+       "Bede",
+       "Ambrose"
       ]
      }
     ]
@@ -2033,19 +2216,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "makes Mary's joy rest on a salvation common to all believers rather than on the motherhood peculiar to her, and so reads the verse as levelling rather than exalting"
+    "voice": "Origen",
+    "note": "Reads 'magnify' as the soul, an image of Christ, made great by holy living."
    }
   ],
   "themes": [
-   "whether the song is Mary’s or Elisabeth’s",
-   "how God can be magnified",
-   "soul and spirit"
+   "the Magnificat",
+   "Hannah's song",
+   "magnifying God",
+   "soul and spirit",
+   "God my Saviour",
+   "Mary's need of a Saviour"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -2064,7 +2250,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.18
    }
   }
  },
@@ -2889,60 +3075,95 @@
  },
  "68": {
   "voices": [
-   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Gill",
    "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "A.T. Robertson",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Marvin Vincent",
+   "John Wesley",
+   "Chrysostom",
+   "Bede"
   ],
   "range": "68-69",
   "pericope_label": "Blessed be the Lord God of Israel, who hath raised up an horn of salvation",
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom takes the horn simply for power, glory and honour, drawn metaphorically from the brute creatures, to whom God has given horns for defence and for ornament."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, JFB, Barnes and Vincent read 'visited' as a look to help, the prophetic past tense, ransom, and the horn of Ps 132:17."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill begins with the form of words, a blessing probably in use ever since Israel became a body politic, and is careful about what blessing God can mean: not invoking a blessing on him, since there is none greater of whom to ask one, nor conferring one, but praising and glorifying him. Calvin asks why the God whose government the whole world is subject to should be named the God of Israel, and answers that the Redeemer had been promised to the seed of Abraham in a peculiar manner; the verb that follows carries an implied contrast, since the face of God had for a time been turned from those unhappy children, sunk so deep in calamity that no one supposed his eye was on them. He holds that the two prepositions in the verse, spelled the same, do not mean the same, and draws a further consequence from the redemption: since those whom God redeems must be prisoners and this redemption is spiritual, even the holy fathers were freed from the yoke of sin only through the grace of Christ, and to the objection that believers who died earlier must then have been slaves all their lifetime he answers that the power and efficacy of that one redemption have been the same in all ages. On the horn he reads it as saving power: when the throne of David was cast down and the people scattered, the hope of salvation had to all appearance perished, and Zacharias alludes to those predictions which promise a sudden revival when affairs have become desperate — a horn bringing salvation to believers and terror to the ungodly."
+    "summary": "Calvin reads God's turned-back face and the fathers saved only by Christ's grace; Gill takes 'his people' as the elect of Jews and Gentiles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains 'God of Israel' from the covenant and the horn as mighty salvation from David's fallen house."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the word for redemption in its strict sense of ransoming a captive from the enemy by paying a price, and quotes Josephus on Herod paying three hundred talents for his brother. On the horn he prefers the altar, adding that Christ is a new altar to which whoever flees will find refuge, and canvasses others besides: that the Chaldee paraphrast sometimes renders the word kingdom, and that a horn filled with fruits was the old emblem of abundance. Wesley reads the figure for honour, plenty and strength together, and the whole phrase as meaning a glorious and mighty Saviour."
+    "summary": "Clarke gives the title Lord God of Israel to Christ and illustrates ransom from Josephus; Wesley reads a glorious and mighty Saviour."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the point about the visitation with a date attached: the four centuries since the last of the prophets are thought of as a time when the face of the Lord was turned away, and now he looks on his people again — not to visit them for their offences, but to deliver. He observes how large an element the thought of deliverance through a ransom was in the Messianic expectation of the time, and notes that the past tense is prophetic foresight seeing the end of what had only begun, the next verse making clear that Zacharias looked for the redemption not through his own child but through the Son of Mary. Barnes renders the second verb literally, that God has made a ransom for his people: a ransom was the price paid to deliver a captive taken in war, and the death of Jesus in the place of sinners is what God accepts instead of their eternal sufferings — not itself a punishment, since punishment supposes personal crime, but an equivalent showing the same hatred of sin. On the horn he suggests the image may come from the Jewish altar, at each of whose corners was a projection called a horn which a man in danger might lay hold of. Robertson traces the verb for visiting from looking upon to visiting in order to give aid."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the horn as power, glory and honour."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede: the horn reaches beyond the flesh as Christ's kingdom reaches beyond the world."
    }
   ],
   "debates": [
    {
-    "question": "Where does the figure of the horn come from?",
-    "positions": [
+    "question": "What redemption did Zacharias have in view?",
+    "sides": [
      {
-      "position": "from horned animals, to whom God gave horns for defence and glory",
+      "position": "Spiritual redemption by Christ's ransom",
       "holders": [
-       "John Chrysostom"
+       "Calvin",
+       "Clarke",
+       "Barnes",
+       "Gill",
+       "Ellicott"
       ]
      },
      {
-      "position": "possibly from the horns of the Jewish altar, which a man in danger might lay hold of for safety",
+      "position": "At first a political redemption, or imperfect views later filled out",
       "holders": [
-       "Albert Barnes",
-       "Adam Clarke"
+       "Robertson",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What lies behind the 'horn of salvation'?",
+    "sides": [
+     {
+      "position": "The strength of horned beasts and the horn of David in Ps 132:17",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "JFB"
       ]
      },
      {
-      "position": "from the prophetic promise of a sudden revival when the throne of David had fallen",
+      "position": "Also the horns of the altar as refuge",
       "holders": [
-       "John Calvin"
+       "Barnes",
+       "Clarke"
       ]
      }
     ]
@@ -2950,19 +3171,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "note": "answers the objection that a redemption accomplished in time would leave earlier believers lifelong slaves, by holding that the power and efficacy of the one redemption have been the same in all ages"
+    "voice": "Adam Clarke",
+    "note": "Takes 'Lord God of Israel' in this verse as a title of Christ."
    }
   ],
   "themes": [
-   "what it is to bless God",
-   "redemption as ransom",
-   "the horn: an animal’s strength or the altar’s corner"
+   "the Benedictus",
+   "God of Israel",
+   "visited",
+   "ransom and redemption",
+   "horn of salvation",
+   "house of David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -2981,7 +3205,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.12
    }
   }
  },

@@ -1654,72 +1654,105 @@
   }
  },
  "25": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Gloss",
-   "Gregory",
-   "Hilary",
-   "Jerome",
-   "Augustine"
-  ],
   "range": "25",
   "pericope_label": "At that time Jesus answered and said, I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes",
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Calvin",
+   "A.T. Robertson",
+   "Augustine",
+   "Adam Clarke",
+   "Jerome",
+   "Albert Barnes",
+   "Chrysostom",
+   "John Chrysostom",
+   "Gregory",
+   "Hilary"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill calls the opening verb a Hebraism used where nothing precedes; Calvin explains that the saying was for the disciples, lest they be ashamed of a church made of the poor and despised, and holds that murmuring at a decree Christ adores is madness rather than mere arrogance."
+    "summary": "Calvin reads the hiding as an inward work of the Spirit resting on free election, and says prudence is not condemned; Gill stresses the Father's sovereignty in conversion."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the saying to use, making thanksgiving the proper answer to disquieting thoughts and praise a cordial for drooping souls."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott takes the phrase as a Hebraism implying an unrecorded occasion, reconciles Luke&rsquo;s Seventy with Matthew&rsquo;s Twelve, and contrasts scribes wise in their conceit with disciples childlike and in earnest; Robertson calls the utterance prayer, praise and self-communing at once, prefers &ldquo;praise&rdquo; to &ldquo;thank&rdquo;, notes that the praise is for what the babes knew rather than for what the wise did not, and meets the critical objection that the passage is Johannine in an early source; Barnes identifies the wise by their self-conceit and rests on the will of God as the only satisfactory reason."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders the first word as full agreement, insists Christ gives thanks for the revealing and not for the hiding, and supports the reversal from rabbinic sayings about wisdom given to children; Wesley reads the hiding as suffered rather than done."
+    "summary": "Poole: God's justice in the learned who refused his counsel, his special grace in the lowly; JFB: adoring acquiescence and a fitting retribution on pride."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom denies that Christ rejoices in anyone&rsquo;s destruction, distinguishing joy at the revealing from sorrow at the concealment, and explains the hiding as what men bring on themselves by seeking their own righteousness."
+    "summary": "Chrysostom: 'thou hast hid' does not make God the doer but those who gave occasion; Christ rejoices that the simple knew, not that others were blind."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine shows that confession may be praise as well as self-accusation, and identifies the wise with the proud and the babes with the humble; Gregory notes that the opposite of wise here is not foolish but childlike, so pride and not understanding is condemned, and forbids presuming to discuss the counsels of heaven; Hilary makes them babes in malice and not in understanding, hidden from the wise by their presumption of wisdom; Jerome turns the title Lord of heaven and earth against those who say the Son was created; the Gloss reads the saying as an answer to an unspoken doubt about Jewish refusal and Gentile welcome."
+    "summary": "Augustine, Gregory and Hilary: Christ condemns pride, not understanding; Jerome uses 'Lord of heaven and earth' against those who made the Son a creature."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and Barnes explain 'answered' and 'confess' as praise, identify the wise as the scribes and Pharisees, and Robertson hears Johannine communion with the Father."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: God suffered these things to be hidden; Clarke: Christ thanks the Father not for the hiding but for the revealing."
    }
   ],
   "debates": [
-   "Whether the thanksgiving covers the hiding as well as the revealing. Clarke denies it expressly, and Robertson makes the praise turn on what the babes knew rather than on what the wise did not; Wesley softens the hiding into a permission; Chrysostom answers the question directly, allowing joy at the one and sorrow at the other."
+   {
+    "question": "In what sense does the Father hide these things?",
+    "sides": [
+     {
+      "position": "By withholding the inward light of the Spirit, according to free election; justly, since the learned refused his counsel",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not as the doer: those who gave occasion by pride are meant, and God does not force the unwilling",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "God suffered them to be hidden",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson leaves the verse to answer a critical objection about the passage&rsquo;s resemblance to the Fourth Gospel; Jerome uses the divine title to argue a point of Christology not raised by the text."
+   {
+    "voice": "Jerome",
+    "note": "Turns 'Lord of heaven and earth' into an argument that the Son is not a creature."
+   }
   ],
   "themes": [
-   "praise",
-   "the wise and the babes",
-   "humility",
-   "divine sovereignty"
+   "I thank thee",
+   "confession as praise",
+   "Lord of heaven and earth",
+   "the wise and prudent",
+   "babes",
+   "pride not understanding",
+   "divine sovereignty",
+   "revelation by the Spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1737,8 +1770,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
@@ -1807,64 +1840,99 @@
   }
  },
  "27": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem",
-   "Chrysostom",
-   "Hilary",
-   "Jerome",
-   "Augustine"
-  ],
   "range": "27",
   "pericope_label": "All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him",
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Chrysostom",
+   "John Chrysostom",
+   "Augustine",
+   "Hilary",
+   "John Gill",
+   "Adam Clarke",
+   "Jerome",
+   "Charles Ellicott",
+   "Cyril of Jerusalem",
+   "Marvin Vincent",
+   "John Calvin",
+   "John Wesley"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill restricts the delivery to Christ as mediator, since as God he lacked nothing, and then makes the mediatorial grant as wide as possible; Calvin rejects the reading that makes the verse mere encouragement for preaching, and takes it to show how the grace of an eternally elect Church actually reaches men, joining faith to predestination against those who think them inconsistent."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the verb as a past looking back on the moment of the gift, confines &ldquo;all things&rdquo; contextually to the mysteries of the kingdom while allowing a wider sense, hears a denial of the Tempter&rsquo;s claim, and notes that the last verb means willing rather than merely future; Robertson refuses to let the claim be whittled down, finding in the timeless aorist a moment in eternity and the pre-existence of the Messiah; Barnes reads a government of the universe committed to the Mediator and observes that such language would not be used of a mere man."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the sentence the key of the science of salvation and divides the mutual knowledge symmetrically; Wesley draws the corollary that none can know this by natural reason."
-   },
-   {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom bars any human sense from &ldquo;delivered&rdquo;, lest two unbegotten gods be supposed, reads the exclusive knowledge as a covert claim of one substance, denies that men are wholly ignorant of the Father, ; Hilary makes the mutual knowledge proclaim one substance; Cyril of Jerusalem grades the vision of God down through angels, archangels, thrones and dominions, none seeing as he is."
+    "prevalence": "single",
+    "summary": "Chrysostom: 'delivered' guards against two unbegotten Gods; the exclusive knowledge shows the Son of one substance with the Father; revealing the Father he reveals himself."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome warns against conceiving the delivery after human weakness, where the giver is left without, and suggests it means those who have access through the Son; he also rebukes Eunomius, since knowing by equality with God differs from knowing by his vouchsafing; Augustine argues that a Son with anything less in his power would not have all the Father has, and notices that only the clause about the Father carries a promise of revelation, which he refers to both."
+    "summary": "Augustine and Hilary: by begetting, the Father gave the Son all of his substance; the Spirit is inseparable; Jerome answers Eunomius on knowledge by equality and by gift."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: only the Son with the Holy Ghost knows the Father fully; angels see as far as they can bear."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Robertson, Ellicott and Vincent read a claim to equality with the Father and to pre-existence, with full knowledge and the Son's will to reveal."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin joins faith to election: come straight to Christ for certainty; Gill reads the gift of Christ as mediator and the revealing by sovereign will."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the man Christ Jesus, united to the Godhead, dispenses all things; Wesley: none know these things by natural reason."
    }
   ],
   "debates": [
-   "What &ldquo;all things&rdquo; covers. Gill takes it of the mediatorial office and extends it to angels, spirits, the elect and all power; Jerome narrows it to those who have access to the Father through the Son; Ellicott confines it contextually to the mysteries of the kingdom while granting a wider sense elsewhere; Barnes, Clarke and Robertson read a universal dominion.",
-   "What the mutual knowledge proves. Chrysostom, Hilary and Augustine all take it as an assertion of one substance; Jerome uses the same clause against Eunomius to deny that any creature can claim such knowledge; Cyril of Jerusalem grades created knowledge downwards to make the same point."
+   {
+    "question": "What are the 'all things' delivered to the Son?",
+    "sides": [
+     {
+      "position": "All things committed to Christ as mediator, the kingdom of grace with unlimited power",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Those who come through the Son to the Father",
+      "holders": [
+       "Jerome"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Jerome",
+    "note": "Suggests the 'all things' may be the people who have access to the Father through the Son."
+   }
+  ],
   "themes": [
-   "the Son&rsquo;s authority",
-   "mutual knowledge",
-   "revelation",
+   "all things delivered",
+   "deity of Christ",
+   "one substance",
+   "mutual knowledge of Father and Son",
+   "revelation by the Son",
+   "the Son's will",
    "election and faith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1882,71 +1950,134 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "28": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Raban",
-   "Remigius",
-   "Hilary",
-   "Augustine"
-  ],
   "range": "28",
   "pericope_label": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+  "voices": [
+   "Chrysostom",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Hilary",
+   "John Calvin",
+   "John Gill",
+   "John Wesley",
+   "Jerome",
+   "Gregory",
+   "Augustine",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Remigius",
+   "Raban"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill rules out a local coming, a coming to hear preaching and a bare use of ordinances, and defines it as the soul&rsquo;s going to Christ in faith; Calvin narrows the invitation to those overwhelmed by sin and alarmed at God&rsquo;s wrath, whose fainting prepares them for grace, and warns that no venom is deadlier than the sloth bred by prosperity or self-satisfaction."
+    "summary": "Calvin reads the burden as sin and God's wrath, the fainting as the Spirit's gift, the invitation universal in form and the rest free pardon; Gill restricts 'all' to the burdened and sensible."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes refers the words primarily to Jews under ceremonial law but chiefly to the ruined sinner, and lists the rest promised; Ellicott finds them wide enough for every form of sin and sorrow while most pointed at the burden of tradition, and distinguishes the active from the passive participle; Robertson calls the three verses special treasures of this Gospel alone, reads the participle as a settled weariness, and makes the promise rejuvenation rather than mere rest."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Robertson, Vincent and JFB give a place to the burden of traditions, note the active and passive participles, and render the rest as refreshment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defines the coming as believing and applies the invitation in turn to Jews, sinners, penitents and tempted believers, holding that few find rest only because few come; Wesley matches labour and burden to justification and sanctification."
+    "summary": "Clarke: all are invited and few come; Wesley: rest from guilt by justification and from power by sanctification."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole orders the readings, sin first and troubles after; Henry calls it the gospel call; Scofield marks a turn from the nation."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom hears generosity in the form of the summons, addressed not to this man and that but to all in trouble, sorrow or sin, and not to exact punishment but to remit sins, with a promise greater than salvation alone, that they be set in complete quiet."
+    "summary": "Chrysostom: the invitation is to all in trouble, sorrow or sin, and the rest is more than saving."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Remigius defines the coming as with the life and not the feet; Hilary divides the invited into those labouring under the Law and those burdened with the world&rsquo;s sins; Raban has Christ not merely remove the burden but supply inward refreshment; Augustine traces the labour to mortal vessels of clay, makes humility the foundation whose depth must match the building&rsquo;s height, and answers the objection that the yoke calls men from rest to labour by the renewal of the inward man and the ease that love gives."
+    "summary": "Hilary, Jerome, Gregory, Augustine, Remigius and Rabanus read the burdens of the law, sin and worldly servitude, and coming as by faith."
    }
   ],
   "debates": [
-   "Whom the invitation addresses. Barnes puts the Jews under ceremonial law first but the ruined sinner chiefly; Ellicott makes the words wide enough for every sorrow while pointed at tradition; Clarke extends them to four classes at once; Calvin excludes both the self-satisfied and the worldly and confines them to consciences overwhelmed by sin."
+   {
+    "question": "What is the burden of those who labour and are heavy laden?",
+    "sides": [
+     {
+      "position": "Chiefly sin and the wrath of God; restricting it to the law is too narrow",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Wesley",
+       "Barnes",
+       "Jerome"
+      ]
+     },
+     {
+      "position": "Prominently the law and the scribes' traditions, though wider",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Hilary"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How wide is the 'all'?",
+    "sides": [
+     {
+      "position": "All without exception who are burdened; whoever will",
+      "holders": [
+       "Chrysostom",
+       "Calvin",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Only those burdened and sensible of it, not all mankind",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Augustine leaves the verse to argue from merchants who endure storms for perishing riches."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the verse as the rejected King turning from the nation to offer rest rather than the kingdom."
+   }
   ],
   "themes": [
-   "invitation",
+   "come unto me",
+   "labour and heavy laden",
+   "burden of sin",
+   "burden of the law",
+   "universal invitation",
+   "coming is believing",
    "rest",
-   "coming by faith",
-   "who is qualified"
+   "justification and sanctification"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1964,61 +2095,110 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "29": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Lightfoot",
-   "Raban"
-  ],
   "range": "29",
   "pericope_label": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Raban",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "Augustine",
+   "Chrysostom",
+   "John Chrysostom"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Vincent, Lightfoot, Robertson, Ellicott and Barnes explain the rabbinic yoke of the kingdom, set Christ's yoke against the Pharisees', and trace 'lowly' from a classical vice to a Christian virtue."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the phrase as rabbinic and distinguishes the yoke of the kingdom from the yoke of the law; Calvin rejects the reading that makes the reason a reassurance against Christ&rsquo;s glory, holding the design is to form us to imitate him, and warns that the rest promised trains disciples under discipline rather than exempting them from the warfare of the flesh."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot lists the three standing rabbinic phrases; Robertson notes that the rabbis used yoke for a school and that the English word derives from the Greek for leisure; Barnes catalogues the biblical uses of the image and argues comparatively that all virtue implies restraint, so that Christ&rsquo;s requirements are mild beside Jewish ceremony, heathen rites or the laws of fashion and sensuality; Ellicott makes the yoke Christ&rsquo;s teaching, puts the stress on lowliness of heart against a lowliness that is ambition&rsquo;s ladder, and traces the closing promise to Jeremiah."
+    "summary": "Calvin: grace is no licence; meekness learned from Christ makes the yoke easy; Gill: the Messiah of Zech 9:9, rest enjoyed in, not for, obedience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the command a paradox and resolves it by the psalm that bids a man cast his burden on the Lord, and observes that where pride dwells there is agony and where meekness dwells all is quiet; Wesley makes the verse a test, since whoever lacks rest of soul is not meek, the fault lying not in the yoke but in the man."
+    "summary": "Wesley: believe in Christ as prophet, priest and king; no rest without meekness; Clarke: the paradox of a new weight that gives rest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: no true faith without obedience; JFB: subjection to Jesus, following his own self-emptying."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine makes humility the foundation of greatness; Rabanus reads the yoke as the gospel uniting Jews and Gentiles."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Raban makes the yoke the Gospel that yokes Jew and Gentile in one faith, and warns that taking it up means holding it in honour rather than trampling it."
+    "summary": "Chrysostom: humility is the mother of all strictness of life; sin is the heavier burden."
    }
   ],
   "debates": [
-   "Why the reason is given. Barnes reads it as an argument that this ruler is not harsh like the Pharisees, so obedience will be easy; Ellicott puts the weight on lowliness of heart as against outward lowliness; Calvin denies both readings that make it reassurance and insists the point is imitation, since only a man conformed to Christ bends his neck willingly."
+   {
+    "question": "Why does Christ speak of his meekness and lowliness here?",
+    "sides": [
+     {
+      "position": "As a reason to embrace his gentle rule, unlike the Pharisees",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "To form us to imitate him, so that the yoke grows easy",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Augustine",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "To win men to come and prove his willingness to give rest",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Raban",
+    "note": "Reads the yoke as the gospel joining Jews and Gentiles in one faith."
+   }
+  ],
   "themes": [
-   "the yoke",
-   "meekness",
-   "rest for the soul",
-   "discipleship"
+   "take my yoke",
+   "yoke of the kingdom of heaven",
+   "learn of me",
+   "meek and lowly in heart",
+   "humility",
+   "rest unto your souls",
+   "grace and obedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -2036,8 +2216,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.44
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },

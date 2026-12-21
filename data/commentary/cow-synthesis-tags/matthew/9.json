@@ -361,83 +361,97 @@
   }
  },
  "11": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Chrysostom",
-   "Augustine",
-   "Rabanus",
-   "Hilary",
-   "Gloss",
-   "John Wesley"
-  ],
   "range": "11-13",
   "pericope_label": "They that be whole need not a physician; I will have mercy, and not sacrifice",
+  "voices": [
+   "John Chrysostom",
+   "Chrysostom",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Rabanus",
+   "Adam Clarke",
+   "Jerome",
+   "John Wesley",
+   "Gloss",
+   "Hilary",
+   "Augustine",
+   "Matthew Henry"
+  ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes insists the prophetic saying is no repudiation of sacrifice but a Hebrew idiom preferring mercy, and explains that sacrifice stands for external religion at large; Ellicott reads grave irony in the proverb, hears the superiority of ethical to ceremonial law, and suspects the scribes were meant to read the prophet's context too."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sees a crafty attempt to part disciples from Master, reads 'the righteous' as irony, and says to accuse Christ is to accuse the Father."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies go and learn as a rabbinic formula and takes the saying comparatively rather than absolutely; Calvin builds his longest passage on the scribes' two errors, calls the concession to their righteousness an admission made in irony, and turns the application on those who feel stained by communion with vile men."
+    "summary": "Calvin calls 'the whole' an ironical admission and reads Hosea comparatively; Gill gives the Pharisaic rules on eating with the unclean and calls repentance a free gift."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Robertson read a proverb spoken with irony and Hosea 6:6 as mercy above ritual; Ellicott and JFB note 'to repentance' is doubtful here."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the righteous as those righteous in their own opinion; Henry calls the conversion of souls the greatest mercy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the complaint inward on anyone who never felt himself indebted to mercy, preserves an older English rendering of mild-heartedness, and notes that the closing phrase about repentance was dropped from the text by Griesbach."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom hears irony in the saying that he came not to call the righteous, since the text chooses mercy and rejects sacrifice rather than ranking them, and none on earth is righteous."
+    "summary": "Wesley reads mercy rather than sacrifice; Clarke warns that imagining oneself whole is the worst disease of the soul."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Rabanus develops the physician image, the healer wounded for our iniquities, the whole being those who establish their own righteousness; Augustine guards against supposing sinners loved because they are sinners; Hilary presses that no man is righteous by the law; the Gloss offers two senses of the righteous."
+    "summary": "Jerome, Rabanus, Hilary, Augustine and the Gloss stress penitence: no one is righteous by the law, and sinners are called to be healed, not loved as sinners."
    }
   ],
   "debates": [
    {
-    "question": "Where does the quoted saying come from?",
-    "positions": [
+    "question": "Who are 'the righteous' Christ did not come to call?",
+    "sides": [
      {
-      "view": "Hosea",
-      "held_by": [
-       "Albert Barnes",
-       "Charles Ellicott",
-       "John Calvin",
-       "John Wesley"
+      "position": "No one is righteous; the word is ironic or means the self-righteous",
+      "holders": [
+       "Chrysostom",
+       "Hilary",
+       "Poole",
+       "Gill",
+       "Barnes",
+       "Ellicott"
       ]
      },
      {
-      "view": "Samuel's rebuke of Saul",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Possibly also the truly righteous, such as Nathanael",
+      "holders": [
+       "Gloss"
       ]
      }
     ]
    },
    {
-    "question": "Who are the righteous he did not come to call?",
-    "positions": [
+    "question": "Is 'to repentance' part of Matthew's text?",
+    "sides": [
      {
-      "view": "the feignedly righteous who boasted of it",
-      "held_by": [
-       "Gloss",
-       "Chrysostom"
+      "position": "Wanting in the best copies here",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "genuinely upright men such as Nathanael and the Baptist, needing no call to repentance",
-      "held_by": [
-       "Gloss"
+      "position": "Justly retained",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -445,19 +459,22 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "attributes the words I will have mercy and not sacrifice to 1 Samuel rather than Hosea, against every other voice in the chapter"
+    "voice": "Gloss",
+    "note": "Allows that 'the righteous' may include truly righteous men such as Nathanael and John."
    }
   ],
   "themes": [
-   "And when the Pharisees saw it, they said unto his disciples, Why eateth your Master with publicans and sinners?",
-   "But when Jesus heard that, he said unto them, They that be whole need not a physician, but they that are sick.",
-   "But go ye and learn what that meaneth, I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance."
+   "eating with publicans and sinners",
+   "the physician and the sick",
+   "irony",
+   "mercy and not sacrifice",
+   "Hosea 6:6",
+   "call to repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -476,7 +493,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.08
    }
   }
  },

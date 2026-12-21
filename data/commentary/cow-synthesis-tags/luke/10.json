@@ -1480,39 +1480,82 @@
  },
  "27": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Origen",
+   "John Lightfoot",
    "John Wesley",
+   "Gregory of Nyssa",
+   "Theophylact",
    "Basil",
-   "Gregory of Nyssa"
+   "Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The lawyer joins Deut 6:5 (from the phylacteries) and Lev 19:18 (Matt 22:37); the four powers (heart, soul, strength, mind) name the whole man (Wesley); 'with all thy mind' drawn out in fuller form (Lightfoot)."
+    "summary": "Robertson and JFB trace the two texts and compare the later summary in the temple; Lightfoot asks how 'mind' answers to Moses' 'might'."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes the words were part of the phylacteries recited daily."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the whole soul united in God's service, heart explained by affection, will and understanding."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Gregory of Nyssa: the clauses name the soul's faculties; Basil: 'with all' admits no division — love wasted on lower things diminishes love to God, as a vessel is emptied by what flows out."
+    "summary": "Origen uses the Lord's appeal to the law against Marcion and the Gnostics; Gregory of Nyssa maps the terms onto the soul's faculties."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Basil forbids any division of love and calls love of God an implanted seed; Chrysostom notes the near-equal measure of the two commands; Theophylact asks for resolute love."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How are the four terms to be distinguished?",
+    "sides": [
+     {
+      "position": "Heart is general, explained by affection, will and understanding",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Heart, soul and mind answer to the soul's three faculties",
+      "holders": [
+       "Gregory of Nyssa"
+      ]
+     },
+     {
+      "position": "Together they name the whole of man's powers",
+      "holders": [
+       "Robertson",
+       "Theophylact"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "love God with all",
-   "the four powers",
-   "neighbour as thyself",
-   "love that admits no rival"
+   "the great commandment",
+   "heart, soul, strength and mind",
+   "undivided love",
+   "love of neighbour",
+   "the Creator's law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1531,7 +1574,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.67
+    "expansion": 0.74
    }
   }
  },
@@ -2318,36 +2361,123 @@
  },
  "42": {
   "voices": [
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Cyril of Alexandria",
+   "John Calvin",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Augustine of Hippo"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Augustine",
+   "Theophylact"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "'One thing needful' = the hearing of the word / piety, not one dish (Gill rejects the low sense; Robertson notes the textual variant); Mary's 'good part' the love of God and the kingdom, which 'shall not be taken away' (John 10:28; Ps 27:4; 1 Tim 4:8; Matt 6:33)."
+    "summary": "Robertson and Ellicott weigh the reading 'few things, or one'; Robertson hears one dish and fellowship with Jesus; Ellicott and JFB find an outer and an inner sense."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke holds the one thing is a single dish and defends Martha from the charge of worldliness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads one object to which all is referred and Mary's present opportunity; Gill reads the hearing of the word and a portion never lost."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Barnes reads piety as the one thing; Poole the care of the soul for eternity."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria comments on 'few things, or one' and says spiritual blessings are never lost."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine: the many things are carnal and temporal, the one is preferred to many — for many come from one, not one from many."
+    "summary": "Augustine refuses to blame Martha's service and reads the sisters as the Church now and the Church to come."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact says the Lord forbids not hospitality but anxious hurry."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is the 'one thing' needful?",
+    "sides": [
+     {
+      "position": "One plain dish for the meal",
+      "holders": [
+       "Clarke",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A spiritual good: the word heard, piety, the care of the soul, one end for all",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Both: a plain sense carrying a higher one",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What 'shall not be taken away from her'?",
+    "sides": [
+     {
+      "position": "Her present opportunity of hearing, which should not be disturbed",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A spiritual portion that is never lost",
+      "holders": [
+       "Cyril of Alexandria",
+       "JFB",
+       "Gill",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Denies that 'one thing is needful' refers to the soul's salvation at all, taking it only of the meal."
+   }
+  ],
   "themes": [
-   "one thing is needful",
-   "the good part chosen",
-   "which shall not be taken away",
-   "cares ranked below the word"
+   "the one thing needful",
+   "the good part",
+   "Martha and Mary",
+   "the active and the contemplative life",
+   "hearing the word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -2366,7 +2496,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.17
    }
   }
  }

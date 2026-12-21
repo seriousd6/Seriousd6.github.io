@@ -425,59 +425,105 @@
  },
  "20": {
   "voices": [
+   "Matthew Henry",
    "Charles Ellicott",
-   "Cyril of Alexandria",
-   "Cyril",
-   "Basil",
-   "Chrysostom",
-   "John Calvin",
-   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "Ambrose",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "Tertullian"
+   "John Gill",
+   "Eusebius",
+   "Jamieson, Fausset and Brown",
+   "Cyril of Alexandria",
+   "Basil",
+   "Bede",
+   "Chrysostom",
+   "Gregory of Nyssa",
+   "Adam Clarke",
+   "Tertullian",
+   "John Calvin",
+   "Albert Barnes"
   ],
   "range": "20-26",
   "pericope_label": "Blessed be ye poor: but woe unto you that are rich, for ye have received your consolation",
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes compare Luke's forms with Matthew's, read 'now', excommunication, the receipt in full, and pity in the woes."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott makes the missing words decisive for two separate occasions, corrects blessed be to blessed are and the kingdom to God's, and hears pity rather than denunciation in the woes; Barnes fills in the psychology of the rich, too proud to ask and too satisfied to want; Robertson notes the lifted eyes peculiar to this opening."
+    "summary": "Matthew Henry takes the sermon as an abridgment of Matthew's; Poole argues for a distinct occasion and reads the rich as those rich in their own righteousness."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin finds four blessings answered by four curses and restricts the curse to those so occupied with possessions that they forget the life to come."
+    "prevalence": "several",
+    "summary": "Calvin sets four woes against four blessings, warning against envy of the prosperous and against teachers' ambition; Gill joins outward and inward poverty."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Basil cautions that nothing involuntary deserves a blessing, since all virtue is characterised by freedom of the will, and that many are poor in possessions and most covetous in disposition; Chrysostom expounds godly sorrow and ends that we often find the Lord sorrowing, never laughing."
+    "summary": "Wesley calls prosperity a sweet poison and affliction a bitter medicine; Clarke reads excommunication and the woes against the Pharisees."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Cyril of Alexandria harmonises instead, holding that the evangelists do not contradict but divide the narrative between them and often recapitulate, and distinguishes the two senses of poor."
+    "prevalence": "minority",
+    "summary": "Cyril of Alexandria reads the poor as despisers of riches; Basil denies that involuntary poverty blesses; Gregory of Nyssa ties joy to virtue; Eusebius sees the disciples addressed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom calls godly sorrow the source of gladness."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Tertullian turns the woe against Marcion, since a god who condescends to curse proves himself capable of anger and is no impassible deity."
+    "prevalence": "several",
+    "summary": "Ambrose reads Luke's four as the cardinal virtues and faults the heart not the money; Bede reads chastened hunger and the rich man of Luke 16; Tertullian turns the prophets' persecution against Marcion."
    }
   ],
   "debates": [
    {
-    "question": "Are these beatitudes the same discourse as the other report?",
-    "positions": [
+    "question": "Is this the same sermon as Matthew 5-7?",
+    "sides": [
      {
-      "view": "no; dropping in spirit would be too great a difficulty, so the occasions differ",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "An abridgment of the same sermon",
+      "holders": [
+       "Matthew Henry"
       ]
      },
      {
-      "view": "yes; the evangelists divide one narrative between them and recapitulate",
-      "held_by": [
-       "Cyril of Alexandria"
+      "position": "A distinct discourse, the teaching repeated",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the blessed poor?",
+    "sides": [
+     {
+      "position": "The literally poor, rich in faith",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Those who despise riches or prefer Christ to wealth",
+      "holders": [
+       "Cyril of Alexandria",
+       "Basil"
+      ]
+     },
+     {
+      "position": "Both outwardly poor and poor in spirit",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -485,23 +531,443 @@
   ],
   "outliers": [
    {
-    "voice": "Tertullian",
-    "claim": "pronouncing a woe is evidence that the speaker is capable of offence and anger, and so not the impassible deity Marcion describes"
+    "voice": "Ambrose",
+    "note": "Reads Luke's four beatitudes as the four cardinal virtues contained in Matthew's eight."
    }
   ],
   "themes": [
-   "And he lifted up his eyes on his disciples, and said, Blessed be ye poor: for yours is the kingdom of God.",
-   "Blessed are ye that hunger now: for ye shall be filled. Blessed are ye that weep now: for ye shall laugh.",
-   "Blessed are ye, when men shall hate you, and when they shall separate you from their company, and shall reproach you, and cast out your name as evil, for the Son of man’s sake.",
-   "Rejoice ye in that day, and leap for joy: for, behold, your reward is great in heaven: for in the like manner did their fathers unto the prophets.",
-   "But woe unto you that are rich! for ye have received your consolation.",
-   "Woe unto you that are full! for ye shall hunger. Woe unto you that laugh now! for ye shall mourn and weep.",
-   "Woe unto you, when all men shall speak well of you! for so did their fathers to the false prophets."
+   "Sermon on the Plain",
+   "blessed are the poor",
+   "hunger and weeping now",
+   "excommunication for the Son of Man",
+   "the four woes",
+   "riches and the heart",
+   "the praise of men"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-20",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.03
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "Bede",
+   "Ambrose",
+   "Matthew Henry",
+   "John Wesley",
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Tertullian",
+   "Chrysostom",
+   "Basil",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Augustine",
+   "Cyril",
+   "John Calvin"
+  ],
+  "range": "27-31",
+  "pericope_label": "Love your enemies: as ye would that men should do to you, do ye also to them likewise",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Tertullian shows the command in keeping with the Creator's law against Marcion; Bede reads the prophets' curses as foresight, not wish; Augustine gives to every one that asks, not everything asked; Ambrose makes charity the crown of the precepts."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom makes the persecutor a sick man to be pitied and the golden rule a law of conscience; Basil rebukes rulers ready to take revenge."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril reads the precepts as a schooling in contempt of wealth."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the hearers as those taught the elders' traditions and the goods as lent; Calvin refers not asking back to patience under unjust spoiling, without forbidding lawful recovery."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry takes the lessons as for all hearers and the golden rule as putting ourselves in another's stead; Poole bounds the rules by lawful suits and ordered charity."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the sayings as proverbial for injuries to honour and property; Clarke explains the garments and sums six duties towards enemies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent and Ellicott weigh the antithesis, the heavy blow, and Luke's order of the garments against Matthew's."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are 'you which hear'?",
+    "sides": [
+     {
+      "position": "All hearers, not disciples only",
+      "holders": [
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Those who had heard the traditions of the elders",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'ask them not again' forbid?",
+    "sides": [
+     {
+      "position": "Contending against unjust spoiling, though lawful recovery is allowed",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Exacting goods lent or sold from one who cannot repay",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Asking back a loan too soon, or begging off goods seized",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "love of enemies",
+   "non-retaliation",
+   "giving to him that asks",
+   "the golden rule",
+   "the Creator's law and Christ's"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-20",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "Chrysostom",
+   "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Bede",
+   "Tertullian",
+   "Gregory of Nyssa",
+   "Basil",
+   "John Calvin",
+   "Ambrose",
+   "Cyril"
+  ],
+  "range": "32-36",
+  "pericope_label": "Lend, hoping for nothing again: be ye therefore merciful, as your Father also is merciful",
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom makes spiritual love the cause that survives malice; Basil and Gregory of Nyssa condemn interest, Basil calling a gift to the poor a loan to God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Tertullian shows the Creator's law preparing for the precept; Bede and Ambrose read the lending and the reward of adoption."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril says mercy makes us like God."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the precept as pure liberality wider than usury; Gill reads 'thank' as grace and the givers as children shown by likeness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a general precept of mercy and judges moderate interest not evil in itself."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley denies thanks to natural love for love; Clarke reports the reading 'driving no man to despair'."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and Vincent take the verb as 'never despairing' and compare Luke's wording with Matthew's."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the phrase rendered 'hoping for nothing again' mean?",
+    "sides": [
+     {
+      "position": "Never despairing; help the hopeless case",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Driving no man to despair",
+      "holders": [
+       "Clarke (after Pearce)",
+       "Gill (reporting the versions)"
+      ]
+     },
+     {
+      "position": "Expecting no return, as in the received version",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the precept forbid lending at interest?",
+    "sides": [
+     {
+      "position": "Interest on the poor is theft and to be shunned",
+      "holders": [
+       "Gregory of Nyssa",
+       "Basil"
+      ]
+     },
+     {
+      "position": "The precept is wider than usury: free liberality",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Judges moderate interest not evil in itself, against the Fathers' condemnation of interest."
+   }
+  ],
+  "themes": [
+   "love beyond the sinners' measure",
+   "lending",
+   "usury",
+   "never despairing",
+   "sons of the Most High",
+   "be merciful"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-20",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "37": {
+  "voices": [
+   "A.T. Robertson",
+   "John Gill",
+   "Chrysostom",
+   "Charles Ellicott",
+   "Cyril",
+   "Ambrose",
+   "Marvin Vincent",
+   "Bede",
+   "Adam Clarke",
+   "John Lightfoot",
+   "Theophylact",
+   "Augustine",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Basil",
+   "Matthew Henry"
+  ],
+  "range": "37-42",
+  "pericope_label": "Judge not: cast out first the beam out of thine own eye",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose warns the guilty judge; Bede sums the precepts in forgiving; Augustine reads 'they shall give' of the poor who were helped."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom limits the prohibition to the inferior judging the superior and to doubtful matters; Theophylact explains the same measure running over and rebukes hypocritical teachers; Basil commends self-knowledge."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril reads the blind guide of the disciples as future teachers, following a Master who came to show mercy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin qualifies the promises of present reward and reads 'perfected' as conformed; Gill and Lightfoot illustrate the measures from the rabbis."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sees God rewarding mercy by retaliation and applies the disciple to Christ's example; Henry presses self-examination before reproof."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley applies the blind guides to the scribes; Clarke makes forgiving a necessary means of receiving mercy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent, Ellicott and JFB read 'release', the dry measure, the fold of the robe, and the mending sense of 'perfected'."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the blind guides?",
+    "sides": [
+     {
+      "position": "The scribes and Pharisees and their followers",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Any who judge or teach others while blind themselves",
+      "holders": [
+       "Cyril",
+       "Theophylact",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who 'shall give into your bosom'?",
+    "sides": [
+     {
+      "position": "Those who received alms, through whom the givers are rewarded",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "God, directly or by stirring others to kindness",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "judge not",
+   "release",
+   "good measure",
+   "the blind guide",
+   "the disciple and his master",
+   "the mote and the beam"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -524,431 +990,98 @@
    }
   }
  },
- "27": {
-  "voices": [
-   "Matthew Henry",
-   "John Wesley",
-   "John Gill",
-   "A.T. Robertson",
-   "Bede",
-   "Chrysostom",
-   "Basil",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Cyril",
-   "John Calvin"
-  ],
-  "range": "27-31",
-  "pericope_label": "Love your enemies: as ye would that men should do to you, do ye also to them likewise",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson puts the weight on the contrastive particle, calls the blow violence rather than contempt, and admits the difficulty that Jesus himself protested when struck; Ellicott observes that this report inverts the garments and points to direct violence where the other points to legal process, and ends the section by arguing from the different arrangement of the precepts against the identity of the two discourses."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill restricts the hearers to those who had received the traditions of the elders, which the rules that follow oppose; Calvin denies the clause concerns a request for assistance at all, referring it to actions at law, and guards it so that a good man may still recover his own by lawful means."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley reads a change of audience from particular sorts of persons to all in general, and treats the cheek and the cloak as proverbial for an invasion of the tenderest points of honour and property; Clarke distinguishes the garments after Bishop Pearce and refers the clause about asking back to extortion by tax-gatherers and soldiers."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the address widely, to all that hear and not to disciples only, states the golden rule as putting our souls into their souls' stead, and following Hammond reads the goods as borrowed rather than stolen."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom compares the persecutor to a madman attacking his physician and argues that the golden rule lies within nature, Christ having ordained nothing beyond what was long before implanted in the conscience; Basil turns the command on the powerful, for whom readiness to take revenge is a great dishonour."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril reads the passage as a schooling in contempt of property, the merciful man conferring on his persecutors the benefits by which he assists his friends."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede marks the hinge, from what they might suffer at their enemies' hands to how they ought to behave towards them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the clause about not asking back forbid?",
-    "positions": [
-     {
-      "view": "actions at law by which bad men carry off the property of others",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "begging off goods seized by extortion, which should be borne quietly",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "demanding repayment from an insolvent borrower",
-      "held_by": [
-       "Matthew Henry",
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "the prohibition means do not hinder him in his robbing, though it is usually useless anyhow with modern armed bandits"
-   }
-  ],
-  "themes": [
-   "But I say unto you which hear, Love your enemies, do good to them which hate you,",
-   "Bless them that curse you, and pray for them which despitefully use you.",
-   "And unto him that smiteth thee on the one cheek offer also the other; and him that taketh away thy cloke forbid not to take thy coat also.",
-   "Give to every man that asketh of thee; and of him that taketh away thy goods ask them not again.",
-   "And as ye would that men should do to you, do ye also to them likewise."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.12
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Chrysostom",
-   "Gregory of Nyssa",
-   "Basil",
-   "Tertullian",
-   "John Calvin",
-   "A.T. Robertson",
-   "Cyril"
-  ],
-  "range": "32-36",
-  "pericope_label": "Lend, hoping for nothing again: be ye therefore merciful, as your Father also is merciful",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott refers the wider term to the writer's Gentile audience and distinguishes what thank from what reward; Robertson blames the Latin rendering for centuries of European prohibition of interest and defends never despairing of repayment as the sense."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin denies the application to usury altogether, since the preceding verses have a wider reference and Christ exhorts only to duties performed freely."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the word for heathens, where the other report has tax-gatherers, and warns against a life containing nothing that a Turk's would not; Wesley presses that the returning of love for love does not even deserve thanks, since a man may do it who has not taken a step in Christianity."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom explains that nothing earthly engenders spiritual love, which is not even overcome of malice; Gregory of Nyssa says a man will not err who calls the harsh calculation of interest theft or homicide; Basil elaborates the breeding metaphor latent in the Greek name for interest and turns the precept into God's own suretyship for the poor."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril closes on mercy as the virtue that makes us like to God and imprints on the soul signs of a heavenly nature."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Tertullian reads the older prohibitions of usury as a graduated preparation for the gospel, the law first eradicating the fruit of the money lent to accustom a man to losing the money itself."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is lend, hoping for nothing again a prohibition of usury?",
-    "positions": [
-     {
-      "view": "yes; interest is theft, and the older law forbade it by stages",
-      "held_by": [
-       "Gregory of Nyssa",
-       "Basil",
-       "Tertullian"
-      ]
-     },
-     {
-      "view": "no; it is a mistake to confine the statement to usury",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "the received rendering is wrong; the sense is never despairing of repayment",
-      "held_by": [
-       "A.T. Robertson",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "the Latin rendering hoping for nothing thence drove money-lending into Jewish hands and added greatly to the detestation in which Jews were held"
-   }
-  ],
-  "themes": [
-   "For if ye love them which love you, what thank have ye? for sinners also love those that love them.",
-   "And if ye do good to them which do good to you, what thank have ye? for sinners also do even the same.",
-   "And if ye lend to them of whom ye hope to receive, what thank have ye? for sinners also lend to sinners, to receive as much again.",
-   "But love ye your enemies, and do good, and lend, hoping for nothing again; and your reward shall be great, and ye shall be the children of the Highest: for he is kind unto the unthankful and to the evil.",
-   "Be ye therefore merciful, as your Father also is merciful."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  }
- },
- "37": {
-  "voices": [
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Cyril",
-   "John Lightfoot",
-   "Adam Clarke",
-   "Matthew Henry",
-   "John Calvin",
-   "Theophylact",
-   "John Gill",
-   "Albert Barnes"
-  ],
-  "range": "37-42",
-  "pericope_label": "Judge not: cast out first the beam out of thine own eye",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds a climax in the three prohibitions and reads the third as release or acquittal, a quasi-judicial act rather than the forgiveness of a private wrong; Robertson takes the present imperatives as forbidding the habit of criticism rather than the forming of opinions; Lightfoot supplies the temple's heaped and struck measures; Barnes takes the saying about the disciple of attainment, blind guides breeding blind followers."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin presses that concession much further, since the children of God frequently receive the very worst reward, and adds that believers provoke severity by their own excessive severity; Gill holds these sayings were gathered rather than spoken at one time."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke illustrates the bosom from Herodotus' story of Alcmaeon loading himself with Croesus' gold, and notes that the closing maxim already stood in the Jerusalem Targum, a rule the hearers allowed."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the reciprocity flatly, with Adoni-bezek for a warning, while conceding that providence does not always go by this rule."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact answers how a running-over return can still be the same measure, since the promise says the same measure and not just as great a one."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril traces judging to its root, that men look into the things of others and forget their own passions."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the promise of like treatment hold in this life?",
-    "positions": [
-     {
-      "view": "ordinarily yes, though the exact retributions are reserved for another world",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "frequently not; promises relating to the present life are not without exceptions",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "the connection of thought at the disciple is not above his master is obscure, and some links may have been omitted"
-   }
-  ],
-  "themes": [
-   "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
-   "Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom. For with the same measure that ye mete withal it shall be measured to you again.",
-   "And he spake a parable unto them, Can the blind lead the blind? shall they not both fall into the ditch?",
-   "The disciple is not above his master: but every one that is perfect shall be as his master.",
-   "And why beholdest thou the mote that is in thy brother’s eye, but perceivest not the beam that is in thine own eye?",
-   "Either how canst thou say to thy brother, Brother, let me pull out the mote that is in thine eye, when thou thyself beholdest not the beam that is in thine own eye? Thou hypocrite, cast out first the beam out of thine own eye, and then shalt thou see clearly to pull out the mote that is in thy brother’s eye."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.08
-   }
-  }
- },
  "43": {
   "voices": [
    "Bede",
-   "Isidore Peleus",
-   "Chrysostom",
    "John Gill",
+   "Cyril of Alexandria",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Ambrose",
-   "Cyril",
    "John Calvin",
-   "Adam Clarke",
+   "Matthew Henry",
+   "Isidore Peleus",
+   "Matthew Poole",
+   "Ambrose",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Basil",
+   "Chrysostom",
+   "John Wesley",
    "Augustine"
   ],
   "range": "43-49",
   "pericope_label": "The tree is known by his own fruit: he digged deep, and laid the foundation on a rock",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott compares the differing pairings of thorns, figs and thistles, notes the bramble is the Greek Old Testament's word for the burning bush, and reports that the better copies read because it had been well built; Robertson makes the digging down to rock the whole point and notes that the word for the ruin is a medical term for a laceration."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes that in the other report the saying is aimed at false teachers where here it falls on men busy censuring their brethren; Calvin narrows the test to doctrine and answers the objection that the worst hearts are often the best speakers."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke has the tongue for a pump that empties the heart but neither fills nor cleanses it, and closes with a rigid predestinarian's warning against the Calvinian assurance of predestination."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom states the logic, that the tree causes the fruit but the fruit is what gives us knowledge of the tree."
+    "summary": "Bede reads words made good in works and Christ as the rock; Ambrose finds the resurrection and the crucified Christ in the fig and grape; Augustine harmonises the mount and the plain."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Isidore of Pelusium guards the figure from fatalism, since what is excluded is continuance in evil and not repentance, and asks how a corrupt heart shall bring forth good fruit; Cyril sees the treasure of the heart as the same doctrine set out under another figure."
+    "summary": "Cyril of Alexandria judges men by their lives and grounds obedience in Christ's lordship by nature; Isidore keeps room for repentance."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Bede keeps the tree against the hypocrites, works making up what words set forth; Ambrose allegorises the grape that rots near the ground and ripens on the higher branches, none escaping the condemnation of the flesh but he whom Christ redeemed; Augustine uses the shared ending to argue that the mountain and the plain are one occasion, Christ descending from the summit to level ground on the mountain side."
+    "summary": "Basil and Chrysostom read the heart through the words."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes the saying a rule for judging by fruits; Gill distinguishes believers from hypocrites and builds the sinner's hope on Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole makes the heart the root and calls hopes without obedience vain; Henry allows a good tree may bear little fruit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley asks what profession avails without a life answerable to it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent, Robertson and Ellicott read the bramble, the digging through sand to rock, and the unshaken house."
    }
   ],
   "debates": [
    {
-    "question": "What does the tree and its fruit test?",
-    "positions": [
+    "question": "What does the image of the tree chiefly test here?",
+    "sides": [
      {
-      "view": "the doctrine of those who profess to be servants of God",
-      "held_by": [
-       "John Calvin"
+      "position": "The censorious hypocrite, as the context of judging suggests",
+      "holders": [
+       "Bede",
+       "Gill",
+       "Ellicott",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "view": "the censurer who condemns his brother while his own fruit is corrupt",
-      "held_by": [
-       "John Gill",
-       "Charles Ellicott"
+      "position": "A general rule for judging every man, teachers included, by fruits",
+      "holders": [
+       "Calvin",
+       "Cyril of Alexandria"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "neither astrological speculation nor the Calvinian assurance of predestination shows a man his eternal state; only examination of the heart and of the life does"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "For a good tree bringeth not forth corrupt fruit; neither doth a corrupt tree bring forth good fruit.",
-   "For every tree is known by his own fruit. For of thorns men do not gather figs, nor of a bramble bush gather they grapes.",
-   "A good man out of the good treasure of his heart bringeth forth that which is good; and an evil man out of the evil treasure of his heart bringeth forth that which is evil: for of the abundance of the heart his mouth speaketh.",
-   "And why call ye me, Lord, Lord, and do not the things which I say?",
-   "Whosoever cometh to me, and heareth my sayings, and doeth them, I will shew you to whom he is like:",
-   "He is like a man which built an house, and digged deep, and laid the foundation on a rock: and when the flood arose, the stream beat vehemently upon that house, and could not shake it: for it was founded upon a rock.",
-   "But he that heareth, and doeth not, is like a man that without a foundation built an house upon the earth; against which the stream did beat vehemently, and immediately it fell; and the ruin of that house was great."
+   "the tree and its fruit",
+   "the treasure of the heart",
+   "Lord, Lord",
+   "the house on the rock",
+   "Christ the foundation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -967,7 +1100,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.07
    }
   }
  }

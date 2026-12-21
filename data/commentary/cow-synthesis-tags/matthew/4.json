@@ -134,123 +134,147 @@
   }
  },
  "3": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "John Calvin",
-   "Jamieson, Fausset and Brown",
-   "Pseudo-Chrysostom"
-  ],
   "range": "3-4",
   "pericope_label": "And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread",
+  "voices": [
+   "Pseudo-Chrysostom",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Ambrose",
+   "Hilary",
+   "Jerome",
+   "Gregory",
+   "Rabanus",
+   "Leo",
+   "Marvin Vincent"
+  ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott refuses to visualise the tempter at all: nothing suggests 'a bodily presence visible to the eye of sense', and attempts to supply one — Milton's, or the rationalists' scribe or priest — 'diminish our sense of the reality and mystery of the Temptation'. He then makes the temptation layered, part Esau's question about the birthright, part an inference from Sonship to lordship over nature, part a public establishing of standing. Robertson reads the conditional as assuming its own truth, the devil quoting the baptismal voice back at Christ, and pictures him holding up a stone. Barnes insists neither Moses nor Christ meant spiritual food, the Hebrew word meaning thing; Jamieson calls Deuteronomy 8:3 the most apposite passage available and puts the conclusion in Christ's mouth: 'as man, therefore, I will await divine supply.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin loses patience with the tradition that made the three temptations gluttony, ambition and covetousness — 'ingenious trifles', since nothing is intemperate in a starving man wanting food — and holds instead that 'Satan made a direct attack on the faith of Christ'. He agrees with the grammarians that the spiritual-food reading tortures the text to a false meaning, and turns the use of Scripture into a weapon: Christ 'uses Scripture as his shield', and those who withhold it from the people 'deprive them of their arms'. Gill grants the spiritual sense is 'a certain truth' but not the sense here."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke concludes from the missing article that the devil was probing rather than certain — 'whatever Satan might suspect, he did not fully know that the person he tempted was the true Messiah' — and states the temptation in a sentence: 'distrust the Divine providence and support, and make use of illicit means to supply thy necessities.' He pushes the answer further than the others, so that even fasting at God's command 'becomes a mean of supporting that life which it seems naturally calculated to impair'. Wesley has the tempter appear visibly, 'probably in a human shape'."
+    "summary": "Gregory reads the temptations as Adam's three; Ambrose, Hilary and Jerome describe the devil's uncertainty; Leo and Jerome see victory by humility; Rabanus reads the word as the soul's food."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom reads the timing pastorally: the devil despaired at the fast and took heart at the hunger, so a man tempted after fasting should 'say not, I have lost the fruit of my fast'."
+    "summary": "Pseudo-Chrysostom sees the devil blinded by Christ's hunger."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin rejects the gluttony reading and sees an attack on faith; Gill reads 'word' as whatever God appoints."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Barnes and Vincent treat the conditional, the manna context and the authority of Scripture; Ellicott denies a visible tempter."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and JFB see a temptation to distrust providence, answered by Scripture."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read 'word' as God's command or appointment."
    }
   ],
   "debates": [
    {
-    "question": "Was the tempter visible?",
-    "positions": [
+    "question": "Did the tempter appear in visible form?",
+    "sides": [
      {
-      "held_by": [
-       "John Gill",
-       "John Wesley"
-      ],
-      "view": "Yes — after forty days of secret suggestion he 'puts on a visible form, and with an articulate, audible voice', Wesley guessing a human shape."
+      "position": "Yes, probably in human shape",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
      },
      {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "No — nothing in the narrative suggests bodily presence, and the account is not less true for lying 'altogether in the spiritual region of man's life'."
+      "position": "No: the trial lay in the spiritual region",
+      "holders": [
+       "Ellicott"
+      ]
      }
     ]
    },
    {
-    "question": "Did the devil know whom he was tempting?",
-    "positions": [
+    "question": "What sin did the first temptation propose?",
+    "sides": [
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "No — the missing article means he was probing; 'perhaps one grand object of his temptation was to find this out'."
+      "position": "Gluttony, as with the first Adam",
+      "holders": [
+       "Gregory"
+      ]
      },
      {
-      "held_by": [
-       "A.T. Robertson"
-      ],
-      "view": "He assumes it: the conditional is of the kind that grants its own premise, quoting the voice heard at the baptism back at Christ."
+      "position": "Distrust of God and use of means he had not given",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
      }
     ]
    },
    {
-    "question": "What sin was being urged?",
-    "positions": [
+    "question": "What is 'every word' of Deut 8:3?",
+    "sides": [
      {
-      "held_by": [
-       "John Calvin",
-       "Adam Clarke"
-      ],
-      "view": "Distrust — Calvin against the ancients' scheme of gluttony, ambition and covetousness, holding that Satan attacked the faith of Christ so as to drive him to unlawful means."
+      "position": "God's word as food for the soul",
+      "holders": [
+       "Rabanus"
+      ]
      },
      {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "Something layered: Esau's contempt for a birthright, an inference from Sonship to lordship over nature, and a public establishing of Messianic standing — rejected as 'an act of self-assertion and distrust'."
-     }
-    ]
-   },
-   {
-    "question": "Does the answer from Deuteronomy concern spiritual food?",
-    "positions": [
+      "position": "Whatever God appoints to sustain life",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Wesley"
+      ]
+     },
      {
-      "held_by": [
-       "Albert Barnes",
-       "John Gill",
-       "John Calvin"
-      ],
-      "view": "No, though all three concede the doctrine is true elsewhere: the meaning here is that God is not tied to bread, as manna proved. Calvin says some 'torture it to a false meaning'."
+      "position": "God's will and blessing",
+      "holders": [
+       "Ellicott",
+       "Calvin"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "Alone extends the answer to make fasting itself a means of life: undertaken at God's command it 'becomes a mean of supporting that life which it seems naturally calculated to impair or destroy'."
+    "voice": "Charles Ellicott",
+    "note": "Alone in denying any visible bodily presence of the tempter."
    }
   ],
   "themes": [
-   "And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread.",
-   "But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God."
+   "the tempter",
+   "hunger",
+   "if thou be the Son of God",
+   "stones into bread",
+   "distrust of providence",
+   "it is written",
+   "Deuteronomy 8:3",
+   "the second Adam"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -269,7 +293,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.1
    }
   }
  },
@@ -992,100 +1016,119 @@
   }
  },
  "14": {
-  "voices": [
-   "John Calvin",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "John Gill",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Pseudo-Chrysostom",
-   "Cyril of Jerusalem"
-  ],
   "range": "14-17",
   "pericope_label": "That it might be fulfilled which was spoken by Esaias the prophet... From that time Jesus began to preach, and to say, Repent: for the kingdom of heaven is at hand",
+  "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Wesley",
+   "Marvin Vincent",
+   "Pseudo-Chrysostom",
+   "Chrysostom",
+   "Jerome",
+   "Remigius",
+   "C.I. Scofield"
+  ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes states the technical point plainly, that Matthew 'has given the sense, but not the very words', and takes the darkness as social as much as spiritual, Galileans being proverbially ignorant with 'a coarse, outlandish manner of speech' — from which he draws the compassion of a Saviour who chose 'to minister to the needy, the ignorant, and the contemned'. He and Clarke converge independently on the shadow of death as cast by a body standing between the nations and the sun. Robertson notes that Matthew applies words about deliverance from Assyria to the Messiah. Ellicott dates the beginning of the Galilean ministry to the autumn or winter between the Passovers of A.D. 26 and 27 and describes the method from Luke's representative scene. On 'beyond Jordan' Barnes denies the eastward sense that Wesley assumes."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and Lightfoot set Isaiah 9 in its Assyrian setting and explain darkness, the shadow of death, and the heralding verb."
    },
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill calls the fulfilment literal and cites Jewish expectation of a Galilean Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Calvin alone admits the quotation is a problem — 'there is some appearance, as if Matthew had put a wrong meaning on the quotation from the prophet' — and answers by reading Isaiah in context: two calamities already fallen and a third foretold, against which the promise is that the last dimness will be less than the first. He rejects confining it to Jerusalem's escape from Sennacherib as 'very absurd', makes the return from Babylon the dawn and Christ the sunrise, and concludes that 'our souls are plunged in the darkness of everlasting death, till he enlightens them by his grace'. Gill reports that the Jews expected the Messiah in Galilee, an expectation that 'must be grounded on this prophecy'."
+    "summary": "Poole and JFB defend a literal fulfilment in Christ; Scofield reads 'at hand' of the Davidic kingdom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the chapter's best small observation, that Isaiah wrote of a people who walked in darkness while Matthew writes that they sat in it — the change deliberate, since sitting 'expresses a greater degree of intellectual blindness', so that after seven centuries they were worse off than when the prophet spoke. He confirms the Jewish expectation of a Galilean Messiah as 'a regular tradition', and makes repentance the rule for every commissioned preacher. Wesley builds a three-step descent from the same words — walked, then sat, then in the region of the shadow of death — and explains why the opening words could not differ from the Baptist's."
+    "summary": "Clarke and Wesley note the gradation from walking to sitting in darkness."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Remigius read the start of Christ's preaching as the Gospel succeeding the Law and a heavenly kingdom replacing earthly promises."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom ties the beginning of preaching to what preceded it: the gospel belongs to one who has overcome hunger in the desert, despised covetousness on the mountain and rejected ambition in the temple. Cyril draws the lesson of timing — if the Master 'followed the right time in due order, ought we, His servants, to venture out of order?'"
+    "summary": "Chrysostom and Pseudo-Chrysostom explain why Christ began after John's imprisonment and began with mercy."
    }
   ],
   "debates": [
    {
-    "question": "What does it mean that Jesus 'began' to preach?",
-    "positions": [
+    "question": "In what sense is Isaiah 9:1-2 fulfilled?",
+    "sides": [
      {
-      "held_by": [
-       "John Gill"
-      ],
-      "view": "It dates not from Capernaum nor from John's arrest but 'from the time that Satan left tempting him'."
+      "position": "Literally of Christ",
+      "holders": [
+       "Poole",
+       "Gill",
+       "JFB"
+      ]
      },
      {
-      "held_by": [
-       "John Wesley",
-       "A.T. Robertson"
-      ],
-      "view": "The start of settled public work, Robertson noting he 'had been preaching for over a year already elsewhere'."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "A datable season — the autumn or winter between the Passovers of A.D. 26 and 27."
+      "position": "Words about a deliverer from Assyria applied to the Messiah",
+      "holders": [
+       "Robertson",
+       "McNeile (as reported by Robertson)"
+      ]
      }
     ]
    },
    {
-    "question": "Does 'beyond Jordan' mean east of the river?",
-    "positions": [
+    "question": "From what time did Jesus begin to preach?",
+    "sides": [
      {
-      "held_by": [
-       "Albert Barnes"
-      ],
-      "view": "No — it means near the Jordan, perhaps near its sources, not east of it."
+      "position": "From the end of the temptation",
+      "holders": [
+       "Gill"
+      ]
      },
      {
-      "held_by": [
-       "John Wesley"
-      ],
-      "view": "Yes — 'that part of Galilee which lay beyond Jordan was so called'."
+      "position": "From John's imprisonment, after an earlier Judean ministry",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Wesley",
+       "Chrysostom",
+       "Pseudo-Chrysostom"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "Alone treats the difference between Isaiah's walking and Matthew's sitting as intentional evidence of a worsened condition, since sitting in darkness 'expresses a greater degree of intellectual blindness, than walking in darkness does'."
+    "voice": "C.I. Scofield",
+    "note": "Reads 'at hand' as the Davidic kingdom next in order, its rejection and the Church age then hidden."
    }
   ],
   "themes": [
-   "That it might be fulfilled which was spoken by Esaias the prophet, saying,",
-   "The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles;",
-   "The people which sat in darkness saw great light; and to them which sat in the region and shadow of death light is sprung up.",
-   "From that time Jesus began to preach, and to say, Repent: for the kingdom of heaven is at hand."
+   "Capernaum",
+   "Isaiah 9",
+   "Galilee of the Gentiles",
+   "darkness and light",
+   "shadow of death",
+   "beginning of the Galilean ministry",
+   "repent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1104,7 +1147,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.11
    }
   }
  },

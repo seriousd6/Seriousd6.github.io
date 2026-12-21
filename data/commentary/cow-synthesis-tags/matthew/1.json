@@ -790,56 +790,124 @@
  },
  "18": {
   "voices": [
-   "Pseudo-Chrysostom",
    "Chrysostom",
-   "Remigius",
-   "Jerome",
-   "Origen",
-   "Cyril of Alexandria",
-   "Chrysologus",
-   "Gloss",
-   "Bede",
-   "Augustine",
-   "Pseudo-Augustine",
-   "Ambrose",
-   "John Gill",
+   "Pseudo-Chrysostom",
+   "A.T. Robertson",
+   "John Calvin",
    "John Lightfoot",
-   "Matthew Henry",
+   "John Gill",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
+   "Remigius",
+   "Jerome",
+   "Matthew Henry",
+   "Augustine",
+   "Pseudo-Augustine",
+   "Ambrose",
+   "Jamieson, Fausset and Brown",
+   "Origen",
+   "Cyril"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "The chain of begettings breaks for a unique birth; ‘espoused’ = a binding betrothal (husband/wife, not yet come together); the child conceived ‘of the Holy Ghost,’ not by man."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Origen and Cyril defend Mary as ‘mother of God’ against Nestorius — she bears the One who is God, not merely ‘the Christ.’"
+    "summary": "Lightfoot, Vincent, Barnes, Ellicott and Robertson set out Jewish betrothal law; Robertson defends the virgin birth from the incarnation."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome: conceived of a virgin espoused that her family be known, she be shielded from the adultery-charge, and have a protector; Augustine: a wedlock without carnal desire, befitting the sinless One; Henry: adore the mystery."
+    "summary": "Jerome gives the reasons for a betrothed virgin and answers Helvidius; Augustine and Ambrose guard the Spirit's work as a Creator's power, not seed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Pseudo-Chrysostom read the break in the genealogy as marking a birth not by nature."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Origen and Cyril confess Mary as mother of God; Cyril against Nestorius."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the verse as the generation made known to Joseph; Gill sees the human nature kept from original pollution."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry finds marriage honoured and Mary's credit protected; JFB notes the Spirit's personality."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke stresses betrothal law and Mary's distress."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What does 'before they came together' mean?",
+    "sides": [
+     {
+      "position": "Before conjugal union",
+      "holders": [
+       "Calvin (allowed)",
+       "Lightfoot (allowed)"
+      ]
+     },
+     {
+      "position": "Before they shared one home or celebrated the nuptials",
+      "holders": [
+       "Calvin (allowed)",
+       "Lightfoot (allowed)",
+       "Remigius"
+      ]
+     },
+     {
+      "position": "Mary was already in Joseph's house",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'before' imply that they later came together?",
+    "sides": [
+     {
+      "position": "No: 'before' can mark only what was intended",
+      "holders": [
+       "Jerome"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Chrysostom",
+    "note": "Holds Mary was already living in Joseph's house when she was found with child."
+   },
+   {
+    "voice": "Jerome",
+    "note": "Cites Ignatius: the virgin birth was hidden from the devil by the betrothal."
+   }
+  ],
   "themes": [
-   "the virgin conception",
-   "‘of the Holy Ghost’",
-   "mother of God (vs Nestorius)",
-   "the espoused virgin"
+   "betrothal",
+   "virgin birth",
+   "of the Holy Ghost",
+   "before they came together",
+   "mother of God",
+   "the Trinity's work"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -858,7 +926,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.04
+    "expansion": 0.06
    }
   }
  },
@@ -1024,43 +1092,135 @@
   }
  },
  "21": {
+  "range": "21",
   "voices": [
-   "Chrysostom",
    "Pseudo-Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Chrysostom",
+   "Matthew Poole",
    "Gloss",
+   "Marvin Vincent",
    "Raban",
+   "A.T. Robertson",
    "Jerome",
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin",
+   "Charles Ellicott",
    "Remigius",
    "Chrysologus",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Albert Barnes"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘Jesus’ = Joshua, ‘he shall save’ — the name’s etymology given in ‘he shall save his people from their sins’; ‘call his name’ (not ‘give’), for the name was his from eternity."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Remigius: he saves his people (believers) from their sins, not from visible enemies; Chrysologus: ‘it is God that forgives sins,’ so the name proclaims him God."
+    "summary": "Jerome, Remigius, Raban and Chrysologus read the name as Saviour and the salvation as forgiveness, which belongs to God."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Pseudo-Chrysostom note the son is not borne 'to thee' and the name is sent from above."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem argues from 'his people' to Christ's being before his birth."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sets out pardon by atonement and freedom by the Spirit; Gill reads 'his people' as the elect."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and Barnes trace Joshua and Jeshua and the meaning 'Jehovah is salvation'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and JFB stress spiritual rather than temporal deliverance."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read salvation from the guilt, power and pollution of sin for all the Israel of God."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Who are 'his people'?",
+    "sides": [
+     {
+      "position": "The elect given to Christ by the Father",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "All who believe, Jews or Gentiles",
+      "holders": [
+       "Poole",
+       "Remigius",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Israel first, then the redeemed of every nation",
+      "holders": [
+       "JFB",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is the name related to the divine name?",
+    "sides": [
+     {
+      "position": "It means 'Jehovah is salvation'",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Derive it from 'to save', as the angel explains, not from Jehovah itself",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Argues that an unborn child could have a people only if he existed before birth."
+   },
+   {
+    "voice": "Chrysostom",
+    "note": "Suggests 'shall bring forth a son' was left unappropriated to show she bore him to the whole world."
+   }
+  ],
   "themes": [
-   "the name JESUS (Saviour)",
-   "‘save his people from their sins’",
-   "salvation from sin, not Rome",
-   "deity implied"
+   "the name Jesus",
+   "Joshua",
+   "Joseph as legal father",
+   "his people",
+   "salvation from sins",
+   "forgiveness belongs to God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1079,10 +1239,9 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.11
    }
-  },
-  "range": "21"
+  }
  },
  "22": {
   "voices": [
@@ -1150,53 +1309,86 @@
   }
  },
  "23": {
+  "range": "23",
   "voices": [
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Adam Clarke",
    "John Gill",
    "John Lightfoot",
-   "Jerome",
    "Charles Ellicott",
    "John Wesley",
-   "Adam Clarke",
-   "Theodotus",
-   "John Calvin"
+   "John Calvin",
+   "A.T. Robertson"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Isa 7:14 refers to Mary and her son, of no other; the ‘sign’ must be ‘new and wonderful’ — a true virgin’s conception, not a young woman’s ordinary birth (Jerome); ‘they shall call’ = he shall really be."
+    "summary": "Barnes, Vincent, Lightfoot and Robertson take 'the virgin' as one woman and Emmanuel as fulfilled in Christ; Ellicott reads Isaiah of a maiden of his day fulfilled in Christ."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: ‘Emmanuel, God with us’ teaches God present not merely by power but in the incarnate Son dwelling in our flesh; Theodotus: against Photinus, the child is God, not mere man."
+    "summary": "Gill restricts the prophecy to Mary and Jesus; Calvin sees God's actual presence in the one person of the God-man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke defends almah as virgin and reads 'the strong God with us'; Wesley reads the name as declaring his nature."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "JFB reads 'the virgin' as one destined woman and Emmanuel as God manifest in the flesh."
    }
   ],
   "debates": [
    {
-    "question": "Does Isaiah’s ‘almah’ mean a true virgin?",
+    "question": "How does Isaiah's sign to Ahaz relate to Mary?",
     "sides": [
      {
-      "position": "yes — only a virgin’s conception is a sign ‘new and wonderful’",
+      "position": "Of Mary and Jesus alone",
       "holders": [
-       "Jerome",
-       "John Lightfoot"
+       "Gill"
+      ]
+     },
+     {
+      "position": "A present pledge to Ahaz and a promise of Christ",
+      "holders": [
+       "Lightfoot",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "First of a child in Isaiah's day; Matthew saw its fulfilment in Christ",
+      "holders": [
+       "Ellicott",
+       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads Isaiah's natural sense of a maiden of the prophet's own time, without a supernatural conception in Isaiah's view."
+   }
+  ],
   "themes": [
-   "‘a virgin shall be with child’",
-   "Emmanuel, God with us",
-   "the deity of Christ",
-   "the incarnation foretold"
+   "Isaiah 7:14",
+   "almah and parthenos",
+   "the sign to Ahaz",
+   "Emmanuel",
+   "God with us",
+   "two natures in one person"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1215,10 +1407,9 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.11
    }
-  },
-  "range": "23"
+  }
  },
  "24": {
   "voices": [

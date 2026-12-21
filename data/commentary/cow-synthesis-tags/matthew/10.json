@@ -1149,49 +1149,116 @@
   },
   "16": {
     "voices": [
+      "Charles Ellicott",
+      "Marvin Vincent",
+      "Jamieson, Fausset and Brown",
+      "John Chrysostom",
+      "Chrysostom",
+      "John Calvin",
       "John Gill",
-      "Matthew Henry",
+      "Matthew Poole",
+      "C.I. Scofield",
+      "Albert Barnes",
       "Jerome",
-      "Rabanus",
       "Hilary",
-      "Remigius",
+      "A.T. Robertson",
       "Gregory",
-      "Gloss"
+      "Adam Clarke",
+      "Matthew Henry",
+      "Remigius",
+      "Cyril of Jerusalem"
     ],
     "schools": [
       {
-        "school": "reformed",
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Gill reads the scope of the prediction more widely than the present errand, taking this and what follows to concern chiefly the troubles that came after…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry says the same, that the passage looks beyond this mission, since they met no great hardship while Christ was with them and were not well…"
+        "summary": "Chrysostom: the sheep conquer the wolves by changing them; the serpent gives up all but its head, the faith; the dove forbids even indignation."
       },
       {
         "school": "latin-fathers",
+        "prevalence": "several",
+        "summary": "Jerome reads the wolves as scribes and Pharisees and links the dove with the Spirit; Gregory applies the image to pastors; Remigius joins simplicity and wisdom."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads the sheep as defenceless and warns that caution must not become timidity; Gill cites the rabbinic doves-and-serpents saying."
+      },
+      {
+        "school": "grammatical-historical",
         "prevalence": "majority",
-        "summary": "Jerome identifies the wolves as the scribes and Pharisees, the clergy of the Jews, and reads the serpent’s craft as an example in one particular only…; Rabanus takes the serpent differently, as one that seeks out narrow chinks to crawl through and so works off its old skin, which is the…"
+        "summary": "Ellicott, Vincent, JFB, Barnes and Robertson note the emphatic 'I', explain 'harmless' as unmixed or guileless, and hold the two qualities together."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole and Henry read prudence joined with innocency; Scofield extends the scope to the present age and the tribulation remnant."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke sees cunning corrected by simplicity and simplicity by cunning, and says ease in the ministry marks one not sent of God."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What scope does the warning have?",
+        "sides": [
+          {
+            "position": "Beyond the first mission, to the apostles' sufferings after the resurrection",
+            "holders": [
+              "Calvin",
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "Service in the present age and a remnant in the tribulation",
+            "holders": [
+              "Scofield"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Who are the wolves?",
+        "sides": [
+          {
+            "position": "The scribes and Pharisees",
+            "holders": [
+              "Jerome"
+            ]
+          },
+          {
+            "position": "All persecutors of the apostles",
+            "holders": [
+              "Hilary",
+              "Ellicott",
+              "Gill"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [
       {
-        "voice": "Cyril of Jerusalem",
-        "note": "Stray fragment on 'One Lord Jesus Christ' and the many titles of Christ (door, way, sheep, shepherd), citing the rational sheep sent among wolves."
+        "voice": "C.I. Scofield",
+        "note": "Extends verses 16-23 to a believing remnant in the tribulation before Christ's return."
       }
     ],
     "themes": [
       "sheep among wolves",
+      "emphatic I",
       "wise as serpents",
       "harmless as doves",
-      "I send you"
+      "prudence and innocence",
+      "persecution",
+      "the dove and the Spirit"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1210,7 +1277,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.04
+        "expansion": 0.03
       }
     }
   },
@@ -2056,49 +2123,101 @@
   },
   "28": {
     "voices": [
-      "Albert Barnes",
-      "Adam Clarke",
+      "John Chrysostom",
+      "Chrysostom",
+      "Hilary",
       "John Gill",
-      "John Calvin",
-      "Charles Ellicott",
+      "Matthew Poole",
+      "Adam Clarke",
+      "Albert Barnes",
       "A.T. Robertson",
+      "Charles Ellicott",
+      "John Calvin",
       "John Wesley",
-      "Cyril of Jerusalem"
+      "Matthew Henry",
+      "Cyril of Jerusalem",
+      "Jamieson, Fausset and Brown",
+      "Jerome",
+      "Augustine"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes states it baldly: these are men, who have no power to injure the immortal part, and the body is a small matter beside the soul…; Ellicott reports that few words have given rise to interpretations more strangely contrasted, since a number of devout and thoughtful commentators, unwilling to…"
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: Christ does not promise deliverance from death but persuades the disciples to despise it; the persecutors are not able to kill the soul."
       },
       {
-        "school": "wesleyan-arminian",
+        "school": "latin-fathers",
         "prevalence": "several",
-        "summary": "Clarke draws two conclusions from the same clause, that body and soul are distinct principles, since the body may be slain and the soul escape, and…; Wesley finds the command remarkable on its own account, that those who love God are told still to fear him, and under this very notion"
+        "summary": "Hilary reads a charge to preach without fear; Jerome traces Gehenna to Hinnom and the eternal pains of sinners; Augustine calls that state a death of pain."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill reads the verse as a description of bloody persecutors who, not content with reviling and scourging and imprisoning, put faithful ministers to death in the…; Calvin makes the argument turn on what a man was made for: this frail and perishing life ought to weigh little with men created for a…"
+        "summary": "Calvin: those who forsake the confession through dread of tyrants show the fear of God is dead in them; Gill: everlasting burnings, neither soul nor body annihilated."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott and Robertson reject the reading that 'him' is the devil; Robertson: destroy is eternal punishment, not annihilation; Barnes and JFB: the body is raised to be punished for ever."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke: body and soul are distinct and the soul immaterial; fear God, not hell-fire; Wesley: those who love God must still fear him."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole and Henry make a right fear of God the cure for the slavish fear of man."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Cyril uses the verse against the heretics, who make one God lord of the soul and another of the body and so leave neither of them…"
+        "summary": "Cyril of Jerusalem: one God rules both soul and body, against heretics who divide them."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Who is the one able to destroy soul and body in hell?",
+        "sides": [
+          {
+            "position": "God",
+            "holders": [
+              "Ellicott",
+              "Robertson",
+              "Gill",
+              "Clarke",
+              "Wesley",
+              "Poole",
+              "Barnes",
+              "Cyril of Jerusalem"
+            ]
+          },
+          {
+            "position": "The devil as tempter",
+            "holders": [
+              "Bruce (as reported by Robertson)",
+              "some devout commentators (as reported by Ellicott)"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
       "fear not them which kill the body",
-      "fear him who destroys soul and body",
-      "the fear of God vs the fear of man",
-      "the soul beyond their power"
+      "immortality of the soul",
+      "fear of God",
+      "Gehenna",
+      "everlasting punishment",
+      "resurrection of the body",
+      "martyrdom"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -2117,7 +2236,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.39
+        "expansion": 0.28
       }
     }
   },
@@ -2351,62 +2470,69 @@
   },
   "32": {
     "voices": [
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Gill",
-      "John Wesley",
-      "Remigius",
-      "Charles Ellicott",
-      "A.T. Robertson",
+      "John Calvin",
+      "John Chrysostom",
       "Chrysostom",
       "Hilary",
-      "Rabanus",
-      "John Calvin"
+      "Matthew Poole",
+      "A.T. Robertson",
+      "Marvin Vincent",
+      "Charles Ellicott",
+      "Remigius",
+      "John Gill",
+      "Adam Clarke",
+      "Albert Barnes",
+      "John Wesley",
+      "Raban",
+      "Jamieson, Fausset and Brown",
+      "Matthew Henry"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Barnes notes that the same Greek word is rendered both confess and profess elsewhere, and takes it to mean acknowledging Christ, and our dependence on him…; Ellicott renders the phrase literally as making his confession in and for Christ, and the answering clause the same way, and points the…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke makes it both inward and outward: whoever acknowledges him as the Messiah and has his heart and life regulated by his spirit and doctrine, since…; Wesley defines it as publicly acknowledging him for the promised Messiah, and insists the confession implies receiving his whole doctrine and…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill allows that the public confession here chiefly meant may include the less public one which every believer must make, since it is not enough to…; Calvin applies to this subject what had been said generally about the contempt of death: we must struggle against the dread of it so that it…"
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: 'confess in me' shows confession is by grace from above; mouth confession trains to boldness; the reward exceeds the deed."
       },
       {
         "school": "latin-fathers",
         "prevalence": "several",
-        "summary": "Remigius grounds the necessity in the apostle’s formula, that with the heart men believe unto justification and with the mouth confession is made unto salvation, and…; Hilary states the symmetry plainly, that in the measure we have borne witness to him on earth we shall have him bear witness to…"
+        "summary": "Remigius cites Rom 10:10 against faith without confession; Rabanus says the Son gives access to the Father and joins confession to obedience; Hilary measures Christ's witness by ours."
       },
       {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom reads the whole verse as the next stage of consolation, since having banished their fear Christ now adds the hope of greater rewards to encourage…"
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin calls confession a main part of worship that every believer owes; Gill applies it chiefly to ministers preaching Christ as God and only mediator."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Robertson, Vincent and Ellicott read the Aramaic 'confess in me' as unity with Christ; Barnes and JFB stress open profession in conduct and the promise before the Father."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole and Henry: the denial meant is one persisted in, as Peter's repentance shows; Poole counts denial through shame worse than through fear."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke rejects keeping religion to oneself; Wesley: confession implies receiving his whole doctrine and obeying all his commandments."
       }
     ],
     "debates": [],
-    "outliers": [
-      {
-        "voice": "Cyril of Jerusalem",
-        "note": "Stray fragment on how the angels behold God only as far as they can bear, the Son and Spirit alone knowing the Father fully."
-      }
-    ],
+    "outliers": [],
     "themes": [
       "confess me before men",
-      "Christ confesses us before the Father",
-      "confession unto salvation",
-      "confession by grace"
+      "confess in me",
+      "confession of the mouth",
+      "union with Christ",
+      "Christ's witness before the Father",
+      "denial persisted in"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -2425,7 +2551,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.26
+        "expansion": 0.11
       }
     }
   },

@@ -922,45 +922,40 @@
  },
  "30": {
   "voices": [
-   "Ambrose",
-   "Augustine",
+   "A.T. Robertson",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Marvin Vincent"
   ],
   "range": "30-32",
   "pericope_label": "But their scribes and Pharisees murmured against his disciples, saying, Why do ye eat and drink with publicans and sinners? And Jesus answering said unto them, They that are whole need not a physician; but they that are sick. I came not to call the righteous, but sinners to repentance.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott corrects the tense to were murmuring and notes that Luke keeps the objectors' own word sinners as they spoke it, and twice finds the physician's vocabulary in the proverb about those in health; Robertson reads the Greek as the Pharisees and the scribes belonging to them, and identifies the health word as the ordinary Greek term for soundness of body."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent and JFB read 'their scribes', the imitative verb, the physician's word for health, and Luke's 'to repentance'."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the scribes to be those of the nation at large, observes that the reply answers a charge aimed at Christ though laid against the disciples, and presses that he did not merely call sinners to repentance but brought them to it."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Ambrose treats the question as the Serpent's own, the first word spoken to Eve being of the same kind; Augustine notes that Luke aims the objection at the Lord and the disciples together where the other accounts aim it at the disciples about him."
+    "summary": "Gill reads the complaint as aimed at Christ, the self-righteous as feeling no need, and repentance as Christ's gift as well as his call."
    }
   ],
   "debates": [
    {
-    "question": "To whom was the objection made?",
-    "positions": [
+    "question": "Whose scribes are 'their scribes'?",
+    "sides": [
      {
-      "position": "To the Lord and the disciples together, so the charge covers both",
-      "held_by": [
-       "Augustine"
+      "position": "The Pharisees' own scribes",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "position": "Nominally against the disciples, but Jesus knew it was aimed at him and took the cause up for both",
-      "held_by": [
-       "John Gill"
+      "position": "The scribes of the nation generally",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -968,19 +963,21 @@
   ],
   "outliers": [
    {
-    "voice": "Ambrose",
-    "claim": "Identifies the murmurers' question with the Serpent's first word to Eve, and says that those who ask such things are diffusing their father's poison."
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Takes 'their scribes' as a sign that Luke wrote for Gentiles."
    }
   ],
   "themes": [
-   "But their scribes and Pharisees murmured against his disciples, saying, Why do ye eat and drink with publicans and sinners?",
-   "And Jesus answering said unto them, They that are whole need not a physician; but they that are sick.",
-   "I came not to call the righteous, but sinners to repentance."
+   "Levi's feast",
+   "the Pharisees' murmuring",
+   "publicans and sinners",
+   "the physician",
+   "calling sinners to repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-15",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -999,7 +996,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.62
+    "expansion": 0.28
    }
   }
  },
