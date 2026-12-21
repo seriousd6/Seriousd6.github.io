@@ -1,214 +1,537 @@
 {
-  "_doc": "A group study guide (Step 6, 2026-12-20). Drawn by src/pages/study-guides/[guide]/ from data/study-guides/<slug>.json, with a leader's page and a print version. Text in {Book c:v} or {Book c:v|label} becomes a Bible link; anything in curly quotes must be the Berean Standard Bible's own words (scripts/check-study-guides.py). The scripture of each session is printed from the BSB at build. Outline drafted on a local model, rewritten by hand.",
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the six-session James guide at the same address; old_sessions sends an old session link (#s-1 … #s-6) to the matching new session. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
   "slug": "james",
   "book": "james",
   "title": "James: Faith That Works",
-  "sessions_line": "6 sessions",
-  "intro": "James writes like a pastor who has watched too many people say the right words and live the wrong way. Six sessions take his short letter a chapter at a time: trials, hearing and doing, faith and deeds, the tongue, pride and planning, money, patience and prayer.",
+  "sessions_line": "7 sessions",
+  "part": "The whole letter",
+  "intro": "James writes like a pastor who has watched people say the right words and live the wrong way. His short letter is about a faith that shows: in trials, in how we treat the poor, in what we say, in our plans and our money, and in prayer. Seven meetings take it in order, and keep asking one question: are we “doers of the word, and not hearers only”?",
   "key_verse": "James 1:22",
   "overview": [
-    "The letter comes from James, the brother of the Lord, who led the church in Jerusalem ({Acts 15:13-21|Acts 15:13–21}; {Galatians 1:19}). He writes to Jewish believers scattered outside the land, and he writes plainly: more than fifty commands in five short chapters.",
-    "James is close to the teaching of Jesus. Read it beside the Sermon on the Mount ({Matthew 5:1-7:29|Matthew 5–7}) and you will hear the same notes again and again: blessed are those who endure, ask and it will be given, do not swear, the merciful will receive mercy, a tree is known by its fruit.",
-    "Some readers have thought James and Paul disagree about faith and works. Session 3 takes that question head on. The answer most often given: Paul shows how a sinner is made right with God, by faith in Christ and not by works; James shows what that faith looks like once it is alive, because a faith that does nothing is not the faith that saves. Christians explain the details differently, as session 3 shows.",
-    "Read the chapter for each session before you meet; it takes ten minutes. Each session has a short teaching, the passage, and questions to talk over. Leaders have a page of their own with the aim of each session, a plan for the time and notes on the questions."
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "The letter comes from James, the Lord's brother, who led the church in Jerusalem ({Acts 15:13-21|Acts 15:13–21}; {Galatians 1:19}). He writes to Jewish believers scattered outside the land, and he writes plainly, close to the words of Jesus in the Sermon on the Mount ({Matthew 5:1-7:29|Matthew 5–7}).",
+    "James keeps setting hearing beside doing. The chart below follows him through the letter. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": { "1": 1, "2": 2, "3": 4, "4": 5, "5": 6, "6": 7 },
+  "chart": {
+    "id": "doers",
+    "title": "Hearers and doers",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["Hearing only", "Doing the word"],
+    "groups": [
+      ["Chapters 1–2", [
+        ["d-trials", "In trials", "James 1:2-8"],
+        ["d-mirror", "The mirror", "James 1:22-25"],
+        ["d-religion", "Religion", "James 1:26-27"],
+        ["d-favor", "Rich and poor", "James 2:1-9"],
+        ["d-faith", "Faith", "James 2:14-26"]
+      ]],
+      ["Chapters 3–5", [
+        ["d-tongue", "The tongue", "James 3:2-12"],
+        ["d-wisdom", "Wisdom", "James 3:13-18"],
+        ["d-plans", "Plans", "James 4:13-17"],
+        ["d-wages", "Money", "James 5:1-6"],
+        ["d-prayer", "Prayer", "James 5:13-18"]
+      ]]
+    ]
+  },
+  "maps": {
+    "jas-dispersion": {
+      "sheet": "world.webp",
+      "title": "The Dispersion",
+      "box": [[29.0, 10.5], [43.5, 48.5]],
+      "regions": [],
+      "places": [
+        ["jerusalem", "Jerusalem", "right"],
+        ["antioch", "Antioch", "right"],
+        ["alexandria", "Alexandria", "below"],
+        ["cyrene", "Cyrene", "below"],
+        ["babylon", "Babylon", "above"],
+        ["rome", "Rome", "above"],
+        ["pontus", "Pontus", "above"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 34.4, 19.5, "water"]
+      ],
+      "caption": "Since the exile, Jews had lived far from the land: in Babylon, in Egypt and Cyrene, in Asia Minor and in Rome. Pilgrims came to Jerusalem from all these places at Pentecost (Acts 2:9–11), and when persecution came, believers were scattered further (Acts 8:1; 11:19). James writes to “the twelve tribes of the Dispersion” (1:1)."
+    }
+  },
+  "related": [
+    ["The Sermon on the Mount", "/study-guides/sermon-on-the-mount/"]
   ],
   "sessions": [
     {
-      "title": "Trials and Wisdom",
+      "title": "Joy in Trials",
       "ref": "James 1:1-18",
-      "scripture": "James 1:5",
-      "key_idea": "Trials test faith and make it strong; God gives wisdom to anyone who asks in trust; temptation comes from our own desires, never from God, who gives only good gifts.",
-      "teaching": [
-        "James could have opened by naming his family: he was the Lord's brother. Instead he calls himself “a servant of God and of the Lord Jesus Christ” ({James 1:1|1:1}). His first word to scattered, hard-pressed believers is startling: “Consider it pure joy, my brothers, when you encounter trials of many kinds” ({James 1:2|1:2}). Not because pain is good, but because of what God does with it: “the testing of your faith develops perseverance,” and perseverance finished its work leaves us “mature and complete” ({James 1:3-4|1:3–4}).",
-        "Few of us know what to do in a trial. James says: ask. God “gives generously to all without finding fault” ({James 1:5|1:5}). He does not scold us for asking. But the asking must be wholehearted. A person who keeps one foot in trust and one in doubt is “like a wave of the sea, blown and tossed by the wind” ({James 1:6-8|1:6–8}). Faith here is not a feeling of certainty; it is leaning one's whole weight on God.",
-        "Trials look different for rich and poor. The poor believer can hold his head up: in Christ he has a high position. The rich believer must remember that he too “will pass away like a flower of the field” ({James 1:9-11|1:9–11}). Then a promise: the one who endures “will receive the crown of life” ({James 1:12|1:12}), the same crown Jesus promises in {Revelation 2:10}.",
-        "The same Greek word can mean <em>trial</em> or <em>temptation</em>, and James now turns from the first to the second. Hardship may come by God's hand, but the pull toward sin never does: “God cannot be tempted by evil, nor does He tempt anyone” ({James 1:13|1:13}). Sin grows from our own desire, like a birth: desire conceives, gives birth to sin, and sin grown up gives birth to death ({James 1:14-15|1:14–15}). God gives a different birth. “Every good and perfect gift is from above,” from a Father who never changes, and “He chose to give us birth through the word of truth” ({James 1:17-18|1:17–18})."
+      "readings": [
+        ["James 1:1-11", "Trials and wisdom"],
+        ["James 1:12-18", "Temptation and every good gift"]
       ],
-      "questions": [
-        "James says to count trials as “pure joy.” What is he not saying? And what reason does he give for joy?",
-        "Think of a hard time you have come through. Did it change you? What did God do with it?",
-        "Verse 5 promises wisdom to anyone who asks. What keeps us from asking, or from expecting an answer?",
-        "Verses 9–11 speak to the poor and the rich. How might a trial look different to each, and what does each need to remember?",
-        "Verses 13–15 trace temptation to our own desires. Why do we like to blame something else (circumstances, other people, even God)?",
-        "Verse 17 calls God the giver of every good gift, without change. Name one good gift from God this week."
+      "setting": "James was a brother of the Lord. He did not believe in Jesus at first, but the risen Lord appeared to him, and he became a leader of the church in Jerusalem. He writes to Jewish believers scattered among the nations, many of them poor and under pressure.",
+      "start": "What is a hard time that taught you something you could not have learned another way?",
+      "look": [
+        {
+          "q": "Find Jerusalem on the map, and the places where Jews lived far from it. Who is James writing to (v. 1)?",
+          "core": true,
+          "map": "jas-dispersion",
+          "note": "“The twelve tribes of the Dispersion”: Jewish believers in Jesus scattered outside the land of Israel. Many were poor, far from home, and under pressure from richer neighbors (2:6–7)."
+        },
+        {
+          "q": "What does James tell them to do when trials come, and why (vv. 2–4)?",
+          "core": true,
+          "chart": ["d-trials"],
+          "note": "“Consider it pure joy.” Not because trials are pleasant, but because the testing of faith develops perseverance, and perseverance makes us “mature and complete, not lacking anything.”"
+        },
+        {
+          "q": "What should someone who lacks wisdom do, and what is God like toward them (vv. 5–8)?",
+          "note": "Ask God, who “gives generously to all without finding fault.” But ask in faith, not double-minded, tossed like a wave of the sea."
+        },
+        {
+          "q": "Where does temptation come from, and where does it lead (vv. 13–15)?",
+          "note": "Not from God. Each one is lured away by his own evil desires; desire gives birth to sin, and sin, full-grown, gives birth to death."
+        }
       ],
+      "think": [
+        {
+          "q": "In Greek, the word for trials (v. 2) is the word for being tempted (v. 13). How can the same hard moment be a test God uses and a temptation to sin?",
+          "note": "The same hardship can make us stronger or pull us down. God tests in order to strengthen faith; he never tempts anyone to evil. Whether a trial becomes a temptation depends on what our own desires do with it."
+        },
+        {
+          "q": "Why does James set the poor brother's high position beside the rich man's low position (vv. 9–11)?",
+          "note": "In Christ the poor believer is lifted up and the rich believer is humbled; both stand on the same ground. Riches fade like a flower in the heat. Wealth is a test of its own."
+        },
+        {
+          "q": "What do vv. 17–18 say about God, against the lie that he is out to trip us up?",
+          "core": true,
+          "note": "Every good and perfect gift comes from him, and he does not change like shifting shadows. He chose to give us new birth through the word of truth. He is for us.",
+          "teach": [
+            "James writes to believers under pressure. He tells them, “Consider it pure joy, my brothers, when you encounter trials of many kinds” ({James 1:2|1:2}), because the testing of faith develops perseverance ({James 1:3|1:3}). If they lack wisdom, they should ask God, “who gives generously to all without finding fault” ({James 1:5|1:5}). Temptation does not come from God: each one is tempted by his own evil desires ({James 1:14|1:14}). “Every good and perfect gift is from above” ({James 1:17|1:17}), and “He chose to give us birth through the word of truth” ({James 1:18|1:18})."
+          ]
+        }
+      ],
+      "live": [
+        {
+          "q": "What trial are you facing now, and what wisdom do you need to ask God for (v. 5)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that every good gift comes from him. Ask him for wisdom in the trial each of you faces.",
+      "week": "Read 1:19–27 before we meet.",
       "leader": {
-        "aim": "That the group sees trials as something God uses to make faith strong, asks him for wisdom with confidence, and stops blaming God for temptation.",
-        "open": "Ask: what is the hardest thing you have ever trained for or learned (a sport, a trade, an instrument)? What did it cost?",
-        "notes": [
-          "James does not call suffering good or tell us to pretend. Joy rests on what we “know” (v. 3): that God is at work. Compare {Romans 5:3-5}, where Paul says the same.",
-          "Let people answer from life. Be gentle with anyone in a trial now; the point is not that the pain is small but that God is not idle in it.",
-          "God “gives generously … without finding fault”: he is not annoyed by our asking. The wisdom promised is chiefly how to live faithfully in the trial, not an explanation of it.",
-          "The poor believer is rich in Christ; the rich believer is reminded how quickly wealth and life pass ({Isaiah 40:6-8} is behind verses 10–11). Both stand on the same level before God.",
-          "Blaming others is as old as the garden ({Genesis 3:12-13}). James is clear: God may test us, but he never draws anyone toward sin. Owning our own desires is where repentance starts.",
-          "Verse 18 speaks of new birth through God's word, the same new birth Jesus speaks of in {John 3:3-8}. Encourage simple, concrete answers. If someone asks about James as “the Lord’s brother” (the teaching, and {Galatians 1:19}): Catholics and the Orthodox understand <em>brother</em> here as a close relative (a cousin, or a son of Joseph by an earlier marriage); most Protestants take it as a younger son of Mary and Joseph."
-        ],
-        "close": "Read James 1:5 aloud together, then pray for wisdom in one situation each person is facing."
+        "purpose": "That the group sees trials as the testing that grows faith, asks God for wisdom, and trusts that he is good and never tempts anyone to evil.",
+        "firm": "God uses trials to test and strengthen faith, so that believers grow mature (1:2–4). He gives wisdom generously to those who ask in faith (1:5–6). God tempts no one; sin grows from our own desires and leads to death (1:13–15). Every good gift comes from God, who does not change, and he gives new birth through the word of truth (1:17–18).",
+        "misread": [
+          "“Consider it pure joy” (1:2) does not ask anyone to pretend that pain does not hurt. Jesus wept, and the psalms lament. The joy James means is a settled confidence in what God is doing through the trial, not a feeling about the trial itself.",
+          "Some take v. 6 to mean that any doubt cancels a prayer. James means the double-minded man (v. 8), who wants God and the world at once, not the believer who prays, “I do believe; help my unbelief!” ({Mark 9:24}).",
+          "James is called the Lord's brother ({Galatians 1:19}). Christians understand this in three ways: the Orthodox take him as Joseph's son from an earlier marriage; Catholics as a close relative; most Protestants today as a later son of Mary and Joseph. Keep the group on the letter."
+        ]
       }
     },
     {
       "title": "Hearers and Doers",
       "ref": "James 1:19-27",
-      "scripture": "James 1:22",
-      "key_idea": "God's word is meant to be received humbly and then done; hearing it without doing it is self-deception, and true religion shows in a guarded tongue, care for the helpless and a clean life.",
-      "teaching": [
-        "James begins with three short rules that would mend most quarrels: “Everyone should be quick to listen, slow to speak, and slow to anger” ({James 1:19|1:19}). Anger feels righteous, but “man's anger does not bring about the righteousness that God desires” ({James 1:20|1:20}). So clear away what is foul, and “humbly accept the word planted in you, which can save your souls” ({James 1:21|1:21}). The word is like a seed already sown; our part is to make room for it to grow.",
-        "Then the heart of the letter: “Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves” ({James 1:22|1:22}). It is possible to love sermons and Bible studies and stay exactly as we were. James pictures a man who looks in a mirror, sees that his face needs washing, walks away and forgets ({James 1:23-24|1:23–24}). The mirror did its job; the man did nothing.",
-        "The other man “looks intently into the perfect law of freedom” and keeps looking, and does what he sees ({James 1:25|1:25}). James calls God's law freedom: not a cage but the shape of a life set free by grace. The blessing is not in the hearing but “in what he does.”",
-        "Last, James defines religion by three marks. A tongue that is bridled: without it, a person's religion “is worthless” ({James 1:26|1:26}). Care “for orphans and widows in their distress,” the people with no one to speak for them. And a life kept clean, “to keep oneself from being polluted by the world” ({James 1:27|1:27}). Love outward and holiness inward belong together."
+      "readings": [
+        ["James 1:19-27", "The word heard and done"]
       ],
-      "questions": [
-        "“Quick to listen, slow to speak, and slow to anger.” Which of the three is hardest for you? Why?",
-        "Why does man's anger not produce God's righteousness, even when the cause is good?",
-        "Describe the man and the mirror in your own words. How do we do the same with Scripture?",
-        "James calls God's law “the perfect law of freedom.” How can a law make someone free?",
-        "Who are the “orphans and widows” around us now, the people with no one to stand up for them?",
-        "Choose one thing from this passage to actually do this week. What will it be?"
+      "recall": "Last time James said that every good gift is from above. Through what did God give us new birth (1:18)?",
+      "setting": "In the first churches the Scriptures were read aloud when believers met, and most people heard God's word rather than read it. A mirror in James's day was polished bronze, and gave only a dim picture.",
+      "start": "What is something you learned how to do only by doing it?",
+      "look": [
+        {
+          "q": "What three things should everyone be, and why (vv. 19–20)?",
+          "note": "Quick to listen, slow to speak and slow to anger, because man's anger does not bring about the righteousness that God desires."
+        },
+        {
+          "q": "What should we get rid of, and what should we accept (v. 21)?",
+          "note": "All moral filth and every expression of evil; and the word planted in us, accepted humbly. That word can save our souls."
+        },
+        {
+          "q": "What picture does James use for someone who hears and does not do (vv. 22–25)?",
+          "core": true,
+          "chart": ["d-mirror"],
+          "note": "A man who looks at his face in a mirror and walks away, forgetting what he looks like. The doer looks intently into “the perfect law of freedom” and keeps on, and “he will be blessed in what he does.”"
+        },
+        {
+          "q": "What does James say pure religion is (vv. 26–27)?",
+          "core": true,
+          "chart": ["d-religion"],
+          "note": "Bridling the tongue, caring for orphans and widows in their distress, and keeping oneself from being polluted by the world."
+        }
       ],
+      "think": [
+        {
+          "q": "How can someone deceive himself by hearing the word (v. 22)?",
+          "core": true,
+          "note": "By counting the hearing as if it were the obeying. A good sermon, a good study, even a good discussion tonight can leave us feeling better without changing anything. Jesus said the same: the wise man hears his words and acts on them ({Matthew 7:24}).",
+          "teach": [
+            "James says, “Everyone should be quick to listen, slow to speak, and slow to anger” ({James 1:19|1:19}). Believers should humbly accept “the word planted in you, which can save your souls” ({James 1:21|1:21}). Then he says, “Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves” ({James 1:22|1:22}). A hearer who does not act is like a man who looks in a mirror and forgets what he looks like ({James 1:23-24|1:23–24}). Pure religion is “to care for orphans and widows in their distress, and to keep oneself from being polluted by the world” ({James 1:27|1:27})."
+          ]
+        },
+        {
+          "q": "Why does James call God's law “the perfect law of freedom” (v. 25)? How can a law set people free?",
+          "note": "It is the word planted in the heart (v. 21), the law that Christ fulfills and that his people now love. It frees from sin, not for it. Compare the “royal law” of love (2:8)."
+        },
+        {
+          "q": "Why might James set the tongue, care for widows and orphans, and keeping clean from the world side by side (vv. 26–27)?",
+          "note": "Real faith reaches our words, our care for those who cannot repay, and our hearts. Religion that skips any of them is, in James's word, worthless (v. 26)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which word of God have you heard often and not yet done? What would doing it look like this week (v. 22)?",
+          "core": true
+        },
+        {
+          "q": "Who near you is in distress and cannot repay you, as orphans and widows could not (v. 27)?"
+        }
+      ],
+      "pray": "Ask God to make each of you a doer of the word. Pray for those in distress whom you know.",
+      "week": "Read 2:1–13 before we meet.",
       "leader": {
-        "aim": "That the group moves from hearing God's word to doing it, and sees that true religion is a guarded tongue, care for the helpless and a clean life.",
-        "open": "Ask: what is something you know you should do (a habit, a phone call, a repair) but keep putting off?",
-        "notes": [
-          "Invite honest answers; the leader can go first. Listening before speaking is also a good rule for this discussion.",
-          "Anger reacts to wrong but usually serves our pride. God's justice is never advanced by our bad temper. {Ephesians 4:26} allows anger without sin, but warns how short its life should be.",
-          "The man saw what needed doing and walked away. We can read a passage, agree with it, and close the book. Jesus tells the same story as two houses on rock and sand ({Matthew 7:24-27}).",
-          "For the believer, God's law describes the life we were made for; grace frees us to want it ({Psalm 119:45}). Keep this grace-first: doing the word is the fruit of new birth (v. 18), not the way to earn it.",
-          "In the ancient world widows and orphans had no protector. Help the group think concretely: the widowed, the lonely elderly, children in foster care, refugees, prisoners.",
-          "Press gently for something specific and small. Plan to ask about it at the next session."
-        ],
-        "close": "Read James 1:22 aloud together and pray for strength to do the one thing each person chose."
+        "purpose": "That the group does not stop at hearing God's word, but acts on it: in speech, in care for those in need, and in holiness.",
+        "firm": "Hearing God's word without doing it is self-deception (1:22). The word planted in us is able to save, and it is received with humility (1:21). Real religion shows itself in a bridled tongue, care for the helpless, and a life kept from the world's pollution (1:26–27). Jesus taught the same ({Matthew 7:24-27}).",
+        "misread": [
+          "James is not setting doing against hearing. The word must be heard first: it is the word that gives new birth (1:18) and can save (1:21). He sets doing against hearing only.",
+          "Anger is not always sin ({Ephesians 4:26}). James warns against man's anger, quick and self-serving, which does not bring about the righteousness God desires (1:20)."
+        ]
+      }
+    },
+    {
+      "title": "No Favoritism",
+      "ref": "James 2:1-13",
+      "readings": [
+        ["James 2:1-7", "The gold ring and the shabby clothes"],
+        ["James 2:8-13", "The royal law"]
+      ],
+      "recall": "Last time James said what pure religion is. Whom did he say it cares for (1:27)?",
+      "setting": "Believers met in homes; the Greek word for meeting in v. 2 is synagogue. A gold ring marked a man of rank. The rich held the land, the money and the courts, and many of the first Christians were poor.",
+      "start": "When have you been treated as more important, or less, because of how you looked?",
+      "look": [
+        {
+          "q": "What happens in the meeting James describes (vv. 2–4)?",
+          "core": true,
+          "chart": ["d-favor"],
+          "note": "The rich man is given a seat of honor; the poor man is told to stand or sit at someone's feet. James says they have become “judges with evil thoughts.”"
+        },
+        {
+          "q": "What has God done for the poor, and what have the readers done (vv. 5–7)?",
+          "note": "God has chosen the poor of this world to be rich in faith and to inherit the kingdom. The readers have dishonored them, while honoring the rich who oppress them and drag them into court."
+        },
+        {
+          "q": "What does James call the command in v. 8, and how does favoritism break it (vv. 8–9)?",
+          "core": true,
+          "note": "The royal law, “Love your neighbor as yourself.” Favoritism is sin, and the law convicts us as transgressors."
+        },
+        {
+          "q": "What does James say about mercy and judgment (vv. 12–13)?",
+          "note": "Judgment without mercy will be shown to anyone who has not been merciful. “Mercy triumphs over judgment.”"
+        }
+      ],
+      "think": [
+        {
+          "q": "Why is favoritism out of place in people who hold faith “in our glorious Lord Jesus Christ” (v. 1)?",
+          "core": true,
+          "note": "Christ is the glory; next to him a gold ring is nothing. He became poor for our sake ({2 Corinthians 8:9}) and welcomed the lowly. To rank people by wealth is to deny the Lord we follow.",
+          "teach": [
+            "James says, “My brothers, as you hold out your faith in our glorious Lord Jesus Christ, do not show favoritism” ({James 2:1|2:1}). To honor the rich and push aside the poor is to become “judges with evil thoughts” ({James 2:4|2:4}). God has “chosen the poor of this world to be rich in faith” ({James 2:5|2:5}). The royal law is “Love your neighbor as yourself” ({James 2:8|2:8}), and “Mercy triumphs over judgment” ({James 2:13|2:13})."
+          ]
+        },
+        {
+          "q": "How can stumbling at one point make someone guilty of breaking all the law (vv. 10–11)?",
+          "note": "The law is one, because the Lawgiver is one. It is not a list from which we pick; to break any part is to set ourselves against him. No one can boast of keeping most of it."
+        },
+        {
+          "q": "Where might favoritism show up in a church today, besides money?",
+          "note": "Looks, education, family name, race, age, usefulness, who is fun to be with. Anything that makes us give the best seat to some and none to others."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who is easy for you to overlook, at church or at work? What would honoring that person look like (v. 9)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he welcomed us when we had nothing to offer. Ask him to free you from favoritism.",
+      "week": "Read 2:14–26 before we meet.",
+      "leader": {
+        "purpose": "That the group sees favoritism as sin against the royal law of love, and welcomes every person as Christ welcomed us.",
+        "firm": "Faith in the glorious Lord Jesus Christ cannot go with favoritism (2:1). God has chosen the poor of this world to be rich in faith (2:5). Love of neighbor is the royal law; partiality breaks it and is sin (2:8–9). God's law is one, and no one may pick which parts to keep (2:10–11). Judgment without mercy will be shown to the one who has shown no mercy (2:13).",
+        "misread": [
+          "James does not say that the poor are saved because they are poor, or the rich lost because they are rich. God has chosen the poor “to be rich in faith” (2:5); faith is still the point. Rich believers are welcome, and humbled (1:10).",
+          "“Mercy triumphs over judgment” (2:13) does not mean God waves sin away. The mercy believers show is the fruit of the mercy they have received ({Matthew 6:14-15}; {Matthew 18:33})."
+        ]
       }
     },
     {
       "title": "Faith That Works",
-      "ref": "James 2:1-26",
-      "scripture": "James 2:17",
-      "key_idea": "Faith in the glorious Lord Jesus does not play favorites, and it is never alone: a faith that says the right words but does nothing is dead, while living faith shows itself in love.",
-      "teaching": [
-        "Picture a church meeting. A man comes in with “a gold ring and fine clothes”; a poor man comes in shabby. The rich man is given “a seat of honor,” the poor man told to stand ({James 2:2-3|2:2–3}). James calls this judging “with evil thoughts” ({James 2:4|2:4}). It is also foolish: “Has not God chosen the poor of this world to be rich in faith?” ({James 2:5|2:5}). Faith in “our glorious Lord Jesus Christ” ({James 2:1|2:1}) leaves no room to fawn on anyone else's glory.",
-        "The royal law is “Love your neighbor as yourself” ({James 2:8|2:8}). Favoritism breaks it, and we cannot excuse ourselves because we keep other commands: the law is one whole, given by one God ({James 2:10-11|2:10–11}). So speak and act as people who will be judged, and remember: “Mercy triumphs over judgment” ({James 2:13|2:13}). Those who have received mercy show it.",
-        "Then the famous question: “if someone claims to have faith, but has no deeds? Can such faith save him?” ({James 2:14|2:14}). Telling a hungry brother “Go in peace; stay warm and well fed” and doing nothing is empty ({James 2:15-16|2:15–16}). “So too, faith by itself, if it does not result in action, is dead” ({James 2:17|2:17}). Even believing the right thing about God is not enough: “Even the demons believe that—and shudder” ({James 2:19|2:19}).",
-        "James points to Abraham, who offered Isaac, and Rahab, who hid the spies ({James 2:21-25|2:21–25}). Abraham was counted righteous when he “believed God” ({Genesis 15:6}), years before Isaac; the offering of Isaac showed that faith was real and “perfected” it ({James 2:22-23|2:22–23}). So when James says a man is justified “by his deeds and not by faith alone” ({James 2:24|2:24}), many read him to mean a faith that is alone, words without life. Paul says we are made right with God by faith, apart from works of the law ({Romans 3:28}); James says the faith that does so is never without works. Both say: “As the body without the spirit is dead, so faith without deeds is dead” ({James 2:26|2:26})."
+      "ref": "James 2:14-26",
+      "readings": [
+        ["James 2:14-19", "Faith without deeds"],
+        ["James 2:20-26", "Abraham and Rahab"]
       ],
-      "questions": [
-        "Where might favoritism show up in a church today? (It is not always about money.)",
-        "Why is showing favoritism so out of place in people who believe in “our glorious Lord Jesus Christ”?",
-        "What does “Mercy triumphs over judgment” mean? How have you received mercy?",
-        "Verse 19 says even the demons believe. What is the difference between their belief and saving faith?",
-        "Paul says we are justified by faith ({Romans 3:28}); James says “not by faith alone” ({James 2:24|2:24}). How do they fit together?",
-        "Who is the hungry or cold brother or sister in your life right now? What could you do?"
+      "recall": "Last time James quoted “Love your neighbor as yourself.” What did he call that law (2:8)?",
+      "setting": "Every Jew said the Shema each day: ‘Hear, O Israel: The LORD our God, the LORD is One.’ Paul wrote that a man is justified by faith apart from works of the law. Some have thought James says the opposite; this session takes that question.",
+      "start": "Think of someone whose faith you have seen in what they did. What did they do?",
+      "look": [
+        {
+          "q": "What example does James give of a faith that only talks (vv. 15–17)?",
+          "core": true,
+          "chart": ["d-faith"],
+          "note": "A brother or sister without clothes and daily food is told, “Go in peace; stay warm and well fed,” and given nothing. Faith like that, without action, is dead."
+        },
+        {
+          "q": "What do the demons believe, and what does that show (v. 19)?",
+          "note": "That God is one, and they shudder. Right belief alone, without trust and obedience, is not saving faith."
+        },
+        {
+          "q": "What did Abraham do, and what does James say about his faith (vv. 21–23)?",
+          "core": true,
+          "note": "He offered his son Isaac on the altar. His faith was working with his actions and was “perfected by what he did.” So the Scripture was fulfilled: Abraham believed God, and it was credited to him as righteousness ({Genesis 15:6})."
+        },
+        {
+          "q": "Who is James's second example, and why might he choose her (v. 25)?",
+          "note": "Rahab, a Gentile and a prostitute, who welcomed the spies and sent them off another way. Her faith showed in what she risked ({Joshua 2:9-11}; {Hebrews 11:31}). The father of Israel and the outsider are justified alike."
+        }
       ],
+      "think": [
+        {
+          "q": "Paul says “a man is justified by faith apart from works of the law” ({Romans 3:28}). James says “a man is justified by his deeds and not by faith alone” (v. 24). How do the two fit together?",
+          "core": true,
+          "note": "They answer different questions. Paul fights the idea that anyone can earn God's favor by keeping the law; James fights the idea that a faith which does nothing can save. Both quote Abraham believing God ({Genesis 15:6}). For Paul what counts is “faith, expressed through love” ({Galatians 5:6}); for James, faith “working with his actions” (v. 22). Christians explain how justification works in different ways; the leader's page sets them out.",
+          "teach": [
+            "James asks, “What good is it, my brothers, if someone claims to have faith, but has no deeds? Can such faith save him?” ({James 2:14|2:14}). Faith that only says “Go in peace” to the hungry is no help ({James 2:16|2:16}): “faith by itself, if it does not result in action, is dead” ({James 2:17|2:17}). Abraham's faith “was working with his actions, and his faith was perfected by what he did” ({James 2:22|2:22}). So James says, “a man is justified by his deeds and not by faith alone” ({James 2:24|2:24}). Paul says, “a man is justified by faith apart from works of the law” ({Romans 3:28|Romans 3:28}). Both teach that living faith shows itself in deeds: “faith without deeds is dead” ({James 2:26|2:26})."
+          ]
+        },
+        {
+          "q": "Abraham believed God in Genesis 15, and offered Isaac in Genesis 22, years later. What does that order say about faith and deeds (vv. 21–23)?",
+          "note": "Abraham was counted righteous when he believed. Mount Moriah did not earn that; it showed it, and fulfilled the Scripture (v. 23). His faith was real, and it came to its full form in obedience."
+        },
+        {
+          "q": "James compares faith without deeds to a body without the spirit (v. 26). What does the picture teach?",
+          "note": "A body without breath is a corpse; it may look like a man, but it is dead. Deeds are not something stuck onto faith from outside; they are the sign that it is alive."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who near you needs not only kind words but help (vv. 15–16)? What will you do?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for the grace that saves through faith. Ask him to make your faith alive in what you do.",
+      "week": "Read 3:1–18 before we meet.",
       "leader": {
-        "aim": "That the group sees that saving faith is never alone: it shows itself in love that refuses favoritism and meets real needs.",
-        "open": "Ask: have you ever been treated as less important because of how you looked, sounded or dressed? How did it feel?",
-        "notes": [
-          "Favoritism can be by wealth, education, looks, family, race, or usefulness to the church. The test: who gets our attention, and who is left standing?",
-          "If Jesus is the glory, every other kind of status is small beside him. He himself became poor ({2 Corinthians 8:9}).",
-          "Mercy received makes us merciful; Jesus tells the same truth in {Matthew 18:21-35}. Mercy does not cancel justice but outshines it at the cross.",
-          "The demons know the facts and tremble, but they do not trust or love God. Saving faith is trust in Christ that takes hold of him and changes the life.",
-          "Paul answers the question <em>how is a sinner made right with God?</em> By faith in Christ, not by works. James answers <em>what kind of faith is real?</em> One that works. Paul agrees: what matters is “faith, expressed through love” ({Galatians 5:6}); “created in Christ Jesus to do good works” ({Ephesians 2:8-10}). Christians explain the word “justified” in James in different ways (shown to be righteous before others; justified at the final judgment; or, in Catholic teaching, growing in the righteousness first received by faith and baptism), but all agree that faith without works is dead.",
-          "Keep this concrete. A meal, a visit, a lift, paying a bill. Encourage each person to name one."
-        ],
-        "close": "Read James 2:17 aloud together and pray that our faith would be alive and active this week."
+        "purpose": "That the group understands that saving faith is living faith, which shows itself in deeds, and sees how James and Paul agree.",
+        "firm": "Faith that has no deeds is dead and cannot save (2:14, 17, 26). Belief in true facts without trust and obedience is not saving faith; the demons believe and shudder (2:19). Abraham's faith worked with his actions and was perfected by them (2:22). Scripture teaches both that we are saved by grace through faith, not by works ({Ephesians 2:8-9}), and that we are created in Christ Jesus to do good works ({Ephesians 2:10}). James and Paul do not contradict each other.",
+        "misread": [
+          "Christians explain justification in different ways. Catholic teaching holds that God's grace makes the sinner righteous within, and that the justified grow in that righteousness through faith working with good works, which grace itself produces; the Council of Trent cited James 2:24 for this. Orthodox teaching speaks of salvation as a life of union with God, in which faith and deeds are never set apart. Protestants, following Luther and Calvin, hold that a sinner is declared righteous by faith alone, for Christ's sake, and that the faith which justifies is never alone: James shows it is real. All agree that God saves by grace, and that faith without deeds is dead.",
+          "James does not teach that anyone earns salvation by good deeds: all the churches hold that salvation is God's gift of grace. The deeds he names show a living faith: help for a brother in need, Abraham's obedience, Rahab's welcome. Faith comes first, and works with them (2:22).",
+          "Luther once called James ‘an epistle of straw’ beside the letters of Paul, though he kept it in his Bible and preached from it. Some in the early centuries doubted the letter, but the church, East and West, has received James as Scripture since the canon was settled in the fourth century."
+        ]
       }
     },
     {
-      "title": "Taming the Tongue",
+      "title": "The Tongue and True Wisdom",
       "ref": "James 3:1-18",
-      "scripture": "James 3:17",
-      "key_idea": "The tongue is small but steers a whole life and can set it on fire; no one can tame it alone, and the cure is the gentle, peaceable wisdom that comes from above.",
-      "teaching": [
-        "James begins with a warning to teachers: “we who teach will be judged more strictly” ({James 3:1|3:1}). Words are a teacher's tools, and “We all stumble in many ways” ({James 3:2|3:2}). A person who never slips in speech is mature enough to control everything else.",
-        "Three pictures show how much a small thing controls. A bit turns a horse. A small rudder steers a great ship “wherever the pilot is inclined” ({James 3:3-4|3:3–4}). And a spark: “Consider how small a spark sets a great forest ablaze” ({James 3:5|3:5}). The tongue can steer a life well, or burn it down. Sharp words in a family, gossip in a church, a lie at work: the fire spreads, and James says it is lit from hell itself ({James 3:6|3:6}).",
-        "People have tamed every kind of animal, “but no man can tame the tongue” ({James 3:7-8|3:7–8}). Worse, it is double: we bless God and curse people made in God's likeness ({James 3:9-10|3:9–10}). A spring does not give fresh and salt water; a fig tree does not grow olives ({James 3:11-12|3:11–12}). What comes out of the mouth shows what is in the heart, as Jesus said ({Matthew 12:34}).",
-        "So the answer is not just trying harder but a new kind of wisdom. Earthly wisdom is full of “bitter jealousy and selfish ambition,” and it brings “disorder and every evil practice” ({James 3:14-16|3:14–16}). The wisdom from above is “first of all pure, then peace-loving, gentle, accommodating, full of mercy and good fruit, impartial, and sincere” ({James 3:17|3:17}). That is a portrait of Christ, and it grows in those who ask for it ({James 1:5|1:5}). Its harvest: “Peacemakers who sow in peace reap the fruit of righteousness” ({James 3:18|3:18})."
+      "readings": [
+        ["James 3:1-12", "The tongue"],
+        ["James 3:13-18", "Wisdom from above"]
       ],
-      "questions": [
-        "Why do teachers face stricter judgment? Who are the “teachers” in your own life and circle?",
-        "The bit, the rudder and the spark: which picture best fits the power of words you have seen?",
-        "Think of words spoken to you, good or bad, that you still remember. Why do words last so long?",
-        "Verses 9–12 say blessing and cursing should not come from the same mouth. What does that tell us about the heart?",
-        "Go through the list of heavenly wisdom in verse 17. Which quality do you most need?",
-        "Where could you be a peacemaker with your words this week?"
+      "recall": "Last time James said faith without deeds is dead. What did Abraham do that showed his faith (2:21)?",
+      "setting": "Teachers were honored in the synagogue and in the church, and many wanted the title. James's pictures come from daily life: the bit in a horse's mouth, the rudder of a ship, a brush fire on a dry hillside, a spring, a fig tree.",
+      "start": "What is a word someone said to you, good or bad, that you still remember?",
+      "look": [
+        {
+          "q": "Why should not many become teachers (v. 1)?",
+          "note": "Those who teach will be judged more strictly. Their words shape other people."
+        },
+        {
+          "q": "What three pictures does James use for the power of the tongue (vv. 3–6)?",
+          "core": true,
+          "chart": ["d-tongue"],
+          "note": "A bit that guides a horse, a small rudder that steers a great ship, and a spark that sets a forest ablaze. The tongue is small, and its power is great, for good or for evil."
+        },
+        {
+          "q": "What is wrong with blessing God and cursing people with the same mouth (vv. 9–12)?",
+          "core": true,
+          "note": "People are made in God's likeness. To curse them is to curse his image. A spring does not pour out fresh and salt water: “this should not be!”"
+        },
+        {
+          "q": "How does James describe the wisdom from below and the wisdom from above (vv. 14–17)?",
+          "chart": ["d-wisdom"],
+          "note": "From below: bitter jealousy and selfish ambition, “earthly, unspiritual, demonic,” with disorder and every evil practice. From above: “pure, then peace-loving, gentle, accommodating, full of mercy and good fruit, impartial, and sincere.”"
+        }
       ],
+      "think": [
+        {
+          "q": "If “no man can tame the tongue” (v. 8), what hope is there for our speech?",
+          "core": true,
+          "note": "No man can, but God can. The mouth speaks what fills the heart ({Matthew 12:34}). God changes the heart, gives the wisdom from above (3:17; 1:5), and works self-control in us by his Spirit ({Galatians 5:22-23}).",
+          "teach": [
+            "James warns that “we who teach will be judged more strictly” ({James 3:1|3:1}). The tongue is small, like a bit or a rudder, “but it boasts of great things. Consider how small a spark sets a great forest ablaze” ({James 3:5|3:5}). “No man can tame the tongue” ({James 3:8|3:8}). With it we bless God and curse men, “who have been made in God's likeness” ({James 3:9|3:9}). But “the wisdom from above is first of all pure, then peace-loving, gentle” ({James 3:17|3:17}), and “Peacemakers who sow in peace reap the fruit of righteousness” ({James 3:18|3:18})."
+          ]
+        },
+        {
+          "q": "The wise show it “by deeds done in the humility that comes from wisdom” (v. 13). How is this the lesson of chapter 2 again?",
+          "note": "Wisdom, like faith, is shown, not claimed. Knowledge that only argues and boasts is not from above."
+        },
+        {
+          "q": "What does a peacemaker sow, and what does he reap (v. 18)? What does that say about how a church should handle conflict?",
+          "note": "He sows peace and reaps the fruit of righteousness. Quarrels sown in jealousy grow disorder (v. 16); peace sown in humility grows righteousness."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where does your tongue most need a bridle: at home, at work, online (vv. 5–10)? What will you do about it?",
+          "core": true
+        }
+      ],
+      "pray": "Ask God to guard your mouth and to give you the wisdom from above. Pray for those who teach in your church.",
+      "week": "Read 4:1–17 before we meet.",
       "leader": {
-        "aim": "That the group takes the power of words seriously, admits that the tongue needs a changed heart, and asks God for the wisdom from above.",
-        "open": "Ask: what is the kindest thing anyone ever said to you?",
-        "notes": [
-          "Teachers shape what others believe; their errors spread. Parents, leaders and anyone who explains the faith to others are teachers in this sense.",
-          "Each picture shows a small thing with great power. The spark adds danger: once out, words cannot be called back.",
-          "Let people answer. Some may remember wounding words; be ready to pray. Words can also heal ({Proverbs 12:18}).",
-          "Speech shows the heart. That is why the cure is a new heart and God's wisdom, not only better habits ({Luke 6:45}).",
-          "Pure, peace-loving, gentle, accommodating, full of mercy, impartial, sincere: it describes Jesus himself. Invite honesty rather than a quick answer.",
-          "Encourage something specific: a word of thanks, an apology, refusing to pass on gossip, a quiet answer instead of a sharp one."
-        ],
-        "close": "Read James 3:17–18 aloud together and pray for wisdom from above to guard each tongue."
+        "purpose": "That the group sees the power of the tongue for good and evil, and seeks the wisdom from above, which shows itself in humble, peaceable deeds.",
+        "firm": "Teachers will be judged more strictly (3:1). The tongue is small but powerful, and no one can tame it by his own strength (3:5–8). To curse people is to dishonor those made in God's likeness (3:9). True wisdom comes from above and shows itself in good conduct, purity, peace and mercy; bitter jealousy and selfish ambition are not from God (3:13–17).",
+        "misread": [
+          "James does not forbid teaching. He warns teachers of their greater responsibility (3:1). The church still needs teachers ({Ephesians 4:11}).",
+          "“We all stumble in many ways” (3:2) is not an excuse. It is an honest admission that leads to humility and to prayer for help."
+        ]
       }
     },
     {
       "title": "Draw Near to God",
       "ref": "James 4:1-17",
-      "scripture": "James 4:8",
-      "key_idea": "Quarrels come from desires at war within us; God opposes the proud but gives more grace to the humble, so we submit to him, draw near, and plan our lives under his will.",
-      "teaching": [
-        "“What causes conflicts and quarrels among you?” James answers: “the passions at war within you” ({James 4:1|4:1}). We want, we do not get, and we fight. Often we do not ask God at all, or we ask only to feed our pleasures ({James 4:2-3|4:2–3}). The war outside starts with a war inside.",
-        "Then a hard word: “You adulteresses!” ({James 4:4|4:4}). In the prophets Israel's unfaithfulness to God is called adultery ({Hosea 3:1}). To make friends with the world, its pride, its greed, its values, is to be unfaithful to the God who loves us. Verse 5 is one of the hardest in the letter to translate. Christians read it either as God jealously longing for the spirit he put in us, or as our own spirit's envious craving. Either way, the next line is clear: “But He gives us more grace,” for “God opposes the proud, but gives grace to the humble” ({James 4:5-6|4:5–6}; {Proverbs 3:34}).",
-        "So James calls for a turning. Submit to God; “Resist the devil, and he will flee from you.” “Draw near to God, and He will draw near to you” ({James 4:7-8|4:7–8}). Wash your hands and hearts. Grieve over sin instead of laughing it off ({James 4:9|4:9}). And the promise: “Humble yourselves before the Lord, and He will exalt you” ({James 4:10|4:10}). Humble people also stop slandering others, because there is “only one Lawgiver and Judge” ({James 4:11-12|4:11–12}).",
-        "Last, pride in planning. Some say, “Today or tomorrow we will go to this or that city … and make a profit” ({James 4:13|4:13}), as if tomorrow belonged to them. “You are a mist that appears for a little while and then vanishes” ({James 4:14|4:14}). James does not forbid plans; he says to make them humbly: “If the Lord is willing, we will live and do this or that” ({James 4:15|4:15}). And he closes with a sharp line: knowing what is right and not doing it is sin ({James 4:17|4:17})."
+      "readings": [
+        ["James 4:1-10", "Quarrels and more grace"],
+        ["James 4:11-17", "Judging and boasting"]
       ],
-      "questions": [
-        "James says quarrels come from desires at war within us. Think of a recent conflict: what did you want?",
-        "Why does James call friendship with the world “adultery”? What does that say about how God loves his people?",
-        "“He gives us more grace.” Where do you need more grace right now?",
-        "Verses 7–10 give a series of commands. Which one speaks most to you, and why?",
-        "How does saying “If the Lord is willing” change the way we plan a week, a career, a move?",
-        "Verse 17 says failing to do right is sin. Is there something good you know you should do?"
+      "recall": "Last time James described the wisdom from above. What is it first of all (3:17)?",
+      "setting": "Merchants in James's day traveled from city to city to trade, and could make a fortune in a year. The prophets called God's people an adulteress when they ran after other gods.",
+      "start": "What plans for the coming year are you most looking forward to?",
+      "look": [
+        {
+          "q": "Where do quarrels and fights come from (vv. 1–3)?",
+          "core": true,
+          "note": "From the passions at war within us. We covet and fight; we do not have because we do not ask, or because we ask with wrong motives."
+        },
+        {
+          "q": "Why does James call his readers “adulteresses” (v. 4)?",
+          "note": "Friendship with the world is hostility toward God. Like the prophets, James calls unfaithfulness to God adultery ({Hosea 3:1})."
+        },
+        {
+          "q": "List the commands in vv. 7–10. What does God promise?",
+          "core": true,
+          "note": "Submit to God, resist the devil, draw near to God, cleanse your hands, purify your hearts, grieve and mourn, humble yourselves. The devil will flee; God will draw near; he will exalt the humble."
+        },
+        {
+          "q": "What is wrong with the merchant's plans (vv. 13–16)?",
+          "chart": ["d-plans"],
+          "note": "Not the planning but the boasting: he talks as if tomorrow were his. Life is a mist. The right way to speak is, “If the Lord is willing, we will live and do this or that.”"
+        }
       ],
+      "think": [
+        {
+          "q": "“God opposes the proud, but gives grace to the humble” (v. 6). Why does James put this between the quarrels and the call to draw near?",
+          "core": true,
+          "note": "Pride starts the quarrels; grace ends them. God gives more grace than our passions demand, but the humble receive it. So the way back is to submit, repent and draw near.",
+          "teach": [
+            "James asks, “What causes conflicts and quarrels among you?” ({James 4:1|4:1}). They come from passions at war within. “Friendship with the world is hostility toward God” ({James 4:4|4:4}). “But He gives us more grace” ({James 4:6|4:6}), for “God opposes the proud, but gives grace to the humble.” “Draw near to God, and He will draw near to you” ({James 4:8|4:8}). “Humble yourselves before the Lord, and He will exalt you” ({James 4:10|4:10})."
+          ]
+        },
+        {
+          "q": "James says that whoever judges his brother judges the law (vv. 11–12). What does he mean?",
+          "note": "There is only one Lawgiver and Judge. To slander and condemn a brother is to set ourselves above God's law, in the Judge's place. This is not a ban on telling right from wrong, but on proud condemnation."
+        },
+        {
+          "q": "How does v. 17 change the way we think about sin?",
+          "note": "Sin is not only doing wrong; it is also failing to do the good we know. The letter's teaching on hearers and doers in a single line."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of your plans have been made without “If the Lord is willing” (v. 15)? How would saying it change them?",
+          "core": true
+        }
+      ],
+      "pray": "Draw near to God together. Confess pride, and ask him for the grace he gives to the humble.",
+      "week": "Read 5:1–20 before we meet.",
       "leader": {
-        "aim": "That the group traces its conflicts to the heart, humbles itself before God, draws near to him, and makes its plans under his will.",
-        "open": "Ask: what plans did you make for this year that went differently than you expected?",
-        "notes": [
-          "Be honest as leader first. Behind most quarrels is a want we feel entitled to: comfort, respect, our own way.",
-          "God is a faithful husband to his people ({Isaiah 54:5}); loving the world's ways is unfaithfulness to his love. “World” here means life organized without God, not the created world or the people in it ({John 3:16}).",
-          "God's answer to our pride is not less grace but more. The humble are those who know they need it.",
-          "Draw near, resist, cleanse, grieve, humble yourselves. The promise is that God draws near to those who draw near to him; the prodigal son's father ran to meet him ({Luke 15:20}).",
-          "James does not forbid planning; Paul made plans “if the Lord is willing” ({1 Corinthians 4:19}). The point is humility, not fear.",
-          "Sins of omission are real. Encourage people to name one thing quietly to God, and act on it."
-        ],
-        "close": "Read James 4:8 and 4:10 aloud together, then pray, each drawing near to God in a few words."
+        "purpose": "That the group traces quarrels to proud desire, draws near to God in humble repentance, and holds its plans in his hand.",
+        "firm": "Conflicts come from sinful desires within (4:1). Friendship with the world is hostility toward God (4:4). God opposes the proud and gives grace to the humble; those who submit to him and resist the devil find that God draws near (4:6–8). God alone is Lawgiver and Judge (4:12). Our lives are in his hands, and boasting about tomorrow is evil (4:14–16). Knowing the good and not doing it is sin (4:17).",
+        "misread": [
+          "“Draw near to God, and He will draw near to you” (4:8) does not mean that we begin and God only answers. God first gave us birth (1:18) and gives more grace (4:6). James is calling people who belong to God to come back to him.",
+          "Verse 5 is hard to translate. It may speak of the Spirit God made to dwell in us, or of the human spirit; of God's jealous longing for his people, or of our envious desire. Translations differ; the point of vv. 4–6 is clear: God will not share his people with the world, and he gives more grace.",
+          "James does not forbid making plans (4:13–15). He forbids planning as if God were not Lord of tomorrow. Paul spoke of his own plans the same way: ‘if the Lord is willing’ ({1 Corinthians 4:19})."
+        ]
       }
     },
     {
       "title": "Patience and Prayer",
       "ref": "James 5:1-20",
-      "scripture": "James 5:16",
-      "key_idea": "God hears the cry of the wronged and will judge the oppressor; his people wait patiently for the Lord's coming, speak truthfully, pray in every circumstance, and bring back those who wander.",
-      "teaching": [
-        "James turns to rich men who cheat their workers: “weep and wail over the misery to come upon you” ({James 5:1|5:1}). Their wealth is already rotting ({James 5:2-3|5:2–3}). The wages they held back cry out, and “The cries of the harvesters have reached the ears of the Lord of Hosts” ({James 5:4|5:4}). God sees every unpaid wage and every abuse of power. He is the defender of the poor ({Deuteronomy 24:14-15}).",
-        "So to the wronged he says: “Be patient, then, brothers, until the Lord's coming” ({James 5:7|5:7}). Like a farmer waiting for the rains, they are to “strengthen your hearts, because the Lord's coming is near” ({James 5:8|5:8}). Patience does not mean grumbling at one another ({James 5:9|5:9}). Look at the prophets, and at Job, who endured and saw “the outcome from the Lord. The Lord is full of compassion and mercy” ({James 5:10-11|5:10–11}). And speak so plainly that no oath is needed: let your yes mean yes and your no mean no ({James 5:12|5:12}; {Matthew 5:37}).",
-        "In every state of life, turn to God. Suffering? Pray. Cheerful? Sing. Sick? “call the elders of the church to pray over him and anoint him with oil in the name of the Lord” ({James 5:13-14|5:13–14}). “The prayer offered in faith will restore the one who is sick” ({James 5:15|5:15}). Confess sins to one another and pray for one another, for “The prayer of a righteous man has great power to prevail” ({James 5:16|5:16}). Elijah was “a man just like us,” and God answered his prayers for drought and rain ({James 5:17-18|5:17–18}).",
-        "James ends not with a farewell but a charge. If a brother wanders from the truth, go after him. “Whoever turns a sinner from the error of his way will save his soul from death and cover over a multitude of sins” ({James 5:19-20|5:19–20}). The letter that began with trials ends with love that will not let a brother go."
+      "readings": [
+        ["James 5:1-11", "Riches and patience"],
+        ["James 5:12-20", "Prayer"]
       ],
-      "questions": [
-        "What does verse 4 tell us about how God sees injustice at work? Where do we see this today?",
-        "The farmer waits for the rains. What makes patience so hard, and what does James give us to hold on to?",
-        "Why do you think James puts honest speech (“Yes” be yes) “above all”?",
-        "James tells the sick to call the elders to pray. Why do you think he wants the church involved, and not just a private prayer?",
-        "Elijah was “a man just like us.” How does that encourage you to pray?",
-        "Is there someone who has wandered from the faith whom you could pray for or reach out to?"
+      "recall": "Last time James told us how to speak about tomorrow. What should we say (4:15)?",
+      "setting": "In the land of Israel the early rains came in autumn and the late rains in spring; without them there was no harvest. Day laborers were paid each evening, and a family might go hungry if the wage was held back. Olive oil was used as medicine.",
+      "start": "What is something you had to wait a long time for?",
+      "look": [
+        {
+          "q": "What have the rich done wrong (vv. 1–6)?",
+          "chart": ["d-wages"],
+          "note": "They hoarded treasure, held back the workmen's wages, lived in luxury and self-indulgence, and condemned the righteous. The cries of the harvesters have reached the ears of the Lord of Hosts."
+        },
+        {
+          "q": "What does James tell believers to do until the Lord comes, and what examples does he give (vv. 7–11)?",
+          "core": true,
+          "note": "Be patient, strengthen your hearts, and do not complain about one another. The farmer waiting for the rains, the prophets, and Job, who persevered and saw “the outcome from the Lord.”"
+        },
+        {
+          "q": "What should the suffering, the cheerful and the sick each do (vv. 13–15)?",
+          "core": true,
+          "chart": ["d-prayer"],
+          "note": "The suffering should pray; the cheerful should sing praises; the sick should call the elders of the church to pray over him and anoint him with oil in the name of the Lord."
+        },
+        {
+          "q": "What does James say about Elijah, and why (vv. 17–18)?",
+          "note": "Elijah was “a man just like us.” He prayed, and it did not rain for three and a half years; he prayed again, and it rained ({1 Kings 17:1}; {1 Kings 18:42-45}). The prayer of a righteous man has great power."
+        }
       ],
+      "think": [
+        {
+          "q": "Why does James tell those who are wronged to be patient, rather than to take revenge (vv. 6–9)?",
+          "note": "Because the Lord is coming and the Judge is standing at the door. Every wrong will come before him; justice is his. Patience is not weakness but trust."
+        },
+        {
+          "q": "What does James teach about prayer for the sick and the confession of sins (vv. 14–16)?",
+          "core": true,
+          "note": "The elders pray and anoint in the Lord's name; the prayer offered in faith will restore the sick, and sins are forgiven. Believers confess their sins to each other and pray for each other. Healing and forgiveness both come from the Lord, who hears prayer. Christians practice this in different ways; the leader's page sets them out.",
+          "teach": [
+            "James writes, “Be patient, then, brothers, until the Lord's coming” ({James 5:7|5:7}), as the farmer waits for the rains. “The Lord is full of compassion and mercy” ({James 5:11|5:11}). “Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord” ({James 5:14|5:14}). “Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous man has great power to prevail” ({James 5:16|5:16})."
+          ]
+        },
+        {
+          "q": "James ends with a brother who wanders from the truth (vv. 19–20). Why might he end there?",
+          "note": "The whole letter has called wanderers back: from double-mindedness, favoritism, dead faith, an untamed tongue, pride and riches. He ends by giving his readers the same work: to bring a brother back, and so save a soul from death."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who will you pray for this week, and who has wandered whom you might go after (vv. 16, 19–20)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the sick and the suffering you know. Confess your sins to God, and pray for one another.",
+      "week": "The study is finished. This week, read the whole letter again in one sitting.",
       "leader": {
-        "aim": "That the group trusts God to judge injustice, waits patiently for Christ's return, prays in every circumstance, and cares for those who wander.",
-        "open": "Ask: what is the longest you have ever had to wait for something? How did you wait?",
-        "notes": [
-          "The rich here are not condemned for being rich but for fraud, luxury at others' expense and violence. Low wages, unpaid work and exploited workers still cry out to God. If people in the group employ others, this is for them too.",
-          "Patience rests on the Lord's coming: wrongs will be put right. The farmer's patience is active; he works and waits.",
-          "A Christian's plain word should be as good as an oath. Jesus taught the same ({Matthew 5:33-37}). Some Christians take this as forbidding all oaths; most read it as forbidding casual or evasive swearing, and allow solemn oaths in court.",
-          "Christians differ on the anointing in verses 14–15: Roman Catholic and Orthodox churches see a sacrament for the sick; many Protestants see a prayer of faith with oil as a sign or as medicine. All agree that the sick should call on the church and that God hears its prayer; healing is in his hands.",
-          "Elijah's prayers were powerful because God is faithful, not because Elijah was special ({1 Kings 17:1}; {1 Kings 18:41-45}).",
-          "Encourage prayer by name, and wisdom in approach: gentleness, patience, love ({Galatians 6:1})."
-        ],
-        "close": "Read James 5:16 aloud together, then pray for one another, including anyone who is sick or has wandered."
+        "purpose": "That the group waits patiently for the Lord's coming, trusts God's justice, and prays in faith for one another, for the sick and for those who wander.",
+        "firm": "God sees injustice, and the cries of the oppressed reach him (5:4). The Lord is coming, and the Judge is at the door; believers wait for him with patience (5:7–9). The Lord is full of compassion and mercy (5:11). Christians should pray in every condition (5:13). The sick should call the elders to pray over them and anoint them in the Lord's name; the Lord raises them up, and forgives (5:14–15). Believers confess their sins to one another and pray for one another, and the prayer of a righteous person is powerful (5:16). To turn a sinner back saves a soul from death (5:20).",
+        "misread": [
+          "Christians practice 5:14–15 in different ways. Catholics and the Orthodox see here a sacrament, the Anointing of the Sick or Holy Unction, given by priests (the Greek word for elders is presbyteroi) for the healing of body and soul and the forgiveness of sins; Catholic practice gives it to the seriously ill and the dying. Most Protestants pray over the sick, and many anoint with oil, as an act of obedience and faith rather than a sacrament. All agree that the Lord heals and forgives, and that the elders of the church should be called to pray.",
+          "Confession (5:16) is also practiced in different ways. Catholics and the Orthodox confess their sins to a priest in the sacrament of confession; Protestants confess to God, and many also to one another or to a pastor. All hold that it is God who forgives, and that his people should confess their sins.",
+          "James does not promise that every sick person prayed for will be healed in this life; Paul left Trophimus sick ({2 Timothy 4:20}). “The Lord will raise him up” (5:15) comes true in healing now, and finally in the resurrection.",
+          "“Do not swear” (5:12), like {Matthew 5:34-37}, forbids oaths used to prop up careless or false words. Most Christians hold that a solemn oath in court is not forbidden; some, such as Quakers and Mennonites, refuse all oaths. All agree that a Christian's plain yes and no must be true."
+        ]
       }
     }
   ]

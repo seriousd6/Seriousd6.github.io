@@ -1,6 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: James in the new shape, at its own address. /study-guides/james/ "Faith That Works", seven sessions of
+> 9–20 verses, one to a page (chapter 2 is now two meetings: favoritism, then faith and deeds), with a map of the Dispersion and a
+> chart of hearers and doers. N - theology read the doctrine; their changes are in. Old one-page links (#s-1 … #s-6) go to the
+> matching new session: a guide rebuilt at its old address may name "old_sessions".)
 > 2026-12-21 (Step 6b: Genesis in the new shape, two parts. /study-guides/genesis-1-11/ "In the Beginning", seven sessions from
 > creation to the call of Abram, with maps of the rivers of Eden, the mountains of Ararat and the road from Ur to Canaan, and a
 > chart of sin and grace. /study-guides/genesis-12-50/ "The God of Promise", ten sessions from Melchizedek to Joseph's last words,

@@ -76,4 +76,12 @@ const desc = `${g.title}: a ${g.sessions.length}-session group Bible study, one 
   </div>
 </main>
 <GuideScript slug={g.slug} />
+{g.old_sessions && (
+  // A guide rebuilt at its old address (james) keeps the old one-page links working: #s-3 goes to the new session
+  // that holds old session 3's passage.
+  <script is:inline define:vars={{ to: g.old_sessions }}>
+    var m = /^#s-(\d+)$/.exec(location.hash);
+    if (m && to[m[1]]) location.replace(to[m[1]] + '/');
+  </script>
+)}
 </Base>
