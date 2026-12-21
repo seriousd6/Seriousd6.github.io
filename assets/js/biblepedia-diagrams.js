@@ -266,8 +266,10 @@ function _planSvg(d, slug) {
   var by = {};
   d.shapes.forEach(function (x) { by[x.k] = x; });
   var out = [];
-  out.push('<text class="bp-dg-compass" x="' + M + '" y="18">N ↑</text>');
-  out.push('<text class="bp-dg-compass" x="' + (W - M) + '" y="18" text-anchor="end">' + _e(d.east || 'East: the gate →') + '</text>');
+  if (d.compass !== false) {                       // a front view (the high priest's garments) has none
+    out.push('<text class="bp-dg-compass" x="' + M + '" y="18">N ↑</text>');
+    out.push('<text class="bp-dg-compass" x="' + (W - M) + '" y="18" text-anchor="end">' + _e(d.east || 'East: the gate →') + '</text>');
+  }
   (d.texts || []).forEach(function (t) {             // headings set on the plan, e.g. the four camps
     out.push('<text class="bp-dg-plan-text" x="' + (M + t.x * S) + '" y="' + (TOPM + t.y * S) + '">' + _e(t.t) + '</text>');
   });
@@ -277,7 +279,7 @@ function _planSvg(d, slug) {
       'M' + f0.X(ins.x + ins.w) + ' ' + f0.Y(ins.y + ins.h) + 'L' + f1.X(ins.x + ins.w) + ' ' + f1.Y(ins.y) + '"/>');
     out.push('<text class="bp-dg-compass" x="' + f1.X(ins.x) + '" y="' + (f1.Y(ins.y) - 8) + '">' + _e(ins.label || '') + '</text>');
   }
-  var paint = ['court', 'band', 'room', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil'];
+  var paint = ['court', 'band', 'room', 'poly', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil', 'step'];
   frames.forEach(function (F) {
     var ks = F.keys.filter(function (k) { return by[k]; }).sort(function (a, b) {
       var za = by[a].z != null ? by[a].z : paint.indexOf(by[a].shape), zb = by[b].z != null ? by[b].z : paint.indexOf(by[b].shape);
@@ -285,14 +287,19 @@ function _planSvg(d, slug) {
     });
     ks.forEach(function (k) {
       var x = by[k], g = '', X = F.X, Y = F.Y, s = F.s;
-      if (x.shape === 'court') {
+      var fill = x.fill ? ' style="fill:' + _e(x.fill) + '"' : '';   // a colour of its own, e.g. each stone of the breastpiece
+      if (x.shape === 'step') {                  // a numbered stop on a route, the same size at any scale
+        g = '<g class="bp-dg-num"><circle cx="' + X(x.x) + '" cy="' + Y(x.y) + '" r="11"/><text x="' + X(x.x) + '" y="' + (Y(x.y) + 4) + '">' + (num[k] || '') + '</text></g>';
+      } else if (x.shape === 'poly') {           // any outline: pts [[x, y], ...]
+        g = '<path' + fill + ' d="M' + x.pts.map(function (p) { return X(p[0]) + ' ' + Y(p[1]); }).join('L') + 'Z"/>';
+      } else if (x.shape === 'court') {
         var gate = by.gate;
         g = '<path d="M' + X(x.x + x.w) + ' ' + Y(gate ? gate.y : x.y) + 'V' + Y(x.y) + 'H' + X(x.x) + 'V' + Y(x.y + x.h) + 'H' + X(x.x + x.w) +
             'V' + Y(gate ? gate.y + gate.h : x.y + x.h) + '"/>' +
             '<rect class="bp-dg-hit" x="' + X(x.x) + '" y="' + Y(x.y) + '" width="' + (x.w * s) + '" height="' + (4 * s) + '"/>' +
             '<text class="bp-dg-room-label is-start" x="' + (X(x.x) + 8) + '" y="' + (Y(x.y) + 18) + '">' + _e(x.label) + '</text>';
       } else if (x.shape === 'circle') {
-        g = '<circle cx="' + X(x.x) + '" cy="' + Y(x.y) + '" r="' + x.r * s + '"/>';
+        g = '<circle' + fill + ' cx="' + X(x.x) + '" cy="' + Y(x.y) + '" r="' + x.r * s + '"/>';
       } else if (x.shape === 'lamp') {
         var cx = X(x.x), cy = Y(x.y), r = x.r * s;
         g = '<path d="M' + cx + ' ' + (cy - r) + 'V' + (cy + r) +
@@ -306,7 +313,7 @@ function _planSvg(d, slug) {
             'H' + X(x.x + t) + 'V' + Y(x.y + t) + 'H' + X(x.x + x.w) + 'Z"/>';
       } else if (x.shape === 'many') {           // a set of like things: squares (size) or dots (dot)
         g = x.pts.map(function (p) {
-          return x.dot ? '<circle cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="' + Math.max(x.dot * s, 2.5) + '"/>'
+          return x.dot ? '<circle' + fill + ' cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="' + Math.max(x.dot * s, 2.5) + '"/>'
                        : '<rect x="' + X(p[0] - x.size / 2) + '" y="' + Y(p[1] - x.size / 2) + '" width="' + Math.max(x.size * s, 3) + '" height="' + Math.max(x.size * s, 3) + '"/>';
         }).join('');
       } else if (x.shape === 'wings') {          // two cherubim, their wings spanning the room
@@ -316,7 +323,7 @@ function _planSvg(d, slug) {
         g = '<line x1="' + X(x.x) + '" x2="' + X(x.x) + '" y1="' + Y(x.y) + '" y2="' + Y(x.y + x.h) + '"/>' +
             '<rect class="bp-dg-hit" x="' + (X(x.x) - 6) + '" y="' + Y(x.y) + '" width="12" height="' + (x.h * s) + '"/>';
       } else {
-        g = '<rect x="' + X(x.x) + '" y="' + Y(x.y) + '" width="' + Math.max(x.w * s, 3) + '" height="' + (x.h * s) + '"/>';
+        g = '<rect' + fill + ' x="' + X(x.x) + '" y="' + Y(x.y) + '" width="' + Math.max(x.w * s, 3) + '" height="' + (x.h * s) + '"' + (x.rx ? ' rx="' + x.rx * s + '"' : '') + '/>';
       }
       // names: on the whole plan only for parts not drawn again in the enlargement
       var named = x.label_at && (F.big || !ins || ins.keys.indexOf(k) < 0);
@@ -1228,8 +1235,12 @@ function _moneyLadder(d, slug) {
 function _ringSvg(d, slug) {
   var N = d.ring.length, R1 = 112, R2 = 168, RL = 182, C = 200, W = 400, out = [];
   var P = function (r, t) { return [C + r * Math.sin(t), C - r * Math.cos(t)]; };
+  // item 1 centred at d.start degrees clockwise from the top (default 0); d.ccw runs the rest anticlockwise
+  var T0 = (d.start || 0) * Math.PI / 180, dir = d.ccw ? -1 : 1;
+  if (d.compass) out.push('<text class="bp-dg-compass" x="-120" y="4">' + _e(d.compass) + '</text>');
   d.ring.forEach(function (it, i) {
-    var t0 = ((i - 0.5) / N) * 2 * Math.PI, t1 = ((i + 0.5) / N) * 2 * Math.PI, tm = (t0 + t1) / 2;   // item 1 centred at the top
+    var ta = T0 + dir * ((i - 0.5) / N) * 2 * Math.PI, tb = T0 + dir * ((i + 0.5) / N) * 2 * Math.PI;
+    var t0 = Math.min(ta, tb), t1 = Math.max(ta, tb), tm = (t0 + t1) / 2;
     var a = P(R2, t0), b = P(R2, t1), c = P(R1, t1), e = P(R1, t0), big = 0;
     var seg = '<path class="bp-dg-ring-seg' + (it.mark ? ' is-mark' : '') + '" d="M' + a + 'A' + R2 + ' ' + R2 + ' 0 ' + big + ' 1 ' + b + 'L' + c +
       'A' + R1 + ' ' + R1 + ' 0 ' + big + ' 0 ' + e + 'Z"/>';
