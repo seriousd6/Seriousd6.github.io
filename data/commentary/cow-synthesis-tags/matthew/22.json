@@ -860,68 +860,96 @@
   }
  },
  "21": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Chrysostom",
-   "Hilary",
-   "Origen"
-  ],
   "range": "21-22",
   "pericope_label": "Render unto Caesar the things which are Caesar&rsquo;s, and unto God the things that are God&rsquo;s",
+  "voices": [
+   "Adam Clarke",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Jerome",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Hilary",
+   "Chrysostom",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Origen"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin draws a clear distinction between spiritual and civil government against those who thought they could not be God&rsquo;s people while under any human yoke, and generalises the outcome into God&rsquo;s habit of driving his enemies back with disgrace; Gill identifies the likely coin and its rabbinic name."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson notes the verb means give back; Barnes offers the temple due and the whole self as alternative senses of God&rsquo;s claim, and observes that a verdict apparently for the Herodians confounded both parties; Ellicott grants the affirmative but says the second clause raises the matter into another region, and fixes the limit of secular obedience at the rights of conscience."
+    "summary": "Ellicott: obedience to the State as God's ordinance up to the limit of conscience, and God's due both temple offerings and the whole life; Robertson: give back; Barnes: temple tribute or the whole heart."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the coin proves subjection; a clear distinction of civil and spiritual government leaving conscience free. Gill: the rabbinic rule of current coin; tribute with no prejudice to God's honour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sets out the argument as a chain drawn from the questioners&rsquo; own admission, reads the answer as a settlement of the two jurisdictions grounded in the two images, and totals the outcome as satisfying Caesar, glorifying God and edifying the people; Wesley addresses each party in the room by name and takes the current coin of any nation as showing who governs it."
+    "summary": "Clarke: honour, obedience, tribute to Caesar; God's image on the soul; Wesley: the coin shows the governor, and both parties rebuked."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: give back what Caesar's coin represents; Christ did not dispute the emperor's title."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary: those who use Caesar's protection owe his due, and body, soul and will are God's coin; Jerome: Christ paid tribute and did the Father's will."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom limits the command to things in no way opposed to religion, since anything else would be the Devil&rsquo;s tribute rather than Caesar&rsquo;s."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Hilary makes the obligation conditional on our use of Caesar&rsquo;s protection, and defines God&rsquo;s due as body, soul and will."
+    "summary": "Chrysostom: only what does not oppose religion is Caesar's; the rest is the devil's tribute."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen reads the saying morally, as a rule of proportion between the body&rsquo;s necessaries and the soul&rsquo;s virtue, identifies the Pharisees and Herodians with the two excesses, offers a second sense in which Caesar is the prince of this world, and draws a lesson on answering tempters with caution."
+    "summary": "Origen: necessaries to the body as Caesar's tribute, what leads to virtue to God."
    }
   ],
   "debates": [
-   "How far the command to render to Caesar extends: Ellicott stops it at the rights of conscience, Chrysostom calls anything beyond that the Devil&rsquo;s tribute, and Hilary makes the obligation depend on whether one is using Caesar&rsquo;s protection at all."
+   {
+    "question": "What are 'the things that are God's'?",
+    "sides": [
+     {
+      "position": "The temple tribute and offerings, not cancelled by paying Caesar",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The soul, body and will bearing God's image, the whole life",
+      "holders": [
+       "Clarke",
+       "Hilary",
+       "Barnes",
+       "Ellicott",
+       "Origen"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Origen alone declines the political sense entirely, turning the two claims into a rule of moderation between body and soul, with the Pharisees and Herodians standing for the opposite excesses."
-  ],
+  "outliers": [],
   "themes": [
-   "the two jurisdictions",
-   "image and ownership",
-   "liberty of conscience",
-   "both parties confounded"
+   "tribute to Caesar",
+   "Caesar's image",
+   "God's image in man",
+   "the limits of civil authority",
+   "conscience",
+   "the questioners silenced"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -939,8 +967,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -1555,62 +1583,103 @@
   }
  },
  "37": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Pseudo-Chrysostom",
-   "John Chrysostom",
-   "Gloss",
-   "Augustine"
-  ],
   "range": "37",
   "pericope_label": "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Henry",
+   "Pseudo-Chrysostom",
+   "Albert Barnes",
+   "Augustine",
+   "Gloss",
+   "Origen",
+   "Adam Clarke"
+  ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin finds in the preface two supports for the law&rsquo;s authority, the certainty that we worship the actual Creator and the gentleness of a God who adopts us freely; Gill observes that the answer was given at once, and given though the design behind the question was known."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes traces the prefixed creed of Israel to the dependence of obedience on a right knowledge of God, and expounds heart, soul and mind as affection, life and intellect; Ellicott notes that the answer comes from the chapter used against the Tempter and had already been given by a lawyer, and concedes that the Pharisees had grasped this truth intellectually even while failing to live it."
+    "summary": "Ellicott: the creed of Israel as foundation, the same chapter as the answers to the Tempter, truth held even by Pharisees; Barnes: the fountain of all commands, soul as life and mind as intellect."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: God requires love because only willing worship pleases him; the law shows what we ought, not what we can, do. Gill: all the powers of the soul; fallen man unable without grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: love God as ours by covenant, with a sincere, intense, superlative love."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke canvasses four derivations of the Greek word for love and defines it as a sovereign preference concentrating all thought and desire on one object, then expounds each clause at length, including the strength that Mark adds, from loving nothing in comparison of God to banishing every useless thought."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Pseudo-Chrysostom presses that the word is love and not fear, fear belonging to slaves and love to sons, so that a man who serves in fear escapes punishment without gaining the reward of righteousness; John Chrysostom reads the choice of question as a diagnosis of men who asked about love because they had none."
+    "summary": "Clarke: love as a sovereign preference; loving nothing in comparison with God, ready to give up life for him."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine makes the heart our whole thought, the soul our whole life and the mind our whole understanding, so that no part of life is left unfilled of God; Gloss assigns the three quite differently, to understanding, will and memory."
+    "summary": "Augustine: thoughts, life and understanding all given to God; the Gloss: understanding, will and memory."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: love, not fear, for fear belongs to slaves and love to sons."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: the soul as readiness to lay down life for God."
    }
   ],
   "debates": [
-   "How the three clauses divide the person: Barnes and Clarke take heart, soul and mind for affection, life and intellect, Augustine for thought, life and understanding, and Gloss for understanding, will and memory."
+   {
+    "question": "How are heart, soul and mind distinguished?",
+    "sides": [
+     {
+      "position": "Together, all the powers of the soul",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Matthew Henry (some)"
+      ]
+     },
+     {
+      "position": "Thoughts, life and understanding",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Understanding, will and memory",
+      "holders": [
+       "Gloss"
+      ]
+     },
+     {
+      "position": "Affections, life and intellect",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone credits the Pharisees with holding this truth rightly, and states plainly that Christ was willing to identify his teaching with theirs where they had it right."
-  ],
+  "outliers": [],
   "themes": [
-   "the creed before the commandment",
-   "loving God with the whole person",
-   "love above fear",
-   "faculties of the soul"
+   "the great commandment",
+   "love to God",
+   "heart, soul and mind",
+   "the Shema",
+   "love not fear",
+   "grace and the law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1628,8 +1697,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },

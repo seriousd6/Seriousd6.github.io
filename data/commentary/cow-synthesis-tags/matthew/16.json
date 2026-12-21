@@ -1057,53 +1057,101 @@
   },
   "16": {
     "voices": [
-      "Albert Barnes",
-      "John Wesley",
-      "John Gill",
+      "Chrysostom",
+      "Cyril of Jerusalem",
       "Charles Ellicott",
-      "Adam Clarke",
+      "John Gill",
+      "John Wesley",
+      "Matthew Henry",
       "A.T. Robertson",
       "John Calvin",
+      "Adam Clarke",
+      "Marvin Vincent",
+      "Jamieson, Fausset and Brown",
+      "Hilary",
+      "Raban",
+      "Jerome",
       "Origen"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
+        "school": "reformed",
         "prevalence": "several",
-        "summary": "Barnes has Peter expressing the views of the apostles with characteristic forwardness;; Ellicott combines the two: the confession was made partly as the representative of the others and partly, as the promise which follows implies, out of the…; Robertson counts the four Greek articles, calls it…"
+        "summary": "Calvin: the short confession embraces the whole of salvation, Christ's kingdom and priesthood, and the true Godhead dwelling in his flesh; Gill: the Son by nature, equal with the Father."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott, Robertson, Vincent and JFB note the emphatic articles, the echo of John 6:69, and the Son of the living God in an incommunicable sense, confessed in adoration."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley says he was generally the most forward to speak; Clarke calls every word of it emphatic, a most concise and yet comprehensive confession: the title Christ points out the office, the Son designates the person…"
+        "summary": "Clarke: Christ shows the office, Son the person; the living God is the source of life; Wesley: Peter the most forward to speak."
       },
       {
-        "school": "reformed",
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Peter spoke for his brethren, and they believed Jesus more than man."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: Peter answers as mouth of the apostles and confesses a singular sonship, one substance with the Father and worshipped with him."
+      },
+      {
+        "school": "latin-fathers",
         "prevalence": "several",
-        "summary": "Gill allows either account, that he spoke of his own accord and for himself, being a warm and zealous man who dearly loved Christ and was…; Calvin measures the confession by what it contains: short as it is, it embraces the whole of our salvation, since the designation takes in both an…"
+        "summary": "Hilary: God the Son, eternal, took a body and was made man; Raban: the Lord shows his lowliness, the disciple his deity; Jerome: the living God against dead idols."
       },
       {
         "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen turns the confession into a condition. If we say what Peter said as Peter said it — not by flesh and blood revealing it to…"
+        "prevalence": "several",
+        "summary": "Origen links 'living' to the Son who is the life and makes every revealed confessor a Peter; Cyril of Jerusalem calls Peter chief herald, enlightened by the Father."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "In what capacity did Peter answer?",
+        "sides": [
+          {
+            "position": "As mouth and leader of the apostles",
+            "holders": [
+              "Chrysostom",
+              "Cyril of Jerusalem"
+            ]
+          },
+          {
+            "position": "Partly for the others, partly from his own fervour",
+            "holders": [
+              "Ellicott",
+              "Gill",
+              "Henry",
+              "Wesley"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [
       {
         "voice": "Origen",
-        "note": "Distinguishes believing from knowing; the apostles ascend by stages to the revealed knowledge of the divine Son."
+        "note": "Applies the confession and the name Peter to every believer to whom the Father reveals Christ."
       }
     ],
     "themes": [
-      "the great confession",
+      "Peter's confession",
+      "Thou art the Christ",
       "Son of the living God",
-      "deity of Christ"
+      "deity of Christ",
+      "one substance with the Father",
+      "office and person",
+      "the living God against idols"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1122,7 +1170,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.35
+        "expansion": 0.29
       }
     }
   },
@@ -1333,78 +1381,126 @@
   },
   "19": {
     "voices": [
-      "Albert Barnes",
-      "A.T. Robertson",
       "Charles Ellicott",
-      "John Lightfoot",
-      "John Wesley",
+      "Albert Barnes",
+      "Matthew Poole",
+      "C.I. Scofield",
+      "A.T. Robertson",
+      "Chrysostom",
+      "Jamieson, Fausset and Brown",
       "Adam Clarke",
+      "John Wesley",
+      "Marvin Vincent",
+      "John Lightfoot",
       "John Calvin",
-      "Origen"
+      "John Gill",
+      "Raban",
+      "Jerome",
+      "Origen",
+      "Gloss",
+      "Cyril of Jerusalem",
+      "Matthew Henry"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Lightfoot, Barnes, Robertson, Vincent and Ellicott read binding and loosing as the rabbinic forbidding and permitting, and the keys as Peter's first opening of the door of faith; Robertson and Vincent make him first among equals."
+      },
+      {
+        "school": "reformed",
         "prevalence": "several",
-        "summary": "Barnes starts from the object itself. A key opens a door, and whoever holds one has power of access and a general charge over a house…; Robertson sees a building again, unlocked from outside, and asks whether kingdom here means what church meant a verse earlier;; Ellicott finds two distinct…"
+        "summary": "Calvin: the keys are the ministry of the word, and loosing points to forgiveness of sins declared by the gospel; Gill: the keys open the gospel, and binding is declaring things lawful or unlawful."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley enters the standing qualification: not to him alone, since the keys were equally given to all the apostles at the same time, but to him…; Clarke adds a rabbinic parallel. He understands this kingdom as Christ’s true Church, and the keys as power to admit into that house or keep an…"
+        "summary": "Wesley: the keys of doctrine and discipline given first to Peter, though to all; Clarke: the rabbinic idiom, and the priest who pronounces the leper clean or unclean."
       },
       {
-        "school": "reformed",
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole sets out the readings and inclines to the apostles' settling of the church's rules; Henry, citing Ambrose, says all priests received the keys in Peter; Scofield ties the keys to Pentecost and Cornelius."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "minority",
+        "summary": "Raban: to bind and loose is to judge men unworthy or worthy of forgiveness, and Peter received a supremacy of judicial power; the Gloss: Peter head of the apostles for unity; Jerome: the priest discerns, as with the leper."
+      },
+      {
+        "school": "eastern-antiochene",
         "prevalence": "single",
-        "summary": "Calvin treats the sentence as introducing a new subject, public office, which he dignifies twice over: ministers are porters, so to speak, carrying what unlocks heaven…"
+        "summary": "Chrysostom: what is promised, to forgive sins and make the church immoveable, belongs to God alone."
       },
       {
         "school": "eastern-alexandrian",
-        "prevalence": "single",
-        "summary": "Origen binds this gift to the preceding promise, for whoever stands fortified so that Hades cannot prevail against him is the man fit to receive from…"
+        "prevalence": "several",
+        "summary": "Origen: spoken to every Peter, and binding avails only for one not bound by his own sins; Cyril of Jerusalem: Peter's keys as the apostles' honour."
       }
     ],
     "debates": [
       {
-        "question": "Do the keys and binding/loosing establish a unique Petrine (papal) authority?",
+        "question": "What are binding and loosing?",
         "sides": [
           {
-            "position": "No — given to Peter first as spokesman, but common to all the apostles and untransmissible",
+            "position": "Declaring what is forbidden or permitted, in the rabbinic idiom",
             "holders": [
-              "Calvin",
-              "Ellicott",
+              "Lightfoot",
+              "Clarke",
+              "Gill",
               "Barnes",
               "Robertson",
-              "Wesley",
-              "Origen"
+              "Vincent",
+              "Ellicott",
+              "Poole"
             ]
           },
           {
-            "position": "Yes — Peter's singular receipt marks his supremacy",
+            "position": "Judging sinners worthy or unworthy of forgiveness, or remitting sins",
             "holders": [
-              "the medieval Latin stream",
-              "Cyril of Jerusalem"
+              "Raban",
+              "Calvin (through the gospel)",
+              "Chrysostom",
+              "Jerome (as the priest discerns)",
+              "some reported by Poole"
+            ]
+          },
+          {
+            "position": "Acts of discipline and church government",
+            "holders": [
+              "Wesley",
+              "Matthew Henry"
             ]
           }
         ]
       },
       {
-        "question": "What is 'binding and loosing'?",
+        "question": "Does the promise give Peter a primacy passed to successors?",
         "sides": [
           {
-            "position": "A teacher's forbidding/permitting (rabbinic), concerning things",
+            "position": "Peter received a special supremacy and headship for the church's unity",
             "holders": [
-              "Lightfoot",
-              "Barnes",
-              "Ellicott",
-              "Robertson",
-              "Clarke"
+              "Raban",
+              "Gloss"
             ]
           },
           {
-            "position": "Tends toward the priestly power to remit sins",
+            "position": "Peter first among equals; the power shared by all, with no succession",
             "holders": [
-              "the medieval reading (rejected by Robertson)"
+              "Robertson",
+              "Vincent",
+              "Poole",
+              "Gill",
+              "Scofield",
+              "Ellicott",
+              "JFB",
+              "Barnes"
+            ]
+          },
+          {
+            "position": "Spoken to every confessor of Christ",
+            "holders": [
+              "Origen"
             ]
           }
         ]
@@ -1413,19 +1509,21 @@
     "outliers": [
       {
         "voice": "Origen",
-        "note": "Universalises the keys to every believer, each virtue being its own key and gate."
+        "note": "Reads the keys as virtues, each opening its own gate, given to every Peter who confesses Christ."
       }
     ],
     "themes": [
-      "keys of the kingdom",
+      "the keys",
       "binding and loosing",
-      "Petrine supremacy debate",
-      "scribe not priest"
+      "forgiveness of sins",
+      "the door of faith",
+      "primacy of Peter",
+      "church discipline"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1444,7 +1542,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.08
+        "expansion": 0.06
       }
     }
   },
@@ -1775,62 +1873,71 @@
   "24": {
     "voices": [
       "Chrysostom",
-      "John Gill",
-      "Charles Ellicott",
       "John Calvin",
       "A.T. Robertson",
-      "Gregory",
-      "Albert Barnes",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "Charles Ellicott",
       "John Wesley",
-      "Adam Clarke",
+      "Matthew Henry",
       "Origen",
-      "Hilary",
-      "Jerome"
+      "Adam Clarke",
+      "Albert Barnes",
+      "John Gill",
+      "Gregory",
+      "Jerome",
+      "Hilary"
     ],
     "schools": [
       {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom paraphrases, and my word to you is that hindering me is not merely hurtful: it will be impossible for you to be saved unless you…"
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott: deny the whole self, or deny the Lord as Peter did, with Christ's self-emptying as pattern; Robertson: the aorist and present, Peter to bear his own cross; Barnes and JFB: surrender to God, a warning to all."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill explains who needed to hear it: they had all imbibed the same notion of a temporal kingdom and expected worldly riches, honour and pleasure, so…; Calvin says the same: seeing that Peter dreaded the cross and the rest were affected in the same way, Christ enters on a general discourse and…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott notes from Mark that the multitude was called along with the disciples, and from Luke’s wording that the same is implied: the teaching about the…; Robertson contrasts the tenses of the two commands, an aorist for picking up the cross at once and a present for the following, which is…"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Gregory presses the paradox in denying oneself. Unless a man departs from himself he does not draw near to him who is above him; but if…; Hilary allows a lesser form of the same thing, that we follow by taking up the cross of his passion, and if not in deed then…; Jerome turns it into a single…"
+        "summary": "Calvin: Christ sets himself as the pattern of self-denial and patience for all the godly; Gill: deny sinful and righteous self, and bear one's own cross."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley makes it a daily rule, that a man deny his own will however pleasing and do God’s however painful, and asks whether all crosses should…; Clarke numbers three principles: a sincere desire to belong to Christ, the renouncing of self-dependence, and the embracing of whatever condition God…"
+        "summary": "Wesley: none is forced, but these are the terms; daily crosses as offerings of the will; Clarke: four principles of the Christian life."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole: put off natural affection for obedience, as Christ sought the Father's will; Henry: a deliberate, cheerful choice, Christ's people volunteers."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: Peter cannot be saved unless he too is ready to die; the call compels none and is for all."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen makes belief in the cross the test rather than mere abstinence from sin: a man may seem to keep clear of sin and still not…"
+        "summary": "Origen: the licentious man denies his licentious self, and whoever denies himself confesses Christ."
+      },
+      {
+        "school": "latin-fathers",
+        "prevalence": "several",
+        "summary": "Gregory: leave what we were by sin; the cross of abstinence and of compassion; Jerome: crucified to the world; Hilary: following the passion in will."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "deny self",
-      "take up the cross",
-      "follow Christ",
-      "crucified to the world"
+      "self-denial",
+      "taking up the cross",
+      "following Christ",
+      "willing discipleship",
+      "Peter's rebuke"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1849,7 +1956,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.09
+        "expansion": 0.05
       }
     }
   },
@@ -1926,58 +2033,88 @@
   "26": {
     "voices": [
       "Chrysostom",
+      "Jamieson, Fausset and Brown",
+      "John Gill",
       "Adam Clarke",
       "Charles Ellicott",
-      "Albert Barnes",
-      "A.T. Robertson",
-      "Origen",
+      "Matthew Poole",
       "John Calvin",
+      "Marvin Vincent",
+      "A.T. Robertson",
+      "Albert Barnes",
+      "Origen",
       "Gregory"
     ],
     "schools": [
       {
-        "school": "eastern-antiochene",
-        "prevalence": "single",
-        "summary": "Chrysostom explains why a question about profit should follow a paradox about losing"
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott would keep 'life' in both verses and argue to the higher life; Robertson and Vincent: forfeit, as a fine, and no exchange possible; JFB and Barnes: the priceless soul, and the loss in hell beyond redemption."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin: soul in the strictest sense, made for immortality in heaven; Gill: everlasting misery, and no ransom short of Christ's blood."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke protests at the English rendering. On what authority many have translated the same word as life in the previous verse and soul in this one…"
+        "summary": "Clarke: the word means life in both places; applied to the soul, salvation is difficult, necessary and important."
       },
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott agrees that the English introduces an apparent antithesis of language in place of the identity of the original, and would keep life in both places; Barnes keeps the stronger sense and spells it out: gaining the whole world means possessing it as our own, with all its riches, honours and…"
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole sets out the 'life' reading but prefers 'soul', the immortal part and the eternal state."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: no second soul to give, as diadems cannot cure an incurable body."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen considers the obvious candidate and rejects it: at first sight the ransom might be supposed to lie in a man’s substance, that he should give…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin says the word is used here in the strictest sense, and reads the question as a reminder that man was not created merely to enjoy…"
+        "summary": "Origen: no alms can ransom the life; God gave the exchange, the precious blood of Christ."
       },
       {
         "school": "latin-fathers",
         "prevalence": "single",
-        "summary": "Gregory distinguishes two periods instead, and matches the commands to them: the Church has a time of persecution and a time of peace, and where in…"
+        "summary": "Gregory: in persecution the life is laid down; in peace earthly lusts are broken."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Does psyche here mean 'life' or 'soul'?",
+        "sides": [
+          {
+            "position": "Life, in both verses, arguing to the higher life",
+            "holders": [
+              "Clarke",
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Soul, the immortal part, as the translators render",
+            "holders": [
+              "Poole",
+              "Calvin"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "worth of the soul",
-      "the whole world",
-      "Tekel",
-      "exchange/ransom"
+      "gaining the world",
+      "losing the soul",
+      "no exchange for the soul",
+      "ransom by Christ's blood",
+      "everlasting loss"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1996,59 +2133,103 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.25
+        "expansion": 0.14
       }
     }
   },
   "27": {
     "voices": [
+      "John Gill",
       "Charles Ellicott",
       "John Wesley",
-      "Albert Barnes",
-      "Adam Clarke",
-      "John Gill",
+      "John Calvin",
+      "Matthew Henry",
+      "Chrysostom",
       "Origen",
-      "John Calvin"
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Albert Barnes",
+      "Adam Clarke"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott makes the verse an argument rather than an appendix: the coming of the Son of Man to execute judgment clothes the abstract statement just made…; Barnes fills in the scene: he will come in the glory of his Father, the majesty with which God is accustomed to appear, attended by angels…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley compresses the whole into a line, that there is no way to escape the righteous judgment of God; Clarke refers the sentence elsewhere, to Daniel’s vision of one like the Son of Man coming to the Ancient of Days and receiving dominion and glory…"
+        "prevalence": "majority",
+        "summary": "Ellicott: the coming to judge gives the warning an awful certainty, the angels are Christ's own, and 'work' is singular; Barnes: return to judge the world, heaven and hell; JFB: angels as his ministers."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill treats the verse as the proof of what precedes, establishing that lives may be lost by saving them and found by losing them, and pointing…; Calvin explains why the judgment is produced just here"
+        "summary": "Calvin: the judgment raises sluggish minds and assures sufferers of restoration; Gill: the proof of the paradoxes, the same glory as the Father, reward as rule not cause."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole: glory received by eternal generation, judgment committed to the Son, works from faith as rule of reward; Henry: see things now as they will appear then."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley: no escape from God's righteous judgment; Clarke refers the verse to the mediatorial kingdom after Pentecost."
+      },
+      {
+        "school": "eastern-antiochene",
+        "prevalence": "single",
+        "summary": "Chrysostom: the same glory as the Father's, therefore one substance; Peter need not fear death."
       },
       {
         "school": "eastern-alexandrian",
         "prevalence": "single",
-        "summary": "Origen sets the two comings against each other"
+        "summary": "Origen: he first came without form or beauty to bear our sins, and comes in glory to conform his disciples to it."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "What coming does the verse describe?",
+        "sides": [
+          {
+            "position": "The second coming to the last judgment",
+            "holders": [
+              "Barnes",
+              "Ellicott",
+              "Poole",
+              "Calvin",
+              "Matthew Henry",
+              "Gill"
+            ]
+          },
+          {
+            "position": "Also a coming in power on the Jewish nation",
+            "holders": [
+              "Gill (as alternative)"
+            ]
+          },
+          {
+            "position": "The mediatorial kingdom displayed after Pentecost",
+            "holders": [
+              "Clarke"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [
       {
-        "voice": "Cyril of Jerusalem",
-        "note": "Marshals apostolic texts on the Son's session at the right hand to confirm the coming Judge is the Sufferer in the Father's glory."
+        "voice": "Adam Clarke",
+        "note": "Alone in referring the verse not to the final judgment but to the kingdom set up after Pentecost."
       }
     ],
     "themes": [
-      "coming in glory",
+      "the coming of the Son of Man",
+      "glory of the Father",
+      "the last judgment",
       "reward according to works",
-      "judgment",
-      "the angels"
+      "the humble Son of man"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -2067,7 +2248,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.24
+        "expansion": 0.12
       }
     }
   },

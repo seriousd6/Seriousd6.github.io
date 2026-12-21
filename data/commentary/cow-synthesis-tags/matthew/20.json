@@ -1934,63 +1934,93 @@
  },
  "28": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "Cyril of Jerusalem",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "Chrysostom",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The ransom (lutron) as the price for captives (Exodus 21:30; Leviticus 25:50), Christ dying in the sinner's place; 'anti' carries exchange/substitution (Robertson against evasions)."
+    "prevalence": "majority",
+    "summary": "Ellicott: a price for deliverance beyond doubt, 'instead of', representative and vicarious, 'many' indefinite but received as 'for all'; Robertson: the price to free a slave, substitution; Barnes: the price for captives, accepted in place of eternal suffering."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Christ emptied himself (Philippians 2:7), his life the price of redemption, overturning merit; 'many' contrasts the one with all (Romans 5:15)."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "minority",
-    "summary": "The Cyril of Jerusalem entry cites Daniel's Son of man (Daniel 7:13)."
+    "summary": "Calvin: Christ's example of humiliation; undeserved reconciliation through his death; 'many' embraces the whole race. Gill: a substitute's ransom for as many as were ordained to life, not every individual."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: died in our stead, sufficient for all, effectual for many; Poole: a price instead of another, no further satisfaction; Scofield: Isaiah 53."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry distinguishes being ministered to as a poor man from being ministered to as a great man, sets the Gentile princes who spend others' lives against the Lord who spent his own, and reads 'many' pastorally: sufficient for all, effectual for many."
+    "summary": "Clarke: the Septuagint price of a life; one ransom instead of the many sacrifices of the law."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ gave his life even for enemies, and his descent became the ascent of all."
    }
   ],
   "debates": [
    {
-    "question": "Does 'a ransom for many' teach substitutionary atonement?",
+    "question": "Whom does 'for many' include?",
     "sides": [
      {
-      "position": "Yes — Christ died in the place of sinners (anti = exchange)",
+      "position": "Those ordained to eternal life, not every individual",
       "holders": [
-       "Barnes",
-       "Clarke",
-       "Robertson",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A large number set against the one, embracing the whole race",
+      "holders": [
        "Calvin"
+      ]
+     },
+     {
+      "position": "Indefinite, received by the apostles as 'for all'",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sufficient for all, effectual for many",
+      "holders": [
+       "Matthew Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Offers Wakefield's reading: one ransom instead of the many sacrifices of the Jewish law."
+   }
+  ],
   "themes": [
-   "ransom for many",
-   "substitutionary atonement",
-   "the servant Son of man"
+   "the Son of Man came to serve",
+   "ransom",
+   "substitution",
+   "for many",
+   "humility",
+   "redemption"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -2009,7 +2039,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.14
    }
   }
  },

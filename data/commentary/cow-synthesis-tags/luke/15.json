@@ -169,64 +169,112 @@
  },
  "7": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Wesley",
-   "John Lightfoot",
+   "John Gill",
+   "A.T. Robertson",
+   "Tertullian",
    "Cyril of Jerusalem",
-   "Tertullian"
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Gregory",
+   "Cyril",
+   "Cyril of Alexandria",
+   "Augustine"
   ],
   "range": "7",
   "pericope_label": "Joy in heaven over one sinner that repenteth, more than over ninety and nine just persons which need no repentance",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows the heaven in view to be either the church below or the angelic heaven above."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory reads the ninety-nine as angels and explains the greater joy by the penitent's fervour, yet prizes the steadfast just; Augustine reads them as the proud; Tertullian gives the joy to the Creator who owned and lost man."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Barnes strips the added word &ldquo;persons&rdquo;, allows the just ones to be angels, denies any sinless men on earth and forbids reading the numbers as a ratio; Ellicott hears an indignant protest veiled as concession against Pharisaic self-righteousness; Robertson finds no comparative in the Greek and takes the concession as argumentative, condemning the critics from their own claims; Lightfoot documents &ldquo;just persons&rdquo; as the ordinary Jewish name for the finally saved."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lets the phrase describe genuinely upright people who cannot repent of sins they never committed, instances Cornelius, and reports without rejecting the view that the ninety and nine are angels; Wesley calls the joy solemn and festal, beginning in Christ and spreading to angels and the spirits of just men."
+    "summary": "Cyril and Cyril of Alexandria take the hundred as the rational creation, mankind the lost one, the rest secure in God's hand."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem applies the verse directly to catechumens, urging a new heart so that heaven may be glad."
+    "summary": "Cyril of Jerusalem calls catechumens to a new heart so that heaven may rejoice."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Tertullian roots the joy in ownership: the seeker is the loser, the loser the owner, so the gladness is the Creator&rsquo;s."
+    "summary": "Gill reads the just as the self-righteous Pharisees and the joy as over true evangelical repentance."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the just as the outwardly blameless; Clarke also reports the angels view."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Lightfoot gives the rabbinic use of 'the just' for the saved."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Ellicott read an ironic concession against Pharisaic self-righteousness; Barnes reads angels; JFB the elder-brother class."
    }
   ],
   "debates": [
-   "Who the ninety and nine just persons are. Barnes leaves the term open to angels and denies any sinless men; Clarke defends a real class of upright people and passes on the angelic reading as worth weighing; Ellicott and Robertson deny the concession altogether and read it as irony aimed at the Pharisees."
+   {
+    "question": "Who are the ninety-nine just persons who need no repentance?",
+    "sides": [
+     {
+      "position": "The self-righteous Pharisees, taken at their own word",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Really upright, outwardly blameless people like the elder brother",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The angels who never fell",
+      "holders": [
+       "Barnes",
+       "Gregory",
+       "Cyril",
+       "Cyril of Alexandria",
+       "Clarke (as a view not to be rejected)"
+      ]
+     },
+     {
+      "position": "The proud who wish to seem alone",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke argues from a general maxim about unexpected advantages rather than from the passage, and Lightfoot digresses into rabbinic play on the two forms of a Hebrew letter."
-  ],
+  "outliers": [],
   "themes": [
-   "repentance",
    "joy in heaven",
+   "repentance",
+   "the lost sheep",
    "self-righteousness",
-   "the value of one"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the angels",
+   "God's mercy to sinners"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -244,8 +292,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -761,64 +809,65 @@
  },
  "19": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Gregory of Nyssa",
-   "Ambrose",
+   "John Gill",
+   "Bede",
+   "Albert Barnes",
+   "Basil",
    "Augustine",
-   "Chrysostom"
+   "John Wesley",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Ambrose",
+   "Chrysostom",
+   "Gregory of Nyssa",
+   "Adam Clarke"
   ],
   "range": "19-20",
   "pericope_label": "I am no more worthy to be called thy son; make me as one of thy hired servants. And he arose and came, and when he was yet a great way off his father saw him, had compassion, ran, fell on his neck and kissed him",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gill takes the renunciation to cover national adoption and argues that the resolve proved to be of grace because it was executed, in another&rsquo;s strength; Calvin argues from lesser to greater, that God will not be harsher than fathers prone to revenge, and attacks as sophistry the inference that grace waits upon a repentance men produce themselves."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson calls the disclaimer a confession of the facts and finds in the genitive absolute a father already watching; Barnes lists humility, love of home and confidence in the request, adds that the son&rsquo;s sense of his father was inadequate as every sinner&rsquo;s is, contrasts a son who came slowly with a father who ran, and locates the point of the parable here; Ellicott dresses the returning man as poor in spirit, needing more than rags of his own."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley notes the resolve was executed the moment it was made; Clarke presses the compound verb to mean he kissed him again and again."
+    "summary": "Ambrose has the father anticipate the confession and run with foreknowledge and mercy; Augustine sees Christ as the Father's arm and notes the son dropped his plea to be a servant; Bede reads the request as humble."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom reads the running as God coming to those who cannot reach him, and the kiss as given to the mouth that made the confession; Gregory of Nyssa says the meditated confession alone won the father over."
+    "summary": "Chrysostom reads the running as God coming to the weak; Basil distinguishes servile, hireling and filial obedience; Gregory of Nyssa says the meditated confession won the father."
    },
    {
-    "school": "latin-fathers",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ambrose has the father hear the heart&rsquo;s secrets and run out lest anyone stop him, foreknowledge in the running and mercy in the embrace, and prefers being a son to being a sheep; Augustine makes the neck the place where the Father lowers his own Arm, which is Christ."
+    "summary": "Calvin makes the father's welcome the main point and holds repentance to be God's gift; Gill sees grace in the resolve and preventing grace in the running."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley notes the prompt execution; Clarke the repeated kiss."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes, Ellicott and JFB read the Greek, the slow son and running father, and the Father's first step."
    }
   ],
-  "debates": [
-   "Whether the father&rsquo;s running proves that grace precedes repentance. Calvin sets the verse against opponents who argue that God shows grace only to those who first begin to seek him, granting that grief of conscience is required for pardon but denying that such repentance is a man&rsquo;s own production; Gill argues the same way from the son&rsquo;s rising, which he says was made and executed in another&rsquo;s strength."
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "unworthiness",
+   "confession",
+   "humility",
+   "the father's compassion",
+   "God takes the first step",
    "grace and repentance",
-   "the father&rsquo;s haste",
    "reconciliation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -836,8 +885,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },

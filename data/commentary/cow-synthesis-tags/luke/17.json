@@ -1062,111 +1062,136 @@
  },
  "20": {
   "voices": [
+   "Cyril",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
    "John Lightfoot",
-   "Cyril"
+   "John Wesley",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Bede"
   ],
   "range": "20-21",
   "pericope_label": "The kingdom of God is within you",
   "schools": [
    {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril, in the catena and the homilies, hears a taunt, says the time cannot be observed, and makes the kingdom within depend on the will to receive it by faith and grace."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede reads Christ reigning in the heart by faith."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Calvin reads inward renewal, its beginning only; Gill reads grace in the elect, or the King among them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "majority"
+    "summary": "Poole and Henry read no outward pomp and the kingdom among the nation; Lightfoot gives the reversed Jewish expectation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Wesley reads it both within and among; Clarke reads close watching and the kingdom publicly among them, with judgment to come."
    },
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "single"
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson insist on 'within'; Vincent and Scofield prefer 'in the midst'; Barnes and JFB weigh both."
    }
   ],
   "debates": [
    {
-    "q": "In what spirit was the question asked?",
+    "question": "Does entos mean 'within you' or 'among you'?",
     "sides": [
      {
-      "a": "In derision, taunting him with the cross before any kingdom",
-      "who": [
-       "Cyril"
+      "position": "Within: an inward, spiritual reign",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Calvin",
+       "Cyril",
+       "Bede",
+       "JFB",
+       "Gill"
       ]
      },
      {
-      "a": "In mockery, though it may have come from grossness of view; the answer is for the disciples",
-      "who": [
-       "John Calvin"
+      "position": "Among: the King and his kingdom present in their midst",
+      "holders": [
+       "Vincent",
+       "Scofield",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "a": "From two sets at once, a taunt and an impatience, both met by the reply",
-      "who": [
-       "Charles Ellicott"
+      "position": "Both senses held together",
+      "holders": [
+       "Wesley",
+       "Barnes",
+       "Henry"
       ]
      }
     ]
    },
    {
-    "q": "Does within you mean inside them or among them?",
+    "question": "What is 'observation'?",
     "sides": [
      {
-      "a": "Within: the preposition is all but decisive, and points to the life born again",
-      "who": [
-       "Charles Ellicott",
-       "A.T. Robertson"
+      "position": "Outward pomp and show",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Wesley",
+       "Calvin",
+       "Henry",
+       "Scofield"
       ]
      },
      {
-      "a": "Either: the reign of God in the heart, or the new dispensation already present",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "Both at once: in the midst of them, and in the soul of every true believer",
-      "who": [
-       "John Wesley"
+      "position": "Close or anxious watching",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Robertson",
+       "JFB"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Adam Clarke conjectures that the Pharisees supposed the Messiah kept hidden by their rulers, to be produced as Joash was by the priest"
+   {
+    "voice": "Adam Clarke",
+    "note": "Suggests, after Lightfoot, that 'within you' means the Jews themselves would be the scene of the kingdom's judgments."
+   }
   ],
   "themes": [
-   "kingdom of God",
-   "expectation",
-   "inwardness",
-   "messianic pretenders"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the kingdom of God",
+   "inward renewal",
+   "the kingdom present in Christ",
+   "false expectations of Messiah",
+   "the Spirit's joy",
+   "watching for signs"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -1184,8 +1209,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },

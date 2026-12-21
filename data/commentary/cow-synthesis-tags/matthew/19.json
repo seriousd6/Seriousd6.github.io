@@ -95,81 +95,129 @@
   }
  },
  "3": {
-  "voices": [
-   "Matthew Henry",
-   "Jerome",
-   "John Calvin",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Lightfoot",
-   "Charles Ellicott",
-   "Origen",
-   "Pseudo-Chrysostom",
-   "Chrysostom",
-   "Hilary",
-   "John Gill",
-   "John Wesley"
-  ],
   "range": "3-12",
   "pericope_label": "The Pharisees ask about divorce; Christ answers from creation and speaks of eunuchs",
+  "voices": [
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "John Gill",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Jerome",
+   "Raban",
+   "Augustine",
+   "Origen",
+   "Pseudo-Chrysostom",
+   "Hilary",
+   "Chrysostom"
+  ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces the reply in three steps, one female made for one male so that Adam had no other to take, the leaving of father and mother as a tie nearer than the filial, and the one flesh that makes a man&rsquo;s wife himself; he calls the writing of divorcement an allowance framed to restrain rather than countenance, hedged with formalities that forbade haste, and names the disciples&rsquo; recoil sullen, children throwing away what they have because denied what they want."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott: creation shows a permanent bond; only separation for lesser causes; celibacy for the kingdom's work. Vincent and Robertson: Hillel and Shammai, 'what' God joined, the ordinance never abrogated; Robertson defends the exception. Barnes and JFB: one man and one woman for life; Moses' concession civil and temporary."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reduces the argument to two heads, creation&rsquo;s order serving as law and the later toleration as a concession to an intractable nation, hears in the number itself a verdict against polygamy as Malachi had, insists the right of divorce is mutual since the husband is no more lord of his body than the wife, denies that celibacy is in itself a virtue and excuses it only as freedom for better employments, and reproaches Jerome by name for gathering pagan slanders against a divine institution; Gill agrees with Wesley that the gift of continence is given to few."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome sets the trap as a syllogism with two horns, since allowing the putting away contradicts Christ&rsquo;s own preaching of chastity while forbidding it makes him impious against Moses, and holds that fornication alone divides the flesh, remarriage being barred so long as the first partner lives; Pseudo-Chrysostom answers that wills and not bodies make or dissolve the union; Hilary assigns the three eunuchs to nature, violence and choice."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom insists the third kind of eunuch means a putting away of evil thoughts, since to cut off a limb is to undertake the work of murderers and open a door to the Manichaeans."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen asks what follows if the wife be no adulteress but a poisoner or a killer of her children, and whether the exception can really be the only one."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Barnes and Lightfoot place the dilemma in the rival schools, Shammai permitting divorce for unchastity alone and Hillel for any passing dislike; Robertson adds that the sentence says what God joined and not whom, with the yoking verb in a timeless aorist, and defends the exception Matthew alone records against McNeile, who dates it to a later practice; Lightfoot presses that hardness of heart in scripture more often names obduracy toward God than unkindness to a wife, and would render the preposition as to; Ellicott remarks that the essence of the bond is made to rest on the natural fact of union rather than on contract or ceremony, supplies the political danger of the question in Peraea, and generalises the concession to the Law&rsquo;s tolerance of polygamy and slavery."
+    "summary": "Calvin: the adulteress frees her husband; continence a special gift, celibacy not meritorious. Gill: Moses' permission a civil law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes cleave from gluing and notes that a well-glued board breaks sooner in the whole wood than at the joint, reads one flesh as including the child compounded of both, names the escape from the trap in answering from Moses rather than either school, and looks with Barnes to the Essenes behind the eunuch saying while recalling that Origen took the words on himself literally; Wesley holds the gift given to few, whom he bids receive it joyfully."
+    "summary": "Wesley: one man and one woman condemns polygamy, one flesh condemns divorce; happy the celibate who do not despise marriage. Clarke: no remarriage while the divorced lives; marriage well, celibacy for necessity better."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: adultery dissolves the bond, the innocent may remarry; the third eunuchs abstain chastely, not by mutilation. Scofield: Christ confirms Genesis."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome and Raban: fornication alone ends the tie, yet no remarriage while the first lives; Augustine: reunion after adultery, the sin remitted; Hilary: nature, violence, choice; Pseudo-Chrysostom: continence a gift not denied to seekers."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: making oneself a eunuch is a bridle on the thoughts, not cutting off members."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: chastity a gift given by God with prayer; ask and it shall be given."
    }
   ],
   "debates": [
-   "Whether hardness of heart names unkindness to a wife or obduracy toward God, Lightfoot pressing the second and rendering the preposition as to, so that Moses added divorce to their hardness as a punishment.",
-   "What the three eunuchs mean: Hilary assigns nature, violence and choice; Chrysostom insists the third is a discipline of thought and not of the body; Clarke and Barnes look to the Essenes."
+   {
+    "question": "After divorce for fornication, may the innocent party marry again?",
+    "sides": [
+     {
+      "position": "Yes: adultery dissolves the bond and frees the innocent",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Separation only; no remarriage while the other spouse lives",
+      "holders": [
+       "Jerome",
+       "Raban",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the place of chosen celibacy?",
+    "sides": [
+     {
+      "position": "A gift of God that carries a reward, better for some",
+      "holders": [
+       "Jerome",
+       "Pseudo-Chrysostom",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A special gift for service, not meritorious, and not to be vowed without the gift",
+      "holders": [
+       "Calvin",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone extends the concession into a principle, finding in it an explanation of the Law&rsquo;s tolerance of polygamy and slavery, and a warning that a nation calling itself Christian may sink low enough to need concessive legislation still.",
-   "Calvin alone reproaches Jerome by name for heaping pagan slanders on marriage."
+   {
+    "voice": "Albert Barnes",
+    "note": "With Clarke, thinks the Essenes are in view in the eunuchs for the kingdom's sake."
+   }
   ],
   "themes": [
-   "the Pharisees&rsquo; trap",
-   "Shammai and Hillel",
-   "creation as law",
-   "suffered not commanded",
-   "the exception of fornication",
-   "celibacy as gift"
+   "divorce",
+   "marriage from creation",
+   "one flesh",
+   "hardness of heart",
+   "the exception for fornication",
+   "remarriage",
+   "celibacy as a gift",
+   "eunuchs for the kingdom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-01",
+   "generated": "2026-12-20",
    "grade": "A",
    "checks": [
     "length",
@@ -188,7 +236,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.03
+    "expansion": 0.02
    }
   }
  },
