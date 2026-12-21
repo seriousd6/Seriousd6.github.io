@@ -309,73 +309,110 @@
  },
  "9": {
   "voices": [
-   "John Gill",
+   "John Calvin",
    "Matthew Henry",
    "Albert Barnes",
-   "Adam Clarke",
+   "John Gill",
+   "C.I. Scofield",
+   "Matthew Poole",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "Chrysostom",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
    "Theophylact",
    "Augustine",
-   "Bede"
+   "Chrysostom"
   ],
   "range": "9-10",
   "pericope_label": "The Pharisee and the publican go up to pray",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Chrysostom: pride is contempt of God; humility outruns righteousness joined with pride."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the Pharisee asked nothing of God and insulted the publican."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill states the aim of the parable as the exposure of arrogance, and notes the Jewish conviction that prayer offered in the temple or a synagogue was more acceptable and sooner heard than prayer in private. Calvin calls arrogance the most dangerous of diseases and so deeply fixed in the marrow of the bones that it can scarcely be extirpated, and sets the two men side by side to mark how unlike they are for all their apparent common ardour, the one approaching with a commendation pronounced on his whole life as though entitled to offer the sacrifice of praise, the other as an outcast with trembling and humble confession."
+    "summary": "Calvin and Gill: self-confidence is war with God; reconciliation by renouncing self-righteousness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry divides the fault in two, a great conceit of their own goodness which reckoned them holier than their neighbours, and a confidence before God which pleaded the merit of it, as though they had made him their debtor."
+    "prevalence": "several",
+    "summary": "Henry and Poole: three marks of self-righteousness; a broken heart is more acceptable than proud prayer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke translates the verb for despising as disdained, made nothing of, treated with sovereign contempt, and grants that these men did make the outside clean while asking what was lodged within. Wesley denies outright that the parable was spoken to hypocrites or that this Pharisee was one, since he sincerely trusted that he was righteous and told God so in a prayer that none but God heard."
+    "summary": "Wesley and Clarke: the Pharisee was sincere, not a hypocrite; the outside clean, the inside proud."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes holds that they trusted to their own works rather than to God and counted everyone else a sinner, which he makes the standing character of self-righteousness. Ellicott doubts that the hearers were Pharisees at all, since they are not so named, and thinks disciples in whom the Pharisee temper was gaining the mastery were included and had to be taught by an argument carried to absurdity; he also observes that going up is strictly accurate for a temple standing high above the city, describes the broad fringe and the phylacteries on brow and shoulder against the publican's ordinary working dress, and allows that the parable may be relating actual facts. Robertson argues from the grammar that the man stood to be seen and prayed with himself, making the whole a soliloquy and a complacent recital of his own virtues rather than fellowship with God, and reports a rabbinic prayer of the same shape thanking God that the speaker was a Jew and not a Gentile, a Pharisee and not one of the common people."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine supplies the link with what precedes, that since faith is the gift not of the proud but of the humble, a parable about humility and against pride follows at once. Bede reads the pair typically, the Pharisee standing for the Jewish people who boast of the righteousness of the law and the publican for the Gentiles who, being at a distance from God, confess their sins, so that the one went home humbled for his pride and the other was counted worthy to draw near."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact notices the order of the prayer, that the man begins with what he had not and only then names what he had. Chrysostom presses the second half, that to despise the whole race was not enough for him but he must attack the publican too, and that he would have sinned far less had he spared him, since in one word he assails the absent and wounds the man present; giving thanks, he says, is not heaping reproaches on others, and when a man returns thanks let God be all in all to him."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes: the Greek for despising; the Pharisee's ostentation."
    }
   ],
   "debates": [
-   "Whether the Pharisee was a hypocrite: Wesley denies it expressly, holding that he sincerely trusted in his own righteousness and said so in a prayer none but God heard, while Robertson argues from the grammar that the prayer was a soliloquy and a complacent recital of his own virtues rather than fellowship with God, and Clarke asks what was lodged within men who made the outside clean",
-   "Whom the parable addressed: Gill, Henry and Barnes take the hearers for Pharisees, while Ellicott notes that they are not so named and thinks disciples in whom the Pharisee temper was gaining ground were included"
+   {
+    "question": "Who was the audience?",
+    "sides": [
+     {
+      "position": "Pharisees and their disciples",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Possibly disciples in whom the Pharisee temper grew",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the Pharisee a hypocrite?",
+    "sides": [
+     {
+      "position": "No: he sincerely trusted in himself",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "He came for show, as his kind did their works to be seen",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Bede reads the two men typically, the Pharisee for the Jewish people and the publican for the Gentiles",
-   "Robertson reports a surviving rabbinic prayer of the same shape, giving thanks that the speaker was a Jew and not a Gentile, a Pharisee and not one of the common people",
-   "Ellicott reconstructs the two figures as the first hearers would have pictured them, the broad fringe and the phylacteries on brow and shoulder against ordinary working dress with no badge of the covenant"
+   {
+    "voice": "Marvin Vincent",
+    "note": "Notes that 'the rest' puts all other men into one class."
+   }
   ],
   "themes": [
-   "pride",
-   "humility",
-   "prayer",
    "self-righteousness",
-   "contempt"
+   "contempt for others",
+   "humility in prayer",
+   "the Pharisee and the publican",
+   "justification"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -393,20 +430,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
    "John Wesley"
   ],
   "range": "11-12",
@@ -415,44 +454,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill holds that standing was a praying posture and nothing amiss in itself, leaving open whether the man sought a place of eminence, a solemn attitude or simply confidence, and disposes of a rendering that would put the fast on the sabbath, since that was a feasting day on which even the poorest man was bound to three meals and fasting before noon was forbidden. Calvin locates the fault not in a boast of free will, since the thanksgiving does acknowledge God as the giver, but in trusting that God was reconciled by the merit of works; he takes the claim to amount to performing more than the law required, and allows that thanking God for one's virtues is a holy exercise, the fault lying in swelling with confidence and preferring oneself to others."
+    "summary": "Calvin and Gill: he trusts his works, not mercy; the prayer has no petition or confession."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot supplies the background of Jewish fasting, that fasts were of two kinds, of the congregation and of the single person, both chiefly on account of afflictions, the public sort answering to siege, sword, pestilence, locust and drought, the private to a man's own trouble when someone belonging to him was sick, imprisoned or lost in the wilderness."
+    "summary": "Poole: thanksgiving for restraint is lawful; works without love ground no plea."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the phrase to mean that the man stood by himself, thinking it disgraceful to appear connected with the penitent beside him, and joining him neither in person nor in petition; he renders the verb of the tithe as acquiring rather than possessing and draws the rule that a man who sets apart part of his earnings should never let it lie in his own hands lest possession breed covetousness, and recalls that a righteousness exceeding this was made the condition of entering the kingdom. Wesley puts the fasts on Monday and Thursday, reports that many gave a full tenth in tithes and a second tenth in alms, and reduces the plea to three clauses: I do no harm, I use all the means of grace, I do all the good I can."
+    "summary": "Wesley and Clarke: the Pharisee's tithes, fasts and standing apart."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reports the rendering 'stood by himself' as characteristic of a sect for ever telling men to stand by themselves but doubts the Greek will bear it, puts the fasts on the second and fifth days of the week, and notes that the surplus was made more meritorious because voluntary. Ellicott objects that a false stress has been laid on the posture, since the publican also stood and standing was the customary attitude; he puts the fasts on the third and fifth days, explains that tithe was a tax on produce so that the boast concerns the lesser tithes as well as the greater, and sets the Pharisee's self-analysis beside a Stoic emperor's thanksgivings, owning that the pagan's is framed on a higher ethical standard. Robertson supplies the measure of the excess, that the law required one fast a year while the Pharisees added two a week over two seasons, and insists that the tithe was of income and not of property."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson, Barnes, JFB: the Greek of standing, tithing and fasting; pride that compares itself with men."
    }
   ],
   "debates": [
-   "Whether 'prayed thus with himself' should be rendered 'stood by himself': Clarke adopts it and builds on it, Barnes reports it as apt to the sect but doubts the Greek allows it, while Ellicott and Gill deny that the posture proves anything, the publican having stood as well",
-   "Which days the Pharisees fasted: Barnes says the second and fifth of every week and Wesley Monday and Thursday, while Ellicott makes them the third and fifth"
+   {
+    "question": "What does 'prayed with himself' mean?",
+    "sides": [
+     {
+      "position": "He stood by himself, apart from the publican",
+      "holders": [
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "He prayed to or in himself, a self-congratulating address",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the Pharisee wrong to thank God for his goodness?",
+    "sides": [
+     {
+      "position": "No, but he trusted in the works and despised others",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "It was no true prayer, with no petition or confession",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott sets the Pharisee's self-analysis beside the thanksgivings of a Stoic emperor and owns that the pagan's, though less systematic, is framed on a higher ethical standard",
-   "Gill argues that the fast cannot have fallen on the sabbath, which was a feasting day requiring three meals even of a man maintained by alms",
-   "Clarke warns that a man who sets a portion of his earnings apart for God should never let it rest in his own hands, lest possession breed covetousness"
+   {
+    "voice": "Marvin Vincent",
+    "note": "Quotes a Jewish saying that a Rabbi should thank God he was not made a Gentile, a plebeian or a woman."
+   }
   ],
   "themes": [
-   "prayer",
-   "fasting",
-   "tithing",
-   "self-righteousness",
-   "merit"
+   "the Pharisee's prayer",
+   "thanksgiving without confession",
+   "tithes and fasting",
+   "works of supererogation",
+   "comparing oneself with others"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -470,8 +547,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -636,72 +713,115 @@
  },
  "15": {
   "voices": [
-   "John Gill",
+   "Ambrose",
+   "Cyril of Alexandria",
    "Matthew Henry",
    "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Wesley",
+   "John Gill",
+   "Marvin Vincent",
+   "Augustine",
    "Theophylact",
-   "Ambrose"
+   "Bede"
   ],
   "range": "15-17",
   "pericope_label": "The infants brought to Christ, and the child as the model",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Gill argues from the grammar that the summons went to the children themselves, since no other antecedent is possible, and infers that they cannot have been new-born babes or children at the breast but were grown enough to be called and to come; he also takes the following verse as the occasion for teaching the disciples humility and guarding them against pride and vanity."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry fits the incident to the parable just told, as a confirmation that those are accepted who humble themselves, turns it into a duty that people blessed in Christ should want their children blessed in him, and describes the children as too young to walk. Lightfoot reports the rabbinic dispute over the age at which a child becomes capable of the world to come, dated variously from birth, from the time he can speak, from conception, from circumcision and from the time he can answer Amen, and thinks it likely the apostles had taken up some such opinion."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke describes a living parallel, in which a disciple brings his child to a spiritual teacher, presses the child's head down to his feet and receives a blessing in the form of wishes for long life, learning and wealth. Wesley says flatly that those called were the people who had brought the children, and reads the saying as identifying the subjects of the Messiah's kingdom, to whom it properly belongs."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson has Christ call the children with their parents and then rebuke the disciples for their rebuke, notes that Luke's word is the old term for infants where the other Gospels have little children, marks the 'also' that the other accounts lack and the tense of the rebuking as either beginning or continuing rather than single, and insists that the child is made the model for those seeking entrance into the kingdom rather than the adult the model for the child, nothing here saying that the child is already in the kingdom without coming to Christ. Ellicott infers from the close agreement with the second Gospel through these verses that Luke had the passage from personal communication with its author. Barnes lets the passage rest on the parallels and the psalm about the weaned child."
+    "summary": "Cyril: infants still blessed by consecrated hands; simple as babes, perfect in mind."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact reads the incident as a lesson in humility taught by example, since our Lord does not turn the little ones away but receives them graciously."
+    "summary": "Theophylact, with Augustine: infants brought to the Saviour as to a physician."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose, Bede, Augustine: the disciples' zeal; the kingdom is for character, not age."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ambrose refuses to think ill of the disciples for the rebuke and offers two explanations, either a holy zeal that their Master should not be pressed by the crowds, or the mystery that they wished the Jewish people, whose kinsmen they were, to be saved first; and he states the principle behind the charitable reading, that our own interest must be given up where an injury is threatened to God."
+    "summary": "Gill (Baptist): the story says nothing of baptism; the infants were not newborn."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the covenant promise to us and our seed; children of church members belong to the kingdom."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Robertson, Vincent: Christ's blessing; the child as model, not already in without coming."
    }
   ],
   "debates": [
-   "Whom Christ called: Gill argues from the antecedent that it was the children themselves, Wesley says flatly it was those who had brought them, and Robertson takes both together",
-   "How old the children were: Gill infers from the calling that they were past the breast and able to come, while Robertson notes that Luke's word is the term for infants and Henry describes them as too young to walk"
+   {
+    "question": "Does the passage bear on infant baptism?",
+    "sides": [
+     {
+      "position": "It supports it: Christ blessed infants as capable of the kingdom, and baptism is the sign and seal",
+      "holders": [
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "No mention of baptism, and the children were not newborns",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Jesus does not say the child is in the kingdom without coming to him",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did the disciples rebuke the parents?",
+    "sides": [
+     {
+      "position": "Zeal for Christ and order; to spare him fatigue",
+      "holders": [
+       "Ambrose",
+       "Cyril of Alexandria",
+       "Henry"
+      ]
+     },
+     {
+      "position": "They thought infants incapable of the kingdom",
+      "holders": [
+       "Lightfoot",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ambrose lays down that our own interest must be given up where an injury is threatened to God",
-   "Lightfoot preserves the rabbinic dispute over when a child becomes capable of the world to come, answered variously from conception, from birth, from circumcision, from first speech and from the first Amen",
-   "Robertson insists that the child is made the model for the adult here and not the adult for the child, and that nothing in the saying places the child in the kingdom without coming to Christ",
-   "Ellicott takes the close agreement with the second Gospel in these verses as evidence that Luke had them from personal communication with its author"
+   {
+    "voice": "Ambrose",
+    "note": "Reads the disciples' rebuke as wanting the Jewish people saved first, not yet knowing the order of the call."
+   }
   ],
   "themes": [
-   "children",
-   "humility",
-   "the kingdom",
-   "blessing",
-   "discipleship"
+   "infants brought to Jesus",
+   "the touch of blessing",
+   "infant baptism",
+   "receiving the kingdom as a child",
+   "childlike humility"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -719,88 +839,141 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
    "Chrysostom",
-   "Theophylact",
    "Titus Bost",
    "Cyril",
-   "Athan",
-   "Bede"
+   "John Lightfoot",
+   "Matthew Henry",
+   "John Gill",
+   "Ambrose",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
+   "Bede",
+   "Theophylact",
+   "Matthew Poole",
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "Charles Ellicott"
   ],
   "range": "18-23",
   "pericope_label": "The rich ruler asks what he must do",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Gill fills in the man as young, a magistrate and very rich, who ran after Jesus and overtook him on the road towards Jericho; on the commandments he counts five only and not in their scriptural order, and takes the point to be that the law must be kept or satisfaction made for it before there can be any inheriting of life."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry finds the sight a blessed one, since few of the rulers had any esteem for Christ and here was one who distinguished himself from others of his rank by a concern about his soul. Lightfoot holds that the ruler acknowledged Jesus as the Messiah, since others who were not yet disciples did so, and sees no reason to deny it of a man of such evident parts."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke refers the reader to his fuller handling of the case in the first Gospel. Wesley holds that the command to sell all was meant to cure a love of the world which in this man could be cured no other way, our Saviour knowing his heart and putting him on a trial that laid it open to himself, and insists that we are not commanded to sell all but to use all to the glory of God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes contents himself with the texts of the decalogue and the parallels. Ellicott traces the account against the other two Gospels throughout, noting that the first answer agrees more closely with the second Gospel, that the omission of one clause from the commandments follows the first against the second, that keeping them from youth up and the dropping of the question what more is lacking are shared with the second, that the omission of taking up the cross follows the first again, and that the word for the man's sorrow stands half-way between merely sorrowing and lowering; he adds that the adjective for his wealth is the one used of the rich man in the earlier parable. Robertson notes that the title of ruler is peculiar to this Gospel, that the question asks by doing what he shall inherit exactly as an earlier questioner framed it, that the man seems to have supposed a single act would secure it, and reports the observation that no Jewish teacher was addressed as good; he calls the demand an amazing compliment to a man aiming at perfection and thinks the youth had real charm and was sincere."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede supplies the link with what precedes, that a ruler who had just heard only the childlike would enter the kingdom asks to be told plainly, and not in parable, by what works he might merit eternal life."
+    "summary": "Cyril of Alexandria: the Son is good as God, consubstantial; answers Arius."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Titus of Bostra paraphrases the approach generously, as saying that the questioner is learned in the older Scriptures but sees something more excellent in one who makes no earthly promises but preaches the kingdom of heaven, and reads the reply as instruction in faith first, know God first and then it will be time to ask what you ask. Chrysostom will call the man covetous, because that is the reproach Christ brings, but refuses to call him a tempter. Theophylact explains the order of the commandments by what men are most prone to, adultery because the incitement is within us and of our nature, murder because rage is a great and savage monster, and the sin against parents last because, grave as it is, it very seldom happens."
+    "summary": "Chrysostom, Titus Bost, Theophylact: the ruler covetous; the commandments easy; poverty as perfection joined to love."
    },
    {
-    "school": "eastern-alexandrian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Athanasius makes renunciation cost nothing, since the whole earth beside heaven is but a span long, so that men who gave up the lordship of it all would have resigned nothing worth naming. Cyril describes the collapse in a figure, that the ruler could not contain the new word but burst with sorrow like an old bottle."
+    "summary": "Ambrose, Bede, Augustine: 'good' as God; Christ is not excepted from the good."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: a pert question answered to mortify pride."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: no coming to heaven by works; Christ calls himself God in effect."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: to love God more than mammon; all are to use riches to his glory."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Lightfoot, Ellicott: the title 'good'; sincerity of the ruler."
    }
   ],
   "debates": [
-   "Whether the command to sell all binds others: Athanasius treats renunciation as costing nothing worth naming beside the kingdom, while Wesley insists the command was a remedy for this man's particular disease and that we are not told to sell all but to use all to the glory of God",
-   "How the ruler came: Chrysostom will grant that he was covetous, since that is the reproach Christ brings, but refuses to call him a tempter, and Lightfoot holds that he acknowledged Jesus as the Messiah"
+   {
+    "question": "What does 'none is good save God' show?",
+    "sides": [
+     {
+      "position": "Christ is declaring his own divinity, not denying it",
+      "holders": [
+       "Ambrose",
+       "Cyril of Alexandria",
+       "Henry",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'sell all' for everyone?",
+    "sides": [
+     {
+      "position": "A call to perfection for whoever wishes to be perfect",
+      "holders": [
+       "Bede",
+       "Theophylact",
+       "Titus Bost"
+      ]
+     },
+     {
+      "position": "A trial suited to this man; others use riches to God's glory",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Cyril of Jerusalem"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the ruler a tempter?",
+    "sides": [
+     {
+      "position": "Yes, trying to catch Christ against Moses",
+      "holders": [
+       "Cyril"
+      ]
+     },
+     {
+      "position": "No, covetous but in earnest",
+      "holders": [
+       "Chrysostom",
+       "Lightfoot"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson reports the observation that no Jewish teacher was ever addressed as 'good'",
-   "Theophylact explains why the commandments are cited in this order, the most tempting sins first and the sin against parents last as the rarest",
-   "Ellicott finds it suggestive that the adjective for the ruler's wealth is the very one used of the rich man in the earlier parable",
-   "Cyril compares the ruler to an old bottle that could not contain the new word and burst with sorrow"
+   {
+    "voice": "John Lightfoot",
+    "note": "Argues that the ruler acknowledged Jesus as Messiah and was dissatisfied with the schools' teaching on the merit of works."
+   }
   ],
   "themes": [
-   "riches",
-   "eternal life",
-   "commandments",
-   "renunciation",
-   "discipleship"
+   "the rich ruler",
+   "none is good save God",
+   "the commandments",
+   "sell all that thou hast",
+   "voluntary poverty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -818,78 +991,128 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
    "Theophylact",
+   "Chrysostom",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Augustine",
    "Cyril",
-   "Bede"
+   "Bede",
+   "Matthew Poole"
   ],
   "range": "24-30",
   "pericope_label": "How hardly the rich enter, and what is promised to those who leave all",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies the occasion, that Christ saw by the man's looks that he was determined not to part with his possessions, and denies that the hundredfold in this present time means more houses or parents or brethren, putting in their place a comfort and peace and satisfaction not to be found in such enjoyments at all."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke records a textual curiosity, that a few manuscripts read a cable in place of the camel, and fills out Peter's claim as trades and houses and families."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that the word for needle here is not the one the other Gospels use but a more classical term, theirs being unknown to Attic writers, and counts the fact among the signs of this evangelist's culture; he adds that the way the astonished question is introduced suggests either that others were present besides the disciples named elsewhere or that only some of them heard, that the answer about the impossible takes rather more the shape of a general axiom, and that the omission of the lands named elsewhere may be characteristic of a companion of Paul and Barnabas to whom parting with a field was a small thing, whereas leaving a house meant breaking up a home. Robertson calls the figure a current proverb for the impossible and reports that the Talmud twice puts an elephant through a needle's eye to the same effect, explains that the question was astonishing because wealth was assumed to be a mark of divine favour, presses the answer as a paradox that holds since God can break the grip of gold on a man's life though even Christ did not break it here, renders Peter's words as our own things meaning home and business, and reports the judgment that Peter spoke out of consternation rather than boastfulness. Barnes adds the older texts that stand behind the promise."
-   },
-   {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact notices that the first saying stops short of impossibility, since it is hard and not impossible for the rich to enter and they might after all reap a heavenly reward through their riches, though riches are more tenacious than birdlime and a soul once seized by them is hardly plucked away; he then observes that the next words do speak of it as impossible."
+    "prevalence": "several",
+    "summary": "Theophylact and Chrysostom: hard, not impossible; steward versus slave of riches; poverty a blessing."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Cyril states the logic that makes Peter's question fair, that a rich man who has given up much will naturally look for a reward, but the man who had little and resigned what he had may reasonably ask what is in store for him."
+    "summary": "Cyril: leaving few things weighs the same as leaving much; the heavenly return."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Bede: 'rich' as the covetous; conversion by God; following completes leaving."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Bede takes the promise of the present time as made to the man who in seeking the kingdom has despised all earthly affections and trampled on the riches and pleasures and smiles of the world, and reports that some build on this very declaration the fable of a thousand years after the resurrection of the just, when everything surrendered for God's sake is to be restored with manifold interest and eternal life granted besides."
+    "summary": "Gill: riches as a bar to profession; the promise is comfort and peace, not more houses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: manifold more in value, not in kind."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the cable reading."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Robertson, Vincent: a proverb for the impossible; Peter speaks simply; Luke's own words."
    }
   ],
   "debates": [
-   "Whether the rich man's case is hard or impossible: Theophylact insists the first saying says only that it is hard and allows that riches may yet earn a heavenly reward, noting that the next words go further, while Robertson takes the figure as a current proverb for the impossible",
-   "What the hundredfold in this present time promises: Bede reports that some found a literal restoration with interest after the resurrection of the just, while Gill denies that houses or kindred are meant at all and substitutes a comfort and peace not found in such enjoyments"
+   {
+    "question": "What is the camel and needle?",
+    "sides": [
+     {
+      "position": "A proverb for the humanly impossible",
+      "holders": [
+       "JFB",
+       "Robertson",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "A cable rather than a camel",
+      "holders": [
+       "Clarke",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "Mystically Christ and his Passion",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'manifold more in this present time'?",
+    "sides": [
+     {
+      "position": "Comfort, peace and spiritual gifts in value, not houses and lands",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Cyril"
+      ]
+     },
+     {
+      "position": "A reconstruction of human relationships in Christ, with persecutions",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson reports that the Talmud twice makes an elephant passing through a needle's eye the figure for the impossible",
-   "Robertson observes that God can break the grip of gold on a man's life, though it was not broken in this case",
-   "Ellicott counts the more classical word for 'needle' among the signs of this evangelist's culture",
-   "Ellicott explains the omission of 'lands' from the list by supposing that a companion of Paul and Barnabas thought parting with a field too small a thing to remember as a sacrifice",
-   "Clarke reports a minority reading of 'cable' for 'camel'"
+   {
+    "voice": "Augustine",
+    "note": "Reads the camel mystically as Christ humbling himself and the needle as the pangs of his Passion."
+   }
   ],
   "themes": [
-   "riches",
-   "the kingdom",
-   "impossibility",
-   "reward",
-   "renunciation"
+   "how hard for the rich",
+   "camel and needle",
+   "with God all things possible",
+   "we have left all",
+   "manifold more"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -907,87 +1130,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "31": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
+   "Gregory",
+   "Bede",
    "Chrysostom",
    "Cyril",
+   "Cyril of Jerusalem",
    "Isidore Peleus",
-   "Gregory"
+   "John Gill",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "31-34",
   "pericope_label": "The passion foretold, and the disciples’ failure to understand",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: told privately so they would be habituated; the prophets foretold the details."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril: he foreknew and went willingly."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory and Bede: foretold to ease the Passion and against heretics; they thought God could not die."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill says not one of them could take the prediction in, because they could not reconcile it with their notions of the Messiah's temporal grandeur, which shows how little they knew of the prophecies. Calvin calls it stupidity not to understand a plain saying on a matter they had themselves suspected, traces it to the expectation of a joyful and prosperous advancement which made a shameful death seem absurd, and infers how madly a false imagination can seize the mind."
+    "summary": "Gill and Calvin: the details fulfilled in order; their stupidity from false expectation."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry marks what is peculiar to this account, that the sufferings are set out as the fulfilling of the scriptures, a consideration by which Christ reconciled himself to them and would reconcile the disciples. Lightfoot reconstructs the journey, joining this to the summons to go into Judea again where the disciples had objected that their Master had lately been in danger, describing them following him wondering and afraid, noting that only the visit to the sick friend had been named at the outset while the progress to Jerusalem was foretold on the way, and placing the party at the ford beyond Jordan when the message about the sickness arrived."
+    "summary": "Poole and Henry: the notion of Messiah blinded them; reading the Bible by halves."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke goes back to a prophet's words which he would render that on the third day God will raise him up and we shall live before him, so that the resurrection is at once the pledge and the cause of ours, and holds that the disciples could not conceive how a Master whose power they knew to be unlimited would let himself be tormented and slain. Wesley refers the reader to the parallels."
+    "summary": "Wesley and Clarke: could not fit the plain words to a temporal kingdom; resurrection."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes holds that the disciples looked for a temporal prince and could not see how the prediction consisted with prophecy. Ellicott notices that one word in the list of indignities is peculiar to this Gospel, and takes the verse about their incomprehension as peculiar to it also and as a piece of the analysis a physician would make, dwelling on the psychology that would later explain the disciples' bewilderment and their slowness to believe the rising. Robertson notes that the phrase may attach either to what was written or to what shall be accomplished and prefers the latter, records the variation between 'the third day' and 'after three days' as being of one sense, and counts three separate statements of the failure to understand in a single sentence, an imperfect, a summary aorist and a past perfect for a settled state."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Gregory says the Saviour foresaw that his disciples' hearts would be troubled at the Passion and so told them long beforehand both the suffering and the glory of the rising."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom gives the reason for the privacy, that it was not fitting to publish the word to the crowds lest they be troubled, while the disciples, made familiar with it by expectation, might bear it the better."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Cyril states a second purpose, to convince them that he foreknew what was coming and went to it of his own accord, so that they might never say that one who promised them salvation had fallen into enemy hands, and grants that the disciples did not yet know exactly what the prophets had foretold, since it was after the rising that their understanding was opened. Isidore of Pelusium marvels at the folly of those who ask how Christ rose before the three days were out, answers that rising later than promised would have been a mark of weakness while rising sooner is a token of the highest power, compares a debtor who pays before his term and is admired rather than blamed, and insists that the promise was to rise on the third day and not after three days."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, JFB, Barnes: the fulfilment of the prophets; Luke's psychology."
    }
   ],
   "debates": [
-   "How the three days are to be counted: Isidore of Pelusium argues at length that the promise was to rise on the third day and not after three days, and that rising sooner than promised is a token of power rather than a difficulty, while Robertson records the variation between the Gospels as being of one sense",
-   "Why the disciples failed to understand: Gill, Barnes, Clarke and Calvin all trace it to their expectation of a temporal and prosperous Messiah, Calvin calling it stupidity, while Ellicott treats it as a psychological phenomenon this evangelist dwells on and Cyril says simply that they did not yet know what the prophets had foretold"
+   {
+    "question": "Why did the disciples not understand?",
+    "sides": [
+     {
+      "position": "A false notion of the Messiah as a temporal prince",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "They knew him as God and thought he could not die, taking it as allegory",
+      "holders": [
+       "Bede"
+      ]
+     },
+     {
+      "position": "The words ran against all their hopes and beliefs",
+      "holders": [
+       "Robertson",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Isidore of Pelusium compares Christ to a debtor who promised payment after three days and paid on the day itself, whom no one calls deceitful and everyone admires",
-   "Ellicott finds in the verse about their incomprehension the analysis a physician would make, and connects it with the disciples' later slowness to believe the resurrection",
-   "Robertson counts three separate statements of the same failure to understand within one sentence, and remarks that it is no wonder the writer tries three times",
-   "Clarke renders a prophet's words so that the resurrection of Christ is at once the pledge and the cause of ours"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the resurrection as the pledge, token and cause of our resurrection."
+   }
   ],
   "themes": [
-   "the passion",
-   "prophecy",
-   "resurrection",
-   "incomprehension",
-   "foreknowledge"
+   "the Passion foretold",
+   "fulfilment of the prophets",
+   "the third day",
+   "the disciples' blindness",
+   "a false notion of the Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1005,86 +1256,128 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "35": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Theophylact",
+   "Augustine",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "Pseudo-Chrysostom",
-   "Theophylact",
+   "Gregory",
+   "Matthew Henry",
+   "Marvin Vincent",
    "Cyril",
-   "Augustine",
+   "Pseudo-Chrysostom",
+   "Jamieson, Fausset and Brown",
    "Ambrose",
-   "Gregory"
+   "Adam Clarke"
   ],
   "range": "35-43",
   "pericope_label": "The blind man at Jericho",
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Gill holds that the man believed at once that Jesus was the Messiah, since son of David was a title of the Messiah well known among the Jews."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reports the divergence among the accounts, one evangelist naming a single man cured on the way out of Jericho and another giving two as they departed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke names the beggar and refers the reader to his fuller treatment in the other accounts, and ends on the crowd's praise, that they saw the finger of God in what was done while the Pharisees would not acknowledge it, remarking that common people are often better judges of the work of God than the learned, being simpler and less warped by prejudice or self-interest. Wesley refers the reader to the parallels."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott states the harmonising difficulty exactly, that this Gospel agrees with the second and not the first in giving one blind man rather than two and in placing the cure on the approach to Jericho rather than the departure, and that it passes over the request of the two brothers; he notes that the crowd is heard without an article, which better renders the vague impression left on a blind man by many footsteps and voices, that those who told him to be quiet were in advance of the company and probably not the disciples, that the healing word is better rendered made whole than saved while carrying behind it the soundness of spiritual sight. Robertson offers a topographical solution in the two Jerichos, the old and the new Roman town, with the beggar sitting by the road between them, notes that the name is supplied by the second Gospel and the second man by the first, agrees that the address shows a recognition of the Messiah, and marks that the stopping is expressed by a different form here and that the following at the end may be either a beginning or a continuing. Barnes refers the reader to the parallels."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Gregory says the disciples, being yet carnal, could not receive the words of mystery and so are brought to a work they can see, a blind man given sight before their eyes that a divine act might strengthen their faith. Augustine harmonises the accounts allegorically, taking the town to signify the moon and so death, so that our Lord approaching his death commands the light of the Gospel to be preached to the Jews only, signified by the one blind man here, and after rising and ascending to Jews and Gentiles both, signified by the two in the other Gospel. Ambrose reads the man as a figure of the Gentile people receiving back through the sacrament of our Lord the brightness of the light they had lost, and finds it no difficulty that one Gospel has two, since the Gentiles descending from two sons of Noah put forward two authors of their race."
+    "summary": "Cyril: he called Jesus Son of David and addressed him as God; faith stops Christ; released from a double blindness."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact draws a lesson from the placing of the miracle, that our Lord did not so much as walk without doing good and left his disciples the example that we should be profitable in everything and nothing in us be in vain. Pseudo-Chrysostom describes the moment, that the man did not know him but felt a drawing towards him and grasped with his heart what his sight could not embrace, so that when those who could see told him only that Jesus of Nazareth was passing, according to their own opinion, he was told one thing and proclaimed another."
+    "summary": "Theophylact and Pseudo-Chrysostom: Christ was always doing good; grace is drawn by the measure of faith."
    },
    {
-    "school": "eastern-alexandrian",
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory, Ambrose, Augustine: the miracle to strengthen faith; prayer against the crowd of vices; two miracles."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Cyril observes that a man brought up a Jew would know that God was to be born of the seed of David according to the flesh, and that he therefore addresses him as God while calling him son of David; he wishes those who divide Christ in two would imitate him, and notes that his ardour was not damped by the checks put upon his confession."
+    "summary": "Gill: a different man from Bartimaeus; faith the means, Christ the author."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: Bartimaeus; the Messiah title; importunity in prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the common people judge God's works better."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB: Luke's one man and the approach to Jericho; the Greek verbs."
    }
   ],
   "debates": [
-   "How the account is to be squared with the others: Ellicott states the divergence plainly and Henry reports it, Robertson resolves it topographically by the old and the new Jericho, while Augustine resolves it allegorically, the one blind man standing for the Jews and the two of the other Gospel for Jews and Gentiles after the resurrection, and Ambrose takes the two as the two authors of the Gentile race"
+   {
+    "question": "One blind man or two, and at which Jericho?",
+    "sides": [
+     {
+      "position": "Two separate miracles, Luke's on entering and Matthew's on leaving",
+      "holders": [
+       "Theophylact",
+       "Gill"
+      ]
+     },
+     {
+      "position": "One man, Bartimaeus, better known than his companion",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Luke agrees with Mark on one man and the approach to Jericho",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did the blind man understand by 'Son of David'?",
+    "sides": [
+     {
+      "position": "The Messiah, and Jesus as God",
+      "holders": [
+       "Cyril",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The Messiah, though perhaps not yet that he is God made man",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Pseudo-Chrysostom observes that the man was told one thing and proclaimed another, having grasped with his heart what his sight could not embrace",
-   "Cyril turns the blind man's confession against those who divide Christ in two, since he calls him God and son of David in the same breath",
-   "Clarke remarks that common people are often better judges of the work of God than the learned, being simpler and less warped by prejudice or self-interest",
-   "Robertson notes that there were two Jerichos, the old town and the new Roman one, with the beggar probably sitting on the road between them"
+   {
+    "voice": "Ambrose",
+    "note": "Reads the blind man as the human race, or the Gentile people, receiving back lost light."
+   }
   ],
   "themes": [
-   "blindness",
-   "faith",
-   "healing",
-   "messiahship",
-   "praise"
+   "the blind man at Jericho",
+   "Son of David",
+   "importunate prayer",
+   "thy faith hath saved thee",
+   "glorifying God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1102,8 +1395,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

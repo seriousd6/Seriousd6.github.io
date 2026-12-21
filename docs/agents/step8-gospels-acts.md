@@ -158,8 +158,9 @@ It regenerates the checklist (counting these files as live), builds one commit o
 those files plus the checklist and the offline manifest (`publish.py`, a temporary index; the shared
 index is untouched), checks a fresh copy on D: with validate-data, validate-synthesis,
 validate-commentary, the quality gate and build-offline-manifest --check, and pushes only if all pass
-and origin has not moved. Exit 2 means origin moved: run it again (other sessions push often; loop up to
-four times). Never commit with `git add -A`. Never hand-edit sw.js cache numbers; the build stamps them.
+and origin has not moved onto the same files. Other sessions push often: if origin moves during the
+checks but the new commits touch none of the shipped files (nor `scripts/step8/` or the validator scripts the checks run), it rebuilds on the new origin
+and pushes without repeating the checks. Exit 2 means the new commits did touch them: run it again. Never commit with `git add -A`. Never hand-edit sw.js cache numbers; the build stamps them.
 
 ## 5. The NOMAD box
 
