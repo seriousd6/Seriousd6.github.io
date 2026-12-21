@@ -30,7 +30,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [ ] **Step 6b, studies for every book** *(in progress — 2026-12-21)*. First, by the owner's word (2026-12-21): before any more
   guides are written, evaluate Bible-study practice and teaching (pacing, the kinds and order of questions, diagrams, maps and charts)
   and hold the nine existing guides to it, so a study is a useful tool and not a mountain of words. Findings and a short list of
-  changes go to the owner first.
+  changes go to the owner first. Findings written 2026-12-21: [plans/study-guides-teaching.md](plans/study-guides-teaching.md),
+  waiting for the owner.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 
