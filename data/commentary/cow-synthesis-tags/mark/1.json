@@ -153,66 +153,117 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Cyril of Jerusalem",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome states flatly that the words are in Malachi and not in Isaiah; Bede offers two answers and is candid about the second, that the sense is found in Isaiah in many places, or else that the wrong name occurred to Mark and he would have corrected it unless the Spirit meant it; Pseudo-Jerome hears a cry because we cry to the deaf and to those afar off, and turns the straightening of paths into a rule about neighbours."
+    "summary": "Jerome says the first words are Malachi's, not Isaiah's; Bede gives two answers; Pseudo-Jerome reads the way as repentance and the straight paths as love of neighbour."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "The Greek catena concedes that a mistake may be alleged and then explains the citation as two prophecies compressed into one and referred to the elder prophet; Theophylact calls the Forerunner an angel for his angelic life and makes the way the New Testament and the paths the Old; Cyril of Jerusalem sets baptism at the hinge of the two Testaments."
+    "summary": "Pseudo-Chrysostom reads one citation compressing two prophecies; Theophylact calls John an angel by his life and takes the way as the New Testament."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem hears the voice in the wilderness addressed to the baptismal candidates."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Clarke, Ellicott and Robertson all prefer the reading that names Isaiah and explain the plural as a correction, Ellicott adding that this is Mark s only prophetic quotation on his own account; Lightfoot argues the contrary from Jewish citation practice, that naming only the later of two testimonies is without all example."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent, Lightfoot and JFB deal with the manuscript reading, the two prophets and the Greek force of the voice."
    },
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill prefers 'the prophets' since two are cited, and takes the words as the Father's to the Son."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Gill reads the first testimony as the words of the Father to the Son concerning John and defends the plural reading from the two prophets cited; Calvin notices that the person of the quotation changes, the prophet having God say before me where Mark has God address the Son."
+    "summary": "Poole links the harbinger to Luke 1:17 and the voice to the gospel minister; Scofield marks the Lord as Jehovah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke adopts the reading 'Isaiah'; Wesley notes the two sources."
    }
   ],
   "debates": [
    {
-    "question": "Should the text read in the prophets or in Isaiah the prophet?",
-    "positions": "Clarke cites the Codex Bezae, the Vatican and several versions for Isaiah and supposes the plural was introduced to comprehend both prophets; Ellicott agrees on manuscript grounds and adds that a general reference is more likely to have been specialised by a transcriber than the reverse; Robertson sorts the witnesses by class and says Isaiah is named as chief of the prophets; Gill and Lightfoot argue for the plural from the two prophets cited and from Jewish usage."
+    "question": "Does Mark's text read 'in the prophets' or 'in Isaiah the prophet'?",
+    "sides": [
+     {
+      "position": "In the prophets, since two are cited",
+      "holders": [
+       "Gill",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "In Isaiah the prophet, on the manuscripts",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Evidence weighs both ways",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
    },
    {
-    "question": "How is a quotation from Malachi attributed to Isaiah?",
-    "positions": "Jerome states the difficulty without resolving it; the Greek catena allows that it may be called a mistake of the writer, then prefers compression of two prophecies under the elder prophet who first intimated the sense; Bede offers the same and adds the possibility that the name occurred to Mark by lapse of memory, which the Holy Spirit did not correct because what the Spirit spoke by one prophet belonged to all."
+    "question": "How is the naming of Isaiah explained?",
+    "sides": [
+     {
+      "position": "Two prophecies compressed and referred to the elder prophet",
+      "holders": [
+       "Pseudo-Chrysostom",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The sense is in Isaiah; or a slip of memory ruled by the Spirit",
+      "holders": [
+       "Bede"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Bede",
-    "view": "Rejects the view that John was an angel by community of nature, allowing the title only by the dignity of the office, and sets voice before Word as sound necessarily precedes speech."
-   },
-   {
     "voice": "Pseudo-Jerome",
-    "view": "Turns the straightening of paths into a doctrine of neighbour-love, in which he who loves himself and corrects no one turns aside to the right, as Eli did, and he who rebukes well but acts badly turns to the left, as the Scribes and Pharisees."
+    "note": "Reads the straight paths as a rule of loving neighbour and self, turning right or left."
    },
    {
-    "voice": "A.T. Robertson",
-    "view": "Illustrates the prepared road from the Persian couriers and the roads that knit the Roman Empire together, and notes that John applied this very language to himself before the committee from the Sanhedrin."
+    "voice": "Theophylact",
+    "note": "Takes the way as the New Testament and the paths as the Old."
    }
   ],
   "themes": [
-   "as it is written in the prophets",
-   "I send my messenger before thy face",
-   "the voice of one crying in the wilderness",
-   "prepare ye the way of the Lord",
-   "a voice before the Word"
+   "Malachi and Isaiah",
+   "the messenger",
+   "the voice in the wilderness",
+   "preparing the way",
+   "text of the citation"
   ],
   "range": "2-3",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -231,7 +282,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.16
    }
   }
  },
@@ -240,73 +291,95 @@
    "Pseudo-Jerome",
    "Bede",
    "Theophylact",
-   "Gregory",
-   "Gloss",
-   "Pseudo-Chrysostom",
-   "Jerome",
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Wesley",
-   "Cyril of Jerusalem"
+   "Cyril of Jerusalem",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede draws the line that remission is given only by the baptism of Christ, so that John preached a baptism which could remit sins precisely because he could not give it, and takes the confessing as a pattern for all who seek baptism; Pseudo-Jerome makes John the bridegroom s friend bringing the bride to Christ and reads the river name as an alien descent."
+    "summary": "Bede says John could preach but not give the baptism that remits sins; Pseudo-Jerome reads John's name as grace."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Theophylact says John's baptism brought men to penitence, with remission as what penitence led to."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem reads the confessing crowd as showing their wounds before the remedy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the abruptness the point, since no other Gospel passes so completely into the Forerunner s work, and calls Mark the Evangelist of action; Robertson presses the verb, that the coming was an epoch and not an event, translates the difficult phrase as with reference to, and notes that the symbol was already in use for Jewish proselytes."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the name itself as the theme, compounded of the grace or mercy of Jehovah, renders the phrase toward the remission, and supplies the proselyte custom in full; Wesley compresses the verse into preaching repentance and baptizing as a sign and means of it."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott and Vincent work from the Greek and the Gospels' parallels; baptism rests on repentance and points toward forgiveness."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill corrects the picture the word wilderness invites, since it had many cities, towns and villages in it, and notices that baptizing stands before preaching in the sentence though John came preaching first."
+    "summary": "Gill denies repentance or baptism causes pardon and takes the baptism as immersion of those truly penitent."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Theophylact says John s baptism had not remission but only brought men to penitence, preaching that to which penitence led; Cyril of Jerusalem keeps a medical figure, that they first showed their wounds and then he applied the remedies."
+    "summary": "Poole takes baptism of John's whole ministry; Scofield refers the sins to Romans 3:23."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke makes baptism the type or pledge of forgiveness; Wesley calls it a sign and means of repentance."
    }
   ],
   "debates": [
    {
-    "question": "Did the baptism of John remit sins?",
-    "positions": "Bede and Theophylact both deny it outright, holding that John preached a remission he could not confer and that only the baptism of Christ remits; Robertson reaches the same conclusion by grammar, that the preposition means with reference to rather than in order to obtain; Clarke divides the work, repentance preparing the soul and baptism being the type or pledge; Ellicott leans the other way, that then as evermore repentance was followed by forgiveness even though the blood availing for it had not yet been shed."
+    "question": "What does 'for the remission of sins' mean for John's baptism?",
+    "sides": [
+     {
+      "position": "John's baptism could not itself remit sins; it led to Christ's baptism, which does",
+      "holders": [
+       "Bede",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "Not the cause of pardon: a sign and pledge resting on repentance and faith",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Clarke",
+       "Ellicott",
+       "Wesley"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "Pseudo-Jerome",
-    "view": "Reads the scene as a betrothal, with John as the bridegroom s friend bringing the bride to Christ as a servant brought Rebecca to Isaac, and her descent from the camel as the Church humbling herself."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Holds that John is treating the Jewish nation itself as pagans who need to repent and come back, since the baptismal symbol already belonged to the admission of proselytes."
+    "note": "Reads John and Jesus as seeking in the wilderness what was lost, and John's name as the grace of God."
    }
   ],
   "themes": [
+   "John the Baptist",
    "baptism of repentance",
-   "confessing their sins",
-   "the wilderness of Judea",
-   "the river of Jordan",
-   "a sign and means of it"
+   "remission of sins",
+   "the wilderness",
+   "confession of sins"
   ],
   "range": "4-5",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -325,7 +398,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.17
    }
   }
  },
@@ -333,61 +406,89 @@
   "voices": [
    "John Gill",
    "John Lightfoot",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Bede",
+   "Theophylact",
+   "Gregory",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson settles the material as rough cloth woven of camel s hair rather than skin, and adds that dried locusts are palatable and the wild honey bountiful in the clefts of the rocks; Lightfoot goes to the Talmudists for the phrase camel s wool, the rule against mixing it with linen, and the opinion that the coats made for Adam were of camel s hair."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies the social fact that penitents and men of austere life were expected to live in deserts and wear coarse apparel, and instances a man known by a goat s hair garment that cut his flesh."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede reads hair against wool as austerity against effeminate luxury and the girdle of skins as mortification, and finds sweetness in the honey and swiftness of flight in the locusts; Gregory refers the food forward to the Lord, who took the sweetness of the barren Gentiles in the honey and the Jews in the locusts."
+    "summary": "Bede reads the dress as austerity and mortification, the honey as sweetness; Gregory and Pseudo-Jerome read the locusts and honey allegorically."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact turns every detail into a judgement on the hearers, the hair the grief of the penitent, the girdle the dead state of the Jewish people, and the wild honey the Scriptures which they had and did not rightly understand."
+    "summary": "Theophylact reads the hair as grief, the girdle as the deadness of the Jewish people, the locusts and honey as a people who did not understand the Scriptures."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Lightfoot take the clothing and food as plain history, with the cloth, the honey and the diet explained from the setting."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets the dress among desert penitents and weighs the possible honeys, noting John was not clothed as a priest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole refers the reader to his notes on Matthew."
    }
   ],
   "debates": [
    {
-    "question": "Is the clothing a historical detail or a sermon?",
-    "positions": "Robertson, Lightfoot and Gill treat it as fabric, custom and rabbinic usage, arguing about what the material was and who wore such things; Bede, Gregory and Theophylact read every item as significant, and differ among themselves over what it signifies, Bede referring it to John s own preaching, Gregory to the Lord he announced, and Theophylact to the condition of the Jewish hearers."
+    "question": "Is the dress and food only description, or a message?",
+    "sides": [
+     {
+      "position": "A plain description of a desert penitent's life",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The dress and food signify repentance, mortification or allegorical meanings",
+      "holders": [
+       "Bede",
+       "Theophylact",
+       "Gregory",
+       "Pseudo-Jerome"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Lightfoot",
-    "view": "Collects the rabbinic variant in which the coats of skins made for Adam were of camel s hair, alongside the curious reading in one rabbi s law that had garments of light for garments of skins."
+    "voice": "Gregory",
+    "note": "Takes the locusts and wild honey as pointing to the Lord's own work among the Jews and Gentiles."
    },
    {
-    "voice": "A.T. Robertson",
-    "view": "Notes that some Bedouins still make their living by gathering the wild honey out of the rocks."
+    "voice": "Pseudo-Jerome",
+    "note": "Reads camel's hair, girdle and locusts as the rich, the poor and the wise of the nations."
    }
   ],
   "themes": [
-   "camel s hair",
-   "a girdle of a skin about his loins",
-   "locusts and wild honey",
-   "sweetness and swiftness of flight",
-   "the marks of repentance"
+   "camel's hair",
+   "wild honey and locusts",
+   "austerity",
+   "John as Elijah",
+   "the forerunner's message"
   ],
   "range": "6",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -406,73 +507,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.81
+    "expansion": 0.46
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "Theophylact",
+   "Gregory",
+   "Pseudo-Chrysostom",
+   "Gloss",
+   "Cyril of Jerusalem",
+   "Jerome",
+   "Bede"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "The Gloss says the disclaimer was made to do away with the opinion of the crowd that John was the Christ; Bede notices that the announcement is pitched low, proclaiming a man mightier than himself because the hearers were not yet capable, and then declares the divinity covertly since none but God gives the Holy Ghost; Gregory draws two figures from the shoe; Jerome puts the contrast in a line, that water is the ministry of man while the Spirit is ministered by God."
+    "summary": "Gregory reads the shoe-latchet as the Bridegroom's right and the incarnation; Jerome sets water as man's ministry and the Spirit as God's; Bede reads John proclaiming first a man mightier, then covertly true God."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom refuses to harmonise loosing the latchet with carrying the shoes, holding that the Evangelists cannot err and that John said each in a different sense; Theophylact has John loosing the bands of everyone else s sin and unable to loose Christ s because he found no sin in him; Cyril of Jerusalem supplies the reason for the fire, that the descent of the Holy Ghost was in fiery tongues."
+    "summary": "Theophylact and Pseudo-Chrysostom take the latchet as a sign of Christ's sinlessness and divinity."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem says John was filled with the Spirit and preached him who gives it, with fire as the tongues of Pentecost."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott treats the wording as a deliberate choice of the more vivid phrase, since stooping to loosen the sandals was the servant s office, and notes that Mark omits the fire Matthew joins to the Holy Ghost, possibly as less intelligible to Gentile readers; Robertson reports the judgement that this was a sceptical self-depreciation, thinks it sincere, and notes that Mark alone gives the touch."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott and Vincent explain the latchet, the slave's task and Mark's wording; Robertson calls John's humility sincere."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says John preached Christ's person and office and turned the people from reliance on his baptism to Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke explains that the shoe was properly only a sole tied about the foot with thongs, and observes that the substance of these verses is absent from Matthew and John and appears with varying circumstances in Luke."
+    "summary": "Clarke makes water baptism an emblem of the baptism of the Holy Ghost, given by Christ alone."
    }
   ],
   "debates": [
    {
-    "question": "Are loosing the latchet and bearing the shoes the same saying?",
-    "positions": "Pseudo-Chrysostom insists they are not, since the Evangelists follow the order of the narrative and are unable to err, so John must have spoken each in a different sense, however variously commentators have expounded them; Ellicott treats the difference as Mark choosing the phrase that expressed the menial character of the office more vividly; Robertson notes only that the touch is peculiar to Mark."
+    "question": "What does John's unworthiness to unloose the latchet signify?",
+    "sides": [
+     {
+      "position": "A menial service showing John's humility before Christ's greater person",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A sign of Christ's sinlessness, divinity or bridegroom's right",
+      "holders": [
+       "Theophylact",
+       "Pseudo-Chrysostom",
+       "Gregory"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "Gregory",
-    "view": "Offers the ancient custom by which the kinsman who offered himself as husband took off the shoe of the man who refused the woman, so that John disclaims the name of Bridegroom as above his deserts."
-   },
-   {
-    "voice": "Gregory",
-    "view": "Reads the shoes as made from the skins of dead animals, so that the Lord coming incarnate appeared shod, having assumed the dead skins of our corruption."
-   },
-   {
-    "voice": "Theophylact",
-    "view": "Has John loose the shoe-latchet of all the others, meaning the bands of their sin, and unable to loose Christ s, because he found no sin in him."
+    "note": "Reads the shoe as the dead skins of our corruption, and the removal of the shoe as the custom of the refused kinsman."
    }
   ],
   "themes": [
-   "one mightier than I",
-   "the latchet of whose shoes",
-   "I baptize you with water",
-   "he shall baptize you with the Holy Ghost",
-   "water and the Spirit"
+   "mightier than I",
+   "unworthy to unloose",
+   "baptism with water",
+   "baptism with the Holy Spirit",
+   "fire"
   ],
   "range": "7-8",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -491,79 +617,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.66
    }
   }
  },
  "9": {
   "voices": [
-   "Pseudo-Jerome",
-   "Pseudo-Chrysostom",
-   "Bede",
-   "Augustine",
    "John Gill",
-   "Matthew Henry",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "John Wesley",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
+   "Pseudo-Chrysostom",
+   "Bede",
+   "Matthew Henry",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott points out that Mark supplies the town where Matthew gives the province and that the language is more boldly vivid, the heavens rent rather than opened; Robertson makes the same point from the participle, which splits the sky like a garment, and infers that the Baptist saw it since he mentions it later."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill insists that it was Christ and not John who came up out of the water, having descended into the river and been baptized by immersion, and that he came up out of the river itself and not merely from the water s edge."
+    "summary": "Bede says Christ approved John's baptism and sanctified the waters; Pseudo-Jerome reads it as the anointing with the Spirit."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom argues from the nature of the rite that John s baptism was incomplete beside Christ s and different from the Jewish, standing between both, and that the descent of the Spirit is not reported as a first coming, since he had never left him."
+    "summary": "Pseudo-Chrysostom says Christ was baptized neither for remission of sins nor for lack of the Spirit, but to be made known and to fulfil righteousness."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson note Mark's details of place and wording; Robertson rejects the Gnostic reading of the dove."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Bede makes the baptism an approval of John s and a sanctifying of the waters, so that the descent of the dove might show the coming of the Holy Ghost in the laver of believers."
+    "summary": "Gill sets the scene of the crowds and the journey from Nazareth."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears the end of a long obscurity and asks how much hidden worth is lost in the dust of contempt or wrapped in the veil of humility, and reads the submission as humility owning God, Christ washed as if he had been polluted though perfectly unspotted."
+    "prevalence": "several",
+    "summary": "Poole places the journey in Jesus' life; Matthew Henry finds humility in the baptism and honour from God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke send the reader to Matthew and Luke."
    }
   ],
   "debates": [
    {
-    "question": "Why was a sinless man baptized?",
-    "positions": "Pseudo-Chrysostom says it was not for remission nor from want of the Spirit but to be made known to all and to fulfil all righteousness, joining earthly things to heavenly; Bede says it was to approve John s baptism and to sanctify the waters for believers; Henry says it was humility owning God and taking the likeness of sinful flesh."
+    "question": "Why was Christ baptized?",
+    "sides": [
+     {
+      "position": "To be made known, to fulfil righteousness and to sanctify the waters, not for sin or for lack of the Spirit",
+      "holders": [
+       "Pseudo-Chrysostom",
+       "Bede"
+      ]
+     },
+     {
+      "position": "In humility, taking the likeness of sinful flesh and sanctifying himself for us",
+      "holders": [
+       "Matthew Henry"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Gill",
-    "view": "Corrects the common reading that has John rather than Christ coming up out of the water, and presses the detail that he came out of the river itself and not from the bank."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "view": "Notes the one geographical addition Mark makes to the parallel, naming Nazareth where the other has only Galilee."
+    "voice": "A.T. Robertson",
+    "note": "Notes that the Cerinthian Gnostics read the dove as a power that came on the man Jesus and left him at the Cross."
    }
   ],
   "themes": [
-   "Jesus came from Nazareth",
-   "baptized of John in Jordan",
-   "the heavens rent asunder",
-   "coming up out of the water",
-   "a long obscurity ended"
+   "Jesus from Nazareth",
+   "baptism of Jesus",
+   "fulfil all righteousness",
+   "the anointing of the Spirit"
   ],
   "range": "9",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -582,76 +722,106 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.18
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
+   "Bede",
+   "Cyril of Jerusalem",
    "Charles Ellicott",
-   "Albert Barnes",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "John Gill",
+   "Matthew Henry",
+   "Augustine",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede denies any unclosing of the elements and puts the opening in the eyes of the spirit, reads the dove as an animal of great simplicity far from the malice of gall, explains that it sat on the head lest the voice be thought addressed to John, and finds the mystery of the Trinity in the scene; Augustine states the reason for the other Gospel s form of the voice and then refuses to choose between them."
+    "summary": "Bede reads the Trinity in the baptism and the dove's simplicity; Augustine harmonises the words of the voice; Pseudo-Jerome applies the voice to the believer."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem says worshipping the Son is needed since the Father is well pleased in him."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and Robertson give Mark's vivid Greek and the agreement of Mark and Luke in the form of the voice."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Robertson sets the two reports of the voice side by side, Thou art against This is and in thee against in whom, and records the use the Cerinthian Gnostics made of the dove."
+    "summary": "Gill takes the sonship as eternal, declared for the bystanders and for Christ's encouragement."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry marks the difference between heavens opened to him and his seeing them opened, observes that many have heaven opened to receive them and do not see it, and preserves the older traditions of a fire in Jordan and a great light about the place without endorsing them."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem turns the Father s approval into a demand on the reader, that unless thou also be well pleased in him thou hast not life."
+    "summary": "Henry reads two assurances in the voice and ties heaven opened to the Spirit's work in us."
    }
   ],
   "debates": [
    {
-    "question": "Did the voice say Thou art or This is?",
-    "positions": "Robertson reports the difference as a plain textual fact across the Gospels; Augustine explains the other form as meant to let the bystanders know which of them was the Son of God, then declines to adjudicate, saying take which you will and remember that the Evangelists relate the same meaning though not the same form of speaking."
+    "question": "Who saw the heavens opened?",
+    "sides": [
+     {
+      "position": "Jesus himself",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "John, as spectator",
+      "holders": [
+       "Gill (allowed)"
+      ]
+     }
+    ]
    },
    {
-    "question": "In what sense were the heavens opened?",
-    "positions": "Bede denies any unclosing of the elements and puts it in the eyes of the spirit, or else says it was done for our sakes, since the door of the kingdom is opened by the laver of regeneration; Robertson keeps the physical image of a garment split; Henry distinguishes the two reports and reads the seeing as the point."
+    "question": "How do the Gospels differ on the voice?",
+    "sides": [
+     {
+      "position": "Matthew 'this is', to the bystanders; Mark and Luke 'thou art', to Jesus",
+      "holders": [
+       "Gill",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "One meaning though the words differ",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "view": "Records that the Cerinthian Gnostics took the dove for a heavenly Christ who descended on the man Jesus and left him at the Cross, and calls it a forecast of the modern distinction between the Jesus of history and the theological Christ."
-   },
-   {
-    "voice": "Matthew Henry",
-    "view": "Preserves without endorsing the tradition that a fire was kindled in Jordan at the baptism and that a great light shone round the place."
-   },
-   {
-    "voice": "Pseudo-Jerome",
-    "view": "Opens with a figure for the evangelist himself, a hart longing after the fountains of water and a bee that sips the tops of the flowers, and runs the dove of the Canticles through its titles."
+    "voice": "Bede",
+    "note": "Reads the dove's simplicity as a sign that the Spirit seeks simple hearts."
    }
   ],
   "themes": [
-   "the Spirit like a dove descending",
-   "abiding upon him",
-   "Thou art my beloved Son",
-   "a voice from heaven",
-   "the mystery of the Trinity"
+   "heavens rent",
+   "the Spirit as a dove",
+   "the Father's voice",
+   "the Trinity at baptism",
+   "beloved Son"
   ],
   "range": "10-11",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -670,73 +840,96 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.23
+    "expansion": 0.4
    }
   }
  },
  "12": {
   "voices": [
-   "Chrysostom",
-   "Bede",
-   "Pseudo-Chrysostom",
-   "Pseudo-Jerome",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley"
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "John Gill",
+   "Bede",
+   "Chrysostom",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson calls the verb vivid and bolder than the other Gospels and notes that it is the same word used for driving out demons; Barnes refuses to let the force stand unqualified, insisting it does not mean compulsion against his will but that he was inclined or led there for important purposes; Ellicott flags the characteristic adverb and the stronger verb as Mark s own."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede says Christ was led by the Holy Spirit, as Luke shows, and retired to the desert to teach us to obey divine commands."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes the harshness as deliberate doctrine, that the text does not say he went so that we may understand it was according to the word of Divine Providence, and that the Spirit drove him in order to provoke the devil by hunger and by the place."
+    "summary": "Chrysostom says Christ was tempted for our teaching, that baptized believers bear greater temptations, and no man should thrust himself into temptation."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Barnes note the vivid Greek verb and say it does not mean compulsion; Vincent gives the tradition of the site."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Bede guards the same word from the opposite error, noting that Luke has purposely premised that Jesus was full of the Spirit when he returned from Jordan, lest the evil spirit be thought to have had power over him."
+    "summary": "Gill takes the Spirit as the Holy Spirit who rested on him, moving him willingly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws a lesson from retirement; Poole reads 'immediately' loosely."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke renders the verb as putteth him forth against the milder was brought up of the parallel."
+    "prevalence": "several",
+    "summary": "Clarke and Wesley render the verb strongly; Wesley says extraordinary favour is followed by extraordinary temptation."
    }
   ],
   "debates": [
    {
-    "question": "How strong is the verb that sends Jesus into the wilderness?",
-    "positions": "Robertson and Clarke both press its harshness, Robertson pointing out that it is the exorcism word and Clarke rendering it putteth him forth; Barnes deliberately softens it, denying any forcible compulsion against his will; Chrysostom keeps the harshness but refers it to Providence rather than to force, and draws from it the rule that no man should thrust himself into temptation while those who are driven into it remain conquerors."
+    "question": "Does 'driveth' mean Jesus was compelled?",
+    "sides": [
+     {
+      "position": "No: the Spirit led him willingly",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Bede"
+      ]
+     },
+     {
+      "position": "A forceful word, used also of casting out demons",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "Ellicott"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Chrysostom",
-    "view": "Holds that the devil approaches only where he has seen a man set in a place of greater honour, and thrusts himself in most when he sees men remaining solitary."
-   },
-   {
-    "voice": "Bede",
-    "view": "Answers the question of which spirit drove him by appeal to the other Gospel s wording rather than to the verb itself."
+    "voice": "Matthew Poole",
+    "note": "Takes 'immediately' loosely, a day or two."
    }
   ],
   "themes": [
-   "the Spirit driveth him",
-   "into the wilderness",
-   "according to Divine Providence",
-   "driven and not going",
-   "full of the Spirit"
+   "the Spirit drives him out",
+   "the wilderness",
+   "temptation after baptism",
+   "the Spirit not the evil spirit"
   ],
   "range": "12",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -755,80 +948,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.37
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Wesley"
+   "Adam Clarke",
+   "John Lightfoot",
+   "Pseudo-Chrysostom",
+   "Pseudo-Jerome",
+   "Bede"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede reads the forty as the whole time of this world, the globe divided into four quarters and the Commandments ten, and takes day and night for prosperity and adversity; he also divides the verse between the two natures, Christ among the beasts as man and served by Angels as God; Pseudo-Jerome reads the peace with the beasts as the peace of the ark, clean animals lodging with unclean."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott lists the creatures that might be meant and reads their presence as adding terror while the preservation fulfilled the promise in the very Psalm the Tempter had quoted; Robertson supplies the same bestiary and borrows from Swete the point that the promise of victory over the beasts stands next to the promise of angelic guardianship; Barnes places the ministry of angels after the days of temptation expired; Lightfoot reads the untouched safety back to Adam before his fall."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the wild beasts a curious circumstance mentioned by none of the other evangelists and takes it as an emblem of the brutal cruelty with which he was afterwards persecuted; Wesley notes that Mark gives not only a compendium of Matthew but several valuable particulars the others omitted."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the preservation as his Father s care and an earnest that the same care would feed him when hungry, and hears in the beasts an intimation of the generation he was to live among."
+    "summary": "Bede reads the forty days and nights as the whole time of this world; Pseudo-Jerome reads the beasts at peace with us when the flesh does not lust against the spirit."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom notes that the wilderness was impassable by man and full of wild beasts, and draws the rule that angels stand near and minister to those who conquer in temptation."
+    "summary": "Pseudo-Chrysostom says the wilderness was impassable and that angels stand near those who conquer in temptation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and Lightfoot identify the beasts and the angels' ministry, and Ellicott and Robertson tie them to Psalm 91."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the beasts' harmlessness as Christ's innocence, God's power and the awe they stood in."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the temptation was first invisible, then visible; Clarke reads the beasts as emblem of the savage cruelty to come."
    }
   ],
   "debates": [
    {
     "question": "What do the wild beasts signify?",
-    "positions": "Clarke takes them as an emblem of the cruelty of Christ s future persecutors; Ellicott and Robertson read them as real danger whose absence of harm fulfils a Psalm promise; Lightfoot reads the safety typologically, back to Adam before his fall; Henry reads it as the Father s providential care and also as a comment on the men of that generation; Bede and Pseudo-Jerome allegorise, the one dividing man and God between beasts and angels, the other recalling the ark."
-   },
-   {
-    "question": "When did the angels minister?",
-    "positions": "Barnes places it after the days of temptation had expired, reasoning from the other Gospel that he ate nothing during them; Lightfoot divides the two by visibility, with forty days of invisible temptation and angels ministering visibly throughout, and has Satan at last appear as an angel of light pretending to wait on him; Wesley agrees that the visible temptation came afterwards."
+    "sides": [
+     {
+      "position": "The loneliness and danger of the scene, with Psalm 91 fulfilled",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Vincent",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "His innocence, as Adam in Eden, and God's power over the creatures",
+      "holders": [
+       "Gill",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "Peace between flesh and spirit",
+      "holders": [
+       "Pseudo-Jerome"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "John Lightfoot",
-    "view": "Has Satan at the last put on the appearance of an angel of light and pretend to wait on Christ as the other angels did, hiding his hook of temptation the more artificially."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Reports that some Abyssinian Christians fast forty days during Lent on the summit of the Quarantania amid the ruins of its ancient cells, and answers that we are all tempted of the devil in the city even worse than in the desert."
+    "note": "Says Satan at last put on an angel of light, pretending to wait on him."
    }
   ],
   "themes": [
-   "forty days in the wilderness",
-   "tempted of Satan",
-   "with the wild beasts",
-   "the angels ministered unto him",
-   "the peace of the ark"
+   "forty days",
+   "tempted by Satan",
+   "the wild beasts",
+   "angels ministered",
+   "Psalm 91"
   ],
   "range": "13",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -847,81 +1057,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.64
+    "expansion": 0.6
    }
   }
  },
  "14": {
   "voices": [
-   "Pseudo-Chrysostom",
-   "Theophylact",
-   "Bede",
-   "Pseudo-Jerome",
-   "Origen",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
+   "Bede",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Pseudo-Chrysostom",
+   "Theophylact",
+   "Pseudo-Jerome",
+   "Matthew Henry",
+   "Origen",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede warns at length that the imprisonment did not follow immediately on the forty days, citing the Fourth Gospel for teaching and miracles before it, and reports the tradition that John, having approved the other three as true, saw they had covered only the year after the Baptist was gaoled and so wrote the earlier period they passed over."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson says the same in modern terms, that but for the Fourth Gospel we should not know of the year of work in Perea, Galilee, Judea and Samaria, and that the arrest had much to do with the departure; Ellicott notes that Mark agrees with Matthew in omitting the early ministry and assumes the imprisonment known though he does not narrate it until much later; Barnes reads the withdrawal as deliberate caution."
+    "summary": "Bede reconciles John's Gospel with the Synoptics and reads the Gospel rising as the Law ceases; Pseudo-Jerome reads shadow giving way to truth."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom takes the retirement as instruction, that he goes back to Galilee teaching us not to resist the violence of evil men and keeping himself for teaching and healing before he suffered; Theophylact states the rule in full, that in persecutions we ought to retire and not await them, but when we fall into them we must sustain them."
+    "summary": "Pseudo-Chrysostom and Theophylact read Christ's withdrawal as a lesson in prudence under persecution."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Henry turns the sequence into a promise, that the silencing of Christ s ministers shall not be the suppressing of Christ s gospel, since if some be laid aside others shall be raised up, perhaps mightier than they."
+    "summary": "Origen says the kingdom of God and of heaven differ in idea and are bound by neither place nor time."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson place the arrest in the order of the Gospels; Barnes reads the retreat as prudence."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies the facts the text assumes, the castle where Herod held John and the reproof that put him there."
+    "prevalence": "several",
+    "summary": "Gill and Calvin set out the kingdom as grace and the harmony of Matthew with Mark."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole dates John's short ministry; Henry says silencing ministers cannot suppress the gospel; Scofield refers to Matthew 6:33."
    }
   ],
   "debates": [
    {
-    "question": "Why did Jesus withdraw to Galilee?",
-    "positions": "Barnes makes it prudence, that Herod would have attempted his life also, his time of death not being come, and draws the rule that we are not wantonly to endanger our lives when they can be secured without a sacrifice of principle; Pseudo-Chrysostom and Theophylact make the same act doctrine, teaching that we should not resist the violence of evil men and should retire from persecutions rather than await them; Robertson treats the arrest simply as the historical cause of the move."
-   },
-   {
-    "question": "Does Mark start the ministry where it actually began?",
-    "positions": "Bede insists not, and marshals the Fourth Gospel to show teaching and miracles before the imprisonment, with the tradition that John wrote to fill in the year the others had passed over; Robertson agrees and lists the regions of that earlier year; Ellicott simply records the omission as shared with Matthew."
+    "question": "Why did Jesus withdraw to Galilee at John's arrest?",
+    "sides": [
+     {
+      "position": "Prudence under persecution, keeping himself for teaching until his appointed hour",
+      "holders": [
+       "Barnes",
+       "Pseudo-Chrysostom",
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "The Law gives way to the Gospel as shadow to truth",
+      "holders": [
+       "Bede",
+       "Pseudo-Jerome"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Bede",
-    "view": "Reports that John, having read the other three Gospels, approved their text as true but observed that they had composed the history of only one year, and therefore related the earlier period himself."
+    "voice": "Origen",
+    "note": "Distinguishes the kingdom of God from the kingdom of heaven in idea, binding neither by place or time."
    }
   ],
   "themes": [
-   "after that John was put in prison",
-   "the gospel of the kingdom of God",
-   "when the Law ceases the Gospel arises",
-   "retiring rather than resisting",
-   "a silenced minister and an unsilenced gospel"
+   "John in prison",
+   "into Galilee",
+   "the gospel of the kingdom",
+   "the Law and the Gospel"
   ],
   "range": "14",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -940,7 +1166,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.13
    }
   }
  },
@@ -1069,67 +1295,75 @@
  "16": {
   "voices": [
    "Gloss",
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Bede",
    "Theophylact",
    "Remigius",
-   "Bede",
-   "Pseudo-Jerome",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson catches the camerawork, Mark using the word for alongside twice to make the picture realistic, and reads the participle as casting on both sides; he also notes that the four were partners in a trade and that the verb become is Mark s own, a slow and long process that Jesus undertook; Clarke contributes the textual point that the best manuscripts read the brother of Simon; Ellicott notes that Mark names Simon without adding Peter."
+    "summary": "Bede reconciles Mark with Luke and says unlettered men are sent so the faith rests on God's power; Remigius reads the net as the preaching that gives life; Pseudo-Jerome reads the four as the corners of the Church."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact makes this plainly a second calling, since Peter and Andrew had been disciples of the Forerunner and returned to their trade when John was imprisoned, adds that they lived on their own labours and not on the fruits of iniquity, and reads the summons as leaving no interval, since we must not allow any time to lapse but follow the Lord at once."
+    "summary": "Theophylact calls this the second calling, praises their honest labour, and says to follow at once."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede faces the harder problem that Luke tells the story differently and resolves it in sequence, the boats not drawn ashore here being his proof; the Gloss marks the transition from the preaching to the disciples who were made ministers of it."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Clarke deal with Mark's wording, 'become,' and the reading 'brother of Simon'."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reaches the same result as Theophylact by another road, that Jesus was looking out for them, having appointed them to this service long before."
+    "summary": "Gill reads the call as leaving worldly work for the far more honourable work of winning souls."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole refers to Matthew and John for the harmony of the calling."
    }
   ],
   "debates": [
    {
-    "question": "Is this the first time these men met Jesus?",
-    "positions": "Theophylact says plainly that it is the second calling, the men having followed on the Baptist s witness and gone back to their trade when he was imprisoned; Bede reconciles the same problem with Luke s account by putting Luke s episode first and this one later, arguing from the boats left afloat; Gill arrives at a prior appointment from the other direction, that Jesus was looking out for them."
+    "question": "How does Mark's calling relate to Luke's great catch and John's earlier call?",
+    "sides": [
+     {
+      "position": "A second, later calling after they had returned to their trade",
+      "holders": [
+       "Bede",
+       "Theophylact"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "Presses a textual correction into the text itself, that the reading should be the brother of Simon rather than his brother, on the authority of the best manuscripts and versions and the approval of the most eminent critics."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Reads the verb become as the whole programme, a slow and long process by which preachers are made out of laymen willing to leave their business."
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the four fishermen as the corner-stones of the first Church and their names as obedience, manliness, overthrow and grace."
    }
   ],
   "themes": [
-   "casting a net into the sea",
-   "come ye after me",
+   "the call of the first disciples",
    "fishers of men",
-   "a second calling",
-   "boats not drawn ashore"
+   "leaving the nets",
+   "the power of God over eloquence"
   ],
   "range": "16-17",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1148,7 +1382,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.37
    }
   }
  },
@@ -1156,63 +1390,52 @@
   "voices": [
    "John Gill",
    "John Wesley",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "Theophylact",
    "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede takes the choice of unlettered men as evidential, that the faith of believers might be thought to lie in the power of God and not in eloquence or learning; Remigius turns the trade into a figure and inverts it, since fishes caught soon die while men caught by preaching are made alive; Pseudo-Jerome reads the four as a chariot drawing us to heaven and their names as obedience, manliness, supplanting and grace."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact reads the leaving of the father as exemplary and turns it into a precept for the reader hindered by parents, inferring from the silence that Zebedee was not a believer while the mother of the Apostles was."
+    "summary": "Theophylact says James and John supported their father and left him because he would have hindered them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson both take the hired servants as a social detail peculiar to this Gospel, showing an extensive business that would go on without the sons; Robertson turns it into a modern question about young men entering the ministry and the burden borne by the home folks."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Ellicott use the hired servants and the little farther to read the family's business and the cost of following."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Christ called them as soon as he saw them, having appointed them long before, and that his call carried power over natural affection and gain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley marks only the speed of it, that from this time they forsook their employ and constantly attended him, and calls them happy who follow Christ at the first call."
+    "summary": "Wesley says they left their employ from that time and calls happy those who follow at the first call."
    }
   ],
-  "debates": [
-   {
-    "question": "How should the leaving of the father be read?",
-    "positions": "Theophylact makes it exemplary and directive, that they left him because he would have hindered them and that the reader should do likewise, and infers Zebedee s unbelief from the text s silence; Ellicott and Robertson read the same verse for its social detail instead, the hired servants showing a substantial family business that continued without them, and Robertson frames the cost as falling on those left at home."
-   }
-  ],
+  "debates": [],
   "outliers": [
    {
-    "voice": "Remigius",
-    "view": "Inverts the figure of the catch, since fishes when they are caught soon after die while men caught by the word of preaching are rather made alive."
-   },
-   {
-    "voice": "Pseudo-Jerome",
-    "view": "Turns the four disciples into a chariot drawn by four horses and reads their names as obedience, manliness, supplanting and grace, matched to the four cardinal virtues."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Turns the hired servants into a question for his own day, whether a young man can leave father and mother for college and seminary, and notes that the sacrifice falls on the home folks who lose a bread-winner."
+    "voice": "Theophylact",
+    "note": "Infers from the leaving of the father that Zebedee was not a believer."
    }
   ],
   "themes": [
-   "straightway they forsook their nets",
-   "mending their nets",
-   "with the hired servants",
-   "fishers and unlettered men",
-   "they left their father"
+   "forsook their nets",
+   "James and John",
+   "the hired servants",
+   "the cost of discipleship",
+   "the call obeyed at once"
   ],
   "range": "18-20",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1231,7 +1454,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.11
+    "expansion": 0.83
    }
   }
  },
@@ -1245,68 +1468,80 @@
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Wesley",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Pseudo-Jerome says outright that Mark arranges the sayings as they stood in his own mind rather than in themselves, quitting the order of the history and following the order of the mysteries; Bede specifies the difference from the Scribes exactly, that they taught what was written while Jesus, as the God and Lord of Moses, by the freedom of his own will added to the Law or altered it."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott marks the seam where the narrative leaves Matthew for Luke and counts the characteristic adverb, forty-one times in the Gospel and nine in this chapter; Robertson supplies the setting from the inchoative tense to the excavated ruins of the synagogue, describes the order of the service, and sharpens the contrast with the Scribes who quoted other rabbis; Barnes explains the custom by which a layman was invited to address the people."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes the plural verb that brings the four disciples in with him, and finds the people struck both by a doctrine they had not been used to hear and by a manner full of gracefulness, gravity and majesty; Calvin puts the astonishment entirely in the preaching, where the power of the Spirit shone so as to extort admiration even from cold hearers."
+    "summary": "Bede contrasts Jesus, the Lord of Moses, who added to the Law, with the scribes; Pseudo-Jerome says Mark follows the order of the mysteries."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact supplies the reason behind the institution, that the Law commanded rest on that day precisely so that they might meet together to attend to sacred reading."
+    "summary": "Theophylact says Christ taught with rebuke and power, changing men to good."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, JFB, Vincent and Barnes read the synagogue custom, Mark's Greek and the force of authority and astonishment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says his teaching was new in nature and manner, spoken as from God and not from the rabbis."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says astonishment is not faith, and that he had the Spirit above human measure."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke locates the authority in the commission, since the Scribes had none from God, the matter of their teaching not coming from him and the teachers not being sent by him."
+    "summary": "Clarke says he had authority from God and the scribes did not."
    }
   ],
   "debates": [
    {
-    "question": "Was the astonishment at the matter taught or the manner of it?",
-    "positions": "Ellicott holds that the stress falls on the manner rather than the thing taught; Gill refuses to separate them and finds the people struck by both; Calvin puts it in the power of the Spirit in the preaching, against a scribal teaching that was literal and dead; Clarke locates it in the commission behind the teacher; Bede and Robertson both find it in the freedom with which Jesus handled the Law rather than expounding other men."
+    "question": "What made Jesus' teaching authoritative?",
+    "sides": [
+     {
+      "position": "God's authority directly, not the rabbis' chain of tradition",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "His being the God and Lord of Moses, who could add to the Law",
+      "holders": [
+       "Bede"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "Pseudo-Jerome",
-    "view": "Claims that Mark quits the order of the history and follows the order of the mysteries, arranging the sayings as they stood in his own mind."
-   },
-   {
-    "voice": "John Calvin",
-    "view": "Extends the contrast with the Scribes to the speculative theology of his own day, where the masters thunder magisterially and their controversies exhibit no traces of religion."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Reports that the ruins of the Capernaum synagogue have been discovered with the stones in good preservation, and that there is even talk of restoring the building."
+    "note": "Reads Mark's order as that of the mysteries and not of the history."
    }
   ],
   "themes": [
-   "straightway on the sabbath day",
-   "he taught them as one that had authority",
-   "and not as the scribes",
-   "the order of the mysteries",
-   "a doctrine they had not been used to hear"
+   "Capernaum synagogue",
+   "teaching with authority",
+   "not as the scribes",
+   "astonishment is not faith"
   ],
   "range": "21-22",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1325,80 +1560,94 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.2
    }
   }
  },
  "23": {
   "voices": [
-   "Bede",
-   "Pseudo-Chrysostom",
-   "Augustine",
-   "Theophylact",
-   "Gloss",
-   "Pseudo-Jerome",
-   "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
+   "Bede",
+   "Pseudo-Jerome",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the phrase as possession rather than affliction, the spirit having the man and leading him captive as a man is said to be in a fever or in a frenzy, and alone suspects that the man came neither to be taught nor healed but to confront Christ and hinder belief."
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson identifies the idiom as the one behind in Christ and in the Lord and notes that Jesus nevertheless distinguishes the man from the spirit; Ellicott answers the question of how such a man was present from custom, that in most Eastern cities madness had an immunity from restraint; Barnes supposes a fit came on while he was there."
+    "summary": "Bede says healing must first work against the author of death; Pseudo-Jerome reads the man as the human race and Capernaum as consolation."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom explains 'unclean' as separating this spirit from an angel or the Holy Ghost, by impiety and distance from God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Vincent, Robertson and Ellicott read 'in an unclean spirit' as power, and the demoniac's presence in the synagogue."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says it was a devil in the man, who came to disturb the preaching and cried out in dread and envy."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom explains the adjective as a precaution against ambiguity, since the word for spirit is used of an Angel, the air, the soul and the Holy Ghost, and grounds the name in the thing; Theophylact finds the tenant miserable on his own terms, since to come out of a man the devil counts his own perdition."
+    "summary": "Henry reads the miracle as the design of Christ's doctrine, to conquer Satan; Poole sets 'unclean' over against the Holy Spirit."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke narrows the uncleanness to a particular vice and warns that giving way to the first attacks of such a spirit lets him take full possession of the whole soul, and agrees with Barnes that the man must have had lucid intervals."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede finds it fitting that the first miracle should be against the author of death, since by the envy of the devil death first entered the world; Pseudo-Jerome finds the fitness in place and day instead, reading Capernaum as the town of consolation and the sabbath as rest."
+    "prevalence": "single",
+    "summary": "Clarke says the man had lucid intervals and the spirit may fill the heart with lascivious thoughts."
    }
   ],
   "debates": [
    {
-    "question": "How did a demoniac come to be in the synagogue?",
-    "positions": "Clarke and Barnes both suppose lucid intervals, without which he would not have been admitted, Barnes adding that a fit came on while he was there; Ellicott answers from Eastern custom, that madness had an immunity from restraint and the demoniacs mingled at will with the worshippers; Henry alone suspects design, that the man was brought or came to confront Christ."
+    "question": "Why was the man in the synagogue?",
+    "sides": [
+     {
+      "position": "He had lucid intervals, or madness went unrestrained, so he mingled in the crowd",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The spirit brought him to confront Christ and hinder the preaching",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "view": "Calls the whole subject of demonology difficult though no more so than the problem of the devil, and wonders aloud whether the confirmed criminals of his own day are not under a like power, the only cure being conversion."
-   },
-   {
     "voice": "Pseudo-Jerome",
-    "view": "Reads the setting allegorically, Capernaum as the town of consolation and the sabbath as rest, so that the man is healed by rest and consolation and the place and time agree with his healing."
+    "note": "Reads the demoniac as the human race and Capernaum and the sabbath as consolation and rest."
    }
   ],
   "themes": [
-   "a man with an unclean spirit",
-   "in their synagogue",
-   "the medicine against the author of death",
-   "the town of consolation",
-   "possession rather than affliction"
+   "a man in an unclean spirit",
+   "the synagogue",
+   "the first miracle",
+   "the devil's dread"
   ],
   "range": "23",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1417,440 +1666,114 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.17
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "John Lightfoot",
+   "Charles Ellicott",
+   "Pseudo-Chrysostom",
+   "Augustine",
+   "Cyril of Jerusalem",
+   "John Calvin"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry thinks the title Jesus of Nazareth was chosen to fix low thoughts in the people, and says that those who have only a notion that he is the holy One of God go no further than the devil does."
+    "summary": "Augustine says the demons had knowledge without charity, fearing punishment and not loving righteousness."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Pseudo-Chrysostom reads the second title closely, that he is called holy not as one of many but by the article shown to be the One; Theophylact finds the confession useful, so that the bystanders might know from how great an evil the man was freed and believe on account of the miracle."
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom says the article shows Christ the One Holy and that Christ refused the witness of unclean spirits."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem counts the demons' words among the witnesses to Christ."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott traces the name to a Messianic reading of an older text and notes that it occurs only here, in the parallel and in the better manuscripts of the Fourth Gospel; Barnes explains it by three things and reads the plural as one spirit speaking for a league of others; Robertson notes the textual choice between I know and we know; Lightfoot opens the possibility that the us means the Galileans."
+    "prevalence": "majority",
+    "summary": "JFB, Robertson, Ellicott, Vincent and Lightfoot work from the idiom, the title and the demon's fear."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the confession as a trick by which the devil insinuates a suspicion of some secret understanding with Christ, and says that in flattering him he indirectly withdraws himself from his power; Gill has the spirit pleading for the rest of his kind as well as himself."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine explains what such knowledge is worth, that there was in them knowledge but not charity, since they feared their punishment and did not love the righteousness, and that he was known to them in terror rather than as eternal Life; Bede reconciles the tearing with the other account of a man unhurt."
+    "summary": "Gill says Christ had nothing to do with them as Saviour but to deliver men; Calvin says the devil's praise was a trick to make Christ suspect."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke settles the idiom philologically from an older Hebrew quarrel and its Greek rendering, and concludes that the demoniac spoke in Hebrew or the dialect then common in Judea."
+    "summary": "Clarke renders 'what business hast thou with us' and hears the spirit asking if the Messiah's day had come."
    }
   ],
   "debates": [
    {
-    "question": "Was the demon s confession welcome?",
-    "positions": "Calvin reads it as a trick meant to suggest a secret understanding between Christ and the devil, which is why it is rebuked; Pseudo-Chrysostom generalises the refusal into a precept that we should not believe devils however they may proclaim the truth; Theophylact takes the opposite line and finds the confession useful, since it let the bystanders see how great an evil the man was freed from."
+    "question": "What do the demons mean by 'destroy us'?",
+    "sides": [
+     {
+      "position": "Cast them out of men or shut them in hell's prison, a loss of power",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Galileans' ruin, as Gamaliel is said to have taught, used to frighten them from Christ",
+      "holders": [
+       "Lightfoot"
+      ]
+     }
+    ]
    },
    {
-    "question": "Who are the us of let us alone?",
-    "positions": "Barnes takes one spirit to speak in the name of others leagued together in evil, each knowing that the punishment of one would be shared; Robertson reads a double personality, the man speaking for the demon and for himself; Lightfoot opens a third possibility, that the us may be the Galileans in the synagogue, since the masters taught that Galilee should be laid waste in the generation when the Son of David came."
+    "question": "Why does the demon confess Christ as the Holy One?",
+    "sides": [
+     {
+      "position": "Under compulsion and with ill will, to discredit him",
+      "holders": [
+       "JFB",
+       "Calvin",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "With knowledge but no love",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "John Lightfoot",
-    "view": "Suggests that the spirit exploited a rabbinic expectation that Galilee would be laid waste when the Son of David came, so as to frighten the Galileans out of receiving Christ."
-   },
-   {
-    "voice": "Augustine",
-    "view": "Distinguishes the devils knowledge from the angels, holding that he was known to them not as eternal Life but by some temporal effects of his power, and in terror."
+    "note": "Reads 'destroy us' as the Galileans' fear of devastation under the Son of David, citing Rabban Gamaliel."
    }
   ],
   "themes": [
+   "the demon's cry",
    "what have we to do with thee",
-   "art thou come to destroy us",
    "the Holy One of God",
-   "knowledge without charity",
-   "a confession that is refused"
+   "refused testimony",
+   "knowledge without love"
   ],
   "range": "24",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.53
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes observes that Jesus addressed the spirit and never the man, and argues from the conversation that this was no mere disease or delirium but a being that reasoned, cavilled, felt and resisted; Ellicott gives the command as be still or be gagged and notes the same verb in the calming of the sea; Robertson insists on the animal image of muzzling and canvasses the renderings of several translators."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the command as a refusal of an unwanted testimony, lest a confederacy be suspected; Calvin agrees that both accounts mean to show a violent departure but will not make the escape quite clean, allowing some feeling of pain before the man was restored to perfect health."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley states the principle in full, that Christ would suffer the spirits to speak neither against him nor for him, needing no such testimony; Clarke draws a pastoral moral, that a spirit of this cast yields only to the sovereign power of the Son of God and that watchings and fastings considered in themselves do little good, and turns the convulsion into counsel for the tempted."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was the man hurt in the departure?",
-    "positions": "Gill states the problem and answers it, that no limb was torn and no wound made since the other Gospel says he hurt him not, only that he was shaken and thrown down in convulsions; Ellicott simply records the added clause; Calvin agrees the two writers mean the same but declines to say the attack was in no degree attended by injury or some feeling of pain, holding only that the man was afterwards restored to perfect health."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Albert Barnes",
-    "view": "Uses the fact that Jesus conversed with the spirit and not the man as proof that evil spirits exist and had taken possession, asking how the Son of God could hold converse with disease or delirium."
-   },
-   {
-    "voice": "Adam Clarke",
-    "view": "Turns the last convulsion into counsel for the tempted, that when the propensities of the flesh are most violent in someone determined to serve God it is often a proof that these are the last efforts of the impure spirit, who rages because his time is short."
-   }
-  ],
-  "themes": [
-   "hold thy peace and come out of him",
-   "be muzzled",
-   "tearing him and crying with a loud voice",
-   "he hurt him not",
-   "obedience that does all the ill it can"
-  ],
-  "range": "25-26",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.68
-   }
-  }
- },
- "27": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reads the crowd s words as deliberately incoherent, quoting Swete that Mark gives the excited remarks in their natural form, and dwells on the freshness of the teaching and the astonishing obedience of the demons; Ellicott notes a variant that yields a different structure and insists that doctrine here means the teaching as a whole, manner and substance together; Barnes says the novelty was the casting out, done by a word and by his own authority."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports a vast diversity in the manuscripts on the verse, says he has added a conjunction from the Syriac, and sets the crowd s inference plainly, that other men are subject to unclean spirits while this person subjects them to himself; he then lists three reasons the news travelled and turns on the adverb that carried it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin defends the crowd s word against any charge of disparagement, holding that they call it doctrine as an acknowledgment of something unusual, and locates their fault only in remaining at hesitation; Gill notes that the astonishment was now at the miracle as well as the doctrine."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede connects the two halves of the day, that seeing the power of the miracle they wonder at the newness of the doctrine and are roused to search into what they had heard by what they had seen; the Gloss supplies the mechanism of rumour, that what men wonder at they soon divulge."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is Mark s constant immediately significant or a verbal tic?",
-    "positions": "Clarke says the word occurs more frequently in this evangelist than in any other writer of the new covenant, that it is very often superfluous, and that it may be omitted in translation without prejudice to the sense, being used much as older English writers used forsooth; Ellicott counts the same word and draws the opposite conclusion, that its frequent recurrence should be noticed as the reader proceeds."
-   },
-   {
-    "question": "What exactly struck the crowd as new?",
-    "positions": "Barnes says the casting out, done by a word and on his own authority; Clarke puts the doctrine and the miracle together and lets the crowd draw the inference; Robertson makes the teaching itself the novelty in a synagogue of droned rabbinical rules, while calling the demons obedience the most astonishing thing of all; Calvin keeps it in the doctrine and reads the word as acknowledgment."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Contrasts the scene with the magical formulae of Jewish exorcists and recalls that Simon Magus could not understand how Simon Peter did his miracles without some secret trick and offered to buy it."
-   },
-   {
-    "voice": "Adam Clarke",
-    "view": "Dismisses the evangelist s favourite adverb as very often superfluous and comparable to the way older English writers used forsooth."
-   }
-  ],
-  "themes": [
-   "what new doctrine is this",
-   "with authority commandeth he even the unclean spirits",
-   "and they do obey him",
-   "his fame spread abroad",
-   "out of the abundance of the heart"
-  ],
-  "range": "27-28",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.71
-   }
-  }
- },
- "29": {
-  "voices": [
-   "Bede",
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Pseudo-Jerome",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin takes the move from synagogue to house as evidence that Matthew did not observe the order of time, and thinks the touch deliberate since the will alone would have sufficed; Gill calls it a great fever, dangerous in an old person, and is careful that the hand was taken not to feel her pulse as physicians do but to restore her."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson fills in the household and its sources, that Peter was married before he followed Jesus and that Mark heard the story from Peter about his own house, and sets the three descriptions of the fever side by side; Ellicott notes the characteristic adverb again; Barnes refers the account to the parallels."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the manners out of it, that Christ did not sit still once his name was up, that he conversed familiarly with poor fishermen and did not think it below him, and that the hand which healed her strengthened her, the cure being ordered to service."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede sets the cure third in an order matching the order of the fall, notes that the other Gospel has them beseech him, concludes that the Saviour heals sometimes when asked and sometimes unasked, and takes the sabbath healing as proof that he is above the Law; Pseudo-Jerome reads the fever as intemperance cured by the hand of discipline."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact supplies the ordinary occasion, that he retired about evening as the custom was to eat in his disciples house, and reads the fever as anger and her ministering as a promise to those who serve the Saints; Pseudo-Chrysostom has the disciples pray at once rather than waiting for the evening."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was Jesus asked to heal her?",
-    "positions": "Mark reports only that they tell him of her; Bede notes that Luke has them beseech him and concludes that the Saviour sometimes heals after being asked and sometimes of his own accord; Pseudo-Chrysostom has the disciples, knowing they would benefit, pray without waiting for the evening."
-   },
-   {
-    "question": "Does Matthew place this episode correctly?",
-    "positions": "Calvin says there is reason to conjecture that he does not relate it in its proper order, since Mark expressly gives only four disciples and has Jesus go straight from the synagogue to the house; the other witnesses simply follow Mark s sequence without raising the question."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "view": "Insists that the taking of the hand was neither diagnosis nor mere courtesy, since it was not to feel her pulse and judge the disorder as physicians do."
-   },
-   {
-    "voice": "Matthew Henry",
-    "view": "Rebukes the idea that a man may rest on his reputation, saying Christ did not sit still as some think they may lie in bed when their name is up."
-   },
-   {
-    "voice": "Theophylact",
-    "view": "Reads the fever as anger, since a man in the unruliness of his anger stretches out his hands to do hurt, and if reason restrains them he will arise and serve reason."
-   }
-  ],
-  "themes": [
-   "Simon s wife s mother lay sick of a fever",
-   "he took her by the hand and lifted her up",
-   "the fever left her",
-   "she ministered unto them",
-   "healed in order to serve"
-  ],
-  "range": "29-31",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.25
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Bede",
-   "Pseudo-Jerome",
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill gives the reckoning that the sabbath ran from sunset to sunset, so that when the last of the two evening days had come and the sun was down the restraint was over."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley gives the same reckoning and then looks past the scene to ask what a fair prospect was here, and who could have imagined that all these blossoms would die away without fruit."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact makes the motive explicit, that the multitude thought it not lawful to heal on that day and therefore waited for the evening."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson watches the mechanics, the tense showing a steady stream and the parallel adding that Jesus laid his hand on every one of them as they passed by in grateful procession, and thinks the door detail shows Mark seeing with Peter s eyes; Ellicott names the two features peculiar to Mark here, the whole city at the door and the omission of Matthew s prophecy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry allows the scruple about the sabbath without approving it, noting that Christ had proved such healing lawful but that those who stumbled were welcome at another time, sees the crowd as beggars gathered for a dole, and takes the crowded doorway as a pattern for the hours after public worship, his word being a salve for every sore."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Pseudo-Jerome reads the door itself, making the door of the kingdom repentance and faith, which works health for various diseases, since divers are the vices with which the city of this world is sick."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did the crowd wait for sunset?",
-    "positions": "Gill and Wesley answer from the calendar, that the sabbath was reckoned from sunset to sunset and the restraint simply expired; Theophylact answers from conviction, that they thought it unlawful to heal on that day; Henry treats it as a scruple that Christ had already refuted but did not press, since those who stumbled at it were welcome afterwards."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "view": "Imagines Peter watching with pride and gratitude as Jesus stood in the doorway healing the crowds in the glory of that sunset, a scene he loved to tell afterwards."
-   },
-   {
-    "voice": "John Wesley",
-    "view": "Turns the crowded door into a lament over what became of it, asking who could then have imagined that all these blossoms would die away without fruit."
-   }
-  ],
-  "themes": [
-   "at even when the sun did set",
-   "all the city was gathered together at the door",
-   "divers diseases",
-   "a steady stream of the sick",
-   "blossoms that died without fruit"
-  ],
-  "range": "32-33",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1873,75 +1796,88 @@
    }
   }
  },
- "34": {
+ "25": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Pseudo-Chrysostom",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Bede",
+   "John Calvin"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact takes the word many strictly and makes it a limit, since there were faithless persons who could not be cured at all, so that he healed all who had faith; Pseudo-Chrysostom takes it loosely and makes it a total, holding that in the Scripture mode of expression many means all, and explains the difference from the other Gospel by Mark s habit of abbreviating."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede reads the hour rather than the number, taking the setting sun for the passion and finding it significant that more were healed as the sun went down, since he who taught a few Jews in the flesh has transmitted faith and health to all the Gentiles; and he presses the devils partial knowledge into an explanation of the crucifixion; Pseudo-Augustine makes the silencing a lesson, that we are not to believe devils even when they say true."
+    "prevalence": "single",
+    "summary": "Bede reconciles Mark's 'tearing' with Luke's 'hurt him not' as tossing that did not weaken the man."
    },
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Calvin gives two reasons for the silencing and prefers the second, that Christ refused as heralds of his divinity those whose praise could only soil and injure his character, the prince of death being in irreconcilable enmity with the Author of eternal life."
+    "summary": "Pseudo-Chrysostom says Christ did not want the witness of unclean spirits and let the man be torn to show the devil spoke."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB read 'hold thy peace' as 'be muzzled' and explain the convulsion."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes gives the reason of timing, that the hour had not come when Christ wished his name promulgated; Robertson notes the imperfect of continued refusal and that testimony from such a source was not calculated to help the cause."
+    "summary": "Gill and Calvin say Christ refused the spirit's praise and that the violence of its leaving left the man healed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says truth gains nothing from known liars and Christ would make no truce with the devil."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports that the clause naming the Christ is added by several ancient and respectable manuscripts but appears to be only a gloss; Wesley uses the verse to demolish the theory that the possessed were merely diseased persons."
+    "summary": "Wesley says Christ would permit no evil spirit to speak for or against him; Clarke says only God's rebuke overcomes an unclean spirit."
    }
   ],
   "debates": [
    {
-    "question": "Does many mean many or all?",
-    "positions": "Theophylact reads it strictly and makes it a real limit, since some were too faithless to be cured and only those with faith were healed; Pseudo-Chrysostom reads it as a Scripture idiom in which many stands for all, and explains the apparent difference from the other Gospel by Mark s brevity."
-   },
-   {
-    "question": "Why were the demons silenced?",
-    "positions": "Barnes and Calvin both give the reason of timing, that the hour for promulgating the name had not come; Calvin prefers a stronger reason, that such heralds could only soil his character; Pseudo-Augustine makes it a lesson to the reader, that devils mingle truth with falsehood once they are believed; Robertson says only that such testimony would not have helped the cause."
+    "question": "What does 'torn' mean?",
+    "sides": [
+     {
+      "position": "Convulsion and throwing down without wounding, as Luke says",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Robertson",
+       "Calvin",
+       "Bede"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "view": "Turns the verse against a medical theory of possession, that if the demoniacs were merely diseased persons then Christ suffered not the diseases to say that they knew him."
-   },
-   {
-    "voice": "Bede",
-    "view": "Argues that the devil urged on the crucifixion not because he doubted that Jesus was the Son of God, having suspected it from the miracles, but because he did not foresee that he himself would be condemned by that death."
+    "voice": "Adam Clarke",
+    "note": "Applies the spirit's violent leaving to the believer whose flesh rages against his resolve to serve God."
    }
   ],
   "themes": [
-   "he healed many",
-   "he suffered not the devils to speak",
-   "because they knew him",
-   "many that is all",
-   "truth mingled with falsehood"
+   "rebuked and silenced",
+   "be muzzled",
+   "refused testimony",
+   "come out of him",
+   "the convulsion"
   ],
-  "range": "34",
+  "range": "25-26",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1960,82 +1896,88 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.95
+    "expansion": 0.48
    }
   }
  },
- "35": {
+ "27": {
   "voices": [
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Augustine",
-   "Bede",
+   "John Calvin",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Wesley"
+   "Marvin Vincent",
+   "Bede",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Gloss"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede says the miracle roused them to inquire and that miracles confirm belief in the Gospel; the Gloss says men divulge what they wonder at."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reconciles the hour with the other account and then turns the verse into a rule of secret prayer pressed hard on the reader; Robertson fixes the watch, reads the tense as continuous prayer, and collects the modern guesses about what he was withdrawing from; Ellicott notes that the time is peculiar to Mark and that prayer followed a day of exhausting labour, and that Mark alone names who followed while Luke alone gives the motive."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the word the whole space of three hours, denies any need in him since in him dwelt all the fullness of the Godhead bodily, and takes everything Christ did as either our pattern or our sacrifice; he also reads the pursuit warmly and sorts the seekers by motive."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Pseudo-Chrysostom says it was not that he required prayer, since it was he who received the prayers of men, but that he did it by way of an economy as a model of good work; Theophylact draws the lesson from the solitude, that we are not to act for appearance nor publish our good openly."
+    "prevalence": "majority",
+    "summary": "JFB, Robertson, Vincent and Ellicott consider the Greek, the variant reading and the contrast with the rabbis."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill adds the calendar, that this was the morrow after the sabbath, and that he rose in spite of the fatigue of the day before."
+    "prevalence": "several",
+    "summary": "Calvin and Gill take 'new' as admiration, not reproach, though Calvin says they stalled in hesitation."
    },
    {
-    "school": "latin-fathers",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Bede reads the dawn typologically, that if the setting sun meant the death of the Saviour the returning dawn may mean his resurrection."
+    "summary": "Poole contrasts the exorcists' forms with Christ's command and cautions that astonishment is not faith."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the manuscript variants and the wonder that Christ subjects the spirits that subject men."
    }
   ],
   "debates": [
    {
-    "question": "What was Jesus withdrawing from?",
-    "positions": "Robertson collects three modern answers without settling them, a flight from the unexpected reality his calling had brought him, a retreat before sudden popularity lest he be ensnared into the ways of ease, and a deliberate departure with a preaching tour planned and opposition feared; Ellicott reads it simply as rest and prayer after exhausting labour; Theophylact reads it as a lesson against acting for appearance."
-   },
-   {
-    "question": "Did Christ need to pray?",
-    "positions": "Clarke denies it outright, since in him dwelt all the fullness of the Godhead bodily, and makes the prayer a pattern; Pseudo-Chrysostom says the same, that he who received the prayers of men did not require prayer but became the model of good work; Barnes argues the opposite way round, that if the Saviour who was perfectly holy prayed thus, the duty presses so much the more upon us."
+    "question": "Does 'with authority' belong to the new teaching or to the command over spirits?",
+    "sides": [
+     {
+      "position": "A new teaching with authority behind it",
+      "holders": [
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "With authority he commands the spirits",
+      "holders": [
+       "Gill",
+       "Robertson (alternative)"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Albert Barnes",
-    "view": "Makes the verse a rule of life and a reproach, holding that the religious enjoyment of a whole day will be according to the state of the heart in the morning, and that those who spend the precious hours of the morning in sleep will find all going wrong."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Reads the verb of the disciples search as belonging to the hunt or the chase, so that Peter and the others hunted him out, and quotes the judgement that Simon meant well since the Master seemed to be losing precious opportunities."
+    "voice": "Matthew Poole",
+    "note": "Cautions that the crowd's amazement was not belief in him as God or Messiah."
    }
   ],
   "themes": [
-   "rising up a great while before day",
-   "a solitary place, and there prayed",
-   "they followed after him",
-   "all men seek for thee",
-   "prayer after a day of labour"
+   "a new teaching with authority",
+   "the exorcists contrasted",
+   "his fame spreads",
+   "astonishment is not faith"
   ],
-  "range": "35-37",
+  "range": "27-28",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2058,66 +2000,499 @@
    }
   }
  },
- "38": {
+ "29": {
   "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Bede",
+   "Theophylact",
+   "Pseudo-Jerome"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott says the compound word occurs here only and seems coined for lake-shore places more than villages and hardly cities; Robertson finds the decision surprising, that Jesus should leave the eager throngs of Capernaum for country towns without walls; Lightfoot goes behind the Greek to the rabbinic distinction, that in a city anything is to be had and in a town it is not; Barnes reads the logic as a refusal of concentration."
+    "summary": "Bede reads the order of cures as the serpent silenced and the woman healed, and Christ as above the Sabbath; Pseudo-Jerome reads the fever as intemperance."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact says God heals those who minister to the saints; Pseudo-Chrysostom says the disciples asked at once."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Ellicott and Vincent place the scene in Peter's house and compare the Gospels' medical wording."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill defines the word the same way, towns neither villages nor cities but between both, and notes that the places meant had synagogues; Calvin raises the pastoral question whether an itinerant or a settled ministry is better and answers for the particular case."
+    "summary": "Gill and Calvin read the visit and the cure as Christ's power and grace shown to his disciples."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke records the variant that reads neighbouring villages and cities, and turns the verse into a standing rule that the preacher must go to the towns since they will not come to him."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact gives the thought a figure, that it was not right to shut up doctrine in one place but to throw out his rays everywhere, and that he passes on to those more in need."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole stresses the cure without means and instantly; Henry draws the lesson of Christ's lowly, ceaseless doing of good."
    }
   ],
   "debates": [
    {
-    "question": "Is an itinerant ministry better than a settled one?",
-    "positions": "Calvin asks the question directly, whether ministers should run here and there giving only a slight and partial taste in each place or remain and instruct perfectly the hearers they have obtained, and answers only for this case, that the design was agreeable to the call of the Father since Christ had to traverse Judea within a short period; Clarke will not qualify it and makes it a standing rule binding every minister; Barnes and Theophylact read it as a refusal to be confined to one town."
+    "question": "Is Matthew's order of this healing strictly chronological?",
+    "sides": [
+     {
+      "position": "No; Mark shows it followed the synagogue at once",
+      "holders": [
+       "Calvin",
+       "Robertson"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Lightfoot",
-    "view": "Supplies the rabbinic rule that a man cannot compel his wife to move from town to city nor from city to town, with the reason that in a city anything is to be had and in a town it is not."
-   },
-   {
-    "voice": "Adam Clarke",
-    "view": "Turns the verse into a charge on the ministry, that no minister should think he has delivered his own soul until he has made an offer of salvation to every city and village within his reach."
+    "voice": "Bede",
+    "note": "Reads the healing of the woman as healing from carnal desire, after the devil's tongue is shut."
    }
   ],
   "themes": [
-   "let us go into the next towns",
-   "village cities",
-   "that I may preach there also",
-   "the preacher must go to them",
-   "rays thrown out everywhere"
+   "Peter's house",
+   "the fever",
+   "taken by the hand",
+   "ministered to them",
+   "the sabbath"
+  ],
+  "range": "29-31",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "A.T. Robertson",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Theophylact",
+   "Matthew Poole",
+   "Pseudo-Chrysostom",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Bede",
+   "Pseudo-Jerome",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede reads the sunset as the passion and the wider healing as the gift to the Gentiles; Pseudo-Jerome reads the door as repentance and faith."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact says only those with faith were healed, and Pseudo-Chrysostom reads 'many' as all."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Vincent, Ellicott and Barnes read the sunset, the crowd at Peter's door and the eyewitness detail."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the sabbath ended at sunset and the whole city gathered at Simon's door."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole warns against pressing 'all' against the analogy of faith; Scofield glosses devils as demons."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley notes the sabbath's sunset reckoning and mourns that so many blossoms would die without fruit."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why do the Gospels say 'many' were healed, and 'all' the city came?",
+    "sides": [
+     {
+      "position": "A restrained use: many or all who were brought, those who had faith",
+      "holders": [
+       "Theophylact",
+       "Pseudo-Chrysostom",
+       "Poole",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the sunset as the passion and the evening healing as the faith carried to the Gentiles."
+   }
+  ],
+  "themes": [
+   "evening, sunset",
+   "the sabbath ended",
+   "all the city at the door",
+   "many healed",
+   "eyewitness of Peter"
+  ],
+  "range": "32-33",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "34": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Pseudo-Chrysostom",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "Pseudo-Augustine",
+   "Bede",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Pseudo-Augustine says the devils knew the promised Christ but not his divinity, and that we should not believe them when they speak truly; Bede says the devil suspected his sonship and misjudged the cross."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom reads 'many' as all and harmonises Mark with Luke."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Ellicott and Vincent read the continued refusal, Luke's parallel and the translation 'demons'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin give reasons for silencing the demons: better witnesses and no suspicion of agreement."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield glosses devils as demons."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke thinks 'to be Christ' a gloss; Wesley turns Dr. Mead's theory into absurdity."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Jesus forbid the demons to speak?",
+    "sides": [
+     {
+      "position": "Their testimony could not help him, and would raise suspicion of agreement with them",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Calvin",
+       "Pseudo-Augustine"
+      ]
+     },
+     {
+      "position": "The time of full revelation had not come",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Says the devil only suspected his sonship from the miracles and did not foresee his own defeat in the cross."
+   }
+  ],
+  "themes": [
+   "many healed",
+   "demons silenced",
+   "because they knew him",
+   "truth from a liar"
+  ],
+  "range": "34",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.35
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Pseudo-Chrysostom",
+   "Theophylact",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom says Christ did not need prayer but prayed as a model; Theophylact says do not do good for show and credit it to God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, JFB, Ellicott and Vincent fix the hour, the party that followed and Mark's eyewitness wording."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Christ prayed as man for his disciples and himself, and that his early devotion is an example."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole commends secret prayer, which has freer communion with God than public prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says Christ prayed as our pattern, since the fullness of the Godhead dwelt in him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Christ pray?",
+    "sides": [
+     {
+      "position": "As a pattern for us, not for need, since he is God",
+      "holders": [
+       "Clarke",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "As man, for his disciples and his work",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "To resist the pull of popularity toward ease",
+      "holders": [
+       "Robertson (reporting Gould)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "A.T. Robertson",
+    "note": "Reports Gould that Jesus retreated to prayer lest popularity lead him to accept ease instead of duty."
+   }
+  ],
+  "themes": [
+   "rising before day",
+   "secret prayer",
+   "a solitary place",
+   "Simon and those with him",
+   "all men seek thee"
+  ],
+  "range": "35-37",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "38": {
+  "voices": [
+   "A.T. Robertson",
+   "Albert Barnes",
+   "John Gill",
+   "Theophylact",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Pseudo-Chrysostom",
+   "Matthew Poole",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact says doctrine should not be shut up in one place and that miracles accompany teaching; Pseudo-Chrysostom reads 'came forth' as the incarnation willingly undertaken."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent, JFB, and Barnes work out the 'village-towns' and the 'came forth from the Father'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the choice of other towns as obedience to the Father's call for the gospel to spread."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Christ's stated aim was to preach, miracles being secondary, and that preaching must lead to a change of heart."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the preacher must go to the towns, who will not come to him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'for therefore came I forth' refer to?",
+    "sides": [
+     {
+      "position": "His coming forth from the Father, his whole mission",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Pseudo-Chrysostom"
+      ]
+     },
+     {
+      "position": "Possibly only his leaving Capernaum, though Luke gives the larger sense",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Defends preaching as the ministers' greatest work, above miracles."
+   }
+  ],
+  "themes": [
+   "the next towns",
+   "for therefore came I forth",
+   "preaching over miracles",
+   "sent from the Father"
   ],
   "range": "38",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2136,68 +2511,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 0.3
    }
   }
  },
  "39": {
   "voices": [
+   "A.T. Robertson",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "C.I. Scofield",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Adam Clarke",
+   "Augustine"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott allows that the clause about coming forth might refer simply to leaving Capernaum and that only the other Gospel s wording connects it with the mission as a whole, and adds honestly that the disciples at this stage would have understood a coming forth from Nazareth rather than from the bosom of the Father; Barnes takes the larger sense without hesitation; Robertson calls this the first tour of Galilee and observes flatly that we are told little about it."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine places the Sermon on the Mount in this preaching and says Mark passes it over, giving only scattered sayings."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Pseudo-Chrysostom makes the two reports complementary, finding in Mark s wording the mystery of the emptying and the sovereignty of the divine nature since he came willingly, while the other form proclaims the Dispensation and the good pleasure of the Father, and explains the dismissal of the crowd charitably; Theophylact notes that teaching and casting out are reported together and concludes that the teaching would not have been believed without the miracles."
+    "summary": "Theophylact says Christ joined miracles to teaching so that it would be believed; Pseudo-Chrysostom says he continued preaching so the rest could share his doctrine."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Barnes and Ellicott refer to the first tour of Galilee and to Matthew."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Augustine identifies what belongs inside this tour, holding that the sermon delivered on the mount falls within it, Mark having passed it over entirely and repeated only some of its sentences in scattered places and out of order."
+    "summary": "Gill says he preached the gospel of the kingdom town by town and cast out devils from souls as from bodies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield glosses devils as demons."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the tense as continuance, that he kept preaching and never slackened his pace since immortal souls were perishing for lack of knowledge, and makes the diligence a charge upon the ministry of his own day."
+    "summary": "Clarke reads the verb as continued preaching and urges ministers to copy his persevering diligence."
    }
   ],
-  "debates": [
-   {
-    "question": "What does for therefore came I forth mean?",
-    "positions": "Ellicott allows that in this form it might mean no more than leaving Capernaum, and that the disciples would have taken it as a coming forth from his home at Nazareth rather than from the bosom of the Father; Barnes takes it at once as coming forth from God; Pseudo-Chrysostom treats Mark s wording and the parallel as two sides of one thing, the willingness of the Son and the good pleasure of the Father."
-   }
-  ],
+  "debates": [],
   "outliers": [
    {
     "voice": "Augustine",
-    "view": "Places the sermon on the mount inside this Galilean preaching tour, noting that Mark passed it over entirely and repeated only scattered sentences of it spoken at other times."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "view": "Records the gap in the record itself, that this was the first tour of Galilee and that we are told little about so great a preaching tour."
+    "note": "Places the Sermon on the Mount within this preaching, which Mark passes over in all but scattered sayings."
    }
   ],
   "themes": [
-   "he preached in their synagogues",
-   "throughout all Galilee",
-   "for therefore came I forth",
-   "teaching joined to casting out",
-   "a tour we are told little about"
+   "preaching in the synagogues",
+   "all Galilee",
+   "casting out demons",
+   "the first tour",
+   "zeal of the preacher"
   ],
   "range": "39",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2216,84 +2596,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.77
+    "expansion": 1.59
    }
   }
  },
  "40": {
   "voices": [
-   "Bede",
-   "Augustine",
-   "Theophylact",
-   "Chrysostom",
-   "Pseudo-Jerome",
    "John Gill",
-   "Matthew Henry",
+   "Augustine",
    "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
-   "John Wesley"
+   "Bede",
+   "Theophylact",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Pseudo-Jerome",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Bede takes the kneeling as at once lowliness and shame, meant to show that every man should blush for the stains of his life, and observes that the shame did not stifle confession, the man showing his wound and begging for medicine, and that he doubted of the will not as disbelieving the compassion but as not presuming; Augustine infers that this is the same man Matthew has cleansed after the sermon on the mount."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sorts the approach into humility, a firm belief of the power and submission to the will, makes the second the practical point, and takes the compassion as the key to the whole cure, since Christ s reasons are fetched from within himself and our misery makes us the objects of his mercy."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke thinks Mark the best of the three to preach this from because he is the most circumstantial, and lays the scene out in steps on both sides; Barnes and Clarke both treat the compassion as the source of the cure."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notes the kneeling as a picturesque detail some manuscripts omit and that the word for compassion belongs to Mark alone here; Barnes refers the reader to the parallel for the legal position of the leper."
+    "summary": "Bede reads the leper's shame and faith and the healing as grace above the Law, in the order of restoration matching the fall; Pseudo-Jerome reads leprosy as the first man's sin."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Theophylact hears the divinity implied in the phrasing, since the man did not say if thou wilt, pray unto God, but if thou wilt."
+    "summary": "Theophylact says the leper's 'if thou wilt' treats Christ as very God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson give the posture and the legal sense of 'clean'."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill guards the compassion from misconstruction, that it was moved by the deplorable case and not by any desire of popular applause."
+    "summary": "Gill sets the scene and the leper's reverence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws lessons of humility, applied faith and submission; Poole refers to Matthew."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke outlines the leper's faith and Christ's compassion; Wesley refers to Matthew and Luke."
    }
   ],
   "debates": [
    {
-    "question": "Was the leper s if a doubt?",
-    "positions": "Bede says he doubted of the will, not as disbelieving the Lord s compassion but as conscious of his own filth he did not presume; Henry says the reference to the will implied no doubt of Christ s readiness to help the distressed but the modesty that became a poor petitioner, and adds that the address is not in the form of a prayer yet was answered as a request; Theophylact hears no doubt at all but a confession of divinity."
+    "question": "What did the leper believe about Jesus?",
+    "sides": [
+     {
+      "position": "That he was very God",
+      "holders": [
+       "Theophylact"
+      ]
+     },
+     {
+      "position": "Perhaps divine honour as God, or lesser honour as a great prophet sent from God",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "Recommends Mark over the other two evangelists for preaching this cure, on the ground that his account is the most circumstantial."
-   },
-   {
-    "voice": "Matthew Henry",
-    "view": "Takes the clause about compassion, which Mark alone supplies, as showing that Christ s power is employed by his pity and that our misery is what makes us objects of his mercy."
+    "voice": "Pseudo-Jerome",
+    "note": "Reads leprosy as the first man's sin of covetousness, cleansed by an offering to the true Priest."
    }
   ],
   "themes": [
-   "there came a leper to him",
-   "kneeling down to him",
-   "if thou wilt, thou canst make me clean",
-   "moved with compassion",
-   "shame that did not stifle confession"
+   "a leper beseeching",
+   "kneeling",
+   "if thou wilt",
+   "the order of restoration",
+   "faith applied"
   ],
   "range": "40",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2312,69 +2701,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.14
    }
   }
  },
  "41": {
   "voices": [
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Gill",
-   "A.T. Robertson"
+   "Albert Barnes",
+   "Chrysostom",
+   "Bede",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Chrysostom answers the difficulty of the touch from the Law, which made whoever touched a leper unclean till evening, and concludes that such uncleanness is natural, that the Law was laid down on account of mere men, and that Christ gives health not as a servant but as the Lord, confirming rather than correcting the opinion the leper held of him."
+    "summary": "Bede says the touch proves Christ cannot be defiled, that healing followed the leper's own words, and that God's work is in his command."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bede gives the shorter reason for the touch, that he could not be defiled who frees others from pollution, and takes a side in the reading of the words, refusing the Latin rendering that makes them one sentence and insisting that the will and the command are separate, since there is no interval between the work of God and the command; Pseudo-Jerome leaves the history for the figure of the first man s sin."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Christ touched the leper to show he is Lord of the Law, giving health as the Lord and not as a servant."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson, Vincent and Barnes note compassion peculiar to Mark and the law of leprosy; Barnes says 'I will' shows divinity."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Barnes reads the touch evidentially, that since the law counted it unclean the touching itself proved the healing power had already gone out, and draws from the words the plainest inference, that none but God can work a miracle and this was worked by an exertion of his own will."
+    "summary": "Gill says Christ touched the leper as a merciful high priest, not for applause, and healed instantly by the word."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps the figure of the royal touch, that when the queen toucheth for the evil she saith I touch and God heals, whereas Christ toucheth and healeth too."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did Jesus touch a leper at all?",
-    "positions": "Chrysostom answers from the Law and makes the touch a demonstration that Christ is Lord of it and heals as Lord rather than servant; Bede says only that he could not be defiled who frees others from pollution; Barnes makes it evidence that the man was already clean before the touch; Henry makes it tenderness."
+    "prevalence": "several",
+    "summary": "Poole sees both his humanity and divinity in the touch; Henry says Christ's word heals and his touch heals the soul."
    },
    {
-    "question": "How should I will, be thou clean be read?",
-    "positions": "Bede rejects the reading of many of the Latins, who take it as a single sentence meaning I wish to cleanse thee, and insists that Christ says I will separately and then commands be thou clean, since the work is in the command; the other witnesses read the two clauses as answering the petition point for point, the man having said if thou wilt, thou canst."
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says compassion is the source of all human salvation and that his word and act prove love and power."
    }
   ],
+  "debates": [],
   "outliers": [
    {
     "voice": "Matthew Henry",
-    "view": "Sets the royal touch for the king s evil beside this one, since the queen says I touch and God heals, while Christ toucheth and healeth too."
-   },
-   {
-    "voice": "Pseudo-Jerome",
-    "view": "Makes leprosy the sin of the first man, beginning from the head when he desired the kingdom of the world, and covetousness the root of it, as when Gehazi in an avaricious pursuit was covered with leprosy."
+    "note": "Contrasts the queen's touching for the evil, 'I touch, God heals,' with Christ who touches and heals too."
    }
   ],
   "themes": [
-   "he put forth his hand and touched him",
+   "moved with compassion",
+   "he touched him",
    "I will, be thou clean",
-   "immediately the leprosy departed",
-   "the work is in the command",
-   "Lord of the Law"
+   "Lord of the Law",
+   "immediate cure"
   ],
   "range": "41-42",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2393,78 +2786,120 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 5.84
+    "expansion": 3.89
    }
   }
  },
  "43": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "John Gill",
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "Bede",
+   "Chrysostom",
+   "Theophylact",
+   "Albert Barnes",
+   "John Calvin"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson says the word for the charge belongs to Mark alone here, that it is used of the snorting of a horse, and that it expresses powerful emotion as Jesus stood face to face with leprosy; Barnes gives the legal reason for the silence and reads the testimony as given to the people rather than the priest."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supposes the man was charged with the sin that had caused the disease and sets out the rabbinic list of the things leprosy was said to come for; Calvin rejects the reading that makes the testimony a statute delivered to Israel and refers the pronoun to the priests, so that the miracle would convict them of ingratitude and take away all occasion of slander."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley states the same legal reason as Barnes almost identically, that the priests seeing him and pronouncing him clean was such a proof that they durst never deny the cure; Clarke records that the verse is wanting in two copies of the Itala."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Bede gives a doctrinal reason for the silence, that the priest might understand the leper was healed not by the Law but by a grace above it, and answers the objection that the Lord seems to approve a sacrifice the Church rejects by observing that he had not yet offered his own holocaust."
+    "summary": "Bede says the priest should see the healing was by grace above the Law and that Christ approved the old sacrifice until his own was offered."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom hears in the refusal that Christ required no such preaching, and teaches from it that we are not to seek worldly honour as the reward of our works, adding that the man was sent to the priest so as not to be cast out of the temple; Theophylact notes that the leper disclosed the benefit in spite of the prohibition."
+    "summary": "Chrysostom says the priest's trial of the cure would fulfil the Law and stop the Jews' evil-speaking; Theophylact says Christ confirmed the Law."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Barnes read the strong verb, the need for a priest's testimony and the aim of avoiding premature opposition."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the charge as a warning against the sin behind leprosy; Calvin says the priests' testimony would leave them inexcusable."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole weighs reasons for the charge; Henry reads humility and the warning to sin no more."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the priests' verdict would silence envy and that we are commanded to publish our own cleansing."
    }
   ],
   "debates": [
    {
-    "question": "Why was the healed man told to say nothing?",
-    "positions": "Barnes and Wesley give a legal reason in almost the same words, that the story running ahead might prejudice the priest against declaring a cure wrought by Jesus to be thorough; Bede gives a doctrinal reason, that the priest should see the healing came by grace above the Law; Chrysostom makes it a lesson about not seeking worldly honour; Calvin gives a reason of ministry, that the demand for miracles left no room for doctrine; Robertson says it was to allay excitement and avoid needless opposition."
+    "question": "What was the first strict charge, and why the silence?",
+    "sides": [
+     {
+      "position": "A warning against the sin behind the leprosy",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "To avoid excitement and premature opposition until the priest pronounced him clean",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "To avoid ostentation or a throng or the Pharisees' odium; the reason is uncertain",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    },
    {
-    "question": "To whom is the testimony given?",
-    "positions": "Calvin refers the pronoun to the priests and rejects the alternative that would make it a law or statute given to Israel, so that the miracle convicts the priests if they refuse Christ; Barnes reads the same words as a testimony not to the priest but to the people, who would have the priest s decisive verdict as evidence of a real cure."
+    "question": "Whom is the testimony for?",
+    "sides": [
+     {
+      "position": "The people, as evidence of a real cure",
+      "holders": [
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The priests, to leave them inexcusable",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "John Gill",
-    "view": "Sets out the rabbinic list of the sins for which leprosy was held to come, a proud look, a lying tongue and hands that shed innocent blood among them, each with its scriptural instance."
-   },
-   {
-    "voice": "Bede",
-    "view": "Defends the command to offer the Mosaic sacrifice against the objection that the Church rejects it, on the ground that Christ had not yet offered his own holocaust and that significative sacrifices could not be withdrawn before the thing signified was confirmed."
+    "note": "Cites Jewish writers linking leprosy to the seven abominations of Proverbs 6."
    }
   ],
   "themes": [
-   "he straitly charged him",
-   "see thou say nothing to any man",
-   "shew thyself to the priest",
+   "straitly charged",
+   "tell no man",
+   "show thyself to the priest",
    "offer for thy cleansing",
-   "a testimony unto them"
+   "a testimony to them"
   ],
   "range": "43-44",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2483,74 +2918,115 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.66
+    "expansion": 0.42
    }
   }
  },
  "45": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Henry",
+   "Theophylact",
    "A.T. Robertson",
+   "Albert Barnes",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Chrysostom",
+   "Bede"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes says the man was so deeply affected and so rejoiced that he followed the natural dictates of his feelings rather than the command, and denies that the clause about the city means any natural inability, only difficulty or impropriety; Robertson turns the disobedience into an observation about human nature and reads the last verb as continuous; Ellicott notes that Mark alone makes the healed man the agent of the report and gives the pressure of the multitude more vividly."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supposes he published not only his own healing but all he had heard of the miraculous works, names the fear of the secular government and the Jewish rulers, and disputes the common opinion that few of these multitudes were saved; Wesley notes that this was the very inconvenience the command to silence was meant to prevent."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede says the Lord loved a quiet life far from the world's cares and that his touch cleanses human nature."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact alone defends the disobedience outright, on the ground that the person benefited ought to be grateful and return thanks even though his benefactor requires it not."
+    "prevalence": "several",
+    "summary": "Chrysostom says the cure drew crowds so he walked in deserts; Theophylact says the one benefited ought to give thanks even unbidden."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Barnes read the leper's publishing and the crowd's pressure, with 'could' as difficulty and not inability."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin supplies the fullest account of what the publicity cost, that Christ withdrew because he could not satisfy the people without overwhelming his doctrine by a superfluity of miracles; Gill adds that the Jewish canons did allow a leper into a synagogue provided certain rules were observed."
+    "summary": "Gill excuses the leper's joy; Calvin says Christ wanted room for doctrine over miracles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the crowd was too great and draws the benefit of the Comforter; Poole reads the deserts as less inhabited places."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the leper meant well and many were saved; Wesley says the silence aimed to prevent the inconvenience."
    }
   ],
   "debates": [
    {
-    "question": "Was the leper wrong to publish the cure?",
-    "positions": "Barnes says he followed the natural dictates of his feelings rather than the command, and treats it as disobedience however warm; Theophylact defends him outright, holding that the person benefited ought to be grateful and return thanks even though his benefactor requires it not; Clarke neither blames nor defends but supposes he published everything he had heard, thinking he could never speak too much nor too well of him."
+    "question": "Why could Jesus no longer enter the city openly?",
+    "sides": [
+     {
+      "position": "The crowds made it difficult, and might provoke the rulers",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The people's eagerness for miracles left no room for doctrine",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
    },
    {
-    "question": "In what sense could Jesus no more openly enter the city?",
-    "positions": "Barnes denies any natural inability or physical obstacle and reads only difficulty or impropriety, probably the crowds or the risk of provoking the civil rulers; Clarke names the fear more sharply as the jealousy of the secular government and the envy and malice of the Jewish rulers; Calvin locates the difficulty in the doctrine rather than the danger, that the appetite for miracles crowded out teaching."
+    "question": "Was the leper's publishing disobedience?",
+    "sides": [
+     {
+      "position": "Disobedience, though from good motive",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Gratitude owed even unbidden",
+      "holders": [
+       "Theophylact"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "view": "Observes that one of the best ways to spread a thing is to tell people not to tell, and adds drily that some preachers are not so disturbed by the onrush of crowds."
-   },
-   {
     "voice": "Adam Clarke",
-    "view": "Disputes the common opinion that few of the multitudes who came from every quarter were saved, holding instead that thousands were brought to God by that ministry though only the constant attendants are named."
+    "note": "Rejects the common opinion that few of the crowds were saved."
    }
   ],
   "themes": [
-   "he went out and began to publish it much",
-   "blaze abroad the matter",
-   "could no more openly enter into the city",
-   "he was without in desert places",
-   "they came to him from every quarter"
+   "the leper publishes it",
+   "Jesus could not enter the city",
+   "desert places",
+   "crowds from every quarter"
   ],
   "range": "45",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2569,7 +3045,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.42
    }
   }
  }

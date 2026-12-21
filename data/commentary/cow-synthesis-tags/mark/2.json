@@ -1,89 +1,77 @@
 {
  "1": {
   "voices": [
-   "Bede",
-   "Augustine",
-   "Pseudo-Chrysostom",
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
+   "A.T. Robertson",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Augustine",
+   "Pseudo-Chrysostom",
+   "Matthew Poole"
   ],
-  "range": "1-2",
-  "pericope_label": "And again he entered into Capernaum after some days; and it was noised that he was in the house. And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door: and he preached the word unto them.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that Mark alone names Capernaum where the parallel says only his own city, and calls the crowding at the door one of Mark's graphic touches; Robertson renders the phrase at home, in Peter's house, traces the double negative that leaves no room even about the door, and reads the verb for preaching as a descriptive imperfect on a word once used of the chatter of birds; Barnes dates the interval only loosely and removes a difficulty of geography."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill names the house as Simon and Andrew's and fills the interval with preaching through Galilee and days of prayer in retirement."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley both identify the house as Peter's, Clarke glossing the word preached as the doctrine of the kingdom, and Wesley noting that at this stage all who heard still received the word with joy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has the crowd come before the sabbath and the synagogue, one inviting another until the house would not hold them, and infers from the open-air preaching that our Lord had a strong voice."
+    "summary": "Augustine harmonises 'his own city' with Capernaum."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom offers the simplest solution to the naming of the city, that Capernaum was called his because he went there often and did many miracles there."
+    "summary": "Pseudo-Chrysostom says Capernaum was his city by frequent presence and the desire to hear him outran the toil."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent, JFB and Barnes read the house as Peter's, the rumour and the crowd, as Mark's vivid detail from Peter."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill supposes Jesus preached from an upper window to the crowd outside."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Bede reads the return from the desert into the city as the compassion of God refusing to desert even carnal persons; Augustine reconciles the two namings of the place two ways."
+    "summary": "Henry sees the people flocking like doves, and Christ giving them the word; Poole says the word is the only word to be preached."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley say the house was Peter's and that all who heard still received the word with joy."
    }
   ],
   "debates": [
    {
-    "question": "Why does one Gospel call the place his own city while Mark names Capernaum?",
-    "positions": [
+    "question": "How can Capernaum be 'his own city'?",
+    "sides": [
      {
-      "position": "Galilee itself may be called his city, Capernaum being its metropolis; or the other account passes over what fell between",
-      "held_by": [
-       "Augustine"
-      ]
-     },
-     {
-      "position": "Capernaum was called his because he went there often and worked many miracles there",
-      "held_by": [
+      "position": "Galilee was his city, or he went often to Capernaum",
+      "holders": [
+       "Augustine",
        "Pseudo-Chrysostom"
-      ]
-     },
-     {
-      "position": "Simply a difference of report: Mark alone names the town",
-      "held_by": [
-       "Charles Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "What does about the door describe?",
-    "positions": [
+    "question": "Where did Jesus preach to the crowd?",
+    "sides": [
      {
-      "position": "The street: this door opened straight onto it, not into a courtyard as larger houses had",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "Indoors in the hearing of the multitude",
+      "holders": [
+       "JFB"
       ]
      },
      {
-      "position": "The yard or court in front of the house",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "From an upper room window",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -91,18 +79,21 @@
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "claim": "Infers from the shore-side preaching and the overflowing house that Jesus had a strong voice and used it, since wisdom crieth without in the places of concourse."
+    "voice": "John Gill",
+    "note": "Supposes Jesus preached from an upper window to the crowd outside."
    }
   ],
   "themes": [
-   "And again he entered into Capernaum after some days; and it was noised that he was in the house.",
-   "And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door: and he preached the word unto them."
+   "back in Capernaum",
+   "in the house",
+   "no room even at the door",
+   "he preached the word"
   ],
+  "range": "1-2",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -121,89 +112,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.1
    }
   }
  },
  "3": {
   "voices": [
-   "Pseudo-Chrysostom",
    "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Wesley"
+   "Pseudo-Chrysostom",
+   "John Wesley",
+   "Albert Barnes",
+   "John Lightfoot",
+   "Pseudo-Jerome"
   ],
-  "range": "3-4",
-  "pericope_label": "And they come unto him, bringing one sick of the palsy, which was borne of four. And when they could not come nigh unto him for the press, they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that the number of bearers and the strong language of damage to the roof are Mark's alone, and that Mark's word for the bed is the Greek form of a Latin word for the pallet of the poor; Robertson calls the four a Markan detail, finds a play on words in unroofed the roof, describes the tiles as laths and plaster with stone slabs, and refuses to say where in the house Jesus was; Barnes has them remove only an awning and part of the banisters; Lightfoot supplies the rabbinic phrase the way of the roof."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill widens the party beyond the four to townsmen, friends and relations."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke pictures a man at each corner of the couch and has them strip tiles and laths after finding the trap door too narrow; Wesley has them take up the lattice and then break the opening wider."
+    "summary": "Pseudo-Jerome reads the palsy as the torpor of the flesh and the four bearers as the four Evangelists."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Pseudo-Chrysostom has the bearers, finding the door blocked, raise the bed with its burden and lay the man before the face of the Saviour."
+    "summary": "Pseudo-Chrysostom says the bearers hoped he would merit healing and laid him before the Saviour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, JFB, Barnes and Lightfoot work out the roof, the pallet and Mark's vivid detail as from an eyewitness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill thinks Jesus was in an upper room, preaching from a window."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley explain the flat roof, the trap door and the passage widened."
    }
   ],
   "debates": [
    {
-    "question": "How much of the roof was actually taken apart?",
-    "positions": [
+    "question": "Where was Jesus when the man was let down?",
+    "sides": [
      {
-      "position": "Nothing structural: they removed the curtain or awning over the central area and part of the banisters",
-      "held_by": [
-       "Albert Barnes"
+      "position": "In an upper room, preaching from a window",
+      "holders": [
+       "Gill",
+       "Lightfoot (per Robertson)"
       ]
      },
      {
-      "position": "The trap door, widened when it proved too narrow for the couch",
-      "held_by": [
-       "John Wesley"
+      "position": "In the open hall or quadrangle in the house's centre",
+      "holders": [
+       "Barnes",
+       "Holtzmann (per Robertson)"
       ]
      },
      {
-      "position": "Tiles, laths and timber stripped away",
-      "held_by": [
-       "Adam Clarke",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "Real injury: the strong expressions for it are peculiar to Mark",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Where in the house was Jesus?",
-    "positions": [
-     {
-      "position": "In the large open hall at the centre",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "position": "Not clear: downstairs, upstairs and the quadrangle are all possible",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "Cannot be determined without the house's plan",
+      "holders": [
+       "JFB"
       ]
      }
     ]
@@ -211,18 +186,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Lightfoot",
-    "claim": "Recovers the rabbinic phrase the way of the roof, including a teacher's bier proposed to be lowered through it and the rebuke that it honours a wise man to be carried out by the door."
+    "voice": "Pseudo-Jerome",
+    "note": "Reads the four bearers as the four Evangelists carrying the slothful soul to Christ."
    }
   ],
   "themes": [
-   "And they come unto him, bringing one sick of the palsy, which was borne of four.",
-   "And when they could not come nigh unto him for the press, they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay."
+   "borne of four",
+   "the press",
+   "uncovered the roof",
+   "let down the bed",
+   "faith that finds a way"
   ],
+  "range": "3-4",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -241,7 +220,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.58
+    "expansion": 0.18
    }
   }
  },
@@ -387,65 +366,71 @@
  },
  "9": {
   "voices": [
-   "Theophylact",
-   "Pseudo-Chrysostom",
-   "Pseudo-Jerome",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Lightfoot",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Theophylact",
+   "Chrysostom",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Bede",
+   "Cyril of Jerusalem",
+   "Adam Clarke"
   ],
-  "range": "9-12",
-  "pericope_label": "Whether is it easier to say to the sick of the palsy, Thy sins be forgiven thee; or to say, Arise, and take up thy bed, and walk? But that ye may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,) I say unto thee, Arise, and take up thy bed, and go thy way into thine house. And immediately he arose, took up the bed, and went forth before them all; insomuch that they were all amazed, and glorified God, saying, We never saw it on this fashion.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot recovers the schools' idiom of easy and hard as plain and obscure, so that the forgiveness formula is the easier because unverifiable, and reads before them all as against them all; Robertson takes either saying as equally futile from the scribes and equally effective from Jesus, presses the authority claimed on earth and now, and argues from a shared parenthesis that the other two Gospels followed Mark; Barnes and Ellicott compare the crowd's reported words across the accounts."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill takes Son of man to mean himself, really man and the true Messiah, in a sense the older scriptures had already used."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke quotes Prosper on sin as a universal palsy of the soul which grace, being the almighty will of God, repairs in a moment."
+    "summary": "Bede says Christ proves himself very God by forgiving sins and knowing thoughts, and that the Arians err in denying it."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact reconstructs the Pharisees' reasoning, that curing an unseen soul is the easier feat, and has Christ prove the harder by the easier; Pseudo-Chrysostom explains why a work had to follow the word."
+    "summary": "Theophylact and Chrysostom read the question as proving the unseen forgiveness by the seen cure, with divine and human natures joined in the Son of man."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Pseudo-Jerome reads the palsy as the torpor of a man slothful in the softness of the flesh while still desiring health."
+    "summary": "Cyril of Jerusalem calls Jesus the physician of soul and body, healing the soul first."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Vincent and Lightfoot read the question, the authority of the Son of Man and the crowd's amazement."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the question proves his deity and that his humiliation did not strip him of his power as God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole turns the scribes' premise on them."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke quotes Prosper that sin palsies the soul and grace repairs it in a moment."
    }
   ],
   "debates": [
    {
-    "question": "Which really is easier to say?",
-    "positions": [
+    "question": "How should 'whether is it easier' be read?",
+    "sides": [
      {
-      "position": "The forgiveness, because nobody in the room could check it; easy and hard mean plain and obscure in the schools",
-      "held_by": [
-       "John Lightfoot"
+      "position": "Both are easy to say; only divine power can do either",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "position": "The Pharisees had it backwards: healing a body is really easier though it looked harder to them",
-      "held_by": [
-       "Theophylact"
-      ]
-     },
-     {
-      "position": "Either is equally futile from them and equally effective from him; he took the harder first",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "It is easier to say 'thy sins are forgiven' than 'rise', since forgiveness cannot be seen",
+      "holders": [
+       "Lightfoot",
+       "Theophylact",
+       "JFB"
       ]
      }
     ]
@@ -453,20 +438,22 @@
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "claim": "Argues from the identical parenthesis standing at the identical point in all three Gospels that the other two followed Mark's narrative, since three writers could not independently insert the same aside in the same place."
+    "voice": "John Lightfoot",
+    "note": "Argues from Jewish school usage for 'easier than' and not 'whether easier'."
    }
   ],
   "themes": [
-   "Whether is it easier to say to the sick of the palsy, Thy sins be forgiven thee; or to say, Arise, and take up thy bed, and walk?",
-   "But that ye may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,)",
-   "I say unto thee, Arise, and take up thy bed, and go thy way into thine house.",
-   "And immediately he arose, took up the bed, and went forth before them all; insomuch that they were all amazed, and glorified God, saying, We never saw it on this fashion."
+   "easier to say",
+   "Son of man",
+   "power on earth to forgive sins",
+   "take up thy bed",
+   "we never saw it thus"
   ],
+  "range": "9-12",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -485,81 +472,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.41
+    "expansion": 0.2
    }
   }
  },
  "13": {
   "voices": [
-   "Bede",
-   "Theophylact",
-   "Chrysostom",
-   "Pseudo-Jerome",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Gill",
    "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "Theophylact",
+   "Bede",
    "Albert Barnes",
-   "A.T. Robertson",
-   "John Wesley"
+   "Adam Clarke",
+   "Chrysostom",
+   "Pseudo-Jerome"
   ],
-  "range": "13-14",
-  "pericope_label": "And he went forth again by the sea side; and all the multitude resorted unto him, and he taught them. And as he passed by, he saw Levi the son of Alpheus sitting at the receipt of custom, and said unto him, Follow me. And he arose and followed him.",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson makes the walk by the sea one Jesus loved and taken to get clear of the packed house, places the toll-gate on the great west road from Damascus with its keeper collecting for Herod Antipas, and calls Levi an object lesson for men of business who defer service; Barnes names the lake beside which Capernaum stood."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill traces the movement from Simon's house and the city out to the sea."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley observes that he taught the crowd by the shore as readily as if they had been in a synagogue."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has him go to the shore for room, infers a strong voice from it, and supplies the genealogy that would make four brothers apostles."
+    "summary": "Bede says Christ preached to the seaside folk and Matthew names himself publican to encourage the converted; Pseudo-Jerome reads Levi as 'appointed' leaving the custom-house."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact turns the crowd's pursuit into a maxim about glory, and measures Levi's conversion by his filling his house with guests; Chrysostom collects the two names across the Gospels and cites Jethro and Raguel as precedent for a man with two."
+    "summary": "Theophylact says glory flees those who follow it and Matthew's change from plotting to hospitality; Chrysostom says Levi and Matthew are one man."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes and Clarke read the shore scene and the toll-collector's sudden answer."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives Levi's family and thinks he left his father's house for the publican's trade."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Bede finds a purpose in the seaside itself, defines the toll-house from its Greek and Latin names, explains why the other evangelists spare the publican's name while Matthew accuses himself, and reduces discipleship to four words, that to follow is to imitate; Pseudo-Jerome reads the name Levi as Appointed."
+    "summary": "Henry notes the preaching by the sea and Christ's meeting Levi at his place; Poole says teaching is ministers' great work."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says he taught by the sea as readily as in a synagogue."
    }
   ],
   "debates": [
    {
-    "question": "Why did Jesus go out to the sea?",
-    "positions": [
+    "question": "Why do Mark and Luke call him Levi?",
+    "sides": [
      {
-      "position": "For room, no house or street being large enough",
-      "held_by": [
-       "Matthew Henry"
+      "position": "Jews often had two names",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Chrysostom"
       ]
      },
      {
-      "position": "For air, as soon as he could get clear of the packed house",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "As if wishing to be alone, which teaches that the more you flee glory the more she pursues",
-      "held_by": [
-       "Theophylact"
-      ]
-     },
-     {
-      "position": "To order the life of those who dwell by the sea and teach them to despise what passes like waves",
-      "held_by": [
+      "position": "Out of reverence for the Evangelist, while Matthew accuses himself",
+      "holders": [
        "Bede"
       ]
      }
@@ -568,18 +547,22 @@
   ],
   "outliers": [
    {
-    "voice": "Bede",
-    "claim": "Explains the divergent naming as a courtesy: the other evangelists decline to attach the publican's name to a fellow apostle, while Matthew accuses himself so that no convert should despair."
+    "voice": "John Gill",
+    "note": "Gives a family of four apostle brothers and thinks Levi left his father's house for the publican's trade."
    }
   ],
   "themes": [
-   "And he went forth again by the sea side; and all the multitude resorted unto him, and he taught them.",
-   "And as he passed by, he saw Levi the son of Alpheus sitting at the receipt of custom, and said unto him, Follow me. And he arose and followed him."
+   "by the sea again",
+   "Levi the publican",
+   "follow me",
+   "a sudden call",
+   "he arose and followed"
   ],
+  "range": "13-14",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -598,82 +581,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.18
    }
   }
  },
  "15": {
   "voices": [
-   "Theophylact",
    "John Gill",
+   "Matthew Henry",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Lightfoot",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Wesley"
+   "John Wesley",
+   "Bede",
+   "John Lightfoot",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
-  "range": "15-17",
-  "pericope_label": "And it came to pass, that, as Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples: for there were many, and they followed him. And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners? When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.",
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede says Christ went to sinners' feasts to teach them, and calls the physician the one wounded for our iniquities, healing those who submit to grace."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes shows that at meat is not in the Greek and reads the crowd of followers as evidence of an early popularity lost only after the rich ridiculed him; Robertson has the guests imitate Levi rather than merely accept his invitation, corrects the text to the scribes of the Pharisees, and places the objectors outside the door as too pious to enter; Ellicott takes the omitted scriptural citation for a mark of a Gospel written for Gentiles; Lightfoot names the trades the rabbis counted as sinners."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Lightfoot, Barnes and Ellicott explain the feast, the scribes of the Pharisees, the 'sinners' and the textual points."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill sets the feast in Levi's own house and reads it as gratitude."
+    "summary": "Gill reads the physician saying as setting trust in free will and self-righteousness against those sick of themselves who apply to Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the feast as Levi's thankful farewell to his old life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the word sinners for Gentiles, reports a variant addressing the complaint to the disciples, and argues both from manuscripts and from sense that unto repentance is no part of the text here; Wesley has most of the company press in uninvited and notes that Christ answers with no harshness yet."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact puts the Pharisees' posture in a phrase, that they blame this while making themselves pure."
+    "summary": "Wesley says Christ came to save the very people called sinners; Clarke notes the textual variants and Gentile sense of 'sinners'."
    }
   ],
   "debates": [
    {
-    "question": "Who were the sinners at the table?",
-    "positions": [
+    "question": "Does Jesus grant that the scribes are righteous?",
+    "sides": [
      {
-      "position": "Jewish trades counted disreputable: dicers, usurers, plunderers, publicans, herdsmen, sellers of the seventh year's produce",
-      "held_by": [
-       "John Lightfoot"
+      "position": "For argument's sake, though they fell far short",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "position": "Gentiles, the Jews never applying the term to their own",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Either way the offence is the same, since publicans and sinners were regarded much as Gentiles were",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Do the words unto repentance belong to the text here?",
-    "positions": [
-     {
-      "position": "No: absent from many manuscripts and versions, struck by Griesbach, and the righteous cannot properly be called to repentance",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "No: not genuine in Mark, though genuine in the parallel",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "They are whole in their own esteem, trusting their own righteousness",
+      "holders": [
+       "Gill",
+       "Bede"
       ]
      }
     ]
@@ -681,19 +647,22 @@
   ],
   "outliers": [
    {
-    "voice": "Albert Barnes",
-    "claim": "Reads the many followers as evidence that Jesus was extremely popular early on and became unpopular among common people only after the rich and the great had ridiculed him."
+    "voice": "John Gill",
+    "note": "Applies the physician saying to those who exalt free will and human nature and so leave Christ out."
    }
   ],
   "themes": [
-   "And it came to pass, that, as Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples: for there were many, and they followed him.",
-   "And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners?",
-   "When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance."
+   "Levi's feast",
+   "publicans and sinners",
+   "scribes of the Pharisees",
+   "the physician",
+   "I came to call sinners"
   ],
+  "range": "15-17",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -712,93 +681,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.53
+    "expansion": 0.27
    }
   }
  },
  "18": {
   "voices": [
-   "Gloss",
-   "Theophylact",
-   "Augustine",
-   "Chrysostom",
-   "Bede",
-   "Pseudo-Chrysostom",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Gill",
    "Matthew Henry",
+   "Chrysostom",
    "Adam Clarke",
-   "A.T. Robertson"
+   "Matthew Poole",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Bede",
+   "Cyril of Jerusalem"
   ],
-  "range": "18-20",
-  "pericope_label": "And the disciples of John and of the Pharisees used to fast: and they come and say unto him, Why do the disciples of John and of the Pharisees fast, but thy disciples fast not? And Jesus said unto them, Can the children of the bridechamber fast, while the bridegroom is with them? as long as they have the bridegroom with them, they cannot fast. But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days.",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Robertson dates the complaint by the calendar, Levi's feast probably falling on a weekly fast-day, notes that John's disciples sided with the Pharisees in ceremonial observance while John himself was the greater ascetic, and shows Jesus taking up the Baptist's own image of the bridegroom and altering its terms."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill suspects the same collision of fast-day and feast."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reports a variant reading in that day for in those days, meaning the day of the betrayal, and notes that Griesbach adopted it while the first half of the verse tells against it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sees Christ made to justify first himself and then his disciples, which he will always do where they act according to his will."
+    "summary": "Bede says Christ ate with sinners to show his grace and that the believer, incorporated in Christ, feasts on his body and blood."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Theophylact excuses John's disciples as still in an imperfect state, explains why the season of the first coming is one of rest rather than sorrow, and makes every man of good works a son of the Bridegroom who fasts only when a fall into sin takes the Bridegroom away; Chrysostom makes the question jealousy, whether he alone could conquer the passions without abstinence; Pseudo-Chrysostom defines the betrothal as the giving of an earnest and reads the coming fast as longing rather than licence."
+    "summary": "Theophylact, Pseudo-Chrysostom and Chrysostom read the bridegroom as Christ, the fasting of the disciples as coming later, and the rivals as jealous."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem reasons from Cana to the gift of Christ's body and blood to the children of the bride-chamber."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson and Vincent read the fast-day, the sons of the bridechamber and Jesus as the Old Testament bridegroom."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Jesus claims to be the bridegroom, as John called him, and that the sorrow of the cross is meant."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "The Gloss sets the two accusations side by side as designed to raise dissension; Augustine reconciles who asked the question; Bede reads the fasting party as men who take the preaching of Christ by the ear and not the heart."
+    "summary": "Henry says strict professors suspect the worst; Poole says fasting must suit its season and converts be trained by degrees."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke lists the Pharisees' habits of censoring others and exalting themselves."
    }
   ],
   "debates": [
    {
-    "question": "Who put the question about fasting?",
-    "positions": [
+    "question": "Who is the bridegroom, and what is the fasting to come?",
+    "sides": [
      {
-      "position": "Guests who remembered the fast came over, the apostles being present, and each objected as he could",
-      "held_by": [
-       "Augustine"
-      ]
-     },
-     {
-      "position": "John's disciples, siding with the Pharisees in ceremonial observance",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why could the disciples not fast then?",
-    "positions": [
-     {
-      "position": "Because mourning does not suit a wedding feast, and Jesus is the bridegroom of the covenant",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "Because the season of the first coming is one of rest, salvation coming without the works of the law",
-      "held_by": [
-       "Theophylact"
-      ]
-     },
-     {
-      "position": "Because the Bridegroom is present; when he is taken they will fast in longing, so the freedom is a circumstance and not a rule",
-      "held_by": [
+      "position": "Christ, God in covenant with Israel; the disciples will fast after his taking away",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Theophylact",
        "Pseudo-Chrysostom"
       ]
      }
@@ -807,19 +754,22 @@
   ],
   "outliers": [
    {
-    "voice": "Bede",
-    "claim": "Reads the whole exchange inwardly: the man who boasts of works without faith wastes with a fasting soul, while the man joined to the members of Christ cannot fast, since he feasts on the Body and the Blood."
+    "voice": "Cyril of Jerusalem",
+    "note": "Argues from Cana that Christ gives his body and blood to the children of the bride-chamber."
    }
   ],
   "themes": [
-   "And the disciples of John and of the Pharisees used to fast: and they come and say unto him, Why do the disciples of John and of the Pharisees fast, but thy disciples fast not?",
-   "And Jesus said unto them, Can the children of the bridechamber fast, while the bridegroom is with them? as long as they have the bridegroom with them, they cannot fast.",
-   "But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days."
+   "fasting",
+   "the bridegroom",
+   "sons of the bridechamber",
+   "when he is taken away",
+   "new and old"
   ],
+  "range": "18-20",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -838,63 +788,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.13
    }
   }
  },
  "21": {
   "voices": [
+   "John Gill",
    "Bede",
    "Theophylact",
-   "John Gill",
-   "Albert Barnes",
+   "Pseudo-Chrysostom",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
    "Adam Clarke",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
-  "range": "21-22",
-  "pericope_label": "No man also seweth a piece of new cloth on an old garment: else the new piece that filled it up taketh away from the old, and the rent is made worse. And no man putteth new wine into old bottles: else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred: but new wine must be put into new bottles.",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Bede reads the new cloth as a doctrine of total fast that would rent the old, the new wine as the Spirit's fervour in the renewed disciples."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theophylact and Pseudo-Chrysostom read the old garment as the disciples' weakness and their later fasting as of goodwill and the Spirit, not the Law's restraint."
+   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson notes that the verb for sewing on occurs here and nowhere else in or outside the New Testament, and that Westcott and Hort bracket the closing clause about new wine as a Western non-interpolation though it is genuine in the parallel; Barnes glosses the cloth as raw or unwrought."
+    "summary": "Robertson and Vincent note the verbs and textual note; Clarke the readings."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the new cloth with the traditions of the elders about eating and fasting, most of them later than the time of Ezra, and the old bottles with the scribes and Pharisees."
+    "summary": "Gill reads the new cloth as the traditions of the elders and the old bottles as the self-righteous scribes."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke observes that the printed editions open the verse with a conjunction which almost every manuscript of note omits, and that the construction varies among the copies."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Theophylact likens the disciples to old garments because of the infirmity of their minds, on which the heavy command of fasting was not fitting."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Bede makes the disciples the old bottles who would have burst at spiritual precepts, has them become new bottles after the ascension, and draws two rules of teaching from the figure."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say Christ spares weak, new disciples the burden of severe fasts; Scofield glosses marred as perish."
    }
   ],
   "debates": [
    {
-    "question": "Who are the old garments and old bottles?",
-    "positions": [
+    "question": "What is the new cloth and the old garment?",
+    "sides": [
      {
-      "position": "The disciples, not yet strong enough for the heavy precept",
-      "held_by": [
-       "Bede",
-       "Theophylact"
+      "position": "New: the traditions of the elders; old: the Jews' righteousness under the law",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "position": "The scribes and Pharisees, who receive neither the new covenant's blessings nor the gospel",
-      "held_by": [
-       "John Gill"
+      "position": "New: a doctrine of general fast; old: the settled teaching it would rend",
+      "holders": [
+       "Bede"
+      ]
+     },
+     {
+      "position": "Old: the disciples' infirm minds, not ready for heavy fasts",
+      "holders": [
+       "Theophylact",
+       "Henry"
       ]
      }
     ]
@@ -902,18 +860,22 @@
   ],
   "outliers": [
    {
-    "voice": "Bede",
-    "claim": "Draws a rule for teachers from the figure: the hidden things of the new mysteries are not to be committed to a soul hardened in old wickedness."
+    "voice": "John Gill",
+    "note": "Takes the old bottles as the scribes and Pharisees and the new as sinners called to repentance."
    }
   ],
   "themes": [
-   "No man also seweth a piece of new cloth on an old garment: else the new piece that filled it up taketh away from the old, and the rent is made worse.",
-   "And no man putteth new wine into old bottles: else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred: but new wine must be put into new bottles."
+   "new cloth on old",
+   "new wine in old bottles",
+   "tradition and law",
+   "young Christians",
+   "the Spirit's fervour"
   ],
+  "range": "21-22",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -932,76 +894,80 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.42
+    "expansion": 0.96
    }
   }
  },
  "23": {
   "voices": [
-   "Pseudo-Chrysostom",
-   "Bede",
-   "Chrysostom",
-   "Augustine",
-   "Theophylact",
+   "John Gill",
    "Albert Barnes",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Chrysostom",
    "John Calvin",
-   "A.T. Robertson"
+   "Augustine",
+   "Bede",
+   "Matthew Poole",
+   "Theophylact",
+   "Pseudo-Chrysostom",
+   "Matthew Henry"
   ],
-  "range": "23-25",
-  "pericope_label": "And it came to pass, that he went through the corn fields on the sabbath day; and his disciples began, as they went, to pluck the ears of corn. And the Pharisees said unto him, Behold, why do they on the sabbath day that which is not lawful? And he said unto them, Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him?",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson works Mark's verbs into a picture of men making their way now on the edge of the field and now within it, and notes that the rabbis classed the plucking as preparing food; Barnes explains what corn means here and draws a lesson from Christ letting his followers supply their want that way."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin observes that the charge was sabbath-breaking and not theft, makes the purpose of the day the measure of its lawful observance since a law is interpreted by the design of the Lawgiver, and reads the accusers' motive as ambition joined to hatred."
+    "summary": "Augustine says the Law let a hungry man go free, so the disciples were accused of breaking the sabbath; Bede resolves the Abiathar question and says life outweighs the sabbath."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom has them eat simple food from necessity while the Pharisees served the figure and the shadow; Theophylact raises the difficulty of the priest's name without answering it; Pseudo-Chrysostom reads the disciples as men freed from the figure and grounds the precedent in the Lawgiver's authority over the law."
+    "summary": "Chrysostom and Pseudo-Chrysostom say the disciples ate for need, the Pharisees served the figure, and the Lord of the sabbath is above the law."
    },
    {
-    "school": "latin-fathers",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Augustine supplies the written precept about a thief in the fields that shows why the charge had to be sabbath-breaking; Bede answers the difficulty about the priest's name from the careers of father and son."
+    "summary": "Robertson, Vincent and Barnes explain the plucking and the law of gleaning."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read David's need as the analogy, and the sabbath as ordered to worship and to be read by its Lawgiver's design."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the sabbath is a privilege, read by the rule of mercy; Poole resolves the Abiathar name."
    }
   ],
   "debates": [
    {
-    "question": "How can the high priest be called Abiathar when the older history names Abimelech?",
-    "positions": [
+    "question": "Who was the high priest when David ate the bread?",
+    "sides": [
      {
-      "position": "The question is raised and left standing",
-      "held_by": [
-       "Theophylact"
-      ]
-     },
-     {
-      "position": "Both were present; the son later held the office and so outgrew the father that he could be named of an occasion in his father's lifetime",
-      "held_by": [
-       "Bede"
+      "position": "Both Abimelech and Abiathar were there; Abiathar was the more famous",
+      "holders": [
+       "Bede",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "question": "What exactly were the disciples charged with?",
-    "positions": [
+    "question": "What is the Christian relation to the sabbath?",
+    "sides": [
      {
-      "position": "Sabbath-breaking, not theft: the law let a man go free who touched nothing but what he ate",
-      "held_by": [
-       "Augustine"
+      "position": "The figure is fulfilled; the Lord of the sabbath is above it",
+      "holders": [
+       "Pseudo-Chrysostom",
+       "Chrysostom"
       ]
      },
      {
-      "position": "Sabbath-breaking, as though famishing men ought rather to die than satisfy their hunger",
-      "held_by": [
-       "John Calvin"
+      "position": "A sacred institution for man's good, to be read by mercy and its design",
+      "holders": [
+       "Henry",
+       "Calvin"
       ]
      }
     ]
@@ -1009,19 +975,22 @@
   ],
   "outliers": [
    {
-    "voice": "Pseudo-Chrysostom",
-    "claim": "Grounds the whole defence in the closing title: the law has no authority over the Lawgiver, and more is allowed a king than is appointed to other men."
+    "voice": "Matthew Poole",
+    "note": "Reads the Greek 'in the days of Abiathar' as about the time, not strictly during his priesthood."
    }
   ],
   "themes": [
-   "And it came to pass, that he went through the corn fields on the sabbath day; and his disciples began, as they went, to pluck the ears of corn.",
-   "And the Pharisees said unto him, Behold, why do they on the sabbath day that which is not lawful?",
-   "And he said unto them, Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him?"
+   "plucking ears on the sabbath",
+   "not lawful",
+   "what David did",
+   "need over ritual",
+   "Lord of the sabbath"
   ],
+  "range": "23-25",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1040,7 +1009,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.17
    }
   }
  },

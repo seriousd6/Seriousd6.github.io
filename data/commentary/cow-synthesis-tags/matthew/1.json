@@ -3,79 +3,98 @@
   "voices": [
    "Jerome",
    "Rabanus",
-   "Pseudo-Chrysostom",
-   "Gloss",
    "Chrysostom",
-   "Remigius",
    "Hilary",
-   "Ambrose",
    "Augustine",
    "Pseudo-Athanasius",
    "Cyril of Alexandria",
-   "Isidore",
    "Leo",
-   "John Chrysostom",
+   "Cyril of Jerusalem",
    "John Gill",
-   "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
    "Matthew Henry",
-   "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "majority",
-    "summary": "Matthew (the ‘face of a man’) opens with Christ’s human genealogy; Isaiah’s ‘who shall declare his generation?’ (Isa 53:8) speaks of the divine; Ambrose: David and Abraham the two heads of the line."
+    "prevalence": "several",
+    "summary": "Jerome reads Matthew as the face of a man; Hilary the Spirit anointing the man Christ; Augustine and Leo defend Christ as true God and true man against the old heresies."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Against the heretics who made Christ a mere man (Ebion, Paul of Samosata), the eternal deity is set — ‘In the beginning was the Word’ (Jn 1:1), ‘in the form of God’ (Phil 2:6); Cyril of Jerusalem: Son of David at the end of ages, Son of God before all ages."
+    "summary": "Cyril of Alexandria and Pseudo-Athanasius set the form of God and the Word of John 1:1 beside the genealogy; Cyril of Jerusalem holds son of David and Son of God together."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "‘The book of the generation’ (biblos geneseōs), a Hebrew title for a narrative of descent; the carefully kept Jewish genealogies (Lightfoot)."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom calls the title the sum of the whole dispensation, that God became man."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin opens the debate whether both Evangelists trace through Joseph, or Matthew through Joseph and Luke through Mary."
+    "summary": "Calvin takes up the Matthew and Luke genealogies; Gill gives the Jewish use of son of David."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole on the names and offices of Jesus Christ; Henry on the pedigree as evidence of the promises to Abraham and David."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley takes the title as the birth account that follows; Clarke sees the kingly, priestly and prophetic offices in the ancestry."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes and JFB on biblos geneseos, the name Christ, and the two promises; Scofield on the King and the Son of Abraham."
    }
   ],
   "debates": [
    {
-    "question": "Do Matthew and Luke both trace through Joseph, or Matthew through Joseph and Luke through Mary?",
+    "question": "How do the two genealogies relate?",
     "sides": [
      {
-      "position": "Matthew through Joseph, Luke through Mary",
+      "position": "Matthew gives Joseph's legal line and Luke Mary's real line",
       "holders": [
-       "some (noted by Calvin)"
+       "Robertson"
       ]
      },
      {
-      "position": "both through Joseph (Calvin’s leaning)",
+      "position": "Both lines run through Joseph, Mary's descent being included in his",
       "holders": [
-       "John Calvin"
+       "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Jerome",
+    "note": "Reads the four living creatures of Ezekiel as the four Gospels, Matthew as the face of a man."
+   }
+  ],
   "themes": [
-   "‘the book of the generation’",
-   "son of David, son of Abraham",
-   "God become man",
-   "against the heresies of a mere-man Christ"
+   "book of the generation",
+   "Jesus Christ",
+   "son of David",
+   "son of Abraham",
+   "true God and true man"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -100,49 +119,86 @@
  },
  "2": {
   "voices": [
-   "Augustine",
-   "Ambrose",
    "Chrysostom",
+   "Ambrose",
    "Gloss",
    "Pseudo-Chrysostom",
    "Remigius",
+   "Augustine",
    "John Gill",
    "John Lightfoot",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The line of promise traced (‘begat,’ egennēsen, = direct descent); Ishmael and Esau omitted as outside the covenant (Gen 21:12), yet ‘Judah and his brethren’ all named as the people of God."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Ishmael and Esau omitted as outside the line to David; the twelve named to humble the pride of noble birth."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ambrose: Abraham the first witness of faith (Gen 15:6); Pseudo-Chrysostom finds Christ figured in the names — Isaac ‘laughter,’ Judah ‘confessor’ (Mt 11:25)."
+    "summary": "Ambrose on Abraham as the first to deserve the witness of faith; the Gloss and Remigius read the names (Isaac, Jacob, Judah) as figures of Christ and of the virtues; Augustine on the birth according to the flesh."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the twelve patriarchs all given a place, all sharing the favour of adoption — the descent marked by sovereign election (Isaac not Ishmael, Jacob not Esau)."
+    "summary": "Gill and Calvin: the line of Isaac, Jacob and Judah by the promise; the blessing belongs to all the children of Jacob."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: three fourteens; Matthew and Luke agree from Abraham to David; Judah by Genesis 49:10."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, Robertson, JFB and Barnes on the direct line, the omissions and the two genealogies."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "How are the genealogies of Matthew and Luke related?",
+    "sides": [
+     {
+      "position": "Matthew gives Joseph's line and Luke Mary's",
+      "holders": [
+       "Barnes (allowed)",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Joseph was the legal son of Heli and the real son of Jacob (Africanus)",
+      "holders": [
+       "Barnes (prefers)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes only the Hebrew form Jehudah behind the Greek Judas."
+   }
+  ],
   "themes": [
-   "the line of promise",
-   "Ishmael and Esau passed over",
-   "‘Judah and his brethren’",
-   "sovereign election"
+   "line of promise",
+   "Ishmael and Esau omitted",
+   "Judah and his brethren",
+   "Genesis 49:10",
+   "genealogies of Matthew and Luke"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -161,48 +217,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.15
    }
   }
  },
  "3": {
   "voices": [
-   "Gloss",
-   "Augustine",
+   "John Chrysostom",
+   "Chrysostom",
    "Jerome",
+   "John Calvin",
+   "Matthew Poole",
    "Ambrose",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
+   "Pseudo-Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
+   "John Wesley",
+   "John Gill",
+   "Augustine"
   ],
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: God incarnate makes a glory of what a mere man would hide; the sin of the great shows all need Christ."
+   },
+   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome: the genealogy names not holy women but such as Scripture condemned (Tamar), that ‘He who came for sinners, born of sinners, might put away the sins of all’; Ambrose contrasts Luke’s ‘immaculate’ priestly line."
+    "summary": "Jerome and Ambrose: Christ born of sinners, so the Church gathered from sinners need not be ashamed; the twins as Law and faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the stain is a prelude to the self-emptying of Philippians 2:7; Gill: Tamar, though a Canaanite, is honoured in the line of Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: no intrinsic evil derived from parents, one degree of humiliation, fitting for one who came to die for sinners."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The history of the line — Judah begat Phares and Zarah of Tamar before Egypt, on through Esrom and Aram (Gen 38:29; Ruth 4:18)."
+    "prevalence": "several",
+    "summary": "Ellicott: Tamar was honoured in the tribe as the one who saved Judah's line; Wesley: the women were remarkable in sacred history."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why does Matthew name Tamar and the other women?",
+    "sides": [
+     {
+      "position": "To show Christ taking on himself the shame of sinners' line",
+      "holders": [
+       "Chrysostom",
+       "Jerome",
+       "Calvin",
+       "Poole",
+       "Ambrose"
+      ]
+     },
+     {
+      "position": "Because the women were historically notable, Tamar held in honour in the tribe",
+      "holders": [
+       "Ellicott",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Reads Zara and Phares as the Jews and the Gentiles."
+   }
+  ],
   "themes": [
-   "Tamar named in the line",
-   "sinners in Christ’s ancestry",
-   "grace foreshadowed",
-   "the pedigree preaches the gospel"
+   "Tamar",
+   "the women in the genealogy",
+   "Phares and Zara",
+   "Christ born of sinners",
+   "humiliation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -221,37 +322,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.09
    }
   }
  },
  "4": {
   "voices": [
+   "Raban",
+   "Gloss",
    "John Gill",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Naasson = Nahshon, brother of Elisheba the wife of Aaron, prince of Judah at the Exodus and at the entry into Canaan (Num 1:7; 1 Chr 2:10); the succession agreeing exactly with the older registers."
+    "summary": "Raban and the Gloss read the names (Aram, Aminadab, Naasson, Salmon) as figures of Christ and of the virtues."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the verse agrees exactly with Ruth 4:19."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: agrees with Ruth 4 and 1 Chronicles 2; Naasson prince of Judah, Salmon called Salma."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: Naasson prince of Judah at the entry into Canaan."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: Nahshon, brother of Elisheba, captain of Judah at the Exodus; the Red Sea story is only legend."
    }
   ],
   "debates": [],
   "outliers": [
-   "Ellicott reports the Jewish legend that Nahshon was first into the Red Sea."
+   {
+    "voice": "Raban",
+    "note": "Reads each name as a title of Christ by its Hebrew meaning, a method the later commentators do not follow."
+   }
   ],
   "themes": [
    "Naasson prince of Judah",
-   "the Exodus generation",
-   "agreement with the older registers",
-   "the line toward the conquest"
+   "Aram",
+   "Salmon",
+   "agreement with Ruth 4",
+   "names of the fathers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -270,417 +398,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.68
+    "expansion": 3.38
    }
-  },
-  "range": "4",
-  "thin": true
+  }
  },
  "5": {
   "voices": [
    "John Gill",
    "John Lightfoot",
    "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Rahab the harlot named as Boaz’s mother though the older records are silent (Josh 6:25; Ruth 4:21); Ellicott’s conjecture that Salmon was one of the spies and held land at Bethlehem through Caleb (1 Chr 2:54), with the light this throws on the book of Ruth; the rabbinic traditions that married Rahab to Joshua."
-   }
-  ],
-  "debates": [
-   "Whether Rahab married Joshua (the rabbis) or Salmon (Gill: “the truth of the matter is, she became the wife of Salmon”)."
-  ],
-  "outliers": [
-   "The Gemara reckons eight prophets and priests among Rahab’s descendants; Ellicott notes the legend includes none of David’s line."
-  ],
-  "themes": [
-   "Rahab and Ruth in the line",
-   "the silence of the older records",
-   "rabbinic tradition weighed",
-   "Salmon, Boaz and Obed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.63
-   }
-  },
-  "range": "5"
- },
- "6": {
-  "voices": [
-   "Augustine",
-   "Remigius",
-   "Gloss",
-   "Ambrose",
-   "Pseudo-Chrysostom",
-   "John Gill",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Bathsheba is unnamed (called ‘wife of Urias’) to recall the great sin (Remigius, Gloss); Ambrose praises David’s repentance; Augustine: the descent through Solomon fits Christ’s taking on our sins."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin/Wesley: ‘the king’ is given to David alone, the type of the Messiah whose throne Christ inherits (Lk 1:32); Gill: the despised youngest son chosen by God."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "‘David the king’",
-   "the wife of Urias (Bathsheba)",
-   "David’s sin and repentance",
-   "the royal type of Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.35
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Jerome",
-   "Hilary",
-   "Pseudo-Chrysostom",
-   "Augustine",
-   "Gloss",
-   "Remigius",
-   "Raban",
-   "John Gill",
-   "John Lightfoot",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Three kings (Ahazias, Joash, Amazias) struck out between Joram and Ozias (1 Chr 3:11-12), so “begat” states mediate descent (Wesley); Clarke: such omissions are common in the Jewish rolls, which the Evangelist took as he found them."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome: the omission serves the three fourteens and purges Joram’s marriage into Jezebel’s race; Hilary: the royal race resumed at the fourth generation; Augustine: the three excluded for continuous wickedness. Remigius reads the royal names as titles of Christ."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Pseudo-Chrysostom: the curse on Joram’s house for Ahab’s daughter, cutting his sons to the fourth generation out of the number of the kings (Ex 20:5)."
-   }
-  ],
-  "debates": [
-   "Why these three kings: Jerome/Hilary/Pseudo-Chrysostom on the house of Ahab, against Augustine on unbroken wickedness."
-  ],
-  "outliers": [],
-  "themes": [
-   "Solomon to the divided kingdom",
-   "the three omitted kings",
-   "“begat” as succession",
-   "the names read of Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  },
-  "range": "7-8"
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Ozias = Uzziah; three names omitted before him (1 Chr 3:11-12), whence Ellicott infers that “A begat B” states succession with or without intermediate links. Gill supplies the mothers; Manasses “remarkable both for his sins, and for his humiliation.”"
-   }
-  ],
-  "debates": [
-   "Why these three: Ellicott’s numerical scheme (or Athaliah’s influence) against JFB’s religious grounds — the house of Ahab (Lightfoot, Ebrard, Alford) or a slender claim on the theocratic chain (Lange)."
-  ],
-  "outliers": [],
-  "themes": [
-   "Ozias to Josias",
-   "the shaping of the fourteens",
-   "“begat” not always fatherhood",
-   "Manasseh’s sin and humiliation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.41
-   }
-  },
-  "range": "9-10"
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "John Lightfoot",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Josias is Jechonias’ grandfather, Eliakim/Jehoiakim being the missing link (2 Kgs 23:34; 1 Chr 3:14-16); “brethren” are strictly uncles (Wesley, Ellicott); Lightfoot follows R. Kimchi — “the sons of sons are reputed for sons.”"
-   }
-  ],
-  "debates": [
-   "Clarke adopts the manuscript reading “Josias begat Joakim, and Joakim begat Jechonias” to resolve every difficulty; Ellicott rejects it as “obviously the insertion of some later scribe.”"
-  ],
-  "outliers": [
-   "Clarke distinguishes three deportations and tabulates the forty-two generations with Joakim restored."
-  ],
-  "themes": [
-   "the contested verse",
-   "the missing link",
-   "brethren as kinsmen",
-   "the carrying away to Babylon"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.53
-   }
-  },
-  "range": "11"
- },
- "12": {
-  "voices": [
    "Pseudo-Chrysostom",
    "Ambrose",
-   "Gloss",
-   "Remigius",
-   "Raban",
-   "John Gill",
-   "John Lightfoot",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Jer 22:30 meant no reigning child, not no seed (JFB); Lightfoot takes “begat” as succession in dignity; Ellicott sets out the conflict with Lk 3:27 and 1 Chr 3:17-19 and proposes adoption from the line of Nathan; Clarke on the transportation and Jechonias’ release; Gill identifies Abiud with Meshullam."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Ambrose answers Jeremiah’s oracle from the nature of Christ’s kingdom (Jn 18:36); the Gloss allows corruption in the records and accounts for the Evangelist’s sources from the burned annals; Remigius and Raban read the post-exilic names of Christ and as a moral ascent."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Pseudo-Chrysostom supposes Jechonias a holy man praying for Israel in the captivity, and reads Zorobabel “the doctor of Babylon” after his sentence that Truth is strongest."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the sons of David became exiles and slaves, yet vestiges of dominion remained until Christ, per Gen 49:10."
-   }
-  ],
-  "debates": [
-   "Whether the discrepancy with Luke and Chronicles is textual corruption (Gloss), two names for one man, or adoption from Nathan’s line (Ellicott)."
-  ],
-  "outliers": [],
-  "themes": [
-   "the captivity and the fallen throne",
-   "Jeremiah’s “childless”",
-   "the unknown post-exilic names",
-   "the names read of Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  },
-  "range": "12-15"
- },
- "16": {
-  "voices": [
    "Jerome",
-   "Eusebius",
-   "Augustine",
-   "Chrysostom",
-   "Gennadius",
-   "Hilary",
-   "Pseudo-Augustine",
-   "John Lightfoot",
+   "Gloss",
    "John Wesley",
-   "Adam Clarke",
-   "John Calvin"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The formula breaks: not ‘Joseph begat Jesus’ but ‘Joseph the husband of Mary, of whom (feminine) was born Jesus’ — guarding the virgin birth; the Joseph son-of-Jacob/son-of-Heli difference explained by nature/law, levirate (Eusebius), or Mary’s line (Lightfoot, Wesley)."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Joseph the legal/adoptive father (Augustine); ‘who is called Christ’ = anointed by the Spirit (Hilary); against Ebion (Gennadius), Nestorius (Ephesus), and dividing the one Christ (Pseudo-Augustine)."
+    "summary": "Ambrose and Jerome: Ruth the Moabitess holy above the Law, a figure of the Gentiles entering the Church; the Gloss reads Rahab and Ruth as the Church of the Gentiles."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: Rahab and Ruth honoured for their faith, so that a kingly race came of a sanctified marriage."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Rahab married Salmon, not Joshua; she and Ruth are Gentiles in Christ's line; Jesse is the root of Isaiah 11:1."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the length of time from Joshua to David is no real difficulty."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the providence of God in the great age of the fathers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Lightfoot on the traditions about Rahab and her place in the house of David."
    }
   ],
   "debates": [
    {
-    "question": "Why does Matthew call Joseph son of Jacob, and Luke son of Heli?",
+    "question": "Whom did Rahab marry?",
     "sides": [
      {
-      "position": "father by nature vs. by law",
+      "position": "Salmon, prince of Judah",
       "holders": [
-       "Jerome",
-       "Augustine"
+       "Gill",
+       "Ellicott",
+       "Pseudo-Chrysostom"
       ]
      },
      {
-      "position": "levirate marriage (Matthan/Melchi)",
+      "position": "Joshua (Jewish tradition)",
       "holders": [
-       "Eusebius"
-      ]
-     },
-     {
-      "position": "Matthew traces Joseph’s line, Luke Mary’s",
-      "holders": [
-       "John Lightfoot",
-       "John Wesley"
+       "Lightfoot (reports it)",
+       "Gill (reports it)"
       ]
      }
     ]
@@ -688,15 +470,16 @@
   ],
   "outliers": [],
   "themes": [
-   "‘the husband of Mary’",
-   "the virgin birth formula",
-   "‘who is called Christ’ (anointed)",
-   "Son of David by law, Son of God by nature"
+   "Rahab",
+   "Ruth",
+   "Gentiles in the genealogy",
+   "Jesse and Isaiah 11:1",
+   "chronology from Joshua to David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -715,56 +498,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.31
    }
-  },
-  "range": "16"
+  }
  },
- "17": {
+ "6": {
   "voices": [
-   "Pseudo-Chrysostom",
-   "Chrysostom",
+   "Marvin Vincent",
+   "John Calvin",
+   "John Gill",
+   "John Wesley",
+   "Remigius",
+   "Augustine",
    "Ambrose",
    "Gloss",
-   "Augustine",
-   "Remigius",
-   "John Chrysostom",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Pseudo-Chrysostom"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "The three groups of fourteen are a memoria technica (common among the Jews), of unequal length, with omitted names and an overlap (David ends/begins, Jesus ends) to make the count even."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: the three divisions (patriarchs/judges, kings, post-exile) show that no change of government made the people better."
-   },
-   {
     "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine: the descent through Solomon is Christ taking on our sins; Ambrose: David's repentance; Remigius and the Gloss on why Bathsheba is unnamed."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Remigius: fourteen = ten (Decalogue) + four (Gospels), Law and Gospel agreeing; Augustine: Jechonias counted twice at the captivity’s turning-point."
+    "summary": "Calvin: David a type of the Messiah; the taint at the start of the kingdom teaches that nothing depends on human merit; Gill: David despised and chosen, Bathsheba unnamed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent on the double stress and the three fourteens; Ellicott on the four women excluded by the Pharisee yet included in the line."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: David the king because his throne is given to the Messiah."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why is Bathsheba not named?",
+    "sides": [
+     {
+      "position": "Her name would revive her sin, or she was well known",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "She was guilty of consenting to the adultery and the murder, so her name is passed over",
+      "holders": [
+       "Remigius",
+       "Gloss"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Pseudo-Chrysostom",
+    "note": "Reads Solomon as peace-maker for his peaceful reign."
+   }
+  ],
   "themes": [
-   "the three fourteens",
-   "memory aid",
-   "three epochs of Israel",
-   "faithfulness through every change"
+   "David the king",
+   "Bathsheba and Uriah",
+   "sin at the start of the kingdom",
+   "three fourteens",
+   "type of the Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -781,10 +590,638 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Closing paragraph adds an unattributed chronological figure (“two thousand years”) that no witness in this chapter supplies; the rest traces to Pseudo-Chrysostom, Barnes, Ellicott, Lightfoot and Wesley.",
-    "expansion": 0.16
+    "expansion": 0.4
+   }
+  }
+ },
+ "7": {
+  "range": "7-8",
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Jerome",
+   "Pseudo-Chrysostom",
+   "Augustine",
+   "John Lightfoot",
+   "Adam Clarke",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome: three kings omitted to make fourteen and because of Joram's marriage into Jezebel's house; Augustine: wickedness shown without interval is cut off."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: the curse on Ahab's house falls on Joram's sons to the fourth generation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the omission follows Ahab's curse, bad character or the registers, and does not touch the aim of the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the three periods and the choice of Ahab's half blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: begat means lineal descent; omissions like Ezra 7 are common in Jewish lists."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Lightfoot: the omission linked to the house of Ahab or to religious disqualification."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why are Ahaziah, Joash and Amaziah left out?",
+    "sides": [
+     {
+      "position": "Their descent from Ahab's house and its curse",
+      "holders": [
+       "Jerome",
+       "Poole",
+       "Pseudo-Chrysostom",
+       "Lightfoot",
+       "Gill (one reason)"
+      ]
+     },
+     {
+      "position": "Their wickedness without interval",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "To make fourteen in each period, with no judgment of worth",
+      "holders": [
+       "Clarke",
+       "Poole (first reason)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "kings of Judah",
+   "three omitted kings",
+   "Ahab's house",
+   "fourteen generations",
+   "omissions in Jewish genealogies"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Charles Ellicott",
+   "Hilary",
+   "John Gill",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Gloss",
+   "Remigius"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Hilary on the royal race taken up again after the purged alliance; the Gloss and Remigius read the names (Jotham, Ezekias, Manasses, Josias) as titles of Christ and stages of virtue; the Gloss on Hezekiah's fear for the promise."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the history of each king, Ahaz and Isaiah 7:14, Hezekiah's fifteen years, Manasseh's humiliation, Josiah named beforehand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the reigns agree with the Old Testament; the age of Hezekiah's birth is no impossibility."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: begat means succession with or without intermediate links; Scofield identifies Josias with Josiah of 1 Kings 13:2."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Can Hezekiah have been born when Ahaz was eleven?",
+    "sides": [
+     {
+      "position": "Yes: not impossible in nature, and Scripture says so",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Remigius",
+    "note": "Reads each name as a title of Christ by its Hebrew meaning."
+   }
+  ],
+  "themes": [
+   "Uzziah to Josiah",
+   "Ahaz and the Immanuel sign",
+   "Hezekiah",
+   "Manasseh",
+   "A begat B means succession"
+  ],
+  "range": "9-10",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.81
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Lightfoot",
+   "John Gill",
+   "Adam Clarke",
+   "Jerome",
+   "Ambrose",
+   "Pseudo-Chrysostom",
+   "Remigius"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Jerome and Ambrose: two of the name Jeconiah; the Lord born of captives and sinners; Remigius: captivity foreknown for their sins."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Pseudo-Chrysostom: Joakim set up by Pharaoh is not counted, so Jechonias stands in his father's place."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the time note belongs to the brethren, not to begat."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Jechonias here is Jehoiakim, the next Jehoiachin; the preposition covers several removals."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: begat mediately, brethren means uncles; Clarke reads Joakim into the text from many manuscripts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Lightfoot: Josiah's grandson; the brethren are uncles; the alternative reading is a scribal insertion."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is a name (Jehoiakim) missing in the Greek, or only implied?",
+    "sides": [
+     {
+      "position": "Jehoiakim is implied; begat means descent",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Ellicott",
+       "Lightfoot"
+      ]
+     },
+     {
+      "position": "Many manuscripts read Joakim in, so the text should be restored",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The reading rests on slight authority and is a scribal insertion",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Jechonias",
+   "carried away to Babylon",
+   "brethren as uncles",
+   "three sets of fourteen",
+   "born of captives and sinners"
+  ],
+  "range": "11",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "12": {
+  "range": "12-15",
+  "voices": [
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Ambrose",
+   "Matthew Poole",
+   "John Lightfoot",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Gloss"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Ambrose: Jeremiah 22:30 does not say no seed; the Gloss on the Chronicles and Herod's burning of the annals."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: providence kept a remnant of the scepter; Gill: childless means stripped, Zorobabel adopted heir, the Jewish registers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Pedaiah raised seed to his brother Salathiel by Deuteronomy 25; Matthew guided by the Spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the royal line through Salathiel and Zorobabel; Abiud in Matthew, Rhesa in Luke."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Lightfoot (son of the kingdom), Ellicott (the Nathan line by adoption) and JFB (the registers never challenged)."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How can Jechonias have a son, and Zorobabel be Salathiel's son?",
+    "sides": [
+     {
+      "position": "Jeremiah means no prospering heir; Zorobabel is Salathiel's by levirate marriage",
+      "holders": [
+       "Poole",
+       "Ambrose",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Salathiel is successor or heir, not literal son; the Solomon line ended and the Nathan line was reckoned in",
+      "holders": [
+       "Lightfoot",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Salathiel adopted Zorobabel",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "after the exile",
+   "Jeremiah 22:30",
+   "Salathiel and Zorobabel",
+   "Pedaiah and levirate marriage",
+   "public genealogical registers"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Chrysostom",
+   "Gloss",
+   "Gennadius",
+   "Jerome",
+   "Matthew Poole",
+   "John Lightfoot",
+   "Eusebius",
+   "Augustine",
+   "John Gill",
+   "John Wesley",
+   "Hilary",
+   "John Calvin",
+   "Adam Clarke",
+   "The Council of Ephesus",
+   "Pseudo-Augustine"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Jerome and Augustine on why Joseph is named and Matthew and Luke differ; Hilary on Christ as anointed; Pseudo-Augustine and Ephesus: one Christ, two natures, born of the Virgin."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Joseph is named husband of Mary, for her sake he is in the line."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Christ the one divinely anointed Redeemer; Gill: Luke names Jesus, not Joseph, as son of Eli."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: both genealogies needed to prove Jesus the son of David and the virgin-born Messiah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Christ joins prophet, priest and king; Joseph needed to be of David's line."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Scofield and JFB: of whom was born, not begat; Joseph legal father only; Lightfoot: mother's family not reckoned."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why do Matthew and Luke name different fathers for Joseph?",
+    "sides": [
+     {
+      "position": "Levirate: Jacob by nature, Heli by law (Africanus and Eusebius)",
+      "holders": [
+       "Eusebius",
+       "Augustine (adoption)"
+      ]
+     },
+     {
+      "position": "Luke traces Mary's line through Eli her father",
+      "holders": [
+       "Lightfoot",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Luke names Jesus, not Joseph, as son of Eli",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "of whom was born Jesus",
+   "husband of Mary",
+   "virgin birth",
+   "Jesus who is called Christ",
+   "two natures one person"
+  ],
+  "range": "16",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Pseudo-Chrysostom",
+   "Chrysostom",
+   "John Gill",
+   "Ambrose",
+   "Augustine",
+   "Gloss",
+   "Remigius"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Ambrose and Augustine on counting Jeconiah twice; the Gloss and Remigius on the number as law, Gospel and the Spirit."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Pseudo-Chrysostom: the state of men changed three times, so Christ changes it again as Judge, King and Priest; Chrysostom: no change of rulers made them better."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: three states of the Jews; the three lists by name."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: fourteen in each period by design, with names left out; no contradiction with Luke."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: David counted twice; the generations as leaves; Clarke: the Zohar's own way of counting."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Lightfoot: a memory aid common in Jewish teaching; the count made by double use of David and Jeconiah."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is the third fourteen made up?",
+    "sides": [
+     {
+      "position": "Jeconiah (or Josiah) counted twice",
+      "holders": [
+       "Augustine",
+       "Barnes",
+       "JFB",
+       "Ambrose (the second Jeconiah)"
+      ]
+     },
+     {
+      "position": "Mary is the thirteenth link",
+      "holders": [
+       "Lange (as reported by JFB)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Remigius",
+    "note": "Reads the number as ten commandments and four Gospels, or forty-two as six labours and seven rests."
+   }
+  ],
+  "themes": [
+   "three fourteens",
+   "memoria technica",
+   "Jeconiah counted twice",
+   "judges, kings and priests",
+   "the state of men changed by Christ"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -935,53 +1372,105 @@
    "Chrysostom",
    "Pseudo-Augustine",
    "Ambrose",
-   "Jerome",
    "Augustine",
-   "Rabanus",
+   "Jerome",
    "Origen",
+   "Rabanus",
    "Gloss",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
    "A.T. Robertson",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Lightfoot",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "majority",
-    "summary": "‘Just’ (dikaios, upright) Joseph would neither marry one supposed unfaithful nor expose her, but ‘put her away privily’ — the meeting of justice and mercy."
+    "summary": "Ambrose, Augustine and Pseudo-Augustine: Joseph spares her from mercy; Jerome, Origen and Rabanus: awe at the mystery or knowledge of the prophecy."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome/Augustine/Ambrose: to spare her was the higher righteousness — guiltless of her blood, yet not betraying her."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Joseph is brought in as a witness; just means virtuous in all things."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "minority",
-    "summary": "Origen: Joseph suspected no sin but, seeing a ‘great sacrament’ in her, withdrew in reverent awe, thinking himself unworthy."
+    "prevalence": "single",
+    "summary": "Origen: he sought to put her away from a sense of unworthiness before a great mystery."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: just means abhorring the crime, tempered by gentleness under the Spirit; Gill: the Jewish slander of Joseph answered."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: just means equitable; three options open to Joseph; he could not believe without revelation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: strict observer of the law; Clarke: righteousness directed by mercy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, Ellicott, JFB and Lightfoot on betrothal as marriage, the writ of divorce, and the public example."
    }
   ],
   "debates": [
    {
-    "question": "Why did the ‘just’ Joseph seek to put Mary away?",
+    "question": "Why did Joseph resolve to put Mary away?",
     "sides": [
      {
-      "position": "believing her unfaithful, he chose the gentlest course mercy allowed",
+      "position": "He suspected she had sinned, and spared her from mercy",
       "holders": [
-       "Jerome",
+       "Chrysostom",
+       "Pseudo-Augustine",
+       "Ambrose",
        "Augustine",
-       "Ambrose"
+       "Calvin",
+       "Ellicott",
+       "Clarke"
       ]
      },
      {
-      "position": "he suspected no sin but withdrew in awe before the mystery",
+      "position": "He feared to approach a great mystery, or reverently believed but felt unfit",
       "holders": [
-       "Origen"
+       "Origen",
+       "Jerome (second reading)",
+       "Rabanus",
+       "Gloss",
+       "JFB (allowed)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does just mean merciful?",
+    "sides": [
+     {
+      "position": "It includes mildness",
+      "holders": [
+       "Chrysostom",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "It means upright, mercy a separate trait",
+      "holders": [
+       "Robertson",
+       "Calvin",
+       "Lightfoot",
+       "Wesley",
+       "Clarke"
       ]
      }
     ]
@@ -989,15 +1478,16 @@
   ],
   "outliers": [],
   "themes": [
-   "Joseph ‘a just man’",
-   "justice and mercy",
-   "‘put her away privily’",
-   "reverent awe (Origen)"
+   "Joseph a just man",
+   "put away privily",
+   "public example",
+   "betrothal as marriage",
+   "mystery of the virgin conception"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1016,59 +1506,94 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.05
    }
   }
  },
  "20": {
   "voices": [
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Albert Barnes",
    "Remigius",
-   "Gloss",
-   "Chrysostom",
-   "Pseudo-Augustine",
-   "Ambrose",
-   "Rabanus",
    "Pseudo-Chrysostom",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Pseudo-Augustine",
+   "Raban",
+   "Chrysostom",
+   "A.T. Robertson",
    "Chrysologus",
    "Jerome",
-   "Augustine",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Cyril of Jerusalem"
+   "Ambrose",
+   "Augustine"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "majority",
-    "summary": "At the point of Joseph’s perplexity the angel appears in a dream, addressing him ‘son of David’ (recalling the promise) and ‘fear not… for that which is conceived is of the Holy Ghost.’"
+    "summary": "Augustine: the Spirit is not the Father of the man Christ; Pseudo-Augustine: the Trinity works as one; Jerome and Ambrose on wife as betrothed; Chrysologus, Remigius, Raban."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Augustine guards against making the Spirit the ‘father’ of Christ’s humanity (the Spirit is the agent, not father); Ambrose: calling Mary ‘wife’ does not deny her virginity."
+    "summary": "Chrysostom: the angel tells Joseph his own thoughts as proof; Pseudo-Chrysostom: the three reasons for the appearance."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: how seasonably the Lord aids his people — when he seems not to observe our cares, we are still under his eye."
+    "summary": "Calvin: the Lord helps at the point of need; God-given dreams carry a divine seal; Gill: the angel Gabriel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Joseph is legal, not natural, father; dreams natural and supernatural."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: conceived means formed, a real creation of the human nature in the womb."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes, JFB: Joseph's perplexity answered by the angel; begotten of the Holy Spirit."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who was the angel, and what kind of dream was this?",
+    "sides": [
+     {
+      "position": "Probably Gabriel, in a dream sealed by God",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "An angel, but none can say which",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the angel in a dream",
-   "‘Joseph, thou son of David, fear not’",
-   "conceived of the Holy Ghost",
-   "the Spirit agent not father"
+   "while he thought on these things",
+   "angel in a dream",
+   "son of David",
+   "conceived of the Holy Spirit",
+   "Trinity works as one"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1087,7 +1612,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.14
    }
   }
  },
@@ -1245,47 +1770,102 @@
  },
  "22": {
   "voices": [
-   "Remigius",
-   "Gloss",
+   "Charles Ellicott",
    "Chrysostom",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Gill",
+   "Gloss",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
    "Jerome",
+   "Petrus Alfonsus",
    "Leo",
    "Pseudo-Augustine",
    "Theodotus",
-   "Rabanus",
-   "Petrus Alfonsus",
-   "Augustine",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
+   "Augustine"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "majority",
-    "summary": "The Evangelist’s comment that the birth fulfils prophecy (Isa 7:14, to Ahaz ~740 BC); his custom of confirming from the OT for Jewish believers; the ‘that it might be fulfilled’ (hina plērōthē) marking a correspondence no accident."
+    "summary": "Jerome on the sign as new and wonderful; Leo and Pseudo-Augustine on the Virgin conceiving and bearing in chastity; Augustine on prophecy as a safeguard against the claim of magic."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: all the wonder gathered in one word, cited to Joseph who knew the prophets."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Chrysostom: the saying comprises the depths of mercy — the laws of nature broken, He who was above all made lower than all; Calvin: it includes all that is divine in Christ, not the bare name."
+    "summary": "Calvin and Gill: the prophecy literally fulfilled in Christ; Calvin refutes the son of Ahaz and Isaiah's son readings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: literal fulfilment of Isaiah 7:14 in Christ, argued through the history of Ahaz."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes: a sign to Ahaz and then fulfilled in a fuller sense; Robertson: richest fulfilment in Jesus; Ellicott: one divine plan; Vincent: by the Lord through the prophet."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "In what sense is Isaiah 7:14 fulfilled in Christ?",
+    "sides": [
+     {
+      "position": "Literally and only of Christ",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Calvin",
+       "Jerome"
+      ]
+     },
+     {
+      "position": "A sign to Ahaz first, fulfilled more fully in Christ",
+      "holders": [
+       "Barnes",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the word that give the purpose or the result?",
+    "sides": [
+     {
+      "position": "God's purpose",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The consequence only",
+      "holders": [
+       "Poole",
+       "Gloss"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "‘that it might be fulfilled’",
-   "the nativity fulfils prophecy",
+   "all this was done",
+   "spoken of the Lord by the prophet",
    "Isaiah 7:14",
-   "promise and fulfilment"
+   "virgin conception",
+   "fulfilment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1413,40 +1993,65 @@
  },
  "24": {
   "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Marvin Vincent",
    "Remigius",
    "Gloss",
-   "Pseudo-Chrysostom",
-   "Jerome",
-   "John Gill",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Pseudo-Chrysostom",
    "Cyril of Jerusalem"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Joseph promptly obeys, ‘taking his wife home’ (parelaben) — the formal completion of the marriage; his ready performance proves both his faith and his obedience (Calvin)."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "The Gloss: he did what, and as, the angel commanded — break off all delays; Remigius: by Joseph’s obedience we begin to be recalled, as by Adam’s disobedience we were ruined."
+    "summary": "Remigius: Joseph's obedience recalls us from Adam's ruin; the Gloss: he did exactly as commanded."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "John Chrysostom: a submissive and incorruptible soul serving the whole dispensation; Pseudo-Chrysostom: he took her in thought as he had put her away in thought."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: Mary called wife because betrothed, as Rachel was to Jacob."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the ready deed attests Joseph's faith as well as his obedience; Gill: he rose without delay."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: faith in the revelation and obedience to the precept; took her into his house."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, JFB, Barnes and Vincent: the formal marriage, the joy, the promptness."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Joseph’s prompt obedience",
-   "‘took unto him his wife’",
-   "faith expressed in action",
-   "obedience undoing Adam’s ruin"
+   "Joseph obeys",
+   "took unto him his wife",
+   "faith and obedience",
+   "betrothal and marriage",
+   "Mary a virgin until the birth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1465,55 +2070,95 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.11
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
+   "Pseudo-Chrysostom",
+   "Gloss",
+   "Albert Barnes",
+   "C.I. Scofield",
    "Jerome",
-   "Cyril of Jerusalem"
+   "John Chrysostom",
+   "Cyril of Jerusalem",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "‘Knew her not’ (euphemism, imperfect) = continence till Jesus’ birth, affirming the virgin birth; ‘firstborn’ is absent from the best MSS; ‘till’ need not imply union afterward (cf. 2 Sam 6:23)."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Jerome, against Helvidius, defends Mary’s perpetual virginity — ‘till’ and ‘firstborn’ do not imply other children."
+    "summary": "Jerome against Helvidius: until and first-born do not imply later marital relations; Mary ever virgin."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "John Chrysostom: until fixes only the time before the birth; Pseudo-Chrysostom and the Gloss: Joseph could not approach the Mother of the Lord."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: father and brother need not mean natural kinship."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes/Clarke/Calvin/Wesley: the virgin birth is affirmed, but Scripture neither affirms nor denies later children — the text leaves the question open."
+    "summary": "Gill and Calvin: the text does not decide whether Joseph afterwards knew her; Calvin warns against needless dispute."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God has not told us; the matter should not be pressed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: until proves nothing; Clarke: she may well have had other children, and the perpetual virginity is no article of faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes and Robertson: probably later children; JFB: until and first-born decide nothing; Ellicott notes the widespread belief of Christendom."
    }
   ],
   "debates": [
    {
-    "question": "Does ‘till… firstborn’ mean Mary had other children?",
+    "question": "Did Mary remain a virgin after Christ's birth?",
     "sides": [
      {
-      "position": "no — Mary remained ever-virgin (the phrasing implies nothing after)",
+      "position": "Yes: always a virgin; the brethren are not her sons",
       "holders": [
        "Jerome",
-       "John Wesley"
+       "John Chrysostom",
+       "Pseudo-Chrysostom",
+       "Gloss",
+       "Cyril of Jerusalem"
       ]
      },
      {
-      "position": "the text leaves it open; she may have had children later",
+      "position": "The text does not decide, and the question is not to be pressed",
       "holders": [
-       "Albert Barnes",
-       "Adam Clarke"
+       "Gill",
+       "Wesley",
+       "JFB",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Probably she had later children by Joseph",
+      "holders": [
+       "Barnes",
+       "Robertson",
+       "Clarke"
       ]
      }
     ]
@@ -1521,15 +2166,17 @@
   ],
   "outliers": [],
   "themes": [
-   "‘knew her not till’",
-   "the virgin birth affirmed",
-   "perpetual virginity debated",
-   "Joseph names him JESUS"
+   "virgin before and at the birth",
+   "until",
+   "first-born",
+   "brethren of the Lord",
+   "perpetual virginity",
+   "the name Jesus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1548,7 +2195,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.28
    }
   }
  }
