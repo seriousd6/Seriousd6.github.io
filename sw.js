@@ -48,7 +48,7 @@ var APP_CACHE_V  = 'bsw-app-v234';  // bump when HTML/CSS/JS/icon changes
 var DATA_DEFAULT_V = 'v1';
 var DATA_VERSIONS = {
   workshop: 'v2',
-  bible: 'v3', commentary: 'v12', interlinear: 'v3', strongs: 'v5',
+  bible: 'v3', commentary: 'v13', interlinear: 'v3', strongs: 'v5',
   crossrefs: 'v2', echoes: 'v4', parallels: 'v1', 'red-letter': 'v2', paragraphs: 'v2',
   library: 'v29', biblepedia: 'v73', maps: 'v9', timeline: 'v3', study: 'v1',
   books: 'v2', dictionary: 'v2', smith: 'v2', hitchcock: 'v1', torrey: 'v1',
