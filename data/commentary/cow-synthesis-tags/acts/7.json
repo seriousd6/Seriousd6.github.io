@@ -1,59 +1,71 @@
 {
  "1": {
   "voices": [
-   "John Gill",
+   "Albert Barnes",
    "John Calvin",
+   "John Gill",
    "Matthew Henry",
    "Adam Clarke",
-   "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "1",
   "pericope_label": "The high priest asks: are these things so?",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Allow some colour of justice, since the accused was permitted to defend himself, and set out what the question actually charged — the destruction of the temple and the changing of the customs."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Allow only a show of fairness, the president having prejudged the case; and turn from the question to the speaker, who is ready and mighty in the Scriptures, inferring from the abrupt ending that the speech is incomplete."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes and Vincent read the question as a court formality and the history as Stephen's chosen way of answering two charges."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Grant a colour of equity and withdraw it, since the court asks not what warrant the teaching had but only whether the words were said; press the parallel with the tribunals of a later age; and answer the objection that the reply is long and irrelevant by showing that the charge of apostasy is met throughout."
+    "summary": "Calvin finds some colour of equity and a great prejudice in the question, and defends the long history as apt; Gill identifies the charge."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Match the question to a formal arraignment; explain the historical method by the impossibility of answering the two charges yes or no, and by what such an audience would consent to hear; and defend the report of the speech as genuine on grounds of style and of who was present to preserve it."
+    "summary": "Henry sees fairness in show and haughtiness in tone, and notes the Spirit recalled Scripture to Stephen; Poole takes the priest to be set on condemning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the charge and an outline of the speech."
    }
   ],
   "debates": [
-   "How far the question was a fair one: some colour of justice (Clarke), a show of fairness masking a prejudged case (Henry), or a colour of equity that collapses on inspection into a demand for a confession (Calvin).",
-   "Why the defence is historical rather than direct: because the charges admitted no simple answer (Robertson), because the history itself proves the belief denied him and secures a hearing (Barnes), or because the apparent irrelevance is only apparent (Calvin, answering the objection he raises against himself).",
-   "Whether the speech as we have it is complete — Henry and Barnes both infer from the interruption that it is not."
+   {
+    "question": "Why does Stephen answer with the history of Israel?",
+    "sides": [
+     {
+      "position": "It meets the two charges indirectly, by showing his faith in Moses and God's dealings with Israel, and that worship is not tied to the temple",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone reads the high priest’s procedure as the pattern of a later inquisition and names the penalty it ends in.",
-   "Robertson alone argues for the authenticity of the speech against the view that it was composed by the historian, and names the witnesses who could have preserved it.",
-   "Barnes alone explains the choice of subject by what the audience was willing to listen to."
+   {
+    "voice": "John Calvin",
+    "note": "Sets the high priest's prejudice beside what he says the Papists of his day do; the Catholic position is given beside it."
+   }
   ],
   "themes": [
-   "Trial",
-   "Blasphemy",
-   "The temple",
-   "Sacred history",
-   "Persecution"
+   "Are these things so",
+   "the charge of blasphemy",
+   "why the long history",
+   "fairness of the council"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -71,20 +83,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.1
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
+   "Marvin Vincent",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Lightfoot"
   ],
   "range": "2-4",
@@ -92,44 +107,81 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Judge the speech an interrupted fragment whose incompleteness argues for the genuineness of the report, probably derived from Paul; take the opening title as itself a refutation of the charge of blasphemy; and set out the chronological difficulty about Terah with its several solutions, one commentator conceding that the speaker held only to the broad outline and another that no explanation is certain."
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes, Vincent and Clarke take the address and the chronology on the text; Ellicott and Barnes offer harmonies and Robertson finds none certain."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Correct the rendering of the address, which names two classes and not three; and harmonise the chronology by supposing Abraham to have lived partly with his father and partly in Canaan until his father’s death."
+    "summary": "Poole and JFB say Stephen shows his honour for the patriarchs and the free grace of Abraham's call."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Distinguish this call, spoken in Mesopotamia, from the later one; explain why the title of fathers is conceded to an unjust court and how far such deference reaches; read the deferred showing of the land as the trial of faith; and account for the stay at Charran by the father’s sickness."
+    "summary": "Calvin reads the readiness of faith and calls the council fathers by modesty; Gill answers the charge of mistake from Genesis and Philo."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says Abraham lived partly with Terah, partly in Canaan, until Terah died; Clarke fixes the address."
    }
   ],
   "debates": [
-   "Whether the words quoted in the third verse are the call recorded in Genesis or an earlier and distinct one — Gill and Lightfoot argue for two calls from the absence of “thy father’s house”, Barnes assumes one.",
-   "How the sixty years between Abraham’s departure and Terah’s death are to be accounted for: a textual error (Barnes), Abraham named first for honour rather than age (Ellicott, Robertson), a harmonising of the two residences (Wesley), or an inexactness in the speaker’s own recollection (Ellicott’s preference) — with Robertson holding that no solution is certain.",
-   "How many classes the opening address names, and whether the received English misrepresents it (Clarke against the common rendering).",
-   "Whether the report of the speech is trustworthy — Ellicott argues from its very incompleteness that it is."
+   {
+    "question": "How is Stephen's 'when his father was dead' to be harmonized with Genesis 11-12?",
+    "sides": [
+     {
+      "position": "Abraham was not the eldest son, so was born later than Terah's seventieth year",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Textual numbers may differ, as in the Samaritan copy",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Terah was spiritually 'dead' through idolatry",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Genesis already says Terah died before the removal into the land",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Stephen kept the broad outline, not the chronological detail",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone prefaces the speech with a critical estimate of its transmission, and alone prefers an explanation of the chronology that concedes inexactness in the speaker.",
-   "Calvin alone asks on what terms an honourable title may be conceded to a hostile tribunal, and turns the answer against the courts of his own day.",
-   "Lightfoot alone attacks the Greek translators of the genealogy for adding a death to every name in it.",
-   "Wesley alone reduces the argument of the whole speech to the priority of promise over law and of law over temple."
+   {
+    "voice": "John Calvin",
+    "note": "Compares those who tie others to titles to the Papists; the Catholic position is given beside it."
+   }
   ],
   "themes": [
-   "Abraham",
-   "Call and promise",
-   "Faith",
-   "Chronology",
-   "Blasphemy",
-   "Sacred history"
+   "the God of glory",
+   "the call of Abraham",
+   "Terah's death and Abraham's removal",
+   "address to the council"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -147,74 +199,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "5": {
   "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
    "John Gill",
    "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Chrysostom",
-   "John Lightfoot"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Chrysostom"
   ],
   "range": "5-8",
   "pericope_label": "No inheritance, not so much as a foot’s tread; the four hundred years foretold; the covenant of circumcision",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Distinguish what was bought from what was given; weigh the competing reckonings of the sojourn and conclude that chronological precision is not to be looked for, no solution being certain; note that the closing words of the seventh verse are transferred from Horeb to Canaan and explain it by the freedom of recollection; read the argument as a threat to the persecutors’ tenure of the land; and state exactly what the speaker concedes and what he asserts about circumcision."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Explain the four hundred years as a round number dropping the odd tens, as writers not professedly chronological always do; distinguish the three acts of a judge and fix the sense here as punishment; and take the purchase of a burial field as itself a proof of the buyer’s strangerhood."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Robertson, Vincent and JFB treat the 400 and 430 years as round numbers or alternate reckonings, and Ellicott reads the covenant as provisional and divinely given."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Draw from the empty-handed patriarch that a possession answering none of the uses of this life is none, and that the promise is the stay where the thing is wanting; join the judgement of the oppressor to the deliverance of the oppressed; and argue from the priority of the call and the promise that salvation does not begin in the outward sign."
+    "summary": "Calvin reads the stranger's trial as a test of faith and the history as a lesson in modesty and grace; Gill reckons the 400 years from Isaac."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the field as a purchase and the judgment of Egypt as God's own hand."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say Abraham's field was bought, and Clarke glosses 'judge' as 'punish'."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Press the long interval as proof that delay does not falsify a promise, and exclaim that through all those years of promise there was neither sacrifice nor circumcision."
+    "summary": "Chrysostom sees the promise given before sacrifice or circumcision, and a type of Christ."
    }
   ],
   "debates": [
-   "How the four hundred years are to be reconciled with the four hundred and thirty: a round number with the tens dropped (Clarke), an unresolved perplexity (Barnes), a difference traceable to the Greek and Samaritan texts and not to be settled precisely (Ellicott), or a question no solution answers (Robertson).",
-   "Whether the closing words of the seventh verse belong to Horeb or to Canaan — Robertson and Ellicott agree the source refers to Horeb and differ on how deliberate the transfer is.",
-   "What the mention of circumcision concedes: Ellicott alone holds that the speaker does not deny having taught that the customs would be changed, and that his point is the priority of promise over sign rather than the abolition of the sign.",
-   "Whether the argument about the land is historical or minatory — Lightfoot alone reads it as a warning that possession is not unconditional."
+   {
+    "question": "How do the 400 years of Stephen fit the 430 of Exodus 12:40 and Galatians 3:17?",
+    "sides": [
+     {
+      "position": "Round numbers, and an exact reckoning did not affect the argument",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The 400 years run from Isaac's birth through Canaan and Egypt",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Two ways of reckoning, or the 430 years include Canaan",
+      "holders": [
+       "Robertson (citing Hackett)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Lightfoot alone turns the patriarchs’ landlessness into a direct threat against the hearers’ title to the country.",
-   "Chrysostom alone argues from the four hundred years to the delay of the kingdom rather than to a chronological problem.",
-   "Ellicott alone concedes that the speaker’s recollection is free rather than exact, and does so twice in these four verses.",
-   "Clarke alone disposes of the chronological difficulty by a convention of ordinary usage rather than by textual or historical argument."
-  ],
+  "outliers": [],
   "themes": [
-   "Promise",
-   "Circumcision",
-   "Chronology",
-   "Bondage",
-   "The land",
-   "Judgement"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no inheritance, not a foot's tread",
+   "400 years and 430 years",
+   "the covenant of circumcision",
+   "the twelve patriarchs"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -232,67 +302,110 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "Albert Barnes",
+   "John Gill",
+   "John Wesley",
+   "Adam Clarke",
    "A.T. Robertson",
-   "John Lightfoot"
+   "C.I. Scofield",
+   "John Chrysostom",
+   "Marvin Vincent"
   ],
   "range": "9-16",
   "pericope_label": "The patriarchs sell Joseph; Jacob goes down into Egypt with seventy-five souls; the burial at Sychem",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Trace the seventy-five to the Greek version and, in one case, concede that the speaker took it from that version without investigating; canvass the traditions about the patriarchs’ graves, preferring a Samaritan one; decline to choose between the competing authorities; and entertain the possibility that the received text is corrupt and that a different name should stand in it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Name the persons the Greek version inserts; and explain the burial verse as a compression of two purchases and two graves into one sentence, a concise manner of speaking usual among the Hebrews where the story was well known."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB explain the 75 souls from the Septuagint and treat 'Abraham' as a copyist's slip or a joined account."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Raise the possibility that the number was not written deliberately by the translators but crept in by negligence, the Greeks writing numbers in letters; weigh the reports about the graves and decline to affirm anything for certain, allowing that empty tombs may have stood for some; and object that the sentence does not concern Jacob at all."
+    "summary": "Calvin reads the brothers' envy as the nation's shame and an argument from mercy, and offers three ways to take the burial; Gill defends the Sychem burial from Joshua and Jewish writers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield say the totals differ by whom is counted and that the place of God's favour is not tied to a land or temple."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say Stephen runs two purchases into one by Hebrew brevity, and Clarke tests the Jewish consent on the burial."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sees in Joseph's sale a type of Christ."
    }
   ],
   "debates": [
-   "How the seventy-five souls stand to the seventy of the Hebrew: a straightforward following of the Greek version (Barnes, Clarke, Robertson, Wesley), an uncritical acceptance of it by a Hellenistic speaker (Ellicott), a possible corruption within the Greek version itself (Calvin), or evidence that its books had different translators (Lightfoot).",
-   "How the burial at Sychem is to be reconciled with the burial at Machpelah: a rhetorical compression of two events (Wesley), a Samaritan tradition the speaker followed (Ellicott), a standoff between equally weighted authorities (Clarke), an open question (Calvin), or an error in the text to be mended by conjecture (Robertson).",
-   "Whether the sentence includes Jacob at all — Gill denies it, Ellicott says the words appear to include him, Robertson allows that the subject may be the fathers only."
+   {
+    "question": "How are Stephen's 75 souls and the burial at Sychem to be harmonized with Genesis?",
+    "sides": [
+     {
+      "position": "Stephen follows the Septuagint's count of 75",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The count depends on whom is counted",
+      "holders": [
+       "Poole",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Two purchases are joined in one by Hebrew brevity",
+      "holders": [
+       "Wesley",
+       "Poole (citing Lightfoot)"
+      ]
+     },
+     {
+      "position": "'Abraham' is a copyist's slip, for Jacob or omitted",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Barnes",
+       "Robertson (citing Hackett)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone attributes the numerical difference to the speaker’s own want of investigation rather than to a textual question.",
-   "Calvin alone suspects the Greek translators’ number of being a copying accident, and gives the palaeographical reason.",
-   "Lightfoot alone infers from the discrepancy that the books of the Greek version had more than one translator.",
-   "Robertson alone contemplates emending the New Testament text by conjecture, citing the count of primitive errors in it."
+   {
+    "voice": "John Calvin",
+    "note": "Allows that Stephen may follow an old tradition, or that the other patriarchs lay in empty tombs."
+   }
   ],
   "themes": [
-   "Joseph",
-   "Egypt",
-   "Textual criticism",
-   "The Septuagint",
-   "Burial",
-   "Patriarchs"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Joseph sold by his brothers",
+   "seventy-five souls",
+   "burial at Sychem",
+   "God with him in Egypt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -310,73 +423,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom"
   ],
   "range": "17-22",
   "pericope_label": "The people multiply; Moses is born, exposed, taken up by Pharaoh’s daughter and taught all the wisdom of the Egyptians",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Make the unequal rate of the people’s increase the lesson, providence moving fastest as it nears its end, so that slowness earlier is no ground of discouragement."
+    "prevalence": "several",
+    "summary": "Henry sees God preparing deliverance in the darkest hour, and a parallel in Stephen's hearers; Poole says God will preserve his church as he preserved Israel."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Set the birth against the decree that should have prevented it, and take the moment when nothing can be hoped from men as the fittest for God to work; deny that Moses was a magician; and press the danger of the Egyptian training along with the questions unbelief raises about the delay of the deliverance."
+    "summary": "Calvin reads the increase as God's faithfulness and warns of corruption in Egyptian learning; Gill cites Philo on Moses' training."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain the description of the child as a Hebrew superlative, or reject that and construe it of urbanity as God regarded him; identify the verb of taking up as the term for adopting a foundling; describe the content of Egyptian learning and its transmission westward; and observe that Scripture nowhere states the education, which rests on later tradition and serves as a plea for secular learning."
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson, Barnes, Ellicott and JFB give the words and the dynasty, 'fair to God' as a Hebrew idiom, and 'trained' for 'learned'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Give the list of Egyptian sciences and report the rabbinic identification of that wisdom with magic; read the exposure as the means by which the deliverer was bred for a kingdom; and distinguish weight of speech from readiness of utterance."
+    "summary": "Wesley and Clarke read the king, the sad but seasonable time and the divinely beautiful child."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes that no temple or sacrifice figures among these providences."
    }
   ],
   "debates": [
-   "What the description of the infant means: a Hebrew superlative for very handsome (Barnes, Clarke, Ellicott) or, on the etymology and the force of the dative, fair as God regarded him and marked by city polish rather than beauty (Robertson).",
-   "Whether the wisdom Moses learned included magic — reported from the rabbis by Clarke, expressly denied by Gill.",
-   "Whether the education is a fact of the sacred history at all: Ellicott alone notes that the Pentateuch does not state it and traces it to a half-legendary tradition.",
-   "How “mighty in words” stands with Moses’ own confession of slow speech — Wesley alone distinguishes weight from readiness."
+   {
+    "question": "What does 'learned in all the wisdom of the Egyptians' commend?",
+    "sides": [
+     {
+      "position": "Moses' training was real and honourable, though Egyptian learning had corruptions",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "It shows that pagan learning is part of God's education of mankind",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson alone abandons the received sense of the adjective and derives it from the word for a city.",
-   "Ellicott alone reads the passage as an argument for the value of secular learning, comparing later Christian apologists.",
-   "Calvin alone treats the Egyptian education as a hazard needing to be overruled, and alone states the objections unbelief raises against the delay.",
-   "Henry alone reasons from the two unequal halves of the interval to a rule about the pace of providence."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Draws from the verse a warrant, taken by Clement, Justin and later Fathers, for studying pagan wisdom."
+   }
   ],
   "themes": [
-   "Providence",
-   "Moses",
-   "Egypt",
-   "Learning",
-   "Deliverance",
-   "Adoption"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the people multiply",
+   "the king who knew not Joseph",
+   "Moses fair to God",
+   "learned in Egyptian wisdom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -394,68 +525,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Lightfoot"
+   "Marvin Vincent"
   ],
   "range": "23-29",
   "pericope_label": "Moses at forty visits his brethren, avenges the oppressed, is refused, and flees into Midian",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Mark the age as coming from tradition and not from Scripture; read the visit as a late awakening rather than a lifelong attachment, the deliverer having long neglected his brethren; ground the expectation of recognition on the public facts of his birth and rank; and lay the guilt of the refusal on the whole people, whose silence made one man’s insolence their own."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes, Vincent and JFB read the forty years as tradition, the Greek words closely, and the quarrel as an occasion of refused reconciliation."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole confirms the forty years and warns against avenging ourselves or others on our own authority."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Report the tradition of the three forty-year periods and show it to be a received schema told of others besides Moses; deny that the conjunction means “for”, which would make the killing deliberate; correct the tense of the attempted reconciliation and the form of the address; and credit the speaker’s account of Moses’ prophetic consciousness to good authority outside Scripture."
+    "summary": "Calvin reads refusal of God's grace in one man that deferred deliverance; Gill takes the age from Jewish tradition."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Hold that the desire to deliver was infused early by the Spirit and issued in the renunciation of the Egyptian crown; explain the expectation of recognition by a commission the people should have received as Moses had; and attribute the failure to their stupidity and sloth."
+    "summary": "Wesley takes it as an impulse from God and blames the people's stupidity; Clarke thinks Moses expected them to sense his divine appointment."
    }
   ],
   "debates": [
-   "Whether Moses was long attached to his nation or long estranged from it: Clarke has the desire infused early and shown in his refusal of the crown, Calvin reads the visit as the awaking of a mind that had neglected them.",
-   "How the conjunction at the twenty-fifth verse is to be rendered, and so whether the killing of the Egyptian was deliberate — Ellicott denies the received “for” on the ground that it imports a deliberateness the Exodus narrative does not have.",
-   "On what authority the age of forty and the prophetic consciousness of Moses rest, both being absent from Scripture: tradition (Gill, Barnes, Clarke), a schema applied to several sages (Lightfoot on the first), good authority and national consent (Lightfoot on the second).",
-   "Whether the guilt of the refusal is one man’s or the whole people’s — Calvin argues the second from their silence."
+   {
+    "question": "Was Moses' killing of the Egyptian justified?",
+    "sides": [
+     {
+      "position": "A defence of the innocent by natural law",
+      "holders": [
+       "Poole (reporting some)"
+      ]
+     },
+     {
+      "position": "Extraordinary warrant not to be imitated; no avenging by our own authority",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "He went further in indignation than he intended",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Lightfoot alone shows the threefold forty to be a stock pattern told of later rabbis, and so a schema rather than a chronology.",
-   "Ellicott alone lets a single conjunction decide the moral character of the killing.",
-   "Calvin alone denies that Moses had always owned his people, against the sense he says many take.",
-   "Lightfoot alone attributes a prophetic consciousness to Moses while still in the Egyptian court."
-  ],
+  "outliers": [],
   "themes": [
-   "Moses",
-   "Tradition",
-   "Deliverance",
-   "Rejection",
-   "Israel’s guilt",
-   "Exile"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Moses at forty",
+   "the Egyptian slain",
+   "Who made thee a ruler and a judge",
+   "flight to Midian"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -473,76 +620,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "30": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
-   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Chrysostom",
    "Charles Ellicott",
+   "Matthew Henry",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent"
   ],
   "range": "30-34",
   "pericope_label": "The bush that burned and was not consumed; I am the God of thy fathers; I have seen the affliction of my people",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Take the honour paid to Moses here as itself the answer to the charge of blaspheming him, and read the forty years’ delay as designed, so that the deliverance should plainly be God’s work and not the deliverer’s."
+    "summary": "Wesley takes the angel to be the Son of God, since he styles himself Jehovah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes, Robertson and Vincent read 'Angel of the Covenant' who calls himself Jehovah, Sinai as Horeb, and the Hebrew doubling."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Reckon the eighty years from tradition; weigh what the exchange of a court for a shepherd’s office would have cost, and the doubts it must have raised; explain that God authenticates his visions so that they may be told from Satan’s counterfeits; and account for the divine titles as condescensions to senses that cannot bear the bare majesty."
+    "summary": "Calvin reads the bush as the persecuted Church kept by God; Gill cites Jewish reading of the angel Redeemer and the divine condescension."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Reconcile the two names of the mountain as peaks of one range and identify the shrub; take the angel of the bush for Jehovah and the eternal Word, or else lay down the contrary rule that visible manifestations are angelic and audible ones are of the Word; and read the quotation as a thrust at the Sadducees on the bench, whom Christ had already met with it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Identify the angel with the Son of God on the ground that he calls himself Jehovah; and pass the passage over to the exposition of the parallel narrative."
+    "summary": "Henry and Poole read God's meeting Moses in the wilderness as a check on temple pride and a lesson of fatherly care."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Use the same words to prove a life to come against opponents who receive the Law only, the title implying that those named have being and subsistence."
+    "summary": "Chrysostom notes the holiness comes from Christ's presence, not a temple."
    }
   ],
   "debates": [
-   "Who appeared in the bush: the angel is Jehovah himself and the eternal Word (Robertson, Wesley), or the visible manifestation is angelic while the voice alone is of the Word (Ellicott’s rule, which reverses the arrangement).",
-   "Whether Sinai and Horeb are the same mountain — Barnes and Robertson answer that they are peaks of one range, Ellicott treats it as a simple substitution of the familiar name.",
-   "What the quotation is doing in this speech: recalling the covenant with the fathers (Gill, Barnes), proving the resurrection against Sadducees (Robertson, Ellicott), or proving a life to come from the Law alone against those who reject the prophets (Cyril).",
-   "Why God takes a title from the fathers at all — Calvin alone answers from the incapacity of human sense for unclothed majesty."
+   {
+    "question": "Who is the angel in the bush?",
+    "sides": [
+     {
+      "position": "The Son of God, the Angel of the Covenant, who calls himself Jehovah",
+      "holders": [
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Redeemer angel as the Jews read it",
+      "holders": [
+       "Gill (reporting)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone lays down a general rule distinguishing what is seen in a theophany from what is heard, and alone places the speaker’s quotation inside the party divisions of the court trying him.",
-   "Henry alone argues from the honour paid to Moses in the speech that the charge of blaspheming him is refuted by the speech itself.",
-   "Calvin alone asks how a genuine vision is to be told from a counterfeit, and makes the answer a condition of faith in any oracle.",
-   "Cyril alone applies the verse against opponents who accept only the Pentateuch."
-  ],
+  "outliers": [],
   "themes": [
-   "The burning bush",
-   "Angel of the Lord",
-   "Theophany",
-   "Resurrection",
-   "Moses",
-   "Delay"
+   "the burning bush",
+   "Angel of the Covenant",
+   "holy ground in the wilderness",
+   "I have seen the affliction"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -560,70 +716,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "35": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Matthew Poole",
    "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Gill",
+   "C.I. Scofield",
    "A.T. Robertson",
-   "John Chrysostom"
+   "Marvin Vincent"
   ],
   "range": "35-38",
   "pericope_label": "This Moses whom they refused, God sent to be ruler and deliverer; a prophet like unto me; the church in the wilderness",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Count the rhetorical repetition and read the whole passage as a parallel between Moses and Jesus, pressed in the rare noun for deliverer; mark the point at which the court would have caught the drift and infer the effect on the style of what follows; defend or reject “church” as the rendering of the assembly; and note that the Exodus narrative mentions no angel at the giving of the law."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read 'redeemer', the Deuteronomy parallel, and ekklesia as the called-out assembly."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Set the refusal of Moses beside the hearers’ own generation disowning their king, and press the identity of the one rejected and afterwards sent."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Answer the objection that these men did not refuse Moses by the imputation of the fathers’ sin to children of the same spirit; identify the angel as no created angel, since he took the divine name; declare that Moses announced the very prophet they had killed; and explain why the oracles are called living."
+    "summary": "Poole reads Moses as a type of Christ the only redeemer; Scofield contrasts the wilderness assembly with the New Testament church."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Take the refusal as proof that the deliverance was undeserved, God delivering them as it were against their will; hold that the passage proves Christ to be the end of the law though it does not say so in terms, while allowing that the prophecy also fits the other prophets; and find in the wilderness assembly a pledge that God always has a church."
+    "summary": "Calvin sees the deliverance as undeserved grace and a pointer to something more perfect; Gill takes the church as God's chosen people always in some wilderness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say there is no opposition between Moses and Christ and that Moses announced the very prophet they put to death."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom compares Moses' miracles and then law to Christ's and notes no word of temple or sacrifice."
    }
   ],
   "debates": [
-   "Whether the assembly in the wilderness should be called a church or a congregation: Ellicott defends the received word and gives the history of the earlier versions, Robertson prefers congregation.",
-   "How the law can be said to have been given by an angel when the narrative ascribes it to God: the angel designates him who was God (Barnes), Moses mediated between the angel and the people (Clarke, Robertson), and Robertson adds that Exodus mentions no angel.",
-   "Whether the hearers can be charged with a refusal made by their fathers — Wesley alone raises and answers it.",
-   "How far the prophecy of a prophet like Moses is exclusively of Christ — Calvin holds it proves Christ the end of the law while agreeing also to the other prophets."
+   {
+    "question": "What is 'the church in the wilderness'?",
+    "sides": [
+     {
+      "position": "The people called out of Egypt, not our idea of a church",
+      "holders": [
+       "Barnes",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "God's chosen people, always having a church, even in the wilderness",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Chrysostom alone pairs the taunt against Moses with the hearers’ own disowning of their king.",
-   "Ellicott alone reads a change in the style of the later verses as evidence that the court had begun to interrupt.",
-   "Calvin alone says the people were delivered against their will.",
-   "Robertson alone observes that the source narrative supplies no angel for the giving of the law."
-  ],
+  "outliers": [],
   "themes": [
-   "Moses and Christ",
-   "Rejection",
-   "Deliverance",
-   "The law by angels",
-   "The congregation",
-   "Prophecy"
+   "this Moses whom they refused",
+   "ruler and redeemer",
+   "a prophet like unto me",
+   "the church in the wilderness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -641,74 +814,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "39": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Lightfoot"
+   "Marvin Vincent",
+   "John Gill",
+   "John Chrysostom"
   ],
   "range": "39-43",
   "pericope_label": "The fathers turn back to Egypt and make a calf; God gives them up to the host of heaven; Moloch and Remphan",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Mark the repetition of the word for thrusting away; argue from the Hebrew that the calf broke the second commandment and not the first; state the inconsistency between the prophet’s question and the Pentateuch; supply the Pauline parallel for the giving-up; canvass the identifications of the two idols and report that some take one word for statues rather than a name; and cite a rabbinic dispute in which this verse was already a proof-text."
+    "summary": "Henry calls God's giving up the saddest punishment; Poole says he withheld abused grace and let them fall from sin to sin permissively."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Read the abandonment as the punishment of the earlier sin and the pattern of the later giving-up of the heathen world to a reprobate mind."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes read Elohim, the coined verb, the Amos quotation and the portable tabernacle of Moloch."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Find the aggravation in the direction of the longing, back toward a bondage lately escaped, and in a return made in mind rather than in body; and describe the first fall as the entrance to a labyrinth, one idol multiplying into many by just vengeance."
+    "summary": "Calvin says the calf was one notable example and the first fall an entrance to a labyrinth; Gill lists variant readings of Remphan."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Grant that sacrifices were offered in the wilderness and deny that they were offered uprightly; set the Greek and Hebrew of the idol names side by side and pronounce the place obscure; identify the two gods with planets; and notice that the threatened exile has been carried from Damascus to Babylon."
+    "summary": "Wesley divides the Amos passage into sin and punishment and dates the tabernacle of Moloch soon after the calf; Clarke notes the Hebrew Chiun."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says 'gave them up' means he suffered it."
    }
   ],
   "debates": [
-   "How the prophet’s question can stand when the Pentateuch records sacrifices in the wilderness: an inconsistency to be acknowledged (Ellicott), sacrifices offered but not uprightly and so not accepted (Clarke, Wesley), or a question already disputed in the schools (Lightfoot).",
-   "What the two idol names are: a tabernacle of Moloch and a star of Remphan, or Siccuth your king with Chiun — Clarke reports both texts and calls the place obscure, Ellicott inclines to the proper name, Robertson reports that some read statues rather than any name.",
-   "Whether the golden calf broke the first or the second commandment — Ellicott alone raises the question and answers the second.",
-   "Why the exile is said to be beyond Babylon when the prophet wrote beyond Damascus — noticed by Wesley alone."
+   {
+    "question": "What does 'Have ye offered me sacrifices forty years?' deny?",
+    "sides": [
+     {
+      "position": "They offered, but not to him alone or always or from a willing heart",
+      "holders": [
+       "Barnes",
+       "JFB (citing Bengel)"
+      ]
+     },
+     {
+      "position": "Jehovah rejected divided worship by a people hankering after Egypt",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone determines which commandment the calf transgressed, on the number of the Hebrew noun.",
-   "Lightfoot alone shows the verse to have been a standing proof-text in a rabbinic dispute about sacrifice in the wilderness.",
-   "Wesley alone notices the alteration of the place of exile and assigns the fulfilment.",
-   "Robertson alone reads the whole preceding narrative as preparation for a blow still to come."
-  ],
+  "outliers": [],
   "themes": [
-   "Idolatry",
-   "The golden calf",
-   "Judicial abandonment",
-   "Prophecy",
-   "Textual difficulty",
-   "Exile"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the golden calf",
+   "God gave them up",
+   "the host of heaven",
+   "Moloch and Remphan",
+   "Amos 5:25"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -726,63 +912,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "44": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Wesley",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "C.I. Scofield"
   ],
   "range": "44-47",
   "pericope_label": "The tabernacle of witness made after the pattern, brought in with Joshua; David asks, Solomon builds",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain the title of the tabernacle and the Greek version’s use of it; note that the phrase was suggested by the idol’s tabernacle just before, and that the argument now turns to the freedom of God from any one place; state the concession and its limit, that the sanction of tabernacle and temple is admitted but denied to be final; and prefer the Hebrew form of the captain’s name while finding a gain in the ambiguity here."
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Robertson, Vincent and JFB read Stephen as honouring tabernacle and temple while asking whether they were final."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Confine the testimony to the two tables; insist that the name should always be rendered Joshua in such places; explain the refusal to David by the wars and the blood; and observe that the petition was not granted, God remaining without a temple till the son built one."
+    "summary": "Wesley and Clarke read the tabernacle of the testimony and David's unanswered petition, and Clarke reads Stephen's aim as repentance."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Give both names of the tabernacle and both reasons; clear God of blame for the people’s errors, since he had prescribed the manner of his worship, and charge them with adding to the rule and with losing sight of the end of the temple; and defend Solomon from the suspicion of having misconceived the nature of God."
+    "summary": "Calvin says God appointed the form and the fathers erred by refusing it; Gill calls the tabernacle a portable temple."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the place of worship had varied and may change, and sees Joshua as a type of Jesus; Scofield names Joshua."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says there was no temple through all those wonders, and David sought favour and built not."
    }
   ],
   "debates": [
-   "Whether the Greek name in the forty-fifth verse should be turned into Joshua: Barnes and Clarke say it should, Ellicott concedes the general rule but finds a gain in leaving the identity of the two names visible.",
-   "What the speech concedes about the temple and what it withholds — Ellicott states the concession and the limit twice, Clarke reads the whole as a rebuke of reliance on outward privilege, Calvin as an acquittal of God rather than an attack on the building.",
-   "Whether the speech reflects on Solomon — Calvin raises the suspicion and answers that Solomon knew God was to be sought in heaven, and that the work was commanded and promised.",
-   "What David asked for: a tent or a house — Robertson distinguishes the words, Wesley notes the petition was refused."
+   {
+    "question": "What does Stephen's praise of tabernacle and temple imply about them?",
+    "sides": [
+     {
+      "position": "Honour without reserve, yet a question whether they are final",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The place of worship varied and so might change again",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The temple was no great matter, never built through the wonders",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone observes that the name of Jesus occurs in the whole defence only in the Greek form of Joshua’s name.",
-   "Robertson alone traces the phrase to the idol’s tabernacle named a few lines earlier, and alone reports the papyrus evidence about the word for a successor.",
-   "Calvin alone defends Solomon by name against an inference the speech might seem to invite."
-  ],
+  "outliers": [],
   "themes": [
-   "The tabernacle",
-   "The temple",
-   "Worship",
-   "Joshua",
-   "David and Solomon",
-   "Outward privilege"
+   "tabernacle of witness",
+   "brought in with Joshua",
+   "David's request",
+   "Solomon built a house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -800,64 +1015,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "48": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "48-50",
   "pericope_label": "The Most High dwelleth not in temples made with hands: heaven is my throne and earth my footstool",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Refer the doctrine to Solomon’s own words at the dedication, the divine majesty being uncontainable by the whole compass of nature; and reconstruct the interruption, the hearers raising a clamour once they saw what conclusions were coming."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and Vincent read the verse as Solomon's own admission, a break from exclusive holiness of the temple, and a charter of universality."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Deny that the language about sitting implies body or parts, the point being incomprehensibility by place; warn against measuring God or his worship by human nature; conclude that God needs nothing we offer and that true worship is therefore not contained in ceremonies; and note that the prophet’s words are an assertion where the speech makes them a question."
+    "summary": "Calvin reads Isaiah as showing God needs no ceremonies and turns the point against the Catholic Mass; Gill says God dwelt in the temple without being confined."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the early Christians avoided calling their assemblies temples, and that God asks worship for man's sake."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Admit that the reason for the remark is not clear and then state what it achieves, that a house God does not need may be destroyed; observe that the true text speaks of things made with hands and not of temples; trace the doctrine to a possible Samaritan connection; and draw out the universality it establishes, together with the effect it had on the court."
+    "summary": "Wesley and Clarke say Stephen echoes Solomon's dedication, and Clarke says the clamour cut him off."
    }
   ],
   "debates": [
-   "Why the denial is introduced at this point, having just conceded the divine sanction of the temple — Barnes says the reason is not very clear and argues only from the consequence.",
-   "Where the speaker’s doctrine of the temple comes from: Solomon’s own prayer (Clarke, Wesley, Gill, Robertson), or an echo of Samaritan opinion reaching him by some connection (Ellicott).",
-   "Whether the closing words are a question or an assertion — Gill notes that the prophet states them without the interrogation.",
-   "What the passage establishes: that this temple might be destroyed (Barnes), that its holiness was never exclusive (Ellicott), that worship is spiritual and universal (Robertson), or that ceremonies are no part of true worship at all (Calvin)."
+   {
+    "question": "Does 'not in temples made with hands' bear on church buildings and the Mass?",
+    "sides": [
+     {
+      "position": "It shows God needs no ceremonial place and cannot be included in bread and wine",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Catholic and Orthodox: the building is for prayer and sacrament, and Christ is truly present in the Eucharist by his word",
+      "holders": [
+       "Catholic and Orthodox teaching"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes alone confesses that he cannot see why the remark is introduced where it is.",
-   "Ellicott alone accounts for the doctrine by the speaker’s supposed connection with the Samaritans.",
-   "Robertson alone treats the strength of the argument as the cause of the violence that answered it.",
-   "Clarke alone reconstructs the interruption and makes it the reason the tone of the speech changes."
+   {
+    "voice": "John Calvin",
+    "note": "Applies the verse against the Papists and the Mass; the Catholic and Orthodox positions are given beside it."
+   }
   ],
   "themes": [
-   "The temple",
-   "Divine immensity",
-   "Worship",
-   "Universality",
-   "Ceremonies",
-   "Interruption"
+   "the Most High dwelleth not in temples",
+   "Solomon's dedication prayer",
+   "heaven my throne",
+   "universality of worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -875,8 +1109,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
@@ -1036,74 +1270,100 @@
  },
  "54": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Gill",
    "John Chrysostom",
-   "Cyril of Jerusalem",
-   "John Lightfoot"
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "54-56",
   "pericope_label": "They gnash on him with their teeth; he sees the glory of God and the Son of man standing at the right hand",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Render the verb of the fifty-fourth verse as a sawing through and mark the gnashing as the single literal use of a familiar figure, expressing brute passion; hold the vision to have been inward and explain how the report of it reached the writer; note that the posture is standing where elsewhere it is sitting; observe that the title of the Son of man occurs certainly nowhere else outside the Gospels; and trace the words to the vision of Daniel, where a rabbinic commentator reads them of the Messiah."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson, Barnes and JFB read the anger, the inward vision and the Son of man title."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Trace the proceeding from a colour of judgment through interruption to cries meant to drown every further word, and call the result madness rather than anger; deny that the heavens were changed at all, a new quickness of sight having been granted to one man only; and read the upward look as the recourse of a man destitute of every human help."
+    "summary": "Calvin says the vision was a miracle in Stephen's eyes, and sees Christ reigning in the flesh in which he was humbled; Gill ties 'heavens opened' to Christ's baptism."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Set the scene as hell and heaven serving as foils to each other, and note that no vote, verdict or sentence of the court is recorded."
+    "prevalence": "several",
+    "summary": "Henry and Poole read Christ standing as a judge, advocate or captain for his servant; Scofield reads Stephen's witness against the council."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Give the same violent sense to the verb; explain the standing as a readiness to receive the martyr, or as the Mediator’s official posture, while allowing that elsewhere he is said to sit."
+    "summary": "Wesley says God worked on Stephen's imagination and Christ stood as ready to receive him; Clarke reads the Shekinah and Christ as Mediator."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Turn the fury back on the accusers, since the man wronged had the better right to be angry and used no calumny; and, on the clause itself, amass the testimonies that the Son sits at the right hand."
+    "prevalence": "single",
+    "summary": "Chrysostom says Christ appeared standing so that the Jews might receive him."
    }
   ],
   "debates": [
-   "Whether anything happened outwardly: Calvin denies any change in the heavens and grants only a new power of sight to one man, and Ellicott likewise makes the vision inward, drawing from it that the council saw nothing and took the claim for further blasphemy.",
-   "Why the Son is standing where he is elsewhere seated: a rising to cheer the dying man (Robertson), a readiness to receive him (Wesley), or the posture of his mediatorial office (Clarke) — while Cyril collects the witnesses for the sitting.",
-   "Whether the proceeding was ever a trial at all — Henry notes that no vote, verdict or sentence is recorded.",
-   "How the vision could be reported when only one man saw it — Ellicott alone answers, from the martyr’s face and from his words."
+   {
+    "question": "Why does Stephen see Christ standing and not sitting?",
+    "sides": [
+     {
+      "position": "Rising to help and welcome a faithful follower",
+      "holders": [
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "As an advocate, judge or captain on his behalf",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "So that those who heard might accept him, by speaking of the Resurrection first",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How was the vision given?",
+    "sides": [
+     {
+      "position": "To the inward spiritual eye, a miracle in his eyes",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone notices that the gnashing of teeth is used literally here and figuratively everywhere else, and alone accounts for the transmission of a vision nobody else witnessed.",
-   "Chrysostom alone argues that the accused had the better title to indignation than his judges.",
-   "Cyril alone gathers the evidence against the posture the verse describes.",
-   "Lightfoot alone produces a Jewish commentator who reads the Daniel vision of the Messiah."
-  ],
+  "outliers": [],
   "themes": [
-   "Fury",
-   "Martyrdom",
-   "Vision",
-   "The Son of man",
-   "Right hand of God",
-   "Trial"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "cut to the heart",
+   "full of the Holy Ghost",
+   "heavens opened",
+   "the Son of man standing at God's right hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1121,64 +1381,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "57": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
    "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Gill",
    "John Lightfoot"
   ],
   "range": "57-58",
   "pericope_label": "They stop their ears, cast him out of the city and stone him; the witnesses lay their clothes at Saul’s feet",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Distinguish the crowd from the court; choose between a feigned zeal and a real torment at hearing Christ glorified, and prefer the second; and measure the sentence against the law it claimed, which defines a false prophet as one who draws the people to strange gods, so that the death was unjust and the martyr suffers the punishment of the wicked, the cause alone making the difference."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB read the tumult, the law of stoning outside the camp, and the Roman background."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Hold that it was a popular tumult in which no vote was taken, and account for the absence of Roman restraint; note nevertheless that the legal forms of place and of the witnesses’ part were observed; and supply the rabbinic rule that fixed the place of stoning outside three camps."
+    "summary": "Calvin explains the lawfulness through Roman winking at their civil disorder; Gill gives the stoning process."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole calls the crowd rabble and sets popular rage beside the law of God and of the land."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Deny that any sentence was passed, the stoning coming first and the justification after; read the stopped ears as an admission that the words, if true, convicted the hearers of murder; and turn to the young man who kept the clothes and the cause he would afterwards die in."
+    "summary": "Wesley says they rushed before any sentence and addresses Saul; Clarke says the stopped ears pointed to their own guilt."
    }
   ],
   "debates": [
-   "How far the death was a judicial act: no sentence at all (Wesley, Clarke), a tumult in which no vote was taken and Roman restraint happened to be absent (Robertson, Ellicott), or an irregular condemnation in which the forms of place and manner were still kept (Barnes, supported by the rule Lightfoot supplies).",
-   "Why the ears were stopped: a pretence of hearing blasphemy (Robertson), an unwillingness to hear what would convict them of murder (Clarke), or a rage that could not bear to hear Christ glorified (Calvin, choosing against a feigned zeal).",
-   "Whether the stoning answered to the law it invoked — Calvin alone tests it against the statutory definition of a false prophet and finds it does not."
+   {
+    "question": "Who killed Stephen and under what authority?",
+    "sides": [
+     {
+      "position": "A popular tumult before any sentence, not a trial",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Roman governors winked at such civil discord",
+      "holders": [
+       "Calvin",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Lightfoot alone gives the rabbinic reckoning of the three camps that fixed where a stoning might take place.",
-   "Ellicott alone compares the scene with a later church council and with the apostolic rule that a bishop must not be a striker.",
-   "Robertson alone proposes a gap between Roman governors as the occasion.",
-   "Wesley alone addresses the bystander who held the clothes and sets his later death beside this one."
-  ],
+  "outliers": [],
   "themes": [
-   "Martyrdom",
-   "Mob violence",
-   "Law and legality",
-   "Witnesses",
-   "Blasphemy",
-   "Saul"
+   "they stopped their ears",
+   "stoned outside the city",
+   "witnesses lay clothes at Saul's feet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1196,8 +1474,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },

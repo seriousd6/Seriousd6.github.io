@@ -2,96 +2,72 @@
  "1": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Albert Barnes"
   ],
   "range": "1",
   "pericope_label": "And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the participle as breathing out and explains it physiologically, violent anger being \"absorbing, agitating, exhausting\" and so demanding \"the increased action of the lungs\"; he also identifies the high priest as Theophilus son of Ananus, appointed by Vitellius in A.D. 37. Ellicott and Robertson both reverse the participle to breathing in — Ellicott glossing it \"somewhat more emphatic than the English\", Saul living \"in an atmosphere of threats and slaughter\", Robertson turning it into the chapter's best sentence, \"he breathed on the remaining disciples the murder that he had already breathed in from the death of the others. He exhaled what he inhaled.\" Both report the patristic reading of Jacob's blessing on Benjamin as fulfilled in this man. Ellicott alone reads the visit to the high priest politically: a Pharisee applies to a Sadducee, since \"the temper of the persecutor does not shrink from strange companionship\"."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill calls the phrase a Hebraism and a window into the man — \"the rage, wrath, malice, envy, and blood thirstiness he was full of\" — recorded, he says, \"to illustrate the riches of divine grace in his conversion\", since the same mouth would afterwards \"publish and proclaim the Gospel of the grace of God\"."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the participle as breathing out and reaches for the same Greek poets as Barnes — Theocritus, Euripides, Aristophanes — who \"often express any vehement and hostile affection of the mind by the verb pneein, to breathe, to pant\"."
+    "summary": "Calvin and Gill read the history as a work of God making a new man from a raging beast, an illustration of the riches of grace."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Paul's past is told so none despair of grace; Henry sets out the man's origins."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB read 'breathing in', the interval since Stephen and the unabated rage."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry, with no Greek in view, reaches Robertson's image independently: Saul \"even breathed in this as in his element\", and \"his very breath, like that of some venomous creatures, was pestilential\". He finds two senses in the word <em>yet</em> — that Saul persisted, \"not satisfied with the blood of those he had slain, he still cries, Give, give\", and that \"he should shortly be of another mind\". He supplies the biography the others assume: the name Saul means desired, though its bearer was \"as remarkably little in stature as his namesake king Saul was tall and stately\"; Tarsus was \"a little Athens for learning\"; tent-making was the trade of Jewish scholars \"for the earning of their maintenance, and the avoiding of idleness\". What makes the case worse and the mercy larger is the conscience: \"so ill informed was his conscience that he thought he ought to do what he did against the name of Christ.\""
+    "summary": "Chrysostom says in the midst of his zeal he is drawn, and that Christ foretold such killing as worship."
    }
   ],
   "debates": [
    {
-    "question": "Does the participle mean breathing out or breathing in?",
-    "positions": [
+    "question": "Was Saul inwardly prepared before the vision?",
+    "sides": [
      {
-      "view": "Breathing out — violent emotion driving the lungs, as in the Greek poets",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "No, his rage burned as fiercely as ever",
+      "holders": [
+       "JFB",
+       "Robertson",
+       "Calvin"
       ]
      },
      {
-      "view": "Breathing in: \"not breathing out, but breathing in (inhaling)\" — threat and slaughter had become the air he breathed",
-      "held_by": [
-       "A.T. Robertson",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who was the high priest Saul applied to?",
-    "positions": [
-     {
-      "view": "Theophilus son of Ananus, appointed at Pentecost in A.D. 37 by Vitellius",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Not determinable — \"whether we suppose Annas or Caiaphas to be meant\"",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Some picture a struggle after Stephen's faith (Neander and Olshausen)",
+      "holders": [
+       "JFB (reporting)"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Opens the chapter by making the conversion's difficulty the measure of the mercy: it was \"the more incredible that he could be so suddenly tamed\", and \"such a cruel wolf was not only turned into a sheep, but did also put on the nature of a shepherd\"."
-   },
-   {
-    "voice": "Matthew Henry",
-    "claim": "Draws the pastoral consequence from the worst case: \"Let not us then despair of renewing grace for the conversion of the greatest sinners.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Takes the word <em>yet</em> to imply a long interval since Stephen's death, filled by Philip's mission in Samaria, with the persecution running through it."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,"
+   "breathing threatenings and slaughter",
+   "the grace that made a new man",
+   "letters from the high priest",
+   "Saul's origins"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -110,80 +86,81 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.06
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "2",
   "pericope_label": "And desired of him letters to Damascus to the synagogues, that if he found any of this way he might bring them bound unto Jerusalem",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes writes a traveller's account of Damascus — the plain of cypress and palm, the Barrady divided by art into streams through the orchards, \"the paradise on earth\" as he says the Orientals call it — and cannot settle the population, setting Ali Bey's two hundred thousand beside Volney's eighty thousand; he notes that one hill on the Jerusalem road is called Cocab, the star, \"in memory of the dazzling light which is here said to have appeared to Saul\", and takes the Sanhedrin to have claimed \"jurisdiction over all synagogues everywhere\". Ellicott reconstructs the political situation: Aretas of Arabia Petræa, having beaten Herod Antipas in the war over the Tetrarch's divorce of his daughter, seems to have seized Damascus while Vitellius hurried to Rome on Tiberius's death. On <em>this way</em>, its first appearance in the book, he offers three origins without choosing and explains its usefulness as \"a convenient, neutral designation\" for those who wished to speak respectfully \"instead of the opprobrious epithet of the Nazarenes\". Robertson qualifies the jurisdiction claim — the authority \"was not always recognized in every local community outside of Judea\" — and catches the verb's indirect middle, Saul asking for himself."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill collects the etymologies of Damascus, among them a derivation from blood, \"a cup of blood, or one that drinks blood\", which Jerome joins to \"a true tradition, that the field in which Abel was killed by Cain, was in Damascus\"."
+    "summary": "Calvin reads a beast given a sword; Gill gives Damascus, its Jews and the high priest's reach."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the council's power over synagogues, women as aggravation, and 'the way' as the only right way; Scofield names the Way as Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read the letters, Aretas, Damascus' Jews and 'the Way' as the characteristic direction of life in Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke counts the nine gates and notes the fifteen thousand Christians living there \"in a state of considerable degradation\", closing on the city's exports — the Damascene plum, the Damask rose, the damask silks. On the reach of the letters he turns to an analogy his readers would feel: the authority held wherever there were Jews, \"just as papists in all countries acknowledge the authority of the pope. And as there can be but one pope, and one conclave, so there could be but one high priest, and one Sanhedrin.\" Wesley notes only that the binding was done by the connivance of the governor under Aretas."
+    "summary": "Clarke and Wesley take the letters as limited to Jews and as under the connivance of Aretas' governor."
    }
   ],
   "debates": [
    {
-    "question": "How far did the Sanhedrin's warrant actually run?",
-    "positions": [
+    "question": "What authority lay behind Saul's letters?",
+    "sides": [
      {
-      "view": "Everywhere: it \"claimed jurisdiction over all synagogues everywhere\", as the pope's authority is acknowledged in all countries",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "The Sanhedrin's jurisdiction over Jews abroad, granted by Rome and not always recognized",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "view": "Granted by Caesar and Augustus, but \"not always recognized in every local community outside of Judea\"",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "Damascus under Aretas, who may have favoured the priestly party",
+      "holders": [
+       "Ellicott",
+       "Wesley"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Explains the name <em>the way</em> by an analogy from his own century: the term Methodists, \"those that follow a distinct method or way of life\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Offers an analogy from further afield for the same name: \"the North American Indians call Christianity the Jesus Road.\""
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Makes the women in the warrant the measure of the man: they are mentioned \"that it may the better appear how desirous he was to shed blood who had no respect of sex whom even armed enemies are wont to spare in the heat of war\" — a fierce beast, \"as if a madman had a sword put into his hand\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And desired of him letters to Damascus to the synagogues, that if he found any of this way, whether they were men or women, he might bring them bound unto Jerusalem."
+   "letters to Damascus",
+   "this way",
+   "women named",
+   "the Sanhedrin's reach"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -202,81 +179,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.16
    }
   }
  },
  "3": {
   "voices": [
+   "John Wesley",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "John Gill"
   ],
   "range": "3-4",
   "pericope_label": "And as he journeyed, he came near Damascus: and suddenly there shined round about him a light from heaven",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes refuses the lightning explanation on several grounds — the appearance is elsewhere called seeing the Lord, the companions saw the light but not the words, and \"it was as easy for Jesus to appear in a supernatural manner, as to appear amidst thunder and lightning\" — putting in its place the Shechinah, the glory that shone at the transfiguration, appearing as \"the Son of God invested with appropriate glory\". Ellicott says flatly that \"nothing in the narrative suggests the thought of a sudden thunderstorm\", then licenses the hypothesis anyway, since it \"does not necessarily exclude the supernatural element\"; he reads the divergences among the three accounts as evidence rather than embarrassment, natural \"in the records of a manifestation which was partial to some, and complete to one only\", and refuses the whole distinction: \"it is not possible in such a history to draw a hard and fast line between the objective and the subjective.\" Robertson defends Luke against the charge that he should have harmonised Paul's speeches with his own narrative, and notes the light growing across the three tellings."
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin assumes both a vision and a storm — Luke compared the light to lightning, \"though I do not doubt but that lightnings did fly in the air\" — and, contradicting Clarke without knowing it, puts Saul on the horse, Christ's voice reaching a man who had despised it \"so long as he sat haughtily upon his horse\". He asks why the arrest waited, and answers that God \"knoweth the very instants of times\", showing his mercy the better by tying \"the jaws of the greedy wolf, even when he was ready to enter the sheepfold\"."
+    "prevalence": "several",
+    "summary": "Calvin reads a man reclaimed against his own purpose as the most excellent mercy; Gill hears Christ interceding that grace be given."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the light as natural and providential at once — \"an extraordinary flash of the electric fluid, accompanied with thunder\", but \"so modified it as to prevent it from striking them dead\" — and reserves his sharpest sentence for a habit rather than a commentator: many suppose Saul was on horseback, \"and painters thus represent him; but this is utterly without foundation. Painters are, in almost every case, wretched commentators.\" Wesley draws the consolation from the suddenness: \"when God suddenly and vehemently attacks a sinner, it is the highest act of mercy.\""
+    "summary": "Wesley calls God's sudden attack on a sinner the highest mercy; Clarke offers an electrical flash and says painters err in the horse."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read the light, the three accounts and the doubled name."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Christ and his Church are one body; Scofield says the Lord identifies himself with his people."
    }
   ],
   "debates": [
    {
-    "question": "Was the light a natural phenomenon?",
-    "positions": [
+    "question": "Was the light a natural or supernatural event?",
+    "sides": [
      {
-      "view": "Yes, a modified flash of the electric fluid with thunder, out of which Christ spoke",
-      "held_by": [
-       "Adam Clarke"
+      "position": "A signal miracle and a divine manifestation like the Shechinah",
+      "holders": [
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "view": "No: it was the reappearance of the Shechinah, the glory of the ascended Christ",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Nothing in the narrative suggests a thunderstorm, though the hypothesis may be legitimately entertained",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Both: the light is compared to lightning, and \"lightnings did fly in the air\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was Saul on horseback?",
-    "positions": [
-     {
-      "view": "No — painters represent him so, but \"this is utterly without foundation\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Yes: he had despised Christ's voice \"so long as he sat haughtily upon his horse\"",
-      "held_by": [
-       "John Calvin"
+      "position": "Possibly a storm or lightning, though not excluding the supernatural",
+      "holders": [
+       "Clarke",
+       "Ellicott"
       ]
      }
     ]
@@ -284,26 +244,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Makes the accusation personal by way of Stephen: the martyr's cry about the Son of Man at God's right hand had sounded to the Pharisee like blasphemy, and now the same Son of Man stretches forth his hand \"not now, as He then had done, to receive the servant who was faithful even unto death, but, in answer to that servant's dying prayer, to transform the persecutor into the likeness of his victim\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Quotes Deissmann for the doubled Hebrew name as \"the historian's sense of liturgical rhythm\", and adds a small textual honesty, that the proverb about the goad is genuine at the third telling \"but not here\"."
-   },
-   {
     "voice": "Adam Clarke",
-    "claim": "Turns on a whole class of interpreters rather than an argument: \"Painters are, in almost every case, wretched commentators.\""
+    "note": "Suggests an extraordinary electric flash with thunder."
    }
   ],
   "themes": [
-   "And as he journeyed, he came near Damascus: and suddenly there shined round about him a light from heaven:",
-   "And he fell to the earth, and heard a voice saying unto him, Saul, Saul, why persecutest thou me?"
+   "suddenly a light from heaven",
+   "most excellent mercy",
+   "Saul, Saul",
+   "why persecutest thou me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -322,89 +276,95 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.13
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "John Chrysostom",
    "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Cyril of Jerusalem"
   ],
   "range": "5-6",
   "pericope_label": "And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott both watch <em>Lord</em> change sense across the two verses, Barnes taking it at first to mean \"no more than Sir\" and Ellicott that it \"could not as yet have been used in all the fulness of its meaning\", while at the second it comes \"now, we must believe, with a new meaning\". Ellicott grants \"a decisive preponderance of MS. authority against\" the disputed clause, then expounds it anyway because it stands in the English text and \"belongs to this crisis in St. Paul's life\"; he alone asks what the goads had been, answering from the biography — Gamaliel's counsel, \"the angel-face of Stephen\", the martyr's dying prayer — and observing that \"in the frenzy of his zeal he had tried to crush these misgivings\". Robertson is blunter about the text: \"the Textus Receptus put these words in here without the authority of a Greek codex\"; he makes the surrender itself the conversion, one from which \"he never wavered for a moment to the end\". Barnes traces the change in the man: a moment before, Saul acted under the Sanhedrin's commission, and now renounces it."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill supplies the psychology of the trembling — sins that \"rise up like so many ghosts, and stare them in the face\". Calvin will not concede so much so fast: \"We have Paul now somewhat tamed, but he is not yet Christ's disciple\" — still \"the question of a man that is afraid\". Paul submitted where Pharaoh did not, and not \"by any goodness of nature\": Pharaoh, \"being like to an anvil\", beat back the strokes, while \"the heart of Paul was suddenly made a fleshy heart of a stony heart\". Of the sending to Ananias he makes an argument for the ministry and then a rebuke, since \"all men could desire to have angels come flying unto them\" — a \"preposterous curiosity\" springing \"from pride and wicked contempt of the Word\"."
+    "summary": "Calvin reads Saul tamed and a universal figure of grace in calling us, and sets it against what he takes the Catholic view to be."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read 'Lord' as 'Sir' at first, and the best texts omit the clauses transferred from Acts 26:14."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke counts the disputed words — twenty in the Greek, thirty in the English — and reports them \"found in no Greek MS. yet discovered\", wanting in the Itala, Syriac and Coptic, and dropped by Griesbach as \"probably borrowed from\" the later account; at the second verse he takes <em>Lord</em> \"in its proper sense, as expressing authority and dominion\". He gives two reasons why the convert is sent to a man: \"to show that God will help man by man, that they may learn to love and respect each other\", and that in Ananias's kindness Saul \"might see the spirit and tendency of that religion which he was persecuting\". Wesley alone calls the goad proverb Syriac, and says the condescension in eleven words: \"Admirable condescension! that the Lord deals with us by men, like ourselves.\""
+    "summary": "Wesley cites the Syriac goad proverb and God sending Saul to be taught by a man; Clarke reads 'Sir'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Saul was in doubt whether it was God or an angel and the pricks were the sermons and miracles."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril finds the same principle in the canon, wondering that the Spirit gave \"to Paul the former persecutor the privilege of writing fourteen\" epistles, \"in order that the doctrine might be beyond question\"."
+    "summary": "Chrysostom says Saul confesses himself a servant and the Lord shows he is not warring with men."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem says Paul persecuted in ignorance, thinking the preaching of Christ a destruction of the Law."
    }
   ],
   "debates": [
    {
-    "question": "Do the words about kicking against the pricks belong here?",
-    "positions": [
+    "question": "What does Saul mean by 'Lord'?",
+    "sides": [
      {
-      "view": "No: they are found in no Greek MS., are wanting in most versions, and were borrowed from the later account",
-      "held_by": [
-       "Adam Clarke"
+      "position": "A respectful 'Sir', not yet a confession of the Lord Jesus",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Robertson",
+       "Ellicott",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "view": "No: \"the Textus Receptus put these words in here without the authority of a Greek codex\"",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "The MS. authority is decisively against them, but they stand in the English text and belong to this crisis, so they may be expounded",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A first confession of himself as Christ's servant",
+      "holders": [
+       "Chrysostom"
       ]
      }
     ]
    },
    {
-    "question": "Where does the proverb come from?",
-    "positions": [
+    "question": "Do the churches differ on grace in conversion?",
+    "sides": [
      {
-      "view": "The Greek poets — Euripides, Pindar, Terence, Ovid, Aeschylus",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "Grace makes the unwilling will willing",
+      "holders": [
+       "Calvin",
+       "Reformed"
       ]
      },
      {
-      "view": "It appears in no collection of Hebrew proverbs",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "It is a Syriac proverb",
-      "held_by": [
-       "John Wesley"
+      "position": "Grace goes first and the will, moved by it, freely consents",
+      "holders": [
+       "Catholic, Orthodox and Wesleyan teaching"
       ]
      }
     ]
@@ -413,25 +373,19 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "claim": "Turns the sending to Ananias into a rebuke of a religious appetite: \"all men could desire to have angels come flying unto them\", a \"preposterous curiosity\" springing \"from pride and wicked contempt of the Word\"."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Identifies the goads Saul had been kicking against as specific memories — Gamaliel's counsel, \"the angel-face of Stephen\", the martyr's dying prayer, and the daily spectacle of people ready to go to prison rather than renounce the name."
-   },
-   {
-    "voice": "Cyril of Jerusalem",
-    "claim": "Reads the whole call backwards from the canon: the Spirit gave \"to Paul the former persecutor the privilege of writing fourteen\" epistles, \"in order that the doctrine might be beyond question\"."
+    "note": "Charges that the Papists give grace only part of the praise in turning to God; the Catholic position is given beside it."
    }
   ],
   "themes": [
-   "And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.",
-   "And he trembling and astonished said, Lord, what wilt thou have me to do? And the Lord said unto him, Arise, and go into the city, and it shall be told thee what thou must do."
+   "Who art thou, Lord",
+   "I am Jesus whom thou persecutest",
+   "grace in calling",
+   "textual clauses from Acts 26:14"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -450,118 +404,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.07
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "C.I. Scofield",
    "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
   "range": "7-9",
   "pericope_label": "And the men which journeyed with him stood speechless, hearing a voice, but seeing no man",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes answers the apparent contradiction by distinguishing sound from words — the companions heard a noise as the crowd did when God spoke to Christ and \"said that it thundered\" — and separates the standing from the falling by time, there being \"no improbability that they rose from the ground immediately\". On the blindness he says flatly that \"there is no reason to suppose that there was a miracle\", diagnosing amaurosis, sight lost with no apparent defect of the eye. Robertson offers the grammatical solution — the genitive for the thing specified, the accusative for the extent heard — and then declines to lean on it, the distinction being \"by no means a necessary one\" since Paul uses both cases of himself interchangeably; he makes the blindness evidential, \"proof that something had happened to him and that it was no hallucination\". Ellicott agrees it was dazzle rather than miracle and adds the traces it left — dictating rather than writing, the large characters, the failure to recognise the high priest, perhaps the thorn in the flesh — and places the visions of the third heaven in the three days, Saul living \"as one fallen into a trance\". He also notices what the arrival looked like from outside: \"now he came, and the mission fell to the ground. The letters to the synagogues were not delivered.\""
+    "prevalence": "majority",
+    "summary": "Robertson, Scofield, Ellicott and JFB harmonize the accounts by sound against articulate words, and read the blindness as dazzled by excess of light."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill has bodily sight fail while \"his spiritual sight was increasing\". Calvin reports a bolder proposal and refuses it — some hold the text faulty, the negative displaced \"through ignorance of the copyist\", but \"it is no hard matter to answer it\" — and reads the blindness as instruction rather than injury: Saul \"is deprived of the sight of his body three days, that he may begin to see with his mind\", since \"those must become fools, whosoever they be, which seem to themselves wise\". The fast he counts \"a part of the miracle\", since even in the east \"we do not read that any did fast three days, save only those who had want of victual\"."
+    "summary": "Calvin says the companions witnessed the miracle yet Paul alone was taught, and counts the fast part of the miracle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says hearing inwardly and effectually differs from hearing outwardly, and that the blind man is a picture of all before conversion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reaches the same result by a longer road, laying the scene beside Elijah at Horeb — wind, earthquake, fire, then the still small voice — and concluding that \"the thunder must have been heard by all; the small, still voice by Saul alone\"; he insists on the scales as physical fact, the cornea injured and its humour opaque. Wesley alone puts the scales there from the first, growing over the eyes \"to intimate to him the blindness of the state he had been in\"."
+    "summary": "Wesley and Clarke say the men heard a noise but not articulate words, and the three days were pangs of the new birth."
    }
   ],
   "debates": [
    {
-    "question": "How is Luke's \"hearing a voice\" reconciled with Paul's \"they heard not the voice\"?",
-    "positions": [
+    "question": "How are 'hearing a voice' (9:7) and 'heard not the voice' (22:9) to be reconciled?",
+    "sides": [
      {
-      "view": "They heard the sound but not the distinct words, as the crowd took God's voice for thunder",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke"
+      "position": "They heard the sound but not the articulate words",
+      "holders": [
+       "Scofield",
+       "Robertson",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "view": "By the case of the noun — sound in the genitive, words in the accusative — though the distinction is \"by no means a necessary one\"",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "The text is faulty and the negative displaced by a copyist — reported and refused",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Were the scales literal?",
-    "positions": [
-     {
-      "view": "No: the word is \"as if\", and optic damage could not be cured by removing anything",
-      "held_by": [
-       "Albert Barnes",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "Yes: \"this was real\" — the cornea's humour turned opaque and separated \"in the form of thin laminae or scales\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "An incrustation from inflammation, like the whiteness that peeled from Tobit's eyes",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Scales grew over the eyes from the first, \"to intimate to him the blindness of the state he had been in\"",
-      "held_by": [
-       "John Wesley"
+      "position": "Outward hearing differs from hearing inwardly and effectually",
+      "holders": [
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Reads Luke's precision here as professional: the care with which the physical detail is recorded is \"one of the examples of the technical precision of his calling as a physician\"."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Reads the refusal to eat before baptism as a measure of appetite for instruction: \"he refreshed not his body with meat until his soul had received strength\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Finds the arrival pathetic rather than dramatic: \"the masterful Saul, victorious persecutor and conqueror of the disciples, now helpless as a child\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And the men which journeyed with him stood speechless, hearing a voice, but seeing no man.",
-   "And Saul arose from the earth; and when his eyes were opened, he saw no man: but they led him by the hand, and brought him into Damascus.",
-   "And he was three days without sight, and neither did eat nor drink."
+   "the men who journeyed with him",
+   "hearing a voice, seeing no man",
+   "three days without sight",
+   "neither did eat nor drink"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -580,125 +495,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
-   "John Chrysostom",
-   "John Gill",
    "Matthew Henry",
+   "John Chrysostom",
+   "John Calvin",
+   "Matthew Poole",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "10",
   "pericope_label": "And there was a certain disciple at Damascus, named Ananias; and to him said the Lord in a vision, Ananias",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Barnes reads the choice as tactical, a man \"devout according to the law\" being likeliest to \"conciliate the minds of the Jews towards him\". Ellicott hears the name, \"the Lord is gracious\", and finds the symmetry exact — Saul \"had come from one Annas, or Ananias, the Sadducean high priest, he was to be received by another\" — and ventures a conjecture nobody else offers, that this may be the Ananias in Josephus who converted Izates of Adiabene by teaching that a man might worship Israel's God uncircumcised. Robertson takes on the modern denial directly: Zeller rejects the vision's historicity and Furneaux treats it as \"a literary device\", content with \"this beautiful expression of the belief\"; Robertson answers that \"that is plain illusion, not to say delusion, and makes both Paul and Luke deceived\", and ends with a thrust at the evidence such readings rest on."
+    "summary": "Henry reads Christ finishing the work begun in Saul and regenerating grace setting men to prayer; Poole says Ananias was of good repute for zeal and holiness."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists the guesses about who Ananias was — one of the seventy, a deacon, a presbyter, bishop of Damascus, a martyr — and dismisses the lot: \"these are things not to be depended on.\" Calvin makes the choice a matter of who is humbled: Ananias was chosen \"that Paul, having laid away the swelling of his arrogancy, might learn to hear the least\", and of the hesitation says bluntly that \"though he know that the Lord calleth him, yet he slideth back, or, at least, he excuseth himself\"."
+    "summary": "Calvin says the Lord chose a humble minister so Paul might learn to hear the least; Gill places Ananias."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB read Ananias as a devout man well reported by the Jews, the name common, and the Lord as Jesus."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reports the same identification as settled among the Greeks, who \"celebrate his martyrdom on the first of October\", and adds that his house became a church \"now occupied as a Turkish mosque\"; of the vision he offers a softer account, \"a strong impression made upon his mind, which left no doubt concerning its heavenly origin\", thinking \"the whole took place in a dream\"."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes it a matter of distribution — Christ \"would employ variety of hands in eminent services, that the honours might not be monopolized nor engrossed by a few\", putting honour \"upon the heads of those that were mean and obscure\" — and turns it on his readers: make much of \"the ministers that are where our lot is cast\". He frames the scene by what precedes it: \"as for God, his work is perfect; if he begin, he will make an end\" — \"he that hath torn will heal; that hath smitten will bind up; that hath convinced will comfort.\""
+    "summary": "Clarke records the Greek tradition that Ananias was one of the seventy-two and martyred."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom makes the choice of an obscure man a matter of credit: it was not fitting that Paul \"should be induced by men, but only by Christ Himself: as in fact this man taught him nothing, but merely baptized him\", and that Ananias was \"no very distinguished person\" he proves from the man's own hesitation. On that hesitation he is the most attentive of them all, noting how the fear is met — \"he is blind, saith He, and prayeth, and art thou afraid?\" — defending Ananias by precedent, \"in the same way Moses also is afraid\", and then catching what the Lord does <em>not</em> say: nothing of the success achieved, \"teaching us not to speak of our achievements\"."
+    "summary": "Chrysostom says Christ would have Paul induced by himself, not by a great man."
    }
   ],
   "debates": [
    {
-    "question": "Why was an obscure disciple sent rather than an apostle?",
-    "positions": [
+    "question": "Why did the Lord send Ananias?",
+    "sides": [
      {
-      "view": "So that the credit should be Christ's alone: \"this man taught him nothing, but merely baptized him\"",
-      "held_by": [
-       "John Chrysostom"
+      "position": "So Paul, humbled, would hear the least and be taught by Christ himself",
+      "holders": [
+       "Calvin",
+       "Chrysostom"
       ]
      },
      {
-      "view": "So that Paul \"might learn to hear the least\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "So that the honours \"might not be monopolized nor engrossed by a few\"",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Tactically: a man \"devout according to the law\" would conciliate the Jews of Damascus",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What kind of event was the vision?",
-    "positions": [
-     {
-      "view": "A real supernatural communication; denying it \"makes both Paul and Luke deceived\"",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "\"A strong impression made upon his mind\" — probably a dream",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Perhaps by a dream; the main idea is that God revealed his will",
-      "held_by": [
-       "Albert Barnes"
+      "position": "A man well reported among the Jews could conciliate them",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Closes his answer to the sceptics with a thrust at their evidence: \"one MS. of the old Latin Version does omit the vision to Ananias, and that is basis enough for those who deny the supernatural aspects of Christianity.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Conjectures that this may be the Ananias of Josephus who converted Izates of Adiabene by teaching that a man might worship Israel's God uncircumcised — the Eleazar who followed and compelled circumcision being \"a striking parallel to the manner in which the Judaisers followed on the track of St. Paul\"."
-   },
-   {
-    "voice": "John Chrysostom",
-    "claim": "Catches an omission in what the Lord says to Ananias: nothing is said of the success already achieved, \"teaching us not to speak of our achievements\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And there was a certain disciple at Damascus, named Ananias; and to him said the Lord in a vision, Ananias. And he said, Behold, I am here, Lord."
+   "a certain disciple named Ananias",
+   "the Lord in a vision",
+   "he that hath torn will heal",
+   "Ananias, a man of good report"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -717,125 +590,81 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.09
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "John Lightfoot",
+   "John Chrysostom",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "Arise, and go into the street which is called Straight, and enquire in the house of Judas for one called Saul, of Tarsus: for, behold, he prayeth",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reports the local traditions as they stand — the house said to be Judas's with \"a very small closet\" where tradition puts the three days' fast and the vision of the third heaven. Ellicott has checked and finds the pieces do not fit: the street still runs to the Pacha's palace as the Street of Bazaars, but \"somewhat curiously, the house shown by guides as that of Judas is not in it\", and the burial-ground shown as the site of the conversion lies east of the city, though \"St. Paul must have approached from the south\". Robertson settles it: the street's line is probably genuine, the ancients having rebuilt on the same sites, but \"the identification of the house of Ananias and the house of Judas are very precarious\". On the prayer Barnes denies Saul never prayed but grades the difference — those \"were then the prayers of a Pharisee; now they were the prayers of a broken-hearted sinner\" — while Ellicott refuses the subject as belonging \"to the preacher rather than the commentator\" and then supplies it anyway, measuring the prayer by its answer. Ellicott also meets the objection that the two converging visions betray \"the skill of the artistic historian\", answering that in \"the work of the highest Designer\" one should expect \"the same unity of purpose and convergence of varied means which rouse our admiration in works of human skill\"."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill records that \"some read this verse in a parenthesis, and take them to be the words of Luke the historian\", and keeps it Christ's. Calvin gives the objection its due, answers it, then leaves it: \"yet may the reader choose.\" He makes the praying fill the whole three days — Christ \"doth assuredly speak of no short prayer in this place\" — and reads the delay as deliberate, the Lord making Saul wait \"that he might the more kindle in him an earnest desire to pray\"."
+    "summary": "Gill says prayer is the breath of one quickened by grace; Calvin reads the three days as a trance and a spur to prayer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB give the street, the vision's mutual preparation and Saul's changed breathing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says God knows our abode in sorrow and that Saul's prayer and fast were a great change."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke attacks Barnes's kind of grading as overreach: \"some have laid needless stress on these words, as if they intimated that though Saul as a Pharisee had often said his prayers, yet he had never prayed them till now. This is not correct.\" He appeals to Paul's testimony of having \"lived in all good conscience towards God\", and so made \"many faithful and fervent prayers\"; what is new is the object — \"he was praying now for instruction\". On Tarsus he credits the Roman franchise to \"the time of Julius Caesar\", against Barnes's Augustus, and states the arrangement of the two visions without defending it."
+    "prevalence": "several",
+    "summary": "Clarke and Wesley say the vision prepared Ananias and Saul for each other, and Clarke reads the minute directions as a divine mark."
    }
   ],
   "debates": [
    {
-    "question": "Can the traditional sites in Damascus be trusted?",
-    "positions": [
+    "question": "Whose words is verse 12?",
+    "sides": [
      {
-      "view": "They are reported as they stand — the closet in Judas's house, the fountain of the baptism",
-      "held_by": [
-       "Albert Barnes"
+      "position": "The Lord's, telling Ananias how he had provided his welcome",
+      "holders": [
+       "Poole",
+       "Calvin (allows)"
       ]
      },
      {
-      "view": "They do not fit the topography: the house shown is not even in the street, and the conversion site lies on the wrong side",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The street's line is probably genuine, but the house identifications \"are very precarious\"",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is new about Saul's praying?",
-    "positions": [
-     {
-      "view": "Not that he prayed, but what the prayers were: Pharisee's prayers before, a broken-hearted sinner's now",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "That grading is \"needless stress\": he had already \"made many faithful and fervent prayers\"; only the object is new",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Its length: Christ \"doth assuredly speak of no short prayer in this place\", the exercise filling the three days",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Which emperor made Tarsus a free city?",
-    "positions": [
-     {
-      "view": "Augustus, \"in reward for its exertions during the civil wars of Rome\"",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "The inhabitants were enfranchised \"in the time of Julius Caesar\"",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Luke's own, as a parenthesis",
+      "holders": [
+       "Poole (reporting)",
+       "Calvin (reporting)"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Answers the critical objection that the two converging visions look like the work of \"the artistic historian\" not with evidence but with a formal argument: in \"the work of the highest Designer\" one should expect \"the same unity of purpose and convergence of varied means which rouse our admiration in works of human skill\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Notes that most ancient city lanes \"were crooked like the streets of Boston\", this one being the exception that earned its name."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Declines to settle whether verse 12 is still Christ speaking or Luke's aside, answering the objection and then leaving it open: \"yet may the reader choose.\""
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And the Lord said unto him, Arise, and go into the street which is called Straight, and enquire in the house of Judas for one called Saul, of Tarsus: for, behold, he prayeth,",
-   "And hath seen in a vision a man named Ananias coming in, and putting his hand on him, that he might receive his sight."
+   "behold he prayeth",
+   "the street called Straight",
+   "the vision of Ananias",
+   "Saul of Tarsus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -854,7 +683,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.2
    }
   }
  },
@@ -993,59 +822,64 @@
  },
  "17": {
   "voices": [
+   "Charles Ellicott",
+   "John Calvin",
+   "Adam Clarke",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "A.T. Robertson"
   ],
   "range": "17-19",
   "pericope_label": "And Ananias went his way, and entered into the house; and putting his hands on him said, Brother Saul",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reads the greeting as the turn of the whole scene — \"all suspicion has vanished and Ananias takes Saul to his heart as a brother in Christ. It was a gracious word to Saul now under suspicion on both sides\" — agrees with Barnes that the scales were not literal, the word being <em>as if</em>, and notes that the verb for putting the crowd out is \"rather strong\". Barnes denies the scales outright, since with optic damage \"no literal removing of scales would restore the sight\", while insisting the cure was miraculous: no means were used, the recovery instantaneous. Ellicott catches that Ananias uses the Hebrew form Saul heard in the vision, draws from the laying on of hands \"a proof that that gift was not one which attached exclusively to the Apostles\", makes baptism the point on which nothing is waived — \"no visions and revelations of the Lord, no intensity of personal conversion, exempted him from it\" — and settles the Arabian journey between the days with the disciples and the preaching."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read the hands as a sign of blessing and the Spirit as not restricted to the apostles, and the scales as a supernatural cure."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill leaves the physiology for the emblem: scales of ignorance, of self, of sin, \"of pride, malice, and envy\". Calvin treats the laying on of hands as a Jewish custom taken from sacrifice, used by the apostles for conferring gifts and for ordaining alike, so Ananias does both — and then: \"seeing Paul received the Spirit by the hand of Ananias, the Papists are more than ridiculous, who will have the bishops alone to lay on their hands.\" He reads the three days as instruction, not injury: Saul \"is deprived of the sight of his body three days, that he may begin to see with his mind\"."
+    "summary": "Calvin takes the hands as a Jewish custom the apostles used, and uses the verse against a bishops-only rule; Gill reads extraordinary gifts and illumination."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defends a private disciple conveying the Spirit, the objection that this would degrade an apostle being \"a very flimsy argument\", and presses it into a challenge: \"Who baptized the apostles? Jesus Christ baptized no man. Who then baptized Peter? Can the Roman conclave answer this question? I trow not.\" None but Christ, he concludes, \"ever made an apostle\". Of the scales he says flatly, \"this was real\": the cornea had suffered and \"the opaque matter separated from the cornea, in the form of thin laminae or scales\". He draws the plainest lesson from the days with the disciples — the miraculous conversion \"did not imply a consummate knowledge of every Christian doctrine\" — and asks, \"without the communion of saints, who is likely to make a steady and consistent Christian?\" Wesley notes what is withheld: \"it was not expedient that he should know yet to how great a dignity he was called.\""
+    "summary": "Clarke says the instrument matters little and uses the verse against the Roman claim; Wesley says Ananias withheld the full dignity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the scales were no ordinary blindness and Saul at once sought the disciples."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Ananias boasts of nothing and that Saul was not filled with the Spirit that works signs."
    }
   ],
   "debates": [
    {
-    "question": "May a man who is not an apostle convey the Spirit?",
-    "positions": [
+    "question": "What does the laying on of Ananias' hands show?",
+    "sides": [
      {
-      "view": "Yes; the contrary objection is \"a very flimsy argument\", and none but Christ ever made an apostle anyway",
-      "held_by": [
-       "Adam Clarke"
+      "position": "A sign of blessing, and that the Spirit was not given only through apostles",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Ellicott",
+       "Barnes"
       ]
      },
      {
-      "view": "Yes, and the gesture is both consecration and ordination — which refutes those \"who will have the bishops alone to lay on their hands\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Yes: it is \"so far a proof that that gift was not one which attached exclusively to the Apostles\"",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The gesture is not ordination at all, \"but the usual mode of imparting blessings\"",
-      "held_by": [
-       "Albert Barnes"
+      "position": "Catholic: the sacrament of confirmation, ordinarily by the bishop; Orthodox: chrismation by the priest with the bishop's chrism",
+      "holders": [
+       "Catholic and Orthodox teaching"
       ]
      }
     ]
@@ -1053,28 +887,26 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "Presses the question of who may confer the Spirit into a challenge to Rome: \"Who baptized the apostles? Jesus Christ baptized no man. Who then baptized Peter? Can the Roman conclave answer this question? I trow not.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Lets the geography carry the theology of the baptism: \"Abana and Pharpar, rivers of Damascus\", are now \"sanctified no less than those of Jordan\"."
+    "voice": "John Calvin",
+    "note": "Says the Papists are ridiculous who have bishops alone lay on hands; the Catholic and Orthodox positions are given beside it."
    },
    {
     "voice": "Adam Clarke",
-    "claim": "Draws from the days with the disciples an argument for ordinary church life: the miraculous conversion \"did not imply a consummate knowledge of every Christian doctrine\" — \"without the communion of saints, who is likely to make a steady and consistent Christian?\""
+    "note": "Says the verse is as hard for the Roman conclave to answer as Peter's supremacy; the Catholic position is given beside it."
    }
   ],
   "themes": [
-   "And Ananias went his way, and entered into the house; and putting his hands on him said, Brother Saul, the Lord, even Jesus, that appeared unto thee in the way as thou camest, hath sent me, that thou mightest receive thy sight, and be filled with the Holy Ghost.",
-   "And immediately there fell from his eyes as it had been scales: and he received sight forthwith, and arose, and was baptized.",
-   "And when he had received meat, he was strengthened. Then was Saul certain days with the disciples which were at Damascus."
+   "Brother Saul",
+   "laying on of hands",
+   "scales fell from his eyes",
+   "filled with the Holy Ghost",
+   "baptism of Saul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-21",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1092,94 +924,107 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.09
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "C.I. Scofield",
+   "John Chrysostom",
    "A.T. Robertson",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Cyril of Jerusalem"
   ],
   "range": "20-22",
   "pericope_label": "And straightway he preached Christ in the synagogues, that he is the Son of God",
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read 'Jesus' as the right text, 'Son of God' as the Messiah, and 'proving' as comparing evidence."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Barnes reports that many manuscripts read <em>Jesus</em> rather than <em>Christ</em>, that Griesbach adopted it, and that \"this reading accords much better with the subject\"; on the word for confounding he notes it means confuted but sometimes to raise a tumult, and thinks both are meant. Ellicott dates the increase of strength by \"a comparison of dates\" with the answer given to the thorn in the flesh, catches the tense of <em>had come hither</em> as \"implying that the purpose of his coming had been abandoned\", and adds a guess that the Samaritans of Damascus had a synagogue of their own where Saul may also have preached. Robertson makes the confession Paul's whole career — \"this is Paul's platform as a Christian preacher, one that he always occupied to the very end\" — measures it against Peter's emphasis on the Resurrection and Thomas's slower arrival, explains the method of proof from a verb meaning to knit things together, and gives the scene its best image: \"it was the most powerful piece of artillery in the Jewish camp that was suddenly turned round upon them.\""
+    "summary": "Scofield puts Paul's emphasis on Deity; Poole says true grace thrives by exercise and opposition."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill marks the speed: no \"disputing and debating with himself and carnal reason\", but \"as soon as he knew Christ himself, he preached him to others\"; the increase of strength was \"not of body, but of mind\". Calvin adds what had to go first — Paul could not teach it \"unless he shake off those gross errors which he had conceived of the earthly kingdom of the Messiah\" — and, having praised the victory in argument, refuses to overstate it: Paul overthrew the Jews, \"and yet their stubbornness was not broken and tamed that they yielded to the truth, because their consciences rage nevertheless inwardly\"."
+    "summary": "Calvin reads the amazement as the power of God acknowledged and Paul's reasons from Scripture; Gill reads his arguments from prophecy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke is blunt about the text: \"the word Christ should be changed for Jesus, as the latter is, without doubt, the genuine reading.\" He has Saul overwhelm his opponents \"so that they were obliged to blush for the weakness of their cause\", and notes that the first offers of the gospel were uniformly made to the Jews."
+    "summary": "Clarke says the great question was that Jesus is the Son of God, and the first offer was to the Jews."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Saul at once expounded that this is the Son of God, and that they ought to have worshipped."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem says the Spirit gave the former persecutor many letters so that the doctrine might be beyond question."
    }
   ],
   "debates": [
    {
-    "question": "Did Saul preach <em>Christ</em> or <em>Jesus</em> in the synagogues?",
-    "positions": [
+    "question": "What is meant by 'Son of God' in Saul's preaching?",
+    "sides": [
      {
-      "view": "Jesus: many manuscripts read it, Griesbach adopted it, and it \"accords much better with the subject\"",
-      "held_by": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Where do the Arabian years belong?",
-    "positions": [
-     {
-      "view": "Before this preaching, between the baptism and the first appearance in the synagogues",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "His Deity, stressed after the vision of glory",
+      "holders": [
+       "Scofield",
+       "Chrysostom"
       ]
      },
      {
-      "view": "Here, at this juncture: \"Luke makes no mention of this important event, but he leaves ample room for it\"",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "The Messiah of promise, in the Baptist's and Nathanael's sense",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Christ or Jesus in verse 20?",
+    "sides": [
+     {
+      "position": "The earliest manuscripts read 'Jesus'",
+      "holders": [
+       "JFB",
+       "Robertson",
+       "Vincent",
+       "Clarke",
+       "Ellicott",
+       "Barnes",
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Gives the disputations their best image: \"it was the most powerful piece of artillery in the Jewish camp that was suddenly turned round upon them.\""
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Refuses to let victory in argument stand for conversion: Paul overthrew the Jews, \"and yet their stubbornness was not broken and tamed that they yielded to the truth, because their consciences rage nevertheless inwardly\"."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Dates the growth in strength by \"a comparison of dates\" to the answer given to the thorn in the flesh, \"my strength is made perfect in weakness\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And straightway he preached Christ in the synagogues, that he is the Son of God.",
-   "But all that heard him were amazed, and said; Is not this he that destroyed them which called on this name in Jerusalem, and came hither for that intent, that he might bring them bound unto the chief priests?",
-   "But Saul increased the more in strength, and confounded the Jews which dwelt at Damascus, proving that this is very Christ."
+   "straightway he preached",
+   "Jesus is the Son of God",
+   "increased in strength",
+   "confounded the Jews"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1198,81 +1043,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.13
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "John Chrysostom",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "23-25",
   "pericope_label": "And after that many days were fulfilled, the Jews took counsel to kill him",
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB fill the gap from Galatians 1 and reconcile the Jews' plot with the governor under Aretas."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Barnes turns the three-year gap into an argument for the writers' honesty: had this been the only narrative \"we should be at a loss\", since \"it would be highly improbable that this interval would be passed quietly\"; Galatians supplies what Luke omits, and \"neither seems to be complete without the other\". Ellicott fills the same silence differently, with what must have grown in Damascus meanwhile — \"a Christian society, with an order of discipline and worship based on the outlines of that at Jerusalem\" — and ends on the sentence that measures the reversal: \"from the first it might almost seem as if Stephen had risen from the dead, and was living again in the spirit and power of his persecutor.\" He also argues the politics of the plot from coinage, Damascus coins surviving for Augustus, Tiberius and Nero \"but none of those of Caligula and Claudius\", so Caligula probably made a new ethnarchy for Aretas. Robertson generalises Barnes's principle: \"it cannot be argued from the frequent lacunae in the Acts that Luke tells all that was true or that he knew. He had his own methods and aims, as every historian has.\""
+    "summary": "Henry says great grace is exercised with great trials; Poole says God inured him to suffer by degrees."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill fills the phrase from Elijah, where the same words mean a third year. Calvin alone asks whether the escape was lawful, and the objection is legal: \"the laws say that the walls of cities are holy, and that the gates are holy. Therefore, he ought rather to have suffered death, than to have suffered a public order to be broken for his sake.\" His answer works from the statute's purpose — walls are protected so cities \"may not be laid open to murders and robberies\", and \"that reason ceaseth when the question is concerning the delivery of an innocent man\" — with Cicero as witness, who allows a man to scale the wall to save the city, \"because the laws must always be inclined to equity\". He will not let the escape be heroic: \"we see how the Lord useth to humble those that be his.\""
+    "summary": "Calvin reads the delay as mercy, the hatred of truth, and the governor's act as the Jews'; Gill defends the common reading of 'the disciples'."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refuses to speculate about Arabia and rebukes the asking: \"what he did in Arabia we know not... any assertion, at this distance of time, relative to his employment for those three years, must be both foolish and impertinent.\""
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say the governor guarded the gates at the Jews' request and the escape was through a window in a basket."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry knows what Clarke will not guess: Saul \"went not up to Jerusalem, to receive instructions from the apostles\", but to Arabia, \"where there was new ground to break up, and where he would have opportunity of teaching, but not learning\". He puts the whole episode as a maxim: \"Saul was no sooner a Christian than a preacher, no sooner a preacher than a sufferer\"; \"where God gives great grace he commonly exercises it with great trials.\""
+    "summary": "Chrysostom says Paul was delivered by human wisdom, not miracle."
    }
   ],
   "debates": [
    {
-    "question": "What was Paul doing in Arabia?",
-    "positions": [
+    "question": "Who guarded the gates of Damascus?",
+    "sides": [
      {
-      "view": "Breaking new ground — \"teaching, but not learning\"",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Unknowable, and guessing is \"both foolish and impertinent\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The question is less interesting than what grew in Damascus meanwhile",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was it lawful to break the city wall to save him?",
-    "positions": [
-     {
-      "view": "The laws make walls and gates holy, so he ought rather to have suffered death — an objection raised and then answered from the statute's purpose and from Cicero",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Not a legal question at all: Christ directed his people to flee from one city to another",
-      "held_by": [
-       "Albert Barnes"
+      "position": "The Jews, through the governor under Aretas, who set a garrison",
+      "holders": [
+       "JFB",
+       "Wesley",
+       "Robertson",
+       "Henry"
       ]
      }
     ]
@@ -1280,27 +1109,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Argues the political background of the plot from numismatics: Damascus coins survive bearing Augustus, Tiberius and Nero, \"but none of those of Caligula and Claudius\", from which he infers a new ethnarchy created for Aretas."
-   },
-   {
     "voice": "John Calvin",
-    "claim": "Treats the escape as a question in Roman sacral law and calls Cicero as a witness, who allows a man to scale a city wall to save the city, \"because the laws must always be inclined to equity\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "States a general principle about the book's silences: \"it cannot be argued from the frequent lacunae in the Acts that Luke tells all that was true or that he knew. He had his own methods and aims, as every historian has.\""
+    "note": "Compares the Jewish plot to what the Papists do against the gospel; the Catholic position is given beside it."
    }
   ],
   "themes": [
-   "And after that many days were fulfilled, the Jews took counsel to kill him:",
-   "But their laying await was known of Saul. And they watched the gates day and night to kill him.",
-   "Then the disciples took him by night, and let him down by the wall in a basket."
+   "many days",
+   "the plot of the Jews and the governor",
+   "let down in a basket",
+   "great grace and great trials"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1319,115 +1141,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.07
    }
   }
  },
  "26": {
   "voices": [
-   "John Chrysostom",
+   "John Calvin",
+   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Chrysostom",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "26-28",
   "pericope_label": "And when Saul was come to Jerusalem, he assayed to join himself to the disciples: but they were all afraid of him",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes gives the disciples two grounds for fear — the memory of his violence, and a suspicious three-year absence — then declines to endorse them, since \"the sacred writer does not justify the fears of the apostles. He simply records the fact\"; his verdict is a proverb, \"confidence is a plant of slow growth\". Ellicott puts the fear as a question — \"might he not be coming to spy out their weak places, and in time appear again as a persecutor?\" — and supposes Barnabas vouched for Saul because \"the Levite of Cyprus and the tent-maker had been friends in earlier years\". Robertson draws the return: \"he had left a conquering hero of Pharisaism. He returns distrusted by the disciples and regarded by the Pharisees as a renegade and a turncoat\"; he calls the friendship \"a pleasing hypothesis\" and gives Barnabas his due — \"it is to the credit of Barnabas that he had the insight and the courage to stand by Saul at the crucial moment when the evidence seemed to be against him.\""
+    "summary": "Calvin reads Saul's patience at being refused as true conversion and his submission as the way to be a teacher; Gill reads grace's strange alteration."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin charges the apostles and then acquits them: the flight \"was, peradventure, a point of too great fearfulness, and yet he speaketh of none of the common sort, but of the apostles themselves\" — yet \"they suspected him for just causes\". His rule follows: \"every fear is not to be condemned but such as causeth us to turn aside from our duty.\" He measures the isolation — \"all his own nation was set against him for Christ's cause. The Christians refuse him\" — and finds the lesson in what Saul wanted and could not get: \"that he may be numbered amongst the disciples of Christ. This can he not obtain.\""
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB explain the Church's ignorance by distance and politics and harmonize with Galatians 1:18."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke locates the failure elsewhere than in fear: they \"did not suppose it possible that such a person could be converted\", \"the full power of Divine grace\" being \"not yet completely known\". With Barnes he explains the ignorance at Jerusalem by numbered causes — no posts, no public conveyances, few roads \"except those between military stations\", and the Herod-Aretas war — adding that \"it is not likely that all the Christians at Jerusalem had been personally acquainted with Saul\". Wesley will not be hurried: \"he who has been an enemy to the truth ought not to be trusted till he gives proof that he is changed.\""
+    "summary": "Wesley says an enemy should give proof of change; Clarke explains why Jerusalem had not heard."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Chrysostom opens by admitting he is stuck. Paul writes that he went not to Jerusalem but to Arabia, and that of the apostles \"none saw I\"; Luke says Barnabas brought him to them. \"One may well be much at a loss here,\" he says, then lays out five reconciliations without choosing between them: that Paul means he did not go \"with intent to refer or attach myself to them\"; that the Damascus plot fell after the return from Arabia; that the Jerusalem visit did; that the order was different again; or that Paul simply \"does not speak of this visit, but passes it by\". His principle is stated without embarrassment: \"the Historian for conciseness often omits incidents, and condenses the times.\" What he will not concede is dependence: Saul came \"as being a teacher, not a disciple\"."
+    "summary": "Poole says Barnabas may have been Paul's fellow disciple under Gamaliel and the other apostles were away."
    }
   ],
   "debates": [
    {
-    "question": "How is Luke's account reconciled with Galatians?",
-    "positions": [
+    "question": "Why did the Jerusalem disciples fear Saul?",
+    "sides": [
      {
-      "view": "Five ways are possible and none is chosen; \"the Historian for conciseness often omits incidents, and condenses the times\"",
-      "held_by": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "view": "By the politics: Aretas's occupation of Damascus stopped the traffic, so reports reached Jerusalem \"in uncertain and fluctuating forms\"",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Were the disciples right to fear Saul?",
-    "positions": [
-     {
-      "view": "The writer neither justifies nor blames them; he \"simply records the fact\"",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Perhaps too fearful, yet \"they suspected him for just causes\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Their failure was of imagination, not courage: they \"did not suppose it possible that such a person could be converted\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Right in principle: \"he who has been an enemy to the truth ought not to be trusted till he gives proof that he is changed\"",
-      "held_by": [
-       "John Wesley"
+      "position": "No proof of his sincerity, and news hard to come by from a pagan city",
+      "holders": [
+       "Robertson",
+       "Clarke",
+       "Barnes",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Chrysostom",
-    "claim": "Openly enumerates five candidate harmonisations of Acts with Galatians and declines to choose among them, resting on the principle that \"the Historian for conciseness often omits incidents, and condenses the times\"."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Draws the homecoming as a reversal of status: \"he had left a conquering hero of Pharisaism. He returns distrusted by the disciples and regarded by the Pharisees as a renegade and a turncoat.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Explains Barnabas's readiness to vouch for Saul by supposing that \"the Levite of Cyprus and the tent-maker had been friends in earlier years\", Tarsus attracting \"a student from the neighbouring island\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And when Saul was come to Jerusalem, he assayed to join himself to the disciples: but they were all afraid of him, and believed not that he was a disciple.",
-   "But Barnabas took him, and brought him to the apostles, and declared unto them how he had seen the Lord in the way, and that he had spoken to him, and how he had preached boldly at Damascus in the name of Jesus.",
-   "And he was with them coming in and going out at Jerusalem."
+   "Saul at Jerusalem",
+   "afraid of him",
+   "Barnabas vouches",
+   "Peter and James"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1446,109 +1228,87 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.1
    }
   }
  },
  "29": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Chrysostom",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "range": "29-31",
   "pericope_label": "And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott sees Saul returning to the scene of his first appearance in the history: as leader of that synagogue's party against Stephen he had wrought evil there, and now \"sought to undo the evil that he had then wrought\", presenting \"the very aspects of the truth that had been most prominent in Stephen's teaching, and which, now as then, roused them to a passionate frenzy\". At Caesarea he finds a quiet reunion, Saul meeting Philip, \"the friend and the accuser of the proto-martyr\" now \"face to face as brethren\"; he explains the early Cilician churches by Saul's work from Tarsus, and hears in the geography the book's first sign of \"organised religious communities, in the towns and villages of Galilee\". Robertson notes that Luke uses the same verb as for the disputes with Stephen — \"it was intolerable to these Hellenistic Jews now to hear Saul taking the place of Stephen and using the very arguments that Stephen had employed. They offer to Saul the same conclusive answer that he gave to Stephen, death\" — and takes the plain reading of the rest that followed: \"the obvious meaning is that the persecution ceased because the persecutor had been converted. The wolf no longer ravined the sheep.\" Barnes follows Lardner to politics instead."
+    "summary": "Poole says Saul chose to dispute with the Hellenists he had helped to harm, and the church is a building of God's temple."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read the Grecian Jews, the singular 'church', and the political causes of the rest."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill and Calvin find the cause of the peace in the departure rather than the conversion: \"why was there such peace made suddenly by his departure, save only because the very sight of him did provoke the fury of the enemies?\" Calvin explains the choice of audience by tactics, the natives \"would never have abidden him\", and turns his answer into a defence of men who provoke trouble — that Saul enraged the enemies \"is no reproach to him\"; Luke \"doth rather commend him for this, because he made the wicked run mad, only with the smell of him when he was near them\". The application is uncomfortable: \"we be sometimes angry with the best and most excellent servants of Christ, if we think that through their vehemency the wicked are pricked forward to do hurt.\" Gill argues alone for the plural reading, <em>churches</em>, \"the several countries hereafter mentioned\" showing \"that more are designed\"."
+    "summary": "Calvin reads Hellenists as scattered Jews and the rest as a short breathing; Gill reads edification by word and ordinances."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rejects the conversion explanation outright: Saul \"could not be a universal cause of persecution and distress, however active and virulent he might have been\", and his own narrow escape shows the opposition \"continued with considerable virulence three years after his conversion\". With Barnes he follows Lardner to Caligula's order to set his statue in the temple, \"to the Jews, a thunderstroke\". He reconciles the singular and plural readings of <em>church</em>: \"every assembly of God's people was a Church; the aggregate of these assemblies was The Church\" — adding that the word translated rest means \"prosperity\". Wesley agrees with Robertson in six words, the bitterest persecutor being converted."
+    "summary": "Wesley reads the church's peace as filial fear and the Spirit's comfort; Clarke prefers Lardner's cause of the rest."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Saul was sent to Tarsus for safety and that God leaves many things to human wisdom."
    }
   ],
   "debates": [
    {
-    "question": "Why did the persecution stop?",
-    "positions": [
+    "question": "What gave the church rest?",
+    "sides": [
      {
-      "view": "Because the persecutor had been converted: \"the wolf no longer ravined the sheep\"",
-      "held_by": [
-       "A.T. Robertson",
-       "John Wesley"
+      "position": "The removal of Saul, the chief object of spite",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Calvin"
       ]
      },
      {
-      "view": "Because he departed — \"the very sight of him did provoke the fury of the enemies\"",
-      "held_by": [
-       "John Calvin",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Not the conversion: the opposition \"continued with considerable virulence three years after\" it. The cause was Caligula's order to set his statue in the temple",
-      "held_by": [
-       "Adam Clarke",
-       "Albert Barnes"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the reading <em>the church</em> or <em>the churches</em>?",
-    "positions": [
-     {
-      "view": "The singular, on the better manuscripts",
-      "held_by": [
-       "Adam Clarke",
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "The plural, since \"the several countries hereafter mentioned\" show \"that more are designed\"",
-      "held_by": [
-       "John Gill"
+      "position": "Political events: Caligula's attempt on the temple and the Alexandrian Jews' sufferings",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Robertson"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Defends men whose presence provokes persecution, and rebukes those who resent them: \"we be sometimes angry with the best and most excellent servants of Christ, if we think that through their vehemency the wicked are pricked forward to do hurt.\""
-   },
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Fills Luke's silence about the return to Tarsus with a question: \"it takes little imagination to picture the scene at home when this brilliant young rabbi, the pride of Gamaliel, returns a preacher of the despised Jesus of Nazareth. What will father, mother, sister think of him now?\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Finds a reunion Luke does not mention: at Caesarea Saul would have met Philip, so that \"the friend and the accuser of the proto-martyr\" met \"face to face as brethren\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him.",
-   "Which when the brethren knew, they brought him down to Cesarea, and sent him forth to Tarsus.",
-   "Then had the churches rest throughout all Judea and Galilee and Samaria, and were edified; and walking in the fear of the Lord, and in the comfort of the Holy Ghost, were multiplied."
+   "spake boldly",
+   "the Grecian Jews",
+   "brought down to Caesarea",
+   "the church had rest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1567,243 +1327,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.08
    }
   }
  },
  "32": {
   "voices": [
-   "Matthew Henry",
    "Albert Barnes",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "32-35",
   "pericope_label": "And it came to pass, as Peter passed throughout all quarters, he came down also to the saints which dwelt at Lydda",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes gives Lydda's later history, the Greek Diospolis \"probably because a temple was at some period erected to Jupiter\", now \"so entirely ruined as to be a miserable village\", called St. George since the crusades. Ellicott calls this section \"the Acts of Peter\", though Luke does not \"follow the Apostle's course, as in a biography\", traces Lydda to the Lud of the Old Testament, and hears in the healing formula an assonance the others miss — <em>Iēsous iātai se</em> — in which \"we may, perhaps, trace a desire to impress the thought that the very name of Jesus testified that He was the great Healer\". Robertson reads the command to make the bed as a reversal: \"spread thy bed for thyself, what others for eight years have done for thee.\""
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin sees an argument for the papacy built on Peter's circuit and dismantles it: the visitation refutes \"the foolishness of the Papists, who gather Peter's primacy by the authority which he had to visit; as if the rest of the apostles did live idly at Jerusalem like private men\". Granting Peter the chief place, \"doth it thereupon follow that he was the head of the world?\" — then the wish that stings: \"would to God the bishop of Rome, who will be counted Peter's successor, would travel as he did to animate the brethren.\" On the healing he makes a general limitation: the apostles \"had no such power of the Spirit given them that they could heal whatsoever sick persons they would\", but only what Christ \"knew were profitable\". And when Scripture says <em>all</em> turned, \"it doth not comprehend every one how many so ever it noteth; but it putteth all for the more part, or for many\"."
+    "prevalence": "several",
+    "summary": "Calvin reads Peter's visit as one apostle's labour among many against a papal primacy; Gill reads the conversion as the work of effectual grace."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke's remark cuts at Peter, who had stayed in Jerusalem through the whole persecution: \"great as he was, he never evidenced that steady determinate courage by which St. Paul was so eminently distinguished; nor did he ever suffer half so much for God and his truth.\" On the paralytic's Greek name he states a rule from Calmet, that since both Greek and Hebrew were spoken in Palestine \"most persons had two names, one Greek and the other Hebrew\". He fastens on Peter's disclaimer — \"not Peter, for he had no power but what was given him from above. And, as an instrument, any man could heal with this power as well as Peter\" — notes that being at home the man is told not to take up his bed but to make it, \"strew it afresh, that all might see that the cure was perfect\", and takes the conversions flat: \"the consequence of all this conviction was that all these people became Christians.\""
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read Lydda, Sharon and 'saints' historically and the healing as Christ's."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the office rather than the man: an apostle \"was not to be the resident pastor of any one church, but the itinerant visitor of many\", so Peter was \"always upon the remove\"."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does Peter's visitation prove his primacy?",
-    "positions": [
-     {
-      "view": "No: it would mean \"the rest of the apostles did live idly at Jerusalem like private men\", and chief place would not make him \"the head of the world\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "It shows only the office: an apostle was \"the itinerant visitor of many churches\"",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did all who saw the cure believe?",
-    "positions": [
-     {
-      "view": "Yes: \"the consequence of all this conviction was that all these people became Christians\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "No: when Scripture says all, \"it putteth all for the more part, or for many\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Turns the verse into an unfavourable comparison of Peter with Paul: \"great as he was, he never evidenced that steady determinate courage by which St. Paul was so eminently distinguished; nor did he ever suffer half so much for God and his truth.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Hears a paronomasia in the healing formula, <em>Iēsous iātai se</em>, in which \"we may, perhaps, trace a desire to impress the thought that the very name of Jesus testified that He was the great Healer\"."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Limits apostolic miracle-working in general: they \"had no such power of the Spirit given them that they could heal whatsoever sick persons they would\", but only what Christ \"knew were profitable\"."
-   }
-  ],
-  "themes": [
-   "And it came to pass, as Peter passed throughout all quarters, he came down also to the saints which dwelt at Lydda.",
-   "And there he found a certain man named Eneas, which had kept his bed eight years, and was sick of the palsy.",
-   "And Peter said unto him, Eneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately.",
-   "And all that dwelt at Lydda and Saron saw him, and turned to the Lord."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  }
- },
- "36": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "36-38",
-  "pericope_label": "Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas",
-  "schools": [
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson notices that Luke calls her a <em>disciple</em> in the feminine, a late word \"only here in the N.T.\", that she is \"the second woman mentioned by name after Pentecost\", that nothing is said of a husband \"and so she was probably unmarried\", and that the deeds were her own: \"she did her beautiful deeds by herself. She did not have a Dorcas society.\" Ellicott reports the tradition that Jerusalem could be seen from Joppa and flatly appends \"though this is not in conformity with the fact\", adds that the port was \"notorious as a nest of pirates\", and takes the delay before burial as ground for hoping that Peter's power \"might extend even to the farther work of raising from the dead\". Barnes describes what a traveller finds — streets \"narrow, uneven, and dirty\" — and denies any expectation of a raising, since \"the apostles had as yet raised up no one from the dead\". Robertson dismisses a modern doubt briskly: \"W. M. Ramsay doubts if Dorcas was really dead, but why see legends in these supernatural events?\""
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill defends the visibility of Jerusalem from Joppa by arithmetic from Jerome's mileages, and computes eight miles between Lydda and Joppa where the others say six, nine, or four leagues. Calvin proposes an origin for the washing of the dead: the rite is \"most ancient\", so \"that in death itself some visible [token] of the resurrection might comfort the minds of the godly\", the bodies washed \"that they might stand before the judgment-seat of God, being clean\". He finds both ignorance and hope in the scene, and states the disciples' wish precisely: \"not that they will make Tabitha immortal, but their only desire is to have her life prolonged for a time, that she may yet profit the Church.\""
+    "summary": "Poole and Henry read Peter as an apostle visiting churches, and Peter's word as a promise of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the Syriac name and adds the custom, that \"it is still customary in the east to give the names of beautiful animals to young women. The comparison of fine eyes to those of the antelope is continually occurring in the Arabic and Persian poets.\" He reaches for Homer and the bathing of Patroclus, notes that \"the waking or watching of the dead was also practised among the ancient Greeks\", draws the plainest moral — \"even her holiness and usefulness could not prevent her from sickness and death\" — and reasons like Barnes that \"if God did not choose to restore Stephen to life, this favor could not be reasonably expected in behalf of inferior persons\". Wesley supposes her a Hellenist Jew known by both names."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry's summary is the best sentence here: \"Many are full of good words, who are empty and barren in good works; but Tabitha was a great doer, no great talker.\" Her head \"was full of cares and contrivances which way she should do good\"; she \"made a business of doing good, was never idle\"."
+    "summary": "Wesley and Clarke read the churches' rest as the time for visiting and the healing as Christ's grace."
    }
   ],
   "debates": [
    {
-    "question": "Did the disciples expect a resurrection when they sent for Peter?",
-    "positions": [
+    "question": "Does Peter's visit show a primacy?",
+    "sides": [
      {
-      "view": "No: \"the apostles had as yet raised up no one from the dead\"",
-      "held_by": [
-       "Albert Barnes"
+      "position": "It refutes a papal primacy, since the other apostles also worked",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "No: \"if God did not choose to restore Stephen to life, this favor could not be reasonably expected in behalf of inferior persons\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Probably yes — the delay before burial suggests a hope that Peter's power \"might extend even to the farther work of raising from the dead\"",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Both: the washing shows they did not know, the upper chamber and the message are \"some token of hope\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How far is Lydda from Joppa?",
-    "positions": [
-     {
-      "view": "About six miles",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Eight, by subtracting the two distances from Jerusalem",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Nine",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "About four leagues",
-      "held_by": [
-       "Adam Clarke"
+      "position": "An apostle's itinerant office over many churches",
+      "holders": [
+       "Henry",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Notes that the deeds were personal rather than institutional: \"she did her beautiful deeds by herself. She did not have a Dorcas society.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Contradicts the standing tradition about the view from Joppa in a single clause — that Jerusalem could be seen from its summit is said, \"though this is not in conformity with the fact\"."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Derives the washing of the dead from a pre-Christian pedagogy: the rite is \"most ancient\", so \"that in death itself some visible [token] of the resurrection might comfort the minds of the godly\"."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas: this woman was full of good works and almsdeeds which she did.",
-   "And it came to pass in those days, that she was sick, and died: whom when they had washed, they laid her in an upper chamber.",
-   "And forasmuch as Lydda was nigh to Joppa, and the disciples had heard that Peter was there, they sent unto him two men, desiring him that he would not delay to come to them."
+   "Peter visits the saints",
+   "Aeneas at Lydda",
+   "Jesus Christ maketh thee whole",
+   "Lydda and Sharon turned to the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1826,111 +1422,180 @@
    }
   }
  },
- "39": {
+ "36": {
   "voices": [
-   "Albert Barnes",
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "C.I. Scofield",
+   "John Chrysostom"
+  ],
+  "range": "36-38",
+  "pericope_label": "Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads Tabitha as a disciple whose faith was proved by good works; Gill adds Jewish burial customs."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Barnes read the names, place and message by the text and customs."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the circumstances as sure history and the call as hope for a miracle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley doubts that the disciples at Joppa expected a miracle; Clarke says holiness does not prevent death."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads Luke as describing a woman full of good works and almsdeeds."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did the disciples expect a miracle?",
+    "sides": [
+     {
+      "position": "They sent for comfort, perhaps with some hope",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Probably none there had the gift, nor is it certain they expected one",
+      "holders": [
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Tabitha called Dorcas",
+   "full of good works",
+   "washed and laid in an upper chamber",
+   "delay not"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "39": {
+  "voices": [
+   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "Matthew Henry",
+   "John Chrysostom"
   ],
   "range": "39-41",
   "pericope_label": "Then Peter arose and went with them. When he was come, they brought him into the upper chamber",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott identifies the garments — the coats \"the close-fitting tunics worn next the body\", the others \"the looser outer cloaks\" — and reads the scene as an institution, the widows \"fellow-workers with her in making them\", Dorcas standing \"as it were, at the head of a Sisterhood of Mercy\"; he corrects the tense to <em>used to make</em>, finds in Peter's clearing of the room a memory of Jairus's house, and notices how nearly the words repeat what Peter had once heard: \"even the very words which were uttered, if he spoke in Aramaic, must have been, with the change of a single letter, the same as the <em>Talitha cumi</em>.\" Robertson catches the same imperfect and the posture, the women \"pointing with pride\" to garments she made \"from time to time\": \"it was a heart-breaking scene.\" Barnes offers two reasons for clearing the room and prefers neither, and notices that the grief is particular: \"each one would naturally dwell on the kindness which had been shown to herself.\""
+    "summary": "Calvin reads the miracle as the Spirit's guidance and God's proof that his Son is the author of life."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin admits the difficulty of shutting out those for whom \"it had been better to have seen it with their eyes\", but holds that Peter thereby \"preventeth superstition, lest any man ascribe to his power the work of God\". He alone asks why one addresses a corpse at all: it \"seemeth contrary to reason\", but the reason lies in the grammar, the second person \"doth more lively express the power of God in raising the dead than if it should be said in the third\" — and concludes that \"this was indeed the voice of Christ, which was uttered by the mouth of Peter\". Against those \"brain-sick fellows, who dream that the soul of man is only a blast which vanisheth away until the day of the resurrection\", he answers that it is as if it were \"not lawful for God to have respect of his glory as well in death as in life\"."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Barnes read the garments, the verbs and the order of events in the text."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the reason for the empty room practical — that he might pray \"liable neither to distraction nor interruption\" — adding that \"it was not even known to Peter that God would work this miracle\". He then asks the question the scene invites and nobody else asks so directly: her soul had \"doubtless gone to the paradise of God\", so \"must she not be filled with regret to find herself thus called back to earth again?\" His answer is that a saint's will is her Maker's, and that \"God mercifully draws a veil over all they have seen or known\". Wesley agrees that to herself it was \"matter of resignation, not joy, to be called back to these scenes of vanity\"."
+    "summary": "Wesley and Clarke read Peter's prayer as wrestling with God in private."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the miracle as faith's gift and the gospel's confirmation."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads Peter's word as that of a sign's evangelist, and his miracles as done with some difficulty."
    }
   ],
   "debates": [
    {
-    "question": "Why did Peter put everyone out of the room?",
-    "positions": [
+    "question": "Why did Peter put the mourners out?",
+    "sides": [
      {
-      "view": "Perhaps to avoid the look of ostentation, perhaps to pray more fervently than he would let them witness",
-      "held_by": [
-       "Albert Barnes"
+      "position": "To pray without interruption",
+      "holders": [
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "view": "To pray \"liable neither to distraction nor interruption\"",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "In memory of Christ at Jairus's house, the work requiring \"the prayer of faith\"",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To prevent superstition, \"lest any man ascribe to his power the work of God\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was being raised a kindness to Dorcas?",
-    "positions": [
-     {
-      "view": "A saint's will is her Maker's, and a veil is drawn over what she had seen",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "To herself it was \"matter of resignation, not joy\"",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The question is a soul-sleep argument in disguise, and is answered by God's right to his glory in death as in life",
-      "held_by": [
-       "John Calvin"
+      "position": "Following the Lord's way with Jairus's daughter",
+      "holders": [
+       "Ellicott",
+       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Turns the devotional question of whether Dorcas gained by being raised into a controversy about the intermediate state, against \"brain-sick fellows, who dream that the soul of man is only a blast which vanisheth away until the day of the resurrection\"."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Notes that Peter's words, in Aramaic, \"must have been, with the change of a single letter, the same as the <em>Talitha cumi</em>\" he had heard Christ use."
-   },
-   {
-    "voice": "Adam Clarke",
-    "claim": "Asks directly whether the raised saint suffered by the recall, and answers with a limit on revelation: \"God mercifully draws a veil over all they have seen or known.\""
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and shewing the coats and garments which Dorcas made, while she was with them.",
-   "But Peter put them all forth, and kneeled down, and prayed; and turning him to the body said, Tabitha, arise. And she opened her eyes: and when she saw Peter, she sat up.",
-   "And he gave her his hand, and lifted her up, and when he had called the saints and widows, presented her alive."
+   "Peter put them all forth",
+   "kneeled down and prayed",
+   "Tabitha, arise",
+   "presented her alive"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1949,85 +1614,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.18
    }
   }
  },
  "42": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
+   "Albert Barnes",
+   "John Calvin",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin"
+   "John Gill",
+   "John Chrysostom"
   ],
   "range": "42-43",
   "pericope_label": "And it was known throughout all Joppa; and many believed in the Lord",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes notes this was \"the first miracle of this kind that was performed by the apostles\", and \"not merely a work of benevolence... but a means of extending and establishing the kingdom of the Saviour\". Ellicott adds that <em>the Lord</em> here means \"the Lord Jesus as the specific object of their faith\", and reaches the tanner by a rabbinic route: the Rabbis held that a tanner concealing his trade from his intended wife committed \"a fraud that invalidated the contract\", so in lodging with such a man \"Peter must have been taking one step in advance towards greater freedom\". Robertson collects the rabbinic estimate in two sentences needing no gloss — \"it is impossible for the world to do without tanners; but woe to him who is a tanner\", and \"a Jewess could sue for divorce if she discovered that her husband was a tanner\" — takes the lodging as evidence that Peter \"did not carry his prejudices to that extent\", notices the irony waiting in the next chapter, and borrows from Furneaux the sentence the episode turns on: \"the lodging with the tanner was a step on the road to eating with a Gentile.\""
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill explains the report's spread, Joppa having \"villages and little towns round about it\". Calvin lists \"manifold fruits\" — the poor comforted, a matron restored, many called — then adds what he cares most about: \"although Peter were a minister of so great power, yet he keepeth not the men in himself; but doth rather direct them unto Christ.\" He reads the lodging sociologically and then partly withdraws it: had the city's leading men been converted one would have taken Peter in, so \"the Lord did gather together there, as every where, a church of the common sort of men, that he might throw down the pride of the flesh\" — but \"it seemeth that he was rather a merchant of some good estimation, than one of the basest sort of workmen\"."
+    "summary": "Calvin reads the fruit of the miracle as men directed to Christ and a church of the common sort."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes and JFB read the faith, the days and the tanner's trade in the setting of the text."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke counts three results — disciples strengthened, credit gained, converts brought in — \"the Church thereby both builded up and multiplied\". He will not settle whether the man tanned or curried hides, but infers from where he lived that the trade was unclean even in Joppa. He closes the chapter by closing an era: here \"terminates what has not been improperly called the first period of the Christian Church, which began at the day of pentecost and continued to the resurrection of Dorcas; a period of about eight years. During the whole of this time the Gospel was preached to the Jews only, no Gentile being called before Cornelius.\""
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does Peter's lodging with a tanner signify?",
-    "positions": [
-     {
-      "view": "\"One step in advance towards greater freedom\", the lesson about defilement partly learnt",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "That he \"did not carry his prejudices to that extent\" — and \"a step on the road to eating with a Gentile\"",
-      "held_by": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "Chiefly the social composition of the church at Joppa, \"a church of the common sort of men\" — though Simon may have been \"a merchant of some good estimation\"",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "claim": "Borrows from Furneaux the sentence the whole episode turns on: \"the lodging with the tanner was a step on the road to eating with a Gentile\" — noting the irony that Peter will nonetheless \"have scruples on the housetop in the tanner's house about eating food considered unclean\"."
+    "summary": "Clarke reads the miracle as building up and multiplying the church."
    },
    {
-    "voice": "Adam Clarke",
-    "claim": "Closes the chapter by closing an era, dating \"the first period of the Christian Church\" from Pentecost to the resurrection of Dorcas, \"a period of about eight years\", during which \"the Gospel was preached to the Jews only, no Gentile being called before Cornelius\"."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the miracle as preparing the ground for the word."
    },
    {
-    "voice": "John Calvin",
-    "claim": "Turns the miracle's effect into a point about ministry: \"although Peter were a minister of so great power, yet he keepeth not the men in himself; but doth rather direct them unto Christ.\""
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads Peter's lodging as a lesson in humility."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "And it was known throughout all Joppa; and many believed in the Lord.",
-   "And it came to pass, that he tarried many days in Joppa with one Simon a tanner."
+   "it was known throughout Joppa",
+   "many believed",
+   "Peter tarried many days",
+   "Simon a tanner"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -2046,7 +1689,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.17
    }
   }
  }

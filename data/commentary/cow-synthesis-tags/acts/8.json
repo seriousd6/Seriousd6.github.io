@@ -1,61 +1,87 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
    "Albert Barnes",
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Gill",
+   "John Chrysostom",
    "John Lightfoot"
   ],
   "range": "1-3",
   "pericope_label": "The persecution after Stephen, his burial, and Saul's havoc",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read Saul's consent, the Greek word for havoc, the devout men as not necessarily Christians, and who was scattered."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill places the opening clause at the end of the preceding chapter on the authority of the versions and the Alexandrian copy, reads the verb as consent with pleasure, explains that the record of Saul's part is given because the persecutor became a preacher, and recalls the prophecy that Benjamin should ravin as a wolf; Calvin compares the wicked to beasts that thirst for blood once they have tasted it, warns that a martyr must not be blamed for whetting his enemies' cruelty, applies the lull in persecution to his own age, denies that the whole Church fled and explains the flight as necessity rather than panic, makes standing against wolves the pastor's duty, sees the middle wall falling as the fugitives reach Samaria, and defends the burial as belonging to the hope of the resurrection."
+    "summary": "Calvin says the persecution was a trial of a Church long unrested, Stephen a standard-bearer; Gill dates its start to the day of the stoning."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry supposes Paul had the notice of his own consent inserted for shame to himself and glory to free grace, observes that Stephen's dying prayers only exasperated his enemies further, distinguishes the scattered preachers from the whole body of believers, reads the dispersal as an intimation of Providence sending them to work elsewhere, takes the devout men either for proselytes or for the more zealous of the church, and gives three reasons for the burial, ending with the testimony it bore to the resurrection."
+    "prevalence": "several",
+    "summary": "Henry sees Saul's consent recorded for free grace and the burial as the work of the devout; Poole calls Saul beyond ordinary persecutors."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses the verb as gladly consenting, traces the persecution to the Jews' inability to bear the doctrine of the resurrection, insists the disciples fled in obedience and not from fear, reports Bishop Pearce's doubts of Eusebius on the apostles' early travels and denies Rome's precedence to the first church at Jerusalem, quotes a father's image of the fugitives as lamps lit at the Spirit's fire, argues from the public lamentation that Stephen was never condemned by the Sanhedrin, and explains the executions Paul owned by Roman authority or by the mob's judgment of zeal; Wesley denies that the whole Church was scattered and calls Saul a furious beast of prey."
+    "summary": "Wesley compares Saul to a beast of prey and asks whether the mourners were of little faith; Clarke reads the burial word."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the word for consenting carefully chosen to show that Saul directed rather than threw, argues from Paul's later usage that he judged his own guilt the greater, explains the choice of Samaria and finds the old antipathy already breaking down, gives two reasons for the apostles' staying including the twelve-year tradition in Clement and Eusebius, refutes Renan's claim that the mourners were proselytes on lexical grounds, and reports Augustine's tradition about Gamaliel and Nicodemus; Barnes calls this the first of a series of persecutions and finds good brought out of evil; Robertson parses the participle, notes that Sadducees and Pharisees were now united, and leaves the sparing of the apostles an open puzzle; Lightfoot supplies the rabbinic rule forbidding lamentation over one the Sanhedrin condemned."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom notes Saul's frenzy and that the apostles stayed to win the Jews."
    }
   ],
   "debates": [
-   "Who the devout men were: Jews who were not Christians, as Barnes and Ellicott hold and Robertson allows; proselytes, as Renan argued and Ellicott refutes; or members of the church, as Henry and Calvin assume",
-   "Why the apostles alone remained: pastoral duty, obedience to the command to begin at Jerusalem, a twelve-year tradition, their popularity, or Gamaliel's earlier advice — Robertson leaves it undecided",
-   "Whether Stephen was condemned by the Sanhedrin at all, which Clarke denies on the ground that the public lamentation was forbidden in such cases"
+   {
+    "question": "Who were the 'devout men' who buried Stephen?",
+    "sides": [
+     {
+      "position": "Pious Jews, not yet declared Christians",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Christians or devout men, possibly proselytes",
+      "holders": [
+       "Henry",
+       "Ellicott (reporting Renan)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke turns aside to deny the precedence of the Church of Rome on the ground that Jerusalem was the first Christian church, and to record the burial customs by which the instruments of execution were interred with the condemned",
-   "Ellicott records the later translation of Stephen's relics to Ancona, Minorca and Africa, and the legend that his name appeared on the tomb in Aramaic as Chaliel, a garland"
+   {
+    "voice": "John Lightfoot",
+    "note": "Notes the Jewish custom that no lamentation was made for one condemned, and sets the burial against it."
+   }
   ],
   "themes": [
-   "persecution",
-   "martyrdom",
-   "providence",
-   "the scattering",
-   "Saul",
-   "burial"
+   "Saul consenting",
+   "devout men bury Stephen",
+   "great persecution",
+   "made havoc of the church"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -73,72 +99,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
+   "Matthew Poole",
+   "Charles Ellicott",
    "A.T. Robertson",
-   "John Lightfoot"
+   "John Calvin",
+   "John Wesley",
+   "Marvin Vincent",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Chrysostom"
   ],
   "range": "4-8",
   "pericope_label": "The scattered preach, and Philip in Samaria",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill treats the unclean spirits and the cures as specimens of a larger work; Calvin sees providence bringing light out of darkness so that the gospel once heard in one place sounds everywhere, warns that the first exercises of martyrdom must not make us dumb, identifies the city as the one Hyrcanus laid waste and Herod rebuilt as Sebaste, sums the gospel in Christ who reconciles and regenerates, and traces the order of hearing, miracle and attentiveness as the right approach to faith."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the scattering through Samson's riddle and finds the persecution overruled to enlarge the church, notes that the preachers now entered the Samaritan cities once forbidden them, allows either Sebaste or Sychem for the city, observes that Christ sent his gospel to slay the enmity between Jew and Samaritan, describes the preaching as the proclamation of a king at his accession, calls the miracles the broad seal of heaven annexed to the commission, and reads the loud cry of the spirits as the mark of a reluctant departure."
+    "prevalence": "several",
+    "summary": "Henry reads providence turning persecution to enlargement and Christ slaying enmity between Jews and Samaritans; Poole reads a partition wall about to fall."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that any city called Samaria then existed, cites Josephus on its destruction by Hyrcanus and rebuilding by Herod, adds Bishop Pearce's argument from Luke's consistent naming of Caesarea and prefers Shechem with Gerizim as the seat of Samaritan religion, explains why the Samaritans as a link between Jew and Gentile were evangelised first, and argues that the unclean spirits cannot be a species of disease since they are distinguished from the palsied and the lame; Wesley notes that the narrative is resumed verbatim in the eleventh chapter."
+    "summary": "Clarke says Satan's means became the Church's diffusion, and sets the Samaritans as a link to the Gentiles; Wesley links the verse to Acts 11:19."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB read the scattered as common believers, Philip the deacon, and the Samaritan expectation."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott takes the fugitives for Stephen's Hellenistic fellow-workers, renders the phrase a city and identifies it with Sychar, explains Philip's choice by the earlier sowing there, notes that the identity of name misled Polycrates as quoted by Eusebius, prefers signs to miracles and argues that they strengthened rather than founded the Samaritans' faith, and suggests Luke had the account from Philip at Caesarea; Barnes denies that a city of Samaria existed and refuses the inference that deacons are an order with a right to preach; Robertson makes Samaria the city's own name, distinguishes the verbs for evangelising and heralding, and notes an anacoluthon in the best text; Lightfoot weighs Sebaste against Sychem and observes that the later report suits a city rather than a province."
+    "summary": "Calvin reads the joy as a fruit of faith and Christ repairing the world; Gill reads the miracles as confirmation."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom contrasts Philip's miracles with a magician's spells."
    }
   ],
   "debates": [
-   "Which city Philip preached in: the rebuilt capital Sebaste, as Robertson's grammar and Henry's first reading suggest, or Shechem and Sychar, as Clarke with Pearce and Ellicott prefer, Lightfoot leaving the question open",
-   "Whether the unclean spirits are a class of disease, which Clarke denies on the ground that the text distinguishes them from the palsied and the lame",
-   "Whether Philip's preaching establishes a right of deacons to preach, which Barnes denies"
+   {
+    "question": "Who preached in the scattering, and with what warrant?",
+    "sides": [
+     {
+      "position": "Common believers who told the news, not set up as public teachers or baptizers",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Stephen's Hellenistic fellow-workers",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Barnes turns aside from the narrative to argue a point of church order, that nothing here makes deacons an order of ministers under the New Testament economy",
-   "Ellicott and Robertson independently suggest that Luke's information for this chapter came from Philip himself during the stay at Caesarea"
-  ],
+  "outliers": [],
   "themes": [
-   "persecution",
-   "providence",
-   "preaching",
-   "Samaria",
-   "miracles",
-   "possession",
-   "joy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "persecution enlarges the church",
+   "Philip the deacon",
+   "the Gospel reaches Samaria",
+   "great joy in that city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -156,20 +196,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "Matthew Poole",
    "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
    "A.T. Robertson",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Chrysostom",
+   "Marvin Vincent",
    "John Lightfoot",
    "Cyril of Jerusalem"
   ],
@@ -177,49 +220,92 @@
   "pericope_label": "Simon the sorcerer, and the baptism of the Samaritans",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Simon's historical faith was dead and adults must profess faith before baptism."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes, Vincent and JFB read Simon as a type of the Eastern wizard and his belief as conviction of the miracles."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill passes briefly over the sorcery and notes that Simon kept close to Philip; Calvin reads the title Great as designed to make all else divine grow vile, praises Philip for setting his hand to the work though he saw no way through, treats the bewitching of a city as the common punishment of unbelief, refuses the opinion that Simon merely feigned since Luke says he believed, proposes a mean between faith and dissimulation in men overcome by the Word who think they believe, and explains that God meant to triumph over a reputed demigod by making him own the true miracles."
+    "summary": "Calvin reads the long-rooted error and Simon bewitching the minds of the people; Gill reads the great power."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the ecclesiastical legends about Simon and dismisses them as extravagancies, derives sorcerer from the Latin for casting lots and magic from the Persian priesthood, prefers the fuller reading of the title with a list of authorities while confessing he cannot say what the Samaritans meant by it, takes Simon's faith at face value as conviction produced by real miracles, and argues from the identity of the verbs that bewitched is an improper rendering in the earlier verses; Wesley notes only that magic was then a real thing and that it was Philip's preaching they believed."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes Simon the type of a class of Jewish pretenders and holds the legends about him not incredible, explains the title from the Samaritan use of powers for the angels of God, traces the people's credulity to the impression the Saviour had left among them, and calls Simon's faith a formless faith neither preceded by repentance nor perfected by love; Barnes denies outright that he was a real Christian, explains his profession by the pressure of the multitude, and observes that Philip could not know the heart; Robertson reviews and rejects the traditions, including Baur's identification with Paul and Justin Martyr's Roman statue, which an inscription found in the Tiber shows to name a Sabine Hercules; Lightfoot notes Simon's continuance with Philip."
+    "summary": "Wesley and Clarke say Simon was convinced of the real miracles of Philip."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem takes the baptisms as occasion for the doctrine itself, that man being of a twofold nature the purification is twofold, water cleansing the body while the Spirit seals the soul, and that neither the baptized who lack the Spirit nor the virtuous who lack the seal of water receive the grace in perfection."
+    "summary": "Chrysostom says Simon stayed not for faith but to learn the power."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem reads baptism as water for the body and the Spirit for the soul."
    }
   ],
   "debates": [
-   "Whether Simon truly believed: Barnes denies it outright and Ellicott calls the faith formless, while Calvin expressly refuses the charge of feigning and posits a temporary faith between belief and dissimulation, and Clarke takes the profession at face value",
-   "What weight the later legends about Simon carry: Clarke calls them extravagancies that never existed, Ellicott thinks them not incredible, and Robertson refutes the Roman statue from an inscription found in the Tiber",
-   "Whether bewitched is a proper rendering, which Clarke denies on the ground that the same verb describes Simon's own amazement at Philip"
+   {
+    "question": "What was Simon's belief and baptism worth?",
+    "sides": [
+     {
+      "position": "An historical faith, dead of the heart",
+      "holders": [
+       "Poole",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Conviction of the miracles, with perhaps a touch of real conviction",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does Simon's baptism bear on what baptism effects?",
+    "sides": [
+     {
+      "position": "It shows baptism does not itself regenerate",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Catholic, Orthodox, Lutheran, Anglican: baptism is a means of grace whose fruit depends on faith",
+      "holders": [
+       "Church teaching"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson records that the stone recovered from the Tiber in 1574, long cited as evidence for Justin Martyr's account of Simon worshipped at Rome, is inscribed to a Sabine name for Hercules"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Cite Simon's baptism against baptismal regeneration; the churches that hold it are given beside."
+   }
   ],
   "themes": [
-   "sorcery",
-   "credulity",
-   "baptism",
-   "faith",
-   "hypocrisy",
-   "the Holy Spirit"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Simon the sorcerer",
+   "the great power of God",
+   "Philip's miracles",
+   "Simon believed and was baptized"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -237,8 +323,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -401,60 +487,85 @@
  },
  "18": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "Cyril of Jerusalem",
    "John Lightfoot",
-   "Cyril of Jerusalem"
+   "Marvin Vincent"
   ],
   "range": "18-21",
   "pericope_label": "Simon offers money, and Peter's answer",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes the abhorrence with which Peter answered; Calvin argues that Simon's earlier profession was not feigned but unregenerate, calls the case a mixing of Christ with Satan where doctrine never reaches the hidden affections, enumerates four distinct offences in the offer, and holds that Peter's curse was the sentence of a judge on what the offence deserved rather than a wish for destruction, since he would rather have had Simon saved."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the curse conditionally, as importing that unless he repented he and his goods would perish together, and observes that Peter informs not Simon only but all who come after that the Spirit is God's gift and cannot be bought, since the silver and gold are already his; Wesley names the sin simony after this offer, distinguishes part from lot as purchase from free gift, and argues from Paul's leaving Trophimus sick and nearly losing Epaphroditus that no apostle had a universal power of discerning hearts."
+    "summary": "Clarke says the Spirit is God's gift alone and cannot be bought; Wesley distinguishes part by purchase from lot given gratis and defines simony."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Barnes, Vincent and JFB read the Greek 'be with thee unto destruction', the lot and part, and simony."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott renders the curse literally as money going with its owner to perdition, notes the recurrence of the same word and of the gold that perishes in the epistles ascribed to Peter as bearing on their authorship, observes that Peter uses the very word for free receiving that the Lord had spoken to the Twelve, and takes part and lot of an inheritance in the Church's gifts and offices; Barnes reads the curse conditionally and explains the two words alike; Robertson parses the optative as a wish revealing Peter's indignation and holds that the natural sense puts Simon on the road to destruction though repentance remained open; Lightfoot argues that the apostles could impart the gifts but not the power of imparting them, which was purely apostolical and died with them."
+    "summary": "Calvin reads hypocrisy discovered and the false colour wiped away, with greed joined to it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the curse as conditional on repentance and Simon as unfit to minister."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem fastens on the exact terms of the request, that Simon asked not for the fellowship of the Holy Ghost but for the power, meaning to sell what cannot be sold and what he did not possess, and calls him a second Judas for offering money to men who had just trodden underfoot the prices laid at their feet."
+    "summary": "Chrysostom says Peter's words are chastisement, not imprecation."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem calls Simon a second Judas who expected to buy the Spirit's grace."
    }
   ],
   "debates": [
-   "How far Peter's words are a curse: Calvin makes them a judicial sentence on the offence rather than a wish, Robertson an indignant optative putting Simon on the road to destruction, and Clarke and Barnes a conditional warning that assumes impenitence",
-   "Whether an apostle could discern any man's heart at will, which Wesley denies from Paul's inability to heal at will"
+   {
+    "question": "Is 'Thy money perish with thee' a curse?",
+    "sides": [
+     {
+      "position": "Not an imprecation, a chastisement",
+      "holders": [
+       "Barnes",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "A conditional execration, unless he repent",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Lightfoot observes that no apostle could confer the power of conferring the gifts, so that Simon's request was for something even the apostles could not grant",
-   "Ellicott turns a verbal coincidence in this verse into evidence bearing on the authorship of the Second Epistle of Peter"
-  ],
+  "outliers": [],
   "themes": [
-   "simony",
-   "hypocrisy",
-   "the gift of God",
-   "ambition",
-   "rebuke",
-   "repentance"
+   "Simon offers money",
+   "the gift of God cannot be bought",
+   "thy heart is not right",
+   "simony"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -472,69 +583,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "John Calvin",
    "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Chrysostom"
   ],
   "range": "22-25",
   "pericope_label": "Peter's call to repentance, Simon's answer, and the return to Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB read the stern words as meant to heal, the gall and bond, and Simon's answer showing fear, not repentance."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes Peter's perception as a judgement drawn from the act rather than a revelation, and notes the preaching on the way back; Calvin reads the call to repentance as proof that Peter sought Simon's recovery, observes that he reproves him sharply a second time, and infers from the request for others' prayers that Simon did not take the rebuke as he ought."
+    "summary": "Calvin reads Peter raising Simon to hope after thunderbolts, and 'if perhaps' as a prick to earnest prayer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the doubt is whether Simon's repentance was true, not whether true repentance would be heard."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the gall of bitterness as a Hebraism and compares the roots of gall and wormwood in Deuteronomy and Hebrews, sees in the bond of iniquity the Roman practice of chaining a prisoner to his guard, alone hopes well of Simon's repentance on the strength of the reading in the Codex Bezae and the later Syriac margin that he wept greatly and did not cease, and dismisses the legends of the flight before Claudius and the rest as utterly unworthy of credit; Wesley notes the conditional form of the exhortation."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott insists the stern words were meant to heal and not to slay, weighs whether Peter feared the sin against the Holy Ghost and finds it suggestive that he neither forgives nor condemns but leaves judgment to the Judge, notes the only figurative use of gall in the New Testament and takes the bond of iniquity for an inveterate habit, reads Simon's reply as fear of penalty rather than of sin and as recourse to a human mediator, sets out the later legends in full including the Roman inscription reported by Justin, and follows Samaria forward to the destruction of Sychem and the founding of Flavia Neapolis; Barnes draws the rule that sinners ask others to pray while too much in love with sin to pray themselves and concludes that Simon died impenitent; Robertson traces the word for gall and marks the resumption of the narrative."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem closes the episode with the exhortation to rejoice in the Lord."
+    "summary": "Wesley says if he had repented he would have been forgiven; Clarke reads the Roman chain and a Bezan weeping."
    }
   ],
   "debates": [
-   "Whether Simon repented: Clarke hopes well of him on the strength of a Western reading that he wept and did not cease, while Barnes and Ellicott both read the reply as fear of punishment rather than sorrow for sin and take the testimony of antiquity as decisive against him",
-   "What weight the Simon legends carry: Ellicott reports them at length, including the Roman altar inscribed to Simon as a holy god which Robertson elsewhere shows to name a Sabine deity, while Clarke pronounces the whole utterly unworthy of credit"
+   {
+    "question": "Where lies the doubt of 'if perhaps' forgiven?",
+    "sides": [
+     {
+      "position": "In whether Simon would truly repent, not in God's readiness",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "In the heinousness of the offence",
+      "holders": [
+       "Vincent",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Simon's request for prayer repentance?",
+    "sides": [
+     {
+      "position": "Fear of the penalty only, no change of heart",
+      "holders": [
+       "Robertson",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A deep impression, and perhaps real conviction",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rests his one hopeful reading of Simon's fate on the Codex Bezae and the margin of the later Syriac, which add that he wept greatly and did not cease",
-   "Ellicott finds it terribly suggestive that Peter, holding the power of the keys, here neither forgives nor condemns but stands midway between hope and fear"
+   {
+    "voice": "John Calvin",
+    "note": "Says the Papists prove doubtful prayer from this place; the Catholic position is given beside it."
+   }
   ],
   "themes": [
-   "repentance",
-   "hypocrisy",
-   "forgiveness",
-   "judgement",
-   "Simon Magus",
-   "Samaria"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "repent of this wickedness",
+   "gall of bitterness",
+   "pray ye for me",
+   "return preaching in Samaritan villages"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -552,73 +701,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "26": {
   "voices": [
-   "John Gill",
-   "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
    "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Gill",
+   "John Chrysostom",
    "John Lightfoot",
-   "John Chrysostom"
+   "C.I. Scofield"
   ],
   "range": "26-28",
   "pericope_label": "The angel sends Philip southward, and the Ethiopian in his chariot",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Gill notes that the eunuch was returning from worship; Calvin draws from Philip's obedience the rule that whoever commits the success to God finds all fall out well that is undertaken at his appointment, holds that eastern courtiers were called eunuchs promiscuously though they were men, explains Candace as a name of office borne by all the queens as Caesar was by the emperors, and finds in the reading itself a mind still seeking to profit."
+    "summary": "Poole and Henry read God directing the seeker and the fulfilment of Ethiopia stretching out her hands."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry observes that Philip stayed behind to break fresh ground, that he was sent to a common road through a wilderness where there was small likelihood of work, that God sometimes opens a door in unlikely places, and that Philip went without asking what business he had there; he heads the story with the psalm of Ethiopia stretching out her hands and distinguishes this Ethiopia from the Arabian."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes read 'an angel', the noon road, the title Candace and the eunuch as a proselyte of the gate."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the eunuch as a high officer, treasury by Persian or Hebrew name and Candace a title; Gill gives the Ethiopian tradition."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds that eunuch was a court title not requiring the literal sense, instancing the married Potiphar, and derives the name Gaza from a Persian word for riches on Servius's authority that Cambyses stored his treasure there, tracing the word through Arabic to the modern magazine; Wesley states the two roads from Jerusalem plainly and agrees that chief officers were anciently so called."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott would read an angel rather than the angel, notes that the tenses set these events alongside the journey of Peter and John, leaves open whether the clause about the desert is the angel's or Luke's while inclining to the southern route through Hebron, traces the history of Gaza from the Canaanites to the Maccabees, explains the long working of Jewish influence in Ethiopia from Manasseh onward, and argues from the usage of the Gospels for the strict sense of eunuch, connecting the man's admission with Isaiah's relaxation of the law of Deuteronomy and with the rule framed at Nicaea; Lightfoot assigns the clause to the angel and explains it as distinguishing the Philistine Gaza from the Gaza of Ephraim; Robertson glosses the direction and the office; Barnes describes the treasury charge and the carriage."
+    "summary": "Wesley says God meets those who remember him; Clarke says God's directions prevent mistakes."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom argues from the southward direction that this Philip must be one of the Seven, since from Jerusalem the road would run north, notes that a desert road meant no fear of Jewish attack, presses Philip's asking no reason but going, and praises the eunuch for coming from Ethiopia to worship when no festival was held and for studying as he rode."
+    "summary": "Chrysostom places Philip among the seven and notes the eunuch read though he did not understand."
    }
   ],
   "debates": [
-   "Whether the eunuch was one in the literal sense, which Ellicott maintains from the usage of the Gospels while Clarke, Calvin and Wesley take the word for a court title only",
-   "Who says that the way is desert and what is meant: Lightfoot assigns it to the angel and makes it distinguish two cities named Gaza, while Ellicott leaves the speaker open and refers it rather to the less frequented southern road"
+   {
+    "question": "What is the 'desert' in 'the way which is desert'?",
+    "sides": [
+     {
+      "position": "The road, not the city of Gaza",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Possibly a clause of Luke written after Gaza was laid waste",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the Ethiopian's standing with Israel?",
+    "sides": [
+     {
+      "position": "A proselyte of the gate, as a eunuch could not be a full Jew",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "A man who knew the true God and sought more",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke turns aside to derive the name Gaza from Persian, tracing it through Arabic and Spanish to the English word magazine",
-   "Chrysostom infers the identity of this Philip from the compass direction of the road he is sent along"
-  ],
+  "outliers": [],
   "themes": [
-   "providence",
-   "obedience",
-   "Ethiopia",
-   "proselytes",
-   "Scripture reading",
-   "the angel of the Lord"
+   "the angel's direction",
+   "the road south",
+   "Ethiopian eunuch and Candace",
+   "reading Isaiah in his chariot"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -636,22 +820,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.05
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "29": {
   "voices": [
-   "John Gill",
    "John Calvin",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Matthew Poole",
    "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Lightfoot",
-   "Cyril of Jerusalem"
+   "Cyril of Jerusalem",
+   "John Wesley",
+   "Marvin Vincent",
+   "John Gill"
   ],
   "range": "29-33",
   "pericope_label": "Philip joins the chariot, and the passage of Isaiah",
@@ -659,46 +845,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the change from an angel's word to the Spirit's and the passage read; Calvin praises the eunuch's modesty in letting a common man question him and confessing his ignorance, turns it against a generation in which scarcely one man in a hundred submits himself to learn, insists that to own a wisdom in Scripture surpassing us is the true reverence for it, allows either that the eunuch had the Greek volume or that Luke gave the version then in use, and reads the prophecy of a Christ exalted out of sorrow and judgment who comes up from the depth of death as conqueror."
+    "summary": "Calvin treats the eunuch's modesty as the true reverence of Scripture, which depends on the Spirit's revelation and desires an interpreter; Gill sets the Isaiah text."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, JFB and Barnes read the Greek wordplay, the Septuagint text and the Hebrew construction of the Isaiah passage."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the humiliation as Christ's lowest condition, his judgment taken away when he broke the bonds of death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the Spirit's speaking for a mark that this direction was internal where the former was by an angel, and on the great crux reports the Jewish custom of calling out at an execution whether any could speak to the criminal's manner of life, a benevolent inquiry never made in our Lord's case, and prefers that sense while recording the readings which refer the words to the eternal Sonship, the miraculous conception or the spiritual progeny; Wesley describes Philip's running and notes the portion read."
+    "summary": "Wesley and Clarke read the plain eagerness for teaching and the justice denied to the humbled Christ; Clarke answers the claim that Scripture needs an authorized interpreter."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes shows from the variation that the eunuch was reading the Greek version, explains that the Hebrew word for prison covers any detention or oppression so that humiliation is not far from it, takes the sense to be that justice was denied him in his lowest estate, and reports Lowth's rendering of the disputed noun as manner of life; Ellicott sets out the competing constructions of both the Hebrew and the Greek and lists three senses of the harder question, preferring that which makes it the wickedness of the generation; Robertson glosses the verb for joining, the condition in the eunuch's reply and the tense of the disputed verb; Lightfoot argues from another passage that the word rendered prison means detention on a religious account, so that Christ was snatched from his devotion as well as from justice, and reads the question of the generation as the wickedness of the age."
-   },
-   {
-    "school": "eastern-antiochene",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem cites the Spirit's direction of Philip as evidence that the Spirit chooses and appoints rather than being a mere impersonal power."
+    "summary": "Cyril of Jerusalem says the Spirit speaks to one who hears him."
    }
   ],
   "debates": [
-   "What in his humiliation his judgment was taken away means: Barnes takes it of justice denied him at his lowest estate, Ellicott sets out four constructions of the Hebrew and Greek together, Calvin makes it his exaltation out of sorrow and judgment, and Lightfoot has him snatched from the place of his devotion as well as from judgment",
-   "What who shall declare his generation means: Clarke prefers the failure of the customary inquiry into a condemned man's life, Lightfoot and Ellicott the wickedness of the age, Barnes reports Lowth's manner of life, and Clarke records readings that refer it to the eternal Sonship or the miraculous conception"
+   {
+    "question": "Does the eunuch's 'how can I, except some man guide me' show Scripture needs an authorized interpreter?",
+    "sides": [
+     {
+      "position": "No, it shows a humble need of teaching, not that Scripture cannot be understood in matters of salvation",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Scripture is read in the Church's one tradition, with an interpreter; Protestants take Scripture as the final rule",
+      "holders": [
+       "Catholic, Orthodox and Protestant teaching"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'his judgment was taken away' mean?",
+    "sides": [
+     {
+      "position": "He was delivered from prison and judgment, or condemned unjustly, or his condemnation was cancelled",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Christ's punishment in our stead was taken away when he broke the bonds of death",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin turns the eunuch's confession of ignorance into a rebuke of his own age, where men would rather nourish their ignorance than be seen as another man's scholar"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says some papistical writers use the verse to deny Scripture can be understood without an authorized interpreter; the Catholic and Orthodox position is given beside it."
+   }
   ],
   "themes": [
-   "the Holy Spirit",
-   "teaching",
-   "humility",
-   "Isaiah",
-   "the Passion",
-   "translation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Spirit speaks to Philip",
+   "understandest thou what thou readest",
+   "Isaiah 53",
+   "the Septuagint reading"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -716,69 +937,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "34": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
    "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "John Gill"
   ],
   "range": "34-38",
   "pericope_label": "The eunuch's question, Philip's preaching, and the baptism",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill describes the freedom and boldness of Philip's discourse and expounds the confession as it stands; Calvin finds in the question the proof of an earnest desire to learn, explains the opening of the mouth as Scripture's mark of a weighty discourse, grants that the men of old put the whole body into the water where the use now is to sprinkle, and refuses to divide the Church over so small a difference of ceremony while holding that for baptism itself we ought to fight a hundred times to death."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB treat verse 37 as a later addition from baptismal practice, and the Greek preposition as leaving the mode open or favouring immersion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains why the doubt was natural, the prophecy standing as of a man already dead, presses the force of beginning at the same scripture rather than leaving it for another, remarks that the eunuch was unwilling to lose the opportunity, and supposes he plunged himself as the Jews commonly did while the baptism was still attributed to the man who received his confession; Wesley notes the going down out of the chariot."
+    "summary": "Clarke reads the full Christian instruction behind the baptism and probable self-immersion; Wesley says the text does not settle the mode."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reports that Jewish teachers had referred the passage to the nation or to Jeremiah, so that the doubt was real, calls the confession a striking illustration of the early tendency to improve the text for edification, notes that Irenaeus quotes it though the best manuscripts including the Sinaitic omit it, explains the motive of the interpolation, finds the confession's shortness a mark of very early liturgy, and defends immersion from the universal practice of the early Church, picturing the whole action and quoting the Fathers on the Ethiopian changing his skin; Barnes reports the same textual doubt and its rejection by the ablest critics while keeping the substance, takes the terms of the confession for the standing qualification of a profession, and answers the argument from the preposition with a string of parallels while denying that entering the water proves immersion; Robertson gives the bare force of the words and the participle of beginning."
-   },
-   {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem argues from the same principle that lies behind the confession, that no man can say Jesus Christ is Lord but by the Holy Ghost, and applies it to the witness of the martyrs."
+    "summary": "Poole says Philip told him of baptism, that faith must be of the whole heart, and that sprinkling is as effective as dipping."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the eunuch's eagerness and profit in a short time and says the ancients put the whole body in the water; Gill answers the view that they only went to the water's edge."
    }
   ],
   "debates": [
-   "Whether the baptism was by immersion: Ellicott defends it from the universal practice of the early Church, Barnes denies that either the preposition or the entering into the water proves it, Clarke supposes a self-plunging after the Jewish manner, and Calvin grants the ancient practice while defending the modern",
-   "Whether the eunuch's confession of faith belongs to the text: Barnes and Ellicott both judge it an early insertion, though Barnes keeps its doctrine and Gill and Clarke expound it as it stands"
+   {
+    "question": "What was the mode of the baptism?",
+    "sides": [
+     {
+      "position": "Immersion, as the early Church generally practised",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Laving or sprinkling is equally effective; the text does not settle it",
+      "holders": [
+       "JFB",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is verse 37 original?",
+    "sides": [
+     {
+      "position": "Absent from the best manuscripts and probably added from baptismal formularies",
+      "holders": [
+       "Vincent",
+       "Scofield",
+       "JFB",
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin will not divide the Church over the mode of baptism yet says we should fight a hundred times to death rather than let the ceremony itself be taken away",
-   "Ellicott records the Fathers' half-playful application of the prophet's question about the Ethiopian's skin to this convert"
-  ],
+  "outliers": [],
   "themes": [
-   "prophecy",
-   "preaching Jesus",
-   "confession",
-   "baptism",
-   "immersion",
-   "textual criticism"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "of whom speaketh the prophet",
+   "preaching Jesus from Isaiah",
+   "what doth hinder me",
+   "verse 37",
+   "the mode of baptism"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -796,66 +1047,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "39": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
    "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
    "A.T. Robertson",
-   "John Lightfoot",
-   "Cyril of Jerusalem"
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Marvin Vincent",
+   "John Gill",
+   "John Lightfoot"
   ],
   "range": "39-40",
   "pericope_label": "The Spirit takes Philip away, and the preaching from Azotus to Caesarea",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and JFB read 'caught away' as sudden and miraculous, 'found' as 'appeared', and 'out of the water' as supporting the ordinary sense."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the departure and the eunuch's joy; Calvin observes that Luke concludes the history by showing nothing was lacking to the eunuch's instruction, makes the rejoicing proof that he lost nothing by losing his teacher, and cites Josephus on the city of Caesarea."
+    "summary": "Calvin reads the vanishing as proof the eunuch was not gainful, and a lesson of serving freely; Gill reads immersion in the going down and up."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the sudden removal assured the eunuch and that Christ can cast Satan from Ashdod."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds that the catching away means no more than a suggestion of the Spirit that Philip should withdraw abruptly, rejects the notion of a bodily transport like Habakkuk's in the Apocrypha, reports the Alexandrian variant, identifies Azotus with the Old Testament Ashdod and cites Herodotus on the twenty-nine years' siege by Psammetichus, infers that Philip must have preached through the Philistine cities and Samaria on his way, distinguishes Caesarea from Caesarea Philippi, and closes on Philip's household and prophesying daughters and the duty of bringing up a family that no man can discharge by substitute; Wesley states the disappearance in a line."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes continues his argument from the prepositions, holding that out of the water proves no more than into it did, and traces the route; Ellicott takes the catching away literally as an irresistible impulse that snatched Philip from his companion, compares the Spirit's hindering of Paul, reports and weighs the more material reading with its parallels in Elijah, Ezekiel and Paul, settles on a suspension of ordinary consciousness illustrated by Bernard beside the Lake of Geneva, and judges the Alexandrian variant a conjectural emendation; Lightfoot computes the distance from Gaza to Azotus; Robertson marks the imperfect that makes the preaching continuous through every city."
+    "summary": "Wesley says a miraculous swiftness carried Philip; Clarke thinks it may be only a Spirit-led abrupt withdrawal."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem returns to the Spirit's personal action in directing Philip throughout the episode."
+    "summary": "Chrysostom says it showed the occurrence to be of God and not merely man."
    }
   ],
   "debates": [
-   "What the catching away of Philip was: Clarke makes it only an inward suggestion to withdraw and denies any need of a bodily transport, while Ellicott takes it as a literal snatching away in a state of ecstasy and reports that many have understood a body caught up into the air",
-   "Whether the Alexandrian reading, that the Spirit fell on the eunuch and an angel caught away Philip, has any claim on the text, which Ellicott denies"
+   {
+    "question": "Was Philip's removal a miracle?",
+    "sides": [
+     {
+      "position": "Yes, sudden and miraculous, as with the ancient prophets",
+      "holders": [
+       "Wesley",
+       "Robertson",
+       "Vincent",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Not necessarily, perhaps a Spirit-led abrupt departure",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke ends the chapter on a domestic duty, that a man's bringing up of his family in the knowledge of God can be discharged by no substitute and cannot be neglected without endangering his own salvation"
-  ],
+  "outliers": [],
   "themes": [
-   "the Holy Spirit",
-   "joy",
-   "evangelism",
-   "Azotus",
-   "Caesarea",
-   "providence"
+   "up out of the water",
+   "the Spirit caught away Philip",
+   "the eunuch went on rejoicing",
+   "Azotus to Caesarea"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -873,8 +1149,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }
