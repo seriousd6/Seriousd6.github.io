@@ -190,6 +190,8 @@
 
 /* ── Reset ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* A note sign with no style of its own keeps the browser's size but never goes below the 11px floor. */
+:where(sup, sub) { font-size: max(.83em, var(--type-mark)); }
 /* Ensure [hidden] always wins over element-level display rules (e.g. flex/block) */
 [hidden] { display: none !important; }
 

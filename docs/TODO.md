@@ -33,8 +33,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Second piece done: the whole site can be downloaded by category on the Settings page (David: "someone can download all of the
   site content by desired category"). 17 categories, each with its pages and the data they read; every page no category claims is
   in "Site pages", with the search index. `scripts/build-offline-manifest.py` writes the data list (validate-data checks it),
-  `tools/build-offline-pages.mjs` the pages at build time. Next: more pages of the big kinds (Answers, Library works, Biblepedia) and
-  the tools' opened states (menus, dialogs, panels).
+  `tools/build-offline-pages.mjs` the pages at build time. Third piece done: 115 more pages of the big kinds measured (two faults
+  fixed), and the tools measured open, 24 menus, dialogs and panels in two views each (the phone Study Tools menu ran off the screen; fixed).
+  Next: what is left is checking each new kind of page as it is added; the standard and the opened checks run on every push.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

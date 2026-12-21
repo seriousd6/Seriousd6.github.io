@@ -89,7 +89,8 @@ export function initLibReaderPage() {
     if (pathMatch) docId = pathMatch[1];
   }
   if (!docId) {
-    content.innerHTML = '<p class="lr-error">No document specified. <a href="../">Return to Library</a></p>';
+    // No work named: the Library's list of works is the page that was wanted.
+    location.replace('../' + location.hash);
     return;
   }
 

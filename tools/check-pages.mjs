@@ -8,10 +8,11 @@
  * Measure the search:          node tools/check-pages.mjs --search [--all]   (tools/search-questions.json)
  * Only the notes check:        node tools/check-pages.mjs --notes
  * Only the study path and Desk: node tools/check-pages.mjs --study
+ * Only some pages:             node tools/check-pages.mjs --only 'Opened'   (the checks whose name matches)
  * The browser is Chrome or Edge from its usual place, or the program named in CHROME_PATH.
  *
  * CHANGE? Each entry in CHECKS is one page: `ready` is polled until true, then `test` must return an
- *   empty list of complaints. `phone: true` opens the page at phone size. Both run inside the page. Keep them about what a reader would notice.
+ *   empty list of complaints. `open`, if given, runs first: it opens a menu, dialog or panel to be measured. `phone: true` opens the page at phone size. Both run inside the page. Keep them about what a reader would notice.
  * VERIFY: block data/maps/base/base.json (rename it) and the map checks fail by name.
  */
 import { spawn } from 'node:child_process';
@@ -746,6 +747,47 @@ async function reportNotes() {
 }
 async function reportOffline() { errors = []; const bad = await checkOffline(); console.log((bad.length ? 'FAIL  ' : 'ok    ') + 'Offline: pages read and pages kept open without a connection; a page never seen shows the offline page'); bad.forEach((b) => console.log('        ' + b)); return bad.length ? 1 : 0; }
 if (process.argv.includes('--offline')) { const r = await reportOffline(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
+// Step 12: menus, dialogs and panels measured open, at phone size in dark and at computer size in light. Each must meet the
+// standard and stay on the screen (the phone Study Tools menu once opened off its left edge). A closed drawer wholly off the screen is fine.
+const OPEN_ALL = `(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); document.querySelectorAll('main [aria-expanded="false"]').forEach((b) => b.click()); })()`;
+const READER_TOOLS = "(async () => { const t = document.getElementById('reader-tools-btn'); if (t && t.getBoundingClientRect().width > 1 && t.getAttribute('aria-expanded') !== 'true') { t.click(); await new Promise(r => setTimeout(r, 600)); } ";
+const ON_SCREEN = `(() => { const out = new Set(); for (const e of document.querySelectorAll('body *')) { const s = getComputedStyle(e); if (!/absolute|fixed/.test(s.position) || s.visibility === 'hidden' || !e.innerText || !e.innerText.trim()) continue;
+  const r = e.getBoundingClientRect(); if (r.width > 1 && r.height > 1 && r.bottom > 0 && r.top < innerHeight && ((r.left < -1 && r.right > 1) || (r.right > innerWidth + 1 && r.left < innerWidth - 1))) out.add('.' + String(e.className).split(' ')[0] + ' ' + Math.round(r.left) + '..' + Math.round(r.right)); }
+  return out.size ? ['off the screen: ' + [...out].slice(0, 4).join(', ')] : []; })()`;
+for (const [what, url, ready, open, phoneOnly] of [
+  ["site menu", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", "(() => { const h = document.querySelector('.mobile-topbar__hamburger'); (h && h.getBoundingClientRect().width > 1 ? h : document.querySelector('.sidebar-tab')).click(); })()", true],
+  ["site menu", "/biblepedia/paul/", "!!document.querySelector('.bp-article__title')", "(() => { const h = document.querySelector('.mobile-topbar__hamburger'); (h && h.getBoundingClientRect().width > 1 ? h : document.querySelector('.sidebar-tab')).click(); })()", true],
+  ["reader tools bar", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + '})()'],
+  ["reader view options", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + "document.getElementById('reader-view-btn').click(); })()"],
+  ["reader study tools", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", READER_TOOLS + "document.getElementById('reader-studytools-btn').click(); })()"],
+  ["reader connections", "/read/?ref=John+3", "!!document.querySelector('.reader-echo-marker')", "document.querySelector('.reader-echo-marker').click()"],
+  ["reader word", "/read/?ref=John+3", "!!document.querySelector('#reader-results .term-link')", "document.querySelector('#reader-results .term-link').click()"],
+  ["reader place", "/read/?ref=Acts+16", "!!document.querySelector('#reader-results .map-place')", "document.querySelector('#reader-results .map-place').click()"],
+  ["reader other languages", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse')", "(() => { const s = [...document.querySelectorAll('select')].find(s => [...s.options].some(o => /Other languages/.test(o.text))); s.value = [...s.options].find(o => /Other languages/.test(o.text)).value; s.dispatchEvent(new Event('change')); })()"],
+  ["reader Biblical Illustrator", "/read/?ref=John+3", "!!document.querySelector('#reader-results .reader-verse') && [...document.querySelectorAll('button')].some(b => b.textContent === 'Biblical Illustrator')", "[...document.querySelectorAll('button')].find(b => b.textContent === 'Biblical Illustrator').click()"],
+  ["all opened", "/biblepedia/paul/", "!!document.querySelector('.bp-src-section')", OPEN_ALL],
+  ["all opened", "/answers/faith/", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["all opened", "/library/", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["all opened", "/ol/word/?s=G26", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["all opened", "/learn/hebrew/", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["all opened", "/settings/", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["all opened", "/library/westminster-confession/", "!!document.querySelector('main h1')", OPEN_ALL],
+  ["tab plans", "/discipline/", "!!document.getElementById('disc-tab-plans')", "document.getElementById('disc-tab-plans').click()"],
+  ["tab devotionals", "/discipline/", "!!document.getElementById('disc-tab-devotionals')", "document.getElementById('disc-tab-devotionals').click()"],
+  ["tab memory", "/discipline/", "!!document.getElementById('disc-tab-memory')", "document.getElementById('disc-tab-memory').click()"],
+  ["tab journal", "/discipline/", "!!document.getElementById('disc-tab-journal')", "document.getElementById('disc-tab-journal').click()"],
+  ["tab worship", "/discipline/", "!!document.getElementById('disc-tab-worship')", "document.getElementById('disc-tab-worship').click()"],
+  ["more menu", "/discipline/", "!!document.getElementById('disc-more-btn')", "document.getElementById('disc-more-btn').click()"],
+  ["find bar", "/library/read/augustine-confessions/", "!!document.getElementById('lr-find-btn')", "document.getElementById('lr-find-btn').click()"],
+]) for (const v of phoneOnly ? [{ phone: true, dark: true }, { phone: true }] : [{ phone: true, dark: true }, { wide: true }])
+  CHECKS.push({ name: 'Opened, ' + (v.dark ? 'dark phone' : v.phone ? 'light phone' : 'light wide') + ': ' + what + ' on ' + url, url, ...v, open,
+    ready: `document.readyState === 'complete' && performance.now() > 2500 && ${ready}`, test: ON_SCREEN });
+// Step 12: pages of the big kinds that failed once (note signs under 11px).
+for (const url of ['/library/westminster-larger-catechism/', '/library/read/westminster-confession/', '/library/read/'])
+  for (const v of [{ phone: true, dark: true }, { wide: true }])
+    CHECKS.push({ name: 'Standard, ' + (v.dark ? 'dark phone' : 'light') + ': ' + url, url, ...v, ready: `document.readyState === 'complete' && !!document.querySelector('main h1') && performance.now() > 2500`, test: '[]' });
+const only = process.argv.includes('--only') ? new RegExp(process.argv[process.argv.indexOf('--only') + 1], 'i') : null;
+if (only) CHECKS.splice(0, CHECKS.length, ...CHECKS.filter((c) => only.test(c.name)));
 if (process.argv.includes('--notes') || process.argv.includes('--study')) { const r = await reportNotes(); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(r); }
 
 let failed = 0;
@@ -757,6 +799,7 @@ const checkPage = async (t, c) => {
   for (let attempt = 1; attempt <= 2; attempt++) {
     await t.send('Page.navigate', { url: 'about:blank' });
     await sleep(300);
+    if (c.fresh) { await t.send('Page.navigate', { url: SITE + '/offline.html' }); await sleep(500); await t.run('localStorage.clear()'); }   // no settings left by earlier checks in this tab
     t.st.errors = []; t.st.outside = []; t.st.missing = [];
     await t.send(c.phone || c.wide ? 'Emulation.setDeviceMetricsOverride' : 'Emulation.clearDeviceMetricsOverride', c.phone ? { width: 390, height: 844, deviceScaleFactor: 1, mobile: true } : c.wide ? { width: 1366, height: 850, deviceScaleFactor: 1, mobile: false } : {});
     await t.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: c.dark ? 'dark' : 'light' }] });
@@ -768,7 +811,8 @@ const checkPage = async (t, c) => {
     }
     const seen = ok ? '' : String(await t.run("location.pathname + location.search + ' · ' + document.readyState + ' · ' + document.body.innerText.slice(0, 160).replace(/\\s+/g, ' ')"));
     await sleep(600);
-    const bad = ok ? [...(await t.run(STANDARD)) || [], ...(await t.run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
+    let shut = []; if (ok && c.open) { const r = await t.run(c.open); if (Array.isArray(r) && r.length) shut = ['could not open it: ' + r]; await sleep(1500); }
+    const bad = ok ? [...shut, ...(await t.run(STANDARD)) || [], ...(await t.run(c.test)) || []] : ['never finished loading (waited 20 seconds): ' + seen];
     if (t.st.errors.length) bad.push('script errors: ' + [...new Set(t.st.errors)].slice(0, 3).join(' | '));
     if (t.st.outside.length) bad.push('asks another server: ' + [...new Set(t.st.outside)].join(', '));
     if (t.st.missing.length) bad.push('missing files: ' + [...new Set(t.st.missing)].slice(0, 5).join(', '));
@@ -781,7 +825,7 @@ const checkPage = async (t, c) => {
 // The search is measured in the first tab while the other tabs check the pages; the notes and offline checks wait for
 // both, because the offline check stops the server.
 await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmulatedMedia', { features: [] });
-const searchDone = measureSearch();
+const searchDone = only ? null : measureSearch();
 const tabs = await Promise.all(Array.from({ length: TABS }, openTab));
 const results = new Array(CHECKS.length);
 let next = 0, shown = 0;
@@ -792,13 +836,12 @@ await Promise.all(tabs.map(async (t) => {
   }
 }));
 tabs.forEach((t) => t.ws.close()); browserWs.close();
-{
+if (!only) {
   const found = await searchDone, good = found >= SEARCH_LEAST;
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
   failed += good ? 0 : 1;
 }
-failed += await reportNotes();
-failed += await reportOffline();
+if (!only) { failed += await reportNotes(); failed += await reportOffline(); }
 ws.close(); chrome.kill(); server.close();
 await tidy();
 console.log(failed ? `\n${failed} of ${CHECKS.length} pages failed` : `\nAll ${CHECKS.length} pages pass`);

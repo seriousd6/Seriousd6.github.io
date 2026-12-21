@@ -1,6 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-20 (Step 12, third piece: 115 more pages of the big kinds (Answers, Biblepedia, Library authors and works) measured in two
+> views; Answers and Biblepedia all met the standard. Fixed: note signs under 11px in the Westminster documents (a floor for every note
+> sign), and /library/read/ with no work named now goes to the Library. The tools were then measured open: the phone menu, the
+> reader's tools, view options, Study Tools, connections, word and place pop-ups, other languages, the Biblical Illustrator, every
+> folded section on six pages, the Discipline tabs and More menu, and the Library find bar. On a phone the Study Tools menu opened off
+> the left of the screen; it now opens to the right. `check-pages.mjs` measures all of them open and fails anything partly off the
+> screen; `--only` runs just the checks whose names match).
 > 2026-12-20 (Step 12, second piece: the Settings page downloads the whole site by category for offline use, each part with its pages,
 > not only its data: Bibles in English, in other languages, original languages, cross-references, study aids, commentaries, Cloud of
 > Witnesses, Biblepedia, Answers, dictionaries, Library, studies, lessons, maps, plans, the workshop and the site pages with search.
