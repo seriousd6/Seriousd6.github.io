@@ -1194,41 +1194,44 @@
   "18": {
     "voices": [
       "A.T. Robertson",
-      "Albert Barnes",
-      "Adam Clarke",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Marvin Vincent",
       "John Lightfoot",
-      "Origen",
-      "Augustine",
+      "Matthew Poole",
       "John Wesley",
+      "John Gill",
+      "C.I. Scofield",
+      "Adam Clarke",
       "John Calvin",
-      "Cyril of Jerusalem",
-      "Raban"
+      "Origen",
+      "Cyril of Jerusalem"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Robertson, JFB, Ellicott and Vincent work from the Aramaic and Greek words; Ellicott leans to Christ as the rock, Robertson and JFB to Peter as confessor, Vincent to Peter himself."
+      },
+      {
+        "school": "puritan-evangelical",
         "prevalence": "several",
-        "summary": "Robertson locates the stress, following McNeile: not on thou art Peter set against thou art the Christ, but on the and I also — the Father…; Barnes puts it as a matching of names: in saying that I am the Son of God you called me by a name expressive of my…; Lightfoot argues about which language…"
+        "summary": "Poole sets out three readings and inclines to the confession; Scofield takes Christ himself, citing 1 Peter 2."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke makes it characteristic of the method, that one whose custom was to rise to heavenly things through earthly takes occasion from the name, whose metaphorical…; Wesley reads the rock as the faith just professed, while allowing another possibility — that the speaker pointed to himself, as he…"
-      },
-      {
-        "school": "eastern-alexandrian",
-        "prevalence": "several",
-        "summary": "Origen raises the objection that the later controversy turns on, and raises it as a series of questions; Cyril of Jerusalem reads the building historically and nationally"
-      },
-      {
-        "school": "latin-fathers",
-        "prevalence": "several",
-        "summary": "Augustine enters a narrower caution: nobody should suppose Peter received the name here, since he received it where John reports it said to him;; Raban glosses the other half of the promise, taking the gates of hell for the torments and promises by which the enemy attacks, so that what…"
+        "summary": "Wesley reads the faith professed and allows Christ pointing to himself; Clarke joins the confession and Christ confessed."
       },
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Calvin takes the verse as a measure of the pleasure taken in the confession, since so large a reward follows it: the name and the apostleship…"
+        "prevalence": "several",
+        "summary": "Gill prefers Christ himself; Calvin grants Peter a personal honour shared by all believers founded on faith."
+      },
+      {
+        "school": "eastern-alexandrian",
+        "prevalence": "minority",
+        "summary": "Origen makes every true confessor a rock; Cyril of Jerusalem reads the church built from the Gentiles."
       }
     ],
     "debates": [
@@ -1236,27 +1239,48 @@
         "question": "What is the rock on which the church is built?",
         "sides": [
           {
-            "position": "Peter himself — grounding papal primacy and a single Vicar of Christ",
+            "position": "Christ himself",
             "holders": [
-              "the Gloss",
-              "interpolated Cyril",
-              "conciliar tradition"
-            ]
-          },
-          {
-            "position": "Peter as honoured foundation-layer, but no supremacy or succession",
-            "holders": [
-              "Barnes"
-            ]
-          },
-          {
-            "position": "Christ Himself, or Peter's confession of Him",
-            "holders": [
-              "Augustine (revised)",
-              "Calvin",
-              "Clarke",
+              "Gill",
               "Ellicott",
+              "Scofield",
+              "Wesley (allowed)"
+            ]
+          },
+          {
+            "position": "Peter's confession, or Peter as confessor",
+            "holders": [
+              "Poole",
               "Wesley",
+              "Clarke",
+              "Robertson",
+              "JFB"
+            ]
+          },
+          {
+            "position": "Peter himself, as foundation stone",
+            "holders": [
+              "Vincent"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Does the verse give Peter a jurisdiction passed to successors?",
+        "sides": [
+          {
+            "position": "No: an honour or special use, without jurisdiction or succession",
+            "holders": [
+              "Clarke",
+              "Gill",
+              "Poole",
+              "Lightfoot",
+              "Calvin"
+            ]
+          },
+          {
+            "position": "What is said to Peter belongs to every true confessor",
+            "holders": [
               "Origen"
             ]
           }
@@ -1265,21 +1289,26 @@
     ],
     "outliers": [
       {
-        "voice": "Origen",
-        "note": "Makes the rock and the keys common to every imitator of Christ, dissolving any unique Petrine office."
+        "voice": "Marvin Vincent",
+        "note": "Alone among these witnesses in holding that the rock is Peter himself."
+      },
+      {
+        "voice": "John Lightfoot",
+        "note": "Argues Jesus may have used the Greek word, against the usual appeal to the Aramaic."
       }
     ],
     "themes": [
       "thou art Peter",
       "the rock",
-      "gates of hell",
-      "papal primacy debate",
-      "the church"
+      "the confession",
+      "my church",
+      "gates of Hades",
+      "primacy of Peter"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-10-26",
+      "generated": "2026-12-20",
       "grade": "A",
       "checks": [
         "length",
@@ -1298,7 +1327,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.11
+        "expansion": 0.06
       }
     }
   },
