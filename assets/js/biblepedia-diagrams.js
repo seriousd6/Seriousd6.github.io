@@ -8,7 +8,10 @@
    show it folded with themselves marked ("members"). Everything is static SVG drawn here, so it
    works offline and on the box with no outside service. Every person, place and object links to
    its own article; every date or fact carries its Bible reference.
-   VERIFY: ?a=abraham shows the family tree open; ?a=ahab shows the kings chart folded with Ahab
+   Also: the Herods with a table of who ruled which land, the genealogy of Jesus in Matthew and
+   Luke side by side (kind 'parallel'), and Passion week as a four-Gospel harmony by day ('days').
+   VERIFY: ?a=abraham shows the family tree open; ?a=genealogy-of-jesus-christ shows the two lists
+   meeting at Shealtiel and Joseph; ?a=passion lists the days with a column per Gospel; ?a=ahab shows the kings chart folded with Ahab
    marked; ?a=tabernacle shows the plan, and choosing the ark fills the panel under it. */
 'use strict';
 
@@ -95,10 +98,15 @@ function _treeSvg(d, slug) {
 
   d.nodes.forEach(function (n) {
     var x = L(n), y = T(n), cur = n.a && n.a === slug;
+    // sub: one line under the name, or several (a list), the box sized by d.box to hold them
+    var subs = !n.sub ? [] : Array.isArray(n.sub) ? n.sub : [n.sub];
+    var top = y + (bh - (17 + subs.length * 14)) / 2 + 13;
     var inner = '<rect x="' + x + '" y="' + y + '" width="' + bw + '" height="' + bh + '" rx="6"/>' +
-      '<text class="bp-dg-label" x="' + (x + bw / 2) + '" y="' + (y + (n.sub ? 18 : 27)) + '">' + _e(n.label) + '</text>' +
-      (n.sub ? '<text class="bp-dg-sub" x="' + (x + bw / 2) + '" y="' + (y + 35) + '">' + _e(n.sub) + '</text>' : '');
-    var title = n.label + (n.sub ? ' (' + n.sub + ')' : '') + ' — ' + n.ref;
+      '<text class="bp-dg-label" x="' + (x + bw / 2) + '" y="' + top + '">' + _e(n.label) + '</text>' +
+      subs.map(function (s, i) {
+        return '<text class="bp-dg-sub" x="' + (x + bw / 2) + '" y="' + (top + 16 + i * 14) + '">' + _e(s) + '</text>';
+      }).join('');
+    var title = n.label + (subs.length ? ' (' + subs.join(' ') + ')' : '') + ' — ' + n.ref;
     out.push(_link(n.a, inner, title, 'bp-dg-node' + (cur ? ' is-current' : '') + (n.a ? '' : ' is-plain')));
   });
   return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--tree" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
@@ -341,20 +349,199 @@ function _wirePlan(fig, d) {
   if (cur) pick(cur.getAttribute('data-k'));
 }
 
+// ── Table (under a tree) ────────────────────────────────────────────────────────────────────
+// d.table {caption, head[2], rows[{land, a, steps[{label, a, years, ref}]}]}: who held each land in turn.
+function _tableHtml(t, slug) {
+  if (!t) return '';
+  var link = function (a, text) {
+    return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(text) + '</a>' : _e(text);
+  };
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table"><caption>' + _e(t.caption) + '</caption>' +
+    '<thead><tr><th scope="col">' + _e(t.head[0]) + '</th><th scope="col">' + _e(t.head[1]) + '</th></tr></thead><tbody>' +
+    t.rows.map(function (r) {
+      return '<tr><th scope="row">' + link(r.a, r.land) + '</th><td><ol class="bp-diagram__steps">' + r.steps.map(function (s) {
+        return '<li>' + link(s.a, s.label) + ' <span class="bp-diagram__years">' + _e(s.years) + '</span>' +
+          (s.ref ? ' ' + _refSpan(s.ref) : '') + '</li>';
+      }).join('') + '</ol></td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
+// ── Parallel (two lists side by side) ───────────────────────────────────────────────────────
+// d.top: names before the two lists begin, set in a block; d.segments in time order, each either
+// shared (one name spanning both columns, with an alternative spelling in alt) or split (left and
+// right lists, the shorter spread over the rows of the longer). left may hold {gap} notes for names
+// a list leaves out. fourteen / fourteen_start / fourteen_end draw Matthew's three sets of fourteen.
+function _parallelSvg(d, slug) {
+  // BRK: room at the left for the brackets of fourteen and for notes beside Matthew's names;
+  // NOTE: room at the right for notes beside shared names.
+  var RH = 24, BRK = 212, CW = 190, GAPC = 26, BW = 172, SW = 250, NOTE = 150;
+  var xL = BRK + CW / 2, xR = BRK + CW + GAPC + CW / 2, xM = (xL + xR) / 2;
+  var W = BRK + CW * 2 + GAPC + NOTE, out = [], y = 34;
+  var box = function (g, cx, w, cy, cls, noteLeft) {
+    var cur = g.a && g.a === slug;
+    var label = g.n + (g.alt ? ' · ' + g.alt : '');
+    var inner = '<rect x="' + (cx - w / 2) + '" y="' + (cy - 9.5) + '" width="' + w + '" height="19" rx="9.5"/>' +
+      '<text class="bp-dg-pname" x="' + cx + '" y="' + (cy + 4.5) + '">' + _e(label) + '</text>';
+    var title = g.n + (g.note ? ', ' + g.note : '') + (g.alt ? ' (' + g.alt + ')' : '') + ' — ' + g.ref;
+    var note = !g.note ? '' : '<text class="bp-dg-pnote" x="' + (noteLeft ? cx - w / 2 - 6 : cx + w / 2 + 6) + '" y="' + (cy + 4) + '"' +
+      (noteLeft ? ' text-anchor="end"' : '') + '>' + _e(g.note) + '</text>';
+    return _link(g.a, inner, title, 'bp-dg-pnode ' + (cls || '') + (cur ? ' is-current' : '') + (g.a ? '' : ' is-plain')) + note;
+  };
+  // column heads
+  d.cols.forEach(function (c, i) {
+    var cx = i ? xR : xL;
+    out.push('<text class="bp-dg-head" x="' + cx + '" y="14">' + _e(c.label) + '</text>');
+    out.push('<text class="bp-dg-sub bp-dg-csub" x="' + cx + '" y="28">' + _e(c.sub) + '</text>');
+  });
+  y += 10;
+  // before the lists: a block of names, four to a row, in the Luke column's colour
+  if (d.top) {
+    var per = 4, cw2 = (CW * 2 + GAPC) / per, rows = Math.ceil(d.top.names.length / per);
+    out.push('<text class="bp-dg-plabel" x="' + (BRK + CW + GAPC / 2) + '" y="' + (y + 4) + '">' + _e(d.top.label) + '</text>');
+    y += 22;
+    var y0 = y - 14;
+    out.push('<rect class="bp-dg-pblock" x="' + BRK + '" y="' + y0 + '" width="' + (CW * 2 + GAPC) + '" height="' + (rows * RH + 6) + '" rx="8"/>');
+    d.top.names.forEach(function (g, i) {
+      var r = Math.floor(i / per), c = i % per;
+      out.push(box(g, BRK + cw2 * c + cw2 / 2, cw2 - 12, y + r * RH, 'is-luke'));
+    });
+    y += rows * RH + 4;
+    out.push('<path class="bp-dg-line" d="M' + xM + ' ' + (y0 + rows * RH + 6) + 'V' + (y + 4) + '"/>');
+    y += 14;
+  }
+  var brackets = [], open = null;
+  var startBracket = function (label, yy) { open = { label: label, y1: yy }; };
+  var endBracket = function (yy) { if (open) { open.y2 = yy; brackets.push(open); open = null; } };
+  var prev = null;                                 // where the line(s) from the last segment end: {split, y}
+  d.segments.forEach(function (s) {
+    if (s.shared) {
+      if (prev && prev.split) {                   // the two lines join
+        out.push('<path class="bp-dg-line" d="M' + xL + ' ' + prev.y + 'V' + (y - 16) + 'H' + xR + 'V' + prev.y + 'M' + xM + ' ' + (y - 16) + 'V' + (y - 9.5) + '"/>');
+      } else if (prev) {
+        out.push('<path class="bp-dg-line" d="M' + xM + ' ' + prev.y + 'V' + (y - 9.5) + '"/>');
+      }
+      if (s.fourteen_start) startBracket(s.fourteen_start, y - 10);
+      if (s.fourteen) startBracket(s.fourteen, y - 10);
+      s.shared.forEach(function (g, i) {
+        if (i) out.push('<path class="bp-dg-line" d="M' + xM + ' ' + (y - RH + 9.5) + 'V' + (y - 9.5) + '"/>');
+        out.push(box(g, xM, SW, y, 'is-shared'));
+        y += RH;
+      });
+      if (s.fourteen) endBracket(y - RH + 10);
+      if (s.fourteen_end) endBracket(y - RH + 10);
+      prev = { split: false, y: y - RH + 9.5 };
+      y += 12;
+    } else {
+      var L = s.left, R = s.right, n = Math.max(L.length, R.length);
+      var top = y;
+      if (prev) {                                 // the line forks
+        out.push('<path class="bp-dg-line" d="M' + xM + ' ' + prev.y + 'V' + (y - 18) + 'M' + xL + ' ' + (y - 9.5) + 'V' + (y - 18) + 'H' + xR + 'V' + (y - 9.5) + '"/>');
+      }
+      if (s.fourteen) startBracket(s.fourteen, y - 10);
+      [[L, xL, 'is-matthew'], [R, xR, 'is-luke']].forEach(function (side) {
+        var list = side[0], step = (n - 1) / Math.max(list.length - 1, 1), lastY = null;
+        list.forEach(function (g, i) {
+          var cy = top + Math.round(i * step * 10) / 10 * RH;
+          if (lastY !== null) out.push('<path class="bp-dg-line" d="M' + side[1] + ' ' + (lastY + 9.5) + 'V' + (cy - 9.5) + '"/>');
+          if (g.gap) {
+            var gl = _wrap(g.gap.replace(/ \(.*\)$/, ''), 24);
+            gl.forEach(function (t, j) {
+              out.push('<text class="bp-dg-pgap" x="' + side[1] + '" y="' + (cy + 4 + (j - (gl.length - 1) / 2) * 13) + '"><title>' + _e(g.gap) + '</title>' + _e(t) + '</text>');
+            });
+            lastY = cy - 2;
+          } else {
+            out.push(box(g, side[1], BW, cy, side[2], side[1] === xL));
+            lastY = cy;
+          }
+        });
+      });
+      y = top + (n - 1) * RH;
+      if (s.fourteen) endBracket(y + 10);
+      prev = { split: true, y: y + 9.5 };
+      y += RH + 14;
+    }
+  });
+  // Matthew's sets of fourteen, as brackets at the left
+  brackets.forEach(function (b) {
+    var x = 112;
+    out.push('<path class="bp-dg-bracket" d="M' + (x + 6) + ' ' + b.y1 + 'H' + x + 'V' + b.y2 + 'H' + (x + 6) + '"/>');
+    _wrap(b.label, 15).forEach(function (line, i, all) {
+      out.push('<text class="bp-dg-bracket-text" x="' + (x - 6) + '" y="' + ((b.y1 + b.y2) / 2 - (all.length - 1) * 7 + i * 14 + 4) + '">' + _e(line) + '</text>');
+    });
+  });
+  var H = Math.ceil(y);
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--parallel" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+
+// A plain list of both genealogies for screen readers and for copying.
+function _parallelList(d) {
+  var names = function (list) { return list.filter(function (g) { return g.n; }).map(function (g) { return g.n; }); };
+  var mt = [], lk = names(d.top ? d.top.names : []);
+  d.segments.forEach(function (s) {
+    if (s.shared) { mt = mt.concat(names(s.shared)); lk = lk.concat(names(s.shared)); }
+    else { mt = mt.concat(names(s.left)); lk = lk.concat(names(s.right)); }
+  });
+  return '<details class="bp-diagram__list"><summary>Both lists as text</summary>' +
+    '<p><strong>' + _e(d.cols[0].label) + ':</strong> ' + _e(mt.join(', ')) + '.</p>' +
+    '<p><strong>' + _e(d.cols[1].label) + ', in time order:</strong> ' + _e(lk.join(', ')) + '.</p></details>';
+}
+
+// ── Days (a harmony, day by day) ────────────────────────────────────────────────────────────
+// d.days [{day, name, events[{t, refs[4], a, where, note, time}]}]; one column per Gospel shows
+// whether that Gospel tells the event, and links its passage.
+function _daysHtml(d, slug) {
+  var G = d.gospels;
+  var head = '<div class="bp-days__head" aria-hidden="true"><span></span>' + G.map(function (g) {
+    return '<span class="bp-days__g">' + _e(g) + '</span>';
+  }).join('') + '</div>';
+  return '<div class="bp-days" role="list">' + head + d.days.map(function (day, di) {
+    return '<section class="bp-days__day" role="listitem" aria-label="' + _e(day.day + ': ' + day.name) + '">' +
+      '<h4 class="bp-days__name"><span class="bp-days__dow">' + _e(day.day) + '</span> ' + _e(day.name) + '</h4>' +
+      '<ul class="bp-days__events">' + day.events.map(function (e) {
+        var cur = e.a && e.a === slug;
+        var title = e.a ? '<a class="wiki-link" href="' + _e(_href(e.a)) + '">' + _e(e.t) + '</a>' : _e(e.t);
+        var meta = [e.time, e.where].filter(Boolean).map(_e).join(' · ');
+        var cells = e.refs.map(function (r, i) {
+          return r ? '<span class="bp-days__cell is-on" data-g="' + _e(G[i]) + '">' + _refSpan(r) + '</span>'
+                   : '<span class="bp-days__cell" data-g="' + _e(G[i]) + '"><span class="bp-sr">Not in ' + _e(G[i]) + '</span></span>';
+        }).join('');
+        return '<li class="bp-days__ev' + (cur ? ' is-current' : '') + '"><div class="bp-days__what">' + title +
+          (meta ? '<span class="bp-days__meta">' + meta + '</span>' : '') +
+          (e.note ? '<span class="bp-days__note">' + _e(e.note) + '</span>' : '') + '</div>' +
+          '<div class="bp-days__refs">' + cells + '</div></li>';
+      }).join('') + '</ul></section>';
+  }).join('') + '</div>';
+}
+
+// Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
+function _viewsHtml(views) {
+  if (!views || !views.length) return '';
+  return '<div class="bp-diagram__views">' + views.map(function (v) {
+    return '<div class="bp-diagram__view"><h4>' + _e(v.title) + '</h4><p>' + _e(v.text) + '</p></div>';
+  }).join('') + '</div>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
-  var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug) : '';
-  if (!svg) return '';
+  var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
+          : d.kind === 'parallel' ? _parallelSvg(d, slug) : '';
+  var body = d.kind === 'days' ? _daysHtml(d, slug) : svg ? '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' : '';
+  if (!body) return '';
   var refs = (d.refs || []).map(_refSpan).join('; ');
   var links = (d.links || []).map(function (l) {
     return '<a href="' + _e(SITE + l.href) + '">' + _e(l.label) + '</a>';
   }).join(' · ');
   return '<details class="bp-diagram bp-diagram--' + _e(d.kind) + '" id="diagram-' + _e(d.id) + '"' + (open ? ' open' : '') + '>' +
     '<summary><span class="bp-diagram__kicker">Diagram</span> ' + _e(d.title) + '</summary>' +
-    '<div class="bp-diagram__scroll" tabindex="0">' + svg + '</div>' +
+    (d.kind === 'days' ? '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>' : '') +
+    body +
+    (d.kind === 'parallel' ? _parallelList(d) : '') +
+    _tableHtml(d.table, slug) +
+    _viewsHtml(d.views) +
     (d.kind === 'lanes' ? _lanesLegend(d) : '') +
     (d.kind === 'plan' ? _planKey(d) + '<div class="bp-diagram__panel" aria-live="polite">' + _planPanel(null) + '</div>' : '') +
-    '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>' +
+    (d.kind === 'days' ? '' : '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>') +
     (refs || links ? '<p class="bp-diagram__foot">' + (refs ? 'Read: ' + refs : '') + (refs && links ? ' · ' : '') + links + '</p>' : '') +
     '</details>';
 }

@@ -2000,6 +2000,90 @@ a.bp-dg-king:hover .bp-dg-bar-label, a.bp-dg-king:focus .bp-dg-bar-label { text-
 .bp-diagram__panel-foot { font-size: .85rem; color: var(--color-text-muted, var(--color-muted, #666)); }
 .bp-diagram__hint { color: var(--color-text-muted, var(--color-muted, #666)); font-style: italic; margin: 0; }
 
+/* parallel lists (the genealogy of Jesus) */
+.bp-dg-pnode rect { fill: var(--dg-node); stroke: var(--color-text-muted, #666); stroke-width: 1.2; }
+.bp-dg-pnode.is-matthew rect { stroke: var(--dg-right); stroke-width: 1.8; }
+.bp-dg-pnode.is-luke rect { stroke: var(--dg-prophet); stroke-width: 1.8; }
+.bp-dg-pnode.is-plain rect { stroke-dasharray: 3 2; }
+.bp-dg-pname { text-anchor: middle; font-size: 13px; }
+.bp-dg-pnode.is-shared .bp-dg-pname { font-weight: 700; }
+a.bp-dg-pnode:hover rect, a.bp-dg-pnode:focus rect { stroke: var(--dg-cur); stroke-width: 2.5; }
+.bp-dg-pnode.is-current rect { fill: var(--dg-cur); stroke: var(--dg-cur); }
+.bp-dg-pnode.is-current text { fill: var(--color-on-primary, #fff); font-weight: 700; }
+.bp-dg-pnote { font-size: 12px; font-style: italic; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-pgap { text-anchor: middle; font-size: 12px; font-style: italic; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-pblock { fill: var(--color-surface-subtle, #f7f5f0); stroke: var(--dg-prophet); stroke-dasharray: 4 3; }
+.bp-dg-plabel { text-anchor: middle; font-size: 12px; font-style: italic; }
+.bp-dg-csub { text-anchor: middle; }
+.bp-dg-bracket { fill: none; stroke: var(--dg-right); stroke-width: 1.5; }
+.bp-dg-bracket-text { text-anchor: end; font-size: 12px; fill: var(--dg-right) !important; font-weight: 600; }
+.bp-dg-pnote, .bp-dg-pgap, .bp-dg-bracket-text, .bp-dg-plabel {
+  paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round;
+}
+.bp-diagram__list { margin: .3rem 1rem .6rem; font-size: .85rem; }
+.bp-diagram__list summary { cursor: pointer; color: var(--color-primary, #7a4b1e); }
+.bp-diagram__list p { margin: .35rem 0; line-height: 1.5; }
+
+/* explanations under a diagram */
+.bp-diagram__views { display: grid; gap: .6rem; margin: .4rem 1rem .6rem; }
+.bp-diagram__view {
+  padding: .55rem .8rem; border-left: 3px solid var(--dg-cur);
+  background: var(--color-surface-subtle, #f7f5f0); font-size: .92rem; line-height: 1.55;
+}
+.bp-diagram__view h4 { margin: 0 0 .25rem; font-size: .98rem; }
+.bp-diagram__view p { margin: 0; }
+
+/* a table under a tree (the Herods) */
+.bp-diagram__table-wrap { overflow-x: auto; margin: .4rem 1rem .6rem; }
+.bp-diagram__table { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.45; }
+.bp-diagram__table caption { text-align: left; font-weight: 700; padding: 0 0 .35rem; }
+.bp-diagram__table th, .bp-diagram__table td {
+  border-top: 1px solid var(--color-border, #ddd); padding: .45rem .5rem; vertical-align: top; text-align: left;
+}
+.bp-diagram__table thead th { border-top: 0; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-diagram__table tbody th { width: 28%; font-weight: 600; }
+.bp-diagram__steps { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .2rem 0; }
+.bp-diagram__steps li:not(:last-child)::after { content: '→'; margin: 0 .45rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-diagram__years { color: var(--color-text-muted, var(--color-muted, #666)); white-space: nowrap; }
+.bp-diagram__table a.is-current { font-weight: 700; }
+
+/* days: a harmony of the Gospels (Passion week) */
+.bp-days { margin: .2rem 1rem .6rem; --days-cols: minmax(0, 1fr) repeat(4, 7.4rem); }
+.bp-days__head, .bp-days__ev { display: grid; grid-template-columns: var(--days-cols); gap: .25rem; align-items: start; }
+.bp-days__head { position: sticky; top: 0; z-index: 1; background: var(--color-surface, #fff); padding: .3rem 0;
+  border-bottom: 1px solid var(--color-border, #ddd); }
+.bp-days__g { font-size: .8rem; font-weight: 700; text-align: center; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-days__day { padding: .4rem 0 .2rem; border-bottom: 1px solid var(--color-border, #ddd); }
+.bp-days__name { margin: .2rem 0 .3rem; font-size: 1rem; }
+.bp-days__dow {
+  display: inline-block; min-width: 5.6rem; padding: .05rem .45rem; margin-right: .3rem; border-radius: 4px;
+  background: var(--dg-cur); color: var(--color-on-primary, #fff); font-size: .8rem; text-transform: uppercase; letter-spacing: .05em;
+}
+.bp-days__events { list-style: none; margin: 0; padding: 0; }
+.bp-days__ev { padding: .28rem 0; border-top: 1px dashed var(--color-border, #e3e0da); }
+.bp-days__ev:first-child { border-top: 0; }
+.bp-days__ev.is-current .bp-days__what { font-weight: 700; }
+.bp-days__ev.is-current { background: var(--color-surface-subtle, #f7f5f0); }
+.bp-days__what { font-size: .93rem; line-height: 1.4; }
+.bp-days__meta, .bp-days__note { display: block; font-size: .8rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-days__note { font-style: italic; }
+.bp-days__refs { display: contents; }
+.bp-days__cell {
+  min-height: 1.5rem; border-radius: 4px; border: 1px dashed var(--color-border, #d8d4cc);
+  font-size: .78rem; display: flex; align-items: center; justify-content: center; text-align: center; padding: .1rem .2rem;
+}
+.bp-days__cell.is-on { border: 1px solid var(--dg-prophet); background: var(--color-surface-subtle, #f3f1ec); }
+.bp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 640px) {   /* phones: only the Gospels that tell the event, as wrapping references */
+  .bp-days { margin-left: .6rem; margin-right: .6rem; }
+  .bp-days__head { display: none; }
+  .bp-days__ev { display: block; }
+  .bp-days__refs { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .25rem; }
+  .bp-days__cell { display: none; }
+  .bp-days__cell.is-on { display: inline-flex; padding: .1rem .45rem; }
+}
+
 /* ── Long browse lists: count and letter bar ─────────────────────────────── */
 .bp-browse-count {
   margin: .25rem 0 .4rem;

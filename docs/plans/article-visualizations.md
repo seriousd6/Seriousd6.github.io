@@ -50,12 +50,12 @@ Impact: how much the diagram changes understanding (5 = transforms it). Effort: 
 
 | # | Diagram | Articles | Kind | Impact | Effort | Where Christians differ, shown honestly |
 |---|---|---|---|:-:|:-:|---|
-| 1 | Kings of Israel and Judah with the prophets, in lanes | kings-of-israel, kings-of-judah, judah-kingdom-of, prophets | lanes | 5 | L | One chronology, named (Thiele), with "about" and range bars for co-regencies |
-| 2 | Passion week, day by day | passion, crucifixion, trial-of-jesus | lanes | 5 | M | Friday crucifixion as the historic view; Wednesday and Thursday noted |
-| 3 | Patriarchs: Terah to the twelve sons | abraham, isaac, jacob, twelve-tribes-of-israel | tree | 5 | M | Little disputed |
-| 4 | Genealogy of Jesus, Matthew and Luke side by side | genealogy-of-jesus-christ | tree | 5 | M | The classic explanations of why the lists differ (Joseph's line and Mary's line, legal and natural descent) |
-| 5 | Tabernacle plan, with each piece of furniture clickable | tabernacle, its furnishings | plan | 5 | M | Plan view only; a note on the cubit |
-| 6 | The Herods, with who ruled which territory | herod, herodian-dynasty | tree | 4 | M | Little disputed |
+| 1 | Kings of Israel and Judah with the prophets, in lanes (built, b05c436cc) | kings-of-israel, kings-of-judah, judah-kingdom-of, prophets | lanes | 5 | L | One chronology, named (Thiele), with "about" and range bars for co-regencies |
+| 2 | Passion week, day by day (built, 2026-12-21) | passion, crucifixion, trial-of-jesus | lanes | 5 | M | Friday crucifixion as the historic view; Wednesday and Thursday noted |
+| 3 | Patriarchs: Terah to the twelve sons (built, b05c436cc) | abraham, isaac, jacob, twelve-tribes-of-israel | tree | 5 | M | Little disputed |
+| 4 | Genealogy of Jesus, Matthew and Luke side by side (built, 2026-12-21) | genealogy-of-jesus-christ | tree | 5 | M | The classic explanations of why the lists differ (Joseph's line and Mary's line, legal and natural descent) |
+| 5 | Tabernacle plan, with each piece of furniture clickable (built, b05c436cc) | tabernacle, its furnishings | plan | 5 | M | Plan view only; a note on the cubit |
+| 6 | The Herods, with who ruled which territory (built, 2026-12-21) | herod, herodian-dynasty | tree | 4 | M | Little disputed |
 | 7 | Covenants as a chain, each with its sign | covenant and the covenant articles | concept | 4 | S | Covenant and dispensational framings in labelled columns |
 | 8 | Feasts and months on a year wheel | feast, calendar | wheel | 4 | M | Typology of the autumn feasts marked as interpretation |
 | 9 | Seventy weeks of Daniel 9, one bar per view | seventy-weeks | lanes | 4 | S | Each historic view as its own labelled bar |

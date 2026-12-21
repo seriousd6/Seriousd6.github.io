@@ -1,4 +1,5 @@
-"""Write data/biblepedia/diagrams/*.json (patriarchs tree, kings and prophets lanes, tabernacle plan) and index.json."""
+"""Write data/biblepedia/diagrams/*.json (patriarchs and Herods trees, kings and prophets lanes, tabernacle plan,
+the genealogy of Jesus in Matthew and Luke, Passion week day by day) and index.json."""
 import json, os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data", "biblepedia", "diagrams")
@@ -223,20 +224,294 @@ tabernacle = {
                  "veil", "holy-place", "holy-of-holies", "cherubim"],
 }
 
+# ── 4. The Herods ───────────────────────────────────────────────────────────────────────────
+# Family from Josephus (Antiquities 14-20; War 1-2); New Testament references where each appears.
+N = []
+n("antipater", "Antipater", 3.6, 0, "Josephus, Antiquities 14.1.3; 14.7.3", a="", sub=["the Idumaean", "Herod's father"])
+n("doris", "Doris", 0, 1.45, "Josephus, Antiquities 14.12.1", a="", sub=["first wife"])
+n("mariamne-1", "Mariamne", 1.5, 2, "Josephus, Antiquities 15.7.4-6", a="", sub=["a Hasmonean,", "executed 29 BC"])
+n("herod-the-great", "Herod the Great", 3.6, 1, "Matthew 2:1-22; Luke 1:5", sub=["king of Judea,", "37–4 BC"])
+n("mariamne-2", "Mariamne", 3.5, 2, "Josephus, Antiquities 15.9.3", a="", sub=["a high priest's", "daughter"])
+n("malthace", "Malthace", 5.4, 2, "Josephus, Antiquities 17.1.3", a="", sub=["a Samaritan"])
+n("cleopatra", "Cleopatra", 7.4, 2, "Josephus, Antiquities 17.1.3", a="", sub=["of Jerusalem"])
+n("antipater-2", "Antipater", 0, 3, "Josephus, Antiquities 17.7.1", a="", sub=["executed 4 BC"])
+n("alexander", "Alexander", 1.0, 3, "Josephus, Antiquities 16.11.7", a="", sub=["executed 7 BC"])
+n("aristobulus", "Aristobulus", 2.05, 3, "Josephus, Antiquities 16.11.7", a="", sub=["executed 7 BC"])
+n("philip-1", "Herod Philip", 3.5, 3, "Mark 6:17; Matthew 14:3", a="herod-philip-i", sub=["Herodias's first", "husband"])
+n("archelaus", "Archelaus", 4.8, 3, "Matthew 2:22", sub=["ethnarch of Judea,", "4 BC–AD 6"])
+n("antipas", "Herod Antipas", 6.0, 3, "Luke 3:1; 13:31-32; 23:7-12", a="herod-antipas", sub=["Galilee, Perea,", "4 BC–AD 39"])
+n("philip-2", "Philip", 7.4, 3, "Luke 3:1", a="herod-philip-ii", sub=["tetrarch, north-east,", "4 BC–AD 34"])
+n("agrippa-1", "Agrippa I", 1.4, 4, "Acts 12:1-23", a="agrippa-i", sub=["King Herod of Acts 12,", "AD 37–44"])
+n("herodias", "Herodias", 2.8, 4, "Mark 6:17-28", sub=["married Philip,", "then Antipas"])
+n("agrippa-2", "Agrippa II", 0.3, 5, "Acts 25:13-26:32", a="agrippa-ii", sub=["King Agrippa,", "AD 50–about 92"])
+n("bernice", "Bernice", 1.4, 5, "Acts 25:13, 23; 26:30", sub=["with Agrippa,", "Acts 25:13"])
+n("drusilla", "Drusilla", 2.5, 5, "Acts 24:24", sub=["wife of Felix,", "Acts 24:24"])
+n("salome", "Salome", 3.8, 5, "Mark 6:22; Josephus, Antiquities 18.5.4", a="", sub=["the daughter who", "danced, Mark 6:22"])
+herods = {
+    "id": "herods", "kind": "tree",
+    "title": "The Herods, and who ruled which land",
+    "caption": "Herod the Great and those of his family who appear in the New Testament, from the histories of Josephus (Antiquities, books 14 to 20). "
+               "Herod had ten wives; only the five whose children matter here are shown. Coloured lines join husband and wife. "
+               "The New Testament calls three of these men \"Herod\": the king of Matthew 2, Antipas (\"Herod the tetrarch\", Matthew 14:1), "
+               "and Agrippa I (\"King Herod\", Acts 12:1). Josephus gives the name of Herodias's daughter, Salome. Dates are about.",
+    "unit": [128, 84], "box": [120, 58],
+    "nodes": N,
+    "families": [
+        {"from": "antipater", "to": ["herod-the-great"]},
+        {"from": "doris", "to": ["antipater-2"]}, {"from": "mariamne-1", "to": ["alexander", "aristobulus"]},
+        {"from": "mariamne-2", "to": ["philip-1"]}, {"from": "malthace", "to": ["archelaus", "antipas"]},
+        {"from": "cleopatra", "to": ["philip-2"]}, {"from": "aristobulus", "to": ["agrippa-1", "herodias"]},
+        {"from": "agrippa-1", "to": ["agrippa-2", "bernice", "drusilla"]}, {"from": "herodias", "to": ["salome"]}],
+    "marriages": [["herod-the-great", "doris"], ["herod-the-great", "mariamne-1"], ["herod-the-great", "mariamne-2"],
+                  ["herod-the-great", "malthace"], ["herod-the-great", "cleopatra"], ["herodias", "philip-1"], ["herodias", "antipas"]],
+    "table": {
+        "caption": "Who ruled which land, from Herod's death in 4 BC",
+        "head": ["Land", "Rulers in turn"],
+        "rows": [
+            {"land": "Judea, Samaria and Idumea", "a": "judea", "steps": [
+                {"label": "Herod the Great", "a": "herod-the-great", "years": "37–4 BC", "ref": "Matthew 2:1"},
+                {"label": "Archelaus, ethnarch", "a": "archelaus", "years": "4 BC–AD 6", "ref": "Matthew 2:22"},
+                {"label": "Roman governors, among them Pontius Pilate", "a": "pontius-pilate", "years": "AD 6–41 (Pilate 26–36)", "ref": "Luke 3:1"},
+                {"label": "Agrippa I, king", "a": "agrippa-i", "years": "AD 41–44", "ref": "Acts 12:1-23"},
+                {"label": "Roman governors again, among them Felix and Festus", "a": "felix", "years": "from AD 44", "ref": "Acts 24:27"}]},
+            {"land": "Galilee and Perea", "a": "galilee", "steps": [
+                {"label": "Herod the Great", "a": "herod-the-great", "years": "37–4 BC"},
+                {"label": "Herod Antipas, tetrarch", "a": "herod-antipas", "years": "4 BC–AD 39", "ref": "Luke 3:1"},
+                {"label": "Agrippa I", "a": "agrippa-i", "years": "AD 39–44"},
+                {"label": "Roman governors; parts given to Agrippa II", "a": "agrippa-ii", "years": "from AD 44; AD 54"}]},
+            {"land": "Ituraea, Trachonitis and the lands east of the Sea of Galilee", "a": "trachonitis", "steps": [
+                {"label": "Herod the Great", "a": "herod-the-great", "years": "37–4 BC"},
+                {"label": "Philip, tetrarch, who built Caesarea Philippi", "a": "herod-philip-ii", "years": "4 BC–AD 34", "ref": "Luke 3:1"},
+                {"label": "Agrippa I", "a": "agrippa-i", "years": "AD 37–44"},
+                {"label": "Agrippa II", "a": "agrippa-ii", "years": "AD 53–about 92", "ref": "Acts 25:13"}]},
+            {"land": "Abilene", "a": "abilene", "steps": [
+                {"label": "Lysanias, tetrarch", "years": "in AD 28", "ref": "Luke 3:1"},
+                {"label": "Agrippa I", "a": "agrippa-i", "years": "AD 37–44"},
+                {"label": "Agrippa II", "a": "agrippa-ii", "years": "AD 53–about 92"}]},
+        ]},
+    "refs": ["Matthew 2:1-22", "Mark 6:14-29", "Luke 3:1", "Luke 23:6-12", "Acts 12:1-23", "Acts 25:13-26:32"],
+    "links": [{"label": "The land in Jesus' time on the map", "href": "maps/"}],
+    "articles": ["herod", "herodian-dynasty", "herod-the-great", "herodians"],
+}
+for row in herods["table"]["rows"]:
+    row["a"] = row["a"] if has(row["a"]) else None
+    for s in row["steps"]:
+        if s.get("a") and not has(s["a"]): s["a"] = None
+
+# ── 5. The genealogy of Jesus in Matthew and Luke ───────────────────────────────────────────
+# Names exactly as the BSB spells them, top to bottom in time. Links only where the article is that man.
+GA = {"Adam": "adam", "Seth": "seth", "Cainan": "cainan", "Mahalalel": "mahalaleel", "Jared": "jared", "Enoch": "enoch",
+      "Methuselah": "methuselah", "Lamech": "lamech", "Noah": "noah", "Shem": "shem", "Arphaxad": "arphaxad", "Eber": "eber",
+      "Peleg": "peleg", "Serug": "serug", "Nahor": "nahor", "Terah": "terah", "Abraham": "abraham", "Isaac": "isaac", "Jacob": "jacob",
+      "Judah": "judah", "Perez": "perez", "Hezron": "hezron", "Ram": "ram", "Amminadab": "amminadab", "Nahshon": "nahshon",
+      "Salmon": "salmon", "Boaz": "boaz", "Obed": "obed", "Jesse": "jesse", "David": "david", "Solomon": "solomon",
+      "Rehoboam": "rehoboam", "Abijah": "abijah", "Asa": "asa", "Jehoshaphat": "jehoshaphat", "Joram": "joram", "Uzziah": "uzziah",
+      "Jotham": "jotham", "Ahaz": "ahaz", "Hezekiah": "hezekiah", "Manasseh": "manasseh", "Amon": "amon", "Josiah": "josiah",
+      "Jeconiah": "jehoiachin", "Shealtiel": "shealtiel", "Zerubbabel": "zerubbabel", "Rhesa": "rhesa", "Heli": "heli",
+      "Jesus": "jesus-christ"}
+def gn(name, ref, note=None, a=None, key=None):
+    a = a if a is not None else GA.get(name, "")
+    return {"n": name, "ref": ref, "a": a if has(a) else None, **({"note": note} if note else {})}
+def lk(names, verse_of):   # Luke's names in time order, each with its verse
+    return [gn(x, "Luke 3:" + str(verse_of[x] if isinstance(verse_of, dict) else verse_of)) for x in names]
+pre = ["Adam", "Seth", "Enosh", "Cainan", "Mahalalel", "Jared", "Enoch", "Methuselah", "Lamech", "Noah", "Shem", "Arphaxad",
+       "Cainan", "Shelah", "Eber", "Peleg", "Reu", "Serug", "Nahor", "Terah"]
+pre_v = [38, 38, 38, 37, 37, 37, 37, 37, 36, 36, 36, 36, 36, 35, 35, 35, 35, 35, 34, 34]
+shared1 = [("Abraham", "Matthew 1:2", "Luke 3:34", None), ("Isaac", "Matthew 1:2", "Luke 3:34", None), ("Jacob", "Matthew 1:2", "Luke 3:34", None),
+           ("Judah", "Matthew 1:2", "Luke 3:33", None), ("Perez", "Matthew 1:3", "Luke 3:33", "by Tamar"), ("Hezron", "Matthew 1:3", "Luke 3:33", None),
+           ("Ram", "Matthew 1:3", "Luke 3:33", None, "Luke: Arni, Admin"), ("Amminadab", "Matthew 1:4", "Luke 3:33", None),
+           ("Nahshon", "Matthew 1:4", "Luke 3:32", None), ("Salmon", "Matthew 1:4", "Luke 3:32", None, "Luke: Sala"),
+           ("Boaz", "Matthew 1:5", "Luke 3:32", "by Rahab"), ("Obed", "Matthew 1:5", "Luke 3:32", "by Ruth"), ("Jesse", "Matthew 1:5", "Luke 3:32", None),
+           ("David", "Matthew 1:6", "Luke 3:31", None)]
+mt_kings = [("Solomon", "1:6", "by Uriah's wife"), ("Rehoboam", "1:7"), ("Abijah", "1:7"), ("Asa", "1:7"), ("Jehoshaphat", "1:8"),
+            ("Joram", "1:8"), ("gap", "Ahaziah, Joash and Amaziah left out (2 Kings 8:25-14:22)"), ("Uzziah", "1:8"), ("Jotham", "1:9"),
+            ("Ahaz", "1:9"), ("Hezekiah", "1:9"), ("Manasseh", "1:10"), ("Amon", "1:10"), ("Josiah", "1:10"),
+            ("gap", "Jehoiakim left out (2 Kings 23:34)"), ("Jeconiah", "1:11", "at the exile")]
+def mrow(t):
+    if t[0] == "gap": return {"gap": t[1]}
+    return gn(t[0], "Matthew " + t[1], t[2] if len(t) > 2 else None)
+lk_mid = ["Nathan", "Mattatha", "Menna", "Melea", "Eliakim", "Jonam", "Joseph", "Judah", "Simeon", "Levi", "Matthat", "Jorim",
+          "Eliezer", "Joshua", "Er", "Elmadam", "Cosam", "Addi", "Melchi", "Neri"]
+lk_mid_v = [31, 31, 31, 31, 30, 30, 30, 30, 30, 29, 29, 29, 29, 29, 28, 28, 28, 28, 28, 27]
+mt_late = [("Abiud", "1:13"), ("Eliakim", "1:13"), ("Azor", "1:13"), ("Zadok", "1:14"), ("Achim", "1:14"), ("Eliud", "1:14"),
+           ("Eleazar", "1:15"), ("Matthan", "1:15"), ("Jacob", "1:15")]
+lk_late = ["Rhesa", "Joanan", "Joda", "Josech", "Semein", "Mattathias", "Maath", "Naggai", "Esli", "Nahum", "Amos", "Mattathias",
+           "Joseph", "Jannai", "Melchi", "Levi", "Matthat", "Heli"]
+lk_late_v = [27, 27, 26, 26, 26, 26, 26, 25, 25, 25, 25, 25, 24, 24, 24, 24, 24, 23]
+def lkn(names, vs):
+    out = []
+    for x, v in zip(names, vs):
+        g = gn(x, "Luke 3:" + str(v))
+        if x not in ("Rhesa", "Heli", "Shealtiel", "Zerubbabel"): g["a"] = None   # same name, a different man
+        out.append(g)
+    return out
+def shared(t):
+    g = gn(t[0], t[1] + "; " + t[2], t[3])
+    if len(t) > 4: g["alt"] = t[4]
+    return g
+genealogy = {
+    "id": "genealogy-of-jesus", "kind": "parallel",
+    "title": "The genealogy of Jesus in Matthew and Luke",
+    "caption": "Both lists set out top to bottom in time. Matthew 1:1-17 runs from Abraham down; Luke 3:23-38 runs from Jesus up to Adam, and is turned "
+               "round here to read the same way. Where the two give the same man, he spans both columns. They part after David, Matthew "
+               "following Solomon and the kings, Luke following another son, Nathan; they meet at Shealtiel and Zerubbabel, part again, and meet "
+               "at Joseph. Matthew names four women besides Mary, shown beside their sons, and counts three sets of fourteen (Matthew 1:17), "
+               "leaving out some kings to do so. Names are spelled as in the Berean Standard Bible.",
+    "cols": [{"label": "Matthew 1", "sub": "Abraham down to Joseph"}, {"label": "Luke 3", "sub": "Adam to Joseph, turned round"}],
+    "top": {"label": "Luke alone: from Adam, \"the son of God\" (Luke 3:38), to Terah", "names": [gn(x, "Luke 3:" + str(v)) for x, v in zip(pre, pre_v)]},
+    "segments": [
+        {"shared": [shared(t) for t in shared1], "fourteen": "14 generations: Abraham to David"},
+        {"left": [mrow(t) for t in mt_kings], "right": lkn(lk_mid, lk_mid_v), "fourteen": "14: David to the exile"},
+        {"shared": [gn("Shealtiel", "Matthew 1:12; Luke 3:27"), gn("Zerubbabel", "Matthew 1:12; Luke 3:27")], "fourteen_start": "14: the exile to the Christ"},
+        {"left": [dict(gn(x, "Matthew " + v), a=None) for x, v in mt_late], "right": lkn(lk_late, lk_late_v)},
+        {"shared": [gn("Joseph", "Matthew 1:16; Luke 3:23", "the husband of Mary", a=""), gn("Jesus", "Matthew 1:16; Luke 3:23", "who is called Christ")], "fourteen_end": True},
+    ],
+    "views": [
+        {"title": "Matthew gives Joseph's line, Luke gives Mary's",
+         "text": "Luke tells the birth from Mary's side (Luke 1-2) and Matthew from Joseph's (Matthew 1-2). On this reading Heli was Mary's father, "
+                 "and Joseph is called his son as his son-in-law, since such lists were kept in men's names; Luke guards the point by writing that Jesus "
+                 "\"was regarded as the son of Joseph\" (Luke 3:23). Jesus is then David's son by blood through Nathan, and heir to David's throne in law "
+                 "through Joseph, without being born of the line of Jeconiah, of whom the LORD said, \"None of his descendants will prosper to sit on the "
+                 "throne of David\" (Jeremiah 22:30). Held by Luther, Bengel and many commentators since.",
+         "refs": ["Luke 3:23", "Jeremiah 22:30"]},
+        {"title": "Both lists are Joseph's: one by birth, one by law",
+         "text": "The oldest explanation, from Julius Africanus about AD 220, in a letter Eusebius keeps (Church History 1.7). Jacob and Heli were "
+                 "brothers by the same mother; Heli died without a son, and Jacob married his widow to raise up a son in his brother's name, as the law "
+                 "of the brother-in-law commanded (Deuteronomy 25:5-6). So Joseph was Jacob's son by birth and Heli's son by law. "
+                 "Many in the early church, and Augustine with them, took this view.",
+         "refs": ["Deuteronomy 25:5-6"]},
+        {"title": "What both lists teach",
+         "text": "Jesus is the promised son of Abraham and son of David (Matthew 1:1). Neither list says Joseph fathered Him: Matthew breaks his own "
+                 "pattern at the end, \"Joseph, the husband of Mary, of whom was born Jesus\" (Matthew 1:16), and Luke writes \"regarded as\". "
+                 "Luke carries the line back past Abraham to Adam, for Christ came for all mankind.",
+         "refs": ["Matthew 1:1", "Matthew 1:16"]},
+    ],
+    "refs": ["Matthew 1:1-17", "Luke 3:23-38", "Ruth 4:18-22", "1 Chronicles 3:1-19"],
+    "articles": ["genealogy-of-jesus-christ"],
+}
+
+# ── 6. Passion week, day by day ─────────────────────────────────────────────────────────────
+# A harmony of the four Gospels, Friday crucifixion. refs: [Matthew, Mark, Luke, John], "" when one does not tell it.
+def ev(t, refs, a=None, where=None, note=None, time=None):
+    return {"t": t, "refs": refs, "a": a if has(a) else None, **({"where": where} if where else {}),
+            **({"note": note} if note else {}), **({"time": time} if time else {})}
+DAYS = [
+    {"day": "Saturday", "name": "Six days before the Passover", "events": [
+        ev("Comes to Bethany, where Lazarus lives", ["", "", "", "John 12:1"], "bethany", "Bethany"),
+        ev("Mary anoints Him at supper", ["Matthew 26:6-13", "Mark 14:3-9", "", "John 12:2-8"], "anoint", "Bethany",
+           "John dates the supper; Matthew and Mark tell it later, beside Judas's bargain."),
+        ev("The chief priests plan to kill Lazarus too", ["", "", "", "John 12:9-11"], "lazarus")]},
+    {"day": "Sunday", "name": "The entry into Jerusalem", "events": [
+        ev("Rides into Jerusalem on a colt, hailed as the King", ["Matthew 21:1-11", "Mark 11:1-10", "Luke 19:28-40", "John 12:12-19"], None,
+           "Mount of Olives to Jerusalem", "Zechariah 9:9."),
+        ev("Weeps over the city", ["", "", "Luke 19:41-44", ""], "jerusalem"),
+        ev("Looks around the temple, and goes back to Bethany", ["", "Mark 11:11", "", ""], "temple", "Temple")]},
+    {"day": "Monday", "name": "The temple cleared", "events": [
+        ev("Curses the barren fig tree", ["Matthew 21:18-19", "Mark 11:12-14", "", ""], "fig-tree"),
+        ev("Drives the traders out of the temple", ["Matthew 21:12-17", "Mark 11:15-19", "Luke 19:45-48", ""], "temple", "Temple",
+           "Matthew tells it straight after the entry; Mark gives the day."),
+        ev("Greeks ask to see Him; the Father's voice from heaven", ["", "", "", "John 12:20-36"], None, None, "John gives no day; set here by many harmonies.")]},
+    {"day": "Tuesday", "name": "Questions in the temple; the Mount of Olives", "events": [
+        ev("The fig tree found withered", ["Matthew 21:20-22", "Mark 11:20-25", "", ""], "fig-tree"),
+        ev("His authority questioned", ["Matthew 21:23-27", "Mark 11:27-33", "Luke 20:1-8", ""], None, "Temple"),
+        ev("Parables of the two sons, the tenants and the wedding feast", ["Matthew 21:28-22:14", "Mark 12:1-12", "Luke 20:9-19", ""], "parable"),
+        ev("Taxes to Caesar; the resurrection; the greatest commandment; David's son", ["Matthew 22:15-46", "Mark 12:13-37", "Luke 20:20-44", ""]),
+        ev("Woe to the scribes and Pharisees", ["Matthew 23:1-39", "Mark 12:38-40", "Luke 20:45-47", ""], "pharisees"),
+        ev("The widow's two small coins", ["", "Mark 12:41-44", "Luke 21:1-4", ""], "mite"),
+        ev("Foretells the temple's fall and His coming", ["Matthew 24:1-25:46", "Mark 13:1-37", "Luke 21:5-36", ""], "olives-mount-of", "Mount of Olives")]},
+    {"day": "Wednesday", "name": "The plot", "events": [
+        ev("\"The Passover is two days away\": the council plots His death", ["Matthew 26:1-5", "Mark 14:1-2", "Luke 22:1-2", ""], "caiaphas", None,
+           "The day is counted from \"two days\"; the Gospels record nothing else of it."),
+        ev("Judas agrees to hand Him over", ["Matthew 26:14-16", "Mark 14:10-11", "Luke 22:3-6", ""], "judas")]},
+    {"day": "Thursday", "name": "The Last Supper and the arrest", "events": [
+        ev("Peter and John prepare the Passover", ["Matthew 26:17-19", "Mark 14:12-16", "Luke 22:7-13", ""], "passover"),
+        ev("Washes the disciples' feet", ["", "", "", "John 13:1-20"], None, "The upper room", None, "Evening"),
+        ev("Names His betrayer at the meal", ["Matthew 26:20-25", "Mark 14:17-21", "Luke 22:21-23", "John 13:21-30"], "judas", "The upper room"),
+        ev("Gives the bread and the cup", ["Matthew 26:26-29", "Mark 14:22-25", "Luke 22:14-20", ""], "lords-supper", "The upper room"),
+        ev("Foretells Peter's denial", ["Matthew 26:31-35", "Mark 14:27-31", "Luke 22:31-34", "John 13:36-38"], "peter"),
+        ev("Last teaching and His prayer for His people", ["", "", "", "John 14:1-17:26"]),
+        ev("Prays in Gethsemane", ["Matthew 26:36-46", "Mark 14:32-42", "Luke 22:39-46", "John 18:1"], "gethsemane", "Gethsemane", None, "Night"),
+        ev("Betrayed with a kiss and arrested", ["Matthew 26:47-56", "Mark 14:43-52", "Luke 22:47-53", "John 18:2-12"], "judas", "Gethsemane", None, "Night")]},
+    {"day": "Friday", "name": "The trials, the cross and the burial", "events": [
+        ev("Questioned by Annas", ["", "", "", "John 18:13-24"], "annas", None, None, "Night"),
+        ev("Tried by Caiaphas and the council", ["Matthew 26:57-68", "Mark 14:53-65", "Luke 22:54, 63-65", "John 18:24"], "caiaphas", None, None, "Night"),
+        ev("Peter denies Him three times", ["Matthew 26:69-75", "Mark 14:66-72", "Luke 22:55-62", "John 18:15-18, 25-27"], "peter", None, None, "Before the rooster crows"),
+        ev("The council condemns Him at daybreak", ["Matthew 27:1-2", "Mark 15:1", "Luke 22:66-71", ""], "sanhedrin", None, None, "Daybreak"),
+        ev("Judas hangs himself", ["Matthew 27:3-10", "", "", ""], "judas", None, "Also Acts 1:18-19."),
+        ev("Before Pilate", ["Matthew 27:11-14", "Mark 15:2-5", "Luke 23:1-5", "John 18:28-38"], "pontius-pilate"),
+        ev("Sent to Herod Antipas", ["", "", "Luke 23:6-12", ""], "herod-antipas"),
+        ev("Barabbas freed; Jesus scourged and sentenced", ["Matthew 27:15-26", "Mark 15:6-15", "Luke 23:13-25", "John 18:39-19:16"], "barabbas"),
+        ev("Mocked by the soldiers", ["Matthew 27:27-31", "Mark 15:16-20", "", "John 19:2-3"]),
+        ev("Crucified between two criminals", ["Matthew 27:32-44", "Mark 15:21-32", "Luke 23:26-43", "John 19:17-27"], "crucifixion", "Golgotha", None,
+           "The third hour, about 9 a.m. (Mark 15:25)"),
+        ev("Darkness over the land", ["Matthew 27:45", "Mark 15:33", "Luke 23:44-45", ""], None, None, None, "The sixth to the ninth hour, noon to 3 p.m."),
+        ev("He dies; the temple curtain is torn", ["Matthew 27:46-56", "Mark 15:34-41", "Luke 23:45-49", "John 19:28-37"], "veil", "Golgotha", None,
+           "The ninth hour, about 3 p.m."),
+        ev("Buried before the Sabbath begins", ["Matthew 27:57-61", "Mark 15:42-47", "Luke 23:50-56", "John 19:38-42"], "burial", "The tomb", None, "Evening")]},
+    {"day": "Saturday", "name": "The Sabbath", "events": [
+        ev("A guard is set and the tomb sealed", ["Matthew 27:62-66", "", "", ""], "tomb"),
+        ev("The women rest, as the commandment says", ["", "", "Luke 23:56", ""], "sabbath")]},
+    {"day": "Sunday", "name": "The resurrection", "events": [
+        ev("The women find the tomb empty; angels say He is risen", ["Matthew 28:1-8", "Mark 16:1-8", "Luke 24:1-12", "John 20:1-10"], "resurrection-of-christ", "The tomb", None, "Early"),
+        ev("Appears to Mary Magdalene, and to the other women", ["Matthew 28:9-10", "", "", "John 20:11-18"], "magdalene"),
+        ev("The guards are paid to lie", ["Matthew 28:11-15", "", "", ""]),
+        ev("Walks with two disciples to Emmaus", ["", "", "Luke 24:13-35", ""], "emmaus", "Emmaus"),
+        ev("Stands among the disciples", ["", "", "Luke 24:36-43", "John 20:19-23"], None, "Jerusalem", None, "Evening")]},
+]
+passion = {
+    "id": "passion-week", "kind": "days",
+    "title": "Passion week, day by day",
+    "caption": "The last week of Jesus' life from the four Gospels, set in one order. The days follow the church's historic reckoning, a Friday "
+               "crucifixion. The Jewish day began at sunset, so the Supper, the arrest and the night trials all fell on the day of the cross; they are "
+               "listed by the evening and night they happened in. Each event shows the passage in every Gospel that tells it. Where the Gospels give no day, "
+               "the order is the one most harmonies use.",
+    "gospels": ["Matthew", "Mark", "Luke", "John"],
+    "days": DAYS,
+    "views": [
+        {"title": "Friday: the historic view",
+         "text": "The body was taken down because \"it was Preparation Day (that is, the day before the Sabbath)\" (Mark 15:42); \"It was Preparation Day, "
+                 "and the Sabbath was beginning\" (Luke 23:54). On Sunday the two on the road said, \"it is the third day since these things took place\" "
+                 "(Luke 24:21), counting the part days as days, as Esther's \"three days, night or day\" ended \"on the third day\" (Esther 4:16; 5:1). "
+                 "\"Three days and three nights\" (Matthew 12:40) is read the same way. The church has kept Good Friday since the earliest centuries.",
+         "refs": ["Mark 15:42", "Luke 23:54", "Luke 24:21", "Matthew 12:40"]},
+        {"title": "Thursday, and Wednesday",
+         "text": "A few read \"three days and three nights\" as full nights and move the cross earlier. A Thursday cross gives three nights; a Wednesday cross, "
+                 "held mainly since the nineteenth century, gives seventy-two hours, taking the \"High Sabbath\" of John 19:31 as a feast day that week "
+                 "apart from the weekly Sabbath. Both are minority views; all agree that He rose on the first day of the week.",
+         "refs": ["Matthew 12:40", "John 19:31"]},
+    ],
+    "refs": ["Matthew 21-28", "Mark 11-16", "Luke 19:28-24:49", "John 12-20"],
+    "links": [{"label": "Jerusalem in Jesus' last week on the map", "href": "maps/"}],
+    "articles": ["passion", "crucifixion", "trial-of-jesus", "easter"],
+    "members": ["gethsemane", "annas", "caiaphas", "barabbas", "pontius-pilate", "pilate", "lords-supper", "emmaus", "golgotha",
+                "resurrection-of-christ", "herod-antipas", "burial"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion)
+def _items(d):   # every linked person, event or part in a diagram
+    if d["kind"] == "parallel":
+        out = list(d["top"]["names"])
+        for s in d["segments"]:
+            for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
+        return out
+    if d["kind"] == "days":
+        return [{"a": a} for a in d.get("members", [])]
+    return d.get("nodes") or d.get("bars") or d.get("shapes")
+
 idx = {}
-for d in (patriarchs, kings, tabernacle):
+for d in ALL:
     d["articles"] = [a for a in d["articles"] if has(a)]
     for a in d["articles"]: idx.setdefault(a, []).append(d["id"])
     json.dump(d, open(f"{OUT}/{d['id']}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 members = {}
-for d in (patriarchs, kings, tabernacle):
-    for x in (d.get("nodes") or d.get("bars") or d.get("shapes")):
+for d in ALL:
+    for x in _items(d):
         if x.get("a") and x["a"] not in idx and d["id"] not in members.get(x["a"], []):
             members.setdefault(x["a"], []).append(d["id"])
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label")) for d in (patriarchs, kings, tabernacle) for x in (d.get("nodes") or d.get("bars") or d.get("shapes")) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days",) for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
