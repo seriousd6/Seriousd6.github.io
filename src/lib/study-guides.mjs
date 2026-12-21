@@ -6,8 +6,9 @@
 //   Each session's scripture is printed from the Berean Standard Bible here, at build, so it is never retyped.
 // CHANGE? The shape is checked by scripts/check-study-guides.py (quotations against the BSB, references, one leader
 //   note for each question). The older hand-built guides (ephesians, romans-1-8, …) are separate pages.
-// VERIFY: /study-guides/isaiah/ shows twelve sessions, each printing its key verse in full; /study-guides/isaiah/leader/
-//   has an aim and a note for every question.
+// VERIFY: /study-guides/isaiah/ lists thirteen sessions; /study-guides/isaiah/4/ prints Isaiah 8:11-9:7 from the BSB
+//   with {references} as links; /study-guides/isaiah/leader/ has an aim and what each passage teaches. (Every guide is in
+//   the second shape since 2026-12-21: study-guides2.mjs draws it.)
 import fs from 'node:fs';
 import path from 'node:path';
 

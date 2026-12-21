@@ -1,412 +1,954 @@
 {
-  "_doc": "A group study guide (Step 6, 2026-12-20). Drawn by src/pages/study-guides/[guide]/ from data/study-guides/<slug>.json, with a leader's page and a print version. Text in {Book c:v} or {Book c:v|label} becomes a Bible link; anything in curly quotes must be the Berean Standard Bible's own words (scripts/check-study-guides.py). The scripture of each session is printed from the BSB at build. Session plan drafted on a local model, written by hand.",
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Replaces the twelve-session Isaiah guide at the same address; old_sessions sends an old session link (#s-1 … #s-12) to the new session that holds its passage. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
   "slug": "isaiah",
   "book": "isaiah",
   "title": "Isaiah: The Holy One of Israel",
-  "sessions_line": "12 sessions",
-  "intro": "Isaiah saw the Lord high and lifted up, and spent his life telling a proud and faithless people about the Holy One of Israel: his judgment, his comfort, his Servant who would suffer for sinners, and the new heavens and new earth he will make. Twelve sessions walk through the high points of the book the New Testament quotes more than any other prophet.",
+  "sessions_line": "13 sessions",
+  "part": "The high points of the book",
+  "intro": "Isaiah saw the Lord high and lifted up, and spent his life telling a proud and faithless people about the Holy One of Israel: his judgment, his comfort, his Servant who would suffer for sinners, and the new heavens and new earth he will make. Thirteen meetings walk through the high points of the book the New Testament quotes more than any other prophet.",
   "key_verse": "Isaiah 53:5",
   "overview": [
-    "Isaiah son of Amoz prophesied in Jerusalem for about forty years, from around 740 BC, under four kings of Judah ({Isaiah 1:1}). He lived through the fall of the northern kingdom to Assyria and saw Jerusalem spared when the Assyrian army surrounded it. The church has always received the whole book as the word of God through Isaiah. Many modern scholars assign chapters 40–66 to later prophets of the exile; the New Testament quotes passages from both halves under Isaiah's name ({John 12:38-41}).",
-    "The book has two great movements. Chapters 1–39 speak mostly of judgment: on Judah's sin, on the nations, and on the pride that trusts in armies and alliances instead of God. Chapters 40–66 open with “Comfort, comfort My people” ({Isaiah 40:1}) and speak of return from exile, of the Servant of the LORD, and of a new creation.",
-    "Running through both halves is a title Isaiah loves: “the Holy One of Israel.” God is utterly holy, and he has bound himself to a sinful people. How can both be true? Isaiah's answer is the Servant, who “was pierced for our transgressions” ({Isaiah 53:5}). The New Testament sees Jesus on page after page: Immanuel, the child born to rule, the shoot of Jesse, the Servant, the Anointed One who brings good news.",
-    "The sessions take the high points of the book; read more of it if you can. Each session has a short teaching, the passage and questions to talk over. Leaders have a page of their own with the aim of each session, a plan for the time and notes on the questions."
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Isaiah son of Amoz prophesied in Jerusalem for about forty years, from around 740 BC, under four kings of Judah ({Isaiah 1:1}). The book has two great movements. Chapters 1–39 speak mostly of judgment, on Judah's sin and on the pride of the nations. Chapters 40–66 open with “Comfort, comfort My people” ({Isaiah 40:1}) and speak of return from exile, of the Servant of the LORD, and of a new creation.",
+    "The New Testament sees Jesus on page after page of Isaiah. The chart below follows him: fill it in as you go. On screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "old_sessions": { "1": 1, "2": 2, "3": 3, "4": 5, "5": 6, "6": 7, "7": 8, "8": 9, "9": 10, "10": 11, "11": 12, "12": 13 },
+  "chart": {
+    "id": "fulfilled",
+    "title": "Isaiah and the New Testament",
+    "intro": "Add each row when you meet it. Look up where the New Testament takes the promise up, and write in your own words.",
+    "columns": ["What Isaiah says", "Where the New Testament sees it"],
+    "groups": [
+      ["Chapters 1–39", [
+        ["i-immanuel", "The sign of Immanuel", "Isaiah 7:14"],
+        ["i-light", "A great light in Galilee", "Isaiah 9:1-2"],
+        ["i-child", "The child born to rule", "Isaiah 9:6-7"],
+        ["i-shoot", "The shoot from Jesse's stump", "Isaiah 11:1-10"]
+      ]],
+      ["Chapters 40–66", [
+        ["i-voice", "A voice in the wilderness", "Isaiah 40:3-5"],
+        ["i-servant", "The gentle Servant", "Isaiah 42:1-4"],
+        ["i-pierced", "Pierced for our transgressions", "Isaiah 53:4-6"],
+        ["i-anointed", "Good news to the poor", "Isaiah 61:1-2"],
+        ["i-new", "New heavens and a new earth", "Isaiah 65:17-19"]
+      ]]
+    ]
+  },
+  "maps": {
+    "isa-aram": {
+      "title": "Aram and Ephraim against Judah",
+      "box": [[31.3, 34.6], [33.8, 36.8]],
+      "regions": [
+        ["empire-aram-damascus", 33.25, 36.45, "Aram"],
+        ["empire-israel-north", 32.4, 35.45, "Israel (Ephraim)"],
+        ["empire-judah", 31.45, 35.1, "Judah"]
+      ],
+      "places": [
+        ["damascus", "Damascus", "below"],
+        ["samaria", "Samaria", "left"],
+        ["jerusalem", "Jerusalem", "right"]
+      ],
+      "labels": [],
+      "caption": "In about 734 BC Rezin king of Aram, from Damascus, and Pekah king of Israel, from Samaria, marched on Jerusalem (7:1). Damascus fell to Assyria in 732 BC and Samaria in 722 BC, as Isaiah foretold (7:16; 8:4)."
+    },
+    "isa-galilee": {
+      "title": "Zebulun and Naphtali",
+      "box": [[32.45, 34.95], [33.25, 35.85]],
+      "regions": [
+        ["tribe-zebulun", 32.75, 35.25, "Zebulun"],
+        ["tribe-naphtali", 33.05, 35.45, "Naphtali"]
+      ],
+      "places": [
+        ["capernaum", "Capernaum", "right"],
+        ["nazareth", "Nazareth", "below"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.76, 35.6, "water"],
+        ["Jordan River", 32.55, 35.58, "river"]
+      ],
+      "caption": "Zebulun and Naphtali, in Galilee, were the first lands of Israel taken by Assyria, in 732 BC. Isaiah promised that they would be the first to see the light (9:1–2). Jesus grew up in Nazareth and made his home at Capernaum, by the lake, in the region of Zebulun and Naphtali (Matthew 4:13–16)."
+    },
+    "isa-lachish": {
+      "title": "Lachish to Jerusalem",
+      "box": [[31.35, 34.55], [31.95, 35.6]],
+      "regions": [],
+      "places": [
+        ["lachish", "Lachish", "left"],
+        ["libnah", "Libnah", "above"],
+        ["jerusalem", "Jerusalem", "right"]
+      ],
+      "labels": [
+        ["Dead Sea", 31.55, 35.48, "water"]
+      ],
+      "caption": "Sennacherib took the fortified cities of Judah. From his camp at Lachish, some 25 miles southwest of Jerusalem, he sent his army to the city (36:2); then he moved on to fight against Libnah (37:8). Carvings from his palace at Nineveh show the siege of Lachish."
+    }
+  },
+  "related": [
+    ["Mark 8–16: The Way of the Cross", "/study-guides/mark-8-16/"]
   ],
   "sessions": [
     {
-      "title": "Come, Let Us Reason",
+      "title": "Come, Let Us Reason Together",
       "ref": "Isaiah 1:1-31",
-      "scripture": "Isaiah 1:18",
-      "key_idea": "God brings a case against his rebellious people: their worship is empty while their hands are full of injustice; yet he invites them to come and be washed white as snow.",
-      "teaching": [
-        "Isaiah opens like a courtroom. Heaven and earth are called as witnesses: “I have raised children and brought them up, but they have rebelled against Me” ({Isaiah 1:2|1:2}). Even an ox knows its owner, but Israel does not know its God ({Isaiah 1:3|1:3}). The nation is like a beaten body, sick from head to foot, and Jerusalem is left like a shelter in a vineyard ({Isaiah 1:5-8|1:5–8}).",
-        "The shock is that the people are very religious. They bring sacrifices, keep feasts, lift their hands in prayer. And God says he is sick of it all ({Isaiah 1:11-14|1:11–14}). Why? “Your hands are covered with blood” ({Isaiah 1:15|1:15}). Worship without justice is noise to him. He tells them instead to “seek justice and correct the oppressor,” and to defend the fatherless and the widow ({Isaiah 1:17|1:17}).",
-        "Then, in the middle of the indictment, the invitation: “Come now, let us reason together,” says the LORD. “Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool” ({Isaiah 1:18|1:18}). The Judge who brings the case is also the one who offers to wash the guilty clean. The choice is theirs: obey and eat the good of the land, or refuse and be devoured ({Isaiah 1:19-20|1:19–20}).",
-        "Jerusalem, once faithful, has become a harlot; her silver has become dross ({Isaiah 1:21-23|1:21–23}). But God promises to purify her like a refiner, and to restore her judges, so that she will be called the City of Righteousness ({Isaiah 1:25-26|1:25–26}). Judgment, for God's people, is meant to cleanse; “Zion will be redeemed with justice” ({Isaiah 1:27|1:27})."
+      "readings": [
+        ["Isaiah 1:1-17", "A rebel people"],
+        ["Isaiah 1:18-31", "Scarlet and snow"]
       ],
-      "questions": [
-        "God calls heaven and earth to witness against his people. What makes their rebellion so serious?",
-        "The people were religious but God rejected their worship. What made it unacceptable?",
-        "Read verse 17 slowly. What would it look like for our church to do these things?",
-        "“Though your sins are like scarlet …” What does this invitation tell us about God's heart?",
-        "How does God wash sins as white as snow? (Think of {1 John 1:7}.)",
-        "God's judgment is meant to purify (vv. 25–26). Have you known a hard time that refined you?"
+      "setting": "Isaiah prophesied in Jerusalem for some forty years, from about 740 BC. The nation was prosperous and religious: the temple was busy with sacrifices and feasts. But the courts were corrupt, and the fatherless and the widow were left without help.",
+      "start": "When have you seen someone keep up the outward forms of something while their heart was elsewhere?",
+      "look": [
+        {
+          "q": "What does the LORD say about his people in vv. 2–4? What do even the ox and the donkey know?",
+          "core": true,
+          "note": "He raised them as children and they rebelled. The ox knows its owner and the donkey its master's manger, but Israel does not know its God. They have “despised the Holy One of Israel.”"
+        },
+        {
+          "q": "What does God think of their sacrifices, feasts and prayers, and why (vv. 11–15)?",
+          "note": "He is weary of them and will not listen: “Your hands are covered with blood.” Worship from people who oppress the weak is not worship he accepts."
+        },
+        {
+          "q": "What does God tell them to do instead (vv. 16–17)?",
+          "note": "Wash, stop doing evil, learn to do right, seek justice, correct the oppressor, defend the fatherless and plead the widow's case."
+        },
+        {
+          "q": "What does God offer in v. 18, and what two ways does he set before them (vv. 19–20)?",
+          "core": true,
+          "note": "“Though your sins are like scarlet, they will be as white as snow.” If they are willing and obedient they will eat the best of the land; if they resist and rebel, the sword."
+        }
       ],
+      "think": [
+        {
+          "q": "Why would God reject worship he himself had commanded (vv. 11–14)?",
+          "note": "God commanded the sacrifices, but never as a cover for injustice. Worship without repentance and mercy is hollow ({1 Samuel 15:22}; {Micah 6:6-8}). Jesus said the same ({Matthew 9:13})."
+        },
+        {
+          "q": "Scarlet dye could not be washed out. What does it mean that God can make such sins white as snow (v. 18)? How does he do it?",
+          "core": true,
+          "note": "No washing of ours can do it; only God can. The rest of Isaiah shows how: through the Servant who bears the sin of many (53:5–6, 12). Through him the stain is truly gone ({1 John 1:7}).",
+          "teach": [
+            "Isaiah sees a nation that has turned its back on God: “They have forsaken the LORD; they have despised the Holy One of Israel” ({Isaiah 1:4|1:4}). The temple is busy, but God says, “Your hands are covered with blood” ({Isaiah 1:15|1:15}). He calls them: “Learn to do right; seek justice and correct the oppressor” ({Isaiah 1:17|1:17}). Then he makes an offer: “Come now, let us reason together,” says the LORD. “Though your sins are like scarlet, they will be as white as snow” ({Isaiah 1:18|1:18})."
+          ]
+        },
+        {
+          "q": "What will God do to Jerusalem, and what will she be called afterward (vv. 24–27)?",
+          "note": "He will purge her dross like a refiner and restore her judges. Then she will be called the City of Righteousness, the Faithful City. His judgment is meant to cleanse, not only to punish."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where might your worship be out of step with how you treat others (vv. 16–17)?",
+          "core": true
+        },
+        {
+          "q": "What sin do you need to bring to God, trusting his offer in v. 18?"
+        }
+      ],
+      "pray": "Confess your sins to God, trusting his promise to make them white as snow. Pray for justice for the fatherless and the widow.",
+      "week": "Read 6:1–13 before we meet.",
       "leader": {
-        "aim": "That the group sees that God hates empty worship and injustice, and hears his invitation to come and be washed clean.",
-        "open": "Ask: what is the hardest stain you have ever tried to get out of something?",
-        "notes": [
-          "They were God's children, raised and loved by him. Ingratitude toward such a Father makes sin heavier, not lighter.",
-          "Rituals cannot cover hands full of blood and hearts far from God. Jesus quotes Isaiah on lip-worship ({Mark 7:6}). God wants worship and justice together, not one instead of the other.",
-          "Help the group think locally: who are the fatherless, widows and oppressed near us? Keep it concrete.",
-          "God takes the first step toward the guilty. He reasons with them instead of simply destroying them.",
-          "Only God can make the scarlet white, and he does it through the blood of Christ, which cleanses from all sin. Isaiah 53 will show how.",
-          "Be gentle with stories of suffering. God's discipline of his people is a refiner's fire, not a destroying one ({Hebrews 12:10-11})."
-        ],
-        "close": "Read Isaiah 1:18 aloud together and pray, confessing sin and thanking God for washing us clean."
+        "purpose": "That the group hears God's charge against empty religion, and takes his offer to make scarlet sins white as snow.",
+        "firm": "God is the Holy One of Israel, and his people's rebellion is sin against him (1:2–4). He rejects worship offered by people who will not turn from evil and injustice (1:11–15). He calls them to repent and do right (1:16–17), and he offers full cleansing (1:18). Those who repent will be redeemed; those who go on rebelling will perish (1:19–20, 27–28).",
+        "misread": [
+          "God does not reject sacrifice or worship as such; he gave the law of sacrifice. He rejects worship used as a cover for injustice and unrepented sin ({Psalm 51:16-17}).",
+          "“Come now, let us reason together” (1:18) is not God bargaining as an equal. It is a judge summoning the accused to court, with mercy offered before the sentence."
+        ]
       }
     },
     {
       "title": "Holy, Holy, Holy",
       "ref": "Isaiah 6:1-13",
-      "scripture": "Isaiah 6:8",
-      "key_idea": "Isaiah sees the Lord on his throne, is undone by God's holiness and his own sin, is cleansed by a coal from the altar, and answers God's call: “Here am I. Send me!”",
-      "teaching": [
-        "“In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted” ({Isaiah 6:1|6:1}). An earthly king has died after a long reign; the true King is still on his throne. Seraphim cover their faces and call to one another: “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory” ({Isaiah 6:3|6:3}). The temple shakes and fills with smoke.",
-        "Isaiah's response is not excitement but terror: “Woe is me, for I am ruined, because I am a man of unclean lips dwelling among a people of unclean lips; for my eyes have seen the King, the LORD of Hosts” ({Isaiah 6:5|6:5}). Seeing God's holiness, he sees his own sin, beginning with the mouth that a prophet must use.",
-        "Then grace. A seraph takes a live coal from the altar, the place of sacrifice, touches Isaiah's lips and says, “your iniquity is removed and your sin is atoned for” ({Isaiah 6:7|6:7}). The cleansing comes from God's side, from the altar, not from Isaiah's effort. Now the Lord asks, “Whom shall I send? Who will go for Us?” And Isaiah answers, “Here am I. Send me!” ({Isaiah 6:8|6:8}).",
-        "The message he is given is hard: the people will hear and not understand, until the land is ruined ({Isaiah 6:9-12|6:9–12}). Jesus quotes these words about those who rejected his parables ({Matthew 13:14-15}). But the chapter ends with a seed of hope: like a stump left when a tree is cut down, “the holy seed will be a stump in the land” ({Isaiah 6:13|6:13}). And John says that Isaiah saw Jesus' glory and spoke of him ({John 12:41})."
+      "readings": [
+        ["Isaiah 6:1-13", "The vision and the call"]
       ],
-      "questions": [
-        "Why do you think Isaiah tells us this happened “in the year that King Uzziah died”?",
-        "The seraphim say “Holy” three times. What does God's holiness mean?",
-        "Why was Isaiah's first reaction “Woe is me”? What does a true sight of God do to us?",
-        "Where did Isaiah's cleansing come from? What does that point to?",
-        "Isaiah said “Here am I. Send me!” before he knew the message. What is God calling you to?",
-        "The message was hard and the results small, but there was a holy seed. How does that encourage people who serve without seeing much fruit?"
+      "recall": "Last time God offered to make scarlet sins white. What did he call his people to do (1:17)?",
+      "setting": "King Uzziah reigned fifty-two years and made Judah strong and rich. But in pride he went into the temple to burn incense, which only the priests could do, and was struck with leprosy until he died. Seraphim means burning ones.",
+      "start": "When have you felt very small before something great?",
+      "look": [
+        {
+          "q": "What does Isaiah see in vv. 1–4?",
+          "core": true,
+          "note": "The Lord seated on a throne, high and exalted, his robe filling the temple; seraphim covering their faces and calling, “Holy, holy, holy is the LORD of Hosts”; the doorposts shaking and the temple full of smoke."
+        },
+        {
+          "q": "How does Isaiah respond, and why (v. 5)?",
+          "core": true,
+          "note": "“Woe is me, for I am ruined.” He sees the King, and so he sees himself: a man of unclean lips among a people of unclean lips."
+        },
+        {
+          "q": "What happens next (vv. 6–8)?",
+          "note": "A seraph touches his lips with a coal from the altar: his iniquity is removed and his sin atoned for. Then the Lord asks, “Whom shall I send?” and Isaiah answers, “Here am I. Send me!”"
+        },
+        {
+          "q": "What message is Isaiah sent with, and how long must he preach it (vv. 9–13)?",
+          "note": "A hard one: the people will hear and not understand, until the land is ruined. Yet a stump will remain: “the holy seed will be a stump in the land.”"
+        }
       ],
+      "think": [
+        {
+          "q": "Why do the seraphim say “holy” three times (v. 3)? What does God's holiness mean?",
+          "core": true,
+          "note": "In Hebrew, saying a word again is the strongest way to say it: God is utterly holy, set apart from all sin and above all he has made. Even the seraphim cover their faces. John says that Isaiah saw the glory of Christ ({John 12:41}).",
+          "teach": [
+            "In the year King Uzziah died, Isaiah saw the Lord “seated on a throne, high and exalted” ({Isaiah 6:1|6:1}). The seraphim called, “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory” ({Isaiah 6:3|6:3}). Isaiah cried, “Woe is me, for I am ruined” ({Isaiah 6:5|6:5}). A coal from the altar touched his lips: “your iniquity is removed and your sin is atoned for” ({Isaiah 6:7|6:7}). Then the Lord asked, “Whom shall I send? Who will go for Us?” and Isaiah said, “Here am I. Send me!” ({Isaiah 6:8|6:8})."
+          ]
+        },
+        {
+          "q": "Notice the order: Isaiah sees God, sees his sin, is cleansed, and then is sent (vv. 1–8). Why does that order matter?",
+          "note": "No one can serve God who has not first seen him and been forgiven. Isaiah volunteers only after his sin is atoned for. Service flows from grace."
+        },
+        {
+          "q": "Jesus quotes vv. 9–10 to explain why many did not understand his parables ({Matthew 13:13-15}). What does it mean that God's word can harden as well as heal?",
+          "note": "The same word that softens a humble heart hardens a proud one. God's judgment on long unbelief is to give people over to it. Yet the stump remains: God always keeps a remnant ({Romans 11:5})."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would it look like for you to answer “Here am I. Send me!” (v. 8) this week?",
+          "core": true
+        }
+      ],
+      "pray": "Worship God for his holiness. Confess your sin, thank him for the atonement, and offer yourselves to be sent.",
+      "week": "Read 7:1–8:10 before we meet.",
       "leader": {
-        "aim": "That the group is humbled by God's holiness, rejoices in his cleansing, and offers itself to his service.",
-        "open": "Ask: have you ever met someone important or famous? How did you feel?",
-        "notes": [
-          "A strong king's death left the nation uncertain. Isaiah saw that the real King had not died. In uncertain times, the throne of heaven is still occupied.",
-          "Holiness means God is set apart: utterly pure, utterly other, utterly glorious. The threefold “Holy” is echoed in {Revelation 4:8}. Christians have long heard in it a hint of the Trinity, though the main point is God's supreme holiness.",
-          "A true sight of God shows us ourselves. Peter said the same ({Luke 5:8}). Humility is the start of service.",
-          "From the altar, where sacrifice was made. The church has seen in it the atonement of Christ, applied to the sinner by God.",
-          "Calling may be to a task, a person, a place, or simply to faithfulness where we are. Willingness comes before details.",
-          "God measures faithfulness, not visible success. The stump would sprout; Isaiah 11 will show the shoot."
-        ],
-        "close": "Read Isaiah 6:3 and 6:8 aloud together and pray, offering ourselves to God's service."
+        "purpose": "That the group sees the holiness of God, confesses its sin, receives his cleansing, and offers itself for his service.",
+        "firm": "God is utterly holy, the King, the LORD of Hosts, and all the earth is full of his glory (6:1–3). Before him every person stands ruined by sin (6:5). God himself provides atonement and takes guilt away (6:6–7). He sends those he cleanses (6:8). His word hardens those who persist in unbelief, yet he keeps a holy remnant (6:9–13).",
+        "misread": [
+          "The coal does not show that sin is removed by a rite of our own doing. It comes from the altar of sacrifice, by God's act; Isaiah only receives it. The New Testament points to the sacrifice of Christ as what every altar looked forward to ({Hebrews 10:10}). Many of the Fathers saw in the coal a figure of the Eucharist, and in the Orthodox Divine Liturgy the priest says the words of 6:7 after receiving communion.",
+          "Vv. 9–10 do not mean that God shuts out people who seek him. They describe judgment on a people who had long refused to hear (1:2–4); John applies them to the same hardness in Jesus' day ({John 12:39-41}).",
+          "“Who will go for Us?” (6:8), like the threefold “holy,” has been heard by many in the church as a first hint of the Trinity, which the New Testament makes plain. Others read it as God speaking with his heavenly court. Keep the group on the point: the holy God sends."
+        ]
       }
     },
     {
       "title": "Immanuel",
-      "ref": "Isaiah 7:1-9:7",
-      "scripture": "Isaiah 9:6",
-      "key_idea": "When King Ahaz trusts Assyria instead of God, God gives a sign: a virgin will bear a son called Immanuel; and out of darkness a great light will dawn: a child born to rule on David's throne forever.",
-      "teaching": [
-        "Two kings march on Jerusalem, and King Ahaz and his people “trembled like trees in the forest shaken by the wind” ({Isaiah 7:2|7:2}). God sends Isaiah to say, “Calm down and be quiet. Do not be afraid” ({Isaiah 7:4|7:4}), and warns: “If you do not stand firm in your faith, then you will not stand at all” ({Isaiah 7:9|7:9}). Ahaz is invited to ask for a sign, and refuses with pious words. He has already decided to trust Assyria ({2 Kings 16:7}).",
-        "So God gives a sign anyway: “Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel” ({Isaiah 7:14|7:14}). Immanuel means “God with us.” Before the child is old enough to choose right from wrong, the two threatening kings will be gone ({Isaiah 7:16|7:16}). Matthew tells us the sign reached its full meaning when Jesus was born of the virgin Mary ({Matthew 1:22-23}).",
-        "Ahaz's choice brings its own judgment: Assyria, the river he trusted, will flood the land ({Isaiah 8:7-8|8:7–8}). Isaiah is told not to fear what the people fear, but to fear the LORD: he will be a sanctuary for some and a stone of stumbling for others ({Isaiah 8:13-14|8:13–14}). Peter applies that stone to Christ ({1 Peter 2:7-8}). In the meantime the people turn to mediums instead of God, and walk into darkness ({Isaiah 8:19-22|8:19–22}).",
-        "Then light. “The people walking in darkness have seen a great light” ({Isaiah 9:2|9:2}), in Galilee of the nations, where Jesus would begin to preach ({Matthew 4:13-16}). The reason: “For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” ({Isaiah 9:6|9:6}). He will reign on David's throne forever. “The zeal of the LORD of Hosts will accomplish this” ({Isaiah 9:7|9:7})."
+      "ref": "Isaiah 7:1-8:10",
+      "readings": [
+        ["Isaiah 7:1-17", "The sign"],
+        ["Isaiah 7:18-8:10", "God is with us"]
       ],
-      "questions": [
-        "Ahaz and his people shook with fear. What did God want from him instead?",
-        "“If you do not stand firm in your faith, then you will not stand at all.” What does standing firm in faith look like in a crisis?",
-        "What does the name Immanuel, “God with us,” mean to you?",
-        "Why do some people find Jesus a sanctuary and others a stone to stumble over?",
-        "Look at the four names in Isaiah 9:6. Which one do you most need to hear today, and why?",
-        "Who is in darkness around you who needs to see the light of Christ?"
+      "recall": "Last time Isaiah saw the Lord in the temple. What did the seraphim call out (6:3)?",
+      "setting": "About 734 BC. Aram, with its capital at Damascus, and the northern kingdom of Israel, called Ephraim, with its capital at Samaria, marched on Jerusalem to force Judah into their alliance against Assyria. King Ahaz meant to send to Assyria for help instead of trusting God.",
+      "start": "When you are afraid, where do you most naturally look for help?",
+      "look": [
+        {
+          "q": "Find Damascus, Samaria and Jerusalem on the map. Who is threatening Ahaz, and how do he and his people react (7:1–2)?",
+          "core": true,
+          "map": "isa-aram",
+          "note": "Rezin king of Aram and Pekah king of Israel. The hearts of Ahaz and his people tremble “like trees in the forest shaken by the wind.”"
+        },
+        {
+          "q": "What does God tell Ahaz through Isaiah (7:4–9)?",
+          "note": "Calm down and do not fear these “two smoldering stubs of firewood.” Their plan will not happen. “If you do not stand firm in your faith, then you will not stand at all.”"
+        },
+        {
+          "q": "What does God offer Ahaz, and how does Ahaz answer (7:10–13)?",
+          "note": "Any sign he likes, from the depths or the heights. Ahaz refuses with pious words, “I will not test the LORD,” because he has already decided to trust Assyria."
+        },
+        {
+          "q": "What sign does the Lord give anyway (7:14)?",
+          "core": true,
+          "chart": ["i-immanuel"],
+          "note": "“Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel.” Immanuel means God with us (8:8, 10)."
+        }
       ],
+      "think": [
+        {
+          "q": "Ahaz turned to Assyria; Isaiah warns that Assyria will flood Judah like the Euphrates (7:17; 8:7–8). What happens when we trust a power other than God?",
+          "note": "The help we choose instead of God can become the thing that overwhelms us. Ahaz's ally became Judah's oppressor ({2 Kings 16:7-9})."
+        },
+        {
+          "q": "Matthew says the sign of 7:14 was fulfilled when Jesus was born of the virgin Mary ({Matthew 1:22-23}). What does the name Immanuel tell us about Jesus?",
+          "core": true,
+          "note": "He is God with us: not only sent by God but God himself come to his people. The sign a faithless king refused became God's gift to the whole world.",
+          "teach": [
+            "When Aram and Ephraim marched on Jerusalem, King Ahaz trembled. God said, “If you do not stand firm in your faith, then you will not stand at all” ({Isaiah 7:9|7:9}). Ahaz refused to ask for a sign. So God gave one: “Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel” ({Isaiah 7:14|7:14}). Whatever armies come, the nations' plans will fail, “For God is with us” ({Isaiah 8:10|8:10}). Matthew says the sign was fulfilled when Jesus was born of the virgin Mary ({Matthew 1:22-23|Matthew 1:22–23})."
+          ]
+        },
+        {
+          "q": "How does “God is with us” (8:10) change the way believers face threats?",
+          "note": "The nations may plot, but their plans will be thwarted. That does not promise that trouble will never come; it promises that God is present and his purpose stands."
+        }
+      ],
+      "live": [
+        {
+          "q": "What fear are you facing? What would it mean to stand firm in your faith (7:9) rather than reach for your own Assyria?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he has come to be with us in Jesus, Immanuel. Bring your fears to him and ask for faith to stand firm.",
+      "week": "Read 8:11–9:7 before we meet.",
       "leader": {
-        "aim": "That the group trusts God instead of human powers, and worships Jesus as Immanuel, God with us, the child born to reign forever.",
-        "open": "Ask: in a crisis, who or what is the first thing you reach for?",
-        "notes": [
-          "Quiet trust in God's word. Ahaz chose a political alliance and gave the temple's treasures to Assyria.",
-          "Faith is not a feeling but a firm leaning on God's promises when everything shakes ({Isaiah 30:15}).",
-          "God did not stay far off; in Jesus he came to be with us, and he remains with us always ({Matthew 28:20}).",
-          "Christians have always read Isaiah 7:14 of the virgin birth, as Matthew does. Many add that the sign also had a near meaning for Ahaz's day; the Hebrew word means a young woman of marriageable age, and the Greek translation used by Matthew says virgin. All historic churches confess that Jesus was born of the virgin Mary.",
-          "Jesus is the Mighty God and the Prince of Peace. <em>Everlasting Father</em> describes the King's lasting, fatherly care for his people. It does not mean the Son is the Father; the Son and the Father are distinct persons of the one God. The Son is “given”: God's gift. Invite honest answers.",
-          "Encourage specific people to pray for this week."
-        ],
-        "close": "Read Isaiah 9:6 aloud together and worship Jesus by name: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+        "purpose": "That the group trusts God instead of human powers, and worships Jesus, Immanuel, God with us.",
+        "firm": "God calls his people to trust him rather than human powers; those who do not stand firm in faith will not stand (7:9). The plans of the nations cannot overturn God's purpose (7:7; 8:10). The sign of Immanuel was fulfilled in the virgin birth of Jesus, God with us ({Matthew 1:22-23}).",
+        "misread": [
+          "Christians have always read 7:14 of the virgin birth, as Matthew does. Many also see a first sign for Ahaz's own day, since the two kings would be gone before a child grew up (7:16). The Hebrew word means a young woman of marriageable age; the Greek translation that Matthew quotes says virgin. All the historic churches confess that Jesus was born of the virgin Mary.",
+          "Ahaz's refusal (7:12) sounds pious but is unbelief: he had already chosen Assyria. Refusing what God offers is not humility."
+        ]
+      }
+    },
+    {
+      "title": "A Great Light",
+      "ref": "Isaiah 8:11-9:7",
+      "readings": [
+        ["Isaiah 8:11-22", "Darkness"],
+        ["Isaiah 9:1-7", "A child is born"]
+      ],
+      "recall": "Last time God gave Ahaz a sign. What does the name Immanuel mean (8:8, 10)?",
+      "setting": "In 732 BC Assyria took Galilee, the lands of Zebulun and Naphtali, the first part of Israel to fall. Isaiah's disciples kept his words for a later day. Some in Judah turned to mediums to speak with the dead.",
+      "start": "What is the darkest night you remember, and what was the first light like?",
+      "look": [
+        {
+          "q": "Whom should Isaiah fear, and what will the LORD be to those who trust him and to those who do not (8:12–15)?",
+          "note": "Not what the people fear, but the LORD of Hosts alone. He will be a sanctuary, but to the unbelieving a stone of stumbling and a rock of offense."
+        },
+        {
+          "q": "Where do people look for guidance instead of God, and what do they find (8:19–22)?",
+          "note": "To the spirits of the dead and to mediums. Isaiah says, “To the law and to the testimony!” Those who turn from God's word find only distress and darkness."
+        },
+        {
+          "q": "Find Zebulun, Naphtali and the Sea of Galilee on the map. What does God promise the land that was humbled first (9:1–2)?",
+          "core": true,
+          "map": "isa-galilee",
+          "chart": ["i-light"],
+          "note": "Honor in the future: “The people walking in darkness have seen a great light.” Matthew says this was fulfilled when Jesus made his home in Capernaum and began to preach ({Matthew 4:13-17})."
+        },
+        {
+          "q": "What names will the child be called, and what will his reign be like (9:6–7)?",
+          "core": true,
+          "chart": ["i-child"],
+          "note": "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. He will reign on David's throne with justice and righteousness forever, and of the increase of his government and peace there will be no end."
+        }
+      ],
+      "think": [
+        {
+          "q": "Look at the names in 9:6. What do they say about who this child is?",
+          "core": true,
+          "note": "He is a son of David, born as a child, yet called Mighty God, the title used of the LORD himself in 10:21. Only one person fits both: Jesus, God the Son made man.",
+          "teach": [
+            "Darkness covers the land: people consult the dead instead of their God ({Isaiah 8:19|8:19}). “Nevertheless, there will be no more gloom for those in distress” ({Isaiah 9:1|9:1}). “The people walking in darkness have seen a great light” ({Isaiah 9:2|9:2}). “For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” ({Isaiah 9:6|9:6}). He will reign on the throne of David forever ({Isaiah 9:7|9:7})."
+          ]
+        },
+        {
+          "q": "Why might God choose despised Galilee, the first to fall, to see the light first (9:1)?",
+          "note": "Grace starts where the darkness was deepest. Jesus grew up in Nazareth and based his work in Capernaum, among people the leaders in Jerusalem looked down on ({John 7:52})."
+        },
+        {
+          "q": "“The zeal of the LORD of Hosts will accomplish this” (9:7). Why does it matter who will do it?",
+          "note": "No king of Judah could bring endless peace. God himself will bring it about, and so it is certain."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of the child's four names (9:6) do you most need to know him by this week? Why?",
+          "core": true
+        }
+      ],
+      "pray": "Praise Jesus as Wonderful Counselor, Mighty God, Everlasting Father and Prince of Peace. Pray for people you know who are living in darkness.",
+      "week": "Read 11:1–12:6 before we meet.",
+      "leader": {
+        "purpose": "That the group turns from every false light to God's word, and worships the child born to rule: Jesus, Mighty God and Prince of Peace.",
+        "firm": "God alone is to be feared and trusted; he is a sanctuary to those who trust him and a stone of stumbling to those who reject him (8:13–14; {1 Peter 2:8}). His people seek him and his word, not the dead (8:19–20). God promised light to Galilee, and it dawned in Jesus' ministry ({Matthew 4:13-16}). The child born of David's line is called Mighty God, and his reign of justice and peace will have no end (9:6–7).",
+        "misread": [
+          "“Everlasting Father” (9:6) does not mean that the Son is the Father. Christians confess one God in three Persons. The title speaks of the King's everlasting, fatherly care for his people.",
+          "Some read 9:6 of King Hezekiah. No king of Judah was called Mighty God or reigned forever (9:7). The church has read it of Christ from the beginning, as Luke's account of the angel's words points to it ({Luke 1:32-33})."
+        ]
       }
     },
     {
       "title": "The Shoot from Jesse's Stump",
       "ref": "Isaiah 11:1-12:6",
-      "scripture": "Isaiah 11:1",
-      "key_idea": "From the cut-down stump of David's family a new King will grow, filled with the Spirit, ruling with perfect justice, bringing peace to all creation and gathering the nations; his people will sing of their salvation.",
-      "teaching": [
-        "Assyria will be cut down like a forest, and so, for a time, will David's royal line. But: “Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit” ({Isaiah 11:1|11:1}). Jesse was David's father. Out of what looks finished, God will raise a King.",
-        "“The Spirit of the LORD will rest on Him” ({Isaiah 11:2|11:2}): wisdom, understanding, counsel, strength, knowledge and the fear of the LORD. He will not judge by appearances, but will judge the poor with righteousness ({Isaiah 11:3-4|11:3–4}). The Spirit descended on Jesus at his baptism, and in Nazareth he read from Isaiah that the Spirit was upon him ({Luke 4:18}).",
-        "His reign will heal creation itself. “The wolf will live with the lamb,” and a little child will lead them ({Isaiah 11:6|11:6}). “They will neither harm nor destroy on all My holy mountain, for the earth will be full of the knowledge of the LORD as the sea is full of water” ({Isaiah 11:9|11:9}). The nations will seek this Root of Jesse, and he will gather his scattered people from the four corners of the earth ({Isaiah 11:10-12|11:10–12}). Paul quotes verse 10 to show the gospel is for the Gentiles ({Romans 15:12}).",
-        "Chapter 12 is the song of the saved: “Surely God is my salvation; I will trust and not be afraid” ({Isaiah 12:2|12:2}). “With joy you will draw water from the springs of salvation” ({Isaiah 12:3|12:3}). Salvation leads to praise and to telling the nations what God has done ({Isaiah 12:4-6|12:4–6})."
+      "readings": [
+        ["Isaiah 11:1-16", "The King and his kingdom"],
+        ["Isaiah 12:1-6", "The song of the saved"]
       ],
-      "questions": [
-        "Why is a shoot growing from a stump a good picture of how God works?",
-        "Read verse 2. How do you see these qualities of the Spirit in Jesus?",
-        "The King judges the poor with righteousness and not by appearances. Why is that good news?",
-        "Verses 6–9 picture peace in all creation. What does that tell us about God's plans for the world?",
-        "How does Isaiah 11:10 point to Gentiles like us coming to Christ?",
-        "Isaiah 12 is a song of trust. Which line would you choose as your own prayer this week?"
+      "recall": "Last time Isaiah named the child born to rule. What four names did he give (9:6)?",
+      "setting": "Chapter 10 ends with God cutting down the proud forest of Assyria. Here Isaiah sees another felled tree: the royal line of David, the house of Jesse, cut down to a stump, as it would be in the exile. Jesse was David's father.",
+      "start": "Where have you seen new life come out of something that looked dead?",
+      "look": [
+        {
+          "q": "What will grow from the stump of Jesse, and what will rest on him (11:1–3)?",
+          "core": true,
+          "chart": ["i-shoot"],
+          "note": "A shoot and a Branch. The Spirit of the LORD will rest on him: wisdom and understanding, counsel and strength, knowledge and the fear of the LORD."
+        },
+        {
+          "q": "How will he judge (11:3–5)?",
+          "note": "Not by what his eyes see, but with righteousness for the poor and equity for the lowly. He strikes the wicked with the rod of his mouth."
+        },
+        {
+          "q": "What will his kingdom be like (11:6–9)?",
+          "core": true,
+          "note": "The wolf lives with the lamb, a little child leads them, the infant plays by the cobra's den. Nothing will harm or destroy on God's holy mountain, “for the earth will be full of the knowledge of the LORD as the sea is full of water.”"
+        },
+        {
+          "q": "What will the redeemed sing (12:1–6)?",
+          "note": "“Surely God is my salvation; I will trust and not be afraid.” They draw water with joy from the springs of salvation and make his name known among the peoples."
+        }
       ],
+      "think": [
+        {
+          "q": "Why does God begin with a stump (11:1)? What does it say about how he works?",
+          "core": true,
+          "note": "When David's line looks finished, God raises a King from it. He brings life where all looks dead, and he keeps his promise to David ({2 Samuel 7:16}). Jesus was born in David's line, in a humble home ({Luke 1:32}).",
+          "teach": [
+            "“Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit” ({Isaiah 11:1|11:1}). “The Spirit of the LORD will rest on Him” ({Isaiah 11:2|11:2}). He will judge the poor with righteousness ({Isaiah 11:4|11:4}). In his kingdom “The wolf will live with the lamb” ({Isaiah 11:6|11:6}), “for the earth will be full of the knowledge of the LORD as the sea is full of water” ({Isaiah 11:9|11:9}). The nations will seek him ({Isaiah 11:10|11:10}). His people will sing, “Surely God is my salvation; I will trust and not be afraid” ({Isaiah 12:2|12:2})."
+          ]
+        },
+        {
+          "q": "“The nations will seek Him” (11:10). How does Paul read this in {Romans 15:12}?",
+          "note": "As a promise that the Gentiles would hope in Christ. The Root of Jesse is a banner raised for all peoples, and the church from every nation gathers to him."
+        },
+        {
+          "q": "How should the hope of 11:6–9 shape the way Christians live now?",
+          "note": "The peace of Christ's kingdom has already begun among his people: enemies reconciled, the weak protected. We live now as citizens of the kingdom that is coming in full."
+        }
+      ],
+      "live": [
+        {
+          "q": "“With joy you will draw water from the springs of salvation” (12:3). What has God saved you from, and whom will you tell (12:4)?",
+          "core": true
+        }
+      ],
+      "pray": "Read 12:1–6 aloud together as your prayer. Pray for the nations to seek the Root of Jesse.",
+      "week": "Read 25:1–26:21 before we meet.",
       "leader": {
-        "aim": "That the group trusts Jesus as the Spirit-filled King from David's line, whose reign brings justice and peace to all creation, and responds with praise.",
-        "open": "Ask: have you ever seen new growth come out of something that looked dead (a tree, a garden, a person)?",
-        "notes": [
-          "God often brings life where everything looks finished: a barren womb, an empty tomb, a fallen dynasty.",
-          "Jesus' wisdom, power and fear of the Father are clear in the Gospels. Christians have counted gifts of the Spirit from this verse, but the main point is that the King is filled with God's Spirit.",
-          "Earthly judges are swayed by money and looks. Christ sees the heart and defends the weak.",
-          "Christians read these verses in different ways: as literal peace in a renewed creation, as a picture of peace among peoples through the gospel, or both. All agree that Christ's reign will finally bring a world without harm ({Romans 8:19-21}).",
-          "The Root of Jesse is a banner to which the nations gather. Every Gentile believer is part of the fulfillment.",
-          "Let each person choose. Isaiah 12:2 echoes the song of Moses ({Exodus 15:2})."
-        ],
-        "close": "Read Isaiah 12:2–3 aloud together and give thanks for the salvation God has given."
+        "purpose": "That the group hopes in Christ, the shoot from Jesse's stump on whom the Spirit rests, and longs for his kingdom of righteousness and peace.",
+        "firm": "God keeps his promise to David by raising a King from Jesse's line, on whom the Spirit of the LORD rests (11:1–2). He will judge with righteousness and equity (11:3–5). His reign brings a world of peace, full of the knowledge of the LORD (11:6–9). The nations will seek him (11:10; {Romans 15:12}). God is his people's salvation, and they praise him before the nations (12:1–6).",
+        "misread": [
+          "Christians read the peaceful kingdom of 11:6–9 in more than one way: as the peace Christ brings now among his people; as a thousand-year reign on this earth before the end; or as the new creation (65:17, 25). All agree that the King is Christ and that his reign will bring perfect peace.",
+          "The Greek and Latin translations of 11:2 add piety to the list, making seven, and the church came to teach the seven gifts of the Holy Spirit from it. They are first the gifts that rest on the Messiah, and through him they are given to his people."
+        ]
       }
     },
     {
       "title": "Perfect Peace",
       "ref": "Isaiah 25:1-26:21",
-      "scripture": "Isaiah 26:3",
-      "key_idea": "God promises a great feast for all peoples on his mountain, where he will swallow up death forever and wipe away every tear; meanwhile those whose minds rest on him are kept in perfect peace.",
-      "teaching": [
-        "After chapters of judgment on the nations, Isaiah breaks into praise: “O LORD, You are my God! I will exalt You; I will praise Your name” ({Isaiah 25:1|25:1}). God has been a refuge for the poor and needy, a shelter from the storm and a shade from the heat ({Isaiah 25:4|25:4}).",
-        "Then a vision: on this mountain the LORD will prepare a feast of rich food and fine wine “for all the peoples” ({Isaiah 25:6|25:6}). He will remove the shroud that covers the nations, and “He will swallow up death forever. The Lord GOD will wipe away the tears from every face” ({Isaiah 25:7-8|25:7–8}). Paul quotes this to describe the resurrection ({1 Corinthians 15:54}), and Revelation repeats the promise of wiped-away tears ({Revelation 21:4}).",
-        "Chapter 26 is a song for the strong city whose walls are salvation ({Isaiah 26:1|26:1}). At its heart: “You will keep in perfect peace the steadfast of mind, because he trusts in You” ({Isaiah 26:3|26:3}). The Hebrew says “peace, peace”: wholeness upon wholeness. So, “Trust in the LORD forever, because GOD the LORD is the Rock eternal” ({Isaiah 26:4|26:4}).",
-        "The song is honest about waiting. “Yes, we wait for You, O LORD; we walk in the path of Your judgments” ({Isaiah 26:8|26:8}). God's people have struggled like a woman in labor and seemed to give birth to wind ({Isaiah 26:17-18|26:17–18}). Then comes one of the Old Testament's clearest promises of resurrection: “Your dead will live; their bodies will rise” ({Isaiah 26:19|26:19}). Until then, God's people hide in their rooms for a little while, until his wrath has passed ({Isaiah 26:20|26:20})."
+      "readings": [
+        ["Isaiah 25:1-12", "The feast on the mountain"],
+        ["Isaiah 26:1-21", "The song of the strong city"]
       ],
-      "questions": [
-        "Isaiah calls God a shelter from the storm and a shade from the heat. When has God been that for you?",
-        "What does the great feast “for all the peoples” tell us about God's plans for the nations?",
-        "“He will swallow up death forever.” How does that promise change the way we face death?",
-        "What does it mean to have a mind that is “steadfast,” stayed on God? How can we practice it?",
-        "The song speaks honestly of waiting and of efforts that seemed to come to nothing. Where do you feel that?",
-        "Isaiah 26:19 promises that the dead will rise. Why is the resurrection of the body so important to Christian hope?"
+      "recall": "Last time we read of the shoot from Jesse's stump. What will the earth be full of (11:9)?",
+      "setting": "Chapters 24–27 look beyond Isaiah's day to the end of all things: God judges the whole earth and then reigns on Mount Zion. In the ancient world a great king's victory ended in a feast.",
+      "start": "What is the best meal or celebration you have been part of, and what made it so good?",
+      "look": [
+        {
+          "q": "What will the LORD prepare on his mountain, and for whom (25:6)?",
+          "note": "A banquet for all the peoples, with the best food and the finest wine."
+        },
+        {
+          "q": "What will he swallow up, and what will he wipe away (25:7–8)?",
+          "core": true,
+          "note": "The shroud that covers all peoples, and death itself, forever. He will wipe away the tears from every face."
+        },
+        {
+          "q": "Whom will God keep in perfect peace, and why (26:3–4)?",
+          "core": true,
+          "note": "The steadfast of mind, “because he trusts in You.” Trust in the LORD forever, for he is the Rock eternal."
+        },
+        {
+          "q": "What does 26:19 promise about the dead?",
+          "note": "“Your dead will live; their bodies will rise.” Those who dwell in the dust will awake and sing."
+        }
       ],
+      "think": [
+        {
+          "q": "Paul quotes 25:8 about the resurrection ({1 Corinthians 15:54}). How does Christ's resurrection make this promise sure?",
+          "core": true,
+          "note": "Christ has risen as the firstfruits ({1 Corinthians 15:20}). Death, the shroud over every people, has been defeated; at his coming it will be swallowed up forever. John sees the same tears wiped away ({Revelation 21:4}).",
+          "teach": [
+            "On God's mountain “the LORD of Hosts will prepare a banquet for all the peoples” ({Isaiah 25:6|25:6}). “He will swallow up death forever. The Lord GOD will wipe away the tears from every face” ({Isaiah 25:8|25:8}). His people will say, “Surely this is our God; we have waited for Him, and He has saved us” ({Isaiah 25:9|25:9}). “You will keep in perfect peace the steadfast of mind, because he trusts in You” ({Isaiah 26:3|26:3}). “Your dead will live; their bodies will rise” ({Isaiah 26:19|26:19})."
+          ]
+        },
+        {
+          "q": "How is the peace of 26:3 different from a life without trouble?",
+          "note": "It is the peace of a mind fixed on God in the middle of trouble. The song is sung by people who have waited and been disciplined (26:8, 16). The peace rests on who God is, the Rock eternal (26:4)."
+        },
+        {
+          "q": "“We have waited for Him” (25:9; 26:8). What does waiting for God look like?",
+          "note": "Not idleness but longing and obedience: walking in the path of his judgments, desiring his name, seeking him at night and at dawn (26:8–9)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where is your mind most unsettled? What would it mean to keep it fixed on God (26:3)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that in Christ death will be swallowed up forever. Pray for those who are grieving, and for the peace that rests on trust.",
+      "week": "Read chapter 36 for the story so far, then 37:1–38 before we meet.",
       "leader": {
-        "aim": "That the group rests in God's perfect peace now and rejoices in his promise to swallow up death forever.",
-        "open": "Ask: what is the best feast or celebration meal you have ever been part of?",
-        "notes": [
-          "Let people share. God's shelter does not always remove the storm, but it keeps us in it.",
-          "All peoples are invited. The church has seen here the messianic banquet and the Lord's Supper as a foretaste ({Matthew 8:11}).",
-          "Death is an enemy, but a defeated one. Christians grieve, but not without hope ({1 Thessalonians 4:13-14}).",
-          "A mind kept leaning on God: through Scripture, prayer, remembering his faithfulness. Peace comes from what we fix our minds on ({Philippians 4:6-8}).",
-          "Be gentle. Isaiah does not pretend waiting is easy; he waits and sings at the same time.",
-          "Christian hope is not escape from the body but resurrection of the body, as Christ rose bodily ({1 Corinthians 15:20-23})."
-        ],
-        "close": "Read Isaiah 26:3–4 aloud together and pray for God's peace for anyone who is anxious."
+        "purpose": "That the group trusts God for perfect peace now, and hopes for the day when he swallows up death forever.",
+        "firm": "God will gather all peoples to his feast (25:6). He will swallow up death forever and wipe away every tear, a promise sealed by Christ's resurrection (25:8; {1 Corinthians 15:54}). He keeps in perfect peace those whose minds are fixed on him in trust (26:3). The dead will rise (26:19).",
+        "misread": [
+          "“Perfect peace” (26:3) is not a promise that believers will never feel anxious. It is the peace God gives to a mind that keeps returning to trust him ({Philippians 4:6-7}).",
+          "26:14 says “The dead will not live” of the other lords who ruled God's people; 26:19 promises that God's own dead will live. The two verses speak of different people."
+        ]
       }
     },
     {
       "title": "Hezekiah's Prayer",
-      "ref": "Isaiah 36:1-37:38",
-      "scripture": "Isaiah 37:20",
-      "key_idea": "The Assyrian army surrounds Jerusalem and mocks Judah's trust in God; Hezekiah spreads the threatening letter before the LORD and prays, and God answers by striking the enemy and saving the city.",
-      "teaching": [
-        "Assyria's king Sennacherib has taken the fortified cities of Judah, and his field commander stands outside Jerusalem's walls ({Isaiah 36:1-2|36:1–2}). He mocks: “What is the basis of this confidence of yours?” ({Isaiah 36:4|36:4}). Egypt cannot help you, he says, and neither can your God; the gods of every other nation have failed ({Isaiah 36:18-20|36:18–20}). He speaks in Hebrew so the people on the wall will hear and lose heart.",
-        "King Hezekiah tears his clothes, puts on sackcloth, and goes into the house of the LORD ({Isaiah 37:1|37:1}). He sends to Isaiah, who answers with God's word: “Do not be afraid of the words you have heard” ({Isaiah 37:6|37:6}). Then a letter arrives with more threats. Hezekiah takes it up to the temple and spreads it out before the LORD ({Isaiah 37:14|37:14}).",
-        "His prayer begins not with the problem but with God: “O LORD of Hosts, God of Israel, enthroned above the cherubim, You alone are God over all the kingdoms of the earth” ({Isaiah 37:16|37:16}). He admits the Assyrians have destroyed nations and their gods, which were “not gods” but wood and stone ({Isaiah 37:18-19|37:18–19}). And he asks for rescue for God's glory: “so that all the kingdoms of the earth may know that You alone, O LORD, are God” ({Isaiah 37:20|37:20}).",
-        "God answers through Isaiah: the proud king has mocked the Holy One of Israel, and God will turn him back the way he came ({Isaiah 37:23|37:23}; {Isaiah 37:29|37:29}). “I will defend this city and save it, for My own sake and for the sake of My servant David” ({Isaiah 37:35|37:35}). That night the angel of the LORD strikes down the Assyrian camp, and Sennacherib goes home to Nineveh, where his own sons kill him ({Isaiah 37:36-38|37:36–38}). Sennacherib's own annals boast of shutting Hezekiah up in Jerusalem <em>like a bird in a cage</em>, but they never claim to have taken the city."
+      "ref": "Isaiah 37:1-38",
+      "readings": [
+        ["Isaiah 37:1-20", "The letter spread before the LORD"],
+        ["Isaiah 37:21-38", "The answer"]
       ],
-      "questions": [
-        "The commander asked, “What is the basis of this confidence of yours?” How would you answer that question?",
-        "What voices today try to make believers lose heart?",
-        "What did Hezekiah do with the threatening letter? What would it mean for us to “spread it out before the LORD”?",
-        "Hezekiah's prayer starts with who God is before it asks for help. Why does that matter?",
-        "He asked to be saved so that all nations would know God. How can our prayers aim at God's glory?",
-        "What does this story teach us about the pride of the powerful?"
+      "recall": "Last time we read a song of trust. Whom does God keep in perfect peace (26:3)?",
+      "setting": "In 701 BC Sennacherib of Assyria took the fortified cities of Judah. From Lachish he sent his officer, the Rabshakeh, with an army to Jerusalem to demand surrender and to mock the people's trust in the LORD (chapter 36). Hezekiah, Ahaz's son, was king.",
+      "start": "When you get bad news, what do you do first?",
+      "look": [
+        {
+          "q": "What does Hezekiah do when he hears the Rabshakeh's words (vv. 1–4)?",
+          "core": true,
+          "note": "He tears his clothes, puts on sackcloth, goes into the house of the LORD, and sends to Isaiah asking him to pray for the remnant."
+        },
+        {
+          "q": "Find Lachish, Libnah and Jerusalem on the map. What does Sennacherib's letter say (vv. 8–13)?",
+          "map": "isa-lachish",
+          "note": "Do not let your God deceive you. No nation's gods have saved it from Assyria; why should Jerusalem be spared?"
+        },
+        {
+          "q": "What does Hezekiah do with the letter, and what does he pray (vv. 14–20)?",
+          "core": true,
+          "note": "He spreads it out before the LORD. He confesses God as the only God, Maker of heaven and earth, asks him to hear and see, and asks to be saved “so that all the kingdoms of the earth may know that You alone, O LORD, are God.”"
+        },
+        {
+          "q": "How does the story end (vv. 33–38)?",
+          "note": "The king does not enter the city or shoot an arrow into it. The angel of the LORD strikes the Assyrian camp; Sennacherib goes home to Nineveh, and there his own sons kill him."
+        }
       ],
+      "think": [
+        {
+          "q": "What does Hezekiah's prayer teach about how to pray in a crisis (vv. 16–20)?",
+          "core": true,
+          "note": "He starts with who God is, not with the problem. He lays the facts out honestly, then asks, and asks for God's glory, not only for his own rescue.",
+          "teach": [
+            "The king of Assyria mocked the living God. Hezekiah took the letter and “spread it out before the LORD” ({Isaiah 37:14|37:14}). He prayed, “You alone are God over all the kingdoms of the earth. You made the heavens and the earth” ({Isaiah 37:16|37:16}). He asked, “save us from his hand, so that all the kingdoms of the earth may know that You alone, O LORD, are God” ({Isaiah 37:20|37:20}). God answered: “I will defend this city and save it for My own sake and for the sake of My servant David” ({Isaiah 37:35|37:35})."
+          ]
+        },
+        {
+          "q": "Hezekiah's father Ahaz trusted Assyria (chapter 7); now Assyria is at Hezekiah's gates. What is the difference between father and son?",
+          "note": "Ahaz refused God's sign and leaned on Assyria; Hezekiah brings Assyria's threat to God. The God who offered Ahaz a sign now rescues Hezekiah."
+        },
+        {
+          "q": "God says Sennacherib only did what God had planned long ago (vv. 26–29). How does that change the way we see powerful enemies?",
+          "note": "The proud king thinks he did it all; God says he ordained it, and will put a hook in his nose. No power is beyond God's rule."
+        }
+      ],
+      "live": [
+        {
+          "q": "What “letter” do you need to spread out before the LORD this week (v. 14)?",
+          "core": true
+        }
+      ],
+      "pray": "Spread your troubles before the LORD as Hezekiah did. Pray that God would act so that all may know that he alone is God.",
+      "week": "Read 40:1–31 before we meet.",
       "leader": {
-        "aim": "That the group brings its threats and fears to God in prayer, beginning with who he is and seeking his glory, and trusts him to defend his people.",
-        "open": "Ask: have you ever received a letter, email or message that frightened you? What did you do?",
-        "notes": [
-          "Our confidence is the living God and his promises, not ourselves. The question is good to ask ourselves honestly.",
-          "Mockery, cultural pressure, the voice that says faith is foolish, our own inner doubts. Satan's strategy is still to make God seem weak.",
-          "He laid it all before God, literally. We can do the same with bills, diagnoses, messages and fears ({Philippians 4:6}; {1 Peter 5:7}).",
-          "Remembering God's greatness shrinks the threat to its true size. The Lord's Prayer also starts with God's name and kingdom.",
-          "Prayer for rescue can serve a bigger purpose: that people would see who God is.",
-          "God opposes the proud ({James 4:6}). Assyria was God's rod for a time (10:5), but its arrogance brought its fall. The note on Sennacherib's annals is history from the Assyrian side; use it if the group is curious."
-        ],
-        "close": "Read Isaiah 37:16 and 20 aloud together, then pray, spreading out before the Lord whatever each person is facing."
+        "purpose": "That the group brings its crises to God in prayer, trusting him as the only God, ruler over all the kingdoms of the earth.",
+        "firm": "The LORD alone is God, maker of heaven and earth, ruler over all kingdoms (37:16, 20). Idols are not gods (37:19). God hears the prayers of his people and acts for his own name and his promise to David (37:21, 35). The proud who mock the living God are brought down (37:29, 36–38).",
+        "misread": [
+          "God does not always save his people from their enemies in this way; Jerusalem later fell to Babylon (39:6). Hezekiah's story shows that God hears and rules, not that faithful prayer always brings the same outcome.",
+          "Sennacherib's own records tell of this campaign. He boasts that he shut Hezekiah up in Jerusalem ‘like a bird in a cage,’ but he does not claim to have taken the city."
+        ]
       }
     },
     {
       "title": "Comfort My People",
       "ref": "Isaiah 40:1-31",
-      "scripture": "Isaiah 40:31",
-      "key_idea": "God speaks comfort to his exiled people: their sin is paid for, he is coming to them, his word stands forever, he is incomparably great, and he gives strength to the weary who wait for him.",
-      "teaching": [
-        "The second half of Isaiah opens with tenderness: “Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem” ({Isaiah 40:1-2|40:1–2}). Her hard service is over and her iniquity has been pardoned. A voice calls to prepare the way for the LORD in the wilderness ({Isaiah 40:3|40:3}). All four Gospels say this voice was John the Baptist, preparing the way for Jesus ({Mark 1:3}).",
-        "People are like grass that withers, but “the word of our God stands forever” ({Isaiah 40:8|40:8}). Then Jerusalem is told to lift up her voice: “Here is your God!” ({Isaiah 40:9|40:9}). He comes with power, and yet “He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart” ({Isaiah 40:11|40:11}). Power and tenderness belong together in God.",
-        "Who can compare with him? He measured the waters in the hollow of his hand; the nations are like a drop in a bucket ({Isaiah 40:12|40:12}; {Isaiah 40:15|40:15}). Idols have to be nailed down so they will not topple ({Isaiah 40:20|40:20}). He sits above the circle of the earth and calls every star by name ({Isaiah 40:22|40:22}; {Isaiah 40:26|40:26}). “To whom will you liken Me?” asks the Holy One ({Isaiah 40:25|40:25}).",
-        "Yet the people complain that God has forgotten them ({Isaiah 40:27|40:27}). Isaiah answers: the everlasting God “will not grow tired or weary” ({Isaiah 40:28|40:28}). “He gives power to the faint” ({Isaiah 40:29|40:29}). Even the young stumble, “but those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint” ({Isaiah 40:31|40:31})."
+      "readings": [
+        ["Isaiah 40:1-11", "Comfort"],
+        ["Isaiah 40:12-31", "To whom will you liken God?"]
       ],
-      "questions": [
-        "Why does God begin with “Comfort” after so many chapters of judgment?",
-        "How does John the Baptist fulfill verse 3? What “way” did he prepare?",
-        "People wither like grass but God's word stands forever. How should that shape what we build our lives on?",
-        "Verse 11 pictures God carrying lambs close to his heart. Who needs to hear that this week?",
-        "Read verses 12–26 again. Which picture of God's greatness strikes you most?",
-        "What does it mean to “wait upon the LORD”? How does waiting renew strength?"
+      "recall": "Last time Hezekiah spread a letter before the LORD. What did he ask God for (37:20)?",
+      "setting": "Chapter 39 ends with a warning: Babylon will one day carry Judah away. Chapter 40 speaks to God's people in that exile, far from home, wondering whether God had forgotten them.",
+      "start": "What words have comforted you most when you were low?",
+      "look": [
+        {
+          "q": "What is God's first word to his people, and what has happened to their sin (vv. 1–2)?",
+          "core": true,
+          "note": "“Comfort, comfort My people.” Her forced labor is completed, and her iniquity has been pardoned."
+        },
+        {
+          "q": "What does the voice call out (vv. 3–5)?",
+          "chart": ["i-voice"],
+          "note": "Prepare the way for the LORD in the wilderness; make a straight highway. The glory of the LORD will be revealed. The Gospels say this voice was John the Baptist's ({Mark 1:2-4})."
+        },
+        {
+          "q": "What lasts, and what does not (vv. 6–8)?",
+          "note": "All flesh is like grass; it withers. “But the word of our God stands forever.”"
+        },
+        {
+          "q": "How does God's greatness compare with the nations and the idols (vv. 12–26)?",
+          "core": true,
+          "note": "He measured the waters in the hollow of his hand; the nations are like a drop in a bucket; an idol must be made so that it will not topple. He calls each star by name."
+        }
       ],
+      "think": [
+        {
+          "q": "Israel complains, “My way is hidden from the LORD” (v. 27). How do vv. 28–31 answer?",
+          "core": true,
+          "note": "The everlasting Creator never grows tired, and his understanding is beyond searching out. He gives strength to the weak, and those who wait upon him will renew their strength.",
+          "teach": [
+            "“Comfort, comfort My people,” says your God ({Isaiah 40:1|40:1}). A voice cries, “Prepare the way for the LORD in the wilderness” ({Isaiah 40:3|40:3}). “The grass withers and the flowers fall, but the word of our God stands forever” ({Isaiah 40:8|40:8}). God “tends His flock like a shepherd; He gathers the lambs in His arms” ({Isaiah 40:11|40:11}). “He gives power to the faint and increases the strength of the weak” ({Isaiah 40:29|40:29}). “But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles” ({Isaiah 40:31|40:31})."
+          ]
+        },
+        {
+          "q": "The mighty God of vv. 10 and 12 is the shepherd of v. 11. Why does Isaiah put the two side by side?",
+          "note": "His power is not cold. The God who weighs the mountains carries the lambs close to his heart. Jesus calls himself the good shepherd ({John 10:11})."
+        },
+        {
+          "q": "What does it mean to “wait upon the LORD” (v. 31)?",
+          "note": "To trust him and look to him, not to our own strength, which fails even in the young (v. 30). It is an active hope in God's timing and power."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you tired or faint right now? What would waiting upon the LORD look like there (v. 31)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he comforts his people and that his word stands forever. Ask him to renew the strength of the weary among you.",
+      "week": "Read 42:1–43:7 before we meet.",
       "leader": {
-        "aim": "That the group is comforted by God's pardon, his greatness and his tender care, and learns to wait on him for strength.",
-        "open": "Ask: what comforts you most when you are tired or discouraged?",
-        "notes": [
-          "Comfort comes after judgment, not instead of it. The sin has been dealt with; now God speaks tenderly. The gospel always comes to people who know they need it.",
-          "John called Israel to repent and pointed to Jesus. The God who comes in verse 3 is the LORD; the Gospels apply it to Jesus, which shows who he is.",
-          "Careers, money, reputations and health all wither. God's word is a rock ({1 Peter 1:24-25}).",
-          "The Good Shepherd is Jesus ({John 10:11}). Think of new believers, the young, the grieving, the weak.",
-          "Let people choose. The point is not information about the universe but awe that leads to trust.",
-          "Waiting is active trust: hoping in God, looking to him, not running ahead. The strength is God's, given as we depend on him."
-        ],
-        "close": "Read Isaiah 40:28–31 aloud together and pray for strength for anyone who is weary."
+        "purpose": "That the group is comforted by God's pardon, awed by his greatness, and strengthened by waiting on him.",
+        "firm": "God comforts his people with the news that their sin is pardoned (40:1–2). He comes to his people, and his way is prepared, as the Gospels show in John the Baptist and Jesus ({Mark 1:2-4}). His word stands forever (40:8). He is the incomparable Creator, beyond every nation and idol (40:12–26), and he gives strength to those who wait on him (40:29–31).",
+        "misread": [
+          "Many modern scholars hold that chapters 40–66 were written by later prophets during or after the exile. The church has received the whole book as the word of God through Isaiah, and the New Testament quotes both halves under his name ({John 12:38-41}). The point of the chapter does not hang on that question.",
+          "“They will mount up with wings like eagles” (40:31) is not a promise of success in whatever we choose to do. It is strength from God to keep going in his way."
+        ]
       }
     },
     {
       "title": "My Servant, My Chosen One",
-      "ref": "Isaiah 42:1-43:28",
-      "scripture": "Isaiah 43:2",
-      "key_idea": "God presents his gentle Servant, who brings justice to the nations, and tells his people not to fear: he created them, redeemed them, calls them by name, and will be with them through water and fire.",
-      "teaching": [
-        "“Here is My Servant, whom I uphold, My Chosen One, in whom My soul delights. I will put My Spirit on Him, and He will bring justice to the nations” ({Isaiah 42:1|42:1}). This is the first of Isaiah's Servant Songs. The Servant is gentle: “A bruised reed He will not break and a smoldering wick He will not extinguish” ({Isaiah 42:3|42:3}). Matthew quotes this song of Jesus ({Matthew 12:17-21}), and the Father's words at Jesus' baptism echo verse 1.",
-        "The Servant will be “a covenant for the people and a light to the nations,” to open blind eyes and free prisoners ({Isaiah 42:6-7|42:6–7}). God will not give his glory to another ({Isaiah 42:8|42:8}). So all the earth is called to sing a new song ({Isaiah 42:10|42:10}). By contrast Israel, also called God's servant, is blind and deaf ({Isaiah 42:19|42:19}), and has been plundered for its sin ({Isaiah 42:24|42:24}).",
-        "Yet God's next word is pure grace: “Do not fear, for I have redeemed you; I have called you by your name; you are Mine!” ({Isaiah 43:1|43:1}). Then the promise: “When you pass through the waters, I will be with you; and when you go through the rivers, they will not overwhelm you. When you walk through the fire, you will not be scorched” ({Isaiah 43:2|43:2}). God does not promise no waters and no fire. He promises his presence in them. And why? “Because you are precious and honored in My sight, and because I love you” ({Isaiah 43:4|43:4}).",
-        "God calls his people his witnesses: “Before Me no god was formed, and after Me none will come” ({Isaiah 43:10|43:10}). “I, yes I, am the LORD, and there is no Savior but Me” ({Isaiah 43:11|43:11}). He is about to do “a new thing,” a way in the wilderness ({Isaiah 43:19|43:19}). Though his people have burdened him with their sins, he says, “I, yes I, am He who blots out your transgressions for My own sake and remembers your sins no more” ({Isaiah 43:25|43:25})."
+      "ref": "Isaiah 42:1-43:7",
+      "readings": [
+        ["Isaiah 42:1-17", "The Servant"],
+        ["Isaiah 42:18-43:7", "Blind Israel, redeemed"]
       ],
-      "questions": [
-        "The Servant does not break a bruised reed or snuff out a smoldering wick. What does that say about how Jesus treats weak people?",
-        "What does it mean that the Servant is “a light to the nations”?",
-        "God says, “I have called you by your name; you are Mine!” How does belonging to God answer fear?",
-        "Isaiah 43:2 promises God's presence in the waters and the fire, not escape from them. Why is that a better promise?",
-        "Why do you think God says he blots out sins “for My own sake”?",
-        "God calls his people his witnesses. What are we witnesses of, and to whom?"
+      "recall": "Last time God said, “Comfort, comfort My people.” What happens to those who wait upon the LORD (40:31)?",
+      "setting": "Isaiah 40–55 speaks again and again of the servant of the LORD. Sometimes the servant is Israel, often failing; sometimes it is one person who does what Israel could not. Matthew hears Jesus in 42:1–4.",
+      "start": "Think of someone who was gentle with you when you were at your weakest. What did they do?",
+      "look": [
+        {
+          "q": "What does God say about his Servant in 42:1–4?",
+          "core": true,
+          "chart": ["i-servant"],
+          "note": "God upholds him, delights in him and puts his Spirit on him. He will bring justice to the nations, quietly and faithfully, and will not grow weak until it is done."
+        },
+        {
+          "q": "What will he not do to a bruised reed or a smoldering wick (42:3)?",
+          "note": "Break it or put it out. He is gentle with the weak and the failing."
+        },
+        {
+          "q": "What has God called the Servant to be and to do (42:6–7)?",
+          "core": true,
+          "note": "A covenant for the people and a light to the nations: to open blind eyes and bring prisoners out of darkness."
+        },
+        {
+          "q": "How does God describe Israel, his other servant, in 42:18–25? And what does he say to them in 43:1–4?",
+          "note": "Blind and deaf, plundered because they would not walk in his ways. Yet: “Do not fear, for I have redeemed you; I have called you by your name; you are Mine!” They are precious in his sight."
+        }
       ],
+      "think": [
+        {
+          "q": "Matthew says Jesus fulfilled 42:1–4 when he healed the crowds and warned them not to make him known ({Matthew 12:15-21}). Where do you see the Servant's gentleness in Jesus?",
+          "core": true,
+          "note": "He did not shout in the streets or crush the weak. He touched lepers, welcomed sinners, restored Peter. His strength is used to heal the broken, not to break them.",
+          "teach": [
+            "“Here is My Servant, whom I uphold, My Chosen One, in whom My soul delights. I will put My Spirit on Him, and He will bring justice to the nations” ({Isaiah 42:1|42:1}). “A bruised reed He will not break and a smoldering wick He will not extinguish” ({Isaiah 42:3|42:3}). God will make him “a light to the nations” ({Isaiah 42:6|42:6}). But Israel, God's servant, is blind ({Isaiah 42:19|42:19}). Still God says, “Do not fear, for I have redeemed you; I have called you by your name; you are Mine!” ({Isaiah 43:1|43:1})."
+          ]
+        },
+        {
+          "q": "Israel was meant to be God's servant and a light, but was blind and deaf (42:19). How does the one Servant do what Israel could not?",
+          "note": "He is the true Israel, faithful where the nation failed. Through him the light reaches the nations, and blind Israel itself is redeemed."
+        },
+        {
+          "q": "What does God promise in the waters and the fire (43:2), and what does he not promise?",
+          "note": "He promises his presence, and that they will not be overwhelmed. He does not promise that there will be no waters or fire. The three in the furnace found a fourth with them ({Daniel 3:25})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who around you is a bruised reed or a smoldering wick (42:3)? How could you treat them as the Servant does?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus, the Servant, for his gentleness. Bring to him anyone you know who is bruised or nearly burned out.",
+      "week": "Read 52:13–53:12 before we meet.",
       "leader": {
-        "aim": "That the group sees Jesus as God's gentle Servant, and lives without fear as people God has redeemed, named and promised never to leave.",
-        "open": "Ask: what does your name mean, or why were you given it?",
-        "notes": [
-          "A bruised reed is nearly broken; a smoldering wick is nearly out. Jesus is gentle with the weak, the doubting and the failing ({Matthew 11:28-30}).",
-          "Simeon called Jesus “a light for revelation to the Gentiles” ({Luke 2:32}). Paul applied the words to his mission ({Acts 13:47}).",
-          "Being named and owned by God is deeper security than any circumstance. The order matters: created, redeemed, named, then “do not fear.”",
-          "God promised Israel his presence through exile, as at the Red Sea and the Jordan. Believers still pass through waters and fire, but never alone ({Daniel 3:25}).",
-          "Forgiveness rests on God's own character and purpose, not on our worthiness. That makes it secure.",
-          "Christians have discussed who the Servant is: Israel, a faithful remnant, or the coming Messiah. The songs move from the nation to one person who does what Israel could not, and the New Testament identifies that person as Jesus. All agree we are now his witnesses ({Acts 1:8})."
-        ],
-        "close": "Read Isaiah 43:1–2 aloud together and pray for anyone going through deep waters."
+        "purpose": "That the group trusts Jesus, the Servant of the LORD, who is gentle with the weak and a light to the nations, and hears God's word to his redeemed: “you are Mine!”",
+        "firm": "God's chosen Servant, on whom he puts his Spirit, brings justice to the nations with gentleness and faithfulness (42:1–4); Matthew sees this fulfilled in Jesus ({Matthew 12:17-21}). The Servant is a covenant for the people and a light to the nations (42:6). Israel, God's servant, failed and was judged (42:24); yet God redeems his people, calls them by name, and is with them in trouble (43:1–3).",
+        "misread": [
+          "The servant in Isaiah 40–55 is sometimes Israel (41:8; 42:19) and sometimes one person who serves Israel and the nations (42:1–7; 49:5–6; 52:13–53:12). Jewish readers often take the servant to be Israel throughout; the New Testament names the Servant of these passages as Jesus ({Acts 8:32-35}).",
+          "43:3 says that God gives Egypt and Cush as a ransom for Israel. It speaks of God ordering the nations to set his people free, not of a price paid to anyone."
+        ]
       }
     },
     {
       "title": "Pierced for Our Transgressions",
       "ref": "Isaiah 52:13-53:12",
-      "scripture": "Isaiah 53:5",
-      "key_idea": "The Servant is despised and rejected, bears our griefs, is pierced for our sins and crushed for our iniquities, and dies as a guilt offering; yet he will see his offspring and justify many.",
-      "teaching": [
-        "This is the fourth Servant Song, and it begins with the end: “Behold, My Servant will prosper; He will be raised and lifted up and highly exalted” ({Isaiah 52:13|52:13}). Yet his appearance was disfigured beyond that of any man ({Isaiah 52:14|52:14}). Kings will be silenced by what they see ({Isaiah 52:15|52:15}).",
-        "“He was despised and rejected by men, a man of sorrows, acquainted with grief” ({Isaiah 53:3|53:3}). We looked at him and thought God was punishing him for his own sin. But “Surely He took on our infirmities and carried our sorrows” ({Isaiah 53:4|53:4}). Then the heart of the song: “But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed” ({Isaiah 53:5|53:5}).",
-        "“We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all” ({Isaiah 53:6|53:6}). Like a lamb led to slaughter, he does not open his mouth ({Isaiah 53:7|53:7}). He is cut off from the land of the living for the transgression of God's people, assigned a grave with the wicked and the rich, though he had done no violence ({Isaiah 53:8-9|53:8–9}).",
-        "“Yet it was the LORD's will to crush Him and to cause Him to suffer” ({Isaiah 53:10|53:10}). His soul is made a guilt offering. And then he lives again: “He will see His offspring, He will prolong His days” ({Isaiah 53:10|53:10}). By his knowledge he will justify many and bear their iniquities ({Isaiah 53:11|53:11}). When the Ethiopian official read this passage and asked who it meant, Philip “told him the good news about Jesus” ({Acts 8:35})."
+      "readings": [
+        ["Isaiah 52:13-53:12", "The suffering Servant"]
       ],
-      "questions": [
-        "Why do you think the song begins with the Servant's exaltation before describing his suffering?",
-        "People thought the Servant was being punished for his own sin. What was really happening?",
-        "Read verse 5 slowly, putting your own name in place of “our” and “us.” What does it mean for you?",
-        "“We all like sheep have gone astray.” In what ways do we each go our own way?",
-        "How can it be “the LORD's will to crush Him”? What does this tell us about God's love?",
-        "Verses 10–12 speak of the Servant living again and seeing his offspring. How do these verses point to the resurrection?"
+      "recall": "Last time we met God's gentle Servant. What will he not do to a bruised reed (42:3)?",
+      "setting": "These fifteen verses are the last of Isaiah's songs of the Servant. An Ethiopian official was reading them in his chariot when Philip met him and, beginning from this Scripture, told him the good news about Jesus.",
+      "start": "Think of a time someone took the blame for something you did. How did it feel?",
+      "look": [
+        {
+          "q": "How is the Servant described in 52:13–15 and 53:2–3?",
+          "note": "He will be raised and highly exalted, yet his appearance is disfigured beyond human likeness. He has no beauty to draw us; he is despised and rejected, a man of sorrows."
+        },
+        {
+          "q": "Mark every “our” and “us” in 53:4–6. What did the Servant carry, and for whom?",
+          "core": true,
+          "chart": ["i-pierced"],
+          "note": "Our infirmities and sorrows, our transgressions and iniquities. “The LORD has laid upon Him the iniquity of us all.”"
+        },
+        {
+          "q": "How does the Servant meet his suffering (53:7)?",
+          "note": "In silence, like a lamb led to the slaughter. He did not open his mouth."
+        },
+        {
+          "q": "What happens after his death (53:10–12)?",
+          "core": true,
+          "note": "He will see his offspring and prolong his days; he will see the light of life and be satisfied. He will justify many and bear their iniquities, and he is given a portion with the great."
+        }
       ],
+      "think": [
+        {
+          "q": "What does it mean that “the punishment that brought us peace was upon Him” (53:5)?",
+          "core": true,
+          "note": "Our sin deserved God's judgment; the Servant bore it in our place, and so we have peace with God. Peter applies these verses to Christ's death on the cross ({1 Peter 2:24}).",
+          "teach": [
+            "“Behold, My Servant will prosper; He will be raised and lifted up and highly exalted” ({Isaiah 52:13|52:13}). Yet “He was despised and rejected by men, a man of sorrows, acquainted with grief” ({Isaiah 53:3|53:3}). “But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed” ({Isaiah 53:5|53:5}). “We all like sheep have gone astray” ({Isaiah 53:6|53:6}). “By His knowledge My righteous Servant will justify many, and He will bear their iniquities” ({Isaiah 53:11|53:11})."
+          ]
+        },
+        {
+          "q": "“Yet it was the LORD's will to crush Him” (53:10). How can the cross be both a wicked act of men and the will of God?",
+          "note": "Men acted in sin; God worked through it to save ({Acts 2:23}). The Father did not act against an unwilling Son: the Servant poured out his life (53:12), and Jesus laid down his life of his own accord ({John 10:18})."
+        },
+        {
+          "q": "People thought the Servant was “stricken by God” (53:4). Why did they misjudge him?",
+          "note": "They thought his suffering meant he was under God's curse for his own sin. In truth he suffered for theirs. The cross still looks like weakness and defeat to the world ({1 Corinthians 1:23})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Read 53:5–6 again, putting your own name in place of “our” and “us.” What do you want to say to God?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus that he was pierced for your transgressions and bore the sin of many. Pray for someone who has not yet heard this good news.",
+      "week": "Read 55:1–56:8 before we meet.",
       "leader": {
-        "aim": "That the group sees the Servant's death as a substitution in our place, receives it with faith and wonder, and rejoices in his triumph.",
-        "open": "Ask: has anyone ever taken the blame for something you did?",
-        "notes": [
-          "The ending is certain from the start. The cross is not defeat but the road to glory ({Philippians 2:8-9}).",
-          "He was suffering for others' sins, not his own. Verses 4–6 use “our,” “we” and “us” again and again.",
-          "This is substitution: he bore the punishment so we receive peace. The New Testament quotes it of Christ ({1 Peter 2:24-25}). The healing is above all from sin, though it also points to the healing of the whole person.",
-          "Everyone has gone astray; the difference is whether we let the Shepherd lay our sin on the Servant.",
-          "The Father and the Son were one in this purpose. The cross shows God's justice and his love at once ({Romans 3:25-26}; {John 3:16}). Handle with reverence.",
-          "He dies (v. 8), is buried (v. 9), then sees offspring and prolongs his days (v. 10). The church has read this from the beginning as Christ's death and resurrection ({Luke 24:25-27})."
-        ],
-        "close": "Read Isaiah 53:4–6 aloud together, then pray, thanking Jesus for bearing our sins."
+        "purpose": "That the group sees Jesus as the Servant who suffered in our place, and trusts him for forgiveness and peace with God.",
+        "firm": "The Servant was despised and rejected, and suffered not for his own sin but for ours (53:3–5). The LORD laid on him the iniquity of us all (53:6). His soul was made a guilt offering; he bore the sin of many and makes intercession for the transgressors (53:10–12). After his death he sees the light of life, is exalted, and justifies many (52:13; 53:11). The New Testament teaches that this is Jesus, who died for our sins and rose again ({Acts 8:32-35}; {1 Peter 2:22-25}).",
+        "misread": [
+          "Jewish interpreters have often read the Servant as the people of Israel suffering among the nations. But the Servant suffers “for the transgression of My people” (53:8) and is innocent (53:9); the New Testament, and the church from the beginning, read the chapter of Jesus ({Acts 8:35}).",
+          "Christians describe how Christ's death saves in more than one way, drawing on this chapter. Protestants often stress that he bore in our place the penalty our sins deserved; Catholic teaching speaks of his sacrifice as satisfaction offered to the Father in love and obedience; the Orthodox stress his victory over sin and death and the healing of our nature. All confess that he died for our sins, in our place and for our sake, according to the Scriptures ({1 Corinthians 15:3}).",
+          "“By His stripes we are healed” (53:5) is applied in the New Testament both to Jesus' healings ({Matthew 8:16-17}) and to the forgiveness of sin ({1 Peter 2:24}). It does not promise that every believer will be healed of every illness in this life; full healing comes in the resurrection."
+        ]
       }
     },
     {
       "title": "Come to the Waters",
       "ref": "Isaiah 55:1-56:8",
-      "scripture": "Isaiah 55:1",
-      "key_idea": "God invites everyone who is thirsty to come and receive life freely, to seek him while he may be found, and to trust his word, which never returns empty; his house will be a house of prayer for all peoples.",
-      "teaching": [
-        "After the Servant's death comes the great invitation: “Come, all you who are thirsty, come to the waters; and you without money, come, buy, and eat! Come, buy wine and milk without money and without cost!” ({Isaiah 55:1|55:1}). Why spend money on what is not bread ({Isaiah 55:2|55:2})? God offers what we cannot buy. Jesus makes the same call: “If anyone is thirsty, let him come to Me and drink” ({John 7:37}).",
-        "God promises an everlasting covenant, his faithful love promised to David ({Isaiah 55:3|55:3}). So: “Seek the LORD while He may be found; call on Him while He is near” ({Isaiah 55:6|55:6}). Let the wicked forsake his way and return to the LORD, “for He will freely pardon” ({Isaiah 55:7|55:7}).",
-        "Can God really forgive like that? “For My thoughts are not your thoughts, neither are your ways My ways” ({Isaiah 55:8|55:8}). His ways are higher than ours as the heavens are higher than the earth. And his word is like rain that waters the earth: “So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please” ({Isaiah 55:11|55:11}). The chapter ends in joy, with mountains singing and trees clapping their hands ({Isaiah 55:12|55:12}).",
-        "Chapter 56 opens the door wider still. Foreigners who join themselves to the LORD and eunuchs who hold fast to his covenant, once excluded, will be brought to his holy mountain ({Isaiah 56:3-7|56:3–7}). “For My house will be called a house of prayer for all the nations” ({Isaiah 56:7|56:7}). Jesus quoted this when he cleansed the temple ({Mark 11:17}), and in Acts an Ethiopian eunuch, returning from worship in Jerusalem, believed and was baptized ({Acts 8:27-38})."
+      "readings": [
+        ["Isaiah 55:1-13", "The free invitation"],
+        ["Isaiah 56:1-8", "A house of prayer for all nations"]
       ],
-      "questions": [
-        "What does it mean to buy “without money and without cost”? Why is it hard for us to receive something free?",
-        "What things do people spend their lives on that are “not bread”?",
-        "“Seek the LORD while He may be found.” Why the urgency?",
-        "How do God's higher thoughts and ways make his free pardon possible?",
-        "God's word will not return empty. How does that encourage us when we read Scripture or share the gospel?",
-        "Isaiah 56 welcomes foreigners and eunuchs. Who might feel shut out of God's house today, and how can we welcome them?"
+      "recall": "Last time we read of the Servant who suffered. What did the LORD lay upon him (53:6)?",
+      "setting": "Water sellers called out their wares in the markets of the ancient world. Under the law of Moses, eunuchs and some foreigners were kept out of the assembly of the LORD.",
+      "start": "What do people spend money and time on, hoping it will satisfy them?",
+      "look": [
+        {
+          "q": "Who is invited, and what does it cost (55:1–3)?",
+          "core": true,
+          "note": "Everyone who is thirsty, even those without money: wine and milk “without money and without cost.” Listen, and your soul will live."
+        },
+        {
+          "q": "What does God call the wicked to do, and what will he do (55:6–7)?",
+          "core": true,
+          "note": "Seek the LORD while he may be found; forsake his way and his thoughts and return. God will have compassion and freely pardon."
+        },
+        {
+          "q": "What does God say about his word (55:10–11)?",
+          "note": "Like the rain and the snow, it does not return empty. It accomplishes what he pleases."
+        },
+        {
+          "q": "What does God promise the foreigner and the eunuch who hold fast to his covenant (56:3–7)?",
+          "note": "A name better than sons and daughters, a place in his house, and joy in his house of prayer: “My house will be called a house of prayer for all the nations.”"
+        }
       ],
+      "think": [
+        {
+          "q": "Why does God offer salvation “without money and without cost” (55:1)? What does that say about grace?",
+          "core": true,
+          "note": "Because no one could pay. The price has been paid by the Servant (chapter 53). Grace is free to us because it cost him everything. Jesus gives the same invitation ({John 7:37}).",
+          "teach": [
+            "“Come, all you who are thirsty, come to the waters; and you without money, come, buy, and eat!” ({Isaiah 55:1|55:1}). “Seek the LORD while He may be found; call on Him while He is near” ({Isaiah 55:6|55:6}). Let the wicked return to the LORD, “for He will freely pardon” ({Isaiah 55:7|55:7}). God's word “will not return to Me empty” ({Isaiah 55:11|55:11}). His house will be “a house of prayer for all the nations” ({Isaiah 56:7|56:7})."
+          ]
+        },
+        {
+          "q": "“My thoughts are not your thoughts” (55:8). In this setting, which of God's ways is higher than ours?",
+          "note": "His mercy. We would not pardon so freely; he does. The verse is not first about God's mysteries in general, but about how far beyond us his compassion reaches (55:7)."
+        },
+        {
+          "q": "Philip met a eunuch, a foreigner, reading Isaiah, and baptized him ({Acts 8:36-38}). How does 56:3–7 come true there?",
+          "note": "The one who was once kept out is welcomed in. In Christ there is a place in God's house for every outsider who comes to him."
+        }
+      ],
+      "live": [
+        {
+          "q": "What are you spending yourself on that does not satisfy (55:2)? What would it mean to come to the waters?",
+          "core": true
+        },
+        {
+          "q": "Who do you know who feels shut out of God's people? How could you welcome them (56:3)?"
+        }
+      ],
+      "pray": "Thank God that his salvation is free. Pray for those who feel far off or shut out, that they would hear his invitation.",
+      "week": "Read 61:1–62:12 before we meet.",
       "leader": {
-        "aim": "That the group receives God's free grace, seeks him while he is near, trusts his word, and welcomes all who come to him.",
-        "open": "Ask: what is the best free thing you have ever been given?",
-        "notes": [
-          "Grace is free to us because it was costly to God; Isaiah 55 follows Isaiah 53. Pride wants to pay; faith receives.",
-          "Money, approval, pleasure, success: they do not satisfy the soul. Augustine prayed that our hearts are restless until they rest in God (<em>Confessions</em> 1.1).",
-          "There will come a time when it is too late: death, or Christ's return ({2 Corinthians 6:2}). Today is the day.",
-          "We would not forgive like that, but God does, and his pardon is generous. This is not a license to sin but an invitation to return.",
-          "God's word does its work, even when we do not see results. Sow and trust.",
-          "God's house was always meant for all peoples. Think of newcomers, other cultures, the disabled, the lonely, those who feel unworthy. The gospel removes every barrier but sin, and it deals with that."
-        ],
-        "close": "Read Isaiah 55:1 and 55:6–7 aloud together and pray for someone who needs to come to the waters."
+        "purpose": "That the group receives God's free invitation of grace, returns to him, and welcomes outsiders into his house of prayer.",
+        "firm": "God freely invites all who thirst to come to him; salvation is his gift, without price (55:1–3). He calls the wicked to return, and he freely pardons (55:6–7). His word accomplishes what he purposes (55:10–11). He gathers foreigners and outcasts who hold fast to his covenant into his house, a house of prayer for all nations (56:3–8; {Mark 11:17}).",
+        "misread": [
+          "“Without money and without cost” (55:1) does not mean that how we live afterward does not matter. Those who come forsake their wicked ways (55:7) and hold fast to God's covenant (56:4, 6).",
+          "“My ways are higher than your ways” (55:9) is often quoted to explain suffering. Here it speaks first of God's free pardon, which is beyond anything we would give."
+        ]
       }
     },
     {
       "title": "Good News for the Poor",
       "ref": "Isaiah 61:1-62:12",
-      "scripture": "Isaiah 61:1",
-      "key_idea": "The Spirit-anointed One brings good news to the poor, binds up the brokenhearted and proclaims liberty and the year of the LORD's favor; God clothes his people with salvation and delights in them as a bridegroom in his bride.",
-      "teaching": [
-        "“The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners” ({Isaiah 61:1|61:1}). He comes to proclaim the year of the LORD's favor and to comfort all who mourn ({Isaiah 61:2|61:2}). In the synagogue at Nazareth, Jesus read these words, rolled up the scroll and said, “Today this Scripture is fulfilled in your hearing” ({Luke 4:21}).",
-        "Jesus stopped his reading before the line about “the day of our God's vengeance” ({Isaiah 61:2|61:2}). His first coming brings favor; judgment awaits his return. Meanwhile the Anointed One gives mourners “a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair” ({Isaiah 61:3|61:3}). They become “oaks of righteousness,” planted by the LORD to display his glory.",
-        "The ruined cities will be rebuilt ({Isaiah 61:4|61:4}). God's people will be called priests of the LORD ({Isaiah 61:6|61:6}). And they respond with joy: “I will rejoice greatly in the LORD … for He has clothed me with garments of salvation and wrapped me in a robe of righteousness” ({Isaiah 61:10|61:10}). We do not make our own righteousness; God clothes us in it.",
-        "In chapter 62 God will not keep silent until Jerusalem's righteousness shines like a burning torch ({Isaiah 62:1|62:1}). She will no longer be called Forsaken or Desolate, but Hephzibah, <em>My delight is in her</em>, for “as a bridegroom rejoices over his bride, so your God will rejoice over you” ({Isaiah 62:4-5|62:4–5}). Watchmen are posted to pray without rest ({Isaiah 62:6-7|62:6–7}), and the people are given a new name: “the Holy People, the Redeemed of the LORD” ({Isaiah 62:12|62:12})."
+      "readings": [
+        ["Isaiah 61:1-11", "The Anointed One"],
+        ["Isaiah 62:1-12", "A new name"]
       ],
-      "questions": [
-        "Read Isaiah 61:1–3 slowly. Which part of Jesus' work described here means the most to you?",
-        "Why do you think Jesus stopped reading before “the day of our God's vengeance”?",
-        "Beauty for ashes, joy for mourning, praise for despair. Have you seen God make such an exchange?",
-        "“He has clothed me with garments of salvation.” What does it mean to be clothed in righteousness we did not make?",
-        "God rejoices over his people like a bridegroom over his bride. How does that change how you think God sees you?",
-        "God posts watchmen who never stop praying. Who could you pray for persistently this week?"
+      "recall": "Last time God invited the thirsty to come. What will his house be called (56:7)?",
+      "setting": "In the year of Jubilee, every fiftieth year, debts were canceled, slaves were set free and land went back to its families. Ashes on the head were a sign of mourning. In Nazareth Jesus stood up in the synagogue and read these verses aloud.",
+      "start": "What is the best news you have ever been given?",
+      "look": [
+        {
+          "q": "Whom has the LORD anointed, and to do what (61:1–3)?",
+          "core": true,
+          "chart": ["i-anointed"],
+          "note": "The one who speaks, on whom the Spirit rests: to preach good news to the poor, bind up the brokenhearted, proclaim liberty to captives and the year of the LORD's favor, and comfort mourners, with beauty for ashes, joy for mourning and praise for despair."
+        },
+        {
+          "q": "What will the people be called, and what will they do (61:3–6)?",
+          "note": "Oaks of righteousness, the planting of the LORD; priests of the LORD. They will rebuild the ancient ruins."
+        },
+        {
+          "q": "What has God clothed his people with (61:10)?",
+          "note": "Garments of salvation and a robe of righteousness, like a bridegroom or a bride on their wedding day."
+        },
+        {
+          "q": "What new names will Zion be given (62:2–4, 12)?",
+          "core": true,
+          "note": "No longer Forsaken and Desolate, but Hephzibah (my delight is in her) and Beulah (married); the Holy People, the Redeemed of the LORD, Sought Out, A City Not Forsaken."
+        }
       ],
+      "think": [
+        {
+          "q": "Jesus read 61:1–2 in Nazareth and said that the Scripture was fulfilled that day ({Luke 4:16-21}). What does that tell us about his mission?",
+          "core": true,
+          "note": "He is the Anointed One, anointed by the Spirit. His work is good news for the poor and broken, freedom for those held by sin, and comfort for mourners. He stopped reading before “the day of our God's vengeance”: his first coming was for favor; the judgment waits for his return.",
+          "teach": [
+            "“The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor” ({Isaiah 61:1|61:1}). He comes “to proclaim the year of the LORD's favor” ({Isaiah 61:2|61:2}) and to give “a crown of beauty for ashes, the oil of joy for mourning” ({Isaiah 61:3|61:3}). “He has clothed me with garments of salvation and wrapped me in a robe of righteousness” ({Isaiah 61:10|61:10}). And “as a bridegroom rejoices over his bride, so your God will rejoice over you” ({Isaiah 62:5|62:5})."
+          ]
+        },
+        {
+          "q": "What does it mean that God rejoices over his people as a bridegroom over his bride (62:4–5)?",
+          "note": "He does not merely put up with them; he delights in them. The Bible ends with the holy city as a bride adorned for her husband ({Revelation 21:2})."
+        },
+        {
+          "q": "The watchmen on the walls “will never be silent” and give God no rest (62:6–7). What does that teach about prayer?",
+          "note": "Prayer that keeps asking God to do what he has promised. Jesus taught the same ({Luke 18:1-8})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who near you is poor, brokenhearted or mourning? How could you bring them good news this week (61:1–2)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus, the Anointed One, for the good news he brings. Like the watchmen, keep praying for God's people and for those who mourn.",
+      "week": "Read 65:17–66:24 before we meet.",
       "leader": {
-        "aim": "That the group rejoices in Jesus, the Anointed One who brings good news, and receives God's righteousness and delight as a gift.",
-        "open": "Ask: what is the best news you have ever been able to give someone?",
-        "notes": [
-          "Good news to the poor, healing for the brokenhearted, freedom for captives. Let people answer personally.",
-          "Christ's first coming is the time of favor and invitation; his second will bring judgment. We live now in the year of the Lord's favor ({2 Corinthians 6:2}).",
-          "Encourage testimonies, but be gentle with anyone still in the ashes. The exchange is sure, but often slow.",
-          "This is the righteousness of God given through faith in Christ ({Philippians 3:9}; {2 Corinthians 5:21}). Christians describe how it becomes ours differently (credited to us, or poured into us and growing), but all agree it is God's gift and not our achievement.",
-          "God's love is not reluctant; he delights in his people. Revelation pictures the church as the bride of Christ ({Revelation 21:2}).",
-          "Persistent prayer is a calling. Encourage a specific person or need, and a plan to keep praying."
-        ],
-        "close": "Read Isaiah 61:10 aloud together and give thanks for the robe of righteousness."
+        "purpose": "That the group sees Jesus as the Anointed One who brings good news to the poor, and rejoices that God delights in his people.",
+        "firm": "The Spirit-anointed one brings good news to the poor, freedom to captives and comfort to mourners (61:1–3); Jesus declared that he fulfilled this ({Luke 4:21}). God clothes his people with salvation and righteousness (61:10). He gives them a new name and delights in them as a bridegroom in his bride (62:2–5). His people pray without ceasing for his promises (62:6–7).",
+        "misread": [
+          "The liberty of 61:1 is first freedom from sin and its bondage, though it reaches the whole of life. Jesus' work includes care for the poor and the suffering; it is not only a political program, nor only a spiritual one.",
+          "Jesus stopped reading before “the day of our God's vengeance” (61:2; {Luke 4:19}). The judgment is not canceled; it waits for his return ({Acts 17:31})."
+        ]
       }
     },
     {
       "title": "New Heavens and a New Earth",
       "ref": "Isaiah 65:17-66:24",
-      "scripture": "Isaiah 65:17",
-      "key_idea": "God promises to create new heavens and a new earth, a world of joy without weeping; he looks to the humble and contrite, comforts his people like a mother, gathers all nations to see his glory, and judges the rebellious.",
-      "teaching": [
-        "The book ends with the largest promise of all: “For behold, I will create new heavens and a new earth. The former things will not be remembered, nor will they come to mind” ({Isaiah 65:17|65:17}). God will rejoice over Jerusalem, and “The sounds of weeping and crying will no longer be heard in her” ({Isaiah 65:19|65:19}). People will build houses and live in them, plant vineyards and eat their fruit; their work will not be in vain ({Isaiah 65:21-23|65:21–23}).",
-        "“Even before they call, I will answer, and while they are still speaking, I will hear” ({Isaiah 65:24|65:24}). The wolf and the lamb will feed together, as in chapter 11 ({Isaiah 65:25|65:25}). The New Testament takes up this hope: “we are looking forward to a new heaven and a new earth, where righteousness dwells” ({2 Peter 3:13}), and John sees it in {Revelation 21:1-5}.",
-        "Chapter 66 asks what kind of house can hold the God whose throne is heaven ({Isaiah 66:1|66:1}). His answer: “This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word” ({Isaiah 66:2|66:2}). Religious ritual from a proud heart is worthless to him ({Isaiah 66:3|66:3}). God comforts his people “As a mother comforts her son” ({Isaiah 66:13|66:13}).",
-        "God will gather all nations and tongues to see his glory, and send messengers to distant coastlands that have not heard of him; they will bring God's people home as an offering, and God says he will even take some of them as priests and Levites ({Isaiah 66:18-21|66:18–21}). The book ends soberly: those who rebelled will face judgment ({Isaiah 66:24|66:24}), words Jesus used to warn of hell ({Mark 9:48}). Isaiah closes with both the joy of the new creation and the seriousness of refusing God."
+      "readings": [
+        ["Isaiah 65:17-25", "All things new"],
+        ["Isaiah 66:1-24", "The humble, the nations and the judgment"]
       ],
-      "questions": [
-        "What words or pictures in Isaiah 65:17–25 stand out to you? Why?",
-        "God promises that his people's work will not be in vain. How does the hope of new creation give meaning to our work now?",
-        "“Even before they call, I will answer.” What does that say about God's relationship with his people?",
-        "God looks to the humble and contrite, who tremble at his word. What does trembling at God's word look like?",
-        "God comforts like a mother. How does that picture deepen your understanding of God?",
-        "The book ends with both glory and warning. Why do you think Isaiah ends this way?"
+      "recall": "Last time God gave Zion new names. How does God feel about his people (62:5)?",
+      "setting": "Isaiah began with a corrupt Jerusalem (chapter 1). He ends with a new Jerusalem in a new creation. The book's last verse is hard: Jesus quotes it to warn of hell.",
+      "start": "If you could see one thing in this world made new, what would it be?",
+      "look": [
+        {
+          "q": "What will God create, and what will no longer be heard (65:17–19)?",
+          "core": true,
+          "chart": ["i-new"],
+          "note": "New heavens and a new earth, and Jerusalem to be a joy. The sounds of weeping and crying will be heard no more."
+        },
+        {
+          "q": "What will life be like there (65:20–25)?",
+          "note": "Long life; people will build houses and live in them, plant vineyards and eat their fruit; no labor in vain; God answers before they call; the wolf and the lamb feed together."
+        },
+        {
+          "q": "Whom does God esteem (66:1–2)?",
+          "core": true,
+          "note": "Not the builder of a great house for him, but “he who is humble and contrite in spirit, who trembles at My word.”"
+        },
+        {
+          "q": "Whom will God gather, and what will they see (66:18–23)?",
+          "note": "All nations and tongues, and they will see his glory. Survivors will be sent to proclaim it among the nations, and all mankind will come to worship."
+        }
       ],
+      "think": [
+        {
+          "q": "Peter and John both take up the promise of new heavens and a new earth ({2 Peter 3:13}; {Revelation 21:1-4}). What hope does this give Christians?",
+          "core": true,
+          "note": "This world is not thrown away but made new. Weeping, death and wasted labor come to an end. God dwells with his people, and they enjoy the work of their hands forever.",
+          "teach": [
+            "“For behold, I will create new heavens and a new earth. The former things will not be remembered” ({Isaiah 65:17|65:17}). “The sounds of weeping and crying will no longer be heard in her” ({Isaiah 65:19|65:19}). “They will neither harm nor destroy on all My holy mountain” ({Isaiah 65:25|65:25}). God says, “This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word” ({Isaiah 66:2|66:2}). All nations will come and see his glory ({Isaiah 66:18|66:18})."
+          ]
+        },
+        {
+          "q": "Heaven is God's throne and the earth his footstool (66:1). Why would he prefer a humble person to a temple?",
+          "note": "No building can contain him. What he looks for is a heart that trembles at his word. He dwells with the contrite and lowly in spirit ({Isaiah 57:15})."
+        },
+        {
+          "q": "Jesus takes the book's last words, “their worm will never die, their fire will never be quenched” (66:24), to warn of hell ({Mark 9:47-48}). Why does Isaiah end there?",
+          "note": "Because the choice of chapter 1 is still before every reader: return to the LORD, or go on rebelling. The new creation is real; so is the judgment. Isaiah ends with both so that no one will be careless."
+        }
+      ],
+      "live": [
+        {
+          "q": "Looking back over Isaiah, what one thing has God shown you that you want to keep (66:2)?",
+          "core": true
+        }
+      ],
+      "pray": "Praise God for the new heavens and new earth he will make. Pray for the nations to come and see his glory, and for hearts that tremble at his word.",
+      "week": "The study is finished. This week read Revelation 21–22, where John sees Isaiah's promise fulfilled.",
       "leader": {
-        "aim": "That the group hopes in the new creation, lives humbly before God's word now, and takes seriously both his comfort and his warning.",
-        "open": "Ask: if you could change one thing about the world, what would it be?",
-        "notes": [
-          "Let people choose. The new creation answers the griefs of this one: no weeping, no early death, no wasted work.",
-          "Our labor in the Lord is not in vain ({1 Corinthians 15:58}). Christians differ on how much of this world is renewed and how much replaced, and on how to read the long life in 65:20; all agree that God will make all things new.",
-          "God's people will be heard. This is the fruit of the reconciliation Christ brings.",
-          "Taking God's word seriously enough to obey it, with reverence and humility, rather than treating it lightly.",
-          "God is not male or female, but Scripture uses both fatherly and motherly pictures of his care ({Isaiah 49:15}; {Matthew 23:37}). He remains our Father; the picture shows the tenderness of his comfort.",
-          "Isaiah will not let us treat salvation lightly. Jesus quoted 66:24 to warn of hell. Hope and warning belong together, and both are reasons to come to the waters now."
-        ],
-        "close": "Read Isaiah 65:17–19 aloud together and pray, giving thanks for the hope of new creation and praying for those who do not yet know God."
+        "purpose": "That the group longs for the new creation God has promised, lives humbly before his word, and takes seriously both his glory and his judgment.",
+        "firm": "God will create new heavens and a new earth, where weeping is no more (65:17–19; {Revelation 21:1-4}). He esteems the humble and contrite who tremble at his word (66:2). He will gather all nations to see his glory (66:18). Those who rebel against him face a judgment that does not end; Jesus himself uses the words of 66:24 for hell ({Mark 9:48}).",
+        "misread": [
+          "65:20 speaks of people dying at a hundred, which seems unlike Revelation 21:4. Some read it of a thousand-year reign on this earth before the final new creation. Many others, among them the Catholic and Orthodox churches and many Protestants, read it as a picture, in the language of this life, of long and blessed life in the world to come. All agree that God will make all things new.",
+          "A few Christians read 66:24 and Mark 9:48 as final destruction rather than endless punishment. The church's historic teaching, East and West, following Jesus' words, is that the punishment of the lost is eternal ({Matthew 25:46}). Teach it soberly, and with the invitation of 55:1."
+        ]
       }
     }
   ]

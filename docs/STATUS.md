@@ -1,6 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Isaiah in the new shape, at its own address. /study-guides/isaiah/ "The Holy One of Israel", thirteen
+> sessions of 13–38 verses (the old 7:1–9:7 is now two meetings, Immanuel and A Great Light), with maps of Aram and Ephraim against
+> Judah, of Zebulun and Naphtali, and of Lachish to Jerusalem, and a chart of Isaiah in the New Testament. N - theology read the
+> doctrine; their addition is in. Old session links go to the matching new session. Every group guide is now in the second shape.
+> Fixed: a session read in one part no longer says "In two parts", and one read in three says three.)
 > 2026-12-21 (Step 6b: James in the new shape, at its own address. /study-guides/james/ "Faith That Works", seven sessions of
 > 9–20 verses, one to a page (chapter 2 is now two meetings: favoritism, then faith and deeds), with a map of the Dispersion and a
 > chart of hearers and doers. N - theology read the doctrine; their changes are in. Old one-page links (#s-1 … #s-6) go to the

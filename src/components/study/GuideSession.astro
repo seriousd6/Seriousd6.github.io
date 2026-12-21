@@ -30,7 +30,7 @@ const total = parts.reduce((t, p) => t + p.qs.length, 0);
 
   <h3 class="sg2-h sg2-h--read">Read</h3>
   <p class="sg2-read">Read <a class="ref" data-ref={s.ref} href={readerHref(s.ref)}>{nice(s.ref)}</a> aloud, then once more quietly.
-    {s.readings && <>In two parts: {s.readings.map(([r, l], i) => <>{i ? '; ' : ''}<a class="ref" data-ref={r} href={readerHref(r)}>{nice(r).replace(/^[A-Za-z ]+ /, '')}</a> <em>{l}</em></>)}.</>}
+    {s.readings && s.readings.length > 1 && <>In {['', '', 'two', 'three', 'four', 'five'][s.readings.length] || s.readings.length} parts: {s.readings.map(([r, l], i) => <>{i ? '; ' : ''}<a class="ref" data-ref={r} href={readerHref(r)}>{nice(r).replace(/^[A-Za-z ]+ /, '')}</a> <em>{l}</em></>)}.</>}
   </p>
   <p class="sg2-setting" set:html={rich(s.setting)} />
   <details class="sg2-passage">
