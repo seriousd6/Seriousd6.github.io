@@ -1894,7 +1894,7 @@ genesis_book = {
     "parts": [{"label": "Beginnings of the world", "from": 0, "to": 11}, {"label": "Beginnings of Israel", "from": 11, "to": 50}],
     "sections": [
         {"label": "Creation", "from": 0, "to": at(2, 4), "chs": "1:1-2:3", "icon": "creation", "a": _a("creation"), "ref": "Genesis 1:31",
-         "text": "God makes everything by His word, calls it very good, and makes man in His image to rule the earth."},
+         "text": "God makes everything from nothing by His word, calls it very good, and makes man in His image to rule the earth."},
         {"label": "The fall", "from": at(2, 4), "to": 5, "chs": "2:4-5:32", "icon": "tree", "a": _a("eden"), "ref": "Genesis 3:15",
          "text": "Adam and Eve disobey and are sent out of Eden. Sin spreads to murder, yet God promises the woman's seed."},
         {"label": "The flood", "from": 5, "to": 9, "chs": "6-9", "icon": "ark", "a": _a("flood"), "ref": "Genesis 6:8",
@@ -1927,17 +1927,17 @@ genesis_book = {
     ],
     "fits": {"eras": ["creation", "patriarchs", "exodus", "conquest", "monarchy", "exile", "intertestamental", "gospels", "church", "consummation"],
              "labels": ["Creation", "Patriarchs", "Exodus", "Judges", "Kings", "Exile", "Between", "Christ", "Church", "New creation"],
-             "here": ["creation", "patriarchs"], "next": "Exodus picks up 430 years later, when Joseph's family has become a nation in Egypt (Exodus 12:40)."},
+             "here": ["creation", "patriarchs"], "next": "Exodus picks up after Joseph's death, when his family has grown into a nation in Egypt; Israel lived there 430 years in all (Exodus 12:40)."},
     "views": [
         {"title": "Christ in Genesis",
          "text": "The church has always read Genesis 3:15 as the first gospel: the woman's seed who crushes the serpent's head is Christ, who "
-                 "destroyed the devil's work (Hebrews 2:14; 1 John 3:8). The promise to bless all nations through Abraham's offspring is fulfilled in "
+                 "destroyed the devil's work (Hebrews 2:14; 1 John 3:8). Catholic and Orthodox tradition also sees in the woman Mary, the new Eve, mother of the promised seed. The promise to bless all nations through Abraham's offspring is fulfilled in "
                  "Christ (Galatians 3:8, 16). Isaac carrying the wood and Abraham's word that \"God Himself will provide the lamb\" (22:8) point to the "
                  "cross, and the scepter of Judah (49:10) to the King from Judah's line (Revelation 5:5)."},
         {"title": "How long ago, and how long",
          "text": "Christians read the days of Genesis 1 and the ages in Genesis 5 and 11 in more than one way: as ordinary days and a complete "
                  "genealogy, as days with long ages or gaps, or as a framework that teaches who made the world and why. All confess with the creeds "
-                 "that God is \"maker of heaven and earth\", and that Adam was a real man whose fall brought sin and death (Romans 5:12)."},
+                 "that God is \"maker of heaven and earth\", who made all things from nothing, and that Adam was a real man whose fall brought sin and death into the world (Romans 5:12)."},
     ],
     "refs": ["Genesis 1:1", "Genesis 3:15", "Genesis 12:1-3", "Genesis 15:6", "Genesis 50:20"],
     "articles": ["genesis"],
