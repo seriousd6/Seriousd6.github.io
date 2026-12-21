@@ -1,56 +1,331 @@
 {
  "1": {
+  "range": "1-2",
+  "pericope_label": "The scribes and Pharisees on the tradition of the elders",
   "voices": [
-   "Chrysostom",
    "John Gill",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Chrysostom",
+   "Raban",
+   "Remigius",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Lightfoot",
+   "Marvin Vincent",
    "John Calvin",
-   "John Lightfoot"
+   "Augustine",
+   "Jerome",
+   "Bede"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom marks the timing as proof of an iniquity nothing could repress, notes that the metropolitan Pharisees were worse than the provincial, and convicts them out of their own question, which charges a breach of the elders' tradition and not of the law of Moses."
+    "summary": "Chrysostom: the time marks their wickedness, unchecked by miracles; the capital's scribes were worse."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine, Jerome, Raban, Remigius and Bede: the Jews' traditions foreign to the canon; the washing of the mind."
    },
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the choice of charge as a confession of weakness, since nothing could be fastened on the disciples as a breach of God's law; Calvin sorts human traditions into kinds and places the washing in the mildest, the fault lying wholly in the conviction that God could be worshipped no other way."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry turns the deputation's origin into a warning, that external privileges unimproved swell men the more with pride, so that Jerusalem which should have been a pure spring had become a poisoned sink; Lightfoot documents from the rabbis that the words of the scribes were held weightier than the words of the law."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes supplies the theory of two laws given at Sinai; Ellicott distinguishes dirt from defilement, the Pharisees shrinking not from the one but from the other; Robertson shows that handwashing is nowhere required in the Old Testament and that the rabbis made its neglect a mortal sin."
+    "prevalence": "single",
+    "summary": "Calvin: kinds of human tradition; authority of men preferred to God's command."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke loses patience with the whole charge, since men who could fasten nothing on Christ's doctrine must dispute about handwashing, Pharisees of every sort taking more pleasure in blaming others than in amending themselves."
+    "summary": "Clarke: man is ever fond of mending the work of his Maker."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Gill, JFB, Robertson, Ellicott, Barnes, Lightfoot and Vincent: the deputation, the oral law and ceremonial pollution."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the place of church tradition?",
+    "sides": [
+     {
+      "position": "Apostolic tradition alongside Scripture",
+      "holders": [
+       "Catholic",
+       "Orthodox"
+      ]
+     },
+     {
+      "position": "Scripture alone as final rule",
+      "holders": [
+       "Protestant"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "tradition of the elders",
+   "ceremonial washing",
+   "oral law",
+   "human traditions"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "3": {
+  "range": "3-6",
+  "pericope_label": "Why do ye also transgress the commandment of God? Corban",
+  "voices": [
+   "John Gill",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Chrysostom",
+   "Adam Clarke",
+   "Origen",
+   "John Wesley",
+   "John Lightfoot",
+   "C.I. Scofield",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ says \"your\" tradition; the gift defrauded parents and God both."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: honour includes sharing food and clothing."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: priests' gain made the offering rigid; zeal was ambition."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: honour means support."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Gill and JFB: Corban, the argument against the man, the force of made void."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the answering question struck at the root."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the tradition of the elders",
-   "scribes and Pharisees from Jerusalem",
-   "they wash not their hands",
-   "defilement, not dirt",
-   "the words of the scribes above the words of the law"
+   "Corban",
+   "honour thy father and mother",
+   "tradition voids the commandment",
+   "hypocrisy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "7": {
+  "range": "7-9",
+  "pericope_label": "Ye hypocrites, well did Esaias prophesy of you",
+  "voices": [
+   "Chrysostom",
+   "John Gill",
+   "Matthew Poole",
+   "Remigius",
+   "A.T. Robertson",
+   "John Wesley",
+   "Charles Ellicott",
+   "Raban",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the Prophet confirms the accusation; Christ turns to the crowd."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Remigius and Raban: hypocrisy that seeks earthly gain; lips honour, hearts far."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: two faults, outward ceremony and will-worship."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: heart and worship; shaping worship to fancy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, JFB and Gill: the quotation from Isaiah and the words used."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the human commandments condemned are those God said nothing of, or that void his own."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "hypocrisy",
+   "Isaiah 29:13",
+   "will-worship",
+   "heart far from God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "10": {
+  "range": "10-11",
+  "pericope_label": "Not that which goeth into the mouth defileth a man",
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Chrysostom",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Calvin",
+   "A.T. Robertson",
+   "Origen",
+   "Augustine",
+   "Jerome"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: he prepared the crowd; he did not call the law's meats nothing."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Jerome: the law's clean and unclean were typical; food offered to idols and the weak conscience."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: not a superficial reading of the meat laws; all meats clean as in Mark."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: outward things are pure; the Levitical distinction is abolished; the fountain of sin is within."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Barnes: the principle sweeps away ceremonial purity; the word \"common\"."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: the defilement is disobedience and lust, not the meat itself."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "defilement from within",
+   "clean and unclean meats",
+   "the heart",
+   "Hear and understand"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -71,214 +346,107 @@
     "checked_by": "self",
     "expansion": 0.07
    }
-  },
-  "range": "1-2",
-  "pericope_label": "The scribes and Pharisees on the tradition of the elders"
+  }
  },
- "3": {
+ "12": {
+  "range": "12-14",
+  "pericope_label": "Blind leaders of the blind",
   "voices": [
    "John Gill",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "Origen",
-   "Albert Barnes",
-   "Cyril of Jerusalem",
-   "Charles Ellicott",
-   "John Lightfoot"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes that Christ ignores the washing question altogether as a human rule of no moment; Calvin reads the counter-question as a comment on temper, men displeased when their own rules go unkept showing a wrath kindled by ambition and not zeal."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke states the exchange as a straight swap of indictments, their traditions against God's commands."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes defines honouring as obeying, reverencing and speaking well of a parent and explains Corban as a thing dedicated and therefore unusable otherwise; Ellicott finds the loophole that made the practice workable, the time of fulfilling the vow being left to the man's discretion; Robertson is careful about what Christ concedes, and calls Corban a magic word that set a man free from the fifth commandment."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "several",
-    "summary": "Origen points out that two laws are in use, the fifth commandment and the sentence from Leviticus, quoted by Matthew in part and in abridged form; Cyril of Jerusalem presses the duty of honouring earthly fathers on his hearers and meets the objection from Christ's own words by the added phrase 'more than me'."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot shows from their own books that the rabbis taught no neglect of parents openly, a son being bound even to beg for his father."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "why do ye also transgress?",
-   "Honour thy father and thy mother",
-   "Corban, a gift to God",
-   "the vow deferred to the last hour",
-   "ye have made void the word of God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  },
-  "range": "3-6",
-  "pericope_label": "Why do ye also transgress the commandment of God? Corban"
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Chrysostom",
    "John Wesley",
-   "Remigius"
+   "Hilary",
+   "Remigius",
+   "Gloss",
+   "Origen",
+   "John Calvin",
+   "Jerome",
+   "Raban"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill holds the name of hypocrite exactly earned by men who were displeased at the disciples while making no account of a divine precept; Calvin presses the logic of vain worship, that beyond the limits of the word the more labour spent the heavier the condemnation."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes defines hypocrisy as a base principle concealed under the pretence of religion and explains how a word to Isaiah's own age characterises the nation at all times; Ellicott finds neither 'doctrines' nor 'commandments' adequately rendered; Robertson hears sarcasm in the pointed application of the prophecy."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke states that true worship consists in the union of the heart to God, records a textual scruple about the clause on drawing near, and refuses to leave the charge with the Jews alone; Wesley says the description Isaiah gave of their fathers is exactly applicable to them."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ rebukes and does not soothe; the Law is not the plant."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Remigius glosses hypocrite as dissembler, one who feigns in his outward act what he is not."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "ye hypocrites",
-   "well did Esaias prophesy of you",
-   "the lips and the heart",
-   "in vain do they worship me",
-   "teaching for doctrines the commandments of men"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  },
-  "range": "7-9",
-  "pericope_label": "Ye hypocrites, well did Esaias prophesy of you"
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "Origen",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill has Christ despairing of men so obstinate and calling instead to the common people, who had withdrawn out of veneration for the Pharisees; Calvin states the rule that pollution does not come into a man from without, the fountain being concealed within him."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry suspects the crowd's withdrawal was ordered by the Pharisees, and makes the invitation a reversal, the humble Jesus embracing those whom the proud looked on with disdain."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott thinks the act of calling the multitude more startling than it looks, Christ removing the case to a court his opponents did not recognise; Barnes directs the people to the true source of defilement in their own hearts; Robertson explains the word for defilement and fixes moral uncleanness as what truly makes a man common."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke divides hearing and understanding into two duties, attending on the word and seeing that the teaching is of God."
+    "summary": "Jerome, Hilary, Remigius and Raban: the plant as human tradition and false doctrine; the will of the planted."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen draws the consequence for readers accused by those still in bondage to the letter, that the precepts about clean and unclean meat are not to be read superficially."
-   }
-  ],
-  "debates": [],
-  "outliers": [
+    "summary": "Origen: one God of law and gospel; the Pharisees blinded."
+   },
    {
-    "voices": [
-     "Charles Ellicott"
-    ],
-    "summary": "Ellicott alone presses the saying to its full extent, holding that it swept away the whole Levitical system of ceremonial purity, and notes that Peter had not taken it in even after Pentecost."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: salvation rests on election; the weak and the obstinate are distinguished."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the plant is doctrine, or a plantation to be rooted up; let them alone means give them up."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and JFB: the offence, the tares parable, and the common phrase of the rabbis."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: nothing offends hypocrites more than spiritual worship."
    }
   ],
+  "debates": [
+   {
+    "question": "What is the plant that is rooted up?",
+    "sides": [
+     {
+      "position": "Human doctrines and traditions",
+      "holders": [
+       "Wesley",
+       "Hilary",
+       "Remigius",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The scribes and Pharisees as persons",
+      "holders": [
+       "Poole",
+       "Gloss",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The Pharisees as a body, to be replaced by the Church",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
   "themes": [
-   "he called the multitude",
-   "hear and understand",
-   "not that which goeth into the mouth",
-   "what proceedeth out of the mouth",
-   "purity inward, not physical"
+   "offence",
+   "plant not planted",
+   "blind leaders",
+   "Pharisees"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -299,196 +467,75 @@
     "checked_by": "self",
     "expansion": 0.1
    }
-  },
-  "range": "10-11",
-  "pericope_label": "Not that which goeth into the mouth defileth a man"
- },
- "12": {
-  "voices": [
-   "Chrysostom",
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Origen",
-   "Albert Barnes",
-   "John Wesley",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom notes that the Pharisees made no reply at all, and refutes from the context the Manichaean reading that the unplanted plant is the Law."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill places the question in a private house after the people were dismissed; Calvin denies that the plant means human inventions and insists the reference is to persons, the verse explaining why the doctrine of salvation proves deadly to the reprobate."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the noun as a plantation and the sentence as a prophecy of an institution rooted up by the Roman armies, and defends 'let them alone' against those who quoted it to keep deceitful teachers unexposed; Wesley takes the plant for doctrine."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the plant for doctrine and guards against the inference that error may be left unrefuted; Ellicott takes the party rather than the system and makes the doom general, falling on whatever originates in man's zeal or self-will; Robertson hears the sting of a rebuke that cut to the quick because it was true."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen meets the same Marcionite argument as Chrysostom, that the God of the law and the God of the Gospel are not the same, by observing that the Pharisees rooted up here worshipped the God who made the world and gave the law."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the plant the Father has not planted?",
-    "positions": [
-     {
-      "voices": [
-       "Albert Barnes",
-       "John Wesley"
-      ],
-      "summary": "A doctrine: teaching not of the Father’s authorship must be rooted up or corrected."
-     },
-     {
-      "voices": [
-       "Adam Clarke"
-      ],
-      "summary": "A plantation, that is the Pharisaic body itself, rooted up by the Roman armies with the Christian church planted in its place."
-     },
-     {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "The party or sect, the words being intentionally general so that the doom falls on every system originating in man’s zeal or self-will."
-     },
-     {
-      "voices": [
-       "John Calvin"
-      ],
-      "summary": "Persons: the reprobate, whom the doctrine of salvation destroys — not human inventions, which is a mistaken view of the passage."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the Pharisees were offended",
-   "every plant my Father hath not planted",
-   "let them alone",
-   "blind leaders of the blind",
-   "both shall fall into the ditch"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  },
-  "range": "12-14",
-  "pericope_label": "Blind leaders of the blind"
+  }
  },
  "15": {
+  "range": "15-20",
+  "pericope_label": "Out of the heart proceed evil thoughts",
   "voices": [
-   "Remigius",
-   "Jerome",
-   "Chrysostom",
-   "Augustine",
    "John Gill",
+   "Matthew Poole",
+   "John Calvin",
    "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Origen"
+   "Chrysostom",
+   "Jerome",
+   "Adam Clarke",
+   "Origen",
+   "Cyril of Jerusalem",
+   "Gloss",
+   "John Lightfoot"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Remigius excuses Peter, since the Lord was used to speaking in parables and the question was asked on behalf of all; Jerome blames him for taking as parable what was spoken plainly, and draws the rule that a hearer is at fault who takes dark sayings as clear or clear sayings as obscure; Augustine describes the digestive process at length and distinguishes the mouth of the body from the mouth of the heart."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom makes the question disingenuous, asked from the offence Peter had taken rather than from uncertainty, and thinks the argument pitched low on purpose, since the food would not defile even if it remained."
+    "summary": "Chrysostom: Peter's offence; the Lord concludes on the matter in dispute."
    },
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gill supposes Peter the usual spokesman as the eldest and most forward; Calvin notes that Christ's answer reproves them all alike, and reduces the catalogue to one proposition, that every sin proceeds from the corrupt affections of the heart."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes puts the weight on evil thoughts as the fountain of the rest and notes that theft breaks two commandments at once; Ellicott makes the pronoun emphatic in the reproof and hears an ascent in the sequence of sins, ending in revilings aimed at God; Robertson identifies which saying was meant and says Christ expects a man to use his intellect for insight rather than pride."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke finds the seeds of all sin in the unregenerate heart and renders the first item as wicked dialogues, the heart holding conversation with itself."
+    "summary": "Jerome and Gloss: the heart is the seat of thought; the devil cannot originate evil thoughts; the list tied to the commandments."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen holds that unless evil thoughts gained the mastery no murder or adultery would exist, and suggests that if they were never let out through the mouth they would quickly disappear."
-   }
-  ],
-  "debates": [
+    "summary": "Origen: evil thoughts are the source of every sin; guard the heart."
+   },
    {
-    "question": "Was Peter's request for an explanation reasonable?",
-    "positions": [
-     {
-      "voices": [
-       "Remigius",
-       "John Gill"
-      ],
-      "summary": "Yes: the Lord habitually spoke in parables, and Peter asked on behalf of them all."
-     },
-     {
-      "voices": [
-       "Jerome",
-       "Chrysostom"
-      ],
-      "summary": "No: he took as parable what was spoken plainly, and asked from offence rather than ignorance."
-     }
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the Greek \"make common\"; the heart a corrupt fountain."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the seeds of all sin are in the unregenerate heart."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson: Peter's question; the order of the list; Pharisaic outlook."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: all sin proceeds from lust; pollution lies in disobedience to God's command."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "declare unto us this parable",
-   "are ye also yet without understanding?",
-   "into the belly, and out into the draught",
-   "out of the heart proceed evil thoughts",
-   "these are they which defile a man"
+   "heart",
+   "evil thoughts",
+   "defilement",
+   "unwashen hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -507,93 +554,100 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.09
    }
-  },
-  "range": "15-20",
-  "pericope_label": "Out of the heart proceed evil thoughts"
+  }
  },
  "21": {
+  "range": "21-22",
+  "pericope_label": "The woman of Canaan out of the same coasts",
   "voices": [
-   "Matthew Henry",
+   "Jerome",
+   "Chrysostom",
+   "Charles Ellicott",
    "John Gill",
    "Origen",
-   "Chrysostom",
-   "Adam Clarke",
-   "Charles Ellicott",
    "Albert Barnes",
+   "Matthew Henry",
+   "Remigius",
+   "Matthew Poole",
+   "Adam Clarke",
    "John Calvin",
-   "Jerome"
+   "John Wesley",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Gloss",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry makes the departure the execution of the sentence just passed, the candlestick removed from those who played by its light or rebelled against it."
+    "summary": "Chrysostom: the law of meats freed, the door opened to the Gentiles; the woman went alone to the Lord."
    },
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Gill thinks the withdrawal private, for retirement or to avoid the Pharisees' snares; Calvin insists the woman's faith was formed out of the law and the prophets rather than adopted at random, and rebukes Servetus for using the case to argue that faith can exist without promises."
+    "summary": "Jerome and Remigius: Christ did not contradict his command to the disciples; the Gentiles' full salvation reserved for his passion."
    },
    {
     "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Origen takes Christ to be avoiding men he had offended while waiting for the fitter time of his suffering."
+    "summary": "Origen: he withdrew from the offended Pharisees."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom sees a sequence rather than a flight, the door opened to the Gentiles once the Jews were freed from the observance of meats, and praises what the woman did not do, seeking no charms and running alone to the Lord."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the grace began to flow to the Gentiles; her taste of piety."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke doubts that our Lord ever left the land of the Hebrews, reading the phrase as meaning only towards those confines, and calls the woman's prayer a model for a penitent."
+    "summary": "Clarke: not clear he left the land; minister of the circumcision."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reconciles her three names from the history of the country; Ellicott holds that the journey did pass through Sidon, the one recorded exception to the law that kept Christ's ministry within Israel, and suggests she had heard of him from those who came to the Sermon on the Plain."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Poole: the one exception; Canaanite and Phoenician."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Jerome traces her perseverance in the rising titles she uses, from Son of David to Lord, ending in worship."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Scofield: light taken from the rebellious; a Gentile has no claim as Son of David."
    }
   ],
   "debates": [
    {
-    "question": "Did Christ actually leave the land of Israel?",
-    "positions": [
+    "question": "Did Jesus go into Gentile territory?",
+    "sides": [
      {
-      "voices": [
-       "Adam Clarke",
-       "Matthew Henry"
-      ],
-      "summary": "No: he went only towards those confines, not to the heathen cities themselves, being the minister of the circumcision."
+      "position": "Into the region, and probably beyond Israel",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
      },
      {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "Yes: the better manuscripts of the parallel account have him passing through Sidon, the one exception to his self-imposed limit — the dust of the heathen cities being no more defiling than that of Capernaum."
+      "position": "To the borders of Israel, not the cities",
+      "holders": [
+       "Henry",
+       "Clarke"
+      ]
      }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the coasts of Tyre and Sidon",
-   "a woman of Canaan",
-   "Have mercy on me, Lord, thou Son of David",
-   "Canaanite, Greek, Syro-Phoenician",
-   "faith beyond the borders of Israel"
+   "Tyre and Sidon",
+   "woman of Canaan",
+   "Gentiles",
+   "Son of David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -612,327 +666,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.05
    }
-  },
-  "range": "21-22",
-  "pericope_label": "The woman of Canaan out of the same coasts"
+  }
  },
  "23": {
+  "range": "23-25",
+  "pericope_label": "He answered her not a word",
   "voices": [
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill, and Calvin after him, read the silence as a trial that left her faith to prove itself; Calvin answers the objection that faith comes by hearing by distinguishing Christ's two ways of speaking and of being silent, and finds the sure test of faith in her refusal to let the promise be torn from her."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the silence as a test meant also to instruct the apostles in persevering supplication; Ellicott rejects that reading altogether and traces instead a real conflict of motives in Christ, with the refusal explained from the limits of his appointed work and the centurion's case distinguished as that of a practical proselyte."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke thinks Christ seemed to take time over the request so as to give her the opportunity of exercising her faith."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did Christ answer her not a word?",
-    "positions": [
-     {
-      "voices": [
-       "John Gill",
-       "Albert Barnes",
-       "Adam Clarke"
-      ],
-      "summary": "A device: he had purposed to grant the request from the first, and was testing and displaying her faith."
-     },
-     {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "A real conflict: tenderness forbade dismissing her and the limits of his work forbade granting her, so silence was the equilibrium — and her answer later changed the purpose itself. The usual reading, he says, comes of confusing Christ’s human nature with the divine."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "he answered her not a word",
-   "send her away, for she crieth after us",
-   "the lost sheep of the house of Israel",
-   "Lord, help me",
-   "prayer that will not be refused"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  },
-  "range": "23-25",
-  "pericope_label": "He answered her not a word"
- },
- "26": {
-  "voices": [
-   "John Lightfoot",
-   "Charles Ellicott",
+   "John Wesley",
    "Adam Clarke",
    "John Calvin",
-   "Albert Barnes",
-   "John Gill",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Lightfoot establishes that the Jews disgraced the Gentiles with the name of dogs out of spite, and holds that Christ borrows the phrase from common speech rather than from any sense of his own."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notices that the noun is a diminutive, naming the household pet rather than the street cur, and shows how the Greek conjunction carries the woman's argument, with a Talmudic parallel about a man fed as a dog is fed; Barnes reads the exchange as a staged test of whether she would receive a favour from a nation that vilified her; Robertson admires the wit that seized Christ's own diminutive."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke declines to soften the word, glossing it as curs, and makes the obstacles themselves the cause of the faith's growth, like a river enlarged by the dykes thrown across it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill has her owning the whole charge, that she is but a dog and unworthy of any favour; Calvin finds the reply harsher than anything before it, fixes the bread as the blessing peculiar to Abraham's family rather than God's gifts at large, and locates the greatness of her faith in a confidence so tempered with humility that it neither claimed too much nor let unworthiness shut the fountain of grace."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voices": [
-     "Charles Ellicott"
-    ],
-    "summary": "Ellicott continues his reading from the previous span, that her answer changed the conditions of the problem and therefore the purpose that depended on them."
-   }
-  ],
-  "themes": [
-   "the children’s bread",
-   "cast it to dogs",
-   "the dogs eat of the crumbs",
-   "O woman, great is thy faith",
-   "be it unto thee even as thou wilt"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  },
-  "range": "26-28",
-  "pericope_label": "It is not meet to take the children’s bread"
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry",
    "Chrysostom",
+   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "Jerome",
-   "John Calvin"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill explains the move as a search for privacy lost once the last miracle became known, and reports the crowd amazed although it had come expecting miracles; Calvin meets the difference between the two accounts, one reporting many healed and the other a single man, by observing that the Evangelists glance at a few miracles by way of example."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the trial of silence; she was not offended; the disciples said the opposite of what they wished."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott follows the better text through Sidon and reconstructs the route home by the passes of Hermon, and contrasts the one healing told in detail elsewhere with the great unrecorded aggregate here that moved the crowd to a doxology; Robertson notes the violence of the verb used for laying the sick at Christ's feet."
+    "summary": "Calvin and Gill: the silence tried and whetted faith; Christ as prophet sent to Israel, as Saviour to all the elect."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke argues from the article that a particular mountain is meant, assembles the lexical evidence that the maimed had lost a limb, and turns the philology into an argument for the divinity of Christ, since creation cannot be delegated."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the silence tests faith; not yet sent to the Gentiles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent: the disciples' plea; the limit of his mission."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the sitting down the point, Christ on a hillside rather than a throne, waiting to be gracious like Abraham at his tent door."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom finds the faith of these people proved in their climbing the mountain and in their expecting nothing beyond being laid at his feet, and contrasts the slackness shown to the Canaanite woman with the immediacy shown here, which was meant to stop the mouths of unbelievers."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Jerome explains that the Greek word names a particular case rather than maiming in general, and notices that nothing is said of the maimed being made whole because the language had no single word for it."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voices": [
-     "Adam Clarke"
-    ],
-    "summary": "Clarke alone builds a doctrinal argument on the healing of the maimed, holding the reproduction of a limb to be an act of creation and therefore a proof of Christ's proper divinity."
-   }
-  ],
-  "themes": [
-   "he went up into a mountain, and sat there",
-   "the dumb, lame, blind, maimed",
-   "cast down at Jesus’ feet",
-   "the multitude wondered",
-   "they glorified the God of Israel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.12
-   }
-  },
-  "range": "29-31",
-  "pericope_label": "The multitudes healed on the mountain"
- },
- "32": {
-  "voices": [
-   "Jerome",
-   "Chrysostom",
-   "Augustine",
-   "Origen",
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Jerome notes that Christ healed first and fed afterwards, takes the summoning of the disciples as an example to teachers of sharing their counsels, and reads the numbers as signs; Augustine disposes of the identity question by a general rule, that where two accounts seem irreconcilable they may be understood as two distinct occurrences."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom reads the three days as a precaution against the objection that the people were living on provisions brought with them, the delay leaving them in need so that they might eat with keener appetite."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen ranges the differences between the two feedings side by side, including which party first raised the question of food."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the summons as made to try the disciples' faith and to teach them mercy by example, and notes that Christ neither weighed the smallness of the provision nor consulted them further; Calvin draws the moral from the arithmetic, that there is no restraint upon the Lord to save by many or by few, and that without his blessing a hundred loaves would not feed ten men."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sets out the notes of distinctness between the two feedings, including the different Greek words for basket, and alone defends the disciples' forgetfulness on three grounds; Robertson sees no reason why a nature miracle should not be repeated."
+    "summary": "Poole: he is a minister of the circumcision, a Redeemer of more."
    }
   ],
   "debates": [
    {
-    "question": "Why did the disciples ask the question again, so soon after the five thousand?",
-    "positions": [
+    "question": "Was Christ's silence only a test of her faith?",
+    "sides": [
      {
-      "voices": [
-       "John Calvin",
-       "A.T. Robertson"
-      ],
-      "summary": "Plain forgetfulness and stupidity, of the kind that steals upon everyone daily."
+      "position": "Yes: he had purposed to help her and tested her faith",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Clarke",
+       "Wesley"
+      ]
      },
      {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "Reasonably: the power may have seemed intermittent rather than inherent, their daily wants had been met in the ordinary way, the gathered fragments implied no repetition, and Christ’s own question seemed to exclude it."
+      "position": "Ellicott dissents: a conflict of tenderness with the limits of his appointed work",
+      "holders": [
+       "Ellicott"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes the silence as a conflict in Christ's feelings, against the ancient reading that it was only a test."
+   }
+  ],
   "themes": [
-   "I have compassion on the multitude",
-   "they continue with me now three days",
-   "whence should we have so much bread?",
-   "seven, and a few little fishes",
-   "two feedings, not one"
+   "silence of Christ",
+   "lost sheep of Israel",
+   "faith tested",
+   "worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -953,78 +769,86 @@
     "checked_by": "self",
     "expansion": 0.16
    }
-  },
-  "range": "32-35",
-  "pericope_label": "I have compassion on the multitude"
+  }
  },
- "36": {
+ "26": {
+  "range": "26-28",
+  "pericope_label": "It is not meet to take the children’s bread",
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Lightfoot",
-   "A.T. Robertson",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "John Calvin",
+   "Chrysostom",
+   "A.T. Robertson"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill has Christ lift up the loaves so that all might see there was no other food, insists that every one had as much as he could eat, and uses the differing numbers to prove this a distinct miracle from the former."
+    "summary": "Chrysostom: the sharper word; she framed her plea from his own words; assiduity in prayer succeeds."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the children's bread is the peculiar gift to Abraham's seed; her faith from a feeble spark of doctrine."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: a bold reply; faith like a river swelling against the dykes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and Lightfoot: the diminutive for house dogs; a common proverb."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Lightfoot produces the rabbinic rule that one gives thanks for all, however many eat together, the rest answering after him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers the reading Magadan and places it on the western shore, connecting the visit with Mary called Magdalene; Robertson notes that the verb for giving thanks differs from the one used at the earlier feeding, and puts the same place on the eastern side of the lake."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke distinguishes being filled from being satisfied, since the husks of worldly pleasure may fill a man without satisfying his soul, and bids the poor learn to trust God for support; Wesley reduces the blessing to praise for the food and prayer for a blessing on it."
+    "summary": "Poole: bread is the gospel and its miracles; she went on after three repulses."
    }
   ],
   "debates": [
    {
-    "question": "Where were the coasts of Magdala?",
-    "positions": [
+    "question": "Did her answer change what Christ would do?",
+    "sides": [
      {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "On the western shore, a village a few miles above Tiberias whose name comes from the Hebrew for a tower."
+      "position": "It tested and showed a faith he had meant to honour",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Chrysostom"
+      ]
      },
      {
-      "voices": [
-       "A.T. Robertson"
-      ],
-      "summary": "On the eastern side of the lake, and so in Galilee again."
-     },
-     {
-      "voices": [
-       "Adam Clarke"
-      ],
-      "summary": "Beyond Jordan, on the banks of Gadara, a territory containing Dalmanutha within its precincts."
+      "position": "It changed the conditions, and therefore the purpose depending on them",
+      "holders": [
+       "Ellicott"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the woman's answer changed the purpose that depended on the conditions."
+   }
+  ],
   "themes": [
-   "he gave thanks, and brake",
-   "they did all eat, and were filled",
-   "seven baskets full",
-   "four thousand men",
-   "the coasts of Magdala"
+   "children's bread",
+   "dogs under the table",
+   "great faith",
+   "persevering prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-21",
    "grade": "A",
    "checks": [
     "length",
@@ -1043,10 +867,273 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.1
    }
-  },
+  }
+ },
+ "29": {
+  "range": "29-31",
+  "pericope_label": "The multitudes healed on the mountain",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Henry",
+   "John Wesley",
+   "Remigius",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Chrysostom",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Origen",
+   "Raban",
+   "Gloss"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: their faith was higher than touching the hem; she was healed late, they at once."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Raban, Remigius and the Gloss: the Gentiles' salvation prefigured; the sick as figures."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: the mountain as the Church."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the same journey as Mark; the Evangelists do not tell every miracle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley: the mountain, the lake, the Greek of maimed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and Barnes: through Sidon; sitting to teach; the creative cure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the open Saviour; the poor praise God while the Pharisees ascribe the works to the devil."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "healing the multitudes",
+   "mountain by the Sea of Galilee",
+   "feet of Jesus",
+   "glorified the God of Israel"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "32": {
+  "range": "32-35",
+  "pericope_label": "I have compassion on the multitude",
+  "voices": [
+   "Charles Ellicott",
+   "Chrysostom",
+   "A.T. Robertson",
+   "John Gill",
+   "Remigius",
+   "Jerome",
+   "Gloss",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Augustine",
+   "Origen",
+   "Hilary"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: unasked compassion; the disciples rise by degrees; the wilderness excludes suspicion."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Remigius, Jerome, Augustine and Hilary: two natures, healing then food, two miracles, the Gentiles prefigured."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: the accounts differ, so the miracles differ."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: God's power is not tied to means; the disciples forgot benefits."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson: the Greek words for baskets; the two miracles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: no difficulty; the three days need not be literal."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is this the same miracle as the five thousand?",
+    "sides": [
+     {
+      "position": "No, a separate miracle, as Christ's own words recognise",
+      "holders": [
+       "Augustine",
+       "Ellicott",
+       "Origen",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "feeding the four thousand",
+   "compassion",
+   "two miracles",
+   "disciples' forgetfulness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "36": {
   "range": "36-39",
-  "pericope_label": "They did all eat, and were filled"
+  "pericope_label": "They did all eat, and were filled",
+  "voices": [
+   "John Gill",
+   "John Lightfoot",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Origen",
+   "Gloss"
+  ],
+  "schools": [
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: the two feedings differ in order; the later guests seem more advanced."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gloss (Anselm): grass and ground as carnal and firm hope; four virtues."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the thanksgiving, the seven baskets, and a distinct miracle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: praise and prayer for a blessing; follow Christ until fed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Lightfoot, Robertson, Vincent and Ellicott: Jewish grace, the Greek word, and the place Magadan."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "thanksgiving",
+   "seven baskets",
+   "four thousand",
+   "Magdala"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-21",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
  }
 }
