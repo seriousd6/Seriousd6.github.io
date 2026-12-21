@@ -1,0 +1,601 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Part 1 of Mark; part 2 is mark-8-16.json. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "mark-1-8",
+  "book": "mark",
+  "title": "Mark 1–8: Who Is This?",
+  "sessions_line": "8 sessions",
+  "part": "Part 1 of 2: chapters 1–8",
+  "intro": "Mark tells the good news at speed. Jesus teaches with authority, forgives sins, calms a storm, drives out demons and feeds the hungry, and the people who meet him keep asking the same thing: “Who is this?” Eight meetings follow the first half of Mark through Galilee and beyond, gathering their answers, until Jesus turns to his own disciples and asks them.",
+  "key_verse": "Mark 1:1",
+  "overview": [
+    "This is the first half of the study; the second is <a href=\"/study-guides/mark-8-16/\">Mark 8–16: The Way of the Cross</a>. Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Mark opens by telling us who Jesus is: “Jesus Christ, the Son of God.” Then he lets us listen as everyone else tries to work it out. The chart below collects what they say. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "who",
+    "title": "Who is this?",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What they say about Jesus", "Right, wrong, or not yet?"],
+    "groups": [
+      ["Voices that know", [
+        ["c-mark", "Mark, the writer", "Mark 1:1"],
+        ["c-voice", "The voice from heaven", "Mark 1:11"],
+        ["c-spirit", "An unclean spirit", "Mark 1:24"],
+        ["c-legion", "The man called Legion", "Mark 5:7"]
+      ]],
+      ["Voices that wonder", [
+        ["c-crowd", "The crowd in the synagogue", "Mark 1:27"],
+        ["c-storm", "The disciples in the storm", "Mark 4:41"],
+        ["c-ghost", "The disciples on the sea", "Mark 6:49-50"],
+        ["c-decapolis", "The crowd in the Decapolis", "Mark 7:37"]
+      ]],
+      ["Voices that oppose", [
+        ["c-scribes", "The scribes in Capernaum", "Mark 2:7"],
+        ["c-family", "His family", "Mark 3:21"],
+        ["c-beelzebul", "The scribes from Jerusalem", "Mark 3:22"]
+      ]]
+    ]
+  },
+  "maps": {
+    "mark-3": {
+      "title": "Where the crowds came from",
+      "box": [[30.95, 34.55], [33.75, 36.2]],
+      "regions": [["region-galilee", 32.66, 35.3], ["region-judea", 31.6, 35.06], ["region-idumea", 31.2, 35.0], ["region-perea", 32.05, 35.78], ["empire-phoenicia", 33.42, 35.5]],
+      "places": [["jerusalem", "Jerusalem", "left"], ["capernaum", "Capernaum", "left"], ["tyre", "Tyre", "left"], ["sidon", "Sidon", "left"]],
+      "labels": [["Sea of Galilee", 32.75, 35.75, "water"], ["Salt Sea", 31.45, 35.62, "water"], ["The Great Sea", 32.3, 34.75, "water"], ["Jordan River", 32.4, 35.6, "river"]],
+      "caption": "Jesus was by the Sea of Galilee (3:7). The crowd came from Galilee and Judea, from Jerusalem, from Idumea in the far south, from beyond the Jordan, and from around Tyre and Sidon on the coast to the north (3:7–8), some of them a walk of a week or more."
+    },
+    "mark-5": {
+      "title": "Across the lake",
+      "box": [[32.66, 35.42], [32.98, 35.78]],
+      "regions": [["region-galilee", 32.93, 35.47], ["region-decapolis", 32.7, 35.71]],
+      "places": [["capernaum", "Capernaum", "above"], ["gergesa", "Kursi", "right"]],
+      "labels": [["Sea of Galilee", 32.8, 35.57, "water"], ["Jordan River", 32.68, 35.56, "river"]],
+      "caption": "Mark says Jesus landed in “the region of the Gerasenes” (5:1); Matthew says Gadarenes (Matthew 8:28). The place shown, Kursi, is the traditional site: there the hills come down steeply to the water. The east shore belonged to the Decapolis, ten Gentile cities (5:20)."
+    },
+    "mark-7": {
+      "title": "Tyre, Sidon and the Decapolis",
+      "box": [[32.5, 34.8], [33.7, 36.05]],
+      "regions": [["empire-phoenicia", 33.45, 35.42], ["region-galilee", 32.98, 35.4], ["region-decapolis", 32.62, 35.74]],
+      "places": [["tyre", "Tyre", "left"], ["sidon", "Sidon", "left"], ["capernaum", "Capernaum", "left"], ["dalmanutha", "Dalmanutha?", "left"]],
+      "labels": [["Sea of Galilee", 32.8, 35.72, "water"], ["The Great Sea", 32.95, 34.97, "water"]],
+      "caption": "From Tyre Jesus went north through Sidon and came back to the Sea of Galilee into the Decapolis (7:31): a long way round through Gentile country. Then he crossed to Dalmanutha (8:10), whose site is not certain; the place shown is one guess, near Magdala."
+    }
+  },
+  "related": [
+    ["Mark 8–16: The Way of the Cross (part 2)", "/study-guides/mark-8-16/"],
+    ["Who Is Jesus? (Christology)", "/topics/christology/"]
+  ],
+  "sessions": [
+    {
+      "title": "The Beginning of the Gospel",
+      "ref": "Mark 1:1-28",
+      "readings": [["Mark 1:1-13", "The voice in the wilderness"], ["Mark 1:14-28", "Follow Me"]],
+      "setting": "Mark is the shortest Gospel and the fastest: “immediately” and “at once” run all through it. The early church said Mark wrote down Peter's preaching. John the Baptist preached in the wilderness near the Jordan River; Jesus grew up in Nazareth and made Capernaum, a fishing town, his base.",
+      "start": "When you meet someone new, how do you find out who they really are?",
+      "look": [
+        {
+          "q": "Verse 1 is the title of the whole book. What does Mark call Jesus there?",
+          "core": true,
+          "chart": ["c-mark"],
+          "note": "“Jesus Christ, the Son of God.” Christ means the anointed King the prophets promised. The rest of the book shows what kind of King and Son he is. Start the chart here: Mark tells the reader at once what the people in the story take eight chapters to begin to see."
+        },
+        {
+          "q": "What do Isaiah and John the Baptist say is coming (vv. 2–8)? How does John speak of himself?",
+          "note": "A messenger prepares “the way for the Lord” (v. 3), and the one who comes is Jesus. John is not worthy to untie his sandals; he baptizes with water, but the one coming will baptize with the Holy Spirit."
+        },
+        {
+          "q": "What happens as Jesus comes up out of the water (vv. 10–11)? Who speaks, and what is said?",
+          "core": true,
+          "chart": ["c-voice"],
+          "note": "The heavens break open, the Spirit descends on him like a dove, and the Father says, “You are My beloved Son; in You I am well pleased.” Father, Son and Spirit are all there."
+        },
+        {
+          "q": "In the synagogue at Capernaum (vv. 21–28), what amazes the people? What does the unclean spirit cry out?",
+          "chart": ["c-spirit", "c-crowd"],
+          "note": "He teaches as one with authority, not as the scribes, who quoted other teachers. The spirit calls him “the Holy One of God.” The people ask, “What is this?” and spread the news."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus' first words are in v. 15. Why does “The time is fulfilled” lead to “Repent and believe”?",
+          "core": true,
+          "note": "The waiting of the prophets is over; God's kingdom has come near in the King himself. Because God has acted, the right answer is to turn around and trust the good news. It is not self-improvement first and then God; it is God first, and then turning to him.",
+          "teach": [
+            "Mark opens with John the Baptist preparing the way, as Isaiah said ({Mark 1:2-3|1:2–3}). At Jesus' baptism the heavens break open, the Spirit descends, and the Father says, “You are My beloved Son” ({Mark 1:11|1:11}). Jesus comes into Galilee preaching: “The time is fulfilled … and the kingdom of God is near. Repent and believe in the gospel!” ({Mark 1:15|1:15}). He calls four fishermen, and they follow at once ({Mark 1:16-20|1:16–20})."
+          ]
+        },
+        {
+          "q": "Simon, Andrew, James and John leave their nets, their boat and their father (vv. 16–20). What does it tell you about Jesus that they would?",
+          "note": "His call carries authority, and it is a promise: “I will make you fishers of men.” He makes them what they become. Following him costs, and they judged him worth it."
+        },
+        {
+          "q": "The spirit knows exactly who Jesus is (v. 24), yet Jesus silences it (v. 25). Why is knowing who Jesus is not the same as following him?",
+          "core": true,
+          "note": "The demons know and hate him ({James 2:19}). Faith is not only knowing facts about Jesus but trusting and obeying him. Jesus will not have his name spread by unclean spirits."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jesus called these men in the middle of their ordinary work (vv. 16–20). What would following him look like in your ordinary work this week?",
+          "core": true,
+          "note": "Help people name a real place and a real choice: honesty, patience, a word about Jesus, a habit to leave behind."
+        }
+      ],
+      "pray": "Thank God that the time is fulfilled and his kingdom has come near in Jesus. Ask for hearts that repent, believe and follow.",
+      "week": "Read the rest of chapter 1 (1:29–45): a long day in Capernaum, prayer before dawn, and a leper made clean. Then read 2:1–17.",
+      "leader": {
+        "purpose": "That the group meets Jesus as Mark introduces him, the Christ and Son of God with authority, and hears his call to repent, believe and follow.",
+        "firm": "Jesus is the Christ, the Son of God (1:1, 11). John prepared the way of the Lord, and the one who came is Jesus (1:2–3). The kingdom of God has come near in him, and the right response is to repent and believe the gospel (1:15). His word has authority over people and over unclean spirits (1:17–18, 27).",
+        "misread": [
+          "The voice at the baptism does not make Jesus God's Son; it says what he already is. Mark calls him the Son of God before the story starts (1:1), and the church has always confessed him the eternal Son ({John 1:1-2}). (A few early manuscripts lack “the Son of God” in 1:1; most have it, and 1:11 says the same.)",
+          "“Immediately” is Mark's pace, and it shows the kingdom pressing in. But Jesus also withdraws to pray before dawn (1:35): urgency and prayer go together."
+        ]
+      }
+    },
+    {
+      "title": "Authority to Forgive",
+      "ref": "Mark 2:1-17",
+      "readings": [["Mark 2:1-12", "Through the roof"], ["Mark 2:13-17", "At Levi's table"]],
+      "recall": "Last time the people in the synagogue were amazed at Jesus' authority (1:27). Over what did he show it?",
+      "setting": "Back in Capernaum, probably at Peter's house. Roofs were flat, made of beams, branches and packed clay, with a stair outside. Scribes were teachers of the Law of Moses. Tax collectors worked for Herod or Rome, and people counted them traitors and cheats.",
+      "start": "Think of a friend who would go to great lengths for you. What did they do?",
+      "look": [
+        {
+          "q": "What do the four men do to bring their friend to Jesus (vv. 3–4)? What does Jesus see in it (v. 5)?",
+          "core": true,
+          "note": "They dig through the roof and lower him down. Jesus sees “their faith”: the friends' faith that Jesus could help."
+        },
+        {
+          "q": "What does Jesus say first to the paralyzed man, and what do the scribes think (vv. 5–7)?",
+          "core": true,
+          "chart": ["c-scribes"],
+          "note": "“Son, your sins are forgiven.” The scribes call it blasphemy: “Who can forgive sins but God alone?” They are right that only God can forgive; they are wrong about Jesus."
+        },
+        {
+          "q": "How does Jesus answer what they are thinking (vv. 8–12)?",
+          "note": "He knows their thoughts. Anyone can say “Your sins are forgiven” and no one can check it; so he does the thing they can see, to prove the thing they cannot."
+        },
+        {
+          "q": "Whom does Jesus call in v. 14, and who comes to dinner in v. 15?",
+          "note": "Levi (Matthew) the tax collector, and many tax collectors and sinners. Jesus is at the table with the people the religious kept away from."
+        }
+      ],
+      "think": [
+        {
+          "q": "The scribes said only God can forgive sins (v. 7). If they were right about that, what does v. 10 say about who Jesus is?",
+          "core": true,
+          "note": "Jesus claims, and proves, what belongs to God alone. Either he is a blasphemer, as they thought, or he is the Son with God's own authority. Mark leaves no middle ground.",
+          "teach": [
+            "Four friends lower a paralyzed man through a roof. Jesus says, “Son, your sins are forgiven” ({Mark 2:5|2:5}). The scribes think, “Who can forgive sins but God alone?” ({Mark 2:7|2:7}). Jesus heals the man “so that you may know that the Son of Man has authority on earth to forgive sins” ({Mark 2:10|2:10}). Then he calls Levi the tax collector and eats with sinners: “I have not come to call the righteous, but sinners” ({Mark 2:17|2:17})."
+          ]
+        },
+        {
+          "q": "Why does Jesus forgive the man's sins before he heals his legs (v. 5)? What does that say about our greatest need?",
+          "note": "The man came for his legs; Jesus gave him first what he needed most. Our deepest trouble is not sickness or circumstance but sin against God."
+        },
+        {
+          "q": "In v. 17 Jesus calls himself a doctor. Who thinks they need no doctor, and why is that the worst sickness of all?",
+          "core": true,
+          "note": "The Pharisees counted themselves healthy. All have sinned ({Romans 3:23}); the only ones Jesus does not help are those who think they need no help."
+        }
+      ],
+      "live": [
+        {
+          "q": "The four friends carried someone to Jesus (v. 3). Who could you bring to him this week, in prayer or by an invitation?",
+          "core": true,
+          "note": "Ask for names, and pray for them before you close."
+        },
+        {
+          "q": "Levi opened his house so his friends could meet Jesus (v. 15). What would that look like for you?"
+        }
+      ],
+      "pray": "Thank Jesus that he has authority to forgive sins. Pray by name for those you want to bring to him.",
+      "week": "Read 2:18–3:6: questions about fasting and the Sabbath, and a plot to kill Jesus.",
+      "leader": {
+        "purpose": "That the group sees Jesus claim God's own right to forgive sins and prove it, and sees that he came for sinners.",
+        "firm": "Only God can forgive sins (v. 7), and Jesus forgives them on his own authority as the Son of Man, proving it by a healing everyone could see (vv. 10–12). Our deepest need is forgiveness. He came to call sinners; those who think themselves healthy shut themselves out (v. 17).",
+        "misread": [
+          "“When Jesus saw their faith” (v. 5) does not mean the friends' faith saved the man in his place. Their faith brought him; Jesus forgave him. It does show that bringing others to Jesus matters.",
+          "Jesus does not teach that every illness comes from the sick person's own sin ({John 9:2-3}). Here he goes first to the deeper need."
+        ]
+      }
+    },
+    {
+      "title": "Out of His Mind?",
+      "ref": "Mark 3:7-35",
+      "readings": [["Mark 3:7-19", "Crowds and the Twelve"], ["Mark 3:20-35", "Two verdicts"]],
+      "recall": "Last time the scribes asked, “Who can forgive sins but God alone?” How did Jesus answer them?",
+      "setting": "Jesus is now famous, and opposed. In 3:6 the Pharisees and the Herodians, King Herod's party, began plotting how to kill him. Beelzebul was a name for the prince of demons.",
+      "start": "When people misunderstand you, whose opinion hurts the most?",
+      "look": [
+        {
+          "q": "Find on the map the places the crowds came from (vv. 7–8). How far had some of them come?",
+          "core": true,
+          "map": "mark-3",
+          "note": "From Galilee and Judea, Jerusalem, Idumea in the far south, beyond the Jordan, and around Tyre and Sidon in the north, Gentile lands. Some walked a hundred miles or more."
+        },
+        {
+          "q": "Why did Jesus appoint the Twelve (vv. 14–15)? Notice the order.",
+          "note": "First to be with him, then to be sent out to preach, with authority over demons. Twelve recalls the twelve tribes: Jesus is gathering a renewed Israel around himself."
+        },
+        {
+          "q": "What do his family say about him, and what do the scribes from Jerusalem say (vv. 21–22)?",
+          "core": true,
+          "chart": ["c-family", "c-beelzebul"],
+          "note": "His family: “He is out of His mind.” The scribes: “He is possessed by Beelzebul.” Two verdicts on the same works: mad, or bad."
+        },
+        {
+          "q": "Whom does Jesus call his mother and brothers (vv. 33–35)?",
+          "note": "Those seated around him, and “whoever does the will of God.”"
+        }
+      ],
+      "think": [
+        {
+          "q": "How does the picture of the strong man (v. 27) explain what Jesus is doing when he drives out demons?",
+          "core": true,
+          "note": "Satan is the strong man; Jesus has entered his house, tied him up, and is taking back what he held: people. His power over demons is not Satan's work but Satan's defeat.",
+          "teach": [
+            "Crowds come from everywhere ({Mark 3:7-8|3:7–8}). Jesus appoints twelve “to accompany Him, to be sent out to preach” ({Mark 3:14|3:14}). His family say, “He is out of His mind,” and the scribes say he drives out demons by the prince of demons ({Mark 3:21-22|3:21–22}). Jesus answers that “no one can enter a strong man's house” and take what he holds unless he first ties him up ({Mark 3:27|3:27}). His family, he says, are those who do the will of God ({Mark 3:35|3:35})."
+          ]
+        },
+        {
+          "q": "What is blasphemy against the Holy Spirit (vv. 28–30)? Read v. 30 closely.",
+          "core": true,
+          "note": "Calling the Spirit's work in Jesus the work of an unclean spirit, and holding to it: a settled refusal of the only one who forgives. Verse 28 comes first: all other sins and blasphemies can be forgiven."
+        },
+        {
+          "q": "His own family thought he was out of his mind (v. 21). Why might those closest to Jesus find him hardest to accept?",
+          "note": "They knew him as one of them ({Mark 6:3}). Familiarity can keep us from seeing. Later his brother James led the church in Jerusalem ({Acts 15:13}): families can change."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jesus says those who do God's will are his family (v. 35). How should that change the way you treat the others in this room?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus that he is stronger than the strong man. Thank God for the family he has given you in his people, and pray for any in your own family who doubt him.",
+      "week": "Read 4:1–34, the parables by the sea.",
+      "leader": {
+        "purpose": "That the group sees two wrong verdicts on Jesus, mad or possessed, and hears his own: he has come to bind Satan, and his family are those who do God's will.",
+        "firm": "Jesus' power over demons is not Satan's work but Satan's defeat: the stronger one has tied up the strong man (vv. 23–27). Every sin and blasphemy can be forgiven (v. 28); whoever calls the Spirit's work evil and holds to it shuts himself off from forgiveness (vv. 29–30). Whoever does the will of God belongs to Jesus' family (v. 35).",
+        "misread": [
+          "People who fear they have committed the unforgivable sin are usually tender toward God, the opposite of the hardened rejection Jesus describes. Reassure them from v. 28.",
+          "Jesus' “brothers” (v. 31) are understood in three ways: the Orthodox take them as Joseph's children from an earlier marriage; Catholics as close relatives; most Protestants today as later children of Mary and Joseph. The Orthodox and Catholics, with many of the Reformers, hold that Mary remained a virgin. The point of the passage stands for all: doing God's will makes us his family.",
+          "Verse 35 is not a rejection of Mary. Luke shows her as one who hears God's word and keeps it ({Luke 1:38}; {Luke 2:19})."
+        ]
+      }
+    },
+    {
+      "title": "Ears to Hear",
+      "ref": "Mark 4:1-34",
+      "readings": [["Mark 4:1-20", "The sower"], ["Mark 4:21-34", "The lamp and the seeds"]],
+      "recall": "Last time Jesus told the scribes about tying up the strong man. Who did he say his true family are?",
+      "setting": "Jesus teaches from a boat, with the crowd on the shore. A parable is a story from ordinary life that carries a truth about the kingdom of God. In Galilee a farmer scattered seed by hand, often before plowing.",
+      "start": "What is one thing you heard many times before you really understood it?",
+      "look": [
+        {
+          "q": "What happens to the seed on each of the four kinds of ground (vv. 3–8)?",
+          "core": true,
+          "note": "Path: birds eat it. Rocky ground: it springs up fast and withers. Thorns: choked, no crop. Good soil: thirty, sixty, a hundredfold."
+        },
+        {
+          "q": "Jesus explains the soils in vv. 14–20. What stops the word in each of the first three?",
+          "core": true,
+          "note": "Satan takes it away; trouble or persecution makes the rootless fall away; the worries of this life, the deceitfulness of wealth and the desire for other things choke it."
+        },
+        {
+          "q": "Why does a lamp not belong under a basket (vv. 21–23)?",
+          "note": "A lamp is meant to be seen. What is hidden now, the kingdom in small and quiet beginnings, will be brought to light."
+        },
+        {
+          "q": "What do the seed that grows by itself (vv. 26–29) and the mustard seed (vv. 30–32) say about how the kingdom grows?",
+          "note": "It grows by a power not ours, while the farmer sleeps; and from the smallest beginnings it grows great."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus says, “He who has ears to hear, let him hear” (v. 9). Why does he teach in a way some people miss (vv. 10–12, 33–34)?",
+          "core": true,
+          "note": "Parables open up the kingdom to those who come to Jesus and ask, and they leave those who stay outside in the dark. Verse 12 quotes Isaiah 6: hearing without listening is itself a judgment. The disciples understood little, but they asked, and he explained everything to them.",
+          "teach": [
+            "A farmer sows seed on four kinds of ground ({Mark 4:3-8|4:3–8}). “The farmer sows the word” ({Mark 4:14|4:14}): some is snatched away, some withers in trouble, some is choked by “the worries of this life” ({Mark 4:19|4:19}), and some bears a crop. The kingdom grows by itself while the farmer sleeps ({Mark 4:26-29|4:26–29}), and from the smallest seed to the largest plant ({Mark 4:30-32|4:30–32})."
+          ]
+        },
+        {
+          "q": "The rocky ground receives the word “with joy” (v. 16), yet falls away. What does that teach about a quick, happy response?",
+          "note": "First joy is not proof of root. Fruit over time, through trouble, shows where the word has gone deep."
+        },
+        {
+          "q": "The farmer does not know how the seed grows (v. 27). What does that mean for anyone who shares the word?",
+          "note": "We sow; God gives the growth ({1 Corinthians 3:6}). That frees us from pressure and calls for patience."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of the thorns in v. 19 grows most easily in your life? What would weeding look like this week?",
+          "core": true,
+          "note": "Be specific: a worry that crowds out prayer, a want that crowds out the word."
+        }
+      ],
+      "pray": "Ask God to make each of you good soil: to hear the word, accept it and bear fruit. Pray for the seed you have sown in others.",
+      "week": "Read 4:35–5:20: a storm on the lake and a man among the tombs.",
+      "leader": {
+        "purpose": "That the group hears the parable of the soils as a question to themselves, and takes heart that God makes his kingdom grow.",
+        "firm": "The word of the kingdom is sown widely and received in different ways; only those who hear it, accept it and bear fruit are good soil (vv. 14–20). Jesus explains his teaching to those who come to him (vv. 10–11, 34). The kingdom grows by God's power, not ours, from small beginnings to a great end (vv. 26–32).",
+        "misread": [
+          "Verses 11–12 do not mean Jesus hides the kingdom from people who want it. Parables test hearers: those who come and ask are taught, and those who stay outside stay in the dark.",
+          "The soils are not boxes to sort other people into. Ask each person which soil describes them now, and remember that the word can break hard ground."
+        ]
+      }
+    },
+    {
+      "title": "Even the Wind and the Sea",
+      "ref": "Mark 4:35-5:20",
+      "readings": [["Mark 4:35-41", "The storm"], ["Mark 5:1-20", "Legion"]],
+      "recall": "Last time Jesus told the parable of the soils. What chokes the word in the thorny ground (4:19)?",
+      "setting": "The evening after the parables. The Sea of Galilee is a lake about thirteen miles long, set low among hills; sudden storms sweep down on it. The east shore was mostly Gentile country, where pigs were kept.",
+      "start": "What is the most frightened you have ever been, on water, on a road or in a storm?",
+      "look": [
+        {
+          "q": "Trace the crossing on the map (4:35; 5:1). Where is Jesus while the storm rages (4:37–38)?",
+          "core": true,
+          "map": "mark-5",
+          "note": "Asleep on the cushion in the stern, while the boat fills with water."
+        },
+        {
+          "q": "What do the disciples say to Jesus, and what does he say to the wind and to them (4:38–40)?",
+          "note": "“Teacher, don't You care that we are perishing?” To the wind: “Silence!” and “Be still!” To them: “Why are you so afraid?” and “Do you still have no faith?”"
+        },
+        {
+          "q": "Describe the man in 5:2–5. What had others tried, and what was he doing to himself?",
+          "note": "Living in the tombs, chained and breaking the chains, crying out night and day, cutting himself with stones. No one could subdue him."
+        },
+        {
+          "q": "What does the man shout, and what does Jesus ask him (5:7–9)?",
+          "chart": ["c-legion"],
+          "note": "“Jesus, Son of the Most High God.” Asked his name, he says, “Legion … for we are many.” A Roman legion was several thousand soldiers."
+        }
+      ],
+      "think": [
+        {
+          "q": "After the storm the disciples ask, “Who is this, that even the wind and the sea obey Him?” (4:41). Read {Psalm 107:28-29}. Who stills the sea?",
+          "core": true,
+          "chart": ["c-storm"],
+          "note": "The Lord alone rules the sea ({Psalm 89:9}). Jesus does what only God does. Their fear moves from fear of the storm to awe of him: the right fear.",
+          "teach": [
+            "In a violent storm Jesus sleeps, and the disciples cry, “Teacher, don't You care that we are perishing?” ({Mark 4:38|4:38}). He rebukes the wind: “Silence!” and “Be still!” ({Mark 4:39|4:39}). They ask, “Who is this, that even the wind and the sea obey Him?” ({Mark 4:41|4:41}). On the other shore a man possessed by a legion of demons is set free and found “clothed and in his right mind” ({Mark 5:15|5:15})."
+          ]
+        },
+        {
+          "q": "The townspeople saw the man healed, then begged Jesus to leave (5:15–17). Why might people prefer a familiar evil to Jesus?",
+          "core": true,
+          "note": "The pigs were their living, and this power frightened them. Jesus upsets the way things are, and some would rather keep their losses small and their lives unchanged."
+        },
+        {
+          "q": "The man wanted to go with Jesus, but Jesus sent him home (5:18–19). Why?",
+          "note": "Home was his mission field. He told the whole Decapolis (5:20). When Jesus comes back to that region in 7:31, people are waiting for him."
+        }
+      ],
+      "live": [
+        {
+          "q": "“Go home to your own people … and tell them how much the Lord has done for you” (5:19). Who at home needs to hear what Jesus has done for you?",
+          "core": true
+        },
+        {
+          "q": "Jesus asked, “Why are you so afraid?” (4:40). What storm are you in, and what would trusting him in it look like?"
+        }
+      ],
+      "pray": "Praise Jesus, whom the wind and the sea obey. Bring him the storms you named, and pray for the people you will tell.",
+      "week": "Tell someone what the Lord has done for you. Read 5:21–43.",
+      "leader": {
+        "purpose": "That the group sees Jesus do what only God does, ruling the sea and the powers of evil, and sees that this calls for faith, not fear.",
+        "firm": "Jesus rules wind and sea as only the Lord does (4:39–41; {Psalm 107:29}). Evil spirits, however many, must obey him (5:7–13). He restores the man to his right mind and sends him to tell what the Lord has done (5:15, 19–20).",
+        "misread": [
+          "Jesus does not promise that his people will never meet storms; he was in the boat with them in this one. Faith is trusting him in the storm (4:40).",
+          "Mark does not say why Jesus let the demons go into the pigs. The point he makes is the worth of one man set free, and the town's choice to send Jesus away.",
+          "Gerasenes, Gadarenes, Gergesenes: the Gospels and the manuscripts name the place differently, and the cities lay some way inland. The region is the same east shore."
+        ]
+      }
+    },
+    {
+      "title": "Do Not Be Afraid; Just Believe",
+      "ref": "Mark 5:21-43",
+      "readings": [["Mark 5:21-34", "Who touched My garments?"], ["Mark 5:35-43", "Little girl, get up"]],
+      "recall": "Last time the healed man begged to go with Jesus. What did Jesus send him home to say (5:19)?",
+      "setting": "Back on the Galilee shore. A synagogue leader ran the meetings in his town and was a respected man. Bleeding like the woman's made her ritually unclean under the Law ({Leviticus 15:25}): for twelve years she was shut out of worship and of touch.",
+      "start": "What have you waited for longest? What was the waiting like?",
+      "look": [
+        {
+          "q": "Who comes to Jesus in vv. 22–23, and who in vv. 25–28? How are they different?",
+          "core": true,
+          "note": "Jairus: named, respected, open, pleading for his daughter of twelve. The woman: unnamed, unclean, poor (she had spent all she had), hidden, ill for twelve years."
+        },
+        {
+          "q": "Why does Jesus stop and ask who touched him (vv. 30–34)? What does he call her?",
+          "core": true,
+          "note": "He wants to meet her, not only heal her. He calls her “Daughter” in front of everyone: she is restored to her people as well as healed."
+        },
+        {
+          "q": "What news comes in v. 35, and what does Jesus say to Jairus in v. 36?",
+          "note": "“Your daughter is dead.” Jesus: “Do not be afraid; just believe.”"
+        },
+        {
+          "q": "How do the mourners react when Jesus says the child is asleep (vv. 38–40)?",
+          "note": "They laugh at him. He puts them out and takes only the parents and Peter, James and John."
+        }
+      ],
+      "think": [
+        {
+          "q": "Stopping for the woman cost time, and the girl died (v. 35). What does Jesus' word in v. 36 ask of Jairus?",
+          "core": true,
+          "note": "To keep trusting when it seems too late. Faith does not deny the facts; it trusts the one who is Lord even over death.",
+          "teach": [
+            "A woman who has bled for twelve years touches Jesus' cloak and is healed. He calls her “Daughter” and says, “your faith has healed you” ({Mark 5:34|5:34}). Meanwhile word comes that Jairus's daughter has died. Jesus says, “Do not be afraid; just believe” ({Mark 5:36|5:36}). He takes the child by the hand: “Little girl, I say to you, get up!” ({Mark 5:41|5:41})."
+          ]
+        },
+        {
+          "q": "Jesus calls the girl's death sleep (v. 39). Why is death like sleep for those who belong to him?",
+          "note": "Death is real: the girl had died. But for Jesus, raising her is like waking a child. Scripture speaks of believers who have died as sleeping because they will rise ({1 Thessalonians 4:14}); meanwhile they are with the Lord ({Philippians 1:23})."
+        },
+        {
+          "q": "The woman was unclean, and the girl was dead; under the Law touching either made a person unclean. What happens instead when Jesus touches them (vv. 27–29, 41)?",
+          "core": true,
+          "note": "Uncleanness does not pass to him; his cleanness and life pass to them. That is the gospel in a picture."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you tempted to think it is too late for Jesus to help? Hear v. 36 for that place.",
+          "core": true
+        }
+      ],
+      "pray": "Bring to Jesus the people and needs that seem too late. Pray v. 36 for one another.",
+      "week": "Read 6:1–29: Jesus rejected in his hometown, the Twelve sent out, and the death of John the Baptist.",
+      "leader": {
+        "purpose": "That the group sees Jesus' power over long illness, uncleanness and death, and hears his call to keep believing when it seems too late.",
+        "firm": "Jesus heals the woman and raises the girl: no illness, uncleanness or death is beyond him (vv. 29, 41–42). He commends the woman's faith, but the power that healed her was his (vv. 30, 34). His word to Jairus is for every believer facing loss: “Do not be afraid; just believe” (v. 36).",
+        "misread": [
+          "“Your faith has healed you” (v. 34) does not make faith a force we work up. Her faith reached out to Jesus, and his power healed her (v. 30). Many believers pray in faith and are not healed in this life; their hope is the resurrection this story points to.",
+          "Mark keeps the Aramaic words Jesus spoke (v. 41), the mark of an eyewitness who remembered his voice; Peter was in the room (v. 37)."
+        ]
+      }
+    },
+    {
+      "title": "Bread in the Wilderness",
+      "ref": "Mark 6:30-56",
+      "readings": [["Mark 6:30-44", "Five loaves and two fish"], ["Mark 6:45-56", "Walking on the sea"]],
+      "recall": "Last time Jesus said to Jairus, “Do not be afraid; just believe.” What happened next?",
+      "setting": "The Twelve are back from their first mission (6:7–13), and Herod has beheaded John the Baptist (6:14–29). Jesus takes them by boat to rest in a lonely place. A denarius was a day's pay for a laborer.",
+      "start": "When you are worn out, what helps you most?",
+      "look": [
+        {
+          "q": "What does Jesus see when he steps ashore, and what does he do first (v. 34)?",
+          "core": true,
+          "note": "A large crowd, “like sheep without a shepherd.” He has compassion and teaches them many things, before he feeds them."
+        },
+        {
+          "q": "“You give them something to eat” (v. 37). What do the disciples have, and what does Jesus do with it (vv. 38–44)?",
+          "core": true,
+          "note": "Five loaves and two fish. He has the people sit in groups, looks up to heaven, blesses, breaks, and gives to the disciples to hand out. All eat and are satisfied; twelve baskets are left."
+        },
+        {
+          "q": "Where are the disciples in v. 48, and how does Jesus come to them?",
+          "note": "In the middle of the sea, straining at the oars against the wind, before dawn. He comes walking on the sea."
+        },
+        {
+          "q": "What do they think they see, and what does Jesus say (vv. 49–50)?",
+          "chart": ["c-ghost"],
+          "note": "A ghost. He says, “Take courage! It is I. Do not be afraid.”"
+        }
+      ],
+      "think": [
+        {
+          "q": "“Sheep without a shepherd” (v. 34) echoes {Numbers 27:17} and {Ezekiel 34:23}. What is Mark telling us about Jesus?",
+          "core": true,
+          "note": "God promised to shepherd his people himself and to give them a shepherd like David. Jesus teaches, feeds them in the wilderness as God fed Israel with manna, and seats them in groups like Israel in the desert.",
+          "teach": [
+            "Jesus has compassion on the crowd “because they were like sheep without a shepherd” ({Mark 6:34|6:34}). With five loaves and two fish he feeds five thousand men, and twelve baskets are left over ({Mark 6:41-44|6:41–44}). That night he comes to the disciples walking on the sea and says, “Take courage! It is I. Do not be afraid” ({Mark 6:50|6:50})."
+          ]
+        },
+        {
+          "q": "Mark says Jesus “intended to pass by them” (v. 48). Read {Exodus 33:22} and {Job 9:8}. What is Jesus showing?",
+          "note": "God “passes by” Moses to show his glory, and God alone treads on the waves. “It is I” is literally “I am,” the name God gave at the burning bush ({Exodus 3:14})."
+        },
+        {
+          "q": "Why were the disciples astounded instead of understanding (vv. 51–52)?",
+          "core": true,
+          "note": "They had seen the loaves but missed what they showed about him: their hearts were hardened. Even disciples can see much and grasp little. Mark is honest about them, and so about us."
+        }
+      ],
+      "live": [
+        {
+          "q": "The disciples had only five loaves and two fish (v. 38). What small thing could you put in Jesus' hands this week for someone in need?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus, the Shepherd, who feeds his people and comes to them in the dark. Offer him the little you have.",
+      "week": "Read 7:1–23, on what makes a person unclean.",
+      "leader": {
+        "purpose": "That the group sees Jesus as the Shepherd God promised, who feeds his people and walks on the sea, and asks why hearts stay hard after seeing so much.",
+        "firm": "Jesus has compassion on the shepherdless and feeds them, as the Lord fed Israel in the wilderness (vv. 34–44). He walks on the sea and says “It is I” (vv. 48–50), doing and saying what belongs to God. Seeing his works without understanding who he is leaves the heart hard (v. 52).",
+        "misread": [
+          "Some explain the feeding as people sharing food they had hidden. Mark tells it as a miracle: five loaves fed five thousand men, and twelve baskets were left (vv. 41–44).",
+          "Many in the church, from early times, have seen in the blessing and breaking of the bread (v. 41) a pointer to the Lord's Supper ({Mark 14:22}); the words are close."
+        ]
+      }
+    },
+    {
+      "title": "Crumbs for the Dogs",
+      "ref": "Mark 7:24-8:10",
+      "readings": [["Mark 7:24-37", "Tyre and the Decapolis"], ["Mark 8:1-10", "Seven loaves"]],
+      "recall": "Last time Jesus taught that what makes a person unclean comes from within. What did he list (7:21–22)?",
+      "setting": "Jesus goes north out of Galilee to the region of Tyre, a rich Gentile city on the coast. Jews sometimes called Gentiles dogs. Then he comes back by a long way to the Decapolis, where the man from the tombs had told his story (5:20).",
+      "start": "Have you ever kept asking for something after being told no? What happened?",
+      "look": [
+        {
+          "q": "Trace Jesus' journey on the map: Tyre (7:24), then Sidon, the Sea of Galilee and the Decapolis (7:31). Whose lands are these?",
+          "core": true,
+          "map": "mark-7",
+          "note": "Gentile lands. It was a long way round, perhaps weeks of walking."
+        },
+        {
+          "q": "What does the woman ask, what does Jesus answer, and how does she reply (7:25–28)?",
+          "core": true,
+          "note": "She asks him to free her daughter. He says the children must be fed first. She agrees, and asks for the crumbs: “even the dogs under the table eat the children's crumbs.”"
+        },
+        {
+          "q": "What does Jesus do for the deaf man, step by step (7:32–35)?",
+          "note": "Takes him aside, puts his fingers in his ears, spits and touches his tongue, looks up to heaven, sighs, and says, “Ephphatha!” He speaks in signs a deaf man can feel and see."
+        },
+        {
+          "q": "What do the people say about Jesus in 7:37?",
+          "chart": ["c-decapolis"],
+          "note": "“He has done all things well! He makes even the deaf hear and the mute speak!”"
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus' answer to the woman sounds harsh (7:27). What does the word “First” tell us? What did she understand?",
+          "core": true,
+          "note": "Jesus came first to Israel, and the Gentiles' turn was coming. She does not argue with that order. She trusts that he has more than enough, and that a crumb from him is enough for her. He grants it at once.",
+          "teach": [
+            "In the region of Tyre a Gentile woman begs Jesus to free her daughter. He says, “First let the children have their fill” ({Mark 7:27|7:27}). She answers, “Yes, Lord … even the dogs under the table eat the children's crumbs” ({Mark 7:28|7:28}), and her daughter is freed. In the Decapolis he heals a deaf man, and the people say, “He has done all things well!” ({Mark 7:37|7:37}). Then he feeds four thousand in the wilderness ({Mark 8:1-9|8:1–9})."
+          ]
+        },
+        {
+          "q": "Read {Isaiah 35:4-6}. What is Mark showing when the deaf hear and the mute speak (7:35–37)?",
+          "note": "Isaiah said that when God comes to save, the ears of the deaf will be opened and the mute will sing. It is happening in Jesus."
+        },
+        {
+          "q": "Jesus feeds a second crowd, this time on Gentile ground (8:1–9). How do the disciples answer him in 8:4, after what they saw in chapter 6?",
+          "core": true,
+          "note": "As if it had never happened. We forget too. Jesus patiently does it again, and this time Gentiles eat until they are satisfied: not crumbs, but a full meal."
+        }
+      ],
+      "live": [
+        {
+          "q": "The woman came with nothing to claim but Jesus' mercy (7:28). How should that shape the way you pray?",
+          "core": true
+        },
+        {
+          "q": "Look back over the chart, from 1:1 to 7:37. Which answer to “Who is this?” strikes you most, and what would you answer today?",
+          "note": "Leave the question open: part 2 begins with Jesus asking it of his disciples."
+        }
+      ],
+      "pray": "Thank God that there is bread for all who come to Jesus. Pray for people of other nations and backgrounds who need him.",
+      "week": "Read 8:11–21. Then go on to part 2, which opens with the question Jesus puts to his disciples: “Who do you say I am?” (8:29).",
+      "leader": {
+        "purpose": "That the group sees Jesus' mercy reach beyond Israel, to a Gentile woman, a deaf man and a hungry crowd, and learns to come to him with nothing but trust in his mercy.",
+        "firm": "The salvation Jesus brings came first to Israel and reaches the Gentiles too (7:27–28; 8:1–9). The woman claims nothing but his mercy, and he answers her faith (7:29). In opening deaf ears and loosing the tongue he does what Isaiah said God would do when he came to save (7:37; {Isaiah 35:4-6}).",
+        "misread": [
+          "Jesus is not insulting the woman or being argued out of his plan. His word sets out the order of salvation (“First,” 7:27; compare {Romans 1:16}), and her answer shows the faith he looks for. He praises “this answer” (7:29).",
+          "Spit and touch (7:33) were not magic. Jesus speaks to a deaf man in signs he could feel and see, and heals him by his word, “Be opened!”"
+        ]
+      }
+    }
+  ]
+}

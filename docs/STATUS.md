@@ -1,6 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Mark in the new shape, two parts split at Peter's confession. /study-guides/mark-1-8/ "Who Is This?",
+> eight sessions of 17–34 verses, with maps of where the crowds came from, the crossing of the lake and the journey through Tyre,
+> Sidon and the Decapolis, and a chart of what everyone says about Jesus. /study-guides/mark-8-16/ "The Way of the Cross", ten
+> sessions of 8–45 verses, with maps of the road north to Caesarea Philippi, Jericho to Jerusalem and Jerusalem in the last days,
+> and a chart of the three warnings and how they came true. Passages left out of the meetings (among them Mark 13) are set as
+> reading for the week. N - theology read the doctrine; their changes are in. The eleven-session Mark guide retires:
+> /study-guides/mark/ and its leader's page redirect, old session links to the nearest new session.)
 > 2026-12-21 (Step 6b: John 13–21 in the new shape, at /study-guides/john-13-21/: eleven sessions of 13–38 verses, from the
 > foot-washing to breakfast on the shore; a map of Jerusalem on the last night under the arrest's first question (the places at
 > their traditional sites, said so); a chart of the last “I am” sayings and the promises of the Spirit. With it the ten-session John

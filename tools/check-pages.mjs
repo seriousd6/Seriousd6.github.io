@@ -253,9 +253,10 @@ CHECKS.push({ name: 'Studies: books by kind, topical studies in numbered groups'
     if (g.length !== 6 || [...g].some((x) => !x.querySelector('p') || x.querySelectorAll('a').length < 2)) bad.push('the six topical groups, each with a line and its studies, are not all there');
     if (document.querySelectorAll('.stx-group a').length !== 18) bad.push(document.querySelectorAll('.stx-group a').length + ' topical studies, not 18');
     if (!document.querySelector('.stx-book a[href="/study-guides/john-13-21/"]')) bad.push('John has no group guide card');
+    if (!document.querySelector('.stx-book a[href="/study-guides/mark-8-16/"]')) bad.push('Mark has no group guide card for part 2');
     for (const a of document.querySelectorAll('.stx-book a, .stx-group a')) if (!(await fetch(a.getAttribute('href'))).ok) bad.push('dead link ' + a.getAttribute('href'));
     return bad; })()` });
-for (const [slug, n] of [['mark', 11], ['james', 6], ['genesis', 13], ['isaiah', 12]]) CHECKS.push({ name: 'Group guide: ' + slug + ', with its leader\'s page and print version', url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
+for (const [slug, n] of [['james', 6], ['genesis', 13], ['isaiah', 12]]) CHECKS.push({ name: 'Group guide: ' + slug + ', with its leader\'s page and print version', url: '/study-guides/' + slug + '/', ready: `document.querySelectorAll('.sg-questions__list').length > 0`,
   test: `(async () => { const bad = [], s = document.querySelectorAll('.sg-questions__list');
     if (s.length !== ${n}) bad.push(s.length + ' sessions with questions, not ${n}');
     if ([...s].some((l) => l.children.length < 4)) bad.push('a session has fewer than 4 questions');
@@ -312,12 +313,37 @@ CHECKS.push({ name: 'Group guide, second shape: John 13-21, the night map and th
     if (front.querySelectorAll('.sg2-list a').length !== 11) bad.push('the front page does not list 11 sessions');
     if (!front.querySelector('a[href="/study-guides/john-1-12/"]')) bad.push('no link to part 1');
     return bad; })()` });
+CHECKS.push({ name: 'Group guide, second shape: Mark 1-8, the lake map and the chart rows it fills', url: '/study-guides/mark-1-8/5/', ready: `!!document.querySelector('.sg2-map svg') && performance.now() > 2000`,
+  test: `(async () => { const bad = [], qs = document.querySelectorAll('.sg2-qs > li');
+    if (qs.length < 8 || qs.length > 10) bad.push(qs.length + ' questions, not 8 to 10');
+    if (!qs[0].querySelector('.sg2-map')) bad.push('the map is not under the question that uses it');
+    if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Kursi')) bad.push('Kursi is not on the map');
+    if (document.querySelectorAll('.sg2-passage .sg2-v').length !== 27) bad.push(document.querySelectorAll('.sg2-passage .sg2-v').length + ' verses in the passage, not 27');
+    for (const r of ['c-legion', 'c-storm']) if (!document.querySelector('.sg2-chart textarea[data-cell^="' + r + ':"]')) bad.push('the chart row ' + r + ' is not under its question');
+    const front = new DOMParser().parseFromString(await (await fetch('../')).text(), 'text/html');
+    if (front.querySelectorAll('.sg2-list a').length !== 8) bad.push('the front page does not list 8 sessions');
+    if (front.querySelectorAll('.sg2-chart tbody tr:not(.sg2-chart__group)').length !== 11) bad.push('the chart does not have its 11 rows');
+    if (!front.querySelector('a[href="/study-guides/mark-8-16/"]')) bad.push('no link to part 2');
+    return bad; })()` });
+CHECKS.push({ name: 'Group guide, second shape: Mark 8-16, the road north and the first warning', url: '/study-guides/mark-8-16/1/', ready: `!!document.querySelector('.sg2-map svg') && performance.now() > 2000`,
+  test: `(async () => { const bad = [];
+    if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Caesarea Philippi')) bad.push('Caesarea Philippi is not on the map');
+    for (const r of ['peter', 'p1']) if (!document.querySelector('.sg2-chart textarea[data-cell^="' + r + ':"]')) bad.push('the chart row ' + r + ' is not under its question');
+    if (document.querySelector('a[rel="prev"]') || !document.querySelector('a[rel="next"][href="../2/"]')) bad.push('session 1 should have Next and no Previous');
+    const front = new DOMParser().parseFromString(await (await fetch('../')).text(), 'text/html');
+    if (front.querySelectorAll('.sg2-list a').length !== 10) bad.push('the front page does not list 10 sessions');
+    const ldr = new DOMParser().parseFromString(await (await fetch('../leader/')).text(), 'text/html');
+    if (ldr.querySelectorAll('.sg2-lsession').length !== 10 || [...ldr.querySelectorAll('.sg2-lsession')].some((x) => !x.querySelector('.sg2-firm'))) bad.push('the leader\\'s page does not say what each of the 10 passages teaches');
+    return bad; })()` });
+// The whole-book Mark guide retired 2026-12-21 too: old session 6 (8:27-9:50) lands on part 2, session 1.
+CHECKS.push({ name: 'Retired Mark guide: an old session link goes to the new session', url: '/study-guides/mark/#s-6', ready: `location.pathname === '/study-guides/mark-8-16/1/' && document.readyState === 'complete'`,
+  test: `document.querySelector('.sg2-title') && /Who Do You Say I Am/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach Mark 8–16, session 1']` });
 // The whole-book John guide retired 2026-12-21: an old session link lands on the new session that begins its passage.
 CHECKS.push({ name: 'Retired John guide: an old session link goes to the new session', url: '/study-guides/john/#s-9', ready: `location.pathname === '/study-guides/john-13-21/1/' && document.readyState === 'complete'`,
   test: `document.querySelector('.sg2-title') && /Love to the End/.test(document.querySelector('.sg2-title').textContent) ? [] : ['the old link did not reach John 13–21, session 1']` });
 CHECKS.push({ name: 'Full Treatment: the key verse in full, and a print button', url: '/topics/romans/commentary.html', ready: `!!document.querySelector('.bk-hero__key-verse')`,
   test: `[...(/not ashamed of the gospel/.test(document.querySelector('.bk-hero__key-verse').textContent) ? [] : ['the key verse text is missing']), ...(document.querySelector('button.sg-print') ? [] : ['no print button'])]` });
-for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john-13-21/7/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/leader/'])
+for (const url of ['/ol/verse/?ref=John+1:1', '/ol/word/?s=G26', '/translation/workshop/', '/maps/timelapse/', '/study-guides/', '/study-guides/john-13-21/7/', '/study-guides/ephesians/', '/study-guides/psalms/', '/study-guides/romans-1-8/', '/study-guides/sermon-on-the-mount/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/leader/', '/study-guides/mark-8-16/', '/study-guides/mark-8-16/7/'])
   CHECKS.push({ name: 'Site menu: ' + url, url, wide: true, ready: `document.readyState === 'complete' && performance.now() > 2500`,
     test: `(() => { const s = document.getElementById('site-sidebar'); return s && s.getBoundingClientRect().width > 100 && s.getBoundingClientRect().left >= 0 && document.documentElement.scrollWidth <= innerWidth ? [] : ['no site menu, or the page is too wide']; })()` });
 // Passage Study scrolls up and down only: the closed side panel must not add a sideways scrollbar.
@@ -356,7 +382,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
+  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark-1-8/', '/study-guides/mark-1-8/5/', '/study-guides/mark-8-16/9/', '/study-guides/mark-8-16/leader/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */

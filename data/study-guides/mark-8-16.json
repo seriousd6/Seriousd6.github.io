@@ -1,0 +1,714 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Part 2 of Mark; part 1 is mark-1-8.json. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "mark-8-16",
+  "book": "mark",
+  "title": "Mark 8–16: The Way of the Cross",
+  "sessions_line": "10 sessions",
+  "part": "Part 2 of 2: chapters 8–16",
+  "intro": "The second half of Mark turns on one question: “Who do you say I am?” Peter answers, “You are the Christ,” and at once Jesus begins to teach that the Christ must suffer, be killed and rise. Ten meetings follow him on the road to Jerusalem, to the cross and to the empty tomb, where a Roman soldier says what Mark said at the start: “Truly this man was the Son of God!”",
+  "key_verse": "Mark 10:45",
+  "overview": [
+    "This is the second half of the study; the first is <a href=\"/study-guides/mark-1-8/\">Mark 1–8: Who Is This?</a>. Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Three times on the road Jesus tells his disciples what will happen to him in Jerusalem, and three times they miss it. Then it happens. The chart below follows what is said and how people answer. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "way",
+    "title": "On the way",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What is said", "How people answer"],
+    "groups": [
+      ["Three times he tells them", [
+        ["peter", "Who do you say I am?", "Mark 8:29"],
+        ["p1", "The first time", "Mark 8:31-33"],
+        ["p2", "The second time", "Mark 9:31-34"],
+        ["p3", "The third time", "Mark 10:33-37"]
+      ]],
+      ["And so it happens", [
+        ["h-trial", "Before the high priest", "Mark 14:61-64"],
+        ["h-cross", "At the cross", "Mark 15:39"],
+        ["h-tomb", "At the tomb", "Mark 16:6-8"]
+      ]]
+    ]
+  },
+  "maps": {
+    "mark-8": {
+      "title": "North to Caesarea Philippi",
+      "box": [[32.74, 35.36], [33.33, 35.86]],
+      "regions": [["region-galilee", 32.95, 35.44]],
+      "places": [["bethsaida", "Bethsaida", "right"], ["caesarea-philippi", "Caesarea Philippi", "left"], ["capernaum", "Capernaum", "left"]],
+      "labels": [["Sea of Galilee", 32.8, 35.6, "water"], ["Jordan River", 33.06, 35.63, "river"]],
+      "caption": "From Bethsaida, at the north end of the lake (8:22; its exact site is debated), the road climbs some twenty-five miles north to the villages around Caesarea Philippi, near the springs of the Jordan below Mount Hermon (8:27)."
+    },
+    "mark-10": {
+      "title": "From Jericho to Jerusalem",
+      "box": [[31.69, 35.08], [31.92, 35.52]],
+      "regions": [["region-judea", 31.74, 35.36]],
+      "places": [["jericho", "Jericho", "right"], ["jerusalem", "Jerusalem", "left"], ["beth-phage", "Bethphage", "above"], ["bethany", "Bethany", "right"]],
+      "labels": [["Jordan River", 31.92, 35.535, "river"], ["Salt Sea", 31.72, 35.48, "water"]],
+      "caption": "The road from Jericho climbs about 3,300 feet to the Mount of Olives in some fifteen miles. Bethphage and Bethany were villages on the mountain's slopes, just east of Jerusalem; that week Jesus spent the nights in Bethany (11:11)."
+    },
+    "mark-passion": {
+      "sheet": "jerusalem.webp",
+      "title": "Jerusalem in the last days",
+      "box": [[31.7655, 35.2195], [31.7875, 35.2535]],
+      "regions": [],
+      "places": [["upper-room", "Upper room", "left", 31.7716, 35.229], ["caiaphas", "High priest's house", "right", 31.7717, 35.2318], ["temple", "Temple", "above", 31.7781, 35.2354], ["gethsemane", "Gethsemane", "right"], ["gabbatha", "Praetorium?", "left"], ["golgotha", "Golgotha", "above"]],
+      "labels": [["Kidron Valley", 31.7735, 35.2392, "river"], ["Mount of Olives", 31.7815, 35.2475, "water"]],
+      "caption": "The upper room, the high priest's house, Gethsemane and Golgotha are shown at their traditional sites: the Gospels name the places, not where they stood. The Praetorium was the Roman governor's headquarters (15:16), probably Herod's palace on the city's west side."
+    }
+  },
+  "related": [
+    ["Mark 1–8: Who Is This? (part 1)", "/study-guides/mark-1-8/"],
+    ["Who Is Jesus? (Christology)", "/topics/christology/"]
+  ],
+  "sessions": [
+    {
+      "title": "Who Do You Say I Am?",
+      "ref": "Mark 8:22-9:1",
+      "readings": [["Mark 8:22-30", "Seeing clearly"], ["Mark 8:31-9:1", "Take up the cross"]],
+      "setting": "Halfway through Mark. Jesus takes the Twelve north to the villages around Caesarea Philippi, a city Herod's son Philip built and named for Caesar, beside a shrine of a pagan god. Christ means the Anointed One, the King God promised.",
+      "start": "What is the hardest true thing anyone has told you?",
+      "look": [
+        {
+          "q": "How does the blind man's sight come back (8:22–25)? What is different about this healing?",
+          "core": true,
+          "note": "In two stages: first he sees people “like trees walking around,” then everything clearly. Mark sets it just before Peter, who is about to see Jesus truly but not yet clearly."
+        },
+        {
+          "q": "Find Bethsaida and Caesarea Philippi on the map (8:22, 27). What two questions does Jesus ask on the way (8:27–29)?",
+          "core": true,
+          "map": "mark-8",
+          "chart": ["peter"],
+          "note": "“Who do people say I am?” and “Who do you say I am?” The crowd's answers are all prophets. Peter: “You are the Christ.”"
+        },
+        {
+          "q": "What does Jesus begin to teach right after Peter's answer (8:31)? What does Peter do, and what does Jesus say to him (8:32–33)?",
+          "core": true,
+          "chart": ["p1"],
+          "note": "The Son of Man must suffer, be rejected, be killed and after three days rise. Peter takes him aside and rebukes him. Jesus: “Get behind Me, Satan!”"
+        },
+        {
+          "q": "What three things must anyone who wants to follow Jesus do (8:34)?",
+          "note": "Deny himself, take up his cross, and follow him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter was right that Jesus is the Christ, and wrong about what the Christ must do. How is he like the blind man after the first touch (8:24)?",
+          "core": true,
+          "note": "He sees, but blurred. He wants a Christ who conquers, not one who suffers. It will take the cross and the resurrection for him to see clearly.",
+          "teach": [
+            "On the road to Caesarea Philippi Jesus asks, “Who do you say I am?” Peter answers, “You are the Christ” ({Mark 8:29|8:29}). Then Jesus begins to teach “that the Son of Man must suffer many things” and be killed, “and after three days rise again” ({Mark 8:31|8:31}). When Peter rebukes him, Jesus says, “Get behind Me, Satan!” ({Mark 8:33|8:33}), and calls everyone who would follow him to “deny himself and take up his cross” ({Mark 8:34|8:34})."
+          ]
+        },
+        {
+          "q": "Why does Jesus call Peter Satan (8:33)? Look back at {Mark 1:13}.",
+          "note": "Peter, meaning well, offers what Satan offered in the wilderness: the crown without the cross. He has in mind “the things of men,” not the things of God."
+        },
+        {
+          "q": "“Whoever wants to save his life will lose it” (8:35). How can losing your life save it? Read on to 8:36–37.",
+          "note": "A life kept for ourselves is lost in the end, whatever we gain. A life given to Jesus and the gospel is kept forever. Nothing is worth a soul."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would denying yourself and taking up your cross (8:34) mean for you this week, in one real choice?",
+          "core": true,
+          "note": "Not a vague hardship, but a choice of his way over your own: forgiving, giving, owning him before others."
+        }
+      ],
+      "pray": "Confess Jesus as the Christ, and ask for grace to follow him on the way of the cross.",
+      "week": "Read 9:2–37 before we meet.",
+      "leader": {
+        "purpose": "That the group confesses Jesus as the Christ and learns from Peter that the Christ must suffer, and that his followers take up their cross.",
+        "firm": "Jesus is the Christ (8:29). He must suffer, be rejected, be killed and rise after three days (8:31): the cross was God's plan, not a defeat. To set the cross aside is to think the things of men, not of God (8:33). Every disciple must deny himself, take up his cross and follow (8:34), and whoever loses his life for Jesus and the gospel will save it (8:35).",
+        "misread": [
+          "Taking up the cross is not just bearing an ordinary hardship. It means giving up the right to run your own life, ready to suffer for Jesus as he went to his cross.",
+          "9:1 is read in different ways: of the Transfiguration six days later (the oldest and most common reading), of the resurrection and Pentecost, or of the fall of Jerusalem in AD 70. All agree Jesus was not mistaken: some standing there saw the kingdom come with power.",
+          "Matthew's account adds Jesus' words to Peter about the rock and the keys ({Matthew 16:18-19}). Catholics read there a lasting office for Peter and those after him; the Orthodox honor Peter as first among the apostles but give his successors no universal jurisdiction; Protestants generally take the rock as Peter's confession of Christ, or Peter as the first apostle, with no office passed on. Mark does not record those words; he gives Peter's confession and Peter's rebuke."
+        ]
+      }
+    },
+    {
+      "title": "Listen to Him",
+      "ref": "Mark 9:2-37",
+      "readings": [["Mark 9:2-13", "On the mountain"], ["Mark 9:14-29", "Help my unbelief"], ["Mark 9:30-37", "Who is the greatest?"]],
+      "recall": "Last time Jesus told the disciples what must happen to the Son of Man. What did he say (8:31)?",
+      "setting": "Six days after Peter's confession. Moses gave the Law; Elijah was the great prophet, and Malachi said God would send Elijah before the day of the Lord ({Malachi 4:5}).",
+      "start": "When has someone else's faith helped yours?",
+      "look": [
+        {
+          "q": "What do Peter, James and John see and hear on the mountain (9:2–8)?",
+          "core": true,
+          "note": "Jesus transfigured, his clothes radiant white; Elijah and Moses talking with him; a cloud; and the Father's voice: “This is My beloved Son. Listen to Him!” Compare the voice at the baptism (1:11)."
+        },
+        {
+          "q": "The father says, “If You can do anything” (9:22). How does Jesus answer, and what does the father cry out (9:23–24)?",
+          "core": true,
+          "note": "“If You can?” echoed Jesus. “All things are possible to him who believes!” The father: “I do believe; help my unbelief!”"
+        },
+        {
+          "q": "What does Jesus tell them the second time (9:31)? How do they respond (9:32–34)?",
+          "core": true,
+          "chart": ["p2"],
+          "note": "He will be delivered into the hands of men, killed, and after three days rise. They do not understand and are afraid to ask, and on the road they argue about who is the greatest."
+        },
+        {
+          "q": "Whom does Jesus set among them, and what does he say about welcoming (9:35–37)?",
+          "note": "A little child. Whoever welcomes one of these in his name welcomes him, and the Father who sent him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Why does the voice say “Listen to Him!” (9:7), right after Jesus has spoken of the cross?",
+          "core": true,
+          "note": "The Father confirms what Peter refused to hear. Moses and Elijah, the Law and the Prophets, stand aside, and only Jesus remains (9:8). Listen to him, above all about the cross.",
+          "teach": [
+            "On a high mountain Jesus is transfigured before Peter, James and John, and a voice says, “This is My beloved Son. Listen to Him!” ({Mark 9:7|9:7}). Below, a father begs Jesus to help his son: “I do believe; help my unbelief!” ({Mark 9:24|9:24}). On the way Jesus tells them again that he will be killed and rise ({Mark 9:31|9:31}), but they argue about which of them is the greatest ({Mark 9:34|9:34})."
+          ]
+        },
+        {
+          "q": "“I do believe; help my unbelief!” (9:24). Why is that a good prayer, not a failure?",
+          "note": "It is honest faith, clinging to Jesus while admitting its weakness. Jesus answers it. What saves is not the size of our faith but the one it trusts."
+        },
+        {
+          "q": "Jesus says the first must be “the servant of all” (9:35). Why does he show it with a child (9:36–37)?",
+          "note": "Children had no standing and could give nothing back. Welcoming the least is how we welcome Jesus and the Father."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need to pray the father's prayer in 9:24 right now? Pray it for one another before you close.",
+          "core": true
+        }
+      ],
+      "pray": "Praise the beloved Son. Pray the father's prayer in 9:24 for one another.",
+      "week": "Read 9:38–10:12. Then read 10:13–31 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus' glory on the mountain, hears the Father's command to listen to him, and learns that faith, even weak faith, rests on him.",
+        "firm": "The Father declares Jesus his beloved Son and commands us to listen to him (9:7); Moses and Elijah give way to him. Jesus answers the cry of weak faith (9:24–27). He will be delivered up, killed and rise (9:31), and greatness in his kingdom is service to all (9:35).",
+        "misread": [
+          "“All things are possible to him who believes” (9:23) is not a promise that faith gets whatever we want. It is said to a father asking for what Jesus came to do, and the faith is in Jesus, the one who can.",
+          "Many later manuscripts add fasting to prayer in 9:29. Either way the point stands: the disciples had relied on the power they had been given instead of depending on God."
+        ]
+      }
+    },
+    {
+      "title": "Who Then Can Be Saved?",
+      "ref": "Mark 10:13-31",
+      "readings": [["Mark 10:13-16", "Like a little child"], ["Mark 10:17-31", "The rich man"]],
+      "recall": "Last time the disciples argued on the road about who was the greatest. What did Jesus say about being first (9:35)?",
+      "setting": "Jesus has left Galilee for Judea and the land beyond the Jordan, on his last journey to Jerusalem. Many then took wealth as a sign of God's blessing. The camel was the largest animal in the land.",
+      "start": "What is one thing you own that you would find hard to give away?",
+      "look": [
+        {
+          "q": "Why is Jesus indignant with the disciples (10:13–14)? What does he say about receiving the kingdom (10:15)?",
+          "core": true,
+          "note": "They turned children away. The kingdom belongs to such as these, and whoever does not receive it like a little child will never enter it."
+        },
+        {
+          "q": "How does the man come to Jesus, and what does he ask (10:17)? How does Jesus answer (10:18–19)?",
+          "note": "He runs and kneels: “Good Teacher, what must I do to inherit eternal life?” Jesus: no one is good except God; you know the commandments."
+        },
+        {
+          "q": "Before he tells the man what he lacks, how does Jesus look at him (10:21)? What does he tell him to do?",
+          "core": true,
+          "note": "He looks at him and loves him. Then: sell everything, give to the poor, and come, follow me. The man goes away sad, for he had great wealth."
+        },
+        {
+          "q": "What does Jesus say to the disciples in 10:23–27, and how do they react?",
+          "note": "It is hard for the rich to enter the kingdom, harder than a camel through the eye of a needle. They are astonished: “Who then can be saved?”"
+        }
+      ],
+      "think": [
+        {
+          "q": "“Who then can be saved?” (10:26). What is Jesus' answer in 10:27, and what does it mean for anyone who hopes to enter the kingdom?",
+          "core": true,
+          "note": "With man it is impossible, for anyone, not only the rich. Salvation is God's work. The child receives (10:15); the rich man asked what he must do (10:17).",
+          "teach": [
+            "Jesus says the kingdom belongs to little children and must be received “like a little child” ({Mark 10:15|10:15}). A rich man asks, “What must I do to inherit eternal life?” ({Mark 10:17|10:17}). Jesus looks at him, loves him, and tells him to sell everything and follow ({Mark 10:21|10:21}). He goes away sad. Who then can be saved? “With man this is impossible, but not with God” ({Mark 10:27|10:27})."
+          ]
+        },
+        {
+          "q": "The man asks what he must do (10:17); Jesus says the kingdom is received like a child (10:15). What is the difference?",
+          "core": true,
+          "note": "A child receives a gift with empty hands. The man wanted to earn or deserve it, and the thing he could not let go of showed that his wealth, not God, held his heart."
+        },
+        {
+          "q": "What does Jesus promise those who leave things for him (10:29–31)? Notice what else comes with it.",
+          "note": "A hundredfold now, in the family of his people, “along with persecutions,” and eternal life in the age to come."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jesus told the man the “one thing you lack” (10:21). What do you hold onto in Jesus' place?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that what is impossible with man is possible with him. Ask him to loosen your grip on whatever you hold instead of Jesus.",
+      "week": "Read 10:32–52 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that no one enters the kingdom by what they do or own, and that God does the impossible for those who receive it like a child.",
+        "firm": "The kingdom of God is received as a gift, as a little child receives (10:15). No one is good except God (10:18), and no one can save himself: with man it is impossible, but not with God (10:27). Whatever we hold in Jesus' place must go; what we leave for him he repays many times over, with persecutions, and with eternal life (10:21, 29–30).",
+        "misread": [
+          "Jesus does not command every believer to sell everything. He told this man to, because wealth held his heart. The question for each of us is what holds that place. (Some in the church, such as monks and nuns, take these words as a call to give up possessions for life.)",
+          "“Why do you call Me good?” (10:18) is not Jesus denying that he is good. He makes the man think: if only God is good, what is he saying about the one he calls good?",
+          "Churches that baptize infants often point to Jesus' welcome of the children (10:13–16); churches that baptize only those who profess faith read the passage as about receiving the kingdom with childlike trust. All agree children are welcome to come to Jesus."
+        ]
+      }
+    },
+    {
+      "title": "To Give His Life as a Ransom",
+      "ref": "Mark 10:32-52",
+      "readings": [["Mark 10:32-45", "The third time"], ["Mark 10:46-52", "Bartimaeus"]],
+      "recall": "Last time a rich man went away sad. What did Jesus say is impossible with man but not with God (10:27)?",
+      "setting": "The road climbs from Jericho, near the Jordan, about 3,300 feet up to Jerusalem in some fifteen miles. Crowds of pilgrims walked it before Passover. A ransom was the price paid to set a captive or a slave free.",
+      "start": "Who is the most humble great person you have known?",
+      "look": [
+        {
+          "q": "Jesus walks ahead on the road to Jerusalem (10:32). Find Jericho and Jerusalem on the map. What does he tell the Twelve will happen there (10:33–34)?",
+          "core": true,
+          "map": "mark-10",
+          "chart": ["p3"],
+          "note": "He will be handed over to the chief priests and scribes, condemned, handed to the Gentiles, mocked, spat on, flogged and killed, and after three days rise. The fullest of the three."
+        },
+        {
+          "q": "What do James and John ask for right after that (10:35–37)? How do the other ten react (10:41)?",
+          "core": true,
+          "note": "The seats at his right and left in his glory. The ten are indignant, likely because they wanted the seats too."
+        },
+        {
+          "q": "How do the rulers of the Gentiles use their power, and how must Jesus' followers use theirs (10:42–44)?",
+          "note": "Rulers lord it over others. Among Jesus' people, whoever wants to be great must be a servant, and whoever wants to be first, the slave of all."
+        },
+        {
+          "q": "What does Bartimaeus call Jesus, and what does he do when Jesus calls him (10:47–52)?",
+          "note": "“Jesus, Son of David,” a royal title. He throws off his cloak, jumps up, asks to see, receives his sight and follows Jesus along the road."
+        }
+      ],
+      "think": [
+        {
+          "q": "Read 10:45. What does Jesus say he came to do? Whom is the ransom for?",
+          "core": true,
+          "note": "To serve, and to give his life as a ransom for many: his death is the price that sets us free, paid in our place. Compare {Isaiah 53:11-12}, where the Servant bears the sin of many.",
+          "teach": [
+            "On the road to Jerusalem Jesus tells the Twelve a third time that he will be condemned, mocked, flogged and killed, and rise ({Mark 10:33-34|10:33–34}). James and John ask for seats of glory. Jesus answers that greatness is service: “For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many” ({Mark 10:45|10:45}). Leaving Jericho, blind Bartimaeus cries out, “Jesus, Son of David, have mercy on me!” ({Mark 10:47|10:47}), receives his sight, and follows him along the road ({Mark 10:52|10:52})."
+          ]
+        },
+        {
+          "q": "Jesus asks the same question in 10:36 and 10:51. Compare what James and John want with what Bartimaeus wants.",
+          "core": true,
+          "note": "They want glory; he wants mercy. The blind man sees, and the disciples with eyes do not yet. He follows Jesus on the road, the road to the cross."
+        },
+        {
+          "q": "What are the cup and the baptism Jesus speaks of (10:38–39)? Compare 14:36.",
+          "note": "His suffering and death. James and John will suffer for him (James was the first apostle killed, {Acts 12:2}), but only Jesus gives his life as the ransom."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where could you serve this week in a way that costs you something (10:43–45)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus that he gave his life as a ransom for many. Pray Bartimaeus's prayer, and ask to follow him on the road.",
+      "week": "Read 11:1–25 before we meet.",
+      "leader": {
+        "purpose": "That the group hears Jesus' plainest words about his death, a ransom for many, and learns from Bartimaeus to ask for mercy and follow.",
+        "firm": "Jesus goes up to Jerusalem knowing what will happen there (10:33–34). He came to serve and to give his life as a ransom for many (10:45): his death is the price that sets us free, paid in our place. Greatness among his people is service (10:43–44). Those who ask him for mercy receive it and follow him (10:47–52).",
+        "misread": [
+          "To whom was the ransom paid? Jesus does not say. Some early writers said to the devil; most Christians have said it was paid to God's justice, or that the word pictures the cost of our freedom without naming a payee. All agree on what Jesus does say: he gave his life in our place to set us free.",
+          "James and John wanted the places at his right and left. Mark's readers will notice who hangs at his right and left at the cross (15:27): his glory comes by way of the cross."
+        ]
+      }
+    },
+    {
+      "title": "The King Comes to His Temple",
+      "ref": "Mark 11:1-25",
+      "readings": [["Mark 11:1-11", "Hosanna"], ["Mark 11:12-25", "The fig tree and the temple"]],
+      "recall": "Last time Jesus said why he came (10:45). What did he say?",
+      "setting": "Five days before Passover. Bethphage and Bethany are villages on the Mount of Olives, just east of Jerusalem. Zechariah had foretold a king riding on a donkey's colt ({Zechariah 9:9}). In the temple's outer court, the one place open to Gentiles, traders sold animals for sacrifice and changed money.",
+      "start": "How do you welcome someone important into your home?",
+      "look": [
+        {
+          "q": "Find Bethphage, Bethany and Jerusalem on the map (11:1). What does Jesus send for, and what do the crowds shout (11:2–10)?",
+          "core": true,
+          "map": "mark-10",
+          "note": "A colt no one has ridden. They spread cloaks and branches and shout “Hosanna!” and “Blessed is He who comes in the name of the Lord!” and hail “the coming kingdom of our father David!”"
+        },
+        {
+          "q": "What does Jesus find on the fig tree, and what does he say to it (11:13–14)?",
+          "note": "Leaves but no fruit. “May no one ever eat of your fruit again.”"
+        },
+        {
+          "q": "What does Jesus do in the temple, and what Scripture does he quote (11:15–17)?",
+          "core": true,
+          "note": "He drives out the buyers and sellers and overturns the tables. “A house of prayer for all the nations” ({Isaiah 56:7}), but “a den of robbers” ({Jeremiah 7:11})."
+        },
+        {
+          "q": "What do they see the next morning (11:20–21)? What does Jesus tell them about prayer (11:22–25)?",
+          "note": "The fig tree withered from its roots. Have faith in God; pray believing; and forgive when you stand to pray."
+        }
+      ],
+      "think": [
+        {
+          "q": "Mark wraps the temple story inside the fig tree story (11:12–21). What does the fig tree show about the temple?",
+          "core": true,
+          "note": "Leaves without fruit: the temple was busy with worship and trade but had no fruit of prayer for the nations. The withered tree is an acted parable of judgment; Jesus will foretell the temple's fall (13:2).",
+          "teach": [
+            "Jesus rides into Jerusalem on a colt while the crowds shout “Hosanna!” and “Blessed is He who comes in the name of the Lord!” ({Mark 11:9|11:9}). The next day he curses a fig tree that has leaves but no fruit, then drives the traders from the temple: “My house will be called a house of prayer for all the nations” ({Mark 11:17|11:17}). The next morning the fig tree has withered from its roots ({Mark 11:20|11:20})."
+          ]
+        },
+        {
+          "q": "How is Jesus' entry like a king's, and how is it unlike one (11:7–10)? Read {Zechariah 9:9}.",
+          "note": "Cloaks on the road and royal shouts, as for a king; but he rides a borrowed colt, not a war horse. He is the humble King who brings peace, not the conqueror the crowd may have hoped for."
+        },
+        {
+          "q": "Jesus joins faith in prayer to forgiving others (11:22–25). Why would holding something against someone get in the way of prayer?",
+          "core": true,
+          "note": "We come to God asking forgiveness; we cannot hold back from others what we ask from him. Faith is trust in God, not in the temple or in ourselves."
+        }
+      ],
+      "live": [
+        {
+          "q": "The temple was meant to be “a house of prayer for all the nations” (11:17). What does that ask of our church, and of your own prayers?",
+          "core": true
+        }
+      ],
+      "pray": "Welcome Jesus as King. Forgive anyone you hold something against, and pray for the nations.",
+      "week": "Read 11:27–12:27: Jesus' authority questioned, the parable of the tenants, and questions about taxes and the resurrection.",
+      "leader": {
+        "purpose": "That the group welcomes Jesus as the humble King and sees him judge a temple busy with religion and empty of fruit.",
+        "firm": "Jesus comes to Jerusalem as the promised King, humble and riding a colt (11:7–10; {Zechariah 9:9}). He claims the temple as God's house and judges it for shutting out prayer for the nations (11:15–17). Like the leafy fig tree, religion without fruit stands under judgment (11:13–14, 20). Those who pray must trust God and forgive (11:22–25).",
+        "misread": [
+          "Jesus' anger in the temple is not a sinful temper. It is zeal for God's house and for the nations shut out of it.",
+          "11:23–24 is not a promise that whatever we name we will receive. It calls us to trust God, and it stands beside the command to forgive (11:25) and Jesus' own prayer, “Yet not what I will, but what You will” (14:36).",
+          "Why curse a fig tree when it was not the season for figs (11:13)? Mark tells it as a sign. A tree in full leaf promised fruit and had none, like the temple; Jesus is acting out judgment, not losing his temper."
+        ]
+      }
+    },
+    {
+      "title": "The Greatest Commandment",
+      "ref": "Mark 12:28-44",
+      "readings": [["Mark 12:28-37", "The first commandment and David's Lord"], ["Mark 12:38-44", "The scribes and the widow"]],
+      "recall": "Last time Jesus cleared the temple. What did he say it was meant to be (11:17)?",
+      "setting": "Two days before Passover, in the temple courts. One by one the leaders have tried to trap Jesus with questions (11:27–12:27). Now a scribe, a teacher of the Law, asks one in earnest.",
+      "start": "Who taught you the most about love, and how?",
+      "look": [
+        {
+          "q": "What does the scribe ask, and what two commandments does Jesus give (12:28–31)?",
+          "core": true,
+          "note": "Which commandment is most important? Love the Lord your God with all your heart, soul, mind and strength ({Deuteronomy 6:4-5}); and love your neighbor as yourself ({Leviticus 19:18})."
+        },
+        {
+          "q": "How does the scribe answer, and what does Jesus say to him (12:32–34)?",
+          "note": "He agrees, and adds that love is more than burnt offerings and sacrifices. Jesus: “You are not far from the kingdom of God.”"
+        },
+        {
+          "q": "What question does Jesus ask about the Christ (12:35–37)? Read {Psalm 110:1}.",
+          "core": true,
+          "note": "If the Christ is David's son, how can David call him Lord?"
+        },
+        {
+          "q": "Compare the scribes in 12:38–40 with the widow in 12:41–44. What does each give, and what do they take?",
+          "core": true,
+          "note": "The scribes want honor and “defraud widows of their houses.” The widow gives two small coins, all she had to live on."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus says the scribe is “not far from the kingdom of God” (12:34). What does he still lack?",
+          "note": "He knows the right answer. To enter he must come to the King who stands in front of him. No one loves God with all his heart; the great commandment drives us to Christ for mercy.",
+          "teach": [
+            "A scribe asks which commandment is most important. Jesus answers: love the Lord your God with all your heart, soul, mind and strength, and love your neighbor as yourself ({Mark 12:29-31|12:29–31}). He tells the scribe, “You are not far from the kingdom of God” ({Mark 12:34|12:34}). Then he asks how David could call the Christ his Lord ({Mark 12:35-37|12:35–37}), warns against scribes who make a show, and praises a poor widow who “put in all she had to live on” ({Mark 12:44|12:44})."
+          ]
+        },
+        {
+          "q": "If the Christ is David's son, how can David call him Lord (12:35–37)? What is Jesus saying about himself?",
+          "core": true,
+          "note": "The Christ is more than David's descendant: he is David's Lord, who sits at God's right hand. Jesus will claim this place before the high priest (14:62)."
+        },
+        {
+          "q": "The widow gave two small coins, and Jesus said she gave more than all the others (12:43). How does God measure a gift?",
+          "note": "By what it costs and the heart it comes from, not by its size. She gave all she had."
+        }
+      ],
+      "live": [
+        {
+          "q": "Heart, soul, mind, strength (12:30): which is least given to God in your life now? What would giving it look like this week?",
+          "core": true
+        }
+      ],
+      "pray": "Ask God to teach you to love him with all you are, and your neighbor as yourself.",
+      "week": "Read Mark 13, where Jesus speaks on the Mount of Olives about the fall of the temple and his coming. Then read 14:1–42 before we meet.",
+      "leader": {
+        "purpose": "That the group hears the two great commandments, sees that knowing them is not enough, and meets Jesus as David's Lord.",
+        "firm": "The first commandment is to love the one Lord God with all we are, and the second is to love our neighbor as ourselves (12:29–31). Knowing this brings a person near the kingdom, but it is entered only through the King (12:34). The Christ is David's Lord, not only his son (12:36–37; {Psalm 110:1}). God sees and honors the gift of the poor who give all (12:43–44).",
+        "misread": [
+          "“The Lord is One” (12:29) is Israel's great confession, and Jesus affirms it. Christians confess the one God as Father, Son and Holy Spirit; Jesus' claim to be David's Lord (12:36) stands inside that faith in one God, not against it.",
+          "The widow is not held up as someone to exploit. Jesus has just condemned those who “defraud widows of their houses” (12:40). He honors her devotion and condemns those who take from the poor."
+        ]
+      }
+    },
+    {
+      "title": "Not What I Will",
+      "ref": "Mark 14:1-42",
+      "readings": [["Mark 14:1-11", "Anointed at Bethany"], ["Mark 14:12-31", "The Passover"], ["Mark 14:32-42", "Gethsemane"]],
+      "recall": "Last time Jesus asked how David could call the Christ his Lord. What did that show about who Jesus is?",
+      "setting": "The last days before the cross. The leaders are looking for a way to kill Jesus (14:1). Passover remembered how God brought Israel out of Egypt; a lamb was killed for each household. Gethsemane, on the Mount of Olives, means oil press.",
+      "start": "Which meal do you remember best, and why?",
+      "look": [
+        {
+          "q": "What does the woman do, and why do some object (14:3–5)? What does Jesus say about it (14:6–9)?",
+          "note": "She pours costly perfume on his head. They call it waste. Jesus calls it “a beautiful deed”: she has anointed his body ahead of his burial, and she will be remembered wherever the gospel is preached."
+        },
+        {
+          "q": "What does Jesus say about the bread and the cup (14:22–24)?",
+          "core": true,
+          "note": "“Take it; this is My body.” “This is My blood of the covenant, which is poured out for many.”"
+        },
+        {
+          "q": "What does Jesus say the disciples will do, and how does Peter answer (14:27–31)?",
+          "note": "All will fall away, as Zechariah wrote. Peter: even if all fall away, he never will. Jesus: he will deny him three times before the rooster crows twice."
+        },
+        {
+          "q": "Find Gethsemane on the map. What does Jesus pray there, and what do the three disciples do (14:32–41)?",
+          "core": true,
+          "map": "mark-passion",
+          "note": "“Abba, Father … Take this cup from Me. Yet not what I will, but what You will.” Three times he comes back and finds them sleeping."
+        }
+      ],
+      "think": [
+        {
+          "q": "“This is My blood of the covenant, which is poured out for many” (14:24). What does the Passover tell us about the meaning of Jesus' death? Read {Exodus 24:8}.",
+          "core": true,
+          "note": "At the first Passover the lamb's blood shielded Israel from judgment, and at Sinai the covenant was sealed with blood. Jesus' blood seals the new covenant ({Jeremiah 31:31}), poured out for many (compare 10:45).",
+          "teach": [
+            "At Bethany a woman pours costly perfume on Jesus' head; he says she has anointed his body for burial ({Mark 14:8|14:8}). At the Passover he takes bread, “this is My body,” and the cup, “This is My blood of the covenant, which is poured out for many” ({Mark 14:22-24|14:22–24}). In Gethsemane he prays, “Abba, Father … Take this cup from Me. Yet not what I will, but what You will” ({Mark 14:36|14:36}), while his friends sleep."
+          ]
+        },
+        {
+          "q": "In Gethsemane Jesus is “deeply troubled and distressed” (14:33). What is the cup he asks to be spared (14:36)? Why does he drink it?",
+          "note": "The cup in the prophets is God's judgment on sin ({Isaiah 51:17}). As true man Jesus shrinks from it; as the obedient Son he takes it, for us."
+        },
+        {
+          "q": "Peter said he would never fall away (14:29), and could not stay awake one hour (14:37). What does Jesus mean by “the spirit is willing, but the body is weak” (14:38)?",
+          "note": "Good intentions are not strength. We need to watch and pray, depending on God, because left to ourselves we fail."
+        }
+      ],
+      "live": [
+        {
+          "q": "The woman gave Jesus something costly (14:3). What would wholehearted love for him look like for you this week?",
+          "core": true
+        },
+        {
+          "q": "“Watch and pray so that you will not enter into temptation” (14:38). Where do you most need to watch?"
+        }
+      ],
+      "pray": "Thank Jesus for his body given and his blood poured out. Pray with him, “Not what I will, but what You will.”",
+      "week": "Read 14:43–15:15 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus anointed for burial, giving his body and blood for many, and choosing the Father's will in Gethsemane.",
+        "firm": "Jesus knew and went willingly to his death: he speaks of his burial, his betrayer and his disciples' desertion before they happen (14:8, 18–21, 27–30). His blood is the blood of the covenant, poured out for many (14:24). In Gethsemane he truly shrinks from the cup and truly submits to the Father's will (14:36). The spirit may be willing, but the body is weak, so we must watch and pray (14:38).",
+        "misread": [
+          "Christians understand “this is My body” differently. Catholics and the Orthodox hold that the bread and wine truly become his body and blood; Lutherans that his body and blood are truly present in, with and under them; Reformed churches that he is truly present by the Spirit and received by faith; others see the meal chiefly as a memorial. All agree he gave it on the night he was betrayed, to show his death for many.",
+          "Jesus' distress (14:33–36) does not mean he doubted or sinned. He is truly human, and his human will submits to the Father's. The church has pointed to this prayer as showing that he has a true human will, always in agreement with the divine will."
+        ]
+      }
+    },
+    {
+      "title": "Are You the Christ?",
+      "ref": "Mark 14:43-15:15",
+      "readings": [["Mark 14:43-52", "Arrested"], ["Mark 14:53-72", "Before the Council"], ["Mark 15:1-15", "Before Pilate"]],
+      "recall": "Last time Jesus prayed in Gethsemane. What did he ask, and what did he want most (14:36)?",
+      "setting": "Thursday night to early Friday. The Sanhedrin was the Jewish council of priests and elders, led by the high priest. Only the Roman governor, Pontius Pilate, could order a death.",
+      "start": "When have you seen someone stay calm and truthful under pressure?",
+      "look": [
+        {
+          "q": "How is Jesus arrested, and what do his disciples do (14:43–50)?",
+          "core": true,
+          "note": "Judas brings an armed crowd and kisses him. One draws a sword. Then “everyone deserted Him and fled.”"
+        },
+        {
+          "q": "What does the high priest ask, and how does Jesus answer (14:61–62)?",
+          "core": true,
+          "chart": ["h-trial"],
+          "note": "“Are You the Christ, the Son of the Blessed One?” “I am,” and they will see the Son of Man at the right hand of Power, coming with the clouds of heaven. They condemn him for blasphemy."
+        },
+        {
+          "q": "Follow Peter through the night (14:54, 66–72). What does he say each time?",
+          "note": "He follows at a distance into the courtyard. To a servant girl: he does not know what she means. Again he denies it. Then with curses: “I do not know this man.” The rooster crows, and he weeps."
+        },
+        {
+          "q": "What does Pilate ask Jesus (15:2)? Whom does the crowd choose (15:6–15)?",
+          "note": "“Are You the King of the Jews?” The crowd, stirred up by the chief priests, asks for Barabbas and shouts, “Crucify Him!”"
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus is silent before false witnesses (14:61), then answers plainly, “I am.” Read {Daniel 7:13-14} and {Psalm 110:1}. What is he claiming in 14:62?",
+          "core": true,
+          "note": "To be the Son of Man of Daniel's vision, given everlasting dominion, seated at God's right hand. The council understood the claim and called it blasphemy. He is condemned for telling the truth about himself.",
+          "teach": [
+            "Judas betrays Jesus with a kiss, and everyone deserts him and flees ({Mark 14:45-50|14:45–50}). The high priest asks, “Are You the Christ, the Son of the Blessed One?” and Jesus answers, “I am” ({Mark 14:61-62|14:61–62}). Meanwhile Peter denies him three times ({Mark 14:66-72|14:66–72}). In the morning Pilate releases Barabbas and hands Jesus over to be crucified ({Mark 15:15|15:15})."
+          ]
+        },
+        {
+          "q": "Barabbas, imprisoned with rebels who had committed murder, goes free, and Jesus is crucified (15:7, 15). How is that a picture of the gospel?",
+          "core": true,
+          "note": "The guilty goes free; the innocent takes his place. Every believer can see himself in Barabbas."
+        },
+        {
+          "q": "Peter “broke down and wept” (14:72). Why would Mark, who wrote down Peter's preaching, tell this story?",
+          "note": "Peter told it himself. His tears were the start of repentance, unlike Judas. Jesus had already promised to go ahead of them into Galilee (14:28), and the angel will name Peter (16:7)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Peter followed “at a distance” (14:54). Where are you tempted to keep your distance from Jesus? What would standing with him look like?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus that he was condemned in our place. Confess where you keep your distance, and ask for courage.",
+      "week": "Read 15:16–47 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus condemned for the truth about himself, sees Peter's failure, and sees in Barabbas how the guilty go free.",
+        "firm": "Jesus openly confesses that he is the Christ, the Son of the Blessed One, and the Son of Man who will sit at God's right hand (14:61–62). He is condemned for that truth, not for any crime (14:55–59; 15:10, 14). The innocent is handed over and the guilty Barabbas is released (15:15). Even his closest friends desert and deny him, and he goes on alone for them (14:50, 66–72).",
+        "misread": [
+          "The young man who ran away (14:51–52) appears only in Mark. Many think it was Mark himself; the Gospel does not say.",
+          "The Jewish people as a whole are not to be blamed for Jesus' death. Leaders handed him over, a Roman governor sentenced him, Jews and Gentiles together did what God had planned ({Acts 4:27-28}), and he gave his life for the sins of many (10:45). The church has long confessed that our sins put him there."
+        ]
+      }
+    },
+    {
+      "title": "Truly This Man Was the Son of God",
+      "ref": "Mark 15:16-47",
+      "readings": [["Mark 15:16-32", "Mocked and crucified"], ["Mark 15:33-41", "Darkness and the torn veil"], ["Mark 15:42-47", "Buried"]],
+      "recall": "Last time the crowd chose Barabbas. What did Pilate do with Jesus (15:15)?",
+      "setting": "Friday. Crucifixion was Rome's cruelest death, kept for slaves and rebels. The third hour is about nine in the morning; the sixth, noon; the ninth, three in the afternoon. The temple veil hung before the Most Holy Place, where only the high priest went, once a year.",
+      "start": "What is the most powerful act of love you have ever seen?",
+      "look": [
+        {
+          "q": "List the ways Jesus is mocked, and by whom (15:16–20, 29–32).",
+          "core": true,
+          "note": "Soldiers: a purple robe, a crown of thorns, “Hail, King of the Jews!”, blows and spitting. Passers-by, the chief priests and scribes, and even the men crucified with him."
+        },
+        {
+          "q": "Find Golgotha on the map. What does the charge against Jesus say (15:22, 26)?",
+          "map": "mark-passion",
+          "note": "THE KING OF THE JEWS. Meant as mockery, it is true."
+        },
+        {
+          "q": "What does Jesus cry at the ninth hour (15:34)? What two things happen when he dies (15:37–39)?",
+          "core": true,
+          "chart": ["h-cross"],
+          "note": "“My God, My God, why have You forsaken Me?” The veil of the temple is torn from top to bottom, and the centurion says, “Truly this man was the Son of God!”"
+        },
+        {
+          "q": "Who watches, and who buries him (15:40–47)?",
+          "note": "Women who had followed him from Galilee, watching from a distance. Joseph of Arimathea, a member of the Council, boldly asks Pilate for the body and lays it in a tomb cut in the rock."
+        }
+      ],
+      "think": [
+        {
+          "q": "“My God, My God, why have You forsaken Me?” (15:34) is the first line of {Psalm 22}. Why was Jesus forsaken?",
+          "core": true,
+          "note": "He was bearing our sins and the curse they bring ({Galatians 3:13}; {1 Peter 2:24}); the darkness is a sign of judgment ({Amos 8:9}). He was forsaken so that those who trust him never will be. He still calls God “My God,” and the psalm he begins ends in praise.",
+          "teach": [
+            "The soldiers dress Jesus in purple, crown him with thorns and mock him as king ({Mark 15:17-19|15:17–19}). At Golgotha they crucify him under the charge THE KING OF THE JEWS ({Mark 15:26|15:26}). Darkness covers the land, and Jesus cries, “My God, My God, why have You forsaken Me?” ({Mark 15:34|15:34}). When he dies, the veil of the temple is torn in two from top to bottom, and the centurion says, “Truly this man was the Son of God!” ({Mark 15:38-39|15:38–39})."
+          ]
+        },
+        {
+          "q": "“He saved others, but He cannot save Himself!” (15:31). How is the mockery true in a way they did not mean?",
+          "core": true,
+          "note": "To save others he would not save himself. Staying on the cross was the saving."
+        },
+        {
+          "q": "Why does Mark say the veil was torn “from top to bottom” (15:38)? Read {Hebrews 10:19-20}.",
+          "note": "God tore it. By Jesus' death the way into God's presence is open; the old temple's work is ending."
+        }
+      ],
+      "live": [
+        {
+          "q": "The centurion at the cross is the first human being in Mark's story to call Jesus the Son of God (15:39). What does the cross say to you about who Jesus is?",
+          "core": true,
+          "note": "Look back at the first chart (Mark 1:1) and this one. The answer to “Who is this?” is given most clearly at the cross."
+        }
+      ],
+      "pray": "Thank Jesus that he was forsaken so that you could be brought near to God.",
+      "week": "Read 16:1–8 before we meet. If you can, read Psalm 22 as well.",
+      "leader": {
+        "purpose": "That the group stands at the cross, hears Jesus' cry, and confesses with the centurion that he is the Son of God.",
+        "firm": "Jesus, the true King of the Jews, was crucified, mocked and forsaken (15:16–34). He cried out the words of Psalm 22 as he bore our sins and the curse they bring ({Galatians 3:13}; {1 Peter 2:24}). He truly died (15:37, 44–45). The torn veil shows that his death opened the way to God (15:38). Mark's question “Who is this?” is answered at the cross: “Truly this man was the Son of God!” (15:39).",
+        "misread": [
+          "The cry of 15:34 does not mean the Trinity was broken or that the Father stopped loving the Son. In his human nature the Son bore the sin of the world and the judgment on it; the psalm he quotes begins in anguish and ends in praise ({Psalm 22:24}).",
+          "The centurion may have meant less than a Christian confession. Mark places his words at the climax of the book because they are true."
+        ]
+      }
+    },
+    {
+      "title": "He Has Risen!",
+      "ref": "Mark 16:1-8",
+      "recall": "Last time Jesus died and was buried. Who saw where his body was laid (15:47)?",
+      "setting": "The first day of the week, just after sunrise. The women come to finish the burial with spices. A large stone closed the tomb. The oldest complete manuscripts of Mark end at 16:8; the verses after it (16:9–20) are in most later ones.",
+      "start": "What is the best news you have ever received? How did you take it?",
+      "look": [
+        {
+          "q": "What are the women worried about on the way (16:1–3)? What do they find (16:4–5)?",
+          "note": "Who will roll away the stone? It is already rolled away, and a young man in a white robe sits inside."
+        },
+        {
+          "q": "What does the young man say (16:6–7)? List each part of the message.",
+          "core": true,
+          "chart": ["h-tomb"],
+          "note": "Do not be alarmed; you seek Jesus the Nazarene, who was crucified; he has risen; he is not here; see the place; go, tell his disciples and Peter; he is going ahead of you into Galilee; there you will see him, as he told you."
+        },
+        {
+          "q": "How do the women respond (16:8)?",
+          "core": true,
+          "note": "They run from the tomb, trembling and bewildered, and in their fear say nothing to anyone."
+        }
+      ],
+      "think": [
+        {
+          "q": "“He has risen! He is not here!” (16:6). Why does the empty tomb matter so much? Look back at 8:31, 9:31 and 10:34.",
+          "core": true,
+          "note": "Each time Jesus foretold his death he foretold his rising, and he kept his word. The resurrection is God's verdict on the one who was condemned: he is the Son. Without it our faith is empty ({1 Corinthians 15:17}).",
+          "teach": [
+            "When the Sabbath is over, women come with spices to anoint Jesus' body. The stone has been rolled away, and a young man in white says, “He has risen! He is not here! See the place where they put Him” ({Mark 16:6|16:6}). He tells them to go and tell “His disciples and Peter” that Jesus is going ahead of them into Galilee ({Mark 16:7|16:7}). They flee from the tomb, trembling and bewildered ({Mark 16:8|16:8})."
+          ]
+        },
+        {
+          "q": "Why do you think the message names Peter (16:7)?",
+          "core": true,
+          "note": "The one who denied him is included by name. The risen Lord restores those who failed him."
+        },
+        {
+          "q": "Mark ends with fear and silence (16:8), yet we are reading his Gospel. How did the news get out? What does this ending ask of the reader?",
+          "note": "The women did tell in the end ({Luke 24:9}). Mark leaves the reader at the empty tomb with the same command: go and tell."
+        }
+      ],
+      "live": [
+        {
+          "q": "Mark began, “the gospel of Jesus Christ, the Son of God” (1:1). Look back over both charts. Who do you say he is, and who needs to hear it from you?",
+          "core": true
+        },
+        {
+          "q": "The risen Jesus goes ahead of his disciples (16:7). Where do you need to trust that he has gone ahead of you?"
+        }
+      ],
+      "pray": "Praise God that Jesus has risen. Thank him that he restores people who fail, like Peter, and ask for courage to tell.",
+      "week": "Read the longer ending, 16:9–20, and the other Gospels' accounts: Matthew 28, Luke 24 and John 20–21.",
+      "leader": {
+        "purpose": "That the group hears the news “He has risen!” and is sent, like the women, to tell it, Peter included.",
+        "firm": "Jesus truly rose from the dead, as he had said three times he would (16:6; 8:31; 9:31; 10:34). The tomb was empty, and women were the first sent with the news. The message names Peter, who had denied him: the risen Lord restores those who failed him (16:7). Fear and silence are not the end; the gospel goes on through those who meet him.",
+        "misread": [
+          "16:9–20 is not in the two oldest complete manuscripts, and early writers knew copies that ended at 16:8, but it is in most later manuscripts. Catholics and the Orthodox, and many Protestants, receive it as Scripture; many others treat it as an early addition drawing on the other Gospels and Acts. Teach Mark's message from 16:1–8, and read the longer ending beside the other Gospels.",
+          "Handling snakes and drinking poison (16:18) are not tests of faith to try. Even where the longer ending is received as Scripture, it is no command to put God to the test ({Matthew 4:7})."
+        ]
+      }
+    }
+  ]
+}
