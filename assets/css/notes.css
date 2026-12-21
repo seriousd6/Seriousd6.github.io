@@ -146,3 +146,26 @@ label.nb-btn:has(+ .nb-file:focus-visible) { outline: 2px solid var(--color-prim
   .nb-print__tags { font-size: 9pt; margin: 0; }
   .nb-print__card { break-inside: avoid; }
 }
+
+/* ── My Study home (#ms-home, my-study-home.js) ── */
+.msh { margin: 0 0 2rem; }
+.msh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .85rem; }
+.msh-tile { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: .85rem 1rem; display: flex; flex-direction: column; min-width: 0; }
+.msh-tile__title { font-size: 1rem; margin: 0 0 .5rem; }
+.msh-tile__body { flex: 1; font-size: .93rem; }
+.msh-tile__body p { margin: 0 0 .5rem; }
+.msh-tile__links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .5rem 0 0; font-size: .9rem; }
+.msh-muted { color: var(--color-muted); }
+.msh-ok { color: var(--color-accent); font-weight: 600; }
+.msh-list { margin: 0; padding-left: 1.1rem; }
+.msh-list li { margin: 0 0 .35rem; overflow-wrap: anywhere; }
+.msh-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.msh-check { display: flex; align-items: center; gap: .5rem; width: 100%; text-align: left; background: none; border: 0; padding: .3rem .1rem; font: inherit; color: var(--color-text); cursor: pointer; border-radius: 6px; min-height: 2rem; }
+.msh-check:hover { background: var(--color-hover, rgba(0,0,0,.04)); }
+.msh-check__box { flex: none; width: 1.15rem; height: 1.15rem; border: 1.5px solid var(--color-border); border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; line-height: 1; }
+.msh-check--on .msh-check__box { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.msh-bar { height: .55rem; background: var(--color-border); border-radius: 99px; overflow: hidden; margin: .2rem 0 .5rem; }
+.msh-bar__fill { height: 100%; background: var(--color-accent); }
+#msh-disciplines { grid-row: span 2; }
+.nb-notes-h { font-size: 1.25rem; margin: 0 0 .75rem; }
+@media (max-width: 40rem) { #msh-disciplines { grid-row: auto; } }

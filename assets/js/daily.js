@@ -9,7 +9,8 @@ import {
 import { speechSupported, warmVoices, createPlayer, voiceSelect } from './speech.js';
 import { wireRefLinks } from './wire.js';
 import { initHistoryWidget, _shareVerseAsImage } from './modal.js';
-import { markDone } from './tracker.js';
+import { markDone, isAuto, isDone } from './tracker.js';
+import { autoMarkPlan } from './plan-auto.js';
 import {
   getState as _plansState, isStarted as _planStarted, startedIds as _planStartedIds,
   startPlan as _planStart, setStartDate as _planSetStart, setDayDone as _planSetDayDone,
@@ -223,6 +224,8 @@ export function initDailyPage() {
     });
   });
 
+  _dailyWatchDevotional();
+
   planSelect.addEventListener('change', function () {
     var pid = planSelect.value;
     if (pid) localStorage.setItem(DAILY_PLAN_KEY, pid);
@@ -423,6 +426,14 @@ function _dailyRenderPlan(planId) {
 
   fetch(DAILY_PLANS_ROOT + '/' + planId + '.json')
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function (plan) {
+      // A day whose chapters were all read today (in the reader) is marked before drawing.
+      if (!started || plan.type === 'catechism') return plan;
+      return loadBooks().then(function () {
+        if (autoMarkPlan(plan, planId).length) entry = _plansState()[planId];
+        return plan;
+      }, function () { return plan; });
+    })
     .then(function (plan) {
       if (!started) { _dailyRenderStartCard(contentEl, planId, plan); return; }
 
@@ -772,6 +783,41 @@ function _dailyResolveVariety(period, dateKey, dayOfYear) {
     });
   }
   return Promise.resolve().then(tryNext);
+}
+
+// INTENT: The Devotional discipline ticks itself once today's devotional has been on screen
+//   for DEVOT_READ_MS in all (the tab in front, at least a third of it showing). A hand
+//   setting for today (tracker isAuto false) is left alone.
+// VERIFY: Open Today, scroll the devotional into view, wait ~20 s: Devotional is ticked.
+var DEVOT_READ_MS = 20000;
+function _dailyWatchDevotional() {
+  var el = document.getElementById('daily-devot-content');
+  if (!el || !('IntersectionObserver' in window)) return;
+  var seenMs = 0, since = 0, timer = null, visible = false;
+  function hasText() { return !el.querySelector('.daily-loading, .daily-plan-empty') && el.textContent.trim().length > 40; }
+  function stop() { if (since) { seenMs += Date.now() - since; since = 0; } clearTimeout(timer); }
+  function start() {
+    if (since || !visible || document.hidden || !hasText()) return;
+    if (!isAuto('devotional') || isDone('devotional')) return;
+    since = Date.now();
+    timer = setTimeout(check, Math.max(0, DEVOT_READ_MS - seenMs));
+  }
+  function check() {
+    stop();
+    if (seenMs >= DEVOT_READ_MS) {
+      if (isAuto('devotional') && !isDone('devotional')) markDone('devotional');
+      io.disconnect();
+      return;
+    }
+    start();
+  }
+  var io = new IntersectionObserver(function (entries) {
+    visible = entries.some(function (e) { return e.isIntersecting; });
+    if (visible) start(); else stop();
+  }, { threshold: 0.3 });
+  io.observe(el);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+  new MutationObserver(function () { if (visible) start(); }).observe(el, { childList: true });
 }
 
 // Render a resolved devotional entry ({slug, meta, entry}) with an author byline.
@@ -1414,6 +1460,7 @@ function _memWireRatingBtns(ref) {
       var score = parseInt(btn.getAttribute('data-score'), 10);
       var state = _memGet();
       if (state[ref]) { state[ref] = _memApplyScore(state[ref], score); _memSet(state); }
+      if (isAuto('memory') && !isDone('memory')) markDone('memory');
       _memQueueIdx++;
       _memShowReviewCard();
       _memRenderList();

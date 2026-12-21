@@ -10,7 +10,11 @@ import Base from '../../layouts/Base.astro';
   <div class="container nb-page" id="nb-page">
     <a class="ms-back-link nb-small" id="ms-back-link" href="../discipline/?tab=notes" hidden>← Disciplines</a>
     <h1>My Study</h1>
-    <p class="nb-lead">Everything you have highlighted, noted and saved, in one place. It is kept in this browser only: no one else can see it, and it is lost if you clear this browser's data, so <a href="#nb-keep">download a backup</a> now and then.</p>
+    <p class="nb-lead">Everything that is yours, in one place: today's reading and disciplines, memory verses, journal, bookmarks, progress, and your notes and highlights. It is kept in this browser only: no one else can see it, and it is lost if you clear this browser's data, so <a href="#nb-keep">download a backup</a> now and then.</p>
+
+    <div id="ms-home" class="msh" aria-label="Your study at a glance"></div>
+
+    <h2 class="nb-notes-h" id="nb-notes">Notes and highlights</h2>
 
     <details class="nb-add"><summary class="nb-btn nb-btn--go">Write a note</summary>
       <form id="nb-new">

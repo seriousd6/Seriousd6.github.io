@@ -23,6 +23,8 @@ import {
   autoTagBareRefs, autoTagBareChapters
 } from './wire.js';
 import { markEchoVerses } from './parallels.js';
+import { localToday } from './plans-state.js';
+import { autoMarkAll, chapterReadDate, setChapterRead } from './plan-auto.js';
 import { illustratorButton } from './illustrator.js';
 import { emitDeskNav } from './desk-frame.js';
 import { isParallelsEnabled, setParallelsEnabled, injectParallelPanels } from './synoptic.js';
@@ -297,8 +299,63 @@ var _deskFollowing = false;   // true while a lookup is following a Desk goto
 // CHANGE? progress/index.html reads this same key to render the chapter progress grid.
 //   If this key is renamed, update progress/index.html:getChapterRead() too.
 // VERIFY: Mark a chapter as read in the reader; inspect localStorage — bsw_chapter_read
-//   should contain an object keyed by "{bookId}.{ch}" with { read: true, date: "YYYY-MM-DD" }.
-var READ_KEY = 'bsw_chapter_read';
+//   should contain { bookId: { ch: "YYYY-MM-DD" } } (plan-auto.js keeps that shape).
+// (key: bsw_chapter_read, read and written only through plan-auto.js)
+
+// Step 11: a chapter marks itself read when its end comes into view after the reader has
+// been on it for AUTO_READ_MS. The button toggles by hand both ways (undo). Chapters undone
+// in this visit are never re-marked automatically. Dates are the reader's local day, so the
+// plan and discipline checks (plan-auto.js, keyed on localToday) agree with this mark.
+var AUTO_READ_MS = 30000;
+var _autoReadUndone = {};
+// key is "bookId.ch"; the stored shape is plan-auto.js's { bookId: { ch: date } }.
+function _isChapterRead(key) { var i = key.lastIndexOf('.'); return !!chapterReadDate(key.slice(0, i), key.slice(i + 1)); }
+function _setChapterRead(key, on) {
+  var i = key.lastIndexOf('.');
+  setChapterRead(key.slice(0, i), +key.slice(i + 1), on);
+  if (on) _autoMarkPlansSoon();
+}
+var _plansTimer = null;
+function _autoMarkPlansSoon() {
+  clearTimeout(_plansTimer);
+  _plansTimer = setTimeout(function () {
+    autoMarkAll(_resolve('../../data/plans')).catch(function () {});
+  }, 400);
+}
+function _wireChapterMark(btn, key, row, note) {
+  var shownAt = Date.now(), timer = null, seen = false, io = null;
+  function paint(auto) {
+    var on = _isChapterRead(key);
+    btn.textContent = on ? '✓ Read' : 'Mark chapter as read ✓';
+    btn.classList.toggle('reader-mark-btn--done', on);
+    btn.setAttribute('aria-pressed', String(on));
+    btn.title = on ? 'Read. Click to mark it unread.' : '';
+    note.textContent = on && auto ? 'Marked read: you reached the end of the chapter. Click ✓ Read to undo.' : '';
+  }
+  function tryAuto() {
+    if (!seen || _autoReadUndone[key] || !row.isConnected) return;
+    if (_isChapterRead(key)) return;
+    var wait = AUTO_READ_MS - (Date.now() - shownAt);
+    if (wait > 0) { clearTimeout(timer); timer = setTimeout(tryAuto, wait); return; }
+    _setChapterRead(key, true);
+    paint(true);
+    if (io) io.disconnect();
+  }
+  btn.addEventListener('click', function () {
+    var on = _isChapterRead(key);
+    if (on) _autoReadUndone[key] = true;
+    _setChapterRead(key, !on);
+    paint(false);
+  });
+  paint(false);
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(function (entries) {
+      seen = entries.some(function (e) { return e.isIntersecting; });
+      if (seen) tryAuto(); else clearTimeout(timer);
+    });
+    io.observe(row);
+  }
+}
 
 // ── Stripped mode — no side panel (used when navigating from Reading Progress) ──
 var _strippedMode = !!new URLSearchParams(location.search).get('stripped');
@@ -637,7 +694,8 @@ export function initReaderLookup() {
         if (g.ref.bookId && !g.ref.wholeBook) groupEl.appendChild(_buildNavButtons(g.ref, 'bottom'));
 
         // D-D: Mark chapter as read button (whole chapter views only, not single verses)
-        if (g.ref.bookId && g.ref.ch && !g.ref.v) {
+        // parseRef gives a whole chapter v: 1 with wholeChapter: true, so test that, not !v.
+        if (g.ref.bookId && g.ref.ch && !g.ref.wholeBook && (g.ref.wholeChapter || !g.ref.v)) {
           var markRow = document.createElement('div');
           markRow.className = 'reader-mark-row';
           var markKey = g.ref.bookId + '.' + g.ref.ch;
@@ -645,26 +703,12 @@ export function initReaderLookup() {
           markBtn2.className = 'reader-mark-btn';
           markBtn2.type = 'button';
           markBtn2.dataset.key = markKey;
-          (function (btn, key) {
-            function getRead() { try { return JSON.parse(localStorage.getItem(READ_KEY) || '{}'); } catch (e) { return {}; } }
-            var alreadyRead = !!(getRead()[key] && getRead()[key].read);
-            if (alreadyRead) {
-              btn.textContent = '✓ Read';
-              btn.classList.add('reader-mark-btn--done');
-              btn.disabled = true;
-            } else {
-              btn.textContent = 'Mark chapter as read ✓';
-              btn.addEventListener('click', function () {
-                var data = getRead();
-                data[key] = { read: true, date: new Date().toISOString().slice(0, 10) };
-                localStorage.setItem(READ_KEY, JSON.stringify(data));
-                btn.textContent = '✓ Read';
-                btn.classList.add('reader-mark-btn--done');
-                btn.disabled = true;
-              });
-            }
-          }(markBtn2, markKey));
+          var markNote = document.createElement('p');
+          markNote.className = 'reader-mark-note';
+          markNote.setAttribute('role', 'status');
+          _wireChapterMark(markBtn2, markKey, markRow, markNote);
           markRow.appendChild(markBtn2);
+          markRow.appendChild(markNote);
           groupEl.appendChild(markRow);
         }
 

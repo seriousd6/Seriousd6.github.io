@@ -8,6 +8,9 @@
 // each appeared twice). Destinations dropped from the nav remain reachable
 // in-page: Word Cloud lives in Explore's tabs, Discipline History in the
 // Discipline hub tabs, Library Reading History in the Library header.
+// Step 11 (Dec 2026): Practice is just Today and My Study. Bookmarks, the
+// Discipline page and Reading Progress are sections of My Study now; their
+// addresses still open, and `also` lights My Study while one of them is shown.
 // Icons are inline stroke SVGs on currentColor (no emoji).
 //
 // Contract with assets/js/main.js (wireSidebar) — keep in sync:
@@ -28,7 +31,6 @@ const SECTIONS = [
       { label: 'The Desk', href: '/desk/', icon: 'grid' },
       { label: 'The Holy Bible', href: '/read/', icon: 'book' },
       { label: 'Apocrypha', href: '/apocrypha/', icon: 'scroll' },
-      { label: 'Bookmarks', href: '/bookmarks/', icon: 'star' },
     ],
   },
   {
@@ -43,15 +45,13 @@ const SECTIONS = [
       { label: 'Learn Greek', hint: 'picture stories', href: '/learn/greek/', icon: 'alpha' },
       { label: 'Learn Hebrew', hint: 'picture stories', href: '/learn/hebrew/', icon: 'alef' },
       { label: 'Learn Aramaic', hint: 'Daniel 2–7', href: '/learn/aramaic/', icon: 'alef' },
-      { label: 'My Study', href: '/notes/', icon: 'pen' },
     ],
   },
   {
     label: 'Practice',
     items: [
       { label: 'Today', href: '/today/', icon: 'sun' },
-      { label: 'Discipline', href: '/discipline/', icon: 'heart' },
-      { label: 'Reading Progress', href: '/progress/', icon: 'chart' },
+      { label: 'My Study', hint: 'notes, plans, journal', href: '/notes/', icon: 'pen', also: '/discipline/ /progress/ /bookmarks/' },
     ],
   },
   {
@@ -109,7 +109,7 @@ const ICONS = {
       <div class="sb-section">
         {section.label && <div class="sb-section-label">{section.label}</div>}
         {section.items.map((item) => (
-          <a class="sb-group-btn sb-item" href={item.href}>
+          <a class="sb-group-btn sb-item" href={item.href} data-also={item.also}>
             <svg class="sb-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><Fragment set:html={ICONS[item.icon]} /></svg>
             <span class="sb-group-label">{item.label}{item.hint && <span class="sb-hint">{item.hint}</span>}</span>
           </a>

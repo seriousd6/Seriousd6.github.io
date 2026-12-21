@@ -154,7 +154,11 @@
     // Done at runtime (not build time) because hrefs like history/?tab=church
     // are active only for a matching query string.
     Array.prototype.forEach.call(sidebar.querySelectorAll('a[href]'), function (a) {
-      if (isActive(a.href)) {
+      // data-also: other pages that count as this entry (My Study covers /discipline/,
+      // /progress/ and /bookmarks/, which left the menu in Step 11).
+      var also = (a.getAttribute('data-also') || '').split(' ').filter(Boolean);
+      var here = _norm(window.location.href.split(/[?#]/)[0]);
+      if (isActive(a.href) || also.some(function (p) { return here === _norm(_r(p.replace(/^\//, ''))); })) {
         a.setAttribute('aria-current', 'page');
         if (a.classList.contains('sb-group-btn')) a.classList.add('is-active');
       }
