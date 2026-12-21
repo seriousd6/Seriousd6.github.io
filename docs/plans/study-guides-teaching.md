@@ -75,6 +75,10 @@ packed into each meeting, and nothing on the page helps a reader *see* the story
 8–10 questions in all; about four marked ● as the core for a short meeting. Prose on the group's page: no more than
 about 150 words. The present teaching essays move to the leader's page, beside the questions they help with.
 
+Open questions must still arrive somewhere. Where a passage teaches something firmly (in John 1:1–18: the Word is God,
+eternal, and became flesh), the questions lead the group to see it in the verses, and the leader's notes say plainly what
+the text teaches. Discovery does not make it one opinion among several (N - theology, 2026-12-21).
+
 **B. Passages that fit an hour.** Split oversized sessions, as published guides do: John in two parts (1–12 and
 13–21) of about 10–12 sessions each; Genesis and Mark with more, shorter sessions. A long book may choose its passages, as
 Genesis and Isaiah already do.
