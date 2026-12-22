@@ -5,6 +5,7 @@ batches are tracked in [step8-checklist.md](step8-checklist.md), not here.
 
 | Date | Item | From | Read at | Result | Live and checked |
 |---|---|---|---|---|---|
+| 2026-12-22 | Apologetics: jesus-resurrection revised (stronger case, David's ask) | B - Apologetics | ab488b7a8 (10-god-jesus.txt) | approved after 2 required (Short "Most historians ... grant"; Lord's day: Jewish believers kept the Sabbath too, Acts 21:20), 2 recommended (Justin "opponents of the Christians"; Acts 12:2 and Josephus Ant. 20.9.1 deaths) | pending |
 | 2026-12-21 | Biblepedia diagrams: Lord's Supper, baptism, millennium views | B - Visuals | 84a61695d (branch diagrams) | approved after 2 required (Supper: missing memorial cell; Catholic "bread and wine ... body and blood"), 5 recommended | verified 2f6d2b320 on master: all 7 present |
 | 2026-12-21 | Study guide: Isaiah | B - Reader | kbs-reader working tree | approved; 1 recommended (6:6-7 coal as a figure of the Eucharist) | verified e44e95c8a on master: S2 sentence present |
 | 2026-12-21 | Study guide: James | B - Reader | 4a44f4f19 | approved after 1 required (James received since the canon was settled, not "always"), 2 recommended | a1a2b75e4 |
