@@ -13,10 +13,10 @@
 
 | Edition | New | Deepened | Lines |
 |---|---|---|---|
-| First edition | 30 | 12 | 42 |
+| First edition | 11 | 31 | 42 |
 | Second | 83 | 14 | 97 |
 | Map (not scheduled) | 56 | 6 | 62 |
-| **All** | 169 | 32 | 201 |
+| **All** | 150 | 51 | 201 |
 
 Some map lines stand for several pages (the book pages, the lives, the finds, the three-traditions pages, the two kinds of
 Reader note, the treatise's 30 chapters). Their numbers are set when their lists are made, not before.
@@ -40,9 +40,9 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 |---|---|---|---|---|---|
 | `does-god-exist` | What reasons are there to believe in God? | Deepen | First edition | The overview; links to each argument | none (the hub carries the chain) |
 | `big-bang` | Did God cause the Big Bang? | Deepen | First edition | Takes in the cosmological and kalam pages and "what caused God?" | The argument from the beginning (argument) |
-| `fine-tuning` | Is the universe fine-tuned? | New | First edition | Takes in "who designed the designer?" | An argument map, when the kind exists |
-| `moral-law` | Does right and wrong point to God? | New | First edition | Takes in Euthyphro and "good without God" | An argument map, when the kind exists |
-| `faith-and-reason` | Is faith believing without evidence? | New | First edition | Takes in "faith is blind", Clifford, and "do I need an argument?" | none |
+| `fine-tuning` | Is the universe fine-tuned? | Deepen | First edition | Takes in "who designed the designer?" | An argument map, when the kind exists |
+| `moral-law` | Does right and wrong point to God? | Deepen | First edition | Takes in Euthyphro and "good without God" | An argument map, when the kind exists |
+| `faith-and-reason` | Is faith believing without evidence? | Deepen | First edition | Takes in "faith is blind", Clifford, and "do I need an argument?" | none |
 | `why-anything-exists` | Why is there anything at all? | New | Second | Leibniz; Aquinas's Third Way | argument map |
 | `creation-and-evolution` | Can I believe the Bible and science? | Deepen | Second | Takes in design in living things | none |
 | `adam-and-human-origins` | Adam, the fall and human origins | New | Second | Added by the review; N - theology rules on the "differ" points first | none |
@@ -51,9 +51,9 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `idea-of-god` | Anselm's argument | New | Map (not scheduled) |  | argument map |
 | `jesus-is-god` | Is Jesus really God, or only a great teacher? | Deepen | First edition | Takes in "who Jesus claimed to be" | Liar, lunatic, legend or Lord (path; a list until the kind exists) |
 | `did-jesus-exist` | Did Jesus really exist? | Deepen | First edition | Takes in the mythicists and the outside writers | Who mentions Jesus (timeline) |
-| `gospels-eyewitness` | Are the Gospels eyewitness history? | New | First edition |  | How soon the witnesses wrote (timeline) |
+| `gospels-eyewitness` | Are the Gospels eyewitness history? | Deepen | First edition |  | How soon the witnesses wrote (timeline) |
 | `can-the-bible-be-trusted` | Has the Bible been changed, and does it contradict itself? | Deepen | First edition | Takes in the manuscripts answer | Not the telephone game (tree) |
-| `how-the-books-were-chosen` | Who chose the books of the Bible? | New | First edition | Takes in "Nicaea and Constantine chose them" | links to the canon shelves |
+| `how-the-books-were-chosen` | Who chose the books of the Bible? | Deepen | First edition | Takes in "Nicaea and Constantine chose them" | links to the canon shelves |
 | `lost-gospels` | What about the lost gospels? | New | Second |  | The Gospels by date (timeline) |
 | `ehrman` | Bart Ehrman's case | New | Second | Variants, "forged" letters, "how Jesus became God" | none |
 | `paul-and-jesus` | Did Paul invent Christianity? | New | Second |  | none |
@@ -63,7 +63,7 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `pagan-myths` | Is Christianity a copy of pagan myths? | New | Second |  | The parallels checked (compare) |
 | `science-and-faith-history` | Has Christianity held back science? | New | Second | Takes in Galileo, "science has explained it", and the Phase 17 science page | Galileo (timeline) |
 | `why-suffering` | Why does God allow suffering? | Deepen | First edition | Takes in "God and evil cannot both exist" | The problem of evil, first form (argument) |
-| `pointless-suffering` | Why so much suffering that seems to have no point? | New | First edition | Rowe; Ivan Karamazov; what remains unanswered | The problem of evil, second form (argument) |
+| `pointless-suffering` | Why so much suffering that seems to have no point? | Deepen | First edition | Rowe; Ivan Karamazov; what remains unanswered | The problem of evil, second form (argument) |
 | `animal-suffering` | Animals, earthquakes and disease | New | Second |  | none |
 | `hiddenness-of-god` | Why does God not show himself? | New | Second | One page for both plans | argument map |
 | `hell` | Is hell real, and is it forever? | Deepen | Second | One page: the answer, the modern debate and the doctrine objection | none |
@@ -75,8 +75,8 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | Address | Page | Kind | Edition | Notes | Visual |
 |---|---|---|---|---|---|
 | `jesus-resurrection` | Did Jesus really rise from the dead? | Deepen | First edition | The head of the cluster | The facts and the explanations (compare, cells in words) |
-| `resurrection-other-explanations` | The other explanations of Easter | New | First edition | One page for all six in the first edition; split later if it grows | (the same chart) |
-| `easter-accounts` | Do the Easter accounts agree? | New | First edition |  | The four accounts side by side (parallel) |
+| `resurrection-other-explanations` | The other explanations of Easter | Deepen | First edition | One page for all six in the first edition; split later if it grows | (the same chart) |
+| `easter-accounts` | Do the Easter accounts agree? | Deepen | First edition |  | The four accounts side by side (parallel) |
 | `resurrection-earliest-witness` | The earliest witness: 1 Corinthians 15 | New | Second |  | on the witnesses timeline |
 | `resurrection-appearances` | The appearances | New | Second | Takes in the empty tomb | The appearances (lanes) |
 | `resurrection-what-changed` | What changed afterwards | New | Second | Says what is and is not known of the apostles' deaths | none |
@@ -131,14 +131,14 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 
 | Address | Page | Kind | Edition | Notes | Visual |
 |---|---|---|---|---|---|
-| `arianism` | Arianism: "the Son is a creature" | New | First edition |  | on the family tree |
-| `modalism` | Modalism: "one person in three roles" | New | First edition |  | on the family tree |
-| `gnosticism` | Gnosticism | New | First edition |  | on the family tree |
-| `marcionism` | Marcion: the Old Testament God against Jesus | New | First edition |  | on the family tree |
-| `pelagianism` | Pelagianism: "I can save myself" | New | First edition | By ruling 2 | on the family tree |
-| `judaizers` | The Judaizers: the law for salvation | New | First edition |  | on the family tree |
-| `montanism` | Montanism: new prophets, new scripture | New | First edition |  | on the family tree |
-| `universalism` | Universalism: "all will be saved" | New | First edition | Firm teaching by CLASSIC.md; the history by ruling 3 | on the family tree |
+| `arianism` | Arianism: "the Son is a creature" | Deepen | First edition |  | on the family tree |
+| `modalism` | Modalism: "one person in three roles" | Deepen | First edition |  | on the family tree |
+| `gnosticism` | Gnosticism | Deepen | First edition |  | on the family tree |
+| `marcionism` | Marcion: the Old Testament God against Jesus | Deepen | First edition |  | on the family tree |
+| `pelagianism` | Pelagianism: "we can obey God by the nature he gave us" | Deepen | First edition | By ruling 2 | on the family tree |
+| `judaizers` | The Judaizers: the law for salvation | Deepen | First edition |  | on the family tree |
+| `montanism` | Montanism: new prophets, new scripture | Deepen | First edition |  | on the family tree |
+| `universalism` | Universalism: "all will be saved" | Deepen | First edition | Firm teaching by CLASSIC.md; the history by ruling 3 | on the family tree |
 | `docetism` | Docetism | New | Second |  | none |
 | `adoptionism` | Adoptionism | New | Second |  | none |
 | `antinomianism` | Antinomianism | New | Second |  | none |
@@ -264,9 +264,9 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 |---|---|---|---|---|---|
 | `gospel` | What is the gospel? | Deepen | First edition | Deepened in place; takes in "the Christian faith in ten minutes" for the reader who has never heard it | The shape of the Christian story (chain) |
 | `how-to-be-saved` | How can I be saved? | Deepen | First edition | Deepened in place: written to the reader who wants to come to Christ today | none |
-| `first-steps` | I have believed. What now? | New | First edition | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none |
-| `explaining-the-gospel` | How to explain the gospel simply | New | First edition | Our own outline from Scripture, free to copy and print | A one-page printed outline |
-| `romans-road` | The Romans Road | New | First edition | Added by the owner. The gospel in Paul's own order, from Romans alone: 3:23, 6:23, 5:8, 10:9-10, 10:13, with 5:1 and 8:1 for what follows. Each verse quoted from the BSB and opening in the Reader; free to copy | The road (chain), and a printed sheet |
+| `first-steps` | I have believed. What now? | Deepen | First edition | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none |
+| `explaining-the-gospel` | How to explain the gospel simply | Deepen | First edition | Our own outline from Scripture, free to copy and print | A one-page printed outline |
+| `romans-road` | The Romans Road | Deepen | First edition | Added by the owner. The gospel in Paul's own order, from Romans alone: 3:23, 6:23, 5:8, 10:9-10, 10:13, with 5:1 and 8:1 for what follows. Each verse quoted from the BSB and opening in the Reader; free to copy | The road (chain), and a printed sheet |
 | `sharing-faith` | How do I share my faith? | Deepen | First edition | Deepened in place: the head page for the Christian; takes in "talking with someone who doubts" | none |
 | `how-not-to-share` | How not to share the gospel | New | Second | Pressure, tricks, half the message; the partner of arguments-not-to-use | none |
 | `your-story` | Telling what Christ has done for you | New | Second | With a worksheet | none |

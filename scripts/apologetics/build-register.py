@@ -100,7 +100,7 @@ arianism | Arianism: "the Son is a creature" | 1 | | on the family tree
 modalism | Modalism: "one person in three roles" | 1 | | on the family tree
 gnosticism | Gnosticism | 1 | | on the family tree
 marcionism | Marcion: the Old Testament God against Jesus | 1 | | on the family tree
-pelagianism | Pelagianism: "I can save myself" | 1 | By ruling 2 | on the family tree
+pelagianism | Pelagianism: "we can obey God by the nature he gave us" | 1 | By ruling 2 | on the family tree
 judaizers | The Judaizers: the law for salvation | 1 | | on the family tree
 montanism | Montanism: new prophets, new scripture | 1 | | on the family tree
 universalism | Universalism: "all will be saved" | 1 | Firm teaching by CLASSIC.md; the history by ruling 3 | on the family tree
