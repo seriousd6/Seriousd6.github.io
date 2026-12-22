@@ -4,23 +4,30 @@ Gate 1 of the [first edition](../plans/apologetics-first-edition.md): nothing fr
 has been checked, where, and when. A row marked **located** has only been found in a catalogue; its title page, edition and
 licence are checked when the text is downloaded, and the row is then marked **verified**.
 
-## The 14 works of the first edition
+## The works of the first edition
 
-| Work | Source found | State (2026-12-21) | Notes |
+Imported 2026-12-21 by `scripts/apologetics/import-sources.py`. "Verified" means the edition was read from the source's own
+title page (Gutenberg) or volume (CCEL); all are before 1931 and in the US public domain; all translations are human.
+
+| Library id | Work | Edition and licence, as verified | State |
 |---|---|---|---|
-| Paley, *Evidences of Christianity* | Project Gutenberg 14780 | located | |
-| Greenleaf, *An Examination of the Testimony of the Four Evangelists* | Project Gutenberg 34989 | located | The plans called it *The Testimony of the Evangelists*; the catalogue title is the fuller one. Check which edition (1846, or the 1874 printing). |
-| Westcott, *The Gospel of the Resurrection* | archive.org `gospelofresurrec00westuoft` (1884) and three other scans | located | Not on Project Gutenberg. A scan: needs OCR text checked. First edition 1866 still to verify. |
-| Orr, *The Resurrection of Jesus* | archive.org `theresurrectiono00orrjuoft` (1908) | located | Not on Project Gutenberg. A scan. |
-| Lightfoot, *Essays on the Work Entitled "Supernatural Religion"* | Project Gutenberg 18191 | located | |
-| Kenyon, *Our Bible and the Ancient Manuscripts* | archive.org `ourbibleancien00keny` (1895) | located | Not on Project Gutenberg. Use the 1895 edition; the 1958 revision is under copyright. |
-| Flint, *Theism* (the Baird Lecture for 1876) | Project Gutenberg 45850 | located | |
-| Pliny, *Letters* (for 10.96-97) | Project Gutenberg 2811 | located | Check the translator and that Book 10 is included. |
-| Suetonius, *The Lives of the Twelve Caesars* | Project Gutenberg 6400 | located | For Claudius 25 and Nero 16. |
-| Lucian, *Works* (tr. Fowler) | Project Gutenberg 6327, 6585, 6829, 47242 | located | Find which volume has *The Death of Peregrine*. |
-| Tacitus, *Annals* 15.44 | not on Project Gutenberg as a whole | **to find** | Church and Brodribb (1876); try Wikisource. |
-| The early lists: the Muratorian fragment; Athanasius, Festal Letter 39 | CCEL (ANF 5; NPNF II.4) | **to find** | |
-| Athanasius, *Four Discourses Against the Arians*; Tertullian, *Against Praxeas*; Hippolytus, *Against Noetus*; Augustine, *On Nature and Grace*, *On the Spirit and the Letter* | CCEL (NPNF II.4; ANF 3; ANF 5; NPNF I.5) | **to find** | The repository's `import-ccel-works.py` reads CCEL already. |
+| `paley-evidences` | Paley, *A View of the Evidences of Christianity* | New edition, W. Clowes, London, 1851 (title page); first published 1794. Public domain; Project Gutenberg #14780 | imported |
+| `greenleaf-testimony` | Greenleaf, *An Examination of the Testimony of the Four Evangelists* | Second edition, revised, A. Maxwell, London, 1847 (title page); first edition 1846 still to confirm. With Salvador's chapter and Dupin's reply (tr. Pickering). The harmony left out. PG #34989 | imported |
+| `lightfoot-supernatural-religion` | Lightfoot, *Essays on the Work Entitled "Supernatural Religion"* | Macmillan, 1889, reprinted from the *Contemporary Review*. The notes stand at the end, as in the Gutenberg text, marked [page:note]. PG #18191 | imported |
+| `flint-theism` | Flint, *Theism* | Blackwood, Edinburgh, 1877 (title page: MDCCCLXXVII), the Baird Lecture for 1876. PG #45850 | imported |
+| `athanasius-against-arians` | Athanasius, *Four Discourses against the Arians* | Tr. Newman, rev. Robertson, NPNF II.4 (1892). CCEL | imported |
+| `athanasius-festal-letters` | Athanasius, *Festal Letters* (with Letter XXXIX) | Tr. Burgess, rev. Payne Smith, NPNF II.4 (1892). CCEL | imported |
+| `tertullian-against-praxeas` | Tertullian, *Against Praxeas* | Tr. Holmes, ANF 3 (1885); the editor's postscript and elucidations left out. CCEL | imported |
+| `hippolytus-against-noetus` | Hippolytus, *Against the Heresy of One Noetus* | Tr. MacMahon, ANF 5 (1886). CCEL | imported |
+| `augustine-spirit-and-letter` | Augustine, *On the Spirit and the Letter* | Tr. Holmes and Wallis, rev. Warfield, NPNF I.5 (1887). CCEL | imported |
+| `augustine-nature-and-grace` | Augustine, *On Nature and Grace* | The same volume. CCEL | imported |
+| (Ayer) | Pliny 10.96-97 and Trajan's reply; Tacitus, *Annals* 15.44; Suetonius on "Chrestus"; Lucian on Peregrinus; the Muratorian fragment | Already in the Library in `ayer-source-book` (Ayer, 1913). Not imported again | held |
+| `westcott-gospel-resurrection` | Westcott, *The Gospel of the Resurrection* | archive.org scans only (1874, 1884, 1891). Needs OCR text checked page by page | **to do** |
+| `orr-resurrection` | Orr, *The Resurrection of Jesus* | archive.org `theresurrectiono00orrjuoft` (1908), a scan | **to do** |
+| `kenyon-manuscripts` | Kenyon, *Our Bible and the Ancient Manuscripts* | archive.org `ourbibleancien00keny` (1895), a scan. Not the 1958 revision, which is under copyright | **to do** |
+
+The catalog years for the Fathers are the usual scholarly dates (Against Praxeas about 213, Against Noetus about 230, Against
+the Arians about 358, Festal Letter XXXIX 367, Augustine 412 and 415). Check each before a page quotes the year.
 
 ## Facts in N - theology's rulings, still to check at gate 1
 
