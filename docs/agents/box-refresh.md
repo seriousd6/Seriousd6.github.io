@@ -48,6 +48,10 @@ Bible versions (AYT) and the recorded reading (`audio/apply.sh` when present), a
   Before deleting a worktree, delete the junction alone first: `(Get-Item X\node_modules).Delete()`.
 - **bash reads a script as it runs.** refresh-box.sh therefore runs a copy of `refresh-bible-site.sh` from a temporary
   folder; a push to master during a refresh does not change the running copy.
+- **Never run anything inside `site/` as root** (2026-12-21). The refresh runs as the box's user `nomad` and deletes the
+  previous copy (`site.old`) each time; a root-owned folder there stops the next refresh before its swap ("An old copy is in
+  the way"). The audio install ran `audio/apply.sh` as root once and left `site.old/data/audio` owned by root. Run box
+  scripts that touch the site as `nomad` (`wsl -d nomad -u nomad`); if it happens, `rm -rf site.old` as root and refresh again.
 - **wsl.exe prints its own errors on stdout** with exit 127 (Wsl/Service/WSAETIMEDOUT); the script searches both streams.
   WSL timeouts usually mean a heavy job on the box: ask N - Opt.
 - **Hold refreshes when N - Opt asks** (box maintenance), and say when the round is done and no lock is held.
