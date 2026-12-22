@@ -1,61 +1,81 @@
 {
  "1": {
   "voices": [
+   "John Calvin",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "John Chrysostom"
+   "John Gill",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
-  "range": "1-2",
-  "pericope_label": "The salutation of Paul, Silvanus and Timothy",
   "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads a church in God and Christ as their work and building; Gill gives the letter's three purposes."
+   },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry notes that the introduction repeats the earlier one exactly and draws from it a warning against preferring novelty of phrase to soundness of doctrine."
+    "summary": "Henry says ministers ought to value truth over variety of expression."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes dates the letter to Corinth in late 53 or early 54 on three probabilities and identifies its occasion as the belief that the end was at hand; Ellicott dates it inside the second missionary journey because Silvanus is still present, and joins Robertson in judging that the clause naming the Father and the Lord Jesus belongs here rather than in the first epistle; Robertson adds that the two prepositions distinguish the sphere of the church from the source of its grace."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Barnes and JFB read the salutation, date and occasion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reconstructs the report brought back by the bearer of the first letter and then argues at length, against certain learned writers, that the apostles never believed the day of judgment would fall in their own lifetime, since to grant it would destroy their authority everywhere."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin takes the word church to mean not merely an assembly gathered in faith but the building of the Father as well as of Christ."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom makes the wish for grace the heart of the greeting and illustrates its power from Joseph, who passed through slavery, false accusation and prison as though untouched."
+    "summary": "Clarke places the letter soon after the first and defends the apostles' teaching on the coming."
    }
   ],
   "debates": [
-   "Whether the apostles themselves expected the return of Christ within their lifetime, which Clarke reports as the opinion of respected writers and rejects as destroying the authority of their whole testimony.",
-   "Whether the clause naming God the Father and the Lord Jesus Christ belongs to the salutation of the first epistle, where Ellicott and Robertson both judge it an intrusion though it stands rightly here."
+   {
+    "question": "What led Paul to write so soon?",
+    "sides": [
+     {
+      "position": "A mistaken belief that the day was at hand",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "JFB",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A misunderstanding of the day of the Lord and persecutions as its beginning",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues from the delay implied by the man of sin and by the future ingathering of the Jews that no apostle can have thought the end was near."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone distinguishes the day of Christ in the first letter from the day of the Lord in the second."
+   }
   ],
   "themes": [
-   "apostolic greeting",
-   "grace and peace",
-   "the church",
-   "date and occasion",
-   "the second coming"
+   "salutation",
+   "church in God and Christ",
+   "occasion of the letter",
+   "the day at hand",
+   "grace and peace"
   ],
+  "range": "1-2",
+  "pericope_label": "The salutation of Paul, Silvanus and Timothy",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -73,60 +93,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
+   "Matthew Poole",
+   "John Calvin",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Adam Clarke",
    "John Wesley"
   ],
-  "range": "3-4",
-  "pericope_label": "Thanksgiving for growing faith, and glorying in the churches",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill grounds the constant thanks in God’s constant giving and distinguishes glorying about men from glorying in them; Calvin makes daily growth the true commendation of believers, argues that thanks for the increase proves the increase is God’s, and makes patience the fruit and evidence of faith."
+    "summary": "Calvin and Gill give thanks for growth in faith as God's gift, Gill as the faith of God's elect."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Barnes read the growth and the patience as God's work and duty."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott treats the thanksgiving as a debt incurred, calls the verb for growth an enthusiastic word outgrowing all bounds, and defines patience as heroic endurance and persecution as organised hostility distinct from general tribulation; Robertson analyses the compound verb, connects the abounding love to the earlier prayer, and notes a variant reading; Barnes takes the report as evidence that news had come from Thessalonica."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and JFB read the debt of thanksgiving and the force of 'groweth exceedingly.'"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke likens the growth to a well planted tree bearing fruit, insists it was true of every member, and holds that persecution never essentially injured the genuine Church; Wesley observes that Paul wraps his praise of men inside praise of God."
+    "summary": "Wesley and Clarke read the growth as grace given and the glory given to God."
    }
   ],
   "debates": [
-   "Whether the clause of reason attaches to the thanksgiving or to the words \"as it is meet\", Ellicott arguing for the latter.",
-   "Whether \"we glory in you\" can stand with the rule against glorying in men, which Gill resolves by referring the glorying to the grace of God in them."
+   {
+    "question": "What is Paul glorying in?",
+    "sides": [
+     {
+      "position": "Their patience as the fruit of faith",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Graces as instances of God's grace, not men",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson reports that the fulfilment here of a prayer made in the earlier letter has been used as evidence for the order of the two epistles.",
-   "Ellicott reads the emphatic pronoun as an admission that the writers had themselves harboured misgivings about this church."
+   {
+    "voice": "John Wesley",
+    "note": "Glosses 'which ye endure' with 'that ye may be accounted worthy of the kingdom.'"
+   }
   ],
   "themes": [
-   "thanksgiving",
-   "growth in grace",
-   "persecution",
-   "patience",
-   "christian example"
+   "bound to give thanks",
+   "faith groweth exceedingly",
+   "love of every one",
+   "glory in the churches",
+   "patience and faith"
   ],
+  "range": "3-4",
+  "pericope_label": "Thanksgiving for growing faith, and glorying in the churches",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -143,65 +189,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Wesley"
   ],
-  "range": "5",
-  "pericope_label": "A manifest token of the righteous judgment of God",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill rejects the future-looking readings because the apostle speaks of present suffering and settles on the visible inequality of providence; Calvin makes the sufferings of the innocent a mirror of the coming judgment and sets this against the profane conclusion that the world runs by chance."
+    "summary": "Calvin and Gill read the sufferings of the righteous as a token that the Judge will set things right."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds a present advantage in the trials, which prove them Christians indeed, and allows a worthiness of congruity but not of condignity."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes supplies the relative from the whole preceding sentence and makes the manner of enduring an advance indication of the verdict; Ellicott locates the token in the bare fact of persecution, warns against pressing the epithet, and reads \"counted worthy\" as the sentence itself rather than a question of merit, adding that the saints are counted worthy of the kingdom itself and not merely of entry; Robertson keeps to the syntax and insists the judgment is the final one."
+    "summary": "Poole, Henry and Barnes read the sufferings as comfort and 'counted worthy' as fitness by grace, not merit."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke weighs two readings and prefers the maxim that the sufferings of the just and the triumphs of the wicked prove a judgment to come, allowing a gospel sense of worthiness grounded in bearing the image of God; Wesley refers the token forward to the verses that follow."
+    "prevalence": "single",
+    "summary": "Clarke gives two readings and says the child of God is worthy by bearing God's image, not merit."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read the Greek of 'token' and 'counted worthy' as sentence or purpose."
    }
   ],
   "debates": [
-   "What the token is a token of: the whole course of their endurance (Barnes), the bare fact of persecution (Ellicott), the divine rightness of calling the Gentiles or the general maxim of a judgment to come (Clarke), or the present inequality of providence (Gill).",
-   "Whether \"counted worthy\" bears on merit at all, where Henry, Barnes and Clarke each qualify it carefully and Ellicott denies that the question arises."
+   {
+    "question": "What does the persecution show?",
+    "sides": [
+     {
+      "position": "That God will judge the world at the last day, setting disorder right",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The forecast of the fair verdict, its worthy fit for the kingdom",
+      "holders": [
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "That God has justly called the Gentiles",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin supports the argument with a pagan poet who said the misfortunes of the good tempt him to think there are no gods, and with a tyrant who robbed a temple and took a fair wind home as proof that heaven favours sacrilege.",
-   "Ellicott argues that believers are already in the kingdom as subjects and are to be declared worthy of the kingdom itself, to inherit and reign in it."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone gives as the first reading that the sufferings prove God has judged righteously in calling the Gentiles."
+   }
   ],
   "themes": [
-   "divine judgment",
-   "persecution",
-   "merit and grace",
-   "providence",
-   "the kingdom of God"
+   "righteous judgment",
+   "persecution as token",
+   "counted worthy",
+   "kingdom of God",
+   "worthiness and merit"
   ],
+  "range": "5",
+  "pericope_label": "A manifest token of the righteous judgment of God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -219,63 +296,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Albert Barnes",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
-  "range": "6-7",
-  "pericope_label": "Recompense to the persecutors and rest to the persecuted",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill distinguishes what is righteous in itself from what men account righteous and weighs a temporary relief from persecution against the final rest, preferring the latter; Calvin argues that without a deferred judgment the government of the world would be unjust, refuses to speculate about the nature of the fire, and makes Paul’s sharing of the trials the credential of his teaching."
+    "summary": "Calvin and Gill read the recompense as the vengeance that gives believers rest in the judgment to come."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Barnes argue the justice of recompense and that the reward is of grace."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the condition as an appeal to what the readers will grant and argues from the conscience that what is fair among men is fair with God, making the angels the executors of Christ’s power rather than his retinue; Barnes contends at length that future punishment is just and therefore certain, while noting that the reward of the righteous is of grace and not of desert; Robertson stresses that the phrase means right from God’s own standpoint and that the coming is described as an unveiling."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke holds that God gives particular proofs of displeasure against persecutors and describes the attending angels as the court of the judge; Wesley identifies a specific slaughter of Jews at a passover as the beginning of the recompense."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB read the Greek of 'if so be' and 'rest' and angels of power."
    }
   ],
   "debates": [
-   "Whether the attending angels form the retinue of the judge, as Clarke has it, or are the agents through whom his power is executed, as Ellicott and Calvin insist.",
-   "Whether the promised rest includes present relief from persecution, which Gill entertains before preferring the final rest and which Ellicott denies before the judgment day.",
-   "Whether the recompense to the persecutors had already begun in history, as Wesley argues from a contemporary massacre, or belongs wholly to the last day."
+   {
+    "question": "When is the rest enjoyed?",
+    "sides": [
+     {
+      "position": "In the last day with the judgment",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Possibly a present respite, rather the rest after death and at the Lord's coming",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes marks an asymmetry the others pass over: the wicked will deserve all they suffer, but the righteous do not deserve what they receive.",
-   "Calvin declines to discuss the nature of the fire, leaving it to persons of foolish curiosity, and pictures Paul as a soldier who fights beside those he instructs rather than directing them from the shade."
+   {
+    "voice": "John Calvin",
+    "note": "Alone says Paul speaks 'with us' to gain credit for his doctrine from his own experience of the fight."
+   }
   ],
   "themes": [
-   "divine justice",
-   "future punishment",
-   "rest",
-   "the second coming",
-   "angels"
+   "righteous recompense",
+   "rest with us",
+   "revelation from heaven",
+   "angels of his power",
+   "justice and grace"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "6-7",
+  "pericope_label": "Recompense to the persecutors and rest to the persecuted",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -293,66 +386,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Charles Ellicott",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley",
    "John Chrysostom"
   ],
-  "range": "8-9",
-  "pericope_label": "Flaming fire, vengeance, and everlasting destruction",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill leaves the fire between Christ and the angels and grounds the endlessness of the punishment in the endlessness of the sin; Calvin asks whether vengeance may lawfully be desired and answers that we must wish well to all while we cannot tell who the wicked are, and proves the perpetuity of the death from its being set opposite the unending glory of Christ."
+    "summary": "Calvin and Gill read the punishment as eternal, Gill as infinite in duration, Calvin as proved by its opposition to Christ's glory."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott repunctuates so that the fire attends the presence rather than the punishment, denies that the word for vengeance can mean personal revenge, restricts the guilty Gentiles to those whose ignorance was voluntary, reads the destruction as banishment from an oriental court, and concedes that the passages on the last state cannot at present be reconciled; Barnes takes the fire for incessant lightning and argues that if this language does not teach eternal punishment no language could; Robertson traces the phrase to a Maccabean parallel and holds that \"age-long\" here means the coming age."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders the fire as thunder and lightning, extends the disobedient to nominal Christians who will not take the gospel as a rule of life, and confesses he cannot say what the destruction consists in; Wesley grounds its endlessness, as Gill does, in the continuance of the enmity."
+    "summary": "Poole and Barnes say destruction is not annihilation but loss of all well-being."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom answers those who comfort themselves that hell is milder and temporary by pointing to the word everlasting, and observes that the same coming is light to some and vengeance to others."
+    "summary": "Chrysostom answers those who think hell temporary from this verse."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, JFB and Vincent read the fire, vengeance and the Greek of 'destruction.'"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the destruction as continuing, banished from the presence of the Lord."
    }
   ],
   "debates": [
-   "Whether the flaming fire belongs to the attending angels or to the punishment, Ellicott repunctuating to make it an attribute of the divine presence.",
-   "Who the two classes are: Gentiles and Jews by the repeated article (Ellicott, Robertson, Wesley), with Clarke adding nominal Christians to the second.",
-   "How confidently the endlessness of the punishment can be asserted from this text, where Barnes says no clearer language is possible and Ellicott allows that two sets of passages resist reconciliation."
+   {
+    "question": "What is the everlasting destruction?",
+    "sides": [
+     {
+      "position": "Not annihilation: loss of all well-being and banishment from the Lord",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Gill",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The Greek 'eonian' need not itself mean endless",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin raises and answers the question whether a Christian may lawfully desire the vengeance the verse promises.",
-   "Gill and Wesley, from opposite camps, give the same argument that unending sin requires unending punishment."
+   {
+    "voice": "Marvin Vincent",
+    "note": "Alone argues in an additional note that 'eonian' carries the idea of an age and quality, not in itself endlessness."
+   }
   ],
   "themes": [
-   "eternal punishment",
-   "the last judgment",
-   "annihilation",
-   "divine vengeance",
-   "knowledge of God"
+   "flaming fire",
+   "vengeance",
+   "them that know not God",
+   "everlasting destruction",
+   "presence of the Lord"
   ],
+  "range": "8-9",
+  "pericope_label": "Flaming fire, vengeance, and everlasting destruction",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -370,60 +492,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Matthew Poole",
    "John Calvin",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
    "John Wesley"
   ],
-  "range": "10",
-  "pericope_label": "Glorified in his saints and admired in them that believe",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the verse as a promise that the saints will share the glory rather than merely display it, sets it against their present condition of labour and contempt, takes \"saints\" to be explained by \"believers\" so that there is no holiness apart from faith, and concludes that God’s promises are ratified in us when they gain credit with us; Gill divides the glory into what Christ shows them and what he bestows on them."
+    "summary": "Calvin and Gill read the saints as sharing Christ's glory and being the same as believers, by faith."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Barnes read Christ glorified and admired in the saints, and the admiration for what he has done in them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the glorifying the effect rather than the purpose of the coming, matches the two classes of the saved to the two classes of the punished, and explains the past tense as looking back from the judgment to the moment of decision; Barnes weighs whether Christ is admired by or in his people and settles on the latter, listing what will then be admired and observing that this honour has never yet been seen; Robertson reports both the suggested reason for the tense and another scholar’s verdict that the parenthesis is an anti-climax."
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Robertson read the effect of his coming, 'glorified in' and the aorist 'believed'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke contrasts the believer’s present admiration of the Redeemer with what he will feel on seeing the glory Christ had before the world was, endorses the past tense as undoubtedly genuine, and proposes that the clauses of the sentence have been transposed; Wesley says only that the glory of Christ shall shine in them."
+    "summary": "Wesley and Clarke read the glory shining in the saints and the wonder of those that believe."
    }
   ],
   "debates": [
-   "Whether Christ is admired by those who believe or in them, Barnes weighing both and preferring the second, which Ellicott and Calvin also assume.",
-   "What to do with the closing parenthesis, which Clarke would rearrange as transposed, Ellicott explains as an assurance to the readers, and Robertson reports being dismissed as an anti-climax."
+   {
+    "question": "What does 'glorified in his saints' mean?",
+    "sides": [
+     {
+      "position": "Christ's glory shines in the saints as the head in the members",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The effect of his coming: saints are the objects of his power",
+      "holders": [
+       "Ellicott",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott aligns the saints and the believers one for one against those who know not God and those who obey not the gospel.",
-   "Barnes holds that the chief honour of Christ at his coming will be the redeemed church rather than any outward splendour."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone thinks the members of the last sentence are transposed."
+   }
   ],
   "themes": [
-   "the second coming",
-   "glory of Christ",
-   "the church",
-   "faith and holiness",
-   "textual variants"
+   "glorified in his saints",
+   "admired in believers",
+   "fellowship in glory",
+   "testimony believed",
+   "that day"
   ],
+  "range": "10",
+  "pericope_label": "Glorified in his saints and admired in them that believe",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -440,66 +589,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Albert Barnes",
    "John Wesley"
   ],
-  "range": "11",
-  "pericope_label": "The prayer that God would count them worthy of the calling",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin refers the calling to the end that depends on perseverance and answers that God must confirm what He began, then presses the phrase about good pleasure into a denial that any merit of ours contributes at any stage; Gill notes that the apostles added prayer to counsel."
+    "summary": "Calvin and Gill read the prayer as for perseverance, God's purpose and free grace the cause."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the expectation of the coming a reason for prayer, insists we must be taught what to ask, and reads the petition as asking God to make us worthy since we have no worthiness of our own."
+    "prevalence": "several",
+    "summary": "Poole, Henry and Barnes read the prayer as asking that God complete what he began."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott refers the calling to the summons of the last day and warns that the past call is no security of proving worthy of it, declines the common reading that makes the goodness the readers’ own, and assigns the work of faith wholly to God; Robertson allows the calling to mean both beginning and issue and turns the second phrase into a wish that they delight in goodness; Barnes takes the petition plainly and glosses the power as effectual."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says many are called but do not abide in the calling."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the goodness through four stages and states that while the power must come from God the exercise of it must be the believer’s own; Wesley defines the good pleasure of God’s goodness as perfect holiness."
+    "summary": "Wesley and Clarke read the good pleasure of goodness as holiness, and faith's act as ours by his power."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB read the Greek of 'calling' and 'good pleasure of goodness.'"
    }
   ],
   "debates": [
-   "Whether the calling in view is the one already obeyed or the final summons of the judgment day, where Ellicott argues for the last and warns that the earlier call is no security, Calvin refers it to the end but grounds security in God’s confirming, and Robertson allows both senses.",
-   "Whose goodness is meant in \"the good pleasure of his goodness\": God’s, taken almost as a personified beneficence (Ellicott, Calvin, Henry), or the readers’ own moral aspirations, which Ellicott reports as the common modern view and rejects.",
-   "How far the believer contributes: Calvin denies that grace is helped along by subsequent merits, while Clarke, on the same phrase, holds that the exercise of the God-given power must be the believer’s own."
+   {
+    "question": "Whose goodness is in 'the good pleasure of his goodness'?",
+    "sides": [
+     {
+      "position": "God's goodness and purpose",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The Thessalonians' delight in goodness",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'this calling'?",
+    "sides": [
+     {
+      "position": "The state of blessedness they were called to",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Both the act and the end of the calling",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott, Calvin, Barnes and Robertson all refer the closing \"work of faith\" to God’s work in the readers rather than to their own activity."
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone ties the prayer to those called who do not abide, as the man in filthy garments and the five virgins."
+   }
   ],
   "themes": [
-   "prayer",
-   "effectual calling",
-   "grace and merit",
-   "perseverance",
-   "the work of faith"
+   "we pray always",
+   "count you worthy",
+   "calling",
+   "good pleasure of his goodness",
+   "work of faith with power"
   ],
+  "range": "11",
+  "pericope_label": "The prayer that God would count them worthy of the calling",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -516,62 +713,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "12": {
   "voices": [
+   "John Chrysostom",
+   "Matthew Poole",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Marvin Vincent"
   ],
-  "range": "12",
-  "pericope_label": "That the name of our Lord Jesus Christ may be glorified in you",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says tribulation for Christ is glory, and the reciprocal glory is of God's grace."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin declines to explain how the glory belongs to God and Christ in common, calls the mutual glorifying a doubled miracle, and insists that nothing in it is ours; Gill observes that the name is dishonoured by unworthy professors and glorified by faith and patience."
+    "summary": "Calvin and Gill say the glory is wholly of grace, Gill listing election to adoption as from grace and not works."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Barnes read the glory as chiefly in the life to come, and Barnes draws lessons of eternal judgment."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson lays out the argument from the single article that would make the closing words call Jesus our God and Lord, then admits it is not decisive and leaves both renderings open; Ellicott attaches the clause about grace only to the glorifying of the readers and reads the verse as gathering up the preceding paragraph, where lost and saved alike must acknowledge Christ and those who followed Him; Barnes closes with three inferences about the certainty, the eternity and the justice of the punishment."
+    "prevalence": "majority",
+    "summary": "Robertson, JFB, Ellicott and Vincent read 'the name,' the one article, and the glory acknowledged by all."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the magnifying of Christ’s passion the end of the calling, holds that God saves as it becomes God to save, argues that the bare existence of religious persecution disproves any denial of human depravity, and urges preachers to keep eternal destruction before their hearers; Wesley says the love and power of the Lord are to be displayed in them."
+    "summary": "Clarke and Wesley read the glory as the graces of the Spirit and the love and power of the Lord displayed."
    }
   ],
   "debates": [
-   "Whether the single article at the close makes \"our God and the Lord Jesus Christ\" one person or two, which Robertson argues both ways and leaves undecided and Calvin expressly declines to discuss here.",
-   "Whether the clause about grace governs the whole sentence or only the glorifying of believers in Christ, Ellicott restricting it to the latter."
+   {
+    "question": "When is Christ glorified in the saints?",
+    "sides": [
+     {
+      "position": "Chiefly in the life to come",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Now and hereafter",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the one article make 'our God and the Lord Jesus Christ' one person?",
+    "sides": [
+     {
+      "position": "It implies the unity of God and the Lord Jesus",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Syntax suggests one person, but Paul may mean two",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke, arguing from the wesleyan side, treats the mere existence of religious persecution as an absolute empirical disproof of any denial of original sin.",
-   "Barnes holds that the aggravation of the lost will be their own conviction that the sentence is just, since suffering is bearable only while conscience says it is undeserved."
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone says the more dishonour we suffer for Christ, the more illustrious we become."
+   }
   ],
   "themes": [
-   "glory of Christ",
-   "deity of Christ",
-   "preaching judgment",
-   "human depravity",
-   "grace"
+   "name of the Lord Jesus glorified",
+   "glorified in him",
+   "grace of our God and the Lord Jesus Christ",
+   "end of the prayer",
+   "eternal punishment"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "12",
+  "pericope_label": "That the name of our Lord Jesus Christ may be glorified in you",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -589,8 +833,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

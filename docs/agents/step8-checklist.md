@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**60 of 112 batches live, 0 written and awaiting review, 3 assigned, 49 open; 1993 of 3890 keys live.**
+**62 of 112 batches live, 0 written and awaiting review, 4 assigned, 46 open; 2067 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -81,13 +81,13 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | live | 691c9672a |
 | 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | live | 691c9672a |
 | 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | live | 691c9672a |
-| 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | live | this push |
-| 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | assigned | B - Reader helper, 2026-12-22 |
-| 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | assigned | B - Reader helper, 2026-12-22 |
+| 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | live | 1004888d5 |
+| 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | live | this push |
+| 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | live | this push |
 | 63 | 2thessalonians 2 (8); 2thessalonians 3 (4); 1timothy 1 (6); 1timothy 2 (6); 1timothy 3 (5); 1timothy 4 (8) | 37 | assigned | B - Reader helper, 2026-12-22 |
-| 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | open |  |
-| 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | open |  |
-| 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | open |  |
+| 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | assigned | B - Reader helper, 2026-12-22 |
+| 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | assigned | B - Reader helper, 2026-12-22 |
+| 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | assigned | B - Reader helper, 2026-12-22 |
 | 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | open |  |
 | 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | open |  |
 | 69 | hebrews 13 (9); james 1 (19) | 28 | open |  |

@@ -1,77 +1,55 @@
 {
  "1": {
   "voices": [
-   "John Chrysostom",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Calvin"
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill"
   ],
-  "range": "1-2",
-  "pericope_label": "We beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Barnes read the opening as a transitional formula, an accusative of general reference that \"does not mean actual conclusion\", and both weigh the two verbs of request: Barnes finds the first weaker than the second and infers gravity from the pair — \"he might have commanded them, but kind exhortation usually accomplishes more than a command.\" Ellicott corrects three renderings at once (\"request\" for beseech, \"encourage\" for exhort, \"in\" for \"by the Lord\"), grounding the appeal in union rather than adjuration, and finds in \"the how ye ought to walk\" the trace of a systematic moral code, \"almost as if it were the title of a well-known book.\""
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin takes the word \"abound\" as evidence rather than aspiration — urging progress, Paul \"intimates that they are already in the way\" — and reads the choice to beseech where he might enjoin as a rule of pastoral office, \"that they may, if possible, allure people to kindness, rather than violently compel them.\""
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke removes any ceiling from the command: God sets no bounds to the communications of his grace, \"and as there are no bounds to the graces, so there should be none to the exercise of them\", since no one can feel that he loves God or man too much."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB read the Greek of 'furthermore,' 'beseech' and 'charges.'"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the phrase about walking into an aphorism — \"the apostle taught them how to walk, not how to talk\" — notes that those who most excel others still fall short of perfection, and draws a hard limit on apostolic authority: the apostles were commissioned to teach what Christ commanded, \"not to give forth commandments of their own\", nor to act as lords over God's heritage, \"nor should any do so that pretend to be their successors.\""
+    "prevalence": "several",
+    "summary": "Poole and Henry tie knowledge to practice and commandments to Christ's authority."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads abounding as progress; Gill lists the commandments given."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes \"finally\" as substance rather than transition, marking the turn to \"things that are perpetual\", and is struck that Paul does not speak of himself \"as of sufficient credit to exhort\" but takes Christ along with him. On abounding he builds a two-tier ethic: virtue divides into declining from evil and doing good, the first given \"in the order of commandment\" since doing such things brings punishment while not doing them brings no praise, the second not commanded but offered — \"he that is able to receive, let him receive.\""
+    "summary": "Chrysostom reads abounding as going beyond the commandments."
    }
   ],
   "debates": [
    {
-    "question": "What force does the opening word carry?",
-    "positions": [
+    "question": "What does it mean to “abound more and more”?",
+    "sides": [
      {
-      "view": "A transitional formula, \"for the rest, then\", pointing towards the end without concluding",
-      "held_by": [
-       "A.T. Robertson",
-       "Charles Ellicott",
-       "Albert Barnes"
+      "position": "Progress in the way already begun",
+      "holders": [
+       "Calvin",
+       "Henry"
       ]
      },
      {
-      "view": "Substance, not transition: \"finally\" means \"always and forever\", marking the turn from the pressing to the perpetual",
-      "held_by": [
-       "John Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does \"by the Lord Jesus\" assert?",
-    "positions": [
-     {
-      "view": "Authority — Paul speaks in Christ's name, as his ambassador",
-      "held_by": [
-       "Albert Barnes",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Not an adjuration at all, but the ground of the request: \"we encourage you, on the strength of our union in the Lord Jesus\"",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Going beyond the limit of the commandments",
+      "holders": [
+       "Chrysostom"
       ]
      }
     ]
@@ -80,17 +58,22 @@
   "outliers": [
    {
     "voice": "John Chrysostom",
-    "claim": "Distinguishes commanded duties from uncommanded acts of virtue, so that to abound is to pass beyond the limit of the commandments: \"as the earth ought not to bear only what is thrown upon it, so too ought the soul not to stop at those things which have been inculcated.\""
+    "note": "Alone divides commandments from works beyond them such as giving away goods."
    }
   ],
   "themes": [
-   "Furthermore then we beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more.",
-   "For ye know what commandments we gave you by the Lord Jesus."
+   "furthermore, finally",
+   "beseech and exhort",
+   "walk to please God",
+   "commandments by the Lord Jesus",
+   "knowledge put into practice"
   ],
+  "range": "1-2",
+  "pericope_label": "We beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -109,102 +92,76 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
+   "John Calvin",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
    "A.T. Robertson",
-   "John Calvin"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Matthew Poole"
   ],
-  "range": "3-5",
-  "pericope_label": "For this is the will of God, even your sanctification, that ye should abstain from fornication",
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes forbids a decretal reading of \"the will of God\" — it \"does not refer to the purpose or decree of God\", only to what he requires — and takes the vessel of the body, since Paul directs the whole church. Robertson explains why a new word for sanctification was coined, the older term carrying \"technical ideas of consecration to a god or goddess that did not include holiness in life\", and inclines to the wife, drawing from it that there is \"no double standard here.\" Ellicott argues the vessel at length for the body, turning Peter's \"weaker vessel\" against the marital reading and refining the sense from receptacle to instrument."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the will of God here as decree as well as command — \"in the same decree that he wills the salvation of any by Jesus Christ, he also wills their sanctification\" — and declines to settle the vessel, \"for the Jews call both by this name.\" Calvin reads sanctification as sacrifice, since \"nothing can with propriety be offered to Him, but what is pure and holy\", and takes the vessel of the body because Paul \"addresses husbands and wives indiscriminately.\""
+    "summary": "Calvin makes sanctification the end of the gospel; Gill distinguishes internal and external sanctification."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB weigh the Greek of 'vessel' and 'possess' and the pagan background."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes fornication in its widest sense, noting that manuscripts, versions and fathers add \"all\", leans to the wife for the vessel while forbearing to name a third interpretation, and refuses the usual comparison with beasts, since the brute creation is \"regular and consistent\" where the Gentiles are not."
+    "prevalence": "several",
+    "summary": "Clarke and Barnes read holiness as God's command and the vessel as wife or body."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry calls the body the vessel of the soul that dwells in it."
+    "summary": "Poole takes 'vessel' of the wife and chastity in marriage as honourable."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom takes the vessel as the body, possessed when pure."
    }
   ],
   "debates": [
    {
-    "question": "Is \"the will of God\" here decree or command?",
-    "positions": [
+    "question": "What is “his vessel”?",
+    "sides": [
      {
-      "view": "Both, beginning with the decree of purpose in which salvation and sanctification are willed together",
-      "held_by": [
-       "John Gill"
+      "position": "His wife",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Poole",
+       "Robertson",
+       "Vincent"
       ]
      },
      {
-      "view": "Command only — the text \"should not be brought as a proof that God intends to make his people holy\"",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the \"vessel\" each man is to possess?",
-    "positions": [
-     {
-      "view": "The wife, as the weaker vessel of 1 Peter 3:7 and rabbinic usage",
-      "held_by": [
-       "Adam Clarke",
-       "A.T. Robertson"
+      "position": "His body",
+      "holders": [
+       "Barnes",
+       "Chrysostom",
+       "Ellicott"
       ]
      },
      {
-      "view": "The body, since Paul addresses the whole church and both sexes alike",
-      "held_by": [
-       "Albert Barnes",
-       "John Calvin",
-       "Matthew Henry",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Undecidable, since Jewish usage covers both",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How wide is the word rendered \"fornication\"?",
-    "positions": [
-     {
-      "view": "It includes all sorts of uncleanness — hence the addition of \"all\" in several manuscripts",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Here it must be understood in its strict sense",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Either, as the Jews use both",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -212,23 +169,23 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Explains the surprising company the prohibition keeps in the apostolic letter of Acts 15 by the novelty of the teaching: to the Gentile mind adultery's wickedness was obvious, but \"it was a novelty to be told that fornication was a 'deadly sin'.\""
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Reads the word for passion as implying \"something which befalls a man, something done to him\", so that indulgence is \"the helpless passivity of concupiscence\" — an attempted mastery that is really abandonment."
+    "voice": "Marvin Vincent",
+    "note": "Alone reads “know” as “have regard for” and takes the two halves of verses 3-6 as sexual and business relations."
    }
   ],
   "themes": [
-   "For this is the will of God, even your sanctification, that ye should abstain from fornication:",
-   "That every one of you should know how to possess his vessel in sanctification and honour;",
-   "Not in the lust of concupiscence, even as the Gentiles which know not God:"
+   "sanctification is the will of God",
+   "abstain from fornication",
+   "possess his vessel",
+   "not in the passion of lust",
+   "Gentiles who know not God"
   ],
+  "range": "3-5",
+  "pericope_label": "For this is the will of God, even your sanctification, that ye should abstain from fornication",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -247,85 +204,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "John Chrysostom",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Calvin",
-   "John Wesley"
+   "A.T. Robertson"
   ],
-  "range": "6-8",
-  "pericope_label": "That no man go beyond and defraud his brother in any matter: because that the Lord is the avenger of all such",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads adultery as transgression of the bounds God set for marriage."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes refuses to narrow \"defraud his brother\", since the Greek covers any deprivation of another's rights, in property or in marriage; keeping the reading \"unto us\", he takes the last verse as \"a claim to inspiration\". Ellicott reads the clause structurally as a final clause rather than a third parallel item — men are to be chaste \"not only for their own salvation's sake, but in justice to their brethren\" — dates the vengeance to the Judgment Day rather than to natural retribution, corrects \"holiness\" to \"sanctification\" as naming a process, and reads the Spirit as given \"into you\". Robertson supplies the papyrus sense of the avenger and notes that the verb for despising means to annul."
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Vincent and Robertson weigh the Greek and divide on adultery against business fraud."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets aside the commercial reading, though noting that Thessalonica \"was a place of great trade and business\", and refers the clause to chastity. Calvin takes it of neighbourly dealing generally, dismissing Chrysostom's gloss as \"too forced an exposition\", and explains the vehemence of the warning by the sluggishness of mankind, who \"unless they are wounded to the quick\" feel no apprehension of judgment; of those who ridicule such instruction he says they \"must be beaten with severe reproofs as with the stroke of a hammer.\""
+    "summary": "Calvin and Gill read general injury and cheating in trade; Calvin rejects Chrysostom's link as forced."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out both readings, commerce and the marriage bed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke confines the defrauding to the marriage bed, assembles the manuscript case for God giving his Spirit \"unto you\" rather than \"unto us\", and builds a distinction on it — \"it is one thing to receive a revelation from the Spirit of God; it is another thing to receive that Spirit to enable a man to live according to that revelation\" — the first given to the apostles alone. Wesley completes a list of three prohibitions across the passage and stops to admire the closing sentence: \"what naked majesty of words!\""
+    "summary": "Wesley and Clarke read adultery and the Spirit given to enable holiness."
    }
   ],
   "debates": [
    {
-    "question": "What does it mean to \"defraud his brother in the matter\"?",
-    "positions": [
+    "question": "What is the “matter” in which no man should defraud his brother?",
+    "sides": [
      {
-      "view": "Not trade at all but chastity — adultery, or rather unnatural lust",
-      "held_by": [
-       "John Gill"
+      "position": "Adultery, the invasion of another's marriage",
+      "holders": [
+       "Chrysostom",
+       "Clarke",
+       "JFB",
+       "Wesley",
+       "Ellicott"
       ]
      },
      {
-      "view": "The marriage bed: corrupting another's wife, breaking the marriage contract",
-      "held_by": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Dishonesty in trade and business",
+      "holders": [
+       "Vincent",
+       "Gill"
       ]
      },
      {
-      "view": "Any fraud whatever; the adulterous sense is included but the Greek is not confined to it",
-      "held_by": [
-       "Albert Barnes",
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did God give his Holy Spirit \"unto us\" or \"unto you\"?",
-    "positions": [
-     {
-      "view": "\"Unto you\" — the reading of many manuscripts, versions and fathers",
-      "held_by": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "\"Unto us\", making the verse a claim to apostolic inspiration",
-      "held_by": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "The variant is real; the choice need not be made",
-      "held_by": [
-       "John Calvin"
+      "position": "Either, or both",
+      "holders": [
+       "Poole",
+       "Barnes"
       ]
      }
     ]
@@ -333,19 +282,23 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "claim": "Breaks off from exposition to praise the style of verse 8: \"how oratorical, and yet with what great simplicity! — a simplicity that does not impair, but improve, the understanding to the utmost.\""
+    "voice": "John Calvin",
+    "note": "Rejects Chrysostom's link of the verse to desire for others' wives as too forced."
    }
   ],
   "themes": [
-   "That no man go beyond and defraud his brother in any matter: because that the Lord is the avenger of all such, as we also have forewarned you and testified.",
-   "For God hath not called us unto uncleanness, but unto holiness.",
-   "He therefore that despiseth, despiseth not man, but God, who hath also given unto us his holy Spirit."
+   "go beyond and defraud",
+   "the Lord is the avenger",
+   "not for uncleanness but in holiness",
+   "despise not man but God",
+   "the Holy Spirit given"
   ],
+  "range": "6-8",
+  "pericope_label": "That no man go beyond and defraud his brother in any matter: because that the Lord is the avenger of all such",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -364,189 +317,67 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.07
    }
   }
  },
  "9": {
   "voices": [
-   "John Chrysostom",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "range": "9-12",
-  "pericope_label": "But as touching brotherly love ye need not that I write unto you: for ye yourselves are taught of God to love one another",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes describes being \"taught of God\" as neither revelation nor inspiration but the secret teaching of providence, conscience and the Spirit, and expands the command to work into a long argument that religion \"makes no one idle, and it countenances idleness in no one\" — a rule which applied universally \"would speedily put an end to slavery\". Ellicott names the disclaimer a \"sweet rhetorical figure\", ranks brotherly love below charity as \"to some extent the outcome of community of interests\", calls the ambition to be quiet an oxymoron aimed at men who had wanted \"to make a stir among the Churches\", and reads the meddling as corporate rather than individual. Robertson distinguishes the New Testament sense of the word from kinship by blood."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill imagines a contest for \"the honour of being the quietest person in the community\". Calvin detaches the ambition from what follows and attaches it to love, making it \"a sacred emulation\" in which each strives to conquer himself, and sets the remedy for meddling in vocation, \"and in this way every one keeps within his own limits.\""
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke identifies the disorder with \"idle, tattling people\" who \"under the pretense of religion, gadded about from house to house\", procuring their bread by religious gossiping, and concludes that \"an idle person, though able to discourse like an angel, or pray like an apostle, cannot be a Christian.\""
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom explains why the chief of all good things is introduced as though passed over: the disclaimer marks the duty as too necessary to need teaching, \"for things that are very important are manifest to all\", and shames more effectively than admonition. He relishes the paradox — Paul \"ought then to have been silent... But now by saying there is no need, he has done a greater thing, than if he had said it.\""
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the ambition of verse 11 attach to the love of verse 10 or to being quiet?",
-    "positions": [
-     {
-      "view": "To being quiet — an ambition deliberately paradoxical",
-      "held_by": [
-       "Charles Ellicott",
-       "Albert Barnes",
-       "A.T. Robertson",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "To the love of verse 10, as a sacred emulation in which each strives to overcome himself",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who was disturbing the peace at Thessalonica?",
-    "positions": [
-     {
-      "view": "Individual busybodies living off religious gossip",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The whole Church, interfering ostentatiously with other Churches while its own industry suffered",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Paraphrases the unspoken criticism behind the compliment: \"your charity is hardly catholic enough, nor have you exercised it with sufficient sobriety and thrift.\""
-   }
-  ],
-  "themes": [
-   "But as touching brotherly love ye need not that I write unto you: for ye yourselves are taught of God to love one another.",
-   "And indeed ye do it toward all the brethren which are in all Macedonia: but we beseech you, brethren, that ye increase more and more;",
-   "And that ye study to be quiet, and to do your own business, and to work with your own hands, as we commanded you;",
-   "That ye may walk honestly toward them that are without, and that ye may have lack of nothing."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.1
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Chrysostom",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "John Chrysostom",
+   "Matthew Henry",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Marvin Vincent",
    "John Wesley"
   ],
-  "range": "13-14",
-  "pericope_label": "I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope",
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes, following Koppe, proposes two causes for the grief at once — outright doubt of the resurrection and the belief that the dead would rise late and rank lower — and reads \"sleep in Jesus\" as cause rather than circumstance, correcting the last clause so that God brings them not down from heaven but up from their graves. Ellicott insists the sleeping is \"a mere metaphor... therefore no doctrine can be deduced with precision from it\", reads the participle as present so that \"the grief renewed itself over each successive death-bed\", and takes the prohibition of sorrow absolutely. Robertson notes the tense against the later manuscripts and cites the tombstone inscriptions for pagan hopelessness."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the corrected pronoun from the Alexandrian copy. Calvin argues from the letter's tone that the hope had not been \"torn up among the Thessalonians by profane men, as had taken place at Corinth\", draws from the metaphor exactly the inference Ellicott forbids — it \"refers not to the soul, but to the body\", so that those who infer sleeping souls \"act a foolish part\" — and defends moderated mourning against Stoicism, since \"it is one thing to bridle our grief... and quite another thing to harden one's self so as to be like stones.\""
+    "summary": "Calvin and Gill take love as taught of God and work as a calling within one's own limits."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole commend love with fruit, diligence in one's calling and work of every kind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Vincent and Robertson read the paradox of ambition for quiet and 'honestly' as seemly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the corrected reading \"undoubtedly the true reading\" and counts it a new discovery that the dead rise first, and so \"in some measure, have the preference and advantage of such as shall then be found alive.\" Wesley states the temper of Christian grief most economically: Christianity \"neither takes away nor embitters, but sweetly tempers, that most refined of all affections, our desire of or love to the dead.\""
+    "summary": "Wesley and Clarke read the ambition worthy of a Christian and idleness under pretence of religion."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom denies that the ignorance was disbelief in the resurrection, since they did not disbelieve \"but nevertheless bewailed\", and notes Paul's method changing with the audience — at Corinth he argued from reasonings, here \"he introduces nothing from reasonings, because they were docile.\" Verse 14 gives him his argument against those who denied the flesh: \"if He did not assume Flesh, neither did He die. If He did not die, neither did He rise again.\""
+    "summary": "Chrysostom asks why love is passed over as principal of all good things."
    }
   ],
   "debates": [
    {
-    "question": "May Christians grieve at all for their dead?",
-    "positions": [
+    "question": "What is the “work with your hands” that Paul asks?",
+    "sides": [
      {
-      "view": "No: Paul \"wants them not to sorrow at all over the dead\", since to Christians \"death ought to have no sorrows\"",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Manual labour, with every useful employment included",
+      "holders": [
+       "Calvin",
+       "Poole"
       ]
      },
      {
-      "view": "Yes, in moderation — the text gives no warrant for \"Stoical indifference, that is, an iron hardness\"",
-      "held_by": [
-       "John Calvin",
-       "Albert Barnes",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How much doctrine may the metaphor of sleep bear?",
-    "positions": [
-     {
-      "view": "None with precision: it is picturesque, not doctrinal, and cannot settle whether body or soul sleeps",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "It refers to the body and not the soul, and those who infer that souls sleep \"act a foolish part\"",
-      "held_by": [
-       "John Calvin"
+      "position": "A caution to those newly filled with love",
+      "holders": [
+       "Wesley"
       ]
      }
     ]
@@ -555,17 +386,22 @@
   "outliers": [
    {
     "voice": "John Chrysostom",
-    "claim": "Rejects the reading that confines \"fallen asleep through Jesus\" to the baptized, since \"Jesus did not fall asleep through Baptism\", and concludes that Paul discourses \"not of a general Resurrection, but of a partial one.\""
+    "note": "Alone asks why Paul passes over love as if omitting the chief good."
    }
   ],
   "themes": [
-   "But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.",
-   "For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him."
+   "brotherly love taught of God",
+   "increase more and more",
+   "study to be quiet",
+   "do your own business",
+   "walk honestly toward outsiders"
   ],
+  "range": "9-12",
+  "pericope_label": "But as touching brotherly love ye need not that I write unto you: for ye yourselves are taught of God to love one another",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -584,95 +420,230 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.06
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Robertson and Vincent read the Greek of 'we would not,' 'fall asleep' and 'through Jesus,' and treat sleep as metaphor."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read sleep in Christ as keeping union with him and rest in his arms."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry allow grief in measure and give reasons from Christ as head and first-fruits."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read Christianity as tempering love for the dead and a doctrine they were lacking."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom argues from verse 14 for the reality of Christ’s flesh."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does “asleep” imply about the dead?",
+    "sides": [
+     {
+      "position": "A metaphor for death, from which no doctrine on the soul is to be drawn",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The body sleeps, while the soul is invisibly with the Lord",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Rest in Jesus's arms, in safety",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is “through Jesus” to be taken?",
+    "sides": [
+     {
+      "position": "With “asleep”, by means of Jesus",
+      "holders": [
+       "Robertson",
+       "Vincent (partly)"
+      ]
+     },
+     {
+      "position": "With “bring”, God will bring them through Jesus",
+      "holders": [
+       "Vincent",
+       "Gill (allows)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone turns verse 14 against those who deny Christ’s flesh."
+   }
+  ],
+  "themes": [
+   "not ignorant of the sleeping",
+   "sorrow without hope",
+   "grief in measure",
+   "Jesus died and rose",
+   "those who sleep in Jesus"
+  ],
+  "range": "13-14",
+  "pericope_label": "I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "15": {
   "voices": [
-   "John Chrysostom",
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Gill",
    "John Calvin",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Chrysostom",
    "Cyril of Jerusalem"
   ],
-  "range": "15-16",
-  "pericope_label": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes \"by the word of the Lord\" \"a most direct claim to plenary inspiration\", meaning neither a citation of Christ's words nor a private revelation but \"by way of a divine revelation\"; he refuses to prove Paul's own expectation from the first person — \"very likely he did, but it cannot be proved from this passage\" — and alone reconstructs the fear, that the kingdom's highest glories would be engrossed by the living. Barnes denies an exclusive allusion to the Olivet discourse, concludes for a private communication, rescues \"prevent\" as meaning to precede, and surveys what little Scripture says of archangels, noting that the noun lacks the article. Robertson admits ignorance of the saying referred to and marks the strongest available Greek negative."
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Robertson and Vincent read the word of the Lord as revelation, and the shout, voice and trump from the Greek and the Old Testament."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill insists the descent is personal — not by proxy, \"not by the ministry of angels, as on Mount Sinai\", but in soul and body. Calvin takes the opposite view of the phrase from Ellicott's, holding that it probably means what was drawn from Christ's own discourses, since \"we are not the first witnesses of the resurrection, but instead of this the Master himself declared it\", and reads the first person as holding all believers in suspense \"that they may not promise themselves some particular time.\""
+    "summary": "Calvin takes the word as Christ's own discourse and the shout as the archangel's summons; Gill reads Christ's personal, visible descent."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read a particular revelation and a descent in glory; the 'we' as believers of every age."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Clarke denies outright that the pronoun includes Paul or his readers, on the doctrinal ground that \"it is impossible that a man, under so direct an influence of the Holy Spirit, should be permitted to make such a mistake\"; he supplies the words of the shout — \"Arise, ye dead, and come to judgment\" — and lays out a nine-stage order of the day, refusing to borrow from poets \"because I cannot trust to their correctness.\""
+    "summary": "Poole notes the order of meeting the Lord is revealed nowhere else."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom sets the formula against prophetic convention: the prophets wrote \"thus saith the Lord\", but Paul, \"not having seen Him sitting, but having Christ speaking in himself\", writes \"do ye seek a proof of Christ speaking in me?\" — and where his other teaching came by the Spirit, this \"he heard even expressly from God\". Cyril of Jerusalem puts the proclamation in the archangel's mouth, \"Arise to meet the Lord\", and warns that \"fearful will be that descent of our Master.\""
+    "prevalence": "single",
+    "summary": "Chrysostom distinguishes the resurrection of all from the glory of those in Christ."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem has the archangel proclaim 'Arise to meet the Lord.'"
    }
   ],
   "debates": [
    {
-    "question": "What does \"by the word of the Lord\" claim?",
-    "positions": [
+    "question": "What is “the word of the Lord”?",
+    "sides": [
      {
-      "view": "A direct claim to plenary inspiration — a message straight from God, not a citation",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A direct revelation to Paul",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "JFB",
+       "Wesley",
+       "Gill"
       ]
      },
      {
-      "view": "A private communication made to Paul by Christ",
-      "held_by": [
-       "Albert Barnes"
+      "position": "Words of Christ's own teaching",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "What was drawn from Christ's own recorded discourses, which would establish the point better than revelation would",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Unknown: Jesus may have said it without the saying being preserved",
-      "held_by": [
-       "A.T. Robertson"
+      "position": "A point in Christ's teaching or a revelation, unknown which",
+      "holders": [
+       "Robertson",
+       "Vincent"
       ]
      }
     ]
    },
    {
-    "question": "Does \"we which are alive\" show that Paul expected to survive until the Advent?",
-    "positions": [
+    "question": "Did Paul expect to be alive at the coming?",
+    "sides": [
      {
-      "view": "No, and it cannot: inspiration would not have permitted such a mistake",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Probably, but not proved by the words",
+      "holders": [
+       "Ellicott",
+       "Vincent"
       ]
      },
      {
-      "view": "Perhaps, but the passage cannot prove it; Paul identifies himself with his readers' expectation",
-      "held_by": [
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "The usage is pastoral, holding believers of every age in suspense",
-      "held_by": [
-       "John Calvin"
+      "position": "No assertion that the day was near",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Robertson"
       ]
      }
     ]
@@ -680,18 +651,23 @@
   ],
   "outliers": [
    {
-    "voice": "Albert Barnes",
-    "claim": "Holds that the shout is not uttered by the Lord but attends him, the word being used of sailors at the oar, soldiers rushing to battle, and a huntsman calling his dogs."
+    "voice": "John Gill",
+    "note": "Allows that the archangel may be Christ himself, and names the trump as the last trump."
    }
   ],
   "themes": [
-   "For this we say unto you by the word of the Lord, that we which are alive and remain unto the coming of the Lord shall not prevent them which are asleep.",
-   "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:"
+   "the word of the Lord",
+   "we who are alive and remain",
+   "not precede those who sleep",
+   "shout, archangel and trumpet",
+   "the dead in Christ rise first"
   ],
+  "range": "15-16",
+  "pericope_label": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -710,53 +686,105 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.05
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Albert Barnes",
+   "John Gill",
    "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "Adam Clarke"
   ],
-  "range": "17-18",
-  "pericope_label": "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes presses \"then\" to exclude \"a long interval in which other important transactions would occur, such as would be involved in a long personal reign of the Redeemer on earth\", analyses the seizing verb as implying external force rather than any capacity in the saints, and infers that the Lord will not descend to earth at all but remain in the air where the judgment occurs. Ellicott reads the same phrase the other way, as meaning \"on the way from Heaven whence He comes... to accompany Him to His Judgment-seat on the earth\", names the event \"our Assumption\", and prefers \"in these words\" to \"with\" in the closing exhortation. Robertson calls the rapture \"a glorious climax to Paul's argument of consolation\" and will not settle what follows it."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Ellicott read the Greek of 'then,' 'together with' and 'into the air,' and leave other events undefined."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill enumerates the comforting doctrines — that the saints sleep in Jesus, that their bodies are his care, that they will be with him as soon as the living, and part no more. Calvin turns the promise of eternal life against millenarianism: it refutes \"the reveries of Origen and of the Chiliasts\", since \"to assign to Christ a thousand years, so that he would afterwards cease to reign, were too horrible to be made mention of.\""
+    "summary": "Calvin refutes a limited reign of a thousand years; Gill reads a personal descent with the saints taken up and a later millennium."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the five purposes of the meeting in the air."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke alone protests at the command to comfort: \"comfort a man with the information that he is going to appear before the judgment-seat of God! Who can feel comfort from these words?\" — answering that only the man whose sins are blotted out, or who hungers after righteousness, can. Wesley reads a division of levels, the wicked remaining beneath while the righteous, absolved, sit as assessors with their Lord."
+    "summary": "Wesley and Clarke read the righteous as assessors and the comfort for the forgiven alone."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the honour of meeting the King as the honourable go out to him."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem prays that his hearers be counted worthy to be caught up."
    }
   ],
   "debates": [
    {
-    "question": "Where does the judgment take place?",
-    "positions": [
+    "question": "What follows the meeting in the air?",
+    "sides": [
      {
-      "view": "In the air: the Lord does not descend to earth, and \"the world would not be spacious enough to contain all the assembled living and dead\"",
-      "held_by": [
-       "Albert Barnes"
+      "position": "A return with Christ to earth, to his judgment-seat there",
+      "holders": [
+       "Ellicott",
+       "Poole (allows)"
       ]
      },
      {
-      "view": "On the earth: \"in the air\" names the way from heaven, not a dwelling-place, and the saints accompany him to his judgment-seat below",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A reign after a time, with the earth purified",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Eternal life with Christ, without a limited thousand years",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Not said by Paul",
+      "holders": [
+       "Robertson",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the rapture cover?",
+    "sides": [
+     {
+      "position": "All the saved of every dispensation in the first resurrection, though peculiarly the Church’s hope",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Living and dead as one company at once",
+      "holders": [
+       "Vincent",
+       "JFB",
+       "Gill"
       ]
      }
     ]
@@ -764,18 +792,23 @@
   ],
   "outliers": [
    {
-    "voice": "Albert Barnes",
-    "claim": "Rests the whole passage on revelation: it holds a truth \"to be found in no heathen classic writer\", reason having \"never dared to conjecture that such scenes would occur.\""
+    "voice": "C.I. Scofield",
+    "note": "Alone writes in the dispensational language of the 'first resurrection' and the Church's 'blessed hope.'"
    }
   ],
   "themes": [
-   "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord.",
-   "Wherefore comfort one another with these words."
+   "caught up together",
+   "in the clouds",
+   "to meet the Lord in the air",
+   "ever with the Lord",
+   "comfort one another"
   ],
+  "range": "17-18",
+  "pericope_label": "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -794,7 +827,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.07
    }
   }
  }
