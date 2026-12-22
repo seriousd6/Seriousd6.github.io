@@ -106,7 +106,10 @@ pointing to verses; observation, interpretation and application in that order; n
 the prose limit; the passage size; and that every picture is used by a question.
 
 **Order.** Rebuild John 1–12 first as the pilot, for the owner to read; then the other eight guides; then new books
-(Luke next, by use). Changes to wording go to N - theology for the doctrine read, as in Step 6.
+(Luke next, by use). Changes to wording go to N - theology for the doctrine read, as in Step 6. After Luke (David,
+2026-12-21: by how often churches study each book in groups): Acts, Philippians, 1 John, Galatians, Hebrews, 1 Peter,
+Colossians, Matthew, Exodus, Proverbs, Daniel, Revelation, Romans 9–16, Ruth and Jonah. The list lives in
+docs/agents/study-guides-units.json.
 
 ## 4. A sample: John 1:1–18 in the new shape
 
