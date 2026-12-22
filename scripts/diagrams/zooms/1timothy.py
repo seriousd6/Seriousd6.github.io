@@ -4,8 +4,7 @@ BLURB = "1 Timothy's own shape: three \"trustworthy sayings\", two doxologies, a
 ZOOM = zoom("1timothy", "1 Timothy", "timothy-first-epistle-to", "paul", "1 Timothy: the shape of the book",
     "The shape Paul gave his letter, drawn from its own repeated words. Three times he says \"This is a trustworthy saying\" (1:15, 3:1, 4:9), "
     "twice he breaks into praise, \"Amen\" (1:17, 6:16), and twice he charges Timothy before God (5:21, 6:13). He writes so that Timothy "
-    "will know \"how each one must conduct himself in God’s household\" (3:15). Christians read some passages of the letter, such as 2:8-15, in different "
-    "ways; the drawing shows only how the letter is laid out. Boxes are to scale in verses within their row (a box too short for its name "
+    "will know \"how each one must conduct himself in God’s household\" (3:15). Boxes are to scale in verses within their row (a box too short for its name "
     "is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
     [{"label": "Greeting and first charge", "short": "Charge", "quote": "\"I entrust you with this command\" (1:18)", "end": "1:20",
       "blocks": [("Greeting", "1:1", "an apostle of Christ Jesus"), ("Stay at Ephesus", "1:3", "stay on at Ephesus"), ("The law", "1:8", "the law is good"),

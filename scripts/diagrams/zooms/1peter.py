@@ -7,7 +7,8 @@ ZOOM = zoom("1peter", "1 Peter", "peter-first-epistle-of", "general", "1 Peter: 
     "(\"suffer\", \"suffered\", \"sufferings\") stand in 17 verses, from 1:6 to 5:10. The household passages begin with "
     "\"Submit yourselves\" (2:13), and the elders are called to \"Be shepherds\" (5:2). Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to "
     "scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "Chosen exiles", "short": "Exiles", "quote": "\"the elect who are exiles\" (1:1)", "end": "2:10",
+    [{"see": [("Peter quotes Psalm 118:22", "psalms", "Psalm", "118:22", "The stone the builders rejected")],
+     "label": "Chosen exiles", "short": "Exiles", "quote": "\"the elect who are exiles\" (1:1)", "end": "2:10",
       "blocks": [("Greeting", "1:1", "the elect who are exiles"), ("A living hope", "1:3", "new birth into a living hope"),
                  ("Be holy", "1:13", "Therefore prepare your minds"), ("Love one another", "1:22", "genuine love"),
                  ("Living stones", "2:4", "living stone"), ("A chosen people", "2:9", "chosen people", "hope")]},

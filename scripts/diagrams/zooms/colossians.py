@@ -12,7 +12,7 @@ ZOOM = zoom("colossians", "Colossians", "colossians-epistle-to-the", "paul", "Co
       "blocks": [("Greeting", "1:1", "Paul, an apostle"), ("Thanks", "1:3", "We always thank God"), ("Prayer", "1:9", "not stopped praying for you"),
                  ("Rescued", "1:12", "giving thanks to the Father")]},
      {"label": "The Son over all", "short": "The Son", "quote": "\"The Son is the image of the invisible God\" (1:15)", "end": "2:5",
-      "blocks": [("Image of God", "1:15", "image of the invisible God", "accent"), ("Reconciled", "1:21", "Once you were alienated"), ("Paul's sufferings", "1:24", "I rejoice in my sufferings"),
+      "blocks": [("Image of the invisible God", "1:15", "image of the invisible God", "accent"), ("Reconciled", "1:21", "Once you were alienated"), ("Paul's sufferings", "1:24", "I rejoice in my sufferings"),
                  ("His struggle", "2:1", "I want you to know")]},
      {"label": "Walk in Him", "short": "Walk in Him", "quote": "\"continue to walk in Him\" (2:6)", "end": "2:23",
       "blocks": [("\"Walk in Him\"", "2:6", "continue to walk in Him", "accent"), ("Captive", "2:8", "takes you captive"), ("Made alive", "2:13", "made you alive with Christ"),
