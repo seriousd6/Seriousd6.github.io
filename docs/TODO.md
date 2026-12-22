@@ -57,8 +57,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   (2026-12-21) in two parts around the Sermon on the Mount guide: "The King Has Come" (1–13, ten sessions) and "All
   Authority" (14–28, twelve), chosen passages, six maps; N - theology read the doctrine. **Exodus built** (2026-12-21)
   in two parts: "I Will Redeem You" (1–18) and "That I May Dwell Among Them" (19–40), ten sessions each on chosen
-  passages, five maps; N - theology read the doctrine. Next (David, 2026-12-21, by how often each book is studied in
-  groups): Proverbs, Daniel, Revelation, Romans 9–16, Ruth and Jonah.
+  passages, five maps; N - theology read the doctrine. **Proverbs built** (2026-12-21): "The Fear of the LORD", twelve
+  sessions on chosen chapters, no map; N - theology read the doctrine. **Daniel built** (2026-12-21): "The Most High
+  Rules", ten sessions on chosen chapters (8 and 11 left out), a map of the empires; N - theology read the doctrine.
+  **Revelation built** (2026-12-22): "Worthy Is the Lamb", twelve sessions on chosen chapters, a map of the seven
+  churches; the leader's notes give the ways Christians read it. **Romans 9–16 built** (2026-12-22): "Living
+  Sacrifices", eight sessions, a chapter each, a map of Paul's plans. N - theology read the doctrine of both.
+  **Ruth and Jonah built** (2026-12-22): "Under His Wings" and "The Compassionate God", four sessions each, a chapter
+  to a session, a map each; N - theology read the doctrine. That completes David's 2026-12-21 list (by how often each
+  book is studied in groups).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

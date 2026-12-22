@@ -1,6 +1,20 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 6b: Ruth and Jonah. /study-guides/ruth/ "Ruth: Under His Wings" and /study-guides/jonah/ "Jonah: The
+> Compassionate God", four sessions each, a chapter to a session, with maps of Bethlehem and Moab and of Nineveh and
+> Tarshish, a chart and a leader's page. N - theology read the doctrine; their changes are in. This completes the list
+> David set on 2026-12-21.)
+> 2026-12-22 (Step 6b: Revelation and Romans 9–16. /study-guides/revelation/ "Revelation: Worthy Is the Lamb", twelve
+> sessions on chosen chapters (1-7, 12-14, 18-22) with a map of Patmos and the seven churches; /study-guides/romans-9-16/
+> "Romans 9–16: Living Sacrifices", eight sessions with a map from Jerusalem to Spain. Each has a chart and a leader's
+> page. N - theology read the doctrine; their changes are in.)
+> 2026-12-21 (Step 6b: Daniel. /study-guides/daniel/ "Daniel: The Most High Rules", ten sessions on chosen chapters
+> (1-7, 9, 10, 12), with a map of Babylon, Media and Persia, a chart and a leader's page. N - theology read the
+> doctrine; their changes are in.)
+> 2026-12-21 (Step 6b: Proverbs. /study-guides/proverbs/ "Proverbs: The Fear of the LORD", twelve sessions on chosen
+> chapters (1, 3, 4, 5, 6:1-19, 8, 9, 10, 15, 16, 27, 31:10-31), with a chart and a leader's page; no map. N - theology
+> read the doctrine; their changes are in.)
 > 2026-12-21 (Step 6b: Exodus in two parts. /study-guides/exodus-1-18/ "Exodus 1–18: I Will Redeem You" and
 > /study-guides/exodus-19-40/ "Exodus 19–40: That I May Dwell Among Them", ten sessions each on chosen passages, with maps
 > of Egypt, Midian, the way to the sea, the road to Sinai and the Wilderness of Sinai, a chart and a leader's page.

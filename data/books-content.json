@@ -163,6 +163,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 4
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/ruth/",
+        "sessions": 4,
+        "covers": "the whole book"
       }
     },
     "1samuel": {
@@ -524,6 +530,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 31
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/proverbs/",
+        "sessions": 12,
+        "covers": "chosen chapters"
       }
     },
     "ecclesiastes": {
@@ -649,6 +661,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 12
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/daniel/",
+        "sessions": 10,
+        "covers": "chosen chapters"
       }
     },
     "hosea": {
@@ -734,6 +752,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 4
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/jonah/",
+        "sessions": 4,
+        "covers": "the whole book"
       }
     },
     "micah": {
@@ -1049,12 +1073,20 @@
         ],
         "chapters_total": 16
       },
-      "group_guide": {
-        "exists": true,
-        "url": "study-guides/romans-1-8/",
-        "sessions": 9,
-        "covers": "chapters 1–8"
-      }
+      "group_guide": [
+        {
+          "exists": true,
+          "url": "study-guides/romans-1-8/",
+          "sessions": 9,
+          "covers": "chapters 1–8"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/romans-9-16/",
+          "sessions": 8,
+          "covers": "chapters 9–16"
+        }
+      ]
     },
     "1corinthians": {
       "guide": {
@@ -1506,6 +1538,12 @@
           22
         ],
         "chapters_total": 22
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/revelation/",
+        "sessions": 12,
+        "covers": "chosen chapters"
       }
     }
   },
