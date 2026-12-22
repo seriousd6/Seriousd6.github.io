@@ -43,8 +43,32 @@ Search files are N - Bible Study's: other sessions ask before changing them.
    Then tell each session whose commits landed, and give the commit.
 4. Validate failed: tell the commit's owner the failing check (`gh run view ID --log-failed | grep FAIL`).
 
-A refresh takes 10-20 minutes: the build, then about 2.3 GB (85,000 files) copied through wsl.exe's pipe. Copying only
-changed files would be faster; not built (offered to David 2026-12-21).
+**The fast copy** (2026-12-22, David asked for it). The site is about 2.3 GB in 85,000 files, and before this every
+refresh copied all of it through wsl.exe's pipe (10-20 minutes in all). Now only the files that changed are sent:
+- `scripts/box/sitesync.py manifest` lists every file the copy would send, with its sha1. A cache keyed by size and
+  time (`%LOCALAPPDATA%\kbs-refresh-hashes.json`) means unchanged data files are not read again.
+- On the box, `sitesync.py prepare` makes `site.new` from hard links of the live site (`cp -al`, about 7 s). It keeps
+  every file whose checksum matches and removes the rest. Nothing is written into a kept file, because its inode is
+  shared with the live site. Then only the missing files are sent.
+- `sitesync.py verify` checks `site.new` against the list file by file before the swap, whichever way it was filled.
+  If they do not match, the run stops and the site is as it was. It writes `site.hashes.json` beside the site for the
+  next run.
+- Box-only files (the AYT folder, the recording, the two lists those apply scripts rewrite) are dropped from
+  `site.new` and added again after the swap, as before. So `data/versions/versions.json` and
+  `data/audio-recordings.json` are sent every time.
+- Anything that fails before the check falls back to the full copy. `FULL_COPY=1` before the command asks for the
+  full copy outright.
+
+Where the time goes (measured 2026-12-22, with other sessions keeping the CPU at 60-70%):
+- Reading a newly built file on the PC costs about 10-45 ms, most likely the antivirus scanning it. Every build
+  rewrites all 16,600 pages in dist, so listing them takes 5-10 minutes. Unchanged data files are not read (cache).
+- The full copy reads all 85,000 files (about 25 minutes); Git Bash's tar adds little to that.
+- On the box: `cp -al` about 7 s, checking every file with no saved checksums about 18 s, the final check about 3 s.
+- A test (24,838 files to send, 122 MB, the rest kept) passed the final check exactly.
+- Excluding the kbs-box folder from antivirus scanning would make the PC side seconds; that is David's call (security setting).
+
+Files beside the site that belong to the fast copy: `site.manifest` and `site.hashes.json`. Deleting either is safe;
+the next run then reads every file again on the box (about 20 s).
 
 **A refresh cut off** (session ended, process killed): if it died before the swap, the site is unchanged, but the lock
 `/opt/project-nomad/storage/bible-study/.refresh-lock` stays. Check that no refresh runs on the PC (no bash/npm from

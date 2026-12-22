@@ -116,14 +116,73 @@ echo "Building (a few minutes)..."
 npm run build >/dev/null
 
 # Build into a new folder and swap, so the site is never half-copied.
-wsl "rm -rf $DEST.new && mkdir -p $DEST.new"
+# What the site is made of: the built pages (dist) at the top, then these paths of the repository at their own paths.
+DATA_PATHS="data topics/_template topics/_template-book topics/index.html study-guides/_template
+  $(for s in devotionals journal memorize plans reflections worship word verse-study; do echo "$s/index.html"; done)"
 tar_dist() { tar -C dist -cf - .; }
-tar_data() {
-  tar -cf - data topics/_template topics/_template-book topics/index.html study-guides/_template \
-    $(for s in devotionals journal memorize plans reflections worship word verse-study; do echo "$s/index.html"; done)
+tar_data() { tar -cf - $DATA_PATHS; }
+
+# The fast copy (2026-12-22, David asked for it): the full copy sent 2.3 GB in 85,000 files through wsl.exe each time,
+# nearly all of it unchanged. scripts/box/sitesync.py lists every file with its checksum; the box makes site.new from
+# hard links of the live site, keeps the files that match and removes the rest (never writing into a file it shares
+# with the live site), and only the missing files are sent. Before the swap, site.new is checked against the list,
+# file by file, whichever way it was filled. Anything that fails before the check falls back to the full copy;
+# FULL_COPY=1 asks for the full copy outright. The live site is only read until the swap.
+BASE=$(dirname "$DEST")
+SYNC=/tmp/kbs-sitesync.py
+MANIFEST=$BASE/site.manifest
+WORK=$(mktemp -d)
+# wsl_in FILE CMD: runs CMD on the box with FILE as its input. A refused call is tried again, the file read anew.
+wsl_in() {
+  local try rc
+  for try in 1 2 3; do
+    if MSYS_NO_PATHCONV=1 wsl.exe -d "$DISTRO" --exec bash -c "$2" < "$1" >"$WORK/out" 2>"$WORK/err"; then rc=0; else rc=$?; fi
+    if [ $rc -ne 0 ] && [ $try -lt 3 ] && wsl_refused "$WORK/out" "$WORK/err"; then sleep 20; continue; fi
+    tr -d '\0' < "$WORK/err" >&2
+    return $rc
+  done
 }
-copy_in tar_dist
-copy_in tar_data
+tar_need_dist() { tar -C dist --null --no-recursion -T "$WORK/need-dist" -cf -; }
+tar_need_data() { tar --null --no-recursion -T "$WORK/need-data" -cf -; }
+# Every step says "|| return 1": set -e does not act inside a function called by "if".
+send_list() {
+  echo "Listing the built site..."
+  # Windows Python is given a Windows path: with MSYS_NO_PATHCONV=1 set, /tmp/... would reach it unchanged.
+  python -X utf8 scripts/box/sitesync.py manifest "$(cygpath -m "$WORK/manifest")" dist $DATA_PATHS || return 1
+  wsl_in scripts/box/sitesync.py "cat > $SYNC" && wsl_in "$WORK/manifest" "cat > $MANIFEST.new && mv $MANIFEST.new $MANIFEST"
+}
+fast_copy() {
+  wsl "python3 $SYNC prepare $BASE $MANIFEST" > "$WORK/need" || return 1
+  tr -d '\r' < "$WORK/need" | awk -F'\t' '$1 == "dist" { printf "%s%c", $2, 0 }' > "$WORK/need-dist" || return 1
+  tr -d '\r' < "$WORK/need" | awk -F'\t' '$1 == "." { printf "%s%c", $2, 0 }' > "$WORK/need-data" || return 1
+  if [ -s "$WORK/need-dist" ]; then copy_in tar_need_dist || return 1; fi
+  if [ -s "$WORK/need-data" ]; then copy_in tar_need_data || return 1; fi
+}
+full_copy() {
+  wsl "rm -rf $DEST.new && mkdir -p $DEST.new"
+  copy_in tar_dist
+  copy_in tar_data
+}
+START=$(date +%s)
+LISTED=0
+if send_list; then LISTED=1; else echo "Could not list the site for the fast copy; copying everything." >&2; fi
+if [ "$LISTED" = 1 ] && [ "${FULL_COPY:-0}" != 1 ] && fast_copy; then
+  echo "Fast copy done in $(( $(date +%s) - START )) s."
+else
+  [ "$LISTED" = 1 ] && [ "${FULL_COPY:-0}" != 1 ] && echo "The fast copy did not finish; copying everything." >&2
+  full_copy
+  echo "Full copy done in $(( $(date +%s) - START )) s."
+fi
+# Nothing is swapped in that does not match the list. Without a list (the box could not be sent one) the copy is not
+# checked, as before 2026-12-22.
+if [ "$LISTED" = 1 ]; then
+  wsl "python3 $SYNC verify $BASE $MANIFEST" || {
+    echo "Stopped before the swap: the new copy does not match what was built. The site is as it was." >&2
+    echo "Run again with FULL_COPY=1; if that fails too, look at scripts/box/sitesync.py." >&2
+    exit 1
+  }
+fi
+rm -rf "$WORK"
 # SWAPPED is set before the call: a call that fails partway may still have moved the folder, and a restart that was
 # not needed costs a few seconds only.
 # Removing the old copy after the swap only warns: the new copy is already in place, and stopping there skipped the

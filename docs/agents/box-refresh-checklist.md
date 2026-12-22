@@ -30,11 +30,16 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## Waiting for David
 
-- [ ] Faster refreshes (copy only changed files): offered 2026-12-21, no answer yet.
+- None recorded here.
 
-## To pass on
+## Done 2026-12-22
 
-- [ ] **To N - Bible Study, when it runs again** (from the apologist, 2026-12-22, ecd96ab3f). The apologist changed search without asking first.
+- [x] The fast copy: refreshes send only changed files (David asked 2026-12-22; scripts/box/sitesync.py, guide section
+  "The fast copy").
+
+## Passed on
+
+- [x] **To N - Bible Study, passed on 2026-12-22** (from the apologist, 2026-12-22, ecd96ab3f). The apologist changed search without asking first.
   - What changed: in `findAnswers` (assets/js/search-index.js), a word any written answer lists in its Asked rules now counts as
     "known", so spelling correction leaves it alone ("big bang" had become "bag", "mormons" "moon"). The code is a lazy `askedWords()` set
     from `topicList[].k` and one clause on the `known` line.
