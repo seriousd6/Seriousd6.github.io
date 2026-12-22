@@ -102,6 +102,8 @@ published sources that we hold, with edition and page.
 4. Each batch goes through the six gates and goes live. The hub goes live with the first batch and lists only live pages.
 5. When all 42 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
 
+**Status, 2026-12-22: done.** All 42 pages passed the six gates (the [checklist](../agents/apologetics-checklist.md); 16 pictures queued for the second edition are marked q). The five pictures are live. The 30 search questions (`node tools/check-pages.mjs --search --questions tools/apologetics-search-questions.json`) pass 30 of 30. The box has it all (refresh e56ea7f12, at ecd96ab3f). The owner was told it is ready to read.
+
 ## Done when
 
 All 42 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
