@@ -2568,3 +2568,27 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .bp-dg-venn-label { font-size: 12.5px; font-weight: 700; text-anchor: middle; }
 .bp-dg-venn-sub { font-size: 11.5px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
 .bp-dg-venn-items { margin: 0; padding-left: 1.1rem; }
+
+/* shelf: books as spines */
+.bp-diagram { --sh-law: #7a4b1e; --sh-history: #2f6f4f; --sh-wisdom: #6a4c9c; --sh-major: #a23b3b; --sh-minor: #b0532a;
+  --sh-gospel: #86640e; --sh-paul: #24628a; --sh-general: #2f7777; --sh-prophecy: #8e2f52; }
+[data-theme="dark"] .bp-diagram { --sh-law: #9a6431; --sh-history: #3d8a63; --sh-wisdom: #8466b8; --sh-major: #b84d4d; --sh-minor: #bd6236;
+  --sh-gospel: #9c7716; --sh-paul: #2f78a6; --sh-general: #38908f; --sh-prophecy: #a83b64; }
+.bp-dg-shelf-title { font-size: 13px; font-weight: 700; }
+.bp-dg-shelf-board { fill: var(--dg-line); }
+.bp-dg-shelf-spine { font-size: 10.5px; font-weight: 700; fill: #fff !important; pointer-events: none; }
+.bp-dg-shelf-link:hover rect, .bp-dg-shelf-link:focus rect { stroke: var(--color-text, #1a1a1a); stroke-width: 2; }
+.bp-dg-shelf-link.is-current rect { stroke: var(--color-text, #1a1a1a); stroke-width: 2.5; }
+.bp-dg-shelf-bracket { fill: none; stroke-width: 1.5; }
+.bp-dg-shelf-leader { fill: none; stroke: var(--dg-line); stroke-width: .8; }
+.bp-dg-shelf-kind { font-size: 11.5px; font-weight: 700; text-anchor: middle; }
+.bp-dg-shelf-count { font-weight: 400; color: var(--color-text-muted, #666); }
+.bp-dg-shelf-book.is-law { fill: var(--sh-law); } .bp-dg-shelf-bracket.is-law { stroke: var(--sh-law); } .bp-dg-shelf-kind.is-law { fill: var(--sh-law) !important; } .bp-dg-swatch.is-shelf-law { background: var(--sh-law); }
+.bp-dg-shelf-book.is-history { fill: var(--sh-history); } .bp-dg-shelf-bracket.is-history { stroke: var(--sh-history); } .bp-dg-shelf-kind.is-history { fill: var(--sh-history) !important; } .bp-dg-swatch.is-shelf-history { background: var(--sh-history); }
+.bp-dg-shelf-book.is-wisdom { fill: var(--sh-wisdom); } .bp-dg-shelf-bracket.is-wisdom { stroke: var(--sh-wisdom); } .bp-dg-shelf-kind.is-wisdom { fill: var(--sh-wisdom) !important; } .bp-dg-swatch.is-shelf-wisdom { background: var(--sh-wisdom); }
+.bp-dg-shelf-book.is-major { fill: var(--sh-major); } .bp-dg-shelf-bracket.is-major { stroke: var(--sh-major); } .bp-dg-shelf-kind.is-major { fill: var(--sh-major) !important; } .bp-dg-swatch.is-shelf-major { background: var(--sh-major); }
+.bp-dg-shelf-book.is-minor { fill: var(--sh-minor); } .bp-dg-shelf-bracket.is-minor { stroke: var(--sh-minor); } .bp-dg-shelf-kind.is-minor { fill: var(--sh-minor) !important; } .bp-dg-swatch.is-shelf-minor { background: var(--sh-minor); }
+.bp-dg-shelf-book.is-gospel { fill: var(--sh-gospel); } .bp-dg-shelf-bracket.is-gospel { stroke: var(--sh-gospel); } .bp-dg-shelf-kind.is-gospel { fill: var(--sh-gospel) !important; } .bp-dg-swatch.is-shelf-gospel { background: var(--sh-gospel); }
+.bp-dg-shelf-book.is-paul { fill: var(--sh-paul); } .bp-dg-shelf-bracket.is-paul { stroke: var(--sh-paul); } .bp-dg-shelf-kind.is-paul { fill: var(--sh-paul) !important; } .bp-dg-swatch.is-shelf-paul { background: var(--sh-paul); }
+.bp-dg-shelf-book.is-general { fill: var(--sh-general); } .bp-dg-shelf-bracket.is-general { stroke: var(--sh-general); } .bp-dg-shelf-kind.is-general { fill: var(--sh-general) !important; } .bp-dg-swatch.is-shelf-general { background: var(--sh-general); }
+.bp-dg-shelf-book.is-prophecy { fill: var(--sh-prophecy); } .bp-dg-shelf-bracket.is-prophecy { stroke: var(--sh-prophecy); } .bp-dg-shelf-kind.is-prophecy { fill: var(--sh-prophecy) !important; } .bp-dg-swatch.is-shelf-prophecy { background: var(--sh-prophecy); }

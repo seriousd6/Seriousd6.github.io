@@ -1350,6 +1350,61 @@ function _vennList(d, slug) {
     }).join('') + '</tbody></table></div>';
 }
 
+// ── Shelf (books as spines, coloured by kind, height by length) ─────────────────────────────
+// d.shelves: [{label, a, books: [{n, s, a, k, v}]}]; d.kinds: [{k, label}]; d.kind_a: kind → article.
+// Spine height grows with the square root of the verse count v, so the shortest books stay readable.
+function _shelfSvg(d, slug) {
+  var SW = 21, GAP = 3, PAD = 14, HMIN = 58, HMAX = 168, out = [], y0 = 0, W = 0;
+  var vmax = 0, label = {};
+  d.kinds.forEach(function (k) { label[k.k] = k.label; });
+  d.shelves.forEach(function (sh) { sh.books.forEach(function (b) { if (b.v > vmax) vmax = b.v; }); W = Math.max(W, PAD * 2 + sh.books.length * (SW + GAP) - GAP); });
+  d.shelves.forEach(function (sh) {
+    var top = y0 + 26, base = top + HMAX;
+    out.push('<text class="bp-dg-shelf-title" x="' + PAD + '" y="' + (y0 + 16) + '">' + _e(sh.label) + '</text>');
+    sh.books.forEach(function (b, i) {
+      var h = Math.round(HMIN + (HMAX - HMIN) * Math.sqrt(b.v / vmax)), x = PAD + i * (SW + GAP), cx = x + SW / 2;
+      var tip = b.n + ': ' + label[b.k] + ', ' + b.v.toLocaleString('en-US') + ' verses';
+      var g = '<rect class="bp-dg-shelf-book is-' + _e(b.k) + '" x="' + x + '" y="' + (base - h) + '" width="' + SW + '" height="' + h + '" rx="2"/>' +
+        '<text class="bp-dg-shelf-spine" transform="translate(' + (cx + 4) + ' ' + (base - 7) + ') rotate(-90)">' + _e(b.s) + '</text><title>' + _e(tip) + '</title>';
+      out.push(b.a ? '<a class="bp-dg-shelf-link' + (b.a === slug ? ' is-current' : '') + '" href="' + _e(_href(b.a)) + '">' + g + '</a>' : '<g>' + g + '</g>');
+    });
+    out.push('<rect class="bp-dg-shelf-board" x="' + (PAD - 8) + '" y="' + base + '" width="' + (sh.books.length * (SW + GAP) - GAP + 16) + '" height="6" rx="1"/>');
+    // one bracket and label under each run of books of the same kind
+    var runs = [], i0 = 0;
+    sh.books.forEach(function (b, i) { if (i === sh.books.length - 1 || sh.books[i + 1].k !== b.k) { runs.push([i0, i, b.k]); i0 = i + 1; } });
+    var lastEnd = -1e9, row = 0;
+    runs.forEach(function (r) {
+      var x1 = PAD + r[0] * (SW + GAP), x2 = PAD + r[1] * (SW + GAP) + SW, mid = (x1 + x2) / 2, t = label[r[2]], tw = t.length * 7;
+      var by = base + 12;
+      out.push('<path class="bp-dg-shelf-bracket is-' + _e(r[2]) + '" d="M' + (x1 + 1) + ' ' + by + 'v4H' + (x2 - 1) + 'v-4"/>');
+      var lx = Math.max(PAD + tw / 2, Math.min(W - PAD - tw / 2, mid));
+      row = (lx - tw / 2 < lastEnd + 16) ? (row ? 0 : 1) : 0;
+      var ly = by + 20 + row * 15;
+      if (row) out.push('<path class="bp-dg-shelf-leader" d="M' + mid + ' ' + (by + 5) + 'V' + (ly - 11) + '"/>');
+      out.push('<text class="bp-dg-shelf-kind is-' + _e(r[2]) + '" x="' + lx + '" y="' + ly + '">' + _e(t) + '</text>');
+      if (!row) lastEnd = lx + tw / 2;
+    });
+    y0 = base + 62;
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--shelf" viewBox="0 0 ' + W + ' ' + y0 + '" width="' + W + '" height="' + y0 +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _shelfList(d, slug) {
+  var link = function (a, t) { return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(t) + '</a>' : _e(t); };
+  var rows = [];
+  d.shelves.forEach(function (sh) {
+    var seen = {};
+    sh.books.forEach(function (b) { if (!seen[b.k]) { seen[b.k] = []; rows.push([sh, b.k, seen[b.k]]); } seen[b.k].push(b); });
+  });
+  var label = {}; d.kinds.forEach(function (k) { label[k.k] = k.label; });
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table"><thead><tr><th scope="col">Kind</th><th scope="col">Books</th></tr></thead><tbody>' +
+    rows.map(function (r) {
+      var ka = (d.kind_a || {})[r[1]];
+      return '<tr><th scope="row"><i class="bp-dg-swatch is-shelf-' + _e(r[1]) + '"></i> ' + link(ka, label[r[1]]) + ' <span class="bp-dg-shelf-count">(' + r[2].length + ')</span></th><td>' +
+        r[2].map(function (b) { return link(b.a, b.n); }).join(', ') + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1360,6 +1415,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'venn' ? '<div class="bp-diagram__scroll" tabindex="0">' + _vennSvg(d) + '</div>' + _vennList(d, slug)
            : d.kind === 'ages' ? '<div class="bp-diagram__scroll" tabindex="0">' + _agesSvg(d) + '</div>' + _agesPairs(d, slug)
            : d.kind === 'ring' ? '<div class="bp-diagram__scroll" tabindex="0">' + _ringSvg(d, slug) + '</div>' + (d.mark_note ? '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-ring-mark"></i>' + _e(d.mark_note) + '</span></p>' : '')

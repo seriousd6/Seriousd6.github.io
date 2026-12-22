@@ -3053,8 +3053,88 @@ synoptics = {
     "first_on": ["synoptic-gospels"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics)
+# ── 52. The canon as a bookshelf, coloured by kind ──────────────────────────────────────────
+def _verses(f):
+    d = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", f + ".json"), encoding="utf8"))
+    return sum(len(c) for c in d["chapters"].values())
+def bk(short, name, f, a, k):
+    assert has(a), a
+    return {"n": name, "s": short, "a": a, "k": k, "v": _verses(f)}
+SHELF_OT = [
+    bk("Gen", "Genesis", "genesis", "genesis", "law"), bk("Exod", "Exodus", "exodus", "exodus-book-of", "law"),
+    bk("Lev", "Leviticus", "leviticus", "leviticus", "law"), bk("Num", "Numbers", "numbers", "numbers-book-of", "law"),
+    bk("Deut", "Deuteronomy", "deuteronomy", "deuteronomy", "law"),
+    bk("Josh", "Joshua", "joshua", "joshua-the-book-of", "history"), bk("Judg", "Judges", "judges", "judges-book-of", "history"),
+    bk("Ruth", "Ruth", "ruth", "ruth-book-of", "history"), bk("1 Sam", "1 Samuel", "1samuel", "samuel-books-of", "history"),
+    bk("2 Sam", "2 Samuel", "2samuel", "samuel-books-of", "history"), bk("1 Kgs", "1 Kings", "1kings", "kings-the-books-of", "history"),
+    bk("2 Kgs", "2 Kings", "2kings", "kings-the-books-of", "history"), bk("1 Chr", "1 Chronicles", "1chronicles", "chronicles-books-of", "history"),
+    bk("2 Chr", "2 Chronicles", "2chronicles", "chronicles-books-of", "history"), bk("Ezra", "Ezra", "ezra", "ezra-book-of", "history"),
+    bk("Neh", "Nehemiah", "nehemiah", "nehemiah-book-of", "history"), bk("Esth", "Esther", "esther", "esther-book-of", "history"),
+    bk("Job", "Job", "job", "job-book-of", "wisdom"), bk("Ps", "Psalms", "psalms", "psalms", "wisdom"),
+    bk("Prov", "Proverbs", "proverbs", "proverbs", "wisdom"), bk("Eccl", "Ecclesiastes", "ecclesiastes", "ecclesiastes", "wisdom"),
+    bk("Song", "Song of Songs", "songofsolomon", "solomon-song-of", "wisdom"),
+    bk("Isa", "Isaiah", "isaiah", "isaiah-book-of", "major"), bk("Jer", "Jeremiah", "jeremiah", "jeremiah-book-of", "major"),
+    bk("Lam", "Lamentations", "lamentations", "lamentations-book-of", "major"), bk("Ezek", "Ezekiel", "ezekiel", "ezekiel-book-of", "major"),
+    bk("Dan", "Daniel", "daniel", "daniel-book-of", "major"),
+    bk("Hos", "Hosea", "hosea", "hosea", "minor"), bk("Joel", "Joel", "joel", "joel-book-of", "minor"), bk("Amos", "Amos", "amos", "amos", "minor"),
+    bk("Obad", "Obadiah", "obadiah", "obadiah-book-of", "minor"), bk("Jonah", "Jonah", "jonah", "jonah-book-of", "minor"),
+    bk("Mic", "Micah", "micah", "micah-book-of", "minor"), bk("Nah", "Nahum", "nahum", "nahum-book-of", "minor"),
+    bk("Hab", "Habakkuk", "habakkuk", "habakkuk", "minor"), bk("Zeph", "Zephaniah", "zephaniah", "zephaniah", "minor"),
+    bk("Hag", "Haggai", "haggai", "haggai-book-of", "minor"), bk("Zech", "Zechariah", "zechariah", "zechariah-the-book-of", "minor"),
+    bk("Mal", "Malachi", "malachi", "malachi", "minor"),
+]
+SHELF_NT = [
+    bk("Matt", "Matthew", "matthew", "matthew-gospel-according-to", "gospel"), bk("Mark", "Mark", "mark", "mark-gospel-according-to", "gospel"),
+    bk("Luke", "Luke", "luke", "luke-gospel-of", "gospel"), bk("John", "John", "john", "john-gospel-of", "gospel"),
+    bk("Acts", "Acts", "acts", "acts-of-the-apostles", "history"),
+    bk("Rom", "Romans", "romans", "romans-epistle-to-the", "paul"), bk("1 Cor", "1 Corinthians", "1corinthians", "corinthians-first-epistle-to-the", "paul"),
+    bk("2 Cor", "2 Corinthians", "2corinthians", "corinthians-second-epistle-to-the", "paul"), bk("Gal", "Galatians", "galatians", "galatians-epistle-to", "paul"),
+    bk("Eph", "Ephesians", "ephesians", "ephesians-epistle-to-the", "paul"), bk("Phil", "Philippians", "philippians", "philippians-epistle-to", "paul"),
+    bk("Col", "Colossians", "colossians", "colossians-epistle-to-the", "paul"),
+    bk("1 Thess", "1 Thessalonians", "1thessalonians", "thessalonians-first-epistle-to-the", "paul"),
+    bk("2 Thess", "2 Thessalonians", "2thessalonians", "thessalonians-epistles-to-the", "paul"),
+    bk("1 Tim", "1 Timothy", "1timothy", "timothy-first-epistle-to", "paul"), bk("2 Tim", "2 Timothy", "2timothy", "timothy-second-epistle-to", "paul"),
+    bk("Titus", "Titus", "titus", "titus-epistle-to", "paul"), bk("Phlm", "Philemon", "philemon", "philemon-epistle-to", "paul"),
+    bk("Heb", "Hebrews", "hebrews", "hebrews-epistle-to", "general"), bk("Jas", "James", "james", "james-epistle-of", "general"),
+    bk("1 Pet", "1 Peter", "1peter", "peter-first-epistle-of", "general"), bk("2 Pet", "2 Peter", "2peter", "peter-second-epistle-of", "general"),
+    bk("1 John", "1 John", "1john", "john-first-epistle-of", "general"), bk("2 John", "2 John", "2john", "john-second-epistle-of", "general"),
+    bk("3 John", "3 John", "3john", "john-third-epistle-of", "general"), bk("Jude", "Jude", "jude", "jude-epistle-of", "general"),
+    bk("Rev", "Revelation", "revelation", "revelation", "prophecy"),
+]
+assert len(SHELF_OT) == 39 and len(SHELF_NT) == 27
+shelf = {
+    "id": "canon-bookshelf", "kind": "shelf",
+    "title": "The books of the Bible on a shelf, by kind",
+    "caption": "The 66 books of the Protestant Bible in the order of most English Bibles, coloured by the kind of writing each is. A taller spine is a longer "
+               "book, counted in verses (the height grows with the square root of the count, so the short letters stay readable). Each spine opens the "
+               "book's article. Hebrews, whose writer is not named, is shown with the general letters, as it often is; the \"major\" and \"minor\" "
+               "prophets are named for their length, not their importance.",
+    "kinds": [{"k": "law", "label": "Law"}, {"k": "history", "label": "History"}, {"k": "wisdom", "label": "Poetry and wisdom"},
+              {"k": "major", "label": "Major prophets"}, {"k": "minor", "label": "Minor prophets"}, {"k": "gospel", "label": "Gospels"},
+              {"k": "paul", "label": "Paul's letters"}, {"k": "general", "label": "General letters"}, {"k": "prophecy", "label": "Prophecy"}],
+    "kind_a": {"law": "pentateuch", "wisdom": "wisdom-literature", "major": "major-prophets", "minor": "minor-prophets", "gospel": "gospels",
+               "general": "catholic-epistles"},
+    "shelves": [{"label": "Old Testament, 39 books", "a": "old-testament", "books": SHELF_OT},
+                {"label": "New Testament, 27 books", "a": "new-testament", "books": SHELF_NT}],
+    "views": [
+        {"title": "The Hebrew order",
+         "text": "The Hebrew Bible holds the same books as the Protestant Old Testament, counted as 24 and set in three parts: the Law (Torah), the "
+                 "Prophets (Nevi'im, which include Joshua to Kings) and the Writings (Ketuvim, which in most printed Hebrew Bibles begin with Psalms and end with Chronicles). Jesus "
+                 "speaks of \"the Law of Moses, the Prophets, and the Psalms\" (Luke 24:44). The order on this shelf comes through the Greek and Latin "
+                 "Bibles, which grouped the books by kind."},
+        {"title": "Other shelves",
+         "text": "Catholic and Orthodox Bibles hold more Old Testament books, among them Tobit, Judith and 1 and 2 Maccabees, set among the history "
+                 "and wisdom books. The diagram \"Which books are in the Bible\" compares the three."},
+    ],
+    "refs": ["Luke 24:44", "Romans 3:2"],
+    "articles": ["old-testament", "new-testament", "pentateuch", "canon-of-the-old-testament", "canon-of-the-new-testament", "bible"],
+    "first_on": ["old-testament", "new-testament"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf)
 def _items(d):   # every linked person, event or part in a diagram
+    if d["kind"] == "shelf":
+        return [b for sh in d["shelves"] for b in sh["books"]]
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
@@ -3082,11 +3162,11 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["synoptic-gospels-shared", "genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-bookshelf", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -3112,6 +3192,7 @@ BLURB = {
     "exile": "The three deportations to Babylon and the three returns, to scale, with the kings, the prophets and two counts of the seventy years.",
     "herods-temple": "The temple of Jesus' day from above: the courts as rings of access, the altar, the sanctuary, and where the Gospel scenes happened.",
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
+    "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
     "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
     "baptism-views": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",

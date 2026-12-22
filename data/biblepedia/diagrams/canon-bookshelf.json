@@ -1,0 +1,554 @@
+{
+ "id": "canon-bookshelf",
+ "kind": "shelf",
+ "title": "The books of the Bible on a shelf, by kind",
+ "caption": "The 66 books of the Protestant Bible in the order of most English Bibles, coloured by the kind of writing each is. A taller spine is a longer book, counted in verses (the height grows with the square root of the count, so the short letters stay readable). Each spine opens the book's article. Hebrews, whose writer is not named, is shown with the general letters, as it often is; the \"major\" and \"minor\" prophets are named for their length, not their importance.",
+ "kinds": [
+  {
+   "k": "law",
+   "label": "Law"
+  },
+  {
+   "k": "history",
+   "label": "History"
+  },
+  {
+   "k": "wisdom",
+   "label": "Poetry and wisdom"
+  },
+  {
+   "k": "major",
+   "label": "Major prophets"
+  },
+  {
+   "k": "minor",
+   "label": "Minor prophets"
+  },
+  {
+   "k": "gospel",
+   "label": "Gospels"
+  },
+  {
+   "k": "paul",
+   "label": "Paul's letters"
+  },
+  {
+   "k": "general",
+   "label": "General letters"
+  },
+  {
+   "k": "prophecy",
+   "label": "Prophecy"
+  }
+ ],
+ "kind_a": {
+  "law": "pentateuch",
+  "wisdom": "wisdom-literature",
+  "major": "major-prophets",
+  "minor": "minor-prophets",
+  "gospel": "gospels",
+  "general": "catholic-epistles"
+ },
+ "shelves": [
+  {
+   "label": "Old Testament, 39 books",
+   "a": "old-testament",
+   "books": [
+    {
+     "n": "Genesis",
+     "s": "Gen",
+     "a": "genesis",
+     "k": "law",
+     "v": 1533
+    },
+    {
+     "n": "Exodus",
+     "s": "Exod",
+     "a": "exodus-book-of",
+     "k": "law",
+     "v": 1213
+    },
+    {
+     "n": "Leviticus",
+     "s": "Lev",
+     "a": "leviticus",
+     "k": "law",
+     "v": 859
+    },
+    {
+     "n": "Numbers",
+     "s": "Num",
+     "a": "numbers-book-of",
+     "k": "law",
+     "v": 1288
+    },
+    {
+     "n": "Deuteronomy",
+     "s": "Deut",
+     "a": "deuteronomy",
+     "k": "law",
+     "v": 959
+    },
+    {
+     "n": "Joshua",
+     "s": "Josh",
+     "a": "joshua-the-book-of",
+     "k": "history",
+     "v": 658
+    },
+    {
+     "n": "Judges",
+     "s": "Judg",
+     "a": "judges-book-of",
+     "k": "history",
+     "v": 618
+    },
+    {
+     "n": "Ruth",
+     "s": "Ruth",
+     "a": "ruth-book-of",
+     "k": "history",
+     "v": 85
+    },
+    {
+     "n": "1 Samuel",
+     "s": "1 Sam",
+     "a": "samuel-books-of",
+     "k": "history",
+     "v": 810
+    },
+    {
+     "n": "2 Samuel",
+     "s": "2 Sam",
+     "a": "samuel-books-of",
+     "k": "history",
+     "v": 695
+    },
+    {
+     "n": "1 Kings",
+     "s": "1 Kgs",
+     "a": "kings-the-books-of",
+     "k": "history",
+     "v": 816
+    },
+    {
+     "n": "2 Kings",
+     "s": "2 Kgs",
+     "a": "kings-the-books-of",
+     "k": "history",
+     "v": 719
+    },
+    {
+     "n": "1 Chronicles",
+     "s": "1 Chr",
+     "a": "chronicles-books-of",
+     "k": "history",
+     "v": 942
+    },
+    {
+     "n": "2 Chronicles",
+     "s": "2 Chr",
+     "a": "chronicles-books-of",
+     "k": "history",
+     "v": 822
+    },
+    {
+     "n": "Ezra",
+     "s": "Ezra",
+     "a": "ezra-book-of",
+     "k": "history",
+     "v": 280
+    },
+    {
+     "n": "Nehemiah",
+     "s": "Neh",
+     "a": "nehemiah-book-of",
+     "k": "history",
+     "v": 406
+    },
+    {
+     "n": "Esther",
+     "s": "Esth",
+     "a": "esther-book-of",
+     "k": "history",
+     "v": 167
+    },
+    {
+     "n": "Job",
+     "s": "Job",
+     "a": "job-book-of",
+     "k": "wisdom",
+     "v": 1070
+    },
+    {
+     "n": "Psalms",
+     "s": "Ps",
+     "a": "psalms",
+     "k": "wisdom",
+     "v": 2461
+    },
+    {
+     "n": "Proverbs",
+     "s": "Prov",
+     "a": "proverbs",
+     "k": "wisdom",
+     "v": 915
+    },
+    {
+     "n": "Ecclesiastes",
+     "s": "Eccl",
+     "a": "ecclesiastes",
+     "k": "wisdom",
+     "v": 222
+    },
+    {
+     "n": "Song of Songs",
+     "s": "Song",
+     "a": "solomon-song-of",
+     "k": "wisdom",
+     "v": 117
+    },
+    {
+     "n": "Isaiah",
+     "s": "Isa",
+     "a": "isaiah-book-of",
+     "k": "major",
+     "v": 1292
+    },
+    {
+     "n": "Jeremiah",
+     "s": "Jer",
+     "a": "jeremiah-book-of",
+     "k": "major",
+     "v": 1364
+    },
+    {
+     "n": "Lamentations",
+     "s": "Lam",
+     "a": "lamentations-book-of",
+     "k": "major",
+     "v": 154
+    },
+    {
+     "n": "Ezekiel",
+     "s": "Ezek",
+     "a": "ezekiel-book-of",
+     "k": "major",
+     "v": 1273
+    },
+    {
+     "n": "Daniel",
+     "s": "Dan",
+     "a": "daniel-book-of",
+     "k": "major",
+     "v": 357
+    },
+    {
+     "n": "Hosea",
+     "s": "Hos",
+     "a": "hosea",
+     "k": "minor",
+     "v": 197
+    },
+    {
+     "n": "Joel",
+     "s": "Joel",
+     "a": "joel-book-of",
+     "k": "minor",
+     "v": 73
+    },
+    {
+     "n": "Amos",
+     "s": "Amos",
+     "a": "amos",
+     "k": "minor",
+     "v": 146
+    },
+    {
+     "n": "Obadiah",
+     "s": "Obad",
+     "a": "obadiah-book-of",
+     "k": "minor",
+     "v": 21
+    },
+    {
+     "n": "Jonah",
+     "s": "Jonah",
+     "a": "jonah-book-of",
+     "k": "minor",
+     "v": 48
+    },
+    {
+     "n": "Micah",
+     "s": "Mic",
+     "a": "micah-book-of",
+     "k": "minor",
+     "v": 105
+    },
+    {
+     "n": "Nahum",
+     "s": "Nah",
+     "a": "nahum-book-of",
+     "k": "minor",
+     "v": 47
+    },
+    {
+     "n": "Habakkuk",
+     "s": "Hab",
+     "a": "habakkuk",
+     "k": "minor",
+     "v": 56
+    },
+    {
+     "n": "Zephaniah",
+     "s": "Zeph",
+     "a": "zephaniah",
+     "k": "minor",
+     "v": 53
+    },
+    {
+     "n": "Haggai",
+     "s": "Hag",
+     "a": "haggai-book-of",
+     "k": "minor",
+     "v": 38
+    },
+    {
+     "n": "Zechariah",
+     "s": "Zech",
+     "a": "zechariah-the-book-of",
+     "k": "minor",
+     "v": 211
+    },
+    {
+     "n": "Malachi",
+     "s": "Mal",
+     "a": "malachi",
+     "k": "minor",
+     "v": 55
+    }
+   ]
+  },
+  {
+   "label": "New Testament, 27 books",
+   "a": "new-testament",
+   "books": [
+    {
+     "n": "Matthew",
+     "s": "Matt",
+     "a": "matthew-gospel-according-to",
+     "k": "gospel",
+     "v": 1068
+    },
+    {
+     "n": "Mark",
+     "s": "Mark",
+     "a": "mark-gospel-according-to",
+     "k": "gospel",
+     "v": 673
+    },
+    {
+     "n": "Luke",
+     "s": "Luke",
+     "a": "luke-gospel-of",
+     "k": "gospel",
+     "v": 1149
+    },
+    {
+     "n": "John",
+     "s": "John",
+     "a": "john-gospel-of",
+     "k": "gospel",
+     "v": 878
+    },
+    {
+     "n": "Acts",
+     "s": "Acts",
+     "a": "acts-of-the-apostles",
+     "k": "history",
+     "v": 1003
+    },
+    {
+     "n": "Romans",
+     "s": "Rom",
+     "a": "romans-epistle-to-the",
+     "k": "paul",
+     "v": 432
+    },
+    {
+     "n": "1 Corinthians",
+     "s": "1 Cor",
+     "a": "corinthians-first-epistle-to-the",
+     "k": "paul",
+     "v": 437
+    },
+    {
+     "n": "2 Corinthians",
+     "s": "2 Cor",
+     "a": "corinthians-second-epistle-to-the",
+     "k": "paul",
+     "v": 257
+    },
+    {
+     "n": "Galatians",
+     "s": "Gal",
+     "a": "galatians-epistle-to",
+     "k": "paul",
+     "v": 149
+    },
+    {
+     "n": "Ephesians",
+     "s": "Eph",
+     "a": "ephesians-epistle-to-the",
+     "k": "paul",
+     "v": 155
+    },
+    {
+     "n": "Philippians",
+     "s": "Phil",
+     "a": "philippians-epistle-to",
+     "k": "paul",
+     "v": 104
+    },
+    {
+     "n": "Colossians",
+     "s": "Col",
+     "a": "colossians-epistle-to-the",
+     "k": "paul",
+     "v": 95
+    },
+    {
+     "n": "1 Thessalonians",
+     "s": "1 Thess",
+     "a": "thessalonians-first-epistle-to-the",
+     "k": "paul",
+     "v": 89
+    },
+    {
+     "n": "2 Thessalonians",
+     "s": "2 Thess",
+     "a": "thessalonians-epistles-to-the",
+     "k": "paul",
+     "v": 47
+    },
+    {
+     "n": "1 Timothy",
+     "s": "1 Tim",
+     "a": "timothy-first-epistle-to",
+     "k": "paul",
+     "v": 113
+    },
+    {
+     "n": "2 Timothy",
+     "s": "2 Tim",
+     "a": "timothy-second-epistle-to",
+     "k": "paul",
+     "v": 83
+    },
+    {
+     "n": "Titus",
+     "s": "Titus",
+     "a": "titus-epistle-to",
+     "k": "paul",
+     "v": 46
+    },
+    {
+     "n": "Philemon",
+     "s": "Phlm",
+     "a": "philemon-epistle-to",
+     "k": "paul",
+     "v": 25
+    },
+    {
+     "n": "Hebrews",
+     "s": "Heb",
+     "a": "hebrews-epistle-to",
+     "k": "general",
+     "v": 303
+    },
+    {
+     "n": "James",
+     "s": "Jas",
+     "a": "james-epistle-of",
+     "k": "general",
+     "v": 108
+    },
+    {
+     "n": "1 Peter",
+     "s": "1 Pet",
+     "a": "peter-first-epistle-of",
+     "k": "general",
+     "v": 105
+    },
+    {
+     "n": "2 Peter",
+     "s": "2 Pet",
+     "a": "peter-second-epistle-of",
+     "k": "general",
+     "v": 61
+    },
+    {
+     "n": "1 John",
+     "s": "1 John",
+     "a": "john-first-epistle-of",
+     "k": "general",
+     "v": 105
+    },
+    {
+     "n": "2 John",
+     "s": "2 John",
+     "a": "john-second-epistle-of",
+     "k": "general",
+     "v": 13
+    },
+    {
+     "n": "3 John",
+     "s": "3 John",
+     "a": "john-third-epistle-of",
+     "k": "general",
+     "v": 14
+    },
+    {
+     "n": "Jude",
+     "s": "Jude",
+     "a": "jude-epistle-of",
+     "k": "general",
+     "v": 25
+    },
+    {
+     "n": "Revelation",
+     "s": "Rev",
+     "a": "revelation",
+     "k": "prophecy",
+     "v": 404
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "title": "The Hebrew order",
+   "text": "The Hebrew Bible holds the same books as the Protestant Old Testament, counted as 24 and set in three parts: the Law (Torah), the Prophets (Nevi'im, which include Joshua to Kings) and the Writings (Ketuvim, which in most printed Hebrew Bibles begin with Psalms and end with Chronicles). Jesus speaks of \"the Law of Moses, the Prophets, and the Psalms\" (Luke 24:44). The order on this shelf comes through the Greek and Latin Bibles, which grouped the books by kind."
+  },
+  {
+   "title": "Other shelves",
+   "text": "Catholic and Orthodox Bibles hold more Old Testament books, among them Tobit, Judith and 1 and 2 Maccabees, set among the history and wisdom books. The diagram \"Which books are in the Bible\" compares the three."
+  }
+ ],
+ "refs": [
+  "Luke 24:44",
+  "Romans 3:2"
+ ],
+ "articles": [
+  "old-testament",
+  "new-testament",
+  "pentateuch",
+  "canon-of-the-old-testament",
+  "canon-of-the-new-testament",
+  "bible"
+ ],
+ "first_on": [
+  "old-testament",
+  "new-testament"
+ ]
+}
