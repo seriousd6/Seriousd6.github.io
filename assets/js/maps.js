@@ -5,6 +5,7 @@ import { _resolve, escHtml, READER_URL } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { loadPlaces, getPlace } from './places.js';
 import { addBaseMap } from './base-map.js';
+import { KL as L } from './kbs-map.js';   // our own map engine, with Leaflet's call shapes
 
 /* ── Canonical region geometry (single source shared with the timelapse) ────── */
 // INTENT: data/maps/regions.json is the canonical, era-scoped source for region/empire/tribe
@@ -427,10 +428,6 @@ var GROUPS = [
 //   → Paul's Journeys map loads directly; click a city → detail panel opens.
 export function initMapsPage() {
   if (!document.getElementById('maps-container')) return;
-  if (!window.L) {
-    document.getElementById('maps-map').textContent = 'Map library failed to load. Please check your internet connection.';
-    return;
-  }
   // Load canonical region geometry first so the first render() can use it; on failure we
   // proceed with _REGIONS=null and every _region() call falls back to its inline coords.
   fetch(_REGIONS_URL)
@@ -452,7 +449,7 @@ export function initMapsPage() {
 var _followLayer = null;
 function _wireDeskFollow() {
   window.addEventListener('bsw:desk-show-places', function (e) {
-    if (!_leaflet || !window.L || !e.detail || !e.detail.ids) return;
+    if (!_leaflet || !e.detail || !e.detail.ids) return;
     // P17: snap to the era map that fits the linked reader's book (John →
     // NT Palestine) before drawing its chapter places, so multi-era places
     // render in the right historical context.

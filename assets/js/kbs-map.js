@@ -341,7 +341,7 @@ var TileLayer = extend(Layer, {
     var m = this._map, lv = this._level;
     if (!m || !lv) return;
     var z = m._zoom, tz = this._tz(z), ts = this.options.tileSize * Math.pow(2, z - tz), n = Math.pow(2, tz);
-    var b = m._pixelBounds(this.options.keepBuffer * ts);
+    var b = m._pixelBounds(0);   // only what is in view, as Leaflet does (keepBuffer is about keeping, not loading)
     var x0 = Math.floor(b.min.x / ts), x1 = Math.floor(b.max.x / ts), y0 = Math.floor(b.min.y / ts), y1 = Math.floor(b.max.y / ts);
     x0 = Math.max(0, x0); y0 = Math.max(0, y0); x1 = Math.min(n - 1, x1); y1 = Math.min(n - 1, y1);
     if (this.options.bounds) {
@@ -737,6 +737,7 @@ Popup.prototype = {
 function Control(o) { setOptions(this, o); }
 Control.prototype = {
   options: { position: 'topright' },
+  initialize: function (o) { setOptions(this, o); },   // Control.extend's classes take their options here
   getPosition: function () { return this.options.position; },
   getContainer: function () { return this._container; },
   addTo: function (map) {

@@ -24,7 +24,8 @@ const run = async (x) => { const r = await send('Runtime.evaluate', { expression
 const until = async (x, ms = 20000) => { for (let t = 0; t < ms; t += 250) { if (await run(x)) return true; await sleep(250); } return false; };
 await send('Page.enable'); await send('Runtime.enable'); await send('Network.setBypassServiceWorker', { bypass: true });
 await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}" });
-const out = []; const check = (name, ok, info) => out.push((ok ? 'ok   ' : 'FAIL ') + name + (info ? '  ' + JSON.stringify(info) : ''));
+const out = []; process.on('uncaughtException', (e) => { console.log(out.join('\n')); console.log('CRASH', e.message, errors.slice(0, 5)); process.exit(1); });
+const check = (name, ok, info) => out.push((ok ? 'ok   ' : 'FAIL ') + name + (info ? '  ' + JSON.stringify(info) : ''));
 const shot = async (sel, file, width = 1500, theme = null) => {
   await run(`document.querySelectorAll('.bp-diagram__scroll').forEach(e=>{e.style.overflow='visible'})`);
   await send('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 700 });
@@ -51,17 +52,46 @@ const view = async (name, lat, lon, z, file, w = 1100, h = 760) => {
   check(name, info && info.loaded > 0, info);
   const r = await run(`(()=>{const b=document.querySelector('.kbs-base-map').getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
   const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
-  fs.writeFileSync(path.join(OUT, file), Buffer.from(img.data, 'base64'));
+  if (img.data) fs.writeFileSync(path.join(OUT, file), Buffer.from(img.data, 'base64'));
 };
-await send('Page.addScriptToEvaluateOnNewDocument', { source: "(function(){var t=setInterval(function(){if(window.L&&L.Map&&!L.Map.__hooked){L.Map.__hooked=1;L.Map.addInitHook(function(){window.__kbsMap=this;});clearInterval(t);}},5);})();" });
 await go('/maps/#holy-land');
-check('map ready', await until(`!!window.__kbsMap && !!document.querySelector('.kbs-base-map .kbs-tile img')`, 30000));
+check('map ready', await until(`!!(window.__kbsMap = document.querySelector('#maps-map.kbs-map')?._kbsMap) && !!document.querySelector('.kbs-base-map .kbs-tile img')`, 30000));
+check('maps page without Leaflet', await run(`!window.L && !document.querySelector('script[src*="leaflet"], link[href*="leaflet"]')`));
 await view('world z5', 33, 38, 5, 'map-z5.png');
 await view('levant z8', 32.2, 35.5, 8, 'map-z8.png');
 await view('jerusalem area z11', 31.8, 35.25, 11, 'map-z11.png');
 await view('jerusalem z14', 31.776, 35.234, 14, 'map-z14.png');
 await view('babylon z9', 32.5, 44.4, 9, 'map-babylon-z9.png');
 await view('corinth z10', 37.9, 22.9, 10, 'map-corinth-z10.png');
+// The Maps page on our own engine: every map in the list draws, the legend sits top right, a city opens its detail
+// panel, the World Ages picker sits top left and steps, and ?focus= flies to the place with a ring.
+await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 900, deviceScaleFactor: 1, mobile: false });
+const nav = await run(`[...document.querySelectorAll('.maps-nav-btn')].length`);
+const bad = [];
+for (let i = 0; i < nav; i++) {
+  const r = await run(`(async()=>{const b=document.querySelectorAll('.maps-nav-btn')[${i}]; b.click(); await new Promise(r=>setTimeout(r,1200));
+    const c=document.querySelector('#maps-map'); return {name: b.textContent.trim().slice(0,30), paths: c.querySelectorAll('.leaflet-overlay-pane path').length,
+      marks: c.querySelectorAll('.leaflet-marker-pane .leaflet-marker-icon').length, legend: !!c.querySelector('.leaflet-top.leaflet-right .maps-legend-control'),
+      tiles: c.querySelectorAll('.kbs-tile img.leaflet-tile-loaded').length}})()`);
+  if (!r || !r.paths || !r.legend || !r.tiles) bad.push(r);
+}
+check('every map on the Maps page draws (' + nav + ')', nav > 10 && !bad.length, bad.slice(0, 4));
+const city = await run(`(async()=>{document.querySelectorAll('.maps-nav-btn')[0].click(); await new Promise(r=>setTimeout(r,1200));
+  const d=[...document.querySelectorAll('#maps-map path.leaflet-interactive')].pop(); const b=d.getBoundingClientRect();
+  d.dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:b.left+b.width/2,clientY:b.top+b.height/2})); await new Promise(r=>setTimeout(r,300));
+  const p=document.getElementById('maps-city-detail'); return {open: p && !p.hidden, name: (document.getElementById('maps-city-name')||{}).textContent}})()`);
+check('a city opens its detail panel', city && city.open && city.name, city);
+const ages = await run(`(async()=>{const b=[...document.querySelectorAll('.maps-nav-btn')].find(x=>/World/i.test(x.textContent)); if(!b) return null; b.click();
+  await new Promise(r=>setTimeout(r,2500)); const c=document.querySelector('#maps-map .leaflet-top.leaflet-left .maps-age-control'); if(!c) return {picker:false};
+  const sel=c.querySelector('select'), i0=sel.selectedIndex; c.querySelectorAll('.maps-age-step')[1].click(); await new Promise(r=>setTimeout(r,1200));
+  return {picker:true, from:i0, to:sel.selectedIndex, paths: document.querySelectorAll('#maps-map .leaflet-overlay-pane path').length}})()`);
+check('World Ages picker top left, and it steps', ages && ages.picker && ages.to === ages.from + 1 && ages.paths > 0, ages);
+await go('/maps/?focus=31.7767,35.2345,12');
+await sleep(4000);
+const focus = await run(`(()=>{const m=document.querySelector('#maps-map')._kbsMap, c=m.getCenter(); return {z:m.getZoom(), lat:+c.lat.toFixed(3), lon:+c.lng.toFixed(3),
+  ring: document.querySelectorAll('#maps-map path[stroke="#c0392b"]').length}})()`);
+check('?focus= flies to the place with a ring', focus && focus.z === 12 && Math.abs(focus.lat - 31.777) < 0.01 && Math.abs(focus.lon - 35.234) < 0.01 && focus.ring > 0, focus);
+
 // The reader's place pop-up, drawn by our own engine (assets/js/kbs-map.js): no Leaflet on the page, tiles load,
 // the place's name stays shown, a neighbour names itself on hover, and drag, zoom and the + button work.
 await go('/read/?ref=Luke+2');
