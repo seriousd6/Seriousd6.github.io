@@ -286,7 +286,7 @@ Asked for by the owner on 2026-12-21: "a comprehensive treatise on why Christian
 phases are pages a reader looks up. This is one work read from start to end: a book of about 30 chapters and 90,000 words,
 published on the site chapter by chapter, with a print edition and an offline copy.
 
-**Working title:** *No Other Name: the Christian faith among the beliefs of the world* (Acts 4:12). The owner may change it.
+**Working title:** *No Other Name: the Christian faith among the beliefs of the world* (Acts 4:12). The owner approved the title and the length on 2026-12-21.
 
 ### What "superior" means here
 
