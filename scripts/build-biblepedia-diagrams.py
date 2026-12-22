@@ -3131,7 +3131,90 @@ shelf = {
     "first_on": ["old-testament", "new-testament"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf)
+# ── 53. Jerusalem growing over time (a schematic, not to scale) ────────────────────────────
+# Outlines are reconstructions: north up, the Kidron on the east, the Hinnom on the west and south.
+def jp(k, label, sub, pts, z, tone, la, ref, note, a=None, shape="poly"):
+    return {"k": k, "shape": shape, "pts": pts, "z": z, "tone": tone, "label": label, "sub": sub, "label_at": la,
+            "ref": ref, "note": note, "a": a if has(a) else None}
+def jf(k, label, shape, geo, z, tone, la, ref, note, a=None):
+    return {"k": k, "shape": shape, **geo, "z": z, "tone": tone, "label": label, "label_at": la, "ref": ref, "note": note, "a": a if has(a) else None}
+_RIDGE = [[57, 22], [70, 21], [71, 40], [68, 51], [68, 60], [66, 70], [62, 77], [58, 72], [57, 62], [58, 50], [57, 40]]
+_HEZ = [[57, 22], [70, 21], [71, 40], [68, 51], [68, 60], [66, 70], [62, 78], [52, 80], [40, 76], [28, 68], [24, 56], [26, 44], [34, 38], [48, 37], [56, 36]]
+_HEROD = [[57, 15], [72, 15], [72, 40], [68, 51], [68, 60], [66, 70], [62, 78], [52, 80], [40, 76], [28, 68], [24, 56], [26, 40], [36, 38], [40, 28], [48, 22], [56, 20]]
+JS = [
+    jp("p1", "City of David", "about 1000 BC", [[58, 50], [68, 51], [68, 60], [66, 70], [62, 77], [58, 72], [57, 62]], 4, "ph1", [70, 66, "start"],
+       "2 Samuel 5:6-9",
+       "The old Jebusite town on the narrow eastern ridge, above the Gihon spring. \"David captured the fortress of Zion (that is, the City of David)\" (5:7), "
+       "and \"He built it up all the way around, from the supporting terraces inward\" (5:9). It was small, a few hundred yards long; the spring made it "
+       "a place to live, and the valleys on three sides made it hard to take.", a="jebus"),
+    jp("p2", "Solomon's temple and palace", "about 950 BC", _RIDGE, 3, "ph2", [74, 44, "start"],
+       "1 Kings 3:1; 9:15",
+       "Solomon took the city north up the ridge, over the Ophel to the hill where he built the temple (2 Chronicles 3:1 names it Mount Moriah), with his "
+       "palace between. He was busy \"building his palace and the house of the LORD, as well as the wall around Jerusalem\" (1 Kings 3:1). The city was "
+       "now a long, narrow strip on the eastern ridge.", a="solomon"),
+    jp("p3", "Hezekiah's western hill", "about 700 BC", _HEZ, 2, "ph3", [38, 60, "middle"],
+       "2 Chronicles 32:5; Isaiah 22:10",
+       "By Hezekiah's time the city had spread west across the central valley onto the larger western hill, perhaps with people fleeing the fall of "
+       "Samaria; 2 Kings 22:14 names a \"Second District\". Facing Assyria, Hezekiah \"built an outer wall\" (2 Chronicles 32:5), and Isaiah says \"You counted the "
+       "houses of Jerusalem and tore them down to strengthen the wall\" (Isaiah 22:10). A wall about 7 m (23 ft) thick found on the western hill, the "
+       "\"Broad Wall\", is usually dated to him. He also cut the tunnel that brings the Gihon's water through the hill to the Pool of Siloam (2 Kings 20:20; "
+       "2 Chronicles 32:30). The Babylonians broke the walls down in 586 BC (2 Kings 25:10).", a="hezekiah"),
+    jp("p4", "Nehemiah's wall", "445 BC", [[58, 24], [69, 23], [70, 40], [67, 51], [67, 60], [65, 70], [62, 75], [59, 71], [58, 62], [59, 50], [58, 40]], 5, "ph4",
+       [66, 82, "start"], "Nehemiah 3; 7:4",
+       "The returned exiles rebuilt the wall in fifty-two days (Nehemiah 6:15), gate by gate (chapter 3). The city was \"large and spacious, but there were few "
+       "people in it\" (7:4). Where the wall ran is disputed. Many archaeologists hold that it enclosed only the eastern ridge, as drawn here; others hold "
+       "that it followed the older line round the western hill, since Nehemiah 3:8 mentions \"the Broad Wall\".", a="nehemiah"),
+    jp("p5", "Herod's city", "37 BC to AD 70", _HEROD, 1, "ph5", [47, 30, "middle"],
+       "John 19:20; Hebrews 13:12",
+       "By Jesus' day the city again filled both hills, inside what Josephus calls the First Wall, with a Second Wall closing in a quarter to the north "
+       "(Jewish War 5.4.2). Herod the Great doubled the temple court on a vast platform, with the Antonia fortress at its north-west corner. Jesus was "
+       "crucified \"near the city\" (John 19:20), \"outside the city gate\" (Hebrews 13:12). The Romans destroyed the city and the temple in AD 70.",
+       a="herod-the-great"),
+    jp("p6", "Agrippa's Third Wall", "begun AD 41-44", [[26, 40], [20, 26], [26, 10], [44, 5], [62, 6], [73, 10], [72, 15], [57, 15], [56, 20], [48, 22], [40, 28], [36, 38]],
+       0, "ph6", [38, 10.5, "middle"], "Jewish War 5.4.2",
+       "Herod Agrippa I (Acts 12) began a third wall round the new northern suburbs, but stopped for fear of Rome; it was finished in haste before the "
+       "siege of AD 70 (Josephus, Jewish War 5.4.2). Its line is disputed; it is drawn here round the suburbs north of the Second Wall.", a="herod-agrippa-i"),
+    jf("platform", "Herod's Temple Mount", "rect", {"x": 56, "y": 15, "w": 16, "h": 25}, 6, "platform", [64, 39, "middle"], "Mark 13:1-2",
+       "Herod rebuilt the temple and enlarged its court on a platform about 480 by 300 m (1,575 by 985 ft) at its widest. \"Teacher, look at the magnificent "
+       "stones and buildings!\" (Mark 13:1). Jesus answered that not one stone would be left on another (13:2).", a="temple-herods"),
+    jf("temple", "The temple", "rect", {"x": 62, "y": 23, "w": 4, "h": 7}, 7, "temple", [64, 21.5, "middle"], "1 Kings 6; 2 Chronicles 3:1",
+       "Solomon's temple stood here, then the temple rebuilt after the exile, then Herod's. The marker shows where, not how big.", a="temple"),
+    jf("antonia", "Antonia fortress", "rect", {"x": 55, "y": 13, "w": 5, "h": 4}, 8, "antonia", [54, 17, "end"], "Acts 21:34",
+       "Herod's fortress at the corner of the temple court, named for Mark Antony; the Roman garrison watched the courts from it. It is very likely the "
+       "\"barracks\" to which Paul was taken (Acts 21:34).", a="antonia"),
+    jf("gihon", "Gihon spring", "circle", {"x": 69.5, "y": 56, "r": 1}, 8, "water", [71.5, 57, "start"], "1 Kings 1:33; 2 Chronicles 32:30",
+       "The city's spring, in the Kidron Valley below the City of David. Solomon was anointed king there (1 Kings 1:38-39). Hezekiah \"blocked the upper outlet of "
+       "the Spring of Gihon and channeled it down to the west side of the City of David\" (2 Chronicles 32:30).", a="gihon"),
+    jf("siloam", "Pool of Siloam", "circle", {"x": 59, "y": 78, "r": 1}, 8, "water", [57, 80, "end"], "John 9:7",
+       "At the south end of the City of David, where Hezekiah's tunnel brings the spring water. Jesus told the man born blind, \"Go, wash in the Pool of "
+       "Siloam\" (John 9:7). A pool of the first century was uncovered here in 2004.", a="siloam-pool-of"),
+    jf("golgotha", "Golgotha", "circle", {"x": 33, "y": 30, "r": 0.9}, 8, "golgotha", [31, 31, "end"], "John 19:17-20, 41",
+       "\"The Place of the Skull, which in Hebrew is called Golgotha\" (John 19:17), near the city, with a garden and a new tomb (19:41). The marker is at the "
+       "traditional site, the Church of the Holy Sepulchre, which lay outside the Second Wall; some hold to the Garden Tomb, north of the Damascus Gate.",
+       a="golgotha"),
+]
+jerusalem_growth = {
+    "id": "jerusalem-growing", "kind": "plan", "east": "East →", "scale": 7,
+    "title": "Jerusalem growing, from David to AD 70",
+    "caption": "A schematic, not to scale: the outlines are reconstructions, and where the walls ran is often debated. The city began on the narrow eastern "
+               "ridge above the Gihon spring, grew north to the temple under Solomon, spread onto the western hill by Hezekiah's day, shrank after the "
+               "exile, and in the first century reached north beyond the Second Wall. Choose an outline or a name to read about it.",
+    "w": 104, "h": 88, "shapes": JS,
+    "texts": [{"x": 80, "y": 28, "t": "Kidron Valley"}, {"x": 30, "y": 84, "t": "Hinnom Valley"}, {"x": 14, "y": 50, "t": "Hinnom"}],
+    "order": ["p1", "p2", "p3", "p4", "p5", "p6"], "unnumbered": ["platform", "temple", "antonia", "gihon", "siloam", "golgotha"],
+    "views": [
+        {"title": "Why the walls are debated",
+         "text": "Much of ancient Jerusalem lies under the living city, and each builder reused or tore down older walls. The Bible names gates and towers more "
+                 "than it traces lines (Nehemiah 3), and Josephus describes the three walls of his day (Jewish War 5.4.1-2). Excavations have fixed some points, such as "
+                 "the Broad Wall and the Pool of Siloam, while others, like Nehemiah's line and the Third Wall, are still argued over."},
+    ],
+    "links": [{"label": "See the first-century walls on the map", "href": "maps/#jerusalem"}],
+    "refs": ["2 Samuel 5:6-9", "1 Kings 9:15", "2 Chronicles 32:2-5, 30", "Nehemiah 2-3", "John 19:17-20"],
+    "articles": ["jerusalem", "zion", "jebus", "ophel", "millo", "gihon", "siloam-pool-of", "antonia", "kidron", "hinnom"],
+    "first_on": ["jerusalem"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shelf":
         return [b for sh in d["shelves"] for b in sh["books"]]
@@ -3163,10 +3246,10 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["synoptic-gospels-shared", "genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-bookshelf", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
+            ("Across Scripture", ["jerusalem-growing", "covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-bookshelf", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -3192,6 +3275,7 @@ BLURB = {
     "exile": "The three deportations to Babylon and the three returns, to scale, with the kings, the prophets and two counts of the seventy years.",
     "herods-temple": "The temple of Jesus' day from above: the courts as rings of access, the altar, the sanctuary, and where the Gospel scenes happened.",
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
+    "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
     "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
     "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
