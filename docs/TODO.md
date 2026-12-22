@@ -121,10 +121,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   [plans/heresies-and-movements.md](plans/heresies-and-movements.md) (owner-approved 2026-12-21): 30 root heresies, 36 other
   full pages and about 60 short entries; the directory and "How to recognise false teaching" come first. Phase 7 is
   [plans/modern-debates.md](plans/modern-debates.md) (owner-approved 2026-12-21): 44 pages on the modern atheist and
-  philosophical debates, after Phase 2. Phases 8 to 16 are
+  philosophical debates, after Phase 2. Phases 8 to 17 are
   [plans/apologetics-further-sections.md](plans/apologetics-further-sections.md) (owner-approved 2026-12-21): doctrine
   objections, hard-passage notes, the church's record, the doubt path, honesty and training tools, who wrote each book, Islam,
-  Judaism and the three traditions in depth, the resurrection cluster, and the evidence catalogue. That file's "Size and order"
+  Judaism and the three traditions in depth, the resurrection cluster, the evidence catalogue, and the good Christianity does. That file's "Size and order"
   gives the order across all four plans.
 
 ### Content review follow-ups (2026-12-15)

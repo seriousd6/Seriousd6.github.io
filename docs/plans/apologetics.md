@@ -8,7 +8,7 @@
 > change Phases 1 to 4. Phase 5 is widened in a plan of its own, [heresies-and-movements.md](heresies-and-movements.md), which
 > the owner approved the same day. The modern atheist and philosophical debates are Phase 7, in
 > [modern-debates.md](modern-debates.md), approved the same day. Its rule 12 widens rule 4 below: living writers are named and their
-> arguments given in our own words, with at most one sentence quoted. Phases 8 to 16 are in
+> arguments given in our own words, with at most one sentence quoted. Phases 8 to 17 are in
 > [apologetics-further-sections.md](apologetics-further-sections.md), approved the same day; its last section gives the order of
 > work across all four plans.
 

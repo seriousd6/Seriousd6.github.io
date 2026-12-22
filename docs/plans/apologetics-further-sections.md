@@ -1,6 +1,6 @@
 # Apologetics: nine further sections
 
-> **Approved by the owner, 2026-12-21** ("all 9 are good"). These are Phases 8 to 16 of the [apologetics plan](apologetics.md)
+> **Approved by the owner, 2026-12-21** ("all 9 are good"), with Phase 17 added by the owner the same day. These are Phases 8 to 17 of the [apologetics plan](apologetics.md)
 > (Step 13). Nothing is built. The seventeen rules of the three earlier plans apply to every page here. Names, titles and dates
 > are from memory: verify each when its page is written.
 
@@ -11,7 +11,7 @@
 | [apologetics.md](apologetics.md) | 1 to 6 | The hub; the core case; contradiction notes; Library sources; faith pages; teaching |
 | [heresies-and-movements.md](heresies-and-movements.md) | 5, widened | Heresies, movements, other religions, unbelief |
 | [modern-debates.md](modern-debates.md) | 7 | The arguments for and against God today; the philosophies of the age |
-| **This plan** | 8 to 16 | Doctrine defended; moral objections; the church's record; doubt; tools; the books; the three great rivals; the resurrection; evidence you can see |
+| **This plan** | 8 to 17 | Doctrine defended; moral objections; the church's record; doubt; tools; the books; the three great rivals; the resurrection; evidence you can see; the good Christianity does |
 
 ## Phase 8. Objections to the doctrines themselves (about 14 pages)
 
@@ -75,7 +75,7 @@ what Christ taught, and corrects what the popular story gets wrong.
 | Abuse and its cover-up (joins `church-abuse`) | |
 | "Christians are hypocrites" | Changed lives: the martyrs and the conversion stories of Phase 11 |
 
-Rule 6 holds: the abuse page names no living person and reports no case. It says what Scripture requires of the church.
+The right-hand column is made in full in Phase 17. Rule 6 holds: the abuse page names no living person and reports no case. It says what Scripture requires of the church.
 
 ## Phase 11. Doubt and deconstruction: a path (about 12 pages)
 
@@ -207,6 +207,79 @@ the Resurrection* (1729); Milligan, *The Resurrection of Our Lord* (1881).
   only where the licence is clear; otherwise the page has a drawing or none.
 - The catalogue is agreed with the maps lane (B - Biblepedia) and the diagram lane (B - Visuals) before it starts.
 
+## Phase 17. The good that Christianity does (about 24 pages, 40 lives, one timeline)
+
+Added by the owner on 2026-12-21. Phase 10 answers the accusations and names the good in one column. This phase makes the
+full positive case: that the faith has done, and is doing, great good in the world, and that this is what Jesus said to look for
+("by their fruit you will recognise them", Matthew 7:16-20; John 13:35).
+
+### What the argument is, and is not
+
+- **It is evidence, not proof.** Good fruit does not by itself show that the resurrection happened. The head page says so, and
+  sends the reader to Phase 2 for that (rule 15).
+- **It is about Christ's teaching at work, not about Christians being better people.** Where the good was done against the
+  church of its day (the abolitionists, the reformers), the page says so, and links to Phase 10.
+- **It is not "the West is best".** The pages give the church in Africa, Asia and the East their place, and the modern witnesses
+  include an Indian writer and an unbelieving historian.
+- **Others have done good too.** Where an idea has older or other roots (Greek medicine, Jewish care for the poor, which the
+  church inherited), the page credits them.
+
+### The pages
+
+| Page | The case | Chief sources |
+|---|---|---|
+| **What good has Christianity done?** (the head page) | The whole case in brief; what it shows and does not | |
+| The world before | Exposure of infants, the arena, slavery as normal, the poor uncared for | Lecky; the pagan writers themselves |
+| Every person bears God's image | Human worth; the end of infanticide and the games | Genesis 1:27; Lactantius; the *Epistle to Diognetus* (in the Library) |
+| The sick | Care in the plagues; Basil's hospital; nursing; leprosy work; the Red Cross | Dionysius in Eusebius VII.22 (in the Library); Julian's letter to Arsacius, a pagan emperor's complaint that Christians feed the pagan poor |
+| The poor, the orphan and the stranger | The church's alms; orphanages (Francke, Müller); the Salvation Army | Tertullian *Apology* 39 (in the Library); Uhlhorn |
+| Children | Schools for the poor; Sunday schools; the factory laws (Shaftesbury) | |
+| Women | Widows honoured; the end of widow-burning and foot-binding; girls' schools (Carey, Ramabai) | |
+| Slavery ended | From Gregory of Nyssa to Wilberforce and the freed slaves themselves | Equiano, Douglass, Allen, Woolman (in the Library); Clarkson |
+| Reading for everyone | The Bible in the people's tongue; alphabets and written languages made by translators; the printing press | |
+| Schools and universities | The monasteries; the cathedral schools; the founding of the universities | |
+| Science | Why science grew where it did: a world made by reason, and so open to reason | Joins Phase 2's science page |
+| Law and liberty | The king under the law; conscience; the roots of human rights | Las Casas; Vitoria (in the Library) |
+| Work, honesty and wealth | The dignity of work; trust as the ground of trade | Luther on vocation |
+| Marriage and the family | One man and one woman, by consent; the father's power limited | |
+| Mercy to enemies | Prisons reformed (Howard, Fry); the wounded in war (Dunant); peacemaking | |
+| Music, art and story | From the chant to Bach; the cathedral; the novel | |
+| Languages and nations | Peoples whose first book was the Bible | |
+| The missions | Medicine, schools and the defence of native peoples, beside the gospel; the faults told honestly | Dennis; Carey; Crowther (in the Library); joins Phase 10 on colonialism |
+| The good done today | Named and dated figures only: hospitals, schools, relief, adoption, giving | Rule 3; each figure carries a "checked on" date |
+| What one church does in one town | The ordinary good: visiting, feeding, burying, marrying, sitting with the dying | |
+| What unbelievers have granted | Julian; Lecky; Nietzsche (that the worth of the weak came from Christ); Tom Holland's *Dominion* (named) | |
+| The objections | "People are good without God"; "the most secular countries do well"; "it did more harm than good"; "it took credit for the Enlightenment" | Joins Phases 7 and 10 |
+| If it were taken away | What rests on the image of God, and what has happened where it was denied | Joins the modern-debates pages on human worth |
+| "Come and see" | For the reader who wants to see it: how to find and visit a church | |
+
+### The lives (about 40 short Biblepedia articles)
+
+People whose faith drove the good they did, each with what they did, why they said they did it (in their own words), and the
+Library work if there is one. The first list: Basil; Fabiola; Benedict; Telemachus; Patrick; Francis; Las Casas; Comenius;
+Francke; Wilberforce; Equiano; Elizabeth Fry; John Howard; Robert Raikes; William Carey; Shaftesbury; George Müller; Florence
+Nightingale; Livingstone; Crowther; Father Damien; Henri Dunant; William and Catherine Booth; Harriet Tubman; Sojourner Truth;
+Pandita Ramabai; Amy Carmichael; Mary Slessor; Hudson Taylor; Ida Scudder; Sadhu Sundar Singh; Kagawa; Bonhoeffer; Corrie ten
+Boom; Martin Luther King Jr; Mother Teresa. Those who died after about 1950 are described, not quoted at length (rule 12).
+
+A **timeline**, "Two thousand years of mercy", goes to the diagram lane (B - Visuals), and the places go on the site's own maps.
+
+### Sources
+
+- **Vishal Mangalwadi, *The Book That Made Your World* (2011)** is under copyright and is not open source. Rule 12 applies: the
+  pages name it, give its argument in our own words with the chapter, quote at most a sentence, and list it first under "Further
+  reading". Its chapter plan (humanity, reason, technology, heroism, languages, literature, the university, science, morality,
+  the family, compassion, wealth, liberty) is close to the page list above, and each page says where he treats the subject.
+- The same holds for the other modern books: Rodney Stark, *The Rise of Christianity*; Alvin Schmidt, *How Christianity Changed
+  the World*; Tom Holland, *Dominion*; Robert Woodberry's 2012 study of missions and democracy.
+- **Public-domain works that make the same case, to add to the Library:** Brace, *Gesta Christi* (1882); Schmidt, *The Social
+  Results of Early Christianity* (English, 1885); Storrs, *The Divine Origin of Christianity Indicated by Its Historical Effects*
+  (1884); Uhlhorn, *Christian Charity in the Ancient Church* (1883); Lecky, *History of European Morals* (1869), a rationalist who
+  grants much of it; Dennis, *Christian Missions and Social Progress* (1897-1906); Harnack, *The Mission and Expansion of
+  Christianity* (English, 1908), for the chapter on charity; Wilberforce, *A Practical View* (1797); Clarkson, *History of the
+  Abolition of the Slave-Trade* (1808); Müller's *Narrative*; Booth, *In Darkest England* (1890); Julian's letters; Gregory
+  Nazianzen's Oration 43 on Basil.
+
 ## Size and order
 
 | Phase | Size |
@@ -220,19 +293,22 @@ the Resurrection* (1729); Milligan, *The Resurrection of Our Lord* (1881).
 | 14 The three rivals | 34 pages |
 | 15 The resurrection | 10 pages |
 | 16 Evidence | About 100 finds, 4 pages |
+| 17 The good Christianity does | 24 pages, 40 lives, a timeline |
 
-With the earlier plans, Step 13 is now about 320 pages, 180 Reader notes beyond Haley's, and 260 short entries. It is the largest
+With the earlier plans, Step 13 is now about 345 pages, 180 Reader notes beyond Haley's, and 300 short entries. It is the largest
 step in the site plan, and N - theology's reading is the narrow point. So the order across all four plans is by the reader's
 need, not by phase number:
 
 1. **The front door:** the hub (Phase 1), the directory and "How to recognise false teaching" (heresies plan), "Arguments
-   Christians should not use" and the quick replies (Phase 12), and the doubt path's first pages (Phase 11). After this a reader
+   Christians should not use" and the quick replies (Phase 12), the doubt path's first pages (Phase 11), and the head page
+   "What good has Christianity done?" (Phase 17). After this a reader
    can find something on every subject, even where it is short.
 2. **The centre:** the core answers (Phase 2) with the Library sources (Phase 4), and the resurrection cluster (Phase 15).
 3. **The most-met challenges:** the first eight modern debates (Phase 7); the eight main root heresies and the four most-met
    movements; the doctrine objections (Phase 8); Islam in depth (Phase 14).
 4. **The Reader notes,** in their own lane throughout: Phase 3 and Phase 9.
-5. **The rest,** in batches: the church's record (10); the remaining heresies, movements and debates; Judaism and the three
+5. **The rest,** in batches: the church's record (10) with the good Christianity does (17), written together so that each
+   answers the other; the remaining heresies, movements and debates; Judaism and the three
    traditions (14); the books (13); the evidence (16); teaching (6).
 
 B - Mgr assigns the lanes. The apologist writes; Sonnet helpers may fetch and check sources (two at a time).
