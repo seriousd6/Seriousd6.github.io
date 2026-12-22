@@ -29,6 +29,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | Kings of Israel and Judah, with the prophets | `kings-and-prophets` | Reigns in lanes | b05c436cc |
 | Old Testament | The house of Omri, and the two Jehorams | `house-of-omri` | Family tree | 832619f97 |
 | Old Testament | The exile and the returns | `exile` | Timeline to scale | 0df1bd4aa |
+| Old Testament | Daniel's four kingdoms: the statue, the beasts, the ram and the goat | `daniel-four-kingdoms` | Three visions compared | 0b18f6354 |
 | Old Testament | Daniel 11: the kings of the South and the North | `daniel-11` | Two dynasties in lanes | 517173d2b |
 | Old Testament | Nehemiah's wall: the gates and who built them | `nehemiahs-gates` | Gates in a ring | eed23ec5c |
 | Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
@@ -60,7 +61,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -77,7 +78,7 @@ Queue, cheapest first:
 - [x] 34 Nehemiah 3's gates and builders (plan; "approximate")
 - [x] 19 The table of nations, Genesis 10 (tree; "usually linked with")
 - [x] 26 Daniel 11: kings of the north and south (lanes; three readings of 11:36-45)
-- [ ] 39 Daniel 2's statue beside Daniel 7's beasts (concept)
+- [x] 39 Daniel 2's statue beside Daniel 7's beasts (concept)
 - [ ] 44 Revelation's seals, trumpets and bowls: sequence or recapitulation (concept; N - theology reads)
 - [ ] 40 The kingdom: already and not yet (concept)
 - [ ] 41 Order of salvation in lanes (N - theology reads)
