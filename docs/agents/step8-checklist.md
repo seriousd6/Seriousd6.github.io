@@ -71,9 +71,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | live | 5a233d2ea |
 | 48 | romans 15 (22); romans 16 (13) | 35 | live | ec5028074 |
 | 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | live | ec5028074 |
-| 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | live | this push |
-| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | live | this push |
-| 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | live | this push |
+| 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | live | 6da4af8c8 |
+| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | live | 6da4af8c8 |
+| 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | live | 6da4af8c8 |
 | 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | assigned | B - Reader helper, 2026-12-22 |
 | 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | assigned | B - Reader helper, 2026-12-22 |
