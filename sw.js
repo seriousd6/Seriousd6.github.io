@@ -1,10 +1,16 @@
 /* sw.js — Bible Study PWA service worker
  *
  * ── Cache strategy ─────────────────────────────────────────────────────────
- *   HTML pages       → network-first  (always fresh when online)
- *   CSS / JS / icons → cache-first    (APP_CACHE_V, stamped by the build: see below)
- *   JSON data files  → cache-first    in a PER-DATASET bucket (bsw-data-{seg}-{ver}),
- *                      so each dataset busts independently (see DATA_VERSIONS below).
+ *   HTML pages       → network-first  (always fresh when online). On a weak connection a
+ *                      page kept before is shown after NAV_WAIT_MS; the network answer
+ *                      still refreshes the kept copy. Navigation preload starts the
+ *                      request while the worker wakes.
+ *   CSS / JS / fonts → cache-only once kept (APP_CACHE_V, stamped by the build from these
+ *                      very bytes: a changed file always arrives under a new version).
+ *   Icons, misc JSON → cache-first, refreshed in the background on each use.
+ *   JSON data files  → cache-only once kept, in a PER-DATASET bucket (bsw-data-{seg}-{ver}),
+ *                      so each dataset busts independently (see DATA_VERSIONS below). The
+ *                      version is git's hash of the dataset, so a kept copy is never stale.
  *
  * ── How to invalidate on deploy ───────────────────────────────────────────
  *   • Changed CSS / JS                  → nothing to do. tools/build-assets.mjs replaces APP_CACHE_V
@@ -406,6 +412,11 @@ self.addEventListener('activate', function (e) {
         return null;                                              // foreign cache → leave
       }));
     }).then(function () {
+      // Start a page's request while the worker is still waking (phones can take 50-500 ms).
+      if (self.registration && self.registration.navigationPreload) {
+        return self.registration.navigationPreload.enable().catch(function () {});
+      }
+    }).then(function () {
       return self.clients.claim();
     })
   );
@@ -424,7 +435,9 @@ self.addEventListener('fetch', function (e) {
 
   // Navigation (HTML) → network-first, app cache as fallback
   if (req.mode === 'navigate') {
-    e.respondWith(networkFirst(req, APP_CACHE_V));
+    var preload = e.preloadResponse;
+    if (preload && e.waitUntil) e.waitUntil(preload.catch(function () {}));
+    e.respondWith(networkFirst(req, APP_CACHE_V, preload));
     return;
   }
 
@@ -453,14 +466,18 @@ self.addEventListener('fetch', function (e) {
   // JSON data files → cache-first in this dataset's own bucket (so a new version of one
   // dataset doesn't touch the others). _dataCacheForPath maps the URL to bsw-data-{seg}-{ver}.
   if (path.includes('/data/') || path.endsWith('.json')) {
-    e.respondWith(cacheFirst(req, _dataCacheForPath(path)));
+    var bucket = _dataCacheForPath(path);
+    // A data/ bucket's version is the dataset's own hash: what is kept is current, so the
+    // network is not asked again (it was, on every use, for every file). misc is unversioned.
+    e.respondWith(cacheFirst(req, bucket, _dataSeg(path) === 'misc'));
     return;
   }
 
   // App shell assets (CSS, JS, icons) → cache-first in APP_CACHE_V
   if (path.includes('/assets/') || path.endsWith('.css') || path.endsWith('.js') ||
       path.endsWith('.svg') || path.endsWith('.ico') || path.endsWith('.png')) {
-    e.respondWith(cacheFirst(req, APP_CACHE_V));
+    // JS, CSS and fonts are what APP_CACHE_V is hashed from: a kept copy is current.
+    e.respondWith(cacheFirst(req, APP_CACHE_V, !/\.(js|css|woff2)$/.test(path)));
     return;
   }
 });
@@ -474,26 +491,42 @@ self.addEventListener('fetch', function (e) {
 //   ignoreSearch and cache the parameterized URL directly in SHELL_URLS instead.
 // VERIFY: In DevTools Network → Offline, navigate to /discipline/?tab=journal — the
 //   Discipline page should load from cache and show the Journal tab, not offline.html.
-function networkFirst(req, cacheName) {
-  return fetch(req).then(function (response) {
+var NAV_WAIT_MS = 3500;   // a weak connection: show the kept page after this long
+function networkFirst(req, cacheName, preload) {
+  function kept() {
+    return caches.match(req, { ignoreSearch: true }).then(function (cached) {
+      if (cached) return cached;
+      var u = new URL(req.url);
+      return u.pathname.slice(-1) === '/' ? caches.match(u.origin + u.pathname + 'index.html') : null;
+    });
+  }
+  function offlinePage() {
+    return caches.match('./offline.html').then(function (offlinePage) {
+      return offlinePage || new Response('<h1>Offline</h1>', {
+        headers: { 'Content-Type': 'text/html' }
+      });
+    });
+  }
+  var network = Promise.resolve(preload).catch(function () { return null; }).then(function (r) {
+    return r || fetch(req);
+  }).then(function (response) {
     if (response.ok) {
       var clone = response.clone();
       caches.open(cacheName).then(function (cache) { cache.put(req, clone); });
     }
     return response;
-  }).catch(function () {
-    return caches.match(req, { ignoreSearch: true }).then(function (cached) {
-      if (cached) return cached;
-      var u = new URL(req.url);
-      return u.pathname.slice(-1) === '/' ? caches.match(u.origin + u.pathname + 'index.html') : null;
-    }).then(function (cached) {
-      if (cached) return cached;
-      return caches.match('./offline.html').then(function (offlinePage) {
-        return offlinePage || new Response('<h1>Offline</h1>', {
-          headers: { 'Content-Type': 'text/html' }
-        });
-      });
+  });
+  return new Promise(function (resolve) {
+    var done = false;
+    function finish(r) { if (!done) { done = true; resolve(r); } }
+    network.then(finish, function () {
+      kept().then(function (c) { return c || offlinePage(); }).then(finish);
     });
+    // Slow, not failed: a kept copy now beats a blank screen; the network still finishes
+    // in the background and refreshes the kept copy for next time.
+    setTimeout(function () {
+      if (!done) kept().then(function (c) { if (c) finish(c); });
+    }, NAV_WAIT_MS);
   });
 }
 
@@ -504,10 +537,13 @@ function networkFirst(req, cacheName) {
 //   networkFirst instead; changing here would affect all CSS/JS/JSON routing.
 // VERIFY: Load /assets/js/core-boot.js, go offline in DevTools, reload — the file should
 //   still load from cache with no network error in the console.
-function cacheFirst(req, cacheName) {
+function cacheFirst(req, cacheName, revalidate) {
   return caches.open(cacheName).then(function (cache) {
     return cache.match(req).then(function (cached) {
-      var networkFetch = fetch(req).then(function (response) {
+      if (cached && revalidate === false) return cached;
+      // A first copy for a versioned cache asks the server (no-cache: a 304 when unchanged),
+      // never the browser's 10-minute HTTP cache, which may still hold the previous deploy's file.
+      var networkFetch = fetch(req, revalidate === false ? { cache: 'no-cache' } : undefined).then(function (response) {
         if (response.ok) {
           var stored = cache.put(req, response.clone());
           // First copy in the current bucket: drop the dataset's old copy of it.

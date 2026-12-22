@@ -21,6 +21,11 @@ const store = new Map();                       // cache name -> Map(url -> Resp)
 const keyOf = (r) => new URL(typeof r === 'string' ? r : r.url, ORIGIN).href;
 const caches = {
   keys: async () => [...store.keys()],
+  match: async (r, opts) => {               // any cache; ignoreSearch drops ?query from both sides
+    const k = keyOf(r), strip = (u) => (opts && opts.ignoreSearch ? u.replace(/\?.*$/, '') : u);
+    for (const m of store.values()) for (const [u, v] of m) if (strip(u) === strip(k)) return v.clone();
+    return undefined;
+  },
   delete: async (n) => store.delete(n),
   open: async (n) => {
     if (!store.has(n)) store.set(n, new Map());
@@ -33,8 +38,10 @@ const caches = {
     };
   },
 };
-const net = { online: true, body: {} };       // url path -> body served when online
-const fetchStub = async (r) => {
+const net = { online: true, body: {}, delay: 0, calls: [] };   // url path -> body served when online
+const fetchStub = async (r, opts) => {
+  net.calls.push({ path: new URL(keyOf(r)).pathname, cache: opts && opts.cache });
+  if (net.delay) await new Promise((res) => setTimeout(res, net.delay));
   if (!net.online) throw new TypeError('offline');
   const p = new URL(keyOf(r)).pathname;
   return p in net.body ? new Resp(net.body[p]) : new Resp('missing', 404);
@@ -59,6 +66,13 @@ function loadWorker(versions) {
       const r = await p;
       await new Promise((res) => setTimeout(res, 5));   // let background puts/retires settle
       return r;
+    },
+    // A page load; `preload` stands in for the browser's navigation preload response.
+    nav: (urlPath, preload) => {
+      let p;
+      handlers.fetch({ request: { method: 'GET', mode: 'navigate', url: ORIGIN + urlPath }, preloadResponse: preload,
+        waitUntil() {}, respondWith: (x) => { p = x; } });
+      return p;
     },
     message: async (data) => { handlers.message({ data, source: { postMessage() {} } }); await new Promise((res) => setTimeout(res, 50)); },
   };
@@ -110,6 +124,42 @@ check('empty old bucket deleted on next activate', !store.has('bsw-data-bible-v3
 store.set('bsw-data-bible-v0old', new Map([[ORIGIN + '/data/bible/KJV/Num.json', new Resp('Num 0')]]));
 await w.message({ type: 'OFFLINE_PURGE', group: 'g', urls: [ORIGIN + '/data/bible/KJV/Num.json', ORIGIN + GEN] });
 check('purge removes from current and old buckets', !has('bsw-data-bible-v0old', '/data/bible/KJV/Num.json') && !has('bsw-data-bible-v1a2b3c4d5e', GEN));
+
+// A kept data file is current (its bucket is the dataset's hash): no network call at all.
+net.online = true; net.calls = [];
+await w.get(EXO);
+check('kept data file served without asking the network', net.calls.length === 0);
+net.calls = [];
+await w.get('/data/bible/KJV/Lev.json');
+check('first copy into a versioned bucket asks the server, not the HTTP cache', net.calls.length === 1 && net.calls[0].cache === 'no-cache');
+// Unversioned misc JSON still refreshes in the background.
+net.body['/assets/bp-lite.json'] = 'lite 1';
+await w.get('/assets/bp-lite.json'); net.body['/assets/bp-lite.json'] = 'lite 2'; net.calls = [];
+check('misc JSON: kept copy first', (await w.get('/assets/bp-lite.json')).body === 'lite 1');
+check('misc JSON: refreshed in the background', net.calls.length === 1 && has('bsw-data-misc-v1', '/assets/bp-lite.json'));
+// Hashed app files are cache-only once kept; icons still refresh.
+net.body['/assets/js/core.js'] = 'js'; net.body['/favicon.svg'] = 'svg';
+await w.get('/assets/js/core.js'); await w.get('/favicon.svg'); net.calls = [];
+await w.get('/assets/js/core.js');
+check('kept JS served without asking the network', net.calls.length === 0);
+await w.get('/favicon.svg');
+check('icon refreshed in the background', net.calls.length === 1);
+
+// Pages: network first; on a slow connection the kept page after NAV_WAIT_MS.
+net.body['/read/'] = 'reader new';
+store.set('bsw-app-v234', new Map([[ORIGIN + '/read/index.html', new Resp('reader kept')]]));
+net.delay = 6000; net.calls = [];
+let t0 = Date.now(), page = await w.nav('/read/?ref=John+3');
+check('slow connection: kept page shown after about 3.5 s', page.body === 'reader kept' && Date.now() - t0 >= 3400 && Date.now() - t0 < 5000);
+net.delay = 0; net.calls = [];
+check('quick connection: the fresh page', (await w.nav('/read/')).body === 'reader new');
+net.calls = [];
+check('navigation preload used instead of a second request', (await w.nav('/read/', Promise.resolve(new Resp('preloaded')))).body === 'preloaded' && net.calls.length === 0);
+net.delay = 4000; net.calls = [];
+t0 = Date.now(); page = await w.nav('/never-kept/');
+check('slow, nothing kept: waits for the network', page.status === 404 && Date.now() - t0 >= 3900);
+net.delay = 0; net.online = false;
+check('offline, nothing kept: the offline page', (await w.nav('/never-kept/')).body === '<h1>Offline</h1>');
 
 console.log(failed ? `\n${failed} check(s) FAILED` : '\nall checks passed');
 process.exit(failed ? 1 : 0);
