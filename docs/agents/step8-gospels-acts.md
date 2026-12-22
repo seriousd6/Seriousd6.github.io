@@ -154,13 +154,42 @@ paths file listing the three trees' files for the reviewed chapters, then:
 sh scripts/step8/shipit.sh MSGFILE PATHSFILE
 ```
 
-It regenerates the checklist (counting these files as live), builds one commit on origin/master from
-those files plus the checklist and the offline manifest (`publish.py`, a temporary index; the shared
-index is untouched), checks a fresh copy on D: with validate-data, validate-synthesis,
-validate-commentary, the quality gate and build-offline-manifest --check, and pushes only if all pass
-and origin has not moved onto the same files. Other sessions push often: if origin moves during the
-checks but the new commits touch none of the shipped files (nor `scripts/step8/` or the validator scripts the checks run), it rebuilds on the new origin
-and pushes without repeating the checks. Exit 2 means the new commits did touch them: run it again. Never commit with `git add -A`. Never hand-edit sw.js cache numbers; the build stamps them.
+What it does, in order:
+
+1. **Merges other sessions' edits first.** For each shipped file that origin/master changed since this
+   branch last moved, it three-way merges (`git merge-file`; base = this branch's copy, theirs = origin's,
+   ours = the working tree). A clean merge is written into the working file and printed as
+   `merged origin's change into PATH`; read those lines, since the push now carries their edit as well as yours.
+   A clash prints `CONFLICT: origin changed PATH too` and exits 1 before anything is built: merge that file
+   by hand from `git show origin/master:PATH`, then run it again. A file is never shipped over someone
+   else's newer edit.
+2. **Regenerates the checklist** (`status.py --shipping`, counting the shipped files as live).
+3. **Builds one commit on origin/master** from the shipped files plus the checklist and the offline
+   manifest (`publish.py --from-tree`, a temporary index; the shared index is untouched).
+4. **Checks a fresh copy** at `/d/kbs-check-<sha>`: validate-data, validate-synthesis,
+   validate-commentary, the synthesis quality gate (audit-synthesis-quality) and
+   build-offline-manifest --check.
+5. **Pushes**, if all pass. Other sessions push often: if origin moved during the checks but the new
+   commits touch none of the shipped files (nor `scripts/step8/` or the validator scripts the checks run),
+   it rebuilds on the new origin and pushes without repeating the checks, up to five times.
+6. **Moves this worktree's branch** to the pushed commit and refreshes only the files that still match the
+   old tip. A file with edits of its own is never touched, whoever made them.
+
+**Exit codes:** 0 pushed (`PUSHED <sha>` is the last line); 1 failed (a CONFLICT, a publish error, or
+`CHECKS FAILED`, with the logs left in the D: copy); 2 origin moved onto the same files: run it again.
+Run it in the background and loop on exit 2, for example:
+
+```
+for i in 1 2 3; do sh scripts/step8/shipit.sh MSGFILE PATHSFILE > ship.log 2>&1; rc=$?
+  grep -E "merged origin|CONFLICT" ship.log; tail -1 ship.log; [ $rc -ne 2 ] && break; done; echo rc=$rc
+```
+
+A successful run deletes its D: copy. A failed one leaves it for the logs; David deletes those folders,
+so do not retry an `rm -rf` on them if it is refused. Never commit with `git add -A`. Never hand-edit sw.js
+cache numbers; the build stamps them.
+
+The same script ships docs-only changes (the doctrine review log, these guides): list only those files in
+the paths file. No box refresh is needed for docs.
 
 ## 5. The NOMAD box
 
@@ -183,3 +212,21 @@ Give each helper: this guide; its batch id and keys from `step8-batches.json`; t
 other helper's chapters (so it touches only its own files); its own scratch folder; and the doctrinal
 points that bear on its chapters, from section 2. Add `"assigned": "<who>, <date>"` to the batch in
 `step8-batches.json` when it starts. Copy the keys from the batch's `spec` exactly, every chapter and every key: batch 39 was once handed out as "acts 19:1-31" and its keys 37-41 were missed. When two helpers share a chapter file, each must load the file fresh just before writing and change only its own keys, and nothing from that file is shipped until both are reviewed.
+
+## 7. Gotchas
+
+- **Commit by path, never `git add -A`.** The worktree holds other sessions' untracked files.
+- **Run Python as `python -X utf8`**; without it Windows reads the JSON as cp1252 and breaks.
+- **Curly quotes.** The data uses ’ “ ” and en dashes. A grep or an old-text match typed with straight quotes
+  finds nothing; check with Python, or grep a phrase with no quote marks in it.
+- **dumpchg.py joins block text** with no space, so a dump can show `word.Word` where the page has a paragraph
+  break. Check the JSON before reporting a run-on sentence.
+- **Never print a password file, the `.env`, or the `APP_KEY` line** of NOMAD's `compose.yml`.
+- **No wsl call while someone has the box stopped** (a compaction or a disk repair); ask B - Mgr first.
+- **`export MSYS_NO_PATHCONV=1`** before any wsl command with a `/root/...` path, or Git Bash rewrites it. Anything
+  with a `$` goes in a script file piped onto the box (the nomad-box skill).
+- **Never hand-edit `APP_CACHE_V` or `DATA_VERSIONS`** in sw.js; the build stamps them.
+- **Licensed Bible versions and non-Christian scriptures stay off the public site** (box only).
+- **Church Fathers: human translations only.**
+- **Do not start the rest of Step 8** (letters, Genesis, Psalms, Isaiah) without David's word; see the
+  checklist's "Where Step 8 stands".
