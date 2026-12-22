@@ -10,6 +10,8 @@
  *   resolveAlias(query)                       → [refString,…] | null
  *   runSectionSearch(query, el, navigate)     → render results/suggestions into `el`,
  *                                               wiring clicks to navigate(refString)
+ *   findInBodies(query)                       → Promise of the passages whose text holds the words (Search page)
+ *   searchSectionsFull(query, bodyIds)        → { title, body } for the Search page's Passages group
  */
 'use strict';
 
@@ -17,13 +19,14 @@ import { _resolve, escHtml } from './core.js';
 
 var _IDX_URL   = _resolve('../../data/sections-index.json');
 var _ALIAS_URL = _resolve('../../data/sections-aliases.json');
-var _BODY_URL  = _resolve('../../data/sections-body.json');
+// The passages' key words, indexed by word (tools/build-search-index.mjs): the Search page once read all of
+// data/sections-body.json (1.3 MB) for them.
+var _PASS_URL  = _resolve('../search-index/passages/');
 
 var _sections  = null;   // array from sections-index.json
 var _aliases   = null;   // { normalizedPhrase → { title, refs } }
-var _body      = null;   // parallel-to-_sections array of body-keyword strings (Explore only)
 var _ready     = null;   // shared load promise (index + aliases)
-var _bodyReady = null;   // shared load promise (body keywords) — Explore only
+var _passPieces = null, _passCache = Object.create(null);
 
 // Normalize a query/title the same way on both sides so matching is stable.
 function _norm(s) {
@@ -57,42 +60,45 @@ export function resolveAlias(query) {
   return a && a.refs ? a.refs.slice() : null;
 }
 
-// INTENT: Lazy-load the parallel body-keyword file (~1.3 MB) ONLY when Explore does a body
-//   search — the reader's title search never calls this, so the reader stays lean.
-// CHANGE? _body is index-aligned with _sections; both come from build-section-index.py. If the
-//   build stops emitting them in the same order, body matches would map to the wrong section.
-// VERIFY: First Explore section search fetches sections-body.json once; the reader lookup bar
-//   never requests it.
-export function loadSectionBody() {
-  if (_bodyReady) return _bodyReady;
-  _bodyReady = Promise.all([
-    loadSectionData(),
-    fetch(_BODY_URL).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
-  ]).then(function (res) { _body = (res[1] && res[1].body) || []; return true; });
-  return _bodyReady;
+// The passages whose key words hold every word of the query (three letters or more), each as the start of a word
+// ("sow" finds sower, sowed): a Promise of their numbers in sections-index.json, ascending. Only the few index pieces
+// the words need are read (search-index/passages/<two letters>.json, and pieces.json, the list of those that exist).
+// The numbers follow sections-index.json's order, as data/sections-body.json does (build-section-index.py).
+function _passGet(p) {
+  if (!_passCache[p]) _passCache[p] = fetch(_PASS_URL + p + '.json').then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { delete _passCache[p]; return null; });
+  return _passCache[p];
+}
+export function findInBodies(query) {
+  var toks = _norm(query).split(' ').filter(function (t) { return t.length >= 3; });
+  if (!toks.length) return Promise.resolve([]);
+  if (!_passPieces) _passPieces = _passGet('pieces').then(function (d) { if (!d) _passPieces = null; return new Set((d && d.pieces) || []); });
+  return _passPieces.then(function (have) {
+    return Promise.all(toks.map(function (t) {
+      var p = /^[a-z0-9]{2}/.test(t) ? t.slice(0, 2) : '__';
+      if (!have.has(p)) return new Set();
+      return _passGet(p).then(function (d) {
+        var s = new Set();
+        for (var w in d || {}) if (w.indexOf(t) === 0) { var n = 0; d[w].forEach(function (x) { n += x; s.add(n); }); }
+        return s;
+      });
+    }));
+  }).then(function (sets) {
+    var out = []; sets[0].forEach(function (i) { if (sets.every(function (s) { return s.has(i); })) out.push(i); });
+    return out.sort(function (a, b) { return a - b; });
+  }).catch(function () { return []; });
 }
 
 function _key(s) { return s.book + '|' + s.ch + '|' + s.startV; }
 
-// Explore-only: title/alias matches PLUS fuzzy body-text matches. Body match = every query
-// token (≥3 chars) appears as a substring in the section's verse-keyword string (so "sow"
-// also finds "sower"/"sowed"). Title matches rank first; body-only matches follow.
-// Returns { title: [...], body: [...] }. Call loadSectionBody() first.
-export function searchSectionsFull(query) {
+// Search page: title/alias matches, then the passages whose text holds the words (`bodyIds`, from findInBodies; none
+// when it is not given). Returns { title: [...], body: [...] }. Call loadSectionData() first.
+export function searchSectionsFull(query, bodyIds) {
   var titleHits = searchSections(query);
   var seen = {};
   titleHits.forEach(function (s) { seen[_key(s)] = true; });
-
-  var toks = _norm(query).split(' ').filter(function (t) { return t.length >= 3; });
   var bodyHits = [];
-  if (_body && _sections && toks.length) {
-    for (var i = 0; i < _sections.length; i++) {
-      var s = _sections[i];
-      if (seen[_key(s)]) continue;
-      var b = _body[i] || '';
-      if (toks.every(function (t) { return b.indexOf(t) !== -1; })) bodyHits.push(s);
-    }
-  }
+  (bodyIds || []).forEach(function (i) { var s = _sections && _sections[i]; if (s && !seen[_key(s)]) bodyHits.push(s); });
   return { title: titleHits, body: bodyHits };
 }
 

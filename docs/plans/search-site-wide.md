@@ -85,9 +85,15 @@ Library each have their own, which search only themselves, in their own way.
    - The base files start as soon as the search script runs, and the article and study lists alongside the search.
    - Score unchanged at 97; verse place 0.857 and 0.777.
 
-   **Still heavy:** after the verses a first search downloads about 2.7 MB more for the groups under them: all of
-   Strong's for "Greek and Hebrew words" (909 KB compressed), the Passages group's text list (444 KB), the site's page
-   list (242 KB), Torrey's topics (126 KB). Next: small indexes for the first two, built the same way.
+   **Lighter groups** (live): "Greek and Hebrew words" reads `strongs/` (the entries whose definition holds each
+   word, cut by two letters, and a short line per entry) instead of all of Strong's (909 KB compressed): "agape" now
+   fetches 8 KB. The Passages group reads `passages/` (each word's passages, cut by two letters) instead of the
+   passages' whole text (444 KB), and its verses a chapter at a time. The old text file left the install list too.
+   A first search: 2.6–2.9 MB in all → 1.3–1.5 MB; the time to the verses is unchanged (3G 4.4–5.2 s, 4G 1.1–1.3 s).
+
+   **Still heavy:** the site's page list (242 KB; could be split by kind, so a scoped search reads less), Torrey's
+   topics (126 KB), the page lines in blocks of 1,000 (44 KB each), and the base files (topics 92 KB, notes list
+   82 KB, headings 44 KB).
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.

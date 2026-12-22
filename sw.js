@@ -336,7 +336,6 @@ var SHELL_URLS = [
   './data/maps/place-coords.json',
   './data/sections-index.json',
   './data/sections-aliases.json',
-  './data/sections-body.json',
   './data/wordcloud/frequencies.json',
   // Original Language Study: the word page and the verse page (the old workshop address only forwards here)
   './ol/word/index.html',

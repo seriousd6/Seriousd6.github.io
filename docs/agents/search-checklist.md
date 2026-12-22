@@ -17,5 +17,6 @@ The guide is [search.md](search.md). Update this file with every push in this la
 | 11 | Score re-measured at 97 of 100 (after ecd96ab3f); the page check's minimum raised from 86 to 94 | live 2026-12-22 | 51affab22 |
 | 12 | Verse order: a long verse a little behind a short one with the same words; "verse place" added to the score | live 2026-12-22 | ffb221f8b (0.835 → 0.849 tuning, 0.767 → 0.777 held back; nearness tried and dropped) |
 | 13 | Site-wide search: one index for the whole site, a search box on every page, scoped to where you are, "On the site" on the Search page, `?in=` | live 2026-12-22 | 01f0cab4d; five page checks |
-| 14 | Faster first search: verse text by chapter, two-letter verse pieces, commentary pieces cut to 40 KB, base files started at once (slow phone 8.1–9.9 s → 4.4–5.7 s) | live 2026-12-22 | this commit |
-| 15 | Lighter groups under the verses (Strong's 909 KB, passages 444 KB); new questions for the newly searched parts; a timing check | open | [../plans/search-site-wide.md](../plans/search-site-wide.md) steps 3 and 6 |
+| 14 | Faster first search: verse text by chapter, two-letter verse pieces, commentary pieces cut to 40 KB, base files started at once (slow phone 8.1–9.9 s → 4.4–5.7 s) | live 2026-12-22 | 7cb593a57 |
+| 15 | Lighter groups under the verses: Strong's by meaning and the passages' words as small indexes (a first search 2.6–2.9 MB → 1.3–1.5 MB) | live 2026-12-22 | this commit |
+| 16 | The rest of the heavy files (site page list 242 KB, Torrey 126 KB, page-line blocks); new questions for the newly searched parts; a timing check | open | [../plans/search-site-wide.md](../plans/search-site-wide.md) steps 3 and 6 |

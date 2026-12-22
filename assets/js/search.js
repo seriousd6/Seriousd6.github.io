@@ -30,7 +30,7 @@ import {
   READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL, DATA_ROOT,
   escHtml, computeTextSimilarity, _scoreResult,
   bookCache,
-  loadStrongs, _resolve,
+  _resolve,
   _torreyLoad, _torreyData, _hitchLoad, _hitchData
 } from './core.js';
 
@@ -59,7 +59,7 @@ function _loadTopicsLite() {
   return _topicsLite;
 }
 
-import { loadSectionBody, searchSectionsFull } from './sections.js';
+import { loadSectionData, findInBodies, searchSectionsFull } from './sections.js';
 import { wireRefLinks, wireRefEl } from './wire.js';
 import { autoTagTermsWhenReady } from './terms.js';
 
@@ -881,11 +881,11 @@ function _exploreNotes(res, kind, container, gen) {
 //   Luke 8 each with the passage text shown beneath the heading.
 function _exploreSections(about, container) {
   var SEC_MAX = 4, VERSE_MAX = 16;
-  loadSectionBody().then(function () {
+  Promise.all([loadSectionData(), findInBodies(about[0])]).then(function (got) {
     var res = null, total = 0;
     for (var i = 0; i < about.length && !total; i++) {
-      res = searchSectionsFull(about[i]);            // { title:[…], body:[…] }
-      if (i) res.body = [];                            // one word of a question is in too many passages' text
+      // The text is searched for the whole query only: one word of a question is in too many passages' text.
+      res = searchSectionsFull(about[i], i ? null : got[1]);   // { title:[…], body:[…] }
       total = res.title.length + res.body.length;
     }
     _setExploreCount('sections', total);
@@ -899,11 +899,11 @@ function _exploreSections(about, container) {
       show = show.concat(res.body.slice(0, SEC_MAX - show.length).map(function (s) { return { s: s, via: 'body' }; }));
     }
 
-    // Load each needed book once (loadBook caches), then render verse sets.
-    var bookIds = {};
-    show.forEach(function (it) { bookIds[it.s.book] = true; });
+    // The chapters needed, as the verses above read them (a stored book whole, else a chapter at a time).
+    var bookIds = {}, chs = {};
+    show.forEach(function (it) { bookIds[it.s.book] = true; (chs[it.s.book] = chs[it.s.book] || {})[it.s.ch] = 1; });
     Promise.all(Object.keys(bookIds).map(function (b) {
-      return loadBook(version, b).then(function (ch) { bookIds[b] = ch; }).catch(function () { bookIds[b] = null; });
+      return _verseText(version, b, Object.keys(chs[b])).then(function (ch) { bookIds[b] = ch; }).catch(function () { bookIds[b] = null; });
     })).then(function () {
       var html = show.map(function (it) {
         var s = it.s;
@@ -985,40 +985,85 @@ function _exploreWords(about, container, found) {
 
   container.innerHTML = '<p class="omni-loading">Loading…</p>';
 
-  Promise.all([loadStrongs('greek'), loadStrongs('hebrew')]).then(function (dicts) {
-    var primary = [], byDefn = [], codes = new Set((found && found.word && found.word.codes) || []);
-    for (var i = 0; i < about.length && !primary.length && !byDefn.length; i++) {
-      var ql = about[i], qf = _foldDiacritics(ql), re = new RegExp('\\b' + ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
-      dicts.forEach(function (dict) {
-        Object.keys(dict || {}).forEach(function (key) {
-          var e = dict[key], hit = { key: key, entry: e };
-          // The word itself, or what it usually means; then words whose dictionary entry mentions it.
-          if (codes.has(key) || (e.lemma || '').toLowerCase() === ql || _foldDiacritics((e.translit || '').toLowerCase()) === qf ||
-              (e.short || '').toLowerCase().split(/,\s*/)[0] === ql) primary.push(hit);
-          else if (re.test(e.short || '') || re.test(e.def || '')) byDefn.push(hit);
-        });
+  // The first of `about` that names an entry, or that its meaning holds; the word found by the search first of all.
+  var gen = _searchGeneration, known = ((found && found.word && found.word.codes) || []).map(_strongsNum);
+  (function next(i) {
+    if (i >= about.length) return show([], []);
+    _strongsFind(about[i]).then(function (r) {
+      if (gen !== _searchGeneration) return;
+      var primary = _union(known, r.primary), defn = r.defn.filter(function (n) { return primary.indexOf(n) === -1; });
+      if (known.length || r.primary.length || r.defn.length || i === about.length - 1) show(primary, defn); else next(i + 1);
+    });
+  }(0));
+
+  function show(primary, defn) {
+    // Primary matches first, then definition matches; four cards, and the rest on request.
+    var results = primary.concat(defn);
+    _setExploreCount('words', results.length);
+    if (!results.length) { container.innerHTML = "<p class=\"omni-none\">No Strong's entries found.</p>"; return; }
+    function cards(n) {
+      return _strongsCards(results.slice(0, n)).then(function (list) {
+        if (gen !== _searchGeneration) return;
+        container.innerHTML = list.map(_strongsCardHtml).join('') +
+          (n < results.length ? '<button type="button" class="omni-see-all omni-see-all--btn">Show all ' + results.length + ' matches</button>' : '');
+        var more = container.querySelector('.omni-see-all--btn');
+        if (more) more.addEventListener('click', function () { cards(results.length); });
       });
     }
+    cards(4).catch(function () { container.innerHTML = "<p class=\"omni-none\">Could not load Strong's data.</p>"; });
+  }
+}
 
-    // Primary matches first, then definition matches; cap display at 8.
-    var results = primary.concat(byDefn);
-    if (!results.length) {
-      _setExploreCount('words', 0);
-      container.innerHTML = "<p class=\"omni-none\">No Strong's entries found.</p>";
-      return;
-    }
-
-    _setExploreCount('words', results.length);
-    container.innerHTML = results.slice(0, 4).map(_strongsCardHtml).join('') +
-    (results.length > 4
-      ? '<button type="button" class="omni-see-all omni-see-all--btn">Show all ' + results.length + " matches</button>"
-      : '');
-    var moreBtn = container.querySelector('.omni-see-all--btn');
-    if (moreBtn) moreBtn.addEventListener('click', function () {
-      container.innerHTML = results.map(_strongsCardHtml).join('');
+// ── Strong's by meaning (tools/build-search-index.mjs) ────────────────────
+// search-index/strongs/<letters>.json holds, for the start of each word, the entries whose spelling or usual meaning is
+// that word (p) and those whose meaning or definition holds it, and each pair of words side by side (d); cards/ holds
+// what a card shows. An entry's number: G26 → 26, H2617 → 12617. Before, the group read all of Strong's (909 KB).
+var _sCache = Object.create(null);
+function _sGet(p) {
+  if (!_sCache[p]) _sCache[p] = fetch(_resolve('../search-index/strongs/' + p + '.json')).then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { delete _sCache[p]; return null; });
+  return _sCache[p];
+}
+function _sPiece(k) { return /^[a-z0-9]{2}/.test(k) ? k.slice(0, 2) : /^[a-z0-9]/.test(k) ? k[0] + '_' : '__'; }
+function _sList(l) { var out = [], n = 0; (l || []).forEach(function (d) { n += d; out.push(n); }); return out; }
+function _strongsNum(code) { return (code[0] === 'H' ? 10000 : 0) + parseInt(code.slice(1), 10); }
+function _strongsCode(n) { return n >= 10000 ? 'H' + (n - 10000) : 'G' + n; }
+function _union(a, b) { var out = a.slice(); b.forEach(function (x) { if (out.indexOf(x) === -1) out.push(x); }); return out; }
+// One phrase → { primary: [n], defn: [n] }, the same rule as when the whole dictionary was read: the phrase is an entry's
+// spelling, its word in Greek or Hebrew letters, or its usual meaning; or its meaning or definition holds the phrase
+// (here: every word of it, and each pair of them side by side; a word in very many entries is passed over).
+function _strongsFind(q) {
+  var ql = String(q || '').toLowerCase().trim(), qf = _foldDiacritics(ql);
+  var words = ql.split(/[^a-z0-9]+/).filter(Boolean), content = words.filter(function (w) { return !STOP.has(w); });
+  var keys = [qf].concat(content), pairs = [];
+  words.forEach(function (w, i) { if (i && !STOP.has(w) && !STOP.has(words[i - 1])) pairs.push(words[i - 1] + ' ' + w); });
+  var need = {}; keys.concat(pairs).forEach(function (k) { if (k) need[_sPiece(k)] = 1; });
+  var nonLatin = /[^\u0000-\u024f]/.test(ql);
+  return Promise.all(Object.keys(need).map(function (p) { return _sGet(p).then(function (d) { need[p] = d || { p: {}, d: {}, x: [] }; }); })
+    .concat(nonLatin ? [_sGet('lemma')] : [])).then(function (got) {
+    var lemma = nonLatin ? got[got.length - 1] || {} : {};
+    var primary = _sList((need[_sPiece(qf)] || { p: {} }).p[qf]);
+    if (nonLatin && lemma[ql]) primary = _union(primary, lemma[ql]);
+    var lists = [], skip = false;
+    content.concat(pairs).forEach(function (k) {
+      var pc = need[_sPiece(k)]; if (!pc) return;
+      if (pc.x.indexOf(k) !== -1) return;          // in very many entries: says nothing
+      if (!pc.d[k]) { skip = true; return; }       // in none: the phrase is not there
+      lists.push(_sList(pc.d[k]));
     });
-  }).catch(function () {
-    container.innerHTML = "<p class=\"omni-none\">Could not load Strong's data.</p>";
+    var defn = skip || !lists.length ? [] : lists.reduce(function (a, b) { var s = new Set(b); return a.filter(function (x) { return s.has(x); }); });
+    return { primary: primary.sort(function (a, b) { return a - b; }), defn: defn };
+  });
+}
+// The cards for some entries, in their order: { key, entry: { lemma, translit, short } }.
+function _strongsCards(ns) {
+  var files = {};
+  ns.forEach(function (n) { var c = _strongsCode(n); files[c[0] + Math.floor(+c.slice(1) / 250)] = 1; });
+  return Promise.all(Object.keys(files).map(function (f) { return _sGet('cards/' + f).then(function (d) { files[f] = d || {}; }); })).then(function () {
+    return ns.map(function (n) {
+      var c = _strongsCode(n), e = (files[c[0] + Math.floor(+c.slice(1) / 250)] || {})[c];
+      return e ? { key: c, entry: { lemma: e[0], translit: e[1], short: e[2] } } : null;
+    }).filter(Boolean);
   });
 }
 

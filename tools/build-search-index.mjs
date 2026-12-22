@@ -235,3 +235,62 @@ const byLetter = {};
 for (const [w, codes] of Object.entries(rest)) (byLetter[w[0]] ||= {})[w] = codes;
 for (const l of 'abcdefghijklmnopqrstuvwxyz') write(`words-all/${l}.json`, byLetter[l] || {});   // every letter, so none is missing
 console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort() }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);
+
+/* ── Greek and Hebrew words by meaning: the Search page's "Greek and Hebrew words" group ──
+ * That group once read all of Strong's (3.7 MB, 909 KB as sent) to look through every entry. Here, ahead of time:
+ *   strongs/<two letters | letter + "_" | "__">.json { p: { word or meaning: [n, Δ…] }, d: { word or "word word": [n, Δ…] } }
+ *     p: an entry's own spelling (accents removed) and its usual meaning (the first of `short`), lower case;
+ *     d: the words of its meaning and definition (`short`, `def`), and each pair of them side by side, both
+ *        not STOP words; a word in more than 1,500 entries is left out and listed in x instead.
+ *   strongs/lemma.json { lemma: [n…] }: the word in Greek or Hebrew letters, read only when such letters are typed.
+ *   strongs/cards/<G|H><number / 250>.json { code: [lemma, transliteration, meaning to 100 letters] }: the cards shown.
+ * An entry's number n: Greek G26 → 26, Hebrew H2617 → 12617. Lists ascend and are delta-encoded. Reader: search.js. */
+{
+  const num = (code) => (code[0] === 'H' ? 10000 : 0) + parseInt(code.slice(1), 10);
+  const plainText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const toks = (s) => String(s || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const pieceOfS = (k) => /^[a-z0-9]{2}/.test(k) ? k.slice(0, 2) : /^[a-z0-9]/.test(k) ? k[0] + '_' : '__';
+  const P = new Map(), D = new Map(), lemma = {}, cards = {};
+  const put = (m, k, n) => { if (!k) return; let s = m.get(k); if (!s) m.set(k, (s = new Set())); s.add(n); };
+  for (const L of ['G', 'H']) for (const [code, e] of Object.entries(dict[L])) {
+    const n = num(code);
+    put(P, plainText(e.translit), n); put(P, String(e.short || '').toLowerCase().split(/,\s*/)[0], n);
+    if (e.lemma) (lemma[e.lemma.toLowerCase()] ||= []).push(n);
+    for (const f of [e.short, e.def]) {
+      const w = toks(f);
+      w.forEach((x, i) => { if (STOP.has(x)) return; put(D, x, n); if (i && !STOP.has(w[i - 1])) put(D, w[i - 1] + ' ' + x, n); });
+    }
+    (cards[code[0] + Math.floor(+code.slice(1) / 250)] ||= {})[code] = [e.lemma || '', e.translit || '', String(e.short || e.def || '').slice(0, 100)];
+  }
+  const delta = (set) => { let prev = 0; return [...set].sort((a, b) => a - b).map((x) => { const d = x - prev; prev = x; return d; }); };
+  const pieces = new Map(), piece = (k) => { const p = pieceOfS(k); if (!pieces.has(p)) pieces.set(p, { p: {}, d: {}, x: [] }); return pieces.get(p); };
+  for (const [k, s] of P) piece(k).p[k] = delta(s);
+  for (const [k, s] of D) { if (s.size > 1500) piece(k).x.push(k); else piece(k).d[k] = delta(s); }
+  const sdir = path.join(base, 'strongs'); fs.rmSync(sdir, { recursive: true, force: true });
+  let bytes = 0, largest = 0;
+  const all36 = 'abcdefghijklmnopqrstuvwxyz0123456789'.split('');
+  for (const a of all36) for (const b of [...all36, '_']) if (!pieces.has(a + b)) pieces.set(a + b, { p: {}, d: {}, x: [] });   // every piece, so none is missing
+  if (!pieces.has('__')) pieces.set('__', { p: {}, d: {}, x: [] });
+  for (const [p, d] of pieces) { const n = write(`strongs/${p}.json`, d); bytes += n; largest = Math.max(largest, n); }
+  bytes += write('strongs/lemma.json', lemma);
+  for (const [c, d] of Object.entries(cards)) bytes += write(`strongs/cards/${c}.json`, d);
+  console.log(`[search-index] Strong's by meaning: ${P.size} spellings and meanings, ${D.size} words and pairs, ${pieces.size} pieces (largest ${Math.round(largest / 1024)} KB), ${Object.keys(cards).length} card files, ${(bytes / 1048576).toFixed(1)} MB`);
+}
+
+/* ── Passages' text: the Search page's Passages group ──
+ * data/sections-body.json holds the key words of each passage (parallel to data/sections-index.json); the group once
+ * read all of it (1.3 MB, 444 KB as sent). Here, by the word's first two letters:
+ *   passages/<two letters>.json { word: [passage number, Δ…] }, and passages/pieces.json { pieces: [those written] }.
+ * Reader: findInBodies() in assets/js/sections.js. */
+{
+  const body = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sections-body.json'), 'utf8')).body || [];
+  const W = new Map();
+  body.forEach((str, i) => { for (const w of new Set(String(str).split(/\s+/))) { if (w.length < 3) continue; let l = W.get(w); if (!l) W.set(w, (l = [])); l.push(i); } });
+  const pieces = new Map();
+  for (const [w, l] of W) { const p = /^[a-z0-9]{2}/.test(w) ? w.slice(0, 2) : '__'; if (!pieces.has(p)) pieces.set(p, {}); let prev = 0; pieces.get(p)[w] = l.map((x) => { const d = x - prev; prev = x; return d; }); }
+  fs.rmSync(path.join(base, 'passages'), { recursive: true, force: true });
+  let bytes = 0, largest = 0;
+  for (const [p, d] of pieces) { const n = write(`passages/${p}.json`, d); bytes += n; largest = Math.max(largest, n); }
+  write('passages/pieces.json', { pieces: [...pieces.keys()].sort() });
+  console.log(`[search-index] passages' text: ${body.length} passages, ${W.size} words, ${pieces.size} pieces (largest ${Math.round(largest / 1024)} KB), ${Math.round(bytes / 1024)} KB`);
+}
