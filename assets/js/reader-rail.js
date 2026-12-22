@@ -150,13 +150,28 @@ function _buildRail(results) {
     else rail.appendChild(chip);
   });
 
-  // Ahead of the chapter heading if we can find it, else prepend.
+  _placeRail(results, rail);
+}
+
+// Ahead of the chapter heading if we can find it, else prepend.
+function _placeRail(results, rail) {
   var heading = results.querySelector('.reader-section-heading, h2');
   if (heading && heading.parentNode === results) {
     results.insertBefore(rail, heading.nextSibling);
   } else {
     results.insertBefore(rail, results.firstChild);
   }
+}
+
+// An empty rail of the rail's height, put where the rail will go when the chapter is drawn:
+// the rail is built 350 ms after the text settles, and pushed the chapter down 40 px (layout
+// shift 0.06). _buildRail removes it and puts the real rail in its place in one step.
+export function reserveRail(results) {
+  if (!results || results.querySelector('.reader-rail') || document.body.classList.contains('bsw-reader-mode')) return;
+  var rail = document.createElement('div');
+  rail.className = 'reader-rail reader-rail--pending';
+  rail.setAttribute('aria-hidden', 'true');
+  _placeRail(results, rail);
 }
 
 export function initReaderRail() {

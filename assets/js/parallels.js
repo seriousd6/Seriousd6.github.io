@@ -178,10 +178,72 @@ function _noteHtml(note) {
 // VERIFY: Navigate to Romans 8 — verses with echoes should show a small dot
 //   marker; clicking it expands an inline card with badge, target ref, and
 //   verse text. Navigate to another chapter — markers clear and refresh.
-export function markEchoVerses() {
-  if (!isEchoEnabled()) return;
+// ── Connections chips drawn with the text ───────────────────────────────────
+// INTENT: /assets/echo-counts.json (tools/build-assets.mjs) gives each verse's number of echoes,
+//   so the chips are in the chapter when it is first drawn. markEchoVerses() later replaces each
+//   with the full chip (same size, so nothing moves) once the book's echo file is in.
+// VERIFY: open /read/?ref=John+3 with a slow network: the 🔗 chips are there with the first text.
+var _echoCounts = null, _echoCountsP = null;
+export function loadEchoCounts() {
+  if (!_echoCountsP) {
+    _echoCountsP = fetch(_resolve('../echo-counts.json'))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (d) { _echoCounts = d; return d; });
+  }
+  return _echoCountsP;
+}
+
+export function placeEchoCounts(resultsEl) {
+  if (!resultsEl || !_echoCounts || !isEchoEnabled()) return;
+  var idOf = {};
+  (window._readerGroups || []).forEach(function (g) {
+    if (g && g.ref && g.ref.bookId) { idOf[g.ref.bookName] = g.ref.bookId; idOf[g.ref.bookId] = g.ref.bookId; }
+  });
+  resultsEl.querySelectorAll('.reader-verse[data-book][data-ch][data-v]').forEach(function (verse) {
+    if (verse.querySelector('.reader-echo-marker')) return;
+    var id = idOf[verse.getAttribute('data-book')];
+    var n = id && ((_echoCounts[id] || {})[verse.getAttribute('data-ch')] || {})[verse.getAttribute('data-v')];
+    if (!n) return;
+    verse.classList.add('reader-verse--has-echo');
+    var marker = document.createElement('button');
+    marker.className = 'reader-echo-marker';
+    marker.type = 'button';
+    marker.setAttribute('aria-expanded', 'false');
+    marker.setAttribute('aria-label', 'Connections: ' + n + ' for ' +
+      ((verse.getAttribute('data-book') || '') + ' ' + verse.getAttribute('data-ch') + ':' + verse.getAttribute('data-v')).trim());
+    marker.innerHTML = '<span class="reader-echo-marker__icon" aria-hidden="true">🔗</span>' +
+      '<span class="reader-echo-marker__count" aria-hidden="true">' + n + '</span>';
+    // Pressed before the full chip is in: load it now, then open this verse's.
+    marker.addEventListener('click', function () {
+      var ch = verse.getAttribute('data-ch'), v = verse.getAttribute('data-v');
+      markEchoVerses(function () {
+        var full = resultsEl.querySelector('.reader-verse[data-ch="' + ch + '"][data-v="' + v + '"] .reader-echo-marker');
+        if (full && full !== marker) full.click();
+      });
+    });
+    verse.appendChild(marker);
+  });
+}
+
+var _echoMarked = null;
+export function markEchoVerses(after) {
+  // One load per chapter: a press on a chip drawn from the counts may come before the idle call.
+  var key = JSON.stringify((window._readerGroups || []).map(function (g) { return g && g.ref && [g.ref.bookId, g.ref.ch, g.ref.endCh]; }));
+  if (_echoMarked && _echoMarked.key === key && !_echoMarked.done) {   // already loading: share it
+    if (after) _echoMarked.p.then(after);
+    return;
+  }
+  var run = { key: key, done: false };
+  run.p = new Promise(function (res) { _markEchoAll(function () { run.done = true; res(); }); });
+  _echoMarked = run;
+  if (after) run.p.then(after);
+}
+
+function _markEchoAll(done) {
+  if (!isEchoEnabled()) { done(); return; }
   var groups = window._readerGroups;
-  if (!groups || !groups.length) return;
+  if (!groups || !groups.length) { done(); return; }
 
   var bookChMap = Object.create(null);
   groups.forEach(function (g) {
@@ -196,7 +258,7 @@ export function markEchoVerses() {
   });
 
   var bookIds = Object.keys(bookChMap);
-  if (!bookIds.length) return;
+  if (!bookIds.length) { done(); return; }
 
   Promise.all(bookIds.map(function (bookId) {
     return loadEchoes(bookId).then(function (data) { return { bookId: bookId, data: data }; });
@@ -220,7 +282,8 @@ export function markEchoVerses() {
     });
     allEntries.sort(function (a, b) { return a.ch !== b.ch ? a.ch - b.ch : a.v - b.v; });
     _markEchoVerses(allEntries);
-  }).catch(function () {});
+    done();
+  }).catch(function () { done(); });
 }
 
 function _markEchoVerses(allEntries) {

@@ -260,7 +260,7 @@ const CHECKS = [
     test: `(() => { const t = document.querySelector('.apoc-chapter-title').textContent; return t === 'Tobit 1' ? [] : ['opens at ' + t + ', not at Tobit']; })()` },
   { name: 'Compare, John 3:16', url: '/compare/?ref=John+3:16', ready: `document.querySelectorAll('.cmp-row').length > 3`,
     test: `document.getElementById('site-sidebar')?.offsetWidth ? [] : ['the site menu is missing']` },
-  { name: 'Reader on a phone', phone: true, url: '/read/?ref=Romans+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail') && !!document.querySelector('.reader-study-banner')`,
+  { name: 'Reader on a phone', phone: true, url: '/read/?ref=Romans+3', ready: `!!document.querySelector('.reader-verse') && !!document.querySelector('.reader-rail:not(.reader-rail--pending)') && !!document.querySelector('.reader-study-banner')`,
     test: `(() => { const bad = [], top = document.querySelector('.reader-verse').getBoundingClientRect().top;
       if (top > innerHeight / 3) bad.push('the first verse is below the top third of the screen: ' + Math.round(top) + ' of ' + innerHeight);
       if (document.documentElement.scrollWidth > innerWidth) bad.push('the page is wider than the phone: ' + document.documentElement.scrollWidth);

@@ -210,6 +210,30 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   console.log(`[build-assets] bp-tag.json: ${(tagJson.length / 1024).toFixed(0)} KB`);
 }
 
+// ── 6.4 Echo counts ─────────────────────────────────────────────────────────
+// The reader draws each verse's connections chip (🔗 n) with the text, from this 12 KB table, instead
+// of adding the chips when the book's echo file (100s of KB) arrives at idle, which re-flowed the
+// chapter (layout shift 0.28). Same rule as parallels.js _markEchoVerses: entries with a target.
+{
+  const dir = path.join(ROOT, 'data/echoes');
+  const counts = {};
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const book = {};
+    for (const ch of Object.keys(d)) {
+      if (!d[ch] || typeof d[ch] !== 'object' || Array.isArray(d[ch])) continue;
+      for (const v of Object.keys(d[ch])) {
+        const n = Array.isArray(d[ch][v]) ? d[ch][v].filter((e) => e && e.target).length : 0;
+        if (n) (book[ch] ||= {})[v] = n;
+      }
+    }
+    counts[f.replace(/\.json$/, '')] = book;
+  }
+  const json = JSON.stringify(counts);
+  fs.writeFileSync(path.join(DIST, 'assets', 'echo-counts.json'), json);
+  console.log(`[build-assets] echo-counts.json: ${Object.keys(counts).length} books, ${(json.length / 1024).toFixed(0)} KB`);
+}
+
 // ── 6.5 Answers-page manifest ───────────────────────────────────────────────
 // The slug list of built /answers/ pages, so the verse search can offer a
 // topic's answer page without risking a 404 (fetched lazily by search.js).

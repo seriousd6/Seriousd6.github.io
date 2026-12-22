@@ -22,7 +22,8 @@ import {
   wireRefLinks, wireRefEl, applyHighlights, applyBookmarks, autoTagRefs,
   autoTagBareRefs, autoTagBareChapters
 } from './wire.js';
-import { markEchoVerses } from './parallels.js';
+import { markEchoVerses, loadEchoCounts, placeEchoCounts, isEchoEnabled } from './parallels.js';
+import { reserveRail } from './reader-rail.js';
 import { localToday } from './plans-state.js';
 import { autoMarkAll, chapterReadDate, setChapterRead } from './plan-auto.js';
 import { illustratorButton } from './illustrator.js';
@@ -631,11 +632,25 @@ export function initReaderLookup() {
     var ver = getVersion();
 
     window._readerGroups = [];
+    // Two small files that change how the text sits on the line: red letters (the ✝ after a verse
+    // number) and the connections chips. They load beside the chapter and are applied before it is
+    // first drawn; added later, they re-flowed the whole chapter (layout shift 0.5 on desktop).
+    // Capped, so a slow or missing file never holds the text back for long.
+    var _lineReady = Promise.race([
+      Promise.all([
+        _loadRedLetterFile(_RED_LETTER_URL),
+        _RED_PHRASES[ver] ? _loadRedLetterFile(_RED_PHRASES_URL + ver + '.json') : false,
+        isEchoEnabled() ? loadEchoCounts() : null
+      ]).catch(function () {}),
+      new Promise(function (res) { setTimeout(res, 1500); })
+    ]);
     Promise.all(refs.map(function (ref) {
       return resolveVerses(ref, ver).then(function (verses) {
         return { ref: ref, verses: verses };
       }).catch(function () { return { ref: ref, verses: null }; });
     })).then(function (groups) {
+      return _lineReady.then(function () { return groups; });
+    }).then(function (groups) {
       if (!resultsEl) return;
       resultsEl.innerHTML = '';
       var any = false;
@@ -742,6 +757,8 @@ export function initReaderLookup() {
         applyHighlights(resultsEl);
         applyBookmarks(resultsEl);
         applyRedLetter(resultsEl, ver);
+        if (!plain) placeEchoCounts(resultsEl);
+        if (!plain) reserveRail(resultsEl);
         wireVerseNumberPopup(resultsEl);
         wireVerseTextHighlight(resultsEl);
 
@@ -866,6 +883,7 @@ export function initReaderLookup() {
             '<a class="reader-qs-chip" href="?ref=Isaiah+53">Isaiah 53</a>' +
           '</div>' +
         '</div>';
+      reserveRail(resultsEl);
     }
   }
 }
