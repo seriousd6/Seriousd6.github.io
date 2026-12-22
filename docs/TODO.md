@@ -65,7 +65,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Sacrifices", eight sessions, a chapter each, a map of Paul's plans. N - theology read the doctrine of both.
   **Ruth and Jonah built** (2026-12-22): "Under His Wings" and "The Compassionate God", four sessions each, a chapter
   to a session, a map each; N - theology read the doctrine. That completes David's 2026-12-21 list (by how often each
-  book is studied in groups).
+  book is studied in groups): all 24 books, 33 guides, live on the site and the box and verified by N - theology
+  (2026-12-22). More books wait for David's word. The lane is written down for a fresh agent in
+  [agents/study-guides.md](agents/study-guides.md), with the checklist beside it.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

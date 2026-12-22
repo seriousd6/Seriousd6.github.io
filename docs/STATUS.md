@@ -1,6 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 6b lane guide brought up to date: docs/agents/study-guides.md now says what is live (24 books,
+> 33 guides), the exact build, check, push and box-check steps, the tools and the gotchas; the checklist shows all
+> 24 live. New: scripts/study-guides/parse-checks.mjs compiles every check-pages test in seconds, before a push.)
 > 2026-12-22 (Step 6b: Ruth and Jonah. /study-guides/ruth/ "Ruth: Under His Wings" and /study-guides/jonah/ "Jonah: The
 > Compassionate God", four sessions each, a chapter to a session, with maps of Bethlehem and Moab and of Nineveh and
 > Tarshish, a chart and a leader's page. N - theology read the doctrine; their changes are in. This completes the list
