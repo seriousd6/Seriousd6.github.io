@@ -1,72 +1,105 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Chrysostom",
-   "Cyril of Jerusalem"
+   "Cyril of Jerusalem",
+   "Charles Ellicott"
   ],
   "range": "1-3",
   "pericope_label": "Children, obey your parents: the first commandment with promise",
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill and Henry ground obedience in God's command and limit it by piety to God."
+   },
+   {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Observe that the apostle shortens his exhortation and drops all high subjects because he is speaking to tender understandings, offering long life rather than the kingdom as what a child most wants to hear; and guard the saying about loving father or mother by insisting on the words more than me, since earthly fathers are to be disobeyed only where they contradict the Father in heaven."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Ask why obedience is commanded where honour has the wider sense, and answer that obedience is the evidence of the debt and the harder part, since the mind recoils from subjection; extend the terms to adopted and illegitimate children, step-parents, guardians and every ancestor, and to the maintenance of aged parents; and explain that Paul dropped the mention of Canaan because its peculiar distinction lasted only till the coming of Christ."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Weigh three ways of construing the words in the Lord — as a limitation on obedience, as the reason for it, or as a specification of the matters in which it is chiefly owed — and prefer the second."
+    "summary": "Chrysostom and Cyril say obedience stops where the command is against God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Note that the mother is named particularly as the likelier to be slighted; report that the qualifying clause is absent from several reputable manuscripts, and deny that any child is bound to obey an unreasonable or unscriptural command; and take the promise of long life, though usually fulfilled to dutiful children, in a chiefly spiritual sense under the Christian dispensation."
+    "summary": "Wesley and Clarke say obedience is owed in all things lawful and not in unscriptural commands."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Meet the difficulty about the first commandment with promise by distinguishing a general declaration attaching to the whole law from a promise annexed to one precept, and confirm it from the grammar against the view that first means first taught; observe that the omission of the words about the land generalises the promise and fixes it on the earth rather than on heaven; and defend the desire for long life as a longer space to prepare for eternity."
+    "summary": "JFB and Ellicott explain the first commandment with promise and the generalised land promise."
    }
   ],
   "debates": [
-   "Why obedience is commanded where the fifth commandment says honour.",
-   "Whether the words in the Lord limit obedience, supply its motive, or specify its matter.",
-   "In what sense this is the first commandment with promise, given the mercy promised in the second.",
-   "Whether the promised long life is earthly, spiritual, or both."
+   {
+    "question": "What does 'in the Lord' mean?",
+    "sides": [
+     {
+      "position": "A limit: only in things consistent with duty to God",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Clarke",
+       "JFB",
+       "Chrysostom",
+       "Cyril"
+      ]
+     },
+     {
+      "position": "A reason: because the Lord commands it",
+      "holders": [
+       "Henry",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the promise of long life?",
+    "sides": [
+     {
+      "position": "Literal long life, with higher blessing as an alternative",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Chiefly spiritual in the Christian dispensation",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom alone accounts for the brevity of the passage by the age of those addressed.",
-   "Calvin alone asks whether one child in a thousand is found obedient.",
-   "Clarke alone reports that the qualifying clause is missing from reputable manuscripts.",
-   "Wesley alone reads the promise of long life chiefly in a spiritual sense, against those who fix it on the earth.",
-   "Ellicott and Calvin independently rest the same argument on Paul&#x27;s omission of the words about the land."
+   {
+    "voice": "Matthew Henry",
+    "note": "Prefers 'in the Lord' as a reason, not a limit, while allowing the limit."
+   }
   ],
   "themes": [
-   "Family",
-   "Obedience",
-   "Commandments",
-   "Promise",
-   "Pedagogy",
-   "Longevity"
+   "children obey",
+   "honour father and mother",
+   "in the Lord",
+   "first commandment with promise",
+   "live long on the earth",
+   "limit of obedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -83,22 +116,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke",
    "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Chrysostom",
+   "Matthew Henry"
   ],
   "range": "4-6",
   "pericope_label": "Fathers and children, masters and servants: correction, nurture, and the limits of bondage",
@@ -106,49 +140,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Catalogue the provocations a father offers by word and by deed, down to spending the estate and leaving the children nothing; warn that harshness makes children throw off the yoke while the word for bringing up conveys gentleness, and observe Paul drawing the rein again against indulgence; describe ancient slavery exactly — perpetual, purchased, with the power of life and death protected by law — and deny that the gospel procured any carnal freedom."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Distinguish correction from punishment by their motives, revenge against affectionate concern, and hold that cruel parents generally have bad children; name fathers rather than mothers as the likelier to be severe; and call slavery among Christians an enormity for which perdition has scarcely an adequate punishment, while still binding the Christian slave to serve faithfully the man whose money bought him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Argue that if obedience is required the commands must be obeyable; divide over the two words for education, whether both carry the severity of ancient discipline and the first means chastening, or whether the wider sense of a child&#x27;s general culture is supported by the papyri; find the limitation of slavery in the words according to the flesh, since it cannot touch the spirit and the slave is no living tool; and read eyeservice as an indictment of the institution, since only religion removes the need for drivers, and its prevalence would free the slave."
+    "summary": "Calvin, Gill and Poole read the exhortation as correcting without exasperating, with slaves bound to obey while the gospel does not by itself give carnal freedom."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Note that servants are addressed last because last in rank, yet in a more advanced way than the children, with a promise held out in the world to come rather than in this; and tell them not to grieve, since slavery is nothing but a name and a mastership according to the flesh is brief."
+    "summary": "Chrysostom says slavery is a name and mastership only 'according to the flesh', and urges that children be raised on Scripture."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Expect that teaching masters and servants their duties would lessen the evils until slavery was rooted out by the influence of Christianity, since both are fellow-servants in respect of Christ, and that even the meanest drudgery done from duty will be rewarded."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say to correct and not provoke, with Clarke calling slavery among Christians an enormity and a crime."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the words and the limits of a master's claim on the body, not the spirit."
    }
   ],
   "debates": [
-   "What provokes children to wrath, and whether the fault lies in the act or in the motive behind it.",
-   "Whether the word rendered nurture means chastening or the whole culture of a child.",
-   "Whether the New Testament tolerates slavery, limits it, or condemns it while requiring obedience within it.",
-   "Whether the institution was expected to end by the gradual influence of Christianity or by the direct force of the gospel."
+   {
+    "question": "Does the gospel call for ending slavery?",
+    "sides": [
+     {
+      "position": "Its spirit is against it, to be rooted out gradually by Christianity",
+      "holders": [
+       "Henry",
+       "Barnes",
+       "Chrysostom",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A crime among Christians",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Christian liberty does not remove civil servitude",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'fear and trembling' mean?",
+    "sides": [
+     {
+      "position": "Reverence and care to please",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Responsibility before God",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone condemns slavery among Christians as a crime beyond adequate punishment while upholding the slave&#x27;s duty to the man who bought him.",
-   "Barnes alone turns the command against eyeservice into an argument about why slaveholding requires drivers.",
-   "Calvin alone points out that the apostle tightens the rein immediately after slackening it.",
-   "Ellicott alone claims that the phrase of the Lord gradually softened the paternal authority of Roman law.",
-   "Robertson alone appeals to papyri and inscriptions against the narrower sense of the word for nurture."
+   {
+    "voice": "Adam Clarke",
+    "note": "Calls slavery among Christians an enormity and a crime."
+   }
   ],
   "themes": [
-   "Family",
-   "Discipline",
-   "Slavery",
-   "Education",
-   "Duty",
-   "Freedom"
+   "provoke not to wrath",
+   "nurture and admonition of the Lord",
+   "correct not punish",
+   "servants be obedient",
+   "according to the flesh",
+   "fear and trembling",
+   "eyeservice",
+   "slavery"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -156,7 +229,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -174,65 +247,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "John Calvin",
    "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "John Wesley",
+   "A.T. Robertson",
+   "John Chrysostom"
   ],
   "range": "7-9",
   "pericope_label": "Serving with good will, the recompense of the deed, and what masters owe",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Forbid the master to infer from the slave&#x27;s submission either that the slave thinks him right or that religion approves him, since it approves slavery no more than it sanctioned Nero by requiring the martyrs to submit; state that religion is the friend of human rights and would restore every man to freedom; trace the destruction of slavery to the conception of the slave as the Lord&#x27;s freeman; press the wording that a man receives the deed itself rather than its reward, since a slave in law had neither rights nor hope; and read the ban on threatening as forbidding a man to be driven like a beast."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Set the command against the suppressed indignation of slaves who obey with reluctance, and match the number of injunctions to the number of vices the ancients record; deny the world&#x27;s valuation, since God esteems a slave&#x27;s labour as highly as a king&#x27;s duties; and hold that though the civil code granted masters vast power, God allows none beyond the law of love — measuring the philosophers, who urge equity but never look past utility, against an apostle who asks what masters owe."
+    "summary": "Calvin and Gill read the duty as willing service for God who rewards, with masters bound by the law of love."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the masters' duty as good will and fear of God, who will hold them accountable."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Have punishment lean toward mercy and be as light as possible, with revenge excluded as being of the devil, and take the phrase to mean the relaxing of a threatened penalty; and quote the rabbinic saying that before God women, slaves, the poor and the rich are all alike."
+    "summary": "Wesley and Clarke read service as to the Lord and masters bound to mercy and moderation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB, Vincent and Robertson read the reward as the deed itself, the same Master in heaven, and the principle that ended slavery."
    }
   ],
   "debates": [
-   "Whether the command to submit implies any approval of the condition submitted to.",
-   "What the promise means that a man shall receive what he does, and why it matters that a slave had no standing in law.",
-   "Where the limit on a master&#x27;s power comes from — the civil code, the calculations of utility, or the law of love.",
-   "What doing the same things requires of masters in practice."
+   {
+    "question": "Does the passage undermine slavery?",
+    "sides": [
+     {
+      "position": "Its principles logically destroy it",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "It regulates the relation as it found it",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes alone forbids the master to draw the pro-slavery inference from the very verse commanding obedience, and compares him to Nero and to Mary.",
-   "Ellicott alone credits the abolition of slavery to a conception logically worked out from the epistles.",
-   "Calvin alone measures the number of commands against the number of vices recorded of ancient slaves.",
-   "Calvin alone faults the philosophers for arguing equity from utility and asking only what suits the householder.",
-   "Robertson alone remarks that Paul is afraid neither of capital nor of labour."
+   {
+    "voice": "Albert Barnes",
+    "note": "Argues that Paul laid down principles which, if followed, lead ultimately to universal freedom."
+   }
   ],
   "themes": [
-   "Slavery",
-   "Duty",
-   "Recompense",
-   "Justice",
-   "Providence",
-   "Human Rights"
+   "good will",
+   "as to the Lord",
+   "bond or free",
+   "same things unto them",
+   "forbear threatening",
+   "no respect of persons",
+   "slavery"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -250,72 +349,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Matthew Poole",
    "John Wesley",
+   "Matthew Henry",
+   "John Chrysostom",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Gill",
    "Albert Barnes",
-   "A.T. Robertson",
    "Cyril of Jerusalem"
   ],
   "range": "10-12",
   "pericope_label": "Be strong in the Lord: the whole armour, and the enemies it is against",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Judge the address my brethren an interpolation absent from this epistle and the Colossian; identify the panoply from Polybius, note which pieces Paul omits and adds, and observe that he had been chained to a Roman soldier for years; insist that the armour must be complete, since one unguarded point may be fatal, and that to put it on is to put on Christ; prefer the order blood and flesh, lest the struggle be confused with one against the flesh within; and trace the word for world-ruler through Orphic, Gnostic, rabbinic and imperial usage."
+    "summary": "Calvin, Gill and Poole say all the strength is the Lord's and the armour is what God has furnished."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom reads the wiles as disguise and the stakes as heaven; Cyril applies the armour to the baptized."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Rest an argument on the address soldiers use to one another in the field; press the strangeness of the phrase, as though might itself would not serve without its exertion; take the panoply for the equipment of the heavy troops who stormed cities, and the wiles for the devil&#x27;s methods, a man&#x27;s way of sinning being Satan&#x27;s way of ruining him; render the phrase as the spiritualities of wickedness, falsehood in the garb of truth; report the view that the rulers of this darkness are the Jewish authorities; and distribute the evil powers between a citadel and the provinces."
+    "summary": "Wesley presses the need for strength and the whole armour against subtle rulers."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Frame the passage as a warfare with a captain, a banner and rules of war, requiring a soldier both stout-hearted and well armed, since armour without a good heart within will stand a man in little stead."
-   },
-   {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Raise the objection that a strength men cannot supply is uselessly enjoined, and answer that the sentence both exhorts to courage and directs them to ask God for what they lack; picture the negligent soldier who takes his helmet and forgets his shield, or leaves his arms hanging on the wall; and set the exactness of human combat against a conflict where no human power avails, drawing from it a caution against revenge."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Read the armour through the anointing of forehead, ears, nostrils and breast, so that those who have put on the breastplate of righteousness stand against the wiles of the devil as Christ went out after his baptism and vanquished the adversary."
+    "summary": "Ellicott, JFB and Vincent read the text, the panoply and the world-rulers."
    }
   ],
   "debates": [
-   "Whether the words my brethren belong to the text, and what may be built on them.",
-   "Why a strength that must be given is nevertheless commanded.",
-   "Whether the armour is described from Roman practice, from moral necessity, or from the rites of Christian initiation.",
-   "Whether the principalities and powers are spirits or human authorities."
+   {
+    "question": "What is the 'darkness of this world' of which they are rulers?",
+    "sides": [
+     {
+      "position": "The dark minds and evil practices of men",
+      "holders": [
+       "Poole",
+       "Chrysostom",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The present age and course of the world",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the 'wrestling' against men at all?",
+    "sides": [
+     {
+      "position": "Not mainly; men are Satan's tools",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Also against wicked men by testimony and confutation",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley alone argues from a word that Ellicott judges to be no part of the text.",
-   "Robertson alone lists the pieces Paul omits from and adds to the classical panoply, and explains his knowledge by his captivity.",
-   "Clarke alone reports the view that the rulers of this darkness are the rabbins and Jewish rulers.",
-   "Wesley alone assigns the evil powers a citadel and provinces.",
-   "Calvin alone turns the spiritual nature of the conflict into a warning against revenging human injuries."
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws out the whole as a soldier's rules of war, needing courage within as well as armour."
+   }
   ],
   "themes": [
-   "Spiritual Warfare",
-   "Armour of God",
-   "Strength",
-   "Satan",
-   "Perseverance",
-   "Baptism"
+   "be strong in the Lord",
+   "power of his might",
+   "whole armour of God",
+   "wiles of the devil",
+   "we wrestle not",
+   "principalities and powers",
+   "rulers of the darkness"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -323,7 +454,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -341,71 +472,136 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Chrysostom",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
+   "John Gill",
+   "Marvin Vincent"
   ],
   "range": "13-15",
   "pericope_label": "Withstand in the evil day: the girdle of truth, the breastplate, and the shoes",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Render the clause as having conquered all, stand, on the authority of the best Greek writers; observe that the war is perpetual though its violence varies; contrast the armour fabled to be sent by the gods with what Paul describes as real; take the breastplate for the imputed righteousness in which Christ presents us faultless, and note that no armour for the back is named because we always face the enemy; and read the shoes as a readiness to publish the gospel, after the passover eaten with feet shod."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Divide over the same participle, some making it the vanquishing of every foe and one refusing that rendering as against the apostle&#x27;s usage, so that having done what we are called to do we simply stand firm; doubt whether the reason for assigning truth to the girdle can be determined at all, or else trace both pieces to Isaiah; and work through the senses of the word for preparation, rejecting the preaching of the gospel because each piece is a quality and not a function, and settling on the Septuagint sense of a base."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Refuse to press the details, since an allusion to military custom is all that was intended and it is idle to ask why truth is a girdle rather than a breastplate; reject the imputed sense of righteousness here as out of place where a blameless life is the subject; and reach the Septuagint sense of a base for the shoes, or else take the gospel as what equips us for a journey we are by nature too indolent to make."
+    "summary": "Calvin and Gill read the armour as supplied by God, with Gill taking the breastplate as Christ's imputed righteousness and Calvin as a holy life."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Explain that the soldiers had first to be posted in rank and their spirit roused, since a man must be armed within before he is armed without — and for spiritual soldiers there is no arming without at all; and note that the first thing in tactics is to know how to stand."
+    "summary": "Chrysostom reads 'having done all, to stand' as holding the victory and the shoes as a virtuous life."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read truth as sincerity or the gospel, the breastplate as spotless purity through Christ's blood, and the shoes as readiness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Vincent read the girdle and breastplate from Isaiah and the 'preparation' as a footing."
    }
   ],
   "debates": [
-   "Whether the words rendered having done all mean having conquered everything or having discharged the duty of the hour.",
-   "How far the individual pieces of armour may be interpreted, and whether the assignment of each quality has a reason.",
-   "Whether the breastplate of righteousness is imputed righteousness or a blameless life.",
-   "What the preparation of the gospel of peace means: preaching it, being ready, or standing on it as a base."
+   {
+    "question": "What is the breastplate of righteousness?",
+    "sides": [
+     {
+      "position": "Christ's imputed righteousness",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A blameless, holy life",
+      "holders": [
+       "Calvin",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "A spotless purity through Christ's blood",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the girdle of truth?",
+    "sides": [
+     {
+      "position": "The gospel and its doctrines",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Sincerity and truth in the inward parts",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Vincent",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the preparation of the gospel of peace?",
+    "sides": [
+     {
+      "position": "A footing or foundation",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Readiness for the journey and war",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Wesley",
+       "Poole",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone rejects the rendering having conquered all, naming Chrysostom among those he sets aside.",
-   "Clarke alone contrasts the divinely sent armour of the ancient heroes with the reality Paul describes.",
-   "Calvin rejects the imputed sense of righteousness here while Wesley asserts it, reversing the expected confessional alignment.",
-   "Wesley alone argues from the absence of armour for the back.",
-   "Gill and Ellicott independently settle on the Septuagint sense of a base, against the reading that makes the shoes a readiness to preach."
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the shoes as readiness to publish the gospel, from Isaiah 52:7."
+   }
   ],
   "themes": [
-   "Spiritual Warfare",
-   "Armour of God",
-   "Righteousness",
-   "Perseverance",
-   "Gospel",
-   "Interpretation"
+   "whole armour of God",
+   "evil day",
+   "having done all to stand",
+   "girdle of truth",
+   "breastplate of righteousness",
+   "shoes of the gospel of peace",
+   "preparation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -423,66 +619,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "John Gill",
    "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Chrysostom"
   ],
   "range": "16-18",
   "pericope_label": "The shield of faith, the helmet, the sword of the Spirit, and prayer",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Take above all to mean over all rather than most important, and describe the great oblong shield and the burning arrows it caught; distinguish the patient, almost passive faith meant here from the faith we stand in and from the energetic faith of Hebrews; divide over the helmet, some importing the hope of salvation from the parallel epistle and one insisting that the word means salvation in the concrete and that the verb changes from putting on to receiving; and observe that the sword is the one offensive weapon in the list."
+    "summary": "Calvin, Gill and Poole read faith and the word as the shield and sword, hope as the helmet, and prayer as the chief exercise of faith."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Cyril say prayer must be in the Spirit; Cyril cites faith as the only shield against the devil and the verse as proof of the Spirit as a Person."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Identify the fiery darts with a leaded missile and suggest that Greek helmets bore emblematic figures, perhaps of hope; grade the hope of salvation from a confidence that God will finish his work up to full assurance of glory; mark that the armour has been defensive until the sword, since we must attack as well as secure ourselves; argue from the structure that prayer is no part of the armour, the catalogue of six being complete; and rebuke those who use only mental prayer and think their worship superior."
+    "summary": "Wesley and Clarke say faith quenches the darts, hope has degrees up to full assurance, and every sort of prayer is needed."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Deny that the distinctions can be pressed, faith and the word being one thing since the word is faith&#x27;s object and faith nothing without it, and then allow that the two most necessary weapons rightly answer to them; take the helmet as the hope that lifts the head toward what is promised; and explain why continuance in prayer is enjoined twice, since in prosperity we feel no excitement to pray and flee to God only when driven by distress."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Offer Daniel among the lions as the proof of what faith does, call it an impalpable buckler against an unseen foe, and show it quenching a dart of base desire by suggesting a picture of the judgment."
+    "summary": "Ellicott, JFB, Vincent and Robertson explain the Roman shield, the burning darts and the force of 'take' for the helmet."
    }
   ],
   "debates": [
-   "Whether above all ranks faith first among the graces or describes how the shield is carried.",
-   "Which faith is meant — the faith we stand in, the faith that removes mountains, or a patient trust that endures.",
-   "Whether the helmet is the hope of salvation or salvation itself already possessed.",
-   "Whether prayer belongs to the armour or stands outside the catalogue as what enables its use."
+   {
+    "question": "What does 'above all' mean?",
+    "sides": [
+     {
+      "position": "Over all, covering the rest",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "In addition to all",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Chiefly, the principal part",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What kind of faith is the shield?",
+    "sides": [
+     {
+      "position": "The grace of faith, or the object it holds up",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Appropriating faith that God has blotted out sins",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The patient, enduring faith resting on God's protection",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone refuses to import the hope of salvation from the parallel epistle, reading the helmet as a present possession.",
-   "Ellicott alone names an allegory of his own century as the best commentary on the passage.",
-   "Clarke alone argues from the absence of a Grecian counterpart that prayer is no part of the armour.",
-   "Calvin alone asks why perseverance in prayer is commanded twice, and answers from the way prosperity dulls it.",
-   "Wesley alone rebukes a party who confine themselves to mental prayer as though it were the higher worship."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Distinguishes the shield's faith from faith that stands and from energetic faith: the patient, almost passive faith of endurance."
+   }
   ],
   "themes": [
-   "Faith",
-   "Prayer",
-   "Spiritual Warfare",
-   "Hope",
-   "Scripture",
-   "Perseverance"
+   "shield of faith",
+   "fiery darts",
+   "helmet of salvation",
+   "sword of the Spirit",
+   "word of God",
+   "praying always",
+   "in the Spirit",
+   "watching and perseverance"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -490,8 +735,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -508,21 +753,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "John Gill",
    "Matthew Henry",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Charles Ellicott",
    "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom"
   ],
   "range": "19-21",
   "pericope_label": "Pray for me: utterance, boldness, an ambassador in chains, and the sending of Tychicus",
@@ -530,49 +777,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Infer that no man is so gifted as to need no prayers of his brethren, and ask who could plead exemption better than Paul; deny that his request betrays unbelief or that he was ever silent from fear, the danger being rather that a splendid beginning should not be sustained; reject the forensic sense of the request, since he seeks not the powers of a dexterous sophist to shield himself by false pretences but a clear and strong confession; and admire that a man with death before his eyes provided for the most distant churches."
+    "summary": "Calvin, Gill and Poole read the request as humility, and Calvin treats prayer for one another as commanded by God and not to be directed to the dead."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom leaves the bare news to Tychicus, showing love on both sides."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Take the request for utterance in its legal sense, of permission and power to defend oneself in court, as befits an ambassador expecting a public hearing, and hold that the imprisonment turned to the furtherance of the gospel; and set the pomp in which the ambassadors of men appear against the appearance of the ambassador of Christ."
+    "summary": "Wesley and Clarke read utterance as removal of hindrances and as power to defend oneself in court."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Correct the rendering so that word is given him in the opening of his mouth, and identify what is sought with the promise that it shall be given in that hour what to speak; explain the single chain as a manacle binding the hand to the guarding soldier, and read it as the badge of an ambassadorial dignity that ought to have exempted him; note that the word for ambassador comes from the word for an old man; and extend the call to prayer from Paul to every prisoner and slave, counted by the thousand and the million."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Observe that a man once called Mercury for his command of language still asks the churches to pray for utterance, and find three requests in the verse — release from restraint, fitness of expression, and boldness to deliver the whole counsel of God."
+    "summary": "Ellicott and JFB read the phrase for utterance, the chain and the mission of Tychicus."
    }
   ],
   "debates": [
-   "Why an apostle should need the prayers of his converts, and whether asking betrays any distrust.",
-   "Whether the utterance sought is a legal defence, an inspired word, or plain courage.",
-   "What the single chain signifies, and how an ambassador comes to wear one.",
-   "Why Tychicus was sent, and what a prisoner owed to distant churches."
+   {
+    "question": "What is the 'utterance' Paul asks for?",
+    "sides": [
+     {
+      "position": "A faculty of speaking the gospel freely and aptly",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Permission and power to defend himself in court",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Spirit's word of wisdom promised by Christ",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does Paul's request for prayer justify praying to the dead?",
+    "sides": [
+     {
+      "position": "No; it was written to the living",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone gives the request for utterance a forensic sense, and Calvin alone rejects that sense as asking for the arts of a sophist.",
-   "Ellicott alone reconstructs the chain as a wrist manacle and observes that the guard may not always have troubled to hold it.",
-   "Barnes alone turns the verse into a census of the prisoners and slaves of his own country and a call to pray for them.",
-   "Henry alone notes that the man asking for utterance had been taken for the god of eloquence.",
-   "Robertson alone derives the title of ambassador from the word for an old man and applies it to Paul&#x27;s age."
+   {
+    "voice": "John Calvin",
+    "note": "Alone argues from Paul's request that one should not infer prayer to the dead."
+   }
   ],
   "themes": [
-   "Prayer",
-   "Ministry",
-   "Imprisonment",
-   "Boldness",
-   "Slavery",
-   "Fellowship"
+   "utterance be given",
+   "open my mouth boldly",
+   "mystery of the gospel",
+   "ambassador in bonds",
+   "Tychicus",
+   "praying for ministers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -590,60 +868,102 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "22": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
    "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Calvin"
   ],
   "range": "22-24",
   "pericope_label": "Tychicus sent, peace to the brethren, and grace to all who love Christ incorruptibly",
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole read faith, love and peace as gifts from God through Christ and 'incorruption' as sincerity."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom ties the closing to the armour and reads 'uncorruptness' as virtue."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Report the dispute whether the letter went to Ephesus or to Laodicea, and concede that the objection from its naming no person there has not been successfully answered; require the genuineness of love to be shown in holiness of life, against those who profess to know Christ and in works deny him; take the closing word both of not corrupting the gospel and of having no corrupt affections; and note that the final Amen is missing from several of the best copies, and that it implies the faithfulness of the promiser rather than a wish."
+    "summary": "Wesley and Clarke read the comfort of Tychicus and the grace 'in incorruption' as continuing till glory."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Find in the generality of the benediction — the brethren, and all who love the Lord — a difference from the personal address of every other epistle that would be inexplicable if it were written to Ephesus alone; identify the salutation of grace as the apostle&#x27;s own handwritten token; insist that the closing word means incorruptibility, ordinarily used of the immortality of heaven, so that the love meant is imperishable; and judge the subscription itself to be without authority though probably correct here."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Weigh whether peace here is the ordinary salutation or concord among themselves and prefer the second, since the prayer shows love and faith no less than peace to be gifts bestowed through Christ; and read incorruption of the lover, since a heart free from hypocrisy is free from corruption — turning the point against those who profess religion while holding low notions of Christ and worshipping him with pretended homage."
+    "summary": "Ellicott and JFB note the Colossians parallel and the general wording of the benediction."
    }
   ],
   "debates": [
-   "Whether this epistle was addressed to Ephesus, and what the absence of personal names implies.",
-   "Whether the closing word describes a love that cannot decay or a lover free from hypocrisy.",
-   "Whether peace here is the customary greeting or a prayer for concord in the church.",
-   "What authority the subscriptions and the closing Amen carry."
+   {
+    "question": "To whom was the letter sent?",
+    "sides": [
+     {
+      "position": "To the Ephesians",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "To a wider circle, since no one is named",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'in incorruption'?",
+    "sides": [
+     {
+      "position": "Sincerity or purity without hypocrisy",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "An immortal, constant love",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone names the two scholars on either side of the question of the epistle&#x27;s address, and concedes that the objection against Ephesus stands unanswered.",
-   "Ellicott alone reaches the same doubt from the impersonal wording of the benediction rather than from the absence of names.",
-   "Ellicott alone observes that this epistle&#x27;s closing salutation is uniquely made conditional.",
-   "Calvin alone turns the warning against hypocrisy into a complaint about the professing religion of his own day.",
-   "Barnes alone leaves the exposition to address his reader about the close of his own life."
+   {
+    "voice": "Matthew Poole",
+    "note": "Ties the comfort of Tychicus to Ephesians 3:13 and holds that Paul was well used apart from his bonds."
+   }
   ],
   "themes": [
-   "Benediction",
-   "Love",
-   "Sincerity",
-   "Canon",
-   "Peace",
-   "Textual Criticism"
+   "Tychicus",
+   "comfort your hearts",
+   "peace to the brethren",
+   "love with faith",
+   "grace with all",
+   "in incorruption",
+   "ambassador's subscription"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -651,7 +971,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -669,8 +989,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  }

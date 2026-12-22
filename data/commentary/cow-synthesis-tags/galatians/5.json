@@ -1,73 +1,88 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Martin Luther",
-   "John Chrysostom"
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "1",
   "pericope_label": "Stand fast in the liberty",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Prefer the reading <em>for liberty did Christ make us free</em> on strong external evidence, take the case as dative of purpose, and hold that the verse belongs with the previous chapter."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Enumerate the liberty exactly and guard it at both ends: freedom from the law as covenant and curse but not from obedience to it as a rule; and refuse to reduce it to ceremonies, tracing it to the curse borne by Christ and defending liberty of conscience against ecclesiastical tyranny even to death."
+    "summary": "Calvin and Gill: Christian liberty is freedom of conscience before God, from the law as a covenant of works and from its curse, not from obedience."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Read the imperative as the weight of the verse: liberty is kept only by vigilance, since Satan attacks the Gospel wherever it appears, and the freedom in question is Christ’s and not any civil grant."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Take it as enfranchisement from the ceremonial yoke and the moral curse, owed wholly to Christ’s merit and royal authority, and therefore binding us to stand fast."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Read the liberty narrowly, as freedom from the ceremonial law."
+    "summary": "Luther: stand watchful, for Satan hates the doctrine of liberty; this liberty is Christ's gift, not the emperor's."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Locate the rebuke in the word <em>again</em>: those who have felt the yoke and return to it are without excuse."
+    "summary": "Chrysostom: the yoke is a burden already learnt by trial, and 'again' shows the Galatians' senselessness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Vincent and Robertson: the better reading is 'for freedom Christ made us free'; the verb means keep standing."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: freedom from the ceremonial law, won for all believers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Henry and Poole: a state of liberty from the ceremonial yoke and from the curse of the moral law."
    }
   ],
   "debates": [
-   "Whether the received text or the variant <em>for liberty did Christ make us free</em> should be read.",
-   "Whether the liberty is exemption from ceremonies (Wesley, and the plain sense) or a whole deliverance from sin, Satan and death of which ceremonies are one department (Calvin).",
-   "How <em>again</em> can be said to Gentiles who had never been under the law — raised and answered only by Calvin."
+   {
+    "question": "What is the right reading of the opening words?",
+    "sides": [
+     {
+      "position": "'For freedom did Christ make us free', then 'Stand fast'",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "'Stand fast in the liberty wherewith Christ has made us free'",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Barnes alone holds the verse is misplaced by the chapter division and belongs to chapter four.",
-   "Calvin alone turns the verse into a defence of the Reformation against the charge of licentiousness."
-  ],
+  "outliers": [],
   "themes": [
-   "Christian liberty",
-   "Conscience",
-   "Law and gospel",
-   "Perseverance",
-   "Circumcision"
-  ],
-  "excluded_voices": [
-   "Tertullian"
+   "stand fast",
+   "freedom for freedom's sake",
+   "the yoke of bondage",
+   "Satan hates the doctrine of liberty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -85,71 +100,121 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "2-3",
   "pericope_label": "Circumcision forfeits Christ; the circumcised man is debtor to the whole law",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Weigh the grammar and the personal authority of the appeal, restrict the statement to circumcision sought as a ground of justification, and read the debt as a whole-system obligation assumed by the act — Christ a whole Saviour, or none."
-   },
-   {
-    "school": "lutheran",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Treat the verse as a touchstone for judging every doctrine, work and ceremony: anything added to faith in Christ as necessary to salvation falls under this sentence, and the law itself falling under it condemns human tradition the more."
+    "summary": "Chrysostom: circumcision out of fear of the Law distrusts grace; the Law's parts are linked, so all or none."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Resolve the difficulty by distinguishing two aspects of circumcision in Paul — seal of the righteousness of faith in one place, bare legal covenant of merit here — and press the arithmetic of grace: dividing salvation between Christ and works forfeits Christ entirely."
+    "summary": "Calvin and Gill: the doctrine of meritorious works, not the rite itself, makes Christ profit nothing; Christ cannot be divided."
+   },
+   {
+    "school": "lutheran",
+    "prevalence": "single",
+    "summary": "Luther: the verse is a thunderbolt against trust in works and traditions; the circumcised man keeps none of the law."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: a supposable case aimed at justification; circumcision commits a man to the whole law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Read the obligation plainly as an undertaking to fulfil every precept, and restrict the address to Gentiles."
+    "summary": "Wesley and Clarke: to seek justification by circumcision disclaims Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Christ profited circumcised fathers and Timothy; the verse speaks of circumcision as necessary to justification."
    }
   ],
   "debates": [
-   "Whether the sentence is absolute or limited to circumcision sought as necessary to justification — Barnes and Calvin both limit it, Luther states it without qualification.",
-   "How Paul’s own circumcision of Timothy stands with it: Barnes pleads expediency, Calvin pleads a difference of aspect in the rite itself.",
-   "Whether <em>every man</em> means every man whatever (Gill, Barnes) or every Gentile (Wesley).",
-   "Whether <em>again</em> means a second testimony (Barnes’ own view) or simply <em>furthermore</em> (Bloomfield, reported by Barnes)."
+   {
+    "question": "Whom does Paul address in verse 3?",
+    "sides": [
+     {
+      "position": "Anyone circumcised as necessary to salvation, Jew or Gentile",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Gentiles chiefly, who were never under circumcision",
+      "holders": [
+       "John Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How are verse 3's words to be taken?",
+    "sides": [
+     {
+      "position": "As a debt: he binds himself to the whole law",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Marvin Vincent"
+      ]
+     },
+     {
+      "position": "Negatively: he performs no part of the law",
+      "holders": [
+       "Martin Luther"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley alone restricts <em>every man</em> to Gentiles.",
-   "Luther alone reads the debtor clause negatively as well as affirmatively, so that the circumcised man not only owes the whole law but in the very act of circumcision fails to keep any of it."
+   {
+    "voice": "Martin Luther",
+    "note": "Applies the thunderbolt to the priests, monks and hermits who trust in vows, merits and traditions."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Charges the Papists of his day with blending grace and the merit of works, as the false apostles did."
+   }
   ],
   "themes": [
-   "Justification",
-   "Circumcision",
-   "Law and gospel",
-   "Grace",
-   "Apostolic authority"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Christ profits nothing",
+   "Christ cannot be divided",
+   "debtor to the whole law",
+   "circumcision and Timothy",
+   "Paul's authority"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -166,69 +231,120 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "4-6",
   "pericope_label": "Fallen from grace; the hope of righteousness; faith working by love",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Read the falling as a real apostasy in which grace already communicated to the soul is lost, with no assurance of recovery; and make operative love the touchstone by which every creed is tried, faith without it being dead."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Blunt the pastoral alarm by grammar and definition — a supposition (Barnes), a lost standing rather than a lost disposition (Ellicott), a change of sphere and not a lapse into occasional sin (Robertson) — and read the hoped-for righteousness as one only finally actualised at the end."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Locate the error in mixture rather than denial: the smallest part of justification credited to the law renounces Christ entirely. Circumcision is not called useless in itself, only abolished since Christ came, and the abolition does not touch the sacraments."
+    "summary": "Calvin, Gill and Poole: grace means the gospel; faith alone justifies, and love is its fruit."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: faith obtains the Spirit and righteousness, and the faithful must abide in love."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Note that hope carries both senses in Scripture, the thing hoped for and the affection of the hoper, so the clause bears a double reading."
+    "summary": "Luther: righteousness begun by faith, awaited in hope; comfort for the troubled conscience."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: severed from Christ; grace as an act of God; faith energised through love."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: a renunciation of the new covenant, an apostasy from the gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the grace of the gospel is forfeited, not a state of grace."
    }
   ],
   "debates": [
-   "Whether falling from grace describes a real loss of salvation (Clarke), a merely supposed case (Barnes), a cancelled relation rather than a lost inward state (Ellicott), or a change of the sphere one stands in (Robertson).",
-   "Whether the righteousness hoped for is already possessed and awaiting confirmation (Ellicott’s ideal-then-actual scheme) or simply the justification received now by faith (Barnes, Wesley).",
-   "Whether the abolition of circumcision implies it was never of value — denied by Calvin, who dates the repeal to the revelation of Christ."
+   {
+    "question": "What is meant by falling from grace?",
+    "sides": [
+     {
+      "position": "The gospel of grace, not a state of grace that is lost",
+      "holders": [
+       "Matthew Poole",
+       "Albert Barnes",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Apostasy from the gospel and the new covenant",
+      "holders": [
+       "John Wesley",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Being cut off from Christ, a divine act forfeited",
+      "holders": [
+       "Charles Ellicott",
+       "Marvin Vincent",
+       "Robertson"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Faith working by love",
+    "sides": [
+     {
+      "position": "Faith alone justifies; love is its fruit",
+      "holders": [
+       "John Calvin",
+       "Marvin Vincent"
+      ]
+     },
+     {
+      "position": "Faith is active through love; abiding in love is required as well as belief",
+      "holders": [
+       "John Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone leaves the recovery of the fallen an open question.",
-   "Ellicott alone makes grace a divine act or relation rather than anything in the believer.",
-   "Clarke alone builds an argument on the etymology of the verb for waiting, and defends the derivation from Christian experience."
-  ],
+  "outliers": [],
   "themes": [
-   "Perseverance",
-   "Apostasy",
-   "Justification",
-   "Faith and works",
-   "Hope",
-   "Love"
+   "fallen from grace",
+   "severed from Christ",
+   "the hope of righteousness",
+   "faith working by love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -245,76 +361,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Henry",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "7-10",
   "pericope_label": "Ye did run well; who did hinder you; a little leaven; he that troubleth you",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Work the vocabulary — the racecourse jostle, the broken-up road, the cut-in — and decline to identify the troubler, holding that the singular need not name a known man and that the judgment threatened is a trial rather than a sentence."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul's grief and hope; the troublers unnamed but not unpunished; our own effort is needed with God's help."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the leaven as corrupt doctrine rather than a faction, and Satan’s method as adulteration rather than open assault; note that Paul’s censure is framed to shame the Galatians back, and that the confidence he expresses points them to repentance as a gift of God."
+    "summary": "Calvin and Gill: the leaven is corruption of doctrine; repentance is God's gift; warnings to those who break the unity of faith."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Turn the passage on the afflicted conscience: the devil magnifies trifles into damnable crimes, and the cure is Paul’s own — that such a persuasion does not come from the God who called you. Defends trusting men as a fruit of charity without which common life would be impossible."
+    "summary": "Luther: a small departure on justification is not small; trust in men is of charity, not of faith."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: the race metaphor, the active sense of persuasion, the leaven as teachers or doctrine."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Grant that the rite is small in itself and press the consequence instead, that it obliges the whole law; place the blame on the Galatians’ own consent and on one chief troubler."
+    "summary": "Wesley and Clarke: one troubler chiefly; the Galatians' own consent turned them aside."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Draw the rule for discipline: distinguish always between those who spread error and those who follow it."
+    "prevalence": "several",
+    "summary": "Poole and Matthew Henry: Paul sweetens a sharp rebuke with good hope."
    }
   ],
   "debates": [
-   "What the hindering verb pictures: jostling on a racecourse (Doddridge, in Barnes), breaking up a road before an advancing army (Ellicott), or cutting in on a runner (Robertson).",
-   "Whether the little leaven is a little bad doctrine (Calvin) or a few seceders (Ellicott, Barnes, Wesley) — a flat contradiction between two of the strongest voices here.",
-   "Whether one identifiable ringleader is in view (Robertson on the singular, Wesley) or no particular person at all (Ellicott).",
-   "Whether <em>shall bear his judgment</em> means condemnation (Clarke) or being put on trial before God (Ellicott)."
+   {
+    "question": "What is the leaven?",
+    "sides": [
+     {
+      "position": "The false doctrine",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The false teachers themselves",
+      "holders": [
+       "Marvin Vincent",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Robertson alone warns against reading the leaven as a symbol of evil rather than of pervasive power.",
-   "Luther alone raises, and answers, the question whether Paul may lawfully profess trust in men at all."
-  ],
+  "outliers": [],
   "themes": [
-   "Perseverance",
-   "False teaching",
-   "Church discipline",
-   "Conscience",
-   "Assurance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the race well run",
+   "who hindered you",
+   "the persuasion not from God",
+   "a little leaven",
+   "he that troubleth you"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -332,68 +467,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "The offence of the cross; I would they were even cut off",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Read the wish as a savage jest about self-mutilation, set against the local cult of Cybele, and admit both that Paul had once seemed to permit circumcision and that the language here falls short of Christ’s own gentleness — though Barnes rejects that reading as monstrous and takes the wish as excommunication."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Take the wish as exclusion from the church, defended lexically and explained by Paul’s weakened authority in Galatia; and distinguish conforming to the law out of condescension, which Paul allows, from teaching it as necessary, which he condemns absolutely."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul preached not circumcision but Christ; the persecution shows it; verse 12 is an irony about mutilation."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read it as a prayer for destruction, and justify the imprecation by subordinating the salvation of men to the glory of God; treat the persecution argument as an argument from the final cause and turn the charge of self-interest back on the false apostles."
+    "summary": "Calvin and Gill: the cross against human wisdom; the curse is for God's glory, not from hatred."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Allow cursing when God’s word itself is blasphemed, and measure the gravity of the little leaven by the fact that Paul would curse for it."
+    "summary": "Luther: the offence of the cross must remain; a curse is lawful when God's word is blasphemed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: verse 12 as irony about mutilation, with the pagan priests as background."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Paul condescended to the weak but would not teach circumcision as necessary; cut off from communion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: liberty versus necessity; the wish is not a precedent."
    }
   ],
   "debates": [
-   "What <em>cut off</em> means: excommunication (Barnes, Clarke, Wesley), destruction by God’s hand (Gill, Calvin), or self-castration (Ellicott, Robertson, and the ancient Greek interpreters). Barnes reports the third reading only to call it monstrous.",
-   "Whether Paul had ever in fact given ground for the charge that he preached circumcision — Ellicott concedes he had, the rest treat it as pure slander built on the case of Timothy.",
-   "Whether an apostolic imprecation is defensible: Calvin and Luther both defend it on the ground of God’s glory and word, Ellicott declines to."
+   {
+    "question": "What does 'cut off' mean in verse 12?",
+    "sides": [
+     {
+      "position": "Cut off from the church, or by God's judgment",
+      "holders": [
+       "Albert Barnes",
+       "John Wesley",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A bitter irony: let them go further and mutilate themselves",
+      "holders": [
+       "John Chrysostom",
+       "Charles Ellicott",
+       "Marvin Vincent",
+       "A.T. Robertson"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone criticises the Apostle, judging the verse short of the meekness and gentleness of Christ.",
-   "Barnes alone quotes the rival interpretation in Latin rather than English, and records his amazement that a lexicon had adopted it.",
-   "Calvin, defending the imprecation, states in passing that Christ suffered for the sins of the whole world and that God wills the salvation of all men without exception.",
-   "Wakefield’s conjecture that the verb means <em>may lament it</em> is reported by Clarke and rejected by him."
-  ],
+  "outliers": [],
   "themes": [
-   "The cross",
-   "Persecution",
-   "Church discipline",
-   "Imprecation",
-   "False teaching"
+   "I preach not circumcision",
+   "the offence of the cross",
+   "persecution as proof",
+   "cut off"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -411,72 +574,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Henry",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "13-14",
   "pericope_label": "Liberty is not an occasion to the flesh; the whole law fulfilled in one word",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: freedom is to surpass the Law, not to live lawlessly; love fulfils the Law, not circumcision."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Separate liberty itself, which lies in the conscience before God, from the use of it, which lies in outward dealings with men; and face squarely the difficulty that the whole law is said to be summed in the second table, answering that love of neighbour is the visible proof of an invisible piety."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Fix the boundary at the two laws — freedom from the ceremonial, tighter obligation under the moral, and Antinomianism as the name for confusing them — and read the summary commandment as implying love to God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Repair the English (there is no word for <em>use</em>), locate the stress on <em>serve</em>, widen <em>neighbour</em> beyond the Israelite sense the original command had, and note the paradox of Paul enforcing the law he has been arguing against."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Hold that redemption from the law’s curse leaves its obligation untouched."
+    "summary": "Calvin and Gill: liberty in the conscience, moderate use outwardly; love is the proof of the worship of God."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Treat the precept as the true superstructure on the foundation of Christ’s righteousness, and use it to rank works of charity far above ceremonies."
+    "summary": "Luther: good works built on the foundation of Christ's righteousness; charity above ceremonies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: 'for freedom'; the danger of license; the law has been fulfilled."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: freedom from the ceremonial law binds the more under the moral law; love includes all perfection."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Henry and Poole: liberty must not become licence or strife; love of God is the root."
    }
   ],
   "debates": [
-   "How the whole law can be summed in the second table: Calvin rejects the answer that the first table is itself only love, and appeals instead to the visibility of neighbour-love; Gill and Wesley give the answer Calvin rejects.",
-   "Whether <em>neighbour</em> carries its original Israelite restriction or the wider sense Christ gave it (Ellicott, Robertson).",
-   "Whether the warning against fleshly licence reflects a real danger in Galatia or a caution imported from Corinth (Ellicott’s conjecture)."
+   {
+    "question": "Why does one commandment sum up the whole law?",
+    "sides": [
+     {
+      "position": "Love of neighbour is the proof and fruit of love of God",
+      "holders": [
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "It is the whole law only as complied with, not just summed up",
+      "holders": [
+       "Marvin Vincent"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone names the error — Antinomianism — and alone reports the variant reading <em>in the love of the Spirit</em>.",
-   "Robertson alone calls the appeal to the law a paradox and feels its force against Paul’s own argument."
-  ],
+  "outliers": [],
   "themes": [
-   "Christian liberty",
-   "Love",
-   "Law and gospel",
-   "Antinomianism",
-   "Sanctification"
+   "called for freedom",
+   "occasion to the flesh",
+   "serve one another in love",
+   "the law fulfilled in one word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -494,78 +678,112 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Henry",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "15-18",
   "pericope_label": "Bite and devour one another; walk in the Spirit; the flesh against the Spirit",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Correct the English (<em>cannot do</em> overtranslates; <em>ye shall not</em> is really a future), insist the Spirit meant is the Holy Spirit, deny that the flesh-Spirit antithesis is dualism about matter, and make flesh and law correlative so that release from one is release from the other."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: flesh is the depraved will, not the body; the Spirit makes duty easy through love."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Take flesh as the whole nature of man rather than the lower appetites, hear the exhortation as an accusation that the Galatians are carnal, trace the false doctrine itself to a judgment on their pride, and turn freedom from law into the acceptance of imperfect obedience."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Read the passage as a call to recover a Spirit actually grieved and lost, and take the frustrated desires to be those of the flesh, thwarted by the Spirit’s strength — with the corollary that Paul cannot be describing mature Christians."
+    "summary": "Calvin and Gill: the flesh/Spirit conflict is that of the regenerate; the law accepts imperfect duty."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Use the verse against the scholastic inference from <em>love fulfils the law</em> to <em>the law justifies</em>, and read church history as proof that once the foundation is overthrown, sects multiply without end."
+    "summary": "Luther: the faithful feel the flesh without consenting; love does not justify, faith is our righteousness here."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: 'by the Spirit', no dualism, flesh and law correlative."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the Spirit opposes evil nature; Clarke reads the Galatians as fallen and called back."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Concede the continuing stirrings of corrupt nature while denying it dominion over those led by the Spirit."
+    "prevalence": "several",
+    "summary": "Matthew Henry and Poole: guidance of the Spirit keeps corrupt nature from dominion."
    }
   ],
   "debates": [
-   "Whether <em>ye shall not fulfil the lust of the flesh</em> is a promise (Barnes, Robertson) or an imperative (the margin and Tindale, reported by Barnes).",
-   "What the will fails to accomplish in v17: the good it desires (Ellicott, Henry, and the Authorised rendering) or the evil the flesh desires (Wesley) — the two readings invert the verse.",
-   "Whether <em>cannot do</em> is a defensible translation at all — denied by Barnes on the strength of the Greek.",
-   "Whether the passage describes mature believers (Henry, Calvin) or the fallen state of these particular churches (Clarke).",
-   "Whether the verb for lusting may be predicated of the Spirit — Lightfoot says no, Robertson says the objection is needless."
+   {
+    "question": "Whose struggle is Galatians 5:17?",
+    "sides": [
+     {
+      "position": "The regenerate believer's, who cannot serve God perfectly in this life",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Martin Luther"
+      ]
+     },
+     {
+      "position": "The Galatians fallen into apostasy and being called back",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the flesh?",
+    "sides": [
+     {
+      "position": "Not the body: the depraved will, or unaided human nature",
+      "holders": [
+       "John Chrysostom",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The old man, the remaining corruption of nature",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin alone treats the false doctrine as itself a chastisement sent from heaven for pride.",
-   "Ellicott alone raises and rejects the dualist reading of flesh and spirit.",
-   "Gill alone notes that Paul withholds the expected image of wolves entering the flock and makes the sheep the predators."
-  ],
+  "outliers": [],
   "themes": [
-   "Sanctification",
-   "Church conflict",
-   "Flesh and Spirit",
-   "Christian liberty",
-   "Assurance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "bite and devour",
+   "walk by the Spirit",
+   "flesh against Spirit",
+   "not under the law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -583,78 +801,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "Cyril of Jerusalem",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Martin Luther",
-   "Cyril of Jerusalem"
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "19-21",
   "pericope_label": "The works of the flesh",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Classify the list, record the manuscript doubts over <em>adultery</em> and <em>murders</em> and the errors of the Authorised rendering, derive the sorcery word from pharmacy, decline to affirm that witchcraft was ever real, and rest the exclusion from the kingdom on the verb for habitual practice."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Insist that the sorcery named is literal witchcraft and that denying its reality denies the authority of both Testaments; observe that the works are plural and the fruit singular; and read the catalogue as chosen for these particular readers."
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem (as filed): the penitent are forgiven; persistent wickedness is condemned."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Answer the objection that the threat would exclude everyone by distinguishing sin from impenitence, and turn the passage against teachers who exchanged such instruction for disputes about ceremonies."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Read the parallel warning through its tense — such <em>were</em> some of you — so that the gravest of these sins is no bar to hope, and only persistent wickedness is condemned."
+    "summary": "Calvin and Gill: the threat is against the impenitent; saints fall but repent; inward sins are works of the flesh."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Direct the threat at those who boast of Gospel and Spirit while securely practising the flesh, on the chance that terror may start the fight."
+    "summary": "Luther: the faithful feel the flesh and sometimes fall, but rise again; the obstinate are threatened with exclusion."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: classification of the list, textual notes, the verb of habit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the flesh is the whole corruption of nature, working through all the powers of the soul."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the works are plain by nature and conscience; witchcraft a pact with evil spirits."
    }
   ],
   "debates": [
-   "Whether witchcraft in this list is real sorcery (Wesley, emphatically) or a human imposture whose existence the apostle does not vouch for (Barnes) — with Clarke and Ellicott occupying the ground between.",
-   "How the catalogue divides: Ellicott and Robertson both find four groups but not the same four.",
-   "Whether <em>adultery</em> and <em>murders</em> belong in the text at all.",
-   "Whether the exclusion from the kingdom falls on the act or on the habit — resolved the same way by Calvin, Robertson and Cyril from three different starting points."
+   {
+    "question": "What does 'flesh' include?",
+    "sides": [
+     {
+      "position": "Corruption of the whole nature, not the body or senses only",
+      "holders": [
+       "John Wesley",
+       "John Gill",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is shut out by verse 21?",
+    "sides": [
+     {
+      "position": "Only the impenitent, who persist; the saints return",
+      "holders": [
+       "John Calvin",
+       "Martin Luther"
+      ]
+     },
+     {
+      "position": "Those who habitually practise, not those who occasionally do",
+      "holders": [
+       "A.T. Robertson"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley alone argues that the plural <em>works</em> and the singular <em>fruit</em> are theologically deliberate.",
-   "Clarke alone conjectures that <em>murders</em> entered the text by similarity of sound to the word before it.",
-   "Clarke alone illustrates misdirected zeal from the inquisitions.",
-   "Ellicott alone passes on the theory that all sin reduces to two instincts."
-  ],
+  "outliers": [],
   "themes": [
-   "Sin",
-   "Human nature",
-   "Judgment",
-   "Repentance",
-   "Textual criticism"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "works of the flesh",
+   "manifest",
+   "inward and outward sin",
+   "not inherit the kingdom of God",
+   "repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -672,74 +917,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Cyril of Jerusalem",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Martin Luther",
-   "Cyril of Jerusalem"
+   "Matthew Poole",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "22-23",
   "pericope_label": "The fruit of the Spirit; against such there is no law",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Read the change from works to fruit as deliberate and the graces as not traceable to the renewed heart itself; rank the list above the Stoic cardinal virtues; reclaim <em>temperance</em> from its narrow modern sense; and correct <em>against such</em> to mean such things, not such men — though Ellicott denies the works/fruit distinction has any substance."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the Spirit's 'fruit' calls for our diligence and God's loving kindness; speaks of moral choice."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: a prayer that the hearers render up the nine fruits of the Holy Ghost."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Grant the pagan virtues their civil lustre and deny them any purity in God’s sight, and read <em>no law</em> as the withdrawal of the law’s dominion rather than its mere non-application, the law still teaching while the Spirit of adoption removes our subjection."
+    "summary": "Calvin and Gill: all good comes from the Spirit; pagan virtues are specious in God's sight; the law no longer reigns."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Take <em>fruit</em> as the more honourable name, hold that love alone would have sufficed since it extends to all the rest, and explain the freedom from law by the righteous man doing unconstrained what the law requires."
+    "summary": "Luther: love comes first and includes the rest; the law does not accuse the believer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: the list of nine, the force of fruit and of 'against such'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Call love the root of all the rest, define the graces closely, record the manuscripts that add chastity, and read the last clause as simple immunity from condemnation."
+    "summary": "Wesley and Clarke: love the root; temperance and chastity."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Turn the list into prayer, asking that the Spirit be sent so that these fruits may be rendered up."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: moral virtues are fruit of the Spirit; a portrait of Christ."
    }
   ],
   "debates": [
-   "Whether <em>fruit</em> is deliberately opposed to <em>works</em> — pressed by Barnes, Robertson, Luther, Gill and Calvin, denied outright by Ellicott.",
-   "Whether <em>peace</em> here is reconciliation with God (Barnes) or peaceableness towards men (Ellicott’s preference from the context).",
-   "What <em>against such there is no law</em> asserts: that such lives escape condemnation (Clarke), that such things lie outside and above the sphere of law (Ellicott), or that where the Spirit reigns the law has lost its dominion though not its teaching office (Calvin, Luther).",
-   "Whether <em>such</em> is neuter or masculine — Ellicott corrects the older commentators."
+   {
+    "question": "Can the unrenewed show these virtues?",
+    "sides": [
+     {
+      "position": "Only as specious disguises before God",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Some attain them by moral discipline, yet they are also the Spirit's fruit",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone rejects the works/fruit distinction that the rest of the chapter’s commentary is built on.",
-   "Calvin alone names four Roman worthies in order to deny their virtues any standing before God.",
-   "Robertson alone scores Paul’s list against the Stoic canon virtue by virtue."
-  ],
+  "outliers": [],
   "themes": [
-   "Sanctification",
-   "The Holy Spirit",
-   "Love",
-   "Virtue",
-   "Law and gospel"
+   "fruit of the Spirit",
+   "love the root",
+   "self-control",
+   "against such there is no law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -757,69 +1025,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "24": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Martin Luther",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Martin Luther"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "24-26",
   "pericope_label": "They that are Christ’s have crucified the flesh; live and walk in the Spirit; vainglory",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain <em>crucified</em> from the believer’s union with a crucified Master and date it to baptism; read the aorist as a completed extermination; allow that the quickened life still needs human co-operation; and hear the closing warning as aimed at a known national temperament."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: crucified does not mean destroyed; the Spirit's power is enough; vainglory is the root of evils."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Assign the mortification to the cross rather than to the man, deny that the flesh is yet destroyed while denying it dominion, argue from soul and body that an indwelling Spirit must show outward effects, and trace provoking and envying alike to ambition."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Draw from the verse that God designs to save believers from all sin, inward and outward, while picturing the flesh as bound and growing continually weaker; decline to speculate about what occasioned the final warning."
+    "summary": "Calvin and Gill: mortification is the effect of Christ's cross and the Spirit's work; the flesh remains but has no dominion."
    },
    {
     "school": "lutheran",
     "prevalence": "single",
-    "summary": "Concede that the saints still feel anger, envy and impatience without accomplishing them, trace vainglory to pride as the head-spring of all sin, and distinguish praise of the man, which is a lie, from praise of the ministry, which is to be sought."
+    "summary": "Luther: the faithful feel the flesh's lusts but do not obey them; vainglory was the Galatians' trouble."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: a definite event with a continuing effect; live by the Spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the flesh nailed to the cross, weaker and weaker."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: engrafted into Christ, the unregenerate part mortified in great measure, not wholly put off."
    }
   ],
   "debates": [
-   "How complete the crucifixion of the flesh already is: dead and powerless (Barnes, Ellicott), destined to be wholly destroyed in the believer (Clarke), not yet destroyed but dethroned (Calvin), still active though never consented to (Luther), or progressively weakened (Wesley).",
-   "Whether <em>if we live in the Spirit</em> means deriving life from him or living unto him (Ellicott gives both).",
-   "What occasioned the warning against vainglory — the Judaising teachers’ campaign against Paul, some internal matter, or nothing recoverable (Clarke)."
+   {
+    "question": "Who are 'they that are Christ's'?",
+    "sides": [
+     {
+      "position": "All true Christians",
+      "holders": [
+       "Albert Barnes",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Those openly Christ's, effectually called, not the elect not yet called",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone fixes the crucifixion of the flesh at the moment of baptism, and alone reports the older reading <em>they that are of Christ Jesus</em>.",
-   "Luther alone separates praise of the minister from praise of the ministry and makes the second a duty.",
-   "Gill alone stops to exclude the elect not yet called from the description."
-  ],
+  "outliers": [],
   "themes": [
-   "Union with Christ",
-   "Mortification",
-   "Sanctification",
-   "The Holy Spirit",
-   "Pride",
-   "Humility"
+   "crucified the flesh",
+   "walk by the Spirit",
+   "vainglory",
+   "provoking and envying"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -836,8 +1127,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }

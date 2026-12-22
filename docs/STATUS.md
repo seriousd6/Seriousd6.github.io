@@ -1,6 +1,8 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 8 synthesis refresh: Galatians 3–6 and Ephesians live (batches 57–59, 107 passages);
+> Galatians and Ephesians complete. N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: 2 Corinthians 7–13 and Galatians 1–2 live (batches 55–56, 73 passages);
 > 2 Corinthians complete. N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: 1 Corinthians 16 and 2 Corinthians 1–6 live (batches 53–54, 73 passages);
