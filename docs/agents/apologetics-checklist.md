@@ -1,0 +1,44 @@
+# Apologetics, first edition: checklist
+
+Lane guide: [apologetics.md](apologetics.md). Plan: [../plans/apologetics-first-edition.md](../plans/apologetics-first-edition.md).
+Each page passes six gates, in order: **S** sources held and facts verified; **W** written; **H** hostile read answered;
+**T** N - theology's read; **V** visual built or queued; **L** live, and checked on the box.
+
+| Page | Kind | S | W | H | T | V | L | Visual |
+|---|---|---|---|---|---|---|---|---|
+| `reasons-for-faith` Reasons for faith (the hub) | New |  |  |  |  |  |  | The case at a glance (chain) |
+| `what-is-the-christian-faith` What is the Christian faith, in ten minutes? | New |  |  |  |  |  |  | The shape of the Christian story (chain) |
+| `what-argument-cannot-do` What an argument can and cannot do | New |  |  |  |  |  |  | none: a short pastoral page |
+| `how-to-recognise-false-teaching` How to recognise false teaching | New |  |  |  |  |  |  | none in the first edition |
+| `teachings-and-movements` Teachings and movements (the directory) | New |  |  |  |  |  |  | The family tree of error (tree) |
+| `arguments-not-to-use` Arguments Christians should not use | New |  |  |  |  |  |  | none |
+| `does-god-exist` What reasons are there to believe in God? | Deepen |  |  |  |  |  |  | none (the hub carries the chain) |
+| `big-bang` Did God cause the Big Bang? | Deepen |  |  |  |  |  |  | The argument from the beginning (argument) |
+| `fine-tuning` Is the universe fine-tuned? | New |  |  |  |  |  |  | An argument map, when the kind exists |
+| `moral-law` Does right and wrong point to God? | New |  |  |  |  |  |  | An argument map, when the kind exists |
+| `faith-and-reason` Is faith believing without evidence? | New |  |  |  |  |  |  | none |
+| `jesus-is-god` Is Jesus really God, or only a great teacher? | Deepen |  |  |  |  |  |  | Liar, lunatic, legend or Lord (path; a list until the kind exists) |
+| `did-jesus-exist` Did Jesus really exist? | Deepen |  |  |  |  |  |  | Who mentions Jesus (timeline) |
+| `gospels-eyewitness` Are the Gospels eyewitness history? | New |  |  |  |  |  |  | How soon the witnesses wrote (timeline) |
+| `can-the-bible-be-trusted` Has the Bible been changed, and does it contradict itself? | Deepen |  |  |  |  |  |  | Not the telephone game (tree) |
+| `how-the-books-were-chosen` Who chose the books of the Bible? | New |  |  |  |  |  |  | links to the canon shelves |
+| `why-suffering` Why does God allow suffering? | Deepen |  |  |  |  |  |  | The problem of evil, first form (argument) |
+| `pointless-suffering` Why so much suffering that seems to have no point? | New |  |  |  |  |  |  | The problem of evil, second form (argument) |
+| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen |  |  |  |  |  |  | The facts and the explanations (compare, cells in words) |
+| `resurrection-other-explanations` The other explanations of Easter | New |  |  |  |  |  |  | (the same chart) |
+| `easter-accounts` Do the Easter accounts agree? | New |  |  |  |  |  |  | The four accounts side by side (parallel) |
+| `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New |  |  |  |  |  |  | none |
+| `arianism` Arianism: "the Son is a creature" | New |  |  |  |  |  |  | on the family tree |
+| `modalism` Modalism: "one person in three roles" | New |  |  |  |  |  |  | on the family tree |
+| `gnosticism` Gnosticism | New |  |  |  |  |  |  | on the family tree |
+| `marcionism` Marcion: the Old Testament God against Jesus | New |  |  |  |  |  |  | on the family tree |
+| `pelagianism` Pelagianism: "I can save myself" | New |  |  |  |  |  |  | on the family tree |
+| `judaizers` The Judaizers: the law for salvation | New |  |  |  |  |  |  | on the family tree |
+| `montanism` Montanism: new prophets, new scripture | New |  |  |  |  |  |  | on the family tree |
+| `universalism` Universalism: "all will be saved" | New |  |  |  |  |  |  | on the family tree |
+| `latter-day-saints` The Latter-day Saints | New |  |  |  |  |  |  | Five questions (compare), first columns |
+| `jehovahs-witnesses` Jehovah's Witnesses | New |  |  |  |  |  |  | (the same) |
+| `islam` Do Muslims and Christians worship the same God? | Deepen |  |  |  |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
+| `doubt` What if I'm not sure I believe any more? | Deepen |  |  |  |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
+| `taking-faith-apart` "I am taking my faith apart" | New |  |  |  |  |  |  | none |
+| `someone-left-the-faith` Someone I love has left the faith | New |  |  |  |  |  |  | none |

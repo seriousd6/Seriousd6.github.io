@@ -3,6 +3,10 @@
 > **Approved by the owner, 2026-12-21** ("all 9 are good"), with Phases 17 and 18 added by the owner the same day. These are Phases 8 to 18 of the [apologetics plan](apologetics.md)
 > (Step 13). Nothing is built. The seventeen rules of the three earlier plans apply to every page here. Names, titles and dates
 > are from memory: verify each when its page is written.
+>
+> **Status after the review of 2026-12-21:** this file is the map, and is not scheduled. The scheduled work is
+> [the first edition](apologetics-first-edition.md), and [the register](apologetics-pages.md) is the authority on which pages
+> exist: where this file lists a page that the register has merged into another, the register stands.
 
 ## The four plans together
 
@@ -188,7 +192,7 @@ The existing answer, deepened in Phase 2, becomes the head of a cluster:
 - a page for each rival account: he did not die; the body was stolen; the wrong tomb; visions born of grief; a legend that grew;
   "the Gospels copied older dying-and-rising gods";
 - the Easter morning accounts side by side, in one table (joins Phase 3's notes on the women at the tomb);
-- what changed: the Lord's Day, the apostles' deaths, James and Paul;
+- what changed: the Lord's Day, what the apostles suffered (saying what is and is not known of their deaths), James and Paul;
 - "If it is true, what follows?"
 
 Sources: Westcott, Orr and Greenleaf (Phase 4); West and Lyttelton (Phase 11); Paley; Sherlock, *The Tryal of the Witnesses of
@@ -221,6 +225,9 @@ full positive case: that the faith has done, and is doing, great good in the wor
   church of its day (the abolitionists, the reformers), the page says so, and links to Phase 10.
 - **It is not "the West is best".** The pages give the church in Africa, Asia and the East their place, and the modern witnesses
   include an Indian writer and an unbelieving historian.
+- **Every claim here must pass the test of "Arguments Christians should not use"** (Phase 12). After the review: the
+  story of Telemachus rests on one late source and is told as that; "science grew because of Christianity" is given as a case
+  historians argue, not a finding; credit for ending foot-binding and widow-burning is shared with others who worked for it.
 - **Others have done good too.** Where an idea has older or other roots (Greek medicine, Jewish care for the poor, which the
   church inherited), the page credits them.
 
@@ -256,7 +263,7 @@ full positive case: that the faith has done, and is doing, great good in the wor
 ### The lives (about 40 short Biblepedia articles)
 
 People whose faith drove the good they did, each with what they did, why they said they did it (in their own words), and the
-Library work if there is one. The first list: Basil; Fabiola; Benedict; Telemachus; Patrick; Francis; Las Casas; Comenius;
+Library work if there is one. The first list: Basil; Fabiola; Benedict; Patrick; Francis; Las Casas; Comenius;
 Francke; Wilberforce; Equiano; Elizabeth Fry; John Howard; Robert Raikes; William Carey; Shaftesbury; George Müller; Florence
 Nightingale; Livingstone; Crowther; Father Damien; Henri Dunant; William and Catherine Booth; Harriet Tubman; Sojourner Truth;
 Pandita Ramabai; Amy Carmichael; Mary Slessor; Hudson Taylor; Ida Scudder; Sadhu Sundar Singh; Kagawa; Bonhoeffer; Corrie ten

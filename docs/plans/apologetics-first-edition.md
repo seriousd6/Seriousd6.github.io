@@ -1,0 +1,110 @@
+# Apologetics, the first edition
+
+> **Approved in outline by the owner, 2026-12-21** (he said yes to the [review](apologetics-review.md)'s eight steps). This is
+> the only part of Step 13 that is scheduled. The other plans are the map: nothing in them is built until the owner has read
+> this edition live and chosen what comes next. No new section is added to any plan until this edition is live.
+
+## What it is
+
+36 pages that stand on their own: a reader who arrives with any of the common questions finds a full answer, and no link leads
+to an empty page. 27 are new and 9 are answers that exist and are deepened on the same address. The list is the "First edition"
+lines of the [register](apologetics-pages.md); progress is in the [checklist](../agents/apologetics-checklist.md).
+
+| Group | Pages |
+|---|---|
+| The front door (6) | The hub; "What is the Christian faith, in ten minutes?"; "What an argument can and cannot do"; "How to recognise false teaching"; the directory of teachings; "Arguments Christians should not use" |
+| The core case (12) | Reasons to believe in God; the beginning of the universe; fine-tuning; the moral law; faith and evidence; who Jesus is; did Jesus exist; the Gospels as eyewitness history; has the Bible been changed; who chose the books; evil (two pages) |
+| The resurrection (3) | The answer; the other explanations; the Easter accounts side by side |
+| The roots (8) | Arianism, Modalism, Gnosticism, Marcion, Pelagianism, the Judaizers, Montanism, Universalism |
+| Movements and faiths (3) | The Latter-day Saints; Jehovah's Witnesses; Islam |
+| Doubt (3) | "I'm not sure I believe any more"; "I am taking my faith apart"; "Someone I love has left the faith" |
+| The objection of the day (1) | "Is the church's teaching on sex and gender harmful?" |
+
+At about 1,200 words a page this is about 45,000 words, a little over half of what Answers holds today.
+
+## The format: the Answers format, as it is
+
+The pages are answers, built by `scripts/add-answers.py` from text files, like the 151 that are live. This needs no new page
+type. Three small changes are asked of whoever holds the Answers files, through B - Mgr:
+
+1. Two new groups, **Reasons for faith** and **Teachings and movements**.
+2. A length for these two groups of up to about 1,500 words (the rule now is 500 to 750). "Going deeper" is an ordinary `##`
+   section at the end, so the plain answer still comes first.
+3. One optional line, `Checked:`, with a date, shown at the foot of a page that has dated facts or describes a living group.
+
+The hub and the directory are two new pages that list answers by group and by question. Everything else the plans imagined (the
+question chooser, "compare two", Reader notes, a book) is left out of this edition.
+
+The rulings in `docs/plans/answers/CLASSIC.md` bind every page: the firm teachings are never "differ" points; quotations are exact
+BSB words; creeds and Library works are quoted only through the Library; a live answer is never repeated.
+
+## Visuals: five, all of kinds that exist
+
+| Visual | Kind | On |
+|---|---|---|
+| The case at a glance | chain | The hub |
+| How soon the witnesses wrote | timeline | `gospels-eyewitness`, `did-jesus-exist` |
+| The resurrection: the facts and the explanations | compare, cells in words | `jesus-resurrection` |
+| "Not the telephone game" | tree | `can-the-bible-be-trusted` |
+| The family tree of error | tree | The directory, and each root page |
+
+The apologist writes each as a spec; B - Visuals builds it when its list allows. A page goes live with its facts in a table and
+gains the picture when it is built. The argument map is asked of B - Visuals as the first new kind, but no page waits for it: the
+steps are a numbered list in the text until then.
+
+## Sources: 14 works, none needing a reply file
+
+Only what these pages quote is fetched now, from the [sources checklist](../agents/apologetics-sources-checklist.md): Paley's
+*Evidences*; Greenleaf; Westcott and Orr on the resurrection; Lightfoot; Kenyon; Flint's *Theism*; the outside writers (Tacitus,
+Pliny, Suetonius, Lucian); the early lists of the books; Athanasius *Against the Arians*; Tertullian *Against Praxeas*; Hippolytus
+*Against Noetus*; Augustine's two works against Pelagius. The rest of the 104 are not scheduled.
+
+The movements' own scriptures (the Book of Mormon and the rest) and the Qur'an are **not hosted on the site**: they are quoted by
+a line with the reference (Decision 4), and their full texts are box-only, by the owner's decision of 2026-12-12.
+
+## How a page is made: six gates
+
+1. **Sources.** The works it quotes are in the Library. Every name, date and number in it is checked against the source, and
+   listed in `docs/agents/apologetics-facts.md` with where it was checked. Nothing from memory goes on a page.
+2. **Written**, by the apologist, by hand.
+3. **A hostile read.** A fresh helper is given the page and no other context, briefed as the best-informed opponent of that page
+   (an atheist philosopher, a historian of the manuscripts, a Latter-day Saint, a Muslim, a gay reader who has left the church).
+   It lists what is false, what is unfair to its side, and what it would say back. Each point is fixed, granted on the page, or
+   answered in a note that N - theology sees. This does not make the review independent of the model, but it is a read from the
+   other side, which the pages have never had.
+4. **N - theology's read**, for doctrine and for fairness to each tradition.
+5. **The visual** built, or queued with the facts table in its place.
+6. **Live**, and checked on the box after B - Mgr's refresh.
+
+A page on a living group passes one more test at gate 1: its "what they teach" section is drawn only from the group's own
+published sources that we hold, with edition and page.
+
+## Waiting on rulings from N - theology
+
+Three pages are not written until these are ruled (the review's mistakes 2 and 3):
+
+- `pelagianism`: how to state the church's answer so that Catholic, Orthodox and Protestant readers each find it fair.
+- `universalism`: firm teaching by `CLASSIC.md`; the question is what the council of 553 can be said to have decided.
+- The wording of the heresy test itself ("the gospel of grace"), for "How to recognise false teaching".
+
+The pages on the teachings condemned at Ephesus and Chalcedon are outside this edition, and wait on a fourth ruling: how to
+separate the error from the Church of the East and the Oriental Orthodox churches.
+
+## Order
+
+1. Agree the format changes and the two new pages with B - Mgr. Send the three questions to N - theology.
+2. Fetch and check the 14 works.
+3. Write in five batches of about seven pages, the core case first, then the resurrection, the roots, the movements with doubt,
+   and the front-door pages last (they describe what is there, so they are written when it is).
+4. Each batch goes through the six gates and goes live. The hub goes live with the first batch and lists only live pages.
+5. When all 36 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
+
+## Done when
+
+All 36 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
+shows the same; and the owner has been told it is ready to read.
+
+## What it costs
+
+About 45,000 words written by hand, 36 hostile reads by helpers (two at a time), 36 doctrine reads, 14 imports and five visuals.
+That is roughly one-fifteenth of the full plans. Helpers for fetching and hostile reads can be Sonnet; the writing is not.

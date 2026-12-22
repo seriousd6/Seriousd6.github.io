@@ -2,6 +2,10 @@
 
 > **Approved by the owner, 2026-12-21, with all six recommended decisions (see the end).** The owner asked for "the Christian response to all the heresies and other cults in the
 > world". This file widens Phase 5 of the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Names, dates and editions here are from memory: verify each one when its page is written.
+>
+> **Status after the review of 2026-12-21:** this file is the map, and is not scheduled. The scheduled work is
+> [the first edition](apologetics-first-edition.md), and [the register](apologetics-pages.md) is the authority on which pages
+> exist: where this file lists a page that the register has merged into another, the register stands.
 
 ## The aim
 
@@ -79,6 +83,13 @@ in the directory.
 | Sin and grace | Pelagianism; Semi-Pelagianism; Antinomianism; Universalism | Orange 529, Luther *Bondage of the Will*, Edwards *Freedom of the Will* (in the Library) |
 | The church | Donatism; Novatianism | Cyprian *On Unity* and *On the Lapsed* (in the Library) |
 | From the Reformation on | Socinianism and Unitarianism; Deism; Swedenborg | Butler, Paley (in the Library) |
+
+**Two corrections after the review.** (1) The pages on Nestorianism and Eutychianism describe the teachings condemned at
+Ephesus and Chalcedon. They do not call the Church of the East or the Oriental Orthodox churches heretical: those churches
+reject Eutyches, and other plans here hold them up as the faith's ancient witness outside Europe. The pages are not written
+until N - theology rules on the wording. (2) Orange 529 and the council of 553 are read differently by Catholic, Orthodox and
+Protestant, and what 553 decided about universal restoration is disputed. Those pages, and the wording of the test under "The
+line", also wait on N - theology.
 
 The Biblepedia diagram lane has already drawn the seven councils. Each root page links to it.
 

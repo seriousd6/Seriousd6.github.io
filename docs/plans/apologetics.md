@@ -15,7 +15,9 @@
 >
 > **Read [apologetics-review.md](apologetics-review.md) before starting any of it.** It is an adversarial review of all these
 > plans (2026-12-21): eight mistakes, what is under-planned and over-estimated, and a proposed first edition of about 40 pages.
-> Its fixes wait for the owner.
+> The owner said yes to its fixes: the scheduled work is now [the first edition](apologetics-first-edition.md) of 36 pages,
+> [the register](apologetics-pages.md) is the authority on which pages exist, and the lane guide is
+> [docs/agents/apologetics.md](../agents/apologetics.md). The rest of this file and the other plans are the map, not scheduled.
 
 ## The aim
 

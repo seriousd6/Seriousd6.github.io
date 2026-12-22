@@ -116,21 +116,12 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
 
-- [ ] **Step 13, apologetics** (owner-approved 2026-12-21): [plans/apologetics.md](plans/apologetics.md). Phase 1 (the
-  Reasons for faith hub) first, then Phases 2 and 4 together, with Phase 3 (the contradiction notes) in a lane of its own;
-  Phases 5 and 6 last. B - Mgr assigns the lanes. Phase 5 is widened by
-  [plans/heresies-and-movements.md](plans/heresies-and-movements.md) (owner-approved 2026-12-21): 30 root heresies, 36 other
-  full pages and about 60 short entries; the directory and "How to recognise false teaching" come first. Phase 7 is
-  [plans/modern-debates.md](plans/modern-debates.md) (owner-approved 2026-12-21): 44 pages on the modern atheist and
-  philosophical debates, after Phase 2. Phases 8 to 18 are
-  [plans/apologetics-further-sections.md](plans/apologetics-further-sections.md) (owner-approved 2026-12-21): doctrine
-  objections, hard-passage notes, the church's record, the doubt path, honesty and training tools, who wrote each book, Islam,
-  Judaism and the three traditions in depth, the resurrection cluster, the evidence catalogue, the good Christianity does, and a treatise of 30 chapters on why the faith is true and better than
-  every other view of the world. The 104 Library works to fetch are in
-  [agents/apologetics-sources-checklist.md](agents/apologetics-sources-checklist.md). The visuals are in
-  [plans/apologetics-visualizations.md](plans/apologetics-visualizations.md) (owner-approved 2026-12-21): about 110, planned
-  with their pages; B - Visuals builds them from the apologist's specs, and builds the `argument` kind early. That file's "Size and order"
-  gives the order across all four plans.
+- [ ] **Step 13, apologetics** (owner-approved 2026-12-21; reviewed the same day). **Scheduled: the first edition, 36 pages**
+  ([plans/apologetics-first-edition.md](plans/apologetics-first-edition.md); checklist
+  [agents/apologetics-checklist.md](agents/apologetics-checklist.md); lane guide [agents/apologetics.md](agents/apologetics.md)).
+  First: agree two new Answers groups, a longer length and a `Checked:` line with B - Mgr; three rulings from N - theology; fetch
+  14 works. The wider plans are the map, listed in the lane guide, and are not scheduled until the owner has read the first
+  edition. No new section is added before then.
 
 ### Content review follow-ups (2026-12-15)
 

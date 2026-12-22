@@ -2,6 +2,10 @@
 
 > **Approved by the owner, 2026-12-21, with all five recommended decisions (see the end).** The owner asked that the apologetics work "also treat the modern atheist and
 > philosophical debates". This file adds Phase 7 to the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Names, titles and dates here are from memory: verify each when its page is written.
+>
+> **Status after the review of 2026-12-21:** this file is the map, and is not scheduled. The scheduled work is
+> [the first edition](apologetics-first-edition.md), and [the register](apologetics-pages.md) is the authority on which pages
+> exist: where this file lists a page that the register has merged into another, the register stands.
 
 ## The aim
 
@@ -40,7 +44,8 @@ A Phase 2 answer says "the universe had a beginning, and so it has a cause". Thi
     follows, with the steps, the terms and the names.
 17. **Where a reply depends on a view Christians dispute, it goes under "Where Christians differ".** The main cases: the age of
     the earth and evolution (in the design pages); free will and God's decree (the free will defence is not how the Reformed
-    answer evil); how God knows the future; classical and presuppositional method (decided 2026-12-21).
+    answer evil); how God's knowledge of the future fits with human freedom (that he knows the whole future is firm teaching, and
+    open theism is never an option, by the rulings in `answers/CLASSIC.md`); classical and presuppositional method (decided 2026-12-21).
 
 ## The catalogue
 
@@ -155,6 +160,7 @@ list.
    does not prove.
 3. **Two levels** (rule 16). Recommended: the plain answer first, then "Going deeper" on the same page.
 4. **Disputes among Christians** (rule 17). Recommended: evolution and the age of the earth, free will and God's decree, and
-   God's knowledge of the future stay under "Where Christians differ". The pages give the replies that each tradition makes and
+   how God's foreknowledge fits with human freedom stay under "Where Christians differ" (corrected after the review: that God
+   knows the whole future is firm teaching). The pages give the replies that each tradition makes and
    do not choose between them.
 5. **Size.** Recommended: the 44 pages above. The other choice is the first eight and Part 3 (16 pages), with the rest later.

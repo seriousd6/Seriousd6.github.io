@@ -4,6 +4,10 @@
 > plan for those as well to be included in the works as we go". This file goes with the four apologetics plans (Step 13:
 > [apologetics.md](apologetics.md), [heresies-and-movements.md](heresies-and-movements.md), [modern-debates.md](modern-debates.md),
 > [apologetics-further-sections.md](apologetics-further-sections.md)). Nothing is built.
+>
+> **Status after the review of 2026-12-21:** this file is the map, and is not scheduled. The scheduled work is
+> [the first edition](apologetics-first-edition.md), and [the register](apologetics-pages.md) is the authority on which pages
+> exist: where this file lists a page that the register has merged into another, the register stands.
 
 ## The principle: the picture is planned with the page
 
@@ -89,7 +93,7 @@ small addition to that kind.
 | Prophecy and fulfilment | lanes | When written; the oldest copy we hold (the Isaiah scroll is older than Christ); when fulfilled |
 | The pagan "parallels" checked | compare | The claim made about Horus or Mithras; what the ancient source says. Rule 4 holds both ways. |
 | Galileo: what happened, year by year | timeline | |
-| ★ The resurrection: the facts and the explanations | compare (matrix) | Rows: the burial, the empty tomb, the appearances, the change in the disciples, James, Paul. Columns: each explanation. Cells: explains it, or does not, with one line why. |
+| ★ The resurrection: the facts and the explanations | compare (matrix) | Rows: the burial, the empty tomb, the appearances, the change in the disciples, James, Paul. Columns: each explanation. Cells: one line on how that explanation accounts for the fact, as its defenders put it, and the difficulty it meets. No ticks or crosses (rule 4). |
 | Easter morning, the four accounts side by side | parallel | Joins Phase 3's notes |
 | The appearances of the risen Christ | lanes | Who, where, when, with the reference |
 | The finds | map and timeline | In the maps lane and `/timeline/`; the catalogue of Phase 16 supplies the data |

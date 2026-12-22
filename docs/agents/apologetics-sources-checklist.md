@@ -14,6 +14,9 @@ apologetics plans name that the Library does not yet hold. It is **Wave 6** of t
 5. A critic's or another faith's work enters with its Christian response file (§7.1). It is not live without one.
 6. Tick it here with the commit.
 
+**Scheduled now: only the 14 works of [the first edition](../plans/apologetics-first-edition.md).** The rest of this list is
+not scheduled.
+
 **Order:** by the build order in [apologetics-further-sections.md](../plans/apologetics-further-sections.md): batch 1 serves the
 core answers and the resurrection; batch 2 the debates, heresies and Islam; batch 3 the rest.
 
@@ -81,7 +84,8 @@ core answers and the resurrection; batch 2 the debates, heresies and Islam; batc
 - [ ] Fuller, *The Calvinistic and Socinian Systems Compared* (1793)
 - [ ] The Racovian Catechism (tr. Rees, 1818), with a response file
 
-**The movements' own sources (each needs a response file; check which stay box-only):**
+**The movements' own sources (box-only, with a response file, by the owner's 2026-12-12 decision; the site quotes them by the
+line):**
 
 - [ ] The Book of Mormon (1830), Doctrine and Covenants, Pearl of Great Price, the King Follett sermon (1844)
 - [ ] Russell, *Studies in the Scriptures*, vol. 1 (1886)

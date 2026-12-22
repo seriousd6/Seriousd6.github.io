@@ -2,7 +2,8 @@
 
 > Written by the apologist on 2026-12-21, at the owner's request ("do an adversarial review of this plan, what's missing,
 > what's over-estimated, or under-planned?"). It reviews the five plan files and the sources checklist as they stood at
-> `16839f6b0`. **No plan has been changed by this review.** The fixes at the end wait for the owner.
+> `16839f6b0`. The owner said yes to the fixes the same day. They are applied in `apologetics-first-edition.md`, `apologetics-pages.md`,
+> `docs/agents/apologetics.md` and notes in each plan. Mistakes 2 and 3 wait on N - theology's rulings.
 
 ## The main finding
 
