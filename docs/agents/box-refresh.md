@@ -22,7 +22,7 @@ Any session can pick this lane up from here. Kept by B - Mgr; update it with eve
 | B - Reader | Step 6b study guides |
 | B - Biblepedia | Biblepedia articles; the map engine ([maps-engine.md](maps-engine.md)) |
 | B - Visuals | article diagrams (shared guide with B - Biblepedia) |
-| N - Opt | NOMAD manager: the box, GPU slots, `ops/refresh-bible-site.sh` check-outs (nomad-pantry) |
+| N - Opt | NOMAD manager: the box, GPU slots, heavy jobs that slow WSL |
 
 ## Refreshing the box
 
@@ -34,8 +34,8 @@ Any session can pick this lane up from here. Kept by B - Mgr; update it with eve
    Then tell each session whose commits landed, and give the commit.
 4. Validate failed: tell the commit's owner the failing check (`gh run view ID --log-failed | grep FAIL`).
 
-What the refresh script does (nomad-pantry `ops/refresh-bible-site.sh`, owned by N - Opt; B - Mgr may fix it with David's
-OK, checked out on nomad-pantry's sheet): it takes the box's lock, checks docker is the box's own, builds, copies `dist/`
+What the refresh script does (`scripts/box/refresh-bible-site.sh`, in this repository since 2026-12-21; before that
+nomad-pantry's `ops/refresh-bible-site.sh`, now retired): it takes the box's lock, checks docker is the box's own, builds, copies `dist/`
 and `data/` into `site.new`, swaps, **restarts the container at once**, then counts the files, re-adds the box-only private
 Bible versions (AYT) and the recorded reading (`audio/apply.sh` when present), and checks the pages.
 
@@ -46,8 +46,8 @@ Bible versions (AYT) and the recorded reading (`audio/apply.sh` when present), a
   ("tar: data: file changed as we read it"). Nobody works in the main clone; every session uses its own worktree.
 - **Never `npm ci` in a worktree** whose node_modules is a junction to the main clone's: it wipes the shared copy.
   Before deleting a worktree, delete the junction alone first: `(Get-Item X\node_modules).Delete()`.
-- **Never replace `refresh-bible-site.sh` while a refresh runs** (bash reads a script as it goes). Push script changes
-  only when no lock is held.
+- **bash reads a script as it runs.** refresh-box.sh therefore runs a copy of `refresh-bible-site.sh` from a temporary
+  folder; a push to master during a refresh does not change the running copy.
 - **wsl.exe prints its own errors on stdout** with exit 127 (Wsl/Service/WSAETIMEDOUT); the script searches both streams.
   WSL timeouts usually mean a heavy job on the box: ask N - Opt.
 - **Hold refreshes when N - Opt asks** (box maintenance), and say when the round is done and no lock is held.
