@@ -5,7 +5,7 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 ## The box
 
 - Box at: 00b9c0e44 (2026-12-22, Reader check 32 match, 0 differ; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through 1 John 4 (B - Reader), all 66 book zooms (B - Visuals), site-wide and faster search (N - Bible Study).
+  it: Step 8 through Jude plus Genesis 1-3 (B - Reader), all 66 book zooms (B - Visuals), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
