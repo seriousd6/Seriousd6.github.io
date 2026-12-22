@@ -2881,11 +2881,13 @@ revelation_sevens = {
         {"title": "One after another",
          "text": "The seventh seal opens into the seven trumpets (8:1-2), and after the seventh trumpet come the bowls, \"the seven final plagues, with which "
                  "the wrath of God is completed\" (15:1). The judgments grow worse as they go, from a fourth to a third to all, and the three sets follow each "
-                 "other in time. Many futurist interpreters read Revelation so."},
+                 "other in time. Many futurist interpreters read Revelation so, and so did the historicist Protestant commentators, "
+                 "who saw in the seals, trumpets and bowls the ages of church history in turn."},
         {"title": "The same story told again",
          "text": "Each set runs to the very end: the great day of wrath (6:17), the kingdom of the world become Christ's (11:15), \"It is done!\" (16:17). So the "
                  "sets are three views of the same time between Christ's first and second comings, each sharper than the last. Victorinus of Pettau, who wrote "
-                 "the oldest Latin commentary on Revelation that survives, already read it so, and many amillennial and idealist interpreters follow."},
+                 "the oldest Latin commentary on Revelation that survives, already taught that the bowls go over the same ground as the trumpets; "
+                 "Tyconius and Augustine took the idea further, and many amillennial and idealist interpreters follow."},
         {"title": "Some of both",
          "text": "Many read the sets as overlapping rather than simply repeated or simply in order: each reaches the end, yet the story moves forward and the "
                  "judgments grow heavier. All agree on the point of the pattern: God rules history, His judgments warn before they finish, and the Lamb who was "
