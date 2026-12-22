@@ -4199,7 +4199,7 @@ zoom_deuteronomy = zoom("deuteronomy", "Deuteronomy", "deuteronomy", "law", "Deu
      {"label": "This is the law", "short": "The law", "quote": "\"This is the law that Moses set before the Israelites\" (4:44)", "end": "11:32",
       "blocks": [("Heading", "4:44", "This is the law"), ("Ten Commandments", "5:1", "Hear, O Israel", "accent"),
                  ("The Shema", "6:1", "commandments and statutes and ordinances"), ("Nations", "7:1", "drives out"),
-                 ("Remember", "8:1", "carefully follow"), ("Golden calf", "9:1", "Hear, O Israel"),
+                 ("Remember", "8:1", "carefully follow"), ("Stiff-necked", "9:1", "Hear, O Israel"),
                  ("What He asks", "10:12", "what does the LORD your God ask")],
       "brackets": [("\"Hear, O Israel\"", 1, 5, "5:1 6:4 9:1", "Hear, O Israel")]},
      {"label": "Statutes and ordinances", "short": "Statutes", "quote": "\"These are the statutes and ordinances\" (12:1)", "end": "28:68",
@@ -4215,7 +4215,7 @@ zoom_deuteronomy = zoom("deuteronomy", "Deuteronomy", "deuteronomy", "law", "Deu
      {"label": "The blessing", "short": "Blessing", "quote": "\"This is the blessing that Moses the man of God pronounced\" (33:1)", "end": "34:12",
       "blocks": [("The blessing of the tribes", "33:1", "This is the blessing"), ("Moses dies", "34:1", "Mount Nebo", "accent")],
       "brackets": [("\"no prophet has risen in Israel like Moses\"", 1, 1, "34:10", "no prophet has risen in Israel like Moses")],
-      "see": [("Moses promised \"a prophet like me\" (18:15), and Peter names Jesus as that prophet", "acts", "Acts", "3:22", "prophet like me")]}],
+      "see": [("God promised through Moses \"a prophet like me\" (18:15, 18); Peter names Jesus as that prophet", "acts", "Acts", "3:22", "prophet like me")]}],
     articles=["deuteronomy"], refs=["Deuteronomy 1:1", "Deuteronomy 4:44", "Deuteronomy 29:1", "Deuteronomy 33:1"])
 zoom_ezekiel = zoom("ezekiel", "Ezekiel", "ezekiel-book-of", "major", "Ezekiel: the shape of the book",
     "The shape of Ezekiel, drawn from its own repeated words. The glory of the LORD that Ezekiel sees by the river (1:28) leaves the "
