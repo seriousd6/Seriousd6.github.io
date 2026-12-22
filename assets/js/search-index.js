@@ -13,9 +13,10 @@
  *   search-index/notes/<xx|xxx>.json stem → commentary sections, by the stem's first two letters (more where words.json's
  *                                   `notes` lists the piece as cut again; `pieces` lists those that exist)
  *   search-index/notes-at.json      where each section number is, packed by book (notePlaces)
- *   search-index/articles.json      Biblepedia articles: name → title (used by search.js)
+ *   search-index/articles/<aa>.json Biblepedia articles: name → title, by the name's first two letters (search.js)
  *   search-index/words.json         { key: the Greek and Hebrew words people search, with their key verses; notes: cut
- *                                   pieces; pieces: the commentary pieces; heads: the heading pieces }
+ *                                   pieces; pieces: the commentary pieces; heads: the heading pieces; articles: the
+ *                                   article-name pieces }
  *   search-index/words-all/<a>.json every other transliteration → Strong's numbers, read for a one-word search only
  *
  * HOW A QUERY IS ANSWERED (findAnswers):
@@ -32,6 +33,14 @@ import { SYNONYMS } from './search-synonyms.js';
 import { STOP, WEAK, ASKED, ASKED_TOGETHER } from './search-words.js';
 
 /* ── Words ─────────────────────────────────────────────────── */
+
+// search-index/topics.json → [{ s: slug, t: title, n: verse count, k: the words that ask for it, w: 1 if written }]: a title left out
+// is the slug in capitals (tools/build-assets.mjs). Fills the titles in place, once.
+export function topicsFrom(d) {
+  if (!Array.isArray(d)) return [];
+  if (!d.filled) { d.forEach(function (t) { if (!t.t) t.t = t.s.replace(/-/g, ' ').toUpperCase(); }); d.filled = true; }
+  return d;
+}
 
 // Joins the forms of a word: forgive, forgiven, forgiveness; baptize, baptism; justified, justification.
 // Used for the query, the notes index and the topic pages, so all three agree. CHANGE? Rebuild the site.
@@ -214,8 +223,8 @@ export function createSearch(getJson) {
     if (!content.length) return Promise.resolve(null);
     var res = { query: all, corrections: [], related: [], topics: [], word: null, verses: [], notes: [] };
 
-    return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-at.json')]).then(function (base) {
-      var words = base[0] || { key: {} }, topicList = base[1] || [], fame = base[2] || [], sections = notePlaces(base[3]);
+    return Promise.all([get('search-index/words.json'), get('search-index/topics.json'), get('search-index/fame.json'), get('search-index/notes-at.json')]).then(function (base) {
+      var words = base[0] || { key: {} }, topicList = topicsFrom(base[1]), fame = base[2] || [], sections = notePlaces(base[3]);
       var askedSet = null;
       function askedWords() {
         if (!askedSet) { askedSet = Object.create(null); topicList.forEach(function (t) { (t.k || []).forEach(function (rule) { rule.split(/[ |]/).forEach(function (x) { if (x) askedSet[x] = 1; }); }); }); }
@@ -270,8 +279,14 @@ export function createSearch(getJson) {
           res.topics = findTopics(all, text, topicList, opt.books).sort(function (a, b) { return b.w - a.w; }).slice(0, 3);
 
           var heads = headRows(text.map(function (c) { return stemWord(c.w); }), words.heads ? new Set(words.heads) : null);
-          return Promise.all([Promise.all(res.topics.map(function (t) { return get('../answers/' + t.slug + '/key.json'); })), heads]).then(function (got) {
+          // A written answer's question and short answer, beside its key verses.
+          var asked = Promise.all(res.topics.map(function (t) {
+            // (Two topics may share a slug: "sin". The written answer is the one marked w.)
+            return topicList.some(function (x) { return x.s === t.slug && x.w; }) ? get('search-index/asked/' + t.slug + '.json') : null;
+          }));
+          return Promise.all([Promise.all(res.topics.map(function (t) { return get('../answers/' + t.slug + '/key.json'); })), heads, asked]).then(function (got) {
             var keys = got[0], headings = got[1];
+            res.topics.forEach(function (t, i) { var a = got[2][i]; if (a) { t.question = a.q; t.short = a.a; } });
             var score = Object.create(null), keyOf = Object.create(null), full = text.reduce(function (a, c) { return a + c.idf; }, 0) || 1;
             function add(id, x) { score[id] = (score[id] || 0) + x; }
 

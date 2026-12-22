@@ -290,10 +290,12 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   console.log(`[build-assets] answers-index.json: ${slugs.length} topic pages`);
 }
 
-// ── 6.6 Topics-lite ─────────────────────────────────────────────────────────
-// The Omni/Topics chip renderers need slug+title+count, not the 1.4 MB
-// nave.json. Covers Nave heads with verses plus the generated answer topics
-// (title reconstructed from the slug; no count).
+// ── 6.6 The search's topic list ──────────────────────────────────────────────
+// The search needs slug, title and count, not the 1.4 MB nave.json. Covers Nave heads with verses plus the generated
+// answer topics (title reconstructed from the slug; no count). search-index/topics.json holds what every search reads:
+// slug, count, the words that ask for a written answer (w: 1 marks one), and the title only where it is not the slug in capitals
+// (topicsFrom in assets/js/search-index.js puts it back). A written answer's question and short answer are read only
+// for the topics a search picks: search-index/asked/<slug>.json. (This was topics-lite.json, 92 KB compressed.)
 {
   const nave = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/topical/nave.json'), 'utf8'));
   const lite = nave.filter(e => (e.verses || []).length > 0)
@@ -319,9 +321,20 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
     const e = bySlug.get(a.slug);
     if (e) Object.assign(e, { t: a.title.toUpperCase(), q: a.question, a: a.short, k: a.asked });
   }
-  const json = JSON.stringify(lite);
-  fs.writeFileSync(path.join(DIST, 'assets', 'topics-lite.json'), json);
-  console.log(`[build-assets] topics-lite.json: ${lite.length} topics, ${(json.length / 1024).toFixed(0)} KB (nave.json: ${(fs.statSync(path.join(ROOT, 'data/topical/nave.json')).size / 1024).toFixed(0)} KB)`);
+  const sdir = path.join(DIST, 'assets', 'search-index'), adir = path.join(sdir, 'asked');
+  fs.rmSync(adir, { recursive: true, force: true }); fs.mkdirSync(adir, { recursive: true });
+  let askedN = 0;
+  const core = lite.map((e) => {
+    const o = { s: e.s };
+    if (e.n) o.n = e.n;
+    if (e.t !== e.s.replace(/-/g, ' ').toUpperCase()) o.t = e.t;
+    if (e.k) o.k = e.k;
+    if (e.q || e.a) { o.w = 1; fs.writeFileSync(path.join(adir, e.s + '.json'), JSON.stringify({ q: e.q, a: e.a })); askedN++; }
+    return o;
+  });
+  const json = JSON.stringify(core);
+  fs.writeFileSync(path.join(sdir, 'topics.json'), json);
+  console.log(`[build-assets] search-index/topics.json: ${lite.length} topics, ${(json.length / 1024).toFixed(0)} KB; asked/: ${askedN} written answers (nave.json: ${(fs.statSync(path.join(ROOT, 'data/topical/nave.json')).size / 1024).toFixed(0)} KB)`);
 }
 
 // ── 7. Verse search index (H5) ─────────────────────────────────────────────

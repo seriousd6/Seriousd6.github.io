@@ -99,8 +99,16 @@ Library each have their own, which search only themselves, in their own way.
    verses at 3G 4.4–5.2 s → 3.9–4.5 s; 4G unchanged (1.1–1.3 s, bound by round trips). Old and new code give the same
    results for all 107 questions, whole Bible and New Testament only.
 
-   **Still heavy:** the topic list (92 KB; read whole by findTopics and by the panel above the verses), the article
-   names (41 KB), the site's page list (242 KB; could be split by kind, so a scoped search reads less), Torrey's
+   **Topics and article names** (live): `topics-lite.json` (92 KB) became `search-index/topics.json` (46 KB: slug,
+   count, asking words, `w` for a written answer, a title only where it is not the slug in capitals); the question and
+   short answer of the two or three topics a search picks come from `asked/<slug>.json`, fetched beside their
+   key.json, so no round trip is added. `articles.json` (41 KB) became `articles/<two letters>.json` (226 pieces, at
+   most 1.8 KB); the panel reads the pieces of the names it may look up, and the words as typed start theirs at once.
+   Verses at 3G 3.9–4.5 s → 3.4–4.0 s; 4G 0.9–1.2 s; a first search 1.0–1.16 MB in all. findAnswers gives the same
+   results for all 107 questions (two topics share the slug "sin": the written one is marked); all 5,206 article
+   names resolve as before.
+
+   **Still heavy:** the site's page list (242 KB; could be split by kind, so a scoped search reads less), Torrey's
    topics (126 KB), and the page lines in blocks of 1,000 (44 KB each).
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);

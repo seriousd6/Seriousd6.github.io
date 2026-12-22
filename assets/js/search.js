@@ -35,21 +35,20 @@ import {
 } from './core.js';
 
 import { _naveLoad, _naveData } from './library.js';
-import { createSearch, decodeVerseId, phraseScore, stemWord, wordsOf } from './search-index.js';
+import { createSearch, decodeVerseId, phraseScore, stemWord, topicsFrom, wordsOf } from './search-index.js';
 import { STOP, WEAK } from './search-words.js';
 import { createSiteSearch, SCOPES } from './site-search.js';
 
 // Lazy list of built /answers/ pages (emitted by tools/build-assets.mjs) so
 // topical queries can surface their answer page without risking a 404.
-// Lite topic list {s: slug, t: title, n: verse count} emitted by
-// tools/build-assets.mjs — the chip renderers need those three fields, not
-// the 1.4 MB nave.json. Bare-repo dev servers fall back to deriving the
-// same shape from nave.
+// The topic list {s: slug, t: title, n: verse count} the search reads too (search-index/topics.json, from
+// tools/build-assets.mjs): the chip renderers need those three fields, not the 1.4 MB nave.json. Bare-repo dev
+// servers fall back to deriving the same shape from nave.
 var _topicsLite = null;
 function _loadTopicsLite() {
   if (_topicsLite) return _topicsLite;
-  _topicsLite = fetch(_resolve('../topics-lite.json'))
-    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+  _topicsLite = _search.get('search-index/topics.json')
+    .then(function (d) { if (!d) throw new Error('no topic list'); return topicsFrom(d); })
     .catch(function () {
       return _naveLoad().then(function () {
         return _naveData ? _naveData.filter(function (t) { return (t.verses || []).length > 0; })
@@ -420,7 +419,7 @@ export function handleSearchInput(query) {
   }
 
   out.innerHTML = '<p class="omni-loading">Searching…</p>';
-  _loadArticles(); _buildTopicsIndex();   // the panel above the verses needs them: read alongside the search, not after it
+  _loadArticles(_typedNames(query)); _buildTopicsIndex();   // the panel above the verses needs them: read alongside the search, not after it
   var literal = extractLiteral(query), allowed = _allowedBooks();
   _search.findAnswers(literal || query, { allowed: allowed, parse: _parseForIndex, books: new Set(books.map(function (b) { return b.name.toLowerCase(); })) }).then(function (res) {
     if (gen !== _searchGeneration) return;
@@ -505,13 +504,24 @@ function _fillVerses(res, literal, version) {
 // ── Where to start ────────────────────────────────────────────────────────
 // Up to three lines above the verses: the Greek or Hebrew word typed, the book, topic or article, and a study.
 var _articles = null;
-// articles.json: { t: {id: title}, n: {name-slug: [target, name as written]} } (tools/build-search-index.mjs).
-function _loadArticles() {
-  if (!_articles) _articles = fetch(_resolve('../search-index/articles.json')).then(function (r) { return r.ok ? r.json() : {}; })
-    .then(function (a) { return { t: (a && a.t) || {}, n: (a && a.n) || {} }; })
-    .catch(function () { _articles = null; return { t: {}, n: {} }; });
-  return _articles;
+// The article names a search may look up, from the pieces they fall in: { t: {id: title}, n: {name-slug: [target,
+// name as written]} }. search-index/articles/<first two letters>.json holds the names beginning so and the titles they
+// point to; words.json lists the pieces (tools/build-search-index.mjs). Without names it only reads the list.
+function _artPiece(name) { return /^[a-z0-9]{2}/.test(name) ? name.slice(0, 2) : '__'; }
+function _loadArticles(names) {
+  return _search.get('search-index/words.json').then(function (w) {
+    var have = w && w.articles ? new Set(w.articles) : null, ps = [];
+    (names || []).forEach(function (n) { var p = _artPiece(n); if ((!have || have.has(p)) && ps.indexOf(p) === -1) ps.push(p); });
+    return Promise.all(ps.map(function (p) { return _search.get('search-index/articles/' + p + '.json'); }));
+  }).then(function (ds) {
+    var a = { t: {}, n: {} };
+    ds.forEach(function (d) { if (d) { Object.assign(a.t, d.t || {}); Object.assign(a.n, d.n || {}); } });
+    return a;
+  }).catch(function () { return { t: {}, n: {} }; });
 }
+// The words as typed: their pieces hold the names the panel above the verses looks up first (a name is the query's
+// words joined, so the first word counts even when it only shapes the question).
+function _typedNames(q) { return wordsOf(String(q || '').toLowerCase()).filter(function (w, i) { return !i || !STOP.has(w); }); }
 // The article a name answers to: its canonical id (with "#section" for a name inside an umbrella article).
 function _articleFor(a, key) {
   if (!key) return null;
@@ -528,7 +538,13 @@ function _niceTitle(t) {
   return String(t).toLowerCase().split(/(\s+|-|\()/).map(function (w, i) { return i && _SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join('');
 }
 function _leads(query, res, results) {
-  return Promise.all([_loadArticles(), _buildTopicsIndex()]).then(function (d) {
+  // Every name the panel may look up below, whichever of them it ends up using.
+  var maybe = [res.query.join('-'), res.words.join('-')].concat(res.words.map(function (w) { return w.replace(/s$/, ''); }),
+    res.topics.map(function (t) { return t.slug; }), _typedNames(query));
+  var maybeBook = normalizeBook(res.query.join(' ')) || res.words.map(function (w) { return w.length > 3 && normalizeBook(w); }).filter(Boolean)[0];
+  var mb = maybeBook && (metaBooks || []).filter(function (b) { return b.id === maybeBook; })[0];
+  if (mb) maybe.push(mb.id, mb.name.toLowerCase().replace(/\s+/g, '-'));
+  return Promise.all([_loadArticles(maybe), _buildTopicsIndex()]).then(function (d) {
     var articles = d[0] || { t: {}, n: {} }, guides = d[1] || [], leads = [], typed = res.query.join(' '), topic = res.topics[0];
     // One word of a phrase is not its subject: "mark of the beast" is not about marks, and the verses already answer it.
     if (topic && !topic.sure && results.slice(0, 3).some(function (v) { return v.phrase || v.title; })) topic = null;
@@ -1251,6 +1267,6 @@ export function _getSearchHistory() {
 // as this script runs, before the page's Bible data has loaded: on a first visit that was a quarter of the wait.
 (function () {
   if (typeof location === 'undefined' || !/[?&]q=/.test(location.search) || /[?&]in=/.test(location.search)) return;
-  ['search-index/words.json', 'topics-lite.json', 'search-index/fame.json', 'search-index/notes-at.json'].forEach(function (p) { _search.get(p); });
-  _loadArticles(); _buildTopicsIndex();
+  ['search-index/words.json', 'search-index/topics.json', 'search-index/fame.json', 'search-index/notes-at.json'].forEach(function (p) { _search.get(p); });
+  _loadArticles(_typedNames(new URLSearchParams(location.search).get('q'))); _buildTopicsIndex();
 }());

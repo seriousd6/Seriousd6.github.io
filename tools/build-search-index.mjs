@@ -148,7 +148,11 @@ const headPieces = [];
  * t: canonical id → title. n: every other name (alias, merged synonym, redirect id) as a slug →
  * [target, name as written], where target is the canonical id, with "#section" for a name that
  * points into an umbrella article. A slug that is a canonical id, or the slug of its own title,
- * needs no n entry. */
+ * needs no n entry.
+ * Cut by the name's first two letters ("__" for any other start): articles/<aa>.json = { t, n } for the names beginning
+ * so, with the titles their n entries point to; words.json lists the pieces (`articles`). The Search page reads only the
+ * pieces of the names it looks up (_loadArticles in assets/js/search.js). */
+const articlePieces = [];
 {
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8'));
   const byId = new Map(idx.map((e) => [e.id, e]));
@@ -168,8 +172,15 @@ const headPieces = [];
   for (const id of Object.keys(t)) { const k = slug(t[id]); if (k && k !== id && !t[k] && !n[k]) n[k] = [id, t[id]]; }
   for (const e of idx) if (t[e.id]) (e.aliases || []).forEach((a) => add(a, e.id));
   for (const e of idx) if (e.redirect) { const c = canon(e); if (c) { add(e.term, c); add(e.id, c); } }
-  const kb = write('articles.json', { t, n }) / 1024;
-  console.log(`[search-index] articles: ${Object.keys(t).length} titles, ${Object.keys(n).length} other names, ${kb.toFixed(0)} KB`);
+  const pieceOfA = (k) => /^[a-z0-9]{2}/.test(k) ? k.slice(0, 2) : '__', parts = new Map();
+  const part = (k) => { const p = pieceOfA(k); if (!parts.has(p)) parts.set(p, { t: {}, n: {} }); return parts.get(p); };
+  for (const [k, v] of Object.entries(t)) part(k).t[k] = v;
+  for (const [k, v] of Object.entries(n)) { const d = part(k), id = v[0].split('#')[0]; d.n[k] = v; if (t[id]) d.t[id] = t[id]; }
+  fs.rmSync(path.join(base, 'articles'), { recursive: true, force: true });
+  let kb = 0;
+  for (const [p, d] of parts) { kb += write(`articles/${p}.json`, d) / 1024; articlePieces.push(p); }
+  articlePieces.sort();
+  console.log(`[search-index] articles: ${Object.keys(t).length} titles, ${Object.keys(n).length} other names, ${parts.size} pieces, ${kb.toFixed(0)} KB`);
 }
 
 /* ── Commentary sections ───────────────────────────────────────
@@ -263,7 +274,7 @@ for (const w of Object.keys(rest)) rest[w] = rest[w].slice(0, 6);
 const byLetter = {};
 for (const [w, codes] of Object.entries(rest)) (byLetter[w[0]] ||= {})[w] = codes;
 for (const l of 'abcdefghijklmnopqrstuvwxyz') write(`words-all/${l}.json`, byLetter[l] || {});   // every letter, so none is missing
-console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort(), heads: headPieces }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);
+console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort(), heads: headPieces, articles: articlePieces }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);
 
 /* ── Greek and Hebrew words by meaning: the Search page's "Greek and Hebrew words" group ──
  * That group once read all of Strong's (3.7 MB, 909 KB as sent) to look through every entry. Here, ahead of time:
