@@ -196,7 +196,7 @@ def main():
         if any(f.startswith(f'{s}:') for f in faults):
             continue
         done.append({'slug': s, 'title': a['title'], 'question': a['question'], 'group': a['group'],
-                     'asked': [k.strip() for k in a['asked'].split(';')], 'keys': keys, 'short': re.sub(r'[*]', '', a['short']),
+                     'asked': [k.strip() for k in a['asked'].split(';')], 'keys': keys, 'short': re.sub(r'[*]', '', LINK.sub(r'\2', a['short'])),
                      'shortHtml': to_html(a['short']), 'html': ''.join(to_html(p) for p in a['body']),
                      **({'differ': to_html(a['differ'])} if a.get('differ') else {}), **({'help': to_html(a['help'])} if a.get('help') else {}),
                      **({'checked': a['checked']} if a.get('checked') else {}),
