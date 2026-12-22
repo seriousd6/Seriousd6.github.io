@@ -1,47 +1,72 @@
 {
  "1": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
    "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill states three uses for the list: it shows the original of the several nations, it confutes the pretended antiquity of the Egyptians, Chaldeans and Chinese, and it points out the people who were to be the seat of the church and from whom the Messiah should spring, which he takes for the principal view of the history. Calvin declines the enquiry into particular nations, saying he does not condemn the industry of those who pursue it and will let them enjoy the reward of their labours; what interests him is that in these bare names we still hold a fragment of the world's history, and that so many forgot it, the memory of the deluge being lost by most and the door thereby opened to the fables of the heathen poets."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown, Ellicott and Clarke read the chapter as a historical record whose names are tribes; Keil and Delitzsch say it shows the nations not excluded from God's love."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry asks why Japheth is treated first and answers either that he was the eldest or that his family lay remotest from Israel, so that his race is dispatched briefly while Moses hastens to Ham, Israel's enemies, and Shem, Israel's ancestors; for it is the church that Scripture is designed to be the history of. He marks that the sons were born after the flood, to rebuild the world of mankind the flood had ruined, and reads the allotment of the isles of the Gentiles as probably including Britain, taking the promise that the isles shall wait for his law of the conversion of the Gentiles. He sets a limit too: no nation except the Jews can be sure which of these seventy it came from, the lists having been kept among them alone for the sake of the Messiah."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke enters the sharpest caution in the chapter, that it is extremely difficult to say what peoples sprang from the three grand divisions since most of these names have changed in the lapse from the deluge to the Christian era; his main point is that Moses names not the first settler but the people from whom the country afterwards took its name, Mizraim being a dual and Kittim, Dodanim, Ludim, Philistim and Caphtorim plurals, while among Canaan's posterity whole nations stand in place of the men they sprang from and even place-names are entered instead of settlers. He also passes on, without vouching for it, the report that Noah made a will bequeathing the East to Shem, Africa to Ham and Europe to Japheth."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch pair the chapter with the next, the genealogy tracing the origin of the scattered tribes and the confusion of tongues giving the cause of their division, and defend the record as no ethnographical myth nor an ancient Hebrew's attempt to connect his people with the world by uncertain traditions, but a historical account resting on a tradition from the fathers which by its contents belongs to the age of Abraham. Ellicott adds that Shem, Ham and Japheth stand in that undeviating order throughout."
+    "summary": "Poole lists the uses of the genealogies and warns against excessive curiosity; Henry says Japheth's isles point to the conversion of the Gentiles."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees in the names a fragment of world history and a warning against forgetting the flood; Gill says the chapter confutes pretended national antiquities and points to the line of the Messiah."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is the genealogy of nations for?",
+    "sides": [
+     {
+      "position": "A historical record showing the nations are not shut out from God's counsels",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A fragment of early world history, not to be pressed in every name",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone stresses that many of the names are plurals of tribes, not individuals."
+   }
+  ],
   "themes": [
-   "the generations of the sons of Noah",
-   "why Japheth is treated first",
-   "the isles of the Gentiles",
-   "how far the descent of nations can be traced"
+   "generations of the sons of Noah",
+   "table of nations",
+   "historical record",
+   "names of tribes",
+   "the nations in God's plan"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -60,20 +85,18 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.15
    }
   }
  },
  "2": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Adam Clarke",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "2-5",
   "pericope_label": "The sons of Japheth and the isles of the Gentiles",
@@ -81,31 +104,82 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill observes that Japheth, named last, is treated first, by the figure rhetoricians call a chiasm, reports from Josephus that his sons settled from Taurus and Amanus east to the Tanais and west to Gadira, and has Gomer father the Gomerites whom the Greeks called Galatians, the Gauls of Asia Minor who held Phrygia. On the isles he argues the word cannot mean islands proper, which would not have held Japheth's posterity and which men would hardly have sought when shipping was little known, since the Hebrews called all places reached by sea or lying on the coast islands; the phrase is better rendered the countries of the Gentiles."
+    "summary": "Gill gives Josephus, Bochart and classical authors on each name and reads the isles as lands beyond the sea, the division ordered by providence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield identify Gomer, Magog, Madai, Javan and the rest with ancient peoples and take the isles as coastlands; Poole says God's providence set the bounds."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies Japheth with the Japetus of the Greeks and assigns Magog to the Scythians and Tartars, Javan to the Ionians, Tiras to the Thracians, Tubal to the Iberians and Meshech to the Cappadocians, but balks at Madai, where the Medes are the usual answer while Joseph Mede makes the Macedonian Maedi probable, and concludes that nothing certain can be advanced. On Gomer's sons he suggests Sacagena for Ashkenaz and the Paphlagonians for Riphath, and on Javan's he makes Tarshish Cilicia, whose capital was the Tarsus where Paul was born, and offers Dodona, Rhodes or the Rhone for Dodanim. Wesley keeps only that the allotment was made by lot after a survey."
+    "prevalence": "single",
+    "summary": "Clarke gives the competing identifications and judges that nothing certain can be said of Madai."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch canvass the old Jewish explanation of Ashkenaz as the Germani and Knobel's family of Asi before reporting that Kiepert and Bochart decide for the Ascanians of northern Phrygia, give Knobel's Celts and Josephus's Paphlagonia for Riphath while calling both very uncertain, and note that the Armenians still call themselves the house of Thorgom; on Tarshish they hold to the Spanish colony of Tartessus against Knobel's Etruscans, which Delitzsch objects were probably of Lydian and so Shemite descent. Ellicott is bolder throughout, making Gomer the Cimmerians who left their name in the Crimea before becoming the Cimbri of Denmark and the Cymry of Wales, Magog the Scythians represented now by the Russians, and Tiras the Thracians and so the Scandinavians; he thinks Tartessus too late a foundation and prefers the Tyrseni, says no dependence can be placed on the reading Dodanim, and remarks that the extension of Japheth eastward into Parthia, Bactria and India was as remarkable as westward."
+    "summary": "Ellicott and Jamieson, Fausset and Brown set the names in the geography of Asia Minor, Armenia and the Black Sea, and translate the isles as coast-lands."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Which people is Madai?",
+    "sides": [
+     {
+      "position": "The Medes",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Scofield",
+       "Clarke (the common view)"
+      ]
+     },
+     {
+      "position": "The Maedi of Macedonia",
+      "holders": [
+       "Clarke (after Joseph Mede)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is Tarshish Tarsus or Tartessus?",
+    "sides": [
+     {
+      "position": "Tarsus in Cilicia",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Tyrseni, with Tartessus in Spain founded by them",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes Tarshish as the Tyrseni and renders the isles as coast-lands of the nations."
+   }
+  ],
   "themes": [
-   "the seven sons of Japheth",
-   "Ashkenaz, Riphath and Togarmah",
-   "Dodanim or Rodanim",
-   "the coast-lands of the nations"
+   "sons of Japheth",
+   "Gomer and Magog",
+   "Javan and the Greeks",
+   "isles of the Gentiles",
+   "division after Babel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -124,78 +198,203 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.11
    }
   }
  },
  "6": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "6-9",
   "pericope_label": "Ham, Cush, and the rise of Nimrod",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott set Cush, Mizraim and Put on the map and read Nimrod as a hunter and ruler, Ellicott in his favour."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill quotes Josephus that Ham's sons held from Syria and the mountains to the sea, and adds that many of their names are lost and others so bent into other tongues as to be scarcely recognisable. Calvin sets Nimrod against the moderation of his age, when men of dignity governed by civil laws and had more authority than power, and finds him branded with an eternal mark of infamy, from which we learn how pleasing to God a mild administration is."
+    "summary": "Calvin brands Nimrod an ambitious tyrant who overstepped the moderate rule of his day; Gill argues Cush is Arabia and weighs the two accounts of his hunting."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes Nimrod for a tyrant in the making: those before him were content to stand level with their neighbours, but his aspiring mind would lord it over them, the spirit of the giants before the flood reviving in him so soon after that judgment. His hunting Henry reads two ways, either that he rid the country of wild beasts and so won his neighbours' affection, or that under that pretence he gathered armed men and became a violent invader of their rights; he thought himself a mighty prince, but before the Lord he was only a mighty hunter, and great conquerors are but great hunters, Alexander appearing in prophecy as no more than a he-goat pushing."
+    "prevalence": "several",
+    "summary": "Henry and Poole read Nimrod as a hunter turned tyrant and ambition as boundless and restless."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps to a line apiece on the sons of Ham, derives Nimrod's name from a root meaning to rebel, and piles up the Targums, which make him a hunter of men and a rebel before the Lord. Wesley follows Henry on the ambition and the hunting alike."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch trace the Egyptian Kemi to Ham rather than to Plutarch's ash-grey Nile silt, take the dual Mizraim for Upper and Lower Egypt while calling the name untraceable to any Semitic root, scatter the Cushites over southern Asia with an original settlement in Arabia, and place Cush's five sons from Meroe to Caramania; they read the Greek of the ninth verse as against Jehovah rather than before him. Ellicott prefers Chemi, the old name of Egypt, to the derivation of Ham from a root meaning sunburnt, puts the Cushite home on the Tigris and Euphrates, cites Brugsch-Bey's conclusion from mummy skulls that the ancient Egyptians were Caucasian of a Cushite branch cradled in Central Asia, and notes that the southern half of Arabia was Cushite when the table was written while their chief home was Mesopotamia. He alone defends Nimrod, calling the explanation of Hamite names by Hebrew roots unscholarlike and the traditions that blacken him no older than Josephus."
+    "summary": "Wesley and Clarke read Nimrod as a rebel, his name from the root meaning rebel, great conquerors being but great hunters."
    }
   ],
   "debates": [
    {
-    "question": "Was Nimrod a tyrant or a benefactor?",
+    "question": "Was Nimrod a benefactor or a tyrant?",
     "sides": [
      {
-      "position": "a tyrant; the name means rebel, the Targums make him a hunter of men, and Moses brands him with lasting infamy",
+      "position": "A tyrant and rebel, his hunting a cover for dominion",
       "holders": [
-       "Clarke",
-       "Henry",
-       "Wesley",
        "Calvin",
+       "Clarke",
+       "Poole",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A public benefactor whose strength organized the first cities",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is Cush in Africa or Arabia?",
+    "sides": [
+     {
+      "position": "Arabia first, with a later spread",
+      "holders": [
+       "Gill",
+       "Ellicott",
        "Keil and Delitzsch"
       ]
      },
      {
-      "position": "a public benefactor who organised the hunt and brought order among scattered men; the rebel etymology is unscholarlike and the hostile traditions date only from Josephus",
+      "position": "Ethiopians and Arabians both",
       "holders": [
-       "Ellicott"
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Holds the biblical account speaks rather in Nimrod's commendation, the hostile traditions dating from Josephus."
+   }
+  ],
   "themes": [
-   "the sons of Ham",
-   "Cush in Asia and in Africa",
-   "he began to be a mighty one in the earth",
-   "a mighty hunter before the Lord"
+   "Cush, Mizraim, Put",
+   "Nimrod the mighty hunter",
+   "ambition and tyranny",
+   "before the Lord",
+   "Hebrew names and places"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "range": "10-12",
+  "pericope_label": "Babel, Nineveh, and the question of Asshur",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill weigh the two orders of events at Babel, argue that Asshur is the country and Nimrod the one who went forth, and caution about Babylon's size."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Moses sets aside the order of time and sets out the three readings of Asshur."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown locate Shinar and the four cities and read Nimrod's raid into Assyria as an invasion of Shem's territory."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke finds Babel a fit name for a kingdom of tyranny and notes Ninus and Nimrod may be one; Wesley sees the foundation of the first monarchy."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who went forth out of Shinar, Asshur or Nimrod?",
+    "sides": [
+     {
+      "position": "Nimrod went forth into Assyria and built Nineveh",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Asshur, of Shem's line, was driven out by Nimrod",
+      "holders": [
+       "Calvin (the view he sets aside)",
+       "Poole (the view he sets aside)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reports the Targum of Jonathan, that Nimrod left Shinar because he would not join the council of the builders."
+   }
+  ],
+  "themes": [
+   "Babel and Shinar",
+   "Nimrod's kingdom",
+   "Asshur or Assyria",
+   "Nineveh",
+   "the order of the narrative"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -218,99 +417,13 @@
    }
   }
  },
- "10": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "10-12",
-  "pericope_label": "Babel, Nineveh, and the question of Asshur",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill defends Nimrod's title to Babel against the classical writers who gave it to Semiramis or Ninus, holding with Berosus and Abydenus that Belus built it and that Belus is Nimrod, and concludes that the whole notice of Nimrod is written by anticipation, since he was no powerful prince until after Babel was built and the languages confounded. On the eleventh verse he lays the question out squarely, whether Asshur is a man's name or a country's, listing Onkelos, Junius, Piscator and Bochart with the English margin for the country, and noting that those who take that route give a better reason than the Targumist, namely that Nimrod made war on Assyria and seized it. Calvin will not have Babylon made as grand as the profane historians do, suspecting the region's fruitfulness invited later hands to enlarge it until Aristotle compared it to a province; he reports with sympathy the view that Asshur was of the posterity of Shem and was violently expelled by Nimrod, which would mark the tyrant's ferocity and illustrate the proverb that great kingdoms are great robberies, yet he too adopts the reading that makes Asshur a country."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke observes that Babel means confusion, a proper name for a kingdom founded in apostasy and supported by tyranny and rapine, prefers the marginal reading that sends Nimrod into Assyria, and thinks Ninus, from whom Nineveh is supposedly named, probably Nimrod himself; of Rehoboth and Calah nothing certain is known. Wesley reads the verse for what it shows about government, that Nimrod had no apparent right to rule by birth and either his fitness recommended him or power and policy advanced him, which he takes for the antiquity of civil government and of that form which lodges sovereignty in a single person."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes Babel for Bab-ili, the gate of God, a literal Assyrian rendering of the older Accadian name, the derivation from a root for confusion belonging to the next chapter and being derisive; he identifies Shinar with Babylonia, called Sumir in the inscriptions and named the land of Nimrod by Micah, and brings Erech into the light of the tablets as Urak, ravaged by an Elamite king, now Warka. Keil and Delitzsch make the four Assyrian places one composite city carrying the name of Nineveh, so that the great city at the end describes Nineveh rather than Resen."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is Asshur here a man or a country?",
-    "sides": [
-     {
-      "position": "a country; the sense is that Nimrod went out into Assyria and built there",
-      "holders": [
-       "Clarke",
-       "Keil and Delitzsch",
-       "Calvin",
-       "Gill"
-      ]
-     },
-     {
-      "position": "a man of the posterity of Shem, driven out of his neighbourhood by Nimrod — reported as the received opinion, though not finally adopted",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the beginning of his kingdom was Babel",
-   "the land of Shinar",
-   "out of that land went forth Asshur",
-   "Nineveh the great city"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.23
-   }
-  }
- },
  "13": {
   "voices": [
-   "Adam Clarke",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "13-20",
   "pericope_label": "Mizraim, Canaan, and the curse",
@@ -318,36 +431,55 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill insists that Ludim is not a man but a people, so that Mizraim begat the father of the Ludim, identifies them with the Lydians as against those of Asia Minor descended from Lud son of Shem, and follows Bochart in placing them in Africa as the Ethiopians now called Abyssines, adding that Diodorus Siculus shows the likeness between Egyptians and Ethiopians, who deified their kings alike and used hieroglyphics. He grants Justin's derivation of Sidon from the plenty of fish on that coast but holds that since Canaan had a son of the name the city was no doubt called from him, notes that Sidon is older than Tyre, which the Sidonians built, and that Homer mentions the one and not the other; of the peoples that follow he observes that the Jebusites gave Jerusalem its older name and held it until David, and places the Hivites in Hermon."
+    "summary": "Gill assembles Josephus, Bochart, Junius and classical geography for each name and reads the border as the land of Israel's possession."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry asks why Canaan's posterity is described more particularly than any other family here, and answers that these were the nations to be subdued before Israel, whose land was in time to become Immanuel's land, God having an eye to that when he cast the lot of this devoted race in the very spot he had chosen for his own people. The harder point he draws out is that Canaan's posterity were numerous, rich and pleasantly situated, and yet under a divine curse, and not a curse causeless: those under the curse of God may still prosper greatly in this world, for we cannot know love or hatred by what is before us but by what is within us, and the curse always works really and terribly though it may work secretly."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the names as nations; Poole answers how the Philistines came from Casluhim and Caphtor, and Henry says the Canaan list is particular because the land was to be Israel's."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke works through Mizraim's descendants a line apiece, putting Ludim in the Mareotis, Anamim about the temple of Jupiter Ammon, Lehabim among the Libyans, Casluhim in Colchis, which almost all authors allow was peopled from Egypt, and Caphtorim in Cyprus after Calmet, while of Naphtuhim he says even conjecture can scarcely fix a place. Wesley states Henry's point as a comparison and leaves it there: Canaan has here a better land than either Shem or Japheth, and yet they have the better lot, for they inherit the blessing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch argue that Zidon here is a man and not the Phoenician capital, since the apposition his firstborn and the verb begat both require a person, since a city name would not harmonise with the other descendants, whose analogy calls for the gentile form Sidonian, and since the word, from a root meaning to hunt, does not suit a seaport; they take Heth the same way, a person from whom the Hittites are named."
+    "summary": "Clarke proposes places for each name and warns that changes since Moses make many unrecoverable; Wesley agrees with Henry on the particular account of Canaan."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Where do the Philistines come from, Casluhim or Caphtor?",
+    "sides": [
+     {
+      "position": "From Casluhim, with Philistim and Caphtorim as brothers",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "From Casluhim and Pathrusim together",
+      "holders": [
+       "Ben Melech (as reported by Gill)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Proposes Bochart's identification of Ludim with the Ethiopians of Africa and reads Casluhim as Colchians."
+   }
+  ],
   "themes": [
-   "the plural names of Mizraim’s line",
-   "is Zidon a man or a city?",
-   "why Canaan is described most fully",
-   "prosperity under a curse"
+   "sons of Mizraim",
+   "sons of Canaan",
+   "Philistim and Caphtorim",
+   "border of Canaan",
+   "names as peoples"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -366,19 +498,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.12
    }
   }
  },
  "21": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
    "John Gill",
+   "Matthew Henry",
    "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "21-25",
   "pericope_label": "Shem, the father of the children of Eber",
@@ -386,38 +520,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill holds that for the sake of those whose father Shem is here called, this genealogy and indeed all of Genesis was written, since the Hebrews sprang from Eber in Shem's line, among whom the church was kept and from whom the Messiah came; on the name he reports Jarchi's reading of Eber as beyond the river but objects that this straitens Shem's posterity too much, since they lived on both sides. Calvin notices that Shem alone is given a preface and reads the exception as deliberate, this being the race chosen by God; the blessing does not descend to all his grandchildren indiscriminately but stays in one family, and although Eber's descendants fell away, so that God might justly have disinherited them, the benediction was only buried for a season until Abraham was called."
+    "summary": "Calvin and Gill explain 'father of Eber' by the line chosen for the blessing and the Messiah, and read Japheth's mention as a promise of union in the church."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds two titles here. Shem is father of all the children of Eber, which he explains by Abraham's seed both descending from Eber and being called Hebrews after him; he supposes Eber eminent for religion in a time of general apostasy and thinks the holy tongue was probably kept in his family through the confusion of Babel as a token of God's favour, adding that though the people were despised bond-slaves in Egypt when Moses wrote, it was an honour to be akin to them. The second title, brother of Japheth the elder, shows that although Shem is commonly put first he was not Noah's firstborn."
+    "prevalence": "several",
+    "summary": "Henry and Poole guess Eber was eminent in piety and keep the holy tongue; Poole reads Peleg's name as given at birth or by prophecy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley follows Henry and asks why the brotherhood of Japheth should be part of Shem's description when it had been said already, answering that it signifies the union of the Gentiles with the Jews, lest Japheth's seed be thought shut out. Clarke breaks with all of them, holding it much more likely that the Hebrews took their name not from Eber but from Abraham's passing over the Euphrates into Canaan, since the verb means to pass over; he gives Elam to the Elamites, Asshur to the province that became an empire, Lud to the Lydians and Aram to the Arameans afterwards called Syrians."
+    "summary": "Wesley sees union of Jews and Gentiles in Japheth's mention; Clarke prefers a physical division of the earth for Peleg and notes the Septuagint's Cainan."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch work through Aram's four sons with their usual caution, associating Uz with Ptolemy's Aesitae and the country of Job while calling the Aramaean connection mere conjecture, and explain Peleg's name from the division of the earth's population after the tower, noting that his brother Joktan is reckoned by the Arabians the father of all their primitive tribes. Ellicott says the name Arphaxad at present defies all explanation, and observes that the table then turns to the Joktanite Arabs and omits the Hebrews, Eber's birth being recorded only to show where the primogeniture lay."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott place Shem's sons and read Peleg as division of peoples or canals."
    }
   ],
   "debates": [
    {
-    "question": "Where does the name Hebrew come from?",
+    "question": "What was divided in Peleg's days?",
     "sides": [
      {
-      "position": "from Eber, whose name the holy tongue and the professors of religion both carried",
+      "position": "The peoples and languages, after Babel",
       "holders": [
-       "Henry",
+       "Keil and Delitzsch",
        "Gill",
-       "Wesley"
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "more likely from Abram passing over the Euphrates, the verb meaning to pass over",
+      "position": "The land itself, a physical division of continents",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The first canals between the rivers",
+      "holders": [
+       "Ellicott (reporting Cyril Graham)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the elder, Shem or Japheth?",
+    "sides": [
+     {
+      "position": "Shem is the elder brother of Japheth",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Japheth is the eldest of Noah's sons",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the name Hebrew from Eber or from passing over?",
+    "sides": [
+     {
+      "position": "From Eber",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "From Abraham's passing over the Euphrates",
       "holders": [
        "Clarke"
       ]
@@ -425,17 +604,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads Peleg's division as a physical separation of continents from one land mass."
+   }
+  ],
   "themes": [
-   "the father of all the children of Eber",
-   "the brother of Japheth the elder",
-   "whence the name Hebrew?",
-   "in his days was the earth divided"
+   "father of the children of Eber",
+   "Japheth the elder",
+   "sons of Shem",
+   "Cainan in the Septuagint",
+   "Peleg and the division of the earth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -454,51 +639,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.09
    }
   }
  },
  "26": {
   "voices": [
    "Adam Clarke",
-   "Charles Ellicott",
    "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "26-32",
   "pericope_label": "The Joktanite Arabs and the division of the earth",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the table as a record by families and nations and find the seventy count arbitrary."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill traces Joktan's sons mostly through Bochart and shows how thin the ground is: Hadoram is defended by a promontory that needs two letters transposed, Obal requires the family to cross the straits of the Arabian Gulf, and Abimael rests on a single place-name in Theophrastus, while Ophir is hardest of all, since placing him at Solomon's Ophir carries him too far from his brethren. He takes Mesha for the Muza of Ptolemy and Pliny, a Red Sea port frequented by the merchants of Egypt and Ethiopia, and Zephar for the Saphar lying eastward at the foot of Climax. Counting twenty-six names in Shem's branch he says at once there must have been many more, and on the closing verse insists the division was not immediate but waited until the families could form nations, until the days of Peleg and the building of the tower, whence they peopled all the known parts of the world and no doubt America; he hears an echo of the same partition in Pindar."
+    "summary": "Gill places each of Joktan's sons from Ptolemy, Pliny and Bochart, and sets the whole in Arabia."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues Joktan's sons lived in Arabia, which Scripture counts part of the east."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reports Calmet looking far north for the boundaries, to Mount Masius in Mesopotamia on one side and mountains in Armenia or Media on the other, and closes the chapter with an argument for the unity of mankind drawn from custom rather than names — reckoning by tens, counting time in weeks of seven days, keeping the seventh for religion, consecrating temples and altars, appointing places of refuge, giving a tenth of the produce to the altar, worshipping barefoot — usages so widely shared that they could only come from a common institution held before the dispersion."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch say outright that Mesha is still unknown, rejecting as very improbable both Gesenius, who makes it Mesene on the Persian Gulf, and Knobel, who makes it a valley in northern Yemen, and report the conjecture that Sephar is the old Himyarite capital on the Indian Ocean; they read the last clause as a bridge to the event that turned one race into many nations with different tongues. Ellicott draws an inference from the phrase after their generations, that each family kept some record of its own descent and that this table was compiled by comparing many such records."
+    "summary": "Clarke notes customs common to all peoples as evidence that all sprang from one family."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Where did the sons of Joktan live?",
+    "sides": [
+     {
+      "position": "In Arabia, from Mesha to Sephar",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "In India, or Mesopotamia and the mountains to the east",
+      "holders": [
+       "Clarke (reporting Calmet)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the number seventy intended in the table of nations?",
+    "sides": [
+     {
+      "position": "No; the counts of seventy or seventy-two are arbitrary",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Jewish Midrash counts seventy tribes with as many languages",
+      "holders": [
+       "Midrash (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone argues from thirteen shared customs that all humankind come from one family."
+   }
+  ],
   "themes": [
-   "the thirteen sons of Joktan",
-   "from Mesha unto Sephar",
-   "when the nations were divided",
-   "the common customs of mankind"
+   "sons of Joktan",
+   "Mesha to Sephar",
+   "Hazarmaveth and Sheba",
+   "Ophir",
+   "the seventy nations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -517,7 +748,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.14
    }
   }
  }

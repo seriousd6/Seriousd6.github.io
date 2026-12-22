@@ -1,47 +1,476 @@
 {
  "1": {
   "voices": [
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the Targum's 'one language and one counsel' and takes exception to the middle term, granting the one language but denying the one counsel, since it does not appear all were of a mind about the city and the tower, and he thinks it unlikely Shem and his sons were in the design. Calvin refuses the guess that the tower was a refuge against a second flood, saying those who conjecture it have no guide but the dream of their own brain, since the words note nothing but mad ambition and proud contempt of God; what he finds in the text is the wish for a name, headstrong pride behind which he hears the fable of the giants heaping mountains to pull Jove from his throne, and he sets the date by Peleg against a fragment allowing only a hundred and thirty years from the flood, closing on Noah, wounded to the depth by such a counsel among his own posterity."
+    "summary": "Calvin finds in Babel the obstinacy of pride and rejects the refuge-from-flood theory; Gill reads the earth as its inhabitants and doubts Shem and his sons joined in."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the scene before the building: the families had been assigned their several ways after the flood, but men were loth to disperse, reckoning the more the merrier and the safer, and thought themselves wiser than either God or Noah; two things befriended the design, the common language, since men who understand one another are the likelier to love and help one another, and the plain, spacious enough to hold them and fruitful enough to keep them, though they never asked what room there would be once their numbers grew, from which he draws the moral that present conveniences often tempt men to neglect both duty and interest for the future. He meets the flood-refuge guess with a practical objection, that men with that in view would have built on a mountain."
+    "prevalence": "several",
+    "summary": "Henry says the nations had been parted by appointment but men were loth to disperse; Poole says the one speech was probably Hebrew."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read 'one lip' as shared speech and the whole earth as its people, with the unity of language following from unity of descent."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke has no doubt which language it was, taking it for Hebrew and resting the claim on the proper names of Scripture, and passes on the reckoning that the tongue served all the world until Peleg was born and the Hebrews alone thereafter until the captivity. Wesley repeats Henry's point that a common language kept men from parting."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sets the chapter after the table of nations, which had carried the reader over the whole known world, and reads the narrative as doubling back to give the reason for that dispersion; he renders the opening literally as of one lip and of words one, meaning that pronunciation and vocabulary alike were the same, and adds a note of his own time that where the gulf between Sanscrit and the Semitic tongues was lately thought unbridgeable, recent inquiry tends to show a common basis under both."
+    "summary": "Clarke argues the one language was Hebrew; Wesley says a common tongue made them less inclined to separate."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What was the one language?",
+    "sides": [
+     {
+      "position": "Hebrew, kept in Eber's family",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Targums (as reported by Gill)"
+      ]
+     },
+     {
+      "position": "Not proved by comparative philology",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone rejects the theory that the tower was a refuge against a second flood as the dream of men's own brain."
+   }
+  ],
   "themes": [
-   "the whole earth was of one language",
-   "why men were loth to disperse",
-   "the plain of Shinar as a temptation",
-   "the date of Babel and the days of Peleg"
+   "one language",
+   "Babel",
+   "pride and a name",
+   "unwillingness to disperse",
+   "the original tongue"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "range": "2-3",
+  "pericope_label": "The journey east and the making of brick",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin holds all the builders conspired and sees their toil as a mad rush against God; Gill takes the whole family as journeying from the east of Eden."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds the usual rendering, from the east, and that Nimrod and Ham's line led the move; he cites ancient writers on Babylon's brick and bitumen."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work from the Hebrew word for east, the plain of Shinar, burnt brick and asphalt; Keil and Delitzsch judge the motive."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says they sought a name and to keep together against God's command, not safety from a flood; Clarke surveys what 'the east' means in Scripture."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did they come from the east or travel eastward?",
+    "sides": [
+     {
+      "position": "From the east, from Assyria or the east of Eden",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Eastward or south-east from Ararat",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Rejects the idea that the builders meant to escape a second flood, since they chose a plain, not a mountain."
+   }
+  ],
+  "themes": [
+   "from the east",
+   "the plain of Shinar",
+   "brick and slime",
+   "a name for themselves",
+   "fear of dispersion"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin calls the tower hyperbole and its aim a name on earth; Gill argues it was no refuge from a flood and was spoken by principal men to the common people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the aim was to prevent dispersion in a glorious empire, as an everlasting monument of wit and wealth."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the Hebrew as a very high tower and the design as political centralisation and defeating the command to spread."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reports Hutchinson's view of a temple to the host of heaven and holds the builders were united in sentiment and design."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the tower for?",
+    "sides": [
+     {
+      "position": "To prevent dispersion and found an empire",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A temple to the host of heaven",
+      "holders": [
+       "Hutchinson (as reported by Clarke)"
+      ]
+     },
+     {
+      "position": "A refuge from another flood",
+      "holders": [
+       "Josephus and others (as set aside by Gill, Poole and Ellicott)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reports Hutchinson's reading of the tower as a temple to the heavenly bodies."
+   }
+  ],
+  "themes": [
+   "a tower to heaven",
+   "make us a name",
+   "lest we be scattered",
+   "not a refuge from a flood",
+   "pride against heaven"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Wesley",
+   "John Calvin",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says God's slowness showed judgment more clearly; Gill takes the coming down as the effects of his power and the children of men as the irreligious majority."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the descent as a pattern for judges who must examine before sentence; Henry marks the builders' weakness, sinfulness and separation from the children of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch call the descent an anthropomorphic description of judicial cognizance and punishment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the descent as a lesson that God knows and examines, Wesley with the builders' weakness and separation."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who were the builders?",
+    "sides": [
+     {
+      "position": "The carnal and irreligious part, without Noah, Shem and the other godly",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The whole body of the people, though God's descent shows he knew their design",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone dwells on God's seeming inaction as a means of making the judgment more decisive."
+   }
+  ],
+  "themes": [
+   "the Lord came down",
+   "after the manner of men",
+   "God examines before judging",
+   "the children of men",
+   "a judge's pattern"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Adam Clarke"
+  ],
+  "range": "6-7",
+  "pericope_label": "The counsel to confound their language",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads 'behold, the people is one' as God's irony and 'let us go down' as the Trinity, not angels; Gill takes the unity of the builders seriously and the speaker as Father to Son and Spirit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole calls the words holy scorn and the plural the blessed Trinity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown note the apparent admission that the design was practicable."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the words as the Father to the Son and Spirit and the confusion as a fit means of dispersing them; Clarke theorizes a monosyllabic original speech."
+   }
+  ],
+  "debates": [
+   {
+    "question": "To whom does 'let us go down' speak?",
+    "sides": [
+     {
+      "position": "The Trinity, the Father to the Son and Spirit",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The angels",
+      "holders": [
+       "Aben Ezra (as reported by Gill)",
+       "Targum (as reported by Gill)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'Behold, the people is one' irony?",
+    "sides": [
+     {
+      "position": "Irony or holy scorn",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A serious statement of their unanimity",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone proposes that the original speech was monosyllabic and that the confusion changed how words were pronounced and understood."
+   }
+  ],
+  "themes": [
+   "the people is one",
+   "let us go down",
+   "confusion of tongues",
+   "the Trinity",
+   "a divine sentence"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -64,303 +493,13 @@
    }
   }
  },
- "2": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "2-3",
-  "pericope_label": "The journey east and the making of brick",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reports the dispute over the opening phrase without settling it. Calvin turns the difficulty of the materials into an aggravation of the guilt, since men who had neither stone nor mortar to hand went to the labour of burning brick and gathering slime rather than let the work drop, and he quotes Horace on the audacity that will bear anything."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke defends the rendering from the east from ordinary usage and describes the brick and the bitumen, the slime of the region serving in place of mortar. Wesley states the two aims of the builders, a name and the prevention of their dispersion, observes that history has not preserved one builder's name, and objects to the flood-refuge guess that men with that in view would have built on a mountain rather than a plain."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott argues for eastward against all the versions, and reports the cement found at the Birs-Nimroud as confirming the account of the materials. Keil and Delitzsch have the company move south-east into a broad plain."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the phrase mean that they journeyed from the east, or eastward?",
-    "sides": [
-     {
-      "position": "from the east, as ordinary Hebrew usage requires",
-      "holders": [
-       "Clarke",
-       "Gill"
-      ]
-     },
-     {
-      "position": "eastward, against all the versions",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "from the east or eastward",
-   "brick for stone and slime for mortar",
-   "let us make us a name",
-   "the fear of being scattered abroad"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.33
-   }
-  }
- },
- "4": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill rejects the notion that the tower was meant as a refuge from another flood. Calvin finds the whole motive in the wish for a name: to erect a citadel was no great crime, but to raise a monument that should endure through all ages was headstrong pride; he cites David and Juvenal, remarks that more pride is often displayed at funerals than at weddings, and rejects both the reading that fixes on before we are scattered and the guesses that make the builders warned by Noah or unwitting prophets of their own dispersion."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reports two alternatives to the flood-refuge theory, Hutchinson's that the tower was a temple to the host of heaven with the one lip understood as one litany, and the Targums' that it carried a talisman image bearing a sword, and notes the later dedication of the place to Bel."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the tower as a beacon and a means of centralisation, the builders meaning to hold mankind together at one seat, and doubts aloud whether centralisation promotes human happiness; he too rejects the flood-refuge guess."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What was the tower built for?",
-    "sides": [
-     {
-      "position": "a refuge against a second flood — rejected by all who report it",
-      "holders": [
-       "Gill",
-       "Ellicott",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "a temple to the host of heaven, or a talisman bearing an image with a sword",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "a beacon and a centre, to keep mankind from separating",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "nothing but ambition for an enduring name",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "a tower whose top may reach unto heaven",
-   "what the tower was for",
-   "let us make us a name",
-   "lest we be scattered abroad"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.33
-   }
-  }
- },
- "5": {
-  "voices": [
-   "Adam Clarke",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill denies that the coming down was local or visible, God being immense, omnipresent and invisible, and denies too that it was to learn what he could not see from heaven, since he is omniscient; the phrase covers some display of power that made his presence plain, and he passes on the Targum's rendering that the Lord was revealed to take vengeance. He finds in the verse both patience and justice, God not proceeding at once and examining the truth of the matter before sentence. Calvin says the descent is spoken with reference to men rather than to God, who does not move from place to place, and explains the delay severely: God seemed for a little while to take no notice, so that by breaking the work off suddenly at its commencement he might give the more decisive evidence of his judgment, since he often bears with the wicked so far as to further their designs with animating success, that he may at length cast them down lower."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes it a rule that before God gave judgment upon their cause he enquired into it, for he condemns none unheard, and calls the coming down itself condescension, God humbling himself to behold the transactions of this lower world. He reads the children of men for three things, their frailty, since it was foolish in worms of the earth to defy heaven, their sin, the Hebrew reading sons of that disobedient Adam, and their separation from the children of God, pious Eber not being found among them. He gives the two grounds of the sentence, their oneness and their obstinacy, and draws from the first a rebuke, that unity is a policy but not the infallible mark of a true church."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke has only a line, quoting an ancient Jewish commentator that this is a lesson to magistrates to examine every evidence before they decree judgment. Wesley abridges Henry on the three senses of the children of men."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Lord came down to see",
-   "spoken after the manner of men",
-   "God condemns none unheard",
-   "the children of men"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Adam Clarke",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "6-7",
-  "pericope_label": "The counsel to confound their language",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill denies the words are addressed to angels, against Aben Ezra and the Targum, citing Philo that those addressed are treated as fellow workers, which no creature could be, since it is beyond any creature to work upon the mind and the faculty of speech; the words are the Father speaking to the Son and the Spirit. Calvin rejects the Jewish reading on the ground that no angels are mentioned and that God places those he addresses in the same rank with himself, takes the passage as answering to let us make man after our image, and thinks it not improperly adduced in proof that three Persons subsist in one essence. On the tone of the sixth verse he canvasses complaint and an argument from less to greater before settling on a suppressed irony, God setting himself the hard task of breaking a people welded into a firm conspiracy; in the seventh he has Moses paint the scene so that the judgment stands before the eye, God saying he will not use many instruments but will only blow upon them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke handles the opening particle, noting that go to now means nothing in English while the Hebrew carries come or make ready, and supposes the first language monosyllabic, each word bearing one meaning, so that the judgment was less the coining of new tongues than a change in how the same word was sounded and understood; he illustrates it from Du Bartas and adds that the tongues of the earth were not formed in a moment, climate and trade and government having their share, while Arabic, Syriac and Ethiopic still bear a likeness to their parent. Wesley notes the fitness of the means, since men who cannot understand one another can neither help nor enjoy one another, reckons the cost as continuing in every language we must learn, judges the scheme of a universal character a vain thing striving against a divine sentence, and closes at Pentecost."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch treat these verses with the genealogy that follows and mark the paragraph as the close of the dispersion before the line returns to Shem."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "let us go down and confound their language",
-   "to whom does God speak?",
-   "what the confusion of tongues was",
-   "Babel and Pentecost"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
  "8": {
   "voices": [
+   "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Gill"
+   "John Calvin"
   ],
   "range": "8-9",
   "pericope_label": "The scattering and the name of Babel",
@@ -368,161 +507,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill states the irony that the very thing the builders feared came upon them by the measures they took to guard against it, and that those who shared a speech drew together and departed in bodies until the earth was peopled, as God had willed; he takes Babel for confusion, notes that Josephus says the Hebrews use the word so, guesses the sons of Eber may have fastened it on the place, and adds that Nimrod afterwards carried the work on and made the city the beginning of his kingdom, while heathen writers such as Eupolemus assign the scattering to a divine hand. Calvin insists on a distinction, that men had already been spread abroad by blessing and grace, whereas here those whom the Lord had distributed with honour he ignominiously scatters, driving them like the members of a lacerated body, not a simple dispersion for replenishing the earth but a violent rout; and he reads the name as the answer to their ambition, since they gain a name but not such a one as they would have chosen."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke presses that God would not permit a single seat of government and made the means devised to prevent dispersion the instrument of accomplishing it, since humanly speaking the earth could not have been peopled so quickly otherwise; he derives the name from a root meaning to mingle or confound, repeats that the confusion lay in a new pronouncing of old words rather than in new tongues, and dismisses the story of seventy-two nations and languages as an idle and unfounded tale."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott describes the mechanism without further miracle, each tribe holding intercourse only with those of its own dialect, so that the divine purpose of occupying the world took effect while the project of an ambitious knot of men was frustrated; he works the philology out at length, taking Babel for Bab-el, the gate of God, refusing the derivation from the gate of Bel, and observing that man calls his city the gate of God while God calls it Babble, since confused speech is figured in every language by the lips producing that sound. He notes that the Babylonian legends agree in making the building impious and a Titanic attempt on heaven, and inclines to identify the tower with the observatory at Borsippa rather than the temple of Bel."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Lord scattered them abroad",
-   "they left off to build the city",
-   "the meaning of the name Babel",
-   "the Babylonian legends of the tower"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Adam Clarke",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Keil and Delitzsch"
-  ],
-  "range": "10-26",
-  "pericope_label": "The generations of Shem to Terah",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill limits the list to the line that led to Abraham, by which the true descent of the Messiah from Adam might appear, and fills the interval with darker notices, that idolatry spread in Reu's days and that Terah was the first of this line to fall from the true religion. Calvin looks at what the chapter adds to the tenth, the term of each man's life, without which we should not know how much time lay between the deluge and the covenant with Abram, and reads the choice of this family for the world's calendar as a mark of honour, as historians date their annals by kings or consuls; he traces the narrowing of the election from Arphaxad to Selah to Eber and so to Abram, whose calling should be reckoned the renovation of the Church."
+    "summary": "Calvin sees a violent rout and a name of disgrace; Gill says the dispersion came by the builders' own measures and that Nimrod afterwards finished the city."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry calls this no endless genealogy, since it ends in Abram the friend of God and carries on to Christ, and reckons that twice ten and thrice fourteen descents lie between the first Adam and the second, establishing that Christ was son of Abraham, son of man and seed of the woman; he dwells on what the passage withholds, nothing being left on record but names and ages, the Holy Ghost seeming to hasten through them to the story of Abram, and draws from it that we know little of those gone before us and have enough to do to mind our own day's work. On the shortening of life he refuses any appeal to a decay of nature and imputes the change to the wise disposal of Providence, noting that Eber outlived all born after the flood, perhaps as the reward of his strict adherence to the ways of God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the line the holy family and says plainly that scriptural chronology as it stands in the Hebrew, the Samaritan, the Greek, Josephus and some of the fathers is greatly embarrassed, sending his reader to Hales rather than arguing it out; he does settle the second Cainan, inserted by the Greek and followed by Luke but absent from the Hebrew here and in Chronicles, as a spurious generation, and explains that Abram is named first for dignity though Haran was the eldest, as Scripture sets Shem before his brothers and Moses before Aaron. Wesley follows Henry closely on the silence of the record and the shortening of men's lives."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "these are the generations of Shem",
-   "the gradual shortening of life",
-   "the embarrassment of scriptural chronology",
-   "Abram named first though not the eldest"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  }
- },
- "27": {
-  "voices": [
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes only how short the genealogy is, giving the three sons over again and no more. Calvin argues at length that Abram was not the firstborn: if he were born in Terah's seventieth year we must lose sixty years of Terah's life, which is absurd; he calls Luther's guess that God buried the time in oblivion to hide the end of the world frivolous, thinks the suggestion of a sixty-year stay at Charran most improbable, since there would be no end in protracting the journey's middle, and observes that Moses simply does not say in what year Terah begat his sons."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry opens the story of Abram with the country, Ur of the Chaldees, an idolatrous land where even the children of Eber had degenerated, and says those who are by grace heirs of the promise ought to remember the land of their nativity and the rock out of which they were hewn; he settles the birth order from the numbers, Terah dying at two hundred and five and Abram leaving Haran at seventy-five, so that Abram was born in his father's hundred and thirtieth year and was probably the youngest, adding that in God's choices the last are often first. He names the relations for Abram's sake, Terah who served other gods beyond the river, Nahor whose family supplied the wives of Isaac and Jacob, and Haran the father of Lot, and hangs on the halt at Charran the warning that many reach to Charran and yet fall short of Canaan."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley reproduces Henry's reasoning on the birth order and on the family named for Abram's sake."
+    "summary": "Poole says they brought on themselves the very thing they feared."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott marks this tôldôth as running to the eleventh verse of the twenty-fifth chapter and calls it one of the most interesting in Genesis, since God laid in Abraham the foundation of the intermediate dispensation and of the Jewish Church; he explains the heading by Terah's name as joining Abraham to the past and showing him the representative of Shem, and stands alone in defending Abram's birthright, holding that to deny him the first place for the sake of spiritual pre-eminence argues against the rules of the Hebrew language."
+    "summary": "Ellicott explains Babel as 'gate of God' turned to a word for babble and cites the Babylonian legend."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke derives Babel from the root for confounding and says the confusion changed pronunciation and the ideas attached to words."
    }
   ],
   "debates": [
    {
-    "question": "Was Abram the eldest son of Terah?",
+    "question": "What does 'Babel' mean?",
     "sides": [
      {
-      "position": "no; the numbers put his birth in Terah’s hundred and thirtieth year, and he is named first for dignity",
+      "position": "Confusion, from the root for mingling",
       "holders": [
-       "Henry",
-       "Calvin",
-       "Wesley"
+       "Clarke",
+       "Gill"
       ]
      },
      {
-      "position": "yes; to deny him the birthright argues against the rules of the Hebrew language",
+      "position": "Gate of God, turned by God to a sound of babble",
       "holders": [
        "Ellicott"
       ]
@@ -530,17 +545,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone gives the Hebrew wordplay between gate of God and babble and compares the Babylonian legend of the tower."
+   }
+  ],
   "themes": [
-   "the generations of Terah",
-   "was Abram the firstborn?",
-   "Ur of the Chaldees an idolatrous land",
-   "many reach to Charran and fall short of Canaan"
+   "scattered abroad",
+   "the fear fulfilled",
+   "the name Babel",
+   "leaving off the city",
+   "a name of disgrace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -559,16 +580,214 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.24
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Wesley"
+  ],
+  "range": "10-26",
+  "pericope_label": "The generations of Shem to Terah",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the list as the world's chronology and the unbroken line of election; Gill sets Usher's dates beside others and puts the fall into idolatry at Terah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the list as the line to Christ, Henry laying it with chapter 5 and Matthew 1; Scofield marks this chapter and the next as a turning point toward Israel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say the repeated names serve the chronological thread, and that 'after the flood' sharpens the earlier dates."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley notes the shortening of lives as providence, not decay; Clarke finds the chronologies embarrassed and rejects the second Cainan."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the second Cainan of the Septuagint part of the line?",
+    "sides": [
+     {
+      "position": "A spurious generation, absent from the Hebrew text",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who first fell into idolatry in the line?",
+    "sides": [
+     {
+      "position": "Nahor",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Terah",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone counts the chronologies of the Hebrew, Samaritan, Septuagint and Josephus as greatly embarrassed and points to Hales."
+   }
+  ],
+  "themes": [
+   "generations of Shem",
+   "the line to Christ",
+   "chronology",
+   "the second Cainan",
+   "shortening lives",
+   "Abram's birth in Terah's 130th year"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin argues from the numbers that Abram was born in Terah's 130th year, and rejects Luther's conjecture; Gill says the genealogy is short and for Abram's sake."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reaches the 130th year by comparing Acts 7:4, and draws lessons from Ur and Haran's early death."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott make the heading govern the whole Abram story; Ellicott holds Abram was the eldest."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley follows Henry: Abram born in Terah's 130th year and probably the youngest."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Abram Terah's eldest son?",
+    "sides": [
+     {
+      "position": "No; born in Terah's 130th year, named first by dignity",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Yes; the Hebrew order and rules require it",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone holds that Abram was the eldest son and that the contrary reading strains the Hebrew."
+   }
+  ],
+  "themes": [
+   "generations of Terah",
+   "Abram the eldest or not",
+   "Acts 7:4 and the numbers",
+   "Ur of the Chaldees",
+   "land of nativity"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "28": {
   "voices": [
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Gill"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "28-30",
   "pericope_label": "Haran's death, the wives, and Sarai's barrenness",
@@ -576,31 +795,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the phrase for in his father's sight, with Jarchi and Aben Ezra, and says it marks the place more than the time; he supposes the surviving brothers married after Haran's death, taking his daughters, and on Sarai's barrenness records that Aben Ezra had heard the defect laid to Abram, which he calls the reverse of Scripture and refutes from Ishmael and the sons of Keturah. Calvin says only that Haran left his father the survivor and died in Ur, and spends his indignation on the Jewish tale, forged from the derivation of Ur from fire, that Haran and Abram were thrown into a furnace for refusing idolatry; Joshua's charge that the whole family served other gods disposes of it, and cities take their names from situation or event. On the barrenness he answers that the reason is given to show nothing short of a miracle brought Isaac, God meaning to humble his servant, who watched the wicked multiply while he alone was childless, and showing in him as in a mirror how the Church would arise, lying hid at that time like a dry root under the earth."
+    "summary": "Calvin calls the furnace tale a fable and reads the barrenness as the root of the Church hidden; Gill sets out both views of Iscah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two reasons against taking Iscah as Sarai and reads Haran's death as in his father's presence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke rejects the common view that Sarai and Iscah are one person under two names, since Iscah is expressly called Haran's daughter while Sarai was Terah's, and so Abram's half-sister."
+    "summary": "Clarke holds Sarai and Iscah distinct, Sarai the half-sister."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the phrase in the presence of his father and calls it the first recorded premature death by natural decay; he identifies Ur with the mounds of Mugheir, first held by Accadians and afterwards taken by Semites, follows Sayce in dating the consolidation of the Chaldean kingdoms under Lig-Bagas about three thousand years before Christ, and draws the consequence that Abraham left a famous seat of learning and may have carried its records with him, which accounts for the resemblance between the earlier chapters of Genesis and the cuneiform narratives — though he presses the unlikeness as hard, the inscriptions owning twelve superior gods and countless inferior ones while Chaldean literature has nothing so grand as the opening words of Genesis. On the wives he agrees with Clarke and disposes of Ewald's guess that Iscah was Lot's wife, noting that marriage between near relatives was allowed then but not between children of the same mother."
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown tie Ur to the inscriptions or to fire-worship; they differ on Sarai and Iscah."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Is Iscah another name for Sarai?",
+    "sides": [
+     {
+      "position": "Yes, a granddaughter of Terah by a second wife",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "No; Sarai is Terah's daughter, Abram's half-sister",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Possibly, as the Targum and Jewish writers hold",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone draws on the cuneiform inscriptions to describe Ur as a seat of learning."
+   }
+  ],
   "themes": [
    "Haran died before his father",
-   "Ur of the Chaldees and the cuneiform record",
-   "was Sarai the same as Iscah?",
-   "but Sarai was barren"
+   "Ur and fire",
+   "the furnace tale",
+   "Sarai and Iscah",
+   "Sarai barren",
+   "uncle and niece marriage"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -619,16 +876,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.3
    }
   }
  },
  "31": {
   "voices": [
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Gill"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "31-32",
   "pericope_label": "The departure from Ur and the halt at Haran",
@@ -636,31 +898,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lingers over the careful naming of Lot and Sarai and finds it leaves us in the dark, giving Aben Ezra's difficulty that had Sarai been Terah's daughter the verse would have named her so; he observes that Terah's years are summed up as no one else's are here, his death being the moment Abram left Chaldea, reports an Arabic historian who gives Terah sixty years too many, and guesses that Terah named the place after his dead son. Calvin thinks the next chapter ought to begin here, since Moses turns to the calling of Abram and gives the journey's end as Canaan, from which he infers that Terah was the companion of his son rather than the leader; Abram had been called before he moved a foot from his native soil, and of Terah no call is recorded, so the oracle likely reached him by his son's report. From the arithmetic Calvin concludes that Terah left his country only a little before his death, since it is absurd that a man bound directly for Canaan should stay sixty years on the road."
+    "summary": "Calvin and Gill say Abram was called first and Terah followed, convinced of his idolatry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole see Terah's stay at Haran as falling short of Canaan; Poole thinks his illness held them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown locate Haran and give Ur's religious setting."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke describes Chaldea and Ur, whose site is not well known and whose name probably came from fire, the learned being nearly unanimous that its early inhabitants were fire-worshippers; he traces the Chaldees from Chesed, notes that those in Ur were priests or astronomers as well as idolaters and lent their name to astrologers ever after, and closes the chapter by counting its three great particulars, the building of Babel, the confusion of tongues and the call of Abram, with the three ends they served."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that the phrase they went forth with them is strange and that a slight transposition gives the Samaritan, Greek and Latin reading, that Terah brought them forth; he identifies Haran with Carrhae in north-west Mesopotamia, distinguishes it from the name of Lot's father, and offers two motives for the migration, partly a northward drift of Semites made restless by the Elamites and chiefly a religious one, Ur being the especial seat of the moon-god. He adds that by the Samaritan text Abram left in the year his father died, Nahor having probably joined the household by then."
+    "summary": "Wesley notes the family left Ur and stopped at Haran until Terah's death."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why did Terah leave Ur?",
+    "sides": [
+     {
+      "position": "Abram's call by God came first and Terah, converted from idolatry, followed",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Partly a tribal movement, chiefly religious, though Terah was not altogether an idolater",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone links Terah's departure to the moon-god worship of Ur and the Elamite pressure."
+   }
+  ],
   "themes": [
-   "they went forth to go into the land of Canaan",
-   "who led the migration, Terah or Abram?",
-   "Ur, the Chaldees, and the worship of fire",
-   "Terah died in Haran"
+   "the calling of Abram",
+   "Terah took Abram",
+   "Haran as halfway",
+   "Sarai and Lot",
+   "Terah's death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -679,7 +972,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.17
    }
   }
  }
