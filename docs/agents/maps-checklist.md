@@ -24,9 +24,10 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
       tooltips, popups, controls. 48.7 KB minified, 13.7 KB gzipped (Leaflet: 147 KB minified); aim was 40 KB
 - [ ] Move each user over and check it:
   - [x] Reader place pop-up (`reader-place.js`), checked by `tools/check-maps.mjs` (tiles, label, hover name, drag, + button)
-  - [ ] Biblepedia location maps (`biblepedia.js`)
+  - [x] Biblepedia location maps (`biblepedia.js`): the place map and the region map, checked by `tools/check-maps.mjs`
+        (tiles, dots, the place pop-up, a region hover name)
   - [ ] Passage Study (`study-desk.js`)
   - [ ] Maps page (`maps.js`)
   - [ ] Time-lapse (`timelapse-map.js`): the engine's vectors are SVG; check its speed on a phone before moving it
-- [ ] Delete the Leaflet files
+- [ ] Delete the Leaflet files (`assets/vendor/leaflet/`, and `assets/js/leaflet-loader.js`, which nothing imports since the Biblepedia move)
 - [ ] Live (commit) · box checked

@@ -17,7 +17,7 @@ import {
 } from './library.js';
 import { wireRefLinks } from './wire.js';
 import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
-import { ensureLeaflet as _ensureLeaflet } from './leaflet-loader.js';
+import { KL as L } from './kbs-map.js';
 import { addBaseMap } from './base-map.js';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -121,8 +121,7 @@ function _placeCoordsLoad() {
   return _placeCoords;
 }
 
-// Leaflet lazy-load moved to leaflet-loader.js (shared with the reader's
-// place popup); imported above as _ensureLeaflet.
+// The location maps draw with our own map engine (kbs-map.js), imported above as L.
 
 var VIDX_CACHE = {};
 
@@ -1753,14 +1752,12 @@ function _renderLocationPanel(container, slug, cat, term) {
       '</div>';
     qi.insertAdjacentElement('afterend', panel);
 
-    _ensureLeaflet().then(function () {
+    Promise.resolve().then(function () {
       var mapEl = panel.querySelector('.bp-loc-map');
       // scrollWheelZoom off so the map doesn't trap page scroll on a long article
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
       addBaseMap(map);
       map.setView([e.lat, e.lon], zoom);
-      // Use circleMarkers (not L.marker) — the Biblepedia page doesn't ship Leaflet's default
-      // marker icon images, so a plain marker would render broken.
       var color = e.conf === 'identified' ? '#2f7d32' : (e.conf === 'region' ? '#c47a2a' : '#c08a2a');
       L.circleMarker([e.lat, e.lon], {
         radius: e.conf === 'region' ? 11 : 8, color: color, weight: 3,
@@ -1772,10 +1769,10 @@ function _renderLocationPanel(container, slug, cat, term) {
           radius: 5, color: '#7a7a7a', weight: 2, fillColor: '#b8b8b8', fillOpacity: 0.35
         }).addTo(map).bindPopup('Alternative: ' + escHtml(a.name || ''));
       });
-      // The panel was just inserted; Leaflet measured a 0-height container mid-insert.
+      // The panel was just inserted; the map measured a 0-height container mid-insert.
       setTimeout(function () { map.invalidateSize(); }, 60);
     }).catch(function () {
-      // Leaflet CDN blocked / offline: degrade to a text note; the "Open in full map" link stays.
+      // The map could not be drawn: a text note; the "Open in full map" link stays.
       var mapEl = panel.querySelector('.bp-loc-map');
       if (mapEl) mapEl.innerHTML = '<p class="bp-loc-id" style="padding:.6rem">Map unavailable offline.</p>';
     });
@@ -1859,7 +1856,7 @@ function _renderRegionMap(container, slug, term) {
       '</div>';
 
     var geomP = reg.map_region ? _mapsRegionsLoad() : Promise.resolve(null);
-    Promise.all([_ensureLeaflet(), geomP]).then(function (r2) {
+    geomP.then(function (g) { return [null, g]; }).then(function (r2) {
       var mapsDoc = r2[1];
       var mapEl = mount.querySelector('.bp-region-map');
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });

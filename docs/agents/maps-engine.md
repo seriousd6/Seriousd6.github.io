@@ -35,7 +35,7 @@ the task itself is in [../TODO.md](../TODO.md) ("Maps: our own map engine in pla
 | `assets/js/base-map.js` | Draws the tiers as tile layers, with our engine or Leaflet, whichever made the map (closer tiers above), then lines and names. Names are dropped where they would overlap a more important one. |
 | `assets/css/style.css` | The base-map section: `.kbs-base-map`, `.kbs-map-name`, `.kbs-map-place`. |
 | `assets/js/kbs-map.js` | Our own map engine (step 3), exported as `KL` with Leaflet's call shapes and class names. Maps move to it one at a time; the plan and call list are in [maps-leaflet-inventory.md](maps-leaflet-inventory.md). |
-| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the reader's place pop-up works on our engine (tiles, label, hover, drag, zoom); screenshots go to `tools/out/`. |
+| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the maps already on our engine work: the reader's place pop-up (tiles, label, hover, drag, zoom) and the Biblepedia place and region maps (tiles, dots, pop-up, hover); screenshots go to `tools/out/`. |
 
 The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timelapse-map.js`), Passage Study places
 (`study-desk.js`), Biblepedia location maps (`biblepedia.js`) and the reader's place map (`reader-place.js`).

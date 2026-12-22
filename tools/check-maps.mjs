@@ -89,6 +89,30 @@ await sleep(1500);
 { const r = await run(`(()=>{const b=document.querySelector('.bsw-placepop').getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
   const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
   fs.writeFileSync(path.join(OUT, 'reader-place.png'), Buffer.from(img.data, 'base64')); }
+// Biblepedia: a place article's location map and a region article's map, on our own engine.
+const bpMap = async (name, u, sel, file) => {
+  await go(u);
+  await send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 900, deviceScaleFactor: 1, mobile: false });
+  const ready = await until(`!!document.querySelector('${sel}.kbs-map .kbs-tile img.leaflet-tile-loaded')`, 30000);
+  await sleep(1500);
+  const info = await run(`(()=>{const c=document.querySelector('${sel}'); if(!c) return null; const t=[...c.querySelectorAll('.kbs-tile img')];
+    return {kbs: c.classList.contains('kbs-map'), leaflet: !!window.L, size: [c.clientWidth, c.clientHeight], loaded: t.filter(i=>i.complete&&i.naturalWidth).length,
+      dots: c.querySelectorAll('path.leaflet-interactive').length, zoom: c._kbsMap && c._kbsMap.getZoom()}})()`);
+  check(name, ready && info && info.kbs && !info.leaflet && info.loaded > 0 && info.dots > 0 && info.size[1] > 100, info);
+  const r = await run(`(()=>{const e=document.querySelector('${sel}'); e.scrollIntoView({block:'center'}); const b=e.getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
+  const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
+  fs.writeFileSync(path.join(OUT, file), Buffer.from(img.data, 'base64'));
+  return info;
+};
+await bpMap('biblepedia place map', '/biblepedia/?a=bethlehem', '.bp-loc-map', 'bp-place.png');
+const popup = await run(`(()=>{const d=document.querySelector('.bp-loc-map path.leaflet-interactive:last-of-type')||document.querySelector('.bp-loc-map path.leaflet-interactive');
+  const b=d.getBoundingClientRect(); d.dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:b.left+b.width/2,clientY:b.top+b.height/2}));
+  return (document.querySelector('.bp-loc-map .leaflet-popup-content')||{}).textContent||null})()`);
+check('biblepedia place pop-up', !!popup, popup);
+await bpMap('biblepedia region map', '/biblepedia/galilee/', '.bp-region-map', 'bp-region.png');
+const rhover = await run(`(()=>{const d=document.querySelector('.bp-region-map path.bp-rmap-marker'); if(!d) return null; d.dispatchEvent(new MouseEvent('mouseover',{bubbles:true}));
+  const t=(document.querySelector('.bp-region-map .leaflet-tooltip')||{}).textContent||null; d.dispatchEvent(new MouseEvent('mouseout',{bubbles:true})); return t})()`);
+check('biblepedia region hover name', !!rhover, rhover);
 check('no page errors', !errors.length, errors.slice(0, 5));
 console.log(out.join('\n'));
 ws.close(); chrome.kill(); process.exit(0);
