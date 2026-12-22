@@ -17,16 +17,16 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `moral-law` Does right and wrong point to God? | Deepen | x | x | x | x |   | x | An argument map, when the kind exists |
 | `faith-and-reason` Is faith believing without evidence? | Deepen | x | x | x | x | x | x | none |
 | `jesus-is-god` Is Jesus really God, or only a great teacher? | Deepen | x | x | x | x |   | x | Liar, lunatic, legend or Lord (path; a list until the kind exists) |
-| `did-jesus-exist` Did Jesus really exist? | Deepen | x | x | x | x |   | x | Who mentions Jesus (timeline) |
-| `gospels-eyewitness` Are the Gospels eyewitness history? | Deepen | x | x | x | x |   | x | How soon the witnesses wrote (timeline) |
-| `can-the-bible-be-trusted` Has the Bible been changed, and does it contradict itself? | Deepen | x | x | x | x |   | x | Not the telephone game (tree) |
+| `did-jesus-exist` Did Jesus really exist? | Deepen | x | x | x | x | x | x | Who mentions Jesus (timeline) |
+| `gospels-eyewitness` Are the Gospels eyewitness history? | Deepen | x | x | x | x | x | x | How soon the witnesses wrote (timeline) |
+| `can-the-bible-be-trusted` Has the Bible been changed, and does it contradict itself? | Deepen | x | x | x | x | x | x | Not the telephone game (tree) |
 | `how-the-books-were-chosen` Who chose the books of the Bible? | Deepen | x | x | x | x |   | x | links to the canon shelves |
 | `why-suffering` Why does God allow suffering? | Deepen | x | x | x | x |   | x | The problem of evil, first form (argument) |
 | `pointless-suffering` Why so much suffering that seems to have no point? | Deepen | x | x | x | x |   | x | The problem of evil, second form (argument) |
-| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen | x | x | x | x |   | x | The facts and the explanations (compare, cells in words) |
-| `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x |   | x | (the same chart) |
+| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen | x | x | x | x | x | x | The facts and the explanations (compare, cells in words) |
+| `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x | x | x | (the same chart) |
 | `easter-accounts` Do the Easter accounts agree? | Deepen | x | x | x | x |   | x | The four accounts side by side (parallel) |
-| `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New | x | x | x |  |  |  | none |
+| `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New | x | x | x | x |  |  | none |
 | `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x | x |   | x | on the family tree |
 | `modalism` Modalism: "one person in three roles" | Deepen | x | x | x | x |   | x | on the family tree |
 | `gnosticism` Gnosticism | Deepen | x | x | x | x |   | x | on the family tree |
@@ -35,13 +35,13 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `judaizers` The Judaizers: the law for salvation | Deepen | x | x | x | x |   | x | on the family tree |
 | `montanism` Montanism: new prophets, new scripture | Deepen | x | x | x | x |   | x | on the family tree |
 | `universalism` Universalism: "all will be saved" | Deepen | x | x | x | x |   | x | on the family tree |
-| `latter-day-saints` The Latter-day Saints | New | x | x | x |  |  |  | Five questions (compare), first columns |
-| `jehovahs-witnesses` Jehovah's Witnesses | New | x | x | x |  |  |  | (the same) |
-| `black-hebrew-israelites` The Black Hebrew Israelites | New | x | x | x |  |  |  | Five questions (compare), a column |
-| `islam` Do Muslims and Christians worship the same God? | Deepen | x | x | x |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
-| `doubt` What if I'm not sure I believe any more? | Deepen | x | x | x |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
-| `taking-faith-apart` "I am taking my faith apart" | New | x | x | x |  |  |  | none |
-| `someone-left-the-faith` Someone I love has left the faith | New | x | x | x |  |  |  | none |
+| `latter-day-saints` The Latter-day Saints | New | x | x | x | x |  |  | Five questions (compare), first columns |
+| `jehovahs-witnesses` Jehovah's Witnesses | New | x | x | x | x |  |  | (the same) |
+| `black-hebrew-israelites` The Black Hebrew Israelites | New | x | x | x | x |  |  | Five questions (compare), a column |
+| `islam` Do Muslims and Christians worship the same God? | Deepen | x | x | x | x |  |  | Jesus in the Bible and in the Qur'an (compare) |
+| `doubt` What if I'm not sure I believe any more? | Deepen | x | x | x | x |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
+| `taking-faith-apart` "I am taking my faith apart" | New | x | x | x | x |  |  | none |
+| `someone-left-the-faith` Someone I love has left the faith | New | x | x | x | x |  |  | none |
 | `gospel` What is the gospel? | Deepen | x | x | x | x |   | x | The shape of the Christian story (chain) |
 | `how-to-be-saved` How can I be saved? | Deepen | x | x | x | x | x | x | none |
 | `first-steps` I have believed. What now? | Deepen | x | x | x | x | x | x | none |

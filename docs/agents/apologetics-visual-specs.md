@@ -387,6 +387,6 @@ the pages are live, or build with the `answers` links left off and add them with
 - **Tacitus, Lucian, the Muratorian list** (spec 2): dated only by century; in the note under the scale.
 - **The cross itself and the creed of 1 Corinthians 15** (spec 2): the two pages give no year for the cross, and the creed's "within two or three years" is on `jesus-resurrection`; not drawn.
 - **Ignatius and the papyri** (spec 2): not on the two pages; listed above for the apologist to decide.
-- **Hub step 7** (spec 1): `church-teaching-on-sex` is not live; the card opens `slavery` for now.
+- **Hub step 7** (spec 1): `church-teaching-on-sex` went live 2026-12-22 (batch 5b); B - Visuals swapped the card to it in 659198f84.
 - **The cells marked "The page gives no account of this for this view"** (spec 3): six cells (the death column for views 3, 4, 5 and 6, and the tomb and the James-and-Paul columns for view 6) where the page treats a view without saying how it accounts for that fact. They are marked as such and not filled.
 - **All eight root pages** (spec 5): drafts only, none live; the tree cannot link until they are.
