@@ -1,7 +1,7 @@
 /* kbs-map.js — our own map engine, in place of Leaflet.
  *
  * It answers the calls our maps make, in the same shapes as Leaflet 1.x, and nothing more: the list is in
- * docs/agents/maps-leaflet-inventory.md. A map moves over by using this module's KL where it used window.L:
+ * docs/agents/maps-leaflet-inventory.md. Every map on the site uses it (Leaflet itself was deleted on 2026-12-21):
  *   import { KL } from './kbs-map.js';  var map = KL.map(el, {...});
  * It keeps Leaflet's class names (leaflet-container, leaflet-pane, leaflet-marker-icon, leaflet-tooltip ...) so the
  * site's map CSS and tools/check-pages.mjs keep working, and brings its own base styles, so leaflet.css is not needed.

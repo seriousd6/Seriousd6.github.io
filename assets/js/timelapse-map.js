@@ -14,6 +14,7 @@
 import { _resolve, escHtml } from './core.js';
 import { wireRefLinks } from './wire.js';
 import { addBaseMap } from './base-map.js';
+import { KL as L } from './kbs-map.js';   // our own map engine, with Leaflet's call shapes
 
 var _DATA_URL    = _resolve('../../data/maps/timelapse.json');
 var _REGIONS_URL = _resolve('../../data/maps/regions.json');
@@ -84,7 +85,6 @@ function _yearFromT(t) {
 //   resume plays from scrubbed position ✓.
 export function initTimelapsePage() {
   if (!document.getElementById('tl-map')) return;
-  if (!window.L) { document.getElementById('tl-map').textContent = 'Map library failed to load.'; return; }
 
   _map = L.map('tl-map', { zoomControl: true, attributionControl: true });
   addBaseMap(_map);

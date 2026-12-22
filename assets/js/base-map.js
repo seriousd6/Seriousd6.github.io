@@ -1,4 +1,4 @@
-/* base-map.js — our own map background, shared by every Leaflet map on the site.
+/* base-map.js — our own map background, shared by every map on the site.
  *
  * Replaces CARTO's tiles, which stopped loading without a key on 2026-09-25. Relief tiles of our own,
  * drawn for each zoom (data/maps/tiles/, in tiers: the whole world, then ever closer round the lands of
@@ -34,9 +34,9 @@ function _unpack(q) {
 }
 
 export function addBaseMap(map) {
-  var L = map instanceof KL.Map ? KL : window.L;   // our own engine, or Leaflet for maps not yet moved
+  var L = KL;   // our own map engine (kbs-map.js); Leaflet is gone
   map.setMinZoom(1);           // the globe sheet covers the whole world, so world-wide maps can zoom out
-  map.setMaxZoom(15);          // with no tile layer Leaflet would otherwise zoom without limit
+  map.setMaxZoom(15);          // the closest tiles are zoom 15
   map.getContainer().classList.add('kbs-base-map');
 
   var paper = map.createPane('kbsPaper'), ink = map.createPane('kbsInk'), names = map.createPane('kbsNames');

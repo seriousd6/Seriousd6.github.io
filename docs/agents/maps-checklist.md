@@ -22,7 +22,7 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
 - [x] List everything the five map users call on Leaflet: [maps-leaflet-inventory.md](maps-leaflet-inventory.md) (2026-12-21), with the plan
 - [x] Engine `assets/js/kbs-map.js` (2026-12-21): pan and zoom (mouse, touch, keyboard), tiles, markers, routes, regions,
       tooltips, popups, controls. 48.7 KB minified, 13.7 KB gzipped (Leaflet: 147 KB minified); aim was 40 KB
-- [ ] Move each user over and check it:
+- [x] Move each user over and check it:
   - [x] Reader place pop-up (`reader-place.js`), checked by `tools/check-maps.mjs` (tiles, label, hover name, drag, + button)
   - [x] Biblepedia location maps (`biblepedia.js`): the place map and the region map, checked by `tools/check-maps.mjs`
         (tiles, dots, the place pop-up, a region hover name)
@@ -30,6 +30,12 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
         Checked by `tools/check-maps.mjs` (Romans 1: empires, the place of writing, a hover name above its dot)
   - [x] Maps page (`maps.js`): the page no longer loads leaflet.js or leaflet.css. Checked by `tools/check-maps.mjs`
         (all 19 maps draw, the legend top right, a city's detail panel, the World Ages picker, `?focus=`)
-  - [ ] Time-lapse (`timelapse-map.js`): the engine's vectors are SVG; check its speed on a phone before moving it
-- [ ] Delete the Leaflet files (`assets/vendor/leaflet/`, and `assets/js/leaflet-loader.js`, which nothing imports since the Biblepedia move)
+  - [x] Time-lapse (`timelapse-map.js`): the page no longer loads Leaflet. Speed at phone size with the processor slowed 4x,
+        5 s of play: our engine 271-274 frames with 3-4 stalls of 67-217 ms, Leaflet 276-280 frames with 2-3 stalls of 67-200 ms
+        (the stalls are painting in the test browser, which has no graphics card). Checked by `tools/check-maps.mjs` (play,
+        shapes and figures shown, a place's hover box)
+- [x] Delete the Leaflet files: `assets/vendor/leaflet/` and `assets/js/leaflet-loader.js` (2026-12-21); `base-map.js` draws with our engine only
 - [ ] Live (commit) · box checked
+
+Earlier pieces, each live and box-checked: engine and reader pop-up 03c57c108, Biblepedia 6517a2bfe, Passage Study
+3daddffb9, Maps page cdc3d05c1.

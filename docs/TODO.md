@@ -83,7 +83,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 - [ ] **Maps: our own map engine in place of Leaflet, a sharp background and place names** (David, 2026-12-21: "add to the
   biblepedia roadmap to replace the leaflet with our own backend as well. also, i noticed that our map is low resolution when
   zoomed in, and has no map data for major places"). What the maps ran on before: Leaflet 1.x, self-hosted
-  (`assets/js/leaflet-loader.js`), drawing our own background (`assets/js/base-map.js`, built by `scripts/build-map-base.py`)
+  (formerly `assets/js/leaflet-loader.js`), drawing our own background (`assets/js/base-map.js`, built by `scripts/build-map-base.py`)
   in place of CARTO's tiles since Step 0. Every map uses it: Maps, Time-lapse, Passage Study places, Biblepedia and the reader's place maps.
   Why it blurs (measured 2026-12-21): the background is four fixed pictures, not tiles. The world sheet (3961 px over 87° of
   longitude) is sharp only to zoom 6. Outside the Levant (Egypt, Babylon, Persia, Asia Minor, Greece, Rome) nothing sharper
@@ -102,7 +102,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   check, and gains checks that the tiles are sharp at high zoom and that the major places are named. Maps lane: B - Biblepedia (assigned 2026-12-21);
   guide `docs/agents/maps-engine.md`, progress `docs/agents/maps-checklist.md`. **Steps 1 and 2 done 2026-12-21** (David: "yes"): 12,120 relief tiles
   (40.5 MB), sharp to zoom 9 across the Bible lands, 10 from Greece to Susa, 12 in Israel and 15 in Jerusalem; 371 place names on the
-  background that give way to the maps' own labels; the close-up tiles are their own offline category. Next: step 3, the engine.
+  background that give way to the maps' own labels; the close-up tiles are their own offline category. **Step 3 done 2026-12-21**:
+  every map runs on our own engine (`assets/js/kbs-map.js`, 48.7 KB minified against Leaflet's 147 KB), and Leaflet is deleted.
 - [ ] **Visualizations on article pages** *(in progress — 2026-12-20)* (David, 2026-12-20: "identify articles, concepts,
   family trees, series of events, etc. that would qualify to be a good target for an improved visualization, diagram, etc.
   on the article page. I want impactful visualizations. Do a survey of the most common Christian visualizations, tools etc

@@ -155,6 +155,24 @@ const sd = await run(`(()=>{const c=document.querySelector('.study-map'); if(!c)
     tip: t&&t.textContent.slice(0,40), tipAbove: !!(tb && tb.bottom <= db.top + 1 && tb.bottom >= db.top - 16)};
   d.dispatchEvent(new MouseEvent('mouseout',{bubbles:true})); return out})()`);
 check('passage study map pieces', sd && sd.powers > 0 && sd.write && sd.label && sd.tip && sd.tipAbove, sd);
+// The time-lapse on our own engine: no Leaflet, play moves time (step mode may stop it at an earlier unseen event), shapes and figures appear, a place names itself on hover.
+await send('Emulation.setDeviceMetricsOverride', { width: 1300, height: 900, deviceScaleFactor: 1, mobile: false });
+await go('/maps/timelapse/');
+const tlReady = await until(`!!document.querySelector('#tl-map.kbs-map .kbs-tile img.leaflet-tile-loaded') && !!document.querySelector('#tl-map .leaflet-overlay-pane path')`, 30000);
+await sleep(1500);
+const tl = await run(`(async()=>{const s=document.getElementById('tl-slider'); s.value=Math.round(+s.max*0.5); s.dispatchEvent(new Event('input',{bubbles:true}));
+  await new Promise(r=>setTimeout(r,500)); const t0=+s.value; document.getElementById('tl-play').click(); await new Promise(r=>setTimeout(r,2000)); document.getElementById('tl-play').click();
+  const c=document.getElementById('tl-map'), m=c._kbsMap; const shown=[...c.querySelectorAll('.leaflet-overlay-pane path')].filter(p=>+(p.getAttribute('stroke-opacity')||0)>0.05 || +(p.getAttribute('fill-opacity')||0)>0.05).length;
+  const figs=[...c.querySelectorAll('.tl-figure-icon')].filter(e=>e.style.opacity!=='0').length;
+  const place=[...c.querySelectorAll('.tl-place-dot')].find(e=>e.style.opacity!=='0'); let tip=null;
+  if (place) { const b=place.getBoundingClientRect(); c.dispatchEvent(new MouseEvent('mousemove',{bubbles:true,clientX:b.left+b.width/2,clientY:b.top+b.height/2}));
+    const el=document.querySelector('.tl-place-tip'); tip = el && el.style.display==='block' ? el.textContent.slice(0,40) : null;
+    c.dispatchEvent(new MouseEvent('mouseout',{bubbles:true,relatedTarget:document.body})); }
+  return {leaflet: !!window.L, from:t0, to:+s.value, shown, figs, tip}})()`);
+check('time-lapse on our engine', tlReady && tl && !tl.leaflet && tl.to !== tl.from && tl.shown > 0 && tl.figs > 0 && tl.tip, tl);
+{ const r = await run(`(()=>{const b=document.getElementById('tl-map').getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
+  const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
+  if (img.data) fs.writeFileSync(path.join(OUT, 'timelapse.png'), Buffer.from(img.data, 'base64')); }
 check('no page errors', !errors.length, errors.slice(0, 5));
 console.log(out.join('\n'));
 ws.close(); chrome.kill(); process.exit(0);

@@ -3,9 +3,6 @@ import Base from '../../../layouts/Base.astro';
 ---
 
 <Base title={"Biblical History Time-Lapse — Kingdom Bible Study"} description={"Watch the rise and fall of empires, the journeys of the patriarchs and apostles, and the unfolding of God's redemptive plan across 2,000 years of history."} appJs={false} footer={false}>
-<Fragment slot="head-pre-css">
-<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
-</Fragment>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="../../assets/css/timelapse.css?v=2">
 </Fragment>
@@ -73,5 +70,5 @@ import Base from '../../../layouts/Base.astro';
       </div>
 
     </div>
-  </main><script src="/assets/vendor/leaflet/leaflet.js" is:inline=""></script><script type="module" src="../../assets/js/entries/timelapse.js" is:inline=""></script>
+  </main><script type="module" src="../../assets/js/entries/timelapse.js" is:inline=""></script>
 </Base>

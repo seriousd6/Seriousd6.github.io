@@ -1,4 +1,7 @@
-# Maps step 3: what the site uses from Leaflet, and the plan to replace it
+# Maps step 3: what the site used from Leaflet, and the plan to replace it
+
+**Done 2026-12-21.** Every map runs on `assets/js/kbs-map.js`, and Leaflet's files are deleted. This page is kept as the
+list of calls the engine must keep answering; add a call here when a map starts to use one.
 
 Taken 2026-12-21 from the code (counts are call sites). Guide: [maps-engine.md](maps-engine.md); progress:
 [maps-checklist.md](maps-checklist.md).

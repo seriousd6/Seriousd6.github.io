@@ -35,7 +35,7 @@ the task itself is in [../TODO.md](../TODO.md) ("Maps: our own map engine in pla
 | `assets/js/base-map.js` | Draws the tiers as tile layers, with our engine or Leaflet, whichever made the map (closer tiers above), then lines and names. Names are dropped where they would overlap a more important one. |
 | `assets/css/style.css` | The base-map section: `.kbs-base-map`, `.kbs-map-name`, `.kbs-map-place`. |
 | `assets/js/kbs-map.js` | Our own map engine (step 3), exported as `KL` with Leaflet's call shapes and class names. Maps move to it one at a time; the plan and call list are in [maps-leaflet-inventory.md](maps-leaflet-inventory.md). |
-| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the maps already on our engine work: the reader's place pop-up (tiles, label, hover, drag, zoom) and the Biblepedia place and region maps (tiles, dots, pop-up, hover) Passage Study's Places tab (empires, journeys, the place of writing, hover) and the Maps page (all 19 maps, legend, city panel, World Ages picker, `?focus=`); a crash prints the results so far; screenshots go to `tools/out/`. |
+| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the maps already on our engine work: the reader's place pop-up (tiles, label, hover, drag, zoom) and the Biblepedia place and region maps (tiles, dots, pop-up, hover) Passage Study's Places tab (empires, journeys, the place of writing, hover), the Maps page (all 19 maps, legend, city panel, World Ages picker, `?focus=`) and the time-lapse (play, shapes, figures, a place's hover box); a crash prints the results so far; screenshots go to `tools/out/`. |
 
 The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timelapse-map.js`), Passage Study places
 (`study-desk.js`), Biblepedia location maps (`biblepedia.js`) and the reader's place map (`reader-place.js`).
@@ -79,8 +79,7 @@ The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timel
 - **Offline:** zoom 0-6 tiles are in the Maps category, zoom 7 and up in "Close-up maps" (`scripts/build-offline-manifest.py`).
 - **Offline size:** keep the tiles in an offline category of their own, so readers choose whether to download them
   (B - Mgr, 2026-12-21).
-- **Two engines during the move.** `base-map.js` uses `KL` when the map is a `KL.Map` and `window.L` otherwise, so a
-  page may hold both (the Desk). A moved map imports `KL` from `kbs-map.js`; it never sets `window.L`. The engine adds
+- **One engine.** Every map imports `KL` from `kbs-map.js`, and Leaflet is deleted (2026-12-21). Nothing sets `window.L`. The engine adds
   its own base styles as the first `<style>` in `<head>`, so the site's map CSS still wins. It keeps Leaflet's class
   names (`leaflet-container`, `leaflet-tooltip`, `leaflet-interactive` ...) because the site CSS, `placeNames()` and
   `tools/check-pages.mjs` look for them. Add a call to the engine only when a map needs it, and list it in the inventory. Match Leaflet's behaviour exactly, not
