@@ -13,10 +13,10 @@
 
 | Edition | New | Deepened | Lines |
 |---|---|---|---|
-| First edition | 29 | 12 | 41 |
+| First edition | 30 | 12 | 42 |
 | Second | 83 | 14 | 97 |
 | Map (not scheduled) | 56 | 6 | 62 |
-| **All** | 168 | 32 | 200 |
+| **All** | 169 | 32 | 201 |
 
 Some map lines stand for several pages (the book pages, the lives, the finds, the three-traditions pages, the two kinds of
 Reader note, the treatise's 30 chapters). Their numbers are set when their lists are made, not before.
@@ -157,6 +157,7 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 |---|---|---|---|---|---|
 | `latter-day-saints` | The Latter-day Saints | New | First edition | The short answer mormons-and-jehovahs-witnesses stays and links here | Five questions (compare), first columns |
 | `jehovahs-witnesses` | Jehovah's Witnesses | New | First edition |  | (the same) |
+| `black-hebrew-israelites` | The Black Hebrew Israelites | New | First edition | Added by the owner 2026-12-21. Chiefly the street-preaching "Israelite camps" (their teaching that the Israelites of the Bible were Black peoples, that salvation is for them, and that Jesus is not God the Son, though camps differ). Distinguishes them from Black Jewish congregations within Judaism and from the African Hebrew Israelites of Dimona, each in its own words. Gate 1: only from their own published teaching that we hold; N - theology reads it with the antisemitism and racism answers in view | Five questions (compare), a column |
 | `christian-science` | Christian Science | New | Second |  | (the same) |
 | `oneness-pentecostalism` | Oneness Pentecostalism | New | Second |  | (the same) |
 | `seventh-day-adventists` | Seventh-day Adventists | New | Second | Borderline: an honest page | (the same) |

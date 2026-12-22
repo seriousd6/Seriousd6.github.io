@@ -118,7 +118,7 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   correct or add one, edit `docs/plans/answers/` and run `scripts/add-answers.py --write`.
 - [ ] **Modern questions, owner's review**: the owner reads the live pages ([plans/modern-questions.md](plans/modern-questions.md)).
 
-- [ ] **Step 13, apologetics** (owner-approved 2026-12-21; reviewed the same day). **Scheduled: the first edition, 41 pages**
+- [ ] **Step 13, apologetics** (owner-approved 2026-12-21; reviewed the same day). **Scheduled: the first edition, 42 pages**
   ([plans/apologetics-first-edition.md](plans/apologetics-first-edition.md); checklist
   [agents/apologetics-checklist.md](agents/apologetics-checklist.md); lane guide [agents/apologetics.md](agents/apologetics.md)).
   It includes six pages of the evangelist's work, the Romans Road among them ([plans/evangelism.md](plans/evangelism.md)), which the owner added to this lane.

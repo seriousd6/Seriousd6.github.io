@@ -119,6 +119,7 @@ one-nature | The teaching condemned at Chalcedon | M | By ruling 4: Eutychianism
 D["Movements"] = """
 latter-day-saints | The Latter-day Saints | 1 | The short answer mormons-and-jehovahs-witnesses stays and links here | Five questions (compare), first columns
 jehovahs-witnesses | Jehovah's Witnesses | 1 | | (the same)
+black-hebrew-israelites | The Black Hebrew Israelites | 1 | Added by the owner 2026-12-21. Chiefly the street-preaching "Israelite camps" (their teaching that the Israelites of the Bible were Black peoples, that salvation is for them, and that Jesus is not God the Son, though camps differ). Distinguishes them from Black Jewish congregations within Judaism and from the African Hebrew Israelites of Dimona, each in its own words. Gate 1: only from their own published teaching that we hold; N - theology reads it with the antisemitism and racism answers in view | Five questions (compare), a column
 christian-science | Christian Science | 2 | | (the same)
 oneness-pentecostalism | Oneness Pentecostalism | 2 | | (the same)
 seventh-day-adventists | Seventh-day Adventists | 2 | Borderline: an honest page | (the same)

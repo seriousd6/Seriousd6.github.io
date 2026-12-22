@@ -37,6 +37,7 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `universalism` Universalism: "all will be saved" | New |  |  |  |  |  |  | on the family tree |
 | `latter-day-saints` The Latter-day Saints | New |  |  |  |  |  |  | Five questions (compare), first columns |
 | `jehovahs-witnesses` Jehovah's Witnesses | New |  |  |  |  |  |  | (the same) |
+| `black-hebrew-israelites` The Black Hebrew Israelites | New |  |  |  |  |  |  | Five questions (compare), a column |
 | `islam` Do Muslims and Christians worship the same God? | Deepen |  |  |  |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
 | `doubt` What if I'm not sure I believe any more? | Deepen |  |  |  |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
 | `taking-faith-apart` "I am taking my faith apart" | New |  |  |  |  |  |  | none |
