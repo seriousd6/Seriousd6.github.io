@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**65 of 112 batches live, 0 written and awaiting review, 3 assigned, 44 open; 2182 of 3890 keys live.**
+**66 of 112 batches live, 0 written and awaiting review, 3 assigned, 43 open; 2220 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -85,12 +85,12 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | live | 1709a2660 |
 | 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | live | 1709a2660 |
 | 63 | 2thessalonians 2 (8); 2thessalonians 3 (4); 1timothy 1 (6); 1timothy 2 (6); 1timothy 3 (5); 1timothy 4 (8) | 37 | live | bbb297179 |
-| 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | live | this push |
-| 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | live | this push |
-| 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | assigned | B - Reader helper, 2026-12-22 |
+| 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | live | 5fa1b269f |
+| 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | live | 5fa1b269f |
+| 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | live | this push |
 | 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | assigned | B - Reader helper, 2026-12-22 |
 | 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | assigned | B - Reader helper, 2026-12-22 |
-| 69 | hebrews 13 (9); james 1 (19) | 28 | open |  |
+| 69 | hebrews 13 (9); james 1 (19) | 28 | assigned | B - Reader helper, 2026-12-22 |
 | 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | open |  |
 | 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | open |  |
 | 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | open |  |
