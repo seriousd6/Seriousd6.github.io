@@ -2598,7 +2598,94 @@ nehemiah_gates = {
     "first_on": ["gate"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates)
+# ── 45. The table of nations ────────────────────────────────────────────────────────────────
+# Genesis 10 left to right. Each childless name takes a row; a parent sits beside the middle of
+# its children. Names as the BSB spells them; "side" is what the name is usually linked with,
+# hedged as the table in the table-of-nations article hedges it.
+def tn(label, v, side=None, a=None, kids=()):
+    return {"label": label, "v": v, "side": side, "a": a if a is not None else label.lower(), "kids": list(kids)}
+_TN = tn("Noah", "10:1", kids=[
+    tn("Japheth", "10:2", kids=[
+        tn("Gomer", "10:2", "often the Cimmerians", kids=[
+            tn("Ashkenaz", "10:3", "often the Scythians"), tn("Riphath", "10:3", "uncertain"), tn("Togarmah", "10:3", "probably eastern Anatolia")]),
+        tn("Magog", "10:2", "uncertain; named with Gog (Ezekiel 38:2)"),
+        tn("Madai", "10:2", "the Medes"),
+        tn("Javan", "10:2", "the Greeks", kids=[
+            tn("Elishah", "10:4", "probably Cyprus"), tn("Tarshish", "10:4", "a far western port, perhaps in Spain"),
+            tn("Kittites", "10:4", "Kition, on Cyprus", a="kittim"), tn("Rodanites", "10:4", "probably Rhodes; Dodanim in some copies", a="dodanim")]),
+        tn("Tubal", "10:2", "a people of Anatolia"), tn("Meshech", "10:2", "a people of Anatolia"), tn("Tiras", "10:2", "uncertain")]),
+    tn("Ham", "10:6", kids=[
+        tn("Cush", "10:6", "south of Egypt", kids=[
+            tn("Seba", "10:7", "uncertain; Arabia or Africa"), tn("Havilah", "10:7", "Arabia"), tn("Sabtah", "10:7", "probably Arabia"),
+            tn("Raamah", "10:7", "south Arabia", kids=[tn("Sheba", "10:7", "the Sabaeans of south Arabia"), tn("Dedan", "10:7", "north-west Arabia")]),
+            tn("Sabteca", "10:7", "uncertain", a="sabtecha"),
+            tn("Nimrod", "10:8-12", "a kingdom in Babylon; built Nineveh")]),
+        tn("Mizraim", "10:6", "Egypt", kids=[
+            tn("Ludites", "10:13", "uncertain", a="ludim"), tn("Anamites", "10:13", "uncertain", a="anamim"), tn("Lehabites", "10:13", "probably Libyans", a=""),
+            tn("Naphtuhites", "10:13", "probably the Nile delta", a="naphtuhim"), tn("Pathrusites", "10:14", "Upper Egypt (Pathros)", a=""),
+            tn("Casluhites", "10:14", "from whom the Philistines came", a="casluhim"), tn("Caphtorites", "10:14", "Caphtor, usually Crete", a="caphtor")]),
+        tn("Put", "10:6", "probably Libya", a="phut"),
+        tn("Canaan", "10:6", "the land of Canaan", kids=[
+            tn("Sidon", "10:15", "the Phoenician city"), tn("Hittites", "10:15", "the sons of Heth in Canaan", a="heth"),
+            tn("Jebusites", "10:16", "Jebus, that is, Jerusalem"), tn("Amorites", "10:16", "hill peoples of Canaan and Syria"),
+            tn("Girgashites", "10:16", "Canaan", a=""), tn("Hivites", "10:17", "Gibeon and Shechem"), tn("Arkites", "10:17", "Arqa, on the Lebanese coast", a="arkite"),
+            tn("Sinites", "10:17", "near Arqa", a="sinite"), tn("Arvadites", "10:18", "the island city of Arvad", a=""),
+            tn("Zemarites", "10:18", "Sumur, on the Syrian coast", a="zemarite"), tn("Hamathites", "10:18", "Hamath, on the Orontes", a="hamath")])]),
+    tn("Shem", "10:21", kids=[
+        tn("Elam", "10:22", "the land of Elam, east of Babylon"), tn("Asshur", "10:22", "Assyria"),
+        tn("Arphaxad", "10:22", "the line of Abraham", kids=[
+            tn("Shelah", "10:24", kids=[tn("Eber", "10:24", "name of the Hebrews", kids=[
+                tn("Peleg", "10:25", "\"in his days the earth was divided\"; Abraham's line"),
+                tn("Joktan", "10:25", "Arabian peoples", kids=[
+                    tn("Almodad", "10:26"), tn("Sheleph", "10:26", a=""), tn("Hazarmaveth", "10:26", "Hadramaut, in south Arabia", a=""),
+                    tn("Jerah", "10:26", a=""), tn("Hadoram", "10:27"), tn("Uzal", "10:27", "by tradition, Sanaa"), tn("Diklah", "10:27", a=""),
+                    tn("Obal", "10:28"), tn("Abimael", "10:28"), tn("Sheba", "10:28", "south Arabia"), tn("Ophir", "10:29", "the land of gold (1 Kings 9:28)"),
+                    tn("Havilah", "10:29", "Arabia"), tn("Jobab", "10:29")])])])]),
+        tn("Lud", "10:22", "uncertain; often Lydia"),
+        tn("Aram", "10:22", "the Arameans, Syria", kids=[
+            tn("Uz", "10:23", "the land of Job (Job 1:1)"), tn("Hul", "10:23"), tn("Gether", "10:23", a=""), tn("Mash", "10:23")])])])
+N, _fam, _row = [], [], [0.0]
+# lay out the leaves first so each parent can sit by its children: walk, then sort rows
+def _walk(t, gen, line, key):
+    ids = []
+    if gen == 1 and _row[0] > 0: _row[0] += 0.6
+    for c in t["kids"]:
+        ids.append(_walk(c, gen + 1, line or (t["label"].lower() if gen == 1 else None), key + "-" + c["label"].lower()))
+    if ids:
+        y = (N[ids[0]]["y"] + N[ids[-1]]["y"]) / 2
+        _fam.append({"from": key, "to": [N[i]["k"] for i in ids]})
+    else:
+        y = _row[0]; _row[0] += 1
+    a = t["a"]
+    tone = line or (t["label"].lower() if gen == 1 else None)
+    node = {"k": key, "label": t["label"], "x": gen, "y": round(y, 2), "ref": "Genesis " + t["v"], "a": a if has(a) else None, **({"tone": tone} if tone else {})}
+    if t["side"]: node["side" if not ids else "over"] = t["side"]
+    N.append(node)
+    return len(N) - 1
+_walk(_TN, 0, None, "noah")
+_fam.reverse()
+assert sum(1 for x in N if x["x"] >= 2) == 70, sum(1 for x in N if x["x"] >= 2)   # the seventy of Genesis 10, Nimrod among them
+nations = {
+    "id": "table-of-nations", "kind": "tree", "across": True,
+    "title": "The table of nations",
+    "caption": "Genesis 10 traces the peoples Israel knew to the three sons of Noah, in the order Japheth, Ham, Shem. Read across: each name's sons are to its right. "
+               "Many names are also the names of peoples or lands; the note in italics is what each is usually linked with, and many are uncertain. "
+               "Jewish tradition counts seventy nations here; the Greek Old Testament is said to count seventy-two. "
+               "The chapter does not tell how every people of the earth is related to these names.",
+    "unit": [150, 27], "box": [112, 22], "sidew": 250,
+    "nodes": N, "families": _fam,
+    "views": [
+        {"title": "One human family",
+         "text": "The chapter's point is that all peoples have one origin: \"From one man He made every nation of men\" (Acts 17:26). It is not a chart of races. "
+                 "The curse spoken after the flood fell on Canaan, not on Ham (Genesis 9:25), and its later use to defend the enslavement of Africans has no ground in the text. "
+                 "The scattering of the nations is told at Babel (Genesis 11:1-9); the answer to it begins with Abraham, through whom \"all the families of the earth will be blessed\" (Genesis 12:3)."},
+    ],
+    "refs": ["Genesis 10", "1 Chronicles 1:4-27", "Genesis 11:1-26", "Acts 17:26"],
+    "articles": ["table-of-nations", "noah", "shem", "ham", "japheth"],
+    "first_on": ["table-of-nations"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2628,8 +2715,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -2673,6 +2760,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "table-of-nations": "The seventy names of Genesis 10 from Noah's three sons, read across, with the peoples and lands each is usually linked with.",
     "high-priest-garments": "Aaron's garments from the front, each part with its verse, and the twelve stones of the breastpiece drawn larger.",
     "day-of-atonement-route": "Leviticus 16 in fourteen numbered steps, traced on the tabernacle from the laver to the Most Holy Place and out to the wilderness.",
     "nehemiahs-gates": "The ten gates of Nehemiah 3 in order round Jerusalem's wall, and who built each stretch.",
