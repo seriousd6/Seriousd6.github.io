@@ -175,6 +175,7 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
       <h2>{w ? `More on ${groupName.charAt(0).toLowerCase() + groupName.slice(1)}` : 'Nearby topics'}</h2>
       {related.map(r => <a href={`/answers/${r.slug}/`}>{r.title}</a>)}
     </div>
+    {w && w.checked && <p class="ans-srcs">Facts on this page last checked {w.checked}.</p>}
     {w && w.sources.length > 0 && (
       <p class="ans-srcs">Other works quoted: {w.sources.map(([t, h, d], i) => <>{i > 0 && '; '}<a href={h}>{t}</a>{d && ` (read ${d})`}</>)}.
       Bible text: Berean Standard Bible.</p>

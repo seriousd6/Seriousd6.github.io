@@ -12,6 +12,9 @@ The text files in docs/plans/answers/*.txt are the source; edit them and run thi
   Differ: where Christians who hold to Scripture differ (may be left out)
   Help: where to get help now (shown first; may be left out)
   Read: Title = /address/; Title = /address/
+  Checked: 2026-12-21     (when the dated facts, or a living group's teaching, were last checked; may be left out)
+The groups 'reasons' and 'teachings' are the apologetics pages (docs/agents/apologetics.md): up to about 1,500 words, with
+"## Going deeper" as an ordinary last section.
 Other works are cited as {id|How to name it}. The id is a work in our Library, or an outside source in data/answers/sources.json.
 A quotation in curly double quotes of three words or more must stand in the BSB at one of the next two references, or in the
 Library work cited after it, or be recorded under that outside source. Words that are not a quotation go in italics,
@@ -34,8 +37,9 @@ GROUPS = {'god': 'God and his word', 'jesus': 'Jesus Christ', 'salvation': 'Salv
           'suffering': 'Suffering and grief', 'last': 'Death and the last things', 'family': 'Marriage and family',
           'life': 'Life and death', 'body': 'Body, sex and marriage', 'mind': 'Mind and habits', 'science': 'Science and technology',
           'society': 'Society and public life', 'money': 'Money and work', 'belief': 'Belief and doubt', 'unseen': 'The unseen world',
-          'church': 'The church'}
-FIELDS = ('Group', 'Asked', 'Keys', 'Short', 'Differ', 'Help', 'Read')
+          'church': 'The church', 'reasons': 'Reasons for faith', 'teachings': 'Teachings and movements'}
+FIELDS = ('Group', 'Asked', 'Keys', 'Short', 'Differ', 'Help', 'Read', 'Checked')
+CHECKED = re.compile(r'\d{4}-\d{2}-\d{2}')
 CITE = re.compile(r'\{([a-z0-9-]+)\|([^}]+)\}')
 LIB = {x['id']: x for x in load(ROOT / 'data/library/index.json')}
 SRC = load(ROOT / 'data/answers/sources.json')
@@ -153,6 +157,8 @@ def main():
         s = a['slug']
         if slugs.count(s) > 1:
             faults.append(f'{s}: written twice')
+        if a.get('checked') and not CHECKED.fullmatch(a['checked']):
+            faults.append(f"{s}: Checked must be a date, YYYY-MM-DD")
         if a['group'] not in GROUPS:
             faults.append(f"{s}: no group {a['group']}")
         for k in a['asked'].split(';'):
@@ -184,6 +190,7 @@ def main():
                      'asked': [k.strip() for k in a['asked'].split(';')], 'keys': keys, 'short': re.sub(r'[*]', '', a['short']),
                      'shortHtml': to_html(a['short']), 'html': ''.join(to_html(p) for p in a['body']),
                      **({'differ': to_html(a['differ'])} if a.get('differ') else {}), **({'help': to_html(a['help'])} if a.get('help') else {}),
+                     **({'checked': a['checked']} if a.get('checked') else {}),
                      'read': links,
                      'sources': [[LIB[i]['title'], f'/library/read/?doc={i}'] if i in LIB else [SRC[i]['title'], SRC[i]['url'], SRC[i].get('checked', '')]
                                  for i in used]})
