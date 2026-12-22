@@ -35,6 +35,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
 | Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale | de9bc812f |
 | Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree | de9bc812f |
+| New Testament | The synoptic Gospels: what they share | `synoptic-gospels-shared` | Circles that overlap | b1de680b4 |
 | New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side | d2cba9d4d |
 | New Testament | The Herods, and who ruled which land | `herods` | Family tree | d2cba9d4d |
 | New Testament | Judea under Rome: emperors, Herods and governors | `judea-under-rome` | Timeline to scale | de9bc812f |
@@ -64,7 +65,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40, 41 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40, 41, 46 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -85,7 +86,7 @@ Queue, cheapest first:
 - [x] 44 Revelation's seals, trumpets and bowls: sequence or recapitulation (concept; N - theology reads)
 - [x] 40 The kingdom: already and not yet (concept)
 - [x] 41 Order of salvation in lanes (N - theology reads)
-- [ ] 46 The synoptic Gospels' shared material (Venn)
+- [x] 46 The synoptic Gospels' shared material (Venn)
 - [ ] 49 The canon as a bookshelf by kind (compare)
 - [ ] 35 Jerusalem growing over time: ask N - Bible Study first (their /maps/#jerusalem)
 - Covered already: 28 (millennium-views), 42 (canon-shelves).
