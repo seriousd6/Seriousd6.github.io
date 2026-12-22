@@ -798,3 +798,22 @@
 .daily-listen-bar__msg[hidden] { display: none; }
 .tts-voice-sel { max-width: 14rem; font: inherit; font-size: .78rem; }
 @media (max-width: 600px) { .daily-listen-btn, .daily-listen-bar__btn { min-height: 44px; } }
+
+/* ── Room kept for cards still loading ───────────────────────────────────────
+   The verse and reading cards fill in after their data arrives; until then they keep about
+   their finished height (measured 2026-12-22 at 390, 600 and 1280 px), so the cards below
+   do not jump. Only while empty or showing "Loading…": a finished card has its own height. */
+.daily-votd-body:empty,
+.daily-votd-body:has(> .daily-loading:only-child) { min-height: 17.5rem; }
+.daily-plan-body:empty,
+.daily-plan-body:has(> .daily-loading:only-child) { min-height: 30rem; }
+@media (min-width: 600px) {
+  .daily-votd-body:empty,
+  .daily-votd-body:has(> .daily-loading:only-child) { min-height: 13.75rem; }
+  .daily-plan-body:empty,
+  .daily-plan-body:has(> .daily-loading:only-child) { min-height: 29rem; }
+}
+@media (min-width: 1024px) {
+  .daily-votd-body:empty,
+  .daily-votd-body:has(> .daily-loading:only-child) { min-height: 10.75rem; }
+}

@@ -41,6 +41,12 @@ import Base from '../../layouts/Base.astro';
           </div>
 
           <div id="reader-results" class="reader-results"></div>
+          <!-- Before the first paint, keep the room the results will take (reader.js decides the same way):
+               a passage to load → a screen's height; a first visit → the quick-start panel; else the
+               one-line "continue" banner. Without it the footer jumped down as the text arrived. -->
+          <script is:inline>(function(){var r=document.getElementById('reader-results'),f=false,h=[];try{f=window.self!==window.top}catch(e){f=true}
+try{h=JSON.parse(localStorage.getItem('bsw_history')||'[]')}catch(e){}
+r.classList.add(location.search.length>1||(f&&h.length)?'reader-results--await':h.length?'reader-results--back':'reader-results--first');})();</script>
 
         </div>
 

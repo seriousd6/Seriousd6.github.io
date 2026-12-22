@@ -13,6 +13,10 @@
       <div class="daily-header">
         <p id="daily-greeting" class="daily-greeting"></p>
         <h1 id="daily-date" class="daily-date"></h1>
+        <!-- Filled before the first paint: written later by daily.js, the two lines pushed every card down (layout shift 0.65 on a phone). daily.js writes the same words again. -->
+        <script is:inline>(function(){var n=new Date(),h=n.getHours(),g=document.getElementById('daily-greeting'),d=document.getElementById('daily-date');
+g.textContent=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n.getDay()]+' • '+['January','February','March','April','May','June','July','August','September','October','November','December'][n.getMonth()]+' '+n.getDate()+', '+n.getFullYear();})();</script>
       </div>
 
       <!-- HP-G: Quick verse lookup -->
