@@ -3838,7 +3838,7 @@ BAND_MARKS = {   # book file: [(label, phrases, refs)], at most two sets a book
     "2timothy": [("\"This is a trustworthy saying\"", ["This is a trustworthy saying"], "2:11")],
     "titus": [("\"This saying is trustworthy\"", ["This saying is trustworthy"], "3:8")],
     "hebrews": [("\"better\"", ["better"], "6:9 7:19 7:22 8:6 9:23 10:34 11:4 11:16 11:35 11:40 12:24")],
-    "james": [("\"My brothers\" opens each new part", ["my brothers"], "1:2 2:1 2:14 3:1 5:12 5:19")],
+    "james": [("\"My brothers\": James marks a new turn with it (\"Brothers\" at 4:11 and 5:7)", ["brothers"], "1:2 2:1 2:14 3:1 4:11 5:7 5:12 5:19")],
     "1peter": [("\"Beloved\"", ["Beloved"], "2:11 4:12")],
     "2peter": [("\"remind\"", ["remind"], "1:12 3:1")],
     "1john": [("\"This is the message\"", ["This is the message"], "1:5 3:11")],
