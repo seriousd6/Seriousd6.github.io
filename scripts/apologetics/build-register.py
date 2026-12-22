@@ -209,6 +209,7 @@ gospel | What is the gospel? | 1 | Deepened in place; takes in "the Christian fa
 how-to-be-saved | How can I be saved? | 1 | Deepened in place: written to the reader who wants to come to Christ today | none
 first-steps | I have believed. What now? | 1 | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none
 explaining-the-gospel | How to explain the gospel simply | 1 | Our own outline from Scripture, free to copy and print | A one-page printed outline
+romans-road | The Romans Road | 1 | Added by the owner. The gospel in Paul's own order, from Romans alone: 3:23, 6:23, 5:8, 10:9-10, 10:13, with 5:1 and 8:1 for what follows. Each verse quoted from the BSB and opening in the Reader; free to copy | The road (chain), and a printed sheet
 sharing-faith | How do I share my faith? | 1 | Deepened in place: the head page for the Christian; takes in "talking with someone who doubts" | none
 how-not-to-share | How not to share the gospel | 2 | Pressure, tricks, half the message; the partner of arguments-not-to-use | none
 your-story | Telling what Christ has done for you | 2 | With a worksheet | none

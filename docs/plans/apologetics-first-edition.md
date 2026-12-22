@@ -3,12 +3,12 @@
 > **Approved in outline by the owner, 2026-12-21** (he said yes to the [review](apologetics-review.md)'s eight steps). This is
 > the only part of Step 13 that is scheduled. The other plans are the map: nothing in them is built until the owner has read
 > this edition live and chosen what comes next. No new section is added to any plan until this edition is live. (One was: the
-> owner added [the evangelist's work](evangelism.md) the same day, and five of its pages are in this edition.)
+> owner added [the evangelist's work](evangelism.md) the same day, and six of its pages are in this edition.)
 
 ## What it is
 
-40 pages that stand on their own: a reader who arrives with any of the common questions finds a full answer, and no link leads
-to an empty page. 28 are new and 12 are answers that exist and are deepened on the same address. The list is the "First edition"
+41 pages that stand on their own: a reader who arrives with any of the common questions finds a full answer, and no link leads
+to an empty page. 29 are new and 12 are answers that exist and are deepened on the same address. The list is the "First edition"
 lines of the [register](apologetics-pages.md); progress is in the [checklist](../agents/apologetics-checklist.md).
 
 | Group | Pages |
@@ -19,7 +19,7 @@ lines of the [register](apologetics-pages.md); progress is in the [checklist](..
 | The roots (8) | Arianism, Modalism, Gnosticism, Marcion, Pelagianism, the Judaizers, Montanism, Universalism |
 | Movements and faiths (3) | The Latter-day Saints; Jehovah's Witnesses; Islam |
 | Doubt (3) | "I'm not sure I believe any more"; "I am taking my faith apart"; "Someone I love has left the faith" |
-| Sharing the gospel (5) | "What is the gospel?"; "How can I be saved?"; "I have believed. What now?"; how to explain the gospel simply; how to share your faith ([evangelism.md](evangelism.md)) |
+| Sharing the gospel (6) | "What is the gospel?"; "How can I be saved?"; "I have believed. What now?"; how to explain the gospel simply; the Romans Road; how to share your faith ([evangelism.md](evangelism.md)) |
 | The objection of the day (1) | "Is the church's teaching on sex and gender harmful?" |
 
 At about 1,200 words a page this is about 50,000 words, about two-thirds of what Answers holds today.
@@ -99,14 +99,14 @@ separate the error from the Church of the East and the Oriental Orthodox churche
 3. Write in six batches of about seven pages: the gospel pages first (every other page leads to them), then the core case, the
    resurrection, the roots, the movements with doubt, and the front-door pages last (they describe what is there, so they are written when it is).
 4. Each batch goes through the six gates and goes live. The hub goes live with the first batch and lists only live pages.
-5. When all 40 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
+5. When all 41 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
 
 ## Done when
 
-All 40 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
+All 41 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
 shows the same; and the owner has been told it is ready to read.
 
 ## What it costs
 
-About 50,000 words written by hand, 40 hostile reads by helpers (two at a time), 40 doctrine reads, 14 imports and five visuals.
+About 50,000 words written by hand, 41 hostile reads by helpers (two at a time), 41 doctrine reads, 14 imports and five visuals.
 That is roughly one-fifteenth of the full plans. Helpers for fetching and hostile reads can be Sonnet; the writing is not.

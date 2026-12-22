@@ -3,7 +3,7 @@
 Who holds it: **the apologist** (named by the owner, 2026-12-21), who also holds the evangelist's work
 ([evangelism.md](../plans/evangelism.md)). Step 13 of the site plan.
 
-- **Scheduled work:** [the first edition](../plans/apologetics-first-edition.md), 40 pages. Progress:
+- **Scheduled work:** [the first edition](../plans/apologetics-first-edition.md), 41 pages. Progress:
   [apologetics-checklist.md](apologetics-checklist.md).
 - **Which pages exist:** [the register](../plans/apologetics-pages.md). Change it by editing
   `scripts/apologetics/build-register.py` and running `python scripts/apologetics/build-register.py .` (it rewrites the register and

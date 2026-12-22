@@ -13,10 +13,10 @@
 
 | Edition | New | Deepened | Lines |
 |---|---|---|---|
-| First edition | 28 | 12 | 40 |
+| First edition | 29 | 12 | 41 |
 | Second | 83 | 14 | 97 |
 | Map (not scheduled) | 56 | 6 | 62 |
-| **All** | 167 | 32 | 199 |
+| **All** | 168 | 32 | 200 |
 
 Some map lines stand for several pages (the book pages, the lives, the finds, the three-traditions pages, the two kinds of
 Reader note, the treatise's 30 chapters). Their numbers are set when their lists are made, not before.
@@ -265,6 +265,7 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `how-to-be-saved` | How can I be saved? | Deepen | First edition | Deepened in place: written to the reader who wants to come to Christ today | none |
 | `first-steps` | I have believed. What now? | New | First edition | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none |
 | `explaining-the-gospel` | How to explain the gospel simply | New | First edition | Our own outline from Scripture, free to copy and print | A one-page printed outline |
+| `romans-road` | The Romans Road | New | First edition | Added by the owner. The gospel in Paul's own order, from Romans alone: 3:23, 6:23, 5:8, 10:9-10, 10:13, with 5:1 and 8:1 for what follows. Each verse quoted from the BSB and opening in the Reader; free to copy | The road (chain), and a printed sheet |
 | `sharing-faith` | How do I share my faith? | Deepen | First edition | Deepened in place: the head page for the Christian; takes in "talking with someone who doubts" | none |
 | `how-not-to-share` | How not to share the gospel | New | Second | Pressure, tricks, half the message; the partner of arguments-not-to-use | none |
 | `your-story` | Telling what Christ has done for you | New | Second | With a worksheet | none |

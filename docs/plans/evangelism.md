@@ -2,7 +2,7 @@
 
 > **Asked for by the owner, 2026-12-21:** "include in the apologist's work the evangelist's work, since they are usually hand in
 > hand: tools and articles oriented towards sharing the gospel with unbelievers, the lost, the deceived." It is part of Step 13
-> and of the apologist's lane. Five pages join [the first edition](apologetics-first-edition.md), which is now 40 pages; the rest
+> and of the apologist's lane. Six pages join [the first edition](apologetics-first-edition.md), which is now 41 pages; the rest
 > is the map and is not scheduled. The pages are listed in [the register](apologetics-pages.md), under "Sharing the gospel".
 > Titles and years of books are from memory: verify each when it is fetched.
 
@@ -38,7 +38,7 @@ the reader: what will you do with Christ? These pages are where that question is
     baptism in coming to faith; how the free offer of the gospel fits with election; the age at which a child believes. What is
     not a "differ" point is the gospel itself (rule 18).
 
-## In the first edition (5 pages)
+## In the first edition (6 pages)
 
 | Page | What it is |
 |---|---|
@@ -46,6 +46,7 @@ the reader: what will you do with Christ? These pages are where that question is
 | `how-to-be-saved` How can I be saved? | Deepened in place. Written to the person who wants to come to Christ now: what to believe, what to turn from, how to pray in your own words, and that it rests on Christ and not on the prayer. |
 | `first-steps` I have believed. What now? | New. Talk to God; read a Gospel (it opens Mark in the Reader); be baptised; find a church; tell someone. Links to the Library's "New to the faith" readings. |
 | `explaining-the-gospel` How to explain the gospel simply | New. The site's own outline in four parts, each with two verses to know by heart, and a one-page sheet to print. |
+| `romans-road` The Romans Road | New, added by the owner. The gospel in Paul's own order, from one letter: all have sinned (3:23); what sin earns and what God gives (6:23); Christ died for us while we were sinners (5:8); confess and believe (10:9-10); everyone who calls will be saved (10:13); then peace with God (5:1) and no condemnation (8:1). Each verse is quoted, explained in two or three lines, and opens in the Reader. It says why it helps to stay in one book, and has a sheet to print and a way to mark the verses in your own Bible. |
 | `sharing-faith` How do I share my faith? | Deepened in place. The head page for the Christian: why, with whom, how to begin, what to do with a question you cannot answer (the hub), and what is God's part. |
 
 Each apologetics page in the first edition gains one closing line that leads to `gospel`.
