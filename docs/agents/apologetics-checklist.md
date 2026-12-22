@@ -23,9 +23,9 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `how-the-books-were-chosen` Who chose the books of the Bible? | New | x | x | x | x |  |  | links to the canon shelves |
 | `why-suffering` Why does God allow suffering? | Deepen | x | x | x | x |  |  | The problem of evil, first form (argument) |
 | `pointless-suffering` Why so much suffering that seems to have no point? | New | x | x | x | x |  |  | The problem of evil, second form (argument) |
-| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen |  |  |  |  |  |  | The facts and the explanations (compare, cells in words) |
-| `resurrection-other-explanations` The other explanations of Easter | New |  |  |  |  |  |  | (the same chart) |
-| `easter-accounts` Do the Easter accounts agree? | New |  |  |  |  |  |  | The four accounts side by side (parallel) |
+| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen | x | x | x |  |  |  | The facts and the explanations (compare, cells in words) |
+| `resurrection-other-explanations` The other explanations of Easter | New | x | x | x |  |  |  | (the same chart) |
+| `easter-accounts` Do the Easter accounts agree? | New | x | x | x |  |  |  | The four accounts side by side (parallel) |
 | `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New |  |  |  |  |  |  | none |
 | `arianism` Arianism: "the Son is a creature" | New |  |  |  |  |  |  | on the family tree |
 | `modalism` Modalism: "one person in three roles" | New |  |  |  |  |  |  | on the family tree |
