@@ -109,23 +109,39 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      deployments: read
       pages: write
       id-token: write
+    # One deploy at a time; a newer waiting run replaces an older waiting one.
     concurrency:
       group: pages
-      cancel-in-progress: true
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      # Pushes come minutes apart and runs take different times: an older run finishing last
-      # must not put an older site back. Only the commit at the tip of master is deployed.
-      - id: tip
+      # An older run finishing last must not put an older site back, and a busy master (pushes
+      # closer together than a run takes) must not starve the site. So: deploy unless the build
+      # that is live is this commit or a newer one. "Live" = the newest github-pages deployment
+      # that really published (deploy-pages sets its page url; a skipped one leaves it empty).
+      - id: newer
         env:
           GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
         run: |
-          tip=$(gh api "repos/${{ github.repository }}/commits/master" --jq .sha)
-          if [ "$tip" = "${{ github.sha }}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "master is at $tip now; its own run deploys it."; fi
+          live=""
+          for id in $(gh api "repos/$R/deployments?environment=github-pages&per_page=30" --jq '.[].id'); do
+            ok=$(gh api "repos/$R/deployments/$id/statuses?per_page=1" --jq '.[0] | select(.state=="success" and ((.environment_url // "") != "")) | "ok"')
+            if [ "$ok" = ok ]; then live=$(gh api "repos/$R/deployments/$id" --jq .sha); break; fi
+          done
+          rel=""
+          if [ -n "$live" ]; then rel=$(gh api "repos/$R/compare/${{ github.sha }}...$live" --jq .status); fi
+          echo "live: ${live:-none}; live vs this commit: ${rel:-n/a}"
+          if [ "$rel" = ahead ] || [ "$rel" = identical ]; then
+            echo "The live site is this commit or newer; nothing to do."
+          else
+            echo "go=1" >> "$GITHUB_OUTPUT"
+          fi
       - id: deployment
-        if: steps.tip.outputs.go == '1'
+        if: steps.newer.outputs.go == '1'
         uses: actions/deploy-pages@v4
