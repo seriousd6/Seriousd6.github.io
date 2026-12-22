@@ -25,6 +25,8 @@ interface Props {
   entry?: string;    // per-page entry module in assets/js/entries/ (default "generic");
                      //   pages with a feature module name theirs (e.g. "reader", "maps")
   footer?: boolean;  // standard site footer line
+  fonts?: 'both' | 'ui' | 'none'; // which faces to preload: 'ui' = Archivo only (a page with no
+                     //   Literata text, e.g. /start/); 'none' = a page that mostly redirects (/)
 }
 const {
   title,
@@ -35,6 +37,7 @@ const {
   appJs = true,
   entry = 'generic',
   footer = true,
+  fonts = 'both',
 } = Astro.props;
 import Sidebar from '../components/Sidebar.astro';
 // Topic pages use overlay mode (sidebar floats over content). Must match the
@@ -53,8 +56,8 @@ const isTopicPage = /^\/topics\/[^/]+\/$/.test(Astro.url.pathname);
   <script is:inline>try{var t=localStorage.getItem('bsw_theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <slot name="head-pre-css" />
   <!-- The two faces every page draws with: asked for at once, not after style.css is read (text no longer re-flows when they arrive late). -->
-  <link rel="preload" href="/assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  {fonts === 'both' && <link rel="preload" href="/assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />}
+  {fonts !== 'none' && <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />}
   <link rel="stylesheet" href="/assets/css/style.css" />
   {bibleUi && <link rel="stylesheet" href="/assets/css/bible-ui.css" />}
   <slot name="head-end" />

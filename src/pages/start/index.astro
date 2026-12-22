@@ -10,7 +10,7 @@ const ot = books.filter((b) => b.testament === 'OT'), nt = books.filter((b) => b
 const ask = (q) => `/search/?q=${encodeURIComponent(q)}`, read = (r) => `/read/?ref=${encodeURIComponent(r)}`;
 ---
 
-<Base entry="generic" title={"Start here — Kingdom Bible Study"} description={"Read a passage, ask a question of the Bible, or study a book. Free, no account, with commentary, maps and the original languages."}>
+<Base entry="generic" fonts="ui" title={"Start here — Kingdom Bible Study"} description={"Read a passage, ask a question of the Bible, or study a book. Free, no account, with commentary, maps and the original languages."}>
 <Fragment slot="head-end">
 <script is:inline>try { localStorage.setItem('bsw_onboarded', '1'); } catch (e) {}</script>
 <style is:inline>
