@@ -88,7 +88,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | live | 5fa1b269f |
 | 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | live | 5fa1b269f |
 | 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | live | 8b1c9ea17 |
-| 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | live | this push |
+| 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | live | 39d00d860 |
 | 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | assigned | B - Reader helper, 2026-12-22 |
 | 69 | hebrews 13 (9); james 1 (19) | 28 | assigned | B - Reader helper, 2026-12-22 |
 | 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | assigned | B - Reader helper, 2026-12-22 |
