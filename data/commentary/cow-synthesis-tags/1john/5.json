@@ -1,15 +1,16 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
+   "A.T. Robertson",
    "Cyril of Jerusalem",
-   "Augustine of Hippo"
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Marvin Vincent",
+   "John Gill"
   ],
   "range": "1",
   "pericope_label": "Whosoever believeth that Jesus is the Christ is born of God",
@@ -17,53 +18,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the title to include the three offices of prophet, priest and king; Calvin holds that the title designates the office appointed by the Father, that Christ cannot be received unless salvation is sought from him, and that all who really believe have first been born of God."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the verse a third reason for brotherly love, the eminent relation of those loved, and infers that sonship is no longer confined to Abraham&rsquo;s seed after the flesh."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson identifies the contemporary denial as one that separates Jesus from the Christ, insists on full surrender rather than intellectual conviction, quotes the judgment that the divine begetting precedes the believing, and parses the closing participles as the Father and the fellow-believer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke joins the two halves of the verse, the believer who confides in Christ for remission being begotten of God and loving all God&rsquo;s children in return; Wesley takes the scope of the paragraph from its conclusion and observes that faith is the first and last point with this apostle."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem locates the point of denial precisely, that the Jews allow he is Jesus but not that he is Christ, and expounds a priesthood held by no bodily succession and confirmed by an oath."
+    "summary": "Calvin ties faith to love and makes faith the gift of the Father's drawing; Gill's summary makes faith the evidence of regeneration."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine of Hippo continues the previous day&rsquo;s exposition, defines unbelief as failure to live as Christ commanded since faith without works does not save, and figures wrong works as running hard but off the road, so that the more a man runs the further he goes astray."
+    "summary": "Augustine: the believing that makes a Christian is the faith that works by love, not the belief of devils."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read a lively, obediential faith and the relation of those born of one Father."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, JFB and Vincent work from the Greek, the Cerinthian denial and the repeated word begotten."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem: Jesus is Christ, the High Priest after the order of Melchizedek."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: faith is the first and last point of the epistle."
    }
   ],
   "debates": [
-   "Which comes first, believing or being begotten: Robertson and Calvin both make the divine begetting antecedent to the faith, while Clarke states the sequence the other way, the begetting following on belief and confidence in Christ for pardon."
+   {
+    "question": "What is the faith that marks one born of God?",
+    "sides": [
+     {
+      "position": "A living faith that works by love and is more than the devils' belief",
+      "holders": [
+       "Augustine",
+       "Poole",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Faith as full surrender to Jesus as Lord and Saviour, not intellectual assent",
+      "holders": [
+       "Robertson",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Augustine of Hippo treats the verse as a test of life rather than of profession, defining the unbeliever as the man who does not live as Christ commanded."
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Takes the verse to the priesthood of Christ, set against Jewish denial that Jesus is Christ."
+   }
   ],
   "themes": [
-   "believing that Jesus is the Christ",
    "born of God",
-   "the offices of the Anointed",
-   "faith and brotherly love joined"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "believing that Jesus is the Christ",
+   "faith and love",
+   "the Father's begetting",
+   "faith that works by love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -82,18 +103,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.08
    }
   }
  },
  "2": {
   "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Augustine of Hippo"
   ],
   "range": "2",
   "pericope_label": "By this we know that we love the children of God, when we love God and keep his commandments",
@@ -101,34 +126,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains why the test needs stating in this direction, since carnal friendships regard only private advantage or some vanishing object, so that the apostle having given the effect now gives the cause and mutual love must be cultivated so that God is honoured; Gill flags a version that turns the clause into a tautology, proving the same by the same."
+    "summary": "Calvin and Gill: love for men is right only when God holds the first place."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the sons of God are the body of the Son, so love cannot be divided."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: we love God's children upon God's account."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the verse as reversing the usual test, since love to God may be known directly by consciousness and by pleasure in his perfections, and love to the brethren inferred from it, and answers the objection that men may love Christians from motives that are not religious at all; Robertson quotes the judgment that the two loves each include the other so that each is a test of the other, and notes the indefinite temporal construction."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Barnes work from the Greek 'whenever', 'do' and the order of the two loves."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke compresses the whole into a chain, love of God&rsquo;s followers proving love to God, love to God causing love to his children, and obedience proving love to him; Wesley calls the verse a plain proof."
+    "summary": "Wesley and Clarke: love to God is the proof and cause of love to his children."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Which love proves which?",
+    "sides": [
+     {
+      "position": "Love to God is the ground and test of love to the brethren",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Each tests the other, and either may be known first",
+      "holders": [
+       "Robertson (Westcott)",
+       "JFB (Estius)",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Barnes raises against himself the objection that love to Christians ought to be easier to ascertain than love to God, and answers it from the mixed motives on which men love one another."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the shift from 'Son' to 'sons' as the one Christ, Head and members, so that love cannot be divided."
+   }
   ],
   "themes": [
-   "love of God and of the brethren",
-   "a test run in reverse",
-   "cause and effect distinguished",
-   "carnal friendship excluded"
+   "love of God and of his children",
+   "keeping the commandments",
+   "the body of Christ",
+   "true and false love for the saints"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -146,18 +207,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.57
+    "expansion": 0.14
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Augustine of Hippo"
   ],
   "range": "3",
   "pericope_label": "This is the love of God, that we keep his commandments: and his commandments are not grievous",
@@ -165,927 +230,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin joins reverence to love as inseparable, since God is the fountain of righteousness and cannot be divided from himself, cautions that obedience under constraint of fear is not true obedience, and alone states in full the objection that the yoke of the law is insupportable, answering that the difficulty lies in our corrupt flesh and not in the nature of the law; Gill takes the keeping as evidence that love is not in word and tongue only but in deed and truth."
+    "summary": "Calvin and Gill: the commandments are light to those renewed by the Spirit and pardoned; Gill specifies faith in Christ and love to the saints."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: love rebukes as well as comforts; look to the root."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: true love finds no difficulty in the commandments."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes glosses the word as heavy and holds that the laws are neither unreasonable nor beyond our ability, that complaints come only from the unwilling, and that no true Christian ever called them stern, the service of God being freedom and the service of the world bondage; Robertson calls obedience the supreme test, reads the construction as explanatory against mere declamatory boasting, and says love for God lightens his commands."
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, Vincent and JFB on the Greek 'heavy' and the test of obedience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke answers through a proverb, that love feels no loads since no man is burdened by the duties his own love imposes, adds that love to God brings strength from God so that the commandments become delightful, and quotes a rabbinic saying that a man can bring God no worship but love; Wesley adds the qualification that they are not grievous to any that are born of God."
+    "summary": "Wesley and Clarke: love brings strength from God, and the commandments are light to those born of him."
    }
   ],
   "debates": [
-   "Whether the commandments really are light: Barnes and Clarke take the claim at face value and treat complaints as evidence of an unwilling heart, while Calvin sets the words against the passages calling the yoke insupportable and locates the whole difficulty in the flesh rather than the law."
+   {
+    "question": "How can the commandments be 'not grievous' when the flesh resists?",
+    "sides": [
+     {
+      "position": "Because the Spirit renews the will and God's pardon sustains the faithful who fall short",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Because love makes any burden light",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Because the commandments meant are faith in Christ and love to the saints",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone insists that obedience rendered only under constraint of fear does not count as keeping the commandments at all."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the verse through the two great commandments and the difference between kindness and flattery in rebuke."
+   }
   ],
   "themes": [
-   "obedience as the test",
-   "commandments not grievous",
-   "the difficulty located in the flesh",
-   "love that lightens duty"
+   "love of God",
+   "keeping the commandments",
+   "not grievous",
+   "the flesh and the Spirit",
+   "correction in love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.31
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "4",
-  "pericope_label": "Whatsoever is born of God overcometh the world: and this is the victory, even our faith",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin reports and then declines the view that the neuter was chosen to include all sorts of persons, calling it a peculiarity of style not to be preserved in translation, fastens on the past tense as speaking of an enemy already put to flight so that fear is removed though the warfare lasts all life, and notes that victory stands for what brings victory; Gill allows the phrase to cover either the persons born of God or the principle of grace in them."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson explains the neuter as sharpening the universality of the principle, defines the world as the sum of the forces antagonistic to the spiritual life, reads the present tense as continuous victory in a continuous struggle and the aorist as singling out an individual experience, and notes that the noun for victory occurs nowhere else in the New Testament; Barnes makes the phrase mean that every true regeneration carries this victory, so that where the spirit of the world reigns supreme there is no true religion."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports the opinion that the world here means Judaism, with two reasons for it, before offering the ordinary reading as an alternative; Wesley reads the neuter as implying the most unlimited universality."
-   }
-  ],
-  "debates": [
-   "What the world means here: Clarke preserves the reading that confines it to the Jewish religion, on the ground that it was this world which denied the Messiah had come, while Robertson and Barnes take it for the whole sum of forces hostile to the spiritual life."
-  ],
-  "outliers": [
-   "Calvin and Robertson both fasten on the tense, Calvin taking the past as assurance that the enemy is already routed and Robertson taking it as marking the moment an individual met temptation and won."
-  ],
-  "themes": [
-   "born of God and overcoming",
-   "what the world means",
-   "a victory already won",
-   "faith as the means"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.36
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "5",
-  "pericope_label": "Who is he that overcometh the world, but he that believeth that Jesus is the Son of God?",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin supplies the reason the victory belongs to faith, that we conquer by deriving strength from Christ, so that only the man who distrusts himself and rests on Christ&rsquo;s power overcomes, faith meaning a real apprehension of him by which we apply his power to ourselves; Gill reads the question as a strong affirmation that no other person is the conqueror of the world."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson takes the question as an appeal to experience and fact rather than rhetoric, and finds a sharp antithesis between the human name and the divine title united in one personality; Barnes presses the appeal by granting every partial reform short of faith, the abandoned circle, the sobered passions, the withdrawal from politics, the emperor laying down office, and denying that any of them overcomes the world."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke defines the belief in question as belief in a Messiah supernaturally generated, truly man yet not by man; Wesley answers the question in four words, every believer and none else."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Barnes concedes the reality of every partial victory over particular vices in order to deny that any of them amounts to overcoming the world."
-  ],
-  "themes": [
-   "the question as appeal to fact",
-   "partial reforms distinguished",
-   "strength derived from Christ",
-   "Jesus the Son of God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.35
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "6",
-  "pericope_label": "This is he that came by water and blood, even Jesus Christ",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill rules out the ceremonial washings, Christ&rsquo;s own purity and the cleansing of his people before settling on water baptism, since it was at Jordan that he was made manifest; Calvin dissents, judging a reference to baptism improbable and taking the water from the pierced side, and reads the pair typologically as the washing and the expiation of the law, so that Christ brings the substance of what the rites shadowed."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry matches the two to two defilements, the inward pollution of sin in our nature requiring a spiritual water that can reach the soul, and treats both as at once the notes of a true Saviour and the means by which he saves."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson explains why these two incidents are singled out, the formal setting apart at the baptism and the culmination at the Cross, argues from the repeated preposition and article for two separate events with emphasis on the blood, and finds in the water and blood from the pierced side a refutation both of the denial of a human body and of the separation of Jesus from the Christ; Barnes guards against reading the phrase as accompaniment and illustrates the idiom from ambassadors, warriors, princes and prophets."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the water for the baptism where the Spirit descended and the voice was heard, and the blood for the sacrificial death, and adds a comparison with Moses who came by water and Aaron who came by blood; Wesley holds the two together as an undertaking at the baptism accomplished at the cross, and closes on the Spirit testifying by Moses, the prophets, the Baptist and the apostles."
-   }
-  ],
-  "debates": [
-   "What the water means: Gill, Clarke, Robertson and Wesley all take it for the baptism at Jordan, while Calvin says outright that a reference to baptism is not probable and takes it from the water that flowed from the pierced side."
-  ],
-  "outliers": [
-   "Robertson reads the emphasis on the blood as polemical, aimed at teachers who made light of it, and treats the flow from the side as decisive against two distinct early errors at once."
-  ],
-  "themes": [
-   "water and blood",
-   "baptism and cross",
-   "the shadows of the law fulfilled",
-   "witness against early error"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "7",
-  "pericope_label": "For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill answers the objections one by one, arguing that the Syriac is only a version and a defective one which formerly lacked several whole books until they were supplied from later copies, as this verse has since been; Calvin reports the omission and one father&rsquo;s suspicion that it was deliberate, declines to assert anything since the Greek copies disagree, and is inclined to receive the clause because the passage flows better with it and because he finds it in the copies he judges best."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes explains why this verse above all others has been disputed, the doctrinal stake making both sides unwilling to yield, prints the passage with the words bracketed, and judges them spurious on the ground that no Greek copy before the sixteenth century contains them; Robertson traces the addition to a Latin scribe copying an early exegesis into his margin and to the editor of the first printed Greek Testament accepting a manuscript produced as if to order, and insists that neither the fact nor the doctrine of the Trinity depends on it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the full count of manuscripts and versions that lack the words, a hundred and twelve copies and every ancient version but the Latin, and prints the passage twice so the reader can see what is added, concluding that the verse is likely not genuine, though he states what the three witnesses are said to do and that they are one in essence; Wesley defends the verse on the critical work of a contemporary scholar and rates it as high as anything in the epistle."
-   }
-  ],
-  "debates": [
-   "Whether the verse belongs to the text: Barnes, Clarke and Robertson all judge it an addition and give manuscript grounds, Gill and Wesley defend it and answer the objections, and Calvin declines to decide while leaning to receive it on grounds of sense and of the copies available to him."
-  ],
-  "outliers": [
-   "Robertson separates the textual question from the doctrinal one entirely, holding that the Trinity is untouched by whether the clause stands or falls."
-  ],
-  "themes": [
-   "a disputed verse",
-   "manuscripts and versions weighed",
-   "doctrine and textual evidence separated",
-   "three that bear record"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "8",
-  "pericope_label": "And there are three that bear witness in earth, the spirit, the water, and the blood",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin explains why a third witness is added and gives the Spirit the first place though he is named last, since without him the water and blood would have flowed without benefit, and it is he who seals their testimony on the heart and makes the fruit of Christ&rsquo;s death reach us; he supports it from Paul&rsquo;s joining the resurrection to the sanctification of the Spirit, without whom every sign of divine glory in Christ would escape our sight; Gill notes that the three witness to the same truth, the sonship of Christ."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes holds that the words in earth must fall with the interpolation they were framed to answer, so that the genuine sentence names only the Spirit, the water and the blood, and lists the occasions on which the Spirit bore his witness, from the baptism of Jesus to the conversion of individuals now; Robertson reads the clause as a resumption with the Spirit placed first and takes the closing phrase to mean that the three are for one purpose, faith in Jesus as the incarnate Son of God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke adopts and attributes to Wesley the account of the three as the Spirit in the word confirmed by miracles, the water in baptism and the blood in the Lord&rsquo;s Supper, and then presses each as a witness still testifying now, in the written word, in a rite still maintained and in a sacrament that shows forth the atoning death until he comes; the comment printed under Wesley&rsquo;s name here belongs to the heavenly witnesses of the other verse."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin inverts the order of the verse, making the witness named last the one on which the other two depend for any effect at all."
-  ],
-  "themes": [
-   "three earthly witnesses",
-   "the Spirit sealing the testimony",
-   "witnesses still bearing record",
-   "verse divisions unsettled"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "9",
-  "pericope_label": "If we receive the witness of men, the witness of God is greater",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin states the argument as one from the less to the greater and concludes that only our own corruption prevents us receiving Christ, and widens the divine testimony to include what we derive from the water and the blood, since their cleansing power was heavenly, so that the blood of Christ must be estimated by God&rsquo;s design rather than in the common manner of men; Gill lists the human witnesses actually credited about Christ, the wise men, the shepherds and the Baptist."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the comparison into a charge, that nothing is more absurd than doubting the truth of Christianity while proceeding without hesitation on human testimony in the common affairs of life."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes develops at length how universally men act on the testimony of others and how the world would halt if that credence ceased, then lists the ways men may deceive or be deceived of which God is incapable; Robertson supplies the legal conditions for a valid witness and passes on the observation that the Son comes, the Spirit witnesses and the Father has witnessed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke compresses the contrast into a clause, that God can neither be deceived nor deceive while man may do both; Wesley notes that we accept human testimony continually and identifies the divine testimony as that borne of the Son as Saviour of the world."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin refuses to confine the witness of God to the inward impression of the Spirit, counting the water and the blood as divine testimony too on the ground that their power was not earthly."
-  ],
-  "themes": [
-   "from the less to the greater",
-   "human testimony universally trusted",
-   "what God cannot do",
-   "the witnesses to Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.37
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "10",
-  "pericope_label": "He that believeth on the Son of God hath the witness in himself",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the apostle does not speak of God speaking outwardly but of every godly man feeling within that God is the author of his faith, which is what distinguishes faith from a fading opinion resting on something else, and makes the unbeliever guilty of extreme blasphemy in robbing God of the honour of his truth; Gill describes the faith as believing in Christ for righteousness and eternal life."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry catalogues what the believer can allege from his own experience, the sight of his sin and need, the fitness of the Saviour, the wisdom and love of God in sending him, and the felt power of his word, and adds that the assurance puts the matter beyond doubt except in hours of darkness or conflict."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes denies that the inward witness is an immediate revelation independent of the external evidence, making it the fruit of all evidence working on the heart, and lists what that conviction rests on, from peace in believing to the disarming of death; Robertson finds a deliberate distinction between believing God and believing into the Son, notes the perfect tenses as marking a permanent state, and that the reason for the charge is actual rather than supposed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke states the inward witness without qualification, the Spirit bearing witness with a man&rsquo;s spirit that he is a child of God, so that to know and feel sin forgiven on the Holy Spirit&rsquo;s own testimony is the privilege of every true believer; Wesley states the mechanism of unbelief plainly, that such a man supposes to be false what God has expressly testified."
-   }
-  ],
-  "debates": [
-   "What the inward witness is: Barnes insists it is the cumulative effect of evidence outward and inward and expressly not an immediate revelation, while Clarke and Calvin both describe a testimony given within by the Spirit himself and distinguished from anything resting on external grounds."
-  ],
-  "outliers": [
-   "Calvin makes unbelief not merely an error but the gravest possible injury to God, since it robs him of the honour he values above all, his own truth."
-  ],
-  "themes": [
-   "the witness in himself",
-   "assurance and evidence",
-   "believing God and believing on the Son",
-   "unbelief as calling God a liar"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "11",
-  "pericope_label": "This is the record, that God hath given to us eternal life, and this life is in his Son",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the record as covering both the person of Christ and the security of salvation in him; Calvin reads the verse as an invitation rather than a statement, holds that the gospel is to be loved and not merely obeyed reverently because it brings eternal life, and infers that the free gift of salvation is what is chiefly to be sought there, the calls to repentance and fear not being separable from the grace of Christ."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls the verse the sum of the testimony God has given respecting his Son, life provided through the Saviour and treasured up in him; Robertson notes the aorist marking the historic fact of the Incarnation where a perfect is used earlier for the abiding presence of God&rsquo;s love, and observes that eternal life stands here without the article and so emphasises quality."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls it the great truth to which the three witnesses testify and defines the gift as both a right to endless glory and a meetness for it, concluding that no other scheme of salvation can be effectual; Wesley finds both a title to eternal life and the real beginning of it in the same phrase, communicated from the fulness of the Son to his body first in grace and then in glory."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin turns the statement into a duty of affection, arguing that reverent obedience to the gospel is not enough where what it brings is eternal life."
-  ],
-  "themes": [
-   "the record summarised",
-   "life treasured in the Son",
-   "title and meetness",
-   "a gift to be loved"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.58
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "12",
-  "pericope_label": "He that hath the Son hath life; and he that hath not the Son of God hath not life",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill describes having the Son as a spiritual and experimental knowledge of him with Christ dwelling in the heart; Calvin treats the verse as closing every other door, since it might have sufficed that God placed life in Christ alone, and alone raises the case of great men of heroic virtue wholly unacquainted with Christ, answering that what is highly esteemed among men is abomination with God, since the filthiness of the heart is hidden from us while God sees beneath the appearance."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes traces the sentence to a saying of the Saviour himself and reads it as the sense of all the testimony God ever bore on salvation, the believer already possessing the elements of eternal life and the unbeliever failing to attain it; Robertson identifies the life as the one God gave in the previous verse and as the position Jesus takes in the Gospel."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke presses the exclusion into a rule and warns against evading it, since an indwelling Christ gives both the title and the meetness and it is vain to expect glory without him; Wesley explains the change from the Son to the Son of God between the clauses as addressed first to believers who know him and then to unbelievers who may learn what they fall short of."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin alone confronts the case of virtuous men outside Christ, and answers by denying that human estimates of eminence carry any weight with God."
-  ],
-  "themes": [
-   "having and not having",
-   "life only in the Son",
-   "virtue outside Christ",
-   "an indwelling Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.5
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "13",
-  "pericope_label": "These things have I written that ye may know that ye have eternal life",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin builds a doctrine of progress on the verse, that faith needs daily increase and that what we believe is not really believed until it is more fully confirmed, and specifies the means as exposition of the office and power of Christ rather than exhortation in general; Gill takes the reference widely, to the epistle as a whole and to the witnesses just rehearsed."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the conclusion the chapter has been building toward, that on all this evidence it is right to believe on the name of the Son of God, and that we should thankfully receive the record of Scripture knowing our labour is not in vain."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson refers the aorist to the twelve verses just finished, notes that the verb for knowing means settled intuitive knowledge, and cautions against a flippant superficiality in that assurance; Barnes glosses believing on the name as believing on the person, reads the second purpose as perseverance rather than commencement, and makes it a chief duty of ministers to secure the perseverance of real Christians; Ellicott measures the purpose against the Gospel, where the aim was that they might believe and have life, and finds this more positive, that they may know they have it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke says he writes to show their privileges and lead them into the holy of holies, defines believing as an actual enjoyment of salvation rather than a blind reliance for it, and lays out a chain in which faith lives by love and love continues by obedience, each link implying the next; Wesley notes the change of tense between the opening of the letter and its close and reads the purpose as a fuller and stronger assurance."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin makes the letter an argument for continuing education in faith, holding that doctrine is for confirming the taught as much as for instructing the ignorant."
-  ],
-  "themes": [
-   "what the writing refers to",
-   "knowing rather than merely believing",
-   "perseverance in faith",
-   "faith, love and obedience linked"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.41
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "14",
-  "pericope_label": "This is the confidence that we have in him, that if we ask any thing according to his will he heareth us",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin makes boldness in prayer the chief evidence and the chief trial of faith, holds that God is not rightly called upon unless we are fully persuaded our prayers will not be in vain, and charges a whole system of religion in his own day with burying the doctrine of faith by taking all certainty away; Gill glosses the confidence as boldness and liberty of speech, exercised under the sprinkling of Christ&rsquo;s blood."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the boundary from the other side, that it is not fit we should ask what is contrary either to God&rsquo;s majesty and glory or to our own good, since we are his and dependent on him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes confines the confidence to the answering of prayer and calls the limiting clause the proper and necessary condition of all prayer, since no man could hope for good who preferred his own wishes to God&rsquo;s will; Robertson takes the preposition for fellowship face to face, calls the qualifying phrase the secret of all prayer, true even in the case of Jesus, and observes that God hears even when he does not grant what is asked."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders the word as liberty of access and speech, calls prayer the language of the children of God and of dependence on him, and identifies the will in question with what God has revealed and promised, so that faith and prayer are not to advance claims boldly on their own; Wesley reads hearing as favourable regard."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Calvin turns the verse into a polemic, treating the certainty the apostle requires as the very thing a rival system condemns, and taking that for proof the doctrine of faith is buried there."
-  ],
-  "themes": [
-   "boldness in prayer",
-   "according to his will",
-   "prayer as the trial of faith",
-   "the language of dependence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "15",
-  "pericope_label": "If we know that he hear us, we know that we have the petitions that we desired of him",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes only that God hears and answers all such as ask according to his will."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the comfort plainly, that to know one&rsquo;s petitions are heard or accepted is as good as knowing they are answered, and lists what the holy petitioner needs, to be pitied, pardoned, counselled, sanctified, assisted and saved."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes argues that knowing we have the petitions cannot mean already possessing what is asked, since much that is prayed for is future, a journey, a harvest, a recovery, a son&rsquo;s safe return, and takes it to mean that we shall have them, resting the argument on the faithfulness of God, so that where the specific thing is withheld the prayer is still not disregarded and what is most for our good is given."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reaches the same conclusion by a shorter route, that the petitions may be counted as sure as if we already had them and will be had as soon as we need them, since God does not give today&rsquo;s needed mercy tomorrow but gives it when it is needful."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Barnes distinguishes between the petition being granted and the particular thing being given, so that an unanswered request and a disregarded prayer are not the same."
-  ],
-  "themes": [
-   "petitions heard and answered",
-   "what is future in prayer",
-   "the faithfulness of God",
-   "mercy given when needful"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.4
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "16",
-  "pericope_label": "If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin declines to identify the sin and attends to the temper the passage might produce, treating the falls of brethren as stimulants to prayer, calling it an iron hardness to feel no pity for souls going to ruin, and warning against both the cruelty of condemning brethren and an extreme rigour in despairing of them; Gill defines the brother rather than the sin, as one judged born again and under the watch of the saints."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds that we cannot pray for the forgiveness of the impenitent while they remain such, but may pray for their repentance and faith and on that ground for every other saving mercy."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes lists six opinions on what the sin unto death is without endorsing any, from the sin against the Holy Ghost to offences the magistrate could not pardon, and draws from the bare list the impropriety of much confidence in one&rsquo;s own judgment; Robertson accepts the distinction as real, supports it from rabbinic usage and the Greek Old Testament, connects it with the unpardonable sin and with those who set themselves up as antichrists, and denies that prayer is forbidden here."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets out three chief opinions, the Jewish legal distinction between capital offences and sins of ignorance and the civil distinction between crimes admitting no pardon and those a magistrate may commute, and draws the moral that men should use their influence for the wretched; Wesley defines the sin as total apostasy from both the power and form of godliness, allows a second sense, and reads the clause as a prohibition of prayer."
-   }
-  ],
-  "debates": [
-   "Whether prayer is forbidden: Wesley reads the clause as a prohibition and says outright that a man is not to pray for such a case, while Robertson denies that John forbids it at all and holds he merely refrains from commanding it, leaving the matter to God; Henry proposes a middle course, praying not for pardon but for repentance.",
-   "What the sin unto death is: Barnes catalogues six views and endorses none, Clarke three, Robertson favours a link with the unpardonable sin and with apostates turned antichrist, and Wesley defines it as total apostasy from the power and form of godliness."
-  ],
-  "outliers": [
-   "Calvin sets the danger on the other side from most, warning less against praying wrongly than against a rigour that despairs of a brother&rsquo;s salvation."
-  ],
-  "themes": [
-   "the sin unto death",
-   "limits of intercession",
-   "opinions catalogued",
-   "pity for the falling"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1108,121 +319,90 @@
    }
   }
  },
- "17": {
+ "4": {
   "voices": [
+   "A.T. Robertson",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
+   "C.I. Scofield",
    "John Calvin",
-   "John Wesley"
+   "Adam Clarke",
+   "Marvin Vincent"
   ],
-  "range": "17",
-  "pericope_label": "All unrighteousness is sin: and there is a sin not unto death",
+  "range": "4",
+  "pericope_label": "Whatsoever is born of God overcometh the world: and this is the victory, even our faith",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin canvasses three ways of construing the sentence, adversatively, consecutively, or by taking the unrighteousness as complete unrighteousness and so the summit of sin, and declines to choose between the first two since the result is nearly the same; Gill illustrates from cases, that David&rsquo;s sins were unrighteousness against God and man and yet were put away, and that Peter sinned very foully and was given repentance unto life."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the verse as thrown in to guard the last, preventing the inference that because one enormous sin cannot be forgiven, sin as such is unpardonable, since everything unrighteous is sin without all sin being of that character; Robertson turns it outward, that the world takes sin too lightly, even jokingly, as a mere animal inheritance, whereas sin is a terrible reality, though there is no cause for despair since sin not unto death can be overcome in Christ."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley states both halves in one line, that all deviation from perfect holiness is sin but not all sin is unpardonable; Clarke defines the term simply as every act contrary to justice, a transgression of the law that condemns all injustice."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Robertson uses the verse against his own contemporaries rather than the apostle&rsquo;s, treating a light view of sin as the modern error the sentence corrects."
-  ],
-  "themes": [
-   "all unrighteousness is sin",
-   "sin real but not hopeless",
-   "a guard against despair",
-   "pardonable and unpardonable"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.7
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "18",
-  "pericope_label": "Whosoever is born of God sinneth not, but keepeth himself, and that wicked one toucheth him not",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin names the fanatics who suppose God&rsquo;s children wholly free from all sin and argues that such a reading would contradict the command to pray for one another, taking the sense to be that they do not wholly fall away, and reads the last clause of a deadly wound warded off by the shield of faith so that spiritual life is never extinguished; Gill describes the man in question as regenerated, quickened and having Christ formed in him."
+    "summary": "Calvin and Gill: faith is the Spirit's gift and the victory is already won in Christ."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the security as reaching precisely the sin just discussed, since the new nature and the indwelling Spirit prevent the admission of unpardonable sin, and takes the clause about keeping as an indication of power conferred in regeneration rather than a bare statement of duty."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes limits the denial to habitual and final sin and infers that a true Christian cannot commit the unpardonable sin and so cannot fall from grace, while insisting we never stop praying for one who has fallen; Robertson reads the present tense as not continuing in sin, and dissents from the usual construction by taking the participle for Christ, so that it is he who keeps the one begotten of God, and reads the closing verb as a grasp rather than a touch."
+    "summary": "Poole: the new nature lifts the believer above the world's hindrances."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states without qualification that adult Christians are cleansed from all unrighteousness and consequently from all sin, glosses the keeping as building oneself up on faith and praying in the Holy Ghost, and explains that the devil finds nothing of his own nature to work on; Wesley qualifies by duration rather than degree, so long as that loving faith abides, and limits the touching to touching so as to hurt."
+    "summary": "Wesley and Clarke on the universal reach of the new birth and on the world as evil practices."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB, Barnes and Scofield on the neuter, the tenses and the word kosmos."
    }
   ],
   "debates": [
-   "Who keeps whom: Gill, Clarke, Calvin, Wesley and Henry all read the believer as keeping himself, while Robertson argues from the manuscripts and from the change of participle that Christ is the one who keeps him.",
-   "How far freedom from sin extends: Clarke says adult Christians are cleansed from all sin, while Calvin names that view as the fanatics&rsquo; and holds it would make the apostle contradict his own command to pray for the brethren."
+   {
+    "question": "What is the world that is overcome?",
+    "sides": [
+     {
+      "position": "The world-system, the evil principles and desires, and the powers of evil opposed to God",
+      "holders": [
+       "Robertson",
+       "Scofield",
+       "Calvin",
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the victory present or already accomplished?",
+    "sides": [
+     {
+      "position": "The aorist: won when we believed and were united to Christ",
+      "holders": [
+       "Vincent",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A continuous victory in a continuous struggle",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Barnes turns the verse into an argument for perseverance, reasoning that a man who cannot commit the unpardonable sin cannot finally fall away."
-  ],
+  "outliers": [],
   "themes": [
-   "sinning not",
-   "keeping and being kept",
-   "freedom from sin measured",
-   "the wicked one repelled"
+   "overcoming the world",
+   "the new birth",
+   "faith as victory",
+   "the world-system",
+   "the aorist tense"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1241,57 +421,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.24
    }
   }
  },
- "19": {
+ "5": {
   "voices": [
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke"
   ],
-  "range": "19",
-  "pericope_label": "We know that we are of God, and the whole world lieth in wickedness",
+  "range": "5",
+  "pericope_label": "Who is he that overcometh the world, but he that believeth that Jesus is the Son of God?",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill specifies how the first certainty is known, by the Spirit witnessing with the spirits of the saints and by the fruits of regenerating grace such as love to the brethren, and sets the two halves of the verse against each other."
+    "summary": "Gill and Calvin: faith lays hold on the Son of God and applies his power; no one else conquers."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes holds that true Christians may have evidence clear enough to leave no doubt of their sonship, argues that the disputed word is masculine and means the wicked one rather than wickedness, giving two reasons for it, and defines the world as the people of the earth rather than the material creation; Robertson agrees on the masculine and calls the clause a terrible picture of the Graeco-Roman world of the first century, confirmed by Paul and by the pagan writers of the period."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: faith makes the world a contemptible shadow."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the first clause the fullest proof of the truth of Christianity and of our reconciliation to God, adopts the masculine rendering and presses the figure of a world asleep in the arms of the wicked one and drawing its heat from him, and expands a remark of Wesley&rsquo;s into a catalogue of the actions, conversation, contracts, quarrels and friendships of worldly men."
+    "summary": "Wesley and Clarke: every believer and none else conquers; the confession includes the Virgin's conception."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Barnes on the tense, the article and the contrast of Jesus and Son of God."
    }
   ],
   "debates": [
-   "Whether the closing word is neuter or masculine: the common rendering makes the world lie in wickedness, while Barnes, Clarke and Robertson all read the wicked one, Barnes arguing it from the parallel phrase in the next verse."
+   {
+    "question": "What faith is it that overcomes?",
+    "sides": [
+     {
+      "position": "Real apprehension of Christ and living on him, more than the assent devils give",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Habitual belief that Jesus is the Son of God, humanity and deity in one person",
+      "holders": [
+       "Robertson",
+       "Vincent",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke turns the clause into a description of ordinary social life, reading the falsity of contracts, quarrels and friendships as evidence of whose arms the world is lying in."
-  ],
+  "outliers": [],
   "themes": [
-   "assurance of sonship",
-   "in wickedness or in the wicked one",
-   "the world defined",
-   "a picture of the age"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "who overcomes the world",
+   "faith in the Son of God",
+   "Jesus and the Son of God",
+   "victory through Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1314,50 +516,247 @@
    }
   }
  },
- "20": {
+ "6": {
   "voices": [
+   "Matthew Poole",
+   "Matthew Henry",
    "John Gill",
-   "Albert Barnes",
+   "John Wesley",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Calvin"
   ],
-  "range": "20",
-  "pericope_label": "We know that the Son of God is come: this is the true God, and eternal life",
+  "range": "6",
+  "pericope_label": "This is he that came by water and blood, even Jesus Christ",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the verse structural, reminding those under assault where their knowledge is to be found, since faith not founded on God will never stand firm, and presses the adjective as meaning not one who tells the truth but one who really is God, set against all idols; Gill lists what made the coming knowable, the apostles seeing and handling him and the prophetic marks of the time being past."
+    "summary": "Gill reads baptism and death; Calvin the pierced side and the rites of the law fulfilled."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Barnes denies that the understanding given is a new faculty and traces all right knowledge of God to the Prophet he sent, then treats at length the question whether the closing demonstrative refers to Christ or to the Father, deciding for Christ on the evidence of this writer&rsquo;s own language elsewhere and on the ground that any other reading would have misled readers into the very sin forbidden in the next verse, so that the clause is a direct assertion of Christ&rsquo;s divinity; he also notes a variant inserting the word God which he judges insufficiently attested; Robertson takes the clause about the Son as explaining how we are in the True One rather than standing in apposition, and grants that the demonstrative is grammatically open."
+    "summary": "Poole takes water as Christ's purity and blood as his sufferings; Henry lists the cleansing, the pierced side and, as some hold, the sacraments."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the understanding a more eminent degree of light than was ever enjoyed before and holds that through this revelation we know the Trinity in the undivided unity of the Godhead; Wesley states without argument that this Jesus is the only living and true God together with the Father and the Spirit, and observes that the beginning and end of the epistle agree."
+    "summary": "Wesley and Clarke read the baptism and the cross; Clarke adds Moses by water and Aaron by blood."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Barnes weigh the Greek prepositions and the readings: baptism and cross, the pierced side, the sacraments."
    }
   ],
   "debates": [
-   "To whom the closing words refer: Barnes argues at length that the demonstrative points to Christ and treats the sentence as a direct assertion of his divinity, while Robertson allows that it may grammatically refer either to Christ or to the True One."
+   {
+    "question": "What are the water and the blood?",
+    "sides": [
+     {
+      "position": "His baptism and his death on the cross",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "Robertson",
+       "Vincent",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The water and blood from his pierced side",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "His purity and his sufferings",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The sacraments of baptism and the Lord's Supper, as a secondary sense",
+      "holders": [
+       "Vincent (Westcott)",
+       "JFB",
+       "Henry (some)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the Spirit that bears witness?",
+    "sides": [
+     {
+      "position": "The Holy Spirit",
+      "holders": [
+       "Vincent",
+       "Gill",
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The gospel or Christ's miracles wrought by the Spirit",
+      "holders": [
+       "Gill (alternative)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes argues from the danger of misunderstanding, holding that the words would have led men to worship a creature as God unless Christ is himself divine."
+   {
+    "voice": "Albert Barnes",
+    "note": "Rejects the readings by baptism and by the ordinances, and holds only the pierced side."
+   }
   ],
   "themes": [
-   "understanding given",
-   "him that is true",
-   "the antecedent disputed",
-   "eternal life in the Son"
+   "water and blood",
+   "baptism and the cross",
+   "the pierced side",
+   "not by water only",
+   "the witness of the Spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin"
+  ],
+  "range": "7",
+  "pericope_label": "For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Robertson, JFB, Vincent and Scofield: the clause is absent from the early Greek manuscripts and versions and was added in Latin."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill defends the clause answering each objection; Calvin is undecided and inclined to receive it, taking the one as consent."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole defend it; Poole reads the unity as one of nature."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley defends it from Bengel and the Fathers; Clarke rejects it but keeps the doctrine."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did John write the clause 'in heaven, the Father, the Word, and the Holy Ghost: and these three are one'?",
+    "sides": [
+     {
+      "position": "No: absent from the early Greek manuscripts and versions, added by Latin scribes",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Robertson",
+       "JFB",
+       "Vincent",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Yes: or probably, cited by Cyprian and others and lost by careless transcribers",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Undecided, inclined to receive it",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Do the three heavenly witnesses agree in testimony or are they one in nature?",
+    "sides": [
+     {
+      "position": "One in nature as well as testimony",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "One in consent of testimony",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Doubts the Greek copies, yet is inclined to receive the clause and takes the one as agreement in testimony."
+   }
+  ],
+  "themes": [
+   "the Johannine Comma",
+   "the three heavenly witnesses",
+   "Erasmus and the Textus Receptus",
+   "manuscripts and versions",
+   "the Trinity not resting on this verse"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1376,52 +775,178 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.1
    }
   }
  },
- "21": {
+ "8": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "C.I. Scofield",
+   "John Gill",
+   "John Wesley",
    "Adam Clarke",
-   "A.T. Robertson",
+   "Matthew Poole",
    "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
-  "range": "21",
-  "pericope_label": "Little children, keep yourselves from idols",
+  "range": "8",
+  "pericope_label": "And there are three that bear witness in earth, the spirit, the water, and the blood",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent, Scofield and JFB read the three as the Spirit, the baptism and the cross, converging on Jesus as the Son."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill extends the word by stages from heathen idols and meats sacrificed in their temples to images brought in by nominal Christians, to false doctrines, to the lusts of the heart, and finally to every creature loved too much, since covetousness is called idolatry, and reads the passage as an antidote against image-worship afterwards introduced; Calvin holds that the apostle commands us to beware of all images and not merely of idolatry, since superstition is so innate that the least occasion infects us, calls images sparks or rather torches able to set the world alight, extends the word to altars and every instrument of superstition, and rejects as ridiculous any attempt to confine the verse to pagan statues."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes notes the affectionate address as characteristic and says the parting counsel embraces the whole letter, since all its aims would be met if nothing estranged their hearts from God, and defines an idol as a representation of the Deity made an object of worship, so that the word covers images of the true God as well as heathen deities; Robertson observes that the reflexive is neuter to match the address and that the active voice accents the effort required, idolatry being everywhere and the peril great."
+    "summary": "Calvin: the Spirit seals the water and blood in our hearts; Gill: the Gospel and the two ordinances."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the command into instruction, no idols in the house, the church or the heart, and lists what may serve as one from relics and crosses to wealth, fame, furniture, books, titles and human friendships, his rule being that a man&rsquo;s idol is whatever he seeks his happiness from; he adds the original occasion, the temptation to eat of the temple feasts, and cites an old English version that rendered the word by a term for dolls; Wesley runs the same ladder from false gods to images to every inward idol, anything loved or feared more than God."
+    "summary": "Wesley and Clarke: the Spirit in the word, baptism, the Lord's Supper."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Spirit in apostles and church, the purity of Christ's life, his death."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What are the Spirit, the water and the blood?",
+    "sides": [
+     {
+      "position": "The Holy Spirit, the baptism of Jesus, and his death",
+      "holders": [
+       "Barnes",
+       "JFB (Neander)",
+       "Poole",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The word with the Spirit, baptism, and the Lord's Supper",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Calvin alone makes the verse a rule about the means of worship rather than its object, holding that religion is corrupted whenever a bodily form is ascribed to God at all."
+   {
+    "voice": "John Wesley",
+    "note": "Reads the three heavenly witnesses against the three earthly ones in this note."
+   }
   ],
   "themes": [
-   "keeping from idols",
-   "what counts as an idol",
-   "inward idolatry",
-   "images in worship"
+   "three witnesses on earth",
+   "the Spirit, the water, the blood",
+   "baptism and the Lord's Supper",
+   "agree in one"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-28",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "9",
+  "pericope_label": "If we receive the witness of men, the witness of God is greater",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB read the argument from the less to the greater, with Westcott's and Bengel's notes on the three persons."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God's testimony is warranted in the heart and the law's witnesses stand behind it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: absurd to doubt Christianity yet trust men; God's testimony is above exception."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the witness is the Father, Word and Spirit; God cannot be deceived."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the witness of God?",
+    "sides": [
+     {
+      "position": "The joint testimony of the Father, Word and Spirit that Jesus is the Son and Saviour",
+      "holders": [
+       "Wesley",
+       "JFB (Bengel)",
+       "Robertson (Westcott)"
+      ]
+     },
+     {
+      "position": "The Spirit's testimony in the heart together with the water and blood",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the witness of men",
+   "the witness of God is greater",
+   "less to greater",
+   "the Father's testimony of the Son"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1441,6 +966,1190 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.26
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent"
+  ],
+  "range": "10",
+  "pericope_label": "He that believeth on the Son of God hath the witness in himself",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the Spirit shows the believer his need and gives certainty because God is his foundation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the believer can allege what Christ has done in his own soul."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the Spirit's witness with our spirit, the privilege of every believer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on the Greek preposition, the perfect tense and the object of the witness."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is 'the witness in himself'?",
+    "sides": [
+     {
+      "position": "The Spirit's witness to the believer's own forgiveness and sonship",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The fruit of all the evidence, not a separate revelation",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The Spirit witnessing that Jesus is the Son of God, with sonship a consequence",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the witness in himself",
+   "believing on the Son",
+   "making God a liar",
+   "assurance of forgiveness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "11",
+  "pericope_label": "This is the record, that God hath given to us eternal life, and this life is in his Son",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: life is a free gift of the Father in the Son, received by faith, not by merits."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Son is the source and fountain of life."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: a title and beginning of eternal life, in no other scheme."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on the aorist gave, the missing article and the life in the Son."
+   }
+  ],
+  "debates": [
+   {
+    "question": "To whom and how is eternal life given?",
+    "sides": [
+     {
+      "position": "To the chosen and redeemed, as a free gift in the Son from before the world began",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "As a title and beginning given to all who believe in the Son",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "God gave us eternal life",
+   "life in his Son",
+   "the record of God",
+   "gift not merit"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.46
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "John Calvin"
+  ],
+  "range": "12",
+  "pericope_label": "He that hath the Son hath life; and he that hath not the Son of God hath not life",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: no one has eternal life without Christ in the heart."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Vincent, Robertson and Barnes on Bengel's observation, the article and the inverted clause."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: having the Son is faith and knowledge of him; virtues apart from Christ are not approved, with Cornelius as the test case."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: partaking of life depends on union with him by faith."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What of the virtuous who never heard of Christ?",
+    "sides": [
+     {
+      "position": "Their virtues are not approved apart from the Spirit of Christ and the remission of sins; Cornelius had the seed of faith",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone among these voices in answering the case of heroic virtue without Christ, and of Cornelius."
+   }
+  ],
+  "themes": [
+   "has the Son has life",
+   "has not the Son has not life",
+   "indwelling Christ",
+   "initial, partial and perfect life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin"
+  ],
+  "range": "13",
+  "pericope_label": "These things have I written that ye may know that ye have eternal life",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Vincent, Robertson and Barnes: the purpose clause, the Greek order and the settled knowledge John wishes for."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: faith confirmed by the doctrine of Christ and the Spirit's testimony; Calvin presses assurance against Rome."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: fuller assurance; Christ living and reigning in the heart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: no doubt of one's title to eternal life, and perseverance."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How may a believer know he has eternal life?",
+    "sides": [
+     {
+      "position": "By the Spirit's testimony under the gospel's promise, and Christ in the heart",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "By self-examination of the evidence, with the Spirit's help",
+      "holders": [
+       "Barnes",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "that ye may know",
+   "assurance of eternal life",
+   "continuing to believe",
+   "the purpose of the epistle",
+   "faith confirmed by doctrine"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Gill",
+   "A.T. Robertson",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley"
+  ],
+  "range": "14",
+  "pericope_label": "This is the confidence that we have in him, that if we ask any thing according to his will he heareth us",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Vincent, Robertson and Barnes on boldness, the Greek middle voice and the limit of God's will."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: prayer in persuaded faith, according to the revealed will; Calvin charges doubt in prayer under the Papacy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: his will signified by commands and promises, and not contrary to his glory or our good."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: pray according to his revealed will, pleading what is promised."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'according to his will' mean?",
+    "sides": [
+     {
+      "position": "The revealed will in his commands and promises, not his secret decrees",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The believer's own will conformed to God's, with the Spirit asking in him",
+      "holders": [
+       "JFB (Alford)",
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "boldness in prayer",
+   "according to his will",
+   "he heareth us",
+   "word and Spirit guide prayer"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "John Wesley",
+   "A.T. Robertson",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "range": "15",
+  "pericope_label": "If we know that he hear us, we know that we have the petitions that we desired of him",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: certainty of being heard, for right and humble petitions, in God's time."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: a prayer heard is as good as answered; denial of a hurtful request is the better answer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: faith anticipates the blessing; God cannot deny himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Barnes on the first-class condition, the perfect tense and what 'we have' means."
+   }
+  ],
+  "debates": [
+   {
+    "question": "In what sense do we 'have the petitions'?",
+    "sides": [
+     {
+      "position": "By anticipation and assurance, the thing itself coming in God's time",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The thing asked may be refused, and the denial is the better answer",
+      "holders": [
+       "Barnes",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "we know that he hears",
+   "we have the petitions",
+   "faith anticipates",
+   "certainty without sloth",
+   "the better answer"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Adam Clarke"
+  ],
+  "range": "16",
+  "pericope_label": "If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads apostasy joined to blasphemy against the Spirit and denies the venial and mortal distinction; Gill reads sins of the elect as never issuing in death."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads total apostasy, or a sin God punishes with death; Clarke reads grievous backsliding punished with temporal death."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads obstinate apostasy into heresy and debauchery."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB weigh the Greek, the rabbinic distinction and the unpardonable sin."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the sin unto death?",
+    "sides": [
+     {
+      "position": "The sin against the Holy Spirit, or rejection of Christ",
+      "holders": [
+       "Barnes",
+       "Robertson",
+       "JFB (Alford)"
+      ]
+     },
+     {
+      "position": "Total or obstinate apostasy",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "JFB (Bengel)"
+      ]
+     },
+     {
+      "position": "A class of sins that break fellowship with Christ",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "A sin God chooses to punish with temporal death",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the distinction mortal and venial taught here?",
+    "sides": [
+     {
+      "position": "No; every sin is mortal by nature, and John speaks of God's pardon",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Albert Barnes",
+    "note": "Allows 'brother' to mean any fellow man in danger of ruin."
+   }
+  ],
+  "themes": [
+   "a sin unto death",
+   "intercession for a brother",
+   "the unpardonable sin",
+   "apostasy",
+   "mortal and venial sin"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "17",
+  "pericope_label": "All unrighteousness is sin: and there is a sin not unto death",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the verse as comfort and a qualification, not as limiting pardon."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: all deviation from holiness or justice is sin, but not all unpardonable."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: caution against all sin, especially deliberate, without despair over every sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB: unrighteousness as sin, and the sin unto death as the denial of Christ or apostasy."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How are the two halves of the verse related?",
+    "sides": [
+     {
+      "position": "Though all unrighteousness is sin, not all is unto death",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Because all unrighteousness is sin, not every sin is unto death",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "all unrighteousness is sin",
+   "a sin not unto death",
+   "comfort for weak believers",
+   "prayer for the sinning"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.56
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Gill",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Wesley",
+   "John Calvin",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "range": "18",
+  "pericope_label": "Whosoever is born of God sinneth not, but keepeth himself, and that wicked one toucheth him not",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God keeps his own and the faithful ward off Satan by faith, though they do not keep themselves by their own strength."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the regenerate are secured against the sin unto death and Satan's deadly touch."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: while loving faith abides he does not sin; he keeps himself in the love of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Barnes weigh the Greek tenses, the reading 'him' for 'himself' and the verb 'touch'."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who keeps the one born of God?",
+    "sides": [
+     {
+      "position": "He keeps himself, by grace, watching and by faith",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Christ, the only-begotten, keeps him",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The divine begetting or seed keeps him",
+      "holders": [
+       "Gill (Vulgate)",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Can a true Christian fall from grace?",
+    "sides": [
+     {
+      "position": "No: he will not commit the unpardonable sin",
+      "holders": [
+       "Barnes",
+       "Henry",
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "born of God sinneth not",
+   "keepeth himself",
+   "the wicked one toucheth him not",
+   "a we-know of security"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "John Wesley",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson"
+  ],
+  "range": "19",
+  "pericope_label": "We know that we are of God, and the whole world lieth in wickedness",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB: the masculine 'in the wicked one', the verb 'lieth' and the first-century world."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: assurance by the Spirit's witness and fruit; the world under Satan's dominion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the horrible state of the world painted in lively colours."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: charitable confidence that his readers share the privilege."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is 'lieth in wickedness' to be read?",
+    "sides": [
+     {
+      "position": "In the wicked one, Satan",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Robertson",
+       "Vincent",
+       "Gill (alternative)",
+       "Calvin",
+       "Poole (alternative)"
+      ]
+     },
+     {
+      "position": "In wickedness, in all impurity",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "we know that we are of God",
+   "the whole world lieth",
+   "in the wicked one",
+   "assurance of sonship"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Gill",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Adam Clarke"
+  ],
+  "range": "20",
+  "pericope_label": "We know that the Son of God is come: this is the true God, and eternal life",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: this is the true God, the Son, against the Arians; knowledge of God comes in Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: Jesus is the true God with the Father and Spirit; the Trinity is known through this revelation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the oneness of Father and Son, and in him we are in God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB weigh the antecedent of 'this' in the Greek."
+   }
+  ],
+  "debates": [
+   {
+    "question": "To whom does 'This is the true God and eternal life' refer?",
+    "sides": [
+     {
+      "position": "To Jesus Christ, the nearest antecedent",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Calvin",
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Grammatically either, but God in Christ",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "To the Father, 'him that is true'",
+      "holders": [
+       "Vincent (noting many refer it to the Son)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the Son of God is come",
+   "an understanding",
+   "in him that is true",
+   "this is the true God",
+   "eternal life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "21",
+  "pericope_label": "Little children, keep yourselves from idols",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill apply the verse against images and their worship, with Gill also reading false doctrines and lusts as idols."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: every inward idol, from loving anything more than God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: communion with the Gentiles in their worship and feasts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on the Greek word idol, the reflexive and the first-century setting."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What are the idols?",
+    "sides": [
+     {
+      "position": "Pagan gods and communion with their worship",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Images and anything used in worship in the place of God",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Anything loved more than God",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Barnes",
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "keep yourselves from idols",
+   "little children",
+   "practical idolatry",
+   "images in worship"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

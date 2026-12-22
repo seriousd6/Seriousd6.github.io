@@ -1,13 +1,17 @@
 {
  "1": {
   "voices": [
+   "John Wesley",
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
+   "Matthew Poole",
    "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "C.I. Scofield"
   ],
   "range": "1",
   "pericope_label": "Jude, servant of Jesus Christ and brother of James, to the called",
@@ -15,68 +19,43 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill identifies the writer with the apostle Lebbaeus Thaddaeus and explains the name; Calvin takes servant as an apostolic title carrying both commission and fidelity, reads calling as the effect of election, and rejects the variant reading of the second participle."
+    "summary": "Gill and Calvin: the apostle Jude, brother of James; sanctified, preserved and called."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts the two men who bore the name, prefers servanthood to kinship after the flesh, and turns the title against clerical dominion."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes reconstructs the identification from the apostolic catalogues, settles which James is meant, and notes the single question preserved from Jude in the Gospels; Robertson leaves three grammatical points open, including whether the readers are kept for Christ or by him."
+    "summary": "Poole, Henry and Scofield: servant a title of office and honour; perseverance and assurance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues from the writer&rsquo;s silence that he was probably not an apostle; Wesley traces the word servant across the two covenants and notes that the epistle&rsquo;s close answers its opening."
+    "summary": "Wesley and Clarke: servant as the fruit of sonship; Jude perhaps not an apostle."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Vincent, Barnes, Robertson and JFB on authorship, the brother of James, and 'kept for Jesus Christ'."
    }
   ],
   "debates": [
    {
-    "question": "Was the writer one of the twelve?",
+    "question": "Was Jude one of the twelve apostles?",
     "sides": [
      {
-      "position": "Yes; he is the apostle called Lebbaeus and Thaddaeus",
+      "position": "Yes: the Apostle Jude, brother of James",
       "holders": [
        "Gill",
+       "Poole",
+       "Calvin",
+       "JFB",
        "Barnes"
       ]
      },
      {
-      "position": "Yes; servant is used here precisely as an apostolic title",
+      "position": "Probably not: one of the Lord's brethren, distinguished from the apostles",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Probably not; an apostle writing to Christians would have said so",
-      "holders": [
+       "Vincent",
        "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What do the closing participles say of the readers?",
-    "sides": [
-     {
-      "position": "Sanctified by the Father and preserved by Christ; the reading beloved is corrupt",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Beloved in God the Father, with no parallel for the construction, and kept either for or by Jesus Christ",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Both the spring and the accomplishment of salvation, set down to forestall discouragement",
-      "holders": [
-       "Wesley"
       ]
      }
     ]
@@ -84,19 +63,17 @@
   ],
   "outliers": [],
   "themes": [
-   "authorship of Jude",
-   "servanthood",
-   "effectual calling",
-   "preservation of the saints"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "servant of Jesus Christ",
+   "brother of James",
+   "sanctified by God the Father",
+   "preserved in Jesus Christ",
+   "called"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -113,20 +90,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.05
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Wesley",
+   "A.T. Robertson"
   ],
   "range": "2-3",
   "pericope_label": "Mercy, peace and love multiplied, and the charge to contend for the faith once delivered",
@@ -134,67 +114,46 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin distinguishes grace as the effect of mercy, refers peace and love to God rather than to men, separates inclination from compelling necessity in the writer, and refuses the copies that narrow the salvation to the readers; Gill assigns mercy to the Father and peace to Christ and reads multiplication as fresh application in desertion and affliction."
+    "summary": "Gill and Calvin: mercy shown to the elect; common salvation of all God's people; Jude's necessity."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the salvation common by sincere offer to all, sets God&rsquo;s plain covenants against his dark decrees, and warns that the faith contended for must not be party badges or anything later than the inspired writings."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes reads the three nouns as the sum of blessing and reconstructs the reasoning that led to the epistle&rsquo;s particular subject, restricting the contending to argument; Robertson glosses the optative and the athletic compound behind contend earnestly."
+    "summary": "Henry and Poole: a salvation sincerely offered to all; the faith once for all, nothing to add or take away."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke grounds the greeting in the absence of all merit and thinks the writer changed his intended subject on seeing the danger; Wesley adds that the contending must be humble, meek and loving or it will hurt the cause."
+    "summary": "Wesley and Clarke: designed for all; contend humbly and lovingly; mercy, not merit."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent and Robertson on the Greek verb, 'our common salvation' and 'once for all'."
    }
   ],
   "debates": [
    {
-    "question": "How did the epistle come to have this subject?",
+    "question": "In what sense is the salvation 'common'?",
     "sides": [
      {
-      "position": "He had purposed a general account of the Gospel and changed his mind on seeing the danger",
+      "position": "Offered sincerely to all mankind, closed only to those who finally exclude themselves",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Affection prompted the letter, and reflection on their dangers settled its particular topic",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "The clauses are separate: he was willing to write, and a necessity compelled him",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How is the faith to be contended for?",
-    "sides": [
-     {
-      "position": "By argument, reasoning and holding fast, not otherwise",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Humbly, meekly and lovingly, or the contention destroys the contender",
-      "holders": [
+       "Henry",
        "Wesley"
       ]
      },
      {
-      "position": "For the faith itself, never for party badges or later additions",
+      "position": "Common to all God's people, of every nation, not to all men",
       "holders": [
-       "Henry"
+       "Gill"
+      ]
+     },
+     {
+      "position": "Common to Jews and Gentiles, and to all who bear the Christian name",
+      "holders": [
+       "Barnes",
+       "Poole"
       ]
      }
     ]
@@ -202,16 +161,17 @@
   ],
   "outliers": [],
   "themes": [
+   "mercy, peace and love multiplied",
    "the common salvation",
-   "contending for the faith",
-   "the faith once delivered",
-   "apostolic greeting"
+   "earnestly contend",
+   "the faith once for all delivered",
+   "contention without violence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -228,18 +188,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "4": {
   "voices": [
+   "Adam Clarke",
+   "John Calvin",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley"
   ],
   "range": "4",
@@ -248,64 +211,45 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the passage a lesson in pastoral timing, treats the intrusion as an inward evil raised up out of the flock, and alone keeps God&rsquo;s eternal counsel in view while still locating the reference in prophecy; Gill lists the doors the intruders used and explains the withholding of their names."
+    "summary": "Gill and Calvin: an eternal ordination of persons, the book of God's counsel; grace turned into licence."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson glosses the side-door verb and names ungodly as the keynote; Barnes reads the stealth as concealed denial and argues at length that the adverb of old cannot prove an eternal ordination; both take the phrase about the only Master as denying one person, not two."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the decree in God's eternal counsel, and the providence ordering their entry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the verb as public proscription and rejects any decree of reprobation here outright; Wesley dates the of old to Enoch and reads the abuse of grace as an occasion of wickedness."
+    "summary": "Wesley and Clarke: foretold in Enoch and proscribed in Scripture, no decree of reprobation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on 'forewritten', Enoch and the prophecy before."
    }
   ],
   "debates": [
    {
-    "question": "What does of old ordained to this condemnation mean?",
+    "question": "What does 'before of old ordained to this condemnation' mean?",
     "sides": [
      {
-      "position": "Long ago publicly proscribed; no decree of eternal reprobation is in view",
+      "position": "An eternal decree or counsel of God, the book of his purposes",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Any remote period will satisfy the word; eternity cannot be proved from it",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "As far back as Enoch, whose prophecy stands later in this chapter",
-      "holders": [
-       "Wesley",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The metaphor is of God&rsquo;s eternal counsel as a book, though the reference itself is to prophecy",
-      "holders": [
+       "Gill",
+       "Poole",
        "Calvin"
       ]
-     }
-    ]
-   },
-   {
-    "question": "How many persons are denied in the closing clause?",
-    "sides": [
-     {
-      "position": "One; the word for God is a gloss, and the single article carries the title to Christ",
-      "holders": [
-       "Clarke",
-       "Robertson"
-      ]
      },
      {
-      "position": "The denial is of the Lord Jesus Christ as sole Sovereign and Ruler of the Church",
+      "position": "Foretold or proscribed in prophecy and the Scriptures, not an arbitrary decree",
       "holders": [
-       "Gill"
+       "Barnes",
+       "Clarke",
+       "Vincent",
+       "Wesley",
+       "JFB (Bengel)",
+       "Robertson"
       ]
      }
     ]
@@ -313,15 +257,16 @@
   ],
   "outliers": [],
   "themes": [
-   "false teachers",
-   "reprobation",
-   "antinomianism",
-   "the lordship of Christ"
+   "crept in unawares",
+   "before of old ordained",
+   "this condemnation",
+   "grace turned into lasciviousness",
+   "the only Master and Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -339,20 +284,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "5": {
   "voices": [
+   "John Wesley",
    "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Albert Barnes"
   ],
   "range": "5-7",
   "pericope_label": "Israel in the wilderness, the angels who left their habitation, and the cities of the plain",
@@ -360,68 +308,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin prefers the bolder account of why old knowledge is rehearsed, makes unbelief the fountain of all Israel&rsquo;s sins, argues from angels to men, denies that the devils are shut in any one place, and refers the disputed phrase to the men of the cities; Gill describes the angels&rsquo; first estate and their fall through one of their number."
+    "summary": "Gill and Calvin: remembering what is known; grace not to be despised; eternal fire."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the wilderness generation proof that privilege and profession secure no one."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes glosses the second time, denies that the everlasting chains prove eternal punishment, and canvasses four readings of in like manner before settling on the neighbouring cities; Robertson notes the missing parallel in Peter and takes the disputed phrase of the fallen angels."
+    "summary": "Henry and Poole: none to presume on privileges; unbelief the root; the fire a type of hell."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads once as thoroughly, refuses to guess at the angels&rsquo; crime while insisting they were on probation as Adam was, and allows eternal fire in two senses; Wesley warns against presuming on past mercies and argues from the angels to the immutability of God&rsquo;s love and displeasure."
+    "summary": "Wesley and Clarke: presumption on past mercies; angels in probation; Jude writes to the instructed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes and JFB on 'once for all', the Lord or Jesus, Sethites or angels, strange flesh."
    }
   ],
   "debates": [
    {
-    "question": "To whom does in like manner refer?",
+    "question": "Does 'once' mean 'formerly' or 'once for all'?",
     "sides": [
      {
-      "position": "To the cities round about Sodom; not to the angels, and not to the false teachers",
+      "position": "Once for all, thoroughly, the knowledge being complete",
       "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "To the fallen angels just named",
-      "holders": [
+       "Vincent",
+       "Clarke",
+       "JFB",
        "Robertson"
       ]
      },
      {
-      "position": "To the inhabitants of Sodom and Gomorrha themselves",
+      "position": "Formerly known, though maybe forgotten",
       "holders": [
-       "Calvin"
+       "Gill",
+       "Barnes"
       ]
      }
     ]
    },
    {
-    "question": "What is eternal about the eternal fire?",
+    "question": "What is 'in like manner to these' in verse 7?",
     "sides": [
      {
-      "position": "Either the endless punishment of the inhabitants or the irreversible ruin of the cities; the word is proper in both",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The visible burning was only an image of a much heavier punishment",
+      "position": "The cities about Sodom, which sinned as Sodom did",
       "holders": [
        "Calvin",
-       "Wesley"
+       "Barnes",
+       "JFB (Estius)"
       ]
      },
      {
-      "position": "The parallel clause about the angels proves only a prison lasting until the final trial",
+      "position": "The angels, with an allusion to Genesis 6",
       "holders": [
-       "Barnes"
+       "JFB (Alford)"
       ]
      }
     ]
@@ -429,18 +370,17 @@
   ],
   "outliers": [],
   "themes": [
-   "unbelief",
-   "the fallen angels",
-   "Sodom and Gomorrha",
-   "eternal punishment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "put you in remembrance",
+   "saved a people out of Egypt, afterward destroyed",
+   "angels who kept not their first estate",
+   "Sodom and Gomorrah",
+   "eternal fire",
+   "presumption on past mercies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -458,20 +398,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Marvin Vincent",
+   "A.T. Robertson"
   ],
   "range": "8",
   "pericope_label": "These dreamers defile the flesh, despise dominion, and speak evil of dignities",
@@ -479,68 +422,46 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill allows the dreaming to be literal, professional or figurative and lists the doctrines he counts as dreams; Calvin reads it as shameless stupor and possibly as pretended revelation, matches the three charges to the three examples in order, and turns the sedition against the anarchists of his own day."
+    "summary": "Gill and Calvin: false doctrines as dreams; vessels destined for judgment, not to be pressed in all points."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry offers three readings of the dignities &mdash; magistrates, the dominion of conscience with the word that rules it, and the people of God."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes strikes out the added word filthy and reads the dreaming of doctrines built from imagination; Robertson refers the comparison back only to the cities of the plain."
+    "summary": "Henry and Poole: delusion the inlet to filthiness; they despise civil government."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defends the translators&rsquo; supplement from the next clause, maps the three charges onto the three earlier examples as persons, and takes the reviling of all government at its widest; Wesley denies the civil reference altogether and makes the dignities faithful ministers."
+    "summary": "Wesley and Clarke: dreamers all their lives; dignities as holy ministers or as supreme authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson and JFB on 'yet', 'dreaming' and the Greek words for dominion and glories."
    }
   ],
   "debates": [
    {
-    "question": "What are the dignities that are reviled?",
+    "question": "Whose 'dignities' do they speak evil of?",
     "sides": [
      {
-      "position": "Civil magistrates, and to blaspheme them is to blaspheme God",
+      "position": "Civil rulers and government",
       "holders": [
-       "Calvin",
+       "Poole",
        "Clarke"
       ]
      },
      {
-      "position": "Magistrates, or the dominion of conscience, or the people of God &mdash; the passage bears all three",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "Not worldly dignities at all, but faithful ministers honourable before God",
+      "position": "Faithful ministers, holy men honoured by God",
       "holders": [
        "Wesley"
       ]
-     }
-    ]
-   },
-   {
-    "question": "What is the dreaming?",
-    "sides": [
-     {
-      "position": "Doctrines that stand to truth as dreams stand to good sense; the word filthy is no part of the text",
-      "holders": [
-       "Barnes"
-      ]
      },
      {
-      "position": "Bodily defilement, as the following clause confirms",
+      "position": "Angelic or heavenly glories, perhaps as the Gnostics conceived them",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "A metaphor of stupor, perhaps with allusion to prophets who claimed dreams",
-      "holders": [
-       "Calvin"
+       "Vincent",
+       "JFB"
       ]
      }
     ]
@@ -548,15 +469,16 @@
   ],
   "outliers": [],
   "themes": [
-   "false teachers",
-   "civil authority",
-   "antinomianism",
-   "false prophecy"
+   "likewise also",
+   "filthy dreamers",
+   "defile the flesh",
+   "despise dominion",
+   "speak evil of dignities"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -574,19 +496,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
+   "John Wesley",
    "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "9",
   "pericope_label": "Michael the archangel disputing with the devil about the body of Moses",
@@ -594,63 +519,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin grants the source is not Scripture and defends unwritten Jewish tradition as capable of carrying historical fact, keeps the body literal, and reads the episode as an argument from the greater to the less; Gill identifies Michael with Christ from the name, the title and the offices."
+    "summary": "Gill and Calvin: a figure or a true tradition; Gill reads Michael as Christ."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes sets out the difficulty at length, refutes the appeal to the prophet&rsquo;s vision point by point, and objects to the apocryphal explanation that the writer seems to treat the story as fact; Robertson adds a third proposal and finds none of them adequate."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Spirit may assert a true tradition; Michael a created angel, or Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke confesses he cannot tell the source, argues that archangel is never plural so there can be but one, and prefers the reading that makes the body of Moses the Jewish Church; Wesley leaves both the source and the number of archangels undetermined and keeps the body literal."
+    "summary": "Wesley and Clarke: source unknown; the things true and acknowledged; one chief angel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson and JFB on the Assumption of Moses, Zechariah 3, tradition, and Michael."
    }
   ],
   "debates": [
    {
-    "question": "Who is Michael?",
+    "question": "What is Jude's source for the dispute over Moses' body?",
     "sides": [
      {
-      "position": "Not a created angel but Christ himself, as the name, the title and the offices show",
+      "position": "A true Jewish tradition, adopted as true",
       "holders": [
-       "Gill"
+       "Barnes",
+       "Poole",
+       "Calvin",
+       "Wesley",
+       "Vincent"
       ]
      },
      {
-      "position": "The one archangel, head of all the angelic orders, whom many take for the Lord Jesus",
+      "position": "The Assumption of Moses, as Origen said",
       "holders": [
-       "Clarke"
+       "Robertson (reporting Origen, Clement)",
+       "Vincent (reporting Origen)"
       ]
      },
      {
-      "position": "Undeterminable; the word occurs too seldom to settle whether there is one or many",
+      "position": "A figure for the law or the Jewish Church, not a literal body",
       "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "One angel among myriads, chosen for this business as God pleased",
-      "holders": [
-       "Calvin"
+       "Gill",
+       "Poole (first reading)"
       ]
      }
     ]
    },
    {
-    "question": "What is the body of Moses?",
+    "question": "Who is Michael?",
     "sides": [
      {
-      "position": "His actual corpse, hidden by God against the idolatry Satan would have promoted",
+      "position": "The Lord Jesus Christ",
       "holders": [
-       "Calvin",
-       "Wesley"
+       "Gill",
+       "Poole (first reading)"
       ]
      },
      {
-      "position": "The Jewish Church and state, as the Christian Church is called the body of Christ",
+      "position": "A created archangel, distinct from Christ",
       "holders": [
-       "Clarke"
+       "JFB",
+       "Vincent",
+       "Poole (second reading)"
       ]
      }
     ]
@@ -659,14 +591,16 @@
   "outliers": [],
   "themes": [
    "Michael the archangel",
-   "apocryphal tradition",
    "the body of Moses",
+   "the Assumption of Moses",
+   "tradition",
+   "the Lord rebuke thee",
    "railing accusation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -684,8 +618,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -694,10 +628,14 @@
    "John Gill",
    "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "10-11",
   "pericope_label": "Railing at what they know not, and the way of Cain, the error of Balaam, the gainsaying of Core",
@@ -705,68 +643,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists four things the railers do not know and three senses of the woe; Calvin stresses their audacity in condemning what is above them and their want of all moderation, and makes the woe a warning rather than an imprecation."
+    "summary": "Gill and Calvin: revile what they do not know; Calvin on Jude's woe as warning."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Barnes confines their knowledge to what they share with the brutes and reads the way of Cain as pride, envy and hatred ending in a murderous spirit; Ellicott hears the woe as an echo of the Gospels, dismisses the elaborate readings of Cain as far-fetched, and alone matches the three names to the three earlier examples in order."
+    "summary": "Poole and Scofield: lament and foretelling; covetousness; Korah's rebellion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke applies the railing to civil order and reads the way of Cain as fratricidal hatred compounded by soul-destroying doctrine; Wesley notes that Jude alone among the apostles denounces a woe, and that spiritual things cannot be known where there are no spiritual senses."
+    "summary": "Wesley and Clarke: no spiritual senses; natural things turned to sin; rebellion against authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson, Ellicott and JFB on the two Greek verbs for knowing, and on Cain, Balaam and Korah."
    }
   ],
   "debates": [
    {
-    "question": "What is the way of Cain?",
+    "question": "What do they 'know not'?",
     "sides": [
      {
-      "position": "Hatred of the brethren, which is murder, and the destroying of souls by false doctrine",
+      "position": "The spiritual world and higher things",
       "holders": [
-       "Clarke"
+       "Barnes",
+       "Wesley",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "position": "Pride, envy and hatred of religion, tending to the spirit that produced the murder",
+      "position": "Civil government, or angels, ministers and Scripture",
       "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Ingratitude to God and the perverting of his worship, forfeiting the birthright",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Simply the first great criminal, the first to outrage the laws of nature; the other readings are far-fetched",
-      "holders": [
-       "Ellicott"
+       "Clarke",
+       "Gill"
       ]
      }
     ]
    },
    {
-    "question": "What is the force of the woe?",
+    "question": "How do they follow the way of Cain?",
     "sides": [
      {
-      "position": "Not an imprecation but a warning of the end awaiting them",
+      "position": "Envy, hatred and murder of souls by false doctrine",
       "holders": [
-       "Calvin"
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "position": "Commiseration, or denunciation of desert, or prediction &mdash; it will bear all three",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "An echo of the Gospel denunciations, with the past tenses standing where the punishment is already reaped",
+      "position": "Sensual selfishness; Jude does not name hatred",
       "holders": [
        "Ellicott"
+      ]
+     },
+     {
+      "position": "Religion without redemption by blood",
+      "holders": [
+       "Scofield"
       ]
      }
     ]
@@ -774,15 +713,17 @@
   ],
   "outliers": [],
   "themes": [
+   "speak evil of what they know not",
+   "as brute beasts",
+   "woe unto them",
    "the way of Cain",
    "the error of Balaam",
-   "the gainsaying of Korah",
-   "spiritual ignorance"
+   "the gainsaying of Korah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -800,19 +741,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "12-13",
   "pericope_label": "Spots in the feasts of charity: clouds without water, trees twice dead, raging waves, wandering stars",
@@ -820,64 +764,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill keeps the sense of spots or blemishes and describes the love-feasts and their abuses; Calvin makes the whole series a rebuke of vain ostentation, gives two accounts of twice dead, and turns the wandering stars against the sects of his own day, closing with a plea for the simplicity of Scripture."
+    "summary": "Gill and Calvin: love-feasts abused; waves and stars of pride and boasting; Calvin on the Libertines."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the first word as hidden rocks rather than spots, argues at length that the feasts are the Lord&rsquo;s Supper and not a separate love-feast, and treats the wandering stars as bodies too irregular to steer by; Robertson supplies the same lexical gloss, notes the variant reading, and compares the parallel figures in Peter."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: showy but empty, plucked up by the roots; blackness of darkness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the love-feasts to their prohibition and revival, expounds the waterless clouds from the arid countries, and rejects the planets on astronomical grounds in favour of uncertain meteors; Wesley reads twice dead as nature and apostasy and takes the stars as planets shining with no light of their own."
+    "summary": "Wesley and Clarke: no fear of God; twice dead; meteors, not planets; love-feasts revived by Moravians and Methodists."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson and JFB on hidden rocks, shepherding themselves, and autumn trees."
    }
   ],
   "debates": [
    {
-    "question": "What are the feasts of charity?",
+    "question": "What are the 'spots' in the love-feasts?",
     "sides": [
      {
-      "position": "The love-feasts of the primitive church, kept for brotherly unity and quickly abused",
+      "position": "Hidden rocks that wreck faith",
       "holders": [
-       "Gill",
-       "Clarke",
-       "Calvin"
+       "Barnes",
+       "Vincent",
+       "Robertson",
+       "JFB"
       ]
      },
      {
-      "position": "The Lord&rsquo;s Supper itself; no separate festival has apostolic sanction, and none is needed to explain the words",
+      "position": "Blemishes and disgraces to the feasts",
       "holders": [
-       "Barnes"
+       "Gill",
+       "Calvin",
+       "Wesley",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "question": "What are the wandering stars?",
+    "question": "What are 'the feasts of charity'?",
     "sides": [
      {
-      "position": "Not the planets, whose motion is perfectly regular, but uncertain meteors and wandering fires",
+      "position": "The love-feasts, agapae, held with the Lord's Supper",
       "holders": [
-       "Clarke"
+       "Gill",
+       "Clarke",
+       "Calvin",
+       "Robertson",
+       "JFB"
       ]
      },
      {
-      "position": "The planets, which shine for a time but have no light of their own",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Planets, comets or meteors indifferently; the point is that they cannot be steered by",
+      "position": "The Lord's Supper itself, a feast of love",
       "holders": [
        "Barnes"
-      ]
-     },
-     {
-      "position": "Comets or shooting stars, as commonly suggested",
-      "holders": [
-       "Robertson"
       ]
      }
     ]
@@ -885,18 +830,17 @@
   ],
   "outliers": [],
   "themes": [
-   "love-feasts",
-   "false teachers",
-   "vain ostentation",
-   "apostasy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "hidden rocks in your love-feasts",
+   "feeding themselves without fear",
+   "clouds without water",
+   "twice dead, plucked up by the roots",
+   "raging waves of the sea",
+   "wandering stars"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -914,19 +858,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "14-15",
   "pericope_label": "The prophecy of Enoch, the seventh from Adam: the Lord cometh with ten thousands of his saints",
@@ -934,74 +881,49 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds the prophecy unwritten and the book a later forgery, explains the appeal to the oldest antiquity, includes angels and the faithful in the ten thousands, and defends the order of the fifteenth verse as Scripture&rsquo;s habit of naming the final action first; Gill enumerates the all who come to judgment."
+    "summary": "Gill and Calvin: Enoch the seventh from Adam; an unwritten prophecy from the oldest antiquity."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes argues that a true prophecy may have reached the writer by tradition and that quoting it is no argument against his inspiration, and corrects the modern sense of convince; Robertson alone allows that the ordinary meaning of the verb would make the apocryphal book an inspired one, and counts the fourfold refrain of ungodliness."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: not wrote but prophesied; a prophecy known to the Jews, argued from their own concession."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rejects the book as of no authority, suggests the verb may mean only preached, and reports the textual disorder of the verse while correcting a mistaken claim about its opening words; Wesley leaves the source open between book, tradition and revelation and grades the terms for sinner and ungodly."
+    "summary": "Wesley and Clarke: from ancient book, tradition or revelation; or no more than preached."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson, Barnes and JFB on the Book of Enoch, tradition and the myriads of saints."
    }
   ],
   "debates": [
    {
-    "question": "Where did the prophecy come from?",
+    "question": "What is Jude's source for Enoch's prophecy?",
     "sides": [
      {
-      "position": "From tradition, not necessarily from any book then extant; selecting a true prophecy from tradition is no bar to inspiration",
+      "position": "The apocryphal Book of Enoch, directly or through tradition",
       "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Unwritten and handed down; the book bearing the name is probably a forgery prompted by this very passage",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "The book is apocryphal and of no authority, and the verb may mean no more than that he preached",
-      "holders": [
+       "Vincent",
+       "Robertson",
        "Clarke"
       ]
      },
      {
-      "position": "From an ancient book, or a tradition, or immediate revelation &mdash; it does not appear which",
+      "position": "An unwritten prophecy handed down by tradition",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A book, tradition or revelation: not possible to decide",
       "holders": [
        "Wesley"
-      ]
-     },
-     {
-      "position": "On the ordinary sense of the verb, the writer is calling the Book of Enoch inspired",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why is the fifteenth verse so difficult?",
-    "sides": [
-     {
-      "position": "Because the text is unsettled; several words are doubtful or supplied",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Because judgment is named before conviction, as Scripture often names the final action first",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Because convince here means to pass sentence on evidence, not to persuade",
-      "holders": [
-       "Barnes"
       ]
      }
     ]
@@ -1009,16 +931,18 @@
   ],
   "outliers": [],
   "themes": [
-   "the prophecy of Enoch",
-   "apocryphal tradition",
-   "the last judgment",
-   "ungodliness"
+   "Enoch the seventh from Adam",
+   "prophesied of these",
+   "the Book of Enoch",
+   "tradition",
+   "ten thousand of his saints",
+   "execute judgment upon all"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1035,20 +959,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
+   "John Gill",
+   "Marvin Vincent",
+   "Matthew Poole",
    "Adam Clarke",
-   "A.T. Robertson",
+   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "A.T. Robertson"
   ],
   "range": "16",
   "pericope_label": "Murmurers, complainers, walking after their own lusts, having men in admiration for advantage",
@@ -1056,75 +983,41 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill fills out both sides of the murmuring at length, against God&rsquo;s being, providence and free grace, and against magistrates, ministers and neighbours; Calvin roots the discontent in indulged lust and sets the intolerable pride beside the servile flattery as one habitual inconsistency."
+    "summary": "Gill and Calvin: grumbling against God's decrees and grace; proud words with servile flattery for gain."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the temper as settled character and links indulged appetite to ungovernable passion."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes glosses complaining as fault-finding with one&rsquo;s own lot, catalogues its forms and names contentment as its cure, and treats the admiration of persons as a failure to esteem men at their real worth; Robertson supplies the philology of all three terms."
+    "summary": "Henry and Poole: a murmuring temper; lusts as their law; big words and flattery."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley divides murmuring against men from complaining against God and reduces the flattery to admiring men for what can be got from them; Clarke makes them impossible to please, then turns the charge of time-serving flattery against ministers who soothe the rich in their sins for the sake of a better living."
+    "summary": "Wesley and Clarke: complainers of their fate; time-servers and flatterers of the rich."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson and JFB on the Greek words for murmuring and complaining and respect of persons."
    }
   ],
   "debates": [
    {
-    "question": "Against whom is the murmuring directed?",
+    "question": "What do they murmur and complain against?",
     "sides": [
      {
-      "position": "Murmuring against men, complaining against God &mdash; the two words divide",
+      "position": "God, his decrees, laws and providence, and men in authority",
       "holders": [
-       "Wesley",
-       "Gill"
-      ]
-     },
-     {
-      "position": "Against God and his whole providential order; such men neither God nor man can please",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Against their own lot, which is the commonest fault in the world and answered only by contentment",
-      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
        "Barnes"
       ]
      },
      {
-      "position": "Against everyone, out of a discontent bred by the lusts they indulge",
+      "position": "Murmurers against men; complainers against God",
       "holders": [
-       "Calvin",
-       "Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What accounts for the flattery?",
-    "sides": [
-     {
-      "position": "The habitual inconsistency of proud men: insolent where unchecked, servile where they hope for gain",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "A refusal to esteem men at their worth, and a courting of the rich for selfish ends",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Time-serving, of which ministers who flatter wealthy patrons are the worst instance",
-      "holders": [
-       "Clarke"
+       "Wesley"
       ]
      }
     ]
@@ -1132,16 +1025,17 @@
   ],
   "outliers": [],
   "themes": [
-   "discontent",
-   "flattery",
-   "partiality",
-   "the character of false teachers"
+   "murmurers",
+   "complainers of their lot",
+   "walking after their own lusts",
+   "great swelling words",
+   "admiring men's persons for advantage"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1158,20 +1052,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Albert Barnes",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke"
   ],
   "range": "17-19",
   "pericope_label": "Remember the apostles&rsquo; words of mockers in the last time, and of those who separate themselves",
@@ -1179,64 +1075,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin sets the ancient prophecy beside the recent apostolic warning, dates the last time from the first advent, and rejects the common reading of separation as inconsistent with the earlier account of men who crept in and feasted with the church; Gill specifies what the separatists withdrew from and what they did not."
+    "summary": "Gill and Calvin: the apostles' prophecies; separation from discipline and the pure ordinances; the unregenerate sensual."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry weighs separation from Christ by sinful practice against separation from a branch of the visible church over forms, and calls the first infinitely worse."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes denies that the appeal to the apostles excludes the writer from their number and takes the separation as a withdrawal from the brethren; Robertson compares the verb forms with the parallel epistle and supplies the rare compound that supports reading the word as causing divisions."
+    "summary": "Poole: written late; the sensual lacking the Spirit's light, grace and comfort."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke dates the last time to the close of the Jewish polity and makes the separatists leavers of the true Church out of an affectation of superior wisdom; Wesley finds proof of the writer&rsquo;s apostleship in the next verse and warns against calling every withdrawal schism."
+    "summary": "Wesley and Clarke: Jude not exempting himself; separation as renouncing the body of living Christians."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson and JFB on Peter's parallel, 'mockers', 'make separations' and psychikoi."
    }
   ],
   "debates": [
    {
-    "question": "Did these men separate from the church or divide it from within?",
+    "question": "Does Jude exclude himself from the apostles?",
     "sides": [
      {
-      "position": "They withdrew from the saints, the pure worship and the ministers, out of pride",
+      "position": "No: he does not exclude himself, or only speaks of past words",
       "holders": [
        "Gill",
-       "Clarke",
-       "Barnes"
+       "Barnes",
+       "Wesley",
+       "JFB"
       ]
      },
      {
-      "position": "They caused divisions within it; withdrawal is inconsistent with their creeping in and feasting there",
+      "position": "He seems to distinguish himself, or wrote late",
       "holders": [
-       "Calvin",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Separation deserves the name only where all religious intercourse is renounced, and even then not the name of schism",
-      "holders": [
-       "Wesley"
+       "Vincent",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "question": "What is the last time?",
+    "question": "What is the 'separating'?",
     "sides": [
      {
-      "position": "The conclusion of the Jewish polity",
+      "position": "Leaving the church or its discipline for pride and lust",
       "holders": [
-       "Clarke"
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "The whole settled state of the renewed Church, running from the first advent to the end of the world",
+      "position": "Making divisions within the church, or excommunicating",
       "holders": [
-       "Calvin"
+       "Vincent",
+       "JFB"
       ]
      }
     ]
@@ -1244,18 +1140,16 @@
   ],
   "outliers": [],
   "themes": [
-   "schism",
-   "apostolic warning",
-   "the last times",
-   "the natural man"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "remember the words of the apostles",
+   "mockers in the last time",
+   "who separate themselves",
+   "sensual, not having the Spirit",
+   "scoffers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1273,19 +1167,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "20": {
   "voices": [
+   "John Wesley",
    "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson",
+   "Matthew Poole",
    "John Calvin",
-   "John Wesley"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Albert Barnes"
   ],
   "range": "20-21",
   "pericope_label": "Building up yourselves on your most holy faith, praying in the Holy Ghost, keeping yourselves in the love of God",
@@ -1293,62 +1189,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin raises the difficulty of building on a faith already complete, offers three solutions and prefers taking faith for the doctrine believed, proposes reading the pronoun as one another throughout, grounds perseverance in prayer roused by the Spirit, and grounds hope wholly in the mercy of the Judge; Gill offers two senses of keeping in the love of God, including preserving oneself by it as a stronghold."
+    "summary": "Gill and Calvin: build on faith with love; kept by God's love and Christ's gratuitous mercy."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the building as a call to responsible agency and settles the love of God as ours to him by arguing from the imperative; Robertson notes the true superlative and sets the command to keep oneself beside the opening statement that the readers are kept."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: faith as grace or doctrine; praying by the Spirit's help; life promised freely as mercy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke names the Gospel and apostolic writings as the foundation, denies that prayer offered without the Spirit reaches heaven, and insists that none of this can merit heaven; Wesley praises the faith and observes that the two verses name the three Persons together with faith, love and hope."
+    "summary": "Wesley and Clarke: keep yourselves by God's grace; no merit, but mere mercy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson and JFB on responsibility and keeping, the Trinity in the verse, and mercy ascribed to Christ."
    }
   ],
   "debates": [
    {
-    "question": "What is built, and on what?",
+    "question": "What is 'your most holy faith'?",
     "sides": [
      {
-      "position": "Yourselves, by your own agency, on the system of religion founded on faith",
+      "position": "The doctrine of faith, to be improved in knowledge",
       "holders": [
+       "Gill",
+       "Poole",
        "Barnes"
       ]
      },
      {
-      "position": "Yourselves, on the Gospel and the apostolic writings, with Christ as their substance",
+      "position": "The grace of faith, on which other graces are built",
       "holders": [
-       "Clarke"
+       "Poole",
+       "Calvin"
       ]
      },
      {
-      "position": "One another, on the doctrine believed &mdash; faith standing here for the gospel itself",
+      "position": "Christ, the object of faith",
       "holders": [
-       "Calvin"
+       "JFB",
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "question": "Whose love is meant in keep yourselves in the love of God?",
+    "question": "Whose 'love of God'?",
     "sides": [
      {
-      "position": "Ours toward him; his toward us could not be the subject of a command",
+      "position": "Our love to God",
       "holders": [
-       "Barnes"
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "position": "His toward us, to be believed and meditated on &mdash; or else the stronghold by which we preserve ourselves",
+      "position": "God's love to us",
       "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Love as the guardian and ruler of life, not opposed to grace but the right course of our calling",
-      "holders": [
-       "Calvin"
+       "JFB",
+       "Gill (also)"
       ]
      }
     ]
@@ -1356,16 +1257,17 @@
   ],
   "outliers": [],
   "themes": [
-   "perseverance",
-   "prayer in the Spirit",
-   "the love of God",
-   "divine mercy"
+   "building up yourselves",
+   "most holy faith",
+   "praying in the Holy Ghost",
+   "keep yourselves in the love of God",
+   "the mercy of our Lord Jesus Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1382,19 +1284,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
+   "John Wesley",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "22-23",
   "pericope_label": "Of some have compassion; others save with fear, hating the garment spotted by the flesh",
@@ -1402,60 +1307,42 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists a variant reading and names the severities that saving with fear involves; Calvin defends the received reading against the older Latin, distinguishes the meek from the perverse, dissents from the majority on what the fear means, and extends the loathing from the vice to everything that borders on it."
+    "summary": "Gill and Calvin: tenderness for the meek, terror for the perverse; church censures and terrors of the Lord."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reports the variants and the two senses they yield, and glosses the fear as fear of contagion; Barnes takes the fear as the argument used on the hardened, calls discrimination among those to be saved a chief qualification for the work, and canvasses plague, ceremonial defilement and leprosy behind the garment."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: gentle reproof; a forcible pulling out of the fire; avoid all infection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke declares the two verses textually confused and adopts Wesley&rsquo;s threefold rule as the probable sense; Wesley builds a pastoral practice on the fear, loving the sinner while abhorring the least approach to his sin."
+    "summary": "Wesley and Clarke: help each as he needs, with jealous fear of infection; text uncertain."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on the variants and three classes, the fire and the garment."
    }
   ],
   "debates": [
    {
-    "question": "Whose fear is meant?",
+    "question": "Are there two classes or three?",
     "sides": [
      {
-      "position": "The sinner&rsquo;s: appeals drawn from his danger and the dread of wrath",
+      "position": "Two: some with compassion, others with fear",
       "holders": [
+       "Gill",
        "Barnes",
-       "Gill"
-      ]
-     },
-     {
-      "position": "The rescuer&rsquo;s: caution lest he catch the contagion he is treating",
-      "holders": [
-       "Calvin",
-       "Robertson",
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Can the original text be recovered?",
-    "sides": [
-     {
-      "position": "No; the verses are all confusion, and the received reading is as likely as any",
-      "holders": [
-       "Clarke",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Yes; the received sense is the older and genuine reading against the old Latin",
-      "holders": [
+       "Poole",
        "Calvin"
       ]
      },
      {
-      "position": "The variant reproves is worth recording alongside",
+      "position": "Three: convict the contentious, snatch from the fire, pity with fear",
       "holders": [
-       "Gill"
+       "JFB",
+       "Wesley"
       ]
      }
     ]
@@ -1463,15 +1350,16 @@
   ],
   "outliers": [],
   "themes": [
-   "pastoral discrimination",
-   "church discipline",
-   "contagion of sin",
-   "textual variants"
+   "have compassion, making a difference",
+   "save with fear",
+   "pulling them out of the fire",
+   "the garment spotted by the flesh",
+   "love the sinner, hate the sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1489,20 +1377,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "24": {
   "voices": [
+   "Matthew Poole",
+   "John Calvin",
    "John Gill",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
+   "John Wesley",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "24-25",
   "pericope_label": "Now unto him that is able to keep you from falling: to the only wise God our Saviour be glory",
@@ -1510,64 +1401,45 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the doxology the acknowledgement that all exhortation works only by God&rsquo;s power, weighs a variant in the pronoun, and analyses the four ascriptions in order, glory being the result of the rest; Gill argues human inability from Adam and the angels, and reads the Saviour as Christ."
+    "summary": "Gill and Calvin: kept from falling by Christ's power; God alone can save; the doxology to Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry qualifies the faultlessness as belonging to those who but for mercy would justly have been condemned, and pairs the perfection of holiness with the perfection of joy."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes glosses the rare word for not stumbling and argues that God alone can keep us, and holds the closing title most naturally applies to God as the Author of salvation, neither denying nor demonstrating a reference to Christ; Robertson supplies the sure-footed horse behind the word and calls the closing clause as complete a statement of eternity as language allows."
+    "summary": "Henry and Poole: perseverance to the end by God's strength; faultless, of all given none lost."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke links the word for faultless back to the spotted garment, and reports the manuscript additions received into the text; Wesley reads the presence of his glory as Christ&rsquo;s own presence at his revealing."
+    "summary": "Wesley and Clarke: kept from error and sin; preserved out of the reach of falling."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent and JFB on 'without stumbling', the manuscripts and the doxology's object."
    }
   ],
   "debates": [
    {
-    "question": "Who is the only wise God our Saviour?",
+    "question": "Is the doxology addressed to Christ or to the Father?",
     "sides": [
      {
-      "position": "The Lord Jesus Christ, truly God, though not excluding the Father and the Spirit",
+      "position": "The Lord Jesus Christ, truly God",
       "holders": [
        "Gill",
-       "Clarke"
+       "Poole (alt.)"
       ]
      },
      {
-      "position": "God as such, the great Author of salvation; the reference to Christ can be neither denied nor demonstrated",
+      "position": "God the Father through Jesus Christ",
       "holders": [
-       "Barnes",
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "In what sense are the saints presented faultless?",
-    "sides": [
-     {
-      "position": "Not as those who were never faulty, but as those who but for mercy and merit would have been condemned",
-      "holders": [
-       "Henry"
+       "JFB"
       ]
      },
      {
-      "position": "Without spot, in an allusion back to the garment spotted by the flesh",
+      "position": "God as such; Christ may be meant but is not demonstrable",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "By the power of God alone, since neither Adam nor the angels could keep themselves",
-      "holders": [
-       "Gill",
-       "Calvin"
+       "Barnes"
       ]
      }
     ]
@@ -1575,19 +1447,17 @@
   ],
   "outliers": [],
   "themes": [
-   "preservation of the saints",
-   "doxology",
-   "human inability",
-   "the glory of God"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "able to keep you from falling",
+   "faultless before the presence of his glory",
+   "exceeding joy",
+   "the only wise God our Saviour",
+   "glory, majesty, dominion and power"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1604,8 +1474,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  }
