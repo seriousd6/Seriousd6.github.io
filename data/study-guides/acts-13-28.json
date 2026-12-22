@@ -1,0 +1,807 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Acts, part 2 of 2: eleven meetings on chosen passages of Acts 13–28, from Paul's first journey to Rome; part 1 (acts-1-12) comes before. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "acts-13-28",
+  "book": "acts",
+  "title": "Acts 13–28: To the Ends of the Earth",
+  "sessions_line": "11 sessions",
+  "part": "Part 2 of 2: chapters 13–28",
+  "intro": "From Antioch the church sends out Barnabas and Saul, and the good news goes west: across Cyprus and Asia Minor, over to Macedonia and Greece, to Ephesus, and at last, through riots, trials and shipwreck, to Rome. Part 2 follows Paul as he preaches to Jews and Gentiles, settles the question of the Law, strengthens the churches and testifies before kings. Eleven meetings take chosen passages of Acts 13–28.",
+  "key_verse": "Acts 13:47",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Acts 13–28 carries the witness from Antioch to Rome, toward the ends of the earth (1:8). Part 1 followed it from Jerusalem through Judea and Samaria. The chart below follows part 2. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "ends",
+    "title": "To the ends of the earth: Acts 13–28",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Luke shows", "What it means for me"],
+    "groups": [
+      ["From Antioch to Athens: 13–17", [
+        ["b-light", "A light for the Gentiles", "Acts 13:47-48"],
+        ["b-hardships", "Through many hardships", "Acts 14:21-23"],
+        ["b-grace", "Saved through grace", "Acts 15:8-11"],
+        ["b-believe", "Believe in the Lord Jesus", "Acts 16:30-31"],
+        ["b-unknown", "The God who made the world", "Acts 17:24-31"]
+      ]],
+      ["From Corinth to Rome: 18–28", [
+        ["b-afraid", "Do not be afraid; keep on speaking", "Acts 18:9-10"],
+        ["b-prevail", "The word prevailed", "Acts 19:18-20"],
+        ["b-flock", "Shepherd the church of God", "Acts 20:28-32"],
+        ["b-vision", "Not disobedient to the vision", "Acts 26:16-20"],
+        ["b-courage", "Take courage", "Acts 27:23-25"],
+        ["b-unhindered", "Boldly and freely", "Acts 28:30-31"]
+      ]]
+    ]
+  },
+  "maps": {
+    "acts-first": {
+      "sheet": "world.webp",
+      "title": "The first journey",
+      "box": [[33.5, 29.0], [39.2, 37.2]],
+      "places": [
+        ["antioch", "Antioch", "left"],
+        ["salamis", "Salamis", "right"],
+        ["paphos", "Paphos", "left"],
+        ["perga", "Perga", "below"],
+        ["pisidian-antioch", "Pisidian Antioch", "above", 38.31, 31.19],
+        ["iconium", "Iconium", "right"],
+        ["lystra", "Lystra", "below"],
+        ["derbe", "Derbe", "right"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 34.3, 31.0, "water"]
+      ],
+      "caption": "Sent from Antioch in Syria (13:1–3), Barnabas and Saul crossed Cyprus from Salamis to Paphos, sailed to Perga and went up to Pisidian Antioch, then on to Iconium, Lystra and Derbe. They came back the same way, strengthening the new churches, and sailed home to Antioch (14:21–26)."
+    },
+    "acts-aegean": {
+      "sheet": "world.webp",
+      "title": "Macedonia, Achaia and Asia",
+      "box": [[36.5, 20.0], [42.4, 28.8]],
+      "regions": [
+        ["region-macedonia", 41.8, 21.7, "Macedonia"],
+        ["region-achaia", 37.4, 22.0, "Achaia"]
+      ],
+      "places": [
+        ["troas", "Troas", "right"],
+        ["philippi", "Philippi", "above"],
+        ["thessalonica", "Thessalonica", "right"],
+        ["berea", "Berea", "left"],
+        ["athens", "Athens", "right"],
+        ["corinth", "Corinth", "left"],
+        ["ephesus", "Ephesus", "left"],
+        ["miletus", "Miletus", "left"]
+      ],
+      "labels": [
+        ["Aegean Sea", 39.0, 25.0, "water"]
+      ],
+      "caption": "Called over to Macedonia (16:9), Paul sailed from Troas and went to Philippi, Thessalonica and Berea, then south to Athens and Corinth. On his next journey he spent more than two years at Ephesus (19:10), and on his way to Jerusalem he called its elders to meet him at Miletus (20:17)."
+    },
+    "acts-rome": {
+      "sheet": "world.webp",
+      "title": "The voyage to Rome",
+      "box": [[30.5, 11.0], [43.6, 36.5]],
+      "places": [
+        ["caesarea", "Caesarea", "left"],
+        ["myra", "Myra", "above"],
+        ["crete", "Crete", "below"],
+        ["malta", "Malta", "below", 35.9, 14.4],
+        ["rome", "Rome", "right"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 33.5, 20.0, "water"]
+      ],
+      "caption": "From Caesarea Paul sailed as a prisoner by way of Sidon and Myra to Fair Havens on Crete (27:3–8). A storm drove the ship for fourteen days to Malta (27:27; 28:1). After three months he sailed on by Syracuse and Puteoli, and so came to Rome (28:11–16)."
+    }
+  },
+  "related": [
+    ["Acts 1–12: You Will Be My Witnesses", "/study-guides/acts-1-12/"],
+    ["Ephesians: Every Spiritual Blessing", "/study-guides/ephesians/"]
+  ],
+  "sessions": [
+    {
+      "title": "A Light for the Gentiles",
+      "ref": "Acts 13:13-52",
+      "readings": [["Acts 13:13-41", "Paul preaches at Pisidian Antioch"], ["Acts 13:42-52", "Jews and Gentiles respond"]],
+      "setting": "At Antioch the Holy Spirit said, “Set apart for Me Barnabas and Saul for the work to which I have called them” (13:2). After fasting and prayer the church sent them off. They crossed Cyprus, and Saul, from here called Paul, went inland to a synagogue in the hills of Asia Minor.",
+      "start": "How would you tell the story of God's people in two minutes?",
+      "look": [
+        {
+          "q": "How does Paul tell Israel's story, and where does it lead (13:16–25)?",
+          "map": "acts-first",
+          "note": "God chose the fathers, brought them out of Egypt, endured them in the wilderness, gave them the land, judges and kings. He raised up David, a man after his heart, and from David's line God has brought to Israel the Savior Jesus, as he promised; John prepared his way."
+        },
+        {
+          "q": "What does Paul say about Jesus' death and resurrection (13:27–37)?",
+          "core": true,
+          "note": "Jerusalem's rulers did not recognize him, and in condemning him fulfilled the prophets. They laid him in a tomb, but God raised him, and he was seen by many witnesses. This fulfills God's promise to the fathers: unlike David, the one God raised did not see decay."
+        },
+        {
+          "q": "What does Paul proclaim through Jesus (13:38–41)?",
+          "core": true,
+          "note": "The forgiveness of sins. Through him everyone who believes is justified from everything they could not be justified from by the law of Moses. He warns scoffers not to miss the work God is doing."
+        },
+        {
+          "q": "How did the Jews and the Gentiles respond the next Sabbath (13:44–52)?",
+          "chart": ["b-light"],
+          "note": "Nearly the whole city came. Some Jews, jealous, contradicted Paul; Paul and Barnabas said they had spoken to them first, but now they would turn to the Gentiles, as the Lord commanded: a light for the Gentiles. The Gentiles rejoiced, those appointed for eternal life believed, and the word spread; persecution drove the apostles out, but the disciples were filled with joy and the Spirit."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul says believers are “justified from everything you could not be justified from by the law of Moses” (13:39). What can Jesus do that the Law could not?",
+          "core": true,
+          "note": "The Law showed God's will and provided sacrifices, but it could not make sinners right with God. Through Jesus, crucified and risen, everyone who believes is forgiven and justified (13:39).",
+          "teach": [
+            "The Spirit said, “Set apart for Me Barnabas and Saul for the work to which I have called them” ({Acts 13:2|13:2}). “From the descendants of this man, God has brought to Israel the Savior Jesus, as He promised” ({Acts 13:23|13:23}). “But God raised Him from the dead” ({Acts 13:30|13:30}). “Through Jesus the forgiveness of sins is proclaimed to you” ({Acts 13:38|13:38}). “Through Him everyone who believes is justified from everything you could not be justified from by the law of Moses” ({Acts 13:39|13:39}). “I have made you a light for the Gentiles, to bring salvation to the ends of the earth” ({Acts 13:47|13:47})."
+          ]
+        },
+        {
+          "q": "Paul applies to himself and Barnabas words spoken of the Lord's Servant: “a light for the Gentiles” ({Isaiah 49:6}; 13:47). How can the church share in Christ's mission?",
+          "note": "Christ is the light; his witnesses carry it. The Servant's task to reach the ends of the earth goes on through those he sends."
+        },
+        {
+          "q": "Luke says that “all who were appointed for eternal life believed” (13:48). What does that say about God's part and ours in coming to faith?",
+          "note": "Those who believed had been appointed by God; yet they heard, rejoiced and believed, and those who refused judged themselves unworthy (13:46). Scripture holds both God's choosing and our response."
+        }
+      ],
+      "live": [
+        {
+          "q": "How would you tell someone this week, in a few sentences, what God has done through Jesus (13:32–39)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for missionaries your church has sent out, as Antioch sent Barnabas and Saul. Ask for joy and the Spirit in the face of opposition (13:52).",
+      "week": "Read 14:8–28 before we meet.",
+      "leader": {
+        "purpose": "That the group hears the gospel Paul preached, God's promise fulfilled in Jesus with forgiveness and justification for all who believe, and sees the light going to the Gentiles.",
+        "firm": "The Spirit sent Barnabas and Saul from Antioch (13:1–3). In the synagogue at Pisidian Antioch Paul told Israel's story, leading to Jesus, the promised Savior from David's line (13:13–25). Jesus was condemned, as the prophets foretold, but God raised him, fulfilling his promise (13:26–37). Through him forgiveness of sins is proclaimed, and everyone who believes is justified (13:38–41). When some Jews rejected the word, Paul and Barnabas turned to the Gentiles, a light to the ends of the earth; those appointed for eternal life believed (13:42–52).",
+        "misread": [
+          "Christians read 13:48 in different ways. Reformed Christians, with Augustine, see God's choice behind faith; Lutherans, that God's choosing alone is the cause of faith, though no one is chosen for damnation; Arminian, Wesleyan and Orthodox Christians see God's appointing in view of the faith he foresaw or enabled; Catholic teaching holds both God's grace as the source of faith and our free assent. All agree that salvation is God's work and that those who believe truly believe.",
+          "“We now turn to the Gentiles” (13:46) does not mean that God turned away from the Jewish people. Paul goes first to the synagogue in every city (14:1; 17:2), and many Jews believe (13:43)."
+        ]
+      }
+    },
+    {
+      "title": "Through Many Hardships",
+      "ref": "Acts 14:8-28",
+      "readings": [["Acts 14:8-20", "At Lystra"], ["Acts 14:21-28", "Strengthening the churches"]],
+      "recall": "Last time Paul preached at Pisidian Antioch. What did he say the Lord had made them for the Gentiles (13:47)?",
+      "setting": "Lystra was a small Roman colony in Lycaonia, where local people spoke their own language. A local legend told of Zeus and Hermes visiting the region in human form and being turned away. Hermes was the messenger of the gods.",
+      "start": "When has praise been harder to handle than criticism?",
+      "look": [
+        {
+          "q": "What happened when Paul healed the lame man, and how did the crowd respond (14:8–13)?",
+          "core": true,
+          "map": "acts-first",
+          "note": "Paul saw he had faith to be healed and told him to stand; he jumped up and walked. The crowd cried that the gods had come down in human form, called Barnabas Zeus and Paul Hermes, and the priest of Zeus brought bulls to sacrifice to them."
+        },
+        {
+          "q": "What did Paul and Barnabas say to stop them (14:14–18)?",
+          "core": true,
+          "note": "They tore their clothes: they were only men like them, bringing good news that they should turn from worthless things to the living God, maker of heaven and earth, who had always shown his goodness by rain, harvests, food and gladness."
+        },
+        {
+          "q": "What happened next to Paul (14:19–20)?",
+          "note": "Jews from Antioch and Iconium won over the crowd, who stoned Paul and dragged him out, thinking he was dead. When the disciples gathered round, he got up, went back into the city, and left the next day for Derbe."
+        },
+        {
+          "q": "What did Paul and Barnabas do on the way home (14:21–28)?",
+          "chart": ["b-hardships"],
+          "note": "They went back through Lystra, Iconium and Antioch, strengthening the disciples and urging them to continue in the faith: we must go through many hardships to enter the kingdom. They appointed elders in each church with prayer and fasting, and reported at Antioch all that God had done, opening the door of faith to the Gentiles."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul speaks to people with no Scriptures about the God of creation and his kindness (14:15–17). Why start there?",
+          "core": true,
+          "note": "They knew nothing of Moses or the prophets, but they knew rain and harvest. Paul begins with what God has shown everyone, to lead them from idols to the living God.",
+          "teach": [
+            "The crowd cried, “The gods have come down to us in human form!” ({Acts 14:11|14:11}). Paul and Barnabas shouted, “We too are only men, human like you” ({Acts 14:15|14:15}). “Yet He has not left Himself without testimony to His goodness: He gives you rain from heaven and fruitful seasons, filling your hearts with food and gladness” ({Acts 14:17|14:17}). “We must endure many hardships to enter the kingdom of God” ({Acts 14:22|14:22}). They reported “how He had opened the door of faith to the Gentiles” ({Acts 14:27|14:27})."
+          ]
+        },
+        {
+          "q": "Paul was stoned at Lystra, yet went back there (14:19–21). Why go back?",
+          "note": "For the new disciples' sake: to strengthen them and appoint elders. Love for the churches outweighed fear for himself."
+        },
+        {
+          "q": "“We must endure many hardships to enter the kingdom of God” (14:22). How is that encouragement, not discouragement?",
+          "note": "It tells the truth, so that trouble does not surprise or shake them. Hardship is the path Jesus walked into his kingdom, and he walks it with his people."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who in your church needs strengthening and encouragement to continue in the faith (14:22)? What could you do for them this week?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for his goodness in rain, food and gladness (14:17). Pray for new believers and for church leaders, as Paul did (14:23).",
+      "week": "Read 15:1–35 before we meet.",
+      "leader": {
+        "purpose": "That the group points all honor to the living God, speaks of him from his goodness in creation, and strengthens believers for the hardships on the way to the kingdom.",
+        "firm": "At Lystra Paul healed a man lame from birth, and the crowd took Paul and Barnabas for gods (14:8–13). They refused worship and called the people from idols to the living God, who made all things and shows his goodness to all (14:14–18). Paul was stoned and left for dead, but rose and went on (14:19–20). Returning through the churches, they strengthened the disciples, warned of many hardships, appointed elders, and reported how God had opened the door of faith to the Gentiles (14:21–28).",
+        "misread": [
+          "14:16–17 does not mean that people can be saved by nature alone. God's kindness in creation leaves no one without witness, and calls people to turn to him; it is the good news of Christ that saves (14:15).",
+          "Christians differ on how churches should be governed, by bishops, elders or congregations. All agree from 14:23 that churches need leaders, chosen with prayer, who are entrusted to the Lord and serve his people."
+        ]
+      }
+    },
+    {
+      "title": "Saved Through Grace",
+      "ref": "Acts 15:1-35",
+      "readings": [["Acts 15:1-21", "The question and the council"], ["Acts 15:22-35", "The letter to the Gentiles"]],
+      "recall": "Last time Paul and Barnabas strengthened the churches. What did they say we must go through to enter the kingdom (14:22)?",
+      "setting": "Circumcision was the sign of God's covenant with Abraham, and the Law of Moses marked Israel off from the nations. Now Gentiles were believing in large numbers. James, the Lord's brother, led the church in Jerusalem. Verse 34 is not in the oldest manuscripts.",
+      "start": "What makes a person a full member of a group you belong to?",
+      "look": [
+        {
+          "q": "What were some men teaching, and how did the church deal with it (15:1–6)?",
+          "core": true,
+          "note": "That Gentiles must be circumcised according to Moses to be saved. After sharp debate, Antioch sent Paul and Barnabas to the apostles and elders in Jerusalem, where believers from the Pharisees' party said the same. The apostles and elders met to consider it."
+        },
+        {
+          "q": "What did Peter say (15:7–11)?",
+          "core": true,
+          "chart": ["b-grace"],
+          "note": "God chose him to bring the gospel to the Gentiles, and gave them the Holy Spirit just as to the Jewish believers, cleansing their hearts by faith and making no distinction. Why put on them a yoke no one could bear? We are saved through the grace of the Lord Jesus, just as they are."
+        },
+        {
+          "q": "How did James sum up, and from what Scripture (15:13–21)?",
+          "note": "God has taken from the Gentiles a people for his name, as Amos foretold: David's fallen tent rebuilt, so that the Gentiles may seek the Lord. They should not trouble the Gentiles turning to God, but write asking them to avoid food polluted by idols, sexual immorality, strangled meat and blood."
+        },
+        {
+          "q": "What did the letter say, and how was it received (15:22–35)?",
+          "note": "The apostles and elders, with the whole church, sent Judas and Silas with Paul and Barnabas. It seemed good to the Holy Spirit and to them to lay no burden beyond these essentials. The church at Antioch rejoiced at its encouragement."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter says, “we believe it is through the grace of the Lord Jesus that we are saved, just as they are” (15:11). Why was this question so important for the church?",
+          "core": true,
+          "note": "If Gentiles had to become Jews to be saved, salvation would rest on keeping the Law, not on Christ. The council confirmed that Jews and Gentiles alike are saved by grace through faith, and belong to one people.",
+          "teach": [
+            "Some taught, “Unless you are circumcised according to the custom of Moses, you cannot be saved” ({Acts 15:1|15:1}). Peter said God “made no distinction between us and them, for He cleansed their hearts by faith” ({Acts 15:9|15:9}). “We believe it is through the grace of the Lord Jesus that we are saved, just as they are” ({Acts 15:11|15:11}). James said, “we should not cause trouble for the Gentiles who are turning to God” ({Acts 15:19|15:19}). The letter said, “It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements” ({Acts 15:28|15:28})."
+          ]
+        },
+        {
+          "q": "If salvation is by grace, why did the council still ask the Gentiles to keep four things (15:20, 15:29)?",
+          "note": "Not to be saved, but to live in holiness and to make fellowship with Jewish believers possible: turning from idols and immorality, and not giving needless offense over food. Freedom serves love."
+        },
+        {
+          "q": "How did the church settle a sharp disagreement (15:2–22)?",
+          "note": "They met together, listened to what God had done, searched the Scriptures, and sought the Spirit's mind, until they agreed with one heart. They wrote with care and sent trusted men to explain."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you sometimes add to the gospel, for yourself or for others, as if it were needed to be accepted by God (15:10–11)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that we are saved through the grace of the Lord Jesus. Pray for unity where your church disagrees.",
+      "week": "Read 16:6–40 before we meet.",
+      "leader": {
+        "purpose": "That the group holds that Jews and Gentiles alike are saved through the grace of the Lord Jesus, not by keeping the Law, and learns how the church settled a hard question together.",
+        "firm": "Some taught that Gentile believers must be circumcised and keep the Law to be saved; the church met in Jerusalem to decide (15:1–6). Peter said God gave the Gentiles the Spirit and cleansed their hearts by faith, and that all are saved through the grace of the Lord Jesus (15:7–11). James showed from the prophets that God was taking a people from the Gentiles, and proposed asking them to avoid four things (15:13–21). The apostles and elders, with the whole church, wrote that it seemed good to the Holy Spirit and to them not to burden the Gentiles further, and Antioch rejoiced (15:22–35).",
+        "misread": [
+          "The council's four requests (15:29) were not conditions of salvation. Most churches have long held that the food rules were for that time, to keep fellowship between Jewish and Gentile believers, though the Orthodox Church keeps the ban on blood in its canons, while the call to flee idolatry and sexual immorality stands for all time ({1 Corinthians 6:18}; {1 Corinthians 10:14}).",
+          "The Jerusalem council is taken as a pattern for church councils. Catholic and Orthodox Christians see in it the authority of bishops gathered in council, guided by the Spirit; Protestants see the church seeking the Spirit's mind under Scripture. All agree that the gospel of grace it defended is the apostles' faith."
+        ]
+      }
+    },
+    {
+      "title": "Come Over to Macedonia",
+      "ref": "Acts 16:6-40",
+      "readings": [["Acts 16:6-15", "The call and Lydia"], ["Acts 16:16-40", "The slave girl and the jailer"]],
+      "recall": "Last time the council met. Through what does Peter say we are saved (15:11)?",
+      "setting": "Paul now traveled with Silas and young Timothy, and from 16:10 Luke writes “we”: he was there. Philippi was a Roman colony, proud of its Roman law and customs, with too few Jews for a synagogue. Roman citizens were not to be beaten without trial.",
+      "start": "When has a closed door led you somewhere better?",
+      "look": [
+        {
+          "q": "How did God guide Paul to Macedonia (16:6–10)?",
+          "map": "acts-aegean",
+          "note": "The Holy Spirit kept them from speaking in Asia, and the Spirit of Jesus would not let them enter Bithynia. At Troas Paul saw a vision of a man of Macedonia pleading, ‘Come over to Macedonia and help us’, and they concluded God had called them there."
+        },
+        {
+          "q": "Who was Lydia, and what did the Lord do for her (16:13–15)?",
+          "core": true,
+          "note": "A dealer in purple cloth from Thyatira and a worshiper of God, praying by the river. The Lord opened her heart to respond to Paul's message; she and her household were baptized, and she opened her home to them."
+        },
+        {
+          "q": "Why were Paul and Silas thrown into prison, and what did they do there (16:16–25)?",
+          "note": "Paul cast a spirit of divination out of a slave girl in Jesus' name; her owners, losing their income, dragged them before the magistrates, who had them beaten and jailed in the stocks. At midnight they were praying and singing hymns to God, and the prisoners listened."
+        },
+        {
+          "q": "What happened at the earthquake, and what did the jailer ask (16:26–34)?",
+          "core": true,
+          "chart": ["b-believe"],
+          "note": "The doors flew open and chains fell off. The jailer was about to kill himself, but Paul called out that they were all there. Trembling, he asked, ‘Sirs, what must I do to be saved?’ ‘Believe in the Lord Jesus and you will be saved, you and your household.’ That night he washed their wounds, he and his household were baptized, and he rejoiced that he had come to believe in God."
+        }
+      ],
+      "think": [
+        {
+          "q": "Lydia, a wealthy merchant, a slave girl, and a Roman jailer meet Jesus in Philippi (16:14, 16:18, 16:31). What does that say about the gospel?",
+          "core": true,
+          "note": "It reaches every kind of person, rich and poor, free and slave, religious and not. The church at Philippi began with three very different households, one in Christ.",
+          "teach": [
+            "The man of Macedonia pleaded, “Come over to Macedonia and help us” ({Acts 16:9|16:9}). “The Lord opened her heart to respond to Paul's message” ({Acts 16:14|16:14}). “About midnight Paul and Silas were praying and singing hymns to God” ({Acts 16:25|16:25}). The jailer asked, “Sirs, what must I do to be saved?” ({Acts 16:30|16:30}). “Believe in the Lord Jesus and you will be saved, you and your household” ({Acts 16:31|16:31}). “He and all his household rejoiced that they had come to believe in God” ({Acts 16:34|16:34})."
+          ]
+        },
+        {
+          "q": "How could Paul and Silas sing in prison after a beating (16:25)?",
+          "note": "Their joy rested on the Lord, not on their circumstances; they counted it an honor to suffer for his name (5:41). Their praise was a witness to the other prisoners and prepared the way for the jailer."
+        },
+        {
+          "q": "God closed two doors before opening Macedonia (16:6–10). How does God guide his people here?",
+          "note": "By his Spirit, by closed doors, by a vision, and by the group thinking it through together (‘concluding’). They kept moving and trusting while he directed their steps."
+        }
+      ],
+      "live": [
+        {
+          "q": "If someone asked you, as the jailer asked, “what must I do to be saved?” (16:30), what would you say?",
+          "core": true
+        },
+        {
+          "q": "What hard place are you in where you could pray and sing to God, as Paul and Silas did (16:25)?"
+        }
+      ],
+      "pray": "Sing a hymn together. Pray for someone whose heart the Lord could open, as he opened Lydia's (16:14).",
+      "week": "Read 17:16–34 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God guiding the gospel into Europe and opening hearts of every kind, and can answer plainly: believe in the Lord Jesus and you will be saved.",
+        "firm": "The Spirit closed the way into Asia and Bithynia, and a vision called Paul to Macedonia (16:6–10). At Philippi the Lord opened Lydia's heart; she and her household were baptized (16:11–15). Paul freed a slave girl from a spirit of divination, and he and Silas were beaten and jailed; at midnight they prayed and sang (16:16–25). An earthquake opened the prison; the jailer asked what he must do to be saved, believed in the Lord Jesus, and was baptized with his household, rejoicing (16:26–34). The magistrates, learning they were Roman citizens, came to escort them out (16:35–40).",
+        "misread": [
+          "The baptism of whole households (16:15, 16:33) is read in different ways. Catholic, Orthodox, Lutheran, Reformed and Anglican Christians baptize the children of believers and see household baptism as part of the ground for it; Baptists and others baptize only those who can confess their faith, and note that the jailer's household heard the word and rejoiced (16:32–34). All agree that God's promise is for believers and their children (2:39).",
+          "“Believe in the Lord Jesus” (16:31) is not a bare agreement with facts. It is trusting him as Lord, which the jailer showed at once in care, baptism and joy (16:33–34)."
+        ]
+      }
+    },
+    {
+      "title": "The Unknown God",
+      "ref": "Acts 17:16-34",
+      "recall": "Last time the jailer believed. What did Paul and Silas tell him to do to be saved (16:31)?",
+      "setting": "Athens was the old center of Greek learning, still full of temples and statues. Epicureans taught that the gods were far off and pleasure the goal of life; Stoics, that reason fills everything. The Areopagus was a council that heard new teachings. Paul quotes Greek poets.",
+      "start": "How would you talk about God with someone who knows nothing of the Bible?",
+      "look": [
+        {
+          "q": "How did Paul react to Athens, and what did he do (17:16–21)?",
+          "core": true,
+          "map": "acts-aegean",
+          "note": "He was deeply disturbed to see a city full of idols. He reasoned in the synagogue and daily in the marketplace. Philosophers called him a babbler and took him to the Areopagus to explain his new teaching about Jesus and the resurrection."
+        },
+        {
+          "q": "Where did Paul begin, and what did he say about God (17:22–28)?",
+          "core": true,
+          "chart": ["b-unknown"],
+          "note": "With their altar ‘to an unknown God’. God made the world and everything in it; he does not live in temples or need anything, but gives life and breath to all. From one man he made every nation, so that they would seek him; he is not far from any of us, for in him we live and move and have our being."
+        },
+        {
+          "q": "What did Paul say God now commands, and why (17:29–31)?",
+          "note": "Since we are God's offspring, he is not like an image of gold or stone. He overlooked past ignorance, but now commands all people everywhere to repent, because he has set a day to judge the world by the man he has appointed, and has given proof by raising him from the dead."
+        },
+        {
+          "q": "How did the hearers respond (17:32–34)?",
+          "note": "Some mocked at the resurrection; others wanted to hear more; some believed, including Dionysius, a member of the council, and a woman named Damaris."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul began with what the Athenians knew, an altar and their own poets (17:23, 17:28), but did not stop there. Where did he take them?",
+          "core": true,
+          "note": "From the God they half knew to the God who made them, then to repentance, judgment and the risen man God has appointed. He used their starting point to lead them to Christ, not to leave them where they were.",
+          "teach": [
+            "Paul “was deeply disturbed in his spirit to see that the city was full of idols” ({Acts 17:16|17:16}). “Therefore what you worship as something unknown, I now proclaim to you” ({Acts 17:23|17:23}). “The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands” ({Acts 17:24|17:24}). “For in Him we live and move and have our being” ({Acts 17:28|17:28}). God “now commands all people everywhere to repent” ({Acts 17:30|17:30}). “He has given proof of this to everyone by raising Him from the dead” ({Acts 17:31|17:31})."
+          ]
+        },
+        {
+          "q": "What are the idols of the city where you live, and how would Paul feel about them (17:16)?",
+          "note": "Whatever people trust and serve in God's place: money, success, pleasure, image, power. Paul's distress was not contempt for people but grief for God's glory and for those deceived."
+        },
+        {
+          "q": "Why does the resurrection matter so much in Paul's speech (17:18, 17:31–32)?",
+          "note": "It is God's proof that Jesus is the appointed judge, and the point where the hearers divided. The gospel is not only ideas about God, but news of what he has done in history."
+        }
+      ],
+      "live": [
+        {
+          "q": "Think of someone who doesn't know the Bible. What could be your starting point with them, and how would you lead from there to Jesus (17:22–31)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for your city and its idols. Ask for wisdom and courage to speak of Jesus and the resurrection to those who don't know the Scriptures.",
+      "week": "Read 18:1–28 before we meet.",
+      "leader": {
+        "purpose": "That the group learns from Paul to speak of the true God to those without the Scriptures, from creation to repentance, judgment and the risen Christ.",
+        "firm": "Paul was distressed by the idols of Athens and reasoned with Jews and Gentiles, and the philosophers brought him to the Areopagus (17:16–21). Beginning from their altar to an unknown God, he proclaimed the Creator who gives life to all and made every nation to seek him (17:22–28). Since we are his offspring, God is not an image; he commands all people to repent, for he will judge the world by the man he raised from the dead (17:29–31). Some mocked, some wanted more, and some believed (17:32–34).",
+        "misread": [
+          "Paul's quoting of Greek poets (17:28) does not mean that all religions are true, or that the Athenians already knew God. He took true words from their own writers and pointed them to the true God, calling for repentance (17:30).",
+          "“God overlooked the ignorance of earlier times” (17:30) does not mean that the ignorant were without sin, or that ignorance saves. It means God was patient until the gospel came; now he calls all to repent."
+        ]
+      }
+    },
+    {
+      "title": "I Have Many People in This City",
+      "ref": "Acts 18:1-28",
+      "readings": [["Acts 18:1-17", "A year and a half in Corinth"], ["Acts 18:18-28", "Priscilla, Aquila and Apollos"]],
+      "recall": "Last time Paul spoke at the Areopagus. What does God now command all people everywhere to do (17:30)?",
+      "setting": "Corinth was a rich, crowded port city, famous for its trade and its immorality. The emperor Claudius expelled the Jews from Rome around AD 49. Gallio, brother of the philosopher Seneca, was governor of Achaia in AD 51–52, which helps date Paul's stay.",
+      "start": "When have you been encouraged just when you were ready to give up?",
+      "look": [
+        {
+          "q": "Whom did Paul meet in Corinth, and how did he live there (18:1–5)?",
+          "map": "acts-aegean",
+          "note": "Aquila and Priscilla, Jews expelled from Rome, tentmakers like him. He worked with them and reasoned in the synagogue every Sabbath; when Silas and Timothy came, he gave himself fully to the word."
+        },
+        {
+          "q": "What did the Lord tell Paul in the night (18:9–11)?",
+          "core": true,
+          "chart": ["b-afraid"],
+          "note": "Do not be afraid; keep on speaking, do not be silent. I am with you, no one will harm you, for I have many people in this city. Paul stayed a year and a half teaching."
+        },
+        {
+          "q": "How did Gallio deal with the charges against Paul (18:12–17)?",
+          "note": "He refused to judge, saying it was a dispute about words, names and Jewish law, not a crime, and drove the accusers away."
+        },
+        {
+          "q": "Who was Apollos, and how did Priscilla and Aquila help him (18:24–28)?",
+          "core": true,
+          "note": "An eloquent Jew from Alexandria, well versed in the Scriptures and fervent, who taught accurately about Jesus but knew only John's baptism. Priscilla and Aquila took him aside and explained the way of God more accurately. In Achaia he greatly helped the believers, proving from the Scriptures that Jesus is the Christ."
+        }
+      ],
+      "think": [
+        {
+          "q": "The Lord says, “I have many people in this city” (18:10), before they had believed. What does that teach about evangelism?",
+          "core": true,
+          "note": "God has people he means to call, even in a city like Corinth. That is why his servants can keep speaking without fear: the outcome rests on him.",
+          "teach": [
+            "Paul “stayed and worked with them because they were tentmakers by trade, just as he was” ({Acts 18:3|18:3}). The Lord said, “Do not be afraid; keep on speaking; do not be silent” ({Acts 18:9|18:9}). “For I am with you and no one will lay a hand on you, because I have many people in this city” ({Acts 18:10|18:10}). Apollos was “an eloquent man, well versed in the Scriptures” ({Acts 18:24|18:24}). Priscilla and Aquila “explained to him the way of God more accurately” ({Acts 18:26|18:26})."
+          ]
+        },
+        {
+          "q": "Paul made tents while he preached (18:3). What does his work say about the gospel and ordinary labor?",
+          "note": "He supported himself so as not to burden the church or be thought a peddler of the word (20:34). Daily work and witness belong together."
+        },
+        {
+          "q": "How did Priscilla and Aquila correct Apollos, and what can we learn from it (18:26)?",
+          "note": "Privately, in their home, with care, and he received it humbly. A gifted teacher was made more useful by ordinary believers who knew the way of God well."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need to hear the Lord's “do not be afraid; keep on speaking” (18:9)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for your city, that the Lord would call his many people in it. Thank God for those who have taught you the way of God more accurately.",
+      "week": "Read 19:1–41 before we meet.",
+      "leader": {
+        "purpose": "That the group takes courage from the Lord's promise to be with his servants and call his people, and learns from Priscilla and Aquila to build others up in the truth.",
+        "firm": "In Corinth Paul worked as a tentmaker with Aquila and Priscilla and reasoned in the synagogue (18:1–5). When opposed, he turned to the Gentiles, and many believed, including the synagogue leader Crispus (18:6–8). The Lord told him not to be afraid but to keep speaking, for he had many people in the city; Paul stayed a year and a half (18:9–11). Gallio refused to hear the case against him (18:12–17). Priscilla and Aquila explained the way of God more accurately to Apollos, who then powerfully showed from the Scriptures that Jesus is the Christ (18:24–28).",
+        "misread": [
+          "“I have many people in this city” (18:10) does not make preaching needless. God calls his people through the word, and so he tells Paul to keep speaking.",
+          "Priscilla's part in teaching Apollos (18:26) is read in different ways by churches that differ on women's roles in teaching. All agree that she and Aquila served the church faithfully, and that Paul honored them ({Romans 16:3-4})."
+        ]
+      }
+    },
+    {
+      "title": "The Word Prevailed",
+      "ref": "Acts 19:1-41",
+      "readings": [["Acts 19:1-20", "The word in Ephesus"], ["Acts 19:21-41", "The riot"]],
+      "recall": "Last time the Lord spoke to Paul in Corinth. What did he tell him not to be (18:9)?",
+      "setting": "Ephesus was the greatest city of the province of Asia. Its temple of Artemis was one of the wonders of the world, and the city was famous for magic and its books of spells. Its theater held about 25,000 people.",
+      "start": "What would it cost someone in your town to turn away from the things they used to trust?",
+      "look": [
+        {
+          "q": "What did Paul find out about the disciples at Ephesus, and what happened (19:1–7)?",
+          "map": "acts-aegean",
+          "note": "They had received only John's baptism and had not heard of the Holy Spirit. Paul explained that John pointed to Jesus; they were baptized into the name of the Lord Jesus, and when Paul laid hands on them the Spirit came upon them, and they spoke in tongues and prophesied."
+        },
+        {
+          "q": "How did the word spread through Asia (19:8–12)?",
+          "note": "Paul spoke in the synagogue three months, then taught daily in the hall of Tyrannus for two years, so that all in Asia heard the word. God did extraordinary miracles through him."
+        },
+        {
+          "q": "What happened to the sons of Sceva, and how did the believers respond (19:13–20)?",
+          "core": true,
+          "chart": ["b-prevail"],
+          "note": "They tried to use Jesus' name as a spell; the evil spirit said it knew Jesus and Paul but not them, and overpowered them. Fear fell on all, and Jesus' name was honored. Believers confessed their deeds, and those who practiced magic burned their books, worth fifty thousand drachmas. So the word of the Lord grew and prevailed."
+        },
+        {
+          "q": "Why did Demetrius stir up a riot, and how was it ended (19:23–41)?",
+          "core": true,
+          "note": "Paul's preaching that gods made by hands are no gods was ruining the silversmiths' trade in shrines of Artemis. The crowd shouted ‘Great is Artemis of the Ephesians!’ for two hours in the theater, until the city clerk calmed them and dismissed the assembly."
+        }
+      ],
+      "think": [
+        {
+          "q": "The new believers burned their magic books in public (19:18–19). Why such a costly break with the past?",
+          "core": true,
+          "note": "To turn to Christ is to turn away from other powers. They confessed openly and gave up what had been their security and their income, for the Lord whose name is above all.",
+          "teach": [
+            "Paul asked, “Did you receive the Holy Spirit when you became believers?” ({Acts 19:2|19:2}). “John's baptism was a baptism of repentance” ({Acts 19:4|19:4}). The evil spirit answered, “Jesus I know, and I know about Paul, but who are you?” ({Acts 19:15|19:15}). “So the name of the Lord Jesus was held in high honor” ({Acts 19:17|19:17}). “So the word of the Lord powerfully continued to spread and prevail” ({Acts 19:20|19:20}). The crowd shouted, “Great is Artemis of the Ephesians!” ({Acts 19:28|19:28})."
+          ]
+        },
+        {
+          "q": "The sons of Sceva used Jesus' name without knowing him (19:13–16). What is the difference between using his name and belonging to him?",
+          "note": "His name is not a tool or a charm. Its power is his own, for those who trust him; borrowing it without faith brings shame."
+        },
+        {
+          "q": "The riot was about money as much as religion (19:25–27). How can the gospel threaten people's livelihood today?",
+          "note": "When people turn to Christ, trades that profit from idolatry, vice or deception lose customers. Opposition to the gospel is often defending income in religious words."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you need to give up, as the Ephesians burned their books, to follow Jesus more fully (19:18–19)?",
+          "core": true
+        }
+      ],
+      "pray": "Confess to God anything you are holding on to in his place. Pray for people bound by the occult and for those whose work tempts them to compromise.",
+      "week": "Read 20:17–38 before we meet.",
+      "leader": {
+        "purpose": "That the group sees the word of the Lord prevailing over magic and idolatry, honors the name of Jesus, and makes a clean break with whatever competes with him.",
+        "firm": "Paul found disciples at Ephesus who knew only John's baptism; they were baptized in the name of the Lord Jesus and received the Holy Spirit (19:1–7). For two years he taught, and all Asia heard the word; God did extraordinary miracles (19:8–12). When the sons of Sceva misused Jesus' name, the name of the Lord Jesus was honored; believers confessed and burned their magic books, and the word prevailed (19:13–20). Demetrius stirred a riot to defend Artemis and the silversmiths' trade, until the city clerk dismissed the crowd (19:23–41).",
+        "misread": [
+          "The disciples at Ephesus (19:1–7) are read in different ways. Catholic and Orthodox Christians see in the laying on of hands after baptism (19:6) the roots of confirmation, or chrismation, as in 8:14–17; Pentecostals see a pattern of a later baptism in the Spirit; many others see a unique case of people who knew only John's baptism and had not yet heard of the Spirit or been baptized into Jesus. All agree that the Spirit is given to all who belong to Christ ({Romans 8:9}).",
+          "The cloths that touched Paul (19:11–12) are read in different ways. Catholic and Orthodox Christians see here a ground for honoring relics through which God may work; Protestants hold that God worked these extraordinary miracles to confirm the apostle's witness, and that no object has power in itself. All agree that the power was God's (19:11)."
+        ]
+      }
+    },
+    {
+      "title": "Shepherds of the Flock",
+      "ref": "Acts 20:17-38",
+      "recall": "Last time the word prevailed in Ephesus. What did the believers who practiced magic do (19:19)?",
+      "setting": "After three years at Ephesus and a journey through Greece, Paul was hurrying to reach Jerusalem by Pentecost with a gift for the poor. His ship stopped at Miletus, about 50 kilometres south of Ephesus, and he sent for the church's elders.",
+      "start": "What would you want to say to people you love if you knew you would not see them again?",
+      "look": [
+        {
+          "q": "How does Paul describe the way he lived and taught among them (20:18–21)?",
+          "core": true,
+          "map": "acts-aegean",
+          "note": "He served the Lord with humility and tears through trials; he did not hold back anything helpful, teaching publicly and from house to house, testifying to Jews and Greeks about repentance toward God and faith in the Lord Jesus."
+        },
+        {
+          "q": "What does Paul expect in Jerusalem, and how does he feel about his life (20:22–25)?",
+          "note": "Chains and afflictions, as the Spirit warned him in town after town. He counted his life of no value, if only he could finish his course and the ministry of testifying to the gospel of God's grace."
+        },
+        {
+          "q": "What does Paul charge the elders to do, and what does he warn them of (20:28–31)?",
+          "core": true,
+          "chart": ["b-flock"],
+          "note": "Keep watch over themselves and the whole flock, of which the Spirit made them overseers; shepherd the church of God, which he bought with his own blood. Savage wolves will come in, and men from among them will distort the truth; be alert."
+        },
+        {
+          "q": "How did Paul support himself, and how did they part (20:32–38)?",
+          "note": "He commended them to God and the word of his grace. He had coveted no one's money but worked with his own hands to help the weak, remembering the Lord's words, ‘It is more blessed to give than to receive.’ He knelt and prayed with them; they wept, embraced him and saw him to the ship."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul calls the church the flock “He purchased with His own blood” (20:28). What does that say about the church, and about those who lead it?",
+          "core": true,
+          "note": "The church is God's own, bought at the price of Christ's blood. Its shepherds are not owners but stewards of something infinitely precious; they must guard it and themselves.",
+          "teach": [
+            "Paul taught “repentance to God and faith in our Lord Jesus Christ” ({Acts 20:21|20:21}). “But I consider my life of no value to me, if only I may finish my course and complete the ministry I have received from the Lord Jesus” ({Acts 20:24|20:24}). “Keep watch over yourselves and the entire flock of which the Holy Spirit has made you overseers. Be shepherds of the church of God, which He purchased with His own blood” ({Acts 20:28|20:28}). “And now I commit you to God and to the word of His grace” ({Acts 20:32|20:32}). “It is more blessed to give than to receive” ({Acts 20:35|20:35})."
+          ]
+        },
+        {
+          "q": "Paul says he did not hold back “the whole will of God” (20:27). Why is that important for a teacher of the church?",
+          "note": "A shepherd who teaches only part of God's word leaves the flock unprotected against wolves who twist it (20:29–30). Faithful teaching covers what is pleasant and what is hard."
+        },
+        {
+          "q": "Paul's farewell is full of tears (20:19, 20:31, 20:37). What does that show about his ministry?",
+          "note": "It was not a job but love. He gave himself for these people, and they loved him in return."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom are you called to care for: family, friends, a group? What would it mean to keep watch over them and over yourself (20:28)?",
+          "core": true
+        }
+      ],
+      "pray": "Kneel and pray together, as Paul did with the elders (20:36). Pray for your pastors and leaders, that they guard themselves and the flock.",
+      "week": "Read 26:1–32 before we meet.",
+      "leader": {
+        "purpose": "That the group sees a faithful shepherd's life and charge: humble, holding nothing back, ready to suffer, guarding the flock God bought with his own blood, and commending it to the word of his grace.",
+        "firm": "Paul reminded the Ephesian elders of his humble, tearful service and his teaching of repentance and faith (20:17–21). Compelled by the Spirit, he went to Jerusalem expecting chains, counting his life worth nothing beside finishing his ministry (20:22–27). He charged them to guard themselves and shepherd the church of God, bought with his own blood, against wolves from outside and within (20:28–31). He commended them to God and the word of his grace, reminded them that it is more blessed to give than to receive, and prayed with them in tears (20:32–38).",
+        "misread": [
+          "“The church of God, which He purchased with His own blood” (20:28) is read by many as speaking of Christ as God, whose blood was shed. Some manuscripts have ‘the church of the Lord’, and the Greek can also be rendered ‘with the blood of His own’, that is, his own Son. Either way it teaches that the church was bought by Christ's death, and the historic churches confess that he who died is truly God.",
+          "Elders (20:17) and overseers (20:28) here name the same men. Christians differ on how later church order grew from this: Catholic, Orthodox and Anglican churches have bishops, priests and deacons; Presbyterian and other churches, elders; congregational churches, pastors chosen by the church. All agree that shepherds are to guard and feed the flock."
+        ]
+      }
+    },
+    {
+      "title": "Not Done in a Corner",
+      "ref": "Acts 26:1-32",
+      "readings": [["Acts 26:1-23", "Paul's defense"], ["Acts 26:24-32", "Festus and Agrippa"]],
+      "recall": "Last time Paul spoke to the Ephesian elders. What did he tell them to shepherd (20:28)?",
+      "setting": "In Jerusalem Paul was seized in the temple and nearly killed (21:27–36). He was held two years at Caesarea and appealed to Caesar (25:11). The new governor Festus asked King Agrippa II, who knew Jewish ways, to hear him. Goads were pointed sticks for driving oxen.",
+      "start": "How would you tell the story of how you came to faith?",
+      "look": [
+        {
+          "q": "How had Paul lived before he met Jesus (26:4–11)?",
+          "note": "As a Pharisee, of the strictest party. He was convinced he must oppose Jesus' name: he imprisoned believers, voted for their deaths, tried to make them blaspheme and pursued them to foreign cities."
+        },
+        {
+          "q": "What did Jesus say to Paul on the road (26:13–18)?",
+          "core": true,
+          "chart": ["b-vision"],
+          "note": "Saul, Saul, why do you persecute me? It is hard for you to kick against the goads. I am Jesus. I have appeared to you to appoint you a servant and witness, sending you to open eyes, turning people from darkness to light and from Satan's power to God, to receive forgiveness of sins and a place among those sanctified by faith in me."
+        },
+        {
+          "q": "What did Paul preach after that, and what did he say the Scriptures foretold (26:19–23)?",
+          "note": "He obeyed the heavenly vision, preaching in Damascus, Jerusalem, Judea and to the Gentiles that they should repent, turn to God and do deeds worthy of repentance. Moses and the prophets said the Christ would suffer, be the first to rise from the dead, and bring light to Jews and Gentiles."
+        },
+        {
+          "q": "How did Festus and Agrippa respond (26:24–32)?",
+          "core": true,
+          "note": "Festus shouted that Paul was insane. Paul said he spoke sober truth, for these things were not done in a corner, and asked Agrippa whether he believed the prophets. Agrippa asked if Paul thought he could make him a Christian so quickly; Paul wished that all who heard him might become as he was, except for the chains. They agreed he had done nothing deserving death."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus sends Paul “to open their eyes, so that they may turn from darkness to light and from the power of Satan to God” (26:18). What does this verse say about what salvation is?",
+          "core": true,
+          "note": "A rescue: from blindness to sight, darkness to light, Satan's power to God. It brings forgiveness of sins and a place among God's holy people, received by faith in Jesus.",
+          "teach": [
+            "Jesus said, “It is hard for you to kick against the goads” ({Acts 26:14|26:14}). “I have appeared to you to appoint you as a servant and as a witness” ({Acts 26:16|26:16}), “to open their eyes, so that they may turn from darkness to light and from the power of Satan to God, that they may receive forgiveness of sins and an inheritance among those sanctified by faith in Me” ({Acts 26:18|26:18}). “So then, King Agrippa, I was not disobedient to the heavenly vision” ({Acts 26:19|26:19}). “It was not done in a corner” ({Acts 26:26|26:26}). “I wish to God that not only you but all who hear me this day may become what I am, except for these chains” ({Acts 26:29|26:29})."
+          ]
+        },
+        {
+          "q": "Paul says the events of the gospel were “not done in a corner” (26:26). Why does it matter that Christianity rests on public events?",
+          "note": "The death and resurrection of Jesus happened in history, before witnesses, and could be checked. Faith is not a private feeling but trust in what God has done."
+        },
+        {
+          "q": "Paul calls people to repent and do “deeds worthy of their repentance” (26:20). How do faith, repentance and deeds fit together?",
+          "note": "Turning to God in faith and repentance is shown in a changed life. Deeds do not earn forgiveness, which is received by faith (26:18), but they show that the turning is real."
+        }
+      ],
+      "live": [
+        {
+          "q": "Tell, in a minute or two, how you came to know Jesus, or what he has done for you (26:12–19).",
+          "core": true
+        }
+      ],
+      "pray": "Pray for leaders and officials, that they may hear the gospel and believe. Pray, as Paul did, that all who hear might become followers of Jesus (26:29).",
+      "week": "Read 27:1–44 before we meet.",
+      "leader": {
+        "purpose": "That the group can tell what Christ has done, as Paul did, and sees salvation as Jesus rescuing people from darkness to light, offered openly to small and great.",
+        "firm": "Before King Agrippa Paul told how he had lived as a strict Pharisee and persecuted Jesus' followers (26:1–11). The risen Jesus met him and sent him to open eyes, turning people from darkness to light and from Satan to God, to receive forgiveness and a place among those sanctified by faith (26:12–18). Paul obeyed, calling all to repent and turn to God, as Moses and the prophets foretold of the suffering and risen Christ (26:19–23). Festus called him mad; Paul appealed to Agrippa, wishing all might become as he was; they judged him innocent (26:24–32).",
+        "misread": [
+          "“Deeds worthy of their repentance” (26:20) is not a second way of salvation. Forgiveness comes “by faith in Me” (26:18); the deeds are the fruit of a real turning to God, as John the Baptist taught ({Luke 3:8}).",
+          "Paul's testimony is not an example that every Christian must have a dramatic conversion. Every believer can say what Christ has done; the point is faithful witness, not a striking story."
+        ]
+      }
+    },
+    {
+      "title": "Take Courage",
+      "ref": "Acts 27:1-44",
+      "readings": [["Acts 27:1-26", "The storm"], ["Acts 27:27-44", "The shipwreck"]],
+      "recall": "Last time Paul spoke before Agrippa. To what was he not disobedient (26:19)?",
+      "setting": "Sailing on the Mediterranean was dangerous after mid-September and stopped altogether in winter. “The Fast” (27:9) is the Day of Atonement, in late September or October. Grain ships from Egypt fed Rome and carried passengers. Luke was on board (“we”).",
+      "start": "What has been the worst storm, literal or not, you have lived through?",
+      "look": [
+        {
+          "q": "What did Paul advise at Fair Havens, and why was he ignored (27:9–13)?",
+          "map": "acts-rome",
+          "note": "That the voyage would bring disaster and loss of life. The centurion listened to the pilot and the owner instead, and most wanted to reach a better harbor to winter; a gentle south wind seemed to prove them right."
+        },
+        {
+          "q": "What happened in the storm (27:14–20)?",
+          "note": "A hurricane called the Northeaster drove the ship. They undergirded it, threw cargo and tackle overboard, and for many days saw neither sun nor stars, until they gave up all hope of being saved."
+        },
+        {
+          "q": "What did Paul tell them, and on what did he base it (27:21–26)?",
+          "core": true,
+          "chart": ["b-courage"],
+          "note": "Take courage: no one would be lost, only the ship. An angel of the God he belonged to and served had told him not to be afraid; he must stand before Caesar, and God had granted him the lives of all who sailed with him. ‘I believe God that it will happen just as He told me.’"
+        },
+        {
+          "q": "How did Paul help them on the last night, and how did it end (27:30–44)?",
+          "core": true,
+          "note": "He stopped the sailors from escaping in the lifeboat, then urged all to eat; he took bread, gave thanks to God before them all, broke it and ate, and they were encouraged. The ship ran aground and broke up; the centurion spared Paul and the prisoners, and all 276 came safely to land."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul said, “I believe God that it will happen just as He told me” (27:25). How did his faith change the way he acted in the storm?",
+          "core": true,
+          "note": "It made him calm, practical and generous: he encouraged others, gave sound advice, gave thanks and ate. Faith in God's word did not make him passive; it set him free to help.",
+          "teach": [
+            "“We abandoned all hope of being saved” ({Acts 27:20|27:20}). Paul said, “But now I urge you to keep up your courage” ({Acts 27:22|27:22}). “For just last night an angel of God, whose I am and whom I serve, stood beside me” ({Acts 27:23|27:23}). “So take courage, men, for I believe God that it will happen just as He told me” ({Acts 27:25|27:25}). “Paul took bread and gave thanks to God in front of them all” ({Acts 27:35|27:35}). “In this way everyone was brought safely to land” ({Acts 27:44|27:44})."
+          ]
+        },
+        {
+          "q": "God promised that all would be saved, yet Paul said the sailors must stay with the ship (27:24, 27:31). How do God's promises and our actions fit together?",
+          "note": "God's promise did not make wise action needless; he kept it through the soldiers cutting the lifeboat loose, the meal and the swimming. God works through means."
+        },
+        {
+          "q": "Paul was a prisoner, yet by the end he was leading the ship (27:21–36). What gave him that standing?",
+          "note": "He belonged to God and served him (27:23), and he spoke truly when others had been wrong. Faithfulness and trust in God gave him a calm others followed."
+        }
+      ],
+      "live": [
+        {
+          "q": "In what storm do you need to hear “take courage” this week, and which promise of God can you hold to (27:25)?",
+          "core": true
+        }
+      ],
+      "pray": "Bring your storms to God, each in a sentence. Give thanks for daily bread together, as Paul did on the ship (27:35).",
+      "week": "Read 28:11–31 before we meet.",
+      "leader": {
+        "purpose": "That the group learns to trust God's word in the storm, as Paul did, and to act with courage and care for others because of it.",
+        "firm": "Paul sailed for Rome as a prisoner; he warned against sailing on from Crete but was ignored (27:1–13). A hurricane drove the ship for many days until all hope was gone (27:14–20). Paul told them to take courage, because God had promised through an angel that all would be saved and he would stand before Caesar; he believed God (27:21–26). He kept the sailors from deserting, urged all to eat, and gave thanks for bread; the ship was wrecked, and all 276 reached land safely (27:27–44).",
+        "misread": [
+          "God's promise to Paul (27:24) is not a promise that believers will always escape danger. Paul himself would later die in Rome. It shows that God keeps the word he gives and carries out his purposes for his servants.",
+          "Paul's taking bread and giving thanks (27:35) is read by some as a meal like the Lord's Supper. Most see an ordinary meal at which Paul gave thanks to God openly; either way, he showed his trust in God before all."
+        ]
+      }
+    },
+    {
+      "title": "Unhindered",
+      "ref": "Acts 28:11-31",
+      "readings": [["Acts 28:11-16", "At last to Rome"], ["Acts 28:17-31", "Paul in Rome"]],
+      "recall": "Last time the ship was wrecked. What did Paul say he believed (27:25)?",
+      "setting": "On Malta Paul survived a viper's bite and healed many (28:1–10). Rome, a city of about a million, had a Christian church already, to which Paul had written his letter to the Romans. Verse 29 is not in the oldest manuscripts.",
+      "start": "What keeps you going when your plans are taking far longer than you hoped?",
+      "look": [
+        {
+          "q": "How did Paul reach Rome, and who met him on the way (28:11–16)?",
+          "core": true,
+          "map": "acts-rome",
+          "note": "By an Alexandrian ship, by Syracuse, Rhegium and Puteoli, where believers welcomed him. Brothers from Rome came out to the Forum of Appius and the Three Taverns; seeing them, Paul thanked God and took courage. In Rome he lived under guard."
+        },
+        {
+          "q": "What did Paul tell the Jewish leaders of Rome (28:17–22)?",
+          "note": "He had done nothing against their people or customs, and the Romans had wanted to release him. He was bound with this chain because of the hope of Israel."
+        },
+        {
+          "q": "How did Paul teach them, and how did they respond (28:23–28)?",
+          "note": "From morning to evening, from the Law of Moses and the Prophets, testifying about the kingdom of God and persuading them about Jesus. Some were convinced; others refused. Paul quoted Isaiah on ears that do not hear, and said God's salvation had been sent to the Gentiles, and they will listen."
+        },
+        {
+          "q": "How does Luke's book end (28:30–31)?",
+          "core": true,
+          "chart": ["b-unhindered"],
+          "note": "Paul stayed two whole years in his rented house, welcoming all who came, and boldly and freely proclaimed the kingdom of God and taught about the Lord Jesus Christ."
+        }
+      ],
+      "think": [
+        {
+          "q": "Acts ends with Paul in chains, yet the word is proclaimed “boldly and freely” (28:31). What does this say about the gospel?",
+          "core": true,
+          "note": "The messenger may be bound, but the word is not ({2 Timothy 2:9}). Nothing could stop what Jesus began in Jerusalem from reaching the capital of the world.",
+          "teach": [
+            "When Paul saw the brothers, “he was encouraged and gave thanks to God” ({Acts 28:15|28:15}). “It is because of the hope of Israel that I am bound with this chain” ({Acts 28:20|28:20}). Paul was “persuading them about Jesus from the Law of Moses and the Prophets” ({Acts 28:23|28:23}). “Be advised, therefore, that God's salvation has been sent to the Gentiles, and they will listen!” ({Acts 28:28|28:28}). “Boldly and freely he proclaimed the kingdom of God and taught about the Lord Jesus Christ” ({Acts 28:31|28:31})."
+          ]
+        },
+        {
+          "q": "Why do you think Luke ends without telling us how Paul's trial came out?",
+          "note": "Because the story is not about Paul but about the word, and it has not ended. The witness to the ends of the earth (1:8) goes on, and every reader is invited into it."
+        },
+        {
+          "q": "Paul calls the gospel “the hope of Israel” (28:20). Why?",
+          "note": "Jesus is the Messiah promised to Israel, and his resurrection is the hope of the resurrection the fathers waited for (26:6–8). The good news for the Gentiles is Israel's own hope fulfilled."
+        }
+      ],
+      "live": [
+        {
+          "q": "Acts is unfinished, and the story goes on through the church. What part could you play in it this week (1:8; 28:31)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for the believers who carried the gospel to you. Pray for the gospel to go boldly and freely where it is hindered today.",
+      "week": "The guide ends here. Read Paul's letter to the Philippians, written perhaps from this house in Rome.",
+      "leader": {
+        "purpose": "That the group sees the word of God reaching Rome unhindered, even through a prisoner, and knows itself sent to carry the same witness on.",
+        "firm": "After the winter on Malta Paul sailed to Italy; believers met him on the road, and he thanked God and took courage (28:11–16). He told the Jewish leaders in Rome that he was bound because of the hope of Israel (28:17–22). He taught them about Jesus from the Law and the Prophets; some believed and some did not, and he declared that God's salvation had been sent to the Gentiles, who will listen (28:23–28). For two years he proclaimed the kingdom of God and taught about the Lord Jesus boldly and freely (28:30–31).",
+        "misread": [
+          "Paul's words from Isaiah (28:25–28) are not a final rejection of the Jewish people. Some of his hearers believed (28:24), and Paul wrote that God has not rejected his people ({Romans 11:1-2}); the gospel goes to the Gentiles, and the door remains open to all.",
+          "The end of Acts does not mean that Paul's life or the church's story ends in defeat. Tradition holds that Paul was later martyred in Rome; Luke ends with the word unhindered, because the witness goes on."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Acts, part 1 of 2: eleven meetings on chosen passages of Acts 1–12, from the ascension to the church at Antioch; part 2 (acts-13-28) follows Paul to Rome. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "acts-1-12",
+  "book": "acts",
+  "title": "Acts 1–12: You Will Be My Witnesses",
+  "sessions_line": "11 sessions",
+  "part": "Part 1 of 2: chapters 1–12",
+  "intro": "Luke's second book tells what Jesus went on to do through his Spirit and his church. Part 1 follows the good news from Jerusalem into Judea and Samaria and out to the Gentiles: the Spirit poured out at Pentecost, the first church at prayer and sharing, the apostles bold before the council, Stephen's death, Saul's conversion and Cornelius's household. Eleven meetings take chosen passages of Acts 1–12.",
+  "key_verse": "Acts 1:8",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Acts 1:8 is the plan of the whole book: witnesses in Jerusalem, in Judea and Samaria, and to the ends of the earth. Part 1 follows the first steps of that plan; part 2 follows Paul to Rome. The chart below follows part 1. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "word",
+    "title": "The word spreads: Acts 1–12",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Luke shows", "What it means for me"],
+    "groups": [
+      ["In Jerusalem: 1–7", [
+        ["a-witness", "You will be My witnesses", "Acts 1:8"],
+        ["a-spirit", "The Spirit poured out", "Acts 2:17-21"],
+        ["a-repent", "Repent and be baptized", "Acts 2:38-39"],
+        ["a-author", "The Author of life", "Acts 3:15-16"],
+        ["a-name", "No other name", "Acts 4:11-12"],
+        ["a-oneheart", "One in heart and soul", "Acts 4:32-35"],
+        ["a-stephen", "Do not hold this sin against them", "Acts 7:59-60"]
+      ]],
+      ["To Judea, Samaria and the Gentiles: 8–12", [
+        ["a-scripture", "Good news from Isaiah", "Acts 8:32-35"],
+        ["a-chosen", "My chosen instrument", "Acts 9:15-16"],
+        ["a-favoritism", "God shows no favoritism", "Acts 10:34-43"],
+        ["a-christians", "First called Christians", "Acts 11:23-26"]
+      ]]
+    ]
+  },
+  "maps": {
+    "acts-pentecost": {
+      "sheet": "world.webp",
+      "title": "Where the crowd came from",
+      "box": [[22.0, 8.0], [44.0, 48.0]],
+      "regions": [
+        ["region-pontus-bithynia", 42.3, 34.5, "Pontus"],
+        ["region-asia", 38.7, 26.4, "Asia"],
+        ["region-cappadocia", 38.0, 37.6, "Cappadocia"],
+        ["region-arabia", 29.0, 38.5, "Arabia"]
+      ],
+      "places": [
+        ["rome", "Rome", "above"],
+        ["crete", "Crete", "below"],
+        ["cyrene", "Cyrene", "below"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 33.6, 15.5, "water"]
+      ],
+      "caption": "Luke's list (2:9–11) runs from Parthia, Media and Elam in the east, beyond Mesopotamia, through Asia Minor and Arabia to Egypt, Libya near Cyrene, Crete and Rome in the west: Jews and converts from across the known world, in Jerusalem for the feast."
+    },
+    "acts-philip": {
+      "title": "Philip's journeys",
+      "box": [[31.2, 34.15], [32.75, 35.6]],
+      "regions": [
+        ["region-samaria", 32.2, 35.3, "Samaria"],
+        ["region-judea", 31.55, 35.25, "Judea"]
+      ],
+      "places": [
+        ["caesarea", "Caesarea", "left"],
+        ["samaria", "Samaria", "right"],
+        ["azotus", "Azotus", "left"],
+        ["jerusalem", "Jerusalem", "right"],
+        ["gaza", "Gaza", "left"]
+      ],
+      "caption": "Philip went north to a city of Samaria (8:5), then south to the desert road from Jerusalem to Gaza (8:26). Afterwards he appeared at Azotus and preached in the towns up the coast until he came to Caesarea (8:40), where he later made his home (21:8)."
+    },
+    "acts-damascus": {
+      "title": "Jerusalem to Damascus",
+      "box": [[31.5, 34.55], [33.8, 36.6]],
+      "places": [
+        ["damascus", "Damascus", "left"],
+        ["caesarea", "Caesarea", "right"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.6, "water"],
+        ["Jordan River", 32.3, 35.56, "river"]
+      ],
+      "caption": "Damascus lay some 220 kilometres north-east of Jerusalem, a journey of about a week. When Greek-speaking Jews in Jerusalem tried to kill Saul (9:29), the brothers took him down to Caesarea and sent him off by sea to his home city of Tarsus, far to the north (9:30)."
+    },
+    "acts-joppa": {
+      "title": "Joppa and Caesarea",
+      "box": [[31.65, 34.45], [32.7, 35.4]],
+      "places": [
+        ["caesarea", "Caesarea", "right"],
+        ["joppa", "Joppa", "right"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "caption": "Joppa was the old port of Judea; Caesarea, about 50 kilometres up the coast, was the Roman capital of the province, where Cornelius was stationed. The messengers took a day and more on the road each way (10:9, 10:23–24)."
+    }
+  },
+  "related": [
+    ["Acts 13–28: To the Ends of the Earth", "/study-guides/acts-13-28/"],
+    ["Luke 9–24: To Seek and to Save the Lost", "/study-guides/luke-9-24/"],
+    ["Romans 1–8: The Righteousness of God", "/study-guides/romans-1-8/"]
+  ],
+  "sessions": [
+    {
+      "title": "You Will Be My Witnesses",
+      "ref": "Acts 1:1-14",
+      "readings": [["Acts 1:1-11", "The promise and the ascension"], ["Acts 1:12-14", "Waiting in prayer"]],
+      "setting": "Luke wrote Acts for the same Theophilus as his Gospel, which told what Jesus “began to do and to teach” (1:1). Acts tells what he went on to do by his Spirit through his apostles. The book begins in Jerusalem, about AD 30, and ends some thirty years later in Rome.",
+      "start": "When have you been given a job too big for you?",
+      "look": [
+        {
+          "q": "What did Jesus do in the forty days after his suffering, and what did he tell the apostles to wait for (1:3–5)?",
+          "core": true,
+          "note": "He showed himself alive with many convincing proofs and spoke about the kingdom of God. He told them not to leave Jerusalem, but to wait for the gift the Father had promised: in a few days they would be baptized with the Holy Spirit."
+        },
+        {
+          "q": "What did the apostles ask, and how did Jesus answer (1:6–8)?",
+          "core": true,
+          "chart": ["a-witness"],
+          "note": "Whether he would now restore the kingdom to Israel. It was not for them to know the times the Father had fixed; they would receive power when the Holy Spirit came on them, and be his witnesses in Jerusalem, Judea and Samaria, and to the ends of the earth."
+        },
+        {
+          "q": "What happened as they watched, and what did the two men in white say (1:9–11)?",
+          "note": "Jesus was taken up, and a cloud hid him from their sight. The men asked why they stood looking into the sky: this same Jesus would come back in the same way they had seen him go."
+        },
+        {
+          "q": "What did the disciples do while they waited (1:12–14)?",
+          "note": "They returned to Jerusalem, to the upper room, and with one accord they all continued in prayer: the eleven, the women, Mary the mother of Jesus, and his brothers."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus' last words before the ascension are a promise and a task (1:8). How do the two belong together?",
+          "core": true,
+          "note": "The task, to be his witnesses to the ends of the earth, is impossible without the promise, the power of the Holy Spirit. The church's mission is not its own project; it is Jesus at work by his Spirit.",
+          "teach": [
+            "Luke wrote of “all that Jesus began to do and to teach” ({Acts 1:1|1:1}). Jesus “presented Himself to them with many convincing proofs that He was alive” ({Acts 1:3|1:3}). “For John baptized with water, but in a few days you will be baptized with the Holy Spirit” ({Acts 1:5|1:5}). “But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth” ({Acts 1:8|1:8}). The two men said, “This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven” ({Acts 1:11|1:11}). “With one accord they all continued in prayer” ({Acts 1:14|1:14})."
+          ]
+        },
+        {
+          "q": "The apostles wanted to know when (1:6–7). Why does Jesus turn them from dates to witness?",
+          "note": "The times are the Father's business; their business is the task in front of them. Curiosity about the end can become a way to avoid the work Jesus has given."
+        },
+        {
+          "q": "What does the promise of 1:11 give the church as it waits?",
+          "note": "Hope and direction: the same Jesus will return in person. The church lives between his going and his coming, working and praying, not standing still gazing at the sky."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where is your “Jerusalem”, the place nearest you where you could be Jesus' witness this week (1:8)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray together, as the first disciples did (1:14), for the Spirit's power to be Jesus' witnesses where each of you lives and works.",
+      "week": "Read 2:1–21 before we meet.",
+      "leader": {
+        "purpose": "That the group knows the risen Jesus has sent his church as his witnesses, in the power of the Spirit, to the ends of the earth, while it waits for his return.",
+        "firm": "Jesus showed himself alive for forty days and told the apostles to wait in Jerusalem for the promised Holy Spirit (1:1–5). The times of the kingdom belong to the Father; the apostles would receive power when the Spirit came and be Jesus' witnesses from Jerusalem to the ends of the earth (1:6–8). Jesus was taken up into heaven, and he will come back in the same way (1:9–11). The disciples, with the women, Mary and Jesus' brothers, continued together in prayer (1:12–14).",
+        "misread": [
+          "1:7 does not mean that Jesus will not return, and it does not settle Israel's future: Christians differ on how the promises to Israel are fulfilled (compare Romans 11:25–29). It does mean that no one is to set dates, and that the church's task until he comes is witness.",
+          "The ascension (1:9) is not Jesus leaving his people alone. He is exalted to the Father's right hand (2:33), he pours out the Spirit, and he will come again in the body, in the same way he went (1:11)."
+        ]
+      }
+    },
+    {
+      "title": "The Spirit Poured Out",
+      "ref": "Acts 2:1-21",
+      "readings": [["Acts 2:1-13", "Wind, fire and tongues"], ["Acts 2:14-21", "This is what Joel spoke of"]],
+      "recall": "Last time Jesus gave the apostles a task. What did he say they would be (1:8)?",
+      "setting": "Pentecost, the Feast of Weeks, came fifty days after Passover. It celebrated the wheat harvest, and later Jews linked it with the giving of the Law at Sinai. Pilgrims came to Jerusalem from across the world. The third hour is about nine in the morning.",
+      "start": "When have you heard someone speak your own language in an unexpected place?",
+      "look": [
+        {
+          "q": "What happened when the day of Pentecost came (2:1–4)?",
+          "core": true,
+          "note": "A sound like a mighty rushing wind filled the house; tongues like flames of fire rested on each of them; they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them."
+        },
+        {
+          "q": "Who was in the crowd, and what amazed them (2:5–12)?",
+          "map": "acts-pentecost",
+          "note": "God-fearing Jews and converts from every nation under heaven. Each heard the Galileans speaking in his own native language, declaring the wonders of God."
+        },
+        {
+          "q": "How did some explain it, and how did Peter answer them (2:13–16)?",
+          "note": "Some mocked that they were drunk on new wine. Peter said it was only nine in the morning: this was what the prophet Joel had spoken of."
+        },
+        {
+          "q": "What does Joel's prophecy promise (2:17–21)?",
+          "core": true,
+          "chart": ["a-spirit"],
+          "note": "In the last days God will pour out his Spirit on all people, sons and daughters, young and old, servants men and women, and they will prophesy. There will be signs before the great Day of the Lord, and everyone who calls on the name of the Lord will be saved."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter says the last days have begun (2:17). What has changed now that the Spirit is poured out “on all people”?",
+          "core": true,
+          "note": "In the Old Testament the Spirit came on chosen prophets, kings and craftsmen. Now he is given to all God's people, without regard to age, sex or rank, as Moses had wished ({Numbers 11:29}). The age to come has broken into this one.",
+          "teach": [
+            "“They were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them” ({Acts 2:4|2:4}). The crowd said, “we hear them declaring the wonders of God in our own tongues!” ({Acts 2:11|2:11}). Peter said, “No, this is what was spoken by the prophet Joel” ({Acts 2:16|2:16}): “In the last days, God says, I will pour out My Spirit on all people” ({Acts 2:17|2:17}). “And everyone who calls on the name of the Lord will be saved” ({Acts 2:21|2:21})."
+          ]
+        },
+        {
+          "q": "At Babel God scattered the nations by confusing their language ({Genesis 11:7-9}). What does Pentecost show about God's plan for the nations (2:6–11)?",
+          "note": "God begins to gather the nations again, not by making them one language but by speaking the gospel in each one. The good news is for every people in its own tongue."
+        },
+        {
+          "q": "Peter ends Joel's words with “everyone who calls on the name of the Lord will be saved” (2:21). Whom does he go on to name as that Lord (2:36)?",
+          "note": "Jesus. In Joel ‘the Lord’ is God himself; Peter applies the words to Jesus, whom God has made both Lord and Christ."
+        }
+      ],
+      "live": [
+        {
+          "q": "The Spirit is given to all God's people, not only to leaders (2:17–18). How could you use what he has given you this week?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for pouring out his Spirit. Pray for people of other languages and nations in your area to hear the wonders of God.",
+      "week": "Read 2:22–47 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Pentecost as the promised outpouring of the Spirit on all God's people, the start of the last days, and the gospel going to every nation.",
+        "firm": "At Pentecost the Holy Spirit came with wind and fire, and the disciples spoke in other tongues (2:1–4). Jews from every nation heard the wonders of God in their own languages (2:5–12). Peter explained that this was Joel's prophecy fulfilled: in the last days God pours out his Spirit on all people, and everyone who calls on the name of the Lord will be saved (2:14–21).",
+        "misread": [
+          "The tongues at Pentecost were languages the hearers knew (2:6–8). Christians differ on whether the gift of tongues continues today and what form it takes; all agree that the Spirit is given to every believer (2:38) and that his gifts are for building up the church ({1 Corinthians 12:7})."
+          ,
+          "Pentecost does not mean that the Spirit was absent before. He spoke by the prophets and was at work in Israel; what is new is that he is poured out on all God's people, as the risen Jesus promised (1:5, 1:8)."
+        ]
+      }
+    },
+    {
+      "title": "Repent and Be Baptized",
+      "ref": "Acts 2:22-47",
+      "readings": [["Acts 2:22-36", "Peter preaches Jesus"], ["Acts 2:37-47", "Three thousand, and the first church"]],
+      "recall": "Last time the Spirit was poured out. Whose prophecy did Peter say was fulfilled (2:16)?",
+      "setting": "Peter speaks to the same crowd who, seven weeks earlier, had seen Jesus crucified in this city. David's tomb was well known in Jerusalem. Psalms 16 and 110, which Peter quotes, were sung as psalms of David.",
+      "start": "What makes a message “cut to the heart”?",
+      "look": [
+        {
+          "q": "What does Peter say about Jesus' death and resurrection (2:22–24)?",
+          "core": true,
+          "note": "God showed who Jesus was by miracles and signs. He was delivered up by God's set plan and foreknowledge, and they put him to death by the hands of the lawless; but God raised him, because death could not hold him."
+        },
+        {
+          "q": "How does Peter use David's psalms (2:25–36)?",
+          "note": "David said God would not let his Holy One see decay; but David died and was buried. So he spoke as a prophet of the resurrection of the Christ. David did not ascend to heaven, yet he heard the Lord say to his Lord, ‘Sit at My right hand’. So God has made Jesus both Lord and Christ."
+        },
+        {
+          "q": "What did the people ask, and what did Peter tell them (2:37–40)?",
+          "core": true,
+          "chart": ["a-repent"],
+          "note": "‘Brothers, what shall we do?’ Repent and be baptized, every one, in the name of Jesus Christ for the forgiveness of sins, and they would receive the gift of the Holy Spirit. The promise is for them, their children and all who are far off whom the Lord will call."
+        },
+        {
+          "q": "What did the first believers devote themselves to (2:41–47)?",
+          "note": "The apostles' teaching, the fellowship, the breaking of bread and prayer. They shared with anyone in need, met daily in the temple courts and in homes with gladness, praised God, and the Lord added to their number daily."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter says Jesus died by “God's set plan” and by the hands of the lawless (2:23). How can both be true?",
+          "core": true,
+          "note": "God's purpose stood behind the cross, yet those who crucified him were responsible for what they did. God's plan does not excuse human sin; he works even through it to save.",
+          "teach": [
+            "“He was delivered up by God's set plan and foreknowledge, and you, by the hands of the lawless, put Him to death by nailing Him to the cross” ({Acts 2:23|2:23}). “But God raised Him from the dead” ({Acts 2:24|2:24}). “God has raised this Jesus to life, to which we are all witnesses” ({Acts 2:32|2:32}). “God has made this Jesus, whom you crucified, both Lord and Christ!” ({Acts 2:36|2:36}). “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit” ({Acts 2:38|2:38}). “They devoted themselves to the apostles' teaching and to the fellowship, to the breaking of bread and to prayer” ({Acts 2:42|2:42})."
+          ]
+        },
+        {
+          "q": "What does it mean to repent (2:38), and why does it come first?",
+          "note": "To turn: to change one's mind about Jesus, whom they had rejected, and to turn from sin to God. Faith in Jesus and turning from sin go together, and Peter joins baptism to them, “for the forgiveness of your sins” (2:38)."
+        },
+        {
+          "q": "Which of the four marks of 2:42 is strongest in your church, and which is weakest?",
+          "note": "Teaching, fellowship, the Lord's Supper and prayer belong together. A church that keeps all four is fed, joined, centered on Christ and dependent on God."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which of the things the first believers devoted themselves to (2:42) do you most need to give yourself to this week?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that the promise is for you and your children (2:39). Pray for those you know who are far off.",
+      "week": "Read 3:1–26 before we meet.",
+      "leader": {
+        "purpose": "That the group hears the gospel Peter preached: Jesus crucified by God's plan, raised and exalted as Lord and Christ, with the call to repent and be baptized and the promise of forgiveness and the Spirit.",
+        "firm": "Jesus, shown by God's signs, was crucified by God's set plan and by lawless hands, and God raised him from the dead (2:22–24). David foretold the resurrection of the Christ and his place at God's right hand; God has made Jesus both Lord and Christ (2:25–36). Peter called the people to repent and be baptized in Jesus' name for the forgiveness of sins, promising the gift of the Spirit (2:37–40). About three thousand were baptized, and the believers devoted themselves to teaching, fellowship, the breaking of bread and prayer, sharing with any in need (2:41–47).",
+        "misread": [
+          "Christians differ on what baptism does. Catholic, Orthodox and Lutheran Christians hold that God gives forgiveness and new birth through baptism (2:38); Reformed Christians hold that it is a sign and seal of washing and new birth, through which the Spirit gives what it signifies to those who believe; Baptists and others see it as the believer's public confession. All agree that Christ commands it, that it joins us to his church, and that forgiveness is God's gift in Christ, received by faith.",
+          "The sharing of 2:44–45 was free and generous, not a law that abolished property; Peter later says Ananias's land was his own to keep (5:4). It shows what love for one another does in a church filled with the Spirit."
+        ]
+      }
+    },
+    {
+      "title": "In the Name of Jesus",
+      "ref": "Acts 3:1-26",
+      "readings": [["Acts 3:1-10", "A lame man walks"], ["Acts 3:11-26", "Peter explains"]],
+      "recall": "Last time three thousand were baptized. What four things did the believers devote themselves to (2:42)?",
+      "setting": "The ninth hour, about three in the afternoon, was a time of prayer and the evening sacrifice. The Beautiful Gate was probably the great bronze gate into the temple's inner courts. Solomon's Colonnade was a covered walk along the east side of the temple court.",
+      "start": "When have you been given something better than what you asked for?",
+      "look": [
+        {
+          "q": "What did the lame man ask for, and what did Peter give him (3:2–8)?",
+          "core": true,
+          "note": "Money. Peter had no silver or gold, but in the name of Jesus Christ of Nazareth told him to get up and walk; he took him by the hand, and at once the man's feet and ankles were made strong. He went into the temple walking, leaping and praising God."
+        },
+        {
+          "q": "How did Peter turn the people's attention from himself (3:12–16)?",
+          "core": true,
+          "chart": ["a-author"],
+          "note": "He asked why they stared at them, as if by their own power they had made the man walk. The God of their fathers had glorified his servant Jesus, whom they rejected; they killed the Author of life, but God raised him. Faith in Jesus' name had made the man strong."
+        },
+        {
+          "q": "What does Peter call the people to do, and what does he promise (3:17–21)?",
+          "note": "They had acted in ignorance, yet God fulfilled what the prophets foretold: his Christ would suffer. Repent and turn back, so that their sins may be wiped away and times of refreshing come; heaven must receive Jesus until the restoration of all things."
+        },
+        {
+          "q": "Which Scriptures does Peter point to (3:22–26)?",
+          "note": "Moses' promise of a prophet like him, whom all must hear; all the prophets from Samuel on; and God's promise to Abraham that through his offspring all the families of the earth would be blessed."
+        }
+      ],
+      "think": [
+        {
+          "q": "“What I have I give you” (3:6). What did Peter have, and what does it mean to act “in the name of Jesus”?",
+          "core": true,
+          "note": "Not money or power of his own, but Jesus. To act in his name is to act by his authority and power, trusting him; the healing was Jesus' own work (3:16).",
+          "teach": [
+            "Peter said, “Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!” ({Acts 3:6|3:6}). The man went “walking and leaping and praising God” ({Acts 3:8|3:8}). “You killed the Author of life, but God raised Him from the dead, and we are witnesses of the fact” ({Acts 3:15|3:15}). “It is Jesus' name and the faith that comes through Him that has given him this complete healing in your presence” ({Acts 3:16|3:16}). “Repent, then, and turn back, so that your sins may be wiped away” ({Acts 3:19|3:19})."
+          ]
+        },
+        {
+          "q": "Peter calls Jesus the Holy and Righteous One and the Author of life (3:14–15). What do these names say about him?",
+          "note": "He is without sin, the one the prophets awaited, and the source of life itself, the Creator. Killing him was the greatest of crimes; his rising is God's verdict on him."
+        },
+        {
+          "q": "Peter tells those who killed Jesus that their sins can be wiped away (3:17–19). What does that say about the gospel?",
+          "note": "No sin is too great to be forgiven for those who repent. The gospel is offered first to those who had rejected Jesus (3:26)."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you have to give, in Jesus' name, to someone in need this week (3:6)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for the sick and for those who are begging for help of any kind. Thank God that in Jesus' name sins are wiped away.",
+      "week": "Read 4:1–31 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that the risen Jesus is at work in his name, healing and forgiving, and that all the Scriptures point to him.",
+        "firm": "Peter and John met a man lame from birth and healed him in the name of Jesus Christ of Nazareth (3:1–10). Peter gave the glory to God, who had glorified his servant Jesus, the Holy and Righteous One and Author of life, whom they had killed and God had raised; faith in Jesus' name had made the man strong (3:11–16). He called the people to repent and turn so that their sins might be wiped away (3:17–21). Moses, the prophets and the promise to Abraham all pointed to Jesus (3:22–26).",
+        "misread": [
+          "“In the name of Jesus” (3:6) is not a formula that works by itself. It means Jesus' own authority, received by faith in him (3:16); those who use his name without knowing him find it does not work so ({Acts 19:13-16}).",
+          "“You acted in ignorance” (3:17) does not excuse the sin, nor does it blame the Jewish people forever. Peter calls them to repent, and offers them first the blessing God promised to Abraham (3:25–26)."
+        ]
+      }
+    },
+    {
+      "title": "No Other Name",
+      "ref": "Acts 4:1-31",
+      "readings": [["Acts 4:1-22", "Before the council"], ["Acts 4:23-31", "The church prays"]],
+      "recall": "Last time a lame man walked. In whose name did Peter heal him (3:6)?",
+      "setting": "The Sadducees, the priestly party, denied the resurrection of the dead. Annas and Caiaphas were the high priests who had tried Jesus a few weeks earlier. The council, the Sanhedrin, was the highest Jewish court in Jerusalem.",
+      "start": "When have you found it hard to speak about your faith?",
+      "look": [
+        {
+          "q": "Why were the leaders disturbed, and what did they ask Peter and John (4:1–7)?",
+          "note": "They were teaching the people and proclaiming in Jesus the resurrection of the dead. After a night in custody, they were asked by what power or what name they had healed the man."
+        },
+        {
+          "q": "What did Peter answer, filled with the Holy Spirit (4:8–12)?",
+          "core": true,
+          "chart": ["a-name"],
+          "note": "The man stood healed by the name of Jesus Christ of Nazareth, whom they crucified and God raised. Jesus is the stone the builders rejected, which has become the cornerstone. Salvation is in no one else: there is no other name under heaven by which we must be saved."
+        },
+        {
+          "q": "What did the council notice, and what did they command (4:13–18)?",
+          "note": "The boldness of unschooled, ordinary men, and that they had been with Jesus. They could not deny the miracle, so they ordered them not to speak or teach at all in Jesus' name."
+        },
+        {
+          "q": "How did the believers pray, and what happened (4:23–31)?",
+          "core": true,
+          "note": "To the Sovereign Lord, maker of all things, who had foretold in Psalm 2 that rulers would rage against his Anointed. They did not ask for safety but for boldness to speak his word, and for signs in Jesus' name. The place was shaken; they were filled with the Spirit and spoke the word of God boldly."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter says, “Salvation exists in no one else” (4:12). Why is Jesus the only way, and how should we say that today?",
+          "core": true,
+          "note": "Because only he is the Son who died for sin and rose; no one else has done what he has done. It is said not with pride but as good news: the way is open to all, by his name alone.",
+          "teach": [
+            "Peter said, “It is by the name of Jesus Christ of Nazareth, whom you crucified but whom God raised from the dead, that this man stands before you healed” ({Acts 4:10|4:10}). “Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved” ({Acts 4:12|4:12}). The council “took note that these men had been with Jesus” ({Acts 4:13|4:13}). “For we cannot stop speaking about what we have seen and heard” ({Acts 4:20|4:20}). The church prayed, “enable Your servants to speak Your word with complete boldness” ({Acts 4:29|4:29}), and “they were all filled with the Holy Spirit and spoke the word of God boldly” ({Acts 4:31|4:31})."
+          ]
+        },
+        {
+          "q": "Peter and John were told to stop speaking about Jesus (4:18–20). When must a Christian obey God rather than rulers?",
+          "note": "When rulers command what God forbids or forbid what God commands, as here. Otherwise Christians honor and obey those in authority ({Romans 13:1})."
+        },
+        {
+          "q": "The church prayed for boldness, not for safety (4:29). What does that say about their priorities?",
+          "note": "They cared more that the word be spoken than that they be spared. They trusted that God is sovereign over their enemies (4:24–28)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need boldness to speak of Jesus? Pray the church's prayer of 4:29 for that place.",
+          "core": true
+        }
+      ],
+      "pray": "Pray 4:24–30 together, asking for boldness for yourselves and for Christians who are threatened for speaking of Jesus.",
+      "week": "Read 4:32–5:16 before we meet.",
+      "leader": {
+        "purpose": "That the group confesses Jesus as the only name by which we must be saved, and asks God for boldness to speak of him under pressure.",
+        "firm": "Peter and John were arrested for proclaiming the resurrection in Jesus (4:1–7). Filled with the Spirit, Peter said the man was healed by the name of Jesus, the rejected stone now the cornerstone, and that salvation is found in no other name (4:8–12). The council saw that they had been with Jesus and forbade them to speak in his name; they answered that they must obey God and could not stop speaking (4:13–22). The church prayed to the sovereign Lord for boldness, and they were filled with the Spirit and spoke the word boldly (4:23–31).",
+        "misread": [
+          "4:12 is not arrogance toward other faiths, nor does it rest on Christians' own goodness. It confesses that God has given one Savior for all, and calls all to him. The historic churches all hold that there is salvation in no other name. They differ on those who never hear of him. Catholic teaching holds that those who through no fault of their own do not know the gospel, but seek God sincerely and, moved by his grace, try to do his will, may be saved, always through Christ (Catechism 847). The Orthodox say God has revealed no other way but do not limit his mercy. Many Reformed and evangelical Christians hold that saving faith comes by hearing the gospel, and so press its urgency (Romans 10:14). All leave the judgment of each person to God.",
+          "4:19–20 is not a general license to disobey rulers. The apostles refused only a command to stop preaching Christ, and accepted the consequences; elsewhere Scripture tells Christians to honor and obey the authorities ({Romans 13:1-7})."
+        ]
+      }
+    },
+    {
+      "title": "One in Heart and Soul",
+      "ref": "Acts 4:32-5:16",
+      "readings": [["Acts 4:32-37", "Sharing everything"], ["Acts 5:1-11", "Ananias and Sapphira"], ["Acts 5:12-16", "Signs and wonders"]],
+      "recall": "Last time the church prayed under threat. What did they ask God for (4:29)?",
+      "setting": "Many of the first believers were poor, and some pilgrims had stayed on in Jerusalem after Pentecost. To lay money at someone's feet was to hand it over to their authority. Barnabas, a Levite from Cyprus, will become a leader of the church.",
+      "start": "What makes it easy, or hard, to be generous?",
+      "look": [
+        {
+          "q": "How did the believers treat their possessions, and what was the result (4:32–35)?",
+          "core": true,
+          "chart": ["a-oneheart"],
+          "note": "They were one in heart and soul; no one claimed his possessions as his own. Those who owned land or houses sold them and laid the money at the apostles' feet for anyone in need, so there were no needy among them. The apostles testified with power, and great grace was on them all."
+        },
+        {
+          "q": "What did Barnabas do (4:36–37)?",
+          "note": "Joseph, called Barnabas, Son of Encouragement, sold a field he owned and laid the money at the apostles' feet."
+        },
+        {
+          "q": "What did Ananias and Sapphira do, and what was their sin (5:1–4)?",
+          "core": true,
+          "note": "They sold property and kept back part of the money, while presenting a portion as if it were all. The land and the money were theirs to keep; their sin was lying to the Holy Spirit, to God, to look more generous than they were."
+        },
+        {
+          "q": "What happened to them, and how did the church and the city respond (5:5–16)?",
+          "note": "Each fell down and died, and great fear came over the whole church and all who heard. The apostles did many signs; people held the believers in honor, more and more believed, and the sick from the towns around were healed."
+        }
+      ],
+      "think": [
+        {
+          "q": "The believers were “one in heart and soul” (4:32). How did that show in their use of money?",
+          "core": true,
+          "note": "They held what they had as belonging to God and to one another, and gave freely to those in need. Unity of heart showed in open hands. This fulfilled God's hope for Israel, that there would be no poor among them ({Deuteronomy 15:4}).",
+          "teach": [
+            "“The multitude of believers was one in heart and soul. No one claimed that any of his possessions was his own, but they shared everything they owned” ({Acts 4:32|4:32}). “There were no needy ones among them” ({Acts 4:34|4:34}). Barnabas's name means “Son of Encouragement” ({Acts 4:36|4:36}). Peter said, “Did it not belong to you before it was sold? And after it was sold, was it not at your disposal?” ({Acts 5:4|5:4}). “You have not lied to men, but to God!” ({Acts 5:4|5:4}). “And great fear came over the whole church and all who heard about these events” ({Acts 5:11|5:11})."
+          ]
+        },
+        {
+          "q": "Why was the judgment on Ananias and Sapphira so severe (5:3–5, 5:9)?",
+          "note": "They lied to God himself, the Holy Spirit, and tested him, at the very start of the church's life. As with Achan at the start of Israel's life in the land ({Joshua 7}), God showed that his people must be holy. The church learned to fear him."
+        },
+        {
+          "q": "Peter says Satan filled Ananias's heart (5:3). How can the wish to look good to others become a door for sin?",
+          "note": "It makes us care more for reputation than for truth, and so leads to pretending. Hypocrisy is lying about ourselves to others and to God."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you tempted to pretend to be more generous or more devoted than you are? What would honesty look like (5:3–4)?",
+          "core": true
+        },
+        {
+          "q": "Who in your church is in need, and how could you share with them this week (4:34–35)?"
+        }
+      ],
+      "pray": "Ask God for one heart with one another and for honesty before him. Pray for any in your church who are in need.",
+      "week": "Read 6:1–15 and 7:44–8:3 before we meet.",
+      "leader": {
+        "purpose": "That the group sees the Spirit-filled generosity of the first church, and the holiness of God, who will not be lied to.",
+        "firm": "The believers were one in heart and soul and shared their possessions, so that no one among them was in need; the apostles testified with power (4:32–35). Barnabas sold a field and gave the money (4:36–37). Ananias and Sapphira kept back part of the price while pretending to give all; they lied to the Holy Spirit, to God, and both died (5:1–11). Great fear came on the church, the apostles did many signs, and more and more people believed (5:11–16).",
+        "misread": [
+          "Ananias and Sapphira were not judged for keeping some money; Peter says it was theirs (5:4). They were judged for lying to God to gain honor. Giving in the church is free, not forced ({2 Corinthians 9:7}).",
+          "Peter's shadow (5:15) was not a magic charm, and the apostles' signs were not their own power (3:12). The healings were the Lord's work, confirming the apostles' witness to Jesus."
+        ]
+      }
+    },
+    {
+      "title": "Stephen, Full of the Spirit",
+      "ref": "Acts 7:44-8:3",
+      "readings": [["Acts 7:44-53", "The end of Stephen's speech"], ["Acts 7:54-8:3", "Stephen's death"]],
+      "recall": "Last time Ananias and Sapphira lied. Whom did Peter say they had lied to (5:4)?",
+      "setting": "When widows were overlooked, the apostles had the church choose seven men full of the Spirit to serve (6:1–7). One of them, Stephen, was accused of speaking against the temple and the Law (6:8–15). Before the council he told Israel's story, and here is its end.",
+      "start": "How do you want to face death when it comes?",
+      "look": [
+        {
+          "q": "What does Stephen say about the tabernacle and the temple (7:44–50)?",
+          "note": "Israel had the tabernacle in the wilderness, made as God directed; Solomon built the temple. But the Most High does not dwell in houses made by human hands: heaven is his throne and the earth his footstool."
+        },
+        {
+          "q": "What does Stephen accuse the council of (7:51–53)?",
+          "note": "Being stiff-necked and always resisting the Holy Spirit, like their fathers who persecuted the prophets; now they had betrayed and murdered the Righteous One, and had not kept the Law they received."
+        },
+        {
+          "q": "What did Stephen see, and what did he say as they stoned him (7:55–60)?",
+          "core": true,
+          "chart": ["a-stephen"],
+          "note": "Full of the Spirit, he saw the glory of God and Jesus standing at God's right hand. As they stoned him he prayed, ‘Lord Jesus, receive my spirit,’ and knelt and cried, ‘Lord, do not hold this sin against them.’ Then he fell asleep."
+        },
+        {
+          "q": "What happened to the church after Stephen's death, and who was there (7:58–8:3)?",
+          "core": true,
+          "note": "A young man named Saul guarded the witnesses' garments and approved the killing. A great persecution broke out, and all except the apostles were scattered through Judea and Samaria; Saul went house to house dragging believers to prison."
+        }
+      ],
+      "think": [
+        {
+          "q": "Stephen's last words echo Jesus' words on the cross ({Luke 23:34}; {Luke 23:46}). What does that show about him, and about what the Spirit does in a believer?",
+          "core": true,
+          "note": "The Spirit made him like his Lord: trusting his life to him and forgiving his killers. Christlikeness is the Spirit's work, seen most clearly under pressure.",
+          "teach": [
+            "“The Most High does not dwell in houses made by human hands” ({Acts 7:48|7:48}). “You always resist the Holy Spirit, just as your fathers did” ({Acts 7:51|7:51}). “But Stephen, full of the Holy Spirit, looked intently into heaven and saw the glory of God and Jesus standing at the right hand of God” ({Acts 7:55|7:55}). He prayed, “Lord Jesus, receive my spirit” ({Acts 7:59|7:59}), and cried, “Lord, do not hold this sin against them” ({Acts 7:60|7:60}). “Those who had been scattered preached the word wherever they went” ({Acts 8:4|8:4})."
+          ]
+        },
+        {
+          "q": "Stephen saw Jesus “standing” at God's right hand (7:56), where Scripture usually says he sits. What might that mean?",
+          "note": "Many have seen the risen Lord rising to welcome his first martyr, or standing as a witness for him before the court that condemned him. Either way, Stephen was not alone."
+        },
+        {
+          "q": "How did God use Stephen's death and the persecution (8:1–4)?",
+          "note": "The scattered believers took the word with them into Judea and Samaria, as Jesus had said (1:8). And Saul, who watched Stephen die, would become the apostle to the Gentiles."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom do you need to forgive as Stephen forgave (7:60)? What would it take to pray for them?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for Christians who are persecuted or in prison for their faith today. Ask for Stephen's spirit of forgiveness.",
+      "week": "Read 8:4–40 before we meet.",
+      "leader": {
+        "purpose": "That the group sees in Stephen a faithful witness full of the Spirit, made like Christ in his death, and how God used persecution to spread the word.",
+        "firm": "Stephen, one of the seven chosen to serve, was accused before the council (6:1–15). He taught that God does not dwell in houses made by hands, and charged the council with resisting the Spirit and murdering the Righteous One (7:44–53). Full of the Spirit he saw Jesus at God's right hand; as he was stoned he committed his spirit to the Lord Jesus and prayed for his killers (7:54–60). Saul approved; persecution scattered the church through Judea and Samaria (8:1–3).",
+        "misread": [
+          "Stephen's words against the council (7:51–53) are not a charter for hatred of the Jewish people. Stephen was a Jew speaking to Jewish leaders, as the prophets had; and he died praying for them (7:60).",
+          "“The Most High does not dwell in houses made by human hands” (7:48) does not mean that God was never present in the temple, or that Christians may not have church buildings. It means that God cannot be contained or controlled by any building; he dwells in his people by his Spirit."
+        ]
+      }
+    },
+    {
+      "title": "Philip and the Good News",
+      "ref": "Acts 8:4-40",
+      "readings": [["Acts 8:4-25", "Philip in Samaria"], ["Acts 8:26-40", "The Ethiopian official"]],
+      "recall": "Last time Stephen died. What did he pray for his killers (7:60)?",
+      "setting": "Jews and Samaritans had despised each other for centuries. Philip was one of the seven (6:5). A eunuch could not enter the temple's inner courts ({Deuteronomy 23:1}), but Isaiah had promised eunuchs a place among God's people. Ethiopia here is the kingdom south of Egypt.",
+      "start": "When has someone helped you understand something in the Bible?",
+      "look": [
+        {
+          "q": "What happened when Philip preached in Samaria (8:5–13)?",
+          "core": true,
+          "map": "acts-philip",
+          "note": "The crowds listened and saw signs: spirits came out and many were healed, and there was great joy. They believed the good news of the kingdom of God and the name of Jesus Christ, and were baptized, men and women. Even Simon the sorcerer believed and was baptized."
+        },
+        {
+          "q": "Why did Peter and John come, and what did Simon try to do (8:14–24)?",
+          "note": "They prayed for the Samaritans to receive the Holy Spirit, laid hands on them, and they received him. Simon offered money for the power to give the Spirit. Peter rebuked him: the gift of God cannot be bought; repent and pray."
+        },
+        {
+          "q": "Whom did Philip meet on the desert road, and what was he reading (8:26–35)?",
+          "core": true,
+          "chart": ["a-scripture"],
+          "note": "An Ethiopian court official, treasurer of the queen, returning from worship in Jerusalem and reading Isaiah 53: the lamb led to the slaughter. He asked whom the prophet meant, and Philip began with that Scripture and told him the good news about Jesus."
+        },
+        {
+          "q": "What did the official do, and how did he go on his way (8:36–40)?",
+          "note": "When they came to water he asked what prevented him from being baptized; Philip baptized him. The Spirit carried Philip away, and the official went on his way rejoicing."
+        }
+      ],
+      "think": [
+        {
+          "q": "The official asked, “How can I … unless someone guides me?” (8:31). What does this story teach about reading the Scriptures?",
+          "core": true,
+          "note": "The Scriptures point to Jesus, and God uses people to open them to others. Philip began where the man was reading and showed him Christ.",
+          "teach": [
+            "“Those who had been scattered preached the word wherever they went” ({Acts 8:4|8:4}). “So there was great joy in that city” ({Acts 8:8|8:8}). Peter said, “you thought you could buy the gift of God with money!” ({Acts 8:20|8:20}). Philip asked, “Do you understand what you are reading?” ({Acts 8:30|8:30}). The official answered, “How can I … unless someone guides me?” ({Acts 8:31|8:31}). “Then Philip began with this very Scripture and told him the good news about Jesus” ({Acts 8:35|8:35})."
+          ]
+        },
+        {
+          "q": "Samaritans, and then an African eunuch, receive the good news (8:12, 8:38). How does this fulfill Jesus' words in 1:8?",
+          "note": "The witness moves out from Jerusalem to Samaria and toward the ends of the earth. Those once kept at a distance, despised neighbors and a foreign eunuch, are welcomed fully into God's people, as Isaiah had promised ({Isaiah 56:3-5})."
+        },
+        {
+          "q": "Simon wanted the Spirit's power for himself (8:18–19). What was wrong with his heart (8:21–23)?",
+          "note": "He wanted to use God for his own fame and gain, as he had used sorcery. God's gift is received, not bought or controlled."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who might you help to understand the Scriptures, beginning where they are, as Philip did (8:35)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray for those reading the Bible without understanding, and for someone to guide them to Jesus. Pray for the joy of the gospel in your town.",
+      "week": "Read 9:1–31 before we meet.",
+      "leader": {
+        "purpose": "That the group sees the gospel crossing old divides, to Samaritans and to a foreign official, and learns to open the Scriptures to others, beginning with Christ.",
+        "firm": "Scattered believers preached the word; Philip proclaimed Christ in Samaria with signs, and many believed and were baptized, with great joy (8:4–13). Peter and John prayed and laid hands on the Samaritans, who received the Holy Spirit; Peter rebuked Simon, who tried to buy the power to give the Spirit (8:14–25). Led by an angel and the Spirit, Philip met an Ethiopian official reading Isaiah 53, told him the good news about Jesus and baptized him, and he went on rejoicing (8:26–40).",
+        "misread": [
+          "Christians read the Samaritans' receiving the Spirit after baptism (8:14–17) in different ways. Catholic and Orthodox Christians see here the roots of confirmation, or chrismation, and Anglicans and Lutherans ground their confirmation in it too; Pentecostals, a later baptism in the Spirit; most other Protestants, a unique moment when the apostles confirmed that despised Samaritans belonged to the one church. All agree that the Spirit is God's gift to every believer (2:38).",
+          "Acts 8:37, ‘I believe that Jesus Christ is the Son of God’, is not in the oldest manuscripts, so the BSB leaves it out of the text. It is true to the faith of the New Testament and was known by the second century (Irenaeus quotes it), but it was added to the text after Luke wrote."
+        ]
+      }
+    },
+    {
+      "title": "Saul Meets the Lord",
+      "ref": "Acts 9:1-31",
+      "readings": [["Acts 9:1-19", "On the Damascus road"], ["Acts 9:20-31", "Saul preaches Jesus"]],
+      "recall": "Last time Philip met the Ethiopian official. What was the official reading (8:32–33)?",
+      "setting": "Saul was a Pharisee from Tarsus, trained in Jerusalem (22:3). Followers of Jesus were called “the Way” (9:2). Damascus, in Syria, had a large Jewish community; letters from the high priest gave Saul authority in its synagogues.",
+      "start": "Who is the last person you would expect to become a Christian?",
+      "look": [
+        {
+          "q": "What happened to Saul on the road to Damascus (9:1–9)?",
+          "core": true,
+          "map": "acts-damascus",
+          "note": "A light from heaven flashed around him; he fell and heard, ‘Saul, Saul, why do you persecute Me?’ He asked who he was; ‘I am Jesus, whom you are persecuting.’ He rose blind and was led into Damascus, where he did not eat or drink for three days."
+        },
+        {
+          "q": "What did the Lord tell Ananias, and how did Ananias respond (9:10–17)?",
+          "core": true,
+          "chart": ["a-chosen"],
+          "note": "To go to Saul, who was praying. Ananias was afraid because of the harm Saul had done. The Lord said Saul was his chosen instrument to carry his name to Gentiles, kings and Israel, and would suffer for his name. Ananias went, laid hands on him and called him ‘Brother Saul’."
+        },
+        {
+          "q": "What did Saul do once he could see (9:18–22)?",
+          "note": "He was baptized, ate and regained strength, and at once began proclaiming in the synagogues that Jesus is the Son of God, proving that he is the Christ."
+        },
+        {
+          "q": "How did Saul escape Damascus, and who helped him in Jerusalem (9:23–30)?",
+          "note": "When Jewish leaders in Damascus plotted to kill him, his disciples lowered him in a basket through the wall. In Jerusalem the disciples were afraid of him, but Barnabas brought him to the apostles and vouched for him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus asks Saul, “why do you persecute Me?” (9:4), though Saul was persecuting the church. What does that tell us about Jesus and his people?",
+          "core": true,
+          "note": "Jesus is so joined to his people that what is done to them is done to him. The church is his body; he shares its sufferings.",
+          "teach": [
+            "Saul heard a voice: “Saul, Saul, why do you persecute Me?” ({Acts 9:4|9:4}). “I am Jesus, whom you are persecuting” ({Acts 9:5|9:5}). The Lord said to Ananias, “This man is My chosen instrument to carry My name before the Gentiles and their kings, and before the people of Israel” ({Acts 9:15|9:15}). Ananias said, “Brother Saul” ({Acts 9:17|9:17}). “At that instant, something like scales fell from Saul's eyes” ({Acts 9:18|9:18}). Saul began to proclaim of Jesus, “He is the Son of God” ({Acts 9:20|9:20})."
+          ]
+        },
+        {
+          "q": "Ananias and Barnabas each took a risk for Saul (9:13–17, 9:26–27). What did their trust cost, and what came of it?",
+          "note": "Ananias risked arrest; Barnabas risked his standing with the apostles. Through them, the church's worst enemy was welcomed as a brother, and became its greatest missionary."
+        },
+        {
+          "q": "What does Saul's conversion show about God's grace?",
+          "note": "No one is beyond its reach. God chose and called the persecutor, not because Saul sought him, but by his own mercy ({1 Timothy 1:13-16})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom are you tempted to think is beyond God's reach? How could you pray for them, or welcome them, as Ananias and Barnabas did?",
+          "core": true
+        }
+      ],
+      "pray": "Pray by name for someone who seems far from God or hostile to the faith. Thank God for those who welcomed you.",
+      "week": "Read 10:1–48 before we meet.",
+      "leader": {
+        "purpose": "That the group sees the risen Jesus turning his enemy into his chosen instrument, and learns from Ananias and Barnabas to trust and welcome those God has changed.",
+        "firm": "Saul, set on arresting believers, met the risen Jesus on the road to Damascus, who said Saul was persecuting him (9:1–9). The Lord sent a fearful Ananias to him, calling Saul his chosen instrument to carry his name to Gentiles, kings and Israel (9:10–16). Saul regained his sight, was baptized, and began proclaiming that Jesus is the Son of God and the Christ (9:17–22). He escaped a plot in Damascus; in Jerusalem Barnabas brought him to the apostles; the church had peace and grew (9:23–31).",
+        "misread": [
+          "Saul's conversion is not the pattern every conversion must follow. Most come to faith without a vision or a sudden turn; what is common to all is meeting the risen Jesus by his grace and turning to him.",
+          "Saul did not cease to be a Jew or reject the Scriptures of Israel. He came to believe that Jesus is the Christ those Scriptures promised (9:22)."
+        ]
+      }
+    },
+    {
+      "title": "God Shows No Favoritism",
+      "ref": "Acts 10:1-48",
+      "readings": [["Acts 10:1-23", "Two visions"], ["Acts 10:24-48", "Peter in Cornelius's house"]],
+      "recall": "Last time Saul met the Lord. What did the Lord call Saul (9:15)?",
+      "setting": "A centurion commanded about a hundred Roman soldiers. ‘God-fearers’ were Gentiles who worshiped Israel's God but had not become Jews. Strict Jews would not enter a Gentile's house or eat with him. Tanners handled dead animals and were thought unclean.",
+      "start": "When have you had to change your mind about a whole group of people?",
+      "look": [
+        {
+          "q": "Who was Cornelius, and what did the angel tell him (10:1–8)?",
+          "map": "acts-joppa",
+          "note": "A centurion at Caesarea, devout and God-fearing with all his household, generous to the poor and praying regularly. The angel said his prayers and gifts had been remembered before God, and told him to send to Joppa for Simon Peter."
+        },
+        {
+          "q": "What did Peter see on the roof, and what did the voice say (10:9–16)?",
+          "core": true,
+          "note": "A sheet let down from heaven with all kinds of animals, and a voice saying, ‘Get up, Peter, kill and eat!’ Peter refused, for he had never eaten anything unclean. The voice said, ‘Do not call anything impure that God has made clean’, three times."
+        },
+        {
+          "q": "What did Peter preach in Cornelius's house (10:34–43)?",
+          "core": true,
+          "chart": ["a-favoritism"],
+          "note": "God does not show favoritism but welcomes people from every nation. Jesus, anointed with the Spirit, went about doing good and healing; he was put to death on a tree, and God raised him on the third day. He is the judge of the living and the dead, and everyone who believes in him receives forgiveness of sins through his name."
+        },
+        {
+          "q": "What happened while Peter was still speaking, and what did he do then (10:44–48)?",
+          "note": "The Holy Spirit fell on all who heard. The Jewish believers were astounded that the Spirit was poured out on Gentiles too. Peter asked who could withhold water from them, and had them baptized in the name of Jesus Christ."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter says, “God has shown me that I should not call any man impure or unclean” (10:28). How did the vision of food become a lesson about people?",
+          "core": true,
+          "note": "The food laws had marked Israel off from the nations. If God has made all foods clean, the wall between Jew and Gentile is down; the gospel is for everyone on the same terms.",
+          "teach": [
+            "The voice said, “Do not call anything impure that God has made clean” ({Acts 10:15|10:15}). Peter said, “But God has shown me that I should not call any man impure or unclean” ({Acts 10:28|10:28}). “I now truly understand that God does not show favoritism” ({Acts 10:34|10:34}), “but welcomes those from every nation who fear Him and do what is right” ({Acts 10:35|10:35}). “All the prophets testify about Him that everyone who believes in Him receives forgiveness of sins through His name” ({Acts 10:43|10:43}). “The Holy Spirit fell upon all who heard his message” ({Acts 10:44|10:44})."
+          ]
+        },
+        {
+          "q": "Cornelius was devout and generous before Peter came (10:2), yet he still needed to hear about Jesus (10:43). Why?",
+          "note": "His prayers were heard, and God answered them by sending Peter with the gospel. Forgiveness of sins comes through believing in Jesus; seeking God leads to Christ, not around him."
+        },
+        {
+          "q": "God gave the Spirit before the Gentiles were baptized (10:44–47). What did that show Peter and the believers with him?",
+          "note": "That God himself had accepted them, just as he had the Jewish believers. No one could refuse them baptism or require more of them (11:17)."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom do you treat, in your heart, as “unclean”: a group you would rather keep at a distance? What would Peter's lesson (10:28) mean for you?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that he shows no favoritism. Pray for a people group or neighbor very different from you to hear the gospel.",
+      "week": "Read 11:19–12:24 before we meet.",
+      "leader": {
+        "purpose": "That the group sees God opening the door of faith to the Gentiles, and learns that in Christ no one is to be called unclean.",
+        "firm": "God sent an angel to Cornelius, a devout Gentile centurion, telling him to send for Peter (10:1–8). In a vision God taught Peter not to call unclean what God has made clean (10:9–23). In Cornelius's house Peter preached that God shows no favoritism, and that everyone who believes in Jesus, crucified and risen, the judge of all, receives forgiveness of sins through his name (10:24–43). The Holy Spirit fell on the Gentiles who heard, and Peter had them baptized (10:44–48).",
+        "misread": [
+          "10:34–35 does not teach that sincere people of any religion are saved without Christ. Cornelius's seeking was answered by the gospel, and Peter ends with forgiveness through believing in Jesus' name (10:43). God welcomes people of every nation, through Christ.",
+          "The Spirit's coming before baptism here (10:44–48) does not make baptism needless: Peter at once had them baptized. Acts shows the Spirit and baptism in different orders (2:38; 8:16; 10:47), and God is not bound to one sequence."
+        ]
+      }
+    },
+    {
+      "title": "First Called Christians",
+      "ref": "Acts 11:19-12:24",
+      "readings": [["Acts 11:19-30", "The church at Antioch"], ["Acts 12:1-24", "Peter set free; Herod struck down"]],
+      "recall": "Last time Peter preached to Cornelius. What did he say God does not show (10:34)?",
+      "setting": "Antioch in Syria was the third city of the empire, with many Jews and many Gentiles. King Herod Agrippa I, grandson of Herod the Great, ruled Judea from AD 41 to 44. James, the brother of John, was one of the Twelve.",
+      "start": "When has God answered a prayer in a way that surprised you?",
+      "look": [
+        {
+          "q": "What happened at Antioch, and what did Barnabas do there (11:19–26)?",
+          "core": true,
+          "chart": ["a-christians"],
+          "note": "Believers from Cyprus and Cyrene spoke to Greeks as well as Jews, and a great number believed. Barnabas, sent from Jerusalem, saw the grace of God, rejoiced and encouraged them; then he brought Saul from Tarsus, and they taught there a whole year. The disciples were first called Christians at Antioch."
+        },
+        {
+          "q": "How did the church at Antioch respond to the famine (11:27–30)?",
+          "note": "Each gave as he was able to send relief to the brothers in Judea, by Barnabas and Saul."
+        },
+        {
+          "q": "What did Herod do, and what did the church do (12:1–5)?",
+          "note": "He killed James with the sword and, seeing it pleased the Jewish leaders, arrested Peter during the feast, to bring him out after Passover. The church prayed earnestly to God for him."
+        },
+        {
+          "q": "How was Peter set free, and how did the praying church react (12:6–17)?",
+          "core": true,
+          "note": "On the night before his trial, chained between two soldiers, an angel woke him, his chains fell off, and he walked out through the gates. He went to the house where many were praying; Rhoda was so glad she forgot to open the gate, and the others would not believe it was him, until they opened and were astounded."
+        }
+      ],
+      "think": [
+        {
+          "q": "The disciples were first called Christians at Antioch (11:26). What does that name tell us about them?",
+          "core": true,
+          "note": "They were known by Christ: his people, belonging to him, Jew and Greek together. Whatever else outsiders saw, they saw Christ at the center.",
+          "teach": [
+            "At Antioch some “began speaking to the Greeks as well, proclaiming the good news about the Lord Jesus” ({Acts 11:20|11:20}). Barnabas “saw the grace of God” and “encouraged them all to abide in the Lord with all their hearts” ({Acts 11:23|11:23}). “The disciples were first called Christians at Antioch” ({Acts 11:26|11:26}). “Peter was kept in prison, but the church was fervently praying to God for him” ({Acts 12:5|12:5}). Herod died “because Herod did not give glory to God” ({Acts 12:23|12:23}). “But the word of God continued to spread and multiply” ({Acts 12:24|12:24})."
+          ]
+        },
+        {
+          "q": "James was killed, but Peter was freed (12:2, 12:7–11). What does that say about how God answers his people?",
+          "note": "God is sovereign over both, and both were faithful. He does not always rescue from death, but he is never defeated: James went to be with the Lord, and Peter was spared for more work."
+        },
+        {
+          "q": "Herod, who killed James, died struck down, and the word of God spread (12:23–24). Who really rules in this chapter?",
+          "note": "Not Herod, who took glory for himself, but God. Rulers who oppose his word pass away; the word goes on."
+        }
+      ],
+      "live": [
+        {
+          "q": "The church prayed for Peter and was astonished when God answered (12:5, 12:16). What are you praying for that you hardly expect God to answer?",
+          "core": true
+        }
+      ],
+      "pray": "Pray fervently for one another and for Christians in prison. Give glory to God for answers already given.",
+      "week": "Part 1 ends here. Before part 2, read 13:1–3: the church at Antioch sends out Barnabas and Saul.",
+      "leader": {
+        "purpose": "That the group sees the church growing among Jews and Gentiles at Antioch, called by Christ's name, and trusting God in prayer under persecution, as his word keeps spreading.",
+        "firm": "Believers scattered by persecution preached to Greeks at Antioch, and many believed; Barnabas encouraged them and brought Saul, and the disciples were first called Christians there (11:19–26). The church sent famine relief to Judea (11:27–30). Herod killed James and imprisoned Peter, while the church prayed earnestly; an angel freed Peter, and the praying church was astonished (12:1–17). Herod, who did not give glory to God, was struck down; the word of God continued to spread (12:18–24).",
+        "misread": [
+          "The difference between James and Peter (12:2, 12:7) does not mean that the church prayed less for James, or that God loved Peter more. Scripture does not explain why one was taken and one spared; it shows that God rules over both.",
+          "“It must be his angel” (12:15) shows what some believers then thought, not a teaching of Scripture about guardian angels taking our form. Many Christians, with the Catholic and Orthodox churches, hold that each believer has a guardian angel ({Matthew 18:10}); all agree that God sends his angels to serve his people ({Hebrews 1:14})."
+        ]
+      }
+    }
+  ]
+}

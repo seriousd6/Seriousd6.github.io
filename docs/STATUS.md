@@ -1,6 +1,13 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Acts part 2. /study-guides/acts-13-28/ "Acts 13–28: To the Ends of the Earth", eleven sessions from
+> Pisidian Antioch to Rome, with maps of the first journey, Macedonia, Achaia and Asia, and the voyage to Rome, a chart, and a
+> leader's page. N - theology read the doctrine; their changes are in. The two parts of Acts link to each other.)
+> 2026-12-21 (Step 6b: Acts part 1, the first book in David's order by how often books are studied in groups.
+> /study-guides/acts-1-12/ "Acts 1–12: You Will Be My Witnesses", eleven sessions from the ascension to the church at Antioch,
+> with maps of the Pentecost crowd's homelands, Philip's journeys, Jerusalem to Damascus, and Joppa and Caesarea, a chart of
+> the word spreading, and a leader's page. N - theology read the doctrine; their changes are in. Part 2, Acts 13–28, follows.)
 > 2026-12-21 (Step 6b: Luke part 2. /study-guides/luke-9-24/ "Luke 9–24: To Seek and to Save the Lost", twelve sessions from the
 > good Samaritan to the ascension, with maps of Galilee to Jerusalem, the Jericho road, and Jerusalem to Emmaus, a chart of the
 > road to Jerusalem and beyond, and a leader's page. N - theology read the doctrine; their changes (for whom Christ died, the
