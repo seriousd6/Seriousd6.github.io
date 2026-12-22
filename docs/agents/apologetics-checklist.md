@@ -7,10 +7,10 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | Page | Kind | S | W | H | T | V | L | Visual |
 |---|---|---|---|---|---|---|---|---|
 | `reasons-for-faith` Reasons for faith (the hub) | New |  |  |  |  |  |  | The case at a glance (chain) |
-| `what-argument-cannot-do` What an argument can and cannot do | New |  |  |  |  |  |  | none: a short pastoral page |
-| `how-to-recognise-false-teaching` How to recognise false teaching | New |  |  |  |  |  |  | none in the first edition |
+| `what-argument-cannot-do` What an argument can and cannot do | New | x | x | x |  |  |  | none: a short pastoral page |
+| `how-to-recognise-false-teaching` How to recognise false teaching | New | x | x | x |  |  |  | none in the first edition |
 | `teachings-and-movements` Teachings and movements (the directory) | New |  |  |  |  |  |  | The family tree of error (tree) |
-| `arguments-not-to-use` Arguments Christians should not use | New |  |  |  |  |  |  | none |
+| `arguments-not-to-use` Arguments Christians should not use | New | x | x | x |  |  |  | none |
 | `does-god-exist` What reasons are there to believe in God? | Deepen | x | x | x | x | x | x | none (the hub carries the chain) |
 | `big-bang` Did God cause the Big Bang? | Deepen | x | x | x | x |   | x | The argument from the beginning (argument) |
 | `fine-tuning` Is the universe fine-tuned? | Deepen | x | x | x | x |   | x | An argument map, when the kind exists |
