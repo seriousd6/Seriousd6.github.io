@@ -2943,7 +2943,60 @@ already = {
     "members": ["salvation", "adoption", "resurrection", "new-creation"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already)
+# ── 50. The order of salvation ──────────────────────────────────────────────────────────────
+# Each tradition's classic order, step by step; the number is the step's place in that order.
+def os_(n, cells, a=None, note=None): return ap(str(n), None, cells, note)   # a step number is not one article: the steps differ by column
+ordo = {
+    "id": "order-of-salvation", "kind": "compare", "rowhead": "Step",
+    "title": "The order of salvation in four traditions",
+    "caption": "Theologians call it the ordo salutis: the order in which God's saving work is applied to a person. Romans 8:30 gives its backbone: \"those He predestined, "
+               "He also called; those He called, He also justified; those He justified, He also glorified.\" Each tradition fills in the steps between in its own way. "
+               "Read each column down. Most of these steps are not separated in time: they happen together, and the order shows which depends on which. "
+               "The columns give each tradition's classic statement; many within each tradition word it differently.",
+    "cols": [{"label": "Reformed", "ref": "Westminster Confession 10-18"}, {"label": "Lutheran", "ref": "Hollaz, 1707"},
+             {"label": "Wesleyan and Arminian", "ref": "Wesley's sermons"}, {"label": "Catholic", "ref": "Council of Trent, Session 6"}],
+    "colnote": ["regeneration before faith", "grace through Word and sacrament; faith before regeneration in adults", "grace that goes before, which can be resisted",
+                "justification begun at baptism and grown in"],
+    "groups": [
+        {"label": "In order", "rows": [
+            os_(1, [["Election", "God chose His people in Christ before the world began (Ephesians 1:4)"], ["Calling", "through the Word and the sacraments"],
+                    ["Prevenient grace", "grace given to all, restoring the power to respond"], ["Prevenient grace", "God's call moves the sinner before any merit (Trent 6.5)"]], a="election"),
+            os_(2, [["Effectual calling", "the call that brings a person to Christ (Romans 8:30)"], ["Illumination", "the Spirit opens the mind to the gospel"],
+                    ["Calling and awakening", "conviction of sin"], ["Preparation", "faith, hope, love begun, and sorrow for sin (Trent 6.6)"]], a="calling"),
+            os_(3, [["Regeneration", "the new birth, God's work alone, so that the sinner believes (John 3:3-8)"], ["Conversion", "repentance and faith"],
+                    ["Repentance", ""], ["Baptism", "justification, which is forgiveness and inner renewal together (Trent 6.7)"]], a="regeneration"),
+            os_(4, [["Conversion", "repentance and faith, the person's response"], ["Regeneration", "given in baptism, and in adults with faith"],
+                    ["Faith", ""], ["Growth", "justice increased by good works and the sacraments (Trent 6.10)"]], a="conversion"),
+            os_(5, [["Justification", "declared righteous for Christ's sake, through faith alone (Romans 5:1)"], ["Justification", "by faith alone"],
+                    ["Justification", "forgiveness, received by faith"], ["Penance", "restores justification lost by mortal sin (Trent 6.14)"]], a="justification"),
+            os_(6, [["Adoption", "received as God's sons (Galatians 4:4-7)"], ["Mystical union", "the indwelling of God in the believer"],
+                    ["Regeneration", "the new birth, at the same moment as justification"], ["Final perseverance", "a gift of God, hoped for (Trent 6.13)"]], a="adoption"),
+            os_(7, [["Sanctification", "made holy, growing through life (1 Thessalonians 4:3)"], ["Renewal", "sanctification"],
+                    ["Adoption and assurance", "the Spirit's witness (Romans 8:16)"], ["Glory", "eternal life, a reward and a grace (Trent 6.16)"]], a="sanctification"),
+            os_(8, [["Perseverance", "the elect kept to the end (Philippians 1:6)"], ["Preservation", "kept in faith, which can be lost"],
+                    ["Sanctification", "growing toward entire sanctification, perfect love"], X], a="perseverance-of-the-saints"),
+            os_(9, [["Glorification", "the body raised and made like Christ's (Romans 8:30)"], ["Glorification", ""], ["Glorification", ""], X], a=None),
+        ]},
+    ],
+    "views": [
+        {"title": "Where they differ most",
+         "text": "Regeneration and faith: the Reformed put the new birth first, so that faith is its fruit; Wesleyans put faith first, with the new birth given at "
+                 "the moment of justification; Lutherans tie regeneration to baptism and to faith. Justification: Protestants hold it is a declaration, received "
+                 "by faith alone; the Catholic Church holds it is forgiveness and inner renewal together, begun at baptism, which can grow and can be lost. "
+                 "Perseverance: the Reformed hold that the elect cannot finally fall away; Lutherans, Wesleyans and Catholics hold that faith or grace can be lost."},
+        {"title": "Union with Christ",
+         "text": "Many, following Calvin, stress that every step is a gift received in union with Christ: chosen in Him (Ephesians 1:4), justified, adopted and "
+                 "made holy in Him. On this view the order is not a ladder climbed in stages but one Christ given, with all His benefits."},
+        {"title": "The Orthodox churches",
+         "text": "The Eastern Orthodox do not set out an order of this kind. They speak of salvation as theosis, becoming \"partakers of the divine nature\" "
+                 "(2 Peter 1:4), begun in baptism and chrismation and lived out in the church's life of worship and prayer."},
+    ],
+    "refs": ["Romans 8:28-30", "Ephesians 1:3-14", "Ephesians 2:1-10", "Titus 3:4-7"],
+    "articles": ["salvation", "justification", "regeneration", "sanctification", "election", "calling", "adoption", "conversion", "perseverance-of-the-saints"],
+    "first_on": ["salvation"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2973,10 +3026,10 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "millennium-views"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -3018,6 +3071,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "order-of-salvation": "The ordo salutis step by step in the Reformed, Lutheran, Wesleyan and Catholic traditions, and where they differ most.",
     "already-not-yet": "The two ages overlapping between Christ's first and second comings, and eight things that are ours now with what is still to come.",
     "revelation-seals-trumpets-bowls": "The seven seals, trumpets and bowls side by side, with the parallels between them and the two main ways of ordering them.",
     "daniel-four-kingdoms": "Nebuchadnezzar's statue, Daniel's four beasts, the ram and the goat side by side, with the two main ways the four kingdoms are named.",
