@@ -2794,7 +2794,7 @@ daniel_kingdoms = {
              {"label": "Daniel 8: the ram and the goat", "ref": "Daniel 8:1-26"},
              {"label": "The usual reading", "ref": ""}, {"label": "Another reading", "ref": ""}],
     "colnote": ["a dream, explained to the king", "a vision, explained to Daniel", "two of the kingdoms, named", "the early church and most Christians since",
-                "many modern scholars"],
+                "the Syriac church of old and many modern scholars"],
     "groups": [
         {"label": "The four kingdoms", "rows": [
             ap("The first", "babylon", [["Head of gold", "\"You are that head of gold\" (2:38)"],
@@ -2826,12 +2826,14 @@ daniel_kingdoms = {
                  "the Son of Man sitting at the right hand of Power and coming with the clouds of heaven\" (Mark 14:62). Daniel itself treats Media and Persia as one "
                  "kingdom: one ram (8:20) and \"the law of the Medes and Persians\" (6:8)."},
         {"title": "Greece as the fourth kingdom",
-         "text": "Many modern scholars count Media and Persia as two kingdoms, so that the fourth is Greece and both little horns, in Daniel 7 and 8, are Antiochus IV. "
-                 "This reading usually goes with a date for Daniel in the second century BC."},
+         "text": "Ephrem the Syrian and others in the Syriac church, and many modern scholars, count Media and Persia as two kingdoms, so that the fourth is Greece and both little horns, "
+                 "in Daniel 7 and 8, are Antiochus IV. They point to Darius the Mede, who receives the kingdom before Cyrus the Persian (5:31; 6:28). "
+                 "Among modern scholars this reading usually goes with a date for Daniel in the second century BC."},
         {"title": "The ten horns and the little horn",
          "text": "Those who take the fourth kingdom as Rome differ over its horns. Many futurists see the ten horns as a last form of the Roman world, and the "
-                 "little horn as the Antichrist (compare Revelation 13:1-8 and 17:12). Many Reformers read the little horn as the papacy. Others see the "
-                 "beast's horns fulfilled in the Roman world as it broke apart."},
+                 "little horn as the Antichrist (compare Revelation 13:1-8 and 17:12). Many Protestant writers from the seventeenth to the nineteenth centuries read the little horn as the papacy; "
+                 "Luther took it as Islam and Calvin as the Caesars. The Catholic Church holds that the pope is the successor of Peter and a servant of Christ, not his enemy. "
+                 "Others see the beast's horns fulfilled in the Roman world as it broke apart."},
     ],
     "refs": ["Daniel 2", "Daniel 7", "Daniel 8", "Mark 14:61-62", "Revelation 13:1-8"],
     "articles": ["daniel-book-of", "nebuchadnezzar", "son-of-man", "ancient-of-days", "kingdom-of-god", "horn", "beast", "image"],
