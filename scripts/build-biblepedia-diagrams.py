@@ -3239,8 +3239,10 @@ apol_case = {
             "The Bible gives real answers, though not every answer to every sorrow.", "Romans 8:18-25"),
         ast("religions", "What about other religions?", "other-religions",
             "They are not the same, and they do not claim to be. Jesus said that he is the only way to the Father.", "John 14:6"),
-        ast("harm", "Is the church's teaching harmful?", "slavery",
-            "Slavery is part of a fallen world, and not of God's design.", "Philemon 1:15-17"),
+        ast("harm", "Is the church's teaching harmful?", "church-teaching-on-sex",
+            "The churches have always taught that sex belongs in the marriage of one man and one woman, that God made us male and female, and that "
+            "all of us, married or not, straight or not, are called to repent and be chaste. A teaching that costs this much needs a church that "
+            "loves this much.", "Matthew 19:4-6"),
         ast("doubt", "I am not sure I believe any more", "doubt",
             "Bring your doubts to Christ, as Thomas did, and do not leave his word or his people while you work through them.", "John 20:24-29"),
         ast("gospel", "What is the good news, and how do I respond?", "gospel",
@@ -3250,7 +3252,7 @@ apol_case = {
             "Tell people what Christ has done, in your own words and with your own life, kindly and honestly.", "Matthew 28:18-20"),
     ],
     "refs": ["Romans 1:19-21", "John 1:1-3", "1 Corinthians 15:3-8", "2 Timothy 3:16-17", "Romans 8:18-25", "John 14:6",
-             "Philemon 1:15-17", "John 20:24-29", "Matthew 28:18-20"],
+             "Matthew 19:4-6", "John 20:24-29", "Matthew 28:18-20"],
     "links": [{"label": "Reasons for faith", "href": "answers/reasons-for-faith/"}],
     "answers": ["reasons-for-faith"],
     "articles": [],
