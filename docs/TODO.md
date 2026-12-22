@@ -27,6 +27,12 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   owner chose box only (2026-12-20): the box's private Bible folder, re-applied by every refresh.
 - [x] **Common words taken for names** (2026-12-16): "so", "on", "no", "put", "ram", "mark" and "hen" open the article on the person or
   place only in the verses where the Hebrew or Greek has the name (`assets/js/name-words.js`).
+- [ ] **Step 8 item 4, the synthesis refresh** *(in progress — 2026-12-22)*: the owner's word ("continue the synthesis refresh, you
+  can have 3 helpers"). The Cloud of Witnesses summaries for the letters (Romans to Jude), Genesis, Psalms and Isaiah are rewritten
+  from all the voices, each with a "Start with this" line, as the Gospels and Acts were: 2,523 keys in batches 43–112
+  ([step8-batches.json](agents/step8-batches.json)), progress in [step8-checklist.md](agents/step8-checklist.md), method in
+  [step8-gospels-acts.md](agents/step8-gospels-acts.md) with N - theology's new standard sentences. B - Reader runs three helpers;
+  N - theology reviews each batch.
 - [ ] **Step 6b, studies for every book** *(in progress — 2026-12-21)*. First, by the owner's word (2026-12-21): before any more
   guides are written, evaluate Bible-study practice and teaching (pacing, the kinds and order of questions, diagrams, maps and charts)
   and hold the nine existing guides to it, so a study is a useful tool and not a mountain of words. Findings and a short list of

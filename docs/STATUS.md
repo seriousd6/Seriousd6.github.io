@@ -1,6 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 8 item 4, the synthesis refresh, started on David's word: 70 batches (43–112, 2,523 keys) for the
+> letters, Genesis, Psalms and Isaiah; standard sentences on justification, election, perseverance, the Antichrist,
+> church order, anointing, 1 Cor 3:15, creation, Gen 3:15, Isaiah's authorship, the imprecatory psalms, Melchizedek
+> and celibacy added to the guide; three helpers on Romans 1–10.)
 > 2026-12-22 (Step 6b lane guide brought up to date: docs/agents/study-guides.md now says what is live (24 books,
 > 33 guides), the exact build, check, push and box-check steps, the tools and the gotchas; the checklist shows all
 > 24 live. New: scripts/study-guides/parse-checks.mjs compiles every check-pages test in seconds, before a push.)

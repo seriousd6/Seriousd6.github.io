@@ -11,13 +11,14 @@ Step 8 is section F of [site-evaluation-and-improvement.md](../plans/site-evalua
 | 1. Voice filter with Era and Tradition chips | live 2026-12-20 | c40c6ee19 |
 | 2. Gospels and Acts summaries with "Start with this" (first 150, then the 42 batches below) | live 2026-12-21 | 3b922055d |
 | 3. Church Fathers on the Old Testament (Gregory on Job, Hippolytus, Origen on Ezekiel, Dionysius, Gregory of Nyssa, Theophilus, Julius Africanus, Hilary on Psalms; reader `fathers` in `scripts/import-commentary-sources.py`; human translations only) | live 2026-12-21 | 0a243f433 |
-| Next: the synthesis refresh for the letters, Genesis, Psalms and Isaiah | **waiting for David's word**; do not start it until he says "continue the synthesis refresh" | |
+| 4. The synthesis refresh for the letters, Genesis, Psalms and Isaiah (batches 43–112, 2,523 keys) | started 2026-12-22 on David's word, three helpers (B - Reader runs them; N - theology reviews) | |
+| Not yet: Revelation and the rest of the Old Testament | waiting for David's word | |
 
 Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-review-log.md); the procedure is [doctrine-review.md](doctrine-review.md).
 
-## Gospels and Acts batches
+## Batches
 
-**42 of 42 batches live, 0 written and awaiting review, 0 assigned, 0 open; 1367 of 1367 keys live.**
+**42 of 112 batches live, 0 written and awaiting review, 3 assigned, 67 open; 1367 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -63,3 +64,73 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 40 | acts 19 (5); acts 20 (12); acts 21 (10); acts 22 (10) | 37 | live | f609dcc5b |
 | 41 | acts 23 (14); acts 24 (13); acts 25 (7) | 34 | live | 34de4bd91 |
 | 42 | acts 26 (8); acts 27 (12); acts 28 (17) | 37 | live | 3b922055d |
+| 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | assigned | B - Reader helper, 2026-12-22 |
+| 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | assigned | B - Reader helper, 2026-12-22 |
+| 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | assigned | B - Reader helper, 2026-12-22 |
+| 46 | romans 11 (36) | 36 | open |  |
+| 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | open |  |
+| 48 | romans 15 (22); romans 16 (13) | 35 | open |  |
+| 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | open |  |
+| 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | open |  |
+| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | open |  |
+| 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | open |  |
+| 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | open |  |
+| 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | open |  |
+| 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | open |  |
+| 56 | 2corinthians 12 (6); 2corinthians 13 (8); galatians 1 (9); galatians 2 (11) | 34 | open |  |
+| 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | open |  |
+| 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | open |  |
+| 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | open |  |
+| 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | open |  |
+| 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | open |  |
+| 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | open |  |
+| 63 | 2thessalonians 2 (8); 2thessalonians 3 (4); 1timothy 1 (6); 1timothy 2 (6); 1timothy 3 (5); 1timothy 4 (8) | 37 | open |  |
+| 64 | 1timothy 5 (12); 1timothy 6 (8); 2timothy 1 (8); 2timothy 2 (6); 2timothy 3 (6) | 40 | open |  |
+| 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | open |  |
+| 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | open |  |
+| 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | open |  |
+| 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | open |  |
+| 69 | hebrews 13 (9); james 1 (19) | 28 | open |  |
+| 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | open |  |
+| 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | open |  |
+| 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | open |  |
+| 73 | 2peter 3 (10); 1john 1 (7); 1john 2 (10) | 27 | open |  |
+| 74 | 1john 3 (16); 1john 4 (6) | 22 | open |  |
+| 75 | 1john 5 (21); 2john 1 (5); 3john 1 (5); jude 1 (14) | 45 | open |  |
+| 76 | genesis 1 (8); genesis 2 (8); genesis 3 (14) | 30 | open |  |
+| 77 | genesis 4 (17); genesis 5 (6); genesis 6 (6); genesis 7 (7) | 36 | open |  |
+| 78 | genesis 8 (8); genesis 9 (7); genesis 10 (7); genesis 11 (10); genesis 12 (5) | 37 | open |  |
+| 79 | genesis 13 (6); genesis 14 (6); genesis 15 (11); genesis 16 (6); genesis 17 (10) | 39 | open |  |
+| 80 | genesis 18 (4); genesis 19 (10); genesis 20 (6); genesis 21 (6); genesis 22 (9); genesis 23 (5) | 40 | open |  |
+| 81 | genesis 24 (21); genesis 25 (9) | 30 | open |  |
+| 82 | genesis 26 (13); genesis 27 (5); genesis 28 (7); genesis 29 (15) | 40 | open |  |
+| 83 | genesis 30 (4); genesis 31 (10); genesis 32 (6); genesis 33 (6); genesis 34 (5); genesis 35 (7) | 38 | open |  |
+| 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | open |  |
+| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | open |  |
+| 86 | genesis 45 (7); genesis 46 (4); genesis 47 (5); genesis 48 (5); genesis 49 (15); genesis 50 (9) | 45 | open |  |
+| 87 | psalms 1 (3); psalms 2 (4); psalms 3 (2); psalms 4 (8); psalms 5 (12); psalms 6 (3); psalms 7 (5); psalms 8 (3) | 40 | open |  |
+| 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | open |  |
+| 89 | psalms 18 (8); psalms 19 (6); psalms 20 (6); psalms 21 (3); psalms 22 (6); psalms 23 (3); psalms 24 (3); psalms 25 (4) | 39 | open |  |
+| 90 | psalms 26 (3); psalms 27 (3); psalms 28 (4); psalms 29 (2); psalms 30 (5); psalms 31 (4); psalms 32 (5); psalms 33 (5); psalms 34 (4); psalms 35 (4) | 39 | open |  |
+| 91 | psalms 36 (5); psalms 37 (7); psalms 38 (4); psalms 39 (3); psalms 40 (4); psalms 41 (3); psalms 42 (4); psalms 43 (2); psalms 44 (6) | 38 | open |  |
+| 92 | psalms 45 (4); psalms 46 (5); psalms 47 (3); psalms 48 (5); psalms 49 (5); psalms 50 (4); psalms 51 (5); psalms 52 (3); psalms 53 (2); psalms 54 (3) | 39 | open |  |
+| 93 | psalms 55 (9); psalms 56 (3); psalms 57 (3); psalms 58 (5); psalms 59 (5); psalms 60 (5); psalms 61 (4); psalms 62 (3); psalms 63 (3) | 40 | open |  |
+| 94 | psalms 64 (3); psalms 65 (4); psalms 66 (4); psalms 67 (3); psalms 68 (14); psalms 69 (6); psalms 70 (2) | 36 | open |  |
+| 95 | psalms 71 (5); psalms 72 (6); psalms 73 (6); psalms 74 (7); psalms 75 (3); psalms 76 (4); psalms 77 (4) | 35 | open |  |
+| 96 | psalms 78 (7); psalms 79 (4); psalms 80 (4); psalms 81 (3); psalms 82 (3); psalms 83 (3); psalms 84 (3); psalms 85 (2); psalms 86 (4); psalms 87 (3); psalms 88 (3) | 39 | open |  |
+| 97 | psalms 89 (7); psalms 90 (4); psalms 91 (3); psalms 92 (3); psalms 93 (2); psalms 94 (4); psalms 95 (3); psalms 96 (3); psalms 97 (3); psalms 98 (3); psalms 99 (3); psalms 100 (2) | 40 | open |  |
+| 98 | psalms 101 (3); psalms 102 (4); psalms 103 (4); psalms 104 (5); psalms 105 (4); psalms 106 (5); psalms 107 (6); psalms 108 (6) | 37 | open |  |
+| 99 | psalms 109 (6); psalms 110 (4); psalms 111 (3); psalms 112 (3); psalms 113 (3); psalms 114 (2); psalms 115 (4); psalms 116 (5); psalms 117 (2); psalms 118 (6) | 38 | open |  |
+| 100 | psalms 119 (22); psalms 120 (2); psalms 121 (2); psalms 122 (2); psalms 123 (2); psalms 124 (2); psalms 125 (2); psalms 126 (2); psalms 127 (2); psalms 128 (2) | 40 | open |  |
+| 101 | psalms 129 (2); psalms 130 (2); psalms 131 (2); psalms 132 (3); psalms 133 (2); psalms 134 (2); psalms 135 (5); psalms 136 (4); psalms 137 (2); psalms 138 (2); psalms 139 (4); psalms 140 (2); psalms 141 (2); psalms 142 (2); psalms 143 (2) | 38 | open |  |
+| 102 | psalms 144 (4); psalms 145 (4); psalms 146 (2); psalms 147 (4); psalms 148 (3); psalms 149 (3); psalms 150 (1) | 21 | open |  |
+| 103 | isaiah 1 (8); isaiah 2 (10); isaiah 3 (9); isaiah 4 (3); isaiah 5 (7) | 37 | open |  |
+| 104 | isaiah 6 (6); isaiah 7 (9); isaiah 8 (9); isaiah 9 (11) | 35 | open |  |
+| 105 | isaiah 10 (8); isaiah 11 (5); isaiah 12 (3); isaiah 13 (5); isaiah 14 (7); isaiah 15 (2); isaiah 16 (6); isaiah 17 (3) | 39 | open |  |
+| 106 | isaiah 18 (3); isaiah 19 (9); isaiah 20 (2); isaiah 21 (5); isaiah 22 (5); isaiah 23 (4); isaiah 24 (4); isaiah 25 (3) | 35 | open |  |
+| 107 | isaiah 26 (8); isaiah 27 (4); isaiah 28 (6); isaiah 29 (6); isaiah 30 (9); isaiah 31 (4) | 37 | open |  |
+| 108 | isaiah 32 (5); isaiah 33 (6); isaiah 34 (5); isaiah 35 (3); isaiah 36 (7); isaiah 37 (7) | 33 | open |  |
+| 109 | isaiah 38 (9); isaiah 39 (2); isaiah 40 (7); isaiah 41 (5); isaiah 42 (9); isaiah 43 (5) | 37 | open |  |
+| 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | open |  |
+| 111 | isaiah 51 (3); isaiah 52 (3); isaiah 53 (4); isaiah 54 (7); isaiah 55 (3); isaiah 56 (4); isaiah 57 (4); isaiah 58 (3); isaiah 59 (8) | 39 | open |  |
+| 112 | isaiah 60 (4); isaiah 61 (5); isaiah 62 (2); isaiah 63 (8); isaiah 64 (5); isaiah 65 (9); isaiah 66 (10) | 43 | open |  |
