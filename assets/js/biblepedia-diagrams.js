@@ -132,7 +132,7 @@ function _treeSvg(d, slug) {
 // kingdom so that co-regencies and rivals can overlap; labels are pushed down past their
 // neighbours and joined to their bar by a short leader when they had to move.
 function _lanesSvg(d, slug) {
-  var K = 2.5, TOP = 46, AX = 132, LW = 214, PW = 196;
+  var K = d.k || 2.5, TOP = 46, AX = 132, LW = 214, PW = d.pw || 196, TK = d.tick || 50;   // d.k: pixels a year; d.tick: years between ticks; d.pw: middle lane width
   var Y = function (yr) { return TOP + (d.from - yr) * K; };
   var H = Math.ceil(Y(d.to) + 16), W = AX + LW + PW + LW;
   var xI = AX, xP = AX + LW, xJ = AX + LW + PW;
@@ -144,7 +144,7 @@ function _lanesSvg(d, slug) {
     out.push('<text class="bp-dg-head" x="' + (l[0] + l[1] / 2) + '" y="22">' + _e(l[2]) + '</text>');
   });
   // year ticks
-  for (var yr = Math.ceil(d.to / 50) * 50; yr <= d.from; yr += 50) {
+  for (var yr = Math.ceil(d.to / TK) * TK; yr <= d.from; yr += TK) {
     out.push('<line class="bp-dg-tick" x1="' + (AX - 6) + '" x2="' + W + '" y1="' + Y(yr) + '" y2="' + Y(yr) + '"/>');
     var nearMark = (d.marks || []).some(function (m) { return Math.abs(m.y - yr) < 8; });
     if (!nearMark) out.push('<text class="bp-dg-year" x="' + (AX - 8) + '" y="' + (Y(yr) + 4) + '">' + yr + '</text>');
@@ -226,7 +226,7 @@ function _lanesSvg(d, slug) {
       var mark = b.verdict === 'right' ? ' ✓' : '';
       var label = '<text class="bp-dg-bar-label" x="' + labelX + '" y="' + ly + '" text-anchor="' + anchor + '">' +
         _e(b.label) + mark + ' <tspan class="bp-dg-bar-years">' + years + '</tspan></text>';
-      var who = b.lane === 'prophets' ? 'prophet' : b.lane === 'united' ? 'king of all Israel' : 'king of ' + (b.lane === 'judah' ? 'Judah' : 'Israel');
+      var who = d.who ? d.who[b.lane] : b.lane === 'prophets' ? 'prophet' : b.lane === 'united' ? 'king of all Israel' : 'king of ' + (b.lane === 'judah' ? 'Judah' : 'Israel');
       if (b.label === 'Athaliah') who = 'queen of Judah';
       var title = b.label + ', ' + who + ', about ' + years + ' BC. ' +
         (b.verdict && d.verdicts ? d.verdicts[b.verdict] + ' (' + b.vref + '). ' : '') + (b.note ? b.note + ' ' : '') + '— ' + b.ref;
@@ -251,6 +251,9 @@ function _wrap(s, n) {
 
 function _lanesLegend(d) {
   var v = d.verdicts || {};
+  if (d.legend) return '<p class="bp-diagram__legend">' + d.legend.map(function (l) {   // [[swatch class, text], ...]
+    return '<span class="bp-diagram__key"><i class="bp-dg-swatch ' + _e(l[0]) + '"></i>' + _e(l[1]) + '</span>';
+  }).join('') + '</p>';
   var sw = function (cls, text) { return '<span class="bp-diagram__key"><i class="bp-dg-swatch ' + cls + '"></i>' + _e(text) + '</span>'; };
   return '<p class="bp-diagram__legend">' +
     sw('is-right', (v.right || 'Right') + ' (✓)') + sw('is-evil', v.evil || 'Evil') + sw('is-mixed', v.mixed || 'Mixed') +
