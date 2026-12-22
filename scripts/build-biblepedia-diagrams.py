@@ -3921,8 +3921,16 @@ def zoom(f, name, a, k, title, caption, rows, cover=True, check="BSB", whole=Fal
     def has_phrase(r, p):
         if p is None: return    # a bracket about the Hebrew itself, which no English phrase can show
         c, v = r.split(":"); assert _bn(p) in _bn(cw[c][v]), f"{f} {r}: \"{p}\" is not in the {check}"
+    def qn(t): return re.sub(r"\s+", " ", _bn(t).replace('"', "").replace("'", ""))
     out = []
     for row in rows:
+        # a row's quote: every "quoted words" (ref, ref) in it must be in each of those verses (pieces either side of "...")
+        for m in re.finditer(r'"([^"]+)"\s*\(([^)]*)\)', row["quote"]):
+            for r in re.findall(r"\d+:\d+", m.group(2)):
+                c, v = r.split(":")
+                for piece in re.split(r"\.\.\.|\u2026", m.group(1)):
+                    q = qn(piece).strip(" ,.;:!?")
+                    assert not q or q in qn(cw[c][v]), f"{f} {r}: quote \"{q}\" is not in the {check}"
         bl = row["blocks"]
         for b in bl: has_phrase(b[1], b[2])
         starts = [at(b[1]) for b in bl]
@@ -3984,7 +3992,7 @@ zoom_amos = zoom("amos", "Amos", "amos", "minor", "Amos: the shape of the book",
     articles=["amos", "amos-book-of"] if has("amos-book-of") else ["amos"], refs=["Amos 1:3", "Amos 3:1", "Amos 7:1", "Amos 9:11"])
 
 zoom_judges = zoom("judges", "Judges", "judges-book-of", "history", "Judges: the shape of the book",
-    "The shape the writer gave Judges, drawn from its own repeated words. An opening told twice; twelve judges, each round begun with "
+    "The shape the writer gave Judges, drawn from its own repeated words. An opening told twice; twelve judges, the main rounds each begun with "
     "\"did evil in the sight of the LORD\", in two rows: five after whom \"the land had rest\", then, after Abimelech, seven of whom "
     "the book says only that they \"judged Israel\"; and an ending framed by \"no king in Israel\". Boxes are to scale in verses within their row "
     "(a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Paler boxes are the short notices "
@@ -4078,7 +4086,47 @@ zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of 
                    ("Opens and ends \"Hallelujah!\"", 7, 7, "146:1 146:10 147:1 147:20 148:1 148:14 149:1 149:9 150:1 150:6", "Hallelujah")]}],
     check="MSB", whole=True,
     articles=["psalms"], refs=["Psalm 41:13", "Psalm 72:18-20", "Psalm 89:52", "Psalm 106:48", "Psalm 150"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms)
+zoom_revelation = zoom("revelation", "Revelation", "revelation", "prophecy", "Revelation: the shape of the book",
+    "Revelation's own shape. Four times John says he was \"in the Spirit\" (1:10; 4:2; 17:3; 21:10), and each time a new vision opens: "
+    "on Patmos, in heaven, in a wilderness, on a high mountain. The seven letters, the seals and the trumpets follow the book's own "
+    "counting; the dashed boxes are the pauses between the sixth and seventh seal and the sixth and seventh trumpet. The third and "
+    "fourth visions open with the same words from the same angel, one showing the prostitute and one the bride. Boxes are to scale in "
+    "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. "
+    "Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the order of these visions in different ways; "
+    "the drawing shows only how the book itself is laid out.",
+    [{"label": "In the Spirit: Patmos", "short": "Patmos", "quote": "\"On the Lord's day I was in the Spirit\" (1:10)", "end": "1:20",
+      "blocks": [("Prologue", "1:1", "revelation of Jesus Christ"), ("To the seven churches", "1:4", "To the seven churches"),
+                 ("One like the Son of Man", "1:9", "I, John", "accent")]},
+     {"label": "Seven letters", "short": "Letters", "quote": "\"To the angel of the church in ... write\" (2:1)", "end": "3:22",
+      "blocks": [("Ephesus", "2:1", "Ephesus"), ("Smyrna", "2:8", "Smyrna"), ("Pergamum", "2:12", "Pergamum"),
+                 ("Thyatira", "2:18", "Thyatira"), ("Sardis", "3:1", "Sardis"), ("Philadelphia", "3:7", "Philadelphia"),
+                 ("Laodicea", "3:14", "Laodicea")],
+      "brackets": [("\"He who has an ear, let him hear what the Spirit says to the churches\"", 0, 6,
+                    "2:7 2:11 2:17 2:29 3:6 3:13 3:22", "He who has an ear")]},
+     {"label": "In the Spirit: heaven", "short": "Heaven", "quote": "\"At once I was in the Spirit\" (4:2)", "end": "11:19",
+      "blocks": [("The throne", "4:1", "door standing open in heaven"), ("The Lamb", "5:1", "scroll"),
+                 ("Six seals", "6:1", "seven seals"), ("Pause", "7:1", "four angels", "story"),
+                 ("7th seal", "8:1", "seventh seal"), ("Six trumpets", "8:6", "seven trumpets"),
+                 ("Pause", "10:1", "another mighty angel", "story"), ("7th trumpet", "11:15", "seventh angel sounded")],
+      "brackets": [("Each seventh ends in thunder and an earthquake", 4, 7, "8:5 11:19", "earthquake")]},
+     {"label": "Signs in heaven", "short": "Signs", "quote": "\"A great sign appeared in heaven\" (12:1); \"another great and marvelous sign\" (15:1)", "end": "16:21",
+      "blocks": [("Woman and dragon", "12:1", "great sign appeared in heaven"), ("Two beasts", "13:1", "beast"),
+                 ("The Lamb on Zion", "14:1", "Lamb standing on Mount Zion"), ("Six bowls", "15:1", "seven final plagues"),
+                 ("7th bowl", "16:17", "seventh angel poured")],
+      "brackets": [("\"It is done!\" Thunder and a great earthquake again", 4, 4, "16:18", "earthquake")]},
+     {"label": "In the Spirit: wilderness", "short": "Babylon", "quote": "\"the angel carried me away in the Spirit into a wilderness\" (17:3)", "end": "21:8",
+      "blocks": [("The prostitute", "17:1", "I will show you the punishment of the great prostitute"),
+                 ("Babylon falls", "18:1", "another angel descending"), ("Hallelujah", "19:1", "Hallelujah"),
+                 ("The Rider", "19:11", "white horse", "accent"), ("1,000 years", "20:1", "key to the Abyss"),
+                 ("White throne", "20:11", "great white throne"), ("All things new", "21:1", "new heaven and a new earth", "hope")],
+      "brackets": [("\"Come, I will show you\" the prostitute", 0, 0, "17:1", "Come, I will show you")]},
+     {"label": "In the Spirit: mountain", "short": "The bride", "quote": "\"he carried me away in the Spirit to a mountain great and high\" (21:10)", "end": "22:21",
+      "blocks": [("The bride, the city", "21:9", "I will show you the bride", "hope"), ("River of life", "22:1", "river of the water of life", "hope"),
+                 ("Epilogue", "22:6", "These words are faithful and true")],
+      "brackets": [("\"Come, I will show you\" the bride", 0, 0, "21:9", "Come, I will show you"),
+                   ("\"I am coming soon\"", 2, 2, "22:7 22:12 22:20", "coming soon")]}],
+    articles=["revelation"], refs=["Revelation 1:10", "Revelation 4:2", "Revelation 17:3", "Revelation 21:10"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4148,7 +4196,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4184,8 +4232,9 @@ _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
     "zoom-amos": "Amos's own shape: eight oracles, three messages and two woes, five visions and the promise, each starting where his own words start it.",
-    "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon) begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
+    "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon), the main rounds begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
     "zoom-psalms": "The Psalter's own shape: five books, each closed by a blessing of God, and within them the runs of psalms their titles give to David, Korah, Asaph and others.",
+    "zoom-revelation": "Revelation's own shape: four visions, each opened \"in the Spirit\", with the seven letters, seals, trumpets and bowls as the book counts them.",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
