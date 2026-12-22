@@ -101,29 +101,48 @@ window.BibleUI = {
 };
 
 // ── buildSearchNav ─────────────────────────────────────────────────────────
-// Global search hotkeys, moved here from search.js so non-search pages don't
-// load the 60 KB search engine for them. (The old injected sidebar Search
-// button was removed in Phase 5: its `.version-picker` anchor disappeared in
-// the Candlelight static-sidebar refactor, so it had been silently dead —
-// the sidebar's 🔍 Explore link is the navigation affordance.)
-function buildSearchNav() {
-  // Ctrl+K: focus the search input if on the search page, otherwise navigate.
+// Global search keys, kept here so pages other than Search never load the search engine for them.
+// The search window (quick-search.js) is loaded the first time it is asked for: from the sidebar's search box, the
+// phone's search button, Ctrl+K or "/". Without scripts the box is a form that opens the Search page.
+var _qs = null;
+function _quickSearch(q) {
+  if (!_qs) _qs = import('./quick-search.js');
+  return _qs.then(function (m) { m.openQuickSearch(q); }).catch(function () {
+    window.location.href = SEARCH_URL + (q ? '?q=' + encodeURIComponent(q) : '');
+  });
+}
+function buildSearchNav(framed) {
+  var onSearchPage = !!document.getElementById('bsw-search-input');
+  if (!framed) {
+    var box = document.querySelector('.sb-search__input'), btn = document.querySelector('.mobile-topbar__search');
+    if (box) {
+      // The window takes over from the box: what was typed there carries over.
+      var openFromBox = function (e) { if (e) e.preventDefault(); var q = box.value; box.value = ''; box.blur(); _quickSearch(q); };
+      box.addEventListener('focus', function () { openFromBox(); });
+      box.addEventListener('click', function () { openFromBox(); });   // focus alone is not always told (a page without the window's focus)
+      box.form && box.form.addEventListener('submit', openFromBox);
+      box.addEventListener('pointerenter', function () { if (!_qs) _qs = import('./quick-search.js'); }, { once: true });
+    }
+    if (btn) btn.addEventListener('click', function (e) { e.preventDefault(); _quickSearch(''); });
+  }
+
+  // Ctrl+K: the Search page's own box there, the search window anywhere else.
   document.addEventListener('keydown', function (e) {
-    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
       e.preventDefault();
       var inp = document.getElementById('bsw-search-input');
-      if (inp) { inp.focus(); inp.select(); } else { window.location.href = SEARCH_URL; }
+      if (inp) { inp.focus(); inp.select(); } else if (framed) { window.top.location.href = SEARCH_URL; } else { _quickSearch(''); }
     }
   });
 
-  // '?' opens the keyboard shortcuts overlay.
-  // '/' focuses the reader search bar (only on the reader page).
+  // '?' opens the keyboard shortcuts overlay; '/' the search window (not while typing).
   document.addEventListener('keydown', function (e) {
     if (e.key !== '?' && e.key !== '/') return;
-    if (e.key === '/' && !document.getElementById('reader-results')) return;
-    var tag = document.activeElement && document.activeElement.tagName;
-    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var a = document.activeElement, tag = a && a.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (a && a.isContentEditable)) return;
     if (e.key === '?') { e.preventDefault(); _showShortcutsOverlay(); }
+    else if (!framed && !onSearchPage) { e.preventDefault(); _quickSearch(''); }
   });
 }
 
@@ -157,6 +176,7 @@ export function boot(pageInit, opts) {
     if (!_framed) initPWA();
     _runStorageMigrations();
     initDeskFrame();   // no-op unless framed under the Desk (see desk-frame.js)
+    buildSearchNav(_framed);   // the search window and its keys (Ctrl+K, /, ?): wired at once, before the Bible data loads
 
     Promise.all([loadVersions(), loadBooks()]).then(function () {
       populateVersionPicker();
@@ -168,7 +188,6 @@ export function boot(pageInit, opts) {
       // a few ms later via dynamic import is indistinguishable.
       import('./apocrypha-reader.js').then(function (m) { m.wireApoRefLinks(); });
       wireVersionPicker();
-      buildSearchNav();      // global search hotkeys (Ctrl+K, ?)
 
       if (pageInit && opts.early) pageInit();
 

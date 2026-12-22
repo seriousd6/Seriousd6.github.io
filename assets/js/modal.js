@@ -1224,7 +1224,7 @@ export function _showShortcutsOverlay() {
         '<div class="bsw-shortcuts-body">' +
           '<div class="bsw-shortcuts-group"><h3 class="bsw-shortcuts-group-label">Global</h3>' +
             '<dl class="bsw-shortcuts-list">' +
-              '<dt><kbd>Ctrl</kbd>+<kbd>K</kbd></dt><dd>Open search</dd>' +
+              '<dt><kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>/</kbd></dt><dd>Search the site</dd>' +
               '<dt><kbd>?</kbd></dt><dd>Show this help</dd>' +
             '</dl></div>' +
           '<div class="bsw-shortcuts-group"><h3 class="bsw-shortcuts-group-label">Reader</h3>' +

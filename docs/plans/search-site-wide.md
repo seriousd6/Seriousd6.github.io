@@ -58,18 +58,22 @@ Library each have their own, which search only themselves, in their own way.
    ((24 / words)^0.15, at most 1.1; a topic's key verse is left alone). Verse place 0.835 → 0.849 (tuning) and
    0.767 → 0.777 (held back); total unchanged at 97. A bonus for the words standing close together was tried and
    dropped: it raised verses that only share the question's words and lowered every score.
-2. **One index for the whole site**, built with the site (`tools/build-site-index.mjs`): every answer, topic page,
+2. **One index for the whole site** — *done 2026-12-22*, built with the site (`tools/build-site-index.mjs`): every answer, topic page,
    Biblepedia article, Library section (its whole text), study, history event, place, lesson and tool page, as one list
    of documents with a kind, a title and an address; and one word index over all of them, cut by the words' first two
    letters so a search reads only the few small pieces its words need. Titles and headings weigh most; a word that
-   says little ("the", "lord") keeps only its best documents, so no piece grows large. The Search page's Topics,
-   Biblepedia, Names, Library and Studies groups read this index instead of their own files.
+   says little ("the", "lord") keeps only its best documents, so no piece grows large. The Search page's Biblepedia,
+   Library and Studies groups became one "On the site" group read from this index (with a chip for each kind); the
+   2.6 MB Library list is no longer read by a search. Topics (with Torrey's) and the meaning of names keep their own
+   rows. Built: 18,291 pages, 151,524 words in 2,727 pieces (none over about 61 KB), 11.5 MB in all, in the offline
+   download's "Site pages" group; a search reads the page list once (1.3 MB, about 240 KB as sent) and then one small
+   piece a word.
 3. **Faster verses**: the verses' text from small files of one chapter each (built with the index) instead of whole
    books; the base files trimmed and read only when needed.
-4. **A search box on every page**: in the site menu and on the phone's top bar, opened with the "/" key too.
+4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.
-5. **Scoped to where you are**: on a Biblepedia page the box searches Biblepedia first, in the Library the Library,
+5. **Scoped to where you are** — *done 2026-12-22*: on a Biblepedia page the box searches Biblepedia first, in the Library the Library,
    and so on, with one tap for "Whole site". The Search page takes `?in=biblepedia` (etc.) the same way, and its
    result groups can be narrowed to one kind.
 6. **Held by checks**: the 100 questions keep their floor; new questions for the parts not searched before (an

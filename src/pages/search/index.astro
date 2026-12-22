@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 ---
 
-<Base entry="search" title={"Search — Kingdom Bible Study"} description={"Ask a question or search the Bible, commentary, topics, dictionaries and Library in one place."}>
+<Base entry="search" title={"Search — Kingdom Bible Study"} description={"Ask a question or search the Bible, commentary, answers, Biblepedia, studies and the Library in one place."}>
 <Fragment slot="head-end">
 <style is:inline="">
     /* ── Explore hub iframe panels ───────────────────────────── */
@@ -78,15 +78,13 @@ import Base from '../../layouts/Base.astro';
           <div class="search-explore-filters" id="bsw-explore-filters" hidden="">
             <span class="search-explore-label">Also found:</span>
             <button class="search-explore-filter search-explore-filter--active" data-explore-filter="all" type="button">All</button>
+            <button class="search-explore-filter" data-explore-filter="site" type="button">On the site</button>
             <button class="search-explore-filter" data-explore-filter="notes" type="button">Commentary</button>
             <button class="search-explore-filter" data-explore-filter="voices" type="button">Earlier commentators</button>
             <button class="search-explore-filter" data-explore-filter="sections" type="button">Passages</button>
             <button class="search-explore-filter" data-explore-filter="topics" type="button">Topics</button>
             <button class="search-explore-filter" data-explore-filter="words" type="button">Greek and Hebrew</button>
-            <button class="search-explore-filter" data-explore-filter="guides" type="button">Studies</button>
-            <button class="search-explore-filter" data-explore-filter="dictionary" type="button">Biblepedia</button>
             <button class="search-explore-filter" data-explore-filter="names" type="button">Names</button>
-            <button class="search-explore-filter" data-explore-filter="library" type="button">Library</button>
           </div>
           <div id="bsw-explore-output"></div>
         </div>

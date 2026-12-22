@@ -22,8 +22,14 @@ pick it up from here. Status is in [search-checklist.md](search-checklist.md). T
 - **The result:** 90 of the 100 questions have a right answer in the first three results (it was
   30), and none find nothing (it was 45).
 
-**Next (owner, 2026-12-22):** site-wide, fast, and scoped to the section you are in. The plan and its
+**Site-wide (owner, 2026-12-22):** site-wide, fast, and scoped to the section you are in. The plan and its
 measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
+- **Live:** one index of the whole site (about 18,300 pages: answers, topics, Biblepedia, the Library's works and
+  sections, studies, history, places, lessons, site pages); a search box on every page (the sidebar, the phone's top
+  bar, "/" or Ctrl+K) whose window shows results as you type; on a section's pages it searches that section, with
+  "Whole site" beside it; the Search page's "On the site" group, and `?in=<section>`.
+- **Still to do:** the verses' text from chapter-sized files (step 3), new questions for the newly searched parts and
+  a timing check (step 6).
 
 **Roles.**
 - **N - Bible Study** owns the search code and the score.
@@ -40,6 +46,9 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 | `assets/js/search-words.js` | STOP, WEAK, ASKED and TRANSLIT lists. The build reads it too |
 | `assets/js/search-synonyms.js` | How people ask → how the text says it. Shared with `src/lib/answers-topics.mjs` |
 | `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time (BSB verse tokens, verse weight, commentary sections, Greek and Hebrew words); run by `npm run build` |
+| `tools/build-site-index.mjs` | Writes `dist/assets/search-index/site/`: `docs.json` (every page: kind, title, address), `w/<letters>.json` (the word index, cut by first letters; `split.json` names the longer cuts), `desc/<n>.json` (a line about each page). Every file carries the build's stamp `_v`; run by `tools/build-assets.mjs` (about 2 minutes) |
+| `assets/js/site-search.js` | Searches the site index: `search(q, { kinds, typing })`, `describe(ids)`, and `SCOPES`, the sections a search can keep to. A file whose stamp differs from the list's was cached by an older build and is fetched again |
+| `assets/js/quick-search.js` | The search window every page opens; `core-boot.js` (`buildSearchNav`) loads it on first use |
 | `src/lib/verse-weight.mjs` | How well known each verse is, which breaks ties |
 | `tools/search-questions.json` | The 100 questions and their right answers, in two sets: tuning and held back |
 | `src/pages/start/`, `src/pages/404.astro` | Start here (three doors) and the page-not-found page |

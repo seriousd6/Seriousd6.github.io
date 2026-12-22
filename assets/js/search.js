@@ -7,7 +7,8 @@
  *
  * The page has two top-level modes toggled by [data-search-tab]:
  *   "verse"   — full-text keyword search across all Bible book JSON files.
- *   "explore" — combined omni-search: verses preview + Nave's topics + Strong's + dict + library.
+ *   "explore" — combined omni-search: verses preview + Nave's topics + Strong's + the rest of the site.
+ *   ?in=<section> (site-search.js SCOPES) searches one section of the site only, with a button to widen it.
  *
  * Results are written to #bsw-search-output (verse tab) or #bsw-explore-output (explore tab).
  * Sort state ("relevance" | "canonical") is persisted in localStorage.
@@ -19,7 +20,7 @@
  *   Strong's:      .omni-strongs-card and its BEM children
  *   Topics:        .omni-topic-chip, .omni-topic-chip__count
  *   Dictionary:    .search-dict-result, .sdr-head, .sdr-term, .sdr-source, .sdr-brief
- *   Library:       .omni-lib-card and its BEM children
+ *   On the site:   .omni-site and its BEM children, .omni-site-kind chips; .search-scope for ?in=
  *   History:       .search-history-dropdown, .search-history-chips, .search-history-chip
  */
 'use strict';
@@ -28,15 +29,15 @@ import {
   englishVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
   READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL,
   escHtml, computeTextSimilarity, _scoreResult,
-  _loadLibIndex, _loadLibSearch, libIndexCache, bookCache,
+  bookCache,
   loadStrongs, _resolve,
   _torreyLoad, _torreyData, _hitchLoad, _hitchData
 } from './core.js';
 
-var _LIBRARY_ROOT = _resolve('../../library/');
 import { _naveLoad, _naveData } from './library.js';
 import { createSearch, decodeVerseId, phraseScore, stemWord, wordsOf } from './search-index.js';
 import { STOP, WEAK } from './search-words.js';
+import { createSiteSearch, SCOPES } from './site-search.js';
 
 // Lazy list of built /answers/ pages (emitted by tools/build-assets.mjs) so
 // topical queries can surface their answer page without risking a 404.
@@ -90,6 +91,8 @@ var _filterBook        = '';
 // Which top-level tab is active ("verse" | "explore").
 var _searchPageTab     = 'verse';
 var _exploreFilter     = 'all';
+// A section of the site to search alone (?in=biblepedia …), or null for everything.
+var _scope             = null;
 // Exposed so external code (e.g. the Explore tab's "Full verse search →" button) can
 // programmatically switch tabs.
 var _switchSearchTab   = null;
@@ -285,6 +288,8 @@ export function initSearchPage(input) {
   }()));
 
   if (tabParam === 'explore') tabParam = 'verse';   // merged tab (P15)
+  var inParam = params.get('in');
+  if (inParam && SCOPES[inParam]) { _scope = inParam; input.placeholder = 'Search ' + SCOPES[inParam].name; }
   if (tabParam && tabParam !== 'verse') {
     setSearchTab(tabParam);
   } else if (qParam) {
@@ -295,7 +300,7 @@ export function initSearchPage(input) {
 
 function _clearResults() {
   _searchGeneration++;
-  history.replaceState(null, '', location.pathname);
+  history.replaceState(null, '', location.pathname + (_scope ? '?in=' + _scope : ''));
   var out = document.getElementById('bsw-search-output');
   if (out) out.innerHTML = '';
   _clearExplore();
@@ -392,8 +397,9 @@ export function handleSearchInput(query) {
   if (!out) return;
   if (query.length > 2) _saveSearchHistory(query);
   // The address keeps the query, so a search can be shared and the Back button returns to it.
-  history.replaceState(null, '', '?q=' + encodeURIComponent(query));
+  history.replaceState(null, '', '?q=' + encodeURIComponent(query) + (_scope ? '&in=' + _scope : ''));
   if (sortRow) sortRow.hidden = true;
+  if (_scope) { _searchScoped(query, out, gen); return; }
 
   var parsed = parseRef(query);
   if (parsed) {
@@ -732,8 +738,8 @@ function _markWords(text, stems) {
 }
 
 // ── handleExploreSearch ───────────────────────────────────────────────────
-// Omni-search on the "Explore" tab. Builds five sections inside
-// #bsw-explore-output: Verses, Word Studies, Topics (Nave's), Dictionary, Library.
+// The groups under the verses, inside #bsw-explore-output: the rest of the site first (answers, Biblepedia, studies,
+// the Library …), then commentary, passages, topics, Greek and Hebrew words and the meaning of names.
 // Each section fills itself asynchronously; the explore filter is re-applied
 // after each section updates so the show/hide state is always correct.
 export function handleExploreSearch(query, res) {
@@ -754,15 +760,13 @@ export function handleExploreSearch(query, res) {
   }
   var gen = _searchGeneration;
   var SECTIONS = [
+    { key: 'site',       title: 'On the site' },
     { key: 'notes',      title: 'Commentary' },
     { key: 'voices',     title: 'Earlier commentators, summarized' },
     { key: 'sections',   title: 'Passages' },
     { key: 'topics',     title: 'Topics' },
     { key: 'words',      title: 'Greek and Hebrew words' },
-    { key: 'guides',     title: 'Studies' },
-    { key: 'dictionary', title: 'Biblepedia' },
-    { key: 'names',      title: 'Meaning of names' },
-    { key: 'library',    title: 'Library' }
+    { key: 'names',      title: 'Meaning of names' }
   ];
 
   out.innerHTML = SECTIONS.map(function (s) {
@@ -785,8 +789,7 @@ export function handleExploreSearch(query, res) {
 
   var run = { notes: function (b) { _exploreNotes(res, 's', b, gen); }, voices: function (b) { _exploreNotes(res, 'c', b, gen); },
     sections: function (b) { _exploreSections(about, b); }, words: function (b) { _exploreWords(about, b, res); }, topics: function (b) { _exploreTopics(about, b); },
-    dictionary: function (b) { _exploreDict(about, b); }, names: function (b) { _exploreNames(about, b); }, library: function (b) { _exploreLibrary(about, b); },
-    guides: function (b) { _exploreGuides(about, b); } };
+    names: function (b) { _exploreNames(about, b); }, site: function (b) { _exploreSite(q, b, gen); } };
   SECTIONS.forEach(function (s) { run[s.key](body(s.key)); });
 }
 
@@ -1045,107 +1048,75 @@ function _exploreNames(about, container) {
   });
 }
 
-// ── Explore: Biblepedia ───────────────────────────────────────────────────
-// Biblepedia's articles whose title, or another name they answer to (Calvary for Golgotha), holds the
-// query's word: up to 8, the exact name first. (This section once listed Smith's titles only; Smith's,
-// Easton's and ISBE are all read inside the Biblepedia articles.)
-var _bpList = null;
-function _bpNames(a) {
-  if (_bpList) return _bpList;
-  _bpList = Object.keys(a.t).map(function (id) { return { target: id, term: a.t[id] }; });
-  Object.keys(a.n).forEach(function (k) {
-    var v = a.n[k];
-    if (v[1] !== a.t[v[0].split('#')[0]]) _bpList.push({ target: v[0], term: v[1], alias: true });
-  });
-  return _bpList;
+// ── On the site ───────────────────────────────────────────────────────────
+// Every page of the site that holds the query's words, from the site index (site-search.js, tools/build-site-index.mjs):
+// answers, Biblepedia, studies, the Library's works and their sections, history, places, lessons and the site's own
+// pages. Topics have their own row. Chips keep one kind; eight show at a time.
+var _site = createSiteSearch(function (path) {
+  return fetch(_resolve('../' + path)).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+});
+var _SITE_KINDS = [['a', 'Answers'], ['t', 'Topics'], ['b', 'Biblepedia'], ['s', 'Studies'], ['wl', 'Library'], ['e', 'History'], ['p', 'Places'], ['g', 'Lessons'], ['x', 'Site pages']];
+// Those that hold every word, when there are a few; else all that hold any.
+function _siteKeep(found) {
+  var all = found.filter(function (r) { return r.all; });
+  return all.length >= 5 ? all : found;
 }
-function _exploreDict(about, container) {
-  _loadArticles().then(function (a) {
-    var found = _firstHits(about, _bpNames(a), function (e, re) { return re.test(e.term); });
-    var w = String(found.word || '').toLowerCase().replace(/s$/, '');
-    var rank = function (e) { var t = e.term.toLowerCase(); return t === w || t === w + 's' ? 0 : t.indexOf(w) === 0 ? 1 : 2; };
-    var seen = {}, res = found.hits.slice().sort(function (x, y) {
-      return rank(x) - rank(y) || (x.alias ? 1 : 0) - (y.alias ? 1 : 0) || x.term.length - y.term.length || x.term.localeCompare(y.term);
-    }).filter(function (e) { var k = e.target.split('#')[0]; if (seen[k]) return false; seen[k] = true; return true; });
-    _setExploreCount('dictionary', res.length);
-    if (!res.length) {
-      container.innerHTML = '<p class="omni-none">No Biblepedia articles found.</p>';
-      return;
-    }
-    container.innerHTML = res.slice(0, 8).map(function (e) {
-      return '<div class="search-dict-result">' +
-        '<div class="sdr-head">' +
-          '<a class="sdr-term" href="' + escHtml(_bpHref(e.target)) + '">' + escHtml(e.alias ? _bpTitle(a, e.target) : e.term) + '</a>' +
-          '<span class="sdr-source">Biblepedia</span>' +
-        '</div>' +
-        (e.alias ? '<p class="sdr-brief">Also called ' + escHtml(e.term) + '</p>' : '') +
-      '</div>';
-    }).join('') +
-    '<a class="omni-see-all" href="' + escHtml('/biblepedia/?q=' + encodeURIComponent(found.word || about[0] || '')) + '">' +
-      (res.length > 8 ? 'All ' + res.length + ' in Biblepedia, with the reference encyclopedias →' : 'Search Biblepedia and the reference encyclopedias →') + '</a>';
-  }).catch(function () {
-    container.innerHTML = '<p class="omni-none">Could not load Biblepedia.</p>';
-  });
+function _siteList(list, container, foot) {
+  var pick = '', shown = 8;
+  function draw() {
+    var have = pick ? list.filter(function (r) { return pick.indexOf(r.k) !== -1; }) : list;
+    var counts = _SITE_KINDS.map(function (g) { return [g[0], g[1], list.filter(function (r) { return g[0].indexOf(r.k) !== -1; }).length]; })
+      .filter(function (g) { return g[2]; });
+    var chip = function (k, label) { var on = pick === k; return '<button type="button" class="omni-site-kind' + (on ? ' omni-site-kind--on' : '') + '" data-k="' + k + '" aria-pressed="' + on + '">' + escHtml(label) + '</button>'; };
+    container.innerHTML = (counts.length > 1 ? '<div class="omni-site-kinds" role="group" aria-label="Show only">' + chip('', 'All ' + list.length) +
+        counts.map(function (g) { return chip(g[0], g[1] + ' ' + g[2]); }).join('') + '</div>' : '') +
+      have.slice(0, shown).map(function (r) {
+        return '<a class="omni-site" href="' + escHtml(r.url) + '"><span class="omni-site__kind">' + escHtml(r.kind) + '</span>' +
+          '<span class="omni-site__main"><span class="omni-site__title">' + escHtml(r.title) + '</span>' +
+          (r.work ? '<span class="omni-site__work">' + escHtml(r.work) + '</span>' : '') +
+          '<span class="omni-site__desc" data-desc="' + r.id + '"></span></span></a>';
+      }).join('') +
+      (have.length > shown ? '<button type="button" class="omni-see-all omni-see-all--btn" data-more>Show more (' + (have.length - shown) + ' more)</button>' : '') + (foot || '');
+    _site.describe(have.slice(0, shown).map(function (r) { return r.id; })).then(function (d) {
+      container.querySelectorAll('[data-desc]').forEach(function (el) { el.textContent = d[el.getAttribute('data-desc')] || ''; });
+    }).catch(function () {});
+  }
+  container.onclick = function (e) {
+    var k = e.target.closest('[data-k]');
+    if (k) { pick = k.getAttribute('data-k'); shown = 8; draw(); return; }
+    if (e.target.closest('[data-more]')) { shown += 16; draw(); }
+  };
+  draw();
 }
-
-// ── Explore: Library ──────────────────────────────────────────────────────
-// Full-text search across all library documents using the passage-level search
-// index (data/library/search-index.json). Falls back to title matching via the
-// manifest when a doc has no entries in the search index.
-function _exploreLibrary(about, container) {
-  Promise.all([
-    _loadLibIndex().catch(function () { return null; }),
-    _loadLibSearch().catch(function () { return null; })
-  ]).then(function (both) {
-    var index     = both[0];
-    var searchIdx = both[1];
-
-    if (!index && !searchIdx) { container.innerHTML = '<p class="omni-none">—</p>'; return; }
-
-    // Build docId → index entry map for title/year/abbrev lookup.
-    var indexMap = Object.create(null);
-    if (index) index.forEach(function (d) { indexMap[d.id] = d; });
-
-    // The first passage of each work that has the words, with what stands around them.
-    var hits = Object.create(null);
-    var f = _firstHits(about, searchIdx || [], function (e, re) { return re.test(e.heading || '') || re.test(e.text || ''); }), q = f.word;
-    f.hits.forEach(function (entry) {
-      if (hits[entry.docId]) return;
-      var idx = (entry.text || '').search(f.re), snippet = '';
-      if (idx !== -1) {
-        var s = Math.max(0, idx - 60), e = Math.min(entry.text.length, idx + q.length + 80);
-        snippet = (s > 0 ? '…' : '') + entry.text.slice(s, e).trim() + (e < entry.text.length ? '…' : '');
-      }
-      hits[entry.docId] = { docId: entry.docId, snippet: snippet, ref: entry.ref };
+function _exploreSite(query, container, gen) {
+  _site.search(query).then(function (found) {
+    if (gen !== _searchGeneration) return;
+    var list = _siteKeep((found || []).filter(function (r) { return r.k !== 't'; }));
+    _setExploreCount('site', list.length);
+    if (!list.length) { container.innerHTML = '<p class="omni-none">Nothing else on the site has those words.</p>'; return; }
+    _siteList(list, container, list.some(function (r) { return r.k === 'b'; })
+      ? '<a class="omni-see-all" href="' + escHtml('/biblepedia/?q=' + encodeURIComponent(query)) + '">Search Biblepedia’s reference encyclopedias too →</a>' : '');
+  }).catch(function () { _setExploreCount('site', 0); });
+}
+// ?in=<section>: that section's pages only, and a button to search everything.
+function _searchScoped(query, out, gen) {
+  var sc = SCOPES[_scope];
+  _clearExplore();
+  out.innerHTML = '<p class="omni-loading">Searching ' + escHtml(sc.name) + '…</p>';
+  _site.search(query, { kinds: sc.kinds }).then(function (found) {
+    if (gen !== _searchGeneration) return;
+    var list = _siteKeep(found || []);
+    out.innerHTML = '<div class="search-scope"><span>Searching ' + escHtml(sc.name) + ' only.</span> <button type="button" class="search-scope__wide">Search the Bible and the whole site</button></div><div class="search-scope__list"></div>';
+    out.querySelector('.search-scope__wide').addEventListener('click', function () {
+      _scope = null; var inp = document.getElementById('bsw-search-input');
+      if (inp) inp.placeholder = 'Ask a question, or type a word, a verse or a name';
+      handleSearchInput(query);
     });
-
-    // A work named for the subject comes first, also when no passage of it is in the search index.
-    var titled = _firstHits(about, index || [], function (d, re) { return re.test(d.title); }).hits, inTitle = new Set(titled.map(function (d) { return d.id; }));
-    titled.forEach(function (doc) { if (!hits[doc.id]) hits[doc.id] = { docId: doc.id, snippet: doc.desc || '', ref: null }; });
-    var results = Object.keys(hits).map(function (k) { return hits[k]; })
-      .sort(function (a, b) { return inTitle.has(b.docId) - inTitle.has(a.docId); });
-    _setExploreCount('library', results.length);
-    if (!results.length) {
-      container.innerHTML = '<p class="omni-none">No library documents found.</p>';
-      return;
-    }
-
-    container.innerHTML = results.slice(0, 6).map(function (hit) {
-      var doc      = indexMap[hit.docId] || {};
-      // section param is 0-based; search index ref is 1-based — subtract 1
-      var secIdx   = hit.ref ? Math.max(0, parseInt(hit.ref, 10) - 1) : 0;
-      var secParam = secIdx > 0 ? '&section=' + secIdx : '';
-      var href = escHtml(_LIBRARY_ROOT + '?doc=' + encodeURIComponent(hit.docId) +
-                         secParam + '&focus=1');
-      return '<a class="omni-lib-card" href="' + href + '">' +
-        (doc.abbrev ? '<span class="omni-lib-card__abbrev">' + escHtml(doc.abbrev) + '</span>' : '') +
-        '<span class="omni-lib-card__title">' + escHtml(doc.title || hit.docId) + '</span>' +
-        (doc.year ? '<span class="omni-lib-card__year">' + doc.year + '</span>' : '') +
-        (hit.snippet ? '<span class="omni-lib-card__snippet">' + _markWords(hit.snippet, q.split(' ').map(stemWord)) + '</span>' : '') +
-      '</a>';
-    }).join('');
+    var box = out.querySelector('.search-scope__list');
+    if (!list.length) box.innerHTML = '<p class="search-page-none">Nothing in ' + escHtml(sc.name) + ' has those words.</p>';
+    else _siteList(list, box, '');
   }).catch(function () {
-    container.innerHTML = '<p class="omni-none">Could not load library.</p>';
+    if (gen === _searchGeneration) out.innerHTML = '<p class="search-page-none">Could not search ' + escHtml(sc.name) + '. Check your connection and try again.</p>';
   });
 }
 
@@ -1190,40 +1161,6 @@ function _buildTopicsIndex() {
 }
 
 function _guideHref(g) { return g.href ? _resolve('../../' + g.href) : TOPICS_ROOT + g.slug + '/'; }
-
-// ── Explore: Study Guides ─────────────────────────────────────────────────
-// INTENT: Searches site study-guide pages using TOPICS_INDEX_URL (data/topics-index.json).
-//   When a guide entry has an explicit `href` field, that path is used directly
-//   because study guides live at study-guides/, not the default topics/ path.
-//   Falling back to TOPICS_ROOT + slug would produce broken links for study guides.
-// CHANGE? If study guides move to a different URL structure, update the href
-//   fallback path here and the `href` field generation in topics-index.json.
-// VERIFY: Search "hebrews" in Explore; the result link should go to
-//   study-guides/hebrews/, not topics/hebrews/.
-function _exploreGuides(about, container) {
-  _buildTopicsIndex().then(function (guides) {
-    if (!guides || !guides.length) {
-      container.innerHTML = '<p class="omni-none">No study guides found.</p>';
-      return;
-    }
-    var res = _firstHits(about, guides, function (g, re) { return re.test(g.title) || re.test(g.desc || ''); }).hits;
-    _setExploreCount('guides', res.length);
-    if (!res.length) {
-      container.innerHTML = '<p class="omni-none">No study guides match.</p>';
-      return;
-    }
-    container.innerHTML = res.map(function (g) {
-      // Use explicit href when present (e.g. study-guides/), fall back to topics/ path
-      var href = escHtml(_guideHref(g));
-      return '<a class="omni-lib-card" href="' + href + '">' +
-        '<span class="omni-lib-card__title">' + escHtml(g.title) + '</span>' +
-        (g.desc ? '<span class="omni-lib-card__snippet">' + escHtml(g.desc) + '</span>' : '') +
-      '</a>';
-    }).join('');
-  }).catch(function () {
-    container.innerHTML = '<p class="omni-none">Could not load study guides.</p>';
-  });
-}
 
 // ── Search history ────────────────────────────────────────────────────────
 // Persists the 10 most recent search queries in localStorage.

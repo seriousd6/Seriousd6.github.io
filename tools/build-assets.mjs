@@ -259,3 +259,7 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
 // Runs after the sw precache walk on purpose: the index JSON is fetched at
 // runtime (and cached by the data strategy), never precached.
 await import('./build-search-index.mjs');
+
+// ── 8. Site index (docs/plans/search-site-wide.md, step 2) ─────────────────
+// Every page of the site, for the search window and the Search page's "On the site" group (assets/js/site-search.js).
+await import('./build-site-index.mjs');

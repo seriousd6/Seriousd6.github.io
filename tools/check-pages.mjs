@@ -59,6 +59,9 @@ const MAP_TEST = `(() => { const bad = [];
   if (!document.querySelector('.kbs-base-map .leaflet-control-attribution')?.textContent.includes('Natural Earth')) bad.push('map credit missing');
   return bad; })()`;
 
+// Types into the search window and waits until its results are for what was typed.
+const QS_TYPE = `const type = async (q) => { const i = document.querySelector('.qs__input'); i.value = q; i.dispatchEvent(new Event('input'));
+        for (let n = 0; n < 60; n++) { await new Promise(r => setTimeout(r, 100)); if (document.querySelector('.qs__list').dataset.q === q) return true; } return false; };`;
 const SEARCH_LEAST = 94;   // raise it when the search improves; never lower it to let a change through
 const CHECKS = [
   { name: 'Search, a question', url: '/search/?q=should+christians+keep+the+sabbath', ready: `document.querySelectorAll('[data-explore-section="notes"] .omni-note').length > 0`,
@@ -78,6 +81,61 @@ const CHECKS = [
       if (!on || on.dataset.searchTab !== 'verse') bad.push('a question in the address opened the ' + (on ? on.dataset.searchTab : 'no') + ' tab');
       if (document.getElementById('bsw-search-input').value !== 'what happens when we die') bad.push('the question is not in the search box');
       localStorage.removeItem('bsw_explore_tab'); return bad; })()` },
+  // The search window (quick-search.js): every page opens it; results show as the reader types.
+  { name: 'Search window, "/" on any page', url: '/about/', ready: `!!window.BibleUI && !!document.querySelector('.sb-search__input')`,
+    open: `document.body.dispatchEvent(new KeyboardEvent('keydown', { key: '/', bubbles: true }))`,
+    test: `(async () => { const bad = [], qs = document.querySelector('.qs');
+      if (!qs || qs.hidden) return ['"/" does not open the search window'];
+      if (!document.activeElement.classList.contains('qs__input')) bad.push('the window does not take the typing');
+      ${QS_TYPE}
+      if (!await type('augustine')) return [...bad, 'no results for "augustine" in 6 seconds'];
+      const rows = [...document.querySelectorAll('.qs__row')], first = rows[0];
+      if (!first || first.querySelector('.qs__kind').textContent !== 'Biblepedia' || !/Augustine/.test(first.textContent)) bad.push('"augustine" does not lead with the Biblepedia article: ' + (first ? first.innerText.replace(/\\s+/g, ' ').slice(0, 80) : 'no rows'));
+      if (!rows.length || !/\\/search\\/\\?q=augustine$/.test(rows[rows.length - 1].querySelector('a').getAttribute('href'))) bad.push('the last row does not go to the Search page');
+      if (!await type('nicene cr')) bad.push('no results while typing "nicene cr"');
+      else if (!/Nicene Creed/.test(document.querySelector('.qs__row').textContent)) bad.push('typing "nicene cr" does not show the Nicene Creed first');
+      if (!await type('john 3:16') || !/^\\/read\\/\\?ref=John/.test(document.querySelector('.qs__row a').getAttribute('href'))) bad.push('a verse reference does not offer the passage first');
+      document.querySelector('.qs__input').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      if (!qs.hidden) bad.push('Esc does not close the window');
+      return bad; })()` },
+  { name: 'Search window keeps to Biblepedia, then the whole site', url: '/biblepedia/paul/', ready: `!!document.querySelector('.bp-article__title') && !!window.BibleUI`,
+    open: `document.querySelector('.sb-search__input').focus()`,
+    test: `(async () => { const bad = [], kinds = () => [...document.querySelectorAll('.qs__row:not(.qs__row--go) .qs__kind')].map(k => k.textContent);
+      const qs = document.querySelector('.qs'); if (!qs || qs.hidden) return ['the sidebar search box does not open the search window'];
+      const on = document.querySelector('.qs__chip--on'); if (!on || on.textContent !== 'In Biblepedia') bad.push('the window does not start in Biblepedia: ' + (on && on.textContent));
+      ${QS_TYPE}
+      if (!await type('baptism')) return [...bad, 'no results for "baptism"'];
+      const k1 = kinds(); if (!k1.length || k1.some(k => k !== 'Biblepedia')) bad.push('in Biblepedia the window shows ' + k1.join(', '));
+      if (!/[?&]in=biblepedia/.test([...document.querySelectorAll('.qs__row--go a')].map(a => a.getAttribute('href')).join(' '))) bad.push('no row for all results in Biblepedia');
+      document.querySelector('.qs__chip[data-wide="1"]').click();
+      for (let n = 0; n < 60 && kinds().every(k => k === 'Biblepedia'); n++) await new Promise(r => setTimeout(r, 100));
+      if (kinds().every(k => k === 'Biblepedia')) bad.push('"Whole site" still shows Biblepedia only: ' + kinds().join(', '));
+      return bad; })()` },
+  { name: 'Search window on a phone', phone: true, url: '/today/', ready: `!!window.BibleUI && !!document.querySelector('.mobile-topbar__search')`,
+    open: `document.querySelector('.mobile-topbar__search').click()`,
+    test: `(async () => { const bad = [], box = document.querySelector('.qs__box');
+      if (!box || document.querySelector('.qs').hidden) return ['the top bar search button does not open the search window'];
+      if (box.getBoundingClientRect().width < 380) bad.push('the window is narrower than the phone');
+      ${QS_TYPE}
+      if (!await type('trinity')) return [...bad, 'no results for "trinity"'];
+      const a = document.querySelector('.qs__row a'), r = a.getBoundingClientRect(); if (r.height < 40) bad.push('a result is too small to tap: ' + Math.round(r.height) + 'px');
+      return bad; })()` },
+  { name: 'Search, the rest of the site under the verses', url: '/search/?q=augustine', ready: `+(document.querySelector('[data-explore-section="site"]')?.dataset.n || 0) > 0 && !!document.querySelector('.omni-site__desc:not(:empty)')`,
+    test: `(() => { const bad = [], g = document.querySelector('[data-explore-section="site"]'), first = g.querySelector('.omni-site');
+      if (g.hidden) bad.push('the On the site group is hidden');
+      if (!first || !/^\\/biblepedia\\//.test(first.getAttribute('href'))) bad.push('the Biblepedia article does not lead the group: ' + (first && first.getAttribute('href')));
+      const lib = [...g.querySelectorAll('.omni-site-kind')].find(b => /^Library/.test(b.textContent));
+      if (!lib) bad.push('no Library chip'); else { lib.click(); const ks = [...g.querySelectorAll('.omni-site__kind')].map(k => k.textContent); if (!ks.length || ks.some(k => !/^Library/.test(k))) bad.push('the Library chip shows ' + ks.join(', ')); }
+      return bad; })()` },
+  { name: 'Search, one section only (?in=)', url: '/search/?q=grace&in=biblepedia', ready: `!!document.querySelector('.search-scope') && !!document.querySelector('.omni-site')`,
+    test: `(async () => { const bad = [], ks = [...document.querySelectorAll('.omni-site__kind')].map(k => k.textContent);
+      if (ks.some(k => k !== 'Biblepedia')) bad.push('?in=biblepedia shows ' + [...new Set(ks)].join(', '));
+      if (document.querySelector('.bsw-search-result')) bad.push('verses show in a Biblepedia search');
+      document.querySelector('.search-scope__wide').click();
+      for (let n = 0; n < 80 && !document.querySelector('.bsw-search-result'); n++) await new Promise(r => setTimeout(r, 100));
+      if (!document.querySelector('.bsw-search-result')) bad.push('the whole-site button does not search the verses');
+      if (/[?&]in=/.test(location.search)) bad.push('the address still keeps to Biblepedia');
+      return bad; })()` },
   { name: 'A written answer', url: '/answers/suicide/', ready: `document.readyState === 'complete'`,
     test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
   { name: 'Answers: topics by need; names once in the Bible left to Biblepedia', url: '/answers/', ready: `!!document.getElementById('by-need')`,

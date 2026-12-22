@@ -15,5 +15,6 @@ The guide is [search.md](search.md). Update this file with every push in this la
 | 9 | A question in the address always opens the Search tab | live 2026-12-19 | 3786beda5 |
 | 10 | Questions whose subject is not one word | open | waits on Step 5's written answers (B - Biblepedia) |
 | 11 | Score re-measured at 97 of 100 (after ecd96ab3f); the page check's minimum raised from 86 to 94 | live 2026-12-22 | 51affab22 |
-| 12 | Verse order: a long verse a little behind a short one with the same words; "verse place" added to the score | live 2026-12-22 | this commit (0.835 → 0.849 tuning, 0.767 → 0.777 held back; nearness tried and dropped) |
-| 13 | Site-wide search: one index for the whole site, fast verse text, a search box on every page, scoped to where you are | planned 2026-12-22 | [../plans/search-site-wide.md](../plans/search-site-wide.md) |
+| 12 | Verse order: a long verse a little behind a short one with the same words; "verse place" added to the score | live 2026-12-22 | ffb221f8b (0.835 → 0.849 tuning, 0.767 → 0.777 held back; nearness tried and dropped) |
+| 13 | Site-wide search: one index for the whole site, a search box on every page, scoped to where you are, "On the site" on the Search page, `?in=` | live 2026-12-22 | this commit; five page checks |
+| 14 | Faster verse text (chapter-sized files); new questions for the newly searched parts; a timing check | open | [../plans/search-site-wide.md](../plans/search-site-wide.md) steps 3 and 6 |
