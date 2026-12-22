@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**54 of 112 batches live, 0 written and awaiting review, 4 assigned, 54 open; 1783 of 3890 keys live.**
+**54 of 112 batches live, 0 written and awaiting review, 5 assigned, 53 open; 1783 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -74,13 +74,13 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | live | 6da4af8c8 |
 | 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | live | 6da4af8c8 |
 | 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | live | 6da4af8c8 |
-| 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | live | this push |
-| 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | live | this push |
+| 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | live | e8874bba6 |
+| 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | live | e8874bba6 |
 | 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | assigned | B - Reader helper, 2026-12-22 |
 | 56 | 2corinthians 12 (6); 2corinthians 13 (8); galatians 1 (9); galatians 2 (11) | 34 | assigned | B - Reader helper, 2026-12-22 |
 | 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | assigned | B - Reader helper, 2026-12-22 |
 | 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | assigned | B - Reader helper, 2026-12-22 |
-| 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | open |  |
+| 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | assigned | B - Reader helper, 2026-12-22 |
 | 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | open |  |
 | 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | open |  |
 | 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | open |  |
