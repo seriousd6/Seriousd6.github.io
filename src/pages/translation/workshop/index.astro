@@ -1,5 +1,22 @@
 ---
-import WorkshopApp from '../../../components/WorkshopApp.astro';
+// /translation/workshop/ — RETIRED 2026-12-22 (docs/plans/OL-DESK-PLAN.md Phase 4b). The workshop became two
+// pages: the word page (/ol/word/) and the verse page (/ol/verse/). Kept as a forward so old links still land:
+// ?s=CODE and ?fc=1 open the word page, ?ref=REF opens the verse page, anything else the word page.
 ---
 
-<WorkshopApp title={"Original Language Study — Kingdom Bible Study"} />
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting… — Original Language Study</title>
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0; url=/ol/word/" />
+  <script is:inline>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var to = p.get('ref') && !p.get('s') ? '/ol/verse/' : '/ol/word/';
+      location.replace(to + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body><p>Original Language Study is at <a href="/ol/word/">/ol/word/</a> (words) and <a href="/ol/verse/">/ol/verse/</a> (verses). Redirecting…</p></body>
+</html>

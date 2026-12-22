@@ -73,7 +73,7 @@ GROUPS = [
      ['data/maps/tiles/'], []),
     ('plans', 'Plans and devotionals', 'Reading plans, devotionals and the verse of the day', ['data/devotionals/', 'data/plans/', 'data/votd/'],
      ['discipline/', 'today/', 'progress/', 'tracker/']),
-    ('workshop', 'Translation workshop', "The workshop's draft translations and book studies", ['data/translation/', 'data/workshop/'],
+    ('workshop', 'Draft translations', "The site's own draft translations and its book studies", ['data/translation/', 'data/workshop/'],
      ['translation/']),
     ('site', 'Site pages', 'Search, the Desk, My Study and every other page', [], []),
 ]

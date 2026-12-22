@@ -177,6 +177,19 @@ word with one renderer. The primers (62 KB, machine-written, never checked) were
 in Git before this commit if a beginner's guide is wanted. `data/translation/{phase*,index-*,glossary*}.json`
 (21 MB) are no longer read by any page; deleting them waits for the owner.
 
+**Phase 4b finished 2026-12-22 (N - Bible Study).** /translation/workshop/ is now only a forward: `?s=` and
+`?fc=1` open /ol/word/, `?ref=` opens /ol/verse/, anything else /ol/word/ (page checks "Old workshop address
+forwards"). The word cloud and the Discipline page's flashcard deck link the new pages; the offline copy keeps
+/ol/word/ and /ol/verse/ in place of the old page; the unused sidebar-footer style is gone; My Study calls a
+verse-page note "Verse page: john 1:1" and opens it on /ol/verse/. The primer question is settled: the primers
+stay retired, and the verse page's Grammar tab ends with a link to the site's own course for the passage's
+language (/learn/greek/, /learn/hebrew/, or /learn/aramaic/ when a verse is Aramaic; page check "Verse page,
+Grammar tab links the … course"). Two parts of the gate are kept on purpose: workshop.js, workshop.css and
+WorkshopApp.astro keep their names (renaming buys a reader nothing and changes the offline file list), and
+the `bsw_ws_*` storage keys keep theirs (renaming would lose readers' decks and notes). The 21 MB of unread
+`data/translation/` files were already removed (b93dc65fe). The offline download list now calls that group
+"Draft translations" (its key stays `workshop`, which readers' saved choices use).
+
 Phase 4b as planned: /translation/workshop/ → param-preserving redirect;
 purge the dead translation/dashboard/queue/primer code from workshop.js;
 decide where primer content resurfaces (candidate: ol-verse Grammar tab).

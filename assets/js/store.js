@@ -52,7 +52,7 @@ export var STORE_KEYS = {
 // registry, so it is captured by prefix scan instead. These hold user-authored notes.
 var STORE_PREFIXES = [
   'bsw_study_notes_',  // study-desk per book+chapter notes
-  'bsw_ws_notes_',     // workshop per-word/passage notes
+  'bsw_ws_notes_',     // verse-page passage notes (/ol/verse/)
   'bsw_map_note_',     // maps per-place notes
   'bsw_sg_chart_',     // study-guide charts the group fills in, per guide (components/study/GuideScript.astro)
 ];
@@ -327,7 +327,7 @@ export function importAll(data, opts) {
     });
   }
 
-  // DATA-16 — per-item prefixed notes (study-desk / workshop / map). replace: overwrite;
+  // DATA-16 — per-item prefixed notes (study-desk / verse page / map). replace: overwrite;
   // merge: only add keys not already present locally so existing notes are never clobbered.
   if (data.prefixed && typeof data.prefixed === 'object') {
     Object.keys(data.prefixed).forEach(function (k) {
@@ -422,7 +422,7 @@ export function summarise(data) {
   }
   if (data.prefixed && typeof data.prefixed === 'object') {
     var nPref = Object.keys(data.prefixed).length;
-    if (nPref) lines.push(nPref + ' study/workshop note' + (nPref !== 1 ? 's' : ''));
+    if (nPref) lines.push(nPref + ' study note' + (nPref !== 1 ? 's' : ''));
   }
   if (data.streak && Array.isArray(data.streak.days) && data.streak.days.length) {
     lines.push(data.streak.days.length + ' reading day' + (data.streak.days.length !== 1 ? 's' : '') + ' in streak');

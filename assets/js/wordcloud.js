@@ -644,9 +644,9 @@ function _showDetail(word) {
   if (defEl)   defEl.innerHTML     = _buildBars(w);
 
   if (linkEl) {
-    // PERF-10: link straight to the workshop (the old /word/ page is just a redirect now),
+    // PERF-10: link straight to the word page (the old /word/ page is just a redirect now),
     // avoiding an extra navigation hop.
-    linkEl.href = '../translation/workshop/?s=' + encodeURIComponent(w.id) + '&from=wordcloud';
+    linkEl.href = '../ol/word/?s=' + encodeURIComponent(w.id) + '&from=wordcloud';
   }
 
   panel.hidden = false;

@@ -1,8 +1,10 @@
 /* workshop.js — Original Languages: the verse page (/ol/verse/) and the word page (/ol/word/).
  *
  * The path decides which of the two it is (_solo). Both show a word with _renderWordStudyPanel.
- * This file began as a translation workshop; its review queue, primers and book study are retired
- * (docs/plans/OL-DESK-PLAN.md Phase 4b). Decisions readers saved then stay in their browser, unread.
+ * This file began as a translation workshop; its review queue, primers, book study and translation mode are
+ * retired (docs/plans/OL-DESK-PLAN.md Phase 4b), and /translation/workshop/ only forwards to these two pages.
+ * Decisions readers saved then stay in their browser, unread. The file keeps its name: renaming it buys a
+ * reader nothing and would change the offline copy's file list.
  */
 'use strict';
 
@@ -54,7 +56,7 @@ const NT_BOOKS = new Set(BOOK_ORDER_NT.map(function([id]) { return id; }));
 // VERIFY: Type "John 1:1" in the passage input, click Study → sw-passage-view is
 //   shown, ws-browse-panel is hidden, tiles appear.
 let _passageMode     = false;
-let _studyMode       = 'verse';   // 'verse' | 'word' | 'book'
+let _studyMode       = 'verse';   // 'verse' (the verse page) | 'word' (the word page)
 let _passageRef      = null;      // parsed ref object (bookId, ch, v, endCh, endV)
 let _depth           = 2;         // 1=Reader, 2=Student, 3=Scholar
 let _lastWordCode    = null;      // last word opened in verse mode (for dossier tab re-render)
@@ -1943,7 +1945,7 @@ function _exportStudySheet(parsed, noteKey) {
 /* ── Cross-References Tab ───────────────────────────────────── */
 // INTENT: Render cross-references for all verses in the passage. Each verse gets a
 //   collapsible group of ref chips sorted by vote count. Clicking any chip calls
-//   _studyPassage() to open that reference in the workshop.
+//   _studyPassage() to open that reference on the verse page.
 // CHANGE? If loadCrossRefs data shape changes from {ch:{v:[[ref,votes],...]}} update accessors.
 // VERIFY: Study Psalm 22:1 → Cross-refs tab → Matt 27:46, Heb 2:12 appear as chips.
 async function _renderCrossRefsTab(parsed, container) {
@@ -2164,7 +2166,16 @@ async function _renderGrammarTab(parsed, container) {
 
   container.innerHTML = (layer1Html || '') + (layer2Html
     ? '<div class="sw-grammar-prose-section">' + layer2Html + '</div>'
-    : '<p class="sw-grammar-no-prose">Original language notes not yet available for this book.</p>');
+    : '<p class="sw-grammar-no-prose">Original language notes not yet available for this book.</p>')
+    + _grammarCourseLink(lang, /class="sw-grammar-pos">Aramaic/.test(layer1Html));
+}
+
+// Phase 4b: the old grammar primers were not brought back; the site's own courses teach the grammar
+// from the beginning, so the Grammar tab points a beginner to the right one.
+function _grammarCourseLink(lang, aramaic) {
+  var c = aramaic ? ['aramaic', 'Aramaic'] : lang === 'greek' ? ['greek', 'Greek'] : ['hebrew', 'Hebrew'];
+  return '<p class="sw-grammar-course">New to ' + c[1] + '? <a href="/learn/' + c[0] + '/">Learn to read '
+    + c[1] + ' from the beginning</a>, one short lesson at a time.</p>';
 }
 
 /* ── Word Study Dictionary / Glossary ─────────────────────── */
@@ -2528,8 +2539,8 @@ async function _renderWordStudyPanel(code, target) {
     + '<div class="sw-ws-detail-right">' + rightHtml + '</div></div>';
   fillLexicon(bodyEl);
 
-  // On its own page a reference opens the verse like anywhere else on the site; inside the full
-  // workshop it opens that passage in the workshop (the override set in initWorkshopPage).
+  // On the word page a reference opens the verse like anywhere else on the site; on the verse page
+  // it opens that passage right there (the override set in initWorkshopPage).
   function wire() {
     var root = bodyEl.querySelector('.sw-ws-detail');
     if (_solo === 'word') wireRefLinks(root);
@@ -2572,16 +2583,6 @@ function _studyProse(text) {
 }
 function _wordRefLink(r) { return '<a class="ref" data-ref="' + _esc(r) + '">' + _esc(r) + '</a>'; }
 
-// INTENT: Render book-level study content: introduction, themes, key vocabulary, and idioms
-//   found in that book. Data sources: cultural/book-context.json, author-freq data, idioms.json.
-// CHANGE? If cultural/book-context.json schema changes (intro/themes fields renamed), update accessors.
-// VERIFY: Switch to Book Study, select Romans → intro paragraph, theme chips, key term list renders.
-// INTENT: Load supplemental book study data from data/workshop/book-study/{bookId}.json.
-//   This is the SW-V schema: key_vocabulary, language_notes, reception, reading_guide.
-//   Falls back to empty object if file doesn't exist yet (most books not yet generated).
-// CHANGE? If the book study data path or schema changes, update the fetch URL and field accessors below.
-// VERIFY: Select Romans in Book Study → Vocabulary/Language/Reception/Reading tabs all render.
-
 /* ── Init ──────────────────────────────────────────────────── */
 // P22 (docs/plans/OL-DESK-PLAN.md Phase 2): the /ol/word/ and /ol/verse/ routes reuse
 // this whole app as solo facades — one mode, shell chrome hidden via CSS.
@@ -2622,7 +2623,7 @@ export async function initWorkshopPage() {
   //   translation mode toggle, depth selector) so they are live before any phase data loads.
   // CHANGE? If SK_DEPTH key changes, update _initDepth and _applyDepth. If new topbar buttons
   //   are added, wire them here in the same block.
-  // VERIFY: Reload workshop — depth buttons show correct active state. Typing a ref and clicking
+  // VERIFY: Reload the verse page — depth buttons show correct active state. Typing a ref and clicking
   //   "Study Passage" switches the queue column to passage view; "browse vocabulary →" returns to it.
   _initDepth();
 
@@ -2631,7 +2632,7 @@ export async function initWorkshopPage() {
   const $refInput  = document.getElementById('sw-ref-input');
 
   // ── Version selector — populate from versions.json, re-study on change
-  // INTENT: Lets users switch translation (BSB/KJV/ESV etc.) without leaving the workshop.
+  // INTENT: Lets users switch translation (BSB/KJV/ESV etc.) without leaving the verse page.
   //   On change, setVersion() persists the choice and _studyPassage() re-renders the tiles
   //   with the new translation text shown alongside interlinear.
   // CHANGE? If passage entry bar HTML structure changes, update getElementById('sw-version-sel').
@@ -2674,11 +2675,11 @@ export async function initWorkshopPage() {
   _fcLoadState();
   _fcUpdateBadge();
 
-  // INTENT: Override window.wireRefLinks with a workshop-aware version that routes .ref
+  // INTENT: Override window.wireRefLinks with a verse-page version that routes .ref
   //   link clicks to _studyPassage() instead of the main-site Bible Gateway popup.
   //   Every passage tab and flashcard that calls wireRefLinks(el) benefits automatically.
   // CHANGE? If main wire.js changes the wireRefLinks API, update only this adapter.
-  // VERIFY: Click any verse-sample link in the dossier or Synthesis tab → workshop
+  // VERIFY: Click any verse-sample link in the dossier or Synthesis tab → verse page
   //   passage study opens for that reference; no Bible Gateway popup appears.
   window.wireRefLinks = function(root) {
     (root || document).querySelectorAll('a.ref[data-ref], span.ref[data-ref]').forEach(function(el) {
@@ -2719,7 +2720,8 @@ export async function initWorkshopPage() {
   //   so sharing/bookmarking a direct word link works. Also supports ?ref=John+1:1 to
   //   pre-load a passage.
   // CHANGE? If URL scheme changes from ?s= to ?word=, update the key name here.
-  // VERIFY: Navigate to translation/workshop/?s=G3056 → page loads, λόγος dossier opens.
+  // VERIFY: Navigate to /ol/word/?s=G3056 → page loads, λόγος dossier opens (the old
+  //   /translation/workshop/?s=G3056 forwards here).
   //   Navigate with ?ref=Romans+8:1 → passage study loads automatically.
   var params = new URLSearchParams(location.search);
   var autoCode = params.get('s');
@@ -2738,7 +2740,7 @@ export async function initWorkshopPage() {
     _studyPassage(autoRef);
   }
 
-  // P19: verse lock — a link-toggled workshop panel in the Desk follows the
+  // P19: verse lock — a link-toggled verse page panel in the Desk follows the
   // linked reader's navigation (desk-frame.js dispatches bsw:desk-goto).
   // A solo Word Dossier panel ignores passage navigation — it follows words.
   window.addEventListener('bsw:desk-goto', async function (e) {

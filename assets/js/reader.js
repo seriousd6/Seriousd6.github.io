@@ -165,6 +165,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellA = document.createElement('div');
       cellA.className = 'reader-compare-cell reader-compare-cell--a';
       cellA.dataset.verse = key;
+      cellA.dataset.ver = primaryVer;   // bible-notes.js paints and makes marks per column by this
       markVersionLang(cellA, primaryVer, g.ref.bookId);
       cellA.setAttribute('data-book', g.ref.bookName);
       cellA.setAttribute('data-ch', String(vObj.chapter));
@@ -178,6 +179,7 @@ export function injectComparePanel(groups, cmpVer, resultsEl) {
       var cellB = document.createElement('div');
       cellB.className = 'reader-compare-cell reader-compare-cell--b reader-compare-cell--loading';
       cellB.dataset.verse = key;
+      cellB.dataset.ver = cmpVer;
       markVersionLang(cellB, cmpVer, g.ref.bookId);
       cellB.innerHTML = '<span class="reader-compare-loading">…</span>';
 

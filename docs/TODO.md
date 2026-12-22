@@ -450,10 +450,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   lint). Commit knowledge into `docs/` + `scripts/`; then update the two
   MOTIFS_DESIGN pointers (`assets/js/biblepedia.js:49`,
   `data/biblepedia/motifs.json` note).
-- [ ] **OL-DESK-PLAN Phase 4b** ([plans/OL-DESK-PLAN.md](plans/OL-DESK-PLAN.md)):
-  `/translation/workshop/` → param-preserving redirect; purge dead
-  translation/dashboard/queue/primer code from `assets/js/workshop.js`
-  (5,600 lines); decide where the grammar primer resurfaces.
+- [x] **OL-DESK-PLAN Phase 4b** ([plans/OL-DESK-PLAN.md](plans/OL-DESK-PLAN.md)) — done 2026-12-22:
+  `/translation/workshop/` forwards with its parameters; the dead code went 2026-12-16 (5,135 → about
+  2,770 lines); the primers stay retired and the verse page's Grammar tab links the site's own course.
+  The 21 MB of unread `data/translation/` files were removed earlier (b93dc65fe).
 
 ## Next
 

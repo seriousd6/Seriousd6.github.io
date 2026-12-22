@@ -332,8 +332,9 @@ var SHELL_URLS = [
   './data/sections-aliases.json',
   './data/sections-body.json',
   './data/wordcloud/frequencies.json',
-  // Translation Workshop (SW-A through SW-M) — added 2026-06-06
-  './translation/workshop/index.html',
+  // Original Language Study: the word page and the verse page (the old workshop address only forwards here)
+  './ol/word/index.html',
+  './ol/verse/index.html',
   // Grammar data (SW-B particles, morphSig; SW-C debates; SW-H cognates; SW-I semantic; SW-J author-freq)
   './data/grammar/greek-particles.json',
   './data/grammar/hebrew-particles.json',

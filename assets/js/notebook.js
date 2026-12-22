@@ -2,7 +2,7 @@
  *
  * Cards are built from the note store (verse highlights, verse notes, marks in the Bible and in Library works,
  * saved places) and, for reading only, from the pages that keep their own notes: the study panel, the
- * translation workshop, the maps, and the Discipline page's journals (prayer, reflections, gratitude, sermon
+ * Original Language verse page, the maps, and the Discipline page's journals (prayer, reflections, gratitude, sermon
  * notes, fasting log). Each of those cards links to its page; their storage stays where it is.
  * A study is an ordered list of cards with a name; it is itself a mark of the kind 'study'.
  * CHANGE? A card's `keys` are note-store ids; a study keeps those ids, so never renumber them.
@@ -76,7 +76,7 @@ function build() {
     var k = localStorage.key(i), m = /^bsw_study_notes_(.+)_(\d+)$/.exec(k);
     if (m) { var bk = bookOf(m[1]), nm = (bk ? bk.name : m[1]) + ' ' + m[2];
       page(k, nm + ' (study panel)', bk ? bk.name : 'Other', localStorage.getItem(k), '/read/?ref=' + encodeURIComponent(nm) + '&panel=study', 'Open the study panel', 0, [], bk && bk.bookNumber * 1e6 + m[2] * 1e3); }
-    else if (k.indexOf('bsw_ws_notes_') === 0) page(k, 'Translation workshop: ' + k.slice(13).replace(/_/g, ' '), 'Translation workshop', localStorage.getItem(k), '/ol/word/', 'Open word study');
+    else if (k.indexOf('bsw_ws_notes_') === 0) page(k, 'Verse page: ' + k.slice(13).replace(/_/g, ' '), 'Original languages', localStorage.getItem(k), '/ol/verse/?ref=' + encodeURIComponent(k.slice(13).replace(/_/g, ' ')), 'Open the verse page');
     else if (k.indexOf('bsw_map_note_') === 0) page(k, 'Map: ' + k.slice(13).replace(/[_-]/g, ' '), 'Maps', localStorage.getItem(k), '/maps/', 'Open the maps');
   }
   arr('bsw_reflections').forEach(function (e, n) { page('r' + (e.id || n), e.title || e.passage || 'Reflection', 'Reflections', e.body, '/discipline/?tab=journal&jtab=reflections', 'Open reflections', Date.parse(e.date), e.tags); });
