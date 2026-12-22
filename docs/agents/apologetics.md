@@ -47,7 +47,7 @@ says what was fixed.
   cleaner touches that are not ours (`git checkout` them by name).
 - **Answers:** edit `docs/plans/answers/*.txt`, then `python -X utf8 scripts/add-answers.py` (check) and `--write` (writes
   `data/answers/written.json`). It checks every BSB quotation, reference, Library and outside-source quotation
-  (`data/answers/sources.json`, one-space indent: keep it), Read link and Asked collision. Links go only in the `Read:` line;
+  (`data/answers/sources.json`, one-space indent: keep it), Read link and Asked collision. Outside links go only in the `Read:` line; to link another page of the site in body text write `{/answers/church-hurt/|Hurt by the church}` (checked like `Read:`);
   `[...]` in body text is a Bible reference.
 - **Asked rules:** a space = all of these words, `|` = any of these for ONE word (not whole phrases). The rule matching the most
   of the visitor's words wins, so give each page a specific 2-5-word rule.

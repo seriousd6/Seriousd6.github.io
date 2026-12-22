@@ -41,6 +41,7 @@ GROUPS = {'god': 'God and his word', 'jesus': 'Jesus Christ', 'salvation': 'Salv
 FIELDS = ('Group', 'Asked', 'Keys', 'Short', 'Differ', 'Help', 'Read', 'Checked')
 CHECKED = re.compile(r'\d{4}-\d{2}-\d{2}')
 CITE = re.compile(r'\{([a-z0-9-]+)\|([^}]+)\}')
+LINK = re.compile(r'\{(/[a-z0-9/-]+/)\|([^}]+)\}')   # a link to another page of the site, in body text
 LIB = {x['id']: x for x in load(ROOT / 'data/library/index.json')}
 SRC = load(ROOT / 'data/answers/sources.json')
 _text = {}
@@ -105,7 +106,11 @@ def to_html(p):
         href = f'/library/read/?doc={i}' if i in LIB else SRC[i]['url']
         cites.append(f'<a href="{html.escape(href)}">{html.escape(name, quote=False)}</a>')
         return f'\x00{len(cites) - 1}\x00'
-    p = CITE.sub(keep, p)
+
+    def link(m):
+        cites.append(f'<a href="{html.escape(m.group(1))}">{html.escape(m.group(2), quote=False)}</a>')
+        return f'\x00{len(cites) - 1}\x00'
+    p = CITE.sub(keep, LINK.sub(link, p))
     if p.startswith('- '):
         out = '<ul>' + ''.join(f'<li>{bp.to_html(x[2:].strip())[3:-4]}</li>' for x in p.split('\n')) + '</ul>'
     elif p.startswith('## '):
@@ -172,6 +177,10 @@ def main():
         for p in a['body'] + [a[x] for x in ('short', 'differ', 'help') if a.get(x)]:
             check_text(s, p, faults)
             words += len(p.split())
+            for m in LINK.finditer(p):
+                am = re.fullmatch(r'/answers/([a-z0-9-]+)/', m.group(1))
+                if not (am and (am.group(1) in slugs or am.group(1) in nave)) and not page_exists(m.group(1)):
+                    faults.append(f'{s}: no page {m.group(1)}')
         links = []
         for r in a['read'].split(';'):
             if '=' not in r:
