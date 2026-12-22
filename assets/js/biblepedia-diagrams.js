@@ -1162,7 +1162,7 @@ function _timelineSvg(d, slug) {
 }
 
 function _timelineLegend(d) {
-  var tones = {babylon: 'Babylon', persia: 'Persia', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years',
+  var tones = {assyria: 'Assyria', babylon: 'Babylon', egypt: 'Egypt', persia: 'Persia', israel: 'Israel', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years',
     greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors',
     paul: "Paul's letters", gospel: 'The Gospels', outside: 'Writers outside the church', church: 'The churches'};
   var seen = {};
@@ -1439,6 +1439,75 @@ function _shelfList(d, slug) {
     }).join('') + '</tbody></table></div>';
 }
 
+// ── Barcode (one mark for each verse that holds a word, along the 66 books end to end) ──────
+// d.axis: [{n, s, a, k, v}] in canonical order; d.total: verses in all; d.rows: [{code, lemma, translit, verses, hits: [verse index]}].
+// A verse's index counts from Genesis 1:1 = 0, so a mark's x is its place in the whole Bible.
+var BC_KIND = { law: 'Law', history: 'History', wisdom: 'Poetry', major: 'Major prophets', minor: 'Minor prophets', gospel: 'Gospels',
+  paul: 'Paul', general: 'General', prophecy: 'Rev.' };
+function _bcBooks(d) {   // [{b, x0, x1, at}] with the verse index each book starts at
+  var at = 0;
+  return d.axis.map(function (b) { var o = { b: b, at: at }; at += b.v; return o; });
+}
+function _barcodeSvg(d, slug) {
+  var W = 760, X0 = 160, X1 = 754, PW = X1 - X0, RH = 46, TOP = 64, out = [];
+  var sx = function (i) { return X0 + PW * i / d.total; };
+  var books = _bcBooks(d), H = TOP + d.rows.length * RH + 6;
+  books.forEach(function (o) { o.x0 = sx(o.at); o.x1 = sx(o.at + o.b.v); });
+  // runs of the same kind, for the labels over the band and the stronger dividers
+  var runs = [];
+  books.forEach(function (o, i) { if (!i || o.b.k !== books[i - 1].b.k) runs.push({ k: o.b.k, x0: o.x0, x1: o.x1 }); else runs[runs.length - 1].x1 = o.x1; });
+  runs.forEach(function (r) {
+    var t = BC_KIND[r.k] || r.k;
+    if (r.x1 - r.x0 > t.length * 6.2 + 4) out.push('<text class="bp-dg-bc-kind is-' + _e(r.k) + '" x="' + ((r.x0 + r.x1) / 2).toFixed(1) + '" y="14">' + _e(t) + '</text>');
+  });
+  books.forEach(function (o) {
+    var tip = o.b.n + ': ' + o.b.v.toLocaleString('en-US') + ' verses';
+    var g = '<rect class="bp-dg-shelf-book is-' + _e(o.b.k) + '" x="' + o.x0.toFixed(2) + '" y="20" width="' + Math.max(0.6, o.x1 - o.x0).toFixed(2) + '" height="12"/><title>' + _e(tip) + '</title>';
+    out.push(o.b.a ? '<a class="bp-dg-bc-book' + (o.b.a === slug ? ' is-current' : '') + '" href="' + _e(_href(o.b.a)) + '">' + g + '</a>' : '<g>' + g + '</g>');
+  });
+  var nt = books.filter(function (o) { return o.b.n === 'Matthew'; })[0];
+  out.push('<text class="bp-dg-bc-testament" x="' + ((X0 + nt.x0) / 2).toFixed(1) + '" y="48">Old Testament</text>' +
+    '<text class="bp-dg-bc-testament" x="' + ((nt.x0 + X1) / 2).toFixed(1) + '" y="48">New Testament</text>' +
+    '<text class="bp-dg-bc-axis" x="' + (X0 - 8) + '" y="30">Books, end to end</text>');
+  // dividers: faint at each book, stronger between kinds, strongest between the testaments
+  out.push('<path class="bp-dg-bc-div" d="' + books.slice(1).map(function (o) { return 'M' + o.x0.toFixed(2) + ' ' + (TOP - 4) + 'V' + (H - 4); }).join('') + '"/>');
+  out.push('<path class="bp-dg-bc-div is-kind" d="' + runs.slice(1).map(function (r) { return 'M' + r.x0.toFixed(2) + ' ' + (TOP - 4) + 'V' + (H - 4); }).join('') + '"/>');
+  out.push('<path class="bp-dg-bc-div is-nt" d="M' + nt.x0.toFixed(2) + ' 36V' + (H - 2) + '"/>');
+  d.rows.forEach(function (r, ri) {
+    var y = TOP + ri * RH, ly = y + 6, lh = RH - 14;
+    var label = '<text class="bp-dg-bc-word" x="0" y="' + (y + 20) + '">' + _e(r.translit) + '</text>' +
+      '<text class="bp-dg-bc-lemma" x="' + (X0 - 8) + '" y="' + (y + 20) + '" lang="' + (r.lang === 'greek' ? 'grc' : 'he') + '">' + _e(r.lemma) + '</text>' +
+      '<text class="bp-dg-bc-sub" x="0" y="' + (y + 36) + '">' + _e(r.code + ' \u00b7 ' + r.verses.toLocaleString('en-US') + ' verses') + '</text>';
+    out.push('<a class="bp-dg-bc-label" href="' + _e(SITE + 'ol/word/?s=' + r.code) + '">' + label + '<title>' + _e('Study ' + r.translit + ' (' + r.code + ')') + '</title></a>');
+    out.push('<rect class="bp-dg-bc-lane" x="' + X0 + '" y="' + ly + '" width="' + PW + '" height="' + lh + '"/>');
+    out.push('<path class="bp-dg-bc-tick is-' + _e(r.lang) + '" d="' + r.hits.map(function (h) { return 'M' + sx(h + 0.5).toFixed(2) + ' ' + ly + 'v' + lh; }).join('') + '"/>');
+    // one hover box for each book the word is in, with the count
+    var per = {}, bi = 0;
+    r.hits.forEach(function (h) { while (bi < books.length - 1 && h >= books[bi + 1].at) bi++; per[bi] = (per[bi] || 0) + 1; });
+    Object.keys(per).forEach(function (k) {
+      var o = books[k];
+      out.push('<rect class="bp-dg-bc-hit" x="' + o.x0.toFixed(2) + '" y="' + ly + '" width="' + Math.max(2, o.x1 - o.x0).toFixed(2) + '" height="' + lh + '"><title>' +
+        _e(r.translit + ' in ' + o.b.n + ': ' + per[k] + (per[k] === 1 ? ' verse' : ' verses')) + '</title></rect>');
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--barcode" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _barcodeList(d) {
+  var n = function (x) { return x.toLocaleString('en-US'); };
+  return '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-bc-hebrew"></i>Hebrew or Aramaic word</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch is-bc-greek"></i>Greek word</span></p>' +
+    '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-dg-bc-table is-fold"><thead><tr><th scope="col">Word</th><th scope="col">Verses</th>' +
+    '<th scope="col">Most often in</th><th scope="col">The BSB renders it</th></tr></thead><tbody>' +
+    d.rows.map(function (r) {
+      return '<tr><th scope="row"><a href="' + _e(SITE + 'ol/word/?s=' + r.code) + '">' + _e(r.translit) + '</a> <span lang="' + (r.lang === 'greek' ? 'grc' : 'he') + '">' + _e(r.lemma) + '</span>' +
+        ' <span class="bp-dg-bc-code">' + _e(r.code) + ', ' + _e(r.gloss) + '</span>' + (r.mean ? '<span class="bp-dg-bc-mean">' + _e(r.mean).replace(/\*([^*]+)\*/g, '<em>$1</em>') + '</span>' : '') + '</th>' +
+        '<td>' + n(r.verses) + (r.count > r.verses ? ' <span class="bp-dg-bc-code">(' + n(r.count) + ' uses)</span>' : '') + '</td>' +
+        '<td>' + r.top.map(function (t) { return _e(t[0]) + ' (' + t[1] + ')'; }).join(', ') + '</td>' +
+        '<td>' + r.renders.map(function (t) { return '\u201c' + _e(t[0]) + '\u201d (' + t[1] + ')'; }).join(', ') + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1450,6 +1519,7 @@ function _figureHtml(d, open, slug) {
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
+           : d.kind === 'barcode' ? '<div class="bp-diagram__scroll" tabindex="0">' + _barcodeSvg(d, slug) + '</div>' + _barcodeList(d)
            : d.kind === 'venn' ? '<div class="bp-diagram__scroll" tabindex="0">' + _vennSvg(d) + '</div>' + _vennList(d, slug)
            : d.kind === 'ages' ? '<div class="bp-diagram__scroll" tabindex="0">' + _agesSvg(d) + '</div>' + _agesPairs(d, slug)
            : d.kind === 'ring' ? '<div class="bp-diagram__scroll" tabindex="0">' + _ringSvg(d, slug) + '</div>' + (d.mark_note ? '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-ring-mark"></i>' + _e(d.mark_note) + '</span></p>' : '')

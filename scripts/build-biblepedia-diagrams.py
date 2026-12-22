@@ -3641,7 +3641,127 @@ for _x in EZ:
     if _x["k"].startswith("kitchen") or _x["k"] in ("north-rooms", "south-rooms", "west-bldg"): _x["tone"] = "ezbldg"
     if _x["k"] == "river": _x["tone"] = "water"
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple)
+# ── 56. Where a word falls: one mark for each verse that holds a Hebrew or Greek word ────────────
+# Read from data/strongs/refs/<code>.json (distinct verses, from the BSB's word tags). The axis is the
+# 66 books laid end to end, each as wide as its verse count, so a mark's place is its verse's place.
+def _bsb_file(name): return {"Song of Songs": "songofsolomon"}.get(name, name.lower().replace(" ", ""))
+_BC_START, _bc_at = {}, 0
+for _b in SHELF_OT + SHELF_NT:
+    _ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", _bsb_file(_b["n"]) + ".json"), encoding="utf8"))["chapters"]
+    for _c in sorted(_ch, key=int):
+        _BC_START[(_b["n"], int(_c))] = _bc_at; _bc_at += len(_ch[_c])
+_BC_TOTAL = _bc_at
+_BC_ORDER = [b["n"] for b in SHELF_OT + SHELF_NT]
+_STUDIES = json.load(open(os.path.join(ROOT, "data", "strongs", "studies.json"), encoding="utf8"))
+def _bc_row(code):
+    d = json.load(open(os.path.join(ROOT, "data", "strongs", "refs", code.lower() + ".json"), encoding="utf8"))
+    hits, per = [], {}
+    for r in d["refs"]:
+        book, cv = r.rsplit(" ", 1); book = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}.get(book, book); c, v = cv.split(":")
+        hits.append(_BC_START[(book, int(c))] + int(v.split("-")[0]) - 1); per[book] = per.get(book, 0) + 1
+    hits.sort()
+    assert len(hits) == len(set(hits)), code
+    row = {"code": code, "lemma": d["lemma"], "translit": d["translit"], "gloss": d["gloss"], "lang": "hebrew" if code[0] == "H" else "greek",
+           "verses": len(hits), "count": d["count"], "hits": hits,
+           "top": sorted(per.items(), key=lambda x: (-x[1], _BC_ORDER.index(x[0])))[:3], "renders": d["renders"][:3]}
+    if _STUDIES.get(code, {}).get("mean"): row["mean"] = _STUDIES[code]["mean"]
+    return row
+_BC_AXIS = [{k: b[k] for k in ("n", "s", "a", "k", "v")} for b in SHELF_OT + SHELF_NT]
+_BC_NOTE = ("Each thin mark is one verse where the word stands in the Hebrew or Greek, as the Berean Standard Bible's word tags give it. "
+            "The 66 books are laid end to end, each as wide as its number of verses, so where marks bunch the word comes often. "
+            "Every sense of a word is counted, and a verse that holds the word twice is one mark.")
+def barcode(id, title, lead, codes, members, note=""):
+    for a in members: assert has(a), a
+    return {"id": id, "kind": "barcode", "title": title, "caption": lead + " " + _BC_NOTE + (" " + note if note else ""),
+            "total": _BC_TOTAL, "axis": _BC_AXIS, "rows": [_bc_row(c) for c in codes], "members": members, "articles": list(members)}
+word_love = barcode("word-love", "Where \"love\" falls across the Bible",
+    "Four words that English Bibles render \"love\": two Hebrew, two Greek.", ["H2617", "H157", "G26", "G25"], ["love", "mercy"],
+    "The BSB renders chesed \"loving devotion\"; other versions say steadfast love, lovingkindness or mercy.")
+word_grace = barcode("word-grace-and-faith", "Where \"grace\" and \"faith\" fall across the Bible",
+    "Grace (Hebrew chen, Greek charis) and faith (the Hebrew verb aman and noun emunah, the Greek noun pistis and verb pisteuo).",
+    ["H2580", "G5485", "H539", "H530", "G4102", "G4100"], ["grace", "faith"],
+    "Hebrew chen is most often \"favor\" in the BSB.")
+word_spirit = barcode("word-spirit", "Where \"spirit\" falls across the Bible",
+    "Hebrew ruach and Greek pneuma, the words for spirit, the Holy Spirit included.", ["H7307", "G4151"], ["spirit", "holy-spirit"],
+    "Ruach is also wind and breath (about a third of its uses in the BSB), so not every mark is about the spirit.")
+word_holy = barcode("word-holy", "Where \"holy\" falls across the Bible",
+    "Hebrew qodesh (holiness, a holy thing or place) and qadosh (holy), and Greek hagios (holy; as a noun, the saints).",
+    ["H6944", "H6918", "G40"], ["holiness"])
+word_kingdom = barcode("word-kingdom", "Where \"kingdom\" falls across the Bible",
+    "Two Hebrew words and one Aramaic word (malku, in Ezra and Daniel) for kingdom or reign, and the Greek basileia.",
+    ["H4467", "H4438", "H4437", "G932"], ["kingdom-of-god"])
+word_covenant = barcode("word-covenant", "Where \"covenant\" falls across the Bible",
+    "Hebrew berith and Greek diatheke.", ["H1285", "G1242"], ["covenant"])
+word_right = barcode("word-righteousness", "Where \"righteousness\" falls across the Bible",
+    "Hebrew tsedaqah and tsedeq, and Greek dikaiosune.", ["H6666", "H6664", "G1343"], ["righteousness"])
+word_glory = barcode("word-glory", "Where \"glory\" falls across the Bible",
+    "Hebrew kavod and Greek doxa.", ["H3519", "G1391"], ["glory"])
+assert _BC_TOTAL > 31000
+
+# ── 57. Contemporaries: the prophets beside the kings of the nations, 800-560 BC ──────────────
+# Israel's and Judah's kings and the prophets come from kings-and-prophets (Thiele), so the two drawings agree;
+# the nations' kings from their own king lists. The exile diagram carries the story on from 605.
+_EM_FROM, _EM_TO = -800, -560
+def _em_bars(lane, tone):
+    out = []
+    for b in kings["bars"]:
+        if b["lane"] != lane or b["to"] > -_EM_FROM or b["from"] < -_EM_TO: continue
+        out.append({"from": max(-b["from"], _EM_FROM), "to": min(-b["to"], _EM_TO), "label": b["label"], "ref": b["ref"], "a": b["a"], "tone": tone})
+    return out
+def _em(rows, tone):
+    return [{"from": f, "to": t, "label": l, "ref": r, "a": a if has(a) else None, "tone": tone} for l, a, f, t, r in rows]
+prophets_empires = {
+    "id": "prophets-and-empires", "kind": "timeline", "words": True,
+    "title": "The prophets and the kings of the nations, 800 to 560 BC",
+    "caption": "Who ruled the great powers while the prophets spoke, to scale. The years of Israel's and Judah's kings and of the prophets "
+               "are those of \"Kings of Israel and Judah, with the prophets\" (Edwin Thiele's chronology). The Assyrian, Babylonian and Egyptian "
+               "years come from those kingdoms' own king lists and records; an eclipse in 763 BC, noted in the Assyrian list, ties it to our calendar. "
+               "Every date is about. Tirhakah led Egypt's army against Sennacherib in 701 (2 Kings 19:9), years before he became king. "
+               "Joel and Obadiah are left off, as their dates are disputed. The story goes on in \"The exile and the returns\".",
+    "from": _EM_FROM, "to": _EM_TO + 6, "tick": 20, "k": 4, "lab": 92,
+    "rows": [
+        {"label": "Prophets", "bars": _em_bars("prophets", "prophet")},
+        {"label": "Israel", "bars": _em_bars("israel", "israel")},
+        {"label": "Judah", "bars": _em_bars("judah", "judah")},
+        {"label": "Assyria", "bars": _em([
+            ("Weaker kings", None, -800, -745, "Jonah 3:6, where the king of Nineveh is not named"),
+            ("Tiglath-pileser III (Pul)", "tiglath-pileser-iii", -745, -727, "2 Kings 15:19, 29"),
+            ("Shalmaneser V", "shalmaneser", -727, -722, "2 Kings 17:3"),
+            ("Sargon II", "sargon", -722, -705, "Isaiah 20:1"),
+            ("Sennacherib", "sennacherib", -705, -681, "2 Kings 18:13"),
+            ("Esarhaddon", "esarhaddon", -681, -669, "2 Kings 19:37"),
+            ("Ashurbanipal", "asnapper", -669, -631, "Ezra 4:10, where most take \"Asnapper\" to be him"),
+            ("The last kings", "nineveh", -631, -609, "Nahum 3:7"),
+        ], "assyria")},
+        {"label": "Babylon", "bars": _em([
+            ("Merodach-baladan", "merodach-baladan", -722, -710, "Isaiah 39:1"),
+            ("Nabopolassar", None, -626, -605, "not named in Scripture; father of Nebuchadnezzar"),
+            ("Nebuchadnezzar II", "nebuchadnezzar", -605, -562, "2 Kings 24:1"),
+            ("Evil-merodach", "evil-merodach", -562, -560, "2 Kings 25:27"),
+        ], "babylon")},
+        {"label": "Egypt", "bars": _em([
+            ("Tirhakah", "tirhakah", -690, -664, "2 Kings 19:9"),
+            ("Psamtik I", None, -664, -610, "not named in Scripture"),
+            ("Neco II", "necho-ii", -610, -595, "2 Kings 23:29"),
+            ("Psamtik II", None, -595, -589, "not named in Scripture"),
+            ("Hophra", "hophra", -589, -570, "Jeremiah 44:30"),
+        ], "egypt")},
+        {"label": "Events", "marks": [
+            {"y": -722, "label": "Samaria falls", "sub": "to Assyria", "ref": "2 Kings 17:5-6", "a": "samaria"},
+            {"y": -701, "label": "Sennacherib at Jerusalem", "sub": "Hezekiah's 14th year", "ref": "2 Kings 18:13", "a": "sennacherib"},
+            {"y": -612, "label": "Nineveh falls", "sub": "", "ref": "Nahum 3:7", "a": "nineveh"},
+            {"y": -609, "label": "Josiah killed by Neco", "sub": "", "ref": "2 Kings 23:29", "a": "josiah"},
+            {"y": -605, "label": "Babylon beats Egypt", "sub": "", "ref": "Jeremiah 46:2", "a": "carchemish"},
+            {"y": -586, "label": "Jerusalem falls", "sub": "the temple burned", "ref": "2 Kings 25:8-10", "a": "jerusalem"},
+        ]},
+    ],
+    "refs": ["2 Kings 15:19", "2 Kings 17:3-6", "Isaiah 20:1", "2 Kings 18:13", "Isaiah 39:1", "2 Kings 23:29", "Jeremiah 46:2"],
+    "articles": ["assyria", "babylon", "egypt", "prophets", "nineveh"],
+}
+for _r in prophets_empires["rows"]:
+    for _m in _r.get("marks", []): _m["a"] = _m["a"] if has(_m["a"]) else None
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -3653,7 +3773,7 @@ def _items(d):   # every linked person, event or part in a diagram
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -3692,7 +3812,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -3701,13 +3821,15 @@ PERIODS = [
     ("Old Testament", "Tabernacle and worship", ["tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
                                                  "priestly-courses", "feasts"]),
     ("Old Testament", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
-                                           "house-of-omri"]),
+                                           "prophets-and-empires", "house-of-omri"]),
     ("Old Testament", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
     ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves"]),
+    ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
+                                                       "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
     ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
@@ -3721,7 +3843,7 @@ PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 # The browse page's type filter: each renderer kind falls in one of five families.
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
           "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan",
-          "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare",
+          "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
           "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
@@ -3740,6 +3862,15 @@ BOOKS_EXTRA = {"kings-and-prophets": ["1 Kings", "2 Kings", "2 Chronicles"]}   #
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
+    "prophets-and-empires": "The prophets and the kings of Israel and Judah beside the kings of Assyria, Babylon and Egypt, 800 to 560 BC, to scale.",
+    "word-love": "Every verse that holds chesed, ahab, agape or agapao, marked along the 66 books laid end to end.",
+    "word-grace-and-faith": "Every verse that holds the Hebrew and Greek words for grace and faith, marked along the whole Bible.",
+    "word-spirit": "Every verse with ruach or pneuma, marked along the whole Bible, from Genesis 1:2 to Revelation 22:17.",
+    "word-holy": "Every verse with qodesh, qadosh or hagios, marked along the whole Bible.",
+    "word-kingdom": "Every verse with the Hebrew, Aramaic and Greek words for kingdom, marked along the whole Bible.",
+    "word-covenant": "Every verse with berith or diatheke, marked along the whole Bible.",
+    "word-righteousness": "Every verse with tsedaqah, tsedeq or dikaiosune, marked along the whole Bible.",
+    "word-glory": "Every verse with kavod or doxa, marked along the whole Bible.",
     "patriarchs": "Abraham's family from Terah to Jacob's twelve sons, with their wives and the nations that came from them.",
     "camp-of-israel": "How the twelve tribes camped around the tabernacle, each drawn to its numbers, with the Levite clans and the order of march.",
     "tabernacle": "The court, the holy place and the Most Holy Place to scale, with every piece of furniture and what it was for.",
@@ -3811,6 +3942,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

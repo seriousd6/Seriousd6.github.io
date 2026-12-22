@@ -73,10 +73,12 @@ for book posters and structure bands, a few well-thought plans with a common str
 kinds (poetry, history...) before any building.
 
 - [x] Browse page thumbnails (scripts/diagrams/thumbs.mjs)
-- [ ] Ezekiel's temple (Ezekiel 40-43)
-- [ ] Word-distribution barcodes (where a Hebrew or Greek word falls across the Bible)
-- [ ] Contemporaries bars (whose lives and reigns overlapped)
-- [ ] Book posters and structure bands: plans for David to choose from; no posters until he picks
+- [x] Ezekiel's temple (Ezekiel 40-43), 8cbf87f90; N - theology verified
+- [x] Word-distribution barcodes: eight `word-*` diagrams, kind `barcode`, data from data/strongs/refs
+- [x] Contemporaries bars: `prophets-and-empires` (the prophets and kings of Israel and Judah beside Assyria, Babylon and Egypt, 800-560 BC; fills the gap before `exile`)
+- [x] Book posters and structure bands: plans shown (docs/plans/book-posters.md). David chose D bands for all 66 + C structure zoom per book
+- [ ] Structure bands for all 66 (level 1)
+- [ ] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel
 
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
   writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.

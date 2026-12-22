@@ -73,6 +73,7 @@ the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, 
 | compare | views, lists or traditions in a grid | `baptism-views`, `apol-resurrection-matrix` | `cols`, rows (from `cn()`) or `groups`, `rowhead`, `colnote`; `fold` optional |
 | parallel | two lists read side by side | `genealogy-of-jesus` | `top`, `segments`, `cols` |
 | venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
+| barcode | where a Hebrew or Greek word falls, one mark a verse | `word-love` | `barcode()` in the build script reads `data/strongs/refs`: `axis`, `total`, `rows` |
 | chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
 | cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
 | ring | items in a circle, item 1 at the top | `priestly-courses`, `nehemiahs-gates` | `ring`, `start`, `ccw`, `center`, `table` |

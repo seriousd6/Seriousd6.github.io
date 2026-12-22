@@ -2680,3 +2680,50 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .bp-dg-spot.is-tone-ezwall:hover rect, .bp-dg-spot.is-tone-ezwall.is-picked rect { fill: none; stroke: var(--dg-cur); }
 [data-theme="dark"] .bp-dg-spot.is-tone-ezpave path { fill: rgba(154, 160, 170, .14); }
 [data-theme="dark"] .bp-dg-spot.is-line path:not(.bp-dg-hit) { stroke: #6aa8e0; }
+/* barcode: where a word falls across the 66 books */
+.bp-diagram { --bc-hebrew: #9a4f16; --bc-greek: #1d5f94; }
+[data-theme="dark"] .bp-diagram { --bc-hebrew: #e0a060; --bc-greek: #74b4ea; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bp-diagram { --bc-hebrew: #e0a060; --bc-greek: #74b4ea; } }
+.bp-dg-bc-kind { font-size: 10.5px !important; font-weight: 700; text-anchor: middle; }
+.bp-dg-bc-kind.is-law { fill: var(--sh-law) !important; } .bp-dg-bc-kind.is-history { fill: var(--sh-history) !important; }
+.bp-dg-bc-kind.is-wisdom { fill: var(--sh-wisdom) !important; } .bp-dg-bc-kind.is-major { fill: var(--sh-major) !important; }
+.bp-dg-bc-kind.is-minor { fill: var(--sh-minor) !important; } .bp-dg-bc-kind.is-gospel { fill: var(--sh-gospel) !important; }
+.bp-dg-bc-kind.is-paul { fill: var(--sh-paul) !important; } .bp-dg-bc-kind.is-general { fill: var(--sh-general) !important; }
+.bp-dg-bc-kind.is-prophecy { fill: var(--sh-prophecy) !important; }
+.bp-dg-bc-book:hover rect, .bp-dg-bc-book:focus-visible rect, .bp-dg-bc-book.is-current rect { stroke: var(--color-text, #1a1a1a); stroke-width: 1.5; }
+.bp-dg-bc-testament { font-size: 11.5px !important; font-weight: 700; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-bc-axis { font-size: 11px !important; text-anchor: end; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-bc-div { fill: none; stroke: var(--dg-line); stroke-width: .5; opacity: .35; }
+.bp-dg-bc-div.is-kind { stroke-width: .8; opacity: .7; }
+.bp-dg-bc-div.is-nt { stroke-width: 1.6; opacity: .9; }
+.bp-dg-bc-lane { fill: var(--dg-node); }
+.bp-dg-bc-tick { fill: none; stroke-width: 1; }
+.bp-dg-bc-tick.is-hebrew { stroke: var(--bc-hebrew); } .bp-dg-bc-tick.is-greek { stroke: var(--bc-greek); }
+.bp-dg-bc-hit { fill: transparent; }
+.bp-dg-bc-hit:hover { fill: rgba(127, 127, 127, .14); stroke: var(--dg-cur); stroke-width: 1; }
+.bp-dg-bc-word { font-size: 14px !important; font-weight: 700; }
+.bp-dg-bc-lemma { font-size: 16px !important; text-anchor: end; font-family: "SBL Hebrew", "Ezra SIL", "Noto Serif Hebrew", "Times New Roman", serif; }
+.bp-dg-bc-sub { font-size: 11.5px !important; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-bc-label:hover .bp-dg-bc-word, .bp-dg-bc-label:focus-visible .bp-dg-bc-word { fill: var(--dg-cur) !important; text-decoration: underline; }
+.bp-dg-swatch.is-bc-hebrew { background: var(--bc-hebrew); } .bp-dg-swatch.is-bc-greek { background: var(--bc-greek); }
+.bp-dg-bc-table [lang="he"] { font-family: "SBL Hebrew", "Ezra SIL", "Noto Serif Hebrew", "Times New Roman", serif; font-size: 1.15em; font-weight: 400; }
+.bp-dg-bc-table [lang="grc"] { font-weight: 400; }
+.bp-dg-bc-code { font-weight: 400; color: var(--color-text-muted, #666); font-size: .88em; }
+.bp-dg-bc-mean { display: block; font-weight: 400; font-size: .88em; margin-top: .2rem; }
+@media (max-width: 640px) {
+  .bp-dg-bc-table.is-fold, .bp-dg-bc-table.is-fold tbody, .bp-dg-bc-table.is-fold tr, .bp-dg-bc-table.is-fold th, .bp-dg-bc-table.is-fold td { display: block; width: auto; }
+  .bp-dg-bc-table.is-fold thead { display: none; }
+  .bp-dg-bc-table.is-fold tr { border-top: 1px solid var(--color-border, #ddd); padding: .4rem 0; }
+  .bp-dg-bc-table.is-fold th, .bp-dg-bc-table.is-fold td { border: 0; padding: .2rem .6rem; }
+  .bp-dg-bc-table.is-fold td:nth-child(2)::before { content: "Verses: "; font-weight: 700; }
+  .bp-dg-bc-table.is-fold td:nth-child(3)::before { content: "Most often in: "; font-weight: 700; }
+  .bp-dg-bc-table.is-fold td:nth-child(4)::before { content: "The BSB renders it: "; font-weight: 700; }
+}
+.bp-diagram--barcode .bp-dg--barcode { width: 100%; height: auto; min-width: 620px; max-width: 760px; }
+/* contemporaries: the nations' tones on a timeline */
+.bp-diagram { --tl-assyria: #7a3f6b; --tl-egypt: #9a6d14; --tl-israel: #4f7a35; }
+[data-theme="dark"] .bp-diagram { --tl-assyria: #c27ab0; --tl-egypt: #d7a84a; --tl-israel: #8fbf6a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bp-diagram { --tl-assyria: #c27ab0; --tl-egypt: #d7a84a; --tl-israel: #8fbf6a; } }
+.is-assyria.bp-dg-tl-bar, .bp-dg-swatch.is-tl-assyria { fill: var(--tl-assyria); background: var(--tl-assyria); }
+.is-egypt.bp-dg-tl-bar, .bp-dg-swatch.is-tl-egypt { fill: var(--tl-egypt); background: var(--tl-egypt); }
+.is-israel.bp-dg-tl-bar, .bp-dg-swatch.is-tl-israel { fill: var(--tl-israel); background: var(--tl-israel); }

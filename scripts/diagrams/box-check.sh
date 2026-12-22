@@ -4,7 +4,7 @@
 #   tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- house-of-saul five-offerings
 # Each id: the data file answers 200 with its title, and the diagram is in the browse catalog. Then the article pages
 # the diagrams open on answer 200, and each Answers page in its "answers" list answers 200 with the mount and the CSS link.
-# The catalog count is printed. Exit 1 if anything fails.
+# A thumbnail the catalog promises answers 200, light and dark. The catalog count is printed. Exit 1 if anything fails.
 c=nomad_custom_bible_study
 [ -n "$(docker ps -q -f name=^$c$)" ] || { echo "Bible Study is asleep: wake it, then run again"; exit 1; }
 ip=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}} {{end}}' $c | cut -d' ' -f1)
@@ -29,6 +29,10 @@ print(d.get("title",""), " ".join(d.get("articles") or []), " ".join(d.get("answ
     m=$(printf '%s' "$h" | grep -c 'data-answer='); c=$(printf '%s' "$h" | grep -c 'biblepedia.css')
     pages="$pages answers/$a:$p"; [ "$p" = 200 ] && [ "$m" -ge 1 ] && [ "$c" -ge 1 ] || { pages="$pages(mount=$m,css=$c)"; bad=1; }
   done
+  # a thumbnail the catalog promises (thumb: true) must answer 200, light and dark
+  if printf '%s' "$cat" | python3 -c 'import json,sys; sys.exit(0 if any(c.get("id")==sys.argv[1] and c.get("thumb") for c in json.load(sys.stdin).get("catalog",[])) else 1)' "$id" 2>/dev/null; then
+    for s in "" -dark; do p=$(code "/data/biblepedia/diagrams/thumbs/$id$s.webp"); pages="$pages thumb$s:$p"; [ "$p" = 200 ] || bad=1; done
+  fi
   if [ -n "$title" ] && [ "$incat" -ge 1 ]; then echo "ok   $id  \"$title\"  pages:$pages"; else echo "BAD  $id  title=[$title] in catalog=$incat"; bad=1; fi
 done
 echo "catalog: $(printf '%s' "$cat" | grep -o '"section"' | wc -l) diagrams"

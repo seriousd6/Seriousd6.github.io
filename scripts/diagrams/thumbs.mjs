@@ -42,7 +42,7 @@ const EDGE = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C
 if (!EDGE) { console.error('No Edge found'); process.exit(1); }
 
 // Only the drawing: hide the heading, caption, legend, key, "in words" list and footer.
-const HIDE = '.bp-diagram__kicker,.bp-diagram__caption,.bp-diagram__legend,.bp-diagram__key,.bp-dg-words,.bp-dg-tl-notes,' +
+const HIDE = '.bp-diagram__kicker,.bp-diagram__caption,.bp-diagram__legend,.bp-diagram__key,.bp-dg-words,.bp-diagram--barcode .bp-diagram__table-wrap,.bp-dg-tl-notes,' +
   '.bp-diagram__foot,.bp-diagram > summary,.bp-diagram > p,.bp-diagram > footer{display:none!important}' +
   '.bp-diagram{border:0!important;margin:0!important;padding:0!important;box-shadow:none!important}' +
   '.bp-diagram__scroll{overflow:visible!important}';
