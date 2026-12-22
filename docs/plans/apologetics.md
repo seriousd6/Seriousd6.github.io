@@ -3,6 +3,10 @@
 > **Approved by the owner, 2026-12-21, with all five recommended decisions (see the end).** It is Step 13 of the
 > [site plan](site-evaluation-and-improvement.md). Nothing is built yet. Sessions: do not start a phase until B - Mgr assigns its
 > lane under "Who does what".
+>
+> **Checked against the site, 2026-12-21 (the apologist).** The corrections are under "Corrections and gaps" below, and they
+> change Phases 1 to 4. Phase 5 is widened in a plan of its own, [heresies-and-movements.md](heresies-and-movements.md), which
+> waits for the owner.
 
 ## The aim
 
@@ -187,6 +191,44 @@ Every lane keeps a guide and a checklist in `docs/agents/`, as all lanes do now.
 
 Phase 1 first: it is small and makes the existing work findable at once. Then Phases 2 and 4 together, since the answers cite the
 new sources. Phase 3 can run beside them in its own lane. Phases 5 and 6 come last.
+
+## Corrections and gaps (2026-12-21, after checking the plan against the site)
+
+### Corrections
+
+1. **Answers that already exist.** The site has 151 answers, so Step 5's target of about 150 is met. Eight Phase 2 subjects
+   already have an answer of 425 to 670 words: `does-god-exist`, `jesus-is-god`, `did-jesus-exist`, `jesus-resurrection`,
+   `can-the-bible-be-trusted`, `why-suffering`, `hell`, and `creation-and-evolution` with `big-bang`. **Those are deepened on the
+   same page**, so that one question has one address. New pages are written only for the subjects that have none. The hub lists
+   both kinds.
+2. **Phase 4 works already in the Library:** Pascal's *Pensées* (Trotter), Chesterton's *Orthodoxy* and *The Everlasting Man*,
+   Machen, and Orr's *Christian View* (his *Resurrection of Jesus* is still to add). **Missing from the Phase 4 list, though
+   Phase 2 cites them:** Balfour's *Foundations of Belief*, Hume's *Enquiry* (the Library has only the *Dialogues*), Tacitus,
+   Pliny's letter and the Muratorian fragment.
+3. **The Library already has a subject page, "Reasons to believe"** (`/library/subjects/doubts/`). The hub links to it, and the
+   two keep different names.
+4. ***The Fundamentals* (1910-15) is in the Library** and has essays on archaeology, the resurrection, science, and four of the
+   Phase 5 movements. Phases 2 and 5 draw on it.
+5. **Phase 3 waits on Haley**, which Phase 4 fetches, so Haley is fetched first. Biblepedia's "Biblical discrepancies" article
+   links to the notes page.
+6. **Lanes.** B - Biblepedia now holds the maps lane, and "the library lane" names no session. The apologist (named by the owner
+   on 2026-12-21) holds Step 13, and B - Mgr assigns the phases.
+7. **Biblepedia.** Of the six apologists in Phase 6, only Origen has an article. The article "Butler" is the cupbearer.
+
+### Gaps in the plan
+
+| Gap | Where it goes |
+|---|---|
+| Heresies are not answered at all, and Phase 5 names only ten faiths | [heresies-and-movements.md](heresies-and-movements.md) |
+| No page on how to recognise false teaching, and none for a reader whose family member has joined a group, or who is leaving one | The same plan |
+| Objections with no answer yet: "Nicaea and Constantine invented the divinity of Christ and chose the books"; "Paul invented Christianity"; the Old Testament written late (higher criticism); "Jesus said he would return in that generation" (Matthew 24:34); the hiddenness of God; the church's own record (the Crusades, the Inquisition, hypocrisy); "the Trinity is not in the Bible"; religious experience ("it is all in the brain") | Phase 2, eight more subjects |
+| Objections from other faiths: the Jewish objections to Jesus as Messiah (Isaiah 7:14, Isaiah 53); the Muslim claims that the Bible was corrupted and that it foretells Muhammad | Phase 5, inside the Judaism and Islam pages |
+| The disputed passages (the ending of Mark, John 7:53-8:11, 1 John 5:7) | Phase 3, as "Difficulty" notes, with a section in the manuscripts answer |
+| Existing answers that belong in the hub but are not named: `never-heard`, `old-testament-violence`, `slavery`, `women`, `answered-prayer`, `church-hurt`, `church-abuse`, `prosperity-gospel` | Phase 1 |
+| No test that the work is findable | Phase 1: a list of 100 questions as a seeker would type them, kept in the search lane's checklist. Each must find its page. |
+| No rule for facts that go out of date (manuscript counts, new finds, what a living group teaches) | Rule 3 gains: each such fact carries a "checked on" date, and the lane rereads them once a year |
+| Nothing for young readers or for a parent answering a child | Phase 6: the leader's page of the study guide gains "If a child asks", one paragraph a session |
+| Offline and the box | Every phase: the pages join the Answers download category and the box refresh, and Phase 1's "done" checks both |
 
 ## Decisions (the owner approved all five recommendations, 2026-12-21)
 
