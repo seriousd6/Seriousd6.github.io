@@ -23,10 +23,10 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `how-the-books-were-chosen` Who chose the books of the Bible? | Deepen | x | x | x | x |   | x | links to the canon shelves |
 | `why-suffering` Why does God allow suffering? | Deepen | x | x | x | x |   | x | The problem of evil, first form (argument) |
 | `pointless-suffering` Why so much suffering that seems to have no point? | Deepen | x | x | x | x |   | x | The problem of evil, second form (argument) |
-| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen | x | x | x | x |  |  | The facts and the explanations (compare, cells in words) |
-| `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x |  |  | (the same chart) |
-| `easter-accounts` Do the Easter accounts agree? | Deepen | x | x | x | x |  |  | The four accounts side by side (parallel) |
-| `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New |  |  |  |  |  |  | none |
+| `jesus-resurrection` Did Jesus really rise from the dead? | Deepen | x | x | x | x |   | x | The facts and the explanations (compare, cells in words) |
+| `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x |   | x | (the same chart) |
+| `easter-accounts` Do the Easter accounts agree? | Deepen | x | x | x | x |   | x | The four accounts side by side (parallel) |
+| `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New | x | x | x |  |  |  | none |
 | `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x | x |  |  | on the family tree |
 | `modalism` Modalism: "one person in three roles" | Deepen | x | x | x | x |  |  | on the family tree |
 | `gnosticism` Gnosticism | Deepen | x | x | x | x |  |  | on the family tree |
@@ -39,9 +39,9 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `jehovahs-witnesses` Jehovah's Witnesses | New |  |  |  |  |  |  | (the same) |
 | `black-hebrew-israelites` The Black Hebrew Israelites | New |  |  |  |  |  |  | Five questions (compare), a column |
 | `islam` Do Muslims and Christians worship the same God? | Deepen |  |  |  |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
-| `doubt` What if I'm not sure I believe any more? | Deepen |  |  |  |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
-| `taking-faith-apart` "I am taking my faith apart" | New |  |  |  |  |  |  | none |
-| `someone-left-the-faith` Someone I love has left the faith | New |  |  |  |  |  |  | none |
+| `doubt` What if I'm not sure I believe any more? | Deepen | x | x | x |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
+| `taking-faith-apart` "I am taking my faith apart" | New | x | x | x |  |  |  | none |
+| `someone-left-the-faith` Someone I love has left the faith | New | x | x | x |  |  |  | none |
 | `gospel` What is the gospel? | Deepen | x | x | x | x |   | x | The shape of the Christian story (chain) |
 | `how-to-be-saved` How can I be saved? | Deepen | x | x | x | x | x | x | none |
 | `first-steps` I have believed. What now? | Deepen | x | x | x | x | x | x | none |
