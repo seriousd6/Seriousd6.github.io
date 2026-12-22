@@ -1,16 +1,15 @@
 {
  "1": {
   "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "C.I. Scofield",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "The book of the generations of Adam",
@@ -18,36 +17,41 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the chapter for Adam's descent through Seth to Noah, ten generations only, with nothing of Cain's line or the collateral branches. Calvin reads the title as a catalogue and states its purpose: to show that in the prodigious multitude of men there was always a number, however small, who worshipped God, preserved by celestial guardianship lest his name be obliterated and the seed of the Church fail. On the single name given to the first pair he finds a commendation of marriage, posterity learning to cherish the bond the more sacredly on seeing their first parents called by one name, and dismisses as trifling the Jewish inference that married persons are therefore called Adam."
+    "summary": "Calvin says the catalogue shows a small worshipping remnant always preserved and that Seth, though elect, was born in Adam's corrupt likeness; Gill reads the likeness as sinful nature, with the Targum's goodness reading reported."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls the phrase the title of the whole chapter, a catalogue not of all Adam's posterity but of the holy seed, the names and ages and deaths of those who succeeded the first Adam in the custody of the promise and were ancestors of the second. From the rehearsal of the creation he draws four lessons: that God made man, who is therefore not his own master, the Author of his being being also the centre of his motions; that there was a day on which he was made, so he is the junior of the creation; that he was made righteous and holy, and therefore happy; and that they were made male and female for mutual comfort as well as increase."
+    "prevalence": "several",
+    "summary": "Poole and Henry take the list as the godly seed through whom Christ came, Poole stressing that Seth differed from Cain by grace, not nature; Scofield makes Adam a contrasting type of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke observes that the Hebrew rendered book means a register, any kind of writing, even a bill of divorce, and thinks the creation account is repeated here to keep man in mind of the glory from which he fell and to prove that the miseries and death of his present state came from his transgression and not his original condition; since the deaths of the patriarchs are now to be recited, it was necessary to preface them so, to justify the ways of God to man. Wesley follows Henry throughout and presses the fourth lesson further, that both were made immediately by God's hand and both in his likeness, so between the sexes there is not the inequality some imagine."
+    "summary": "Clarke and Wesley read the repeated image as a reminder of the fall's cause and Adam's begetting in a corrupted likeness; Clarke notes the textual differences in the numbers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott takes the repetition to prove nearly the opposite of what Clarke draws from it: man is fallen, but the words recur to show the divine likeness was not lost, nor the blessing given at his creation revoked, since that likeness does not mainly consist in moral innocence and was untouched by sin except so far as sin corrupted the vessel holding the gift. Keil and Delitzsch note that the ages given here are withheld from the Cainite list, so this genealogy is at once a line of development and a chronology, the accursed family having no future history; and they mark the formula that now begins, ending each time in the words and he died, which by its constant recurrence shows that death reigned from Adam downward as an unchangeable law."
+    "summary": "Keil and Delitzsch defend the Hebrew numbers against the Samaritan and Septuagint; Ellicott reads the likeness as the divine image handed down."
    }
   ],
   "debates": [
    {
-    "question": "Why is the creation account repeated here?",
+    "question": "What was the likeness in which Adam begat Seth?",
     "sides": [
      {
-      "position": "to show what was lost — man was made free of natural and moral evil, so the death now to be recited came from his transgression",
+      "position": "A corrupted likeness, sinful and mortal like Adam himself",
       "holders": [
-       "Clarke"
+       "Calvin",
+       "Poole",
+       "Clarke",
+       "Gill",
+       "Wesley",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "to show what was kept — the divine likeness was not lost by the fall, since it does not mainly consist in moral innocence",
+      "position": "The divine likeness handed down, not lost by the fall",
       "holders": [
        "Ellicott"
       ]
@@ -55,17 +59,364 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone reads 'in his own likeness' as the divine likeness handed on, not lost by the fall."
+   }
+  ],
   "themes": [
-   "this is the book of the generations of Adam",
-   "in the likeness of God made he him",
-   "the holy seed distinguished from Cain’s line",
-   "begat in his own likeness, after his image"
+   "the book of the generations of Adam",
+   "in his own likeness, after his image",
+   "a godly line preserved",
+   "the numbers of the Hebrew, Samaritan and Greek texts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
+  "range": "4-5",
+  "pericope_label": "The death of Adam",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the long lives let Adam's own voice teach the creation, the fall and the hope for six ages, and that the refrain 'and he died' shows the curse; Gill says Providence ordered the lives and that Adam's life was a dying one."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the long lives served increase and the spread of true religion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says Adam became mortal the day he ate and lived a slow death."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown resolve the fact into God's sovereign will and note its use for tradition; Keil and Delitzsch point to changed conditions; Ellicott holds the longevity part of the narrative, a mystery, and the genealogies not chronological."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How are the long lives to be understood?",
+    "sides": [
+     {
+      "position": "Real, solar years, ordered by Providence for the spread of religion and arts",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Real and part of the narrative, a mystery, though the genealogies are not for chronology",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the days of Adam",
+   "the long lives of the patriarchs",
+   "and he died",
+   "a dying life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.26
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "John Gill",
+   "Charles Ellicott"
+  ],
+  "range": "6-20",
+  "pericope_label": "Seth to Jared",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry reads the records and lives as God's care to keep the knowledge of himself through the long lives, and counts four lessons; natural causes are secondary to Providence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley repeats Henry's point that God records the lives of those who lived in his fear."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Enos is named because the Messiah's line runs through him, notes the Septuagint's shifted numbers and reports the Arabic writers' account of the Sethites mingling with Cain's daughters."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott argues the years are solar from the ages at birth, and notes Enoch's place seventh from Adam."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Seth to Jared",
+   "and he died",
+   "the lives reckoned by days",
+   "God's care to preserve true religion"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
+  ],
+  "range": "21-24",
+  "pericope_label": "Enoch walked with God",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes Enoch's translation as a pledge of immortality, yet he awaits Christ's coming and is not yet in celestial glory; Gill says he walked by faith in the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole call him the brightest star of his age, a prophet and a married man; Scofield reads him as a type of saints translated before the judgments."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says God took him body and soul to paradise, changed like the saints alive at Christ's coming; Clarke holds up his holiness as attainable with God's grace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads an early removal without death as a sign that long life was not the highest blessing; Jamieson, Fausset and Brown give the Methuselah prophecy and the miracle's purpose."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Where was Enoch taken?",
+    "sides": [
+     {
+      "position": "Body and soul to heaven, as Elijah",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Poole (rather)",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Freed from this life, awaiting Christ's coming before celestial glory",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads Enoch as a type of saints translated before the apocalyptic judgments."
+   }
+  ],
+  "themes": [
+   "Enoch walked with God",
+   "he was not, for God took him",
+   "translated that he should not see death",
+   "marriage no hindrance to holiness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Charles Ellicott"
+  ],
+  "range": "25-31",
+  "pericope_label": "Methuselah, Lamech, and the naming of Noah",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads Lamech's words as a hope in the Messiah and the name Shem as carrying Christ's line; Poole sets out three ways Noah would comfort and allows the mistaken-Messiah hope."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin holds Lamech spoke by the Spirit's inspiration with some imagination of his own, applying the comfort to all the curse's miseries; Gill gives temporal and spiritual comforts and follows the Hebrew numbers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read Methuselah's name as a fair warning and Noah's name as prophetic, the longest life ending in death."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown quote the hope of a Deliverer; Ellicott contrasts the two Lamechs and the disappointed hope of rest."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did Lamech hope in Noah?",
+    "sides": [
+     {
+      "position": "The Messiah, or something of him",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Gill (or a type)"
+      ]
+     },
+     {
+      "position": "Relief from the toil of the curse, through the Spirit's inspiration, mixed with his own imagination",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Methuselah, he dies, a sending forth",
+   "Lamech's hope",
+   "Noah, rest and comfort",
+   "Shem put first"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -88,251 +439,55 @@
    }
   }
  },
- "4": {
+ "32": {
   "voices": [
+   "Matthew Poole",
+   "John Gill",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Gill",
-   "John Wesley"
-  ],
-  "range": "4-5",
-  "pericope_label": "The death of Adam",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill insists the years are solar, not lunar, against Varro, reckoning them at three hundred and sixty-five days and odd hours after the Egyptian usage of Moses's time, and argues from the absurdities of the alternative, that Enoch must else have begotten a son in his sixth year and the interval between creation and deluge shrink to two hundred years; he supports the long lives from heathen writers who say the ancients lived a thousand years, noting that Josephus appeals to Manetho and Berosus. Calvin dwells on what the overlapping lives allowed: through six successive ages the voice of Adam might daily resound among Seth's people, renewing the memory of the creation, the fall and the punishment, and testifying to the hope left after chastisement, since instruction from the mouth of the eyewitness was far more forcible than what his sons could hand on. On the closing words he denies that they are superfluous, since they warn us that death was not denounced in vain and that we lie under the curse unless deliverance is had elsewhere; it is useful in a picture of so many ages to see at one glance the continual course of divine vengeance, for otherwise we dream of an immortality on earth."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley pushes the sentence back to its cause: in the day Adam ate the forbidden fruit he became mortal and began to die, so his whole life afterwards was a forfeited and condemned life, and more, a wasting and dying one; he was not merely like a criminal under sentence but like one already crucified, who dies slowly and by degrees."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott finds the numbers of the Bible involved in great difficulty, since Hebrew numeration attaches values to letters and the words so formed, being unmeaning, are easily corrupted; the three authorities differ widely on the interval from the expulsion out of Paradise to the flood, the Hebrew making it 1656 years, the Samaritan 1307 and the Greek 2262, while agreeing almost everywhere on the individual lives. He finds an appearance of untrustworthiness about the Greek calculations and ranks the Samaritan nearly equal with the Hebrew. Whatever the figures, he holds the Bible plainly represents life as vastly prolonged before the flood and rapidly shortening after, and teaches that in the Messianic age it shall be prolonged again, though he accepts the physiologists' verdict that man as he now is cannot pass a hundred and twenty to a hundred and fifty years."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "all the days that Adam lived were nine hundred and thirty years",
-   "and he died",
-   "were the years solar or lunar?",
-   "the patriarchs living together"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.44
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Charles Ellicott",
-   "John Gill",
    "John Wesley",
-   "Matthew Henry"
+   "Adam Clarke"
   ],
-  "range": "6-20",
-  "pericope_label": "Seth to Jared",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains why only one son is ever named, since Enos was surely not Seth's firstborn and no doubt there were children before him, but he alone is named because the line ran through him from Adam to Noah, the father of the new world, from whom the Messiah was to spring, to give that descent being the principal view of the book. The rest of his notes are textual, marking where the Greek makes Enos a hundred and ninety at Cainan's birth and where the Samaritan reads only sixty-two for Jared, which Gill thinks can hardly have been the age at a first son."
-   },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the silence of the record his subject, asking why so little is said at such length and answering that it might have been delivered in fewer words, but there is not one idle word in God's books, whatever there is in men's. He gives two reasons for the fullness: condescension to the meanest capacity, since the total is set down for those who could not add it themselves; and the pleasure God takes in his people's names, Cain's line being numbered in haste while this account of the holy seed is enlarged and given in words at length, so we are told how long those lived who lived in God's fear and when those died who died in his favour, while as for the rest it is no matter. The memory of the just is blessed, he closes, but the name of the wicked shall rot."
+    "summary": "Poole gives two reasons for the late birth of Noah's sons, mercy that he might have no more than the ark could hold or children lost before, and puts Shem first for dignity as the progenitor of Christ."
    },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley reproduces Henry's passage and adds a meditation on the length of the lives, that not one died before he had seen almost eight hundred years, which he calls a long while for an immortal soul to be imprisoned in a house of clay. Two inferences follow: the present life cannot have been the burden to them it commonly is now, or they would have grown weary of it, and the life to come was not revealed as clearly as under the gospel, or they would have been impatient to be gone. He will assign natural causes too, thinking it probable that before the flood the earth was more fruitful, the air more healthful and the influences of the heavenly bodies more benign."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott finds in the short intervals a proof about the calendar, that the years cannot have been revolutions of the moon since Enos was ninety at his son's birth, Cainan seventy and Mahalaleel sixty-five, though the supposition would sit better on the Greek text, where no patriarch has a son before his hundred and sixty-second year. On the name Jared he is cautious, reporting the derivation from a word for descent and the attempts to identify him with an Indian water-god, which competent modern commentators regard as exploded, and Sayce's Assyrian sense of servant, which does not satisfy him either; until that dialect is thoroughly explored he thinks we can scarcely speak with certainty about these names. He does infer from Jared's age at Enoch's birth that Enoch was probably not the eldest son but came into the birthright by his own excellencies."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the formula repeated through five generations",
-   "why the record is so full",
-   "the length of the antediluvian lives",
-   "the name of Jared"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "21": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "range": "21-24",
-  "pericope_label": "Enoch walked with God",
-  "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads Methuselah's name as a prophecy, since on Bochart's derivation it means that when he dies there shall be a sending forth of waters to destroy the earth, and supposes Enoch had walked with God before this point but now more closely, holding on despite the apostasy that began in his father's days. Calvin sharpens the singularity by an objection: Seth, Enos, Cainan, Mahalaleel and Jared were all living and their piety was celebrated a few verses earlier, so the age cannot have been barbarous with so many excellent teachers, from which he infers that the probity of the man whom the Spirit exempted from the common order was rare and almost singular. He draws the practical lesson that here is the way to escape the manners of those we live among, since public custom is a violent tempest and no contagion is worse than evil example; and on the ending he says a man must be shamelessly contentious who will not acknowledge something extraordinary, since all are taken out of the world by death while Moses declares that Enoch went by an unusual mode and was received miraculously, as Elijah afterwards was."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the change of pace, the accounts having run on for generations with nothing to distinguish them but names and numbers, and then one not to be passed over: Enoch, the seventh from Adam, who excelled them all and was the brightest star of the patriarchal age. On what walking with God means he is fullest: it denotes true religion, for what is godliness but walking with God, and it presupposes reconciliation, since two cannot walk together except they be agreed; it is to set him always before us and act as men under his eye, to live in communion with him, and to make his word our rule and his glory our end."
+    "summary": "Calvin doubts that the verse proclaims Noah's chastity or that these were firstborns, and thinks the sons were unfruitful by providence to preserve eight souls; Gill says Japheth was probably eldest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke goes to the words, finding that Enoch signifies to instruct or dedicate, from which he judges the man was early taught the things of God, and that the Hebrew verb stands in a form denoting what a man does upon himself, so Enoch set himself to walk, fixedly purposed not to receive the grace of God in vain. Wesley follows Henry almost word for word and adds that to walk with God is to comply with his will and be a worker together with him, taking it that Enoch grew eminent for piety only after Methuselah's birth."
+    "summary": "Wesley says the covenant was entailed on Shem; Clarke sets Shem first as the line of the Messiah and draws lessons from the ages."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott observes that the Greek renders the phrase Enoch pleased God, whence the testimony quoted in Hebrews, the Hebrew giving the cause of which the Greek names the effect. In place of the mournful refrain closing every other life here, there is an early removal into another world without pain or decay, suggesting that long life was not the highest blessing, so that one of Adam's posterity after the fall achieved what Adam in Paradise had failed to do; he adds that the removal fell about the middle of the antediluvian period and that Enoch's age was three hundred and sixty-five, the number of days in a year."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Enoch walked with God",
-   "the name Methuselah as prophecy",
-   "and he was not, for God took him",
-   "walking with God against the current of the age"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "25": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "range": "25-31",
-  "pericope_label": "Methuselah, Lamech, and the naming of Noah",
-  "schools": [
-   {
-    "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill gives the Jewish reason why no man reached a thousand years, that a thousand years is God's day and none may arrive at it, observes that Seth's line repeats names from Cain's, and joins the two senses of Noah's name, that rest gives comfort and comfort flows from rest. Calvin settles the philology against the first of them: the verb meaning to comfort does not answer to the noun meaning rest unless a letter be called superfluous, and the name comes from the latter, so Lamech's words are either a transmutation of letters or a bare allusion. He asks besides how a father could hope so much from a son whose disposition he could not yet have discerned, and answers with the Jews that the saying was a prophecy, faulting them only for restricting to agriculture what belongs to all human misery."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes Methuselah's name for a warning, since the longest liver who ever was carried death about in his name, and presses the moral of the age, that the longest liver must die at last and neither youth nor age discharges from that war. He enters a scruple worth noting, that the common account of these men presumes every patriarch named here was holy and good, which he is loth to deny yet does not see can be inferred merely from their enrolment among the ancestors of Christ. In the naming of Noah he hears both a complaint of the calamitous state of human life, our days being spent in labour on a cursed ground, and an expectation that carries more than a parent's ordinary wish, some prophecy probably lying behind it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke is cautious about the record of Methuselah's age, calling it the longest life mentioned in Scripture and probably the longest ever lived while denying we have authority to say so; yet he will not call life a misfortune, since uncertain and full of evils as it is, it is a blessing in all its periods if devoted to the glory of God and the interest of the soul. On the name Noah he separates the two roots and chooses rest over comfort, asking what is more comfortable than rest after toil, and reads the words prophetically of the man who built the ark, taking him for a typical person since after the waters dried God smelled a savour of rest. Wesley reproduces Henry on the name and on the death of the longest liver."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott adds the bleakest note in the chapter, that this is the first child since Eve's day recorded as named at birth, and that in both cases the name ended in disappointment, for Noah brought no rest and in his days came the flood."
+    "summary": "Ellicott says no reason is given for the late birth and that the sons had no children before the Flood; Jamieson, Fausset and Brown say only the line of succession is recorded."
    }
   ],
   "debates": [
    {
-    "question": "What does the name Noah mean?",
+    "question": "Why was Noah five hundred before his sons?",
     "sides": [
      {
-      "position": "rest rather than comfort — and what is more comfortable than rest after toil?",
+      "position": "God denied him children so the ark would be sufficient, or earlier children were dead",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "rest, on philological grounds: the verb for comfort does not answer to the noun for rest unless a letter be called superfluous",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "both together, since rest gives comfort and comfort flows from rest",
-      "holders": [
+       "Poole",
        "Gill"
+      ]
+     },
+     {
+      "position": "Only the line of succession is listed; no reason is given, and other children may have been unrecorded",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Calvin",
+       "Ellicott"
       ]
      }
     ]
@@ -340,15 +495,15 @@
   ],
   "outliers": [],
   "themes": [
-   "Methuselah carried death in his name",
-   "the longest liver must die at last",
-   "this same shall comfort us",
-   "does Noah mean rest or comfort?"
+   "Noah was five hundred years old",
+   "Shem, Ham and Japheth",
+   "Shem first in dignity",
+   "the line of the Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -368,65 +523,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.21
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill can hardly think Noah lived so long childless and supposes he may have had children who died, though he reports the view that Providence ordered it so, an earlier start giving him more than the ark could hold; he works the dates out to make Japheth probably the eldest, since Ham was the younger and Shem was a hundred two years after the flood. Calvin dismisses the pious reading outright, holding that those err who find Noah's chastity proclaimed here, since the text neither says he was unmarried till then nor tells when he first became a father; Moses is naming the time he was warned of the deluge and adds that about then he was father of three sons, not that he had them already but because they were born not long after. He declines to say whether the earlier men in the list were firstborn, since Moses meant only to follow the succession of the Church, and observes that God, to keep men from a vain confidence in the flesh, often chooses those who come later in nature's order."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke states the principle governing such lists, that where Scripture marks precedency the favoured son is put first though younger, as Jacob before Esau and Ephraim before Manasseh, and confesses he cannot account for Ham appearing out of his natural order at all. He closes the chapter by standing back from it, noting that of all these patriarchs the best was on earth the shortest time, Enoch's years being exactly the days of a solar revolution, and that Adam lived to see Lamech in the ninth generation, being the first who lived, the first who sinned and the first to taste death naturally, Abel's being violent. Wesley gives the reason for Shem's place, that the covenant was entailed on him and from him both Christ the head and the church the body descend, his very name meaning a name; and he explains why the old world's degeneracy is set down so fully before the story of its ruin, for the glory of God's justice and for warning to a wicked world."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott says flatly that no reason is given for Noah's late fatherhood, and that it does not follow he had no other sons, only that any such were unworthy to share the deliverance; he thinks it remarkable too that none of the three in the ark had children until after the flood. He glosses the three names as Shem, name or glory, the owner of the birthright and progenitor of our Lord; Ham, the dark-coloured, ancestor of the Egyptians and Cushites; and Japheth, the widener or on another account the fair, who though youngest fathered most of the races of Europe."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Noah begat Shem, Ham, and Japheth",
-   "why Noah was five hundred years old",
-   "the order of dignity, not of birth",
-   "the chapter looking forward to the flood"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
    }
   }
  }

@@ -8,6 +8,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: Genesis 4–7 live (batch 77, 36 passages). N - theology's changes are in.
 > 2026-12-22 (Step 8 synthesis refresh: Genesis 1–3 live (batch 76, 30 passages), the first Old Testament batch; Genesis 1:26
 > is the seat for marriage. Garbled sentences repaired in Luke 10, Luke 13, Matthew 1 and Leviticus 10; the validator now fails
 > entities left without their "&".)
