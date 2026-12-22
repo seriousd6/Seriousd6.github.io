@@ -80,6 +80,7 @@ export function initXrefNotesToggle() {
   btn.addEventListener('click', function () {
     on = !on;
     setXrefNotesEnabled(on);
+    if (on) injectReaderFootnotes(document.getElementById('reader-results'));   // built only when shown
     btn.classList.toggle('reader-xref-notes-btn--on', on);
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
@@ -757,7 +758,7 @@ export function initReaderLookup() {
         applyHighlights(resultsEl);
         applyBookmarks(resultsEl);
         applyRedLetter(resultsEl, ver);
-        if (!plain) placeEchoCounts(resultsEl);
+        var _echoChipsFromCounts = !plain && placeEchoCounts(resultsEl);
         if (!plain) reserveRail(resultsEl);
         wireVerseNumberPopup(resultsEl);
         wireVerseTextHighlight(resultsEl);
@@ -770,9 +771,13 @@ export function initReaderLookup() {
         // P11: crossref + echo markers pull ~700 KB of apparatus data per book;
         // neither blocks reading, so fetch them after first paint settles.
         var _idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 350); };
+        // 2026-12-22: and only when they are used. The footnote numbers are hidden unless
+        // "† Footnotes" is on (the toggle builds them when pressed); the connections chips are
+        // drawn from echo-counts.json, and the book's echo file (200 KB gz for John) loads on the
+        // first press of a chip. Before, every chapter fetched both for nothing shown.
         _idle(function () {
-          injectReaderFootnotes(resultsEl);
-          markEchoVerses();
+          if (isXrefNotesEnabled()) injectReaderFootnotes(resultsEl);
+          if (!_echoChipsFromCounts) markEchoVerses();
         }, { timeout: 2500 });
         }
 
@@ -1141,6 +1146,7 @@ export function initReaderKeyboard() {
 export function injectReaderFootnotes(resultsEl) {
   if (!resultsEl) return;
   resultsEl.querySelectorAll('.reader-verse[data-book][data-ch][data-v]').forEach(function (verseEl) {
+    if (verseEl.querySelector('.reader-xref-note')) return;   // already there (the toggle, then a re-render)
     var bookName = verseEl.getAttribute('data-book');
     var ch       = parseInt(verseEl.getAttribute('data-ch'), 10);
     var v        = parseInt(verseEl.getAttribute('data-v'), 10);

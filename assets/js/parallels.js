@@ -194,8 +194,9 @@ export function loadEchoCounts() {
   return _echoCountsP;
 }
 
+// Returns true when the chips were drawn from the counts (the full file then waits for a press).
 export function placeEchoCounts(resultsEl) {
-  if (!resultsEl || !_echoCounts || !isEchoEnabled()) return;
+  if (!resultsEl || !_echoCounts || !isEchoEnabled()) return false;
   var idOf = {};
   (window._readerGroups || []).forEach(function (g) {
     if (g && g.ref && g.ref.bookId) { idOf[g.ref.bookName] = g.ref.bookId; idOf[g.ref.bookId] = g.ref.bookId; }
@@ -224,6 +225,7 @@ export function placeEchoCounts(resultsEl) {
     });
     verse.appendChild(marker);
   });
+  return true;
 }
 
 var _echoMarked = null;
