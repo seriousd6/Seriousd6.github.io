@@ -2781,7 +2781,64 @@ daniel11 = {
     "first_on": ["antiochus-iv-antiochus-epiphanes", "seleucid-empire", "ptolemaeus-or-ptolemy"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11)
+# ── 47. Daniel 2's statue beside Daniel 7's beasts ──────────────────────────────────────────
+# One row for each kingdom, the visions side by side, then the two main ways of naming them.
+daniel_kingdoms = {
+    "id": "daniel-four-kingdoms", "kind": "compare", "rowhead": "Kingdom",
+    "title": "Daniel's four kingdoms: the statue, the beasts, the ram and the goat",
+    "caption": "Nebuchadnezzar's dream of a statue (Daniel 2) and Daniel's vision of four beasts (Daniel 7) tell the same story twice: four kingdoms in turn, "
+               "then a kingdom from God that ends them and stands forever. Daniel 8 goes over the second and third again as a ram and a goat, and names them. "
+               "Only Babylon (2:38), Media and Persia (8:20) and Greece (8:21) are named in the text; the last two columns show the two main ways "
+               "the rest are filled in.",
+    "cols": [{"label": "Daniel 2: the statue", "ref": "Daniel 2:31-45"}, {"label": "Daniel 7: the beasts", "ref": "Daniel 7:1-27"},
+             {"label": "Daniel 8: the ram and the goat", "ref": "Daniel 8:1-26"},
+             {"label": "The usual reading", "ref": ""}, {"label": "Another reading", "ref": ""}],
+    "colnote": ["a dream, explained to the king", "a vision, explained to Daniel", "two of the kingdoms, named", "the early church and most Christians since",
+                "many modern scholars"],
+    "groups": [
+        {"label": "The four kingdoms", "rows": [
+            ap("The first", "babylon", [["Head of gold", "\"You are that head of gold\" (2:38)"],
+                                        ["A lion with eagle's wings", "the wings torn off; given the mind of a man (7:4)"], X,
+                                        ["Babylon", "named in 2:38"], ["Babylon", ""]]),
+            ap("The second", None, [["Chest and arms of silver", "\"inferior to yours\" (2:39)"],
+                                    ["A bear raised up on one side", "three ribs in its mouth (7:5)"],
+                                    ["A ram with two horns", "\"the kings of Media and Persia\" (8:20); the longer horn grew up later (8:3)"],
+                                    ["Media and Persia", "one empire, as in 8:20"], ["Media", "a Median kingdom of its own, for Darius the Mede (5:31)"]]),
+            ap("The third", None, [["Belly and thighs of bronze", "it \"will rule the whole earth\" (2:39)"],
+                                   ["A leopard with four wings and four heads", "\"given authority to rule\" (7:6)"],
+                                   ["A goat with one great horn, then four", "\"the king of Greece\" (8:21-22); a little horn grows from one of the four (8:9)"],
+                                   ["Greece", "Alexander, and the four kingdoms after him"], ["Persia", ""]]),
+            ap("The fourth", None, [["Legs of iron, feet of iron and clay", "\"a divided kingdom\", \"partly strong and partly brittle\" (2:40-43)"],
+                                    ["A terrifying beast with iron teeth and ten horns", "a little horn \"spoke words of arrogance\" (7:7-8, 23-25)"], X,
+                                    ["Rome", "the empire in which Christ came"], ["Greece", "Alexander's successors; the little horn is Antiochus IV, as in 8:9"]]),
+        ]},
+        {"label": "The kingdom that ends them", "rows": [
+            ap("God's kingdom", "kingdom-of-god", [["A stone cut out, not by human hands", "it strikes the feet and becomes a mountain that fills the earth (2:34-35, 44)"],
+                                                   ["One like the Son of Man", "given a kingdom \"that will never be destroyed\", which the saints receive (7:13-14, 18, 27)"], X,
+                                                   ["The kingdom of God in Christ", "Jesus took the title Son of Man from 7:13 (Mark 14:62)"],
+                                                   ["The kingdom of God", "after the fall of the Greek kings"]]),
+        ]},
+    ],
+    "views": [
+        {"title": "Rome as the fourth kingdom",
+         "text": "Hippolytus and Jerome read the four as Babylon, Medo-Persia, Greece and Rome, and so have most Christians since. On this reading the stone strikes "
+                 "\"in the days of those kings\" (2:44), in the Roman world into which Christ was born, and Jesus at His trial claims Daniel's vision: \"you will see "
+                 "the Son of Man sitting at the right hand of Power and coming with the clouds of heaven\" (Mark 14:62). Daniel itself treats Media and Persia as one "
+                 "kingdom: one ram (8:20) and \"the law of the Medes and Persians\" (6:8)."},
+        {"title": "Greece as the fourth kingdom",
+         "text": "Many modern scholars count Media and Persia as two kingdoms, so that the fourth is Greece and both little horns, in Daniel 7 and 8, are Antiochus IV. "
+                 "This reading usually goes with a date for Daniel in the second century BC."},
+        {"title": "The ten horns and the little horn",
+         "text": "Those who take the fourth kingdom as Rome differ over its horns. Many futurists see the ten horns as a last form of the Roman world, and the "
+                 "little horn as the Antichrist (compare Revelation 13:1-8 and 17:12). Many Reformers read the little horn as the papacy. Others see the "
+                 "beast's horns fulfilled in the Roman world as it broke apart."},
+    ],
+    "refs": ["Daniel 2", "Daniel 7", "Daniel 8", "Mark 14:61-62", "Revelation 13:1-8"],
+    "articles": ["daniel-book-of", "nebuchadnezzar", "son-of-man", "ancient-of-days", "kingdom-of-god", "horn", "beast", "image"],
+    "first_on": ["daniel-book-of", "ancient-of-days"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2811,8 +2868,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -2856,6 +2913,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "daniel-four-kingdoms": "Nebuchadnezzar's statue, Daniel's four beasts, the ram and the goat side by side, with the two main ways the four kingdoms are named.",
     "daniel-11": "The kings of the South and the North in Daniel 11, the Ptolemies and the Seleucids, with the years each verse describes and three readings of verses 36 to 45.",
     "table-of-nations": "The seventy names of Genesis 10 from Noah's three sons, read across, with the peoples and lands each is usually linked with.",
     "high-priest-garments": "Aaron's garments from the front, each part with its verse, and the twelve stones of the breastpiece drawn larger.",
