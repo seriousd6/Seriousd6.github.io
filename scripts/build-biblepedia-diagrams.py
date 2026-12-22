@@ -2686,7 +2686,102 @@ nations = {
     "first_on": ["table-of-nations"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations)
+# ── 46. Daniel 11: the kings of the South and the North ─────────────────────────────────────
+# The lanes again: Ptolemies (the South) left, Seleucids (the North) right, and the verses between,
+# each bar the years the verse is usually taken to describe. Dates BC are about.
+def dk(lane, label, a, f, t, ref, note, sole=None, verdict=None):
+    return {"lane": lane, "label": label, "a": a if has(a) else None, "from": f, "to": t, **({"sole": sole} if sole else {}),
+            "verdict": verdict, "vref": None, "ref": ref, "note": note}
+_PTOL, _SEL, _ANT4 = "ptolemaeus-or-ptolemy", "seleucus", "antiochus-iv-antiochus-epiphanes"
+_D11 = [
+    dk("israel", "Ptolemy I", _PTOL, 305, 282, "Daniel 11:5", "Governor of Egypt from 323, king from 305."),
+    dk("israel", "Ptolemy II", _PTOL, 285, 246, "Daniel 11:6", "Reigned with his father from 285. Father of Berenice.", sole=282),
+    dk("israel", "Ptolemy III", _PTOL, 246, 222, "Daniel 11:7-9", "Berenice's brother."),
+    dk("israel", "Ptolemy IV", _PTOL, 222, 204, "Daniel 11:11-12", "Won at Raphia, 217."),
+    dk("israel", "Ptolemy V", _PTOL, 204, 180, "Daniel 11:14-17", "Came to the throne as a boy; married Cleopatra I, daughter of Antiochus III."),
+    dk("israel", "Ptolemy VI", _PTOL, 180, 145, "Daniel 11:25-27", "Defeated by Antiochus IV in 170-169."),
+    dk("judah", "Seleucus I", _SEL, 305, 281, "Daniel 11:5", "Once a commander under Ptolemy; ruled from Syria to Persia."),
+    dk("judah", "Antiochus I", "antiochus", 292, 261, "Daniel 11:5-6", "Reigned with his father from 292; the chapter passes over him.", sole=281),
+    dk("judah", "Antiochus II", "antiochus", 261, 246, "Daniel 11:6", "Married Berenice, putting away his wife Laodice."),
+    dk("judah", "Seleucus II", _SEL, 246, 225, "Daniel 11:7-9", "Invaded by Ptolemy III."),
+    dk("judah", "Seleucus III", _SEL, 225, 223, "Daniel 11:10", "One of the \"sons\" of 11:10."),
+    dk("judah", "Antiochus III", "antiochus", 223, 187, "Daniel 11:10-19", "\"The Great\"; took Judea from Egypt in 200-198."),
+    dk("judah", "Seleucus IV", _SEL, 187, 175, "Daniel 11:20", "Sent Heliodorus for the temple treasure (2 Maccabees 3)."),
+    dk("judah", "Antiochus IV", _ANT4, 175, 164, "Daniel 11:21-35", "Called himself Epiphanes, \"God made manifest\"; his enemies called him Epimanes, \"the madman\".", verdict="evil"),
+    dk("prophets", "11:3-4 Alexander", "alexander-the-great", 336, 301, "Daniel 11:3-4",
+       "\"A mighty king\": Alexander the Great (336-323). After his death his generals divided the empire; by the battle of Ipsus (301) four kingdoms stood, \"toward the four winds of heaven\"."),
+    dk("prophets", "11:5 South and North", None, 305, 281, "Daniel 11:5",
+       "Ptolemy I grew strong in Egypt, but Seleucus, once one of his commanders, came to rule the greater kingdom."),
+    dk("prophets", "11:6 a daughter given", None, 252, 246, "Daniel 11:6",
+       "Berenice, daughter of Ptolemy II, married Antiochus II about 252 to seal a peace. After his death she and her son were killed (246)."),
+    dk("prophets", "11:7-9 her brother", None, 246, 241, "Daniel 11:7-9",
+       "Ptolemy III, \"one from her family line\", invaded the North and carried off its images and treasure to Egypt (the Third Syrian War)."),
+    dk("prophets", "11:10-12 Raphia", None, 223, 217, "Daniel 11:10-12",
+       "The sons of Seleucus II made war; Ptolemy IV beat Antiochus III at Raphia in 217 \"but he will not triumph\": he did not follow up the victory."),
+    dk("prophets", "11:13-16 the North returns", None, 202, 198, "Daniel 11:13-16",
+       "Antiochus III came back with a larger army, beat Egypt at Panium (200), took Sidon after a siege (198) and held Judea, \"the Beautiful Land\"."),
+    dk("prophets", "11:17 a daughter to the South", None, 194, 193, "Daniel 11:17",
+       "He gave his daughter Cleopatra I to Ptolemy V, hoping to rule Egypt through her, \"but his plan will not succeed\": she took her husband's side."),
+    dk("prophets", "11:18-19 a commander", None, 192, 187, "Daniel 11:18-19",
+       "He turned to the coasts of Asia Minor and Greece; the Roman commander Lucius Scipio beat him at Magnesia (190). He died in 187 while plundering a temple in Elymais."),
+    dk("prophets", "11:20 the tax collector", None, 187, 175, "Daniel 11:20",
+       "Seleucus IV, weighed down by tribute owed to Rome, sent Heliodorus to seize the temple treasure. He was murdered, \"not in anger or in battle\"."),
+    dk("prophets", "11:21-24 a despicable person", None, 175, 170, "Daniel 11:21-24",
+       "Antiochus IV took the throne from the rightful heir. The high priest Onias III, \"a prince of the covenant\", was put out of office and later murdered (171)."),
+    dk("prophets", "11:25-28 against the South", None, 170, 169, "Daniel 11:25-28",
+       "He beat Ptolemy VI; the two kings \"will speak lies at the same table\". On his way home he plundered the temple (1 Maccabees 1:20-24)."),
+    dk("prophets", "11:29-30 ships of Kittim", "kittim", 168, 168, "Daniel 11:29-30",
+       "On his second march into Egypt a Roman envoy, come by sea, drew a circle round him in the sand and ordered him out. He turned his rage on Jerusalem."),
+    dk("prophets", "11:31 the abomination", "abomination-of-desolation", 167, 167, "Daniel 11:31",
+       "His forces stopped the daily sacrifice and set up a pagan altar on the altar of burnt offering in December 167 (1 Maccabees 1:54, 59). Jesus took up the words for a desolation still to come (Matthew 24:15)."),
+    dk("prophets", "11:32-35 the faithful", "maccabees", 167, 164, "Daniel 11:32-35",
+       "\"The people who know their God will firmly resist him.\" The Maccabees rose; many died. The temple was cleansed in 164 (1 Maccabees 4:52-59), remembered at the Feast of Dedication (John 10:22)."),
+    dk("prophets", "11:36-45 three readings", "antichrist", 164, 164, "Daniel 11:36-45",
+       "\"Then the king will do as he pleases and will exalt and magnify himself above every god.\" Who this king is, and when, is read three ways: see below the chart."),
+]
+daniel11 = {
+    "id": "daniel-11", "kind": "lanes", "k": 4.5, "tick": 25, "pw": 300,
+    "title": "Daniel 11: the kings of the South and the North",
+    "caption": "Daniel 11 foretells the wars between the \"king of the South\" and the \"king of the North\": the Ptolemies of Egypt and the Seleucids of Syria, "
+               "the two kingdoms that took Judea between them after Alexander. Years run down the page, in BC; every date is about. In the middle, each bar marks "
+               "the years a verse is usually taken to describe; choose a name to read more. Verse 2's four Persian kings come before the chart. "
+               "Verses 3 to 35 fit these events closely; who the king of verses 36 to 45 is, Christians read in different ways.",
+    "from": 336, "to": 145,
+    "lanes": [{"k": "israel", "label": "King of the South: Egypt"}, {"k": "prophets", "label": "Daniel 11"}, {"k": "judah", "label": "King of the North: Syria"}],
+    "who": {"israel": "king of the South", "judah": "king of the North", "prophets": "Daniel"},
+    "legend": [["is-none", "A king of the South or North"], ["is-evil", "Antiochus IV, the \"despicable person\" (11:21)"],
+               ["is-shared", "Years shared with his father"], ["is-prophet", "The years a verse describes"]],
+    "bars": _D11,
+    "marks": [
+        {"y": 323, "label": "Alexander dies", "ref": "Daniel 11:4"},
+        {"y": 217, "label": "Battle of Raphia", "ref": "Daniel 11:11"},
+        {"y": 198, "label": "Judea passes to Syria", "ref": "Daniel 11:16"},
+        {"y": 167, "label": "The temple defiled", "ref": "Daniel 11:31"},
+        {"y": 164, "label": "The temple cleansed", "ref": "Daniel 11:35"},
+    ],
+    "views": [
+        {"title": "Still Antiochus",
+         "text": "The king of verse 36 is the same man as in verses 21 to 35, Antiochus IV. Most modern scholars read it so, as Porphyry did in the third century. "
+                 "But verses 40 to 45 do not match what is known of Antiochus's end: he died in Persia in 164, not \"between the sea and the beautiful holy mountain\" (11:45)."},
+        {"title": "The Antichrist at the end",
+         "text": "The chapter turns at verse 36 from Antiochus to the last enemy of God's people. \"The time of the end\" (11:35, 40), the great distress and the "
+                 "resurrection that follow at once (12:1-2) look past the second century BC to the end of history (compare 2 Thessalonians 2:3-4). Jerome read it so, "
+                 "and so do most futurist interpreters."},
+        {"title": "Antiochus as a picture of what is to come",
+         "text": "The prophecy speaks of Antiochus, but through him of a greater enemy he foreshadows, as Jesus applied the abomination of 11:31 to a desolation "
+                 "still to come (Matthew 24:15). Many older commentators read it so; Calvin took verses 36 to 45 as the Roman Empire."},
+        {"title": "Written before the events",
+         "text": "Because the chapter is so exact, Porphyry and many modern scholars hold it was written after the events, about 165 BC. The church has held it is "
+                 "prophecy given to Daniel in the sixth century BC: Jesus speaks of \"the prophet Daniel\" (Matthew 24:15), and the God who says \"I declare the end "
+                 "from the beginning\" (Isaiah 46:10) can foretell in detail."},
+    ],
+    "refs": ["Daniel 11", "Daniel 12:1-4", "1 Maccabees 1-4", "Matthew 24:15"],
+    "articles": ["daniel", "daniel-book-of", "antiochus", "antiochus-iv-antiochus-epiphanes", "seleucid-empire", "seleucus", "ptolemaeus-or-ptolemy",
+                 "abomination-of-desolation", "maccabees", "kittim"],
+    "first_on": ["antiochus-iv-antiochus-epiphanes", "seleucid-empire", "ptolemaeus-or-ptolemy"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2716,8 +2811,8 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes"}
+SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
@@ -2761,6 +2856,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "daniel-11": "The kings of the South and the North in Daniel 11, the Ptolemies and the Seleucids, with the years each verse describes and three readings of verses 36 to 45.",
     "table-of-nations": "The seventy names of Genesis 10 from Noah's three sons, read across, with the peoples and lands each is usually linked with.",
     "high-priest-garments": "Aaron's garments from the front, each part with its verse, and the twelve stones of the breastpiece drawn larger.",
     "day-of-atonement-route": "Leviticus 16 in fourteen numbered steps, traced on the tabernacle from the laver to the Most Holy Place and out to the wilderness.",
