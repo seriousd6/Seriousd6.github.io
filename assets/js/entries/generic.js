@@ -8,3 +8,11 @@
 import { boot } from '../core-boot.js';
 
 boot();
+
+// An answers page that carries diagrams (data/biblepedia/diagrams/index.json "answers") has a mount;
+// the diagram code loads only then, as a lazy chunk.
+var dgMount = document.querySelector('.bp-diagrams[data-answer]');
+if (dgMount) {
+  import('../biblepedia-diagrams.js').then(function (m) { return m.renderAnswerDiagrams(dgMount, dgMount.getAttribute('data-answer')); })
+    .catch(function () { dgMount.remove(); });
+}

@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
 import { buildAnswerTopics, writtenGroups } from '../../../lib/answers-topics.mjs';
+import { answerDiagrams } from '../../../lib/answer-diagrams.mjs';
 
 export async function getStaticPaths() {
   const bpIndex = JSON.parse(fs.readFileSync('./data/biblepedia/index.json', 'utf8'));
@@ -87,12 +88,15 @@ const desc = preview.length
 const pageTitle = w ? w.question : `What does the Bible say about ${title}?`;
 const pageDesc = w ? w.short : desc;
 const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
+const dgIds = w ? answerDiagrams(Astro.params.slug) : [];   // diagrams this answer carries (none on most pages)
 ---
 
 <Base entry="generic" title={`${pageTitle} — Kingdom Bible Study`} description={pageDesc.length > 158 ? pageDesc.slice(0, 155).replace(/\s+\S*$/, '') + '…' : pageDesc}>
 <Fragment slot="head-end">
 {handed && <><meta name="robots" content="noindex, follow" /><link rel="canonical" href={`https://kingdombiblestudy.com${handed}`} /></>}
+{dgIds.length > 0 && <link rel="stylesheet" href="/assets/css/biblepedia.css" />}
 <style is:inline>
+  .ans-diagrams { margin: 1.4rem 0; }
   .ans-go { display: inline-block; margin-top: 0.6rem; font-family: var(--font-ui); font-weight: 700; font-size: 1rem; padding: 0.55rem 1rem; border-radius: 8px; background: var(--color-primary); color: var(--color-on-primary); text-decoration: none; }
   .ans { max-width: 780px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
   .ans-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.3rem; }
@@ -131,6 +135,7 @@ const exploreHref = `/search/?q=${encodeURIComponent(title.toLowerCase())}`;
         {w.help && <section class="ans-note ans-help"><h2>If you need help now</h2><Fragment set:html={w.help} /></section>}
         <div class="ans-short"><Fragment set:html={w.shortHtml} /></div>
         <div class="ans-text"><Fragment set:html={w.html} /></div>
+        {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer={Astro.params.slug}></div>}
         {w.differ && <section class="ans-note"><h2>Where Christians who hold to Scripture differ</h2><Fragment set:html={w.differ} /></section>}
         <h2 class="ans-h">The passages</h2>
       </>

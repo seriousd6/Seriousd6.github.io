@@ -1,0 +1,188 @@
+{
+ "id": "apol-telephone-game",
+ "kind": "tree",
+ "title": "\"Not the telephone game\": how copies can be checked against each other",
+ "caption": "A schematic, not a count: the page says the Bible was copied \"in many places at once, by many hands\", and gives no number of lines, so three are drawn. In the game of telephone, one whisper passes along a single line and no one can check it. Here a scribe's slip is copied by later copies of that copy, but not by copies of other lines, so comparing the lines can show where a slip entered. The one case it cannot catch is a slip made before the lines divided: that shows in all of them. The picture shows how the text can be checked. It does not show that what the text says is true.",
+ "unit": [
+  100,
+  88
+ ],
+ "box": [
+  190,
+  58
+ ],
+ "nodes": [
+  {
+   "k": "orig",
+   "label": "What the writers wrote",
+   "x": 2,
+   "y": 0,
+   "ref": "",
+   "a": null,
+   "sub": [
+    "the sheets Paul wrote on are lost;",
+    "we hold copies"
+   ]
+  },
+  {
+   "k": "trunk",
+   "label": "Copies before the lines divide",
+   "x": 2,
+   "y": 1,
+   "ref": "",
+   "a": null,
+   "note": "A slip made here shows in every line below, and comparing the lines cannot catch it."
+  },
+  {
+   "k": "l1",
+   "label": "One line of copying",
+   "x": 0,
+   "y": 2,
+   "ref": "",
+   "a": null,
+   "sub": "in one place, by its own hands",
+   "note": "Copied in one place, by its own hands."
+  },
+  {
+   "k": "l2",
+   "label": "Another line",
+   "x": 2,
+   "y": 2,
+   "ref": "",
+   "a": null,
+   "sub": "in another place, by other hands",
+   "note": "Copied in another place, by other hands."
+  },
+  {
+   "k": "l3",
+   "label": "Another line",
+   "x": 4,
+   "y": 2,
+   "ref": "",
+   "a": null,
+   "sub": "and so on, in many places",
+   "note": "And so on: the page says the Bible was copied in many places at once."
+  },
+  {
+   "k": "slip",
+   "label": "A scribe's slip",
+   "x": 0,
+   "y": 3,
+   "ref": "",
+   "a": null,
+   "sub": "copied by later copies of this copy",
+   "note": "Copied by later copies of this copy, but not by copies of other lines.",
+   "tone": "slip"
+  },
+  {
+   "k": "later",
+   "label": "Later copies in this line",
+   "x": 0,
+   "y": 4,
+   "ref": "",
+   "a": null,
+   "sub": "carry the slip",
+   "tone": "slip"
+  },
+  {
+   "k": "c2",
+   "label": "Copies in this line",
+   "x": 2,
+   "y": 3,
+   "ref": "",
+   "a": null,
+   "sub": "do not have the slip"
+  },
+  {
+   "k": "c3",
+   "label": "Copies in this line",
+   "x": 4,
+   "y": 3,
+   "ref": "",
+   "a": null,
+   "sub": "do not have the slip"
+  }
+ ],
+ "families": [
+  {
+   "from": "orig",
+   "to": [
+    "trunk"
+   ]
+  },
+  {
+   "from": "trunk",
+   "to": [
+    "l1",
+    "l2",
+    "l3"
+   ]
+  },
+  {
+   "from": "l1",
+   "to": [
+    "slip"
+   ]
+  },
+  {
+   "from": "slip",
+   "to": [
+    "later"
+   ]
+  },
+  {
+   "from": "l2",
+   "to": [
+    "c2"
+   ]
+  },
+  {
+   "from": "l3",
+   "to": [
+    "c3"
+   ]
+  }
+ ],
+ "marriages": [],
+ "facts": [
+  "The game of telephone: one whisper along a single line; no one can check it.",
+  "The Bible was copied in many places at once, by many hands, and the copies can be set beside one another.",
+  "A scribe's slip is copied by later copies of that copy, but not by copies of other lines; by comparing the lines we can often find where a slip entered.",
+  "A slip made before the lines divided shows in all of them, and that is the one case we cannot catch this way.",
+  "The New Testament: about 5,800 Greek manuscripts and pieces or more, depending on the date of the count (Institute for New Testament Textual Research, Münster); most are from the Middle Ages, and only a small number are from the first three centuries.",
+  "Modern Bibles are translated straight from the Hebrew, Aramaic and Greek."
+ ],
+ "refs": [
+  "Luke 1:1-4",
+  "2 Timothy 3:16-17"
+ ],
+ "links": [
+  {
+   "label": "Are the Gospels eyewitness history?",
+   "href": "answers/gospels-eyewitness/"
+  }
+ ],
+ "answers": [
+  "can-the-bible-be-trusted",
+  "gospels-eyewitness"
+ ],
+ "articles": [],
+ "further": [
+  [
+   "manuscripts-of-the-new-testament",
+   "Manuscripts of the New Testament"
+  ],
+  [
+   "manuscripts-of-the-old-testament",
+   "Manuscripts of the Old Testament"
+  ],
+  [
+   "scribes",
+   "Scribes"
+  ],
+  [
+   "canon-of-the-new-testament",
+   "Canon of the New Testament"
+  ]
+ ]
+}

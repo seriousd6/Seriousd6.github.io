@@ -589,6 +589,14 @@ function _daysHtml(d, slug) {
 // d.cards [{k, name, a, with, promise, pref, sign, sref, christ, cref, note, implied}] as cards in
 // order, joined by arrows; d.fulfilment under them all.
 function _chainHtml(d, slug) {
+  if (d.variant === 'steps') {                     // numbered questions, each opening an answers page (d.cards: name, line, ref, slug)
+    return '<ol class="bp-chain bp-chain--steps">' + d.cards.map(function (l) {
+      return '<li class="bp-chain__card is-step">' +
+        '<h4 class="bp-chain__name">' + _e(l.name) + '</h4>' +
+        '<p class="bp-chain__line">' + _e(l.line) + (l.ref ? ' ' + _refSpan(l.ref) : '') + '</p>' +
+        (l.slug ? '<p class="bp-chain__open"><a href="' + _e(SITE + 'answers/' + l.slug + '/') + '">Open the answer →</a></p>' : '') + '</li>';
+    }).join('') + '</ol>';
+  }
   return '<ol class="bp-chain">' + d.cards.map(function (l) {
     var cur = l.a && l.a === slug;
     var name = l.a ? '<a class="wiki-link" href="' + _e(_href(l.a)) + '">' + _e(l.name) + '</a>' : _e(l.name);
@@ -900,7 +908,8 @@ function _compareHtml(d, slug) {
     return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(text) + '</a>' : _e(text);
   };
   var n = d.cols.length + 1;
-  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare"><thead><tr><th scope="col">' + _e(d.rowhead || 'Apostle') + '</th>' +
+  // d.fold: on a phone each row becomes a card, each cell headed by its column (data-col), one row at a time
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table bp-diagram__compare' + (d.fold ? ' is-fold' : '') + '"><thead><tr><th scope="col">' + _e(d.rowhead || 'Apostle') + '</th>' +
     d.cols.map(function (c, i) {
       return '<th scope="col">' + (d.colnote ? '<span class="bp-dg-cmp-col">' + _e(c.label) + '</span>' : '') + (c.ref ? _refSpan(c.ref) : '') +
         (d.colnote ? '<span class="bp-dg-cmp-note">' + _e(d.colnote[i]) + '</span>' : '') + '</th>';
@@ -910,8 +919,8 @@ function _compareHtml(d, slug) {
         g.rows.map(function (r) {
           return '<tr' + (r.a && r.a === slug ? ' class="is-current"' : '') + '><th scope="row">' + link(r.a, r.who) +
             (r.note ? '<span class="bp-dg-cmp-note">' + _e(r.note) + '</span>' : '') + '</th>' +
-            r.cells.map(function (c) {
-              return '<td>' + (c[0] ? '<b class="bp-dg-cmp-n">' + c[0] + '</b> ' : '') + _e(c[1]) + '</td>';
+            r.cells.map(function (c, ci) {
+              return '<td' + (d.fold ? ' data-col="' + _e(d.cols[ci].label) + '"' : '') + '>' + (c[0] ? '<b class="bp-dg-cmp-n">' + c[0] + '</b> ' : '') + _e(c[1]) + '</td>';
             }).join('') + '</tr>';
         }).join('') + '</tbody>';
     }).join('') + '</table></div>';
@@ -1116,8 +1125,9 @@ function _timelineSvg(d, slug) {
       marks.push({m: m, x: x, row: row, endA: endA});
       mrows = Math.max(mrows, row + 1);
     });
-    if (marks.length) h = Math.max(h, 14 + mrows * 32);
-    rows.push({r: r, y: y0, h: h + 10, bars: parts, marks: marks});
+    var mtop = d.marks_below ? h : 0;                  // d.marks_below: dots under the bars of their row, so labels never meet
+    if (marks.length) h = Math.max(h, mtop + 14 + mrows * 32);
+    rows.push({r: r, y: y0, h: h + 10, bars: parts, marks: marks, mtop: mtop});
     y0 += h + 10;
   });
   var H = y0 + 8, under = [];
@@ -1136,9 +1146,9 @@ function _timelineSvg(d, slug) {
       out.push(_link(b.a, inner, b.label + ', ' + Yr(b.from) + ' to ' + Yr(b.to) + ' — ' + b.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
     });
     o.marks.forEach(function (p) {
-      var m = p.m, ly = o.y + 26 + p.row * 32, cur = m.a && m.a === slug, cls = p.endA ? ' is-end' : '';
-      under.push('<line class="bp-dg-tl-lead" x1="' + p.x + '" x2="' + p.x + '" y1="' + (o.y + 10) + '" y2="' + (ly - 10) + '"/>');
-      var inner = '<circle class="bp-dg-tl-dot is-' + _e(m.tone || 'plain') + '" cx="' + p.x + '" cy="' + (o.y + 10) + '" r="5"/>' +
+      var dy = o.y + o.mtop + 10, m = p.m, ly = dy + 16 + p.row * 32, cur = m.a && m.a === slug, cls = p.endA ? ' is-end' : '';
+      under.push('<line class="bp-dg-tl-lead" x1="' + p.x + '" x2="' + p.x + '" y1="' + dy + '" y2="' + (ly - 10) + '"/>');
+      var inner = '<circle class="bp-dg-tl-dot is-' + _e(m.tone || 'plain') + '" cx="' + p.x + '" cy="' + dy + '" r="5"/>' +
         '<text class="bp-dg-tl-label' + cls + '" x="' + (p.endA ? p.x + 4 : p.x - 4) + '" y="' + ly + '">' + _e(m.label) + '</text>' +
         '<text class="bp-dg-tl-sub' + cls + '" x="' + (p.endA ? p.x + 4 : p.x - 4) + '" y="' + (ly + 13) + '">' + _e(m.sub) + '</text>';
       out.push(_link(m.a, inner, m.label + ' — ' + m.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
@@ -1150,12 +1160,33 @@ function _timelineSvg(d, slug) {
 
 function _timelineLegend(d) {
   var tones = {babylon: 'Babylon', persia: 'Persia', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years',
-    greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors'};
+    greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors',
+    paul: "Paul's letters", gospel: 'The Gospels', outside: 'Writers outside the church', church: 'The churches'};
   var seen = {};
   d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; }); });
   return '<p class="bp-diagram__legend">' + Object.keys(tones).filter(function (k) { return seen[k]; }).map(function (k) {
     return '<span class="bp-diagram__key"><i class="bp-dg-swatch is-tl-' + k + '"></i>' + _e(tones[k]) + '</span>';
-  }).join('') + '</p>';
+  }).join('') + '</p>' +
+  ((d.notes || []).length ? '<ul class="bp-dg-tl-notes">' + d.notes.map(function (n) { return '<li>' + _e(n) + '</li>'; }).join('') + '</ul>' : '');
+}
+
+// The facts of a drawing in words, folded (d.words: true on a timeline, or a tree with d.facts or node notes).
+function _wordsHtml(d) {
+  var items = [];
+  if (d.kind === 'timeline' && d.words) {
+    d.rows.forEach(function (r) {
+      var xs = (r.bars || []).map(function (b) { return b.label + (b.sub ? ' (' + b.sub + ')' : ''); })
+        .concat((r.marks || []).map(function (m) { return m.label + (m.sub ? ', ' + m.sub : ''); }));
+      if (xs.length) items.push('<li><b>' + _e(r.label) + ':</b> ' + xs.map(_e).join('; ') + '</li>');
+    });
+    (d.notes || []).forEach(function (n) { items.push('<li>' + _e(n) + '</li>'); });
+  }
+  if (d.kind === 'tree') {
+    d.nodes.forEach(function (n) { if (n.note) items.push('<li><b>' + _e(n.label) + ':</b> ' + _e(n.note) + '</li>'); });
+    (d.facts || []).forEach(function (f) { items.push('<li>' + _e(f) + '</li>'); });
+  }
+  if (!items.length) return '';
+  return '<details class="bp-dg-words"><summary>' + _e(d.words_title || 'The same, in words') + '</summary><ul>' + items.join('') + '</ul></details>';
 }
 
 // ── Shield (the Scutum Fidei) ───────────────────────────────────────────────────────────────
@@ -1432,12 +1463,15 @@ function _figureHtml(d, open, slug) {
   var refs = (d.refs || []).map(_refSpan).join('; ');
   var links = (d.links || []).map(function (l) {
     return '<a href="' + _e(SITE + l.href) + '">' + _e(l.label) + '</a>';
-  }).join(' · ');
+  }).concat((d.further || []).length ? ['Further reading: ' + d.further.map(function (a) {
+    return '<a class="wiki-link" href="' + _e(_href(a[0])) + '">' + _e(a[1]) + '</a>';
+  }).join(', ')] : []).join(' · ');
   return '<details class="bp-diagram bp-diagram--' + _e(d.kind) + '" id="diagram-' + _e(d.id) + '"' + (open ? ' open' : '') + '>' +
     '<summary><span class="bp-diagram__kicker">Diagram</span> ' + _e(d.title) + '</summary>' +
     (d.kind === 'days' ? '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>' : '') +
     body +
     (d.kind === 'parallel' ? _parallelList(d) : '') +
+    _wordsHtml(d) +
     _tableHtml(d.table, slug) +
     _viewsHtml(d.views) +
     (d.kind === 'lanes' ? _lanesLegend(d) : '') +
@@ -1475,6 +1509,20 @@ export function loadCatalog() {
 }
 
 // Draw one diagram, open, into mount (the browse page). Resolves false when it cannot be loaded.
+// Draw the diagrams an answers page carries (index.json "answers"), all open.
+export function renderAnswerDiagrams(mount, slug) {
+  if (!mount || !slug) return Promise.resolve();
+  return _loadIndex().then(function (ix) {
+    var ids = (ix.answers || {})[slug] || [];
+    return Promise.all(ids.map(function (id) {
+      return fetch(DIR + id + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    })).then(function (ds) {
+      ds = ds.filter(Boolean);
+      if (ds.length) _mount(mount, ds.map(function (d) { return [d, true]; }), '');
+    });
+  });
+}
+
 export function renderDiagram(mount, id) {
   return fetch(DIR + encodeURIComponent(id) + '.json').then(function (r) { return r.ok ? r.json() : null; })
     .catch(function () { return null; })

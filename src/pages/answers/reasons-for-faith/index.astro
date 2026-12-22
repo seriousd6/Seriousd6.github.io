@@ -2,11 +2,14 @@
 // /answers/reasons-for-faith/ — the front door to the apologetics answers (Step 13, Phase 1).
 import Base from '../../../layouts/Base.astro';
 import { hub } from '../../../lib/apologetics-hub.mjs';
+import { answerDiagrams } from '../../../lib/answer-diagrams.mjs';
+const dgIds = answerDiagrams('reasons-for-faith');
 const groups = hub();
 ---
 
 <Base entry="generic" title="Reasons for faith — Kingdom Bible Study" description="Is there a God? Did Jesus rise? Can the Bible be trusted? Plain answers, the evidence, and the strongest objections, from Scripture and the historic church.">
 <Fragment slot="head-end">
+{dgIds.length > 0 && <link rel="stylesheet" href="/assets/css/biblepedia.css" />}
 <style is:inline>
   .rff { max-width: 820px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
   .rff-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.3rem; }
@@ -29,6 +32,7 @@ const groups = hub();
         <ul>{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     ))}
+    {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer="reasons-for-faith" style="margin-top:2rem"></div>}
     <div class="rff-more">
       <a href="/answers/teachings/">Teachings and movements →</a>
       <a href="/library/subjects/doubts/">Reasons to believe in the Library →</a>

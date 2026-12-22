@@ -1,0 +1,189 @@
+{
+ "id": "apol-witnesses-timeline",
+ "kind": "timeline",
+ "title": "How soon the witnesses wrote",
+ "caption": "To scale, in AD. Where a page gives \"about\", a range or a decade, so does the picture: Mark about AD 70, Matthew and Luke in the 80s, John about 90-95, are the dates most scholars give, and the page names a minority who argue for earlier ones; the dates are debated (between about AD 65-70 and the 90s, as the other page puts it). The picture shows how soon these witnesses wrote. It does not show that what they wrote is true. Tacitus and Lucian are given by century only on the pages, so they stand in the note under the scale, not on it.",
+ "from": 20,
+ "to": 182,
+ "tick": 10,
+ "k": 6.5,
+ "lab": 150,
+ "words": true,
+ "marks_below": true,
+ "rows": [
+  {
+   "label": "The setting",
+   "bars": [
+    {
+     "from": 26,
+     "to": 36,
+     "label": "Pilate governs Judea",
+     "ref": "Did Jesus exist?",
+     "a": "pontius-pilate",
+     "tone": "governor",
+     "sub": "he governed Judea from 26 to 36"
+    }
+   ],
+   "marks": [
+    {
+     "y": 70,
+     "label": "The temple falls",
+     "sub": "AD 70",
+     "ref": "Are the Gospels eyewitness history?",
+     "a": "temple-herods"
+    }
+   ]
+  },
+  {
+   "label": "Paul",
+   "bars": [
+    {
+     "from": 50,
+     "to": 59,
+     "label": "Paul's letters (the AD 50s)",
+     "ref": "Are the Gospels eyewitness history?",
+     "a": "paul",
+     "tone": "paul"
+    },
+    {
+     "from": 54,
+     "to": 55,
+     "label": "1 Corinthians, about AD 54-55",
+     "ref": "1 Corinthians 15:3-6",
+     "a": "corinthians-first-epistle-to-the",
+     "tone": "paul"
+    }
+   ],
+   "marks": [
+    {
+     "y": 50,
+     "label": "1 Thessalonians",
+     "sub": "about AD 50",
+     "ref": "1 Thessalonians",
+     "a": "thessalonians-first-epistle-to-the",
+     "tone": "paul"
+    }
+   ]
+  },
+  {
+   "label": "The Gospels",
+   "bars": [
+    {
+     "from": 80,
+     "to": 89,
+     "label": "Matthew (the 80s)",
+     "ref": "Matthew 28:13",
+     "a": "matthew-gospel-according-to",
+     "tone": "gospel"
+    },
+    {
+     "from": 80,
+     "to": 89,
+     "label": "Luke (the 80s)",
+     "ref": "Luke 1:1-4",
+     "a": "luke-gospel-of",
+     "tone": "gospel"
+    },
+    {
+     "from": 90,
+     "to": 95,
+     "label": "John (about 90-95)",
+     "ref": "John 19:35",
+     "a": "john-gospel-of",
+     "tone": "gospel"
+    }
+   ],
+   "marks": [
+    {
+     "y": 70,
+     "label": "Mark",
+     "sub": "about AD 70",
+     "ref": "Mark",
+     "a": "mark-gospel-according-to",
+     "tone": "gospel"
+    }
+   ]
+  },
+  {
+   "label": "Writers outside the church",
+   "bars": [
+    {
+     "from": 111,
+     "to": 113,
+     "label": "Pliny to Trajan (between 111 and 113)",
+     "ref": "Pliny to Trajan",
+     "tone": "outside"
+    }
+   ],
+   "marks": [
+    {
+     "y": 93,
+     "label": "Josephus, Antiquities",
+     "sub": "finished about AD 93",
+     "ref": "Antiquities 20.9",
+     "a": "josephus",
+     "tone": "outside"
+    }
+   ]
+  },
+  {
+   "label": "The churches",
+   "marks": [
+    {
+     "y": 130,
+     "label": "Papias",
+     "sub": "about AD 130 (the Library's edition's date)",
+     "ref": "Eusebius, Church History 3.39",
+     "tone": "church"
+    },
+    {
+     "y": 177,
+     "label": "Irenaeus, bishop of Lyons",
+     "sub": "soon after 177",
+     "ref": "Against Heresies 3.1",
+     "tone": "church"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tacitus: the early second century (Annals 15.44).",
+  "Lucian: the second century (on Peregrinus).",
+  "The Muratorian list: the late second century, and some scholars date it to the fourth."
+ ],
+ "refs": [
+  "1 Corinthians 15:3-6",
+  "Luke 1:1-4",
+  "John 19:35",
+  "Matthew 28:13"
+ ],
+ "links": [
+  {
+   "label": "The timeline of Judea under Rome",
+   "href": "biblepedia/?cat=diagrams&d=judea-under-rome"
+  }
+ ],
+ "answers": [
+  "did-jesus-exist",
+  "gospels-eyewitness"
+ ],
+ "articles": [],
+ "further": [
+  [
+   "paul",
+   "Paul"
+  ],
+  [
+   "josephus",
+   "Josephus"
+  ],
+  [
+   "pontius-pilate",
+   "Pontius Pilate"
+  ],
+  [
+   "manuscripts-of-the-new-testament",
+   "Manuscripts of the New Testament"
+  ]
+ ]
+}

@@ -2626,3 +2626,32 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .bp-dg-spot.is-tone-water circle { fill: #3b82c4; stroke: #1f5f99; }
 .bp-dg-spot.is-tone-golgotha circle { fill: var(--color-text, #1a1a1a); }
 .bp-dg-spot.is-poly:hover path, .bp-dg-spot.is-poly:focus-visible path, .bp-dg-spot.is-poly.is-picked path { stroke: var(--dg-cur); stroke-width: 3; }
+
+/* chain, steps variant: numbered questions that open answers pages */
+.bp-chain--steps .bp-chain__line { font-size: .92rem; line-height: 1.5; }
+.bp-chain--steps .bp-chain__open { margin: .2rem 0 0; font-size: .88rem; font-weight: 700; }
+/* timeline tones for the witnesses, and the notes line under a timeline */
+.bp-diagram--timeline { --tl-paul: #4a5fc1; --tl-gospel: #b7791f; --tl-outside: #6f7680; --tl-church: #2f7d4f; }
+[data-theme="dark"] .bp-diagram--timeline { --tl-paul: #8c9cf0; --tl-gospel: #e0a84a; --tl-outside: #a7adb6; --tl-church: #5cbf85; }
+.is-paul.bp-dg-tl-bar, .is-paul.bp-dg-tl-dot, .bp-dg-swatch.is-tl-paul { fill: var(--tl-paul); background: var(--tl-paul); }
+.is-gospel.bp-dg-tl-bar, .is-gospel.bp-dg-tl-dot, .bp-dg-swatch.is-tl-gospel { fill: var(--tl-gospel); background: var(--tl-gospel); }
+.is-outside.bp-dg-tl-bar, .is-outside.bp-dg-tl-dot, .bp-dg-swatch.is-tl-outside { fill: var(--tl-outside); background: var(--tl-outside); }
+.is-church.bp-dg-tl-bar, .is-church.bp-dg-tl-dot, .bp-dg-swatch.is-tl-church { fill: var(--tl-church); background: var(--tl-church); }
+.bp-dg-tl-notes { margin: .2rem 1rem .6rem; padding-left: 1.1rem; font-size: .85rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+/* a drawing's facts in words, folded */
+.bp-dg-words { margin: .4rem 1rem .6rem; font-size: .9rem; }
+.bp-dg-words summary { cursor: pointer; font-weight: 700; color: var(--color-primary, #55682f); }
+.bp-dg-words ul { margin: .4rem 0 0; padding-left: 1.1rem; line-height: 1.5; }
+.bp-dg-words li { margin: 0 0 .3rem; }
+.bp-dg-node.is-tone-slip rect { stroke: var(--dg-evil); stroke-width: 2.2; stroke-dasharray: none; }
+/* a compare with d.fold: on a phone, each row is a card and each cell is headed by its column */
+@media (max-width: 640px) {
+  .bp-diagram__compare.is-fold, .bp-diagram__compare.is-fold tbody, .bp-diagram__compare.is-fold tr,
+  .bp-diagram__compare.is-fold th, .bp-diagram__compare.is-fold td { display: block; width: auto; min-width: 0; }
+  .bp-diagram__compare.is-fold thead { display: none; }
+  .bp-diagram__compare.is-fold tr { border-top: 1px solid var(--color-border, #ddd); padding: .4rem 0; }
+  .bp-diagram__compare.is-fold tbody th[scope="row"] { font-size: 1rem; border: 0; }
+  .bp-diagram__compare.is-fold td { border: 0; padding: .25rem .6rem; }
+  .bp-diagram__compare.is-fold td::before { content: attr(data-col); display: block; font-size: .72rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .05em; color: var(--color-text-muted, var(--color-muted, #666)); }
+}

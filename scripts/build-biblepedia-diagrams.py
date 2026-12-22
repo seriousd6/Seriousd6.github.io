@@ -3215,7 +3215,215 @@ jerusalem_growth = {
     "first_on": ["jerusalem"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth)
+# ── 54. Reasons for faith (apologetics first edition) ──────────────────────────────────────
+# Specs by the apologist lane: docs/agents/apologetics-visual-specs.md. Every fact is from the live answers page each names; these
+# diagrams open on answers pages (d["answers"]); "further" lists Biblepedia articles to read next, not pages they open on.
+def ast(k, name, slug, line, ref):
+    return {"k": k, "name": name, "a": None, "slug": slug, "line": line, "ref": ref}
+apol_case = {
+    "id": "apol-case-at-a-glance", "kind": "chain", "variant": "steps",
+    "title": "The case at a glance",
+    "caption": "The questions of Reasons for faith in the order the hub asks them. Each card opens the answer to read first; the others on the "
+               "hub's list are on the page itself. The picture does not prove the case: each step is argued on its own page, and sets out where "
+               "others weigh the same evidence differently.",
+    "cards": [
+        ast("god", "Is there a God?", "does-god-exist",
+            "Christians say there are good reasons to believe, and that several lines of reasoning, taken together, point the same way.", "Romans 1:19-21"),
+        ast("jesus", "Is Jesus who he said he was?", "jesus-is-god",
+            "Jesus is the eternal Son, fully God, and he is also fully man.", "John 1:1-3"),
+        ast("rose", "Did he rise from the dead?", "jesus-resurrection",
+            "Christians say yes: Jesus was crucified and buried, and on the third day God raised him in his body, and he was seen alive by many.", "1 Corinthians 15:3-8"),
+        ast("bible", "Can I trust the Bible?", "can-the-bible-be-trusted",
+            "It is God's own word, written through men whom his Spirit moved, and it is true in all that it teaches.", "2 Timothy 3:16-17"),
+        ast("evil", "Why does God allow evil and suffering?", "why-suffering",
+            "The Bible gives real answers, though not every answer to every sorrow.", "Romans 8:18-25"),
+        ast("religions", "What about other religions?", "other-religions",
+            "They are not the same, and they do not claim to be. Jesus said that he is the only way to the Father.", "John 14:6"),
+        ast("harm", "Is the church's teaching harmful?", "slavery",
+            "Slavery is part of a fallen world, and not of God's design.", "Philemon 1:15-17"),
+        ast("doubt", "I am not sure I believe any more", "doubt",
+            "Bring your doubts to Christ, as Thomas did, and do not leave his word or his people while you work through them.", "John 20:24-29"),
+        ast("gospel", "What is the good news, and how do I respond?", "gospel",
+            "The gospel is the good news that Jesus Christ, the Son of God, died for our sins, was buried, and rose on the third day, and that everyone "
+            "who turns from sin and trusts him is forgiven and made new.", "1 Corinthians 15:1-8"),
+        ast("share", "How do I talk about this with others?", "sharing-faith",
+            "Tell people what Christ has done, in your own words and with your own life, kindly and honestly.", "Matthew 28:18-20"),
+    ],
+    "refs": ["Romans 1:19-21", "John 1:1-3", "1 Corinthians 15:3-8", "2 Timothy 3:16-17", "Romans 8:18-25", "John 14:6",
+             "Philemon 1:15-17", "John 20:24-29", "Matthew 28:18-20"],
+    "links": [{"label": "Reasons for faith", "href": "answers/reasons-for-faith/"}],
+    "answers": ["reasons-for-faith"],
+    "articles": [],
+}
+apol_witnesses = {
+    "id": "apol-witnesses-timeline", "kind": "timeline",
+    "title": "How soon the witnesses wrote",
+    "caption": "To scale, in AD. Where a page gives \"about\", a range or a decade, so does the picture: Mark about AD 70, Matthew and Luke in the "
+               "80s, John about 90-95, are the dates most scholars give, and the page names a minority who argue for earlier ones; the dates are debated "
+               "(between about AD 65-70 and the 90s, as the other page puts it). The picture shows how soon these witnesses wrote. It does not show that "
+               "what they wrote is true. Tacitus and Lucian are given by century only on the pages, so they stand in the note under the scale, not on it.",
+    "from": 20, "to": 182, "tick": 10, "k": 6.5, "lab": 150, "words": True, "marks_below": True,
+    "rows": [
+        {"label": "The setting", "bars": [
+            br(26, 36, "Pilate governs Judea", "Did Jesus exist?", "pontius-pilate", "governor", "he governed Judea from 26 to 36"),
+        ], "marks": [
+            mk(70, "The temple falls", "AD 70", "Are the Gospels eyewitness history?", "temple-herods"),
+        ]},
+        {"label": "Paul", "bars": [
+            br(50, 59, "Paul's letters (the AD 50s)", "Are the Gospels eyewitness history?", "paul", "paul"),
+            br(54, 55, "1 Corinthians, about AD 54-55", "1 Corinthians 15:3-6", "corinthians-first-epistle-to-the", "paul"),
+        ], "marks": [
+            mk(50, "1 Thessalonians", "about AD 50", "1 Thessalonians", "thessalonians-first-epistle-to-the", "paul"),
+        ]},
+        {"label": "The Gospels", "bars": [
+            br(80, 89, "Matthew (the 80s)", "Matthew 28:13", "matthew-gospel-according-to", "gospel"),
+            br(80, 89, "Luke (the 80s)", "Luke 1:1-4", "luke-gospel-of", "gospel"),
+            br(90, 95, "John (about 90-95)", "John 19:35", "john-gospel-of", "gospel"),
+        ], "marks": [
+            mk(70, "Mark", "about AD 70", "Mark", "mark-gospel-according-to", "gospel"),
+        ]},
+        {"label": "Writers outside the church", "bars": [
+            br(111, 113, "Pliny to Trajan (between 111 and 113)", "Pliny to Trajan", None, "outside"),
+        ], "marks": [
+            mk(93, "Josephus, Antiquities", "finished about AD 93", "Antiquities 20.9", "josephus", "outside"),
+        ]},
+        {"label": "The churches", "marks": [
+            mk(130, "Papias", "about AD 130 (the Library's edition's date)", "Eusebius, Church History 3.39", None, "church"),
+            mk(177, "Irenaeus, bishop of Lyons", "soon after 177", "Against Heresies 3.1", None, "church"),
+        ]},
+    ],
+    "notes": [
+        "Tacitus: the early second century (Annals 15.44).",
+        "Lucian: the second century (on Peregrinus).",
+        "The Muratorian list: the late second century, and some scholars date it to the fourth.",
+    ],
+    "refs": ["1 Corinthians 15:3-6", "Luke 1:1-4", "John 19:35", "Matthew 28:13"],
+    "links": [{"label": "The timeline of Judea under Rome", "href": "biblepedia/?cat=diagrams&d=judea-under-rome"}],
+    "answers": ["did-jesus-exist", "gospels-eyewitness"],
+    "articles": [],
+    "further": ["paul", "josephus", "pontius-pilate", "manuscripts-of-the-new-testament"],
+}
+_NOACC = "The page gives no account of this for this view"
+apol_resurrection = {
+    "id": "apol-resurrection-matrix", "kind": "compare", "rowhead": "Explanation", "fold": True,
+    "title": "The resurrection: the facts and the explanations",
+    "caption": "The honest summary on the page is that none of the six is shown to be impossible, and none alone covers everything without strain; most "
+               "sceptical historians combine them. Cells say how each view accounts for the fact, in the words of its defenders; the line under each "
+               "name is the reply the page gives. The grid does not decide between them: the page says history can narrow the choice but cannot make "
+               "it for you.",
+    "cols": [{"label": "His death", "ref": "Mark 15:44"},
+             {"label": "The burial and the tomb", "ref": "Mark 15:42-47"},
+             {"label": "Appearances to his followers", "ref": "1 Corinthians 15:5-6"},
+             {"label": "To James and to Paul", "ref": "1 Corinthians 15:7-8"},
+             {"label": "The rise of the belief", "ref": "1 Corinthians 15:3-4"}],
+    "colnote": ["that he died on the cross", "that he was buried, and the tomb reported empty",
+                "that followers said they saw him", "a sceptic and a persecutor joined them", "how the first Christians came to say it"],
+    "groups": [
+        {"label": "Six other explanations", "rows": [
+            cn("1. He did not die", None, [
+                [None, "Denied. Taken down alive and revived in the tomb; crucified men did survive (Josephus saw three taken down, and one recovered)"],
+                [None, "He revived inside the tomb"],
+                [None, "The page says swoon explains a missing body, not the appearances"],
+                [None, "The page says swoon explains a missing body, not the appearances"],
+                [None, "Strauss, who rejected the resurrection: a half-dead man could not have convinced the disciples that he had conquered death"]],
+               "Reply: Pilate had the centurion confirm his death (Mark 15:44), and a soldier pierced his side (John 19:34)."),
+            cn("2. The body was stolen or moved", None, [
+                [None, "He died; the question is what became of the body"],
+                [None, "Empty because the disciples took the body (Matthew 28:13), or because someone else, such as Joseph of Arimathea, moved it"],
+                [None, "Reimarus: the apostles invented the resurrection. The moved-body form: the disciples found the tomb empty and honestly thought God had raised him"],
+                [None, "The page says the moved-body form must still explain how a moved body gave rise to the appearances"],
+                [None, "Theft: the apostles invented it. A moved body: the first Christians were sincere"]],
+               "Reply: the tomb was sealed and guarded (Chrysostom); a sceptic answers that only Matthew has the guard."),
+            cn("3. The women went to the wrong tomb", None, [
+                [None, _NOACC],
+                [None, "Lake, 1907: the women went to the wrong tomb, where a young man told them Jesus was not there; the empty tomb is a mistake later made into a story"],
+                [None, "The page says the view does not touch the appearances"],
+                [None, "The page says the view does not touch the appearances"],
+                [None, "The mistake was made into a story; Mark ends with the women fleeing and saying nothing to anyone (Mark 16:8)"]],
+               "Reply: the women had watched the burial (Mark 15:47); the authorities needed only to show the right tomb. The page says few critical scholars hold it."),
+            cn("4. His followers saw visions", None, [
+                [None, _NOACC],
+                [None, "Holders deny that the empty-tomb tradition is early or true; the page notes that a vision does not empty a tomb"],
+                [None, "Lüdemann: Peter, wracked by guilt for denying him, had a vision, and others followed. Many bereaved people report sensing the one they have lost"],
+                [None, "Paul says \"appeared\" of every one, including his own, which Acts describes as a light and a voice (Acts 9:3-4). The page says the view must still explain James and Paul, who did not expect him"],
+                [None, "Ehrman: only a few, such as Peter and Paul, had visions, and the stories grew"]],
+               "Reply: Paul's list names groups, and grief visions are usually private and brief. The page calls this the strongest rival."),
+            cn("5. The story grew into a legend", None, [
+                [None, _NOACC],
+                [None, "Bultmann: the empty-tomb story is an \"apologetic legend\"; Crossan: the followers did not know what became of the body; Ehrman doubts a proper burial. Brown judges the burial very probable"],
+                [None, "Stories grow, and no one has to lie; the Gospels' differences show the telling was not fixed. In combined views, visions for Peter and Paul and legend for the rest"],
+                [None, "In combined views, visions for Peter and Paul"],
+                [None, "Believers retold their faith as history, over time"]],
+               "Reply: Paul's list was received before he wrote and has the burial and the third day (1 Corinthians 15:3-4). The page grants that detail written decades later may not all be early."),
+            cn("6. \"Resurrection\" was never a bodily event", None, [
+                [None, _NOACC],
+                [None, _NOACC],
+                [None, "Easter happened in the disciples' faith: they saw that his cause was not dead, and said \"he is risen\" (Marxsen; Bultmann in a different way)"],
+                [None, _NOACC],
+                [None, "Easter happened in the disciples' faith"]],
+               "Reply: Paul writes as if a body were meant (1 Corinthians 15:44); Ignatius wrote that he did eat and drink with them. The page says this departs from what the churches have confessed."),
+        ]},
+        {"label": "The Christian explanation", "rows": [
+            cn("7. God raised Jesus", None, [
+                [None, "He was crucified under Pilate and was buried (1 Corinthians 15:3-4)"],
+                [None, "A tomb found empty, which the page says many historians doubt; it rests more on the appearances and the tomb together than on either alone"],
+                [None, "Appearances to Peter and the Twelve, and a report of appearances to more than five hundred at once (1 Corinthians 15:5-6)"],
+                [None, "To a sceptic like James and to an enemy like Paul (1 Corinthians 15:7-8)"],
+                [None, "A body of people who changed. Acts reports Peter saying within weeks, \"God raised Him from the dead\" (Acts 2:24); the page notes some critics hold Luke composed such speeches"]],
+               "The page says a critic may reply that a chain of ordinary, unknown events is more likely than a miracle, and that the choice depends on the question that comes before the history: whether there is a God who acts."),
+        ]},
+    ],
+    "refs": ["Mark 15:42-47", "1 Corinthians 15:3-8", "Matthew 28:11-15", "John 20:3-8", "Acts 2:22-24"],
+    "links": [{"label": "Do the Easter accounts agree?", "href": "answers/easter-accounts/"}],
+    "answers": ["jesus-resurrection", "resurrection-other-explanations"],
+    "articles": [],
+    "further": ["resurrection-of-christ", "resurrection", "tomb", "crucifixion"],
+}
+N = []
+n("orig", "What the writers wrote", 2, 0, "", a="", sub=["the sheets Paul wrote on are lost;", "we hold copies"])
+n("trunk", "Copies before the lines divide", 2, 1, "", a="", note="A slip made here shows in every line below, and comparing the lines cannot catch it.")
+n("l1", "One line of copying", 0, 2, "", a="", sub="in one place, by its own hands", note="Copied in one place, by its own hands.")
+n("l2", "Another line", 2, 2, "", a="", sub="in another place, by other hands", note="Copied in another place, by other hands.")
+n("l3", "Another line", 4, 2, "", a="", sub="and so on, in many places", note="And so on: the page says the Bible was copied in many places at once.")
+n("slip", "A scribe's slip", 0, 3, "", a="", sub="copied by later copies of this copy", note="Copied by later copies of this copy, but not by copies of other lines.")
+n("later", "Later copies in this line", 0, 4, "", a="", sub="carry the slip")
+for _x in N:
+    if _x["k"] in ("slip", "later"): _x["tone"] = "slip"
+n("c2", "Copies in this line", 2, 3, "", a="", sub="do not have the slip")
+n("c3", "Copies in this line", 4, 3, "", a="", sub="do not have the slip")
+apol_telephone = {
+    "id": "apol-telephone-game", "kind": "tree",
+    "title": "\"Not the telephone game\": how copies can be checked against each other",
+    "caption": "A schematic, not a count: the page says the Bible was copied \"in many places at once, by many hands\", and gives no number of lines, so "
+               "three are drawn. In the game of telephone, one whisper passes along a single line and no one can check it. Here a scribe's slip is "
+               "copied by later copies of that copy, but not by copies of other lines, so comparing the lines can show where a slip entered. The one "
+               "case it cannot catch is a slip made before the lines divided: that shows in all of them. The picture shows how the text can be "
+               "checked. It does not show that what the text says is true.",
+    "unit": [100, 88], "box": [190, 58],
+    "nodes": N,
+    "families": [{"from": "orig", "to": ["trunk"]}, {"from": "trunk", "to": ["l1", "l2", "l3"]},
+                 {"from": "l1", "to": ["slip"]}, {"from": "slip", "to": ["later"]}, {"from": "l2", "to": ["c2"]}, {"from": "l3", "to": ["c3"]}],
+    "marriages": [],
+    "facts": [
+        "The game of telephone: one whisper along a single line; no one can check it.",
+        "The Bible was copied in many places at once, by many hands, and the copies can be set beside one another.",
+        "A scribe's slip is copied by later copies of that copy, but not by copies of other lines; by comparing the lines we can often find where a slip entered.",
+        "A slip made before the lines divided shows in all of them, and that is the one case we cannot catch this way.",
+        "The New Testament: about 5,800 Greek manuscripts and pieces or more, depending on the date of the count (Institute for New Testament Textual "
+        "Research, Münster); most are from the Middle Ages, and only a small number are from the first three centuries.",
+        "Modern Bibles are translated straight from the Hebrew, Aramaic and Greek.",
+    ],
+    "refs": ["Luke 1:1-4", "2 Timothy 3:16-17"],
+    "links": [{"label": "Are the Gospels eyewitness history?", "href": "answers/gospels-eyewitness/"}],
+    "answers": ["can-the-bible-be-trusted", "gospels-eyewitness"],
+    "articles": [],
+    "further": ["manuscripts-of-the-new-testament", "manuscripts-of-the-old-testament", "scribes", "canon-of-the-new-testament"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone)
+# Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
+HELD = {"apol-resurrection-matrix"}
+ALL = tuple(d for d in ALL if d["id"] not in HELD)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shelf":
         return [b for sh in d["shelves"] for b in sh["books"]]
@@ -3230,6 +3438,22 @@ def _items(d):   # every linked person, event or part in a diagram
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
 
+# Answers pages (/answers/<slug>/) a diagram opens on: d["answers"]. Each must be a live answer, or the hub or Teachings page.
+_ANSWERS = json.load(open(os.path.join(ROOT, "data", "answers", "written.json"), encoding="utf8"))["answers"]
+ANSWER_TITLE = {x["slug"]: x.get("question") or x["title"] for x in _ANSWERS}
+ANSWER_TITLE.update({"reasons-for-faith": "Reasons for faith", "teachings": "Teachings and movements"})
+ans_idx = {}
+for d in ALL:
+    _bad = [a for a in d.get("answers", []) if a not in ANSWER_TITLE]
+    assert not _bad, f"{d['id']}: answers pages not live: {_bad}"
+    for a in d.get("answers", []):
+        ans_idx.setdefault(a, []).append(d["id"])
+    _bad = [c["slug"] for c in d.get("cards", []) if c.get("slug") and c["slug"] not in ANSWER_TITLE]
+    assert not _bad, f"{d['id']}: cards open answers pages that are not live: {_bad}"
+    _bad = [a for a in d.get("further", []) if not has(a)]
+    assert not _bad, f"{d['id']}: further-reading articles missing: {_bad}"
+    d["further"] = [[a, json.load(open(f"{ART}/{a}.json", encoding="utf8"))["term"]] for a in d.get("further", [])]
+    if not d["further"]: del d["further"]
 idx = {}
 for d in ALL:
     d["articles"] = [a for a in d["articles"] if has(a)]
@@ -3239,6 +3463,7 @@ for d in ALL:
     json.dump(d, open(f"{OUT}/{d['id']}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 members = {}
 for d in ALL:
+    if d.get("answers"): continue          # an answers-page diagram is not folded into the Biblepedia articles it names
     for x in _items(d):
         if x.get("a") and d["id"] not in idx.get(x["a"], []) and d["id"] not in members.get(x["a"], []):
             members.setdefault(x["a"], []).append(d["id"])
@@ -3247,7 +3472,7 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
     ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
@@ -3263,8 +3488,10 @@ PERIODS = [
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
+    ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
 ]
+PERIODS = [(_s, _p, [i for i in _ids if i not in HELD]) for _s, _p, _ids in PERIODS]
 SECTIONS = []
 for _sec, _per, _ids in PERIODS:
     if not SECTIONS or SECTIONS[-1][0] != _sec: SECTIONS.append((_sec, []))
@@ -3314,6 +3541,10 @@ BLURB = {
     "exile": "The three deportations to Babylon and the three returns, to scale, with the kings, the prophets and two counts of the seventy years.",
     "herods-temple": "The temple of Jesus' day from above: the courts as rings of access, the altar, the sanctuary, and where the Gospel scenes happened.",
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
+    "apol-case-at-a-glance": "The ten questions of the Reasons for faith hub in order, each with the one answer to open first.",
+    "apol-witnesses-timeline": "Paul's letters, the four Gospels, Josephus, Pliny, Papias and Irenaeus on one scale, AD 20 to 180, with the dates as the pages give them.",
+    "apol-resurrection-matrix": "Six other explanations of Easter and the Christian one, set against what each has to explain, in the words of the pages.",
+    "apol-telephone-game": "A whisper passes down one line and cannot be checked; the Bible was copied in many places at once, and the lines can be set side by side.",
     "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
     "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
@@ -3345,14 +3576,15 @@ BLURB = {
     "seven-councils": "The seven ecumenical councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
-assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
+assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagram needs a browse blurb"
 catalog = [{"section": sec, "period": PERIOD_OF[i], "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
             "family": FAMILY[_byid[i]["kind"]], "books": _books(_byid[i]),
+            **({"answers": [[a, ANSWER_TITLE[a]] for a in _byid[i]["answers"]]} if _byid[i].get("answers") else {}),
             "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
-           "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn") for x in _items(d) if not x.get("a")]
+           "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
