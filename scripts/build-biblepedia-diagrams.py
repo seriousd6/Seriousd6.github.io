@@ -3903,356 +3903,17 @@ book_bands_nt = {"id": "book-bands-nt", "kind": "bands", "title": "The shape of 
                  "articles": ["new-testament"] + sorted({b["a"] for b in SHELF_NT}), "first_on": []}
 
 # ── 59. Book zooms: the shape a writer gave his book, drawn from its own words ──────────────────
-# Level 2 of the book plan (David chose option C as the zoom). A row is one of the book's own patterns; each block
-# starts where the text's own words start it (the phrase is checked in the BSB at that verse) and runs to the verse
-# before the next block. Rows are drawn to scale in verses within the row; the strip at the foot is the whole book.
-def _zoom_book(f):
-    ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", f + ".json"), encoding="utf8"))["chapters"]
-    order = [(int(c), int(v)) for c in sorted(ch, key=int) for v in sorted(ch[c], key=int)]
-    return ch, order, {cv: i for i, cv in enumerate(order)}
-def zoom(f, name, a, k, title, caption, rows, cover=True, check="BSB", whole=False, **kw):
-    """check: the version whose words the phrases are checked in (MSB keeps the psalm titles); whole: blocks are whole
-    chapters (psalms), and a block's range is shown as chapter numbers."""
-    assert k in {x["k"] for x in shelf["kinds"]}, f"{f}: kind {k} is not one of the shelf's kinds"
-    ch, order, pos = _zoom_book(f)
-    cw = ch if check == "BSB" else json.load(open(os.path.join(ROOT, "data", "bible", check, f + ".json"), encoding="utf8"))["chapters"]
-    def at(r):
-        c, v = map(int, r.split(":")); return pos[(c, v)]
-    def has_phrase(r, p):
-        if p is None: return    # a bracket about the Hebrew itself, which no English phrase can show
-        c, v = r.split(":"); assert _bn(p) in _bn(cw[c][v]), f"{f} {r}: \"{p}\" is not in the {check}"
-    def qn(t): return re.sub(r"\s+", " ", _bn(t).replace('"', "").replace("'", ""))
-    out = []
-    for row in rows:
-        # a row's quote: every "quoted words" (ref, ref) in it must be in each of those verses (pieces either side of "...")
-        for m in re.finditer(r'"([^"]+)"\s*\(([^)]*)\)', row["quote"]):
-            for r in re.findall(r"\d+:\d+", m.group(2)):
-                c, v = r.split(":")
-                for piece in re.split(r"\.\.\.|\u2026", m.group(1)):
-                    q = qn(piece).strip(" ,.;:!?")
-                    assert not q or q in qn(cw[c][v]), f"{f} {r}: quote \"{q}\" is not in the {check}"
-        bl = row["blocks"]
-        for b in bl: has_phrase(b[1], b[2])
-        starts = [at(b[1]) for b in bl]
-        assert starts == sorted(starts), f"{f}: blocks out of order in {row['label']}"
-        end = at(row["end"])
-        blocks = []
-        for i, b in enumerate(bl):
-            t = starts[i + 1] - 1 if i + 1 < len(bl) else end
-            fr, to = order[starts[i]], order[t]
-            r = f"{fr[0]}:{fr[1]}" + ("" if t == starts[i] else ("\u2013" + (str(to[1]) if to[0] == fr[0] else f"{to[0]}:{to[1]}")))
-            if whole:   # whole psalms: a block starts at a verse 1 and ends at a chapter's last verse
-                assert fr[1] == 1 and to[1] == len(ch[str(to[0])]), f"{f}: {b[0]} is not whole chapters"
-                rr = r
-                r = str(fr[0]) + ("" if to[0] == fr[0] else f"\u2013{to[0]}")
-            blocks.append({"label": b[0], "r": r, "ref": name + " " + (rr if whole else r).replace("\u2013", "-"), "f": starts[i], "t": t,
-                           **({"tone": b[3]} if len(b) > 3 and b[3] else {}), **({"title": b[4]} if len(b) > 4 else {})})
-        br = []
-        for text, i, j, refs, phrase in row.get("brackets", []):
-            if refs is None:    # the bracket's own blocks are its verses
-                refs = " ".join(blocks[k]["ref"].split(" ", 1)[1] for k in range(i, j + 1))
-            for r in refs.split(): has_phrase(r, phrase)
-            br.append({"text": text, "i": i, "j": j, "refs": [name + " " + r for r in refs.split()]})
-        see = []    # a line under the row pointing elsewhere in Scripture: (text, file, book, ref, phrase checked there)
-        for text, sf, sn, sr, phrase in row.get("see", []):
-            sc = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", sf + ".json"), encoding="utf8"))["chapters"]
-            c, v = sr.split("-")[0].split(":")
-            assert _bn(phrase) in _bn(sc[c][v]), f"{f}: \"{phrase}\" is not in {sn} {sr}"
-            see.append({"text": text, "ref": sn + " " + sr})
-        out.append({"label": row["label"], "short": row["short"], "quote": row["quote"], "blocks": blocks,
-                    **({"brackets": br} if br else {}), **({"see": see} if see else {}),
-                    **({"bare": True} if row.get("bare") else {})})
-    if cover:   # the rows together hold every verse of the book, in order
-        assert out[0]["blocks"][0]["f"] == 0 and out[-1]["blocks"][-1]["t"] == len(order) - 1, f"{f}: rows do not cover the book"
-        for p, q in zip(out, out[1:]): assert q["blocks"][0]["f"] == p["blocks"][-1]["t"] + 1, f"{f}: gap or overlap before {q['label']}"
-    return {"id": "zoom-" + f, "kind": "zoom", "title": title, "caption": caption, "book": name, "a": a, "k": k, "v": len(order),
-            "ch": [len(ch[c]) for c in sorted(ch, key=int)], "rows": out, **kw}
-zoom_amos = zoom("amos", "Amos", "amos", "minor", "Amos: the shape of the book",
-    "The shape Amos gave his book, drawn from its own repeated words. Each row is one of its patterns; each box starts where the text's words "
-    "start it and runs to the next. Boxes are to scale in verses within their row (a box too short for its name is widened), and the "
-    "strip at the foot is the whole book, to scale. A dashed box is a story among the visions. Tap a box to "
-    "read it. The phrases are the Berean Standard Bible's.",
-    [{"label": "The heading", "short": "Heading", "quote": "\"These are the words of Amos\"", "end": "1:2",
-      "blocks": [("Amos and his times", "1:1", "These are the words of Amos"), ("The LORD roars from Zion", "1:2", "The LORD roars from Zion")]},
-     {"label": "Eight oracles", "short": "Eight oracles", "quote": "\"For three transgressions of ..., even four\"", "end": "2:16",
-      "blocks": [("Damascus", "1:3", "of Damascus"), ("Gaza", "1:6", "of Gaza"), ("Tyre", "1:9", "of Tyre"), ("Edom", "1:11", "of Edom"),
-                 ("Ammon", "1:13", "of the Ammonites"), ("Moab", "2:1", "of Moab"), ("Judah", "2:4", "of Judah", "near"),
-                 ("Israel", "2:6", "of Israel", "accent")],
-      "brackets": [("Israel comes last, and its oracle is the longest", 7, 7, "2:6", "of Israel")]},
-     {"label": "Three messages, two woes", "short": "Messages", "quote": "\"Hear this word\" (3:1, 4:1, 5:1); \"Woe\" (5:18, 6:1)", "end": "6:14",
-      "blocks": [("Hear this word", "3:1", "Hear this word"), ("Hear this word", "4:1", "Hear this word"), ("Hear this word", "5:1", "Hear this word"),
-                 ("Woe", "5:18", "Woe", "accent"), ("Woe", "6:1", "Woe", "accent")]},
-     {"label": "Five visions", "short": "Visions", "quote": "\"This is what the Lord GOD showed me\" (7:1, 7:4, 8:1)", "end": "9:10",
-      "blocks": [("Locusts", "7:1", "showed me"), ("Fire", "7:4", "showed me"), ("Plumb line", "7:7", "showed me"),
-                 ("Amaziah", "7:10", "Amaziah", "story"), ("Summer fruit", "8:1", "showed me"), ("At the altar", "9:1", "I saw the Lord")],
-      "brackets": [("\"So the LORD relented\"", 0, 1, "7:3 7:6", "relented"), ("\"I will no longer spare them\"", 2, 4, "7:8 8:2", "no longer spare")]},
-     {"label": "Restoration", "short": "Restoration", "quote": "\"In that day\" (9:11)", "end": "9:15",
-      "blocks": [("\"I will restore the fallen tent of David\"", "9:11", "restore the fallen tent of David", "hope")],
-      "see": [("James quotes 9:11\u201312 at the council in Jerusalem", "acts", "Acts", "15:16-17", "fallen tent of David")]}],
-    articles=["amos", "amos-book-of"] if has("amos-book-of") else ["amos"], refs=["Amos 1:3", "Amos 3:1", "Amos 7:1", "Amos 9:11"])
-
-zoom_judges = zoom("judges", "Judges", "judges-book-of", "history", "Judges: the shape of the book",
-    "The shape the writer gave Judges, drawn from its own repeated words. An opening told twice; twelve judges, the main rounds each begun with "
-    "\"did evil in the sight of the LORD\", in two rows: five after whom \"the land had rest\", then, after Abimelech, seven of whom "
-    "the book says only that they \"judged Israel\"; and an ending framed by \"no king in Israel\". Boxes are to scale in verses within their row "
-    "(a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Paler boxes are the short notices "
-    "of the minor judges; the dashed box is Abimelech, who made himself king and was never called a judge. Tap a box to read it. "
-    "The phrases are the Berean Standard Bible's.",
-    [{"label": "An opening told twice", "short": "Opening", "quote": "\"After the death of Joshua\" (1:1); his death told again (2:8)", "end": "3:6",
-      "blocks": [("The tribes go up", "1:1", "After the death of Joshua"), ("At Bochim", "2:1", "Bochim"),
-                 ("Joshua dies", "2:6", "dismissed the people"), ("The pattern", "2:11", "did evil in the sight of the LORD"),
-                 ("Nations left to test", "3:1", "These are the nations")],
-      "brackets": [("Tribe after tribe does not \"drive out\" the Canaanites", 0, 0, "1:19 1:21 1:27 1:29 1:30 1:31 1:33", "drive out")]},
-     {"label": "Five judges, and rest", "short": "Rest", "quote": "\"did evil in the sight of the LORD\" (3:7, 3:12, 4:1, 6:1)", "end": "8:35",
-      "blocks": [("Othniel", "3:7", "did evil in the sight of the LORD"), ("Ehud", "3:12", "did evil in the sight of the LORD"),
-                 ("Shamgar", "3:31", "Shamgar", "near"), ("Deborah", "4:1", "did evil in the sight of the LORD"),
-                 ("Gideon", "6:1", "did evil in the sight of the LORD")],
-      "brackets": [("\"The land had rest\"", 0, 4, "3:11 3:30 5:31 8:28", "the land had rest")]},
-     {"label": "Seven judges, no rest", "short": "No rest", "quote": "\"did evil in the sight of the LORD\" (10:6, 13:1)", "end": "16:31",
-      "blocks": [("Abimelech", "9:1", "Abimelech", "story"),
-                 ("Tola", "10:1", "Tola", "near"), ("Jair", "10:3", "Jair", "near"),
-                 ("Jephthah", "10:6", "did evil in the sight of the LORD"), ("Ibzan", "12:8", "Ibzan", "near"),
-                 ("Elon", "12:11", "Elon", "near"), ("Abdon", "12:13", "Abdon", "near"),
-                 ("Samson", "13:1", "did evil in the sight of the LORD", "accent")],
-      "brackets": [("No more \"the land had rest\": now only \"judged Israel\"", 1, 7, "10:2 10:3 12:7 12:9 12:11 12:14 15:20 16:31", "judged Israel")]},
-     {"label": "No king in Israel", "short": "No king", "quote": "\"Everyone did what was right in his own eyes\" (17:6, 21:25)", "end": "21:25",
-      "blocks": [("Micah's idol", "17:1", "Micah"), ("The Danites", "18:1", "no king in Israel"),
-                 ("The Levite's concubine", "19:1", "no king in Israel", "accent"), ("War on Benjamin", "20:1", "Mizpah"),
-                 ("Wives for Benjamin", "21:1", "Benjamite")],
-      "brackets": [("\"In those days there was no king in Israel\"", 0, 4, "17:6 18:1 19:1 21:25", "no king in Israel")]}],
-    articles=["judges-book-of", "judges"], refs=["Judges 2:11", "Judges 3:7", "Judges 17:6", "Judges 21:25"])
-_LAM_ABC = [("\u05d0", "Aleph"), ("\u05d1", "Beth"), ("\u05d2", "Gimel"), ("\u05d3", "Daleth"), ("\u05d4", "He"), ("\u05d5", "Waw"),
-            ("\u05d6", "Zayin"), ("\u05d7", "Heth"), ("\u05d8", "Teth"), ("\u05d9", "Yodh"), ("\u05db", "Kaph"), ("\u05dc", "Lamedh"),
-            ("\u05de", "Mem"), ("\u05e0", "Nun"), ("\u05e1", "Samekh"), ("\u05e2", "Ayin"), ("\u05e4", "Pe"), ("\u05e6", "Tsadhe"),
-            ("\u05e7", "Qoph"), ("\u05e8", "Resh"), ("\u05e9", "Shin"), ("\u05ea", "Taw")]
-def _lam_row(c, label, short, quote, per=1, pe_first=False, tones=None, more=()):
-    """One poem: a box for each letter of the Hebrew alphabet, `per` verses to a letter (the first words of each are the phrase)."""
-    ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", "lamentations.json"), encoding="utf8"))["chapters"][str(c)]
-    abc = list(_LAM_ABC)
-    if pe_first: abc[15], abc[16] = abc[16], abc[15]
-    blocks = []
-    for i, (glyph, nm) in enumerate(abc):
-        v = i * per + 1
-        blocks.append((glyph, f"{c}:{v}", " ".join(ch[str(v)].split()[:2]), (tones or {}).get(nm), nm))
-    row = {"label": label, "short": short, "quote": quote, "end": f"{c}:{len(ch)}", "blocks": blocks, "bare": True}
-    if pe_first:
-        row["brackets"] = [("Pe before Ayin, in the Hebrew", 15, 16, None, None)]
-    if more: row["brackets"] = list(more) + row.get("brackets", [])
-    return row
-zoom_lamentations = zoom("lamentations", "Lamentations", "lamentations-book-of", "major", "Lamentations: the shape of the book",
-    "Five poems for fallen Jerusalem. Four are acrostics: each verse (in the third poem, each set of three verses) begins with the next "
-    "letter of the Hebrew alphabet, from Aleph to Taw. The fifth keeps the alphabet's twenty-two lines but drops its letters. Each box "
-    "is one letter, to scale in verses within its row, and the strip at the foot is the whole book, to scale: the middle poem is three "
-    "times as long as the others. In the second, third and fourth poems the Hebrew puts Pe before Ayin, which no English translation "
-    "can show. Tap a box to read it; the verses are the Berean Standard Bible's.",
-    [_lam_row(1, "First poem", "1", "\"How lonely lies the city\" (1:1): a verse to each letter"),
-     _lam_row(2, "Second poem", "2", "\"How the Lord has covered the Daughter of Zion\" (2:1)", pe_first=True),
-     _lam_row(3, "Third poem", "3", "\"I am the man who has seen affliction\" (3:1): three verses to each letter", per=3, pe_first=True,
-              tones={"Heth": "hope"}, more=[("\"Great is Your faithfulness\"", 7, 7, "3:23", "great is Your faithfulness")]),
-     _lam_row(4, "Fourth poem", "4", "\"How the gold has become tarnished\" (4:1)", pe_first=True),
-     {"label": "Fifth poem", "short": "5", "quote": "Twenty-two verses, as many as the letters, but no alphabet", "end": "5:22",
-      "blocks": [("\"Remember, O LORD, what has happened to us\"", "5:1", "Remember, O LORD"),
-                 ("\"Restore us to Yourself, O LORD\"", "5:21", "Restore us to Yourself")]}],
-    articles=["lamentations-book-of"], refs=["Lamentations 1:1", "Lamentations 3:22-23", "Lamentations 5:21"])
-zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of the book",
-    "The Psalter's own shape: five books, each closed by a blessing of God (quoted under each book's name). Within a book a box is a run "
-    "whose titles name the same singer or collection; untitled psalms are counted with their neighbors. Where the titles name no one, "
-    "the box is dashed and named by what its psalms say. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
-    "foot is the whole Psalter, to scale. The titles are quoted from the Majority Standard Bible, the Berean text with the psalm titles "
-    "kept. Tap a box to read it.",
-    [{"label": "Book One", "short": "Book One", "quote": "\"from everlasting to everlasting. Amen and Amen\" (41:13)", "end": "41:13",
-      "blocks": [("Doorway", "1:1", "Blessed is the man", "story"), ("David", "3:1", "of David")]},
-     {"label": "Book Two", "short": "Book Two", "quote": "\"may all the earth be filled with His glory. Amen and amen\" (72:19)", "end": "72:20",
-      "blocks": [("Sons of Korah", "42:1", "sons of Korah"), ("Asaph", "50:1", "of Asaph"), ("David", "51:1", "of David"),
-                 ("Solomon", "72:1", "Of Solomon")],
-      "brackets": [("\"Thus conclude the prayers of David son of Jesse\"", 3, 3, "72:20", "Thus conclude the prayers of David")]},
-     {"label": "Book Three", "short": "Book Three", "quote": "\"Blessed be the LORD forever! Amen and amen\" (89:52)", "end": "89:52",
-      "blocks": [("Asaph", "73:1", "of Asaph"), ("Korah", "84:1", "sons of Korah"), ("David", "86:1", "of David"),
-                 ("Korah", "87:1", "sons of Korah"), ("Ethan", "89:1", "Ethan the Ezrahite", "accent")],
-      "brackets": [("\"Where ... is Your loving devotion ... You faithfully swore to David?\"", 4, 4, "89:49", "You faithfully swore to David")]},
-     {"label": "Book Four", "short": "Book Four", "quote": "\"Let all the people say, 'Amen!' Hallelujah!\" (106:48)", "end": "106:48",
-      "blocks": [("Moses", "90:1", "prayer of Moses"), ("Shelter; Sabbath", "91:1", "He who dwells in the shelter", "story"),
-                 ("The LORD reigns", "93:1", "The LORD reigns", "story"), ("David", "101:1", "of David"),
-                 ("The afflicted", "102:1", "one who is afflicted", "story"), ("David", "103:1", "Of David"),
-                 ("Hallelujah", "104:1", "Bless the LORD", "story")],
-      "brackets": [("\"The LORD reigns\"", 2, 2, "93:1 96:10 97:1 99:1", "The LORD reigns"),
-                   ("Each ends \"Hallelujah!\"", 6, 6, "104:35 105:45 106:48", "Hallelujah")]},
-     {"label": "Book Five", "short": "Book Five", "quote": "\"Let everything that has breath praise the LORD!\" (150:6)", "end": "150:6",
-      "blocks": [("Thanks", "107:1", "Give thanks to the LORD", "story"), ("David", "108:1", "of David"),
-                 ("Hallelujah", "111:1", "Hallelujah", "story"), ("The Law", "119:1", "the Law of the LORD", "story"),
-                 ("Ascents", "120:1", "song of ascents"), ("Praise, lament", "135:1", "Hallelujah", "story"),
-                 ("David", "138:1", "Of David"), ("Hallelujah", "146:1", "Hallelujah", "story")],
-      "brackets": [("\"A song of ascents\" (15)", 4, 4,
-                    "120:1 121:1 122:1 123:1 124:1 125:1 126:1 127:1 128:1 129:1 130:1 131:1 132:1 133:1 134:1", "song of ascents"),
-                   ("Opens and ends \"Hallelujah!\"", 7, 7, "146:1 146:10 147:1 147:20 148:1 148:14 149:1 149:9 150:1 150:6", "Hallelujah")]}],
-    check="MSB", whole=True,
-    articles=["psalms"], refs=["Psalm 41:13", "Psalm 72:18-20", "Psalm 89:52", "Psalm 106:48", "Psalm 150"])
-zoom_revelation = zoom("revelation", "Revelation", "revelation", "prophecy", "Revelation: the shape of the book",
-    "Revelation's own shape. Four times John says he was \"in the Spirit\" (1:10; 4:2; 17:3; 21:10), and each time a new vision opens: "
-    "on Patmos, in heaven, in a wilderness, on a high mountain. The seven letters, the seals and the trumpets follow the book's own "
-    "counting; the dashed boxes are the pauses between the sixth and seventh seal and the sixth and seventh trumpet. The third and "
-    "fourth visions open with the same words, each spoken by one of the seven angels who had the bowls, one showing the prostitute and one the bride. Boxes are to scale in "
-    "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. "
-    "Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the order of these visions in different ways; "
-    "the drawing shows only how the book itself is laid out.",
-    [{"label": "In the Spirit: Patmos", "short": "Patmos", "quote": "\"On the Lord's day I was in the Spirit\" (1:10)", "end": "1:20",
-      "blocks": [("Prologue", "1:1", "revelation of Jesus Christ"), ("To the seven churches", "1:4", "To the seven churches"),
-                 ("One like the Son of Man", "1:9", "I, John", "accent")]},
-     {"label": "Seven letters", "short": "Letters", "quote": "\"To the angel of the church in ... write\" (2:1)", "end": "3:22",
-      "blocks": [("Ephesus", "2:1", "Ephesus"), ("Smyrna", "2:8", "Smyrna"), ("Pergamum", "2:12", "Pergamum"),
-                 ("Thyatira", "2:18", "Thyatira"), ("Sardis", "3:1", "Sardis"), ("Philadelphia", "3:7", "Philadelphia"),
-                 ("Laodicea", "3:14", "Laodicea")],
-      "brackets": [("\"He who has an ear, let him hear what the Spirit says to the churches\"", 0, 6,
-                    "2:7 2:11 2:17 2:29 3:6 3:13 3:22", "He who has an ear")]},
-     {"label": "In the Spirit: heaven", "short": "Heaven", "quote": "\"At once I was in the Spirit\" (4:2)", "end": "11:19",
-      "blocks": [("The throne", "4:1", "door standing open in heaven"), ("Scroll, Lamb", "5:1", "scroll"),
-                 ("Six seals", "6:1", "seven seals"), ("Pause", "7:1", "four angels", "story"),
-                 ("7th seal", "8:1", "seventh seal"), ("Six trumpets", "8:6", "seven trumpets"),
-                 ("Pause", "10:1", "another mighty angel", "story"), ("7th trumpet", "11:15", "seventh angel sounded")],
-      "brackets": [("Each seventh ends in thunder and an earthquake", 4, 7, "8:5 11:19", "earthquake")]},
-     {"label": "Signs in heaven", "short": "Signs", "quote": "\"A great sign appeared in heaven\" (12:1); \"another great and marvelous sign\" (15:1)", "end": "16:21",
-      "blocks": [("Woman and dragon", "12:1", "great sign appeared in heaven"), ("Two beasts", "13:1", "beast"),
-                 ("The Lamb on Zion", "14:1", "Lamb standing on Mount Zion"), ("Six bowls", "15:1", "seven final plagues"),
-                 ("7th bowl", "16:17", "seventh angel poured")],
-      "brackets": [("\"It is done!\" Thunder and a great earthquake again", 4, 4, "16:18", "earthquake")]},
-     {"label": "In the Spirit: wilderness", "short": "Babylon", "quote": "\"the angel carried me away in the Spirit into a wilderness\" (17:3)", "end": "21:8",
-      "blocks": [("The prostitute", "17:1", "I will show you the punishment of the great prostitute"),
-                 ("Babylon falls", "18:1", "another angel descending"), ("Hallelujah", "19:1", "Hallelujah"),
-                 ("The Rider", "19:11", "white horse", "accent"), ("1,000 years", "20:1", "key to the Abyss"),
-                 ("White throne", "20:11", "great white throne"), ("All things new", "21:1", "new heaven and a new earth", "hope")],
-      "brackets": [("\"Come, I will show you\" the prostitute", 0, 0, "17:1", "Come, I will show you")]},
-     {"label": "In the Spirit: mountain", "short": "The bride", "quote": "\"he carried me away in the Spirit to a mountain great and high\" (21:10)", "end": "22:21",
-      "blocks": [("The bride, the city", "21:9", "I will show you the bride", "hope"), ("River of life", "22:1", "river of the water of life", "hope"),
-                 ("Epilogue", "22:6", "These words are faithful and true")],
-      "brackets": [("\"Come, I will show you\" the bride", 0, 0, "21:9", "Come, I will show you"),
-                   ("\"I am coming soon\"", 2, 2, "22:7 22:12 22:20", "coming soon")]}],
-    articles=["revelation"], refs=["Revelation 1:10", "Revelation 4:2", "Revelation 17:3", "Revelation 21:10"])
-zoom_matthew = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel", "Matthew: the shape of the book",
-    "The shape Matthew gave his Gospel, drawn from his own repeated words. Five times a long block of Jesus' teaching closes with \"When "
-    "Jesus had finished\" (7:28; 11:1; 13:53; 19:1; 26:1; quoted under each row's name), and each row here runs up to one of those lines: "
-    "deeds, then words. Twice \"From that time on Jesus began\" turns the story, first to preaching (4:17) and then to the cross (16:21). "
-    "The same words, \"teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease\", stand at 4:23 and "
-    "9:35, around the Sermon on the Mount and the mighty works. The darker boxes are the five teachings; the fifth is drawn as two, the woes and the end of the age. Boxes are to scale in verses "
-    "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to "
-    "read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "Beginnings", "short": "Beginnings", "quote": "\"This is the record of the genealogy of Jesus Christ\" (1:1)", "end": "4:16",
-      "blocks": [("Genealogy", "1:1", "record of the genealogy"), ("Birth", "1:18", "birth of Jesus Christ"), ("Magi", "2:1", "Magi"),
-                 ("Egypt", "2:13", "flee to Egypt"), ("John", "3:1", "John the Baptist"), ("Baptism", "3:13", "to be baptized"),
-                 ("Tempted", "4:1", "to be tempted"), ("Galilee", "4:12", "withdrew to Galilee")]},
-     {"label": "The kingdom preached", "short": "1", "quote": "\"When Jesus had finished saying these things\" (7:28)", "end": "7:29",
-      "blocks": [("\"Repent\"", "4:17", "From that time on Jesus began to preach"), ("The Sermon on the Mount", "5:1", "went up on the mountain", "accent")],
-      "brackets": [("\"From that time on\" (1)", 0, 0, "4:17", "From that time on Jesus began"),
-                   ("\"You have heard that it was said ... But I tell you\"", 1, 1, "5:21 5:27 5:33 5:38 5:43", "it was said")]},
-     {"label": "Mighty works, the Twelve", "short": "2", "quote": "\"After Jesus had finished instructing His twelve disciples\" (11:1)", "end": "11:1",
-      "blocks": [("Mighty works", "8:1", "came down from the mountain"), ("Laborers few", "9:35", "teaching in their synagogues"),
-                 ("The Twelve sent", "10:1", "twelve disciples", "accent")]},
-     {"label": "Questions, parables", "short": "3", "quote": "\"When Jesus had finished these parables\" (13:53)", "end": "13:53",
-      "blocks": [("John's question", "11:2", "John heard in prison"), ("Lord of the Sabbath", "12:1", "Sabbath"),
-                 ("Parables of the kingdom", "13:1", "sat by the sea", "accent")],
-      "brackets": [("\"The kingdom of heaven is like\"", 2, 2, "13:24 13:31 13:33 13:44 13:45 13:47", "kingdom of heaven is like")]},
-     {"label": "Toward the cross", "short": "4", "quote": "\"When Jesus had finished saying these things\" (19:1)", "end": "19:2",
-      "blocks": [("Hometown", "13:54", "hometown"), ("Herod; loaves", "14:1", "Herod the tetrarch"), ("Who am I?", "16:13", "Who do people say"),
-                 ("He must suffer", "16:21", "From that time on Jesus began"), ("Transfigured", "17:1", "high mountain"),
-                 ("The church", "18:1", "Who then is the greatest", "accent")],
-      "brackets": [("\"From that time on\" (2)", 3, 3, "16:21", "From that time on Jesus began")]},
-     {"label": "Jerusalem", "short": "5", "quote": "\"When Jesus had finished saying all these things\" (26:1)", "end": "26:1",
-      "blocks": [("On the road", "19:3", "Pharisees came and tested Him"), ("The King comes", "21:1", "approached Jerusalem"),
-                 ("Woes", "23:1", "spoke to the crowds", "accent"), ("The end of the age", "24:1", "left the temple", "accent")],
-      "brackets": [("\"Woe to you, scribes and Pharisees\"", 2, 2, "23:13 23:15 23:23 23:25 23:27 23:29", "Woe to you, scribes and Pharisees")]},
-     {"label": "The cross, the empty tomb", "short": "Passion", "quote": "\"the Son of Man will be handed over to be crucified\" (26:2)", "end": "28:20",
-      "blocks": [("Plot", "26:2", "Passover is two days away"), ("Supper", "26:17", "Unleavened Bread"), ("Gethsemane", "26:36", "Gethsemane"),
-                 ("Caiaphas", "26:57", "Caiaphas"), ("Pilate", "27:1", "conspired against Jesus"), ("The cross", "27:32", "carry the cross", "accent"),
-                 ("Buried", "27:57", "Arimathea"), ("Risen", "28:1", "first day of the week", "hope"), ("Sent", "28:16", "eleven disciples", "hope")],
-      "brackets": [("\"I am with you always\"", 8, 8, "28:20", "I am with you always")]}],
-    articles=["matthew-gospel-according-to"], refs=["Matthew 4:17", "Matthew 7:28", "Matthew 16:21", "Matthew 26:1"])
-zoom_genesis = zoom("genesis", "Genesis", "genesis", "law", "Genesis: the shape of the book",
-    "The shape Genesis gives itself. First the seven days, each of the six closed by \"And there was evening, and there was morning\". "
-    "Then eleven headings carry the book: ten times \"This is the account of\" and once \"This is the book of the generations of Adam\" "
-    "(5:1), each a new section named for the father whose family it follows; so Abraham's story comes under Terah, Jacob's under Isaac, "
-    "and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Ishmael and Esau), each told briefly before the "
-    "chosen line goes on. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
-    "foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the days in different ways; the drawing "
-    "shows only how the text is laid out.",
-    [{"label": "The seven days", "short": "Days", "quote": "\"And there was evening, and there was morning\" (1:5, 1:8, 1:13, 1:19, 1:23, 1:31)", "end": "2:3",
-      "blocks": [("In the beginning", "1:1", "In the beginning"), ("Day 1", "1:3", "Let there be light"), ("Day 2", "1:6", "expanse"), ("Day 3", "1:9", "dry land"), ("Day 4", "1:14", "lights"),
-                 ("Day 5", "1:20", "living creatures"), ("Day 6", "1:24", "living creatures"), ("Day 7", "2:1", "completed", "hope")],
-      "brackets": [("\"And God saw that it was good\"", 3, 6, "1:10 1:12 1:18 1:21 1:25", "it was good")]},
-     {"label": "Before Abraham", "short": "Before Abraham", "quote": "\"This is the account of\" (2:4, 6:9, 10:1, 11:10); \"This is the book of the generations of Adam\" (5:1)", "end": "11:26",
-      "blocks": [("The heavens and the earth", "2:4", "account of the heavens and the earth"), ("Adam", "5:1", "generations of Adam"),
-                 ("Noah", "6:9", "account of Noah"), ("Noah's sons", "10:1", "account of Noah", "near"), ("Shem", "11:10", "account of Shem")]},
-     {"label": "The fathers", "short": "The fathers", "quote": "\"This is the account of\" (11:27, 25:12, 25:19, 36:1, 36:9, 37:2)", "end": "50:26",
-      "blocks": [("Terah: Abraham", "11:27", "account of Terah"), ("Ishmael", "25:12", "account of Abraham's son Ishmael", "near"),
-                 ("Isaac: Jacob", "25:19", "account of Abraham's son Isaac"), ("Esau", "36:1", "account of Esau", "near"),
-                 ("Esau", "36:9", "account of Esau", "near"), ("Jacob: Joseph", "37:2", "account of Jacob", "accent")],
-      "brackets": [("\"God intended for good\"", 5, 5, "50:20", "God intended for good")]}],
-    articles=["genesis"], refs=["Genesis 1:1", "Genesis 2:4", "Genesis 11:27", "Genesis 37:2"])
-zoom_deuteronomy = zoom("deuteronomy", "Deuteronomy", "deuteronomy", "law", "Deuteronomy: the shape of the book",
-    "Deuteronomy is Moses' words to Israel on the plains of Moab, and its own headings divide it (each quoted under its row's name): "
-    "\"These are the words\" (1:1), \"This is the law\" (4:44), the statutes and ordinances (12:1 to 26:16), \"These are the words of "
-    "the covenant\" (29:1) and \"This is the blessing\" (33:1), then his death. \"Hear, O Israel\" calls the people to listen again and "
-    "again. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the "
-    "whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "These are the words", "short": "The words", "quote": "\"These are the words that Moses spoke to all Israel\" (1:1)", "end": "4:43",
-      "blocks": [("Heading", "1:1", "These are the words"), ("Horeb", "1:6", "Horeb"), ("Wilderness", "2:1", "wilderness"),
-                 ("Sihon and Og", "2:24", "Sihon"), ("Moses pleads", "3:23", "pleaded"), ("Hear now", "4:1", "Hear now, O Israel", "accent"),
-                 ("Refuge", "4:41", "three cities")]},
-     {"label": "This is the law", "short": "The law", "quote": "\"This is the law that Moses set before the Israelites\" (4:44)", "end": "11:32",
-      "blocks": [("Heading", "4:44", "This is the law"), ("Ten Commandments", "5:1", "Hear, O Israel", "accent"),
-                 ("The Shema", "6:1", "commandments and statutes and ordinances"), ("Nations", "7:1", "drives out"),
-                 ("Remember", "8:1", "carefully follow"), ("Stiff-necked", "9:1", "Hear, O Israel"),
-                 ("What He asks", "10:12", "what does the LORD your God ask")],
-      "brackets": [("\"Hear, O Israel\"", 1, 5, "5:1 6:4 9:1", "Hear, O Israel")]},
-     {"label": "Statutes and ordinances", "short": "Statutes", "quote": "\"These are the statutes and ordinances\" (12:1)", "end": "28:68",
-      "blocks": [("Worship", "12:1", "These are the statutes and ordinances"), ("Leaders", "16:18", "judges and officials"),
-                 ("Life together", "19:1", "cut off the nations"), ("Firstfruits", "26:1", "When you enter the land"),
-                 ("Mount Ebal", "27:1", "Keep all the commandments"), ("Blessings, curses", "28:1", "faithfully obey", "accent")],
-      "brackets": [("\"statutes and ordinances\": the code begins and ends", 0, 3, "12:1 26:16", "statutes and ordinances")]},
-     {"label": "Words of the covenant", "short": "Covenant", "quote": "\"These are the words of the covenant\" (29:1)", "end": "32:52",
-      "blocks": [("Covenant in Moab", "29:1", "words of the covenant"), ("Return", "30:1", "When all these things"),
-                 ("Choose life", "30:11", "not too difficult", "hope"), ("Joshua", "31:1", "finished speaking"),
-                 ("The Song", "31:30", "words of this song"), ("Nebo", "32:48", "On that same day")],
-      "brackets": [("\"Therefore choose life\"", 2, 2, "30:19", "choose life")]},
-     {"label": "The blessing", "short": "Blessing", "quote": "\"This is the blessing that Moses the man of God pronounced\" (33:1)", "end": "34:12",
-      "blocks": [("The blessing of the tribes", "33:1", "This is the blessing"), ("Moses dies", "34:1", "Mount Nebo", "accent")],
-      "brackets": [("\"no prophet has risen in Israel like Moses\"", 1, 1, "34:10", "no prophet has risen in Israel like Moses")],
-      "see": [("God promised through Moses \"a prophet like me\" (18:15, 18); Peter names Jesus as that prophet", "acts", "Acts", "3:22", "prophet like me")]}],
-    articles=["deuteronomy"], refs=["Deuteronomy 1:1", "Deuteronomy 4:44", "Deuteronomy 29:1", "Deuteronomy 33:1"])
-zoom_ezekiel = zoom("ezekiel", "Ezekiel", "ezekiel-book-of", "major", "Ezekiel: the shape of the book",
-    "The shape of Ezekiel, drawn from its own repeated words. The glory of the LORD that Ezekiel sees by the river (1:28) leaves the "
-    "temple and the city (10:18; 11:23) before Jerusalem falls, and returns to the new temple at the end (43:4-5). Twice God makes him "
-    "a watchman (3:17; 33:7): at his call, and again just before the news that the city has been taken (33:21), where the book turns "
-    "from judgment to hope. In 61 verses God says that people will \"know that I am the LORD\" or \"the Lord GOD\". Boxes are to scale in "
-    "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a "
-    "box to read it; the phrases are the Berean Standard Bible's. Christians read Gog and the new temple in different ways; the "
-    "drawing shows only how the book is laid out.",
-    [{"label": "The call", "short": "Call", "quote": "\"the heavens opened and I saw visions of God\" (1:1)", "end": "3:27",
-      "blocks": [("The glory", "1:1", "the heavens opened", "accent"), ("The scroll", "2:1", "stand up on your feet"),
-                 ("Watchman", "3:16", "At the end of seven days")],
-      "brackets": [("\"I have made you a watchman\"", 2, 2, "3:17", "watchman")]},
-     {"label": "Against Jerusalem", "short": "Jerusalem", "quote": "\"you will know that I am the LORD\" (6:7)", "end": "24:27",
-      "blocks": [("Signs", "4:1", "take a brick"), ("Doom", "6:1", "word of the LORD came to me"),
-                 ("The glory leaves", "8:1", "In the sixth year", "accent"), ("Exile, prophets", "12:1", "word of the LORD came to me"),
-                 ("Parables", "15:1", "word of the LORD came to me"), ("Rebellion", "20:1", "In the seventh year"),
-                 ("The pot", "24:1", "In the ninth year")],
-      "brackets": [("\"the glory of the LORD\" goes", 2, 2, "10:18 11:23", "glory of the LORD")]},
-     {"label": "Against the nations", "short": "Nations", "quote": "\"they will know that I am the LORD\" (25:11)", "end": "32:32",
-      "blocks": [("Four neighbors", "25:1", "word of the LORD came to me"), ("Tyre", "26:1", "twelfth year"),
-                 ("Sidon", "28:20", "word of the LORD came to me"), ("Egypt", "29:1", "In the tenth year")]},
-     {"label": "After the fall", "short": "Hope", "quote": "\"The city has been taken!\" (33:21)", "end": "39:29",
-      "blocks": [("Watchman", "33:1", "word of the LORD came to me"), ("The news", "33:21", "fugitive from Jerusalem", "accent"),
-                 ("Shepherds", "34:1", "word of the LORD came to me"), ("Edom", "35:1", "word of the LORD came to me"),
-                 ("New heart", "36:1", "mountains of Israel", "hope"), ("Dry bones", "37:1", "valley", "hope"),
-                 ("Gog", "38:1", "word of the LORD came to me")],
-      "brackets": [("\"watchman\" again", 0, 0, "33:2 33:6 33:7", "watchman"),
-                   ("\"I will give you a new heart\"", 4, 4, "36:26", "new heart")]},
-     {"label": "The new temple", "short": "Temple", "quote": "\"In the twenty-fifth year of our exile\" (40:1)", "end": "48:35",
-      "blocks": [("Measured", "40:1", "twenty-fifth year"), ("The glory returns", "43:1", "gate that faces east", "hope"),
-                 ("Laws", "44:1", "shut"), ("River", "47:1", "water flowing", "hope"), ("Land", "47:13", "boundaries"),
-                 ("The city", "48:30", "exits of the city", "hope")],
-      "brackets": [("\"the glory of the LORD\" returns", 1, 1, "43:4 43:5", "glory of the LORD"),
-                   ("\"THE LORD IS THERE\"", 5, 5, "48:35", "the LORD is there")]}],
-    articles=["ezekiel-book-of"], refs=["Ezekiel 1:28", "Ezekiel 10:18", "Ezekiel 33:21", "Ezekiel 43:4"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis, zoom_deuteronomy, zoom_ezekiel)
+# One file a book in scripts/diagrams/zooms/ (BLURB and ZOOM = zoom(...)); the checks and the layout rules are in
+# scripts/diagrams/zoomlib.py, and scripts/diagrams/zoom-check.py checks a book alone. Loaded here in Bible order.
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "diagrams"))
+import zoomlib
+zoomlib.use([(b["n"], _bsb_file(b["n"]), b["a"], b["k"]) for b in SHELF_OT + SHELF_NT])
+ZOOMS, ZOOM_BLURB = [], {}
+for _f in zoomlib.files():
+    _d, ZOOM_BLURB["zoom-" + _f] = zoomlib.load(_f)
+    ZOOMS.append(_d)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt) + tuple(ZOOMS)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4322,7 +3983,8 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis", "zoom-deuteronomy", "zoom-ezekiel"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt"]),
+    ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4357,15 +4019,6 @@ BOOKS_EXTRA = {"kings-and-prophets": ["1 Kings", "2 Kings", "2 Chronicles"]}   #
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
-    "zoom-amos": "Amos's own shape: eight oracles, three messages and two woes, five visions and the promise, each starting where his own words start it.",
-    "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon), the main rounds begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
-    "zoom-psalms": "The Psalter's own shape: five books, each closed by a blessing of God, and within them the runs of psalms their titles give to David, Korah, Asaph and others.",
-    "zoom-revelation": "Revelation's own shape: four visions, each opened \"in the Spirit\", with the seven letters, seals, trumpets and bowls as the book counts them.",
-    "zoom-matthew": "Matthew's own shape: five blocks of Jesus' teaching, each closed with \"When Jesus had finished\", and two turns at \"From that time on Jesus began\".",
-    "zoom-genesis": "Genesis's own shape: the seven days, then eleven headings, \"This is the account of\", each following one father's family.",
-    "zoom-deuteronomy": "Deuteronomy's own shape: Moses' words, the law, the statutes and ordinances, the covenant and the blessing, each under its own heading.",
-    "zoom-ezekiel": "Ezekiel's own shape: the glory of the LORD leaving and returning, the watchman twice, judgment on Jerusalem and the nations, then hope after the city falls.",
-    "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "prophets-and-empires": "The prophets and the kings of Israel and Judah beside the kings of Assyria, Babylon and Egypt, 800 to 560 BC, to scale.",
@@ -4436,6 +4089,7 @@ BLURB = {
     "seven-councils": "The seven ecumenical councils from Nicaea to Nicaea II: the error each answered, what it confessed, and which churches receive it.",
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
+BLURB.update(ZOOM_BLURB)
 assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagram needs a browse blurb"
 # The browse page shows a thumbnail when both pictures exist (node scripts/diagrams/thumbs.mjs makes them).
 def _thumb(i): return all(os.path.exists(f"{OUT}/thumbs/{i}{s}.webp") for s in ("", "-dark"))

@@ -75,7 +75,7 @@ the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, 
 | venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
 | barcode | where a Hebrew or Greek word falls, one mark a verse | `word-love` | `barcode()` in the build script reads `data/strongs/refs`: `axis`, `total`, `rows` |
 | bands | one structure band a book, every book the same width; on a book's own article only its band | `book-bands-ot`, `book-bands-nt` | `_band()` reads the site's book-introduction outlines and `BAND_MARKS` (phrases checked in the BSB at build): `rows` with `parts`, `marks`, `ch`; `caption_one` |
-| zoom | one book's own shape, row by row: blocks to scale within a row (widened only to fit a name), brackets over repeats, dashed blocks for stories, a whole-book strip at the foot | `zoom-amos` | `zoom()` in the build script: each block runs to the verse before the next; every phrase checked in the BSB and the whole book covered (unless `cover=False`): `rows` with `blocks`, `brackets`, optional `see` (a tappable line to another passage, its phrase checked there), `bare` rows (no ranges), `a`, `k`; `check=` names the version phrases are checked in (MSB for psalm titles), `whole=True` shows whole-chapter ranges; every "quote" (ref) in a row quote is checked in its verse; `k` must be a shelf kind |
+| zoom | one book's own shape, row by row: blocks to scale within a row (widened only to fit a name), brackets over repeats, dashed blocks for stories, a whole-book strip at the foot | `zoom-amos` | one file a book in `scripts/diagrams/zooms/` (see "Book zooms" below); `zoom()` in `scripts/diagrams/zoomlib.py`: each block runs to the verse before the next; every phrase checked in the BSB and the whole book covered (unless `cover=False`): `rows` with `blocks`, `brackets`, optional `see` (a tappable line to another passage, its phrase checked there), `bare` rows (no ranges), `a`, `k`; `check=` names the version phrases are checked in (MSB for psalm titles), `whole=True` shows whole-chapter ranges; every "quote" (ref) in a row quote is checked in its verse; `k` and `a` must be the bookshelf's for that book |
 | chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
 | cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
 | ring | items in a circle, item 1 at the top | `priestly-courses`, `nehemiahs-gates` | `ring`, `start`, `ccw`, `center`, `table` |
@@ -151,6 +151,51 @@ for review. It stays out of the data, the catalog and the pages. Empty it once t
    `tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- <ids>`.
    It checks each data file and its title, that the diagram is in the catalog, that every article it opens on answers 200, and that
    every Answers page answers 200 with the mount and the CSS link. Tell B - Mgr and the requester the result.
+
+## Book zooms
+
+David, 2026-12-22: "do zooms for the rest of the books, I like these a lot" (after the first nine). Level 1 is the bands
+(`book-bands-ot`/`-nt`, one band a book); level 2 is a zoom for every book, `zoom-<file>`, in the browse page's "Book by book" period.
+
+**Files.** One file a book: `scripts/diagrams/zooms/<file>.py`, where `<file>` is the BSB file's name (`exodus`, `1samuel`,
+`songofsolomon`, `1john`). It sets `BLURB` (the browse page's one line) and `ZOOM = zoom(file, name, article, kind, title,
+caption, rows, articles=[...], refs=[...])`. Name, article and kind are the bookshelf's (`SHELF_OT`/`SHELF_NT` in the build
+script; `zoom()` asserts them). The build loads every file in Bible order; nothing else in the build script changes.
+Check a book alone, without a build: `python -X utf8 scripts/diagrams/zoom-check.py exodus` (or `all`). It runs every build
+check, prints the rows as they will be drawn, and warns where the drawing would cut a label, overflow a row or run two bracket
+texts together. Leave no warning. Examples to copy: `genesis.py` (headings), `judges.py` (a cycle), `amos.py` (a see line),
+`lamentations.py` (acrostics, `bare` rows), `psalms.py` (`check="MSB"`, `whole=True`), `matthew.py` (formula endings).
+
+**The method: the book's own shape, drawn from its own words.**
+- Read the whole book in the BSB (`data/bible/BSB/<file>.json`) before drafting. Find the markers the writer repeats: headings
+  ("This is the account of"), formulas ("When Jesus had finished"), refrains, dates ("In the ninth year"), speech openings
+  ("The word of the LORD came to me"), cycles, numbered series, acrostics, a turn the book itself announces. Those are the rows
+  and the block starts. A row is one pattern or one movement of the book; 3 to 7 rows; 2 to 9 blocks a row.
+- Every block starts where the text's own words start it: its phrase must be in that verse (the build checks it), and the
+  phrase is the marker, not a word picked only to pass the check. Read the verse: a substring can match the wrong sense.
+- The rows together cover every verse, in order (asserted). A block runs to the verse before the next block.
+- A row's `quote` is the marker in the BSB's words with its references, `"words" (1:1, 2:3)`; every quoted piece is checked in
+  each verse given. Use "..." between pieces that are apart.
+- Brackets mark a repeat or a key phrase over blocks `i..j`, with the verses that hold it. A `see` line (one a row) points to
+  another book only where the New Testament quotes or names this passage; the phrase is checked there.
+- Tones: `accent` for the turning points the book itself marks (two or three in the whole drawing, not one a row), `hope` for
+  promise and restoration, `near` for side lines and short asides, `story` (dashed) for a narrative set among speeches or
+  poems. Most blocks have no tone.
+- Labels: block labels short (one to three words; the check warns when cut); row labels 25 letters at most; `short` (the
+  whole-book strip) one word where it can be.
+- Caption: start "The shape {Book} gives itself" or "The shape of {Book}, drawn from its own repeated words", say what the
+  markers are and how many, with references, then the standard lines: "Boxes are to scale in verses within their row (a box too
+  short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are
+  the Berean Standard Bible's." Count anything you state (and count variants: "the Lord GOD" as well as "the LORD").
+- Where Christians read a book in different ways (Daniel's visions, the Song, Zechariah's night visions, the order of Job's
+  speakers, authorship questions), add: "Christians read ... in different ways; the drawing shows only how the book is laid
+  out." Draw the text's own layout, never a scholar's outline or a contested structure (chiasms, source theories).
+- Words: American spelling, the site's names (BSB), no doctrine beyond what the text says. Blurb: "{Book}'s own shape: ...".
+- Books shared by one article (Samuel, Kings, Chronicles; 1 and 2 Thessalonians...) each get their own zoom; both open on it.
+
+**After drafting.** The lane runs the build, the render shots (look at them), thumbnails, the full build, commits, pushes and
+sends each batch to N - theology and B - Mgr, as in "Adding a diagram" (steps 3 and 5 to 9). A doctrine read follows on master
+for zooms, as for the first nine.
 
 ## N - theology approval
 
