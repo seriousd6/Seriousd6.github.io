@@ -1,0 +1,586 @@
+{
+ "id": "jerusalem-growing",
+ "kind": "plan",
+ "east": "East →",
+ "scale": 7,
+ "title": "Jerusalem growing, from David to AD 70",
+ "caption": "A schematic, not to scale: the outlines are reconstructions, and where the walls ran is often debated. The city began on the narrow eastern ridge above the Gihon spring, grew north to the temple under Solomon, spread onto the western hill by Hezekiah's day, shrank after the exile, and in the first century reached north beyond the Second Wall. Choose an outline or a name to read about it.",
+ "w": 104,
+ "h": 88,
+ "shapes": [
+  {
+   "k": "p1",
+   "shape": "poly",
+   "pts": [
+    [
+     58,
+     50
+    ],
+    [
+     68,
+     51
+    ],
+    [
+     68,
+     60
+    ],
+    [
+     66,
+     70
+    ],
+    [
+     62,
+     77
+    ],
+    [
+     58,
+     72
+    ],
+    [
+     57,
+     62
+    ]
+   ],
+   "z": 4,
+   "tone": "ph1",
+   "label": "City of David",
+   "sub": "about 1000 BC",
+   "label_at": [
+    70,
+    66,
+    "start"
+   ],
+   "ref": "2 Samuel 5:6-9",
+   "note": "The old Jebusite town on the narrow eastern ridge, above the Gihon spring. \"David captured the fortress of Zion (that is, the City of David)\" (5:7), and \"He built it up all the way around, from the supporting terraces inward\" (5:9). It was small, a few hundred yards long; the spring made it a place to live, and the valleys on three sides made it hard to take.",
+   "a": "jebus"
+  },
+  {
+   "k": "p2",
+   "shape": "poly",
+   "pts": [
+    [
+     57,
+     22
+    ],
+    [
+     70,
+     21
+    ],
+    [
+     71,
+     40
+    ],
+    [
+     68,
+     51
+    ],
+    [
+     68,
+     60
+    ],
+    [
+     66,
+     70
+    ],
+    [
+     62,
+     77
+    ],
+    [
+     58,
+     72
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     58,
+     50
+    ],
+    [
+     57,
+     40
+    ]
+   ],
+   "z": 3,
+   "tone": "ph2",
+   "label": "Solomon's temple and palace",
+   "sub": "about 950 BC",
+   "label_at": [
+    74,
+    44,
+    "start"
+   ],
+   "ref": "1 Kings 3:1; 9:15",
+   "note": "Solomon took the city north up the ridge, over the Ophel to the hill where he built the temple (2 Chronicles 3:1 names it Mount Moriah), with his palace between. He was busy \"building his palace and the house of the LORD, as well as the wall around Jerusalem\" (1 Kings 3:1). The city was now a long, narrow strip on the eastern ridge.",
+   "a": "solomon"
+  },
+  {
+   "k": "p3",
+   "shape": "poly",
+   "pts": [
+    [
+     57,
+     22
+    ],
+    [
+     70,
+     21
+    ],
+    [
+     71,
+     40
+    ],
+    [
+     68,
+     51
+    ],
+    [
+     68,
+     60
+    ],
+    [
+     66,
+     70
+    ],
+    [
+     62,
+     78
+    ],
+    [
+     52,
+     80
+    ],
+    [
+     40,
+     76
+    ],
+    [
+     28,
+     68
+    ],
+    [
+     24,
+     56
+    ],
+    [
+     26,
+     44
+    ],
+    [
+     34,
+     38
+    ],
+    [
+     48,
+     37
+    ],
+    [
+     56,
+     36
+    ]
+   ],
+   "z": 2,
+   "tone": "ph3",
+   "label": "Hezekiah's western hill",
+   "sub": "about 700 BC",
+   "label_at": [
+    38,
+    60,
+    "middle"
+   ],
+   "ref": "2 Chronicles 32:5; Isaiah 22:10",
+   "note": "By Hezekiah's time the city had spread west across the central valley onto the larger western hill, perhaps with people fleeing the fall of Samaria; 2 Kings 22:14 names a \"Second District\". Facing Assyria, Hezekiah \"built an outer wall\" (2 Chronicles 32:5), and Isaiah says \"You counted the houses of Jerusalem and tore them down to strengthen the wall\" (Isaiah 22:10). A wall about 7 m (23 ft) thick found on the western hill, the \"Broad Wall\", is usually dated to him. He also cut the tunnel that brings the Gihon's water through the hill to the Pool of Siloam (2 Kings 20:20; 2 Chronicles 32:30). The Babylonians broke the walls down in 586 BC (2 Kings 25:10).",
+   "a": "hezekiah"
+  },
+  {
+   "k": "p4",
+   "shape": "poly",
+   "pts": [
+    [
+     58,
+     24
+    ],
+    [
+     69,
+     23
+    ],
+    [
+     70,
+     40
+    ],
+    [
+     67,
+     51
+    ],
+    [
+     67,
+     60
+    ],
+    [
+     65,
+     70
+    ],
+    [
+     62,
+     75
+    ],
+    [
+     59,
+     71
+    ],
+    [
+     58,
+     62
+    ],
+    [
+     59,
+     50
+    ],
+    [
+     58,
+     40
+    ]
+   ],
+   "z": 5,
+   "tone": "ph4",
+   "label": "Nehemiah's wall",
+   "sub": "445 BC",
+   "label_at": [
+    66,
+    82,
+    "start"
+   ],
+   "ref": "Nehemiah 3; 7:4",
+   "note": "The returned exiles rebuilt the wall in fifty-two days (Nehemiah 6:15), gate by gate (chapter 3). The city was \"large and spacious, but there were few people in it\" (7:4). Where the wall ran is disputed. Many archaeologists hold that it enclosed only the eastern ridge, as drawn here; others hold that it followed the older line round the western hill, since Nehemiah 3:8 mentions \"the Broad Wall\".",
+   "a": "nehemiah"
+  },
+  {
+   "k": "p5",
+   "shape": "poly",
+   "pts": [
+    [
+     57,
+     15
+    ],
+    [
+     72,
+     15
+    ],
+    [
+     72,
+     40
+    ],
+    [
+     68,
+     51
+    ],
+    [
+     68,
+     60
+    ],
+    [
+     66,
+     70
+    ],
+    [
+     62,
+     78
+    ],
+    [
+     52,
+     80
+    ],
+    [
+     40,
+     76
+    ],
+    [
+     28,
+     68
+    ],
+    [
+     24,
+     56
+    ],
+    [
+     26,
+     40
+    ],
+    [
+     36,
+     38
+    ],
+    [
+     40,
+     28
+    ],
+    [
+     48,
+     22
+    ],
+    [
+     56,
+     20
+    ]
+   ],
+   "z": 1,
+   "tone": "ph5",
+   "label": "Herod's city",
+   "sub": "37 BC to AD 70",
+   "label_at": [
+    47,
+    30,
+    "middle"
+   ],
+   "ref": "John 19:20; Hebrews 13:12",
+   "note": "By Jesus' day the city again filled both hills, inside what Josephus calls the First Wall, with a Second Wall closing in a quarter to the north (Jewish War 5.4.2). Herod the Great doubled the temple court on a vast platform, with the Antonia fortress at its north-west corner. Jesus was crucified \"near the city\" (John 19:20), \"outside the city gate\" (Hebrews 13:12). The Romans destroyed the city and the temple in AD 70.",
+   "a": "herod-the-great"
+  },
+  {
+   "k": "p6",
+   "shape": "poly",
+   "pts": [
+    [
+     26,
+     40
+    ],
+    [
+     20,
+     26
+    ],
+    [
+     26,
+     10
+    ],
+    [
+     44,
+     5
+    ],
+    [
+     62,
+     6
+    ],
+    [
+     73,
+     10
+    ],
+    [
+     72,
+     15
+    ],
+    [
+     57,
+     15
+    ],
+    [
+     56,
+     20
+    ],
+    [
+     48,
+     22
+    ],
+    [
+     40,
+     28
+    ],
+    [
+     36,
+     38
+    ]
+   ],
+   "z": 0,
+   "tone": "ph6",
+   "label": "Agrippa's Third Wall",
+   "sub": "begun AD 41-44",
+   "label_at": [
+    38,
+    10.5,
+    "middle"
+   ],
+   "ref": "Jewish War 5.4.2",
+   "note": "Herod Agrippa I (Acts 12) began a third wall round the new northern suburbs, but stopped for fear of Rome; it was finished in haste before the siege of AD 70 (Josephus, Jewish War 5.4.2). Its line is disputed; it is drawn here round the suburbs north of the Second Wall.",
+   "a": "herod-agrippa-i"
+  },
+  {
+   "k": "platform",
+   "shape": "rect",
+   "x": 56,
+   "y": 15,
+   "w": 16,
+   "h": 25,
+   "z": 6,
+   "tone": "platform",
+   "label": "Herod's Temple Mount",
+   "label_at": [
+    64,
+    39,
+    "middle"
+   ],
+   "ref": "Mark 13:1-2",
+   "note": "Herod rebuilt the temple and enlarged its court on a platform about 480 by 300 m (1,575 by 985 ft) at its widest. \"Teacher, look at the magnificent stones and buildings!\" (Mark 13:1). Jesus answered that not one stone would be left on another (13:2).",
+   "a": "temple-herods"
+  },
+  {
+   "k": "temple",
+   "shape": "rect",
+   "x": 62,
+   "y": 23,
+   "w": 4,
+   "h": 7,
+   "z": 7,
+   "tone": "temple",
+   "label": "The temple",
+   "label_at": [
+    64,
+    21.5,
+    "middle"
+   ],
+   "ref": "1 Kings 6; 2 Chronicles 3:1",
+   "note": "Solomon's temple stood here, then the temple rebuilt after the exile, then Herod's. The marker shows where, not how big.",
+   "a": "temple"
+  },
+  {
+   "k": "antonia",
+   "shape": "rect",
+   "x": 55,
+   "y": 13,
+   "w": 5,
+   "h": 4,
+   "z": 8,
+   "tone": "antonia",
+   "label": "Antonia fortress",
+   "label_at": [
+    54,
+    17,
+    "end"
+   ],
+   "ref": "Acts 21:34",
+   "note": "Herod's fortress at the corner of the temple court, named for Mark Antony; the Roman garrison watched the courts from it. It is very likely the \"barracks\" to which Paul was taken (Acts 21:34).",
+   "a": "antonia"
+  },
+  {
+   "k": "gihon",
+   "shape": "circle",
+   "x": 69.5,
+   "y": 56,
+   "r": 1,
+   "z": 8,
+   "tone": "water",
+   "label": "Gihon spring",
+   "label_at": [
+    71.5,
+    57,
+    "start"
+   ],
+   "ref": "1 Kings 1:33; 2 Chronicles 32:30",
+   "note": "The city's spring, in the Kidron Valley below the City of David. Solomon was anointed king there (1 Kings 1:38-39). Hezekiah \"blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David\" (2 Chronicles 32:30).",
+   "a": "gihon"
+  },
+  {
+   "k": "siloam",
+   "shape": "circle",
+   "x": 59,
+   "y": 78,
+   "r": 1,
+   "z": 8,
+   "tone": "water",
+   "label": "Pool of Siloam",
+   "label_at": [
+    57,
+    80,
+    "end"
+   ],
+   "ref": "John 9:7",
+   "note": "At the south end of the City of David, where Hezekiah's tunnel brings the spring water. Jesus told the man born blind, \"Go, wash in the Pool of Siloam\" (John 9:7). A pool of the first century was uncovered here in 2004.",
+   "a": "siloam-pool-of"
+  },
+  {
+   "k": "golgotha",
+   "shape": "circle",
+   "x": 33,
+   "y": 30,
+   "r": 0.9,
+   "z": 8,
+   "tone": "golgotha",
+   "label": "Golgotha",
+   "label_at": [
+    31,
+    31,
+    "end"
+   ],
+   "ref": "John 19:17-20, 41",
+   "note": "\"The Place of the Skull, which in Hebrew is called Golgotha\" (John 19:17), near the city, with a garden and a new tomb (19:41). The marker is at the traditional site, the Church of the Holy Sepulchre, which lay outside the Second Wall; some hold to the Garden Tomb, north of the Damascus Gate.",
+   "a": "golgotha"
+  }
+ ],
+ "texts": [
+  {
+   "x": 80,
+   "y": 28,
+   "t": "Kidron Valley"
+  },
+  {
+   "x": 30,
+   "y": 84,
+   "t": "Hinnom Valley"
+  },
+  {
+   "x": 14,
+   "y": 50,
+   "t": "Hinnom"
+  }
+ ],
+ "order": [
+  "p1",
+  "p2",
+  "p3",
+  "p4",
+  "p5",
+  "p6"
+ ],
+ "unnumbered": [
+  "platform",
+  "temple",
+  "antonia",
+  "gihon",
+  "siloam",
+  "golgotha"
+ ],
+ "views": [
+  {
+   "title": "Why the walls are debated",
+   "text": "Much of ancient Jerusalem lies under the living city, and each builder reused or tore down older walls. The Bible names gates and towers more than it traces lines (Nehemiah 3), and Josephus describes the three walls of his day (Jewish War 5.4.1-2). Excavations have fixed some points, such as the Broad Wall and the Pool of Siloam, while others, like Nehemiah's line and the Third Wall, are still argued over."
+  }
+ ],
+ "links": [
+  {
+   "label": "See the first-century walls on the map",
+   "href": "maps/#jerusalem"
+  }
+ ],
+ "refs": [
+  "2 Samuel 5:6-9",
+  "1 Kings 9:15",
+  "2 Chronicles 32:2-5, 30",
+  "Nehemiah 2-3",
+  "John 19:17-20"
+ ],
+ "articles": [
+  "jerusalem",
+  "zion",
+  "jebus",
+  "ophel",
+  "millo",
+  "gihon",
+  "siloam-pool-of",
+  "antonia",
+  "kidron",
+  "hinnom"
+ ],
+ "first_on": [
+  "jerusalem"
+ ]
+}

@@ -2185,7 +2185,7 @@ a.bp-dg-pnode:hover rect, a.bp-dg-pnode:focus rect { stroke: var(--dg-cur); stro
 .bp-dg-spot.is-tone-north rect { fill: rgba(74, 95, 193, .24); }
 .bp-dg-spot.is-tone-levi rect { fill: var(--color-surface, #fff); stroke-dasharray: 4 2; }
 .bp-dg-spot.is-tone-tent rect { fill: rgba(216, 178, 60, .45); }
-.bp-dg-part-sub { font-size: 12px; text-anchor: middle; fill: var(--color-text-muted, var(--color-muted, #666)) !important;
+.bp-dg-part-sub { font-size: 12px; fill: var(--color-text-muted, var(--color-muted, #666)) !important;
   paint-order: stroke; stroke: var(--color-surface, #fff); stroke-width: 3px; stroke-linejoin: round; }
 .bp-dg-plan-text { font-size: 12px; font-weight: 700; font-style: italic; text-anchor: middle; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
 .bp-dg-node.is-tone-omri rect { stroke: var(--dg-evil); stroke-width: 2.2; }
@@ -2592,3 +2592,17 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .bp-dg-shelf-book.is-paul { fill: var(--sh-paul); } .bp-dg-shelf-bracket.is-paul { stroke: var(--sh-paul); } .bp-dg-shelf-kind.is-paul { fill: var(--sh-paul) !important; } .bp-dg-swatch.is-shelf-paul { background: var(--sh-paul); }
 .bp-dg-shelf-book.is-general { fill: var(--sh-general); } .bp-dg-shelf-bracket.is-general { stroke: var(--sh-general); } .bp-dg-shelf-kind.is-general { fill: var(--sh-general) !important; } .bp-dg-swatch.is-shelf-general { background: var(--sh-general); }
 .bp-dg-shelf-book.is-prophecy { fill: var(--sh-prophecy); } .bp-dg-shelf-bracket.is-prophecy { stroke: var(--sh-prophecy); } .bp-dg-shelf-kind.is-prophecy { fill: var(--sh-prophecy) !important; } .bp-dg-swatch.is-shelf-prophecy { background: var(--sh-prophecy); }
+
+/* Jerusalem growing: one tone per phase */
+.bp-dg-spot.is-tone-ph6 path { fill: rgba(106, 76, 156, .10); stroke: #6a4c9c; stroke-dasharray: 5 3; }
+.bp-dg-spot.is-tone-ph5 path { fill: rgba(42, 122, 142, .14); stroke: #2a7a8e; }
+.bp-dg-spot.is-tone-ph3 path { fill: rgba(47, 125, 79, .16); stroke: #2f7d4f; }
+.bp-dg-spot.is-tone-ph2 path { fill: rgba(183, 121, 31, .22); stroke: #b7791f; }
+.bp-dg-spot.is-tone-ph1 path { fill: rgba(178, 58, 58, .30); stroke: #b23a3a; }
+.bp-dg-spot.is-tone-ph4 path { fill: none; stroke: var(--color-text, #1a1a1a); stroke-dasharray: 3 3; stroke-width: 1.8; }
+.bp-dg-spot.is-tone-platform rect { fill: rgba(140, 140, 140, .22); stroke: var(--color-text-muted, #666); }
+.bp-dg-spot.is-tone-temple rect { fill: #d8b23c; }
+.bp-dg-spot.is-tone-antonia rect { fill: #8a8f98; }
+.bp-dg-spot.is-tone-water circle { fill: #3b82c4; stroke: #1f5f99; }
+.bp-dg-spot.is-tone-golgotha circle { fill: var(--color-text, #1a1a1a); }
+.bp-dg-spot.is-poly:hover path, .bp-dg-spot.is-poly:focus-visible path, .bp-dg-spot.is-poly.is-picked path { stroke: var(--dg-cur); stroke-width: 3; }
