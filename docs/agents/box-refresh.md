@@ -20,7 +20,7 @@ Any session can pick this lane up from here. Kept by B - Mgr; update it with eve
 | N - theology | Step 8 commentary; reads doctrine for study guides, diagrams and apologetics before they go live | [step8-gospels-acts.md](step8-gospels-acts.md), [doctrine-review.md](doctrine-review.md) |
 | N - Bible Study | search, Passage Study and the Desk, the recorded BSB reading | [search.md](search.md), [passage-study-desk.md](passage-study-desk.md), [recorded-reading.md](recorded-reading.md) |
 | B - Reader | Step 6b study guides | [study-guides.md](study-guides.md) |
-| B - Biblepedia | Biblepedia articles; the map engine | [maps-engine.md](maps-engine.md) |
+| B - Biblepedia | Biblepedia articles; the map engine | [biblepedia-articles.md](biblepedia-articles.md), [maps-engine.md](maps-engine.md) |
 | B - Visuals | article and Answers diagrams | [biblepedia-diagrams.md](biblepedia-diagrams.md) |
 | the apologist ("Apologetics plan current state") | Step 13 apologetics: Answers groups, `scripts/add-answers.py`, its Library imports | [apologetics.md](apologetics.md) |
 | N - Opt | NOMAD manager: the box, GPU slots, heavy jobs that slow WSL (nomad-pantry, not this repo) | nomad-pantry `plan/manager-handoff.md` |
