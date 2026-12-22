@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 8 synthesis refresh: Hebrews 6–9 live (batch 67, 30 passages); N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Hebrews 1–5 live (batch 66, 38 passages); N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: 1 Timothy 5–6, 2 Timothy, Titus and Philemon live (batches 64–65, 78 passages);
 > the Pastorals and Philemon complete. N - theology's changes are in.)
