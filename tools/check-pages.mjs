@@ -826,11 +826,15 @@ const tidy = async () => {
   for (let i = 0; i < 20; i++) { try { fs.rmSync(profile, { recursive: true, force: true }); return; } catch { await sleep(500); } }
   console.log('The test browser\'s folder could not be removed: ' + profile);
 };
-const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
-const chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', '--disable-extensions', '--disable-component-update', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
-const portFile = path.join(profile, 'DevToolsActivePort');
-let port = 0;
-for (let i = 0; i < 120 && !port; i++) { await sleep(250); try { port = Number(fs.readFileSync(portFile, 'utf8').split('\n')[0]); } catch { /* not started yet */ } }
+// Chrome now and then fails to start on a CI runner (2026-12-22, one run in 200): try three times, each with a fresh folder.
+let profile, chrome, port = 0;
+for (let attempt = 1; attempt <= 3 && !port; attempt++) {
+  if (chrome) { chrome.kill(); await tidy(); console.log(`Chrome did not start; trying again (${attempt} of 3).`); }
+  profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
+  chrome = spawn(exe, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-first-run', '--disable-extensions', '--disable-component-update', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
+  const portFile = path.join(profile, 'DevToolsActivePort');
+  for (let i = 0; i < 120 && !port; i++) { await sleep(250); try { port = Number(fs.readFileSync(portFile, 'utf8').split('\n')[0]); } catch { /* not started yet */ } }
+}
 if (!port) { console.error('Chrome did not start.'); chrome.kill(); process.exit(1); }
 const page = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((t) => t.type === 'page');
 const ws = new WebSocket(page.webSocketDebuggerUrl);

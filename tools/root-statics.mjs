@@ -2,7 +2,7 @@
 // (assets/, data/, sw.js, …) lives at the repo root — NOT in public/ — so the
 // branch-served production site and the hourly data auto-sync stay untouched.
 // This integration makes `astro dev` serve those root paths like public/ would.
-// Production builds don't use this; .github/workflows/deploy.yml copies the
+// Production builds don't use this; scripts/ci/copy-statics.sh copies the
 // same list into dist/ after `astro build`.
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { join, normalize, resolve, sep } from 'node:path';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 
-// Root directories and files that ship verbatim. Keep in sync with deploy.yml
+// Root directories and files that ship verbatim. Keep in sync with scripts/ci/copy-statics.sh
 // and the VERBATIM_PAGES list in convert-pages.mjs.
 const STATIC_DIRS = ['assets', 'data', 'topics/_template', 'topics/_template-book', 'study-guides/_template'];
 const STATIC_FILES = [

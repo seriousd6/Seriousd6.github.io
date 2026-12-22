@@ -48,16 +48,16 @@ of truth for page HTML.
 │   └── root-statics.mjs     # Dev-server middleware: serves the root static tree
 └── .github/workflows/
     ├── validate.yml         # Data integrity + JS syntax + full build (every push)
-    └── deploy.yml           # Pages deploy on every push to master
+    └── deploy.yml           # manual redeploy; validate.yml deploys master after its checks
 ```
 
 **Overlay layout:** the runtime data tree stays at the repo root (the hourly
 data auto-sync writes to `data/` — do not move it). `tools/root-statics.mjs`
 bridges `astro dev` to the root `assets/`/`data/` dirs; `npm run build` emits
-assets + sw.js + PWA statics into `dist/`, and `deploy.yml` adds `data/`, the
+assets + sw.js + PWA statics into `dist/`, and `scripts/ci/copy-statics.sh` adds `data/`, the
 `_template` scaffolds, and the verbatim redirect stubs (`devotionals/`,
 `plans/`, `word/`, …). The verbatim-file lists in `tools/root-statics.mjs` and
-`deploy.yml` must stay in sync.
+`scripts/ci/copy-statics.sh` must stay in sync.
 
 **Render-then-enhance:** Biblepedia articles (`/biblepedia/<slug>/`) and
 library documents (`/library/read/<id>/`) are full static HTML — crawlable
@@ -74,7 +74,7 @@ npm run dev       # localhost:4321 — pages from src/, statics from repo root (
 npm run build     # astro build + tools/build-assets.mjs → complete dist/ minus data/
 ```
 
-Every push to `master` deploys via `.github/workflows/deploy.yml`.
+Every push to `master` deploys via `.github/workflows/validate.yml`, once all its checks pass.
 
 ## Adding a page
 

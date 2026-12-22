@@ -80,6 +80,17 @@ jobs:
           npm ci
           npm run build
 
+      # The checked build is the one deployed: the deploy job below publishes this artifact
+      # only when both jobs pass.
+      - name: Package the site for GitHub Pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        run: bash scripts/ci/copy-statics.sh
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        with:
+          path: dist
+
       # sw.js against a stand-in cache: a new data version keeps readers' offline copies.
       - name: Service worker data cache test
         run: |
@@ -90,3 +101,31 @@ jobs:
       # red letters are right, nothing asks another server.
       - name: Page check
         run: node tools/check-pages.mjs
+
+  # Goes live only when the data checks and the page check have passed (2026-12-22).
+  deploy:
+    needs: [validate, pages]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Pushes come minutes apart and runs take different times: an older run finishing last
+      # must not put an older site back. Only the commit at the tip of master is deployed.
+      - id: tip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tip=$(gh api "repos/${{ github.repository }}/commits/master" --jq .sha)
+          if [ "$tip" = "${{ github.sha }}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "master is at $tip now; its own run deploys it."; fi
+      - id: deployment
+        if: steps.tip.outputs.go == '1'
+        uses: actions/deploy-pages@v4

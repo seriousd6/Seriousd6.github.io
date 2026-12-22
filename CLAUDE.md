@@ -28,9 +28,11 @@ branches are a scratch convenience only; master is the deliverable.
   `src/components/Sidebar.astro` (edit links THERE, `assets/js/main.js` only wires it).
 - **Overlay**: `assets/`, `data/`, `sw.js` live at the repo ROOT. The owner's
   hourly local auto-sync writes `data/` — never move or rename it.
-  `tools/root-statics.mjs` serves the overlay in `astro dev`; `deploy.yml`
-  copies it into dist. The redirect-stub copy lists in `root-statics.mjs` and
-  `deploy.yml` **must stay in sync**.
+  `tools/root-statics.mjs` serves the overlay in `astro dev`;
+  `scripts/ci/copy-statics.sh` copies it into dist. The redirect-stub copy lists in
+  `root-statics.mjs` and `copy-statics.sh` **must stay in sync**.
+- **Deploy**: `validate.yml` deploys master only after every check passes (the checked
+  build is the one published); `deploy.yml` is a manual redeploy/rollback.
 - **Build**: `npm run build` = `astro build` + `tools/build-assets.mjs`
   (Vite-bundles `assets/js/entries/*`, minifies CSS, stamps `sw.js`
   `APP_CACHE_V` + JS/CSS precache from the emitted bytes — never hand-bump for
@@ -70,7 +72,7 @@ under `src/pages/topics/<slug>/` is in neither list.
 
 - Knowledge is TRACKED. Task lists, plans, prompts, and procedures live in
   `docs/` — never in gitignored scratch dirs. Deploys are an explicit allowlist
-  (`deploy.yml`), so tracked docs never ship to the site.
+  (`scripts/ci/copy-statics.sh`), so tracked docs never ship to the site.
 - Autonomous loops (e.g. COW synthesis — see
   [docs/agents/cow-synthesis-loop.md](docs/agents/cow-synthesis-loop.md)) derive
   their progress from the data tree itself, commit per work-unit with the

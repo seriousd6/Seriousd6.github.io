@@ -14,9 +14,10 @@ name: Deploy (Astro)
 # It must stay in sync with STATIC_DIRS / STATIC_FILES in tools/root-statics.mjs
 # (the dev-server equivalent).
 
+# Since 2026-12-22 a push to master is deployed by validate.yml, and only once every check has
+# passed (before, a commit that failed the checks still went live). This workflow is now for a
+# manual redeploy or rollback: run it from the Actions tab on the commit wanted.
 on:
-  push:
-    branches: [ master ]
   workflow_dispatch:
 
 permissions:
@@ -45,20 +46,7 @@ jobs:
           npm run build
 
       - name: Copy remaining static tree into dist
-        run: |
-          # assets/, sw.js, manifest, favicons, offline.html are emitted by
-          # tools/build-assets.mjs (npm run build) — only data/ + verbatim HTML here.
-          cp -r data dist/
-          # Authoring scaffolds (Astro skips _-prefixed routes)
-          mkdir -p dist/topics dist/study-guides
-          cp -r topics/_template topics/_template-book dist/topics/
-          cp -r study-guides/_template dist/study-guides/
-          # Redirect/retirement stubs excluded from Astro conversion
-          for stub in devotionals journal memorize plans reflections worship word verse-study; do
-            mkdir -p "dist/$stub"
-            cp "$stub/index.html" "dist/$stub/"
-          done
-          cp topics/index.html dist/topics/
+        run: bash scripts/ci/copy-statics.sh
 
       - uses: actions/upload-pages-artifact@v3
         with:

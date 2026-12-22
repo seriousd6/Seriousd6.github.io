@@ -12,7 +12,7 @@ const _handed = handedToBiblepedia();
 // hourly data auto-sync keeps working untouched; rootStatics() serves those
 // root paths during `astro dev`. Production assets are built by
 // tools/build-assets.mjs after `astro build` (see `npm run build`), and
-// .github/workflows/deploy.yml copies data/ + verbatim HTML into dist/.
+// scripts/ci/copy-statics.sh copies data/ + verbatim HTML into dist/.
 export default defineConfig({
   site: 'https://kingdombiblestudy.com',
   // Phase 5: whitespace-compressed markup. (compressHTML:false existed only
