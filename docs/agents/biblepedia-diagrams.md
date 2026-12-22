@@ -183,7 +183,8 @@ texts together. Leave no warning. Examples to copy: `genesis.py` (headings), `ju
   poems. Most blocks have no tone.
 - Labels: block labels short (one to three words; the check warns when cut); row labels 25 letters at most; `short` (the
   whole-book strip) one word where it can be.
-- Caption: start "The shape {Book} gives itself" or "The shape of {Book}, drawn from its own repeated words", say what the
+- Caption: start "The shape {Book} gives itself" or "The shape of {Book}, drawn from its own repeated words" (never "The shape Ruth
+  gave her story" unless the book names its writer, as Amos 1:1 and Paul's letters do: N - theology, 2026-12-22), say what the
   markers are and how many, with references, then the standard lines: "Boxes are to scale in verses within their row (a box too
   short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are
   the Berean Standard Bible's." Count anything you state (and count variants: "the Lord GOD" as well as "the LORD").

@@ -2,7 +2,7 @@
 # "Book zooms". Check this book alone: python -X utf8 scripts/diagrams/zoom-check.py ruth
 BLURB = "Ruth's own shape: four chapters, four places (the road from Moab, the barley field, the threshing floor, the city gate), and a line of ten names that ends at David."
 ZOOM = zoom("ruth", "Ruth", "ruth-book-of", "history", "Ruth: the shape of the book",
-    "The shape Ruth gave her story, drawn from its own places and repeated words. Each of the four chapters is one scene in one place, and "
+    "The shape of the book of Ruth, drawn from its own places and repeated words. Each of the four chapters is one scene in one place, and "
     "a closing list of names follows the last. The road from Moab ends at Bethlehem \"at the beginning of the barley harvest\" (1:22); the "
     "second scene is the field, where Ruth went to \"glean\" (2:2; the word comes in nine verses of the chapter) until the barley and "
     "wheat harvests were finished; the third is the threshing floor (3:2, 3:3, 3:6, 3:14); the fourth is the gate (4:1, 4:10, 4:11). "

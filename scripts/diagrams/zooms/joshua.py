@@ -2,14 +2,15 @@
 # "Book zooms". Check this book alone: python -X utf8 scripts/diagrams/zoom-check.py joshua
 BLURB = "Joshua's own shape: the crossing, the conquest ending in a list of thirty-one kings, the land shared out (seven lots at Shiloh), and two farewells."
 ZOOM = zoom("joshua", "Joshua", "joshua-the-book-of", "history", "Joshua: the shape of the book",
-    "The shape Joshua gave his book, drawn from its own repeated words. It opens with the charge \"Be strong and courageous\" (1:6, 1:9, 1:18, "
+    "The shape of the book of Joshua, drawn from its own repeated words. It opens with the charge \"Be strong and courageous\" (1:6, 1:9, 1:18, "
     "10:25); crosses the Jordan; wins the land in battles whose key word is \"devoted to destruction\" (fourteen verses, 2:10 to 10:40) and closes "
     "that part with a list of \"thirty-one kings in all\" (12:24); then shares the land out, first the eastern tribes \"This is what Moses had given\" "
     "(13:15, 13:24, 13:29), then seven lots at Shiloh, each \"came out\" or \"came up\" for a tribe (18:11, 19:1, 19:10, 19:17, 19:24, 19:32, 19:40). "
     "\"Joshua was old\" begins both the share-out (13:1) and the first farewell (23:1), and rest from enemies is told twice, \"the LORD gave them rest\" (21:44) and \"given Israel rest\" (23:1). Three verses say a people was left because Israel did not or could not \"drive out\" them (13:13, 15:63, 16:10). Boxes are to scale in verses "
     "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; "
     "the phrases are the Berean Standard Bible's.",
-    [{"label": "Charge and crossing", "short": "Crossing", "quote": "\"Be strong and courageous\" (1:6, 1:9, 1:18)", "end": "5:15",
+    [{"see": [("Rahab hid the spies and was spared (6:25); \"By faith ... Rahab ... did not perish\"", "hebrews", "Hebrews", "11:31", "did not perish")],
+      "label": "Charge and crossing", "short": "Crossing", "quote": "\"Be strong and courageous\" (1:6, 1:9, 1:18)", "end": "5:15",
       "blocks": [("The charge", "1:1", "death of His servant Moses"), ("Two spies", "2:1", "two spies"),
                  ("Across the Jordan", "3:1", "Joshua got up", "accent"), ("Twelve stones", "4:1", "finished crossing"),
                  ("Gilgal", "5:2", "circumcise"), ("The Commander", "5:13", "saw a man standing")],
