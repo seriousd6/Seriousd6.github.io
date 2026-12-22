@@ -860,7 +860,7 @@ export var COMMENTARY_SOURCES = [
   // id is 'cow' (data path data/commentary/cow/, decorateCatena guard). The attr
   // keeps honest credit to the underlying texts — Catena Aurea for the Gospels,
   // plus Church Fathers and Reformers covering the full Bible.
-  { id: 'cow',  label: 'Cloud of Witnesses — Voices Across the Centuries', attr: "Cloud of Witnesses (Heb 12:1): how the church has read each verse, from the early Fathers to the early twentieth century. Most comments are by later Protestant writers such as Gill, Poole, Ellicott and Clarke. The early and medieval voices come from Thomas Aquinas's Catena Aurea on the four Gospels (tr. J.H. Newman, 1841) and from works by Chrysostom, Augustine and others, mainly on the Psalms and the New Testament. Public Domain." },
+  { id: 'cow',  label: 'Cloud of Witnesses — Voices Across the Centuries', attr: "Cloud of Witnesses (Heb 12:1): how the church has read each verse, from the early Fathers to the early twentieth century. Most comments are by later Protestant writers such as Gill, Poole, Ellicott and Clarke. The early and medieval voices come from Thomas Aquinas's Catena Aurea on the four Gospels (tr. J.H. Newman, 1841) and from works by Chrysostom, Augustine and others, mainly on the Psalms and the New Testament. On the Old Testament the Fathers' own comments on a passage come from the Church Fathers source (human translations, each with its work and edition): Basil and Hippolytus on Genesis, Gregory the Great on Job, Augustine and Hilary on the Psalms, Origen on Ezekiel and others. Public Domain, except Origen on Ezekiel (tr. M. Hooker, © Roger Pearse 2014), free for non-commercial use." },
   // Only the Fathers, only human translations, with the work named. Compact files, expanded by
   // _loadFathers() into ready-made cards, so no render site decorates it. Built by scripts/import-fathers.py.
   { id: 'fathers', label: 'Church Fathers', attr: 'Church Fathers: writers from the first century to Bede (d. 735), translated by people, not by AI; chiefly the Ante-Nicene and Nicene and Post-Nicene Fathers (1885–1900), Newman’s Catena Aurea (1841) and Gregory on Job (1844–50). Covers the New Testament, Psalms, Job, Genesis, Exodus, Proverbs, Ecclesiastes, Song of Solomon, Isaiah, Ezekiel, Daniel, Joel, Amos, Jonah, Micah, Habakkuk, Haggai, Zechariah and Malachi. Each comment was checked by program against the edition named. Where a work is not about the passage, its comment is listed under “Quoted in other works”. Public Domain, except Origen on Ezekiel (tr. M. Hooker, © Roger Pearse 2014), free for non-commercial use.' },
@@ -1028,7 +1028,7 @@ var _CATENA_ROWS = [
   ['Pseudo-Augustine','Latin','',['pseudo-augustine']],
   ['Jerome','Latin','c. 347–420',['jerome']],
   ['Pseudo-Jerome','Latin','',['pseudo-jerome']],
-  ['Hilary of Poitiers','Latin','c. 310–367',['hilary','hil']],
+  ['Hilary of Poitiers','Latin','c. 310–367',['hilary','hil','hilary of poitiers']],
   ['Gregory the Great','Latin','c. 540–604',['gregory','gregory the great']],
   ['Ambrose of Milan','Latin','c. 339–397',['ambrose']],
   ['Leo the Great','Latin','c. 400–461',['leo']],

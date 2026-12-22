@@ -15,6 +15,24 @@ cd "$REPO" || exit 1
 MSG="$1"; PATHS=$(cat "$2")
 BRANCH=$(git symbolic-ref --short HEAD)
 git fetch -q origin || exit 1
+# A shipped file is taken whole from the working tree. If another session changed it on origin since this branch
+# last moved, merge their change in first (three-way, base = this branch's copy), or stop on a conflict, so a push
+# never overwrites someone else's edit. (A retry after "origin moved" once nearly did.)
+TMPB=$(mktemp); TMPO=$(mktemp); TMPM=$(mktemp); TMPW=$(mktemp)
+for P in $PATHS; do
+  [ -f "$P" ] || continue
+  B=$(git rev-parse -q --verify "HEAD:$P" 2>/dev/null); O=$(git rev-parse -q --verify "origin/master:$P" 2>/dev/null)
+  [ "$B" = "$O" ] && continue
+  if [ -n "$B" ]; then git show "HEAD:$P" > "$TMPB"; else : > "$TMPB"; fi
+  if [ -n "$O" ]; then git show "origin/master:$P" > "$TMPO"; else : > "$TMPO"; fi
+  tr -d '\r' < "$P" > "$TMPW"                 # compare as the repository stores it (core.autocrlf may add CRs)
+  if git merge-file -p "$TMPW" "$TMPB" "$TMPO" > "$TMPM" 2>/dev/null; then
+    cmp -s "$TMPM" "$TMPW" || { cp "$TMPM" "$P"; echo "merged origin's change into $P"; }
+  else
+    echo "CONFLICT: origin changed $P too; merge it by hand, then rerun"; rm -f "$TMPB" "$TMPO" "$TMPM" "$TMPW"; exit 1
+  fi
+done
+rm -f "$TMPB" "$TMPO" "$TMPM" "$TMPW"
 python -X utf8 scripts/step8/status.py --shipping $PATHS || exit 1
 BASE=$(git rev-parse origin/master)
 N=$(python -X utf8 scripts/step8/publish.py . "$MSG" --from-tree $PATHS docs/agents/step8-checklist.md | tail -1)
@@ -50,9 +68,14 @@ while :; do
   case "$N" in [0-9a-f]*) ;; *) echo "publish failed: $N"; exit 1;; esac
   echo "NEW $N"
 done
-# move this worktree's branch to the pushed commit; keep uncommitted Step 8 work, refresh everything else
+# move this worktree's branch to the pushed commit and refresh the files that differ only because the branch
+# moved (they still match the old tip). A file with edits of its own is never touched, whoever made them and
+# whenever: a push once reverted another piece of work being edited while it ran.
+OLDHEAD=$(git rev-parse HEAD)
 git update-ref "refs/heads/$BRANCH" "$N"
 git reset -q
-git status --short | awk '$1!="??"{print $2}' | grep -v -e '^data/commentary/' -e '^docs/agents/step8-' -e '^docs/agents/doctrine-review' -e '^scripts/step8/' | xargs -r git checkout HEAD --
+git status --short | awk '$1!="??"{print $2}' | while read -r f; do
+  git diff --quiet "$OLDHEAD" -- "$f" && git checkout -q HEAD -- "$f"
+done
 rm -rf "$D"
 echo "PUSHED $N"

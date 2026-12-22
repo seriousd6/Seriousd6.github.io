@@ -99,6 +99,47 @@ LIBRARY = {
 for _slug, (_voice, _works) in LIBRARY.items():
     VOICES[_slug] = {'voice': _voice, 'ccel_books': set(), 'library': _works}
 
+# Step 8, item 3: the Fathers on the Old Testament. Their comments on the passage itself (flag 1) are read from
+# the Church Fathers source (data/commentary/fathers/, built by scripts/import-fathers.py from human translations
+# checked word by word against the edition), each followed by its work and edition. Verses merely quoted in
+# another work stay in that source only. Gregory on Job: the library held 134 verses of the Morals in OCR text;
+# the Library of Fathers edition in the Fathers source covers the book. (Gregory's prefaces to the books of the
+# Morals exist only in that OCR text and stay in the library.)
+FATHERS_OT = {
+    'gregory-job': ('Gregory the Great', ['job']),
+    'hippolytus-ot': ('Hippolytus of Rome', ['genesis', 'proverbs', 'songofsolomon', 'isaiah', 'daniel']),
+    'origen-ezekiel': ('Origen', ['ezekiel']),
+    'dionysius-ecclesiastes': ('Dionysius of Alexandria', ['ecclesiastes']),
+    'gregory-nyssa-genesis': ('Gregory of Nyssa', ['genesis']),
+    'theophilus-genesis': ('Theophilus of Antioch', ['genesis']),
+    'africanus-daniel': ('Julius Africanus', ['daniel']),
+    'hilary-psalms': ('Hilary of Poitiers', ['psalms']),
+}
+for _slug, (_voice, _books) in FATHERS_OT.items():
+    VOICES[_slug] = {'voice': _voice, 'ccel_books': set(), 'reader': 'fathers', 'books': set(_books)}
+
+def fathers(voice, books):
+    """{book: {ch: {v: text}}} from data/commentary/fathers/, the voice's comments on the passage only.
+    Every chapter of the book is returned, empty if need be, so an old paragraph of the voice is cleared."""
+    out = {}
+    for b in books:
+        out[b] = {}
+        for ch in range(1, len(kjv_counts(b)) + 1):
+            p = os.path.join(ROOT, 'data/commentary/fathers', b, f'{ch}.json')
+            vs, seen = {}, set()
+            if os.path.exists(p):
+                d = json.load(open(p, encoding='utf-8'))
+                for v in sorted(d['v'], key=int):
+                    parts = []
+                    for i in d['v'][v]:
+                        w, text, cite, on = d['n'][i]
+                        if w == voice and on == 1 and i not in seen:
+                            seen.add(i); parts.append(f'{text.strip()} ({cite})')
+                    if parts:
+                        vs[v] = ' '.join(parts)
+            out[b][str(ch)] = vs
+    return out
+
 def kjv_counts(book):
     c = json.load(open(os.path.join(KJV, book + '.json'), encoding='utf-8'))['chapters']
     return [len(c[str(i)]) for i in range(1, len(c) + 1)]
@@ -523,8 +564,12 @@ def scrape_footer(slug):
     return out
 
 # ── merge into the catena ───────────────────────────────────────────────────
+KEEP_TAGS = False
 def para(voice, text):
-    return f'<p><strong>{voice}:</strong> {html.escape(text, quote=False)}</p>'
+    t = html.escape(text, quote=False)
+    if KEEP_TAGS:
+        t = re.sub(r'&lt;(br|em|/em)&gt;', r'<\1>', t)
+    return f'<p><strong>{voice}:</strong> {t}</p>'
 
 def _letters(t):
     return re.sub(r'[^a-z]', '', html.unescape(re.sub(r'<[^>]+>', '', t)).lower())
@@ -580,6 +625,9 @@ def main():
     cfg = VOICES[a.slug]; voice = cfg['voice']
     if cfg.get('library'):
         data = library(cfg['library'])
+    elif cfg.get('reader') == 'fathers':
+        data = fathers(voice, sorted(cfg['books']))
+        global KEEP_TAGS; KEEP_TAGS = True        # its text marks the verse in <em> and breaks lines with <br>
     elif cfg.get('reader') == 'scrape-footer':
         data = scrape_footer(a.slug)
     elif cfg.get('reader') == 'mysword':

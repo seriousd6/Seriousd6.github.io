@@ -47,6 +47,8 @@ missing = [d for d in displays if not (art / f'{slug(d)}.json').exists()]
 check(not missing, f'{len(displays)} fathers, missing articles: {missing}')
 # A voice whose name is not in _CATENA_ROWS shows with no date or tradition and no era heading.
 known = {n for row in re.findall(r",\[([^\]]+)\]\]", block) for n in re.findall(r"'([^']+)'", row)}
+# Fathers with no Biblepedia article (_FATHER_ROWS) carry a date and tradition too (Step 8 item 3 puts some in the catena).
+known |= {n.lower() for n in re.findall(r"\['([^']+)','[^']*','[^']*'\]", core[core.find('var _FATHER_ROWS'):core.find('_FATHER_ROWS.forEach')])}
 unknown = {n for f in (ROOT / 'data/commentary/cow').glob('*/*.json')
            for n in re.findall(r'<p><strong>([^:<]+):</strong>', f.read_text(encoding='utf-8')) if n.strip().lower() not in known}
 check(not unknown, f'every voice in the data has a date and tradition; unknown: {sorted(unknown)}')

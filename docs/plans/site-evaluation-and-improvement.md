@@ -224,6 +224,15 @@ The Cloud of Witnesses, its synthesis, context, original-language and Christ not
 - **Improvements:** ~~correct the label and merge the doubled names~~; a short "start with this" comment for each
   passage; filters by era and tradition; continue the synthesis refresh; then add Fathers on the Old
   Testament. Content work belongs to the theology session.
+- **Done 2026-12-21 (theology, Step 8 item 3):** the Fathers' own comments on Old Testament passages, from the
+  Church Fathers source (human translations, checked against the edition), are now in the Cloud of Witnesses with
+  their work and edition: Gregory the Great on Job (134 verses before, about 976 now, from the clean Library of
+  Fathers text), Hippolytus on Genesis, Proverbs, the Song, Isaiah and Daniel, Origen on Ezekiel, Dionysius on
+  Ecclesiastes, Gregory of Nyssa and Theophilus on Genesis, Julius Africanus on Daniel, Hilary on the Psalms
+  (`scripts/import-commentary-sources.py`, reader `fathers`). Verses only quoted in other works stay in the Church
+  Fathers source. No more public-domain human translations of Old Testament commentaries were found in the
+  2026-12-16 survey. Gregory's prefaces to the books of the Morals exist only in OCR text and were left out of the
+  catena; they stay in the library copy.
 
 ### G. Connections — Useful
 Cross-references, echoes, parallels, Old Testament in the New.
