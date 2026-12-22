@@ -3911,10 +3911,12 @@ def _zoom_book(f):
     order = [(int(c), int(v)) for c in sorted(ch, key=int) for v in sorted(ch[c], key=int)]
     return ch, order, {cv: i for i, cv in enumerate(order)}
 def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
+    assert k in {x["k"] for x in shelf["kinds"]}, f"{f}: kind {k} is not one of the shelf's kinds"
     ch, order, pos = _zoom_book(f)
     def at(r):
         c, v = map(int, r.split(":")); return pos[(c, v)]
     def has_phrase(r, p):
+        if p is None: return    # a bracket about the Hebrew itself, which no English phrase can show
         c, v = r.split(":"); assert _bn(p) in _bn(ch[c][v]), f"{f} {r}: \"{p}\" is not in the BSB"
     out = []
     for row in rows:
@@ -3929,9 +3931,11 @@ def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
             fr, to = order[starts[i]], order[t]
             r = f"{fr[0]}:{fr[1]}" + ("" if t == starts[i] else ("\u2013" + (str(to[1]) if to[0] == fr[0] else f"{to[0]}:{to[1]}")))
             blocks.append({"label": b[0], "r": r, "ref": name + " " + r.replace("\u2013", "-"), "f": starts[i], "t": t,
-                           **({"tone": b[3]} if len(b) > 3 and b[3] else {})})
+                           **({"tone": b[3]} if len(b) > 3 and b[3] else {}), **({"title": b[4]} if len(b) > 4 else {})})
         br = []
         for text, i, j, refs, phrase in row.get("brackets", []):
+            if refs is None:    # the bracket's own blocks are its verses
+                refs = " ".join(blocks[k]["ref"].split(" ", 1)[1] for k in range(i, j + 1))
             for r in refs.split(): has_phrase(r, phrase)
             br.append({"text": text, "i": i, "j": j, "refs": [name + " " + r for r in refs.split()]})
         see = []    # a line under the row pointing elsewhere in Scripture: (text, file, book, ref, phrase checked there)
@@ -3941,7 +3945,8 @@ def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
             assert _bn(phrase) in _bn(sc[c][v]), f"{f}: \"{phrase}\" is not in {sn} {sr}"
             see.append({"text": text, "ref": sn + " " + sr})
         out.append({"label": row["label"], "short": row["short"], "quote": row["quote"], "blocks": blocks,
-                    **({"brackets": br} if br else {}), **({"see": see} if see else {})})
+                    **({"brackets": br} if br else {}), **({"see": see} if see else {}),
+                    **({"bare": True} if row.get("bare") else {})})
     if cover:   # the rows together hold every verse of the book, in order
         assert out[0]["blocks"][0]["f"] == 0 and out[-1]["blocks"][-1]["t"] == len(order) - 1, f"{f}: rows do not cover the book"
         for p, q in zip(out, out[1:]): assert q["blocks"][0]["f"] == p["blocks"][-1]["t"] + 1, f"{f}: gap or overlap before {q['label']}"
@@ -3971,7 +3976,70 @@ zoom_amos = zoom("amos", "Amos", "amos", "minor", "Amos: the shape of the book",
       "see": [("James quotes 9:11\u201312 at the council in Jerusalem", "acts", "Acts", "15:16-17", "fallen tent of David")]}],
     articles=["amos", "amos-book-of"] if has("amos-book-of") else ["amos"], refs=["Amos 1:3", "Amos 3:1", "Amos 7:1", "Amos 9:11"])
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos)
+zoom_judges = zoom("judges", "Judges", "judges-book-of", "history", "Judges: the shape of the book",
+    "The shape the writer gave Judges, drawn from its own repeated words. An opening told twice; twelve judges, each round begun with "
+    "\"did evil in the sight of the LORD\", in two rows: five after whom \"the land had rest\", then, after Abimelech, seven of whom "
+    "the book says only that they \"judged Israel\"; and an ending framed by \"no king in Israel\". Boxes are to scale in verses within their row "
+    "(a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Paler boxes are the short notices "
+    "of the minor judges; the dashed box is Abimelech, who made himself king and was never called a judge. Tap a box to read it. "
+    "The phrases are the Berean Standard Bible's.",
+    [{"label": "An opening told twice", "short": "Opening", "quote": "\"After the death of Joshua\" (1:1); his death told again (2:8)", "end": "3:6",
+      "blocks": [("The tribes go up", "1:1", "After the death of Joshua"), ("At Bochim", "2:1", "Bochim"),
+                 ("Joshua dies", "2:6", "dismissed the people"), ("The pattern", "2:11", "did evil in the sight of the LORD"),
+                 ("Nations left to test", "3:1", "These are the nations")],
+      "brackets": [("Tribe after tribe does not \"drive out\" the Canaanites", 0, 0, "1:19 1:21 1:27 1:29 1:30 1:31 1:33", "drive out")]},
+     {"label": "Five judges, and rest", "short": "Rest", "quote": "\"did evil in the sight of the LORD\" (3:7, 3:12, 4:1, 6:1)", "end": "8:35",
+      "blocks": [("Othniel", "3:7", "did evil in the sight of the LORD"), ("Ehud", "3:12", "did evil in the sight of the LORD"),
+                 ("Shamgar", "3:31", "Shamgar", "near"), ("Deborah", "4:1", "did evil in the sight of the LORD"),
+                 ("Gideon", "6:1", "did evil in the sight of the LORD")],
+      "brackets": [("\"The land had rest\"", 0, 4, "3:11 3:30 5:31 8:28", "the land had rest")]},
+     {"label": "Seven judges, no rest", "short": "No rest", "quote": "\"did evil in the sight of the LORD\" (10:6, 13:1)", "end": "16:31",
+      "blocks": [("Abimelech", "9:1", "Abimelech", "story"),
+                 ("Tola", "10:1", "Tola", "near"), ("Jair", "10:3", "Jair", "near"),
+                 ("Jephthah", "10:6", "did evil in the sight of the LORD"), ("Ibzan", "12:8", "Ibzan", "near"),
+                 ("Elon", "12:11", "Elon", "near"), ("Abdon", "12:13", "Abdon", "near"),
+                 ("Samson", "13:1", "did evil in the sight of the LORD", "accent")],
+      "brackets": [("No more \"the land had rest\": now only \"judged Israel\"", 1, 7, "10:2 10:3 12:7 12:9 12:11 12:14 15:20 16:31", "judged Israel")]},
+     {"label": "No king in Israel", "short": "No king", "quote": "\"Everyone did what was right in his own eyes\" (17:6, 21:25)", "end": "21:25",
+      "blocks": [("Micah's idol", "17:1", "Micah"), ("The Danites", "18:1", "no king in Israel"),
+                 ("The Levite's concubine", "19:1", "no king in Israel", "accent"), ("War on Benjamin", "20:1", "Mizpah"),
+                 ("Wives for Benjamin", "21:1", "Benjamite")],
+      "brackets": [("\"In those days there was no king in Israel\"", 0, 4, "17:6 18:1 19:1 21:25", "no king in Israel")]}],
+    articles=["judges-book-of", "judges"], refs=["Judges 2:11", "Judges 3:7", "Judges 17:6", "Judges 21:25"])
+_LAM_ABC = [("\u05d0", "Aleph"), ("\u05d1", "Beth"), ("\u05d2", "Gimel"), ("\u05d3", "Daleth"), ("\u05d4", "He"), ("\u05d5", "Waw"),
+            ("\u05d6", "Zayin"), ("\u05d7", "Heth"), ("\u05d8", "Teth"), ("\u05d9", "Yodh"), ("\u05db", "Kaph"), ("\u05dc", "Lamedh"),
+            ("\u05de", "Mem"), ("\u05e0", "Nun"), ("\u05e1", "Samekh"), ("\u05e2", "Ayin"), ("\u05e4", "Pe"), ("\u05e6", "Tsadhe"),
+            ("\u05e7", "Qoph"), ("\u05e8", "Resh"), ("\u05e9", "Shin"), ("\u05ea", "Taw")]
+def _lam_row(c, label, short, quote, per=1, pe_first=False, tones=None, more=()):
+    """One poem: a box for each letter of the Hebrew alphabet, `per` verses to a letter (the first words of each are the phrase)."""
+    ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", "lamentations.json"), encoding="utf8"))["chapters"][str(c)]
+    abc = list(_LAM_ABC)
+    if pe_first: abc[15], abc[16] = abc[16], abc[15]
+    blocks = []
+    for i, (glyph, nm) in enumerate(abc):
+        v = i * per + 1
+        blocks.append((glyph, f"{c}:{v}", " ".join(ch[str(v)].split()[:2]), (tones or {}).get(nm), nm))
+    row = {"label": label, "short": short, "quote": quote, "end": f"{c}:{len(ch)}", "blocks": blocks, "bare": True}
+    if pe_first:
+        row["brackets"] = [("Pe before Ayin, in the Hebrew", 15, 16, None, None)]
+    if more: row["brackets"] = list(more) + row.get("brackets", [])
+    return row
+zoom_lamentations = zoom("lamentations", "Lamentations", "lamentations-book-of", "major", "Lamentations: the shape of the book",
+    "Five poems for fallen Jerusalem. Four are acrostics: each verse (in the third poem, each set of three verses) begins with the next "
+    "letter of the Hebrew alphabet, from Aleph to Taw. The fifth keeps the alphabet's twenty-two lines but drops its letters. Each box "
+    "is one letter, to scale in verses within its row, and the strip at the foot is the whole book, to scale: the middle poem is three "
+    "times as long as the others. In the second, third and fourth poems the Hebrew puts Pe before Ayin, which no English translation "
+    "can show. Tap a box to read it; the verses are the Berean Standard Bible's.",
+    [_lam_row(1, "First poem", "1", "\"How lonely lies the city\" (1:1): a verse to each letter"),
+     _lam_row(2, "Second poem", "2", "\"How the Lord has covered the Daughter of Zion\" (2:1)", pe_first=True),
+     _lam_row(3, "Third poem", "3", "\"I am the man who has seen affliction\" (3:1): three verses to each letter", per=3, pe_first=True,
+              tones={"Heth": "hope"}, more=[("\"Great is Your faithfulness\"", 7, 7, "3:23", "great is Your faithfulness")]),
+     _lam_row(4, "Fourth poem", "4", "\"How the gold has become tarnished\" (4:1)", pe_first=True),
+     {"label": "Fifth poem", "short": "5", "quote": "Twenty-two verses, as many as the letters, but no alphabet", "end": "5:22",
+      "blocks": [("\"Remember, O LORD, what has happened to us\"", "5:1", "Remember, O LORD"),
+                 ("\"Restore us to Yourself, O LORD\"", "5:21", "Restore us to Yourself")]}],
+    articles=["lamentations-book-of"], refs=["Lamentations 1:1", "Lamentations 3:22-23", "Lamentations 5:21"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4041,7 +4109,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4077,6 +4145,8 @@ _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
     "zoom-amos": "Amos's own shape: eight oracles, three messages and two woes, five visions and the promise, each starting where his own words start it.",
+    "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon) begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
+    "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "prophets-and-empires": "The prophets and the kings of Israel and Judah beside the kings of Assyria, Babylon and Egypt, 800 to 560 BC, to scale.",

@@ -1596,7 +1596,7 @@ function _zoomSvg(d) {
   };
   d.rows.forEach(function (r, ri) {
     // widths to scale in verses, except that a box too short for its name is widened to MIN and the rest share what is left
-    var need = r.blocks.map(function (b) { return Math.max(_tw(b.label, 6.1), _tw(b.r, 5.3)) + 12; });
+    var need = r.blocks.map(function (b) { return Math.max(_tw(b.label, 6.1), r.bare ? 0 : _tw(b.r, 5.3)) + 12; });
     var n = r.blocks.reduce(function (a, b) { return a + b.t - b.f + 1; }, 0), ws = r.blocks.map(function (b) { return PW * (b.t - b.f + 1) / n; });
     for (var pass = 0; pass < 4; pass++) {
       var small = ws.map(function (w, i) { return w < need[i]; }), fixed = need.reduce(function (a, x, i) { return a + (small[i] ? x : 0); }, 0);
@@ -1611,11 +1611,11 @@ function _zoomSvg(d) {
     q.forEach(function (l, li) { out.push('<text class="bp-dg-zm-quote" x="0" y="' + (y + 31 + li * 13) + '">' + _e(l) + '</text>'); });
     r.blocks.forEach(function (b, bi) {
       var x1 = xs[bi] + 1, x2 = xs[bi + 1] - 1, w = x2 - x1, cx = x1 + w / 2;
-      var lab = _bdFit(b.label, w - 6, 6), rng = _bdFit(b.r, w - 4, 5.4);
+      var lab = _bdFit(b.label, w - 6, 6), rng = r.bare ? '' : _bdFit(b.r, w - 4, 5.4);
       out.push('<g class="bp-dg-zm-block is-' + _e(d.k) + (b.tone ? ' is-' + _e(b.tone) : '') + '" data-ref="' + _e(b.ref) + '" tabindex="0" role="button">' +
-        '<title>' + _e(b.label + ', ' + d.book + ' ' + b.r) + '</title>' +
+        '<title>' + _e((b.title ? b.label + ' ' + b.title : b.label) + ', ' + d.book + ' ' + b.r) + '</title>' +
         '<rect x="' + x1.toFixed(1) + '" y="' + y + '" width="' + Math.max(2, w).toFixed(1) + '" height="' + bh + '" rx="3"/>' +
-        (lab ? '<text class="bp-dg-zm-label" x="' + cx.toFixed(1) + '" y="' + (y + 17) + '">' + _e(lab) + '</text>' : '') +
+        (lab ? '<text class="bp-dg-zm-label" x="' + cx.toFixed(1) + '" y="' + (y + (r.bare ? 24 : 17)) + '">' + _e(lab) + '</text>' : '') +
         (rng ? '<text class="bp-dg-zm-range" x="' + cx.toFixed(1) + '" y="' + (y + 31) + '">' + _e(rng) + '</text>' : '') + '</g>');
     });
     (r.brackets || []).forEach(function (k) {
@@ -1650,7 +1650,7 @@ function _zoomSvg(d) {
 }
 function _zoomList(d) {
   return '<details class="bp-dg-words"><summary>The same, in words</summary><ul>' + d.rows.map(function (r) {
-    return '<li><b>' + _e(r.label) + '</b> (' + _e(r.quote) + '): ' + r.blocks.map(function (b) { return _e(b.label) + ' ' + _refSpan(b.ref); }).join('; ') + '.' +
+    return '<li><b>' + _e(r.label) + '</b> (' + _e(r.quote) + '): ' + r.blocks.map(function (b) { return _e(b.title ? b.label + ' ' + b.title : b.label) + ' ' + _refSpan(b.ref); }).join('; ') + '.' +
       (r.brackets || []).map(function (k) { return ' ' + _e(k.text) + ': ' + k.refs.map(_refSpan).join(', ') + '.'; }).join('') +
       (r.see || []).map(function (k) { return ' ' + _e(k.text) + ': ' + _refSpan(k.ref) + '.'; }).join('') + '</li>';
   }).join('') + '</ul></details>';
