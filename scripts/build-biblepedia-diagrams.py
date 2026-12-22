@@ -3190,7 +3190,8 @@ JS = [
        "Siloam\" (John 9:7). A pool of the first century was uncovered here in 2004.", a="siloam-pool-of"),
     jf("golgotha", "Golgotha", "circle", {"x": 33, "y": 30, "r": 0.9}, 8, "golgotha", [31, 31, "end"], "John 19:17-20, 41",
        "\"The Place of the Skull, which in Hebrew is called Golgotha\" (John 19:17), near the city, with a garden and a new tomb (19:41). The marker is at the "
-       "traditional site, the Church of the Holy Sepulchre, which lay outside the Second Wall; some hold to the Garden Tomb, north of the Damascus Gate.",
+       "traditional site, the Church of the Holy Sepulchre, honored as the place since at least the fourth century; excavations suggest it lay just outside "
+       "the Second Wall. Some hold to the Garden Tomb, north of the Damascus Gate, though most archaeologists date that tomb to the time of the kings of Judah.",
        a="golgotha"),
 ]
 jerusalem_growth = {
