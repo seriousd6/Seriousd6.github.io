@@ -1,6 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Site optimizer, first pass: Biblepedia articles fetch ~70 KB of data instead of 1.1 MB; the service worker
+> shows a kept page after 3.5 s on a weak connection and no longer refetches current data; deploy waits for every
+> check (validate.yml deploys the checked build); sitemap addresses end in their slash; layout shift on the daily
+> page 0.83 -> 0 (phone); Desk accessibility flags fixed; fonts preloaded; map code loaded on demand; 24 dead
+> Wikisource links removed, validator rule R5b.)
 > 2026-12-22 (Step 8 synthesis refresh: Hebrews 6–9 live (batch 67, 30 passages); N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Hebrews 1–5 live (batch 66, 38 passages); N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: 1 Timothy 5–6, 2 Timothy, Titus and Philemon live (batches 64–65, 78 passages);
