@@ -78,7 +78,7 @@ kinds (poetry, history...) before any building.
 - [x] Contemporaries bars: `prophets-and-empires` (the prophets and kings of Israel and Judah beside Assyria, Babylon and Egypt, 800-560 BC; fills the gap before `exile`)
 - [x] Book posters and structure bands: plans shown (docs/plans/book-posters.md). David chose D bands for all 66 + C structure zoom per book
 - [x] Structure bands for all 66 (level 1): `book-bands-ot`, `book-bands-nt`; markers for 63 books in `BAND_MARKS` (none yet for Philemon, 2 John, 3 John)
-- [ ] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel
+- [x] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel (all nine live 2026-12-22 as `zoom-<book>`; N - theology reads each, Deuteronomy and Ezekiel still being read). More books can follow the same way: draft from the book's own repeated words, let the build check every phrase and quote, send to N - theology.
 
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
   writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.

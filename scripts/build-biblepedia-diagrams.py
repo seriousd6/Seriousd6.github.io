@@ -4056,7 +4056,7 @@ zoom_lamentations = zoom("lamentations", "Lamentations", "lamentations-book-of",
     articles=["lamentations-book-of"], refs=["Lamentations 1:1", "Lamentations 3:22-23", "Lamentations 5:21"])
 zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of the book",
     "The Psalter's own shape: five books, each closed by a blessing of God (quoted under each book's name). Within a book a box is a run "
-    "whose titles name the same singer or collection; untitled psalms are counted with their neighbours. Where the titles name no one, "
+    "whose titles name the same singer or collection; untitled psalms are counted with their neighbors. Where the titles name no one, "
     "the box is dashed and named by what its psalms say. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
     "foot is the whole Psalter, to scale. The titles are quoted from the Majority Standard Bible, the Berean text with the psalm titles "
     "kept. Tap a box to read it.",
@@ -4217,7 +4217,41 @@ zoom_deuteronomy = zoom("deuteronomy", "Deuteronomy", "deuteronomy", "law", "Deu
       "brackets": [("\"no prophet has risen in Israel like Moses\"", 1, 1, "34:10", "no prophet has risen in Israel like Moses")],
       "see": [("Moses promised \"a prophet like me\" (18:15), and Peter names Jesus as that prophet", "acts", "Acts", "3:22", "prophet like me")]}],
     articles=["deuteronomy"], refs=["Deuteronomy 1:1", "Deuteronomy 4:44", "Deuteronomy 29:1", "Deuteronomy 33:1"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis, zoom_deuteronomy)
+zoom_ezekiel = zoom("ezekiel", "Ezekiel", "ezekiel-book-of", "major", "Ezekiel: the shape of the book",
+    "The shape of Ezekiel, drawn from its own repeated words. The glory of the LORD that Ezekiel sees by the river (1:28) leaves the "
+    "temple and the city (10:18; 11:23) before Jerusalem falls, and returns to the new temple at the end (43:4-5). Twice God makes him "
+    "a watchman (3:17; 33:7): at his call, and again just before the news that the city has been taken (33:21), where the book turns "
+    "from judgment to hope. In 61 verses God says that people will \"know that I am the LORD\". Boxes are to scale in "
+    "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a "
+    "box to read it; the phrases are the Berean Standard Bible's.",
+    [{"label": "The call", "short": "Call", "quote": "\"the heavens opened and I saw visions of God\" (1:1)", "end": "3:27",
+      "blocks": [("The glory", "1:1", "the heavens opened", "accent"), ("The scroll", "2:1", "stand up on your feet"),
+                 ("Watchman", "3:16", "At the end of seven days")],
+      "brackets": [("\"I have made you a watchman\"", 2, 2, "3:17", "watchman")]},
+     {"label": "Against Jerusalem", "short": "Jerusalem", "quote": "\"you will know that I am the LORD\" (6:7)", "end": "24:27",
+      "blocks": [("Signs", "4:1", "take a brick"), ("Doom", "6:1", "word of the LORD came to me"),
+                 ("The glory leaves", "8:1", "In the sixth year", "accent"), ("Exile, prophets", "12:1", "word of the LORD came to me"),
+                 ("Parables", "15:1", "word of the LORD came to me"), ("Rebellion", "20:1", "In the seventh year"),
+                 ("The pot", "24:1", "In the ninth year")],
+      "brackets": [("\"the glory of the LORD\" goes", 2, 2, "10:18 11:23", "glory of the LORD")]},
+     {"label": "Against the nations", "short": "Nations", "quote": "\"they will know that I am the LORD\" (25:11)", "end": "32:32",
+      "blocks": [("Four neighbors", "25:1", "word of the LORD came to me"), ("Tyre", "26:1", "twelfth year"),
+                 ("Sidon", "28:20", "word of the LORD came to me"), ("Egypt", "29:1", "In the tenth year")]},
+     {"label": "After the fall", "short": "Hope", "quote": "\"The city has been taken!\" (33:21)", "end": "39:29",
+      "blocks": [("Watchman", "33:1", "word of the LORD came to me"), ("The news", "33:21", "fugitive from Jerusalem", "accent"),
+                 ("Shepherds", "34:1", "word of the LORD came to me"), ("Edom", "35:1", "word of the LORD came to me"),
+                 ("New heart", "36:1", "mountains of Israel", "hope"), ("Dry bones", "37:1", "valley", "hope"),
+                 ("Gog", "38:1", "word of the LORD came to me")],
+      "brackets": [("\"watchman\" again", 0, 0, "33:2 33:6 33:7", "watchman"),
+                   ("\"I will give you a new heart\"", 4, 4, "36:26", "new heart")]},
+     {"label": "The new temple", "short": "Temple", "quote": "\"In the twenty-fifth year of our exile\" (40:1)", "end": "48:35",
+      "blocks": [("Measured", "40:1", "twenty-fifth year"), ("The glory returns", "43:1", "gate that faces east", "hope"),
+                 ("Laws", "44:1", "shut"), ("River", "47:1", "water flowing", "hope"), ("Land", "47:13", "boundaries"),
+                 ("The city", "48:30", "exits of the city", "hope")],
+      "brackets": [("\"the glory of the LORD\" returns", 1, 1, "43:4 43:5", "glory of the LORD"),
+                   ("\"THE LORD IS THERE\"", 5, 5, "48:35", "the LORD is there")]}],
+    articles=["ezekiel-book-of"], refs=["Ezekiel 1:28", "Ezekiel 10:18", "Ezekiel 33:21", "Ezekiel 43:4"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis, zoom_deuteronomy, zoom_ezekiel)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4287,7 +4321,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis", "zoom-deuteronomy"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis", "zoom-deuteronomy", "zoom-ezekiel"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4329,6 +4363,7 @@ BLURB = {
     "zoom-matthew": "Matthew's own shape: five blocks of Jesus' teaching, each closed with \"When Jesus had finished\", and two turns at \"From that time on Jesus began\".",
     "zoom-genesis": "Genesis's own shape: the seven days, then eleven headings, \"This is the account of\", each following one father's family.",
     "zoom-deuteronomy": "Deuteronomy's own shape: Moses' words, the law, the statutes and ordinances, the covenant and the blessing, each under its own heading.",
+    "zoom-ezekiel": "Ezekiel's own shape: the glory of the LORD leaving and returning, the watchman twice, judgment on Jerusalem and the nations, then hope after the city falls.",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
