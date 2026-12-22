@@ -271,8 +271,16 @@ c=["# Apologetics, first edition: checklist","",
 "Each page passes six gates, in order: **S** sources held and facts verified; **W** written; **H** hostile read answered;",
 "**T** N - theology's read; **V** visual built or queued; **L** live, and checked on the box.","",
 "| Page | Kind | S | W | H | T | V | L | Visual |","|---|---|---|---|---|---|---|---|---|"]
+old={}
+cp=os.path.join(root,'docs/agents/apologetics-checklist.md')
+if os.path.exists(cp):
+    import re as _re
+    for line in io.open(cp,encoding='utf-8').read().splitlines():
+        m=_re.match(r"\| `([a-z0-9-]+)` [^|]*\| [^|]*((?:\|[^|]*){6})\|",line)
+        if m: old[m.group(1)]=m.group(2)
 for sec,s,t,kind,n,v in chk:
-    c.append(f"| `{s}` {t} | {kind} |  |  |  |  |  |  | {v} |")
+    gates=old.get(s,"|  |  |  |  |  |  ")
+    c.append(f"| `{s}` {t} | {kind} {gates}| {v} |")
 c.append("")
 io.open(os.path.join(root,'docs/agents/apologetics-checklist.md'),'w',encoding='utf-8',newline='\n').write("\n".join(c))
 print({ed[k]:v for k,v in tot.items()}, allc)
