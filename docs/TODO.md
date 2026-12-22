@@ -55,8 +55,10 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   "Our Great High Priest" (1–7, seven sessions) and "Run with Endurance" (8–13, ten sessions); "1 Peter: A Living Hope"
   (seven) and "Colossians: Christ Above All" (six) on the whole letter; N - theology read the doctrine. **Matthew built**
   (2026-12-21) in two parts around the Sermon on the Mount guide: "The King Has Come" (1–13, ten sessions) and "All
-  Authority" (14–28, twelve), chosen passages, six maps; N - theology read the doctrine. Next (David, 2026-12-21, by how
-  often each book is studied in groups): Exodus, Proverbs, Daniel, Revelation, Romans 9–16, Ruth and Jonah.
+  Authority" (14–28, twelve), chosen passages, six maps; N - theology read the doctrine. **Exodus built** (2026-12-21)
+  in two parts: "I Will Redeem You" (1–18) and "That I May Dwell Among Them" (19–40), ten sessions each on chosen
+  passages, five maps; N - theology read the doctrine. Next (David, 2026-12-21, by how often each book is studied in
+  groups): Proverbs, Daniel, Revelation, Romans 9–16, Ruth and Jonah.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

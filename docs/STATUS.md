@@ -1,6 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Exodus in two parts. /study-guides/exodus-1-18/ "Exodus 1–18: I Will Redeem You" and
+> /study-guides/exodus-19-40/ "Exodus 19–40: That I May Dwell Among Them", ten sessions each on chosen passages, with maps
+> of Egypt, Midian, the way to the sea, the road to Sinai and the Wilderness of Sinai, a chart and a leader's page.
+> N - theology read the doctrine; their changes are in.)
 > 2026-12-21 (Step 6b: Matthew in two parts around the Sermon on the Mount guide. /study-guides/matthew-1-13/ "Matthew 1–13:
 > The King Has Come" (ten sessions) and /study-guides/matthew-14-28/ "Matthew 14–28: All Authority" (twelve), chosen
 > passages, three maps each, a chart and a leader's page. N - theology read the doctrine; their changes are in.)
