@@ -13,8 +13,8 @@
 
 import { escHtml } from './core.js';
 import { getPlace, getAllPlaces, hidePlaceTip, placeMapHref } from './places.js';
-import { KL } from './kbs-map.js';
-import { addBaseMap } from './base-map.js';
+// The map engine and base map load when a popup opens (dynamic import below), not with every
+// reader page: most readings never open a place.
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 
 // ── Era selection ───────────────────────────────────────────────────────────
@@ -125,11 +125,11 @@ function _openPlacePopup(place) {
 function _fillMiniMap(place) {
   var mapEl = _backdrop && _backdrop.querySelector('.bsw-placepop__map');
   if (!mapEl || typeof place.lat !== 'number') { if (mapEl) mapEl.remove(); return; }
-  Promise.resolve().then(function () {
+  Promise.all([import('./kbs-map.js'), import('./base-map.js')]).then(function (mods) {
     if (!_backdrop || !_backdrop.querySelector('.bsw-placepop__map')) return;
-    var L = KL;
+    var L = mods[0].KL;
     _leafletMap = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
-    addBaseMap(_leafletMap);
+    mods[1].addBaseMap(_leafletMap);
     // Regions (Galilee, Judea, …) are areas, not points: wider view, and the
     // neighbor sweep widens with it so the towns of the region show.
     var isRegion = !!place.region;

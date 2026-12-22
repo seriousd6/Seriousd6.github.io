@@ -46,8 +46,9 @@ import { wireRefLinks } from './wire.js';
 import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
 import { illustratorButton } from './illustrator.js';
-import { addBaseMap } from './base-map.js';
-import { KL } from './kbs-map.js';
+// The map engine and base map load when a context map is drawn (dynamic import below), not
+// with every reader page.
+var addBaseMap = null;
 import * as db from './notes-db.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
@@ -772,7 +773,9 @@ function _fillMaps(bookId, bookName, ch, key, hostEl) {
 
     host.innerHTML = html || '<p class="study-empty">No context available.</p>';
 
-    Promise.resolve(KL).then(function (L) {
+    Promise.all([import('./kbs-map.js'), import('./base-map.js')]).then(function (mods) {
+      var L = mods[0].KL;
+      addBaseMap = mods[1].addBaseMap;
       if (_curKey !== key || !host.isConnected) return;
       _destroyMaps();
       periods.forEach(function (p, idx) {

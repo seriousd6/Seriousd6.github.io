@@ -52,6 +52,9 @@ const isTopicPage = /^\/topics\/[^/]+\/$/.test(Astro.url.pathname);
   <slot name="head" />
   <script is:inline>try{var t=localStorage.getItem('bsw_theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <slot name="head-pre-css" />
+  <!-- The two faces every page draws with: asked for at once, not after style.css is read (text no longer re-flows when they arrive late). -->
+  <link rel="preload" href="/assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/css/style.css" />
   {bibleUi && <link rel="stylesheet" href="/assets/css/bible-ui.css" />}
   <slot name="head-end" />
