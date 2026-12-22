@@ -2840,7 +2840,63 @@ daniel_kingdoms = {
     "first_on": ["daniel-book-of", "ancient-of-days"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms)
+# ── 48. Revelation's seals, trumpets and bowls ──────────────────────────────────────────────
+# The three sevens side by side, so the parallels show; the two main ways of ordering them below.
+revelation_sevens = {
+    "id": "revelation-seals-trumpets-bowls", "kind": "compare", "rowhead": "Number",
+    "title": "Revelation's seals, trumpets and bowls",
+    "caption": "Three sets of seven judgments fill the middle of Revelation: the Lamb opens the seven seals of the scroll, seven angels sound trumpets, and seven "
+               "angels pour out bowls of God's wrath. Set side by side, the trumpets and the bowls strike the same things in the same order, the harm grows "
+               "from a fourth (6:8) to a third (8:7-12) to everything (16:3), and each seventh brings the end, with lightning, thunder and an earthquake "
+               "(8:5; 11:19; 16:18). Whether the three follow one another or tell the same story three times, Christians read in different ways.",
+    "cols": [{"label": "The seals", "ref": "Revelation 6:1-8:5"}, {"label": "The trumpets", "ref": "Revelation 8:6-11:19"},
+             {"label": "The bowls", "ref": "Revelation 15:1-16:21"}],
+    "colnote": ["the Lamb opens the scroll (5:1-7)", "a third struck: warnings", "\"the seven final plagues\" (15:1)"],
+    "groups": [
+        {"label": "The first four", "rows": [
+            ap("1", None, [["A white horse", "its rider \"rode out to overcome and conquer\" (6:2)"], ["The earth", "hail and fire; a third of the earth burned (8:7)"],
+                           ["The earth", "sores on those who had the mark of the beast (16:2)"]]),
+            ap("2", None, [["A red horse", "peace taken from the earth (6:3-4)"], ["The sea", "a third of the sea turned to blood (8:8-9)"],
+                           ["The sea", "turned to blood; every living thing in it died (16:3)"]]),
+            ap("3", None, [["A black horse", "scales and famine prices (6:5-6)"], ["The rivers and springs", "Wormwood: a third of the waters made bitter (8:10-11)"],
+                           ["The rivers and springs", "turned to blood (16:4-7)"]]),
+            ap("4", None, [["A pale green horse", "Death and Hades over a fourth of the earth (6:7-8)"], ["The sun, moon and stars", "a third darkened (8:12)"],
+                           ["The sun", "given power to scorch people with fire (16:8-9)"]]),
+        ]},
+        {"label": "The last three", "rows": [
+            ap("5", None, [["The souls under the altar", "\"How long, O Lord, holy and true?\" (6:9-11)"],
+                           ["The Abyss opened", "the first woe: locusts harm only those without God's seal (9:1-12)"],
+                           ["The throne of the beast", "its kingdom plunged into darkness (16:10-11)"]]),
+            ap("6", None, [["A great earthquake", "sun black, moon blood red: \"the great day of Their wrath has come\" (6:12-17)"],
+                           ["The river Euphrates", "the second woe: four angels released to kill a third of mankind (9:13-21)"],
+                           ["The river Euphrates", "dried up for the kings of the East; Armageddon (16:12-16)"]]),
+            ap("Between six and seven", None, [["The 144,000 sealed; a great multitude", "(7:1-17)"], ["The little scroll; the two witnesses", "(10:1-11:14)"],
+                                               ["\"Behold, I am coming like a thief\"", "(16:15)"]]),
+            ap("7", None, [["Silence in heaven", "then the trumpets are given; thunder and an earthquake (8:1-5)"],
+                           ["The kingdom is Christ's", "\"He will reign forever and ever\"; lightning, thunder, earthquake, hail (11:15-19)"],
+                           ["\"It is done!\"", "lightning, thunder, the greatest earthquake, great hail (16:17-21)"]]),
+        ]},
+    ],
+    "views": [
+        {"title": "One after another",
+         "text": "The seventh seal opens into the seven trumpets (8:1-2), and after the seventh trumpet come the bowls, \"the seven final plagues, with which "
+                 "the wrath of God is completed\" (15:1). The judgments grow worse as they go, from a fourth to a third to all, and the three sets follow each "
+                 "other in time. Many futurist interpreters read Revelation so."},
+        {"title": "The same story told again",
+         "text": "Each set runs to the very end: the great day of wrath (6:17), the kingdom of the world become Christ's (11:15), \"It is done!\" (16:17). So the "
+                 "sets are three views of the same time between Christ's first and second comings, each sharper than the last. Victorinus of Pettau, who wrote "
+                 "the oldest Latin commentary on Revelation that survives, already read it so, and many amillennial and idealist interpreters follow."},
+        {"title": "Some of both",
+         "text": "Many read the sets as overlapping rather than simply repeated or simply in order: each reaches the end, yet the story moves forward and the "
+                 "judgments grow heavier. All agree on the point of the pattern: God rules history, His judgments warn before they finish, and the Lamb who was "
+                 "slain holds the scroll (5:5-9)."},
+    ],
+    "refs": ["Revelation 5-16", "Revelation 6:1-8:5", "Revelation 8:6-11:19", "Revelation 15-16"],
+    "articles": ["revelation", "seal", "trumpet", "bowl", "armageddon", "wormwood", "abyss"],
+    "first_on": ["seal", "trumpet", "bowl"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
@@ -2870,10 +2926,10 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "millennium-views"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -2915,6 +2971,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "revelation-seals-trumpets-bowls": "The seven seals, trumpets and bowls side by side, with the parallels between them and the two main ways of ordering them.",
     "daniel-four-kingdoms": "Nebuchadnezzar's statue, Daniel's four beasts, the ram and the goat side by side, with the two main ways the four kingdoms are named.",
     "daniel-11": "The kings of the South and the North in Daniel 11, the Ptolemies and the Seleucids, with the years each verse describes and three readings of verses 36 to 45.",
     "table-of-nations": "The seventy names of Genesis 10 from Noah's three sons, read across, with the peoples and lands each is usually linked with.",
