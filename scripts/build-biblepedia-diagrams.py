@@ -3492,7 +3492,7 @@ EZ = [
     sp("wall", "rect", "Outer wall, 500 cubits square", "Ezekiel 40:5; 42:15-20",
        "A wall round the whole temple area, one rod thick and one rod high, the rod being six long cubits (Ezekiel 40:5). The man measured it on all "
        "four sides, five hundred cubits each, \"to separate the holy from the common\" (42:15-20). A long cubit is \"a cubit and a handbreadth\", "
-       "about 21 inches or 52 cm, so the square is about 850 feet on a side.",
+       "about 20.5 inches or 52 cm, so the square is about 850 feet (260 m) on a side.",
        at=[8, -2, "start"], x=0, y=0, w=_EZ, h=_EZ),
     sp("pavement", "poly", "Lower pavement", "Ezekiel 40:17-18",
        "\"There were chambers and a pavement laid out all around the court. Thirty chambers faced the pavement, which flanked the gateways and "
@@ -3511,7 +3511,9 @@ EZ = [
        "(Ezekiel 40:6-16). Through it Ezekiel saw \"the glory of the God of Israel coming from the east\"; \"the glory of the LORD entered the "
        "temple through the gate facing east\" and filled it (43:2-5). Afterwards the gate was shut: \"It shall not be opened, and no man shall "
        "enter through it, because the LORD, the God of Israel, has entered through it\" (44:2). Only the prince might sit inside it to eat before the "
-       "LORD (44:3). The outer court had no gate on the west.",
+       "LORD (44:3). The outer court had no gate on the west. From the fourth century, Ambrose and Jerome read the shut gate as a figure of "
+       "the Virgin Mary, and the Orthodox read Ezekiel 43:27-44:4 at the feasts of the Mother of God; Protestants generally read it of the "
+       "Lord's glory alone.",
        a="gate", at=[498, 232, "end"], x=450, y=237.5, w=50, h=25),
     sp("north-gate", "rect", "North gate", "Ezekiel 40:20-23",
        "The gate facing north, with the same measurements as the east gate, fifty cubits by twenty-five, seven steps up (Ezekiel 40:20-22). A "
@@ -3550,7 +3552,9 @@ EZ = [
        "The altar stood in the inner court, in front of the temple (Ezekiel 40:47). It rose in stages: a base with a gutter, a ledge sixteen cubits "
        "square, a second ledge fourteen square, and a hearth twelve cubits square and four high, with four horns; its steps faced east (43:13-17). "
        "It was to be cleansed for seven days, and \"from the eighth day on, the priests are to present your burnt offerings and peace offerings on "
-       "the altar. Then I will accept you, declares the Lord GOD\" (43:18-27).",
+       "the altar. Then I will accept you, declares the Lord GOD\" (43:18-27). All the churches hold that Christ \"offered for all time one "
+       "sacrifice for sins\", and that where sins \"have been forgiven, an offering for sin is no longer needed\" (Hebrews 10:12, 18). Those who "
+       "expect this temple to be built read its offerings as memorials, or for the purity of the place, not as a second atonement.",
        a="altar", at=[250, 236, "middle"], x=241, y=241, w=18, h=18),
     sp("north-rooms", "rect", "Priests' chambers, north", "Ezekiel 42:1-14; 46:19-20",
        "A building of three storeys, a hundred cubits long and fifty wide, with a walkway ten cubits wide in front (Ezekiel 42:1-6). \"The north and "
@@ -3572,7 +3576,7 @@ EZ = [
        "\"I saw water flowing from under the threshold of the temple toward the east ... coming down from under the south side of the temple, south "
        "of the altar\"; outside, it trickled out on the south side of the east gate (Ezekiel 47:1-2). It deepened until it was a river no one could "
        "cross, and where it flowed everything lived; on its banks grew trees whose \"fruit will be used for food and their leaves for healing\" "
-       "(47:5-12). John saw the same river and trees in the new Jerusalem (Revelation 22:1-2).",
+       "(47:5-12). John saw a river and trees like these in the new Jerusalem (Revelation 22:1-2).",
        a="river", at=[380, 284, "middle"], pts=[[200, 266], [300, 266], [350, 270], [500, 270]]),
     # the house, drawn larger
     sp("side", "band", "Side rooms, three storeys", "Ezekiel 41:5-11",
@@ -3585,7 +3589,7 @@ EZ = [
        "(Ezekiel 40:48-49).",
        at=[194, 252, "middle"], x=188, y=240, w=12, h=20),
     sp("columns", "many", "Two columns", "Ezekiel 40:49",
-       "\"There were columns by the side pillars, one on each side\" (Ezekiel 40:49), as Jachin and Boaz stood before Solomon's temple.",
+       "\"There were columns by the side pillars, one on each side\" (Ezekiel 40:49), as Jachin and Boaz stood before Solomon's temple (1 Kings 7:21).",
        dot=1.2, pts=[[202, 238], [202, 262]]),
     sp("nave", "room", "Outer sanctuary", "Ezekiel 41:1-2, 15-21",
        "The outer sanctuary, forty cubits long and twenty wide (Ezekiel 41:2), the size of the main hall of Solomon's temple. It was panelled with "
@@ -3610,7 +3614,8 @@ ezekiel_temple = {
     "caption": "The temple Ezekiel saw in a vision in the twenty-fifth year of the exile, about 573 BC (Ezekiel 40:1-4), as a man measured it with a "
                "rod of six long cubits. North is at the top, and the house is drawn larger below. Ezekiel gives the sizes of the gates, courts, rooms "
                "and the whole square of five hundred cubits; where he does not say exactly where a part stood, the spacing follows the usual "
-               "reconstruction. Christians read the vision in more than one way: as a temple still to be built when Christ reigns on earth; as a "
+               "reconstruction. Christians read the vision in more than one way: as a plan for the temple the exiles would rebuild, given on condition "
+               "that they turned from their sins (Ezekiel 43:10-11) and never carried out in full; as a temple still to be built when Christ reigns on earth; as a "
                "picture, in the forms Israel knew, of God dwelling with his people, fulfilled in Christ, who called his body the temple (John 2:19-21), "
                "and in his church; or as a promise to the exiles whose full meaning is the new creation, where John saw no temple, \"because the Lord "
                "God Almighty and the Lamb are its temple\" (Revelation 21:22). The plan shows what Ezekiel measured; it does not decide between them. "
@@ -3638,7 +3643,7 @@ for _x in EZ:
 
 ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
-HELD = {"ezekiels-temple"}
+HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shelf":
