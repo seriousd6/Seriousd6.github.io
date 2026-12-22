@@ -54,6 +54,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Across Scripture | The Lord's Supper: what Christians hold | `lords-supper-views` | Views side by side | ec2ad2371 |
 | Across Scripture | Revelation's seals, trumpets and bowls | `revelation-seals-trumpets-bowls` | Three sevens compared | 4c15d9121 |
 | Across Scripture | The kingdom: already and not yet | `already-not-yet` | Two ages, overlapping | 1a519e6d3 |
+| Across Scripture | The order of salvation in four traditions | `order-of-salvation` | Four traditions compared | c205b9e03 |
 | Across Scripture | The thousand years: four views | `millennium-views` | Views side by side | ec2ad2371 |
 
 ## Parked
@@ -63,7 +64,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40, 41 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -83,7 +84,7 @@ Queue, cheapest first:
 - [x] 39 Daniel 2's statue beside Daniel 7's beasts (concept)
 - [x] 44 Revelation's seals, trumpets and bowls: sequence or recapitulation (concept; N - theology reads)
 - [x] 40 The kingdom: already and not yet (concept)
-- [ ] 41 Order of salvation in lanes (N - theology reads)
+- [x] 41 Order of salvation in lanes (N - theology reads)
 - [ ] 46 The synoptic Gospels' shared material (Venn)
 - [ ] 49 The canon as a bookshelf by kind (compare)
 - [ ] 35 Jerusalem growing over time: ask N - Bible Study first (their /maps/#jerusalem)
