@@ -4,9 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: dfc26f70b (2026-12-22 12:50; B - Mgr updates this line after each refresh); 85c276162 queued. Everything
-  sent so far is on it; checked by its session: Step 8 Romans and 1 Cor 1-4 (B - Reader), the diagrams to zoom-amos
-  (B - Visuals).
+- Box at: 4d0f94d8c (2026-12-22 14:17; B - Mgr updates this line after each refresh); 7bb216b32 queued. Everything
+  sent so far is on it; checked by its session: Step 8 through Galatians 2 (B - Reader), all diagrams (B - Visuals).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -44,6 +43,9 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 - [x] The fast copy: refreshes send only changed files (David asked 2026-12-22; scripts/box/sitesync.py, guide section
   "The fast copy"). Second run: copy step 82 s, whole refresh under 6 minutes.
+- [x] B - Visuals finished the diagrams plan: word barcodes, contemporaries, book bands, nine book zooms (catalog 78),
+  each read by N - theology and box-checked. Nothing more from them unless David asks.
+- [x] All 179 apologetics answers strengthened and on the box (61e1efb2a), David's ask to the apologist.
 - [x] N - Bible Study finished Step 4's four improvements (Desk layouts 24363092d, whole-word tabs 85c276162).
 - [x] validate-synthesis fails mangled or unreadable ref links; 80 old ones repaired (ba54256a4, B - Reader asked).
 
