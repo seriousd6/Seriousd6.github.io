@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: 4d0f94d8c (2026-12-22 14:17; B - Mgr updates this line after each refresh); 7bb216b32 queued. Everything
-  sent so far is on it; checked by its session: Step 8 through Galatians 2 (B - Reader), all diagrams (B - Visuals).
+- Box at: f696e3e3f (2026-12-22 17:09; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through 1 John 4 (B - Reader), all 66 book zooms (B - Visuals), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -34,6 +34,9 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## Queue (no owner yet)
 
+- [ ] **Scan errors in Menno Simons** (B - Mgr, 2026-12-22, seen in a search snippet on the box): "A Brief and Clear
+  Confession of the Incarnation (1544)" in The Complete Works of Menno Simons reads "If ye coutiuue iu my word, then
+  arc ye my disciples". The work likely needs an OCR clean-up pass (u/n, c/e, rn/m confusions).
 - [ ] **Junk in commentary sources** (B - Reader, 2026-12-22): `data/commentary/cow-sources/calvin/romans.json` entry
   [16][21] holds about 29,000 words of scraped text unrelated to the verse; only Calvin's own paragraph on 16:21 is
   genuine. Other cow-sources entries may carry the same. Not blocking Step 8 (its helpers use only each voice's own
