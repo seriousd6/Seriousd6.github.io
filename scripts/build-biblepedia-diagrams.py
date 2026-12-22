@@ -3248,9 +3248,47 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale"}
-SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
-            ("New Testament", ["synoptic-gospels-shared", "genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["jerusalem-growing", "covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-bookshelf", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
+# Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
+PERIODS = [
+    ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
+    ("Old Testament", "Patriarchs and the Exodus", ["patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel"]),
+    ("Old Testament", "Tabernacle and worship", ["tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
+                                                 "priestly-courses", "feasts"]),
+    ("Old Testament", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
+                                           "house-of-omri"]),
+    ("Old Testament", "Exile and return", ["exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
+    ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
+    ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
+    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
+    ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves"]),
+    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
+    ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
+]
+SECTIONS = []
+for _sec, _per, _ids in PERIODS:
+    if not SECTIONS or SECTIONS[-1][0] != _sec: SECTIONS.append((_sec, []))
+    SECTIONS[-1][1].extend(_ids)
+PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
+# The browse page's type filter: each renderer kind falls in one of five families.
+FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
+          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan",
+          "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare",
+          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel"}
+# Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
+BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
+_BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
+def _books(d):
+    found = set()
+    for r in d.get("refs", []):
+        for part in r.split(";"):
+            part = part.strip()
+            for name in sorted(BOOK_NAMES + list(_BOOK_ALIAS), key=len, reverse=True):
+                if part == name or part.startswith(name + " "):
+                    found.add(_BOOK_ALIAS.get(name, name)); break
+    found.update(BOOKS_EXTRA.get(d["id"], []))
+    return [b for b in BOOK_NAMES if b in found]
+BOOKS_EXTRA = {"kings-and-prophets": ["1 Kings", "2 Kings", "2 Chronicles"]}   # diagrams with no refs of their own
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -3308,7 +3346,8 @@ BLURB = {
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(BLURB) == sorted(_byid), "every diagram needs a browse blurb"
-catalog = [{"section": sec, "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
+catalog = [{"section": sec, "period": PERIOD_OF[i], "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
+            "family": FAMILY[_byid[i]["kind"]], "books": _books(_byid[i]),
             "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "

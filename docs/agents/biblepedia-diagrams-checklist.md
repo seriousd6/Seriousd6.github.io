@@ -21,6 +21,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | f08732787 |
 | Old Testament | Levi, the priests and the high priests | `levi-and-the-priests` | Family tree | 979a1ea16 |
 | Old Testament | The twenty-four priestly courses | `priestly-courses` | Ring | 687a2314d |
+| Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
 | Old Testament | The judges: the cycle, and their years | `judges` | Cycle and chart | 832619f97 |
 | Old Testament | The house of Saul | `house-of-saul` | Family tree | f08732787 |
 | Old Testament | The house of David | `house-of-david` | Family tree | eebe020d0 |
@@ -32,32 +33,31 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | Old Testament | Daniel's four kingdoms: the statue, the beasts, the ram and the goat | `daniel-four-kingdoms` | Three visions compared | 0b18f6354 |
 | Old Testament | Daniel 11: the kings of the South and the North | `daniel-11` | Two dynasties in lanes | 517173d2b |
 | Old Testament | Nehemiah's wall: the gates and who built them | `nehemiahs-gates` | Gates in a ring | eed23ec5c |
-| Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
 | Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale | de9bc812f |
 | Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree | de9bc812f |
 | New Testament | The synoptic Gospels: what they share | `synoptic-gospels-shared` | Circles that overlap | b1de680b4 |
 | New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side | d2cba9d4d |
+| New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale | eebe020d0 |
+| New Testament | Passion week, day by day | `passion-week` | Day by day | d2cba9d4d |
 | New Testament | The Herods, and who ruled which land | `herods` | Family tree | d2cba9d4d |
 | New Testament | Judea under Rome: emperors, Herods and governors | `judea-under-rome` | Timeline to scale | de9bc812f |
 | New Testament | Herod's temple | `herods-temple` | Plan | 0df1bd4aa |
 | New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared | f08732787 |
-| New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale | eebe020d0 |
-| New Testament | Passion week, day by day | `passion-week` | Day by day | d2cba9d4d |
-| New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared | 979a1ea16 |
 | New Testament | Money in the New Testament, in days' wages | `money-in-wages` | Chart in days' wages | 38c721bd3 |
+| New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared | 979a1ea16 |
 | New Testament | Acts, from Jerusalem to Rome, with Paul's letters | `acts-and-letters` | Rings and timeline | 979a1ea16 |
 | Across Scripture | Jerusalem growing, from David to AD 70 | `jerusalem-growing` | Plan, not to scale | 241feec00 |
 | Across Scripture | The covenants of God, one after another | `covenants` | Chain of cards | fdf5b1a02 |
-| Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared | fdf5b1a02 |
-| Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture | 0df1bd4aa |
-| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared | 687a2314d |
 | Across Scripture | The books of the Bible on a shelf, by kind | `canon-bookshelf` | Bookshelf | 2ecaaeb5b |
 | Across Scripture | Which books are in the Bible: Protestant, Catholic and Orthodox | `canon-shelves` | Three churches compared | 38c721bd3 |
+| Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture | 0df1bd4aa |
+| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared | 687a2314d |
 | Across Scripture | Baptism: what Christians hold | `baptism-views` | Views side by side | ec2ad2371 |
 | Across Scripture | The Lord's Supper: what Christians hold | `lords-supper-views` | Views side by side | ec2ad2371 |
-| Across Scripture | Revelation's seals, trumpets and bowls | `revelation-seals-trumpets-bowls` | Three sevens compared | 4c15d9121 |
-| Across Scripture | The kingdom: already and not yet | `already-not-yet` | Two ages, overlapping | 1a519e6d3 |
 | Across Scripture | The order of salvation in four traditions | `order-of-salvation` | Four traditions compared | c205b9e03 |
+| Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared | fdf5b1a02 |
+| Across Scripture | The kingdom: already and not yet | `already-not-yet` | Two ages, overlapping | 1a519e6d3 |
+| Across Scripture | Revelation's seals, trumpets and bowls | `revelation-seals-trumpets-bowls` | Three sevens compared | 4c15d9121 |
 | Across Scripture | The thousand years: four views | `millennium-views` | Views side by side | ec2ad2371 |
 
 ## Parked

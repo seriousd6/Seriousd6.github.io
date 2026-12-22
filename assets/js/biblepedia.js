@@ -506,10 +506,45 @@ function _showGroups(container) {
 }
 
 // ── Diagrams view (browse every diagram) ──────────────────────────────────────
-// INTENT: A home "Diagrams" tile lands here — every diagram from diagrams/index.json "catalog", in
-//   story order under Old Testament / New Testament / Across Scripture, each a card with what it
-//   shows and the articles it opens in. "Show the diagram" draws it right in the card (the same
-//   renderer the articles use); ?cat=diagrams#diagram-ID opens that one on arrival.
+// INTENT: A home "Diagrams" tile lands here. The list is every diagram in diagrams/index.json
+//   "catalog", grouped by testament and period, narrowed by a search box (titles, blurbs, the
+//   articles each opens in, Bible books), a type filter and a Bible-book filter. Choosing one opens
+//   the viewer, ?cat=diagrams&d=ID, drawn with the same renderer the articles use, with previous and
+//   next inside the current filter. The filters ride in the address (dq, df, db), so Back, reload and
+//   sharing keep them. Old links, ?cat=diagrams#diagram-ID, open the viewer.
+var DG_FAMILIES = [
+  { id: 'tree',    label: 'Family trees',       icon: '<rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="17" width="6" height="4" rx="1"/><rect x="15" y="17" width="6" height="4" rx="1"/><path d="M12 7v5M6 17v-5h12v5"/>' },
+  { id: 'time',    label: 'Timelines',          icon: '<path d="M3 4v16"/><rect x="5" y="5" width="10" height="3" rx="1"/><rect x="8" y="10.5" width="12" height="3" rx="1"/><rect x="5" y="16" width="7" height="3" rx="1"/>' },
+  { id: 'plan',    label: 'Plans and pictures', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M3.5 12h9v8.5M12.5 3.5V8"/>' },
+  { id: 'compare', label: 'Comparisons',        icon: '<rect x="3" y="4" width="7.5" height="16" rx="1"/><rect x="13.5" y="4" width="7.5" height="16" rx="1"/><path d="M5.5 9h2.5M5.5 13h2.5M16 9h2.5M16 13h2.5"/>' },
+  { id: 'wheel',   label: 'Wheels and charts',  icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/>' }
+];
+function _dgIcon(fam) {
+  var f = DG_FAMILIES.find(function (x) { return x.id === fam; }) || DG_FAMILIES[3];
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + f.icon + '</svg>';
+}
+function _dgState() {
+  var p = new URLSearchParams(window.location.search);
+  return { q: p.get('dq') || '', f: p.get('df') || '', b: p.get('db') || '', d: p.get('d') || '' };
+}
+function _dgUrl(st, id) {
+  return BIBLEPEDIA_URL + '?cat=diagrams' + (st.q ? '&dq=' + encodeURIComponent(st.q) : '') + (st.f ? '&df=' + encodeURIComponent(st.f) : '') +
+    (st.b ? '&db=' + encodeURIComponent(st.b) : '') + (id ? '&d=' + encodeURIComponent(id) : '');
+}
+function _dgFold(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+function _dgArticleName(a) { var e = _bpIdxMap && _bpIdxMap[a]; return (e && e.term) || a.replace(/-/g, ' '); }
+function _dgFilter(catalog, st) {
+  var words = _dgFold(st.q).split(/\s+/).filter(Boolean);
+  return catalog.filter(function (c) {
+    if (st.f && c.family !== st.f) return false;
+    if (st.b && (c.books || []).indexOf(st.b) < 0) return false;
+    if (!words.length) return true;
+    if (!c._text) c._text = _dgFold([c.title, c.blurb, c.kind, c.period, (c.books || []).join(' '), (c.articles || []).map(_dgArticleName).join(' ')].join(' '));
+    return words.every(function (w) { return c._text.indexOf(w) >= 0; });
+  });
+}
+function _dgSlug(t) { return 'dgp-' + _dgFold(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+
 function _showDiagrams(container) {
   _bpSetTitle('Diagrams');
   container.innerHTML =
@@ -517,70 +552,174 @@ function _showDiagrams(container) {
       '<a href="' + escHtml(BIBLEPEDIA_URL) + '">Biblepedia</a>' +
       '<span class="bp-breadcrumb__sep">›</span><span>Diagrams</span>' +
     '</nav>' +
-    '<div class="bp-browse-header"><h2>' + SPECIAL_TILES.find(function (t) { return t.id === 'diagrams'; }).icon + ' Diagrams</h2></div>' +
-    '<p class="bp-browse-sub">Family trees, plans, timelines and charts drawn from the text of Scripture. ' +
-      'Show a diagram here, or open it in its article.</p>' +
     '<p class="bp-loading-init">Loading…</p>';
 
   Promise.all([import('./biblepedia-diagrams.js'), _bpIdxLoad()]).then(function (res) {
     var dg = res[0];
     return dg.loadCatalog().then(function (catalog) {
-      var loadingEl = container.querySelector('.bp-loading-init');
-      if (loadingEl) loadingEl.remove();
       if (!catalog.length) {
-        container.insertAdjacentHTML('beforeend', '<p class="bp-browse-sub">No diagrams could be loaded.</p>');
+        container.querySelector('.bp-loading-init').textContent = 'No diagrams could be loaded.';
         return;
       }
-      var html = '', section = null;
-      catalog.forEach(function (c) {
-        if (c.section !== section) {
-          html += (section === null ? '' : '</div>') + '<h3 class="bp-dg-browse__section">' + escHtml(c.section) + '</h3><div class="bp-dg-browse">';
-          section = c.section;
-        }
-        var all = c.articles || [], MAX = 6;
-        var arts = all.slice(0, MAX).map(function (a) {
-          var e = _bpIdxMap && _bpIdxMap[a];
-          return '<a class="wiki-link" href="' + escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(a)) + '">' +
-            escHtml((e && e.term) || a.replace(/-/g, ' ')) + '</a>';
-        }).join(' · ') + (all.length > MAX ? ' · and ' + (all.length - MAX) + ' more' : '');
-        html += '<section class="bp-dg-card" id="card-' + escHtml(c.id) + '" data-id="' + escHtml(c.id) + '">' +
-          '<span class="bp-dg-card__kind">' + escHtml(c.kind) + '</span>' +
-          '<h4 class="bp-dg-card__title">' + escHtml(c.title) + '</h4>' +
-          '<p class="bp-dg-card__blurb">' + escHtml(c.blurb) + '</p>' +
-          (arts ? '<p class="bp-dg-card__in">Opens in: ' + arts + '</p>' : '') +
-          '<button type="button" class="bp-dg-card__show" aria-expanded="false">Show the diagram</button>' +
-          '<div class="bp-dg-card__mount"></div>' +
-        '</section>';
-      });
-      container.insertAdjacentHTML('beforeend', html + '</div>');
-      var show = function (card, scroll) {
-        var btn = card.querySelector('.bp-dg-card__show'), mount = card.querySelector('.bp-dg-card__mount');
-        var open = btn.getAttribute('aria-expanded') === 'true';
-        if (open) {
-          mount.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Show the diagram';
-          card.classList.remove('is-open');
-          return;
-        }
-        card.classList.add('is-open');
-        btn.setAttribute('aria-expanded', 'true'); btn.textContent = 'Hide the diagram'; mount.hidden = false;
-        var done = function () { if (scroll) card.scrollIntoView({ block: 'start' }); };
-        if (mount.firstChild) { done(); return; }
-        mount.innerHTML = '<p class="bp-loading-init">Loading…</p>';
-        dg.renderDiagram(mount, card.getAttribute('data-id')).then(function (ok) {
-          if (!ok) mount.innerHTML = '<p class="bp-browse-sub">This diagram could not be loaded.</p>';
-          done();
-        });
-      };
-      container.querySelectorAll('.bp-dg-card').forEach(function (card) {
-        card.querySelector('.bp-dg-card__show').addEventListener('click', function () { show(card, false); });
-      });
-      var m = /^#diagram-(.+)$/.exec(location.hash || '');
-      var target = m && container.querySelector('.bp-dg-card[data-id="' + CSS.escape(decodeURIComponent(m[1])) + '"]');
-      if (target) show(target, true);
+      var st = _dgState();
+      var m = /^#diagram-(.+)$/.exec(window.location.hash || '');
+      if (m && !st.d) {                                      // an old link: open that diagram in the viewer
+        st.d = decodeURIComponent(m[1]);
+        try { history.replaceState(null, '', _dgUrl(st, st.d)); _bpRouted = window.location.pathname + window.location.search; } catch (err) { /* keep going */ }
+      }
+      if (st.d) _dgViewer(container, dg, catalog, st);
+      else _dgList(container, catalog, st);
     });
   }).catch(function () {
     var loadingEl = container.querySelector('.bp-loading-init');
     if (loadingEl) loadingEl.textContent = 'The diagrams could not be loaded.';
+  });
+}
+
+function _dgList(container, catalog, st) {
+  var books = [];                                            // Bible books in canonical order (the catalog keeps that order per diagram)
+  var bookCount = {};
+  catalog.forEach(function (c) { (c.books || []).forEach(function (b) { if (!bookCount[b]) { bookCount[b] = 0; books.push(b); } bookCount[b]++; }); });
+  books.sort(function (x, y) { return _dgCanon(x) - _dgCanon(y); });
+  var famCount = {};
+  catalog.forEach(function (c) { famCount[c.family] = (famCount[c.family] || 0) + 1; });
+
+  var loadingEl = container.querySelector('.bp-loading-init');
+  if (loadingEl) loadingEl.remove();
+  container.insertAdjacentHTML('beforeend',
+    '<div class="bp-browse-header"><h2>' + SPECIAL_TILES.find(function (t) { return t.id === 'diagrams'; }).icon + ' Diagrams</h2></div>' +
+    '<p class="bp-browse-sub">Family trees, plans, timelines and charts drawn from the text of Scripture. Search or filter, then choose one to open it.</p>' +
+    '<div class="bp-dgx-bar">' +
+      '<input type="search" class="bp-dgx-search" placeholder="Search: a name, a place, a topic" aria-label="Search the diagrams" value="' + escHtml(st.q) + '">' +
+      '<select class="bp-dgx-book" aria-label="Bible book"><option value="">Any book of the Bible</option>' +
+        books.map(function (b) { return '<option value="' + escHtml(b) + '"' + (b === st.b ? ' selected' : '') + '>' + escHtml(b) + ' (' + bookCount[b] + ')</option>'; }).join('') +
+      '</select>' +
+      '<div class="bp-dgx-chips" role="group" aria-label="Kind of diagram">' +
+        '<button type="button" class="bp-dgx-chip" data-f="" aria-pressed="' + (!st.f) + '">All <span>' + catalog.length + '</span></button>' +
+        DG_FAMILIES.map(function (f) {
+          return '<button type="button" class="bp-dgx-chip" data-f="' + f.id + '" aria-pressed="' + (st.f === f.id) + '">' + _dgIcon(f.id) + escHtml(f.label) + ' <span>' + (famCount[f.id] || 0) + '</span></button>';
+        }).join('') +
+      '</div>' +
+    '</div>' +
+    '<p class="bp-dgx-count" aria-live="polite"></p>' +
+    '<nav class="bp-dgx-jump" aria-label="Periods"></nav>' +
+    '<div class="bp-dgx-results"></div>');
+
+  var input = container.querySelector('.bp-dgx-search'), sel = container.querySelector('.bp-dgx-book');
+  var out = container.querySelector('.bp-dgx-results'), count = container.querySelector('.bp-dgx-count'), jump = container.querySelector('.bp-dgx-jump');
+  var keep = function () {                                    // the filters into the address, without a new history entry
+    try { history.replaceState(null, '', _dgUrl(st)); _bpRouted = window.location.pathname + window.location.search; } catch (err) { /* ignore */ }
+  };
+  var render = function () {
+    var hits = _dgFilter(catalog, st), html = '', jumps = [], section = null, period = null;
+    hits.forEach(function (c) {
+      if (c.section !== section) {
+        html += (period === null ? '' : '</ul>') + '<h3 class="bp-dgx-section">' + escHtml(c.section) + '</h3>';
+        section = c.section; period = null;
+      }
+      if (c.period !== period) {
+        html += (period === null ? '' : '</ul>') + '<h4 class="bp-dgx-period" id="' + _dgSlug(c.period) + '">' + escHtml(c.period) + '</h4><ul class="bp-dgx-list">';
+        jumps.push(c.period);
+        period = c.period;
+      }
+      html += '<li><a class="bp-dgx-item" data-id="' + escHtml(c.id) + '" href="' + escHtml(_dgUrl(st, c.id)) + '">' +
+        '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span><span class="bp-dgx-text">' +
+        '<span class="bp-dgx-title">' + escHtml(c.title) + '</span>' +
+        '<span class="bp-dgx-blurb">' + escHtml(c.blurb) + '</span>' +
+        '<span class="bp-dgx-kind">' + escHtml(c.kind) + '</span></span></a></li>';
+    });
+    if (period !== null) html += '</ul>';
+    out.innerHTML = html || '<p class="bp-dgx-empty">No diagram matches. <button type="button" class="bp-dgx-clear">Clear the search and filters</button></p>';
+    var filtered = st.q || st.f || st.b;
+    count.innerHTML = (filtered ? hits.length + ' of ' + catalog.length + ' diagrams' : catalog.length + ' diagrams') +
+      (filtered && hits.length ? ' · <button type="button" class="bp-dgx-clear">Clear</button>' : '');
+    jump.innerHTML = jumps.length > 1 ? jumps.map(function (j) { return '<a href="#' + _dgSlug(j) + '">' + escHtml(j) + '</a>'; }).join('') : '';
+  };
+  var timer = null;
+  input.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { st.q = input.value.trim(); keep(); render(); }, 120);
+  });
+  sel.addEventListener('change', function () { st.b = sel.value; keep(); render(); });
+  container.querySelector('.bp-dgx-chips').addEventListener('click', function (ev) {
+    var btn = ev.target.closest('.bp-dgx-chip');
+    if (!btn) return;
+    st.f = btn.getAttribute('data-f');
+    container.querySelectorAll('.bp-dgx-chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+    keep(); render();
+  });
+  container.addEventListener('click', function (ev) {
+    if (ev.target.closest('.bp-dgx-clear')) {
+      st.q = st.f = st.b = ''; input.value = ''; sel.value = '';
+      container.querySelectorAll('.bp-dgx-chip').forEach(function (b) { b.setAttribute('aria-pressed', String(!b.getAttribute('data-f'))); });
+      keep(); render(); input.focus();
+      return;
+    }
+    var a = ev.target.closest('.bp-dgx-jump a');            // jump without leaving a #hash in the address
+    if (a) {
+      var t = container.querySelector(a.getAttribute('href'));
+      if (t) { ev.preventDefault(); t.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+      return;
+    }
+    var item = ev.target.closest('.bp-dgx-item');
+    if (item) { try { sessionStorage.setItem('bp-dgx-from', item.getAttribute('data-id')); } catch (err) { /* ignore */ } }
+  }, true);
+  _bpWireLinks(container, '.bp-dgx-item', container);
+  render();
+  var from = null;                                           // back from the viewer: return to the diagram just seen
+  try { from = sessionStorage.getItem('bp-dgx-from'); sessionStorage.removeItem('bp-dgx-from'); } catch (err) { /* ignore */ }
+  var back = from && out.querySelector('.bp-dgx-item[data-id="' + CSS.escape(from) + '"]');
+  if (back) setTimeout(function () { back.scrollIntoView({ block: 'center' }); back.focus({ preventScroll: true }); }, 0);
+}
+
+function _dgCanon(book) {
+  var i = DG_CANON.indexOf(book);
+  return i < 0 ? 999 : i;
+}
+var DG_CANON = ('Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|' +
+  'Psalms|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|' +
+  'Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|' +
+  '1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation').split('|');
+
+function _dgViewer(container, dg, catalog, st) {
+  var c = catalog.find(function (x) { return x.id === st.d; });
+  var loadingEl = container.querySelector('.bp-loading-init');
+  if (loadingEl) loadingEl.remove();
+  var listUrl = _dgUrl(st);
+  if (!c) {
+    container.insertAdjacentHTML('beforeend', '<p class="bp-browse-sub">This diagram could not be found. <a class="bp-dgx-back" href="' + escHtml(listUrl) + '">See all diagrams</a></p>');
+    _bpWireLinks(container, '.bp-dgx-back', container);
+    return;
+  }
+  _bpSetTitle(c.title);
+  var crumb = container.querySelector('.bp-breadcrumb span:last-child');
+  if (crumb) crumb.outerHTML = '<a href="' + escHtml(listUrl) + '" class="bp-dgx-back">Diagrams</a><span class="bp-breadcrumb__sep">›</span><span>' + escHtml(c.title) + '</span>';
+  var list = _dgFilter(catalog, st);
+  var filtered = (st.q || st.f || st.b) && list.indexOf(c) >= 0;
+  if (!filtered) list = catalog;
+  var i = list.indexOf(c), prev = list[i - 1], next = list[i + 1];
+  var nav = function (where) {
+    return '<nav class="bp-dgx-nav bp-dgx-nav--' + where + '" aria-label="Diagrams">' +
+      '<a class="bp-dgx-back" href="' + escHtml(listUrl) + '">← All diagrams</a>' +
+      '<span class="bp-dgx-pos">' + (i + 1) + ' of ' + list.length + (filtered ? ' found' : '') + '</span>' +
+      (prev ? '<a class="bp-dgx-prev" href="' + escHtml(_dgUrl(st, prev.id)) + '" title="' + escHtml(prev.title) + '">‹ Previous</a>' : '<span class="bp-dgx-prev is-off">‹ Previous</span>') +
+      (next ? '<a class="bp-dgx-next" href="' + escHtml(_dgUrl(st, next.id)) + '" title="' + escHtml(next.title) + '">Next ›</a>' : '<span class="bp-dgx-next is-off">Next ›</span>') +
+    '</nav>';
+  };
+  var arts = (c.articles || []).map(function (a) {
+    return '<a class="wiki-link" href="' + escHtml(_bpArticleUrl(a)) + '">' + escHtml(_dgArticleName(a)) + '</a>';
+  }).join(' · ');
+  container.insertAdjacentHTML('beforeend',
+    nav('top') +
+    '<p class="bp-dgx-meta"><span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span>' + escHtml(c.kind) + ' · ' + escHtml(c.section) + ', ' + escHtml(c.period) + '</p>' +
+    '<div class="bp-dgx-mount"><p class="bp-loading-init">Loading…</p></div>' +
+    (arts ? '<p class="bp-dgx-in">Also in these articles: ' + arts + '</p>' : '') +
+    nav('bottom'));
+  try { sessionStorage.setItem('bp-dgx-from', c.id); } catch (err) { /* ignore */ }
+  _bpWireLinks(container, '.bp-dgx-back, .bp-dgx-prev, .bp-dgx-next, .bp-dgx-in a', container);
+  var mount = container.querySelector('.bp-dgx-mount');
+  dg.renderDiagram(mount, c.id).then(function (ok) {
+    if (!ok) mount.innerHTML = '<p class="bp-browse-sub">This diagram could not be loaded.</p>';
   });
 }
 

@@ -30,7 +30,10 @@ Progress: [biblepedia-diagrams-checklist.md](biblepedia-diagrams-checklist.md). 
 
 tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wheel, weeks, cycle, acts, compare (takes `rowhead`,
 `colnote`; a column's `ref` is optional), life, ark, timeline (takes `k` for scale, `lab`, and `years` for counts from an epoch), shield, money (log scale of days' wages, plus a `ladder`), ring (items in a circle; item 1 at the top).
-`KIND_LABEL` names a kind on the browse page; `KIND_BY_ID` overrides it for one diagram.
+`KIND_LABEL` names a kind on the browse page; `KIND_BY_ID` overrides it for one diagram. Kinds added since: ages, venn, shelf.
+The browse page (`?cat=diagrams`, `_showDiagrams` in assets/js/biblepedia.js) lists the catalog by testament and period, with
+search, a type filter (`FAMILY` maps each renderer kind to one of five types) and a Bible-book filter (books come from each
+diagram's `refs`; `BOOKS_EXTRA` adds them for a diagram with none). `?cat=diagrams&d=ID` opens the viewer.
 
 ## Adding a diagram
 
@@ -38,8 +41,8 @@ tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wh
    `git worktree add -b diagrams ..\kbs-diagrams origin/master`, then junction node_modules
    (`cmd /c mklink /J ..\kbs-diagrams\node_modules <main clone>\node_modules`). Never `npm ci` there; remove the junction on its own
    before deleting the worktree.
-2. Add the data in the build script and append it to `ALL`. Add it to `SECTIONS` and `BLURB` (the script asserts both), and add the
-   kind to the `_items` and `missing` lists if it is a new kind. `articles` open it; `first_on` puts it first; `members` show it folded.
+2. Add the data in the build script and append it to `ALL`. Add it to a period in `PERIODS` and to `BLURB` (the script asserts both),
+   and add a new kind to `FAMILY`, `KIND_LABEL` and the `_items` and `missing` lists. `articles` open it; `first_on` puts it first; `members` show it folded.
 3. `python scripts/build-biblepedia-diagrams.py`, then `node scripts/diagrams/render-check.mjs --shots <id>` and **look at** the PNGs.
 4. Doctrine (views where Christians differ, or anything a tradition teaches): N - theology reads it before it goes live. Push it to a
    branch, send them the commit, apply their corrections. Rules: [../plans/answers/CLASSIC.md](../plans/answers/CLASSIC.md).
