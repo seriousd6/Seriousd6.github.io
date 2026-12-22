@@ -2,25 +2,27 @@
 
 > **Approved in outline by the owner, 2026-12-21** (he said yes to the [review](apologetics-review.md)'s eight steps). This is
 > the only part of Step 13 that is scheduled. The other plans are the map: nothing in them is built until the owner has read
-> this edition live and chosen what comes next. No new section is added to any plan until this edition is live.
+> this edition live and chosen what comes next. No new section is added to any plan until this edition is live. (One was: the
+> owner added [the evangelist's work](evangelism.md) the same day, and five of its pages are in this edition.)
 
 ## What it is
 
-36 pages that stand on their own: a reader who arrives with any of the common questions finds a full answer, and no link leads
-to an empty page. 27 are new and 9 are answers that exist and are deepened on the same address. The list is the "First edition"
+40 pages that stand on their own: a reader who arrives with any of the common questions finds a full answer, and no link leads
+to an empty page. 28 are new and 12 are answers that exist and are deepened on the same address. The list is the "First edition"
 lines of the [register](apologetics-pages.md); progress is in the [checklist](../agents/apologetics-checklist.md).
 
 | Group | Pages |
 |---|---|
-| The front door (6) | The hub; "What is the Christian faith, in ten minutes?"; "What an argument can and cannot do"; "How to recognise false teaching"; the directory of teachings; "Arguments Christians should not use" |
+| The front door (5) | The hub; "What an argument can and cannot do"; "How to recognise false teaching"; the directory of teachings; "Arguments Christians should not use" |
 | The core case (12) | Reasons to believe in God; the beginning of the universe; fine-tuning; the moral law; faith and evidence; who Jesus is; did Jesus exist; the Gospels as eyewitness history; has the Bible been changed; who chose the books; evil (two pages) |
 | The resurrection (3) | The answer; the other explanations; the Easter accounts side by side |
 | The roots (8) | Arianism, Modalism, Gnosticism, Marcion, Pelagianism, the Judaizers, Montanism, Universalism |
 | Movements and faiths (3) | The Latter-day Saints; Jehovah's Witnesses; Islam |
 | Doubt (3) | "I'm not sure I believe any more"; "I am taking my faith apart"; "Someone I love has left the faith" |
+| Sharing the gospel (5) | "What is the gospel?"; "How can I be saved?"; "I have believed. What now?"; how to explain the gospel simply; how to share your faith ([evangelism.md](evangelism.md)) |
 | The objection of the day (1) | "Is the church's teaching on sex and gender harmful?" |
 
-At about 1,200 words a page this is about 45,000 words, a little over half of what Answers holds today.
+At about 1,200 words a page this is about 50,000 words, about two-thirds of what Answers holds today.
 
 ## The format: the Answers format, as it is
 
@@ -94,17 +96,17 @@ separate the error from the Church of the East and the Oriental Orthodox churche
 
 1. Agree the format changes and the two new pages with B - Mgr. Send the three questions to N - theology.
 2. Fetch and check the 14 works.
-3. Write in five batches of about seven pages, the core case first, then the resurrection, the roots, the movements with doubt,
-   and the front-door pages last (they describe what is there, so they are written when it is).
+3. Write in six batches of about seven pages: the gospel pages first (every other page leads to them), then the core case, the
+   resurrection, the roots, the movements with doubt, and the front-door pages last (they describe what is there, so they are written when it is).
 4. Each batch goes through the six gates and goes live. The hub goes live with the first batch and lists only live pages.
-5. When all 36 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
+5. When all 40 are live: the search test (30 questions a seeker would type, each finding its page), then the owner reads.
 
 ## Done when
 
-All 36 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
+All 40 pages have passed the six gates; the hub and the directory link only to live pages; the 30 search questions pass; the box
 shows the same; and the owner has been told it is ready to read.
 
 ## What it costs
 
-About 45,000 words written by hand, 36 hostile reads by helpers (two at a time), 36 doctrine reads, 14 imports and five visuals.
+About 50,000 words written by hand, 40 hostile reads by helpers (two at a time), 40 doctrine reads, 14 imports and five visuals.
 That is roughly one-fifteenth of the full plans. Helpers for fetching and hostile reads can be Sonnet; the writing is not.

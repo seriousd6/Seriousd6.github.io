@@ -6,7 +6,6 @@ live = {a['slug'] for a in json.load(io.open(os.path.join(root,'data/answers/wri
 D = {}
 D["Front door"] = """
 reasons-for-faith | Reasons for faith (the hub) | 1 | Lists only pages that are live | The case at a glance (chain)
-what-is-the-christian-faith | What is the Christian faith, in ten minutes? | 1 | Links to gospel, how-to-be-saved | The shape of the Christian story (chain)
 what-argument-cannot-do | What an argument can and cannot do | 1 | The Spirit's work; prayer for the unbeliever | none: a short pastoral page
 how-to-recognise-false-teaching | How to recognise false teaching | 1 | | none in the first edition
 teachings-and-movements | Teachings and movements (the directory) | 1 | Lists only pages that are live; grows with them | The family tree of error (tree)
@@ -46,7 +45,6 @@ animal-suffering | Animals, earthquakes and disease | 2 | | none
 hiddenness-of-god | Why does God not show himself? | 2 | One page for both plans | argument map
 hell | Is hell real, and is it forever? | 2 | One page: the answer, the modern debate and the doctrine objection | none
 old-testament-violence | Did God command genocide? | 2 | With the hard-passage notes | The four hundred years (timeline)
-sharing-faith | How do I talk with someone who doubts? | 2 | Deepened in place | none
 this-generation | Did Jesus say he would return in that generation? | 2 | Also a Reader note | none
 """
 D["The resurrection"] = """
@@ -205,6 +203,28 @@ book-pages | A page for each disputed book | M | About 15 books, not 66; the lis
 finds | The finds | M | The list is made first; maps lane | map and timeline
 people-outside-the-bible | People of the Bible named in other records | M | | lanes
 manuscripts | The chief manuscripts | 2 | | timeline; the manuscripts beside other books (bars)
+"""
+D["Sharing the gospel"] = """
+gospel | What is the gospel? | 1 | Deepened in place; takes in "the Christian faith in ten minutes" for the reader who has never heard it | The shape of the Christian story (chain)
+how-to-be-saved | How can I be saved? | 1 | Deepened in place: written to the reader who wants to come to Christ today | none
+first-steps | I have believed. What now? | 1 | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none
+explaining-the-gospel | How to explain the gospel simply | 1 | Our own outline from Scripture, free to copy and print | A one-page printed outline
+sharing-faith | How do I share my faith? | 1 | Deepened in place: the head page for the Christian; takes in "talking with someone who doubts" | none
+how-not-to-share | How not to share the gospel | 2 | Pressure, tricks, half the message; the partner of arguments-not-to-use | none
+your-story | Telling what Christ has done for you | 2 | With a worksheet | none
+starting-conversations | Starting the conversation, and asking good questions | 2 | Jesus's own conversations | Jesus's conversations (compare)
+praying-for-the-lost | Praying for those who do not believe | 2 | A private prayer list in the personal tools, kept on the reader's own device | none
+sharing-with-family | Sharing with family and close friends | 2 | An unbelieving husband or wife; parents; grown children | none
+sharing-with-a-child | Leading a child to Christ | 2 | N - theology first: baptism and the age of faith are "differ" points | none
+at-a-deathbed | With someone who is dying | 2 | | none
+grew-up-in-church | "I grew up in church": the reader who has the name without the faith | 2 | | none
+too-far-gone | "God could not forgive me" | 2 | | none
+counting-the-cost | What it costs to follow Jesus | 2 | | none
+read-a-gospel-together | Read Mark with a friend who does not believe | 2 | Six sessions in the study-guide format (B - Reader's) | none
+sermons-of-acts | How the apostles preached: the sermons of Acts | 2 | | The sermons of Acts (compare)
+after-they-believe | Helping a new believer | 2 | | none
+gospel-in-your-language | The gospel in Scripture's own words, in each language the site has | M | Verses only, from the Bible texts the site holds, so nothing is translated by us | none
+for-the-member | "For the reader who is one": a closing section on each movement and faith page | M | A section, not a page; counted here so that it is planned | none
 """
 D["Reader notes"] = """
 difficulty-notes | "Difficulty" notes: the contradictions | 2 | The first 100, from Haley; needs the Reader's agreement | parallels

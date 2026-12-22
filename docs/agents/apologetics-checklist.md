@@ -7,7 +7,6 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | Page | Kind | S | W | H | T | V | L | Visual |
 |---|---|---|---|---|---|---|---|---|
 | `reasons-for-faith` Reasons for faith (the hub) | New |  |  |  |  |  |  | The case at a glance (chain) |
-| `what-is-the-christian-faith` What is the Christian faith, in ten minutes? | New |  |  |  |  |  |  | The shape of the Christian story (chain) |
 | `what-argument-cannot-do` What an argument can and cannot do | New |  |  |  |  |  |  | none: a short pastoral page |
 | `how-to-recognise-false-teaching` How to recognise false teaching | New |  |  |  |  |  |  | none in the first edition |
 | `teachings-and-movements` Teachings and movements (the directory) | New |  |  |  |  |  |  | The family tree of error (tree) |
@@ -42,3 +41,8 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `doubt` What if I'm not sure I believe any more? | Deepen |  |  |  |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
 | `taking-faith-apart` "I am taking my faith apart" | New |  |  |  |  |  |  | none |
 | `someone-left-the-faith` Someone I love has left the faith | New |  |  |  |  |  |  | none |
+| `gospel` What is the gospel? | Deepen |  |  |  |  |  |  | The shape of the Christian story (chain) |
+| `how-to-be-saved` How can I be saved? | Deepen |  |  |  |  |  |  | none |
+| `first-steps` I have believed. What now? | New |  |  |  |  |  |  | none |
+| `explaining-the-gospel` How to explain the gospel simply | New |  |  |  |  |  |  | A one-page printed outline |
+| `sharing-faith` How do I share my faith? | Deepen |  |  |  |  |  |  | none |

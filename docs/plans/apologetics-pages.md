@@ -13,10 +13,10 @@
 
 | Edition | New | Deepened | Lines |
 |---|---|---|---|
-| First edition | 27 | 9 | 36 |
-| Second | 70 | 15 | 85 |
-| Map (not scheduled) | 54 | 6 | 60 |
-| **All** | 151 | 30 | 181 |
+| First edition | 28 | 12 | 40 |
+| Second | 83 | 14 | 97 |
+| Map (not scheduled) | 56 | 6 | 62 |
+| **All** | 167 | 32 | 199 |
 
 Some map lines stand for several pages (the book pages, the lives, the finds, the three-traditions pages, the two kinds of
 Reader note, the treatise's 30 chapters). Their numbers are set when their lists are made, not before.
@@ -26,7 +26,6 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | Address | Page | Kind | Edition | Notes | Visual |
 |---|---|---|---|---|---|
 | `reasons-for-faith` | Reasons for faith (the hub) | New | First edition | Lists only pages that are live | The case at a glance (chain) |
-| `what-is-the-christian-faith` | What is the Christian faith, in ten minutes? | New | First edition | Links to gospel, how-to-be-saved | The shape of the Christian story (chain) |
 | `what-argument-cannot-do` | What an argument can and cannot do | New | First edition | The Spirit's work; prayer for the unbeliever | none: a short pastoral page |
 | `how-to-recognise-false-teaching` | How to recognise false teaching | New | First edition |  | none in the first edition |
 | `teachings-and-movements` | Teachings and movements (the directory) | New | First edition | Lists only pages that are live; grows with them | The family tree of error (tree) |
@@ -69,7 +68,6 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `hiddenness-of-god` | Why does God not show himself? | New | Second | One page for both plans | argument map |
 | `hell` | Is hell real, and is it forever? | Deepen | Second | One page: the answer, the modern debate and the doctrine objection | none |
 | `old-testament-violence` | Did God command genocide? | Deepen | Second | With the hard-passage notes | The four hundred years (timeline) |
-| `sharing-faith` | How do I talk with someone who doubts? | Deepen | Second | Deepened in place | none |
 | `this-generation` | Did Jesus say he would return in that generation? | New | Second | Also a Reader note | none |
 
 ## The resurrection
@@ -258,6 +256,31 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `finds` | The finds | New | Map (not scheduled) | The list is made first; maps lane | map and timeline |
 | `people-outside-the-bible` | People of the Bible named in other records | New | Map (not scheduled) |  | lanes |
 | `manuscripts` | The chief manuscripts | New | Second |  | timeline; the manuscripts beside other books (bars) |
+
+## Sharing the gospel
+
+| Address | Page | Kind | Edition | Notes | Visual |
+|---|---|---|---|---|---|
+| `gospel` | What is the gospel? | Deepen | First edition | Deepened in place; takes in "the Christian faith in ten minutes" for the reader who has never heard it | The shape of the Christian story (chain) |
+| `how-to-be-saved` | How can I be saved? | Deepen | First edition | Deepened in place: written to the reader who wants to come to Christ today | none |
+| `first-steps` | I have believed. What now? | New | First edition | Prayer, the Bible, baptism, a church; links to the Library's "New to the faith" | none |
+| `explaining-the-gospel` | How to explain the gospel simply | New | First edition | Our own outline from Scripture, free to copy and print | A one-page printed outline |
+| `sharing-faith` | How do I share my faith? | Deepen | First edition | Deepened in place: the head page for the Christian; takes in "talking with someone who doubts" | none |
+| `how-not-to-share` | How not to share the gospel | New | Second | Pressure, tricks, half the message; the partner of arguments-not-to-use | none |
+| `your-story` | Telling what Christ has done for you | New | Second | With a worksheet | none |
+| `starting-conversations` | Starting the conversation, and asking good questions | New | Second | Jesus's own conversations | Jesus's conversations (compare) |
+| `praying-for-the-lost` | Praying for those who do not believe | New | Second | A private prayer list in the personal tools, kept on the reader's own device | none |
+| `sharing-with-family` | Sharing with family and close friends | New | Second | An unbelieving husband or wife; parents; grown children | none |
+| `sharing-with-a-child` | Leading a child to Christ | New | Second | N - theology first: baptism and the age of faith are "differ" points | none |
+| `at-a-deathbed` | With someone who is dying | New | Second |  | none |
+| `grew-up-in-church` | "I grew up in church": the reader who has the name without the faith | New | Second |  | none |
+| `too-far-gone` | "God could not forgive me" | New | Second |  | none |
+| `counting-the-cost` | What it costs to follow Jesus | New | Second |  | none |
+| `read-a-gospel-together` | Read Mark with a friend who does not believe | New | Second | Six sessions in the study-guide format (B - Reader's) | none |
+| `sermons-of-acts` | How the apostles preached: the sermons of Acts | New | Second |  | The sermons of Acts (compare) |
+| `after-they-believe` | Helping a new believer | New | Second |  | none |
+| `gospel-in-your-language` | The gospel in Scripture's own words, in each language the site has | New | Map (not scheduled) | Verses only, from the Bible texts the site holds, so nothing is translated by us | none |
+| `for-the-member` | "For the reader who is one": a closing section on each movement and faith page | New | Map (not scheduled) | A section, not a page; counted here so that it is planned | none |
 
 ## Reader notes
 
