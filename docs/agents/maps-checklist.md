@@ -35,7 +35,24 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
         (the stalls are painting in the test browser, which has no graphics card). Checked by `tools/check-maps.mjs` (play,
         shapes and figures shown, a place's hover box)
 - [x] Delete the Leaflet files: `assets/vendor/leaflet/` and `assets/js/leaflet-loader.js` (2026-12-21); `base-map.js` draws with our engine only
-- [ ] Live (commit) · box checked
+- [x] Live a6fb405a8 (2026-12-21) · box checked at 36bf60ea0 (2026-12-22), Leaflet's file answers 404 there
 
 Earlier pieces, each live and box-checked: engine and reader pop-up 03c57c108, Biblepedia 6517a2bfe, Passage Study
-3daddffb9, Maps page cdc3d05c1.
+3daddffb9, Maps page cdc3d05c1. The box check is now a script in the repo: `tools/box-check-maps.sh` (2026-12-22, run OK).
+
+## Next (nothing scheduled; ask B - Mgr before starting any)
+
+- [ ] **Time-lapse labels under background names.** `placeNames()` in `base-map.js` reruns only when layers are added or
+      removed; the time-lapse fades its tribe and kingdom labels with `setOpacity`, so a background name can sit on one
+      ("United Kingdom" over Samaria, seen 2026-12-21). Fix: rerun on the time-lapse's opacity changes too, throttled. Not yet
+      compared with how it looked under Leaflet.
+- [ ] **Study-guide printed maps** (`tools/make-guide-maps.mjs`, B - Reader's lane) still cut from the old relief pictures
+      (`data/maps/base/levant.webp`, `jerusalem.webp`). Offer that lane a cut from the tiles; the four pictures and
+      `build-map-base.py`'s code for them can go once nothing reads them.
+- [ ] **Jerusalem's background name** gives way at wide zooms on the Holy Land map, where the map's own marker label
+      covers it; check whether the map names it itself at every zoom.
+- [ ] **Engine size:** 48.7 KB minified against an aim of 40 KB. Only worth trimming if a page's weight becomes a problem.
+- [ ] **Apologetics maps** (docs/plans/apologetics-visualizations.md, "Maps go to the maps lane"): the finds (from the
+      Phase 16 catalogue, filtered by period and book), the religions of the world today, the first hospitals and
+      universities, the Crusades in their setting. The finds catalogue is to be agreed with this lane and B - Visuals before
+      it starts (apologetics-further-sections.md, Phase 16). None is scheduled: the first edition has no maps.
