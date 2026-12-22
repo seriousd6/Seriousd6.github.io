@@ -2904,8 +2904,8 @@ def pr(topic, a, now, then): return {"topic": topic, "a": a if has(a) else None,
 already = {
     "id": "already-not-yet", "kind": "ages",
     "title": "The kingdom: already and not yet",
-    "caption": "Scripture speaks of two ages, \"this age\" and \"the one to come\" (Matthew 12:32). The prophets looked for the age to come to replace this one "
-               "at a single stroke. The New Testament shows it arriving in two stages: it broke in when Christ came, died, rose and poured out the Spirit, "
+    "caption": "Scripture speaks of two ages, \"this age\" and \"the one to come\" (Matthew 12:32). The prophets looked ahead to the age to come as one great day of the Lord; "
+               "they spoke of the Messiah's sufferings and the glories to follow (1 Peter 1:10-11), but not of the long span between. The New Testament shows it arriving in two stages: it broke in when Christ came, died, rose and poured out the Spirit, "
                "but this present age goes on until He returns. Christians now live where the two overlap, with the powers of the coming age already at work "
                "and its fullness still ahead. Drawn as a picture, not to scale.",
     "ages": [
@@ -2924,7 +2924,7 @@ already = {
         pr("Death", "death", ["Christ \"has abolished death\"", "2 Timothy 1:10"], ["\"The last enemy to be destroyed is death\"", "1 Corinthians 15:26"]),
         pr("The Spirit", "holy-spirit", ["\"Sealed with the promised Holy Spirit\"", "Ephesians 1:13"], ["\"The pledge of our inheritance until the redemption\"", "Ephesians 1:14"]),
         pr("Satan", "satan", ["\"I saw Satan fall like lightning from heaven\"", "Luke 10:18"], ["\"Thrown into the lake of fire and sulfur\"", "Revelation 20:10"]),
-        pr("The new creation", "new-creation", ["\"If anyone is in Christ, he is a new creation\"", "2 Corinthians 5:17"], ["\"He who began a good work in you will carry it on to completion\"", "Philippians 1:6"]),
+        pr("The new creation", "new-creation", ["\"If anyone is in Christ, he is a new creation\"", "2 Corinthians 5:17"], ["\"Behold, I make all things new\"", "Revelation 21:5"]),
     ],
     "views": [
         {"title": "Why it matters",
@@ -2933,7 +2933,9 @@ already = {
                  "were already complete, and expecting nothing now, as if it had not yet begun."},
         {"title": "Where the phrase comes from",
          "text": "The words \"already and not yet\" are a modern summary, made common by Geerhardus Vos, Oscar Cullmann and George Eldon Ladd in the twentieth "
-                 "century. The pattern they describe is the New Testament's own, and it is held across the traditions, whatever view of the millennium is taken."},
+                 "century. The pattern they describe is the New Testament's own, and it is held across the traditions: the Second Vatican Council calls the church \"the kingdom of Christ now "
+                 "present in mystery\" (Lumen Gentium 3). Classic dispensationalists held the kingdom itself postponed until Christ's return; most today, of every view of "
+                 "the millennium, accept the pattern."},
     ],
     "refs": ["Matthew 12:28-32", "Romans 8:18-25", "1 Corinthians 15:20-28", "Hebrews 6:4-5"],
     "articles": ["kingdom-of-god", "eschatology", "age", "kingdom-of-heaven"],
