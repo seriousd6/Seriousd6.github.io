@@ -1,63 +1,92 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Matthew Henry",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Wesley",
+   "Adam Clarke",
+   "Matthew Poole"
   ],
   "range": "1-3",
   "pericope_label": "Let brotherly love continue; entertain strangers; remember them that are in bonds",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB work from the Greek idiom, the rendering of philadelphia, and the early witness of Clement; Vincent and Calvin differ on the body."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Confine brotherly love to those in the same spiritual relation and church state, and make being brethren inseparable from being Christians; diagnose the occasion as Jewish haughtiness threatening to divide the churches; commend the entertaining of the needy rather than the hospitality of the rich, and answer the objection that angelic guests are rare by pointing to Christ received in the poor; and refer being in the body to the body of the Church rather than to shared human liability."
+    "summary": "Calvin and Gill: love of the household of faith; Calvin reads the body as the Church and Christ received in the poor; Gill adds spiritual adversity."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Distinguish the affection commanded from natural and familial affection; and identify the two things that endanger it, persecution and doctrinal dispute, the second producing a decay of Christian affection."
+    "prevalence": "several",
+    "summary": "Henry and Poole: the dangers of persecution and dispute; the duties of visiting, praying and relieving prisoners."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Explain hospitality from the absence of public inns; confine the remembrance of prisoners to those suffering for the testimony of Jesus; and read the closing clause of shared bodily liability to the same treatment."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Correct the rendering to the love of the brethren; argue from the verb that the love already existed and needed no reproof; restrict hospitality to Christian brethren from a distance and support it from the earliest patristic witness; locate the sense of the angel clause in the participle; and extend the remembrance of prisoners to every kind of captive, including the criminal and the enslaved."
+    "summary": "Wesley and Clarke: hospitality from the want of inns; prisoners suffering for the testimony of Jesus."
    }
   ],
   "debates": [
-   "Who is meant by them that are in bonds: Gill and Clarke confine it to those imprisoned for the gospel, while Barnes extends it to prisoners of war, men held for trial, the criminal and the enslaved alike.",
-   "What “as being yourselves also in the body” means: shared human liability to suffering (Clarke, Wesley, Ellicott), being as it were in the sufferers’ own body, or membership of the body of the Church — Calvin reports the first two, rejects both, and holds the third.",
-   "Whether the command implies the love was intact or endangered: Barnes and Ellicott argue from the verb that it existed, Henry and Calvin name the forces then eroding it.",
-   "Whom hospitality is owed to — any stranger, the wicked not excepted (Gill), the needy and the fugitive (Calvin), or Christian brethren away from home (Ellicott)."
+   {
+    "question": "What does 'as being yourselves also in the body' mean?",
+    "sides": [
+     {
+      "position": "The body of the Church",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Still alive in the flesh, liable to the same suffering",
+      "holders": [
+       "Vincent",
+       "Clarke",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Both the natural and the mystical body",
+      "holders": [
+       "Henry",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone turns the apostolic use of “brother” into a rebuke of the monastic orders of his own day.",
-   "Barnes alone applies the verse to the prisons of his own country and to slavery.",
-   "Calvin alone raises and answers the objection that entertaining angels is too rare an event to motivate anyone.",
-   "Robertson alone rests the sense of the clause on the supplementary participle rather than on the main verb."
+   {
+    "voice": "Marvin Vincent",
+    "note": "Shows hospitality in Greek, Roman and Egyptian life and denies that it is distinctively Christian."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Applies the duty to remember prisoners to every prisoner and enslaved person."
+   }
   ],
   "themes": [
-   "Brotherly love",
-   "Hospitality",
-   "Angels",
-   "Prisoners",
-   "The body of Christ",
-   "Persecution"
+   "brotherly love",
+   "hospitality",
+   "angels unawares",
+   "prisoners",
+   "sympathy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -75,67 +104,122 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "4-6",
   "pericope_label": "Marriage honourable; the bed undefiled; freedom from covetousness; the Lord is my helper",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Weigh the three possible constructions of the first clause and settle on marriage as the appointed remedy against fornication; list the marks of covetousness and the reason for warning these readers of it; trace covetousness to mistrust as its root; and decline to assign the promise to any single passage, taking it for the common doctrine of Scripture."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Note that the Greek supplies no copula and choose the imperative; set the precept against a false asceticism and against Gentile laxity and Jewish divorce; distinguish the two classes of offenders; observe the spread of the rare compound for freedom from avarice; and identify the promise as a free paraphrase of several passages, already current in that form."
+    "summary": "Robertson, Ellicott, JFB and Vincent settle the grammar of the clause and the form of the promise."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin define marriage by God's institution and read the promise as the cure of covetousness; both reject the ban on clerical marriage."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry ground marriage in Genesis 2 and Matthew 19 and set out contentment from the promise."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Assert the honour of marriage for clergy and laity alike against both an ancient sect and a modern church, arguing from the proportion of the sexes in nature; report a variant reading that turns the clause into the reason of the prohibition; make covetousness the characteristic vice of old age; and hold that the apostle strengthened the wording of the old promise because the new covenant warrants more confidence."
+    "summary": "Wesley and Clarke apply the verse to clergy and laity; Clarke cites the Essenes."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reasons that if marriage is allowed the fornicator is justly punished."
    }
   ],
   "debates": [
-   "How the verbless first clause is to be construed — as assertion, as exhortation, or as concession; Calvin sets out all three and takes marriage as the remedy for fornication.",
-   "Where the promise “I will never leave thee” comes from: substantially the same words in three passages (Barnes), words spoken to Joshua and Solomon and deliberately strengthened by the apostle (Clarke), one passage though not in that exact form (Ellicott), a free paraphrase of four already current in that shape (Robertson), or no particular text at all but the common doctrine of Scripture (Calvin).",
-   "Whom the honour of marriage is asserted against — an ancient ascetic sect (Clarke) or the celibacy of the medieval and Roman clergy (Barnes, Wesley, Ellicott).",
-   "Whether the connecting particle is “but” or “for”, and so whether the second clause states a further command or the reason of the first — Clarke gives the manuscript evidence, Ellicott simply renders it “for”."
+   {
+    "question": "Does the verse bear on the marriage of ministers?",
+    "sides": [
+     {
+      "position": "It shows ministers may marry and denies a higher purity in celibacy",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It is an exhortation to honour marriage and avoid impurity, with no word on the ministry",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'in all' mean among all persons or in all respects?",
+    "sides": [
+     {
+      "position": "Among all persons",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "In all respects",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes alone calls the doctrine of celibate purity the most harmful opinion ever to claim religious sanction.",
-   "Clarke alone argues the honour of marriage from the numerical proportion of the sexes, and alone names an ancient sect as the target.",
-   "Calvin alone identifies mistrust as the root from which covetousness grows.",
-   "Robertson alone cites a first-century Jewish writer to show the quotation was already circulating in the apostle’s wording."
+   {
+    "voice": "John Calvin",
+    "note": "Reads marriage as the remedy for fornication and denies that the apostle only concedes it."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Sets the verse against the Essenes as well as against enforced celibacy."
+   }
   ],
   "themes": [
-   "Marriage",
-   "Celibacy",
-   "Purity",
-   "Covetousness",
-   "Contentment",
-   "Providence"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "marriage",
+   "chastity",
+   "judgment on fornicators and adulterers",
+   "covetousness",
+   "contentment",
+   "I will never leave thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -153,71 +237,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "John Gill",
+   "Marvin Vincent",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "7-9",
   "pericope_label": "Remember your leaders and imitate their faith; Jesus Christ the same; be not carried away by strange teachings",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the leaders as teachers rather than rulers while noting the word shifts sense later in the chapter; read the closing noun as an exit from the world and deny that the following sentence can be construed as the aim of their living; treat the silence about martyrdom as deliberate; hinge the eighth verse between what precedes and follows; and adopt the better-attested verb in the ninth while cautioning that novelty is not by itself error."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson and Vincent work from the Greek; Vincent reads the stress on Christ as Messiah."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Take the leaders as pastors and subordinate governors under Christ the King; extend “yesterday” back to the beginning of the world; deny that the verse concerns Christ’s essence rather than the knowledge of him held by the godly in every age; and trace all doctrinal error to a failure to abide in Christ alone."
+    "summary": "Calvin reads the sameness of Christ of the knowledge of him in all ages; Gill reads the same in person, perfections and essence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry press imitation of the leaders and give marks of strange teaching."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Identify the dead leaders as martyrs on patristic authority; make “yesterday” the whole period in which access lay only through blood shed or typified; give the manuscript evidence for the stronger verb and gloss it as apostasy; and identify the “meats” as the Levitical sacrifices on which the offerers feasted."
+    "summary": "Wesley and Clarke: the leaders are with God; the meats are Jewish ceremonies; Clarke prefers carried away."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Set the permanence of the great High Priest against the passing of the ministers, equally merciful and powerful under both dispensations."
+    "summary": "Chrysostom reads yesterday, to-day and for ever as past, present and the endless future."
    }
   ],
   "debates": [
-   "Whether the eighth verse asserts the divine immutability of Christ — Barnes calls it an irrefragable proof of his divinity, Calvin denies it speaks of his eternal existence at all and confines it to the constancy of the knowledge of him, “quality and not essence”.",
-   "Whether the leaders died as martyrs: asserted by Clarke on patristic authority, favoured but not pressed by Calvin, and read by Ellicott as something the writer deliberately declines to say.",
-   "Whether the word for leaders means teachers or rulers — Barnes distinguishes the two senses within the chapter, Gill takes the governing sense throughout.",
-   "How far back “yesterday” reaches: the days of Christ’s flesh (Robertson), the whole Old Testament dispensation (Calvin), or the beginning of the world (Gill).",
-   "Which verb the ninth verse carries, “carried about” or “carried away” — Clarke gives the evidence, Ellicott traces the weaker reading to a parallel epistle."
+   {
+    "question": "What is the force of 'Jesus Christ the same yesterday, and to-day, and for ever'?",
+    "sides": [
+     {
+      "position": "A bare statement that Christ is unchangeable, with divinity implied",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Chrysostom",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The knowledge of Christ is the same in every age",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The stress is on 'Christ': Jesus is the Messiah, never to be given up",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes alone argues that a mutable Saviour would make Christian effort pointless.",
-   "Ellicott alone builds an argument on what the writer refrains from saying.",
-   "Robertson alone warns that the old is not right merely for being old.",
-   "Calvin alone turns the verse against the Roman handling of error, as a remedy that buries the knowledge of Christ."
+   {
+    "voice": "Marvin Vincent",
+    "note": "Reads verse 8 as 'Jesus is Christ', the Messiah, and finds the root of the strange teachings in denying it."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Takes verse 8 of the knowledge men have of Christ in every age, and not of his essence."
+   }
   ],
   "themes": [
-   "Ministry",
-   "Martyrdom",
-   "Immutability",
-   "False doctrine",
-   "Grace",
-   "Ceremonial law"
+   "remember your leaders",
+   "imitate their faith",
+   "Jesus Christ the same",
+   "strange teachings",
+   "grace and meats"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -235,67 +353,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "John Gill",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "We have an altar; the bodies burned without the camp; Jesus suffered without the gate",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Deny that the altar is either the cross or the Lord’s table and identify it with Christ himself as altar, victim and priest; read the fittings of the old altar as figures; specify the two beasts of the day of atonement and match the rite step by step to the passion; and ground the exclusion on the one sacrifice of which the priests ate no part."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Take the altar as the cross or as a spiritual altar carried through in metaphor; explain the exclusion from the priests’ legal right of maintenance; correct the connecting particle to “moreover”; trace the custom from the camp to the city; and hold the gate and the camp to answer each other as what lies outside the dwelling-place of God’s people."
+    "summary": "Barnes, Ellicott, Robertson and Vincent read the altar as the cross, a spiritual altar, or the whole figure of approach to God, and trace the type to Leviticus 16."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: those who keep the tabernacle cannot share Christ's sacrifice; Gill makes the altar Christ himself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: Christ is altar and sacrifice; Henry denies the sin-offering is eaten."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Put the altar for the sacrifice offered on it; report that the total consumption of the sin-offering showed sin was not pardoned by it; and read the suffering outside the gate as Christ’s abandonment of the city and the bringing in of the Gentiles."
+    "summary": "Wesley takes the altar as the cross; Clarke as Christ with the benefits of his death."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom sees the type shining forth and the Christian observances."
    }
   ],
   "debates": [
-   "What the altar is: not the cross and not the Lord’s table but Christ himself (Gill), the cross (Barnes, Wesley), the sacrifice offered on it (Clarke), or a spiritual altar held deliberately abstract (Robertson).",
-   "Why those who serve the tabernacle may not eat — because the higher sacrifice is closed to them while they remain Jews (Barnes), or because the type itself gave the priests no portion of that particular victim (Calvin).",
-   "Whether the connecting particle introduces a reason or a fresh consideration — Barnes alone re-renders it.",
-   "What the burning outside the camp signified: that sin was not pardoned by such offerings (reported by Clarke), or simply the correspondence with Christ’s suffering outside the gate (Ellicott)."
+   {
+    "question": "What is the altar of verse 10?",
+    "sides": [
+     {
+      "position": "The cross of Christ",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Christ himself, altar, sacrifice and priest",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "No single object: the figure gathers all approach to God",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes alone asks why the crucifixion took place outside the walls and answers from Roman judicial procedure, and alone denies that the traditional site can be genuine.",
-   "Clarke alone reads the departure from the city as a prophetic abandonment of it.",
-   "Robertson alone notes that the word used for the victims occurs nowhere else in either Testament in that sense."
+   {
+    "voice": "Marvin Vincent",
+    "note": "Declines to identify the altar with the cross, the eucharistic table or Christ, and cites Ignatius for the church as altar."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Explicitly denies both the cross and the Lord's table and takes the altar as Christ himself."
+   }
   ],
   "themes": [
-   "Altar",
-   "Sacrifice",
-   "Atonement",
-   "Ceremonial law",
-   "The camp",
-   "Gentiles"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "we have an altar",
+   "the sin-offering outside the camp",
+   "Day of Atonement",
+   "Jesus suffered without the gate",
+   "sanctify the people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -312,73 +470,116 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "13-16",
   "pericope_label": "Go forth unto him without the camp; here we have no continuing city; the sacrifice of praise and of doing good",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Identify the camp with the Jewish dispensation and the city with a Jerusalem about to fall; produce a rabbinic maxim that all sacrifice but praise ceases in the days of the Messiah; note that the Greek and Hebrew of the prophetic quotation differ; and deny that reliance on Christ’s sacrifice avails in a man without charity to his neighbour."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Frame the departure as a choice between synagogue and church admitting no fellowship; draw from the fourteenth verse an argument that the letter predates the fall of Jerusalem; explain the sacrifice of praise from the peace-offering and the thank-offering; and observe that the New Testament’s definitions of worship are inward and ethical."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and JFB trace the images to Leviticus and the Septuagint, and date the epistle before the fall of Jerusalem."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the camp as this world as well as the ceremonial system, and going forth as the weaning of the affections; set the cost of the departure in exiles and reproaches; treat frequent unsettlement as a mercy against the sloth bred by a quiet life; construe the prophetic quotation as apposition rather than construction; and make every act of love a sacrifice while calling the legal elements now positively harmful."
+    "summary": "Calvin and Gill read the sacrifice of praise as the worship left to Christians, spiritual and not propitiatory."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Measure the duty of beneficence by ability, to the necessities of the souls and bodies of men, and rest its acceptance on Christ."
+    "prevalence": "several",
+    "summary": "Poole and Henry: heart work; sacrifices of acknowledgment on the altar of Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the going forth out of the Jewish dispensation, and the sacrifices as praise and beneficence."
    }
   ],
   "debates": [
-   "What the camp is that must be left: the Jewish dispensation (Wesley, Clarke, Robertson, Ellicott) or the world at large as well (Gill, Calvin).",
-   "Whether the fourteenth verse dates the epistle before the fall of Jerusalem — the inference is reported by Robertson, implied by Clarke’s seven or eight years, and left undrawn by Ellicott.",
-   "How the prophetic quotation stands to its Hebrew original: the Greek reading “fruit” against a Hebrew “heifers” (Clarke), a difference of expression only (Ellicott), or a question of apposition against construction settled by the Targum (Calvin).",
-   "Whether beneficence is a condition of acceptance or a fruit of it — Clarke denies that reliance on Christ avails without it, Barnes and Henry treat it as the offering of those already accepted."
+   {
+    "question": "What is the 'camp' to be left?",
+    "sides": [
+     {
+      "position": "Judaism and its ceremonies",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Robertson",
+       "Vincent",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The ceremonies and also the world",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'no continuing city' point to Jerusalem's coming destruction?",
+    "sides": [
+     {
+      "position": "Yes, an allusion to its approaching fall",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "No: the epistle must predate it, or the reference could hardly have been avoided",
+      "holders": [
+       "Robertson",
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone enlists a rabbinic maxim to argue that the Jewish authorities themselves expected sacrifice to end.",
-   "Barnes alone turns the exhortation into a test of the reader’s own willingness to be reproached.",
-   "Calvin alone treats being often tossed about as a remedy for spiritual sloth, and alone calls the legal ceremonies positively harmful rather than merely obsolete.",
-   "Robertson alone remarks that all three New Testament definitions of worship are ethical rather than ritual."
+   {
+    "voice": "John Calvin",
+    "note": "Says it is good for us to be tossed about, since a quiet life breeds the idea of rest in this world."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Judges whoever bears no fruit of praise and charity no Christian, whatever his creed."
+   }
   ],
   "themes": [
-   "Reproach",
-   "Pilgrimage",
-   "Sacrifice of praise",
-   "Beneficence",
-   "Jerusalem",
-   "Worship"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "without the camp",
+   "no continuing city",
+   "sacrifice of praise",
+   "fruit of the lips",
+   "doing good and sharing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -396,76 +597,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "John Calvin",
+   "John Chrysostom",
    "A.T. Robertson",
-   "John Chrysostom"
+   "Adam Clarke",
+   "Marvin Vincent"
   ],
   "range": "17-19",
   "pericope_label": "Obey them that have the rule over you; pray for us; we trust we have a good conscience",
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Argue the command from the consequences of its absence — the chorus, the phalanx, the ship, the flock — and rank the evils, holding a wicked ruler worse than no ruler at all."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Classify what may lawfully be commanded and bound the obligation at conscience; render the second verb as yielding and note that it and the closing adjective occur nowhere else in the New Testament; press the emphasis on those who watch for souls; and report a variant that turns “we trust” into “we are persuaded”, inferring from the request itself that the writer was under suspicion in that church."
+    "summary": "Ellicott, JFB, Robertson and Vincent read 'yield' and 'watch' from the Greek and reason on the writer's absence."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Deny that Jewish authorities or magistrates are meant, there being then no Christian magistrates; collect four renderings of the second verb and take it of a submissive mind rather than an outward act; and restrict the whole command to pastors who faithfully perform the office."
+    "summary": "Calvin and Gill hold the obedience due to faithful pastors and to the word and ordinances they dispense."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry derive the ministers' authority from Christ and limit it by the word."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Limit the surrender to the will and to things indifferent, expressly excepting conscience and judgment; make the verse a test of the pastor as much as of the people; and account for the Church’s weakness by its want of prayer."
+    "summary": "Wesley and Clarke: obedience in things indifferent, never against conscience; the pastor's account; prayer for the church."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Build on the modesty of “we trust” rather than “we know”, against the Jewish suspicion of an apostle who had cast off the Levitical law."
+    "summary": "Chrysostom: faith is to be fled from a false teacher, life is to be disregarded, and the rulers' perils."
    }
   ],
   "debates": [
-   "How far obedience extends: never to what is wrong in itself, with a threefold division of what may be commanded (Barnes); to the will only and in things indifferent, never to conscience or judgment (Wesley); only to pastors who faithfully discharge the office (Calvin); while Chrysostom holds a wicked ruler a worse evil than having none.",
-   "Whether the text reads “we trust” or “we are persuaded” — Henry draws a lesson in humility from the first, Ellicott reports the second as the better reading.",
-   "Whom the plural “us” includes — the rulers just named or the writer’s fellow labourers; Ellicott raises the question and leaves it open.",
-   "What the closing adjective means: simply unprofitable, or positively hurtful (Robertson)."
+   {
+    "question": "How far does obedience to leaders go?",
+    "sides": [
+     {
+      "position": "Obey the lawful and the right; never what is wrong or against conscience; test their teaching by Scripture",
+      "holders": [
+       "Barnes",
+       "Henry",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Obey in doctrine and in life, even when a leader's life is poor; flee only false doctrine",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom alone ranks bad government as a worse evil than no government.",
-   "Clarke alone warns that faithful pastors will be obliged to accuse their own flocks before God.",
-   "Ellicott alone infers from the request for prayer that the writer’s motives were mistrusted by his readers.",
-   "Barnes alone makes a good conscience the condition of any right to ask the prayers of others."
+   {
+    "voice": "John Chrysostom",
+    "note": "Distinguishes a ruler's wicked teaching, from which to flee, from his wicked life, which the hearer is not to examine over-curiously."
+   }
   ],
   "themes": [
-   "Church order",
-   "Obedience",
-   "Conscience",
-   "Pastoral care",
-   "Prayer",
-   "Accountability"
+   "obey your leaders",
+   "they watch for your souls",
+   "give account",
+   "pray for us",
+   "a good conscience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -483,71 +702,118 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
+   "Albert Barnes",
    "John Calvin",
    "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "20-21",
   "pericope_label": "The God of peace, that brought again from the dead the great Shepherd; make you perfect in every good work",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Detach the clause about the blood from the raising and make the Shepherd great by that blood; trace the language to the Greek of Isaiah and to Zechariah, noting the epithet as the writer’s own and this as the letter’s only direct mention of the resurrection; infer the title “God of peace” from the divisions in the church; and deny that the prayer asserts any present or attainable perfection."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Take peace for prosperity of every kind; collect the prophetic titles of the Shepherd and explain the raising as the Father’s acceptance of the sacrifice; and expound the prayer as complete inward cleansing issuing in outward conformity, both wrought by the blood."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB trace the shepherd and the blood to Isaiah and Zechariah and argue how to construe the phrase."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Render the preposition “in” and infer that Christ’s death retains its efficacy for ever; make the petition a doctrine of dependence, since we are unfit to do good until God forms us and perseverance is his peculiar gift; and measure a good work solely by the revealed will of God."
+    "summary": "Calvin and Gill: God works the good in us; Calvin reads the prayer as for polishing, and the doxology as to Christ."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Read the descent and rising through the prophet in the fish, who cried out of the belly of hell and whose head went down to the chasms of the mountains, taken for the rock-hewn sepulchre."
+    "summary": "Poole refers the doxology to the Father in the Son and by the Spirit and makes the works pleasing through Christ's merit and intercession."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke understand the prayer of inward and outward holiness, a complete change of the soul."
    }
   ],
   "debates": [
-   "Where the clause about the blood belongs: Barnes refuses to attach it to the raising and asks what sense that could bear, making the Shepherd great by the blood, while Ellicott and Robertson attach it to the bringing up and Calvin reads the preposition as “in”.",
-   "Which prophecy supplies the title: three shepherd passages held in common (Clarke) or one text in its Greek form (Ellicott, Robertson).",
-   "How far the prayer for perfection reaches — Barnes denies it asserts perfection in this life, Clarke expounds it as cleansing from all sin issuing in outward conformity.",
-   "Whether the word rendered “make perfect” is the same the epistle uses elsewhere — Ellicott distinguishes two, one opposed to immaturity and one meaning full equipment."
+   {
+    "question": "What does 'through the blood of the everlasting covenant' qualify?",
+    "sides": [
+     {
+      "position": "The shepherd: made great by the blood",
+      "holders": [
+       "Barnes",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The raising: in virtue of the blood that ratified the covenant",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The following clause: the perfecting",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom is the closing doxology addressed?",
+    "sides": [
+     {
+      "position": "To Christ",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To the Father, in the Son and by the Spirit",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone reasons from the writer’s usage elsewhere to the state of the church he is addressing.",
-   "Robertson alone observes that this is the only direct mention of the resurrection in the epistle.",
-   "Clarke alone explains why the raising is ascribed to the Father rather than the Son.",
-   "Cyril alone leaves the verse’s grammar aside for a typological reading of the descent into Hades."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the prayer as for a complete inward change, the soul cleansed from all sin."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Says the prayer does not affirm that they were or would be perfect in this life."
+   }
   ],
   "themes": [
-   "Peace",
-   "Resurrection",
-   "The Good Shepherd",
-   "Covenant",
-   "Perfection",
-   "Doxology"
+   "the God of peace",
+   "the resurrection",
+   "the great Shepherd",
+   "the blood of the everlasting covenant",
+   "make you perfect",
+   "doxology"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -564,71 +830,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Calvin",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Wesley",
+   "John Chrysostom"
   ],
   "range": "22-23",
   "pericope_label": "Bear with the word of exhortation; our brother Timothy is set at liberty",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB read the whole epistle as the word of exhortation and weigh set at liberty against sent away."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Explain the entreaty by the writer’s standing with Jewish readers who resented his preaching down the ceremonies; take the notice of Timothy as a release from imprisonment; and read the mention of brevity as a guard against seeming to displace the ordinary preaching of pastors, Scripture not having been given to silence them."
+    "summary": "Gill and Calvin: the exhortation is tender and still belongs to the pastors' office; Calvin doubts that Paul wrote it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: men, even believers, are slow to bear the doctrine."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Account for the entreaty by the offence the argument must have given; render the phrase simply as writing briefly and weigh it against the copiousness of the subject; deny on external evidence that Timothy was ever imprisoned and refer the notice to a mission; report the manuscript support for the possessive; and infer only that the writer, whoever he was, was then at liberty."
+    "summary": "Clarke and Wesley: the brief epistle; Timothy sent away, per Clarke."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Deny that the letter is brief by comparison with the writer’s others and make the brevity relative to the difficulty of the subjects, or else to the time it would take to read aloud; note the idiom as unique in the New Testament; and take the familiar mention of Timothy as evidence of Pauline authorship."
-   },
-   {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Ground the need of entreaty not in the occasion but in human corruption, which resists even comfortable doctrine delivered with convincing evidence."
+    "summary": "Chrysostom takes Timothy as either imprisoned or sent away."
    }
   ],
   "debates": [
-   "Whether Timothy had been released from prison (Gill) or sent away on an errand (Barnes, Clarke), Clarke denying on external grounds that he was ever imprisoned at all.",
-   "Who wrote the epistle: Barnes takes the mention of Timothy as strong evidence for Paul, Clarke hedges between Paul and “the writer of this epistle”, and Ellicott elsewhere treats the author as a disciple of Paul.",
-   "In what sense the letter is “in few words” — brief against the difficulty of its subjects (Barnes, Wesley), brief as an hour’s reading (Ellicott), or a phrase not about length at all but about not supplanting the preaching of pastors (Calvin).",
-   "Why an entreaty was needed: the writer’s standing with these readers (Gill, Clarke) or the general resistance of men to being exhorted (Henry, Calvin)."
+   {
+    "question": "Was Timothy released from prison or sent away?",
+    "sides": [
+     {
+      "position": "Sent away on a mission",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Released from bonds",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who wrote Hebrews?",
+    "sides": [
+     {
+      "position": "Paul",
+      "holders": [
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Luke or Clement",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone reads the apology for brevity as a defence of the preaching office rather than a comment on the letter’s length.",
-   "Barnes alone remarks that this epistle cannot well be explained without a commentary longer than itself.",
-   "Clarke alone gives manuscript evidence for the possessive pronoun, and alone declines to identify the writer with Paul while arguing about his circumstances."
+   {
+    "voice": "John Calvin",
+    "note": "Doubts that Paul wrote the epistle and inclines to Luke or Clement."
+   }
   ],
   "themes": [
-   "Exhortation",
-   "Authorship",
+   "word of exhortation",
+   "few words",
    "Timothy",
-   "Preaching",
-   "Brevity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "authorship of Hebrews"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -646,63 +952,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "24": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
    "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "John Chrysostom"
   ],
   "range": "24-25",
   "pericope_label": "Salute all your leaders and all the saints; they of Italy salute you; grace be with you all",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Ask why any should be greeted apart in a general letter and answer that the rulers are honoured in order to win their assent; offer two accounts of the saints named beside them; read the repeated “all” as deliberate universality; and expand the closing benediction into its particular blessings."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB weigh the greeting of Italy, the Pauline close and the late subscription."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Take the greeting from Italy as fixing the place of writing, or refuse to decide between the two constructions it will bear; note without explanation that no names are given, contrary to the writer’s usual practice; and deny the closing subscription any authority, showing that its content is itself inferred from the last two verses."
+    "summary": "Calvin and Gill read the greeting to leaders and all the saints, and Gill the grace wished."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole counts the salutations as prayers of weight where the Spirit abides in the churches."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Read the greeting as placing the writer in Italy after his release; trace the word “saint” from a real description to a mere title; and set the versions and manuscripts side by side to show how far their subscriptions disagree."
+    "summary": "Clarke prays for perseverance and lists the subscriptions."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: grace stays with us if we do not despise the gift."
    }
   ],
   "debates": [
-   "What “they of Italy salute you” establishes: that the writer was in Italy and probably at Rome (Barnes, Clarke), or nothing at all, the phrase being equally consistent with his writing to Italy from elsewhere (Ellicott, Robertson).",
-   "Whether the closing subscription carries any weight — all three who mention it deny it, Ellicott showing that its statements about Rome and Timothy are themselves drawn from the two preceding verses.",
-   "Why particular persons are singled out for greeting in a letter addressed generally: Calvin takes it for a conciliatory move toward the leadership, while Barnes notes the absence of names and confesses the reason unknown.",
-   "Whom “all the saints” denotes — the Gentile believers, greeted so that both parties should learn unity, or simply the whole membership (Calvin offers the first, Gill and Clarke the second)."
+   {
+    "question": "What does 'they of Italy salute you' show?",
+    "sides": [
+     {
+      "position": "The writer is in Italy, probably Rome, sending the greeting of Italian Christians",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Either that, or the readers are in Italy and the greeting comes from Italians with the writer",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Vincent"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone treats the salutation as a rhetorical manoeuvre designed to secure the rulers’ agreement.",
-   "Barnes alone records an omission that tells against the case for Pauline authorship he presses elsewhere in the chapter.",
-   "Ellicott alone dates the subscription and shows it to be an inference from the text rather than independent testimony.",
-   "Clarke alone assembles the competing subscriptions of the versions and manuscripts."
+   {
+    "voice": "John Chrysostom",
+    "note": "Reads the closing grace as staying with those who do not despise it, so that it remains or departs by our choice."
+   }
   ],
   "themes": [
-   "Salutations",
-   "Provenance",
-   "Authorship",
-   "Saints",
-   "Benediction",
-   "Manuscripts"
+   "salute your leaders",
+   "they of Italy",
+   "grace be with you all",
+   "the subscription",
+   "the importance of the epistle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -720,8 +1056,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

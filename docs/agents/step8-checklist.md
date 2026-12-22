@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**67 of 112 batches live, 0 written and awaiting review, 4 assigned, 41 open; 2250 of 3890 keys live.**
+**69 of 112 batches live, 0 written and awaiting review, 3 assigned, 40 open; 2312 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -89,11 +89,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 65 | 2timothy 4 (13); titus 1 (5); titus 2 (7); titus 3 (6); philemon 1 (7) | 38 | live | 5fa1b269f |
 | 66 | hebrews 1 (10); hebrews 2 (7); hebrews 3 (6); hebrews 4 (8); hebrews 5 (7) | 38 | live | 8b1c9ea17 |
 | 67 | hebrews 6 (6); hebrews 7 (8); hebrews 8 (6); hebrews 9 (10) | 30 | live | 39d00d860 |
-| 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | assigned | B - Reader helper, 2026-12-22 |
-| 69 | hebrews 13 (9); james 1 (19) | 28 | assigned | B - Reader helper, 2026-12-22 |
+| 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | live | this push |
+| 69 | hebrews 13 (9); james 1 (19) | 28 | live | this push |
 | 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | assigned | B - Reader helper, 2026-12-22 |
 | 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | assigned | B - Reader helper, 2026-12-22 |
-| 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | open |  |
+| 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | assigned | B - Reader helper, 2026-12-22 |
 | 73 | 2peter 3 (10); 1john 1 (7); 1john 2 (10) | 27 | open |  |
 | 74 | 1john 3 (16); 1john 4 (6) | 22 | open |  |
 | 75 | 1john 5 (21); 2john 1 (5); 3john 1 (5); jude 1 (14) | 45 | open |  |

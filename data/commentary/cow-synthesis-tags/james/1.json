@@ -1,62 +1,85 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Wesley",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "John Calvin"
   ],
   "range": "1",
   "pericope_label": "The address and greeting",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB set out the identity of James, the meaning of brother and the greeting of Acts 15:23."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill explains the title of servant as an office rather than the general service every creature owes or every regenerate man renders: the writer served God in the gospel of his Son and was an apostle, other apostles styling themselves the same way. Calvin gives the history behind the address, that the ten tribes were placed by the Assyrian king in various parts and afterwards moved in all directions as kingdoms revolved, so that James wrote to exhort those he could not address in person; and he distinguishes the earlier dispersion under the Assyrian captivity from the later one under the Greek power, thinking a letter written in Greek was meant especially for the second."
+    "summary": "Gill and Calvin defend the letter and place it among Scripture; Calvin explains its silence on Christ's grace."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry fastens on what the writer does not claim. Though a prime minister in Christ's kingdom he styles himself only a servant, from which Henry draws the rule that those highest in office in the church are but servants and should act as ministers and not masters; and though the evangelist calls him the Lord's brother, it was his glory to serve Christ in the spirit rather than boast of kinship according to the flesh. He reads the greeting as respect shown to men in hard circumstances, since true Christians should not be the less valued for their hardships."
+    "summary": "Poole takes James as son of Alphaeus and answers the objections to the letter, addressing Luther."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports that there have been more doubts and more diversity of opinion about the author and date of this epistle than about most other parts of the canon, names the son of Zebedee and the son of Alpheus as the candidates, and lists four senses in which the latter could be called a brother of the Lord — a child of Joseph by an earlier marriage, a child of Joseph and Mary born after the Lord's birth, which he thinks extremely probable, a son raised up to a childless brother of Joseph, which he thinks unlikely since four brothers are named, or a cousin. Wesley takes the address to mean those of the tribes that believe, ten having been scattered since the reign of Hoshea and much of the rest now dispersed through the Roman empire."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the address the twelve tribes in the dispersion and grants the number is in part figurative, since Judah and Benjamin had largely returned while the ten had lost their tribal distinctions, and notes that long before the fall of Jerusalem Jewish colonists were settled through Europe as well as Asia. Robertson presses the self-designation harder than Henry does: the writer calls himself not brother but bondservant, and sets God and the Lord Jesus Christ on a level, so that James is no Ebionite but accepts the deity of his own brother. He adds that the infinitive of greeting is the ordinary idiom of the papyrus letters and occurs in no other New Testament epistle, and that the Jews of the period fell roughly into Palestinian agriculturists speaking Aramaic and city-dwelling traders of the Dispersion speaking Greek. Barnes surveys what follows and divides it in two, temptation and trial, complete within this chapter, and the nature of true religion, begun here and carried into the next."
+    "summary": "Wesley and Clarke: the twelve tribes are Jewish believers; Clarke leaves the author open."
    }
   ],
   "debates": [
    {
-    "question": "Which James wrote the letter, and in what sense was he the Lord's brother?",
-    "positions": [
+    "question": "Which James wrote the letter?",
+    "sides": [
      {
-      "position": "the question is genuinely unsettled; of the four possible senses of brother, a child of Joseph and Mary born after the Lord's birth is extremely probable",
+      "position": "James the son of Alphaeus, an apostle and brother of the Lord (a kinsman)",
       "holders": [
-       "Adam Clarke"
+       "Barnes",
+       "Gill",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "position": "whichever he was, the point is that he waived the kinship — it was his glory to serve Christ in the spirit rather than boast of kinship according to the flesh",
+      "position": "James the Just, brother of the Lord, bishop of Jerusalem (Alford: Joseph's own son, not the apostle)",
       "holders": [
-       "Matthew Henry"
+       "Ellicott",
+       "Alford (as reported by JFB)"
       ]
      },
      {
-      "position": "the self-designation is doctrinally weighted: bondservant rather than brother, with God and the Lord Jesus Christ set on a level",
+      "position": "Undecided; Michaelis leans to the son of Zebedee",
       "holders": [
-       "A.T. Robertson"
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the letter rightly received as Scripture?",
+    "sides": [
+     {
+      "position": "Yes: widely used early, accepted after Nicaea and at Hippo and Carthage",
+      "holders": [
+       "JFB",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Doubted by Eusebius and Jerome, and at first by Luther",
+      "holders": [
+       "Luther (as reported by JFB and Poole)"
       ]
      }
     ]
@@ -64,19 +87,25 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "note": "infers the intended readership from the language, taking the Greek of the letter as evidence that the later dispersion under the Greek power, not the earlier Assyrian one, is chiefly in view"
+    "voice": "Albert Barnes",
+    "note": "Says the perpetual virginity of Mary is not founded on Scripture, in the course of weighing the meaning of the Lord's brother."
+   },
+   {
+    "voice": "A.T. Robertson",
+    "note": "Reads James calling himself slave and not brother as a confession of the Lord's deity."
    }
   ],
   "themes": [
-   "who wrote the letter",
-   "the twelve tribes in the dispersion",
-   "servant rather than brother"
+   "James the author",
+   "brother of the Lord",
+   "twelve tribes in the dispersion",
+   "canon and Luther",
+   "servant of God and of the Lord Jesus Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -95,73 +124,67 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.03
    }
   }
  },
  "2": {
   "voices": [
-   "Cyril of Jerusalem",
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
+   "Albert Barnes",
    "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Calvin",
    "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "Cyril of Jerusalem"
   ],
   "range": "2",
   "pericope_label": "Count it all joy when ye fall into divers temptations",
   "schools": [
    {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril resolves the tension between this command and the petition of the Lord's prayer by pressing the words: since a man untempted is unproved, and James bids us count it joy, entering into temptation must mean being overwhelmed by it. Temptation is like a winter torrent hard to cross, and those not swept away pass through as good swimmers; Judas entered the temptation of the love of money and drowned, Peter entered the temptation of the denial and swam through."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson, Vincent, JFB and Ellicott fix temptations as trials and read the force of fall into and manifold."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains why so bold a demand was needed here: the very name of the nation was so infamous that these readers were hated wherever they went, and their Christian profession made them more miserable still, setting their own countrymen against them as their bitterest enemies. He takes the word to cover all adverse things, so called because they test our obedience, and finds a reason for their variety — trials mortify the flesh, whose vices continually shoot up and cannot be cured by one medicine. To count it joy is to reckon trials gain; yet he will not pretend the grief away, since all our senses are so formed that every trial produces sorrow and no man can divest himself of his nature. Gill notes that the men addressed are brethren not merely as fellow Jews but as men born again of the same grace, of one household of faith."
+    "summary": "Gill and Calvin: afflictions by which God tries and heals his people; Calvin allows grief yet joy by the Spirit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the demand against the schools: philosophy may instruct men to be calm under their troubles, but Christianity teaches them to be joyful, since these exercises proceed from love and not fury in God. He observes that the afflictions meant are such as a good man does not create for himself but falls into, and that the gold is put in the furnace to be purified."
+    "prevalence": "several",
+    "summary": "Henry and Poole: trials in God's hand are for trial and improvement and bring marks of adoption."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says shortly that the word signifies affliction, persecution or trial of any kind and does not here intend diabolical suggestion. Wesley adds that the joy commanded is the highest degree of patience, containing all the rest."
+    "summary": "Wesley and Clarke take temptations as trials, joy as the highest degree of patience."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes rescues the word before reading the sentence: it now commonly means placing an allurement before a man to induce him to sin, and is so used later in the chapter, but here it means trials — persecution, poverty, calamity of any kind — which are not inducements to sin but test faith, coinciding with temptation properly so called only in putting religion to the proof. Robertson traces the same drift in English, the Latin word having originally covered trials whether good or bad before the evil sense monopolised it, and adds that trials rightly faced are harmless while trials wrongly met become temptations to evil; he glosses the adjective, as old as Homer, to mean variegated or many-coloured. Ellicott answers the objection from the Lord's prayer out of the nature of grace, which grows by use as the powers of body and mind do and decays when unemployed, so that a veteran who has proved his armour is worth more than a raw recruit and innocence stands below the purity won by long conflict; temptation is not sin, and the petition asks help in the trial rather than escape from it."
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem reads entering into temptation as being overwhelmed, citing Judas and Peter."
    }
   ],
   "debates": [
    {
-    "question": "How can men who pray not to be led into temptation rejoice when they fall into it?",
-    "positions": [
+    "question": "What kind of 'temptation' is meant?",
+    "sides": [
      {
-      "position": "the petition asks help in the trial rather than escape from it, since grace grows by use and decays when unemployed",
+      "position": "Trials, afflictions and persecutions, not allurements to sin",
       "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "entering into temptation means being overwhelmed by it, not merely meeting it — the untempted man is unproved",
-      "holders": [
-       "Cyril of Jerusalem"
-      ]
-     },
-     {
-      "position": "the two senses of the word are simply different: what is commanded here is joy in trial, not in solicitation to sin",
-      "holders": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "A.T. Robertson"
+       "Barnes",
+       "Clarke",
+       "Gill",
+       "JFB",
+       "Vincent",
+       "Robertson"
       ]
      }
     ]
@@ -169,19 +192,124 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "note": "refuses to let the command abolish the grief, holding that every trial produces sorrow because our senses are so formed, and that the children of God rise above it by the Spirit rather than cease to feel it"
+    "voice": "Cyril of Jerusalem",
+    "note": "Reads the verse beside the Lord's Prayer: entering into temptation means being overwhelmed by it, as Judas was and Peter was not."
    }
   ],
   "themes": [
-   "temptation as trial rather than solicitation",
-   "why trials are to be counted joy",
-   "the petition of the Lord’s prayer"
+   "count it all joy",
+   "divers temptations",
+   "trials, not allurements",
+   "rejoicing in affliction"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
+  "range": "3-4",
+  "pericope_label": "The trying of your faith worketh patience",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and JFB work from the Greek for proof, work, perfect and entire."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: real patience is sincere and endures to the end; Gill reads perfection as sincerity, or in Christ, or in glory."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reconciles James with Paul on trial and patience, and reads perfection as Christ's image in believers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the perfecting is fullness of every Christian grace; Clarke reads the work as reward."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the 'perfect work' of patience?",
+    "sides": [
+     {
+      "position": "Patience carried to its completion in endurance to the end",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Robertson",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The full reward of faithful endurance",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The moral purification patience brings about",
+      "holders": [
+       "Vincent",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the 'work' as the reward, as interest comes from money, and cites the games and the sacrifices."
+   }
+  ],
+  "themes": [
+   "the trying of your faith",
+   "patience",
+   "perfect and entire",
+   "wanting nothing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -204,49 +332,60 @@
    }
   }
  },
- "3": {
+ "5": {
   "voices": [
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
    "John Calvin",
-   "Adam Clarke",
    "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
   ],
-  "range": "3-4",
-  "pericope_label": "The trying of your faith worketh patience",
+  "range": "5",
+  "pericope_label": "If any of you lack wisdom, let him ask of God",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and JFB work from the Greek haplos and the 'but' of the verse."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin takes up the objection the command invites, how it comes that we judge that sweet which to the sense is bitter, and answers from the effect: we dread disease and want and exile and death because we regard them as evils, but when we learn that God's kindness turns them into helps toward our salvation it is ingratitude to murmur. He then sets James beside Paul and finds an apparent contradiction, since Paul makes probation the third thing, produced by patience, where James puts it first as the cause; the solution is that the same word bears an active sense in one and a passive in the other. He adds a caution against reading either as natural law, since affliction of itself does not breed patience — the ungodly are provoked by it to madness, as Pharaoh proves. Gill notes that this is known by experience, as everyone trained in the school of affliction knows."
+    "summary": "Calvin and Gill: wisdom to bear trials, asked of the Lord; Calvin makes every command a call to ask for the power."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: wisdom to rejoice in afflictions, asked by believing, fervent prayer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes the process from the man's side: trials put religion and all its graces to proof, and one who stands in them gives evidence that his religion is sound, the evidence to his own mind inducing him to take courage and persevere. He explains the noun rendered work as any effect produced by a cause, like interest from money or fruit from tillage, so that the perfect work is the full reward, and takes the two adjectives that follow as full instruction in every part of the doctrine of God and as having all one's parts and members; some derive both from the Grecian games, but he prefers to find them in the sacrifices, where a victim was perfect if sound and entire if it had all its members. Wesley gives the whole in three strokes — give patience full scope under whatever trials befall you, be adorned with every Christian grace, and want nothing that God requires in you."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson reports what the papyri have settled about the noun rendered trying: it is known as an adjective meaning standard or approved, as of gold, so the phrase means the genuine element in your faith rather than the crucible or the process, faith standing the test of fire and being passed as sterling; the patience it produces he glosses as staying power, the old word for remaining under a load. Barnes adds that patience is worth whatever the trial costs to procure it, notices that this is one of the passages showing James knew Paul's writings, and reads the imperative as a warning against interference — let patience be fairly developed and not obstructed by murmuring, since a man may have sound principles never carried out far enough to show what they are. Ellicott takes the verse as confirming what went before, the habit of patience being the blessed result of all the weary effort under God's probation, which the writer had himself learned long and painfully."
+    "summary": "Wesley and Clarke: wisdom to understand and use trials; Clarke makes it true religion and the beginning of knowledge to know one's ignorance."
    }
   ],
   "debates": [
    {
-    "question": "Does testing produce patience, or patience produce testing?",
-    "positions": [
+    "question": "Does 'liberally' mean abundantly or simply?",
+    "sides": [
      {
-      "position": "the same word is active in one apostle and passive in the other — the act of testing produces patience, while the experience gained by enduring produces hope",
+      "position": "Abundantly, from an open and generous heart",
       "holders": [
-       "John Calvin"
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "position": "no contradiction is at issue; the sentiment is shared, Paul simply carrying the chain further than James, who asks only that patience have its perfect work",
+      "position": "Simply, without condition or reproach",
       "holders": [
-       "Albert Barnes"
+       "Vincent",
+       "JFB",
+       "Robertson (citing Mayor, Hort, Ropes)"
       ]
      }
     ]
@@ -255,18 +394,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "prefers to derive the two adjectives from the requirements for a sacrificial victim, sound and with all its members, rather than from the Grecian games as others do"
+    "note": "Takes wisdom as true religion, and cites a Greek maxim that knowing one's ignorance begins knowledge."
    }
   ],
   "themes": [
-   "the genuine element in faith",
-   "patience as staying power",
-   "what the perfect work amounts to"
+   "lack wisdom",
+   "ask of God",
+   "liberally",
+   "upbraideth not",
+   "the promise of an answer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -285,53 +426,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.12
    }
   }
  },
- "5": {
+ "6": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "John Gill",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "Matthew Poole",
    "Albert Barnes",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
-  "range": "5",
-  "pericope_label": "If any of you lack wisdom, let him ask of God",
+  "range": "6-7",
+  "pericope_label": "Let him ask in faith, nothing wavering",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill draws an inference from the supposition itself: the perfection spoken of just before cannot be meant of this life, since the writer immediately assumes his readers lack wisdom — and the wisdom wanted is to see God as the author of affliction rather than charge it to chance or second causes, as Job did not ascribe his calamities to the Chaldeans or the wind or Satan, but to God. Calvin explains why the command comes here, since our reason and all our feelings are averse to the thought that we can be happy in the midst of evils, and draws a rule from it, that whenever God commands anything we should ask from him the power to perform it. On the two words describing the Giver he takes the first for promptitude — God rejects none and puts none haughtily off, unlike the niggardly who give sparingly as with a closed hand or debate long whether to give at all — and thinks the second added lest anyone fear to come too often, since the most open-handed of men recite their former kindnesses by way of excuse, whereas God is ready always to add new blessings to the old."
+    "summary": "Calvin and Gill define faith as reliance on God's promises, joined to confidence in his love; Gill adds that faith receives Christ and all grace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, JFB and Barnes work from the Greek for doubting, wave and anything."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: confidence of being heard, grounded on God's attributes and promises."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke distinguishes the ordinary sense of wisdom from the biblical: it generally means knowing the best end and the best means of reaching it, but in Scripture it stands for true religion, the practical knowledge of God, of oneself and of a Saviour; and he adds the Greek maxim that looks strange and is literally true, that the knowledge of ignorance is the beginning of knowledge. Wesley states both halves of the promise in a line: God gives to all who ask aright, and upbraids them neither with past wickedness nor present unworthiness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the wisdom to be chiefly that needed in trials — to understand their design, to do the duties that grow out of them, and to find out the sins for which the affliction came — though the language is general enough to cover every want. He urges that the particular case be brought before God rather than only the general wisdom needed for life, and observes that the word men in the next clause was supplied by the translators, the promise being restricted to those who ask: in Scripture the promise of divine aid is always limited to the desire, and no blessing is promised to a man who does not value it enough to pray. Robertson finds a banking figure in the verb, to be short of wisdom — not of knowledge but of wisdom, the practical use of knowledge — and reads the imperative as let him keep on asking. Ellicott would change liberally to simply, the point being that God gives fully and directly without reproaching the man who asks, and sets the contrast with human generosity by quoting Dante in exile, who learned how salt is another man's bread, and the son of Sirach, who says the fool gives little and upbraids much."
+    "summary": "Wesley and Clarke: a firm confidence in God; the divided man tossed from within."
    }
   ],
   "debates": [
    {
-    "question": "Why say if any lack wisdom, as though some do not?",
-    "positions": [
+    "question": "What exactly is the 'wavering' that spoils prayer?",
+    "sides": [
      {
-      "position": "all are by nature without it, but some have been given the spirit of wisdom and others not — and asking an increase is a different thing from asking for it at first",
+      "position": "Hesitation between belief and unbelief, inclining to unbelief",
       "holders": [
-       "John Calvin"
+       "Vincent",
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "position": "the supposition itself proves the perfection just commanded is not of this life",
+      "position": "Not every doubt, only that which excludes faith",
       "holders": [
-       "John Gill"
+       "Poole"
+      ]
+     },
+     {
+      "position": "Doubt about God's power, will or promises",
+      "holders": [
+       "Gill",
+       "Calvin"
       ]
      }
     ]
@@ -339,19 +497,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "reads the adverb as simply rather than liberally, making the promise about the directness of God's giving rather than its abundance"
+    "voice": "Albert Barnes",
+    "note": "Distinguishes wisdom, which we may ask with full assurance, from other petitions, asked with confidence that God will do what is right."
    }
   ],
   "themes": [
-   "what wisdom is wanted in trial",
-   "the manner of God’s giving",
-   "the promise limited to those who ask"
+   "ask in faith",
+   "nothing wavering",
+   "a wave of the sea",
+   "the double-minded man cannot receive"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -374,137 +533,60 @@
    }
   }
  },
- "6": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "6-7",
-  "pericope_label": "Let him ask in faith, nothing wavering",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin sets out what faith means in prayer: we cannot pray without the word leading the way, so we must believe before we pray, since by praying we testify that we hope to obtain the grace God has promised, and a man with no faith in the promises prays dissemblingly. Faith is therefore what relies on those promises and makes us sure of obtaining, bound up with confidence and certainty about God's love toward us; and he turns the verse against a settled teaching, that the dogma held as an oracle throughout the Papacy — that we ought to pray doubtingly and uncertain of success — is disproved here, since prayers are not heard except where there is confidence of obtaining. He allows that through the infirmity of the flesh nobody escapes being shaken, but temptations of that kind are overcome by faith at last, as a tree with firm roots shakes in the wind without being rooted up. Gill gives the same content in list form: faith not only that God is, but in the promises he has made, in his power and faithfulness to perform them, and that whatever is asked according to his will shall be given."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns the requirement into an encouragement with a single sentence, that no man can believe too much good of God. Wesley divides the two verbs of the simile neatly, that the man is driven with the wind from without and tossed from within by his own unstableness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott observes that this verse alone would clear the writer of the charge of slighting faith, since he puts it in the very forefront of necessity, without which all prayer is useless; he defines the opposite state as a halting between belief and unbelief with the inclination toward the latter, and answers how an unhesitating faith is to be got — faith is the direct gift of God, but it must be tended and used or its faculties are soon gone, and the shield quenches the fiery darts only when it is lifted up in an act of faith. He adds a distinction worth keeping, that intellectual doubt is not moral doubt and the unorthodox are not as the adulterous, though intellectual doubt may itself spring from a habit of carping criticism for which a man is answerable. Robertson explains the participle from a verb meaning to separate between, to discriminate, and notes that no example of it in the sense of being divided against oneself has been found earlier than the New Testament; on the simile he identifies the noun as a dashing or surging wave rather than the successive rollers, notes that the participle for driven by the wind is the earliest known instance and was probably coined by the writer, and derives the last word from a bellows or fire-fan. Barnes draws the moral from the same image, that a wave has no stability and lies at the mercy of every wind, so a man who comes to God with unsettled convictions is driven about by each new feeling; and he gives the plain reason for the warning that follows, that God sees the heart, and where there is no real trust in him it cannot be fitting that he should answer."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is doubt in prayer a moral fault or an intellectual condition?",
-    "positions": [
-     {
-      "position": "a moral one: prayers are not heard except where there is confidence of obtaining, and to pray doubtingly is a taught error",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "the two must be distinguished — intellectual doubt is not moral doubt, though it may itself spring from a habit of carping criticism for which a man is answerable",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "A.T. Robertson",
-    "note": "argues from vocabulary that the writer coined the participle for wind-driven, one of several such verbs he is fond of, so that the simile is his own construction rather than a borrowed figure"
-   }
-  ],
-  "themes": [
-   "faith as confidence of obtaining",
-   "the divided mind",
-   "the wave driven and tossed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.3
-   }
-  }
- },
  "8": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "John Gill",
+   "John Wesley",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Adam Clarke"
   ],
   "range": "8",
   "pericope_label": "A double minded man, unstable in all his ways",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, JFB, Robertson and Barnes settle the grammar, the Greek word, and its place in the letter."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill fills out the picture of the divided man: he halts between two opinions and cannot settle what to ask for, or else is not sincere in his requests but asks one thing while meaning another, drawing near with his mouth and honouring God with his lips while his heart is far from him. Calvin hears an implied contrast with what has gone before, between the simplicity of God, who gives with a stretched-out hand, and the double-mindedness of man, who ought in his turn to open the bosom of his heart; the unbelieving, having tortuous recesses in them, are never fixed, swelling one hour with the confidence of the flesh and sinking the next into despair. He notes that the word here means hesitation between faith and unbelief, faith being the subject, whereas in the fourth chapter it will mean hesitation between God and the world."
+    "summary": "Calvin and Gill: the double-minded man is the unbeliever, swelling with confidence and sinking into despair, or insincere in prayer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: a hypocrite, or more probably one doubtful and fluctuating."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes the man of two souls as having one for earth and one for heaven, wishing to secure both worlds, unwilling to give up the earth and loath to let heaven go; and he reports Rabbi Tanchum's comment that Scripture exhorts the Israelites when they pray not to have two hearts, one for the holy blessed God and one for something else. He suspects a particular target, the Jews who were trying to incorporate the law with the gospel, unwilling to surrender the Levitical rites and unwilling to renounce the gospel, and says such men could make no progress in divine things. Wesley puts it in a line, that such a man has as it were two souls and his heart is not simply given up to God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson makes something of the fact that the adjective is a coinage, occurring here and once more in this letter and nowhere else known before it, after which the early Christian writers copied it freely — one argument for an early date; the sense is double-souled, or as Bunyan named the man, Facing-both-ways, and he glosses the second adjective as unsteady, fickle, staggering, remarking that to this writer such doubt is plainly no mark of intellectuality. Barnes gives the same derivation and applies it to a man with no settled principles, controlled by passion and swayed by popular feeling; he points out that the instability is not confined to prayer but extends to everything, so that from the wavering shown in one thing the writer infers that firmness could be looked for in no other — and turns the observation round to make it useful, since a man who takes hold of the promises firmly will be found steady in his integrity and steadfast in his plans of life, as Luther eminently was. Ellicott would repunctuate, joining this verse to the last so that it reads as the reason why the doubter obtains nothing, and takes the words for a proverb matching the warning of Sirach not to come to God with a double heart."
+    "summary": "Wesley and Clarke: a heart not given up to God; Clarke cites the Jewish phrase and those who blended law and gospel."
    }
   ],
   "debates": [
    {
-    "question": "What are the two things the double-minded man is divided between?",
-    "positions": [
+    "question": "Is the double-minded man a hypocrite or a waverer?",
+    "sides": [
      {
-      "position": "faith and unbelief here, where faith is the subject; the division between God and the world comes later in the letter",
+      "position": "A waverer, doubtful and fickle, not a hypocrite",
       "holders": [
-       "John Calvin"
+       "Vincent",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "position": "earth and heaven — and behind that, in the writer's own setting, the law and the gospel",
+      "position": "Either a waverer or an insincere man",
       "holders": [
-       "Adam Clarke"
+       "Gill",
+       "Poole"
       ]
      }
     ]
@@ -512,19 +594,20 @@
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "note": "uses the coinage as a dating argument, since the word appears nowhere before this letter and was copied freely by later Christian writers"
+    "voice": "Adam Clarke",
+    "note": "Hears the Jewish idiom of two hearts and suggests James has in mind those blending law and gospel."
    }
   ],
   "themes": [
-   "the coined word for the divided man",
-   "two souls, for earth and for heaven",
-   "instability extending beyond prayer"
+   "double-minded",
+   "unstable in all his ways",
+   "two hearts",
+   "single eye"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -543,53 +626,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.59
+    "expansion": 0.36
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Calvin",
+   "Charles Ellicott"
   ],
   "range": "9-10",
   "pericope_label": "Let the brother of low degree rejoice in that he is exalted",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott, Barnes and JFB read low degree as outward poverty and give the Greek play of low and humiliation."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that brother means one of the household of faith, and that the epithet describes not the temper of the man's mind but his outward state. Calvin sets the case beside Paul's word to servants, who were told to bear their lot as the freemen of God: the lowly are bidden to glory in having been adopted as God's children, and since it is beyond comparison the greatest dignity to be made the associate of Christ, a man who values that favour rightly will count everything else worthless. On the rich man's being made low he refuses the reading that makes it loss of property, taking the particular for the general so that the words touch everyone who excels in honour, and finding the lowness in the Christian state itself as the world estimates it; against those who refer it to the stripping of the rich by persecution he objects from the context, since what follows speaks of the shortness of man's life rather than the fading of riches."
+    "summary": "Calvin and Gill: the lowly glory in adoption and being born from above; the rich in being made low."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the poor brother's exaltation as sonship and suffering for Christ, and the rich man's lowness as an inward frame."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says in a sentence that the destitute Christian may glory in the cross and the hope laid up for him, being an heir of God and a joint heir with Christ. Wesley notices that the title of brother is not given to the rich, and calls this rejoicing the most effectual remedy against double-mindedness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes names the new kind of trial: not affliction in general but the trial that comes with a change of circumstances, whether a man is raised from poverty to affluence or brought down from affluence to want. There is hardly a more decisive trial, since much religion that will bear poverty, and much that will bear prosperity, cannot bear the passage from one to the other — as many a frame can be seasoned to the heat of the equator or the cold of the north and yet cannot bear a rapid change between them; and he takes the rich man's being made low plainly of losing his property, having seen some of the loveliest exhibitions of piety in such a descent. Robertson takes the lowly brother to be lowly in outward condition rather than in spirit, observes that rich and poor in these churches already had their occasions of jealousy, and calls the command a paradox and true, since in his low estate the man stands at his height, the Cross being the great leveller. Ellicott guards the doctrine from a false humility — there is no praise here for the pride that apes lowliness or the affectation that loves to be despised — and sets the two states in antithesis, the rich man's humiliation against the poor man's humility, hearing a spiritual sense beneath it that teaches the poorest he may be rich toward God."
+    "summary": "Wesley and Clarke: exaltation is sonship and inheritance; the rich man made low by a sense of his true condition."
    }
   ],
   "debates": [
    {
-    "question": "Is the rich man's being made low a loss of property or a change of estimate?",
-    "positions": [
+    "question": "In what sense is the rich man 'made low'?",
+    "sides": [
      {
-      "position": "loss of property, a transition more Christians could bear than the reverse",
+      "position": "Actually stripped of goods for Christ, or by death",
       "holders": [
-       "Albert Barnes"
+       "Gill",
+       "Barnes"
       ]
      },
      {
-      "position": "neither property nor persecution, but the lowness of the Christian state itself as the world estimates it — the context speaks of the shortness of life, not the fading of riches",
+      "position": "Made lowly in spirit and humbled before the cross",
       "holders": [
-       "John Calvin"
+       "Poole",
+       "Clarke",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "He glories in what is truly his debasement (Alford)",
+      "holders": [
+       "JFB (reporting Alford)"
       ]
      }
     ]
@@ -597,19 +698,24 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "writes kindly for the finer spirits who shrink from any exaltation, that they may not fear the greater dangers a higher call must bring"
+    "voice": "John Wesley",
+    "note": "Says James does not give the appellation 'brother' to the rich."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Allows an allusion to Isaiah but denies that James quotes the Prophet, who speaks of the whole man."
    }
   ],
   "themes": [
-   "the trial of changed circumstances",
-   "what the lowly brother’s exaltation is",
-   "in what sense the rich is made low"
+   "brother of low degree",
+   "rejoice in exaltation",
+   "the rich made low",
+   "flower of the grass"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -628,60 +734,67 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.13
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin"
   ],
   "range": "11",
   "pericope_label": "The sun is no sooner risen with a burning heat",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Robertson, Vincent and Ellicott weigh the scorching wind against the sun and the gnomic aorists, and the sense of 'ways'."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill keeps to the plain sense, taking the burning heat of the sun at midday, when it shines in full strength and its heat is scorching, especially in summer and in hot climates. Calvin is occupied with the text of the last clause rather than its sense, preferring with Erasmus the reading without the diphthong, so that the phrase means in or with his riches rather than in his goings, though he grants the received reading stands in far more copies."
+    "summary": "Gill and Calvin: riches fade like the flower; Calvin follows Erasmus in reading 'in his riches'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the shall as may and the 'ways' as counsels and journeys."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke draws the physical cause out of the figure: the sun by its genial heat nourishes all plants, yet when it rises with a burning heat and the air holds too little moisture the juices are drawn out and the plant withers, so that the very cause of growth becomes the cause of decay. He takes the practical lesson to be that God gives and resumes these things at his pleasure, showing them uncertain so that they may never become an object of confidence, and that a man who suffers loss for righteousness' sake has gained what is of infinite worth and lost what he must soon have parted with. Wesley remarks on the manner as much as the matter, finding an unspeakable beauty and elegance both in the comparison and in the way of expressing it, which intimates at once the certainty and the suddenness of the event."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes points out that Isaiah, whom the writer plainly has in mind, names not the sun but a burning wind that dries up the flowers, and thinks the reference here is likewise to the fiery simoom which often rises with the sun; he finds a further fitness once the stalk is brought in, since the hot wind withers the stalk that supports the flower and the flower falls when its support is gone. He takes the phrase about the rich man's ways from Rosenmüller to mean his counsels and plans, so that the man vanishes with everything by which he was known, and concludes that he may rejoice in the providence that strips him and so tests his religion. Robertson allows either reading of the noun, since it is the word the Greek Old Testament gives to the sirocco, the dry east wind out of the desert, while elsewhere it means the burning heat of the sun; he notes that the verbs state what always happens rather than what once happened, and that the flower is pictured as having a face, so that the grace which perishes is the beauty of its countenance. Ellicott renders the whole in the past tense and supposes the writer had often watched the eastern sun scorching the verdure of the wilderness, with the cry of Isaiah in his ear that all flesh is grass; he is careful about who is threatened — not the rich brother, though his wealth will pass away, but those that trust in riches — and finds a special sharpness in words that mean the rich shall perish in their journeyings after gain, a rebuke that could apply to no people more closely than to the Jews."
+    "summary": "Wesley and Clarke: the certainty and suddenness of the fading; God gives and resumes possessions that his followers may trust in him."
    }
   ],
   "debates": [
    {
-    "question": "Is the withering agent the sun or a scorching wind?",
-    "positions": [
+    "question": "Is the 'burning heat' the sun or the scorching wind?",
+    "sides": [
      {
-      "position": "the fiery simoom, since Isaiah, whom the writer has in mind, names a burning wind and not the sun",
+      "position": "The hot wind (simoom, sirocco)",
       "holders": [
-       "Albert Barnes"
+       "Barnes",
+       "JFB",
+       "Poole",
+       "Robertson",
+       "Vincent (allows)"
       ]
      },
      {
-      "position": "either will do — the noun renders the sirocco in the Greek Old Testament but elsewhere means the sun's burning heat, and both make sense here",
+      "position": "The sun's heat",
       "holders": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "the sun, taken plainly, at midday and in a hot climate",
-      "holders": [
-       "John Gill",
-       "Adam Clarke"
+       "Gill",
+       "Clarke",
+       "Vincent (best authorities)"
       ]
      }
     ]
@@ -690,18 +803,19 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "note": "leaves the imagery aside altogether to argue a textual point, preferring with Erasmus a reading that makes the last phrase mean in his riches rather than in his goings, while conceding the received reading has far more manuscript support"
+    "note": "Reads 'in his riches' for 'in his ways', following Erasmus."
    }
   ],
   "themes": [
-   "the sun or the burning wind",
-   "the grace of the fashion of it",
-   "who is threatened by the fading"
+   "the sun and the withered grass",
+   "the fading rich man",
+   "the scorching wind",
+   "in his ways"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -720,20 +834,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.24
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "John Wesley",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole"
   ],
   "range": "12",
   "pericope_label": "Blessed is the man that endureth temptation",
@@ -741,64 +857,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the temptation to be affliction and the endurance a manner of bearing it: the man who so bears up as not to be offended at it, not to stumble in the ways of Christ and fall away as temporary believers do, but stands manfully and does not sink, does not murmur or repine but is quiet and still and endures to the end. Such a man is happy under his afflictions and even on account of them, since they are tokens of God's love and evidences of sonship. Calvin presses the paradox that they are not happy to whom all things come according to their wishes but such as are not overcome with evils, and argues from the end: the crown follows the contest, so the contests by which the Lord tries us are aids to our happiness. But they reason absurdly who infer that we merit the crown by fighting, for God has gratuitously appointed it and our fighting only renders us fit to receive it; and love is no more meritorious than the fighting, since God anticipates us by his own gratuitous love, the words only marking out the elect as those he approves."
+    "summary": "Calvin and Gill: the crown is God's gift; fighting only fits us to receive it, and love marks the elect."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB and Ellicott on 'having become approved', the genitive of apposition, and whether the crown is the athlete's wreath or the kingly crown."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry sets the point negatively: it is not every man who suffers that is blessed, but he who with patience and constancy goes through all difficulties in the way of duty, so that afflictions cannot make us miserable if it be not our own fault, and the tried Christian shall be a crowned one."
+    "summary": "Poole: the promise is to those who love him, which implies those who suffer for him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the saying a mere Jewish sentiment and quotes the rabbinical parallel at length — blessed is the man who stands in his temptation, for there is no man whom God does not try; he tries the rich to see whether they will open their hands to the poor, and the poor to see whether they will receive affliction and not murmur, and to each who stands there is a double portion hereafter. He thinks the language borrowed from the Grecian contests, where he is crowned who conquers and none else. Wesley makes the connection in a line: his enduring proves his love, for it is love only that endureth all things."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the word in its widest sense, as anything that tries the reality of religion, and answers why the chapter uses it two ways by observing that affliction is itself a solicitation, since under it the question comes whether we will hold to the religion for which we suffer or apostatise to escape it; on the closing phrase he observes how sufficiently the description distinguishes, since the great mass of men do not love God at all. Ellicott hears the nine beatitudes of the mount behind the blessing, the words for endurance and trial being those rendered patience and trials in the opening verses, and means steadfastness and tenacity of purpose. Robertson reads the participle as having become approved, pointing back to the testing named earlier, and takes the crown of life as a genitive of apposition — life itself being the crown, an honourable ornament rather than the victor's garland of leaves. He and Ellicott both note that the word Lord is missing from the oldest manuscripts, Ellicott supposing a marginal gloss taken unwittingly into the text by a later copyist."
+    "summary": "Wesley and Clarke: endurance proves love; the man in trial is a candidate for a better world."
    }
   ],
   "debates": [
    {
-    "question": "Is the crown a victor's garland won in a contest?",
-    "positions": [
+    "question": "Is the crown of life the athlete's wreath or a royal crown?",
+    "sides": [
      {
-      "position": "yes — the language is borrowed from the Grecian contests, where he is crowned who conquers and none else",
+      "position": "Not the athlete's wreath; the kingly crown",
       "holders": [
-       "Adam Clarke"
+       "JFB",
+       "Vincent"
       ]
      },
      {
-      "position": "no — the crown is life itself, an honourable ornament, with probably no reference to the victor's garland",
+      "position": "Possibly alludes to the games, but everlasting",
       "holders": [
-       "A.T. Robertson"
+       "Gill"
       ]
      },
      {
-      "position": "the contest is real but the crown is not earned by it: God has gratuitously appointed it, and our fighting only renders us fit to receive it",
+      "position": "Life itself is the crown (apposition)",
       "holders": [
-       "John Calvin"
+       "Robertson"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "note": "holds that the tried man is happy not merely after his afflictions but under them and on account of them, taking the trials themselves as tokens of love and evidences of sonship"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "what enduring temptation means",
-   "the crown of life",
-   "whether the crown is merited"
+   "blessed is the man who endures",
+   "crown of life",
+   "approved by trial",
+   "love of God",
+   "gift not merit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -817,23 +931,23 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.19
    }
   }
  },
  "13": {
   "voices": [
+   "Adam Clarke",
    "John Gill",
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Albert Barnes"
   ],
   "range": "13",
   "pericope_label": "Let no man say when he is tempted, I am tempted of God",
@@ -841,426 +955,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill marks the turn in the word plainly: up to this point temptations were matter of joy and boasting, the means of trying and exercising grace and of purging away the dross of corruption, temptations in which God was concerned; from here they are criminal, issuing in shame and death, to be deprecated and watched against, and are removed and denied of God as unworthy of him. Calvin distinguishes the two kinds carefully — external temptations are plainly sent by God, who tempted Abraham and daily tempts us by laying before us an occasion by which our hearts are made known, but to draw out what is hidden in a heart is a far different thing from inwardly alluring it by wicked lusts. He then raises the objection he knows is coming, that Scripture says men are blinded by God and given over to a reprobate mind, and answers that when it ascribes hardness of heart to God it assigns him neither the beginning of that blindness nor the blame of it: hearts are subjected to depraved lusts because they are already corrupt, and in giving them up God punishes sin rather than authors it."
+    "summary": "Calvin and Gill: the origin of sin is in the creature; hardening is God's just punishment of sins already there."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: 'from God' is origin and not agency; the Greek 'untemptable' or 'unversed in evil'."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds the ground of the denial in the divine nature, since all moral evil is owing to some want of wisdom or power or purity of will, and who can impeach the holy God with the want of what is his very essence? He adds that the evasion is hereditary, our first father having told God that the woman thou gavest me tempted me, and so in effect blamed God for giving him the tempter."
+    "prevalence": "several",
+    "summary": "Poole and Henry: God is not the author of any man's sin, and temptations of exploration differ from seduction."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says the same as Gill more briefly, that lest the former sentiment should be misapplied the writer takes up the word in the sense of solicitation to sin after having used it of trial from providential circumstances, and so has explained and guarded his own meaning. Wesley leaves it at the bare denial, that God thus tempteth no man."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the danger as real and pastoral rather than merely verbal: there was much in any trial that might induce a man to sin, whether by complaining, by murmuring, by apostasy or by yielding, and the perverse tendency of the heart would gladly charge that inducement on the God who arranged the trial; whatever allurement a trial contains is incidental to it and no part of the divine purpose. He also asks what could possibly move God — no evil passion to gratify, no want of power, no want of wealth, no want of happiness. Robertson makes the point turn on a preposition, the construction expressing origin and not agency, so that temptation does not spring from God at all, and adds drily that contemptible as the excuse is he has heard wicked and weak men blame God for their sins; the adjective that follows is a rare compound, the earliest example of its form, and though Hort notes the phrase as a proverb meaning free from evils, the context calls for untemptable rather than untempted. Ellicott praises the old Geneva Bible as the first of the versions to seize the exact meaning where Wiclif, Tyndale and Cranmer had all missed it, and reads the sense as absolute: no possibility of temptation remains with God, and it were blasphemy near to that of the Pharisees to think his kingdom so divided against itself that he should seduce his own subjects into revolt."
+    "summary": "Wesley and Clarke: God tempts no man to sin."
    }
   ],
   "debates": [
    {
-    "question": "Does the rare adjective mean God is free from evils or incapable of being tempted?",
-    "positions": [
+    "question": "Does 'cannot be tempted with evil' mean untemptable, or unversed in evil?",
+    "sides": [
      {
-      "position": "untemptable — Hort's proverbial sense is possible, but the clause that follows rests on the stronger meaning",
+      "position": "Untemptable by evil",
       "holders": [
-       "A.T. Robertson"
+       "Robertson",
+       "Barnes",
+       "Gill",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "position": "incapable absolutely: into the splendour of God's fulness no thought of wrong can enter",
+      "position": "Unversed in evil things (a margin reading)",
       "holders": [
-       "Charles Ellicott"
+       "Vincent (reports it)",
+       "JFB (reports Alford)",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "meets head-on the objection that Scripture elsewhere makes God blind and harden, distinguishing the beginning of blindness from its judicial infliction — God punishes sin in giving men up rather than authoring it"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the word changes sense",
-   "untempted or untemptable",
-   "the Scriptures that say God blinds and hardens"
+   "God is not the author of sin",
+   "tempted of God",
+   "trial and seduction",
+   "origin of evil",
+   "blaming God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "14-15",
-  "pericope_label": "Drawn away of his own lust, and enticed",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill traces the conceiving with some psychological patience: a proposal of pleasure or profit is made, agreeable to the principle of corrupt nature, and instead of resisting and rejecting the motion the man admits it, cherishes it, dallies with it, dwells upon it in his thoughts, hides it under his tongue as a sweet morsel, and contrives means to bring it about. Calvin puts the first half shortly — since the inclination and excitement to sin are inward, in vain does the sinner seek a cause from an external impulse — and warns against pressing the sequence into a doctrine, since it does not show when sin begins to be sin before God but only when it breaks forth; those who conclude that filthy lusts are no sins provided there is no assent have laid hold on the passage ignorantly."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the two metaphors as dragging a fish out of the water by a hook concealed in a bait, and the enticements of an impure woman who draws the unwary into her snares; he thinks such connections are clearly in view, and quotes the rabbinical saying that evil concupiscence is at the beginning like the thread of a spider's web and afterwards like a cart rope. Wesley marks the two stages against the two verbs: drawn away belongs to the beginning of the temptation and means drawn out of God, our strong refuge, while enticed belongs to its progress, catching at the bait. His conclusion is that we are to look for the cause of every sin in ourselves and not out of ourselves, since even the injections of the devil cannot hurt before we make them our own."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes is careful that the word for desire not be narrowed to libidinousness: it means desire in general and seems to cover the original propensities implanted in us as a stimulus to employment, so that if there were no capacity for receiving food no object appealing to the appetite could tempt, and if nothing in the soul loved acquisition gold would furnish no temptation. The propensity itself may be perfectly harmless; the fault is in not restraining the indulgence where we are commanded to. Robertson finds the same double figure in the two participles, the first picturing a fish drawn out from his retreat and the second, from the noun for bait, meaning to catch fish by bait or to hunt with snares; on the second verse he takes each term of the birth vocabulary in turn, noting that the participle rendered full-grown means completeness of parts rather than maturity — the winged insect as against the grub — so that sin at birth is fully equipped for its career, and that the last verb is a medical word giving a powerful figure of abortion in which the child is dead at birth. Ellicott sets a limit to the tempter's power: from without come the whispers of Satan, but the subtlest fiend can only guess what is passing in its victim's mind, since God alone is the discerner of hearts, so that only by treason of the man himself can the enemy enter and reign; and he lets the image of the birth stand as repellent, a hideous progeny tenfold more cursed than its begetter."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the passage teach that lust is not sin until it acts?",
-    "positions": [
-     {
-      "position": "no — it shows only when sin breaks forth, not when it begins to be sin before God, and those who infer otherwise lay hold on it ignorantly",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "the sequence is a picture of process rather than a verdict: the will yields, conception takes place, and the child is dead at birth",
-      "holders": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "draws a boundary around satanic power from the fact that God alone reads hearts, so that the tempter works by general knowledge and particular guesses and cannot force the barriers around a faithful soul"
-   }
-  ],
-  "themes": [
-   "the hook and the bait",
-   "desire in general, not libidinousness",
-   "the genealogy of sin and death"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  }
- },
- "16": {
-  "voices": [
-   "Cyril of Jerusalem",
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "16-17",
-  "pericope_label": "Every good gift is from above, from the Father of lights",
-  "schools": [
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Cyril is drawn to the title itself, using the verse to insist that God did not attain in course of time to being a Father but is ever the Father of the Only-begotten, not by passion or union or effluence or alteration, since with him can be no variation nor shadow of turning."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill treats the error warned against as fundamental: to make God the author of sin, or to charge him with being concerned in temptation to sin, strikes at his very being and at the perfection of his holiness, and is a denying of him, to be abhorred by all who profess any regard to his name. Calvin calls the verse an argument from what is opposite — to do good is what properly belongs to God and accords with his nature, so whatever evil is done is not agreeable to it — and enters the caution that governs the whole figure, that we may not measure the brightness of God by the irradiation of the sun which appears to us."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke adds eclipse and cloud to the astronomical figure, with the sun declining to the tropic of Capricorn and our days shortening in consequence, and draws the moral that men may hide from God's light by the works of darkness as owls and bats hide in caves while the sun shines. Wesley finds the appellation of Father used with peculiar propriety just here, since it follows that he begat us."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes agrees the danger was real, since experience shows men are always prone to that opinion, and observes how the writer meets it — not by argument but by the opposite assertion, that so far from being the source of evil God is the author of all good; on the last clause he draws the contrast out, since the sun does not shine on all parts of the earth at once nor in the same manner all the year but rises and sets and crosses the line, whereas God is as if the sun stood in the meridian at noonday and never cast a shadow. Ellicott marks the hinge, that thus far the letter has declared what God is not and now turns to the positive, calls the sentence more musical still in the Greek and suspects the fragment of a Christian hymn, credits the Genevan version with observing the difference between the two words for gift, and refuses to choose among the readings of the lights on offer — figurative, or the Urim on Aaron's breast, or spiritual, or the material lights of the firmament — quoting Bishop Wordsworth's catalogue of all of them together. Robertson takes the first noun as properly the act of giving and the second as the thing given, notes that the clause forms a perfect hexameter line and that Ropes infers a quotation from an unknown source, though he does not find that conclusive, and takes the two rare nouns of the last clause in turn — the first an old word for making things alternate, the second a late word for a shade cast by one object on another — admitting the metaphor is unclear and the text itself uncertain."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What are the lights of which God is called Father?",
-    "positions": [
-     {
-      "position": "all of them at once — the heavenly bodies, the light of reason and conscience, of the Law, of prophecy, of the gospel and of the heavenly city",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "the heavenly bodies, since the next clause compares God to the sun, which does have periodic variations",
-      "holders": [
-       "A.T. Robertson",
-       "Albert Barnes"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "reads the verse not for the doctrine of providence but for the doctrine of God, taking the absence of variation as proof that the Father's fatherhood is eternal and not acquired"
-   }
-  ],
-  "themes": [
-   "the turn from what God is not to what he is",
-   "the two words for gift",
-   "variation and the shadow of turning"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "18",
-  "pericope_label": "Of his own will begat he us with the word of truth",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill thinks the instance well chosen: regeneration is the first gift of grace God bestows on his people openly and in their own persons, it involves the other gifts and prepares them for eternal life, and it is perfect because it is done at once — there are no degrees in it as in sanctification, a man being born again at once and born a perfect new man in all his parts. Calvin notes that the qualifying word before firstfruits means in a manner or after a sort, and refuses to restrict the title to a few of the faithful, since as man excels among all creatures so the Lord elects some out of the whole mass and separates them as a holy offering; the firstfruits being a pledge of the coming harvest, creatures must include all the saved in future ages, and he too prefers the reading that makes the first converts, who were Jews, the firstfruits."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke arranges the verse as a set of deliberate opposites to what has gone before: God's will against the lust of man, his truth as the means of salvation against the sinful means named above, and the new creature against the sin conceived and brought forth. Since the will of God is essentially good all its productions must be good, and since it is infinitely pure they must be holy; he identifies the instrument as the doctrine of truth, what Paul calls the word of the truth of the gospel, and adds a remarkable saying of Philo that God begat Isaac, sowing seed in souls and begetting happiness. He takes creatures to mean the Gentiles and firstfruits the Jews, to whom the gospel was first sent. Wesley enters one qualification, that the phrase is a kind of firstfruits because Christ alone is absolutely the firstfruits, Christians being the chief of God's visible creatures and sanctifying the rest."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes fastens on the participle, that our being begotten to be his children is to be traced solely to his will, which purposed it and it was done; but he is careful not to let sovereign be read as arbitrary, since it is not to be inferred that there was no reason why it should be done, only that his will determined the matter, the reasons being seldom stated to us and perhaps beyond our comprehension. Robertson notes that the verb is the same one used a few lines earlier of lust bringing forth death, the metaphor of birth deliberately repeated in a good sense, and that it stands here of the father rather than the mother, which is very rare; he takes the following phrase as an instrumental case referring to the gospel message of salvation. Ellicott hears a maternal phrase in the verb and lets it carry the tenderness, since as the old creation was by the Word so is the new, and though a woman may forget the son of her womb he will never leave nor forsake; on the firstfruits he reaches furthest of any, taking the words with Paul's groaning creation, so that every struggle animals make against pain and death shows these are a bondage imposed from without and every groan is an unconscious prophecy of liberation."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the creatures of whom believers are the firstfruits?",
-    "positions": [
-     {
-      "position": "the Gentiles, the Jewish converts being the firstfruits of the harvest since reaped over the whole Gentile world",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "all the saved in future ages, since the firstfruits are a pledge of the coming harvest",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "the whole groaning creation, animate and inanimate, which waits for the manifestation of the sons of God",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "qualifies the title rather than widening it, holding that believers are only a kind of firstfruits because Christ alone is absolutely the firstfruits"
-   }
-  ],
-  "themes": [
-   "begotten of his own will",
-   "the word of truth as instrument",
-   "how wide the harvest is"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "19",
-  "pericope_label": "Swift to hear, slow to speak, slow to wrath",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the inference back to the verse before, since the gospel, the word of truth, is the instrument God uses in regeneration and in forming a people for himself. Calvin agrees the exhortation is fitted to the subject in hand rather than a general sentence, and adds a reason for its urgency: spiritual generation is not the work of one moment, and since remnants of the old man abide in us we must be renewed through life, our own perverseness or arrogance or sloth being a great impediment to God in perfecting his work. He takes the anger to be condemned specifically with regard to the hearing God demands, since making a tumult it disturbs and impedes him, and God cannot be heard except when the mind is calm and sedate."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the practical connection: if men would govern their tongues they must govern their passions, for when Moses' spirit was provoked he spoke unadvisedly with his lips. He applies the counsel first to disputes among Christians, where each side should be willing to hear the other, people being often stiff in their opinions because they are unwilling to hear what can be offered against them; and he quotes Manton's report that when a Manichee contested with Augustine and cried importunately hear me, hear me, the father replied that neither should hear the other, but let both hear the apostle."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke piles up the older sayings that anticipate the maxim — the rabbinical adage that the righteous speak little and do much while the wicked speak much and do nothing, the son of Sirach's charge to be swift to hear and with deep consideration give answer, and the fourfold classification of tempers, of which the best is the man difficult to incense and easily appeased. Wesley reads the three clauses as a table of contents, the first treated from the next verse through the following chapter, the second in the third chapter, and the third through the fourth and fifth."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes spells the inference out: since God is the only source of good, since he tempts no man, and since by his sovereign goodness we have been made the firstfruits of his creatures, we ought to be ready to hear his voice and to bring our souls to entire practical obedience. He adds the classical parallels — that men have two ears and but one tongue that they should hear more than they speak, that the ears are always open while the tongue is hedged in by a double row of teeth, and the reply of Xenocrates when asked why he alone kept silence, that he had sometimes had occasion to regret speaking and never that he was silent — and observes that a man whose mind is excited and enraged is in no condition to see the value of truth or to weigh the evidence for it. Robertson notes that the opening form can be either indicative or imperative and the context alone can decide, that the picture points to listening to the word of truth just mentioned and is aimed against violent and disputatious speech, that the tense of the second clause means slow to begin speaking rather than slow while speaking, and that the third probably means slowness to speak when angry will tend to curb the anger. Ellicott divides the chapter here into its third part, notes a manuscript variation that would make the opening a statement rather than an address, and puts the warning in a phrase — the quick speaker is the quick kindler."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the wrath particularly opposed to here?",
-    "positions": [
-     {
-      "position": "to hearing God, since anger makes a tumult that impedes him and God cannot be heard except when the mind is calm",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "to any inquiry after truth, since an enraged mind cannot weigh evidence",
-      "holders": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "position": "to disputes among Christians, where each side ought to be willing to hear the other",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "reads the three clauses as a structural table of contents for the rest of the letter rather than as three parallel counsels"
-   }
-  ],
-  "themes": [
-   "what the wherefore looks back to",
-   "the ancient parallels to the maxim",
-   "why wrath spoils hearing"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1283,15 +1032,420 @@
    }
   }
  },
- "20": {
+ "14": {
   "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin"
+  ],
+  "range": "14-15",
+  "pericope_label": "Drawn away of his own lust, and enticed",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Poole: lust is itself sin, the root of our destruction, flowing from original corruption."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: the hunting and fishing images, the harlot Lust, and the two readings of 'bringeth forth death'."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: the desire itself is sin ('He that begets a man is himself a man'); Clarke: Jewish sayings and the illicit-union metaphor."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole answers the objection that first motions of lust are not sin."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the desire itself sin, or only when it is indulged?",
+    "sides": [
+     {
+      "position": "The desire is itself sin",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "JFB (original birth-sin)"
+      ]
+     },
+     {
+      "position": "Natural propensities are not sin; they become sin when indulged beyond the law's limit, though fallen propensities are evil",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is sin the mother of death or its father?",
+    "sides": [
+     {
+      "position": "Sin, already pregnant with death, brings it forth",
+      "holders": [
+       "JFB",
+       "Robertson",
+       "Vincent (reports the majority)"
+      ]
+     },
+     {
+      "position": "Sin, when mature, begets death (Vulgate)",
+      "holders": [
+       "Vincent"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "lust conceives",
+   "the source of temptation within",
+   "the fish and the bait",
+   "the harlot Lust",
+   "sin brings forth death"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "A.T. Robertson",
+   "John Calvin",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent"
+  ],
+  "range": "16-17",
+  "pericope_label": "Every good gift is from above, from the Father of lights",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God is author of all good; Calvin leaves God his office of punishing and only removes the blame."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB, Ellicott: the two words for gift, the hexameter, the Father of the heavenly lights, and the astronomical terms."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the good gifts are best taken as the gifts of grace, contrary to sin."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: whatever is good is from God, whatever is evil from man; no change in his understanding or will."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is 'shadow of turning' a figure for the faintest hint of change, or the shadow cast by a heavenly body's turning?",
+    "sides": [
+     {
+      "position": "The shadow cast by turning (Revised Version)",
+      "holders": [
+       "Vincent",
+       "JFB",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The text itself is uncertain; the older manuscripts read 'the variation of the turning of the shadow'",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "every good gift from above",
+   "the Father of lights",
+   "no shadow of turning",
+   "God is not the author of evil",
+   "immutability"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Calvin",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Wesley",
+   "Marvin Vincent"
+  ],
+  "range": "18",
+  "pericope_label": "Of his own will begat he us with the word of truth",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: the will of God, not merit, is the cause of regeneration; only God regenerates."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes: the birth metaphor reused in a good sense, the word of truth as the gospel, and 'a kind of first-fruits'."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: God's will is loving and free, the opposite of our desire; first-fruits read of Jews or of Christians."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the new birth comes by the gospel as the instrument."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the 'first-fruits'?",
+    "sides": [
+     {
+      "position": "The Jewish believers, first of a Gentile harvest",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The first Christians of that age",
+      "holders": [
+       "Robertson",
+       "Barnes (first option)",
+       "Gill (first option)"
+      ]
+     },
+     {
+      "position": "All the faithful, set apart from the mass of mankind",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Gill (second option)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "of his own will",
+   "regeneration",
+   "the word of truth",
+   "first-fruits",
+   "God begets"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley"
+  ],
+  "range": "19",
+  "pericope_label": "Swift to hear, slow to speak, slow to wrath",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: hear God in silence; spiritual generation is not a work of one moment; wrath hinders the word."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Vincent, Robertson: the opening word is 'ye know' rather than 'wherefore'; slow to begin speaking."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: do not be angry at the word; learn from trials instead of blaming God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: murmuring at God and anger at one's neighbour; talk little, work much."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does verse 19 open with 'Wherefore' or 'ye know'?",
+    "sides": [
+     {
+      "position": "'Ye know' (the oldest manuscripts), with 'but' following",
+      "holders": [
+       "JFB",
+       "Vincent",
+       "Robertson",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "'Wherefore', drawing the inference from verse 18",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "swift to hear",
+   "slow to speak",
+   "slow to wrath",
+   "hearing the word of truth",
+   "ye know this"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "20-21",
   "pericope_label": "Receive with meekness the engrafted word",
@@ -1299,60 +1453,152 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill records the Alexandrian reading of the first clause, which makes it an imperative — with the wrath of men do not work the righteousness of God — the practical point being that we should not attend on the word and ordinances with a wrathful spirit; and he hears in the next verse a boiling pot throwing up scum that must be taken off, the spirit of a wrathful man throwing up the filth of haughtiness and pride and anger. Calvin reaches the sense of the last figure from the requirement rather than the etymology: the word cannot be rightly received unless it strikes roots in us, for seed sown on hard ground soon withers. He takes the meekness to be humility and a mind ready to learn, and thinks so few profit in God's school because hardly one in a hundred renounces the stubbornness of his own spirit; and when the word is called able to save he adds the necessary guard, that the power of saving is not ascribed to the external sound, nor is the office of saving taken from God and transferred elsewhere."
+    "summary": "Calvin and Gill: the word saves instrumentally, when it penetrates the heart by faith; we are never wholly cleansed in this life."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: the man's anger, 'ingrown' versus 'engrafted', and 'overflowing of wickedness'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: all sin is superfluous in the soul; the word is engrafted by the Spirit and saves instrumentally."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke will not leave the first clause in the abstract: a furious zeal in religion is detestable in God's sight, who will have no sacrifice not consumed by fire from his own altar, and the zeal that made the Papists persecute and burn the Protestants was kindled in hell. On the last figure he applies the image historically, since the Jews had been planted by God as a right vine, and when they received the gospel it was engrafted on that good stock, the pure knowledge of the true God and his moral law. Wesley reads the participle as a change of clothes and explains why the second noun calls wickedness superfluous: however necessary it may appear to worldly wisdom, every reasonable end may be answered without any degree of it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson notices that the word for man here is the one opposed to woman rather than the inclusive term used a line earlier, and that the word for wrath means settled indignation rather than fury, so the saying does not deny that righteous indignation exists, only that a man is not necessarily promoting God's cause by his own personal anger; he reads the participle of the next verse as the ordinary verb for putting off a garment, with the first noun a late word meaning dirty, and objects that the closing adjective is not the word for engrafted at all but a verbal from the verb to grow in, meaning properly ingrown or inborn — the rooted word, sown in the heart as the soil or garden of God. Barnes puts the same limit on the first clause, that it does not mean our wrath makes God more or less righteous but that its tendency is not to produce the upright life he requires, and a man is never sure of doing right under excited feelings; on the last figure he takes it as engrafting, an art everywhere known, and draws comfort from it — however crabbed our nature, or however bitter the fruit it would bear of itself, through the implanted word it may produce the fruits of righteousness. Ellicott observes that the word rendering the second noun, nothingness in its derivation, was substituted in 1611 for the older and more correct malice, so that the badness implied in the original is much more positive than our version suggests, and compares the overgrowth of evil to the thorns of the parable."
+    "summary": "Wesley and Clarke: lay aside every known sin or hearing is vain; Ellicott: salvation by the word is potential until the plant is tended."
    }
   ],
   "debates": [
    {
-    "question": "Is the word described as engrafted or as innate?",
-    "positions": [
+    "question": "Is the word 'engrafted' or 'implanted' (ingrown)?",
+    "sides": [
      {
-      "position": "engrafted, an art everywhere known, so that a crabbed nature may yet bear the fruits of righteousness",
+      "position": "Engrafted (English Version)",
       "holders": [
-       "Albert Barnes",
-       "Adam Clarke"
+       "JFB",
+       "Barnes",
+       "Clarke"
       ]
      },
      {
-      "position": "not engrafted at all — the adjective is a verbal meaning ingrown or inborn, the rooted word sown in the heart as God's garden",
+      "position": "Implanted, inborn, 'the rooted word'",
       "holders": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "the requirement decides it either way: the word is not rightly received unless it strikes roots, since seed on hard ground withers",
-      "holders": [
-       "John Calvin"
+       "Robertson",
+       "Vincent",
+       "Calvin",
+       "Ellicott (innate)"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "note": "prefers a variant reading that turns the statement about man's wrath into a command about how the word is to be heard"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "what the wrath of man cannot work",
-   "the filthiness laid aside as a garment",
-   "engrafted or ingrown"
+   "the wrath of man",
+   "lay apart all filthiness",
+   "the engrafted word",
+   "meekness",
+   "able to save your souls"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke"
+  ],
+  "range": "22-24",
+  "pericope_label": "Be ye doers of the word, and not hearers only",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the doer embraces the word from the heart and shows his faith; Gill: the doer submits to the ordinances and walks accordingly."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: present imperative 'keep on becoming', 'reckoning aside', the metal mirror and the lively tenses of verse 24."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: hearers deceive themselves with a good opinion of their state; the word shows our spots."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the scripture glass shows the face of the soul; forgetting does not excuse."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the doer of verse 22 the same as the doer of Romans 2:13?",
+    "sides": [
+     {
+      "position": "No: the one who embraces the word from the heart and shows by his life that he believes",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Yes: acting up to the full of one's knowledge",
+      "holders": [
+       "Ellicott",
+       "Gill (reports the reading 'doers of the law')"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "doers of the word",
+   "hearers only",
+   "deceiving yourselves",
+   "the mirror",
+   "forgetting"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1375,110 +1621,18 @@
    }
   }
  },
- "22": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "22-24",
-  "pericope_label": "Be ye doers of the word, and not hearers only",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin heads off the obvious objection first: the doer meant here is not the doer who satisfies the law in every part, but the man who from the heart embraces God's word and testifies by his life that he really believes it; the fruits show what the implanting was, and faith is not excluded but included especially, as the chief work God requires. Of the mirror he says heavenly doctrine is one in which God presents himself to our view, but what is spoken of here is the external glance of the eye and not the meditation that penetrates the heart, so that a doctrine merely heard avails nothing because it soon vanishes. Gill fills the description of the doers out likewise, as those who spiritually understand the word, gladly receive it, obey it from the heart, submit to the ordinances it directs them to, and walk becoming their profession."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the danger as sharply as anyone: if we heard a sermon every day, and an angel from heaven were the preacher, resting in the hearing only would never bring us to heaven. Mere hearers are self-deceivers, and self-deceit will be found the worst deceit at last; if we flatter ourselves it is our own fault, for the truth flatters no man."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke names the disease instead of describing the cure. They had heard the doctrine and believed it and put it to no practical use; they were downright Antinomians who put a stupid, inactive faith in the place of all moral righteousness, and had reasoned themselves into carnal security. He works the mirror comparison out at greater length than any of the others: a man looks in, sees deformities that might be remedied, is affected by the sight and forms purposes of improvement, then goes away, the mirror is removed, his face is no longer reflected to him, and he forgets both how disagreeable he appeared and what he resolved — the doctrines of God faithfully preached being such a mirror, taken away when the preaching is over. Wesley marvels how exactly the scripture glass shows a man the face of his soul, and warns that such forgetting does not excuse."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes puts his finger on what the deception consists in: the imagination that hearing is all that is required, so that a man who supposes his punctual attendance on preaching has done all that is demanded of him is under a gross self-deception. Robertson takes the verb as continuous — keep on becoming doers — translates the participle from its parts, to reckon aside and so wrongly, so that such a man deludes nobody but himself, and insists the tenses of the mirror be read as they stand rather than as timeless: he glanced at himself, and off he has gone, and straightway forgot what sort of man he was. He also notes that ancient mirrors were polished metal, of silver or usually of copper and tin. Ellicott finds a play in the Greek our language cannot supply, the word for deceiving being the contrary of the word for the message and meaning its corruption, and warns that the danger is subtler than hypocrisy, since a man may be blind and nevertheless exclaim that he sees; he adds that such mirrors are still used in the East, that the face seen in one is literally the face of a man's birth, and takes the scene as an actual occurrence the writer had seen."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the mirror comparison turn on how the man looked or on what he did afterwards?",
-    "positions": [
-     {
-      "position": "on the forgetting: the tenses picture a glance, a departure and an immediate loss of the impression",
-      "holders": [
-       "A.T. Robertson",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "on the whole cycle of conviction and resolution followed by removal of the glass, which is what preaching does to a hearer",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "guards the command against a reading that would set it at odds with Paul, distinguishing the doer who fulfils the law in every part from the doer who embraces the word from the heart"
-   }
-  ],
-  "themes": [
-   "what a doer of the word is",
-   "the deception of hearing only",
-   "the mirror of polished metal"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
  "25": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Gill",
+   "John Calvin"
   ],
   "range": "25",
   "pericope_label": "The perfect law of liberty",
@@ -1486,61 +1640,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill argues at some length that the law meant is not the moral law but the gospel, since that is what the context has been speaking of — the word of truth by which God begets men, the implanted word able to save, the thing men are to be doers of; and he thinks it called a law not strictly, as a code of precepts enforced by penalties, but in the Jewish sense of teaching or instruction. Calvin complains that interpreters have not understood why it is called perfect and of liberty for want of noticing a contrast: as long as the law is preached by the external voice of man and not inscribed by the Spirit on the heart it is a dead letter, and so imperfect and a law of bondage, but the Spirit of regeneration who writes it inwardly brings the grace of adoption with it, and freedom from fear follows inseparably. He adds that blessedness is to be found in doing, not in cold hearing."
+    "summary": "Calvin and Gill: the law of liberty is the gospel or the law inscribed by the Spirit; blessed in the doing, not for it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Barnes: stooping to look, 'a hearer of forgetfulness', and 'in his doing'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the whole doctrine of Scripture, especially the gospel, a rule and a power over the heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the opening verb very emphatic, signifying the deep and attentive consideration given to something a man cannot bring up to his eyes, so that he must bend his back and neck and stoop down to see it to advantage, and takes the metaphor from women who spend much time at the glass that not one hair may be left out of place. He hears behind the warning about forgetting the charge in Deuteronomy to keep the soul diligently, adds the rabbinical saying that he who studies and forgets is like a woman who brings forth children and immediately buries them, and gives the fourfold classification of those who visit the synagogue — he who enters but does not work, he who works but does not enter, he who does both, and he who does neither. Wesley reads the verb the same way, not with a transient glance but bending down, fixing his eyes, and searching all to the bottom."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson is more cautious about the verb, since the notion of stooping is not strong here and Hort shows the word can mean only a cursory glance, though the contrast with the previous verse seems to preclude that sense; he takes the liberty to rest on the work of Christ, whose truth sets us free. Barnes goes further and denies the contrast lies in the manner of looking at all, since the word used of the careless man also implies intense observation, so that the emphasis falls on persevering in the observance rather than on how closely a man peers; and he takes the closing promise as made to the act itself, a man being blessed in the very keeping, which produces peace of conscience and imparts happiness of a high order. Ellicott quotes Alford to the effect that the phrase is not set against a former law of bondage but describes the law of the new life and birth, with its spontaneous and free development of obedience; he renders the balanced phrase literally, not a hearer of forgetfulness but a doer of work, and hears in the closing blessing a return to the beatitudes and the end of the sermon on the mount, this humbly active Christian being the wise man who built his house upon a rock."
+    "summary": "Wesley and Clarke: the law of love by faith; the gospel as law of liberty."
    }
   ],
   "debates": [
    {
-    "question": "Does the emphatic verb mark a closer kind of looking?",
-    "positions": [
+    "question": "What is the 'perfect law of liberty'?",
+    "sides": [
      {
-      "position": "yes — it signifies stooping down to examine what cannot be brought up to the eyes, like a woman at her glass",
+      "position": "The gospel, not the moral law",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
+       "Gill",
+       "Clarke",
+       "JFB",
+       "Robertson",
+       "Poole"
       ]
      },
      {
-      "position": "no — the word used of the careless man implies intense observation too, so the emphasis is on continuing, not on the manner of looking",
+      "position": "The law of God or his will, however made known",
       "holders": [
-       "Albert Barnes"
+       "Barnes"
       ]
      },
      {
-      "position": "the word can mean a merely cursory glance, but the contrast with the previous verse rules that out here",
+      "position": "The law inscribed on the heart by the Spirit, which in Christ brings liberty",
       "holders": [
-       "A.T. Robertson"
+       "Calvin",
+       "Wesley (law of love)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is verse 25 a contrast of looking (cursory versus attentive)?",
+    "sides": [
+     {
+      "position": "Yes, in the manner of looking",
+      "holders": [
+       "Poole",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "No, the emphasis is on continuing",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "locates the perfection and the liberty not in the law's content but in the mode of its delivery, the same law being a dead letter when preached externally and a law of liberty when written on the heart"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "how closely the man looks",
-   "why the law is called perfect and of liberty",
+   "the perfect law of liberty",
+   "stooping to look",
+   "continuing",
+   "a doer of work",
    "blessed in his doing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1558,20 +1736,23 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.17
    }
   }
  },
  "26": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "John Wesley",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Matthew Henry"
   ],
   "range": "26",
   "pericope_label": "If any man seem to be religious and bridleth not his tongue",
@@ -1579,64 +1760,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the appearance to rest on preaching or praying or hearing and the other external duties a man is constant in, and notes that several versions render the clause as thinking himself religious. Calvin identifies the particular sin more narrowly as detraction and explains why it belongs just here: those who have put off the grosser vices are especially subject to it, since a man who is neither adulterer nor thief nor drunkard, but seems brilliant with some outward show of sanctity, will set himself off by defaming others under pretence of zeal. He traces the slander to its root in self-flattery, quoting Aesop's fable that the wallet hanging behind is not seen — men blinded by immoderate love of themselves believe themselves far better than they are, and would forgive readily if they in turn acknowledged their own need of forgiveness."
+    "summary": "Calvin and Gill: the hypocrite's boasting and evil-speaking; the religion is vain."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: the word 'religious' means external observance; the bridle compound; 'thinks himself'."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the connection flatly: the man who has a slandering tongue cannot have a truly humble, gracious heart, and readiness to speak of the faults of others, or to lessen their wisdom and piety, is a sign of vain religion."
+    "prevalence": "several",
+    "summary": "Poole and Henry: self-love and self-conceit blind the heart; seeming religious is vain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the guess of Suidas about the word's origin, that Orpheus the Thracian instituted the religious rites of the Greeks and the verb for worship was named as a Thracian invention. He turns the verse on teachers in particular: no matter where a man has studied, if he has not learned religion he can never teach it, since religion is learned only by experience, and his advice to such a one is blunt — if he is old let him retire to the desert and pray for light, if in the prime of life let him turn to some honest calling, and if he is young let him tarry at Jericho till his beard grows. Wesley specifies what the tongue is to be bridled from — backbiting, talebearing, evilspeaking — and says the man who does not bridle it only deceives his own heart if he fancies he has any true religion at all."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the turn structurally, since having dilated on the first part of the earlier advice the writer now enforces the second, and presses the verb rendered seem, which the English obscures: it means seem to himself, so the warning is aimed not at the hypocrite but at the self-deceived. He makes gentleness of tongue the first mark of true religion, as blasphemy is the most damning fault, but warns that the text is a guide for self-examination rather than a stone to cast at a neighbour, and sends the reader to Bishop Butler's sermon on the government of the tongue. Barnes makes the argument turn on a principle: religion is designed to bring the whole man under control, so if there is any one propensity it does not govern, that single exception proves the seat of the evil has never been reached — a man may have zeal, outward benevolence, an uncommon gift in prayer, much self-denial as with those who withdraw into monasteries, even deep conviction of sin, and one unrestrained sin will neutralise all of it. Robertson takes the sense of the adjective from Hatch, who shows it refers to the external observances of public worship, the Pharisaic element in Christian worship, and observes that the compound verb for bridling is the earliest known example of its form, the picture being of a man putting the bridle in his own mouth and not in another's."
+    "summary": "Wesley and Clarke: exact in outward offices yet deceives the heart."
    }
   ],
   "debates": [
    {
-    "question": "Why is the tongue singled out from all the marks of religion?",
-    "positions": [
+    "question": "Is the unbridled tongue one sin or a specimen of all unsubdued sin?",
+    "sides": [
      {
-      "position": "as a specimen of the general principle, since any one ungoverned propensity proves the seat of the evil untouched",
+      "position": "The particular sin of detraction by those who boast of piety",
       "holders": [
-       "Albert Barnes"
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "because detraction is the characteristic sin of those who have already put off the grosser vices",
+      "position": "One example of a general principle: any unsubdued propensity shows religion vain",
       "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "because gentleness of tongue is the first mark of true religion, as blasphemy is the most damning fault",
-      "holders": [
-       "Charles Ellicott"
+       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "applies the verse to unconverted teachers of religion rather than to hearers, holding that a man who has not learned religion by experience can never teach it whatever else he has studied"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "seeming religious to oneself",
-   "the unbridled tongue as the decisive exception",
-   "detraction among the outwardly sanctified"
+   "seeming religious",
+   "the unbridled tongue",
+   "self-deception",
+   "vain religion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1655,19 +1829,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.21
    }
   }
  },
  "27": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "A.T. Robertson",
    "Albert Barnes",
-   "A.T. Robertson"
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "27",
   "pericope_label": "Pure religion and undefiled before God and the Father",
@@ -1675,59 +1852,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes pure and undefiled to mean simply sincere and genuine, free from adulteration and hypocrisy. Calvin makes the same reservation as the grammarians with an illustration of his own: when a man given to wine and gluttony boasts that he is temperate, and another objects that the temperate man is he who does not indulge in excess, the object is not to express the whole of temperance but to name one thing suitable to the subject in hand. What is being said is that religion without these things is nothing, and that it is not to be estimated by the pomp of ceremonies; he reads the orphans and widows as a part standing for the whole, so that under one particular the writer recommends every act of love."
+    "summary": "Calvin and Gill: only an illustration of religion; religion is not the pomp of ceremony."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, JFB: the Greek 'religion' as external worship, pure and undefiled, and 'visit'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: only two instances, good works and holiness; the Father of the fatherless."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke digresses into the etymology of our own word religion, giving Cicero's derivation from re and lego, of those not satisfied with what was commonly said of the gods but reading the matter through again, and Lactantius's rejoinder that it comes rather from the bond of piety which binds us to God — a bond Lucretius laboured to dissolve when he undertook to loose men from religion's chains. On the visiting itself he is at his most insistent: the verb means to take oversight of, so true religion does not merely give something for the relief of the distressed but visits them, takes them under its care, goes to their houses and speaks to their hearts, relieves their wants, instructs them in divine things and recommends them to God; and he turns on the reader to ask whether his religion has ever led him to cellars and garrets to find out the distressed. Wesley makes the same threefold division of the visit — counsel, comfort and relief — to those who need it most, in their most helpless and hopeless state, but adds that neither this nor the keeping unspotted can be done till we have given our hearts to God and love our neighbour as ourselves."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott presses a point that matters for the whole verse, that what is meant is religious service and no single English word will carry that sense, so religion in its ordinary meaning misleads; he takes the two requirements as a double proof of one life, observes how often the help afforded to the helpless will itself bring about the unworldliness, and ends with a caution against cold reliance upon ritual, remembering the scrupulous contemporaries who would not enter the judgment hall lest they be defiled while they sought to slay the one who had told them that what comes out of a man is what defiles him. Robertson cites examples in the papyri and inscriptions of the word used for ritual and reverential worship under the empire, and quotes Hort's caution that this is not a definition of religious worship at all but a pertinent illustration of the spirit that leads to such acts; he notes that the second adjective puts negatively what the first says positively. Barnes states the limit plainly — the writer does not say this is the whole of religion, or that nothing else is essential — and reduces the two specimens to their principles, that religion will lead to a life of practical benevolence and will keep us unspotted from the world; and both he and Clarke report the suggestion, which Barnes credits to Rosenmüller, that the two adjectives are borrowed from gems whose perfection lies in being free from flaws."
+    "summary": "Wesley and Clarke: visit with counsel, comfort and relief; keep from the maxims of the world once the heart is given to God."
    }
   ],
-  "debates": [
-   {
-    "question": "Is this a definition of religion?",
-    "positions": [
-     {
-      "position": "no — Hort's caution stands, that it is a pertinent illustration of the spirit of religion and not a definition of it",
-      "holders": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "position": "no, and the writer knows it: he names one thing suitable to the subject in hand, as one might define temperance by abstinence from wine",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "not the whole of it, but the two things named do in fact constitute religion, since benevolence images God and purity resembles him",
-      "holders": [
-       "Albert Barnes"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "presses the verb for visiting into a whole pastoral programme — oversight, house calls, instruction and intercession — rather than relief given at a distance"
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "religion as religious service",
-   "whether this is a definition",
-   "what visiting the fatherless means"
+   "pure religion and undefiled",
+   "visiting orphans and widows",
+   "unspotted from the world",
+   "religion is not only ritual"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1746,7 +1900,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.08
    }
   }
  }
