@@ -23,3 +23,13 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 - [ ] Step 6b: B - Reader's six proposals (A–F) in [../plans/study-guides-teaching.md](../plans/study-guides-teaching.md).
   The new shape is already live for John, Mark, Genesis and James.
 - [ ] The recorded BSB reading on the box: N - Bible Study sends the tar and `apply.sh`; B - Mgr reads `apply.sh` before it runs.
+
+## To pass on
+
+- [ ] **To N - Bible Study, when it runs again** (from the apologist, 2026-12-22, ecd96ab3f). The apologist changed search without asking first.
+  - What changed: in `findAnswers` (assets/js/search-index.js), a word any written answer lists in its Asked rules now counts as
+    "known", so spelling correction leaves it alone ("big bang" had become "bag", "mormons" "moon"). The code is a lazy `askedWords()` set
+    from `topicList[].k` and one clause on the `known` line.
+  - The measure: the 100-question benchmark was 97 before and after; a new 30-question apologetics test passes 30 of 30.
+  - Also changed: `tools/check-pages.mjs --search` gained `--questions <file>`; with no option it uses the default file as before.
+  - Their call: keep it, redo it or revert it; the apologist will follow. The apologist now asks N - Bible Study before touching search.
