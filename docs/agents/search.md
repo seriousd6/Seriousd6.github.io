@@ -28,8 +28,12 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
   sections, studies, history, places, lessons, site pages); a search box on every page (the sidebar, the phone's top
   bar, "/" or Ctrl+K) whose window shows results as you type; on a section's pages it searches that section, with
   "Whole site" beside it; the Search page's "On the site" group, and `?in=<section>`.
-- **Still to do:** the verses' text from chapter-sized files (step 3), new questions for the newly searched parts and
-  a timing check (step 6).
+- **Faster first search (step 3, live):** the verses' text a chapter at a time, the verse index cut by two letters,
+  commentary pieces cut to 40 KB, the Greek and Hebrew spellings read only for a one-word search, and the base files
+  started as soon as the page's script runs. A first visit's search on a slow phone connection: 8.1–9.9 s → 4.4–5.7 s.
+- **Still to do:** the groups under the verses still download about 2.7 MB on a first search (all of Strong's for the
+  Greek and Hebrew group, 909 KB; the Passages group's text, 444 KB); new questions for the newly searched parts and a
+  timing check (step 6).
 
 **Roles.**
 - **N - Bible Study** owns the search code and the score.
@@ -45,7 +49,7 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 | `assets/js/search-index.js` | Reads the built index files and scores verses (word weights by rarity, asked-topic boosts) |
 | `assets/js/search-words.js` | STOP, WEAK, ASKED and TRANSLIT lists. The build reads it too |
 | `assets/js/search-synonyms.js` | How people ask → how the text says it. Shared with `src/lib/answers-topics.mjs` |
-| `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time (BSB verse tokens, verse weight, commentary sections, Greek and Hebrew words); run by `npm run build` |
+| `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time: the BSB verse index (`BSB/<two letters>.json`, every piece written even when empty) and its spelling lists (`BSB/spell-<letter>.json`), the verses' text a chapter at a time (`text/<book>/<ch>.json`, kept out of the offline download), how well known each verse is, the commentary sections (`notes/`, cut again past 40 KB; `words.json` lists the cuts and the pieces), and the Greek and Hebrew words (`words.json`, the rest in `words-all/<letter>.json`); run by `npm run build` |
 | `tools/build-site-index.mjs` | Writes `dist/assets/search-index/site/`: `docs.json` (every page: kind, title, address), `w/<letters>.json` (the word index, cut by first letters; `split.json` names the longer cuts), `desc/<n>.json` (a line about each page). Every file carries the build's stamp `_v`; run by `tools/build-assets.mjs` (about 2 minutes) |
 | `assets/js/site-search.js` | Searches the site index: `search(q, { kinds, typing })`, `describe(ids)`, and `SCOPES`, the sections a search can keep to. A file whose stamp differs from the list's was cached by an older build and is fetched again |
 | `assets/js/quick-search.js` | The search window every page opens; `core-boot.js` (`buildSearchNav`) loads it on first use |
@@ -66,6 +70,10 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
    - The total must not drop.
    - Look at the held-back questions separately. A gain only on the tuning set is overfitting.
    - **Never add a word only because a held-back question needs it.**
+   **Timing a first visit.** Time it with the files compressed and over HTTP/2, as GitHub Pages serves them, with the
+   service worker bypassed (its fetches are not slowed by the browser's network throttling), on a fresh profile, at
+   a slow phone connection (150 ms, 1.6 Mbit/s) and a faster one (40 ms, 9 Mbit/s). The local check server sends
+   files uncompressed over HTTP/1.1, which overstates both bytes and the cost of many small files.
 4. Search the words by hand in the built site (`node tools/check-pages.mjs --serve 4403`). Check
    the questions you meant to fix, and two or three that already worked.
 5. Validate the usual way: the full validate.sh, `node tools/check-bible-versions.mjs` and

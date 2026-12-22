@@ -68,8 +68,26 @@ Library each have their own, which search only themselves, in their own way.
    rows. Built: 18,291 pages, 151,524 words in 2,727 pieces (none over about 61 KB), 11.5 MB in all, in the offline
    download's "Site pages" group; a search reads the page list once (1.3 MB, about 240 KB as sent) and then one small
    piece a word.
-3. **Faster verses**: the verses' text from small files of one chapter each (built with the index) instead of whole
-   books; the base files trimmed and read only when needed.
+3. **Faster verses** — *done 2026-12-22* (the groups under the verses are still heavy; see below). Measured on a first
+   visit with the files compressed and over HTTP/2, the service worker bypassed, five questions:
+
+   | | Slow phone (150 ms, 1.6 Mbit/s) | Faster phone (40 ms, 9 Mbit/s) |
+   |---|---|---|
+   | Before (HTTP/1.1) | 8.1–9.9 s to the verses | 1.9–2.3 s |
+   | After (HTTP/2) | 4.4–5.7 s | 1.1–1.3 s |
+
+   - The verses' text comes a chapter at a time (`search-index/text/<book>/<ch>.json`), unless the book is already
+     stored or more than eight of its chapters are wanted: 360–675 KB of whole books became 2–75 KB.
+   - The verse index is cut by two letters, not one (the "t" piece was 76 KB compressed; the largest now, "th", 44
+     KB). The spelling check reads its own list of words, so a slip in the second letter is still found.
+   - Commentary pieces are cut again past 40 KB (the largest was 272 KB): 19–214 KB became 1–43 KB a search.
+   - The Greek and Hebrew spellings (83 KB of the base files) are read only for a one-word search.
+   - The base files start as soon as the search script runs, and the article and study lists alongside the search.
+   - Score unchanged at 97; verse place 0.857 and 0.777.
+
+   **Still heavy:** after the verses a first search downloads about 2.7 MB more for the groups under them: all of
+   Strong's for "Greek and Hebrew words" (909 KB compressed), the Passages group's text list (444 KB), the site's page
+   list (242 KB), Torrey's topics (126 KB). Next: small indexes for the first two, built the same way.
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.

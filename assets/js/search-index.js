@@ -4,13 +4,17 @@
  * The caller passes `getJson(path)`, where path is relative to the site's assets folder.
  *
  * FILES (tools/build-search-index.mjs):
- *   search-index/BSB/<a-z|0>.json   token → verse ids, (bookIdx << 16) | (ch << 8) | v, delta-encoded
+ *   search-index/BSB/<aa|a_|0>.json token → verse ids, (bookIdx << 16) | (ch << 8) | v, delta-encoded; one file for
+ *                                   the first two letters of the word (pieceOf; tools/build-search-index.mjs)
+ *   search-index/BSB/spell-<a|0>.json every word beginning with the letter and its count, for the spelling check
  *   search-index/fame.json          how often each verse is cited by the cross-references, one character each (0–z)
  *   search-index/headings.json      passage headings and well-known names: [title, bookIdx, chapter, from, to, name?]
- *   search-index/notes/<xx>.json    stem → commentary sections, by the stem's first two letters
+ *   search-index/notes/<xx|xxx>.json stem → commentary sections, by the stem's first two letters (more where words.json's
+ *                                   `notes` lists the piece as cut again; `pieces` lists those that exist)
  *   search-index/notes-list.json    what each section number is
  *   search-index/articles.json      Biblepedia articles: name → title (used by search.js)
- *   search-index/words.json         transliteration → Strong's numbers, and key verses for the words people search
+ *   search-index/words.json         { key: the Greek and Hebrew words people search, with their key verses; notes: cut pieces }
+ *   search-index/words-all/<a>.json every other transliteration → Strong's numbers, read for a one-word search only
  *
  * HOW A QUERY IS ANSWERED (findAnswers):
  *   1. Words that only shape a question are set aside (search-words.js STOP). Each other word may match through its
@@ -80,8 +84,24 @@ export function createSearch(getJson) {
     if (!cache[path]) cache[path] = Promise.resolve(getJson(path)).catch(function () { delete cache[path]; return null; });
     return cache[path];
   }
-  function chunk(word) { return get('search-index/BSB/' + (/^[a-z]/.test(word) ? word[0] : '0') + '.json').then(function (d) { return (d && d.tokens) || null; }); }
-  function notes(stem) { return get('search-index/notes/' + stem.slice(0, 2) + '.json').then(function (d) { return (d && d[stem]) || null; }); }
+  function pieceOf(w) { return /^[a-z]{2}/.test(w) ? w.slice(0, 2) : /^[a-z]/.test(w) ? w[0] + '_' : '0'; }
+  function chunk(word) { return get('search-index/BSB/' + pieceOf(word) + '.json').then(function (d) { return (d && d.tokens) || null; }); }
+  function spellList(word) { return get('search-index/BSB/spell-' + (/^[a-z]/.test(word) ? word[0] : '0') + '.json').then(function (d) { return (d && d.n) || null; }); }
+  // Commentary pieces: the stem's first two letters, one more each time words.json's `notes` names the piece as cut
+  // again ("_" past the stem's end). A copy of words.json from an older build may name the wrong cut for one search:
+  // the two-letter piece is tried then.
+  var noteCut = null, notePieces = null;
+  function notes(stem) {
+    var k = stem.slice(0, 2);
+    while (noteCut && noteCut.has(k) && k.length < 5) { var n = k.length + 1; k = stem.slice(0, n); while (k.length < n) k += '_'; }
+    if (notePieces && !notePieces.has(k)) return Promise.resolve(null);   // no commentary piece for these letters
+    var read = function (p) { return get('search-index/notes/' + p + '.json'); };
+    return read(k).then(function (d) { return d || (k.length > 2 ? read(stem.slice(0, 2)) : null); }).then(function (d) { return (d && d[stem]) || null; });
+  }
+  // Greek and Hebrew words by their spelling, for a one-word search: search-index/words-all/<letter>.json.
+  function spelledWord(f) {
+    return /^[a-z]/.test(f) ? get('search-index/words-all/' + f[0] + '.json').then(function (d) { return (d && d[f]) || null; }) : Promise.resolve(null);
+  }
 
   // One word → { verse id: 0–1 }. The word itself 1, another form of it 0.9, a longer word that begins with it 0.3.
   function verseHits(word) {
@@ -99,11 +119,11 @@ export function createSearch(getJson) {
   }
 
   function closest(word) {
-    return chunk(word).then(function (tokens) {
+    if (word.length < 4) return Promise.resolve(null);
+    return spellList(word).then(function (counts) {
       var best = null, bestD = 3, bestN = 0;
-      if (word.length < 4) return null;
-      for (var tok in tokens || {}) {
-        var d = _editDist(word, tok), n = tokens[tok].length;
+      for (var tok in counts || {}) {
+        var d = _editDist(word, tok), n = counts[tok];
         if (d < bestD || (d === bestD && n > bestN)) { best = tok; bestD = d; bestN = n; }
       }
       // A short word two letters away is another word, not a slip ("agape" is not "agate").
@@ -165,19 +185,24 @@ export function createSearch(getJson) {
     var res = { query: all, corrections: [], related: [], topics: [], word: null, verses: [], notes: [] };
 
     return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-list.json'), get('search-index/headings.json')]).then(function (base) {
-      var words = base[0] || { key: {}, all: {} }, topicList = base[1] || [], fame = base[2] || [], sections = base[3] || [], headings = base[4] || [];
+      var words = base[0] || { key: {} }, topicList = base[1] || [], fame = base[2] || [], sections = base[3] || [], headings = base[4] || [];
       var askedSet = null;
       function askedWords() {
         if (!askedSet) { askedSet = Object.create(null); topicList.forEach(function (t) { (t.k || []).forEach(function (rule) { rule.split(/[ |]/).forEach(function (x) { if (x) askedSet[x] = 1; }); }); }); }
         return askedSet;
       }
+      noteCut = new Set(words.notes || []); notePieces = words.pieces ? new Set(words.pieces) : null;
       function fameOf(id) { var d = decodeVerseId(id), c = fame[d.bookIdx] && fame[d.bookIdx][d.ch - 1]; return c ? parseInt(c[d.v - 1] || '0', 36) / 35 : 0; }
 
       return Promise.all(content.map(function (w) {
         return Promise.all([verseHits(w), notes(stemWord(w))]).then(function (r) {
           if (!r[0]) return null;
-          var c = { w: w, hits: r[0], notes: r[1], weak: WEAK.has(w) }, f = fold(w);
-          var codes = words.key[f] ? words.key[f].c : content.length === 1 ? words.all[f] : null;
+          var f = fold(w);
+          return (!words.key[f] && content.length === 1 ? spelledWord(f) : Promise.resolve(null)).then(function (spelled) { return [r, spelled]; });
+        }).then(function (rs) {
+          if (!rs) return null;
+          var r = rs[0], c = { w: w, hits: r[0], notes: r[1], weak: WEAK.has(w) }, f = fold(w);
+          var codes = words.key[f] ? words.key[f].c : content.length === 1 ? (words.all && words.all[f]) || rs[1] : null;
           if (codes && c.hits.n <= (words.key[f] ? 3 : 0)) { c.translit = true; res.word = { typed: w, codes: [].concat(codes), refs: (words.key[f] && words.key[f].r) || [], mean: words.key[f] && words.key[f].m, lemma: words.key[f] && words.key[f].l }; return c; }
           if (codes && words.key[f]) res.word = { typed: w, codes: [].concat(codes), refs: [], mean: words.key[f].m, lemma: words.key[f].l, also: true };
           var known = c.hits.n || ASKED[w] || SYNONYMS[w] || (r[1] && r[1].length > 6) || topicList.some(function (t) { return t.s === w || stemWord(t.s) === stemWord(w); }) ||

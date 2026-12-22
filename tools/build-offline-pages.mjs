@@ -30,6 +30,8 @@ const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =
 for (const file of walk(DIST)) {
   const rel = path.relative(DIST, file).split(path.sep).join('/');
   if (rel.startsWith('data/')) continue;                       // the deploy copies data/ in; the manifest lists it
+  // The verses' text a chapter at a time is for a first visit only; offline the search reads the stored books.
+  if (rel.startsWith('assets/search-index/text/')) continue;
   if (rel.startsWith('assets/search-index/') || /^assets\/[^/]+\.json$/.test(rel)) { if (rel !== 'assets/offline-pages.json') add('site', rel, file); continue; }
   if (!rel.endsWith('.html')) continue;
   const url = rel === 'index.html' ? '' : rel.replace(/(^|\/)index\.html$/, '$1');

@@ -5,12 +5,17 @@
  * The runtime verse search used to fetch all 66 books of the current version
  * (several MB) and scan linearly on every query — fine on broadband, sluggish
  * on phones. This emits a compact token → verse-id index for the DEFAULT
- * version (BSB), chunked by the token's first letter so a query downloads one
- * small file instead of the whole Bible. Non-indexed versions keep the legacy
- * book-loop scan (search.js falls back automatically).
+ * version (BSB), chunked by the token's first two letters so a query downloads
+ * a few small files instead of the whole Bible. Non-indexed versions keep the
+ * legacy book-loop scan (search.js falls back automatically).
  *
- * Output: dist/assets/search-index/BSB/<a-z|0>.json
+ * Output: dist/assets/search-index/BSB/<two letters | letter + "_" | 0>.json (pieceOf() below; one for every
+ *   two letters, empty when no word begins so, so a search never asks for a file that is not there)
  *   { "v": 1, "version": "BSB", "tokens": { "love": [id, Δ, Δ, …], … } }
+ *   dist/assets/search-index/BSB/spell-<a-z|0>.json  { "v": 1, "n": { word: verses } }: every word, for the
+ *   spelling check (a slip may be in the second letter, so it reads all the words of the first)
+ *   dist/assets/search-index/text/<book id>/<chapter>.json  { verse: text }: the verses shown, a chapter at a
+ *   time, so a first search does not download whole books (search.js reads the book when it is already stored)
  * Verse ids are (bookIdx << 16) | (ch << 8) | v — bookIdx in data/bible/
  * books.json order (the same order core.js bookOrder uses) — delta-encoded
  * ascending. Decoder: assets/js/search-index.js. Keep the two in sync.
@@ -57,10 +62,13 @@ books.forEach((book, bookIdx) => {
   }
 });
 
-// Chunk by first letter; delta-encode each posting list.
-const chunks = new Map();
+// Chunk by the first two letters (keep pieceOf in step with assets/js/search-index.js); delta-encode each posting list.
+const pieceOf = (w) => /^[a-z]{2}/.test(w) ? w.slice(0, 2) : /^[a-z]/.test(w) ? w[0] + '_' : '0';
+const chunks = new Map(), spell = new Map();
 for (const [tok, ids] of postings) {
-  const key = /^[a-z]/.test(tok) ? tok[0] : '0';
+  const key = pieceOf(tok), first = /^[a-z]/.test(tok) ? tok[0] : '0';
+  if (!spell.has(first)) spell.set(first, {});
+  spell.get(first)[tok] = ids.length;
   let chunk = chunks.get(key);
   if (!chunk) chunks.set(key, (chunk = {}));
   const deltas = new Array(ids.length);
@@ -70,14 +78,32 @@ for (const [tok, ids] of postings) {
 }
 
 const outDir = path.join(DIST, 'assets/search-index', VERSION);
+fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
-let total = 0;
+let total = 0, largest = 0;
+const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
+for (const a of letters) for (const b of [...letters, '_']) if (!chunks.has(a + b)) chunks.set(a + b, {});
+if (!chunks.has('0')) chunks.set('0', {});
 for (const [key, tokens] of chunks) {
   const json = JSON.stringify({ v: 1, version: VERSION, tokens });
   fs.writeFileSync(path.join(outDir, `${key}.json`), json);
-  total += json.length;
+  total += json.length; largest = Math.max(largest, json.length);
 }
-console.log(`[search-index] ${VERSION}: ${postings.size} tokens, ${chunks.size} chunks, ${(total / 1024 / 1024).toFixed(1)} MB raw`);
+for (const [first, n] of spell) fs.writeFileSync(path.join(outDir, `spell-${first}.json`), JSON.stringify({ v: 1, n }));
+console.log(`[search-index] ${VERSION}: ${postings.size} tokens, ${chunks.size} pieces (largest ${Math.round(largest / 1024)} KB), ${(total / 1024 / 1024).toFixed(1)} MB raw`);
+
+// The verses' text a chapter at a time.
+const textDir = path.join(DIST, 'assets/search-index/text');
+fs.rmSync(textDir, { recursive: true, force: true });
+let chFiles = 0;
+for (const book of books) {
+  const file = path.join(ROOT, 'data/bible', VERSION, `${book.id}.json`);
+  if (!fs.existsSync(file)) continue;
+  const chapters = JSON.parse(fs.readFileSync(file, 'utf8')).chapters || {};
+  fs.mkdirSync(path.join(textDir, book.id), { recursive: true });
+  for (const ch of Object.keys(chapters)) { fs.writeFileSync(path.join(textDir, book.id, `${ch}.json`), JSON.stringify(chapters[ch])); chFiles++; }
+}
+console.log(`[search-index] ${VERSION} text: ${chFiles} chapter files`);
 
 /* ── How well known each verse is ──────────────────────────── */
 const base = path.join(DIST, 'assets/search-index');
@@ -173,6 +199,17 @@ for (const [s, list] of post) {
   if (!files.has(k)) files.set(k, {});
   files.get(k)[s] = keep.map(([i, x]) => { const d = i - prev; prev = i; return d * 10 + Math.max(1, Math.min(9, Math.round(x * 9))); });
 }
+// A piece over 40 KB is cut again by the stem's next letter ("_" past its end), up to five letters; words.json lists
+// the cut prefixes (the reader's side, notes() in assets/js/search-index.js, follows them).
+const noteSplit = [];
+const cutNotes = (k, d) => {
+  if (JSON.stringify(d).length <= 40 * 1024 || k.length >= 5) { files.set(k, d); return; }
+  noteSplit.push(k);
+  const parts = {};
+  for (const [s, list] of Object.entries(d)) { const k2 = s.slice(0, k.length + 1).padEnd(k.length + 1, '_'); (parts[k2] ||= {})[s] = list; }
+  for (const [k2, d2] of Object.entries(parts)) cutNotes(k2, d2);
+};
+for (const [k, d] of [...files]) { files.delete(k); cutNotes(k, d); }
 let noteBytes = write('notes-list.json', sections), biggest = 0;
 for (const [k, d] of files) { const n = write(`notes/${k}.json`, d); noteBytes += n; biggest = Math.max(biggest, n); }
 console.log(`[search-index] commentary: ${sections.length} sections, ${post.size} words, ${files.size} files, ${(noteBytes / 1048576).toFixed(1)} MB, largest ${(biggest / 1024).toFixed(0)} KB`);
@@ -193,4 +230,8 @@ for (const L of ['G', 'H']) for (const [code, e] of Object.entries(spelled[L])) 
   (rest[w] ||= []).push(code);
 }
 for (const w of Object.keys(rest)) rest[w] = rest[w].slice(0, 6);
-console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more, ${(write('words.json', { key, all: rest }) / 1024).toFixed(0)} KB`);
+// The rest is read only for a one-word search, by its first letter: words-all/<a-z>.json.
+const byLetter = {};
+for (const [w, codes] of Object.entries(rest)) (byLetter[w[0]] ||= {})[w] = codes;
+for (const l of 'abcdefghijklmnopqrstuvwxyz') write(`words-all/${l}.json`, byLetter[l] || {});   // every letter, so none is missing
+console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort() }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);

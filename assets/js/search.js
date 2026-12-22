@@ -27,7 +27,7 @@
 
 import {
   englishVersion, loadBook, parseRef, normalizeBook, metaBooks, bookLookup, bookOrder,
-  READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL,
+  READER_URL, STRONGS_ROOT, TOPICS_ROOT, TOPICS_INDEX_URL, DATA_ROOT,
   escHtml, computeTextSimilarity, _scoreResult,
   bookCache,
   loadStrongs, _resolve,
@@ -420,6 +420,7 @@ export function handleSearchInput(query) {
   }
 
   out.innerHTML = '<p class="omni-loading">Searching…</p>';
+  _loadArticles(); _buildTopicsIndex();   // the panel above the verses needs them: read alongside the search, not after it
   var literal = extractLiteral(query), allowed = _allowedBooks();
   _search.findAnswers(literal || query, { allowed: allowed, parse: _parseForIndex, books: new Set(books.map(function (b) { return b.name.toLowerCase(); })) }).then(function (res) {
     if (gen !== _searchGeneration) return;
@@ -455,16 +456,35 @@ function _rank(m, text, ph, literal) {
 }
 
 // Puts the verse texts to the index's answers, moves a verse that holds the query as a phrase to the front, and drops the tail.
+// The text of the verses found. A book already stored (read before, or saved by the service worker's background download
+// of the Bible) is read whole; otherwise the BSB's chapters come one small file each (search-index/text/<book>/<ch>.json,
+// tools/build-search-index.mjs), not the whole book: on a first visit that was most of what a search downloaded.
+var _CHAPTER_TEXT = 'BSB';
+function _verseText(version, bookId, chs) {
+  // Many chapters of one book cost more than the book.
+  if (version !== _CHAPTER_TEXT || chs.length > 8 || bookCache[version + ':' + bookId]) return loadBook(version, bookId);
+  var stored = typeof caches !== 'undefined' && caches.match
+    ? caches.match(DATA_ROOT + '/' + version + '/' + bookId + '.json').then(function (r) { return !!r; }, function () { return false; })
+    : Promise.resolve(false);
+  return stored.then(function (has) {
+    if (has) return loadBook(version, bookId);
+    var out = {};
+    return Promise.all(chs.map(function (c) {
+      return fetch(_resolve('../search-index/text/' + bookId + '/' + c + '.json')).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+        .then(function (d) { out[c] = d; });
+    })).then(function () { return out; }, function () { return loadBook(version, bookId); });
+  });
+}
 function _fillVerses(res, literal, version) {
-  var books = metaBooks || [], need = {}, taken = [];
+  var books = metaBooks || [], need = {}, chs = {}, taken = [];
   res.verses.forEach(function (m) {
     var d = decodeVerseId(m.id);
     // Each book is a download: past 18 books, only verses from books already wanted are taken.
     if (!need[d.bookIdx] && Object.keys(need).length >= 18) return;
-    need[d.bookIdx] = true; taken.push({ m: m, d: d });
+    need[d.bookIdx] = true; (chs[d.bookIdx] = chs[d.bookIdx] || {})[d.ch] = 1; taken.push({ m: m, d: d });
   });
   return Promise.all(Object.keys(need).map(function (bi) {
-    return loadBook(version, books[bi].id).then(function (c) { need[bi] = c; }).catch(function () { need[bi] = null; });
+    return _verseText(version, books[bi].id, Object.keys(chs[bi])).then(function (c) { need[bi] = c; }).catch(function () { need[bi] = null; });
   })).then(function () {
     var want = literal && _even(literal);
     var list = taken.map(function (t) {
@@ -1179,3 +1199,11 @@ export function _getSearchHistory() {
   try { return JSON.parse(localStorage.getItem('bsw_search_history') || '[]'); }
   catch (e) { return []; }
 }
+
+// A question in the address (a link, or a search from the search window) starts reading the search's base files as soon
+// as this script runs, before the page's Bible data has loaded: on a first visit that was a quarter of the wait.
+(function () {
+  if (typeof location === 'undefined' || !/[?&]q=/.test(location.search) || /[?&]in=/.test(location.search)) return;
+  ['search-index/words.json', 'topics-lite.json', 'search-index/fame.json', 'search-index/notes-list.json', 'search-index/headings.json'].forEach(function (p) { _search.get(p); });
+  _loadArticles(); _buildTopicsIndex();
+}());
