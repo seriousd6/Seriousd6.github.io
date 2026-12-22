@@ -3,11 +3,14 @@
 // It lists only answers that are live; the full list it will grow into is docs/plans/apologetics-pages.md.
 import Base from '../../../layouts/Base.astro';
 import { teachings } from '../../../lib/apologetics-hub.mjs';
+import { answerDiagrams } from '../../../lib/answer-diagrams.mjs';
+const dgIds = answerDiagrams('teachings');
 const { own, early } = teachings();
 ---
 
 <Base entry="generic" title="Teachings and movements — Kingdom Bible Study" description="What other groups and faiths teach, in their own words, where it parts from the historic Christian faith, and the answer from Scripture.">
 <Fragment slot="head-end">
+{dgIds.length > 0 && <link rel="stylesheet" href="/assets/css/biblepedia.css" />}
 <style is:inline>
   .tmv { max-width: 820px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
   .tmv-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.3rem; }
@@ -36,6 +39,7 @@ const { own, early } = teachings();
         <ul>{early.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     )}
+    {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer="teachings" style="margin-top:2rem"></div>}
     <div class="tmv-more">
       <a href="/answers/reasons-for-faith/">Reasons for faith →</a>
       <a href="/library/subjects/islam/">Answering Islam in the Library →</a>

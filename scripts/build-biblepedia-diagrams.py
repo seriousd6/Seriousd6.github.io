@@ -3422,7 +3422,65 @@ apol_telephone = {
     "further": ["manuscripts-of-the-new-testament", "manuscripts-of-the-old-testament", "scribes", "canon-of-the-new-testament"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone)
+N = []
+n("root", "Eight teachings", 3.5, 0, "", a="heresy", sub="the early church answered")
+# five groups: what each touches, with the key verse of the page under it
+n("g-god", "God", 0.5, 1, "Deuteronomy 6:4", a="", sub=["who God is,", "and which God"])
+n("g-christ", "Christ", 2, 1, "John 1:3", a="", sub="who the Son is")
+n("g-scripture", "Scripture", 3, 1, "Jude 1:3", a="", sub=["what the Bible is, and", "what may be added"])
+n("g-salvation", "Salvation", 5, 1, "Ephesians 2:8-9", a="", sub="how a person is saved")
+n("g-end", "The end", 7, 1, "Matthew 25:46", a="", sub=["what happens", "at the last"])
+n("modalism", "Modalism", 0, 2, "Matthew 28:19", a="", sub=["one person in", "three roles", "Rome, 177 to 202"],
+  note="Father, Son and Spirit are not three persons but one God who shows himself in three ways. Praxeas was in Rome between 177 and 202, by "
+       "Schaff's reckoning. Also touches Christ: its opponents said that this made the Father himself be born, suffer and die. The church answered "
+       "from Scripture that the Son prays to the Father, and the Father sends the Son and the Spirit.")
+n("marcionism", "Marcion", 1, 2, "Luke 10:21", a="", sub=["the Old Testament God", "against Jesus", "Rome, about 140"],
+  note="The God of the Old Testament, who made the world and gave the law, was a lesser, just and harsh god, and Jesus revealed a different God "
+       "of pure kindness. Also touches Scripture: his opponents say that he cut the Gospel of Luke and the letters of Paul to fit. The church "
+       "answered that the Father of Jesus is the Creator, and that the two Testaments tell one story.")
+n("arianism", "Arianism", 2, 2, "John 1:3", a="", sub=["the Son is a creature", "Nicaea, 325"],
+  note="Arius, an elder in Alexandria, taught that the Son was made by the Father before all time, and so had a beginning. The church answered at "
+       "Nicaea in 325 that the Son is \"begotten, not made, being of one substance\" with the Father.")
+n("montanism", "Montanism", 3, 2, "1 John 4:1", a="", sub=["new prophets,", "new scripture", "Phrygia, second century"],
+  note="Montanus, Prisca and Maximilla said that the Holy Spirit spoke through them in ecstasy, with new rules and a new age. The church did not "
+       "deny that God can give prophecy. It rejected the claim that these prophets stood above the church and could add to what the apostles had taught.")
+n("gnosticism", "Gnosticism", 4, 2, "John 1:14", a="gnosticism", sub=["salvation by", "secret knowledge", "second century on"],
+  note="Not one church but a family of teachings, and scholars dispute the name. Also touches God: its teachers said that the world was made by a "
+       "lesser, flawed being. Also touches Christ: the Acts of John, which some link with the same outlook, makes Christ only seem to suffer. The "
+       "church answered that one good God made all things, that the Word became flesh, and that the gospel is open to all.")
+n("pelagianism", "Pelagianism", 5, 2, "Ephesians 2:8-9", a="", sub=["we can obey God by", "the nature he gave us", "condemned 418 and 431"],
+  note="Pelagius, a British teacher who lived in Rome until about 410, taught that human nature was not damaged by Adam's sin. He denied some of "
+       "what was charged to him. Carthage in 418 and Ephesus in 431 condemned the teaching. Scripture says that all share in the fall, that we can "
+       "do nothing apart from Christ, and that salvation is a gift, not earned.")
+n("judaizers", "The Judaizers", 6, 2, "Acts 15:10-11", a="", sub=["the law of Moses", "for salvation", "the first church"],
+  note="The apostles answered at Jerusalem, and Paul in Galatians, that we are saved by the grace of the Lord Jesus, not by works of the law. "
+       "This is not an attack on Jewish believers who keep Jewish customs as their heritage. The error is to make the customs a condition for salvation.")
+n("universalism", "Universalism", 7, 2, "Matthew 25:46", a="", sub=["all will be saved", "in the end"],
+  note="It starts from a true thing, that God wants everyone to be saved. But Jesus spoke of \"eternal punishment\" alongside \"eternal life\", "
+       "and the historic churches, Catholic, Orthodox and Protestant, have all taught that the punishment of the lost does not end. We may hope "
+       "and pray for all, and still not teach that all will be saved.")
+apol_error_tree = {
+    "id": "apol-family-tree-of-error", "kind": "tree",
+    "title": "The family tree of error: eight old teachings, by what they touch",
+    "caption": "Eight teachings from the first centuries, each put under the matter it touches most. It describes teachings and not the groups that "
+               "hold them today; the pages name no living group in this picture. A teaching can touch more than one matter, as the note on it says. "
+               "The picture does not decide whether a teaching is wrong: each page sets out what the church answered, from Scripture.",
+    "unit": [150, 96], "box": [142, 72],
+    "nodes": N,
+    "families": [{"from": "root", "to": ["g-god", "g-christ", "g-scripture", "g-salvation", "g-end"]},
+                 {"from": "g-god", "to": ["modalism", "marcionism"]}, {"from": "g-christ", "to": ["arianism"]},
+                 {"from": "g-scripture", "to": ["montanism"]},
+                 {"from": "g-salvation", "to": ["gnosticism", "pelagianism", "judaizers"]}, {"from": "g-end", "to": ["universalism"]}],
+    "marriages": [],
+    "refs": ["Deuteronomy 6:4", "John 1:3", "Jude 1:3", "Ephesians 2:8-9", "Matthew 25:46", "Matthew 28:19", "Luke 10:21",
+             "1 John 4:1", "John 1:14", "Acts 15:10-11"],
+    "links": [{"label": "Teachings and movements", "href": "answers/teachings/"}],
+    "answers": ["teachings", "arianism", "modalism", "gnosticism", "marcionism", "pelagianism", "judaizers", "montanism", "universalism"],
+    "articles": [],
+    "further": ["heresy", "trinity", "canon", "justification", "circumcision", "hell", "eternal-punishment"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -3474,7 +3532,7 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
     ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
@@ -3490,7 +3548,7 @@ PERIODS = [
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
-    ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game"]),
+    ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
 ]
 PERIODS = [(_s, _p, [i for i in _ids if i not in HELD]) for _s, _p, _ids in PERIODS]
@@ -3545,6 +3603,7 @@ BLURB = {
     "shield-of-the-trinity": "The old Shield of the Trinity, with a verse for each line, and why the usual analogies fall short.",
     "apol-case-at-a-glance": "The ten questions of the Reasons for faith hub in order, each with the one answer to open first.",
     "apol-witnesses-timeline": "Paul's letters, the four Gospels, Josephus, Pliny, Papias and Irenaeus on one scale, AD 20 to 180, with the dates as the pages give them.",
+    "apol-family-tree-of-error": "Eight teachings the early church answered, grouped by what each touches: God, Christ, Scripture, salvation, the end.",
     "apol-resurrection-matrix": "Six other explanations of Easter and the Christian one, set against what each has to explain, in the words of the pages.",
     "apol-telephone-game": "A whisper passes down one line and cannot be checked; the Bible was copied in many places at once, and the lines can be set side by side.",
     "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
