@@ -42,6 +42,24 @@ def unlinked_refs(html):
     bare = re.sub(r'<a\b[^>]*>.*?</a>', '', html or '', flags=re.S)
     return [m.group(0) for m in _FULLREF.finditer(bare)]
 
+# Every link must have exactly this shape. A helper once wrote <a class=“ref” data-ref=“Romans 11:1”> (curly or
+# &ldquo; quotes): the class was "there", so the old check passed it, but the browser saw no ref link (B - Reader,
+# 2026-12-22; 79 in Romans 1-3 and 32 in Matthew 8 were repaired).
+# The data-ref must also be one parseRef (assets/js/core.js) reads: "Book 3:16", "Book 3:16-18", "Book 3", "Book 28-30".
+# A relative "vv.17&ndash;19" or "v.36", or a bare "11:31", looked like a link and did nothing (47 in Matthew 23-25,
+# repaired 2026-12-22 with the book from the entry or the link text; a link around "Nostra Aetate" was unwrapped).
+# Entities such as &ndash; are fine: the browser decodes them before the reader sees the reference.
+_GOOD_LINK = re.compile(r'<a class="ref" data-ref="([^"<>“”]+)">')
+_REF_SHAPE = re.compile(r'(?:[1-4]\s+)?(?:[A-Za-z]+\s+)*[A-Za-z]+\s+\d+(?::\d+)?(?:-(?:\d+:)?\d+)?')
+def bad_links(html):
+    bad = []
+    for t in re.findall(r'<a\b[^>]*>', html or ''):
+        m = _GOOD_LINK.fullmatch(t)
+        ref = __import__('html').unescape(m.group(1)).strip().replace('–', '-').replace('—', '-') if m else ''
+        if not m or not _REF_SHAPE.fullmatch(ref):
+            bad.append(t)
+    return bad
+
 VALID_SCHOOLS = {
     'eastern-antiochene', 'eastern-alexandrian', 'latin-fathers', 'reformed',
     'lutheran', 'wesleyan-arminian', 'puritan-evangelical', 'grammatical-historical'
@@ -163,6 +181,8 @@ def validate_verse(book, ch):
                   f'A {book} {ch}:{v}: prose is HTML, {w} words (target ~500, 350–650)')
         ul = unlinked_refs(html)
         check(not ul, f'A {book} {ch}:{v}: every scripture ref is a .ref link (unlinked: {ul[:4]})')
+        bl = bad_links(html)
+        check(not bl, f'A {book} {ch}:{v}: every link is <a class="ref" data-ref="..."> (bad: {bl[:3]})')
         t = tags.get(v)
         check(isinstance(t, dict), f'A {book} {ch}:{v}: has a tags entry')
         if isinstance(t, dict) and 'qa' in t:
@@ -206,6 +226,8 @@ def validate_section(book):
             check(450 <= tot <= 1100, f'B {book} {ch}:{k}: {tot} words total (target 500–1000)')
             ul = [r for d in SECTION_DOMAINS for r in unlinked_refs(sec.get(d, ''))]
             check(not ul, f'B {book} {ch}:{k}: every scripture ref is a .ref link (unlinked: {ul[:4]})')
+            bl = [t for d in SECTION_DOMAINS for t in bad_links(sec.get(d, ''))]
+            check(not bl, f'B {book} {ch}:{k}: every link is <a class="ref" data-ref="..."> (bad: {bl[:3]})')
             check(bool(sec.get('pericope_label')) and bool(sec.get('range')),
                   f'B {book} {ch}:{k}: has pericope_label + range')
     if not any_ch:
