@@ -3309,8 +3309,9 @@ apol_resurrection = {
     "title": "The resurrection: the facts and the explanations",
     "caption": "The honest summary on the page is that none of the six is shown to be impossible, and none alone covers everything without strain; most "
                "sceptical historians combine them. Cells say how each view accounts for the fact, in the words of its defenders; the line under each "
-               "name is the reply the page gives. The grid does not decide between them: the page says history can narrow the choice but cannot make "
-               "it for you.",
+               "name is the reply the page gives. The grid does not decide between them, and the page says history can narrow the choice but cannot make "
+               "it for you. The Christian takes the appearances, the tomb and the change in his followers to be best explained by the "
+               "fact itself, and says that one event covers all of it.",
     "cols": [{"label": "His death", "ref": "Mark 15:44"},
              {"label": "The burial and the tomb", "ref": "Mark 15:42-47"},
              {"label": "Appearances to his followers", "ref": "1 Corinthians 15:5-6"},
@@ -3365,12 +3366,13 @@ apol_resurrection = {
         ]},
         {"label": "The Christian explanation", "rows": [
             cn("7. God raised Jesus", None, [
-                [None, "He was crucified under Pilate and was buried (1 Corinthians 15:3-4)"],
-                [None, "A tomb found empty, which the page says many historians doubt; it rests more on the appearances and the tomb together than on either alone"],
+                [None, "Christ died for our sins and was buried (1 Corinthians 15:3-4); he was crucified under Pilate"],
+                [None, "The tomb found empty (John 20:3-8). The page says many historians doubt this, so the Christian case rests on the tomb and the appearances together, not on either alone"],
                 [None, "Appearances to Peter and the Twelve, and a report of appearances to more than five hundred at once (1 Corinthians 15:5-6)"],
                 [None, "To a sceptic like James and to an enemy like Paul (1 Corinthians 15:7-8)"],
                 [None, "A body of people who changed. Acts reports Peter saying within weeks, \"God raised Him from the dead\" (Acts 2:24); the page notes some critics hold Luke composed such speeches"]],
-               "The page says a critic may reply that a chain of ordinary, unknown events is more likely than a miracle, and that the choice depends on the question that comes before the history: whether there is a God who acts."),
+               "The page says the Christian holds that one event covers all of it; a critic replies that a chain of ordinary, unknown events is more likely than a miracle. "
+               "The choice depends on the question that comes before the history: whether there is a God who acts."),
         ]},
     ],
     "refs": ["Mark 15:42-47", "1 Corinthians 15:3-8", "Matthew 28:11-15", "John 20:3-8", "Acts 2:22-24"],
@@ -3422,7 +3424,7 @@ apol_telephone = {
 
 ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
-HELD = {"apol-resurrection-matrix"}
+HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shelf":
