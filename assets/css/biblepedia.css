@@ -2780,3 +2780,6 @@ a.bp-dg-bd-book:hover .bp-dg-bd-name, a.bp-dg-bd-book:focus-visible .bp-dg-bd-na
 .bp-dg-zm-block.is-minor rect, .bp-dg-zm-share.is-minor rect { fill: var(--sh-minor); stroke: var(--sh-minor); } .bp-dg-zm-block.is-gospel rect, .bp-dg-zm-share.is-gospel rect { fill: var(--sh-gospel); stroke: var(--sh-gospel); }
 .bp-dg-zm-block.is-paul rect, .bp-dg-zm-share.is-paul rect { fill: var(--sh-paul); stroke: var(--sh-paul); } .bp-dg-zm-block.is-general rect, .bp-dg-zm-share.is-general rect { fill: var(--sh-general); stroke: var(--sh-general); }
 .bp-dg-zm-block.is-prophecy rect, .bp-dg-zm-share.is-prophecy rect { fill: var(--sh-prophecy); stroke: var(--sh-prophecy); }
+.bp-dg-zm-see { cursor: pointer; }
+.bp-dg-zm-see text { font-size: 10.5px; fill: var(--color-primary, #4a5d23); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+.bp-dg-zm-see:hover text, .bp-dg-zm-see:focus text { text-decoration-color: currentColor; }

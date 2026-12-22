@@ -1606,7 +1606,7 @@ function _zoomSvg(d) {
     }
     var xs = [X0];
     ws.forEach(function (w) { xs.push(xs[xs.length - 1] + w); });
-    var q = wrap(r.quote, 29), bh = 38, h = Math.max(bh + 8, 22 + q.length * 13) + (r.brackets ? 26 : 0);
+    var q = wrap(r.quote, 29), bh = 38, h = Math.max(bh + 8, 22 + q.length * 13) + (r.brackets || r.see ? 26 : 0);
     out.push('<text class="bp-dg-zm-row" x="0" y="' + (y + 15) + '">' + _e(r.label) + '</text>');
     q.forEach(function (l, li) { out.push('<text class="bp-dg-zm-quote" x="0" y="' + (y + 31 + li * 13) + '">' + _e(l) + '</text>'); });
     r.blocks.forEach(function (b, bi) {
@@ -1623,6 +1623,10 @@ function _zoomSvg(d) {
       out.push('<path class="bp-dg-zm-bracket" d="M' + x1.toFixed(1) + ' ' + by + 'v4H' + x2.toFixed(1) + 'v-4"/>');
       var mid = (x1 + x2) / 2, tw = _tw(k.text, 5.6), lx = Math.max(X0 + tw / 2, Math.min(X1 - tw / 2, mid));
       out.push('<text class="bp-dg-zm-btext" x="' + lx.toFixed(1) + '" y="' + (by + 17) + '"><title>' + _e(k.refs.join('; ')) + '</title>' + _e(k.text) + '</text>');
+    });
+    (r.see || []).forEach(function (k) {   // a line pointing elsewhere in Scripture, under the row
+      out.push('<g class="bp-dg-zm-see" data-ref="' + _e(k.ref) + '" tabindex="0" role="button"><title>' + _e(k.ref) + '</title>' +
+        '<text x="' + X0 + '" y="' + (y + bh + 19) + '">' + _e(k.text + ': ' + k.ref.replace('-', '\u2013')) + ' \u203a</text></g>');
     });
     y += h + 8;
   });
@@ -1647,7 +1651,8 @@ function _zoomSvg(d) {
 function _zoomList(d) {
   return '<details class="bp-dg-words"><summary>The same, in words</summary><ul>' + d.rows.map(function (r) {
     return '<li><b>' + _e(r.label) + '</b> (' + _e(r.quote) + '): ' + r.blocks.map(function (b) { return _e(b.label) + ' ' + _refSpan(b.ref); }).join('; ') + '.' +
-      (r.brackets || []).map(function (k) { return ' ' + _e(k.text) + ': ' + k.refs.map(_refSpan).join(', ') + '.'; }).join('') + '</li>';
+      (r.brackets || []).map(function (k) { return ' ' + _e(k.text) + ': ' + k.refs.map(_refSpan).join(', ') + '.'; }).join('') +
+      (r.see || []).map(function (k) { return ' ' + _e(k.text) + ': ' + _refSpan(k.ref) + '.'; }).join('') + '</li>';
   }).join('') + '</ul></details>';
 }
 

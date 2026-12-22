@@ -3934,7 +3934,14 @@ def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
         for text, i, j, refs, phrase in row.get("brackets", []):
             for r in refs.split(): has_phrase(r, phrase)
             br.append({"text": text, "i": i, "j": j, "refs": [name + " " + r for r in refs.split()]})
-        out.append({"label": row["label"], "short": row["short"], "quote": row["quote"], "blocks": blocks, **({"brackets": br} if br else {})})
+        see = []    # a line under the row pointing elsewhere in Scripture: (text, file, book, ref, phrase checked there)
+        for text, sf, sn, sr, phrase in row.get("see", []):
+            sc = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", sf + ".json"), encoding="utf8"))["chapters"]
+            c, v = sr.split("-")[0].split(":")
+            assert _bn(phrase) in _bn(sc[c][v]), f"{f}: \"{phrase}\" is not in {sn} {sr}"
+            see.append({"text": text, "ref": sn + " " + sr})
+        out.append({"label": row["label"], "short": row["short"], "quote": row["quote"], "blocks": blocks,
+                    **({"brackets": br} if br else {}), **({"see": see} if see else {})})
     if cover:   # the rows together hold every verse of the book, in order
         assert out[0]["blocks"][0]["f"] == 0 and out[-1]["blocks"][-1]["t"] == len(order) - 1, f"{f}: rows do not cover the book"
         for p, q in zip(out, out[1:]): assert q["blocks"][0]["f"] == p["blocks"][-1]["t"] + 1, f"{f}: gap or overlap before {q['label']}"
@@ -3955,12 +3962,13 @@ zoom_amos = zoom("amos", "Amos", "amos", "minor", "Amos: the shape of the book",
      {"label": "Three messages, two woes", "short": "Messages", "quote": "\"Hear this word\" (3:1, 4:1, 5:1); \"Woe\" (5:18, 6:1)", "end": "6:14",
       "blocks": [("Hear this word", "3:1", "Hear this word"), ("Hear this word", "4:1", "Hear this word"), ("Hear this word", "5:1", "Hear this word"),
                  ("Woe", "5:18", "Woe", "accent"), ("Woe", "6:1", "Woe", "accent")]},
-     {"label": "Five visions", "short": "Visions", "quote": "\"This is what the Lord GOD showed me\"", "end": "9:10",
+     {"label": "Five visions", "short": "Visions", "quote": "\"This is what the Lord GOD showed me\" (7:1, 7:4, 8:1)", "end": "9:10",
       "blocks": [("Locusts", "7:1", "showed me"), ("Fire", "7:4", "showed me"), ("Plumb line", "7:7", "showed me"),
                  ("Amaziah", "7:10", "Amaziah", "story"), ("Summer fruit", "8:1", "showed me"), ("At the altar", "9:1", "I saw the Lord")],
       "brackets": [("\"So the LORD relented\"", 0, 1, "7:3 7:6", "relented"), ("\"I will no longer spare them\"", 2, 4, "7:8 8:2", "no longer spare")]},
      {"label": "Restoration", "short": "Restoration", "quote": "\"In that day\" (9:11)", "end": "9:15",
-      "blocks": [("\"I will restore the fallen tent of David\"", "9:11", "restore the fallen tent of David", "hope")]}],
+      "blocks": [("\"I will restore the fallen tent of David\"", "9:11", "restore the fallen tent of David", "hope")],
+      "see": [("James quotes 9:11\u201312 at the council in Jerusalem", "acts", "Acts", "15:16-17", "fallen tent of David")]}],
     articles=["amos", "amos-book-of"] if has("amos-book-of") else ["amos"], refs=["Amos 1:3", "Amos 3:1", "Amos 7:1", "Amos 9:11"])
 
 ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos)
