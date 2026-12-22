@@ -391,12 +391,21 @@
     var resultsEl = document.getElementById('reader-results');
     if (!bookSel || !resultsEl) return;
 
-    var banner = mk('div', 'reader-study-banner');
-    banner.setAttribute('hidden', '');
-    resultsEl.parentNode.insertBefore(banner, resultsEl);
+    // src/pages/read may have put an empty banner here before the first paint, to keep its room for a
+    // book that has one (no layout shift when the links arrive); use it rather than add a second.
+    var banner = resultsEl.parentNode.querySelector('.reader-study-banner');
+    if (!banner) {
+      banner = mk('div', 'reader-study-banner');
+      banner.setAttribute('hidden', '');
+      resultsEl.parentNode.insertBefore(banner, resultsEl);
+    }
 
     function update() {
       var state  = window._readerNavState;
+      // The kept room waits for the passage: before it is drawn there is no book to judge by.
+      if (!state && banner.classList.contains('reader-study-banner--pending')) return;
+      banner.classList.remove('reader-study-banner--pending');
+      banner.removeAttribute('aria-hidden');
       var bookId = (state && state.bookId) || bookSel.value;
       var ch     = (state && state.ch != null) ? state.ch : -1;
       var items  = getBannerItems(bookId, ch);

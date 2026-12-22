@@ -1,5 +1,17 @@
 ---
+import fs from 'node:fs';
 import Base from '../../layouts/Base.astro';
+// Books whose chapters carry the "Study resources" banner (main.js getBannerItems: every chapter of a book
+// with a study guide, book guide or commentary). The pre-paint script below keeps the banner's room for them.
+const bannerKeys = {};
+{
+  const content = JSON.parse(fs.readFileSync('./data/books-content.json', 'utf8')).books || {};
+  for (const b of JSON.parse(fs.readFileSync('./data/bible/books.json', 'utf8'))) {
+    const c = content[b.id];
+    if (!c || !((c.deep_dive && c.deep_dive.exists) || (c.guide && c.guide.exists) || (c.commentary && c.commentary.exists))) continue;
+    for (const k of [b.name, b.id, ...(b.abbrevs || [])]) bannerKeys[String(k).toLowerCase().replace(/[^a-z0-9]/g, '')] = 1;
+  }
+}
 ---
 
 <Base entry="reader" title={"The Holy Bible — Kingdom Bible Study"} description={"Read the Bible by reference with version switching."} bodyAttrs={{"class":"reader-page"}}>
@@ -44,10 +56,14 @@ import Base from '../../layouts/Base.astro';
           <!-- Before the first paint, keep the room the results will take (reader.js decides the same way):
                a passage to load → a screen's height; a first visit → the quick-start panel; else the
                one-line "continue" banner. Without it the footer jumped down as the text arrived. -->
-          <script is:inline>(function(){var r=document.getElementById('reader-results'),f=false,h=[];try{f=window.self!==window.top}catch(e){f=true}
+          <script is:inline define:vars={{ BANNER: bannerKeys }}>(function(){var r=document.getElementById('reader-results'),f=false,h=[];try{f=window.self!==window.top}catch(e){f=true}
 try{h=JSON.parse(localStorage.getItem('bsw_history')||'[]')}catch(e){}
 r.classList.add(location.search.length>1||(f&&h.length)?'reader-results--await':h.length?'reader-results--back':'reader-results--first');
-try{var q=new URLSearchParams(location.search);if(/:\s*\d+\s*$/.test(q.get('ref')||q.get('q')||''))r.classList.add('reader-results--verse')}catch(e){}})();</script>
+try{var q=new URLSearchParams(location.search),ref=q.get('ref')||q.get('q')||'';if(/:\s*\d+\s*$/.test(ref))r.classList.add('reader-results--verse');
+/* A book with study resources gets its banner above the text once main.js has read books-content.json: keep its
+   room now (wide screens; phones show it only with Tools open), so the text is not pushed down when it comes. */
+var m=/^\s*([1-3]?\s*[A-Za-z][A-Za-z .]*?)\.?\s+\d/.exec(ref);
+if(m&&window.matchMedia('(min-width: 641px)').matches&&BANNER[m[1].toLowerCase().replace(/[^a-z0-9]/g,'')]){var b=document.createElement('div');b.className='reader-study-banner reader-study-banner--pending';b.setAttribute('aria-hidden','true');r.parentNode.insertBefore(b,r)}}catch(e){}})();</script>
 
         </div>
 

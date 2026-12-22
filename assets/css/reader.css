@@ -1132,6 +1132,8 @@ body:not(.bsw-xref-notes-on) .reader-xref-note { display: none; }
   font-family: var(--font-ui);
   font-size: 0.85rem;
 }
+/* Room kept before the first paint (src/pages/read) until main.js fills it: one line, unseen. */
+.reader-study-banner--pending { visibility: hidden; min-height: 2.75rem; }
 .reader-study-banner__icon  { font-size: 1rem; flex-shrink: 0; }
 .reader-study-banner__text  { color: var(--color-muted); flex-shrink: 0; }
 .reader-study-banner__link  {
@@ -4029,6 +4031,22 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
    the JS insertion points). Mobile (≤640px) keeps its dedicated stacked
    layout and 44px targets.
    ══════════════════════════════════════════════════════════════════════════ */
+@media (min-width: 641px) {
+  /* The reader's scripts add nine buttons to this row after load and it wraps to a second line: the
+     text below was pushed down ~38px (layout shift 0.017). Measured 2026-12-22, the finished row is
+     92px when the reader column is 735px or more and 128px (three lines) below about 720px, which is
+     every screen 641-799px wide: keep that height from the first paint. */
+  body.reader-page:not(.bsw-reader-mode):not(.is-embedded) .reader-controls { min-height: 92px; align-content: flex-start; }
+  /* The lists are as wide as their longest entry once filled (160px / 71px measured); empty they were
+     narrower, and the row slid sideways when the 66 books arrived. */
+  .reader-controls #reader-book-select { min-width: 10rem; }
+  .reader-controls #reader-ch-select { min-width: 4.5rem; }
+  /* A select is as wide as its widest entry; with 36 versions that is always the 14rem cap. */
+  .reader-controls .reader-browse-select--ver { width: 14rem; }
+}
+@media (min-width: 641px) and (max-width: 799px) {
+  body.reader-page:not(.bsw-reader-mode):not(.is-embedded) .reader-controls { min-height: 128px; }
+}
 @media (min-width: 641px) {
   .reader-controls {
     display: flex;
