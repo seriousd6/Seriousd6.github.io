@@ -4056,8 +4056,8 @@ zoom_lamentations = zoom("lamentations", "Lamentations", "lamentations-book-of",
     articles=["lamentations-book-of"], refs=["Lamentations 1:1", "Lamentations 3:22-23", "Lamentations 5:21"])
 zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of the book",
     "The Psalter's own shape: five books, each closed by a blessing of God (quoted under each book's name). Within a book a box is a run "
-    "of psalms whose titles name the same singer or collection; where the titles name no one, the box is dashed and named by the psalms' "
-    "own words. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
+    "whose titles name the same singer or collection; untitled psalms are counted with their neighbours. Where the titles name no one, "
+    "the box is dashed and named by what its psalms say. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
     "foot is the whole Psalter, to scale. The titles are quoted from the Majority Standard Bible, the Berean text with the psalm titles "
     "kept. Tap a box to read it.",
     [{"label": "Book One", "short": "Book One", "quote": "\"from everlasting to everlasting. Amen and Amen\" (41:13)", "end": "41:13",
@@ -4074,12 +4074,13 @@ zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of 
       "blocks": [("Moses", "90:1", "prayer of Moses"), ("Shelter; Sabbath", "91:1", "He who dwells in the shelter", "story"),
                  ("The LORD reigns", "93:1", "The LORD reigns", "story"), ("David", "101:1", "of David"),
                  ("The afflicted", "102:1", "one who is afflicted", "story"), ("David", "103:1", "Of David"),
-                 ("Bless the LORD", "104:1", "Bless the LORD", "story")],
-      "brackets": [("\"The LORD reigns\"", 2, 2, "93:1 96:10 97:1 99:1", "The LORD reigns")]},
+                 ("Hallelujah", "104:1", "Bless the LORD", "story")],
+      "brackets": [("\"The LORD reigns\"", 2, 2, "93:1 96:10 97:1 99:1", "The LORD reigns"),
+                   ("Each ends \"Hallelujah!\"", 6, 6, "104:35 105:45 106:48", "Hallelujah")]},
      {"label": "Book Five", "short": "Book Five", "quote": "\"Let everything that has breath praise the LORD!\" (150:6)", "end": "150:6",
       "blocks": [("Thanks", "107:1", "Give thanks to the LORD", "story"), ("David", "108:1", "of David"),
                  ("Hallelujah", "111:1", "Hallelujah", "story"), ("The Law", "119:1", "the Law of the LORD", "story"),
-                 ("Ascents", "120:1", "song of ascents"), ("Hallelujah", "135:1", "Hallelujah", "story"),
+                 ("Ascents", "120:1", "song of ascents"), ("Praise, lament", "135:1", "Hallelujah", "story"),
                  ("David", "138:1", "Of David"), ("Hallelujah", "146:1", "Hallelujah", "story")],
       "brackets": [("\"A song of ascents\" (15)", 4, 4,
                     "120:1 121:1 122:1 123:1 124:1 125:1 126:1 127:1 128:1 129:1 130:1 131:1 132:1 133:1 134:1", "song of ascents"),
@@ -4090,7 +4091,7 @@ zoom_revelation = zoom("revelation", "Revelation", "revelation", "prophecy", "Re
     "Revelation's own shape. Four times John says he was \"in the Spirit\" (1:10; 4:2; 17:3; 21:10), and each time a new vision opens: "
     "on Patmos, in heaven, in a wilderness, on a high mountain. The seven letters, the seals and the trumpets follow the book's own "
     "counting; the dashed boxes are the pauses between the sixth and seventh seal and the sixth and seventh trumpet. The third and "
-    "fourth visions open with the same words from the same angel, one showing the prostitute and one the bride. Boxes are to scale in "
+    "fourth visions open with the same words, each spoken by one of the seven angels who had the bowls, one showing the prostitute and one the bride. Boxes are to scale in "
     "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. "
     "Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the order of these visions in different ways; "
     "the drawing shows only how the book itself is laid out.",
@@ -4104,7 +4105,7 @@ zoom_revelation = zoom("revelation", "Revelation", "revelation", "prophecy", "Re
       "brackets": [("\"He who has an ear, let him hear what the Spirit says to the churches\"", 0, 6,
                     "2:7 2:11 2:17 2:29 3:6 3:13 3:22", "He who has an ear")]},
      {"label": "In the Spirit: heaven", "short": "Heaven", "quote": "\"At once I was in the Spirit\" (4:2)", "end": "11:19",
-      "blocks": [("The throne", "4:1", "door standing open in heaven"), ("The Lamb", "5:1", "scroll"),
+      "blocks": [("The throne", "4:1", "door standing open in heaven"), ("Scroll, Lamb", "5:1", "scroll"),
                  ("Six seals", "6:1", "seven seals"), ("Pause", "7:1", "four angels", "story"),
                  ("7th seal", "8:1", "seventh seal"), ("Six trumpets", "8:6", "seven trumpets"),
                  ("Pause", "10:1", "another mighty angel", "story"), ("7th trumpet", "11:15", "seventh angel sounded")],
@@ -4126,7 +4127,45 @@ zoom_revelation = zoom("revelation", "Revelation", "revelation", "prophecy", "Re
       "brackets": [("\"Come, I will show you\" the bride", 0, 0, "21:9", "Come, I will show you"),
                    ("\"I am coming soon\"", 2, 2, "22:7 22:12 22:20", "coming soon")]}],
     articles=["revelation"], refs=["Revelation 1:10", "Revelation 4:2", "Revelation 17:3", "Revelation 21:10"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation)
+zoom_matthew = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel", "Matthew: the shape of the book",
+    "The shape Matthew gave his Gospel, drawn from his own repeated words. Five times a long block of Jesus' teaching closes with \"When "
+    "Jesus had finished\" (7:28; 11:1; 13:53; 19:1; 26:1; quoted under each row's name), and each row here runs up to one of those lines: "
+    "deeds, then words. Twice \"From that time on Jesus began\" turns the story, first to preaching (4:17) and then to the cross (16:21). "
+    "The same words, \"teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease\", stand at 4:23 and "
+    "9:35, around the Sermon on the Mount and the mighty works. The darker boxes are the five teachings. Boxes are to scale in verses "
+    "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to "
+    "read it; the phrases are the Berean Standard Bible's.",
+    [{"label": "Beginnings", "short": "Beginnings", "quote": "\"This is the record of the genealogy of Jesus Christ\" (1:1)", "end": "4:16",
+      "blocks": [("Genealogy", "1:1", "record of the genealogy"), ("Birth", "1:18", "birth of Jesus Christ"), ("Magi", "2:1", "Magi"),
+                 ("Egypt", "2:13", "flee to Egypt"), ("John", "3:1", "John the Baptist"), ("Baptism", "3:13", "to be baptized"),
+                 ("Tempted", "4:1", "to be tempted"), ("Galilee", "4:12", "withdrew to Galilee")]},
+     {"label": "The kingdom preached", "short": "1", "quote": "\"When Jesus had finished saying these things\" (7:28)", "end": "7:29",
+      "blocks": [("\"Repent\"", "4:17", "From that time on Jesus began to preach"), ("The Sermon on the Mount", "5:1", "went up on the mountain", "accent")],
+      "brackets": [("\"From that time on\" (1)", 0, 0, "4:17", "From that time on Jesus began"),
+                   ("\"You have heard that it was said ... But I tell you\"", 1, 1, "5:21 5:27 5:33 5:38 5:43", "it was said")]},
+     {"label": "Mighty works, the Twelve", "short": "2", "quote": "\"After Jesus had finished instructing His twelve disciples\" (11:1)", "end": "11:1",
+      "blocks": [("Mighty works", "8:1", "came down from the mountain"), ("Laborers few", "9:35", "teaching in their synagogues"),
+                 ("The Twelve sent", "10:1", "twelve disciples", "accent")]},
+     {"label": "Questions, parables", "short": "3", "quote": "\"When Jesus had finished these parables\" (13:53)", "end": "13:53",
+      "blocks": [("John's question", "11:2", "John heard in prison"), ("Lord of the Sabbath", "12:1", "Sabbath"),
+                 ("Parables of the kingdom", "13:1", "sat by the sea", "accent")],
+      "brackets": [("\"The kingdom of heaven is like\"", 2, 2, "13:24 13:31 13:33 13:44 13:45 13:47 13:52", "kingdom of heaven is like")]},
+     {"label": "Toward the cross", "short": "4", "quote": "\"When Jesus had finished saying these things\" (19:1)", "end": "19:2",
+      "blocks": [("Hometown", "13:54", "hometown"), ("Herod; loaves", "14:1", "Herod the tetrarch"), ("Who am I?", "16:13", "Who do people say"),
+                 ("He must suffer", "16:21", "From that time on Jesus began"), ("Transfigured", "17:1", "high mountain"),
+                 ("The church", "18:1", "Who then is the greatest", "accent")],
+      "brackets": [("\"From that time on\" (2)", 3, 3, "16:21", "From that time on Jesus began")]},
+     {"label": "Jerusalem", "short": "5", "quote": "\"When Jesus had finished saying all these things\" (26:1)", "end": "26:1",
+      "blocks": [("On the road", "19:3", "Pharisees came and tested Him"), ("The King comes", "21:1", "approached Jerusalem"),
+                 ("Woes", "23:1", "spoke to the crowds", "accent"), ("The end of the age", "24:1", "left the temple", "accent")],
+      "brackets": [("\"Woe to you, scribes and Pharisees\"", 2, 2, "23:13 23:15 23:23 23:25 23:27 23:29", "Woe to you, scribes and Pharisees")]},
+     {"label": "The cross, the empty tomb", "short": "Passion", "quote": "\"the Son of Man will be handed over to be crucified\" (26:2)", "end": "28:20",
+      "blocks": [("Plot", "26:2", "Passover is two days away"), ("Supper", "26:17", "Unleavened Bread"), ("Gethsemane", "26:36", "Gethsemane"),
+                 ("Caiaphas", "26:57", "Caiaphas"), ("Pilate", "27:1", "conspired against Jesus"), ("The cross", "27:32", "carry the cross", "accent"),
+                 ("Buried", "27:57", "Arimathea"), ("Risen", "28:1", "first day of the week", "hope"), ("Sent", "28:16", "eleven disciples", "hope")],
+      "brackets": [("\"I am with you always\"", 8, 8, "28:20", "I am with you always")]}],
+    articles=["matthew-gospel-according-to"], refs=["Matthew 4:17", "Matthew 7:28", "Matthew 16:21", "Matthew 26:1"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4196,7 +4235,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4235,6 +4274,7 @@ BLURB = {
     "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon), the main rounds begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
     "zoom-psalms": "The Psalter's own shape: five books, each closed by a blessing of God, and within them the runs of psalms their titles give to David, Korah, Asaph and others.",
     "zoom-revelation": "Revelation's own shape: four visions, each opened \"in the Spirit\", with the seven letters, seals, trumpets and bowls as the book counts them.",
+    "zoom-matthew": "Matthew's own shape: five blocks of Jesus' teaching, each closed with \"When Jesus had finished\", and two turns at \"From that time on Jesus began\".",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
