@@ -19,7 +19,9 @@ git fetch -q origin || exit 1
 # last moved, merge their change in first (three-way, base = this branch's copy), or stop on a conflict, so a push
 # never overwrites someone else's edit. (A retry after "origin moved" once nearly did.)
 TMPB=$(mktemp); TMPO=$(mktemp); TMPM=$(mktemp); TMPW=$(mktemp)
-for P in $PATHS; do
+# The batch list and status.py are always brought up to origin's too: the checklist is regenerated from them, and a
+# worktree with older copies once nearly pushed a checklist that dropped another session's 70 new batches.
+for P in $PATHS docs/agents/step8-batches.json scripts/step8/status.py; do
   [ -f "$P" ] || continue
   B=$(git rev-parse -q --verify "HEAD:$P" 2>/dev/null); O=$(git rev-parse -q --verify "origin/master:$P" 2>/dev/null)
   [ "$B" = "$O" ] && continue
