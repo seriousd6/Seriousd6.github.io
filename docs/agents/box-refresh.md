@@ -60,11 +60,14 @@ refresh copied all of it through wsl.exe's pipe (10-20 minutes in all). Now only
   full copy outright.
 
 Where the time goes (measured 2026-12-22, with other sessions keeping the CPU at 60-70%):
-- Reading a newly built file on the PC costs about 10-45 ms, most likely the antivirus scanning it. Every build
-  rewrites all 16,600 pages in dist, so listing them takes 5-10 minutes. Unchanged data files are not read (cache).
+- Reading a newly built file on the PC waits about 10-45 ms, most likely the antivirus scanning it. Every build
+  rewrites all 16,600 pages in dist, though only a few hundred change. One reader took 13 minutes for them; the
+  listing now reads with 32 threads, which overlap the waits (about 40 s). Unchanged data files are not read (cache).
 - The full copy reads all 85,000 files (about 25 minutes); Git Bash's tar adds little to that.
 - On the box: `cp -al` about 7 s, checking every file with no saved checksums about 18 s, the final check about 3 s.
 - A test (24,838 files to send, 122 MB, the rest kept) passed the final check exactly.
+- First real run, 90df2e019: 398 files sent (14 MB), 85,417 kept, final check exact, about 19 minutes in all with
+  the one-reader listing (the full copy took 26 the run before).
 - Excluding the kbs-box folder from antivirus scanning would make the PC side seconds; that is David's call (security setting).
 
 Files beside the site that belong to the fast copy: `site.manifest` and `site.hashes.json`. Deleting either is safe;

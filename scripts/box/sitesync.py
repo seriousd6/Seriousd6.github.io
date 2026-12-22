@@ -25,6 +25,7 @@ has with the same checksum and is sent only the rest.
 The live site's folder is only read here. Nothing is ever written into an existing file.
 """
 import hashlib, json, os, shutil, stat, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 
 
 def sha1_of(path):
@@ -64,7 +65,7 @@ def manifest(out, dist, data_paths):
             cache = json.load(f)
     except (OSError, ValueError):
         cache = {}
-    new_cache, entries = {}, {}
+    new_cache, entries, files = {}, {}, []
     sources = [("dist", dist, "")] + [(".", p, p.rstrip("/")) for p in data_paths]
     for src, top, prefix in sources:
         if not os.path.exists(top):
@@ -74,14 +75,16 @@ def manifest(out, dist, data_paths):
             site_rel = "/".join(x for x in (prefix, rel) if x)
             check_name(site_rel)
             st = os.stat(path)
-            key = os.path.abspath(path)
-            hit = cache.get(key)
-            if hit and hit[0] == st.st_size and hit[1] == st.st_mtime_ns:
-                digest = hit[2]
-            else:
-                digest = sha1_of(path)
-            new_cache[key] = [st.st_size, st.st_mtime_ns, digest]
-            entries[site_rel] = (digest, st.st_size, src)
+            files.append((src, path, site_rel, os.path.abspath(path), st.st_size, st.st_mtime_ns))
+    # Every build rewrites all 16,600 pages, and the first read of a new file on this PC waits about 30 ms (the
+    # antivirus, most likely). The waits overlap: 32 readers at once read them 9 times faster than one (2026-12-22).
+    todo = sorted({f[3] for f in files if (cache.get(f[3]) or [None, None])[:2] != [f[4], f[5]]})
+    with ThreadPoolExecutor(32) as pool:
+        fresh = dict(zip(todo, pool.map(sha1_of, todo)))
+    for src, path, site_rel, key, size, mtime in files:
+        digest = fresh[key] if key in fresh else cache[key][2]
+        new_cache[key] = [size, mtime, digest]
+        entries[site_rel] = (digest, size, src)
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         for rel in sorted(entries):
             digest, size, src = entries[rel]

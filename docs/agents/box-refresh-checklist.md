@@ -32,6 +32,13 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 - None recorded here.
 
+## Queue (no owner yet)
+
+- [ ] **Junk in commentary sources** (B - Reader, 2026-12-22): `data/commentary/cow-sources/calvin/romans.json` entry
+  [16][21] holds about 29,000 words of scraped text unrelated to the verse; only Calvin's own paragraph on 16:21 is
+  genuine. Other cow-sources entries may carry the same. Not blocking Step 8 (its helpers use only each voice's own
+  comment). Needs a scan of all cow-sources for entries far longer than their voice's usual length, then trimming.
+
 ## Done 2026-12-22
 
 - [x] The fast copy: refreshes send only changed files (David asked 2026-12-22; scripts/box/sitesync.py, guide section
