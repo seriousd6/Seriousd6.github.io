@@ -2619,7 +2619,7 @@ _TN = tn("Noah", "10:1", kids=[
             tn("Seba", "10:7", "uncertain; Arabia or Africa"), tn("Havilah", "10:7", "Arabia"), tn("Sabtah", "10:7", "probably Arabia"),
             tn("Raamah", "10:7", "south Arabia", kids=[tn("Sheba", "10:7", "the Sabaeans of south Arabia"), tn("Dedan", "10:7", "north-west Arabia")]),
             tn("Sabteca", "10:7", "uncertain", a="sabtecha"),
-            tn("Nimrod", "10:8-12", "a kingdom in Babylon; built Nineveh")]),
+            tn("Nimrod", "10:8-12", "a kingdom in Babylon; Nineveh built by him or by Asshur (10:11)")]),
         tn("Mizraim", "10:6", "Egypt", kids=[
             tn("Ludites", "10:13", "uncertain", a="ludim"), tn("Anamites", "10:13", "uncertain", a="anamim"), tn("Lehabites", "10:13", "probably Libyans", a=""),
             tn("Naphtuhites", "10:13", "probably the Nile delta", a="naphtuhim"), tn("Pathrusites", "10:14", "Upper Egypt (Pathros)", a=""),
@@ -2670,7 +2670,8 @@ nations = {
     "title": "The table of nations",
     "caption": "Genesis 10 traces the peoples Israel knew to the three sons of Noah, in the order Japheth, Ham, Shem. Read across: each name's sons are to its right. "
                "Many names are also the names of peoples or lands; the note in italics is what each is usually linked with, and many are uncertain. "
-               "Jewish tradition counts seventy nations here; the Greek Old Testament is said to count seventy-two. "
+               "Jewish tradition counts seventy nations here; the Greek Old Testament, which adds Elishah among Japheth's sons and Cainan son of Arphaxad (compare Luke 3:36), counts seventy-two. "
+               "The same two numbers appear in the manuscripts of Luke 10:1, where Jesus sends out seventy or seventy-two. "
                "The chapter does not tell how every people of the earth is related to these names.",
     "unit": [150, 27], "box": [112, 22], "sidew": 250,
     "nodes": N, "families": _fam,
