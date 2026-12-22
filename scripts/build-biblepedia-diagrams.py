@@ -3482,9 +3482,163 @@ apol_error_tree = {
     "further": ["heresy", "trinity", "canon", "justification", "circumcision", "hell", "eternal-punishment"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree)
+# ── 55. Ezekiel's temple (Ezekiel 40-43) ─────────────────────────────────────────────────────
+# Plan in long cubits (Ezekiel 40:5), north at the top, east on the right. The whole is 500 square (42:15-20). East to west:
+# outer gate 50, outer court 100, inner gate 50, inner court 100, the temple 100, the building on the west 100 (the usual
+# reconstruction; Ezekiel gives the parts, not every position). The house is drawn larger below.
+_EZ = 500
+_ring = lambda o, i: [[o, o], [_EZ - o, o], [_EZ - o, _EZ - o], [o, _EZ - o], [o, o], [i, i], [i, _EZ - i], [_EZ - i, _EZ - i], [_EZ - i, i], [i, i]]
+EZ = [
+    sp("wall", "rect", "Outer wall, 500 cubits square", "Ezekiel 40:5; 42:15-20",
+       "A wall round the whole temple area, one rod thick and one rod high, the rod being six long cubits (Ezekiel 40:5). The man measured it on all "
+       "four sides, five hundred cubits each, \"to separate the holy from the common\" (42:15-20). A long cubit is \"a cubit and a handbreadth\", "
+       "about 21 inches or 52 cm, so the square is about 850 feet on a side.",
+       at=[8, -2, "start"], x=0, y=0, w=_EZ, h=_EZ),
+    sp("pavement", "poly", "Lower pavement", "Ezekiel 40:17-18",
+       "\"There were chambers and a pavement laid out all around the court. Thirty chambers faced the pavement, which flanked the gateways and "
+       "corresponded to the length of the gates; this was the lower pavement\" (Ezekiel 40:17-18). So the pavement ran fifty cubits deep, the length "
+       "of a gate, along the wall. Ezekiel does not say where the thirty chambers stood along it, so they are not drawn.",
+       a="pavement", at=[60, 474, "start"], pts=_ring(6, 56)),
+    sp("kitchen-nw", "rect", "Kitchens for the people's offerings", "Ezekiel 46:21-24",
+       "In each of the four corners of the outer court was a small court, forty cubits long and thirty wide, with ovens built round its walls. \"These "
+       "are the kitchens where those who minister at the temple will cook the sacrifices offered by the people\" (Ezekiel 46:21-24).",
+       at=[8, 46, "start"], x=6, y=6, w=40, h=30),
+    sp("kitchen-ne", "rect", "Kitchen", "Ezekiel 46:21-24", "One of the four corner kitchens (Ezekiel 46:21-24).", x=454, y=6, w=40, h=30),
+    sp("kitchen-sw", "rect", "Kitchen", "Ezekiel 46:21-24", "One of the four corner kitchens (Ezekiel 46:21-24).", x=6, y=464, w=40, h=30),
+    sp("kitchen-se", "rect", "Kitchen", "Ezekiel 46:21-24", "One of the four corner kitchens (Ezekiel 46:21-24).", x=454, y=464, w=40, h=30),
+    sp("east-gate", "rect", "East gate, kept shut", "Ezekiel 40:6-16; 43:1-5; 44:1-3",
+       "The gate facing east, where the measuring began: seven steps up, three chambers on each side, fifty cubits long and twenty-five wide "
+       "(Ezekiel 40:6-16). Through it Ezekiel saw \"the glory of the God of Israel coming from the east\"; \"the glory of the LORD entered the "
+       "temple through the gate facing east\" and filled it (43:2-5). Afterwards the gate was shut: \"It shall not be opened, and no man shall "
+       "enter through it, because the LORD, the God of Israel, has entered through it\" (44:2). Only the prince might sit inside it to eat before the "
+       "LORD (44:3). The outer court had no gate on the west.",
+       a="gate", at=[498, 232, "end"], x=450, y=237.5, w=50, h=25),
+    sp("north-gate", "rect", "North gate", "Ezekiel 40:20-23",
+       "The gate facing north, with the same measurements as the east gate, fifty cubits by twenty-five, seven steps up (Ezekiel 40:20-22). A "
+       "hundred cubits on, the inner court had a gate facing it (40:23).",
+       a="gate", at=[268, 30, "start"], x=237.5, y=0, w=25, h=50),
+    sp("south-gate", "rect", "South gate", "Ezekiel 40:24-27",
+       "The gate facing south, the same as the others: fifty cubits by twenty-five, seven steps up, palm trees on its side pillars (Ezekiel 40:24-26). "
+       "A hundred cubits on was the inner court's south gate (40:27).",
+       a="gate", at=[268, 478, "start"], x=237.5, y=450, w=25, h=50),
+    sp("inner-court", "rect", "Inner court", "Ezekiel 40:47; 40:28-37",
+       "\"He measured the court. It was square, a hundred cubits long and a hundred cubits wide. And the altar was in front of the temple\" "
+       "(Ezekiel 40:47). It stood higher than the outer court: its three gates had eight steps where the outer gates had seven (40:22, 31).",
+       a="court", at=[250, 214, "middle"], x=200, y=200, w=100, h=100),
+    sp("in-east", "rect", "Inner east gate", "Ezekiel 40:32-34",
+       "The inner court's east gate, fifty cubits by twenty-five, with eight steps; its portico faced the outer court (Ezekiel 40:32-34). The three "
+       "inner gates face the three outer gates, a hundred cubits apart (40:19, 23, 27).",
+       a="gate", at=[325, 232, "middle"], x=300, y=237.5, w=50, h=25),
+    sp("in-north", "rect", "Inner north gate", "Ezekiel 40:35-43",
+       "The inner north gate, like the others, where the offerings were prepared (Ezekiel 40:35-37). By its portico was a room where the burnt offering was washed, and eight tables "
+       "stood at this gate, four inside and four outside, \"on which the sacrifices were to be slaughtered\", with four more tables of dressed stone "
+       "for the utensils (40:38-43). Where at the gate the tables stood is not told; they are drawn by its outer end.",
+       a="gate", at=[268, 166, "start"], x=237.5, y=150, w=25, h=50),
+    sp("in-south", "rect", "Inner south gate", "Ezekiel 40:28-31",
+       "The inner south gate, by which Ezekiel was first brought into the inner court: fifty cubits by twenty-five, eight steps, its portico facing "
+       "the outer court (Ezekiel 40:28-31).",
+       a="gate", at=[268, 340, "start"], x=237.5, y=300, w=25, h=50),
+    sp("tables", "many", "Eight tables", "Ezekiel 40:39-41",
+       "Eight tables for slaughtering the burnt offerings, sin offerings and guilt offerings, four inside the gateway and four outside (Ezekiel 40:39-41).",
+       size=3, pts=[[242, 146], [247, 146], [253, 146], [258, 146], [242, 156], [247, 156], [253, 156], [258, 156]]),
+    sp("zadok-rooms", "many", "Rooms for the priests", "Ezekiel 40:44-46",
+       "Two chambers in the inner court, \"one beside the north gate and facing south, and another beside the south gate and facing north\" "
+       "(Ezekiel 40:44). The one facing south was for the priests who kept charge of the temple, the one facing north for those who kept charge of "
+       "the altar: \"the sons of Zadok, the only Levites who may approach the LORD to minister before Him\" (40:45-46). Their size is not given.",
+       a="zadok", size=9, pts=[[288, 210], [288, 290]]),
+    sp("altar", "rect", "The altar", "Ezekiel 40:47; 43:13-27",
+       "The altar stood in the inner court, in front of the temple (Ezekiel 40:47). It rose in stages: a base with a gutter, a ledge sixteen cubits "
+       "square, a second ledge fourteen square, and a hearth twelve cubits square and four high, with four horns; its steps faced east (43:13-17). "
+       "It was to be cleansed for seven days, and \"from the eighth day on, the priests are to present your burnt offerings and peace offerings on "
+       "the altar. Then I will accept you, declares the Lord GOD\" (43:18-27).",
+       a="altar", at=[250, 236, "middle"], x=241, y=241, w=18, h=18),
+    sp("north-rooms", "rect", "Priests' chambers, north", "Ezekiel 42:1-14; 46:19-20",
+       "A building of three storeys, a hundred cubits long and fifty wide, with a walkway ten cubits wide in front (Ezekiel 42:1-6). \"The north and "
+       "south chambers facing the temple courtyard are the holy chambers where the priests who approach the LORD will eat the most holy "
+       "offerings\"; there the priests left the garments they ministered in before going out to the people (42:13-14). At its western end was the "
+       "place where the priests boiled the guilt and sin offerings and baked the grain offering (46:19-20).",
+       a="chamber", at=[150, 178, "middle"], x=100, y=150, w=100, h=50),
+    sp("south-rooms", "rect", "Priests' chambers, south", "Ezekiel 42:10-12",
+       "The same building again on the south side: \"They had the same length and width, with similar exits and dimensions\" (Ezekiel 42:10-12).",
+       a="chamber", at=[150, 328, "middle"], x=100, y=300, w=100, h=50),
+    sp("house", "room", "The temple", "Ezekiel 40:48-41:26",
+       "The house itself, a hundred cubits long (Ezekiel 41:13), drawn larger below.",
+       a="temple", at=[152, 221, "middle"], x=105, y=225, w=95, h=50),
+    sp("west-bldg", "rect", "The building on the west", "Ezekiel 41:12-15",
+       "\"The building that faced the temple courtyard on the west was seventy cubits wide, and the wall of the building was five cubits thick all "
+       "around, with a length of ninety cubits\" (Ezekiel 41:12). Ezekiel does not say what it was for.",
+       at=[50, 254, "middle"], x=10, y=200, w=80, h=100),
+    sp("river", "line", "The river from the threshold", "Ezekiel 47:1-12",
+       "\"I saw water flowing from under the threshold of the temple toward the east ... coming down from under the south side of the temple, south "
+       "of the altar\"; outside, it trickled out on the south side of the east gate (Ezekiel 47:1-2). It deepened until it was a river no one could "
+       "cross, and where it flowed everything lived; on its banks grew trees whose \"fruit will be used for food and their leaves for healing\" "
+       "(47:5-12). John saw the same river and trees in the new Jerusalem (Revelation 22:1-2).",
+       a="river", at=[380, 284, "middle"], pts=[[200, 266], [300, 266], [350, 270], [500, 270]]),
+    # the house, drawn larger
+    sp("side", "band", "Side rooms, three storeys", "Ezekiel 41:5-11",
+       "Side rooms four cubits wide round the house, \"one above another in three levels of thirty rooms each\", resting on ledges so that nothing was "
+       "fastened into the temple wall, and widening as the wall narrowed upward; their outer wall was five cubits thick, with an open area round "
+       "them (Ezekiel 41:5-11). The temple wall itself was six cubits thick (41:5).",
+       a="chamber", at=[146, 230.6, "middle"], x=105, y=225, w=83, h=50, t=9),
+    sp("portico", "room", "Portico, ten steps up", "Ezekiel 40:48-49",
+       "The porch at the front, twenty cubits wide and twelve deep, with ten steps leading up to it and a column by the side pillars on each side "
+       "(Ezekiel 40:48-49).",
+       at=[194, 252, "middle"], x=188, y=240, w=12, h=20),
+    sp("columns", "many", "Two columns", "Ezekiel 40:49",
+       "\"There were columns by the side pillars, one on each side\" (Ezekiel 40:49), as Jachin and Boaz stood before Solomon's temple.",
+       dot=1.2, pts=[[202, 238], [202, 262]]),
+    sp("nave", "room", "Outer sanctuary", "Ezekiel 41:1-2, 15-21",
+       "The outer sanctuary, forty cubits long and twenty wide (Ezekiel 41:2), the size of the main hall of Solomon's temple. It was panelled with "
+       "wood and carved all round with cherubim and palm trees, each cherub with two faces, a man's toward one palm and a young lion's toward the "
+       "other (41:16-20).",
+       a="holy-place", at=[162, 248, "middle"], x=142, y=240, w=40, h=20),
+    sp("table", "rect", "Table of wood", "Ezekiel 41:22",
+       "\"There was an altar of wood three cubits high and two cubits square ... And the man told me, 'This is the table that is before the LORD'\" "
+       "(Ezekiel 41:22). Ezekiel names no lampstand and no ark.",
+       at=[146, 256, "start"], x=143, y=249, w=2, h=2),
+    sp("doors", "veil", "Double doors", "Ezekiel 41:23-25",
+       "\"Both the outer sanctuary and the inner sanctuary had double doors, and each door had two swinging panels\", carved with cherubim and palm "
+       "trees (Ezekiel 41:23-25). No veil is mentioned.",
+       at=[141, 238, "middle"], x=141, y=240, w=0, h=20),
+    sp("inner", "room", "Most Holy Place", "Ezekiel 41:3-4",
+       "The inner room, twenty cubits square, which the man alone entered: \"This is the Most Holy Place\" (Ezekiel 41:3-4). Ezekiel did not go in.",
+       a="holy-of-holies", at=[130, 252, "middle"], x=120, y=240, w=20, h=20),
+]
+ezekiel_temple = {
+    "id": "ezekiels-temple", "kind": "plan", "scale": 1.3,
+    "title": "Ezekiel's temple",
+    "caption": "The temple Ezekiel saw in a vision in the twenty-fifth year of the exile, about 573 BC (Ezekiel 40:1-4), as a man measured it with a "
+               "rod of six long cubits. North is at the top, and the house is drawn larger below. Ezekiel gives the sizes of the gates, courts, rooms "
+               "and the whole square of five hundred cubits; where he does not say exactly where a part stood, the spacing follows the usual "
+               "reconstruction. Christians read the vision in more than one way: as a temple still to be built when Christ reigns on earth; as a "
+               "picture, in the forms Israel knew, of God dwelling with his people, fulfilled in Christ, who called his body the temple (John 2:19-21), "
+               "and in his church; or as a promise to the exiles whose full meaning is the new creation, where John saw no temple, \"because the Lord "
+               "God Almighty and the Lamb are its temple\" (Revelation 21:22). The plan shows what Ezekiel measured; it does not decide between them. "
+               "Choose any part to read about it.",
+    "w": _EZ, "h": _EZ, "shapes": EZ, "east": "East: the gate the glory entered →",
+    "texts": [{"x": 380, "y": 120, "t": "Outer court"}],
+    "inset": {"x": 98, "y": 222, "w": 108, "h": 56, "scale": 5.6, "label": "The house, drawn larger",
+              "keys": ["side", "portico", "columns", "nave", "table", "doors", "inner"]},
+    "main": ["wall", "pavement", "kitchen-nw", "kitchen-ne", "kitchen-sw", "kitchen-se", "west-bldg", "north-rooms", "south-rooms", "house",
+             "inner-court", "east-gate", "north-gate", "south-gate", "in-east", "in-north", "in-south", "tables", "zadok-rooms", "altar", "river"],
+    "order": ["east-gate", "north-gate", "south-gate", "in-east", "in-north", "tables", "in-south", "zadok-rooms", "altar", "north-rooms",
+              "south-rooms", "kitchen-nw", "west-bldg", "river", "portico", "columns", "nave", "table", "doors", "inner"],
+    "unnumbered": ["wall", "pavement", "inner-court", "side"],
+    "refs": ["Ezekiel 40-43", "Ezekiel 44:1-3", "Ezekiel 46:19-24", "Ezekiel 47:1-12", "John 2:19-21", "Revelation 21:22-22:2"],
+    "articles": ["ezekiel-book-of", "temple"],
+    "further": ["ezekiel", "glory-of-god", "zadok", "millennium", "tree-of-life"],
+}
+for _x in EZ:
+    if _x["k"] in ("east-gate", "north-gate", "south-gate", "in-east", "in-north", "in-south"): _x["tone"] = "ezgate"
+    if _x["k"] == "wall": _x["tone"] = "ezwall"
+    if _x["k"] == "pavement": _x["tone"] = "ezpave"
+    if _x["k"] == "inner-court": _x["tone"] = "ezcourt"
+    if _x["k"].startswith("kitchen") or _x["k"] in ("north-rooms", "south-rooms", "west-bldg"): _x["tone"] = "ezbldg"
+    if _x["k"] == "river": _x["tone"] = "water"
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
-HELD = set()
+HELD = {"ezekiels-temple"}
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shelf":
@@ -3534,7 +3688,7 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
     ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
@@ -3543,7 +3697,7 @@ PERIODS = [
                                                  "priestly-courses", "feasts"]),
     ("Old Testament", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
                                            "house-of-omri"]),
-    ("Old Testament", "Exile and return", ["exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
+    ("Old Testament", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
     ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
@@ -3608,6 +3762,7 @@ BLURB = {
     "apol-family-tree-of-error": "Eight teachings the early church answered, grouped by what each touches: God, Christ, Scripture, salvation, the end.",
     "apol-resurrection-matrix": "Six other explanations of Easter and the Christian one, set against what each has to explain, in the words of the pages.",
     "apol-telephone-game": "A whisper passes down one line and cannot be checked; the Bible was copied in many places at once, and the lines can be set side by side.",
+    "ezekiels-temple": "The temple Ezekiel saw in exile, measured gate by gate: the 500-cubit square, its courts and gates, the house, and the river from the threshold.",
     "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
     "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",

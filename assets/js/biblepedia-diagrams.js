@@ -294,7 +294,7 @@ function _planSvg(d, slug) {
       'M' + f0.X(ins.x + ins.w) + ' ' + f0.Y(ins.y + ins.h) + 'L' + f1.X(ins.x + ins.w) + ' ' + f1.Y(ins.y) + '"/>');
     out.push('<text class="bp-dg-compass" x="' + f1.X(ins.x) + '" y="' + (f1.Y(ins.y) - 8) + '">' + _e(ins.label || '') + '</text>');
   }
-  var paint = ['court', 'band', 'room', 'poly', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil', 'step'];
+  var paint = ['court', 'band', 'room', 'poly', 'gate', 'rect', 'many', 'circle', 'wings', 'lamp', 'veil', 'line', 'step'];
   frames.forEach(function (F) {
     var ks = F.keys.filter(function (k) { return by[k]; }).sort(function (a, b) {
       var za = by[a].z != null ? by[a].z : paint.indexOf(by[a].shape), zb = by[b].z != null ? by[b].z : paint.indexOf(by[b].shape);
@@ -305,6 +305,9 @@ function _planSvg(d, slug) {
       var fill = x.fill ? ' style="fill:' + _e(x.fill) + '"' : '';   // a colour of its own, e.g. each stone of the breastpiece
       if (x.shape === 'step') {                  // a numbered stop on a route, the same size at any scale
         g = '<g class="bp-dg-num"><circle cx="' + X(x.x) + '" cy="' + Y(x.y) + '" r="11"/><text x="' + X(x.x) + '" y="' + (Y(x.y) + 4) + '">' + (num[k] || '') + '</text></g>';
+      } else if (x.shape === 'line') {           // an open line: pts [[x, y], ...] (Ezekiel's river)
+        var dl = 'M' + x.pts.map(function (p) { return X(p[0]) + ' ' + Y(p[1]); }).join('L');
+        g = '<path d="' + dl + '"/><path class="bp-dg-hit" d="' + dl + '" style="fill:none;stroke-width:12px;stroke:transparent"/>';
       } else if (x.shape === 'poly') {           // any outline: pts [[x, y], ...]
         g = '<path' + fill + ' d="M' + x.pts.map(function (p) { return X(p[0]) + ' ' + Y(p[1]); }).join('L') + 'Z"/>';
       } else if (x.shape === 'court') {

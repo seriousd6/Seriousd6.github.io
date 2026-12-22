@@ -2667,3 +2667,16 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
   .bp-diagram__compare.is-fold td::before { content: attr(data-col); display: block; font-size: .72rem; font-weight: 700;
     text-transform: uppercase; letter-spacing: .05em; color: var(--color-text-muted, var(--color-muted, #666)); }
 }
+
+/* Ezekiel's temple: the wall, the pavement, the courts, gates and buildings, and the river */
+.bp-dg-spot.is-tone-ezwall rect { fill: none; stroke: var(--color-text-muted, #666); stroke-width: 7; }
+.bp-dg-spot.is-tone-ezpave path { fill: rgba(138, 143, 152, .16); stroke: none; }
+.bp-dg-spot.is-tone-ezcourt rect { fill: rgba(216, 178, 60, .12); stroke-dasharray: 5 3; }
+.bp-dg-spot.is-tone-ezgate rect { fill: var(--dg-prophet); stroke: none; }
+.bp-dg-spot.is-tone-ezbldg rect { fill: var(--color-surface-subtle, #f3efe6); }
+.bp-dg-spot.is-line path:not(.bp-dg-hit) { fill: none; stroke: #3b82c4; stroke-width: 3; stroke-linecap: round; }
+.bp-dg-spot.is-line:hover path:not(.bp-dg-hit), .bp-dg-spot.is-line:focus-visible path:not(.bp-dg-hit),
+.bp-dg-spot.is-line.is-picked path:not(.bp-dg-hit) { stroke: var(--dg-cur); }
+.bp-dg-spot.is-tone-ezwall:hover rect, .bp-dg-spot.is-tone-ezwall.is-picked rect { fill: none; stroke: var(--dg-cur); }
+[data-theme="dark"] .bp-dg-spot.is-tone-ezpave path { fill: rgba(154, 160, 170, .14); }
+[data-theme="dark"] .bp-dg-spot.is-line path:not(.bp-dg-hit) { stroke: #6aa8e0; }
