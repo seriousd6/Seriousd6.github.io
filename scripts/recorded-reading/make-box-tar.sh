@@ -12,6 +12,6 @@ STAGE=$(mktemp -d)
 mkdir -p "$STAGE/audio"
 cp scripts/recorded-reading/box/apply.sh scripts/recorded-reading/box/README.md "$STAGE/audio/"
 cp -r "$PACK" "$STAGE/audio/souer"
-tar -cf "$OUT" -C "$STAGE" audio
+tar -cf - -C "$STAGE" audio > "$OUT"   # stdout: GNU tar reads "C:..." as a remote host
 rm -rf "$STAGE"
 echo "Wrote $OUT: $N chapters, $(du -h "$OUT" | cut -f1)"

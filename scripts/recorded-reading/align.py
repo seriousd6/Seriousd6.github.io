@@ -150,7 +150,9 @@ for f in files:
         val = max(0.0, round(float(times[fr]) - 0.12, 2)) if fr is not None else nxt
         v[keys[i]] = val; nxt = val
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    json.dump({'dur': round(len(audio) / SR, 2), 'v': v, 'score': round(sc, 3)}, open(out, 'w'))
+    with open(out + '.tmp', 'w') as fh:              # a killed run leaves no half-written file
+        json.dump({'dur': round(len(audio) / SR, 2), 'v': v, 'score': round(sc, 3)}, fh)
+    os.replace(out + '.tmp', out)
     done += 1
     print(f"{book['id']} {ch}: {len(audio)/SR:.0f}s audio in {time.time()-t0:.0f}s, score {sc:.2f}", flush=True)
 print('done', done)
