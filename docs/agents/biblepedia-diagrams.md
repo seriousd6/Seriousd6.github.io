@@ -75,6 +75,7 @@ the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, 
 | venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
 | barcode | where a Hebrew or Greek word falls, one mark a verse | `word-love` | `barcode()` in the build script reads `data/strongs/refs`: `axis`, `total`, `rows` |
 | bands | one structure band a book, every book the same width; on a book's own article only its band | `book-bands-ot`, `book-bands-nt` | `_band()` reads the site's book-introduction outlines and `BAND_MARKS` (phrases checked in the BSB at build): `rows` with `parts`, `marks`, `ch`; `caption_one` |
+| zoom | one book's own shape, row by row: blocks to scale within a row (widened only to fit a name), brackets over repeats, dashed blocks for stories, a whole-book strip at the foot | `zoom-amos` | `zoom()` in the build script: each block runs to the verse before the next; every phrase checked in the BSB and the whole book covered (unless `cover=False`): `rows` with `blocks`, `brackets`, `a`, `k` |
 | chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
 | cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
 | ring | items in a circle, item 1 at the top | `priestly-courses`, `nehemiahs-gates` | `ring`, `start`, `ccw`, `center`, `table` |

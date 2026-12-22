@@ -2752,3 +2752,31 @@ a.bp-dg-bd-book:hover .bp-dg-bd-name, a.bp-dg-bd-book:focus-visible .bp-dg-bd-na
 .bp-dg-bd-kind.is-general, .bp-dg-bd-mk.is-general path { fill: var(--sh-general) !important; } .bp-dg-bd-part.is-general rect { fill: var(--sh-general); stroke: var(--sh-general); } .bp-dg-bd-mk.is-two.is-general circle { stroke: var(--sh-general); }
 .bp-dg-bd-kind.is-prophecy, .bp-dg-bd-mk.is-prophecy path { fill: var(--sh-prophecy) !important; } .bp-dg-bd-part.is-prophecy rect { fill: var(--sh-prophecy); stroke: var(--sh-prophecy); } .bp-dg-bd-mk.is-two.is-prophecy circle { stroke: var(--sh-prophecy); }
 .bp-diagram--bands .bp-dg--bands.is-one { min-width: 480px; max-width: 708px; }
+/* zoom: one book's own shape */
+.bp-diagram--zoom .bp-dg--zoom { width: 100%; height: auto; min-width: 600px; max-width: 760px; }
+.bp-dg-zm-row { font-size: 13px !important; font-weight: 700; }
+.bp-dg-zm-quote { font-size: 11px !important; font-style: italic; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-zm-block { cursor: pointer; outline: none; }
+.bp-dg-zm-block rect { fill-opacity: .14; stroke-width: 1.4; }
+.bp-dg-zm-block.is-accent rect { fill-opacity: .85; }
+.bp-dg-zm-block.is-accent text { fill: #fff !important; }
+.bp-dg-zm-block.is-near rect { fill-opacity: .35; }
+.bp-dg-zm-block.is-story rect { fill-opacity: 0; stroke-dasharray: 4 3; }
+.bp-dg-zm-block.is-hope rect { fill: var(--dg-right) !important; stroke: var(--dg-right) !important; fill-opacity: .14; stroke-width: 2; }
+.bp-dg-zm-block:hover rect, .bp-dg-zm-block:focus-visible rect { stroke-width: 2.6; }
+.bp-dg-zm-label { font-size: 11.5px !important; font-weight: 700; text-anchor: middle; pointer-events: none; }
+.bp-dg-zm-range { font-size: 10px !important; text-anchor: middle; pointer-events: none; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-zm-block.is-accent .bp-dg-zm-range { fill: #fff !important; opacity: .85; }
+.bp-dg-zm-bracket { fill: none; stroke: var(--dg-line); stroke-width: 1.2; }
+.bp-dg-zm-btext { font-size: 10.5px !important; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-zm-ch { fill: var(--dg-node); stroke: var(--dg-line); stroke-width: .4; }
+.bp-dg-zm-ch.is-odd { fill: var(--color-surface, #fff); }
+.bp-dg-zm-chn { font-size: 9.5px !important; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-zm-share rect { fill-opacity: .35; }
+.bp-dg-zm-share.is-odd rect { fill-opacity: .6; }
+.bp-dg-zm-share text { font-size: 10px !important; text-anchor: middle; }
+.bp-dg-zm-block.is-law rect, .bp-dg-zm-share.is-law rect { fill: var(--sh-law); stroke: var(--sh-law); } .bp-dg-zm-block.is-history rect, .bp-dg-zm-share.is-history rect { fill: var(--sh-history); stroke: var(--sh-history); }
+.bp-dg-zm-block.is-wisdom rect, .bp-dg-zm-share.is-wisdom rect { fill: var(--sh-wisdom); stroke: var(--sh-wisdom); } .bp-dg-zm-block.is-major rect, .bp-dg-zm-share.is-major rect { fill: var(--sh-major); stroke: var(--sh-major); }
+.bp-dg-zm-block.is-minor rect, .bp-dg-zm-share.is-minor rect { fill: var(--sh-minor); stroke: var(--sh-minor); } .bp-dg-zm-block.is-gospel rect, .bp-dg-zm-share.is-gospel rect { fill: var(--sh-gospel); stroke: var(--sh-gospel); }
+.bp-dg-zm-block.is-paul rect, .bp-dg-zm-share.is-paul rect { fill: var(--sh-paul); stroke: var(--sh-paul); } .bp-dg-zm-block.is-general rect, .bp-dg-zm-share.is-general rect { fill: var(--sh-general); stroke: var(--sh-general); }
+.bp-dg-zm-block.is-prophecy rect, .bp-dg-zm-share.is-prophecy rect { fill: var(--sh-prophecy); stroke: var(--sh-prophecy); }

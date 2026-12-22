@@ -1584,6 +1584,73 @@ function _bandsList(d, slug) {
   }).join('') + '</ul></details>';
 }
 
+// ── Zoom (one book's own shape: rows of boxes that start where the text's own words start them) ──
+// d.rows: [{label, short, quote, blocks: [{label, r, ref, f, t, tone}], brackets: [{text, i, j, refs}]}]; f and t are verse
+// indexes in the book. Each row is drawn to scale in verses within itself; the strip at the foot is the whole book (d.ch).
+function _zoomSvg(d) {
+  var W = 760, X0 = 176, X1 = 752, PW = X1 - X0, out = [], y = 6;
+  var wrap = function (t, max) {
+    var lines = [''];
+    t.split(' ').forEach(function (w) { var l = lines[lines.length - 1]; if (l && (l + ' ' + w).length > max) lines.push(w); else lines[lines.length - 1] = l ? l + ' ' + w : w; });
+    return lines;
+  };
+  d.rows.forEach(function (r, ri) {
+    // widths to scale in verses, except that a box too short for its name is widened to MIN and the rest share what is left
+    var need = r.blocks.map(function (b) { return Math.max(_tw(b.label, 6.1), _tw(b.r, 5.3)) + 12; });
+    var n = r.blocks.reduce(function (a, b) { return a + b.t - b.f + 1; }, 0), ws = r.blocks.map(function (b) { return PW * (b.t - b.f + 1) / n; });
+    for (var pass = 0; pass < 4; pass++) {
+      var small = ws.map(function (w, i) { return w < need[i]; }), fixed = need.reduce(function (a, x, i) { return a + (small[i] ? x : 0); }, 0);
+      var rest = ws.reduce(function (a, w, i) { return a + (small[i] ? 0 : w); }, 0);
+      if (!rest) break;
+      ws = ws.map(function (w, i) { return small[i] ? need[i] : w * (PW - fixed) / rest; });
+    }
+    var xs = [X0];
+    ws.forEach(function (w) { xs.push(xs[xs.length - 1] + w); });
+    var q = wrap(r.quote, 29), bh = 38, h = Math.max(bh + 8, 22 + q.length * 13) + (r.brackets ? 26 : 0);
+    out.push('<text class="bp-dg-zm-row" x="0" y="' + (y + 15) + '">' + _e(r.label) + '</text>');
+    q.forEach(function (l, li) { out.push('<text class="bp-dg-zm-quote" x="0" y="' + (y + 31 + li * 13) + '">' + _e(l) + '</text>'); });
+    r.blocks.forEach(function (b, bi) {
+      var x1 = xs[bi] + 1, x2 = xs[bi + 1] - 1, w = x2 - x1, cx = x1 + w / 2;
+      var lab = _bdFit(b.label, w - 6, 6), rng = _bdFit(b.r, w - 4, 5.4);
+      out.push('<g class="bp-dg-zm-block is-' + _e(d.k) + (b.tone ? ' is-' + _e(b.tone) : '') + '" data-ref="' + _e(b.ref) + '" tabindex="0" role="button">' +
+        '<title>' + _e(b.label + ', ' + d.book + ' ' + b.r) + '</title>' +
+        '<rect x="' + x1.toFixed(1) + '" y="' + y + '" width="' + Math.max(2, w).toFixed(1) + '" height="' + bh + '" rx="3"/>' +
+        (lab ? '<text class="bp-dg-zm-label" x="' + cx.toFixed(1) + '" y="' + (y + 17) + '">' + _e(lab) + '</text>' : '') +
+        (rng ? '<text class="bp-dg-zm-range" x="' + cx.toFixed(1) + '" y="' + (y + 31) + '">' + _e(rng) + '</text>' : '') + '</g>');
+    });
+    (r.brackets || []).forEach(function (k) {
+      var x1 = xs[k.i] + 3, x2 = xs[k.j + 1] - 3, by = y + bh + 6;
+      out.push('<path class="bp-dg-zm-bracket" d="M' + x1.toFixed(1) + ' ' + by + 'v4H' + x2.toFixed(1) + 'v-4"/>');
+      var mid = (x1 + x2) / 2, tw = _tw(k.text, 5.6), lx = Math.max(X0 + tw / 2, Math.min(X1 - tw / 2, mid));
+      out.push('<text class="bp-dg-zm-btext" x="' + lx.toFixed(1) + '" y="' + (by + 17) + '"><title>' + _e(k.refs.join('; ')) + '</title>' + _e(k.text) + '</text>');
+    });
+    y += h + 8;
+  });
+  // the whole book: chapters, and under them each row's share
+  var bx = function (i) { return X0 + PW * i / d.v; }, at = 0;
+  out.push('<text class="bp-dg-zm-row" x="0" y="' + (y + 13) + '">The whole book</text>' +
+    '<text class="bp-dg-zm-quote" x="0" y="' + (y + 27) + '">' + _e(d.ch.length + ' chapters, ' + d.v + ' verses') + '</text>');
+  d.ch.forEach(function (c, i) {
+    var x1 = bx(at), x2 = bx(at + c);
+    out.push('<rect class="bp-dg-zm-ch' + (i % 2 ? ' is-odd' : '') + '" x="' + x1.toFixed(1) + '" y="' + y + '" width="' + (x2 - x1).toFixed(1) + '" height="14"/>' +
+      (x2 - x1 > 14 ? '<text class="bp-dg-zm-chn" x="' + ((x1 + x2) / 2).toFixed(1) + '" y="' + (y + 11) + '">' + (i + 1) + '</text>' : ''));
+    at += c;
+  });
+  d.rows.forEach(function (r, ri) {
+    var x1 = bx(r.blocks[0].f), x2 = bx(r.blocks[r.blocks.length - 1].t + 1), lab = _bdFit(r.short, x2 - x1 - 4, 5.6);
+    out.push('<g class="bp-dg-zm-share is-' + _e(d.k) + (ri % 2 ? ' is-odd' : '') + '"><title>' + _e(r.label) + '</title><rect x="' + x1.toFixed(1) + '" y="' + (y + 17) + '" width="' + (x2 - x1).toFixed(1) + '" height="14"/>' +
+      (lab ? '<text x="' + ((x1 + x2) / 2).toFixed(1) + '" y="' + (y + 28) + '">' + _e(lab) + '</text>' : '') + '</g>');
+  });
+  y += 40;
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--zoom" viewBox="0 0 ' + W + ' ' + y + '" width="' + W + '" height="' + y + '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _zoomList(d) {
+  return '<details class="bp-dg-words"><summary>The same, in words</summary><ul>' + d.rows.map(function (r) {
+    return '<li><b>' + _e(r.label) + '</b> (' + _e(r.quote) + '): ' + r.blocks.map(function (b) { return _e(b.label) + ' ' + _refSpan(b.ref); }).join('; ') + '.' +
+      (r.brackets || []).map(function (k) { return ' ' + _e(k.text) + ': ' + k.refs.map(_refSpan).join(', ') + '.'; }).join('') + '</li>';
+  }).join('') + '</ul></details>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   if (d.kind === 'bands') d = _bandsFor(d, slug);
@@ -1596,6 +1663,7 @@ function _figureHtml(d, open, slug) {
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
+           : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'bands' ? '<div class="bp-diagram__scroll" tabindex="0">' + _bandsSvg(d, slug) + '</div>' + _bandsList(d, slug)
            : d.kind === 'barcode' ? '<div class="bp-diagram__scroll" tabindex="0">' + _barcodeSvg(d, slug) + '</div>' + _barcodeList(d)
            : d.kind === 'venn' ? '<div class="bp-diagram__scroll" tabindex="0">' + _vennSvg(d) + '</div>' + _vennList(d, slug)
