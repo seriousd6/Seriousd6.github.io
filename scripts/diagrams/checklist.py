@@ -16,16 +16,18 @@ for c in cat:
                           f"data/biblepedia/diagrams/{c['id']}.json"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n")
     first = [l for l in log if l.strip()]
     h = first[-1].split()[0] if first else "this push"
-    rows.append(f"| {c['section']} | {c['title']} | `{c['id']}` | {c['kind']} | {h} |")
+    ans = ", ".join(a[0] for a in c.get("answers", [])) or ""
+    rows.append(f"| {c['section']} | {c['title']} | `{c['id']}` | {c['kind']} | {ans} | {h} |")
 head = """# Biblepedia diagrams: checklist
 
 Every diagram on the browse page. Lane guide: [biblepedia-diagrams.md](biblepedia-diagrams.md). The table is written by
 `scripts/diagrams/checklist.py`; run it with every push. Held by: the Biblepedia diagrams session (all of them, since
-2026-12-21; the first 23 were built by B - Biblepedia). "Built in" is the commit that first added the diagram; later fixes
-are in git log. Live = on master; the box follows when B - Mgr refreshes.
+2026-12-21, called B - Visuals by other sessions; the first 23 were built by B - Biblepedia). "Built in" is the commit that
+first added the diagram; later fixes are in git log. "Answers pages" are the /answers/ pages it is drawn on (its `answers`
+list); the others open only in Biblepedia articles and the browse page. Live = on master; the box follows when B - Mgr refreshes.
 
-| Section | Diagram | Id | Kind | Built in |
-|---|---|---|---|---|
+| Section | Diagram | Id | Kind | Answers pages | Built in |
+|---|---|---|---|---|---|
 """
 old = open(DOC, encoding="utf8").read() if os.path.exists(DOC) else ""
 tail = old[old.index("## Parked"):] if "## Parked" in old else "## Parked\n\n## Picked, not built\n"

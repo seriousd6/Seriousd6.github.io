@@ -1,67 +1,182 @@
 # Biblepedia diagrams: lane guide
 
-Who holds it: the **Biblepedia diagrams** session (since 2026-12-21; B - Biblepedia built the first 23 and moved to maps).
-Progress: [biblepedia-diagrams-checklist.md](biblepedia-diagrams-checklist.md). Plan and ranked list:
-[../plans/article-visualizations.md](../plans/article-visualizations.md); full candidate list:
+Who holds it: the **Biblepedia diagrams** session, called **B - Visuals** by other sessions (since 2026-12-21; B - Biblepedia built
+the first 23 and moved to maps). Progress, and what is open: [biblepedia-diagrams-checklist.md](biblepedia-diagrams-checklist.md).
+Plan and ranked list: [../plans/article-visualizations.md](../plans/article-visualizations.md); full candidate list:
 [../plans/article-visualizations/inventory.md](../plans/article-visualizations/inventory.md), section 3.
+
+## Where it stands (2026-12-22)
+
+- **57 diagrams live**, on master and checked on the box. Every queue is finished: David's picks, the ranked top 20, inventory
+  section 3, and the five apologetics specs. Five of the 57 are drawn on /answers/ pages as well (see "Answers pages").
+- **The browse page** (`/biblepedia/?cat=diagrams`) was rebuilt on David's word (4d00ebec6): search, type and book filters, period
+  groups, a compact list and a viewer with Previous/Next.
+- **Open:** browse page thumbnails and book posters, both parked; new apologetics specs when that session writes them. Nothing is in
+  progress. Details: the checklist's "Open, and what comes next".
 
 ## What David asked
 
 - 2026-12-20: identify articles, family trees, series of events and so on that would gain from an impactful diagram; survey common
   Christian visualizations first ([survey.md](../plans/article-visualizations/survey.md)).
 - 2026-12-21, his picks, in order: kings and prophets, patriarchs, tabernacle; Passion week, genealogy of Jesus, Herods; covenants,
-  feasts, seventy weeks; camp, Omri, judges; Levi, Acts, apostles. Then "a way to browse through the diagrams" (the Diagrams tile,
-  `?cat=diagrams`, `#diagram-ID`). Then the life of Christ, David, Solomon's temple; Noah's ark ("maybe as a comparison to modern ships,
-  the space inside"); twelve tribes, exile, Herod's temple, the Shield.
-- 2026-12-21: "pick up where the other session left off": the rest of the ranked top 20 (canon, money, views grids), then section 3.
+  feasts, seventy weeks; camp, Omri, judges; Levi, Acts, apostles. Then "a way to browse through the diagrams". Then the life of
+  Christ, David, Solomon's temple; Noah's ark ("maybe as a comparison to modern ships, the space inside"); twelve tribes, exile,
+  Herod's temple, the Shield.
+- 2026-12-21: "pick up where the other session left off": the rest of the ranked top 20, then section 3. Build the diagrams already
+  identified before any new kinds of visualization; book posters are "a per book project down the road".
+- 2026-12-21: "the cards isn't exactly the best way to navigate now that there are so many": the browse page redesign, approved,
+  thumbnails left for later.
+- 2026-12-22: the apologetics session's five specs (`docs/agents/apologetics-visual-specs.md`), built for the Answers pages.
 
 ## Files (this lane holds them; keep others out, and keep out of theirs)
 
-- `scripts/build-biblepedia-diagrams.py`: all diagram data, written by hand from the Bible text, plus the browse catalog. Writes
-  `data/biblepedia/diagrams/<id>.json` and `index.json`.
-- `assets/js/biblepedia-diagrams.js`: the renderers, one per `kind`. `assets/css/biblepedia.css`: the `.bp-dg*` and `.bp-diagram*` rules.
-- `scripts/diagrams/box-check.sh`: checks diagrams on the box after a refresh (see step 8). `scripts/diagrams/checklist.py`: writes the checklist table.
-- `scripts/diagrams/render-check.mjs`: renders diagrams outside the site, fails on `undefined`/`NaN`, `--shots` writes light, dark and
-  390 px PNGs with headless Edge.
-- Not ours: B - Biblepedia's maps (`assets/js/base-map.js`, the base-map CSS in style.css, `scripts/build-map-*.py`, `data/maps/base|tiles/`);
+- `scripts/build-biblepedia-diagrams.py`: all diagram data, written by hand from the Bible text and the pages, plus the browse
+  catalog. Writes `data/biblepedia/diagrams/<id>.json` and `index.json` (keys: `articles`, `members`, `answers`, `catalog`).
+- `assets/js/biblepedia-diagrams.js`: the renderers, one per `kind`, dispatched in `_figureHtml`; `renderAnswerDiagrams` for
+  Answers pages. `assets/css/biblepedia.css`: the `.bp-dg*`, `.bp-diagram*` and browse page `.bp-dgx-*` rules.
+- `scripts/diagrams/`:
+  - `render-check.mjs`: renders every diagram outside the site and fails on `undefined`/`NaN`; `--shots id1,id2` writes light,
+    dark and 390 px PNGs with headless Edge to `%TEMP%\kbs-diagrams\`.
+  - `push-master.sh`: fetch, rebase, settle the offline list, check, push (step 7).
+  - `box-check.sh`: checks diagrams on the box after a refresh (step 9).
+  - `checklist.py`: rewrites the checklist table from the catalog and git history; edit everything from "## Open" down by hand.
+- Shared with permission, touch only the diagram parts:
+  - the browse page: `_showDiagrams`, `_dgList`, `_dgViewer` and the `DG_*`/`_dg*` helpers in `assets/js/biblepedia.js`
+    (B - Biblepedia's file; keep its `import { KL as L } from './kbs-map.js'` line at the top);
+  - the Answers mount: `assets/js/entries/generic.js` (the `.bp-diagrams[data-answer]` block), `src/lib/answer-diagrams.mjs`,
+    and the mount lines in `src/pages/answers/[slug]/index.astro`, `reasons-for-faith/index.astro` and `teachings/index.astro`
+    (the apologetics lane's pages).
+- Not ours: B - Biblepedia's maps (`assets/js/maps.js`, `base-map.js`, the map CSS, `scripts/build-map-*.py`, `data/maps/`);
   N - Bible Study's `/maps/`, `/timeline/`, `/church-history/`. Diagrams link to those views and never draw a second map or timeline.
 
 ## Kinds
 
-tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wheel, weeks, cycle, acts, compare (takes `rowhead`,
-`colnote`; a column's `ref` is optional), life, ark, timeline (takes `k` for scale, `lab`, and `years` for counts from an epoch), shield, money (log scale of days' wages, plus a `ladder`), ring (items in a circle; item 1 at the top).
-`KIND_LABEL` names a kind on the browse page; `KIND_BY_ID` overrides it for one diagram. Kinds added since: ages, venn, shelf.
-The browse page (`?cat=diagrams`, `_showDiagrams` in assets/js/biblepedia.js) lists the catalog by testament and period, with
-search, a type filter (`FAMILY` maps each renderer kind to one of five types) and a Bible-book filter (books come from each
-diagram's `refs`; `BOOKS_EXTRA` adds them for a diagram with none). `?cat=diagrams&d=ID` opens the viewer.
+Pick the kind from what the reader must see, then copy the example's data block in the build script and change it. Fields beyond
+the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, `first_on`, `answers`, `further`):
+
+| Kind | Use it for | Copy | Its own fields |
+|---|---|---|---|
+| tree | families, descent, groupings | `house-of-omri`, `apol-family-tree-of-error` | `nodes` (from `n()`), `families`, `marriages`, `unit`, `box`; `facts`, `across`, `table` optional |
+| lanes | reigns or dynasties side by side | `kings-and-prophets`, `daniel-11` | `lanes`, `bars`, `marks`, `from`, `to`, `k`, `tick`, `legend` |
+| timeline | dated events to scale | `exile`, `apol-witnesses-timeline` | `rows` (bars from `br()`, marks from `mk()`), `from`, `to`, `k`, `tick`, `lab`; `years`, `notes`, `words`, `marks_below` optional |
+| life | phases of one life | `life-of-christ` | `phases`, `feasts`, `months` |
+| days | a week, day by day | `passion-week` | `days`, `gospels` |
+| acts | journeys with a timeline | `acts-and-letters` | `phases`, `rings`, `letters`, `from`, `to` |
+| weeks | counted periods, several readings | `seventy-weeks` | `readings`, `aims`, `from`, `to` |
+| ages | two overlapping ages | `already-not-yet` | `ages`, `overlap`, `pairs`, `marks` |
+| plan | buildings, camps, routes | `tabernacle`, `day-of-atonement-route`, `jerusalem-growing` | `shapes` (from `sp()`), `w`, `h`, `scale`, `compass`, `order`, `texts`, `inset` |
+| ark | one object to scale against others | `noahs-ark` | `compare`, `facts`, `year` |
+| shield | the Shield of the Trinity | `shield-of-the-trinity` | `persons`, `one`, `is`, `isnot` |
+| shelf | books on shelves by kind | `canon-bookshelf` | `shelves`, `kinds`, `kind_a` |
+| compare | views, lists or traditions in a grid | `baptism-views`, `apol-resurrection-matrix` | `cols`, rows (from `cn()`) or `groups`, `rowhead`, `colnote`; `fold` optional |
+| parallel | two lists read side by side | `genealogy-of-jesus` | `top`, `segments`, `cols` |
+| venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
+| chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
+| cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
+| ring | items in a circle, item 1 at the top | `priestly-courses`, `nehemiahs-gates` | `ring`, `start`, `ccw`, `center`, `table` |
+| wheel | the year | `feasts` | `months`, `seasons`, `shapes`, `order` |
+| money | sums against days' wages | `money-in-wages` | `rows` (from `mo()`), `ladder` |
+
+Helpers: `n(k, label, x, y, ref, a=None, sub=None, note=None)` for tree nodes; `br()` and `mk()` for timeline bars and marks;
+`cn()` for compare rows; `ast()` for steps cards; `has(a)` is true when a Biblepedia article exists. `sub` may be a list of short
+lines (about 24 characters each at `box` width 142).
+
+Options added for the apologetics diagrams, all opt-in:
+
+- `words: True` (timeline) or node `note`s plus `facts` (tree): a folded "The same, in words" list after the figure, for readers who
+  cannot use the picture. Give one to any diagram whose meaning is in its shape.
+- `notes` (timeline): a list under the legend. Timeline tones are named in `_timelineLegend` in the JS, each with a `--tl-*` colour
+  in the CSS (light and dark); add both for a new tone.
+- `marks_below: True` (timeline): dots under the bars, when a row has both and they collide.
+- `fold: True` (compare): on a phone each row becomes a block, each cell labelled with its column.
+- tree node `tone: "slip"`: the dashed warning style (the telephone game).
+- `further`: Biblepedia article ids for a "Further reading" line; each is checked with `has()`.
+
+A new kind needs a renderer in the JS, a branch in `_figureHtml`, CSS, and entries in `FAMILY`, `KIND_LABEL` and the `_items` and
+`missing` lists in the build script.
+
+## The browse page
+
+`/biblepedia/?cat=diagrams`. `PERIODS` in the build script orders the list (section, period, ids); `SECTIONS` is derived from it.
+`FAMILY` maps each kind to one of five types (trees, timelines, plans, comparisons, wheels). Books come from each diagram's `refs`;
+`BOOKS_EXTRA` adds them for a diagram whose refs miss a book it covers. `KIND_LABEL` names a kind in the list; `KIND_BY_ID`
+overrides it for one diagram. Address: `dq` (search), `df` (type), `db` (book), `d` (open one diagram); old `#diagram-ID` links
+are turned into `d=ID`.
+
+## Answers pages
+
+A diagram with an `answers` list (Answers slugs, or `teachings` / `reasons-for-faith` for those two hubs) is drawn open on those
+pages. How it loads:
+
+1. The build script checks that every slug is live (`ANSWER_TITLE`, from `data/answers/written.json`) and writes
+   `index.json` `answers`: slug -> diagram ids.
+2. At site build time `src/lib/answer-diagrams.mjs` reads that map. A page with diagrams links `biblepedia.css` in its head and
+   gets `<div class="bp-diagrams ans-diagrams" data-answer="SLUG">`. Pages without diagrams get neither.
+3. In the browser, `assets/js/entries/generic.js` sees the mount and lazy-imports `biblepedia-diagrams.js` (a hashed chunk in
+   `/assets/js/`), which calls `renderAnswerDiagrams(mount, slug)`.
+
+A new hub page needs the same three lines as `teachings/index.astro`: the import, the conditional CSS link and the mount. Every
+cell, line and note on an Answers diagram is the page's own wording (`docs/plans/answers/*.txt` is the source), so recheck
+the page text when its batch changes. Diagrams with `answers` are not counted in `members` or `missing`.
+
+**HELD:** the build script has `HELD = set()` after `ALL`. Put a diagram's id in it to build everything else while that one waits
+for review. It stays out of the data, the catalog and the pages. Empty it once the review approves.
 
 ## Adding a diagram
 
 1. Work in your own worktree, never the main clone: the box refresh builds from the main clone, and edits there break it.
-   `git worktree add -b diagrams ..\kbs-diagrams origin/master`, then junction node_modules
+   `git worktree add -b dg ..\kbs-diagrams origin/master`, then junction node_modules
    (`cmd /c mklink /J ..\kbs-diagrams\node_modules <main clone>\node_modules`). Never `npm ci` there; remove the junction on its own
-   before deleting the worktree.
-2. Add the data in the build script and append it to `ALL`. Add it to a period in `PERIODS` and to `BLURB` (the script asserts both),
-   and add a new kind to `FAMILY`, `KIND_LABEL` and the `_items` and `missing` lists. `articles` open it; `first_on` puts it first; `members` show it folded.
-3. `python scripts/build-biblepedia-diagrams.py`, then `node scripts/diagrams/render-check.mjs --shots <id>` and **look at** the PNGs.
-4. Doctrine (views where Christians differ, or anything a tradition teaches): N - theology reads it before it goes live. Push it to a
-   branch, send them the commit, apply their corrections. Rules: [../plans/answers/CLASSIC.md](../plans/answers/CLASSIC.md).
-5. Before pushing: `npm run build`, `node tools/check-pages.mjs` (all pass), `python -X utf8 scripts/build-offline-manifest.py --check`.
-6. Commit by name, then push with `bash scripts/diagrams/push-master.sh`: it rebases, settles the offline list and pushes only if every step passed (never chain rebase and push by hand). The details: `data/offline-manifest.json` conflicts nearly every time: take origin's, regenerate it,
-   and commit it last as a separate "Offline list" commit. Push master.
-7. Run `python -X utf8 scripts/diagrams/checklist.py` and update the plan in the same push. Send B - Mgr the commit for the box refresh.
-8. When B - Mgr reports the refresh, check the box: `tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- <ids>`
-   (data 200 with its title, in the catalog, and every article it opens on answers 200). Tell B - Mgr the result.
+   before deleting the worktree. Before each piece: `git fetch -q && git merge -q --ff-only origin/master`.
+2. Add the data just above `ALL = (patriarchs,` and append it to `ALL`. Add it to a period in `PERIODS` and to `BLURB` (the script
+   asserts both). `articles` open it, `first_on` puts it first in an article, `members` show it folded, `answers` put it on Answers pages.
+3. `python -X utf8 scripts/build-biblepedia-diagrams.py`, then `node scripts/diagrams/render-check.mjs --shots <id>` and **look at**
+   all three PNGs (labels overlapping, boxes too narrow, text off the edge).
+4. Doctrine (see the next section): push to a review branch and wait for N - theology.
+5. Before pushing: `npm run build` (about 6 minutes), `node tools/check-pages.mjs` (all pass), and for Answers diagrams `grep -l
+   data-answer dist/answers/*/index.html` lists exactly the pages you meant.
+6. Commit by name. Then `python -X utf8 scripts/build-offline-manifest.py` and commit `data/offline-manifest.json` alone, as
+   "Offline list: ...".
+7. Push with `bash scripts/diagrams/push-master.sh`. It rebases, settles offline-list conflicts and pushes only if every step passed:
+   never chain a rebase and a push by hand.
+8. Run `python -X utf8 scripts/diagrams/checklist.py`, update the checklist's hand-kept part, and push that too. Send B - Mgr the
+   commit for the box refresh, and the requesting session (if any) the commit to look at.
+9. When B - Mgr reports the refresh, check the box:
+   `tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- <ids>`.
+   It checks each data file and its title, that the diagram is in the catalog, that every article it opens on answers 200, and that
+   every Answers page answers 200 with the mount and the CSS link. Tell B - Mgr and the requester the result.
+
+## N - theology approval
+
+Anything doctrinal goes to N - theology before master: views where Christians differ, anything a tradition teaches, what a teaching
+or heresy was, and any line chosen from an Answers page on a doctrinal subject. Map-like and historical diagrams built from the
+Bible text alone go straight to master.
+
+1. Commit on a branch and push it as `refs/heads/diagrams-<name>`, a new name each time (or keep it off master with `HELD`).
+2. Send N - theology the commit, the file, and the full text they need to read: every label, note and the caption, and your own
+   questions. They answer with REQUIRED and RECOMMENDED changes, usually word for word.
+3. Apply them exactly, push to master, delete the review branch, and send them the master commit: they verify on master and log it.
+
+Rules for the words: [../plans/answers/CLASSIC.md](../plans/answers/CLASSIC.md). A caption may say what the picture cannot show,
+but on a Christian site it must not end on "nothing is decided": say what the church holds, in the page's words (N - theology
+required this on the resurrection matrix and the family tree of error).
 
 ## Rules and gotchas
 
 - Every person, place and event links to its own article, and only when it is the same person (Nathan the prophet is not Nathan son
   of David; the Nicanor Gate is not Nicanor the deacon).
+- `n()` links a node to the article named by its key unless you pass `a=""`: "root" is a real article, and a node keyed "root" would link to it.
 - Every date or number carries its Bible reference. Quote the BSB exactly (`data/bible/BSB/<book>.json`, lowercase names, no spaces;
   don't grep -r over data/).
 - Be honest where the dates or meaning are uncertain: "about", named chronologies, each view in its own labelled column or bar. Only
   Christian traditions, and never a group that approves what Scripture calls sin. Don't draw what Scripture doesn't give: say
-  "spacing follows the usual reconstruction".
+  "spacing follows the usual reconstruction". Apologetics diagrams draw teachings, never a living group.
 - Old Testament silver is not turned into days' wages (wages differed: Judges 17:10).
-- In SVG, set `text-anchor` with an inline `style`, not the attribute: CSS rules override presentation attributes.
+- In SVG, set `text-anchor` with an inline `style`, not the attribute: CSS rules override presentation attributes. `.bp-dg-part-sub`
+  no longer forces `middle`, so a sub-line follows its label's anchor.
 - The article grid column is `minmax(0,1fr)`, or phones scroll sideways. check-pages also checks dark-mode badge contrast.
+- The headless phone PNGs clip at the right edge: that is the screenshot tool, not the site. To prove a phone layout, emulate 390 px
+  over the DevTools protocol and compare `scrollWidth` with `innerWidth`.
+- Wide trees scroll sideways on a phone by design; give them an "in words" list.
+- The offline list (`data/offline-manifest.json`) conflicts on nearly every rebase: push-master.sh takes origin's and regenerates it.
+- Box: if Bible Study is asleep the check says so; ask B - Mgr to wake it. Never run box refreshes yourself; B - Mgr does them.

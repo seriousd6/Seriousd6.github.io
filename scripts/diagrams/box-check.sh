@@ -3,7 +3,8 @@
 # Runs inside the box. From the PC (Git Bash), pipe it in so no path has to cross into WSL:
 #   tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- house-of-saul five-offerings
 # Each id: the data file answers 200 with its title, and the diagram is in the browse catalog. Then the article pages
-# the diagrams open on answer 200, and the catalog count is printed. Exit 1 if anything fails.
+# the diagrams open on answer 200, and each Answers page in its "answers" list answers 200 with the mount and the CSS link.
+# The catalog count is printed. Exit 1 if anything fails.
 c=nomad_custom_bible_study
 [ -n "$(docker ps -q -f name=^$c$)" ] || { echo "Bible Study is asleep: wake it, then run again"; exit 1; }
 ip=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}} {{end}}' $c | cut -d' ' -f1)
@@ -13,12 +14,22 @@ cat=$(get /data/biblepedia/diagrams/index.json)
 bad=0
 for id in "$@"; do
   body=$(get "/data/biblepedia/diagrams/$id.json")
-  title=$(printf '%s' "$body" | grep -o '"title": *"[^"]*"' | head -1 | sed 's/"title": *//')
+  # title, the Biblepedia articles it opens on, and the Answers pages it opens on (d["answers"]), parsed as JSON
+  info=$(printf '%s' "$body" | python3 -c 'import json,sys
+try: d=json.load(sys.stdin)
+except Exception: print("\t\t"); sys.exit()
+print(d.get("title",""), " ".join(d.get("articles") or []), " ".join(d.get("answers") or []), sep="\t")')
+  title=$(printf '%s' "$info" | cut -f1); arts=$(printf '%s' "$info" | cut -f2); ans=$(printf '%s' "$info" | cut -f3)
   incat=$(printf '%s' "$cat" | grep -c "\"id\": *\"$id\"")
-  arts=$(printf '%s' "$body" | tr -d '\n' | grep -o '"articles": *\[[^]]*\]' | head -1 | grep -o '"[a-z0-9;-]*"' | tr -d '"' | grep -v '^articles$')
   pages=""
   for a in $arts; do p=$(code "/biblepedia/$a/"); pages="$pages $a:$p"; [ "$p" = 200 ] || bad=1; done
-  if [ -n "$title" ] && [ "$incat" -ge 1 ]; then echo "ok   $id  $title  pages:$pages"; else echo "BAD  $id  title=[$title] in catalog=$incat"; bad=1; fi
+  # an Answers page must answer 200, carry the mount (data-answer) and link biblepedia.css
+  for a in $ans; do
+    h=$(get "/answers/$a/"); p=$(code "/answers/$a/")
+    m=$(printf '%s' "$h" | grep -c 'data-answer='); c=$(printf '%s' "$h" | grep -c 'biblepedia.css')
+    pages="$pages answers/$a:$p"; [ "$p" = 200 ] && [ "$m" -ge 1 ] && [ "$c" -ge 1 ] || { pages="$pages(mount=$m,css=$c)"; bad=1; }
+  done
+  if [ -n "$title" ] && [ "$incat" -ge 1 ]; then echo "ok   $id  \"$title\"  pages:$pages"; else echo "BAD  $id  title=[$title] in catalog=$incat"; bad=1; fi
 done
 echo "catalog: $(printf '%s' "$cat" | grep -o '"section"' | wc -l) diagrams"
 exit $bad

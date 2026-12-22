@@ -2,67 +2,93 @@
 
 Every diagram on the browse page. Lane guide: [biblepedia-diagrams.md](biblepedia-diagrams.md). The table is written by
 `scripts/diagrams/checklist.py`; run it with every push. Held by: the Biblepedia diagrams session (all of them, since
-2026-12-21; the first 23 were built by B - Biblepedia). "Built in" is the commit that first added the diagram; later fixes
-are in git log. Live = on master; the box follows when B - Mgr refreshes.
+2026-12-21, called B - Visuals by other sessions; the first 23 were built by B - Biblepedia). "Built in" is the commit that
+first added the diagram; later fixes are in git log. "Answers pages" are the /answers/ pages it is drawn on (its `answers`
+list); the others open only in Biblepedia articles and the browse page. Live = on master; the box follows when B - Mgr refreshes.
 
-| Section | Diagram | Id | Kind | Built in |
-|---|---|---|---|---|
-| Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale | 99a3695d5 |
-| Old Testament | Noah's ark, to scale | `noahs-ark` | To scale, with the flood year | bd9900d43 |
-| Old Testament | The table of nations | `table-of-nations` | Family tree, read across | 3edca73f0 |
-| Old Testament | The patriarchs: Terah to the twelve sons of Jacob | `patriarchs` | Family tree | b05c436cc |
-| Old Testament | The twelve tribes in six lists | `twelve-tribes` | Six lists compared | 0df1bd4aa |
-| Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table | 99a3695d5 |
-| Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared | 99a3695d5 |
-| Old Testament | The camp of Israel around the tabernacle | `camp-of-israel` | Plan | 832619f97 |
-| Old Testament | The tabernacle and its court | `tabernacle` | Plan | b05c436cc |
-| Old Testament | The high priest's garments and the breastpiece | `high-priest-garments` | Drawing | eed23ec5c |
-| Old Testament | The Day of Atonement, step by step | `day-of-atonement-route` | Route on a plan | eed23ec5c |
-| Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared | f08732787 |
-| Old Testament | Levi, the priests and the high priests | `levi-and-the-priests` | Family tree | 979a1ea16 |
-| Old Testament | The twenty-four priestly courses | `priestly-courses` | Ring | 687a2314d |
-| Old Testament | The feasts of Israel on the year | `feasts` | Year wheel | fdf5b1a02 |
-| Old Testament | The judges: the cycle, and their years | `judges` | Cycle and chart | 832619f97 |
-| Old Testament | The house of Saul | `house-of-saul` | Family tree | f08732787 |
-| Old Testament | The house of David | `house-of-david` | Family tree | eebe020d0 |
-| Old Testament | The five books of Psalms | `five-books-of-psalms` | Five books compared | 687a2314d |
-| Old Testament | Solomon's temple | `solomons-temple` | Plan | eebe020d0 |
-| Old Testament | Kings of Israel and Judah, with the prophets | `kings-and-prophets` | Reigns in lanes | b05c436cc |
-| Old Testament | The house of Omri, and the two Jehorams | `house-of-omri` | Family tree | 832619f97 |
-| Old Testament | The exile and the returns | `exile` | Timeline to scale | 0df1bd4aa |
-| Old Testament | Daniel's four kingdoms: the statue, the beasts, the ram and the goat | `daniel-four-kingdoms` | Three visions compared | 0b18f6354 |
-| Old Testament | Daniel 11: the kings of the South and the North | `daniel-11` | Two dynasties in lanes | 517173d2b |
-| Old Testament | Nehemiah's wall: the gates and who built them | `nehemiahs-gates` | Gates in a ring | eed23ec5c |
-| Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale | de9bc812f |
-| Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree | de9bc812f |
-| New Testament | The synoptic Gospels: what they share | `synoptic-gospels-shared` | Circles that overlap | b1de680b4 |
-| New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side | d2cba9d4d |
-| New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale | eebe020d0 |
-| New Testament | Passion week, day by day | `passion-week` | Day by day | d2cba9d4d |
-| New Testament | The Herods, and who ruled which land | `herods` | Family tree | d2cba9d4d |
-| New Testament | Judea under Rome: emperors, Herods and governors | `judea-under-rome` | Timeline to scale | de9bc812f |
-| New Testament | Herod's temple | `herods-temple` | Plan | 0df1bd4aa |
-| New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared | f08732787 |
-| New Testament | Money in the New Testament, in days' wages | `money-in-wages` | Chart in days' wages | 38c721bd3 |
-| New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared | 979a1ea16 |
-| New Testament | Acts, from Jerusalem to Rome, with Paul's letters | `acts-and-letters` | Rings and timeline | 979a1ea16 |
-| Across Scripture | Jerusalem growing, from David to AD 70 | `jerusalem-growing` | Plan, not to scale | 241feec00 |
-| Across Scripture | The covenants of God, one after another | `covenants` | Chain of cards | fdf5b1a02 |
-| Across Scripture | The books of the Bible on a shelf, by kind | `canon-bookshelf` | Bookshelf | 2ecaaeb5b |
-| Across Scripture | Which books are in the Bible: Protestant, Catholic and Orthodox | `canon-shelves` | Three churches compared | 38c721bd3 |
-| Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture | 0df1bd4aa |
-| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared | 687a2314d |
-| Across Scripture | Baptism: what Christians hold | `baptism-views` | Views side by side | ec2ad2371 |
-| Across Scripture | The Lord's Supper: what Christians hold | `lords-supper-views` | Views side by side | ec2ad2371 |
-| Across Scripture | The order of salvation in four traditions | `order-of-salvation` | Four traditions compared | c205b9e03 |
-| Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared | fdf5b1a02 |
-| Across Scripture | The kingdom: already and not yet | `already-not-yet` | Two ages, overlapping | 1a519e6d3 |
-| Across Scripture | Revelation's seals, trumpets and bowls | `revelation-seals-trumpets-bowls` | Three sevens compared | 4c15d9121 |
-| Across Scripture | The thousand years: four views | `millennium-views` | Views side by side | ec2ad2371 |
+| Section | Diagram | Id | Kind | Answers pages | Built in |
+|---|---|---|---|---|---|
+| Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale |  | 99a3695d5 |
+| Old Testament | Noah's ark, to scale | `noahs-ark` | To scale, with the flood year |  | bd9900d43 |
+| Old Testament | The table of nations | `table-of-nations` | Family tree, read across |  | 3edca73f0 |
+| Old Testament | The patriarchs: Terah to the twelve sons of Jacob | `patriarchs` | Family tree |  | b05c436cc |
+| Old Testament | The twelve tribes in six lists | `twelve-tribes` | Six lists compared |  | 0df1bd4aa |
+| Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table |  | 99a3695d5 |
+| Old Testament | The Ten Commandments, numbered three ways | `ten-commandments-numbered` | Three numberings compared |  | 99a3695d5 |
+| Old Testament | The camp of Israel around the tabernacle | `camp-of-israel` | Plan |  | 832619f97 |
+| Old Testament | The tabernacle and its court | `tabernacle` | Plan |  | b05c436cc |
+| Old Testament | The high priest's garments and the breastpiece | `high-priest-garments` | Drawing |  | eed23ec5c |
+| Old Testament | The Day of Atonement, step by step | `day-of-atonement-route` | Route on a plan |  | eed23ec5c |
+| Old Testament | The five offerings of Leviticus | `five-offerings` | Five offerings compared |  | f08732787 |
+| Old Testament | Levi, the priests and the high priests | `levi-and-the-priests` | Family tree |  | 979a1ea16 |
+| Old Testament | The twenty-four priestly courses | `priestly-courses` | Ring |  | 687a2314d |
+| Old Testament | The feasts of Israel on the year | `feasts` | Year wheel |  | fdf5b1a02 |
+| Old Testament | The judges: the cycle, and their years | `judges` | Cycle and chart |  | 832619f97 |
+| Old Testament | The house of Saul | `house-of-saul` | Family tree |  | f08732787 |
+| Old Testament | The house of David | `house-of-david` | Family tree |  | eebe020d0 |
+| Old Testament | The five books of Psalms | `five-books-of-psalms` | Five books compared |  | 687a2314d |
+| Old Testament | Solomon's temple | `solomons-temple` | Plan |  | eebe020d0 |
+| Old Testament | Kings of Israel and Judah, with the prophets | `kings-and-prophets` | Reigns in lanes |  | b05c436cc |
+| Old Testament | The house of Omri, and the two Jehorams | `house-of-omri` | Family tree |  | 832619f97 |
+| Old Testament | The exile and the returns | `exile` | Timeline to scale |  | 0df1bd4aa |
+| Old Testament | Daniel's four kingdoms: the statue, the beasts, the ram and the goat | `daniel-four-kingdoms` | Three visions compared |  | 0b18f6354 |
+| Old Testament | Daniel 11: the kings of the South and the North | `daniel-11` | Two dynasties in lanes |  | 517173d2b |
+| Old Testament | Nehemiah's wall: the gates and who built them | `nehemiahs-gates` | Gates in a ring |  | eed23ec5c |
+| Old Testament | Between the Testaments | `between-the-testaments` | Timeline to scale |  | de9bc812f |
+| Old Testament | The Hasmoneans: from the Maccabees to Herod | `hasmoneans` | Family tree |  | de9bc812f |
+| New Testament | The synoptic Gospels: what they share | `synoptic-gospels-shared` | Circles that overlap |  | b1de680b4 |
+| New Testament | The genealogy of Jesus in Matthew and Luke | `genealogy-of-jesus` | Two lists side by side |  | d2cba9d4d |
+| New Testament | The life of Christ, phase by phase | `life-of-christ` | Phases to scale |  | eebe020d0 |
+| New Testament | Passion week, day by day | `passion-week` | Day by day |  | d2cba9d4d |
+| New Testament | The Herods, and who ruled which land | `herods` | Family tree |  | d2cba9d4d |
+| New Testament | Judea under Rome: emperors, Herods and governors | `judea-under-rome` | Timeline to scale |  | de9bc812f |
+| New Testament | Herod's temple | `herods-temple` | Plan |  | 0df1bd4aa |
+| New Testament | Pharisees, Sadducees and the other parties | `jewish-parties` | Five parties compared |  | f08732787 |
+| New Testament | Money in the New Testament, in days' wages | `money-in-wages` | Chart in days' wages |  | 38c721bd3 |
+| New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared |  | 979a1ea16 |
+| New Testament | Acts, from Jerusalem to Rome, with Paul's letters | `acts-and-letters` | Rings and timeline |  | 979a1ea16 |
+| Across Scripture | Jerusalem growing, from David to AD 70 | `jerusalem-growing` | Plan, not to scale |  | 241feec00 |
+| Across Scripture | The covenants of God, one after another | `covenants` | Chain of cards |  | fdf5b1a02 |
+| Across Scripture | The books of the Bible on a shelf, by kind | `canon-bookshelf` | Bookshelf |  | 2ecaaeb5b |
+| Across Scripture | Which books are in the Bible: Protestant, Catholic and Orthodox | `canon-shelves` | Three churches compared |  | 38c721bd3 |
+| Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture |  | 0df1bd4aa |
+| Across Scripture | The seven ecumenical councils | `seven-councils` | Seven councils compared |  | 687a2314d |
+| Across Scripture | Baptism: what Christians hold | `baptism-views` | Views side by side |  | ec2ad2371 |
+| Across Scripture | The Lord's Supper: what Christians hold | `lords-supper-views` | Views side by side |  | ec2ad2371 |
+| Across Scripture | The order of salvation in four traditions | `order-of-salvation` | Four traditions compared |  | c205b9e03 |
+| Across Scripture | The case at a glance | `apol-case-at-a-glance` | Ten steps, in order | reasons-for-faith | ed3d94c84 |
+| Across Scripture | How soon the witnesses wrote | `apol-witnesses-timeline` | Timeline to scale | did-jesus-exist, gospels-eyewitness | ed3d94c84 |
+| Across Scripture | The resurrection: the facts and the explanations | `apol-resurrection-matrix` | Seven explanations compared | jesus-resurrection, resurrection-other-explanations | 9c81f9d2a |
+| Across Scripture | "Not the telephone game": how copies can be checked against each other | `apol-telephone-game` | Lines of copying, a schematic | can-the-bible-be-trusted, gospels-eyewitness | ed3d94c84 |
+| Across Scripture | The family tree of error: eight old teachings, by what they touch | `apol-family-tree-of-error` | Eight teachings, grouped | teachings, arianism, modalism, gnosticism, marcionism, pelagianism, judaizers, montanism, universalism | 539328f9b |
+| Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared |  | fdf5b1a02 |
+| Across Scripture | The kingdom: already and not yet | `already-not-yet` | Two ages, overlapping |  | 1a519e6d3 |
+| Across Scripture | Revelation's seals, trumpets and bowls | `revelation-seals-trumpets-bowls` | Three sevens compared |  | 4c15d9121 |
+| Across Scripture | The thousand years: four views | `millennium-views` | Views side by side |  | ec2ad2371 |
+
+## Open, and what comes next
+
+Nothing is in progress (2026-12-22). Every queue below is finished; new diagrams start only from David or from a new spec.
+
+- **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
+  writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.
+- **Browse page thumbnails:** David approved the browse page redesign (4d00ebec6) with thumbnails left for later. Not started:
+  the idea is a small static preview per diagram in the list, made at build time, not a live render per row.
+- **Book posters:** see Parked.
+- Inventory section 3 is done; anything further from `docs/plans/article-visualizations/inventory.md` needs David's pick first.
 
 ## Parked
 
 - Book posters, one per book: sample `book-genesis` on branch `parked/book-poster` (222a2f97e, 92f0a9ef2; N - theology approved). David 2026-12-21: a per-book project for later.
+- Browse page thumbnails (above).
+
+## Apologetics specs (docs/agents/apologetics-visual-specs.md), 2026-12-22
+
+- [x] 1 The case at a glance (chain, steps variant) on reasons-for-faith; step 7 swapped from slavery to church-teaching-on-sex in 659198f84
+- [x] 2 How soon the witnesses wrote (timeline, tones, notes, "in words") on did-jesus-exist and gospels-eyewitness
+- [x] 3 The resurrection matrix (compare, `fold`) on jesus-resurrection and resurrection-other-explanations; N - theology approved with changes
+- [x] 4 Not the telephone game (tree, slip tone, `facts`) on can-the-bible-be-trusted and gospels-eyewitness
+- [x] 5 The family tree of error (tree) on teachings and the eight root pages; N - theology approved with changes
 
 ## Picked, not built
 
