@@ -393,3 +393,6 @@
   margin: 0.9rem 0 0.35rem;
 }
 .desk-chooser__group:first-of-type { margin-top: 0.4rem; }
+
+/* The tabs' own tablist, laid out as if its tabs sat directly in .desk-tabbar. */
+.desk-tabbar__tabs { display: contents; }

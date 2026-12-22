@@ -548,8 +548,13 @@ var _mobileActive = null;   // narrow-mode visible panel id
 function _buildMobileTabbar(flat) {
   var bar = document.createElement('div');
   bar.className = 'desk-tabbar';
-  bar.setAttribute('role', 'tablist');
-  bar.setAttribute('aria-label', 'Desk panels');
+  // The tabs sit in their own tablist (laid out as if directly in the bar): a tablist may hold
+  // only tabs, and "+" is a plain button.
+  var tabs = document.createElement('div');
+  tabs.className = 'desk-tabbar__tabs';
+  tabs.setAttribute('role', 'tablist');
+  tabs.setAttribute('aria-label', 'Desk panels');
+  bar.appendChild(tabs);
   flat.forEach(function (n) {
     var btn = document.createElement('button');
     btn.className = 'desk-tab-btn' + (n.id === _mobileActive ? ' desk-tab-btn--active' : '');
@@ -559,7 +564,7 @@ function _buildMobileTabbar(flat) {
     btn.setAttribute('data-id', n.id);
     btn.textContent = n.title || (n.url ? _resourceLabel(n.url) : 'New panel');
     btn.addEventListener('click', function () { _mobileActive = n.id; _layout(); });
-    bar.appendChild(btn);
+    tabs.appendChild(btn);
   });
   _wireTabSwipe(bar, flat);
   var add = document.createElement('button');
