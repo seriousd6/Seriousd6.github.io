@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import fs from 'node:fs';
 import rootStatics from './tools/root-statics.mjs';
 import { handedToBiblepedia } from './src/lib/answers-handover.mjs';
 
@@ -27,6 +28,20 @@ export default defineConfig({
     rootStatics(),
     // ~4.6k static pages (biblepedia articles, library docs) are worth
     // surfacing to crawlers; robots.txt at the repo root points here.
-    sitemap({ filter: (page) => { const m = /\/answers\/([^/]+)\/?$/.exec(page); return !(m && _handed.has(m[1])); } }),
+    sitemap({
+      filter: (page) => { const m = /\/answers\/([^/]+)\/?$/.exec(page); return !(m && _handed.has(m[1])); },
+      // GitHub Pages answers a folder address without its closing slash with a 301, so every
+      // sitemap entry cost crawlers a redirect. A page built from src/pages/x.astro is x.html;
+      // everything else is a folder (x/index.html) and gets its slash.
+      serialize: (item) => {
+        const u = new URL(item.url);
+        if (!u.pathname.endsWith('/') && !/\.[a-z]+$/.test(u.pathname)) {
+          const src = 'src/pages' + decodeURIComponent(u.pathname);
+          u.pathname += ['.astro', '.md', '.html'].some((x) => fs.existsSync(src + x)) ? '.html' : '/';
+          item.url = u.href;
+        }
+        return item;
+      },
+    }),
   ],
 });
