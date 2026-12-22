@@ -27,7 +27,7 @@ At about 1,200 words a page this is about 50,000 words, about two-thirds of what
 ## The format: the Answers format, as it is
 
 The pages are answers, built by `scripts/add-answers.py` from text files, like the 151 that are live. This needs no new page
-type. Three small changes are asked of whoever holds the Answers files, through B - Mgr:
+type. Three small changes are made by this lane, which holds the Answers files for this edition:
 
 1. Two new groups, **Reasons for faith** and **Teachings and movements**.
 2. A length for these two groups of up to about 1,500 words (the rule now is 500 to 750). "Going deeper" is an ordinary `##`
@@ -81,20 +81,21 @@ a line with the reference (Decision 4), and their full texts are box-only, by th
 A page on a living group passes one more test at gate 1: its "what they teach" section is drawn only from the group's own
 published sources that we hold, with edition and page.
 
-## Waiting on rulings from N - theology
+## Rulings and lanes: settled 2026-12-21
 
-Three pages are not written until these are ruled (the review's mistakes 2 and 3):
-
-- `pelagianism`: how to state the church's answer so that Catholic, Orthodox and Protestant readers each find it fair.
-- `universalism`: firm teaching by `CLASSIC.md`; the question is what the council of 553 can be said to have decided.
-- The wording of the heresy test itself ("the gospel of grace"), for "How to recognise false teaching".
-
-The pages on the teachings condemned at Ephesus and Chalcedon are outside this edition, and wait on a fourth ruling: how to
-separate the error from the Church of the East and the Oriental Orthodox churches.
+- **N - theology ruled on all four questions** the same night: the wording of the heresy test, Pelagianism, Universalism and the
+  council of 553, and how to speak of the Church of the East and the Oriental Orthodox churches. They are in
+  [apologetics-rulings.md](../agents/apologetics-rulings.md) and bind every page. No page waits on a ruling now.
+- **B - Mgr gave this lane the Answers files** for this edition (`scripts/add-answers.py`, `src/pages/answers/`,
+  `data/answers/`) and the import of the 14 works, with an importer under `scripts/apologetics/`. Conditions: the live answers
+  must render exactly as now (diff the built pages before and after); the two list pages go under /answers/
+  (`/answers/reasons-for-faith/` and `/answers/teachings/`), not at a new top-level address; human translations only; the
+  licence and edition of each work recorded; every push passes the build, `check-pages`, `validate-data.py` and the offline
+  manifest check; cache numbers are never bumped by hand.
 
 ## Order
 
-1. Agree the format changes and the two new pages with B - Mgr. Send the three questions to N - theology.
+1. ~~Agree the format changes and the two new pages with B - Mgr. Send the questions to N - theology.~~ Done 2026-12-21.
 2. Fetch and check the 14 works.
 3. Write in six batches of about seven pages: the gospel pages first (every other page leads to them), then the core case, the
    resurrection, the roots, the movements with doubt, and the front-door pages last (they describe what is there, so they are written when it is).

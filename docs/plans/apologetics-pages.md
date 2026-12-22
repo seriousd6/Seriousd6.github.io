@@ -135,10 +135,10 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `modalism` | Modalism: "one person in three roles" | New | First edition |  | on the family tree |
 | `gnosticism` | Gnosticism | New | First edition |  | on the family tree |
 | `marcionism` | Marcion: the Old Testament God against Jesus | New | First edition |  | on the family tree |
-| `pelagianism` | Pelagianism: "I can save myself" | New | First edition | Wording waits on N - theology (review, mistake 3) | on the family tree |
+| `pelagianism` | Pelagianism: "I can save myself" | New | First edition | By ruling 2 | on the family tree |
 | `judaizers` | The Judaizers: the law for salvation | New | First edition |  | on the family tree |
 | `montanism` | Montanism: new prophets, new scripture | New | First edition |  | on the family tree |
-| `universalism` | Universalism: "all will be saved" | New | First edition | Firm teaching by CLASSIC.md; the wording on 553 waits on N - theology | on the family tree |
+| `universalism` | Universalism: "all will be saved" | New | First edition | Firm teaching by CLASSIC.md; the history by ruling 3 | on the family tree |
 | `docetism` | Docetism | New | Second |  | none |
 | `adoptionism` | Adoptionism | New | Second |  | none |
 | `antinomianism` | Antinomianism | New | Second |  | none |
@@ -148,8 +148,8 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `donatism` | Donatism | New | Map (not scheduled) |  | none |
 | `apollinarianism` | Apollinarianism | New | Map (not scheduled) |  | none |
 | `macedonians` | The deniers of the Spirit | New | Map (not scheduled) |  | none |
-| `nestorianism` | The teaching condemned at Ephesus | New | Map (not scheduled) | Not to be written until N - theology rules on separating the error from the Church of the East (review, mistake 2) | The four fences of Chalcedon (compare) |
-| `one-nature` | The teaching condemned at Chalcedon | New | Map (not scheduled) | The same ruling, for the Oriental Orthodox churches | (the same) |
+| `nestorianism` | The teaching condemned at Ephesus | New | Map (not scheduled) | By ruling 4: the teaching, not the Church of the East; with a "Not to be confused with" paragraph | The four fences of Chalcedon (compare) |
+| `one-nature` | The teaching condemned at Chalcedon | New | Map (not scheduled) | By ruling 4: Eutychianism, never the Oriental Orthodox churches | (the same) |
 
 ## Movements
 
@@ -204,7 +204,7 @@ Reader note, the treatise's 30 chapters). Their numbers are set when their lists
 | `crusades` | The Crusades | New | Second |  | timeline and map |
 | `inquisition` | The Inquisition and the witch trials | New | Second | One page | bars |
 | `slavery` | Does the Bible approve of slavery? | Deepen | Second | Deepened in place; takes in the slave trade and its abolition | Servitude and slavery (compare) |
-| `colonialism-and-missions` | "A white man's religion"? Colonialism and missions | New | Second | Takes in the church in Africa and Asia; wording on those churches follows the ruling above | map |
+| `colonialism-and-missions` | "A white man's religion"? Colonialism and missions | New | Second | Takes in the church in Africa and Asia; wording on those churches by ruling 4 | map |
 | `antisemitism` | Antisemitism in the church | Deepen | Map (not scheduled) | Deepened in place | none |
 | `church-abuse` | Abuse and its cover-up | Deepen | Map (not scheduled) | Deepened in place; rule 6 | none |
 | `wars-of-religion` | The wars of religion | New | Map (not scheduled) |  | none |

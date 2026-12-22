@@ -12,7 +12,8 @@ Who holds it: **the apologist** (named by the owner, 2026-12-21), who also holds
   [modern-debates.md](../plans/modern-debates.md), [apologetics-further-sections.md](../plans/apologetics-further-sections.md),
   [apologetics-visualizations.md](../plans/apologetics-visualizations.md), [evangelism.md](../plans/evangelism.md), and the 104 works of
   [apologetics-sources-checklist.md](apologetics-sources-checklist.md).
-- **Read first:** [the review](../plans/apologetics-review.md), and `docs/plans/answers/CLASSIC.md`, whose rulings bind.
+- **Read first:** [the review](../plans/apologetics-review.md); `docs/plans/answers/CLASSIC.md` and
+  [apologetics-rulings.md](apologetics-rulings.md), whose rulings bind.
 
 ## What the owner asked (2026-12-21)
 
@@ -25,10 +26,18 @@ evangelist's work: "tools and articles oriented towards sharing the gospel with 
 ## Files
 
 - Ours: `docs/plans/apologetics*.md`, `heresies-and-movements.md`, `modern-debates.md`, `docs/agents/apologetics*.md`,
-  `scripts/apologetics/`, and the answer text files for the two new groups once B - Mgr has agreed where they live.
-- Not ours: the Answers builder and pages, the diagram files (B - Visuals builds from our specs), the Reader, search, maps, the
-  timeline, the Library importers. Ask through B - Mgr.
+  `scripts/apologetics/`. For this edition, by B - Mgr's word of 2026-12-21, also `scripts/add-answers.py`, `src/pages/answers/`,
+  `data/answers/` and `docs/plans/answers/` (the live answers must render exactly as before: diff the built pages), and the
+  import of the first edition's 14 Library works. The two list pages live at `/answers/reasons-for-faith/` and
+  `/answers/teachings/`.
+- Not ours: the diagram files (B - Visuals builds from our specs), the Reader, search, maps, the
+  timeline, the other Library importers. Ask through B - Mgr.
 - Work only in the worktree `..\kbs-apologist` (branch `apologetics`), never the main clone.
+
+## Before every push
+
+`npm run build`, `node tools/check-pages.mjs`, `python scripts/validate-data.py`, `python -X utf8 scripts/build-offline-manifest.py
+--check`. Never bump a cache number by hand. Send B - Mgr the commit when pages are ready for the box.
 
 ## Making a page
 
@@ -44,7 +53,7 @@ checklist with the commit.
 - No page says an argument proves more than it does. No chart gives ticks and crosses.
 - A claim in the "good Christianity does" pages must pass the test of "Arguments Christians should not use".
 - Rome, Orthodoxy and the Reformation are "Where Christians differ". The Church of the East and the Oriental Orthodox churches
-  are not called heretical; the errors condemned at Ephesus and Chalcedon wait on N - theology's ruling.
+  are never called Nestorian, Monophysite or Eutychian (ruling 4). No tradition is called Pelagian or semi-Pelagian (ruling 2).
 - God's knowledge of the whole future is firm teaching. Only how it fits with human freedom is a "differ" point.
 - The gospel is never shortened to make it easier to accept; no pressure, no tricks, no counting of decisions.
 - The well-known gospel outlines belong to their publishers: named, not copied.

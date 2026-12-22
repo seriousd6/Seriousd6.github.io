@@ -86,10 +86,10 @@ in the directory.
 
 **Two corrections after the review.** (1) The pages on Nestorianism and Eutychianism describe the teachings condemned at
 Ephesus and Chalcedon. They do not call the Church of the East or the Oriental Orthodox churches heretical: those churches
-reject Eutyches, and other plans here hold them up as the faith's ancient witness outside Europe. The pages are not written
-until N - theology rules on the wording. (2) Orange 529 and the council of 553 are read differently by Catholic, Orthodox and
+reject Eutyches, and other plans here hold them up as the faith's ancient witness outside Europe. N - theology ruled on the wording on 2026-12-21:
+see [apologetics-rulings.md](../agents/apologetics-rulings.md). (2) Orange 529 and the council of 553 are read differently by Catholic, Orthodox and
 Protestant, and what 553 decided about universal restoration is disputed. Those pages, and the wording of the test under "The
-line", also wait on N - theology.
+line", follow the same rulings.
 
 The Biblepedia diagram lane has already drawn the seven councils. Each root page links to it.
 

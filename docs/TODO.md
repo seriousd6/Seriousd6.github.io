@@ -122,7 +122,8 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   ([plans/apologetics-first-edition.md](plans/apologetics-first-edition.md); checklist
   [agents/apologetics-checklist.md](agents/apologetics-checklist.md); lane guide [agents/apologetics.md](agents/apologetics.md)).
   It includes six pages of the evangelist's work, the Romans Road among them ([plans/evangelism.md](plans/evangelism.md)), which the owner added to this lane.
-  First: agree two new Answers groups, a longer length and a `Checked:` line with B - Mgr; three rulings from N - theology; fetch
+  B - Mgr gave the lane the Answers files and the imports, and N - theology gave four rulings
+  ([agents/apologetics-rulings.md](agents/apologetics-rulings.md)), both 2026-12-21. Next: fetch
   14 works. The wider plans are the map, listed in the lane guide, and are not scheduled until the owner has read the first
   edition. No new section is added before then.
 

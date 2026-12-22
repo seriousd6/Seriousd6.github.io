@@ -100,10 +100,10 @@ arianism | Arianism: "the Son is a creature" | 1 | | on the family tree
 modalism | Modalism: "one person in three roles" | 1 | | on the family tree
 gnosticism | Gnosticism | 1 | | on the family tree
 marcionism | Marcion: the Old Testament God against Jesus | 1 | | on the family tree
-pelagianism | Pelagianism: "I can save myself" | 1 | Wording waits on N - theology (review, mistake 3) | on the family tree
+pelagianism | Pelagianism: "I can save myself" | 1 | By ruling 2 | on the family tree
 judaizers | The Judaizers: the law for salvation | 1 | | on the family tree
 montanism | Montanism: new prophets, new scripture | 1 | | on the family tree
-universalism | Universalism: "all will be saved" | 1 | Firm teaching by CLASSIC.md; the wording on 553 waits on N - theology | on the family tree
+universalism | Universalism: "all will be saved" | 1 | Firm teaching by CLASSIC.md; the history by ruling 3 | on the family tree
 docetism | Docetism | 2 | | none
 adoptionism | Adoptionism | 2 | | none
 antinomianism | Antinomianism | 2 | | none
@@ -113,8 +113,8 @@ manichaeism | Manichaeism | M | | none
 donatism | Donatism | M | | none
 apollinarianism | Apollinarianism | M | | none
 macedonians | The deniers of the Spirit | M | | none
-nestorianism | The teaching condemned at Ephesus | M | Not to be written until N - theology rules on separating the error from the Church of the East (review, mistake 2) | The four fences of Chalcedon (compare)
-one-nature | The teaching condemned at Chalcedon | M | The same ruling, for the Oriental Orthodox churches | (the same)
+nestorianism | The teaching condemned at Ephesus | M | By ruling 4: the teaching, not the Church of the East; with a "Not to be confused with" paragraph | The four fences of Chalcedon (compare)
+one-nature | The teaching condemned at Chalcedon | M | By ruling 4: Eutychianism, never the Oriental Orthodox churches | (the same)
 """
 D["Movements"] = """
 latter-day-saints | The Latter-day Saints | 1 | The short answer mormons-and-jehovahs-witnesses stays and links here | Five questions (compare), first columns
@@ -160,7 +160,7 @@ church-record | Has Christianity done more harm than good? | 2 | The head page f
 crusades | The Crusades | 2 | | timeline and map
 inquisition | The Inquisition and the witch trials | 2 | One page | bars
 slavery | Does the Bible approve of slavery? | 2 | Deepened in place; takes in the slave trade and its abolition | Servitude and slavery (compare)
-colonialism-and-missions | "A white man's religion"? Colonialism and missions | 2 | Takes in the church in Africa and Asia; wording on those churches follows the ruling above | map
+colonialism-and-missions | "A white man's religion"? Colonialism and missions | 2 | Takes in the church in Africa and Asia; wording on those churches by ruling 4 | map
 antisemitism | Antisemitism in the church | M | Deepened in place | none
 church-abuse | Abuse and its cover-up | M | Deepened in place; rule 6 | none
 wars-of-religion | The wars of religion | M | | none
