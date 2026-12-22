@@ -4165,7 +4165,27 @@ zoom_matthew = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel
                  ("Buried", "27:57", "Arimathea"), ("Risen", "28:1", "first day of the week", "hope"), ("Sent", "28:16", "eleven disciples", "hope")],
       "brackets": [("\"I am with you always\"", 8, 8, "28:20", "I am with you always")]}],
     articles=["matthew-gospel-according-to"], refs=["Matthew 4:17", "Matthew 7:28", "Matthew 16:21", "Matthew 26:1"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew)
+zoom_genesis = zoom("genesis", "Genesis", "genesis", "law", "Genesis: the shape of the book",
+    "The shape Genesis gives itself. First the seven days, each of the six closed by \"And there was evening, and there was morning\". "
+    "Then eleven headings carry the book: ten times \"This is the account of\" and once \"This is the book of the generations of Adam\" "
+    "(5:1), each a new section named for the father whose family it follows; so Abraham's story comes under Terah, Jacob's under Isaac, "
+    "and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Shem, Ishmael and Esau), each told briefly before the "
+    "chosen line goes on. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
+    "foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
+    [{"label": "In the beginning", "short": "Days", "quote": "\"And there was evening, and there was morning\" (1:5, 1:8, 1:13, 1:19, 1:23, 1:31)", "end": "2:3",
+      "blocks": [("Day 1", "1:1", "In the beginning"), ("Day 2", "1:6", "expanse"), ("Day 3", "1:9", "dry land"), ("Day 4", "1:14", "lights"),
+                 ("Day 5", "1:20", "living creatures"), ("Day 6", "1:24", "living creatures"), ("Day 7", "2:1", "completed", "hope")],
+      "brackets": [("\"And God saw that it was good\"", 2, 5, "1:10 1:12 1:18 1:21 1:25", "it was good")]},
+     {"label": "Before Abraham", "short": "Before Abraham", "quote": "\"This is the account of\" (2:4, 6:9, 10:1, 11:10); \"This is the book of the generations of Adam\" (5:1)", "end": "11:26",
+      "blocks": [("The heavens and the earth", "2:4", "account of the heavens and the earth"), ("Adam", "5:1", "generations of Adam"),
+                 ("Noah", "6:9", "account of Noah"), ("Noah's sons", "10:1", "account of Noah", "near"), ("Shem", "11:10", "account of Shem", "near")]},
+     {"label": "The fathers", "short": "The fathers", "quote": "\"This is the account of\" (11:27, 25:12, 25:19, 36:1, 36:9, 37:2)", "end": "50:26",
+      "blocks": [("Terah: Abraham", "11:27", "account of Terah"), ("Ishmael", "25:12", "account of Abraham's son Ishmael", "near"),
+                 ("Isaac: Jacob", "25:19", "account of Abraham's son Isaac"), ("Esau", "36:1", "account of Esau", "near"),
+                 ("Esau", "36:9", "account of Esau", "near"), ("Jacob: Joseph", "37:2", "account of Jacob", "accent")],
+      "brackets": [("\"God intended for good\"", 5, 5, "50:20", "God intended for good")]}],
+    articles=["genesis"], refs=["Genesis 1:1", "Genesis 2:4", "Genesis 11:27", "Genesis 37:2"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4235,7 +4255,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4275,6 +4295,7 @@ BLURB = {
     "zoom-psalms": "The Psalter's own shape: five books, each closed by a blessing of God, and within them the runs of psalms their titles give to David, Korah, Asaph and others.",
     "zoom-revelation": "Revelation's own shape: four visions, each opened \"in the Spirit\", with the seven letters, seals, trumpets and bowls as the book counts them.",
     "zoom-matthew": "Matthew's own shape: five blocks of Jesus' teaching, each closed with \"When Jesus had finished\", and two turns at \"From that time on Jesus began\".",
+    "zoom-genesis": "Genesis's own shape: the seven days, then eleven headings, \"This is the account of\", each following one father's family.",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
