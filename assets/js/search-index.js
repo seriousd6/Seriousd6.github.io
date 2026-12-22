@@ -166,6 +166,11 @@ export function createSearch(getJson) {
 
     return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-list.json'), get('search-index/headings.json')]).then(function (base) {
       var words = base[0] || { key: {}, all: {} }, topicList = base[1] || [], fame = base[2] || [], sections = base[3] || [], headings = base[4] || [];
+      var askedSet = null;
+      function askedWords() {
+        if (!askedSet) { askedSet = Object.create(null); topicList.forEach(function (t) { (t.k || []).forEach(function (rule) { rule.split(/[ |]/).forEach(function (x) { if (x) askedSet[x] = 1; }); }); }); }
+        return askedSet;
+      }
       function fameOf(id) { var d = decodeVerseId(id), c = fame[d.bookIdx] && fame[d.bookIdx][d.ch - 1]; return c ? parseInt(c[d.v - 1] || '0', 36) / 35 : 0; }
 
       return Promise.all(content.map(function (w) {
@@ -175,7 +180,8 @@ export function createSearch(getJson) {
           var codes = words.key[f] ? words.key[f].c : content.length === 1 ? words.all[f] : null;
           if (codes && c.hits.n <= (words.key[f] ? 3 : 0)) { c.translit = true; res.word = { typed: w, codes: [].concat(codes), refs: (words.key[f] && words.key[f].r) || [], mean: words.key[f] && words.key[f].m, lemma: words.key[f] && words.key[f].l }; return c; }
           if (codes && words.key[f]) res.word = { typed: w, codes: [].concat(codes), refs: [], mean: words.key[f].m, lemma: words.key[f].l, also: true };
-          var known = c.hits.n || ASKED[w] || SYNONYMS[w] || (r[1] && r[1].length > 6) || topicList.some(function (t) { return t.s === w || stemWord(t.s) === stemWord(w); });
+          var known = c.hits.n || ASKED[w] || SYNONYMS[w] || (r[1] && r[1].length > 6) || topicList.some(function (t) { return t.s === w || stemWord(t.s) === stemWord(w); }) ||
+            askedWords()[w];   // a word a written answer says it is asked by is never "corrected" ("bang" is not a misspelt "bag")
           if (known) return c;
           return closest(w).then(function (to) {
             if (!to) return c;

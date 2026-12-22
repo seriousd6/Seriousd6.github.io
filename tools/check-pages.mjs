@@ -848,7 +848,8 @@ const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-ou
     if (h.length >= 12) break; }
   return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
 async function measureSearch() {
-  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions.json'), 'utf8'));
+  const qi = process.argv.indexOf('--questions'), qfile = qi > 0 ? process.argv[qi + 1] : 'tools/search-questions.json';
+  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, qfile), 'utf8'));
   const span = (r) => { const m = /^(.+) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(r.replace(/[\u2013\u2014]/g, '-').replace(/^Psalm /, 'Psalms ')); return m && { b: m[1], c: +m[2], a: +(m[3] || 1), z: +(m[4] || m[3] || 999) }; };
   const meets = (x, y) => x && y && x.b === y.b && x.c === y.c && x.a <= y.z && y.a <= x.z;
   await send('Page.navigate', { url: SITE + '/search/' });
@@ -871,7 +872,7 @@ async function measureSearch() {
   for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
   return Object.values(score).reduce((a, s) => a + s.top3, 0);
 }
-if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} of 100`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
+if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} right in the first three`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 
 /* ── No note may be lost ──────────────────────────────────────
    Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
